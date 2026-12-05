@@ -1,0 +1,113 @@
+# BM Boleh MVP Charter
+
+> **Status:** Reviewed proposal; execution baseline for the 12-week plan. This is a build-and-validate scope, not a claim that learning efficacy has been demonstrated.
+>
+> **Horizon:** 12 calendar weeks from kickoff. Work is assigned to agent roles and bounded work packages; no human headcount or FTE is assumed.
+
+## Product outcome
+
+BM Boleh helps English-reading adult learners notice, understand, and use Malaysian Malay in everyday situations. A learner gets a daily interactive challenge, useful explanation, original short reading, saved language, a later transfer prompt, and a way to catch up without punishment. A month of coherent use, clear language provenance, and durable progress make this a useful first release rather than a mechanics demo.
+
+## Assumptions to validate
+
+| Topic | Working assumption | Evidence / decision point |
+|---|---|---|
+| Learner | Adult beginner-to-intermediate learner; English is the first interface language, Malay is the learning language. | W1 discovery; revise the brief if the sample contradicts it. |
+| Surface | Responsive installable web/PWA; phone-first, complete desktop experience. | Concepts at 390×844, 768×1024, 1440×900; narrow fallback at 320×720. |
+| Calendar | One 30-edition learning pack released in four weekly arcs, followed by two synthesis days. `Asia/Kuala_Lumpur` is the provisional release timezone; event times are stored as UTC instants plus the original local date/timezone. | Test date-boundary and timezone-change cases before pilot. |
+| Persistence | Guest-first and local-first; no account or cloud sync in this MVP. | Refresh, offline, export/import, and migration acceptance evidence. |
+| Language quality | Agents draft and cross-review against cited sources. A qualified Malay editor is required before public beta. | Per-item review record; agent review is not represented as native-speaker approval. |
+| Validation | Learner participants are external research users, not team members or staffing assumptions. | Research gates below; if participants cannot be recruited, mark external validation pending. |
+
+## MVP scope
+
+### End-to-end loop
+
+```text
+Today → choose today's edition or an older one → play → request optional hint
+→ answer → see reasoned feedback → read linked Spark → save a phrase
+→ return on a later day for a new-context transfer review → inspect history/archive
+```
+
+### Content and learning scope
+
+- **30 dated editions:** four 7-day arcs (getting around/public services; food/markets; campus/work; shopping/health), plus capstone days 29–30 that combine prior skills. A skipped day never blocks current content.
+- **Four distinct templates:** situation/register choice; word-form and meaning; sentence ordering; context-to-expression matching. Each is data-driven and has a documented objective, answer contract, hint behavior, feedback pattern, and accessible interaction.
+- **30 puzzle instances, 150 puzzle steps across all 30 editions (including 10 synthesis steps):** one authored five-step instance per edition, with 7–8 editions assigned to each of four templates. Each step names one primary target; capstones may reuse existing targets. The step count and the 140 unique-target count are reported separately.
+- **140 unique primary learning targets**, each connected to 2–3 evidence-backed linguistic records such as examples, accepted variants, or usage notes (**280–420 linked language records**, excluding target, source, rights, and editorial-review entities). Editions 01–28 introduce five unique targets each; Days 29–30 reuse those targets in synthesis steps. The pack manifest lists the first-introduction edition and reports unique IDs. This exact range is a completeness gate, not a quality substitute.
+- **30 original Sparks**, approximately 180–250 Malay words each (5,400–7,500 total), each tied to one or more stable target IDs and a cited context. Four optional short audio samples are stretch scope, only with transcript, speaker consent, and rights cleared; the text loop must be complete without audio.
+- **140 distinct transfer prompts:** exactly one reviewed new-context prompt per unique primary target, five for each of Editions 01–28. The two synthesis editions create no duplicate first-transfer prompts. A prompt has one target, a new context and an answer model; each later learner review is a separately versioned progress event. The Day 08 design fixture shows one of its five prompts.
+- **Archive, saved phrases, due-review queue, progress history, catch-up path, and completion states.** No streak penalty, forced daily schedule, or lockout.
+
+### Product and platform capabilities
+
+- Responsive PWA with keyboard operation, visible focus, screen-reader names/status, reduced-motion behavior, and verified narrow-phone fallback.
+- Versioned content pack (JSON as canonical interchange format) with schema, stable IDs, source/rights/review provenance, preview manifest, and completeness report. A full CMS is out of scope.
+- Domain/game logic is independent from browser storage. MVP storage uses an IndexedDB adapter; user progress has versioned JSON export/import. Cached released content and active answers are usable offline, and save failures are recoverable.
+- Explicit loading, empty, offline, answer, hint, incorrect/correct feedback, save retry, review due, and archive states. A failed save never silently discards a response or saved phrase.
+- Privacy-minimal events for activation, edition start/completion, hint, Spark open, save, and delayed transfer. No raw free text, learner notes, or direct identifiers in analytics.
+
+## Time rules and return behavior
+
+- The pack's edition timezone is fixed to `Asia/Kuala_Lumpur` by default; each `releaseLocalDate` becomes available at 00:00 inclusive in that timezone. `Today` resolves the daily edition from the pack timezone, not the profile's review timezone. Before the first release date it shows a not-yet-started state. After the Day 30 release, Today keeps Day 30 current and catch-up available until all 30 editions are completed; it shows pack completion only after that trigger. A learner may select any released edition from Archive; the current edition stays easy to find.
+- The first open establishes an active local progress profile and saved review timezone, initially `Asia/Kuala_Lumpur`. Store UTC event instants, IANA timezone, and resolved local dates. Changing timezone never rewrites an issued edition, completed history, or an existing absolute `dueAt`.
+- `review-v1` uses calendar dates in the saved review timezone, not elapsed 24-hour periods. Completing a primary-target step schedules that target's first review for the next local date at 05:00; an unfinished edition schedules reviews only for completed steps. A correct unhinted due answer advances to +3 local dates, then +7; later correct unhinted answers remain at +7. A wrong or hinted answer resets the stage and schedules +1 local date. Set `dueAt` to 05:00 on the calculated local date. Each event stores input instant, local date/timezone, stage, interval, prompt version and resulting `dueAt`. These are product hypotheses, not cognitive-science claims.
+- A due item deferred before 20:00 returns at 20:00 on that local date. If deferred at/after 20:00, it returns at 05:00 on the next local date. Store the absolute `deferUntil`; a timezone change does not recalculate it. No due review blocks a new edition.
+- An edition is complete when all five puzzle steps are completed and its Spark is opened. Pack-complete requires all 30 editions to meet that definition. Completing Day 30 while an older edition remains incomplete keeps the oldest-incomplete catch-up route available; a released but incomplete Day 30 remains the current edition. Archive, saved phrases, progress history and due reviews remain available; there is no automatic restart or fabricated Day 31.
+- The device wall clock is authoritative in this local-first MVP. Persist the greatest observed UTC instant and use `effectiveNow = max(deviceNow, lastObservedNow)`, so a backward clock change cannot make an already-due item disappear. A forward clock change may make an item appear due early; show the device-date context and never rewrite recorded events.
+- After an offline/missed-day stretch, Today offers the current edition, a catch-up link to the oldest incomplete edition, and the due count. It does not require replaying every missed day in sequence. The archive retains all progress and per-item version history.
+
+## Out of scope
+
+Native iOS/Android, paid plans, social/leaderboards, push notifications, accounts/cloud sync, full authoring CMS, runtime AI-generated puzzles, broad interface localization, and proficiency/retention efficacy claims. Do not reuse Unedo copy, artwork, puzzle content, or distinctive interface assets.
+
+## External validation gates
+
+| When | Participants (research sample, not staffing) | Evidence | Release consequence |
+|---|---:|---|---|
+| W1 discovery | 8–10 target learners | Needs, current habits, language context; anonymized notes and changed assumptions | Adjust product brief before architecture is frozen. |
+| W2 concept test | 5–8 target learners | Same task across three visual concepts; comprehension and preference notes | Select or revise design direction. |
+| W8 formative usability | 8–10 target learners, include keyboard/screen-reader or low-vision perspectives where recruitable | Task-level observation on core journeys and responsive layouts | Fix P0/P1 interaction problems before closed beta. |
+| W10–11 closed beta | 20–30 learners, 14 days | Funnel, delayed transfer, data-loss, qualitative feedback | Report sample and limitations; public beta still requires qualified Malay editor approval. |
+
+If participant access is unavailable, keep a clearly labeled internal MVP and do not invent user findings. A qualified Malay editor and cleared content/media rights are public-beta blockers.
+
+## Completion evidence and proposed thresholds
+
+The thresholds are hypotheses. Report every rate as `n/N`, define exclusions in advance, and include sample and time window.
+
+| Signal | Proposed gate | Measurement definition |
+|---|---:|---|
+| Core task success | ≥80% | Participants who complete puzzle → feedback → Spark → save/review without moderator rescue, per task and viewport. |
+| First-session activation | ≥70% | Consenting pilot starters who finish one edition and open its Spark within 24h of first open. |
+| Seven-day return | ≥25% | Activated participants with a distinct second session on days 2–7 after activation; disclose censoring and beta sample. |
+| Delayed transfer | ≥70% | Acceptable answers among attempted target-specific reviews at the `review-v1` +3-local-date stage; report prompts offered, eligible/attempted items, defer/skip counts, and the rubric. This is a signal, not efficacy evidence. |
+| Content traceability | 100% | Released text/language/media records have source, rights state, version and review record. |
+| Release defects | 0 unresolved S1/S2 | Severity definitions and signed release checklist in quality gate. |
+
+MVP is internally complete when all 30 editions run through the full loop, four templates conform to one content contract, all links resolve, local history survives reload/offline and export/import, accessibility/responsive journeys have evidence, and final independent review accepts the release pack. Public beta has the additional editor, rights, and research gates above.
+
+## Agent roles and independent review
+
+Work is assigned to agent capabilities: product/scope, UX research, visual/UI design, architecture/data contracts, client implementation, content authoring, source/language QA, accessibility/quality, release/operations, and independent reviewer. These are role assignments, not a headcount or concurrency assumption. One agent may fill different roles in separate tasks; never let an author approve their own artifact. The backlog sizes work by bounded outputs and evidence, not by a presumed human team.
+
+Each milestone uses `draft → independent review → fixes → same-reviewer recheck → milestone acceptance`. Reviews cover:
+
+1. **Static content and relationships:** IDs, cardinality, referential integrity, source/rights provenance, history and version migration.
+2. **Time:** release calendar, timezone/date boundaries, review due intervals, missed-day behavior and content-version changes.
+3. **Journey:** first visit, daily session, wrong/hinted path, save, delayed return, catch-up, archive, offline and recovery.
+4. **Production process and handoff:** small tasks, dependencies, outputs, acceptance evidence, agent handoffs and review independence.
+5. **Portability and access:** JSON export, storage/adaptor replacement, migration, responsive layouts, keyboard/screen-reader behavior and localization boundaries.
+
+## Planning method
+
+The plan borrows gstack’s `/office-hours` premise/scope challenge, `/autoplan` multi-lens plan review, and `/review` evidence-and-fix loop. Here those ideas become written scope decisions, five named review lenses, small dependency-tracked tasks, same-reviewer rechecks, and repository evidence. We do not require Claude Code commands, hooks or an install, and we make no quality claim from the borrowed method. The [gstack README](https://github.com/garrytan/gstack#the-rest-of-the-sprint) says its plan-review skills have not shown a measured gain; its broader review results include explicit sample and reliability caveats.
+
+## Related documents
+
+- [Portable architecture](01-portable-architecture.md)
+- [12-week roadmap](02-12-week-roadmap.md)
+- [Verifiable task backlog](03-task-backlog.md)
+- [Quality, release and risks](04-quality-release-and-risks.md)
+- [Review protocol and log](05-review-protocol-and-log.md)
+- [UI alternatives](../design/MVP_GAME_UI_CONCEPTS.md)
