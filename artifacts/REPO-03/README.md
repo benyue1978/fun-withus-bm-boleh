@@ -3,7 +3,9 @@
 **Repository:** [`benyue1978/fun-withus-bm-boleh`](https://github.com/benyue1978/fun-withus-bm-boleh)  
 **Branch:** `main`  
 **Settings snapshot:** [`branch-protection.json`](branch-protection.json)  
-**GitHub API check:** `GET /repos/benyue1978/fun-withus-bm-boleh/branches/main` returned `protected: true`; `GET /repos/benyue1978/fun-withus-bm-boleh/branches/main/protection` returned the settings in the snapshot.  
+**Retrieved:** 2026-12-06 11:09:23 UTC
+
+**GitHub API check:** `GET /repos/benyue1978/fun-withus-bm-boleh/branches/main` returned `protected: true`; `GET /repos/benyue1978/fun-withus-bm-boleh/branches/main/protection` returned the settings in the snapshot.
 **Current task state:** the protection settings are active. The behavioral test PR evidence is pending; keep Issue [#4](https://github.com/benyue1978/fun-withus-bm-boleh/issues/4) open until the test is recorded and independently reviewed.
 
 ## Active rules
@@ -29,7 +31,7 @@ The live settings are in place. A test PR that makes a child job fail or skip, f
 | Skipped child PR | Pending |
 | Independent repository-operations review | Pending |
 
-The JSON file records all settings fields returned by the branch-protection endpoint at the check time, including disabled defaults such as signature requirements, linear history, branch creation blocking, branch locking, and fork syncing.
+The JSON file preserves the full branch-protection endpoint response, including nested `{ "enabled": ... }` values and disabled defaults such as signature requirements, linear history, branch creation blocking, branch locking, and fork syncing. It contains no locally added or normalized fields.
 
 ## Portability and limits
 
