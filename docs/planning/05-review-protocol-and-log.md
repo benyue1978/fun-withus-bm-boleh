@@ -248,7 +248,7 @@ These are documentation/configuration checks only; they do not substitute for ap
 
 ## 13. STACK-01 toolchain and delivery-policy update — 2026-12-06
 
-**Scope:** STACK-01 documentation and repository setup on `codex/stack-01-toolchain`; architecture decision [ADR-008](../architecture/ADR-008-frontend-toolchain.md), Node pin [.nvmrc](../../.nvmrc), and [clean static-build evidence](../../artifacts/STACK-01/README.md). This records implementation evidence from the selected local toolchain. It is not an independent architecture approval; that review is pending against the committed revision.
+**Scope:** STACK-01 documentation and repository setup on `codex/stack-01-toolchain`; architecture decision [ADR-008](../architecture/ADR-008-frontend-toolchain.md), Node pin [.nvmrc](../../.nvmrc), and [clean static-build evidence](../../artifacts/STACK-01/README.md). This records implementation and independent-review evidence for the selected local toolchain.
 
 | Lens | Evidence and disposition |
 |---|---|
@@ -258,4 +258,17 @@ These are documentation/configuration checks only; they do not substitute for ap
 
 The earlier Section 12 review captured a superseded target policy that included Preview deployment/status and a merge-then-Production sequence. STACK-01 changes that policy. Section 12 remains a historical record of its review date; its deployment-policy PASS must not be read as current authorization. No Vercel Preview, Production project/deployment, application code, CI workflow, or runtime tests were created by this change.
 
-**Current status:** `Toolchain decision and clean static-build spike recorded; policy docs and task Issues reconciled; independent architecture review of the exact committed revision pending.`
+**Review evidence:** `/root/stack_task_reviewer` (Luna) reviewed exact diff `f9b2bbe..c10ab2496bd319bb7d71e4c03451c1137ecb2c12`: spec compliance **PASS**, task quality **PASS**. Finding `STACK-01-S3-01` was fixed in `c10ab24`; the same reviewer confirmed it addressed. `/root/product_scope_review` rechecked the no-Preview deployment policy across changed docs and Issues #2–#5: **PASS**.
+
+**Current status:** `STACK-01 decision, static spike, repository-policy update and Issue outputs reviewed and accepted. Application scaffold, Actions workflow, Vercel project/deployment, runtime tests, and branch rules remain unimplemented and are tracked in later tasks.`
+
+## 14. MVP implementation plan review — 2026-12-06
+
+**Artifact:** [07-mvp-implementation-plan.md](07-mvp-implementation-plan.md), reviewed in the working tree before its first commit.
+
+| Review lens | Independent reviewer | Result |
+|---|---|---|
+| Static architecture, host portability, and CI evidence limits | `/root/static_arch_review` (Luna) | **PASS:** no-Preview policy, schema → content-workflow → content-batch sequence, internal-only editorial metadata, exact-hash evidence, and CI claim limits are clear. |
+| MVP scope, static relationships, and temporal/learner journey | `/root/product_scope_review` (Luna) | **PASS after correction:** full non-toy MVP counts and journeys are retained; task dependencies/outputs/reviewers are explicit; internal agent-reviewed completion is distinct from public-beta gates for qualified Malay editing, rights, and real learner evidence. No human staffing is assumed. |
+
+The plan requires the content engine/schema to be accepted before bulk generation, followed by a separate agent author/reviewer/publish workflow. Content authoring may then run in bounded batches alongside UI/runtime work. Review states remain internal and are never rendered to learners. CI checks the evidence structure and exact hashes but does not claim to prove language accuracy, legal rights, semantic truth, or that an agent actually performed a review. The reviewed file is included with this implementation branch; downstream implementation changes must follow its task/review sequence.
