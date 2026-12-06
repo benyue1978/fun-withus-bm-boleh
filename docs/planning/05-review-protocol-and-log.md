@@ -40,6 +40,13 @@ The evidence-aware learner brief is recorded at [`artifacts/DISC-01/README.md`](
 - **Scope:** Reviewed only the final acceptance-record diff; the learner brief was not re-reviewed and application tests were not run. The substantive recheck remains bound to `cff11099c6b8aee44059108d1248a51efbb93df4`.
 - **Gate:** **PASS / Approved (evidence complete).**
 
+#### REV-DISC-01-RECONCILIATION-RECHECK — final chronology correction
+
+- **Exact correction head:** `9475b3a28ac89e61adba79388f8eeba827776d3e`.
+- **Verdict:** **PASS** — original review, Important fix-round finding, substantive recheck, and final record check are accurately distinguished.
+- **Scope:** Reviewed the evidence packet and review-log correction, including current gate wording and removal of the internal SDD report from Git. No learner behavior or application tests were assessed.
+- **Gate:** **PASS / Approved (evidence complete).**
+
 ## 2. Required review lenses
 
 | Lens | Inspect | Minimum evidence to cite |

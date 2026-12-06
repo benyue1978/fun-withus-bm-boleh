@@ -70,6 +70,14 @@ Run from the repository root:
 - Scope: Reviewed only the final acceptance-record diff; did not re-review the learner brief or run application tests. The substantive recheck remains bound to `cff11099c6b8aee44059108d1248a51efbb93df4`.
 - Current gate: **PASS / Approved (evidence complete)**
 
+### REV-DISC-01-RECONCILIATION-RECHECK — final chronology correction
+
+- Reviewer role/agent: Independent product reviewer — `/root/disc_01_reviewer`
+- Exact correction head: `9475b3a28ac89e61adba79388f8eeba827776d3e`
+- Verdict: **PASS** — original review, Important fix-round finding, substantive recheck, and final record check are accurately distinguished.
+- Scope: Reviewed the evidence packet and review-log correction, including current gate wording and removal of the internal SDD report from Git. No learner behavior or application tests were assessed.
+- Current gate: **PASS / Approved (evidence complete)**
+
 ### Review implications and boundaries
 
 - **A — Static content/relationships:** Evidence and assumptions remain separated; source/provenance links and internal workflow boundaries are documented. This review did not validate a learner content pack or linguistic truth.
