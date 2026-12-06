@@ -330,4 +330,16 @@ The flow uses portable agent skills and GitHub Issue/artifact handoffs. Pull-req
 | `R03-04` / P2 — deployment review status | Candidate `5a006c1` marked the Production/Preview boundary review pending despite the same review confirming no deployment job/records and appropriately limiting the Vercel claim. Changed its disposition to PASS while retaining the project-level limitation. | `/root/repo03_settings_review`: **PASS** at `371f445483587cb0300adb328ec2984734d8abf8`. |
 | Production/Preview boundary | No deployment job or Preview requirement was added. GitHub deployment records were empty; external Vercel project settings were not read or changed, so no project-level disablement claim is made. A Production launch remains a distinct decision. | `/root/repo03_settings_review`: **PASS** at `5a006c1`. |
 
-**Status:** settings, fail/skip behavior, bounded deployment statements, and the corrected evidence statuses have passed independent review at `371f445483587cb0300adb328ec2984734d8abf8`; both temporary test PRs are closed. PR #16 closes Issue #4 when its required CI passes and it merges. `release-eligible` remains an internal content workflow status, not a learner-facing app state or a server-side state in this pure frontend MVP.
+**Status:** settings, fail/skip behavior, bounded deployment statements, and the corrected evidence statuses passed independent review at `371f445483587cb0300adb328ec2984734d8abf8`; both temporary test PRs are closed. PR #16 merged as `097c1821d821795497f856f46bf6c7bcfbccd50a` after required CI passed and closed Issue #4. `release-eligible` remains an internal content workflow status, not a learner-facing app state or a server-side state in this pure frontend MVP.
+
+## 19. REPO-01 public repository security baseline — 2026-12-06
+
+**Artifact:** `artifacts/REPO-01/README.md` and `security-settings.json`. GitHub reports the repository public with Issues enabled and `main` as default. Private vulnerability reporting, vulnerability alerts/dependency graph, Dependabot security updates, secret scanning, and push protection are enabled. Issue forms, project labels, `SECURITY.md`, and the origin/default branch were checked against the live repository. REPO-03 records the protected-branch rules and required `ci` context.
+
+| Review item | Finding / disposition | Independent review |
+|---|---|---|
+| Settings snapshot | Live API values are recorded with observed time; disabled non-provider pattern scans/validity checks are explicitly not claimed. | Pending |
+| Issue workflow | Bug, content, and task templates, issue settings, expected labels, sample Issue fields, and private reporting guidance are present. | Pending |
+| Branch protection reference | `main` is protected and requires PR plus strict `ci`; complete controls and behavior evidence are linked to REPO-03. | Pending |
+
+**Status:** settings were read back after enablement. Issue #1 remains open until an independent repository-operations reviewer verifies this evidence packet and its PR passes required CI.

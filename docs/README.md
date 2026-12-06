@@ -4,7 +4,9 @@
 
 仓库根目录的 [ARCHITECTURE.md](../ARCHITECTURE.md) 定义静态 PWA 运行和部署边界；[AGENTS.md](../AGENTS.md) 定义 agent 的 Issue/PR 工作流。GitHub Actions 和 `main` 分支保护已实际配置并通过检查；设置证据见 [`artifacts/REPO-03/`](../artifacts/REPO-03/README.md)。Vercel 项目配置和 Production 发布仍是单独事项。
 
-当前 GitHub branch protection 已要求 PR 与严格的 `ci` 汇总检查。失败和跳过两种子任务的测试 PR 均验证为 `ci` 失败且 GitHub 阻止合并；临时测试 PR 已关闭，最终证据包通过独立复核，等待 PR #16 的必需 CI 后合并。Issue #4 完成前以 [`artifacts/REPO-03/`](../artifacts/REPO-03/README.md) 的验证记录为准。
+公开仓库的漏洞私密报告、依赖告警、Dependabot 安全更新、secret scanning 与 push protection 的当前设置记录在 [`artifacts/REPO-01/`](../artifacts/REPO-01/README.md)。
+
+当前 GitHub branch protection 已要求 PR 与严格的 `ci` 汇总检查。失败和跳过两种子任务的测试 PR 均验证为 `ci` 失败且 GitHub 阻止合并；临时测试 PR 已关闭，证据包通过独立复核并已合并，Issue #4 已关闭。REPO-01 security settings 已开启并记录；Issue #1 保持打开，等待独立复核与 PR 合并。
 
 ## 建议阅读顺序
 
