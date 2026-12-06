@@ -1,6 +1,6 @@
 # BM Boleh Runtime Architecture
 
-> **MVP decision:** BM Boleh ships as a static, client-side PWA on Vercel. It has no application server, Railway service, database, user account, or cloud progress sync in the MVP. This implements the guest/local-first scope in the [MVP charter](docs/planning/00-mvp-charter.md).
+> **MVP decision:** BM Boleh is a static, client-side PWA intended for eventual hosting on Vercel. It has no application server, Railway service, database, user account, or cloud progress sync in the MVP. The selected build stack is React + TypeScript + Vite; see [ADR-008](docs/architecture/ADR-008-frontend-toolchain.md). No Preview deployment is created or required, and Production stays disabled until a separate explicit launch decision. This implements the guest/local-first scope in the [MVP charter](docs/planning/00-mvp-charter.md).
 
 ## Runtime topology
 
@@ -45,10 +45,9 @@ The content pack is public product data, not a secret. The client must not conta
 | Environment | Purpose | Data and deployment rule |
 |---|---|---|
 | Local | UI/domain/content work | Use fixtures and local browser storage; no production data or secrets. |
-| Vercel Preview | Review a pull request | Vercel Git integration builds a static preview from that PR's commit and content manifest; Preview has no secrets or production credentials, only public build inputs. |
-| Vercel Production | Serve accepted releases | After branch rules are active, Vercel Git integration deploys from the protected default branch only after an eligible PR merge. Record commit SHA, deployment ID/URL, build identifier, and content-pack hash. |
+| Vercel (eventual Production) | Static hosting after a separate launch decision | No Vercel project or deployment is part of repository bootstrap. Merges build through GitHub Actions but do not deploy. If a later launch explicitly authorizes Production hosting, record commit SHA, build identifier, content-pack hash and host deployment record. |
 
-GitHub Actions is the authoritative CI system. Vercel Git integration creates PR Preview deployments. Configure Production only after branch rules are active; the first public Production deployment is a REPO-03 acceptance step. GitHub merge rules require the always-running `ci` aggregate and Vercel Preview status. Exact provider status names are recorded during repository bootstrap after the frontend framework and package manager are selected. Production rollback promotes/redeploys the previous accepted Vercel deployment, then runs the smoke check; the release record stores its commit SHA, deployment ID/URL, build ID, content-pack hash, and rollback target. Content immutability is enforced by versioned pack paths, hashed build assets, cache headers, and release policy, and is verified in the deployed artifact; corrections create a new version.
+GitHub Actions is the authoritative CI system. Pull requests use local checks plus the required `ci` aggregate; no Vercel Preview is created or required. Exact GitHub status contexts are verified when the workflow and branch rules are configured. A merge to `main` does not trigger or authorize Production deployment. Keep Production disabled until a separate explicit launch decision; any later deployment and rollback process must be documented and verified as a separate launch task. Content immutability is enforced by versioned pack paths, hashed build assets, cache headers, and release policy; corrections create a new version.
 
 ## Portability boundaries
 

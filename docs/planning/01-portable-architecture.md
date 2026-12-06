@@ -1,6 +1,6 @@
 # Portable MVP Architecture
 
-> **Status:** Proposed implementation contract for the 12-week MVP. The selected runtime is a portable, local-first, static PWA hosted on Vercel. No frontend framework is mandated. There is no MVP application backend or database; the complete deployment boundary is in [ARCHITECTURE.md](../../ARCHITECTURE.md).
+> **Status:** Proposed implementation contract for the 12-week MVP. The selected runtime is a portable, local-first, static PWA intended for eventual Vercel hosting. The selected frontend stack is React + TypeScript + Vite; see [ADR-008](../architecture/ADR-008-frontend-toolchain.md). No Preview deployment is required and Production remains disabled pending a separate launch decision. There is no MVP application backend or database; the deployment boundary is in [ARCHITECTURE.md](../../ARCHITECTURE.md).
 
 ## 1. Architecture outcome
 

@@ -199,7 +199,7 @@ Nine findings remain open at this snapshot; the table below is the complete set 
 
 **Current decision:** `Jalan Kata is a reviewed visual and product-flow proposal; Figma visual sign-off, cloud-sync confirmation, clickable-prototype verification, implementation/accessibility evidence, learner research, and qualified Malay editorial approval remain open.` Specification-level PASSes above do not close those separate gates. Sections 8–10 document the earlier UI concept review; this Section 11 is the current record for the new Page 02 direction.
 
-## 12. Static-PWA and repository readiness review — 2026-12-06
+## 12. Static-PWA and repository readiness review — 2026-12-06 (historical; policy superseded by Section 13)
 
 **Review basis:** user-confirmed MVP choice of a pure frontend PWA; current working-tree architecture, charter, design and planning documents; GitHub issue forms, PR template, security policy, and label bootstrap script. This is a planning/specification review. No app source, GitHub Actions workflow, Vercel project, runtime behavior, or learner session exists yet.
 
@@ -223,8 +223,8 @@ Nine findings remain open at this snapshot; the table below is the complete set 
 ### Open implementation gates
 
 - Create and link public `benyue1978/fun-withus-bm-boleh`; activate Issue/security settings and create the configured labels (REPO-01).
-- Select the frontend framework/package manager, add the static PWA scaffold and GitHub Actions checks, and connect Vercel Preview while Production remains disabled (STACK-01/REPO-02).
-- Apply branch protection to the actual `ci` and Vercel Preview contexts, then enable Production and verify a blocked-check PR and rollback (REPO-03).
+- Select the frontend framework/package manager, add the static PWA scaffold and GitHub Actions checks. Current policy: no Vercel Preview; see Section 13 (STACK-01/REPO-02).
+- Apply branch protection to the verified `ci` context and verify a blocked-check PR (REPO-03). Keep Production disabled pending a separate explicit launch decision; no Preview status context is required (Section 13).
 - Figma sync, known frame corrections, clickable journey paths, dated exports, accessibility evidence, qualified Malay editing, and external learner validation remain open as recorded in Section 11 and the linked backlog.
 - No application test was run because the repository still contains no app code or test suite. The following checks ran on the reviewed working tree:
   - `git diff --check`: pass.
@@ -245,3 +245,17 @@ These are documentation/configuration checks only; they do not substitute for ap
 - [Task backlog](03-task-backlog.md)
 - [Quality/release gates](04-quality-release-and-risks.md)
 - [UI concepts](../design/MVP_GAME_UI_CONCEPTS.md)
+
+## 13. STACK-01 toolchain and delivery-policy update — 2026-12-06
+
+**Scope:** STACK-01 documentation and repository setup on `codex/stack-01-toolchain`; architecture decision [ADR-008](../architecture/ADR-008-frontend-toolchain.md), Node pin [.nvmrc](../../.nvmrc), and [clean static-build evidence](../../artifacts/STACK-01/README.md). This records implementation evidence from the selected local toolchain. It is not an independent architecture approval; that review is pending against the committed revision.
+
+| Lens | Evidence and disposition |
+|---|---|
+| Toolchain and portability | Selected Vite + React + TypeScript, Node `24.21.0`, pnpm `12.9.1`, and static `dist/` output. Fresh temporary project install/build succeeded. The spike verifies only static output, not app behavior, offline cache updates, or hosting. |
+| Pull request and deployment policy | Current policy is local checks plus GitHub Actions `ci`; no Vercel Preview is created or required. Vercel remains the eventual static host. Production remains disabled until a separate explicit launch decision; merge is not launch approval. Updated `AGENTS.md`, root `ARCHITECTURE.md`, `README.md`, roadmap, backlog, quality plan, PR template, and Issues #3/#4. |
+| Agent content operations | Created Issue [#5 CONTENT-OPS-01](https://github.com/benyue1978/fun-withus-bm-boleh/issues/5) as a first-class MVP deliverable. `release-eligible` is explicitly an internal candidate state; workflow metadata stays out of learner UI. CI can verify recorded evidence but cannot establish that review happened, Malay accuracy, semantic truth, or legal rights. |
+
+The earlier Section 12 review captured a superseded target policy that included Preview deployment/status and a merge-then-Production sequence. STACK-01 changes that policy. Section 12 remains a historical record of its review date; its deployment-policy PASS must not be read as current authorization. No Vercel Preview, Production project/deployment, application code, CI workflow, or runtime tests were created by this change.
+
+**Current status:** `Toolchain decision and clean static-build spike recorded; policy docs and task Issues reconciled; independent architecture review of the exact committed revision pending.`

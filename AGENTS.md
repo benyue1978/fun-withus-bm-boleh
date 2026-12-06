@@ -13,7 +13,7 @@ This file defines how coding agents work in this repository. Product scope and r
 
 - Use a task branch named `codex/<issue-id>-<short-slug>`; do not push task work directly to the protected default branch.
 - Every implementation change goes through a pull request linked to its Issue (`Closes #N` or `Refs #N`). The PR states scope, outputs, verification commands/results, screenshots or recordings for UI changes, migration/content implications, and reviewer/finding disposition.
-- Do not merge while any required check is pending, failing, skipped, or stale; while a blocking S1/S2 finding is open; or before independent review and required fixes are recorded. GitHub branch rules require the always-running `ci` aggregate and the Vercel Preview deployment check. `ci` aggregates `lint`, `typecheck`, `unit`, `content-audit`, `build`, and `browser-smoke`, and fails if any is failed or skipped. These names become active only after the workflow and branch rules are verified. Once enabled, GitHub auto-merge may merge an eligible PR when all requirements pass.
+- Do not merge while any required check is pending, failing, skipped, or stale; while a blocking S1/S2 finding is open; or before independent review and required fixes are recorded. GitHub branch rules require the always-running `ci` aggregate once that workflow and rule are configured and verified. Vercel Preview is not created or required. `ci` aggregates `lint`, `typecheck`, `unit`, `content-audit`, `build`, and `browser-smoke`, and fails if any is failed or skipped. These names become active only after the workflow and branch rules are verified. Once enabled, GitHub auto-merge may merge an eligible PR when all requirements pass.
 - Do not bypass branch protection, force-push shared branches, or mark an unverified command as passing. Record any unavailable check and why it cannot run.
 - Use the repository's documented formatter, lint, typecheck, unit, content/schema, accessibility, end-to-end, and production-build commands as they are established. Do not invent passing output. The scaffold issue must add stable command names and make the required GitHub Actions check names explicit.
 
@@ -29,7 +29,7 @@ This file defines how coding agents work in this repository. Product scope and r
 - Never commit credentials, access tokens, personal learner records, raw answers, notes, or private research data. Use fixtures with synthetic data.
 - Keep GitHub Actions permissions read-only by default; grant only job-specific permissions. Pin third-party Actions to reviewed immutable commit SHAs.
 - Pull-request workflows, including fork PRs, must not receive production secrets. Public content and Vercel deployment metadata do not justify a secret in client-side code.
-- Vercel Preview has no secrets or production credentials; use only public build inputs. Do not enable Production deployments until the required branch rules are active.
+- Do not create or require a Vercel Preview deployment. Vercel is the eventual static host; keep Production disabled until a separate explicit launch decision. Merging to `main` is not launch authorization.
 - Do not use privileged `pull_request_target` workflows to check out or execute untrusted pull-request code. Report vulnerabilities through the repository's private security reporting path, never a public Issue.
 - Review dependencies and generated files before committing. Keep the lockfile in sync with the selected package manager.
 

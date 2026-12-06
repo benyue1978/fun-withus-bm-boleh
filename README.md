@@ -12,7 +12,7 @@ This repository contains product research, design specifications, architecture, 
 - Versioned JSON content is shipped with the static site and cached for offline use.
 - Guest progress stays in browser IndexedDB and can be exported/imported as versioned JSON.
 - No Railway service, database, application API, account, or cloud progress sync in the MVP.
-- GitHub Issues drive work; GitHub Actions runs CI; Vercel Git integration provides Preview and Production deployments after repository rules are configured.
+- GitHub Issues drive work; local checks and GitHub Actions `ci` gate pull requests. Vercel is the eventual static host; no Preview is created or required, and Production remains disabled until a separate explicit launch decision.
 
 ## Start here
 
