@@ -4,7 +4,7 @@ BM Boleh is a planned Malay-learning game for English-reading adult learners. It
 
 ## Current status
 
-This repository contains product research, design specifications, architecture, and a 12-week implementation plan. The application scaffold has not been built, so there are no app setup or test commands yet. The UI direction is still a proposal: see the open validation and handoff items in [`docs/design/FIGMA_HANDOFF.md`](docs/design/FIGMA_HANDOFF.md).
+The repository now has a neutral Vite/React smoke shell, a versioned static fixture, basic offline shell caching, and local quality-check scripts. This is infrastructure scaffolding only; it is not the learner game or an approved UI. Player-facing implementation remains gated on the Figma handoff and pinned fonts. Agent content authoring, independent review, and internal release eligibility are required MVP capabilities, tracked by GitHub Issues [#5](https://github.com/benyue1978/fun-withus-bm-boleh/issues/5)–[#7](https://github.com/benyue1978/fun-withus-bm-boleh/issues/7), but are not implemented yet. The current `content-audit` only validates the smoke fixture and checks that workflow metadata is excluded; it is not the release gate. See the open items in [`docs/design/FIGMA_HANDOFF.md`](docs/design/FIGMA_HANDOFF.md) and [the task backlog](docs/planning/03-task-backlog.md).
 
 ## MVP runtime
 
@@ -12,7 +12,20 @@ This repository contains product research, design specifications, architecture, 
 - Versioned JSON content is shipped with the static site and cached for offline use.
 - Guest progress stays in browser IndexedDB and can be exported/imported as versioned JSON.
 - No Railway service, database, application API, account, or cloud progress sync in the MVP.
-- GitHub Issues drive work; GitHub Actions runs CI; Vercel Git integration provides Preview and Production deployments after repository rules are configured.
+- GitHub Issues drive work; local checks and GitHub Actions `ci` gate pull requests. Vercel is the eventual static host; no Preview is created or required, and Production remains disabled until a separate explicit launch decision.
+
+## Local development
+
+Use Node.js `24.21.0` and pnpm `12.9.1` as pinned in `.nvmrc` and `package.json`:
+
+```sh
+corepack enable
+corepack prepare pnpm@12.9.1 --activate
+pnpm install --frozen-lockfile
+pnpm dev
+```
+
+The neutral scaffold checks are `pnpm lint`, `pnpm typecheck`, `pnpm unit`, `pnpm content-audit`, `pnpm build`, and `pnpm browser-smoke`. Browser smoke builds and serves the static bundle; install Chromium first with `pnpm exec playwright install chromium`.
 
 ## Start here
 

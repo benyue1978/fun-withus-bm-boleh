@@ -1,6 +1,6 @@
 # BM Boleh Runtime Architecture
 
-> **MVP decision:** BM Boleh ships as a static, client-side PWA on Vercel. It has no application server, Railway service, database, user account, or cloud progress sync in the MVP. This implements the guest/local-first scope in the [MVP charter](docs/planning/00-mvp-charter.md).
+> **MVP decision:** BM Boleh is a static, client-side PWA intended for eventual hosting on Vercel. It has no application server, Railway service, database, user account, or cloud progress sync in the MVP. The selected build stack is React + TypeScript + Vite; see [ADR-008](docs/architecture/ADR-008-frontend-toolchain.md). No Preview deployment is created or required, and Production stays disabled until a separate explicit launch decision. This implements the guest/local-first scope in the [MVP charter](docs/planning/00-mvp-charter.md).
 
 ## Runtime topology
 
@@ -45,10 +45,9 @@ The content pack is public product data, not a secret. The client must not conta
 | Environment | Purpose | Data and deployment rule |
 |---|---|---|
 | Local | UI/domain/content work | Use fixtures and local browser storage; no production data or secrets. |
-| Vercel Preview | Review a pull request | Vercel Git integration builds a static preview from that PR's commit and content manifest; Preview has no secrets or production credentials, only public build inputs. |
-| Vercel Production | Serve accepted releases | After branch rules are active, Vercel Git integration deploys from the protected default branch only after an eligible PR merge. Record commit SHA, deployment ID/URL, build identifier, and content-pack hash. |
+| Vercel (eventual Production) | Static hosting after a separate launch decision | No Vercel project or deployment is part of repository bootstrap. Merges build through GitHub Actions but do not deploy. If a later launch explicitly authorizes Production hosting, record commit SHA, build identifier, content-pack hash and host deployment record. |
 
-GitHub Actions is the authoritative CI system. Vercel Git integration creates PR Preview deployments. Configure Production only after branch rules are active; the first public Production deployment is a REPO-03 acceptance step. GitHub merge rules require the always-running `ci` aggregate and Vercel Preview status. Exact provider status names are recorded during repository bootstrap after the frontend framework and package manager are selected. Production rollback promotes/redeploys the previous accepted Vercel deployment, then runs the smoke check; the release record stores its commit SHA, deployment ID/URL, build ID, content-pack hash, and rollback target. Content immutability is enforced by versioned pack paths, hashed build assets, cache headers, and release policy, and is verified in the deployed artifact; corrections create a new version.
+GitHub Actions is the authoritative CI system. Pull requests use local checks plus the required `ci` aggregate; no Vercel Preview is created or required. Exact GitHub status contexts are verified when the workflow and branch rules are configured. A merge to `main` does not trigger or authorize Production deployment. Keep Production disabled until a separate explicit launch decision; any later deployment and rollback process must be documented and verified as a separate launch task. Content immutability is enforced by versioned pack paths, hashed build assets, cache headers, and release policy; corrections create a new version.
 
 ## Portability boundaries
 
@@ -57,6 +56,12 @@ GitHub Actions is the authoritative CI system. Vercel Git integration creates PR
 - Content uses canonical JSON, stable IDs, and schema versions; it is not stored in provider-specific blobs or database rows.
 - Time rules use UTC instants, IANA timezone IDs, local edition dates, and versioned algorithms. They remain deterministic when hosted elsewhere.
 - UI tokens and behavior are recorded in repository documents and JSON; Figma is a design source, not a runtime dependency.
+
+## Agent-operated content production
+
+Content is authored in bounded, versioned JSON batches in the repository. Tool-agnostic generation and review instructions are stored under `skills/`; reviewers return structured evidence bound to the content SHA-256 and schema revision. The `content-audit` job combines the schema/reference audit with the internal release-eligibility gate. The gate checks deterministic invariants and recorded evidence, but does not establish that a review truly occurred, linguistic correctness, semantic truth, or legal rights.
+
+Workflow labels (`draft`, `agent-review-pending`, `agent-reviewed`, `release-eligible`, `released`) live only in repository authoring/review artifacts and CI/release records. This MVP has no server-side content backend. These labels, review reports, actor IDs, and editorial gate metadata are excluded from the generated learner content pack, browser storage, HTML, accessibility tree, and client bundle. The learner app consumes a clean, allowlisted content projection with content IDs/versions and learner-relevant source attribution only; it does not need to know editorial workflow state. `release-eligible` means an internally reviewed candidate only. Git merge does not set `released`, and neither CI nor agent review can satisfy qualified Malay-editor approval, rights clearance, or real learner validation required for public beta. Content generation does not require a paid model API, database, authoring service, or agent-vendor-specific runtime; the application consumes the resulting portable content pack only.
 
 ## Deferred server architecture
 

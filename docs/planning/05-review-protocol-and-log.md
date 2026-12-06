@@ -199,7 +199,7 @@ Nine findings remain open at this snapshot; the table below is the complete set 
 
 **Current decision:** `Jalan Kata is a reviewed visual and product-flow proposal; Figma visual sign-off, cloud-sync confirmation, clickable-prototype verification, implementation/accessibility evidence, learner research, and qualified Malay editorial approval remain open.` Specification-level PASSes above do not close those separate gates. Sections 8–10 document the earlier UI concept review; this Section 11 is the current record for the new Page 02 direction.
 
-## 12. Static-PWA and repository readiness review — 2026-12-06
+## 12. Static-PWA and repository readiness review — 2026-12-06 (historical; policy superseded by Section 13)
 
 **Review basis:** user-confirmed MVP choice of a pure frontend PWA; current working-tree architecture, charter, design and planning documents; GitHub issue forms, PR template, security policy, and label bootstrap script. This is a planning/specification review. No app source, GitHub Actions workflow, Vercel project, runtime behavior, or learner session exists yet.
 
@@ -223,8 +223,8 @@ Nine findings remain open at this snapshot; the table below is the complete set 
 ### Open implementation gates
 
 - Create and link public `benyue1978/fun-withus-bm-boleh`; activate Issue/security settings and create the configured labels (REPO-01).
-- Select the frontend framework/package manager, add the static PWA scaffold and GitHub Actions checks, and connect Vercel Preview while Production remains disabled (STACK-01/REPO-02).
-- Apply branch protection to the actual `ci` and Vercel Preview contexts, then enable Production and verify a blocked-check PR and rollback (REPO-03).
+- Select the frontend framework/package manager, add the static PWA scaffold and GitHub Actions checks. Current policy: no Vercel Preview; see Section 13 (STACK-01/REPO-02).
+- Apply branch protection to the verified `ci` context and verify a blocked-check PR (REPO-03). Keep Production disabled pending a separate explicit launch decision; no Preview status context is required (Section 13).
 - Figma sync, known frame corrections, clickable journey paths, dated exports, accessibility evidence, qualified Malay editing, and external learner validation remain open as recorded in Section 11 and the linked backlog.
 - No application test was run because the repository still contains no app code or test suite. The following checks ran on the reviewed working tree:
   - `git diff --check`: pass.
@@ -245,3 +245,74 @@ These are documentation/configuration checks only; they do not substitute for ap
 - [Task backlog](03-task-backlog.md)
 - [Quality/release gates](04-quality-release-and-risks.md)
 - [UI concepts](../design/MVP_GAME_UI_CONCEPTS.md)
+
+## 13. STACK-01 toolchain and delivery-policy update — 2026-12-06
+
+**Scope:** STACK-01 documentation and repository setup on `codex/stack-01-toolchain`; architecture decision [ADR-008](../architecture/ADR-008-frontend-toolchain.md), Node pin [.nvmrc](../../.nvmrc), and [clean static-build evidence](../../artifacts/STACK-01/README.md). This records implementation and independent-review evidence for the selected local toolchain.
+
+| Lens | Evidence and disposition |
+|---|---|
+| Toolchain and portability | Selected Vite + React + TypeScript, Node `24.21.0`, pnpm `12.9.1`, and static `dist/` output. Fresh temporary project install/build succeeded. The spike verifies only static output, not app behavior, offline cache updates, or hosting. |
+| Pull request and deployment policy | Current policy is local checks plus GitHub Actions `ci`; no Vercel Preview is created or required. Vercel remains the eventual static host. Production remains disabled until a separate explicit launch decision; merge is not launch approval. Updated `AGENTS.md`, root `ARCHITECTURE.md`, `README.md`, roadmap, backlog, quality plan, PR template, and Issues #3/#4. |
+| Agent content operations | Created Issue [#5 CONTENT-OPS-01](https://github.com/benyue1978/fun-withus-bm-boleh/issues/5) as a first-class MVP deliverable. `release-eligible` is explicitly an internal candidate state; workflow metadata stays out of learner UI. CI can verify recorded evidence but cannot establish that review happened, Malay accuracy, semantic truth, or legal rights. |
+
+The earlier Section 12 review captured a superseded target policy that included Preview deployment/status and a merge-then-Production sequence. STACK-01 changes that policy. Section 12 remains a historical record of its review date; its deployment-policy PASS must not be read as current authorization. No Vercel Preview, Production project/deployment, application code, CI workflow, or runtime tests were created by this change.
+
+**Review evidence:** `/root/stack_task_reviewer` (Luna) reviewed exact diff `f9b2bbe..c10ab2496bd319bb7d71e4c03451c1137ecb2c12`: spec compliance **PASS**, task quality **PASS**. Finding `STACK-01-S3-01` was fixed in `c10ab24`; the same reviewer confirmed it addressed. `/root/product_scope_review` rechecked the no-Preview deployment policy across changed docs and Issues #2–#5: **PASS**.
+
+**Current status:** `STACK-01 decision, static spike, repository-policy update and Issue outputs reviewed and accepted. Application scaffold, Actions workflow, Vercel project/deployment, runtime tests, and branch rules remain unimplemented and are tracked in later tasks.`
+
+## 14. MVP implementation plan review — 2026-12-06
+
+**Artifact:** [07-mvp-implementation-plan.md](07-mvp-implementation-plan.md), reviewed in the working tree before its first commit.
+
+| Review lens | Independent reviewer | Result |
+|---|---|---|
+| Static architecture, host portability, and CI evidence limits | `/root/static_arch_review` (Luna) | **PASS:** no-Preview policy, schema → content-workflow → content-batch sequence, internal-only editorial metadata, exact-hash evidence, and CI claim limits are clear. |
+| MVP scope, static relationships, and temporal/learner journey | `/root/product_scope_review` (Luna) | **PASS after correction:** full non-toy MVP counts and journeys are retained; task dependencies/outputs/reviewers are explicit; internal agent-reviewed completion is distinct from public-beta gates for qualified Malay editing, rights, and real learner evidence. No human staffing is assumed. |
+
+The plan requires the content engine/schema to be accepted before bulk generation, followed by a separate agent author/reviewer/publish workflow. Content authoring may then run in bounded batches alongside UI/runtime work. Review states remain internal and are never rendered to learners. CI checks the evidence structure and exact hashes but does not claim to prove language accuracy, legal rights, semantic truth, or that an agent actually performed a review. The reviewed file is included with this implementation branch; downstream implementation changes must follow its task/review sequence.
+
+## 15. Agent content operations and issue-map review — 2026-12-06
+
+**Candidate:** The documentation working tree based on `d1ebd3b`, including the implementation plan, canonical backlog, charter, portable architecture, roadmap, quality gates, agent instructions, docs index and this review-log entry; GitHub Issues #5–#7 as edited on this date. `/root/plan_task_reviewer` reviewed the final candidate across the 10 changed documentation files and Issues #5–#7. The disposition IDs below are local labels, not IDs assigned by the reviewers.
+
+| Disposition ID | Finding from independent review | Author correction | Independent recheck |
+|---|---|---|---|
+| `PLAN-MAP-01` | The execution plan used invented/colliding `CORE-*`, `PROGRESS-*`, `UI-*`, and `QA-01` identifiers; it omitted canonical backlog tasks and the `REPO-01` prerequisite. | Rewrote the sequence using canonical `REPO-*`, `ARC-*`, `VS-*`, `TPL-*`, `CNT-*`, `QA-*`, `REL-*`, and `CONTENT-OPS-*` IDs and their declared dependencies. Final whole-MVP verification uses `QA-04/05` and `REL-*`; `QA-01` remains the pack-audit tool. | `/root/plan_task_reviewer`: PASS after recheck; no mapping/dependency blocker. |
+| `CONTENT-OPS-01` | Issue #5 described qualified-editor review as optional without limiting that to the internal MVP. | Clarified that editor evidence may be absent for internal completion but qualified Malay-editor approval remains a public-beta gate. | `/root/product_scope_review`: PASS. |
+| `CONTENT-OPS-02` | The first review protocol lacked a required production-process/portable-handoff lens; a candidate could otherwise pass without evidence of input/dependency/skill revisions and handoff ownership. | Added exact required lens IDs: `language-source-evidence`, `static-graph-answer-integrity`, `temporal-release-review-state`, `learner-journey-transfer-recovery`, and `process-portable-handoff`. The final lens requires bounded inputs/outputs, dependency/schema/skill revisions, source Issue, artifact paths/hashes, portable format, and re-review ownership. The automated gate tests omission of each lens and missing handoff evidence. | `/root/content_lifecycle_lens_review`: PASS after S2 fix. `/root/plan_task_reviewer`: exact lens IDs and omission cases aligned across backlog, plan, and Issues #6–#7. |
+| `CONTENT-OPS-03` | Issue #7 acceptance criteria and the backlog did not initially match on malformed-report, test/report, and missing-handoff negative cases. | Aligned Issue #7, backlog, and plan: deterministic tests/report; malformed report/graph; stale hash/revision; same actor; every missing required lens; missing dependency/source/artifact handoff; unresolved S1/S2; unknown/revoked rights; valid internal candidate. | `/root/plan_task_reviewer` and `/root/product_scope_review`: PASS after recheck. |
+| `PLAN-MAP-02` | The content sequencing paragraph retained the superseded numbered-task reference “Task 3” after the plan had switched to canonical Issue IDs. | Replaced it with `ARC-01` and `ARC-03`, aligned the reviewer lens list with the exact five content-review IDs, and replaced numbered group headings with topic headings. | `/root/plan_task_reviewer`: final **PASS**; no superseded numbered task reference remains. |
+
+**Final specification verdict:** PASS across canonical task mapping/dependencies, internal-vs-public release boundaries, static content/provenance, temporal state, learner journey/transfer/recovery, and production/portable handoff. The three S-sized Issues #5–#7 make authoring, independent review, and eligibility automation separate work packages. `CNT-01` is blocked until `CONTENT-OPS-03` is accepted; later content batches inherit the dependency chain. Internal states remain outside learner UI. CI is limited to deterministic recorded structure/evidence and makes no claims about actual review, semantic truth, Malay fluency, legal rights, or learner outcomes.
+
+**Local documentation checks:** `git diff --check` and relative Markdown-link validation passed for the changed documents. No runtime implementation or application test was run for this planning change. Issues #5–#7 remain open; the skills, review schema, release tool, fixtures, CI integration, content packs, and learner UI are future implementation work and are not claimed as complete.
+
+## 16. Agent-operated content loop clarified — 2026-12-06
+
+**Scope:** The user confirmed that content authoring may remain agent-operated and that authoring skills plus independent review/release automation are development deliverables. Updated `README.md`, `docs/planning/02-12-week-roadmap.md`, `docs/planning/03-task-backlog.md`, and `docs/planning/07-mvp-implementation-plan.md`; clarified GitHub Issue [#3 REPO-02](https://github.com/benyue1978/fun-withus-bm-boleh/issues/3). Issues [#5 CONTENT-OPS-01](https://github.com/benyue1978/fun-withus-bm-boleh/issues/5), [#6 CONTENT-OPS-02](https://github.com/benyue1978/fun-withus-bm-boleh/issues/6), and [#7 CONTENT-OPS-03](https://github.com/benyue1978/fun-withus-bm-boleh/issues/7) define the author skill, review protocol, and internal eligibility gate.
+
+| Review item | Finding and disposition | Independent review |
+|---|---|---|
+| Bootstrap audit boundary | The existing REPO-02 `content-audit` only validates the versioned smoke fixture and rejects internal workflow metadata; it is not the complete content schema/review/release pipeline. README, backlog, and Issue #3 now say this explicitly. | `/root/agent_content_plan_review` — **PASS**, no S1/S2 finding. |
+| Agent-only MVP sequencing | CONTENT-OPS-01 → CONTENT-OPS-02 → CONTENT-OPS-03 are explicit, separately reviewed issues and required before CNT-01. The workflow begins after schema/template/time contracts and proceeds alongside engine implementation; a synthetic author-review-gate-projection loop is accepted before bounded content batches. | `/root/agent_content_plan_review` — **PASS** on Issue #3 and #5–#7 consistency. |
+| Built learner artifact exclusion | Reviewer identified an S3 gap because the implementation plan did not explicitly say to inspect the built client bundle. Added generated pack, client bundle, learner copy, rendered DOM, and accessibility-tree inspection. | `/root/agent_content_process_review` — **PASS after recheck**; no remaining mismatch. |
+
+The flow uses portable agent skills and GitHub Issue/artifact handoffs. Pull-request CI validates recorded evidence and deterministic content rules without invoking a model; it cannot prove that a review happened, actor identity independence, Malay correctness, semantic truth, legal rights, or learner validation. Internal workflow states and reports remain excluded from runtime packs and learner-facing output. This makes agent content operations part of internal MVP completion without treating agent review as qualified Malay-editor approval or public-beta readiness.
+
+**Local documentation checks:** `git diff --check` passed; relative Markdown-link validation checked 14 changed Markdown files with 0 broken links. This clarification changed plans and Issue text only; no new app test was needed. Issues #3 and #5–#7 remain open; the author/reviewer skills, content review schema, release tool, fixtures, and pack projection are still future implementation work.
+
+## 17. REPO-02 scaffold code review — 2026-12-06
+
+**Candidate:** REPO-02 implementation in the worktree based on `d1ebd3be66a764335c297b25e143ab7ad899126c`, including the PWA shell, service worker, versioned smoke pack, CI workflow, content smoke audit, tests, and local evidence. `/root/repo02_code_review` reviewed the exact working-tree implementation and performed a read-only recheck after fixes.
+
+| Finding | Disposition | Independent recheck |
+|---|---|---|
+| `I1` — the manifest icon was not in the offline cache | Added a scope-relative app-icon URL to the service-worker install cache; browser smoke asserts the icon is cached and fetchable offline with SVG content. | `/root/repo02_code_review`: **closed**, browser smoke PASS. |
+| `M1` — standalone actor identity keys could pass the smoke pack guard | Added normalized actor/author/reviewer ID field keys and negative unit fixtures for `actorId`, `authorId`, `reviewerId`, and `reviewerActorId`. | `/root/repo02_code_review`: **closed**, unit suite PASS. |
+| `M2` — supplemental Python Playwright screenshot helper is not a named CI check | Keep the TypeScript `pnpm browser-smoke` command as the authoritative automated check; document the Python helper only as supplemental reproducible visual evidence. It adds no unpinned CI dependency. | `/root/repo02_code_review`: minor/non-blocking; disposition documented. |
+
+**Local verification on the reviewed worktree:** frozen pnpm install passed; `pnpm lint`, `pnpm typecheck`, `pnpm unit` (2 files / 9 tests), `pnpm content-audit` (`PASS smoke-pack@smoke-pack-1`), `pnpm build`, and `pnpm browser-smoke` (2 tests, including offline shell/content/icon fetch) passed. `git diff --check` passed. The current content-audit remains only the bootstrap smoke fixture guard; CONTENT-OPS-01–03 remain separate required future MVP tasks.
+
+**Reviewer assessment:** no Critical or remaining Important findings; the implementation is **ready to merge subject to the GitHub PR checks and independent PR review**. This is a neutral static PWA scaffold, not learner gameplay, full content authoring/review tooling, or launch approval.

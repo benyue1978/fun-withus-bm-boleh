@@ -1,0 +1,43 @@
+:root {
+  color: #17212b;
+  background: #ffffff;
+  font: 16px/1.5 system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.smoke-shell {
+  width: min(100% - 2rem, 48rem);
+  margin: 2rem auto;
+  padding: 1.5rem;
+}
+
+.smoke-shell h1 {
+  font-size: 1.5rem;
+  line-height: 1.25;
+}
+
+.smoke-shell dl {
+  display: grid;
+  gap: 0.75rem;
+  padding: 1rem;
+  border: 1px solid #b7c0c9;
+  border-radius: 0.5rem;
+}
+
+.smoke-shell dl div {
+  display: grid;
+  gap: 0.25rem;
+}
+
+.smoke-shell dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+  font-family: ui-monospace, monospace;
+}

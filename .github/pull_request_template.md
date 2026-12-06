@@ -10,8 +10,8 @@ Closes #
 
 ## Verification
 
-- [ ] Required GitHub Actions checks pass on this commit.
-- [ ] Vercel Preview is available and checked for UI changes.
+- [ ] Required GitHub Actions `ci` aggregate passes on this commit.
+- [ ] Local checks and the required GitHub `ci` aggregate are verified; Vercel Preview is not part of this workflow.
 - Commands and results:
 
 ## Independent review

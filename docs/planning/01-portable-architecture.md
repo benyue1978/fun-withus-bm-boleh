@@ -1,6 +1,6 @@
 # Portable MVP Architecture
 
-> **Status:** Proposed implementation contract for the 12-week MVP. The selected runtime is a portable, local-first, static PWA hosted on Vercel. No frontend framework is mandated. There is no MVP application backend or database; the complete deployment boundary is in [ARCHITECTURE.md](../../ARCHITECTURE.md).
+> **Status:** Proposed implementation contract for the 12-week MVP. The selected runtime is a portable, local-first, static PWA intended for eventual Vercel hosting. The selected frontend stack is React + TypeScript + Vite; see [ADR-008](../architecture/ADR-008-frontend-toolchain.md). No Preview deployment is required and Production remains disabled pending a separate launch decision. There is no MVP application backend or database; the deployment boundary is in [ARCHITECTURE.md](../../ARCHITECTURE.md).
 
 ## 1. Architecture outcome
 
@@ -37,6 +37,8 @@ The product has five seams: **content pack**, **domain rules**, **presentation**
 ## 3. Portable content model
 
 Canonical content is UTF-8 JSON with a declared `schemaVersion`, `packId`, `packVersion`, `locale`, and `editionTimezone`. A learner profile stores a separate `reviewTimezone`, initially inherited from `editionTimezone`. YAML may be used by authors only if compiled to canonical JSON before validation and release. Every ID is globally unique within the product namespace and never derived from visible copy.
+
+Content operations use repository artifacts, not a runtime CMS: generation and review skills live under `skills/`, review reports under `content/reviews/`, and acceptance evidence under `artifacts/`. These tool-agnostic instructions produce ordinary versioned JSON packs. Editorial/release workflow states are held in internal review/build metadata and are never rendered in the learner UI; the runtime consumes only the accepted pack data. A separate qualified-editor decision remains a public-beta gate and cannot be inferred from agent review or schema validation.
 
 ### Entity contract
 

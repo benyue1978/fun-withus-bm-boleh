@@ -57,6 +57,8 @@ Pairings to use by default: Ink on Canvas or Surface; Ink on Sun; Route or Ink o
 | Review | due, in progress, deferred, empty | One new-context item at a time; show queue position and local due date; defer never erases progress. |
 | Network/storage state | online, offline with cached content, journaled pending write, memory-only pending write, retry succeeded | Never claim an unacknowledged write was saved. Explain whether a pending action survives reload; keep retry action and preserve input. |
 
+Content workflow states such as `draft`, `agent-review-pending`, `agent-reviewed`, `release-eligible`, and `released` belong to repository authoring/review records and CI/release metadata. The static app has no server-side content backend; these workflow labels, review reports, and reviewer actor IDs are excluded from the learner content projection and client bundle, as well as from learner-facing copy, navigation, badges, accessibility names, DOM, and accessibility tree. Learner-facing states describe the actual experience (`available`, `due`, `saved`, `retry needed`) without exposing editorial or release operations.
+
 Keyboard focus is visible and follows reading order. Screen readers receive the selected option, step position, feedback, save status, and retry outcome. Respect prefers-reduced-motion: transitions may shorten to a state change without movement. Touch targets are at least 44×44 px; design targets are 48 px high.
 
 ## 6. Elevation, borders, and shape
