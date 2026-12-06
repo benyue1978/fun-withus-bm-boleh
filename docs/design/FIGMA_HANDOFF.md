@@ -77,13 +77,13 @@ Frame links use the Figma node ID. Sizes are canvas sizes in CSS px. Frames with
 
 ## Next small tasks
 
-| Task | Output | Acceptance evidence |
+| Canonical Issue | Output | Acceptance evidence |
 |---|---|---|
-| Restore and confirm sync | Page 02 visible in a fresh Figma session | Cloud sync has cleared; reopen page 02 and confirm frame count/IDs |
-| Correct known visual issues | Updated frame 24; desktop navigation; hint disabled states | Fresh exports of changed frames; visual reviewer confirms no overlap and due action is accurate |
-| Wire five prototype starts | Figma flows for pre-release, first-run, return/catch-up, single-item due, and offline recovery | Each start point opens the correct fixture; prohibited pre-release→puzzle route is absent |
-| Walk core interactions | Branches for wrong/retry/correct, hint, saved/retry, five-item progress, one-item empty, catch-up | Record each start/action/result; no dead end; 5→4 items and position 1/5→2/5 are distinct from 1→empty |
-| Export and review | Dated source-frame PNGs for 320, 390, 768, and 1440 layouts | Image inventory links back to source frame; contrast, clipping, order, zoom and spacing findings are logged |
-| Promote sample content | Stable prompt/step/option IDs, edited Malay content and asset rights records | Schema/content audit and qualified editorial approval pass for the publishable pack |
+| DES-08 — Sync and correct known defects | Page 02 reopened in a fresh Figma session; corrected pre-release date/layout, disabled Hint 1/2 submit with no selection, non-due completion action, and overlapping desktop headers. | Cloud sync clears; fresh session confirms source page/frame IDs; dated exports map every changed frame to its source node and independent visual recheck. |
+| DES-09 — Responsive/time/access variants | Non-MYT due and Day-30-with-backlog variants plus reviewed 320/390/768/1440 exports. | Source-frame/export matrix; dated images; safe-area/reflow/focus/status/reduced-motion notes; contrast pairs cite actual frame/state. |
+| DES-10 — Prototype paths | Five starts: pre-release, first run, return/catch-up, due review, offline/pending save; named action paths for wrong/retry/correct, hint, save retry, 5→4, one-item→empty, and catch-up. | Action → source frame → destination frame map with deterministic time inputs/expected state; no dead ends and no pre-release path to locked content. |
+| DES-11 — Independent design handoff | Final synced Figma source, dated exports, state variants, prototype report, portable state/copy/token references, review log. | Five-lens review (static, time, learner journey, production/handoff, portability/access); all blocking findings fixed and independently rechecked before player-facing UI begins. |
+| FONT-01 — Portable fonts | Locally pinned Barlow Condensed and Karla binaries with license notices and exact upstream revision. | SHA-256, glyph coverage for UI/Malay fixture strings, render proof, and no runtime external font request. |
+| CONTENT-OPS-01–03, then CNT-* — Promote learning content | Portable agent author skill, distinct reviewer workflow/schema, deterministic internal release gate, then bounded content batches. | Each batch has exact source/pack/schema/skill hashes, independent five-lens review and audit. `draft`, `agent-review-pending`, `agent-reviewed`, `release-eligible`, and `released` remain internal and are never shown in this Figma learner experience. |
 
-Until these tasks pass, use Figma as a **visual proposal** and this repository as the portable contract; do not treat the prototype, cloud sync, language content, or runtime UX as signed off.
+Until DES-11 and FONT-01 pass, use Figma as a **visual proposal** and this repository as the portable contract; do not treat the prototype, cloud sync, language content, or runtime UX as signed off. A neutral REPO-02 smoke shell may exist before then but is not approved game UI. Learner screens never expose editorial/release workflow state.

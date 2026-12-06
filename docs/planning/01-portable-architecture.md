@@ -38,6 +38,8 @@ The product has five seams: **content pack**, **domain rules**, **presentation**
 
 Canonical content is UTF-8 JSON with a declared `schemaVersion`, `packId`, `packVersion`, `locale`, and `editionTimezone`. A learner profile stores a separate `reviewTimezone`, initially inherited from `editionTimezone`. YAML may be used by authors only if compiled to canonical JSON before validation and release. Every ID is globally unique within the product namespace and never derived from visible copy.
 
+Content operations use repository artifacts, not a runtime CMS: generation and review skills live under `skills/`, review reports under `content/reviews/`, and acceptance evidence under `artifacts/`. These tool-agnostic instructions produce ordinary versioned JSON packs. Editorial/release workflow states are held in internal review/build metadata and are never rendered in the learner UI; the runtime consumes only the accepted pack data. A separate qualified-editor decision remains a public-beta gate and cannot be inferred from agent review or schema validation.
+
 ### Entity contract
 
 | Entity | Required fields and relationships | Cardinality / integrity rule |

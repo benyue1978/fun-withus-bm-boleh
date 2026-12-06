@@ -21,8 +21,17 @@ This file defines how coding agents work in this repository. Product scope and r
 
 - The reviewer did not author the changed artifact and records the exact revision reviewed.
 - UI and journey changes include responsive evidence at the specified widths and review the full path, including errors, time-dependent states, offline recovery, keyboard, and screen-reader status where applicable.
+- Keep the neutral REPO-02 smoke shell distinct from learner UI. Do not implement player-facing screens until DES-11 and FONT-01 are independently accepted.
 - Content changes include schema/reference/provenance evidence and preserve editorial/rights status. Agent review is not qualified Malay-editor approval or learner validation.
 - Findings include an ID, severity, evidence, disposition, fix reference, and independent recheck. Authors do not close their own review findings.
+
+## Agent-operated content workflow
+
+- Content generation, independent review, and internal release eligibility are product-development deliverables, not assumed human roles. The canonical, tool-agnostic skill instructions live under `skills/`; task-specific evidence and outputs live under `content/` and `artifacts/`.
+- Follow the accepted content-author skill for bounded source research and schema-bound drafts. A different agent must review each artifact using the required content lenses and record the exact content/schema/skill revisions, source Issue, dependency and output artifact paths, role IDs, findings, dispositions, and rechecks. Include an explicit production-process/portable-handoff review.
+- The deterministic `content-audit` command checks structure and recorded evidence only. Never claim it proves the reviewer actually performed the review, semantic truth, Malay fluency/accuracy, or legal rights.
+- Keep `draft`, `agent-review-pending`, `agent-reviewed`, `release-eligible`, and `released` in repository/CI release artifacts. They must not enter learner pack projections or the client bundle, browser storage, learner copy, DOM, or accessibility tree. This pure frontend MVP has no content backend. `release-eligible` is only an internal candidate status; merge does not authorize a product release. Qualified Malay-editor review, rights clearance, and real learner validation remain separate public-beta gates.
+- Do not begin `CNT-*` content authoring until `CONTENT-OPS-03` is accepted. Each batch records source/provenance and rights status; unknown or revoked rights block inclusion in an internal candidate pack.
 
 ## Security and data handling
 
@@ -35,4 +44,4 @@ This file defines how coding agents work in this repository. Product scope and r
 
 ## Current repository setup status
 
-The repository is currently documentation-only. The frontend framework, package manager, scripts, GitHub remote, Issue templates, Actions workflows, Vercel project, and branch-protection rules must be established in the corresponding bootstrap Issues before their checks or deployment settings can be treated as active. See the [implementation readiness backlog](docs/planning/03-task-backlog.md).
+The repository now contains the REPO-02 React/Vite smoke shell, pinned package toolchain, local scripts, and a GitHub Actions workflow. Local checks have been run; the workflow's GitHub-hosted run and check contexts remain unverified until the bootstrap PR runs. The GitHub repo and issue templates are present. REPO-03 branch rules are still to be applied after `ci` is observed on GitHub. No Vercel project or deployment is part of this bootstrap. The smoke shell does not claim game UI, Figma parity, or learner experience. See the [implementation readiness backlog](docs/planning/03-task-backlog.md).

@@ -43,6 +43,7 @@ Today → choose today's edition or an older one → play → request optional h
 
 - Responsive PWA with keyboard operation, visible focus, screen-reader names/status, reduced-motion behavior, and verified narrow-phone fallback.
 - Versioned content pack (JSON as canonical interchange format) with schema, stable IDs, source/rights/review provenance, preview manifest, and completeness report. A full CMS is out of scope.
+- Agent-operated content production is an internal MVP capability: portable repository skills generate bounded schema-bound content batches, a different agent reviews them against explicit lenses, and a deterministic gate records internal candidate eligibility. This workflow must be implemented and verified; human content staff are not assumed. Review/publication metadata is internal and never shown in learner UI.
 - Domain/game logic is independent from browser storage. MVP storage uses an IndexedDB adapter with a local `pendingActions` journal so acknowledged pending writes can recover after reload; if the journal itself fails, the in-memory action is explicitly not reload-recoverable. User progress has versioned JSON export/import. Cached released content and active answers are usable offline.
 - Explicit loading, empty, offline, answer, hint, incorrect/correct feedback, save retry, review due, and archive states. A failed save never silently discards a response or saved phrase.
 - Optional, consented research-event export for session start, activation, edition start/completion, hint, Spark open, save, and delayed transfer. Events stay local until a participant explicitly exports them; there is no automatic transmission. Include no raw answer/free text, learner notes, direct identifiers, or learning text. If nobody consents or exports, report the corresponding metric as unavailable.
@@ -85,7 +86,7 @@ The thresholds are hypotheses. Report every rate as `n/N`, define exclusions in 
 | Content traceability | 100% | Released text/language/media records have source, rights state, version and review record. |
 | Release defects | 0 unresolved S1/S2 | Severity definitions and signed release checklist in quality gate. |
 
-MVP is internally complete when all 30 editions run through the full loop, four templates conform to one content contract, all links resolve, local history survives reload/offline and export/import, accessibility/responsive journeys have evidence, and final independent review accepts the release pack. Public beta has the additional editor, rights, and research gates above.
+MVP is internally complete when all 30 editions run through the full loop, four templates conform to one content contract, all links resolve, the agent author/review/internal-eligibility workflow passes its positive and negative fixtures, local history survives reload/offline and export/import, accessibility/responsive journeys have evidence, and final independent review accepts the release pack. Public beta has the additional qualified-editor, rights, and real-learner research gates above.
 
 ## Agent roles and independent review
 

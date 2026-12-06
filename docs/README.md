@@ -10,7 +10,7 @@
 2. [MVP 产品章程](planning/00-mvp-charter.md)：30 天首发范围、明确假设、时序、外部验证门槛和完成定义。
 3. [游戏界面备选稿](design/MVP_GAME_UI_CONCEPTS.md)：同一题目在三个视觉方向中的确切文案、关系图、七屏流程和评审标准；[Figma 可编辑稿](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-MVP-Game-UI-Concepts)是视觉源文件。
 4. [可移植架构](planning/01-portable-architecture.md)：稳定 ID、JSON 内容包、时间/复习、存储接口、离线、导入导出与迁移方案。
-5. [12 周路线图](planning/02-12-week-roadmap.md)与[逐项验收 Backlog](planning/03-task-backlog.md)：按代理能力角色分工，不假设真人团队人数；每个任务都有产出、依赖和可核验证据。
+5. [12 周路线图](planning/02-12-week-roadmap.md)、[逐项验收 Backlog](planning/03-task-backlog.md)与[逐项 MVP 实施计划](planning/07-mvp-implementation-plan.md)：按代理能力角色分工，不假设真人团队人数；内容生成 skill、独立 agent 评审和内部候选发布闸门都是开发任务，每个任务都有产出、依赖和可核验证据。
 6. [质量、发布与风险](planning/04-quality-release-and-risks.md)：内容/语言、静态关系、时间行为、用户旅程、可访问性、隐私和发布闸门。
 7. [评审流程与记录](planning/05-review-protocol-and-log.md)：静态关系、动态时间、学习者旅程、制作交接、可移植性/无障碍五项视角，独立 reviewer 规则、首轮意见和复审状态。
 8. [BM Boleh 设计策略](design/DESIGN_STRATEGY.md)：设计原则与长期设计流程的背景材料。

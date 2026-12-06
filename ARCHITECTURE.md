@@ -57,6 +57,12 @@ GitHub Actions is the authoritative CI system. Pull requests use local checks pl
 - Time rules use UTC instants, IANA timezone IDs, local edition dates, and versioned algorithms. They remain deterministic when hosted elsewhere.
 - UI tokens and behavior are recorded in repository documents and JSON; Figma is a design source, not a runtime dependency.
 
+## Agent-operated content production
+
+Content is authored in bounded, versioned JSON batches in the repository. Tool-agnostic generation and review instructions are stored under `skills/`; reviewers return structured evidence bound to the content SHA-256 and schema revision. The `content-audit` job combines the schema/reference audit with the internal release-eligibility gate. The gate checks deterministic invariants and recorded evidence, but does not establish that a review truly occurred, linguistic correctness, semantic truth, or legal rights.
+
+Workflow labels (`draft`, `agent-review-pending`, `agent-reviewed`, `release-eligible`, `released`) live only in repository authoring/review artifacts and CI/release records. This MVP has no server-side content backend. These labels, review reports, actor IDs, and editorial gate metadata are excluded from the generated learner content pack, browser storage, HTML, accessibility tree, and client bundle. The learner app consumes a clean, allowlisted content projection with content IDs/versions and learner-relevant source attribution only; it does not need to know editorial workflow state. `release-eligible` means an internally reviewed candidate only. Git merge does not set `released`, and neither CI nor agent review can satisfy qualified Malay-editor approval, rights clearance, or real learner validation required for public beta. Content generation does not require a paid model API, database, authoring service, or agent-vendor-specific runtime; the application consumes the resulting portable content pack only.
+
 ## Deferred server architecture
 
 A future API/database may be considered only when validated needs justify accounts, cross-device sync, collaborative authoring, or server-owned analytics. Before adding it, approve a decision record that defines identity and authorization, client/server source of truth, offline outbox and idempotency, conflict resolution, deletion/export, privacy/retention, API and schema versions, migrations, backups, and rollback. Adding a backend is a scope change, not a hosting-only change.

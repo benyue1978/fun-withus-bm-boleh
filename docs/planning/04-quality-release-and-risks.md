@@ -40,6 +40,9 @@ Before an edition enters a release pack, verify:
 - Every factual evidence link names a supported subject type and resolvable stable ID, a source ID, claim and locator; included subjects are target, linguistic record, Spark, puzzle step or transfer prompt.
 - Spark highlights point to target IDs, not copied glossary strings. Content revisions do not alter historical attempts or silently remove learner saves.
 - Pack-level report proves 30 editions × one puzzle × five ordered steps; one Spark per edition; four templates assigned to 7–8 editions each; 150 total puzzle steps including ten synthesis steps; 140 unique primary target IDs (five first introduced on each of Days 01–28); exactly one first-transfer prompt per unique target; 280–420 linked linguistic records. Days 29–30 reuse targets and create no duplicate target/prompt IDs. Deviations are documented, not concealed by reusing counts.
+- Every `CNT-*` batch uses the accepted authoring skill, an independent agent reviewer, and the content-release gate. Review reports bind to the exact pack hash/schema revision and record lens, actor/role ID, findings, dispositions and rechecks. `CNT-01` is blocked until `CONTENT-OPS-01` through `CONTENT-OPS-03` are accepted.
+- Workflow labels such as `draft`, `agent-review-pending`, `agent-reviewed`, `release-eligible`, and `released` exist only in repository authoring/review records and CI/release metadata; this pure frontend MVP has no content backend. The generated learner pack and client bundle exclude those labels, review reports, and reviewer actor IDs; QA also checks learner copy, DOM, and accessibility tree. `release-eligible` only allows an internal candidate build; `released` requires a separate explicit product release. Unknown/revoked rights, stale report hashes, missing review lenses, self-review IDs or open S1/S2 findings block internal candidate eligibility.
+- Deterministic CI validates schemas, hashes, graph constraints, rights-state fields and report structure. It cannot establish that an agent actually performed a review, that recorded actors are truly independent, linguistic fluency/accuracy, semantic truth, or legal rights.
 
 ## 4. Product and platform quality gates
 
@@ -98,6 +101,7 @@ The charter thresholds are provisional hypotheses. Do not move a threshold after
 ### Internal MVP complete
 
 - 30-edition pack passes schema/reference/provenance report and contains all four template contracts.
+- `CONTENT-OPS-01`–`CONTENT-OPS-03` are independently accepted; deterministic positive/negative fixtures prove the author handoff, review evidence, and internal candidate gate.
 - Core journey and recovery evidence exists at named viewports and keyboard/screen reader modes.
 - Local persistence, offline pack and export/import have recorded acceptance evidence; no open S1/S2.
 - All known content issues have severity/decision; external editor/participant status is explicit. Beta metrics may be recorded as unavailable if real participants were not accessible; they are not a prerequisite for internal completion.
