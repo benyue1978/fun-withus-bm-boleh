@@ -2,7 +2,7 @@
 
 ## Review state
 
-**Initial review: changes requested.** `/root/des01_reviewer` reviewed head `c45b7a1943c55bf9b2528e89fada2673b5b5df0e`. This candidate is not approved yet. Same-reviewer recheck of the fix round is pending; do not treat this as accepted design or implementation evidence.
+**Fix-round review: Important findings addressed; durable-recording condition met.** `/root/des01_reviewer` rechecked the exact fix-round head recorded below and found no new breakage. This evidence-only packet update satisfies the reviewer’s durable-recording condition for the scoped journey document. A final evidence-only re-review by the same reviewer remains required; do not claim implementation, learner validation, or runtime proof.
 
 ## Candidate artifact identity
 
@@ -28,7 +28,18 @@ The candidate is a design contract only. Its review scope is journey completenes
 
 | Reviewer role / ID | Exact candidate revision reviewed | Verdict | Findings and evidence | Disposition / fix reference | Independent recheck |
 |---|---|---|---|---|---|
-| `/root/des01_reviewer` | Reviewed head `c45b7a1943c55bf9b2528e89fada2673b5b5df0e`; journey blob `cd6824c950b501c3fdcabe04dade70a15c376780` / SHA-256 `cd7964d0226f544ab628504ed1a06b1e0d8aa06c4c7ac47316cca553de5f487e`; packet blob `eccac818c73f732353f9ebdcc66c64aca0e50800` / SHA-256 `dae3d98b8c2e752f88b8955dbe380579fef55125d2d42438ef13319c03918e09` | Changes requested | `DES-01-REV-01` (Important): journey lines 83, 85, 88 routed failed saves to defer/empty states and queue exhaustion to incorrect/hinted review. `DES-01-REV-02` (Important): review evidence missing from packet. | `REV-01`: fix these edges in current round. `REV-02`: record this review and exact identities here. | Pending same-reviewer recheck by `/root/des01_reviewer` against fix-round head. |
+| `/root/des01_reviewer` | Initial review: head `c45b7a1943c55bf9b2528e89fada2673b5b5df0e`; journey blob `cd6824c950b501c3fdcabe04dade70a15c376780` / SHA-256 `cd7964d0226f544ab628504ed1a06b1e0d8aa06c4c7ac47316cca553de5f487e`; packet blob `eccac818c73f732353f9ebdcc66c64aca0e50800` / SHA-256 `dae3d98b8c2e752f88b8955dbe380579fef55125d2d42438ef13319c03918e09` | Changes requested | `DES-01-REV-01` (Important): incorrect recovery/empty-queue edges. `DES-01-REV-02` (Important): independent review evidence absent. | REV-01 fixed in `a50c797`; REV-02 recorded below. | Fix-round recheck below. |
+
+### Same-reviewer fix-round recheck
+
+- **Reviewer:** `/root/des01_reviewer`
+- **Reviewed fix head:** `a50c7974c8274cf58499449dfd6f9cd6bb0cadc0`
+- **Journey map identity:** blob `56b2f0d0ccb6659491f9f0e67101af0d76880257`; SHA-256 `27c2016ee7468b5a2e4e317f0d3fa1d16fba893db21f0c7851117fe11c7c0a23`.
+- **Review packet identity at review time:** blob `a372af863b912f6b1afa6a062b8bf1164b14b0e4`; SHA-256 `c5f003175c58dee4517019f2579dec544f3b7acbc529dcc963342e1dfb1440a8`.
+- **Verdict:** `DES-01-REV-01 ADDRESSED`; `DES-01-REV-02 ADDRESSED`; no new breakage. Review scope was design-document only. Reviewer did not rerun tests or hashes.
+- **Disposition:** This packet entry now meets the reviewer’s durable-recording condition. A final evidence-only re-review by `/root/des01_reviewer` is still required.
+
+`DES-01-REV-03` and `DES-01-REV-04` remain deferred and unaddressed, not fixed in this round. See the final-branch triage ledger at [SDD progress.md](../../.superpowers/sdd/2026-12-06-engine-foundations/progress.md).
 
 The initial review also logged two Minor findings, deferred to final whole-branch triage and not fixed or claimed fixed here: `DES-01-REV-03` — generic puzzle path assumes single-choice input although the charter includes ordering and matching; make it template-specific. `DES-01-REV-04` — coverage verification is not reproducible from the task report because the exact script and required concepts were omitted. Record recheck findings with stable IDs, severity, evidence, disposition, fix commit/artifact reference, and same-reviewer recheck. The author must not review or close their own findings.
 
