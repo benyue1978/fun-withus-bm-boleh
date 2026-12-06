@@ -2,13 +2,13 @@
 
 ## Review state
 
-**Independent review pending.** This packet records the candidate artifact and its accepted inputs. No independent reviewer has yet approved it; do not treat this as accepted design or implementation evidence.
+**Initial review: changes requested.** `/root/des01_reviewer` reviewed head `c45b7a1943c55bf9b2528e89fada2673b5b5df0e`. This candidate is not approved yet. Same-reviewer recheck of the fix round is pending; do not treat this as accepted design or implementation evidence.
 
 ## Candidate artifact identity
 
 | Artifact | Candidate revision | Git blob | SHA-256 |
 |---|---|---|---|
-| [`docs/design/LEARNER_JOURNEY_MAP.md`](../../docs/design/LEARNER_JOURNEY_MAP.md) | Candidate Git blob identity (commit recorded in task report) | `cd6824c950b501c3fdcabe04dade70a15c376780` | `cd7964d0226f544ab628504ed1a06b1e0d8aa06c4c7ac47316cca553de5f487e` |
+| [`docs/design/LEARNER_JOURNEY_MAP.md`](../../docs/design/LEARNER_JOURNEY_MAP.md) | Candidate Git blob identity (commit recorded in task report) | `56b2f0d0ccb6659491f9f0e67101af0d76880257` | `27c2016ee7468b5a2e4e317f0d3fa1d16fba893db21f0c7851117fe11c7c0a23` |
 
 The candidate is a design contract only. Its review scope is journey completeness, static relationship clarity, time-dependent boundary handoff, portability, recovery truthfulness, and adherence to learner/content boundaries. Runtime implementation, actual accessibility, usability, efficacy, qualified Malay-editor approval, rights clearance, and learner validation are out of scope and unproven.
 
@@ -28,9 +28,9 @@ The candidate is a design contract only. Its review scope is journey completenes
 
 | Reviewer role / ID | Exact candidate revision reviewed | Verdict | Findings and evidence | Disposition / fix reference | Independent recheck |
 |---|---|---|---|---|---|
-| Independent journey reviewer — pending assignment | Pending | Pending | No review performed yet. | Pending | Pending |
+| `/root/des01_reviewer` | Reviewed head `c45b7a1943c55bf9b2528e89fada2673b5b5df0e`; journey blob `cd6824c950b501c3fdcabe04dade70a15c376780` / SHA-256 `cd7964d0226f544ab628504ed1a06b1e0d8aa06c4c7ac47316cca553de5f487e`; packet blob `eccac818c73f732353f9ebdcc66c64aca0e50800` / SHA-256 `dae3d98b8c2e752f88b8955dbe380579fef55125d2d42438ef13319c03918e09` | Changes requested | `DES-01-REV-01` (Important): journey lines 83, 85, 88 routed failed saves to defer/empty states and queue exhaustion to incorrect/hinted review. `DES-01-REV-02` (Important): review evidence missing from packet. | `REV-01`: fix these edges in current round. `REV-02`: record this review and exact identities here. | Pending same-reviewer recheck by `/root/des01_reviewer` against fix-round head. |
 
-Record findings with stable IDs, severity, evidence, disposition, fix commit/artifact reference, and reviewer recheck. The author must not review or close their own findings. If revisions change after review, record the new candidate hash and re-review affected scope.
+The initial review also logged two Minor findings, deferred to final whole-branch triage and not fixed or claimed fixed here: `DES-01-REV-03` — generic puzzle path assumes single-choice input although the charter includes ordering and matching; make it template-specific. `DES-01-REV-04` — coverage verification is not reproducible from the task report because the exact script and required concepts were omitted. Record recheck findings with stable IDs, severity, evidence, disposition, fix commit/artifact reference, and same-reviewer recheck. The author must not review or close their own findings.
 
 ## Time-rule ownership
 
