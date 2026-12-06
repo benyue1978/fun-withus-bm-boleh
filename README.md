@@ -30,6 +30,7 @@ The neutral scaffold checks are `pnpm lint`, `pnpm typecheck`, `pnpm unit`, `pnp
 ## Start here
 
 - [Documentation index](docs/README.md)
+- [Product brief](PRODUCT.md)
 - [MVP charter](docs/planning/00-mvp-charter.md)
 - [Runtime architecture](ARCHITECTURE.md)
 - [Agent workflow](AGENTS.md)

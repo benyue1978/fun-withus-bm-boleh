@@ -342,4 +342,12 @@ The flow uses portable agent skills and GitHub Issue/artifact handoffs. Pull-req
 |---|---|---|
 | Live settings, labels, forms, Issue #1, branch-protection references, scope and reproducibility | All claims matched the live repository; disabled security features and the Vercel project-level limit are accurately disclosed. | `/root/repo01_review`: **PASS**, no P0/P1/P2 findings at `eb421b3169c842c2ab05e6f9a02dbc8c15183ceb`. |
 
-**Status:** security settings and evidence passed independent review. Issue #1 remains open until the documentation PR passes required CI and merges.
+**Status:** security settings and evidence passed independent review. PR #17 passed all required CI checks and merged as `84b41632b50623789dd87e3bdbf6c9d97ba114d0`; Issue #1 is closed.
+
+## 20. PRODUCT.md product brief — 2026-12-06
+
+**Artifact:** root [`PRODUCT.md`](../../PRODUCT.md). It records the intended product and audience, pure frontend boundary, planned agent content author/review/release capabilities, public-beta gates, research/privacy constraints, and current implementation status. Unknown cohort, timezone, and visual preference remain labeled as assumptions.
+
+**Independent review:** `/root/product_brief_review` reviewed commit `b3a208e5dcb5fc5c5e0974f293df99930a353e58`, raised two P1 and three P2 wording/completeness findings, then rechecked the corrected product brief at that commit. Result: **PASS**, no residual P1/P2 findings. In particular, the brief distinguishes target MVP from the current neutral smoke shell, qualifies Vercel as a future host, states the `CONTENT-OPS-03` prerequisite, records Figma/runtime evidence gaps, and covers narrow layout and consent-gated research data.
+
+**Status:** product truth and assumptions passed independent review. This does not approve a visual direction or assert that the planned app/workflows have been implemented.
