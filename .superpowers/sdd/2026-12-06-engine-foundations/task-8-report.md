@@ -162,7 +162,7 @@ The v0 sample is explicitly partial and used legacy fields such as `packId`/`pac
 
 ## Review status and concerns
 
-- Independent data-contract review is pending; this implementation's author is not that reviewer.
+- Final independent data-contract review disposition is recorded at the end of this report; this implementation's author did not self-close review findings.
 - `editionTimezone` is a nonempty string at schema level; a future validation layer should check it against an available IANA timezone database rather than assume JSON Schema can recognize current zone IDs.
 - Calendar date syntax is structurally constrained by regex; real-calendar validity should be enforced in deterministic domain checks if dates are authored beyond this synthetic fixture.
 - This work does not establish qualified Malay editorial quality, semantic truth, real-world rights, production portability across validators, learner suitability, or public release authorization.
@@ -309,7 +309,7 @@ Done in 42ms using pnpm v12.9.1
 
 `git diff --check`: no output; exit status 0.
 
-Independent reviewer recheck for ARC-01-REVIEW-01 through ARC-01-REVIEW-06 is pending. This implementation does not close its own findings or claim acceptance.
+The round-2 reviewer recheck is recorded in the final review record below. This implementation did not close its own findings.
 
 ## Fix round 2 — residual ARC-01-REVIEW-01 ownership checks
 
@@ -456,6 +456,16 @@ No dependencies or lockfile entries changed in this fix round, so the frozen-ins
 
 ### Minor report discrepancy for final branch triage
 
-The earlier report introduction says editorial reviews are empty, but the synthetic positive fixture now contains two `not-reviewed` EditorialReview records to exercise typed reference closure. Reviewer direction is to preserve this wording in fix round 2 and log the discrepancy for final branch triage; no language/editor/rights approval is implied.
+**ARC-01-REVIEW-07 — Minor, deferred for final branch triage:** the earlier report introduction says editorial reviews are empty, but the synthetic positive fixture contains two `not-reviewed` EditorialReview records to exercise typed reference closure. The discrepancy is intentionally recorded without changing that introduction or implying approval.
 
-Independent reviewer recheck of ARC-01-REVIEW-01 remains pending. The implementation author does not close the finding.
+## Final independent review record
+
+The same independent reviewer, `/root/arc01_reviewer`, recorded this sequence:
+
+1. Initial review of `cc6be21` found S2 findings ARC-01-REVIEW-01 through ARC-01-REVIEW-06.
+2. Round-1 recheck at `2b40288` found 02–06 addressed and left 01 open.
+3. Round-2 recheck approved exact head `8c837871605e73c9bcb238dee182970a4c526e37`, found 01 addressed, closed all six S2 findings, and found no new Critical or Important breakage.
+
+Acceptance is scoped to the schema and validation contract only. The reviewer confirms this work does not establish language accuracy, rights clearance, learner validation, or release. Issue acceptance is not public release approval; Issue #27 remains open. ARC-01-REVIEW-07 remains deferred for final branch triage as recorded above.
+
+Evidence-only packet update verification: `git diff --check` produced no output and exited 0. No schema, validator, or fixture semantics changed in this record update.
