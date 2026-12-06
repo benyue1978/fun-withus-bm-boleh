@@ -1,0 +1,169 @@
+# ARC-01 Task 8 — Versioned content schema v1
+
+## Outcome
+
+Implemented the first portable content-pack contract at `content/schema/content.schema.json` and its separate learner allowlist contract at `content/schema/learner-projection.schema.json`, both declared as JSON Schema Draft 2020-12. The local validator `ajv@8.17.1` is pinned exactly in `package.json` and `pnpm-lock.yaml`. The stable command `pnpm schema:validate` validates every declared fixture, compares actual pass/fail and sorted stable error IDs with each fixture's expectation, and exits nonzero on any mismatch.
+
+The positive fixture is a complete synthetic release-shaped pack: four Arcs, 30 Editions, 140 primary Targets, 280 LinguisticRecords, 140 first-transfer ReviewPrompts, 30 Puzzles, 30 Sparks, 4 versioned Templates, and synthetic Sources/EvidenceLinks/RightsRecords. Four Templates receive 7–8 editions each. The fixture also includes an explicit learner projection; the validator enforces its top-level and per-entity allowlists and rejects internal workflow fields and values there.
+
+All fixture copy, source attribution, evidence, editorial and rights values are synthetic. Editorial reviews are empty; rights records are `unknown` with no permitted uses. This is conformance data, not Malay validation, a real source citation, qualified-editor approval, rights clearance, learner validation, release eligibility, or a product release. The authoring pack's provenance/review records are not projected into learner content. The ARC-00 v0 sample was not used as a full-pack positive fixture; its Day 08 `templateRef` remains unresolved.
+
+## Contract and deterministic checks
+
+The schema defines types, required fields, enumerations, cardinalities, and closed object shapes for Pack metadata and ID lists; Arc; Edition; Target and gloss; LinguisticRecord; Template and `templateRef`; PuzzleInstance; ordered Step, option and answer variant; Spark; HighlightRef; ReviewPrompt; Source/attribution/usage; content asset; EvidenceLink; RightsRecord; EditorialReview; and ContentVersion. The learner projection is a separate explicit allowlist with no actor IDs, run IDs, review decisions, editorial/release states, or rights workflow state.
+
+The deterministic validator additionally checks unique IDs including nested steps/options/answers; pack-to-Arc/Edition ID lists; the 4/30/140 pack counts; Arc membership and daily/synthesis relationships; one Puzzle and Spark per Edition; five ordered steps per Puzzle; supported template ID/version and 7–8 assignments per Template; Target introduction and 2–3 LinguisticRecords per Target; the 280–420 LinguisticRecord total; one first-transfer prompt per primary Target and Edition linkage; evidence subjects and sources; evidence references for Targets, LinguisticRecords, and Sparks; source/asset rights references; editorial-review subjects; HighlightRef Spark/Target links, NFC body, code-point offsets, and SHA-256 checksum; and ContentVersion-to-pack references.
+
+### Immutability boundary
+
+Schema declarations enforce that version fields and checksums exist and have the expected types and formats. They can require an Edition release date and a ContentVersion entity/version/checksum reference to be present. JSON Schema alone cannot establish that a value was not changed after an earlier release, that the checksum matches an externally retained immutable artifact, or that a candidate version is a permitted successor. Those rules require comparing the candidate with the prior accepted version/release manifest and verifying the stored bytes/checksum. The current deterministic validator checks the ContentVersion's pack/entity/version relationship but does not claim historical immutability.
+
+Rights status is recorded as provenance and is not treated as an approval by this conformance fixture. `unknown`, pending, expired, and revoked rights must remain blocking for candidate inclusion; a future release gate must enforce that policy against source/asset material. Likewise, this validator does not infer editorial approval from a missing review, schema validity, or synthetic review data.
+
+## Fixtures and expected results
+
+Negative fixtures are compact deterministic mutations of `valid-complete-pack.json`, each with declared expected results and stable error IDs:
+
+| Fixture | Expected stable error IDs |
+|---|---|
+| `valid-complete-pack.json` | Pass; no errors |
+| `invalid-arc-cardinality.json` | `GRAPH-ARC-001`, `GRAPH-EDITION-ARC-001`, `GRAPH-PACK-REF-001` |
+| `invalid-template-reference.json` | `GRAPH-TEMPLATE-001` |
+| `invalid-transfer-cardinality.json` | `GRAPH-EDITION-REF-001`, `GRAPH-TRANSFER-001` |
+| `invalid-evidence-subject.json` | `PROV-LINK-001`, `PROV-SUBJECT-001` |
+| `invalid-projection-workflow-field.json` | `PROJECTION-ALLOWLIST-001`, `PROJECTION-INTERNAL-001`, `PROJECTION-SCHEMA-001` |
+| `invalid-schema-type.json` | `SCHEMA-001` |
+
+Negative fixture command exit status is successful only when the validator rejects the mutated pack with exactly the declared sorted error-ID set. The standalone test `tests/content-schema/validator.test.mjs` runs each fixture through the stable command and asserts that expected result and IDs.
+
+## TDD and verification evidence
+
+The validator test was written before the validator implementation. Initial RED: `node --test tests/content-schema/validator.test.mjs` failed because `content/schema/fixtures` did not yet exist. During implementation the positive fixture then failed with `GRAPH-ID-001`, `GRAPH-TARGET-001`, and `GRAPH-LINGUISTIC-CARDINALITY-001` due synthesis-fixture generation incorrectly creating new targets; correcting the fixture generation produced the intended valid positive case. A later RED exposed that invalid fixture expectations must compare complete error-ID sets, including deterministic referential follow-on errors. GREEN evidence follows.
+
+### `node --test tests/content-schema/validator.test.mjs`
+
+```text
+✔ schema validation matches every fixture result and stable error ID (1383.22725ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1434.709292
+```
+
+### `pnpm schema:validate`
+
+```text
+$ node scripts/schema-validate.mjs
+PASS invalid-arc-cardinality (expected fail, got fail)
+  error IDs: GRAPH-ARC-001, GRAPH-EDITION-ARC-001, GRAPH-PACK-REF-001
+  GRAPH-PACK-REF-001: Pack arcIds must exactly match ordered Arc records.
+  GRAPH-ARC-001: Pack must contain exactly four Arcs.
+  GRAPH-EDITION-ARC-001: Edition edition-22 has an invalid type/Arc relationship.
+  GRAPH-EDITION-ARC-001: Edition edition-23 has an invalid type/Arc relationship.
+  GRAPH-EDITION-ARC-001: Edition edition-24 has an invalid type/Arc relationship.
+  GRAPH-EDITION-ARC-001: Edition edition-25 has an invalid type/Arc relationship.
+  GRAPH-EDITION-ARC-001: Edition edition-26 has an invalid type/Arc relationship.
+  GRAPH-EDITION-ARC-001: Edition edition-27 has an invalid type/Arc relationship.
+  GRAPH-EDITION-ARC-001: Edition edition-28 has an invalid type/Arc relationship.
+PASS invalid-evidence-subject (expected fail, got fail)
+  error IDs: PROV-LINK-001, PROV-SUBJECT-001
+  PROV-SUBJECT-001: Evidence link target-001-target-evidence has an unresolved subject or source.
+  PROV-LINK-001: Target target-001 has invalid evidence link target-001-target-evidence.
+PASS invalid-projection-workflow-field (expected fail, got fail)
+  error IDs: PROJECTION-ALLOWLIST-001, PROJECTION-INTERNAL-001, PROJECTION-SCHEMA-001
+  PROJECTION-SCHEMA-001: Learner projection failed its allowlist schema: data/editions/0 must NOT have additional properties
+  PROJECTION-ALLOWLIST-001: Edition projection contains a field outside its learner allowlist.
+  PROJECTION-INTERNAL-001: Internal workflow field status at $.editions[0].
+  PROJECTION-INTERNAL-001: Internal workflow value at $.editions[0].status.
+PASS invalid-schema-type (expected fail, got fail)
+  error IDs: SCHEMA-001
+  SCHEMA-001: JSON Schema rejected pack: data/locale must be string
+PASS invalid-template-reference (expected fail, got fail)
+  error IDs: GRAPH-TEMPLATE-001
+  GRAPH-TEMPLATE-001: Puzzle edition-01-puzzle references an unsupported template version.
+PASS invalid-transfer-cardinality (expected fail, got fail)
+  error IDs: GRAPH-EDITION-REF-001, GRAPH-TRANSFER-001
+  GRAPH-EDITION-REF-001: Edition edition-28 references invalid transfer prompt edition-28-review-5.
+  GRAPH-TRANSFER-001: Pack must contain exactly one first-transfer prompt per target.
+  GRAPH-TRANSFER-001: Target target-140 must have exactly one transfer prompt.
+PASS valid-complete-pack (expected pass, got pass)
+  error IDs: none
+  template assignments: choice.v1=8, dialogue.v1=7, recall.v1=8, reorder.v1=7
+```
+
+The CLI output above records each fixture result and detailed deterministic errors for rejected mutations.
+
+### `pnpm --offline schema:validate`
+
+```text
+$ node scripts/schema-validate.mjs
+PASS invalid-arc-cardinality (expected fail, got fail)
+  error IDs: GRAPH-ARC-001, GRAPH-EDITION-ARC-001, GRAPH-PACK-REF-001
+  GRAPH-PACK-REF-001: Pack arcIds must exactly match ordered Arc records.
+  GRAPH-ARC-001: Pack must contain exactly four Arcs.
+  GRAPH-EDITION-ARC-001: Edition edition-22 has an invalid type/Arc relationship.
+  GRAPH-EDITION-ARC-001: Edition edition-23 has an invalid type/Arc relationship.
+  GRAPH-EDITION-ARC-001: Edition edition-24 has an invalid type/Arc relationship.
+  GRAPH-EDITION-ARC-001: Edition edition-25 has an invalid type/Arc relationship.
+  GRAPH-EDITION-ARC-001: Edition edition-26 has an invalid type/Arc relationship.
+  GRAPH-EDITION-ARC-001: Edition edition-27 has an invalid type/Arc relationship.
+  GRAPH-EDITION-ARC-001: Edition edition-28 has an invalid type/Arc relationship.
+PASS invalid-evidence-subject (expected fail, got fail)
+  error IDs: PROV-LINK-001, PROV-SUBJECT-001
+  PROV-SUBJECT-001: Evidence link target-001-target-evidence has an unresolved subject or source.
+  PROV-LINK-001: Target target-001 has invalid evidence link target-001-target-evidence.
+PASS invalid-projection-workflow-field (expected fail, got fail)
+  error IDs: PROJECTION-ALLOWLIST-001, PROJECTION-INTERNAL-001, PROJECTION-SCHEMA-001
+  PROJECTION-SCHEMA-001: Learner projection failed its allowlist schema: data/editions/0 must NOT have additional properties
+  PROJECTION-ALLOWLIST-001: Edition projection contains a field outside its learner allowlist.
+  PROJECTION-INTERNAL-001: Internal workflow field status at $.editions[0].
+  PROJECTION-INTERNAL-001: Internal workflow value at $.editions[0].status.
+PASS invalid-schema-type (expected fail, got fail)
+  error IDs: SCHEMA-001
+  SCHEMA-001: JSON Schema rejected pack: data/locale must be string
+PASS invalid-template-reference (expected fail, got fail)
+  error IDs: GRAPH-TEMPLATE-001
+  GRAPH-TEMPLATE-001: Puzzle edition-01-puzzle references an unsupported template version.
+PASS invalid-transfer-cardinality (expected fail, got fail)
+  error IDs: GRAPH-EDITION-REF-001, GRAPH-TRANSFER-001
+  GRAPH-EDITION-REF-001: Edition edition-28 references invalid transfer prompt edition-28-review-5.
+  GRAPH-TRANSFER-001: Pack must contain exactly one first-transfer prompt per target.
+  GRAPH-TRANSFER-001: Target target-140 must have exactly one transfer prompt.
+PASS valid-complete-pack (expected pass, got pass)
+  error IDs: none
+  template assignments: choice.v1=8, dialogue.v1=7, recall.v1=8, reorder.v1=7
+```
+
+The command imports the installed validator and reads local schema/fixture files only. It performs no remote schema lookup and no package resolution. `pnpm --offline` completed successfully with the dependencies already installed.
+
+### `pnpm install --frozen-lockfile`
+
+```text
+✓ Lockfile passes supply-chain policies (verified 9m ago)
+Lockfile is up to date, resolution step is skipped
+Done in 37ms using pnpm v12.9.1
+```
+
+### `git diff --check`
+
+```text
+(no output; exit status 0)
+```
+
+No claim is made for unrelated application checks; this deliverable's acceptance verification is the schema fixture suite and lockfile consistency check.
+
+## Change from ARC-00 v0
+
+The v0 sample is explicitly partial and used legacy fields such as `packId`/`packVersion` and embedded puzzle `steps`. V1 formalizes typed records and adds locale/timezone/release-time, complete graph arrays, supported template references, answer variants, provenance/rights/review records, content-version records, and an explicit allowlisted learner projection. This is a new v1 contract; the v0 sample is not asserted to validate unchanged. No Day 08 template identity is inferred from the v0 sample.
+
+## Review status and concerns
+
+- Independent data-contract review is pending; this implementation's author is not that reviewer.
+- `editionTimezone` is a nonempty string at schema level; a future validation layer should check it against an available IANA timezone database rather than assume JSON Schema can recognize current zone IDs.
+- Calendar date syntax is structurally constrained by regex; real-calendar validity should be enforced in deterministic domain checks if dates are authored beyond this synthetic fixture.
+- This work does not establish qualified Malay editorial quality, semantic truth, real-world rights, production portability across validators, learner suitability, or public release authorization.
+- Issue #27 was not modified or closed.
