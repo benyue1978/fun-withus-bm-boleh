@@ -167,3 +167,146 @@ The v0 sample is explicitly partial and used legacy fields such as `packId`/`pac
 - Calendar date syntax is structurally constrained by regex; real-calendar validity should be enforced in deterministic domain checks if dates are authored beyond this synthetic fixture.
 - This work does not establish qualified Malay editorial quality, semantic truth, real-world rights, production portability across validators, learner suitability, or public release authorization.
 - Issue #27 was not modified or closed.
+
+## Fix round 1 — independent review findings 01–06
+
+The following changes address the six S2 findings from the independent data-contract review. All added fixture copy and review evidence remain synthetic; editorial review records use `decision: "not-reviewed"`, and rights remain `unknown` with no permitted uses.
+
+- **ARC-01-REVIEW-01:** Each Step now resolves its Target and must have sequence 1–5 in order. Daily Edition target sets must equal the ordered introducing Puzzle target set, and its ReviewPrompt targets must cover the same set and originate from that Edition. Every LinguisticRecord Target resolves; each Target's `introducedByStepId` resolves to its own target. Fixtures cover edition ownership swaps, missing synthesis-step Targets, noncontiguous sequence, and an orphan record.
+- **ARC-01-REVIEW-02:** The learner projection schema and shared projection function now include the learner-safe HighlightRef fields `id`, `sparkId`, `targetId`, `locale`, scalar `startOffset`/`endOffset`, and `bodyChecksum`. Projection validation resolves every Spark HighlightRef to exactly one projected record and Target, checks NFC text, Unicode-scalar bounds, and SHA-256 body checksum. A negative fixture removes projected HighlightRefs.
+- **ARC-01-REVIEW-03:** Fixture generation and validation now call the same explicit `projectLearnerPack` allowlist function. For a structurally valid pack, validation compares the supplied projection to the derived projection with deep equality. Negative fixtures empty the projection's Targets and change its pack identity.
+- **ARC-01-REVIEW-04:** Evidence subjects now resolve through typed maps that include Steps. The positive pack contains a step EvidenceLink. Every declared editorial review reference on Target, LinguisticRecord, Spark, ReviewPrompt, and AnswerVariant must resolve and match both the typed subject and its ID; editorial review subjects must themselves resolve. Negative fixtures cover missing and wrong-subject review references. These checks do not infer approval.
+- **ARC-01-REVIEW-05:** `contentVersions` has schema `minItems: 1`. Structural validation requires exactly one matching current Pack ContentVersion; additional version records may reference any schema-supported Arc, Edition, Target, Puzzle, Spark, or ReviewPrompt only if that entity resolves in the current pack. The synthetic positive pack includes both a pack and target version record. Empty and dangling entity-version fixtures fail. Prior-accepted-version comparison remains a separate immutability gate.
+- **ARC-01-REVIEW-06:** Projection root and collection checks now guard object/array shapes before iteration and traversal. A null root and an object in place of the editions array produce `PROJECTION-SCHEMA-001` instead of a runtime exception.
+
+Fix-round fixtures and exact expected IDs:
+
+| Fixture | Expected error IDs |
+|---|---|
+| `invalid-edition-target-ownership.json` | `GRAPH-EDITION-OWNERSHIP-001`, `GRAPH-TRANSFER-OWNERSHIP-001` |
+| `invalid-step-target-reference.json` | `GRAPH-TARGET-REF-001` |
+| `invalid-step-sequence.json` | `GRAPH-STEP-SEQUENCE-001` |
+| `invalid-orphan-linguistic-record.json` | `GRAPH-LINGUISTIC-REF-001` |
+| `invalid-empty-projection-targets.json` | `PROJECTION-HIGHLIGHT-REF-001`, `PROJECTION-MISMATCH-001` |
+| `invalid-projection-content.json` | `PROJECTION-MISMATCH-001` |
+| `invalid-projection-highlight-reference.json` | `PROJECTION-HIGHLIGHT-REF-001`, `PROJECTION-MISMATCH-001` |
+| `invalid-missing-editorial-review.json` | `REVIEW-REF-001` |
+| `invalid-wrong-editorial-subject.json` | `REVIEW-SUBJECT-001` |
+| `invalid-empty-content-versions.json` | `SCHEMA-001` |
+| `invalid-version-entity-reference.json` | `VERSION-REF-001` |
+| `invalid-null-projection.json` | `PROJECTION-SCHEMA-001` |
+| `invalid-projection-collection-type.json` | `PROJECTION-SCHEMA-001` |
+
+### Fix-round verification
+
+`node --test tests/content-schema/validator.test.mjs`
+
+```text
+✔ schema validation matches every fixture result and stable error ID (2961.350708ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3014.167917
+```
+
+Both `pnpm schema:validate` and `pnpm --offline schema:validate` exited 0 and produced the same exact fixture output:
+
+```text
+$ node scripts/schema-validate.mjs
+PASS invalid-arc-cardinality (expected fail, got fail)
+  error IDs: GRAPH-ARC-001, GRAPH-EDITION-ARC-001, GRAPH-PACK-REF-001
+  GRAPH-PACK-REF-001: Pack arcIds must exactly match ordered Arc records.
+  GRAPH-ARC-001: Pack must contain exactly four Arcs.
+  GRAPH-EDITION-ARC-001: Edition edition-22 has an invalid type/Arc relationship.
+  GRAPH-EDITION-ARC-001: Edition edition-23 has an invalid type/Arc relationship.
+  GRAPH-EDITION-ARC-001: Edition edition-24 has an invalid type/Arc relationship.
+  GRAPH-EDITION-ARC-001: Edition edition-25 has an invalid type/Arc relationship.
+  GRAPH-EDITION-ARC-001: Edition edition-26 has an invalid type/Arc relationship.
+  GRAPH-EDITION-ARC-001: Edition edition-27 has an invalid type/Arc relationship.
+  GRAPH-EDITION-ARC-001: Edition edition-28 has an invalid type/Arc relationship.
+PASS invalid-edition-target-ownership (expected fail, got fail)
+  error IDs: GRAPH-EDITION-OWNERSHIP-001, GRAPH-TRANSFER-OWNERSHIP-001
+  GRAPH-EDITION-OWNERSHIP-001: Edition edition-01 new targets do not match its introducing puzzle steps.
+  GRAPH-TRANSFER-OWNERSHIP-001: Edition edition-01 transfer prompts do not cover its new targets.
+  GRAPH-EDITION-OWNERSHIP-001: Edition edition-02 new targets do not match its introducing puzzle steps.
+  GRAPH-TRANSFER-OWNERSHIP-001: Edition edition-02 transfer prompts do not cover its new targets.
+PASS invalid-empty-content-versions (expected fail, got fail)
+  error IDs: SCHEMA-001
+  SCHEMA-001: JSON Schema rejected pack: data/contentVersions must NOT have fewer than 1 items
+PASS invalid-empty-projection-targets (expected fail, got fail)
+  error IDs: PROJECTION-HIGHLIGHT-REF-001, PROJECTION-MISMATCH-001
+  PROJECTION-MISMATCH-001: Learner projection does not equal the explicit allowlist projection of this pack.
+  PROJECTION-HIGHLIGHT-REF-001: A projected Spark HighlightRef is missing, duplicated, mismatched, or has an invalid Target/span/checksum.
+PASS invalid-evidence-subject (expected fail, got fail)
+  error IDs: PROV-LINK-001, PROV-SUBJECT-001
+  PROV-SUBJECT-001: Evidence link target-001-target-evidence has an unresolved subject or source.
+  PROV-LINK-001: Target target-001 has invalid evidence link target-001-target-evidence.
+PASS invalid-missing-editorial-review (expected fail, got fail)
+  error IDs: REVIEW-REF-001
+  REVIEW-REF-001: target target-001 references missing editorial review review-missing.
+PASS invalid-null-projection (expected fail, got fail)
+  error IDs: PROJECTION-SCHEMA-001
+  PROJECTION-SCHEMA-001: Learner projection failed its allowlist schema: data must be object
+PASS invalid-orphan-linguistic-record (expected fail, got fail)
+  error IDs: GRAPH-LINGUISTIC-REF-001
+  GRAPH-LINGUISTIC-REF-001: Linguistic record orphan-linguistic-record references missing target target-missing.
+PASS invalid-projection-collection-type (expected fail, got fail)
+  error IDs: PROJECTION-SCHEMA-001
+  PROJECTION-SCHEMA-001: Learner projection failed its allowlist schema: data/editions must be array
+PASS invalid-projection-content (expected fail, got fail)
+  error IDs: PROJECTION-MISMATCH-001
+  PROJECTION-MISMATCH-001: Learner projection does not equal the explicit allowlist projection of this pack.
+PASS invalid-projection-highlight-reference (expected fail, got fail)
+  error IDs: PROJECTION-HIGHLIGHT-REF-001, PROJECTION-MISMATCH-001
+  PROJECTION-MISMATCH-001: Learner projection does not equal the explicit allowlist projection of this pack.
+  PROJECTION-HIGHLIGHT-REF-001: A projected Spark HighlightRef is missing, duplicated, mismatched, or has an invalid Target/span/checksum.
+PASS invalid-projection-workflow-field (expected fail, got fail)
+  error IDs: PROJECTION-ALLOWLIST-001, PROJECTION-INTERNAL-001, PROJECTION-SCHEMA-001
+  PROJECTION-SCHEMA-001: Learner projection failed its allowlist schema: data/editions/0 must NOT have additional properties
+  PROJECTION-ALLOWLIST-001: Edition projection contains a field outside its learner allowlist.
+  PROJECTION-INTERNAL-001: Internal workflow field status at $.editions[0].
+  PROJECTION-INTERNAL-001: Internal workflow value at $.editions[0].status.
+PASS invalid-schema-type (expected fail, got fail)
+  error IDs: SCHEMA-001
+  SCHEMA-001: JSON Schema rejected pack: data/locale must be string
+PASS invalid-step-sequence (expected fail, got fail)
+  error IDs: GRAPH-STEP-SEQUENCE-001
+  GRAPH-STEP-SEQUENCE-001: Puzzle edition-01-puzzle step edition-01-step-1 has sequence 2; expected 1.
+PASS invalid-step-target-reference (expected fail, got fail)
+  error IDs: GRAPH-TARGET-REF-001
+  GRAPH-TARGET-REF-001: Step edition-29-step-1 references missing target target-missing.
+PASS invalid-template-reference (expected fail, got fail)
+  error IDs: GRAPH-TEMPLATE-001
+  GRAPH-TEMPLATE-001: Puzzle edition-01-puzzle references an unsupported template version.
+PASS invalid-transfer-cardinality (expected fail, got fail)
+  error IDs: GRAPH-EDITION-REF-001, GRAPH-TRANSFER-001, GRAPH-TRANSFER-OWNERSHIP-001
+  GRAPH-EDITION-REF-001: Edition edition-28 references invalid transfer prompt edition-28-review-5.
+  GRAPH-TRANSFER-OWNERSHIP-001: Edition edition-28 transfer prompts do not cover its new targets.
+  GRAPH-TRANSFER-001: Pack must contain exactly one first-transfer prompt per target.
+  GRAPH-TRANSFER-001: Target target-140 must have exactly one transfer prompt.
+PASS invalid-version-entity-reference (expected fail, got fail)
+  error IDs: VERSION-REF-001
+  VERSION-REF-001: Content version target-001-version-1 does not resolve to a supported entity in this pack.
+PASS invalid-wrong-editorial-subject (expected fail, got fail)
+  error IDs: REVIEW-SUBJECT-001
+  REVIEW-SUBJECT-001: target target-001 references review target-001-review for another subject.
+PASS valid-complete-pack (expected pass, got pass)
+  error IDs: none
+  template assignments: choice.v1=8, dialogue.v1=7, recall.v1=8, reorder.v1=7
+```
+
+`pnpm install --frozen-lockfile` (no dependency or lockfile changes in this fix round):
+
+```text
+✓ Lockfile passes supply-chain policies (verified 28m ago)
+Lockfile is up to date, resolution step is skipped
+Done in 42ms using pnpm v12.9.1
+```
+
+`git diff --check`: no output; exit status 0.
+
+Independent reviewer recheck for ARC-01-REVIEW-01 through ARC-01-REVIEW-06 is pending. This implementation does not close its own findings or claim acceptance.

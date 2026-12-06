@@ -1,0 +1,17 @@
+{
+  "fixtureId": "invalid-missing-editorial-review",
+  "baseFixture": "valid-complete-pack.json",
+  "mutations": [
+    {
+      "op": "replace",
+      "path": "/pack/targets/0/editorialReviewIds/0",
+      "value": "review-missing"
+    }
+  ],
+  "expected": {
+    "pass": false,
+    "errorIds": [
+      "REVIEW-REF-001"
+    ]
+  }
+}

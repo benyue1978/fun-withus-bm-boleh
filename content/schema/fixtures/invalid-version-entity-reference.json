@@ -1,0 +1,17 @@
+{
+  "fixtureId": "invalid-version-entity-reference",
+  "baseFixture": "valid-complete-pack.json",
+  "mutations": [
+    {
+      "op": "replace",
+      "path": "/pack/contentVersions/1/entityId",
+      "value": "missing-target"
+    }
+  ],
+  "expected": {
+    "pass": false,
+    "errorIds": [
+      "VERSION-REF-001"
+    ]
+  }
+}

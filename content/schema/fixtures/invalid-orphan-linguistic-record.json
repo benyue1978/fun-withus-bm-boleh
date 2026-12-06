@@ -1,0 +1,39 @@
+{
+  "fixtureId": "invalid-orphan-linguistic-record",
+  "baseFixture": "valid-complete-pack.json",
+  "mutations": [
+    {
+      "op": "append",
+      "path": "/pack/linguisticRecords",
+      "value": {
+        "id": "orphan-linguistic-record",
+        "targetId": "target-missing",
+        "kind": "example",
+        "locale": "en",
+        "text": "Synthetic orphan record.",
+        "context": "Synthetic context.",
+        "evidenceLinkIds": [
+          "orphan-linguistic-evidence"
+        ]
+      }
+    },
+    {
+      "op": "append",
+      "path": "/pack/evidenceLinks",
+      "value": {
+        "id": "orphan-linguistic-evidence",
+        "subjectType": "linguisticRecord",
+        "subjectId": "orphan-linguistic-record",
+        "sourceId": "target-001-source",
+        "claim": "Synthetic fixture integrity only.",
+        "locator": "generated fixture"
+      }
+    }
+  ],
+  "expected": {
+    "pass": false,
+    "errorIds": [
+      "GRAPH-LINGUISTIC-REF-001"
+    ]
+  }
+}

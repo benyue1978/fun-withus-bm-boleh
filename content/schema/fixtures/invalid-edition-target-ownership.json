@@ -1,0 +1,35 @@
+{
+  "fixtureId": "invalid-edition-target-ownership",
+  "baseFixture": "valid-complete-pack.json",
+  "mutations": [
+    {
+      "op": "replace",
+      "path": "/pack/editions/0/newTargetIds",
+      "value": [
+        "target-006",
+        "target-007",
+        "target-008",
+        "target-009",
+        "target-010"
+      ]
+    },
+    {
+      "op": "replace",
+      "path": "/pack/editions/1/newTargetIds",
+      "value": [
+        "target-001",
+        "target-002",
+        "target-003",
+        "target-004",
+        "target-005"
+      ]
+    }
+  ],
+  "expected": {
+    "pass": false,
+    "errorIds": [
+      "GRAPH-EDITION-OWNERSHIP-001",
+      "GRAPH-TRANSFER-OWNERSHIP-001"
+    ]
+  }
+}

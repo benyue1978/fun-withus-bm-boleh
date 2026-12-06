@@ -1,0 +1,17 @@
+{
+  "fixtureId": "invalid-wrong-editorial-subject",
+  "baseFixture": "valid-complete-pack.json",
+  "mutations": [
+    {
+      "op": "replace",
+      "path": "/pack/editorialReviews/0/subjectId",
+      "value": "target-002"
+    }
+  ],
+  "expected": {
+    "pass": false,
+    "errorIds": [
+      "REVIEW-SUBJECT-001"
+    ]
+  }
+}

@@ -764,6 +764,9 @@
         "introducedByStepId": "edition-01-step-1",
         "evidenceLinkIds": [
           "target-001-target-evidence"
+        ],
+        "editorialReviewIds": [
+          "target-001-review"
         ]
       },
       {
@@ -7130,7 +7133,10 @@
                 "id": "edition-01-step-1-answer-1",
                 "normalizedValue": "synthetic",
                 "decision": "accept",
-                "rationale": "Synthetic rationale."
+                "rationale": "Synthetic rationale.",
+                "editorialReviewIds": [
+                  "answer-001-review"
+                ]
               }
             ]
           },
@@ -15793,6 +15799,14 @@
         "locator": "generated fixture"
       },
       {
+        "id": "edition-01-step-evidence",
+        "subjectType": "step",
+        "subjectId": "edition-01-step-1",
+        "sourceId": "target-001-source",
+        "claim": "Synthetic fixture integrity only.",
+        "locator": "generated fixture"
+      },
+      {
         "id": "edition-01-spark-evidence",
         "subjectType": "spark",
         "subjectId": "edition-01-spark",
@@ -15917,6 +15931,14 @@
         "subjectType": "linguisticRecord",
         "subjectId": "target-010-ling-2",
         "sourceId": "target-010-source",
+        "claim": "Synthetic fixture integrity only.",
+        "locator": "generated fixture"
+      },
+      {
+        "id": "edition-02-step-evidence",
+        "subjectType": "step",
+        "subjectId": "edition-02-step-1",
+        "sourceId": "target-006-source",
         "claim": "Synthetic fixture integrity only.",
         "locator": "generated fixture"
       },
@@ -16049,6 +16071,14 @@
         "locator": "generated fixture"
       },
       {
+        "id": "edition-03-step-evidence",
+        "subjectType": "step",
+        "subjectId": "edition-03-step-1",
+        "sourceId": "target-011-source",
+        "claim": "Synthetic fixture integrity only.",
+        "locator": "generated fixture"
+      },
+      {
         "id": "edition-03-spark-evidence",
         "subjectType": "spark",
         "subjectId": "edition-03-spark",
@@ -16173,6 +16203,14 @@
         "subjectType": "linguisticRecord",
         "subjectId": "target-020-ling-2",
         "sourceId": "target-020-source",
+        "claim": "Synthetic fixture integrity only.",
+        "locator": "generated fixture"
+      },
+      {
+        "id": "edition-04-step-evidence",
+        "subjectType": "step",
+        "subjectId": "edition-04-step-1",
+        "sourceId": "target-016-source",
         "claim": "Synthetic fixture integrity only.",
         "locator": "generated fixture"
       },
@@ -16305,6 +16343,14 @@
         "locator": "generated fixture"
       },
       {
+        "id": "edition-05-step-evidence",
+        "subjectType": "step",
+        "subjectId": "edition-05-step-1",
+        "sourceId": "target-021-source",
+        "claim": "Synthetic fixture integrity only.",
+        "locator": "generated fixture"
+      },
+      {
         "id": "edition-05-spark-evidence",
         "subjectType": "spark",
         "subjectId": "edition-05-spark",
@@ -16429,6 +16475,14 @@
         "subjectType": "linguisticRecord",
         "subjectId": "target-030-ling-2",
         "sourceId": "target-030-source",
+        "claim": "Synthetic fixture integrity only.",
+        "locator": "generated fixture"
+      },
+      {
+        "id": "edition-06-step-evidence",
+        "subjectType": "step",
+        "subjectId": "edition-06-step-1",
+        "sourceId": "target-026-source",
         "claim": "Synthetic fixture integrity only.",
         "locator": "generated fixture"
       },
@@ -16561,6 +16615,14 @@
         "locator": "generated fixture"
       },
       {
+        "id": "edition-07-step-evidence",
+        "subjectType": "step",
+        "subjectId": "edition-07-step-1",
+        "sourceId": "target-031-source",
+        "claim": "Synthetic fixture integrity only.",
+        "locator": "generated fixture"
+      },
+      {
         "id": "edition-07-spark-evidence",
         "subjectType": "spark",
         "subjectId": "edition-07-spark",
@@ -16685,6 +16747,14 @@
         "subjectType": "linguisticRecord",
         "subjectId": "target-040-ling-2",
         "sourceId": "target-040-source",
+        "claim": "Synthetic fixture integrity only.",
+        "locator": "generated fixture"
+      },
+      {
+        "id": "edition-08-step-evidence",
+        "subjectType": "step",
+        "subjectId": "edition-08-step-1",
+        "sourceId": "target-036-source",
         "claim": "Synthetic fixture integrity only.",
         "locator": "generated fixture"
       },
@@ -16817,6 +16887,14 @@
         "locator": "generated fixture"
       },
       {
+        "id": "edition-09-step-evidence",
+        "subjectType": "step",
+        "subjectId": "edition-09-step-1",
+        "sourceId": "target-041-source",
+        "claim": "Synthetic fixture integrity only.",
+        "locator": "generated fixture"
+      },
+      {
         "id": "edition-09-spark-evidence",
         "subjectType": "spark",
         "subjectId": "edition-09-spark",
@@ -16941,6 +17019,14 @@
         "subjectType": "linguisticRecord",
         "subjectId": "target-050-ling-2",
         "sourceId": "target-050-source",
+        "claim": "Synthetic fixture integrity only.",
+        "locator": "generated fixture"
+      },
+      {
+        "id": "edition-10-step-evidence",
+        "subjectType": "step",
+        "subjectId": "edition-10-step-1",
+        "sourceId": "target-046-source",
         "claim": "Synthetic fixture integrity only.",
         "locator": "generated fixture"
       },
@@ -17073,6 +17159,14 @@
         "locator": "generated fixture"
       },
       {
+        "id": "edition-11-step-evidence",
+        "subjectType": "step",
+        "subjectId": "edition-11-step-1",
+        "sourceId": "target-051-source",
+        "claim": "Synthetic fixture integrity only.",
+        "locator": "generated fixture"
+      },
+      {
         "id": "edition-11-spark-evidence",
         "subjectType": "spark",
         "subjectId": "edition-11-spark",
@@ -17197,6 +17291,14 @@
         "subjectType": "linguisticRecord",
         "subjectId": "target-060-ling-2",
         "sourceId": "target-060-source",
+        "claim": "Synthetic fixture integrity only.",
+        "locator": "generated fixture"
+      },
+      {
+        "id": "edition-12-step-evidence",
+        "subjectType": "step",
+        "subjectId": "edition-12-step-1",
+        "sourceId": "target-056-source",
         "claim": "Synthetic fixture integrity only.",
         "locator": "generated fixture"
       },
@@ -17329,6 +17431,14 @@
         "locator": "generated fixture"
       },
       {
+        "id": "edition-13-step-evidence",
+        "subjectType": "step",
+        "subjectId": "edition-13-step-1",
+        "sourceId": "target-061-source",
+        "claim": "Synthetic fixture integrity only.",
+        "locator": "generated fixture"
+      },
+      {
         "id": "edition-13-spark-evidence",
         "subjectType": "spark",
         "subjectId": "edition-13-spark",
@@ -17453,6 +17563,14 @@
         "subjectType": "linguisticRecord",
         "subjectId": "target-070-ling-2",
         "sourceId": "target-070-source",
+        "claim": "Synthetic fixture integrity only.",
+        "locator": "generated fixture"
+      },
+      {
+        "id": "edition-14-step-evidence",
+        "subjectType": "step",
+        "subjectId": "edition-14-step-1",
+        "sourceId": "target-066-source",
         "claim": "Synthetic fixture integrity only.",
         "locator": "generated fixture"
       },
@@ -17585,6 +17703,14 @@
         "locator": "generated fixture"
       },
       {
+        "id": "edition-15-step-evidence",
+        "subjectType": "step",
+        "subjectId": "edition-15-step-1",
+        "sourceId": "target-071-source",
+        "claim": "Synthetic fixture integrity only.",
+        "locator": "generated fixture"
+      },
+      {
         "id": "edition-15-spark-evidence",
         "subjectType": "spark",
         "subjectId": "edition-15-spark",
@@ -17709,6 +17835,14 @@
         "subjectType": "linguisticRecord",
         "subjectId": "target-080-ling-2",
         "sourceId": "target-080-source",
+        "claim": "Synthetic fixture integrity only.",
+        "locator": "generated fixture"
+      },
+      {
+        "id": "edition-16-step-evidence",
+        "subjectType": "step",
+        "subjectId": "edition-16-step-1",
+        "sourceId": "target-076-source",
         "claim": "Synthetic fixture integrity only.",
         "locator": "generated fixture"
       },
@@ -17841,6 +17975,14 @@
         "locator": "generated fixture"
       },
       {
+        "id": "edition-17-step-evidence",
+        "subjectType": "step",
+        "subjectId": "edition-17-step-1",
+        "sourceId": "target-081-source",
+        "claim": "Synthetic fixture integrity only.",
+        "locator": "generated fixture"
+      },
+      {
         "id": "edition-17-spark-evidence",
         "subjectType": "spark",
         "subjectId": "edition-17-spark",
@@ -17965,6 +18107,14 @@
         "subjectType": "linguisticRecord",
         "subjectId": "target-090-ling-2",
         "sourceId": "target-090-source",
+        "claim": "Synthetic fixture integrity only.",
+        "locator": "generated fixture"
+      },
+      {
+        "id": "edition-18-step-evidence",
+        "subjectType": "step",
+        "subjectId": "edition-18-step-1",
+        "sourceId": "target-086-source",
         "claim": "Synthetic fixture integrity only.",
         "locator": "generated fixture"
       },
@@ -18097,6 +18247,14 @@
         "locator": "generated fixture"
       },
       {
+        "id": "edition-19-step-evidence",
+        "subjectType": "step",
+        "subjectId": "edition-19-step-1",
+        "sourceId": "target-091-source",
+        "claim": "Synthetic fixture integrity only.",
+        "locator": "generated fixture"
+      },
+      {
         "id": "edition-19-spark-evidence",
         "subjectType": "spark",
         "subjectId": "edition-19-spark",
@@ -18221,6 +18379,14 @@
         "subjectType": "linguisticRecord",
         "subjectId": "target-100-ling-2",
         "sourceId": "target-100-source",
+        "claim": "Synthetic fixture integrity only.",
+        "locator": "generated fixture"
+      },
+      {
+        "id": "edition-20-step-evidence",
+        "subjectType": "step",
+        "subjectId": "edition-20-step-1",
+        "sourceId": "target-096-source",
         "claim": "Synthetic fixture integrity only.",
         "locator": "generated fixture"
       },
@@ -18353,6 +18519,14 @@
         "locator": "generated fixture"
       },
       {
+        "id": "edition-21-step-evidence",
+        "subjectType": "step",
+        "subjectId": "edition-21-step-1",
+        "sourceId": "target-101-source",
+        "claim": "Synthetic fixture integrity only.",
+        "locator": "generated fixture"
+      },
+      {
         "id": "edition-21-spark-evidence",
         "subjectType": "spark",
         "subjectId": "edition-21-spark",
@@ -18477,6 +18651,14 @@
         "subjectType": "linguisticRecord",
         "subjectId": "target-110-ling-2",
         "sourceId": "target-110-source",
+        "claim": "Synthetic fixture integrity only.",
+        "locator": "generated fixture"
+      },
+      {
+        "id": "edition-22-step-evidence",
+        "subjectType": "step",
+        "subjectId": "edition-22-step-1",
+        "sourceId": "target-106-source",
         "claim": "Synthetic fixture integrity only.",
         "locator": "generated fixture"
       },
@@ -18609,6 +18791,14 @@
         "locator": "generated fixture"
       },
       {
+        "id": "edition-23-step-evidence",
+        "subjectType": "step",
+        "subjectId": "edition-23-step-1",
+        "sourceId": "target-111-source",
+        "claim": "Synthetic fixture integrity only.",
+        "locator": "generated fixture"
+      },
+      {
         "id": "edition-23-spark-evidence",
         "subjectType": "spark",
         "subjectId": "edition-23-spark",
@@ -18733,6 +18923,14 @@
         "subjectType": "linguisticRecord",
         "subjectId": "target-120-ling-2",
         "sourceId": "target-120-source",
+        "claim": "Synthetic fixture integrity only.",
+        "locator": "generated fixture"
+      },
+      {
+        "id": "edition-24-step-evidence",
+        "subjectType": "step",
+        "subjectId": "edition-24-step-1",
+        "sourceId": "target-116-source",
         "claim": "Synthetic fixture integrity only.",
         "locator": "generated fixture"
       },
@@ -18865,6 +19063,14 @@
         "locator": "generated fixture"
       },
       {
+        "id": "edition-25-step-evidence",
+        "subjectType": "step",
+        "subjectId": "edition-25-step-1",
+        "sourceId": "target-121-source",
+        "claim": "Synthetic fixture integrity only.",
+        "locator": "generated fixture"
+      },
+      {
         "id": "edition-25-spark-evidence",
         "subjectType": "spark",
         "subjectId": "edition-25-spark",
@@ -18989,6 +19195,14 @@
         "subjectType": "linguisticRecord",
         "subjectId": "target-130-ling-2",
         "sourceId": "target-130-source",
+        "claim": "Synthetic fixture integrity only.",
+        "locator": "generated fixture"
+      },
+      {
+        "id": "edition-26-step-evidence",
+        "subjectType": "step",
+        "subjectId": "edition-26-step-1",
+        "sourceId": "target-126-source",
         "claim": "Synthetic fixture integrity only.",
         "locator": "generated fixture"
       },
@@ -19121,6 +19335,14 @@
         "locator": "generated fixture"
       },
       {
+        "id": "edition-27-step-evidence",
+        "subjectType": "step",
+        "subjectId": "edition-27-step-1",
+        "sourceId": "target-131-source",
+        "claim": "Synthetic fixture integrity only.",
+        "locator": "generated fixture"
+      },
+      {
         "id": "edition-27-spark-evidence",
         "subjectType": "spark",
         "subjectId": "edition-27-spark",
@@ -19249,6 +19471,14 @@
         "locator": "generated fixture"
       },
       {
+        "id": "edition-28-step-evidence",
+        "subjectType": "step",
+        "subjectId": "edition-28-step-1",
+        "sourceId": "target-136-source",
+        "claim": "Synthetic fixture integrity only.",
+        "locator": "generated fixture"
+      },
+      {
         "id": "edition-28-spark-evidence",
         "subjectType": "spark",
         "subjectId": "edition-28-spark",
@@ -19257,10 +19487,26 @@
         "locator": "generated fixture"
       },
       {
+        "id": "edition-29-step-evidence",
+        "subjectType": "step",
+        "subjectId": "edition-29-step-1",
+        "sourceId": "target-001-source",
+        "claim": "Synthetic fixture integrity only.",
+        "locator": "generated fixture"
+      },
+      {
         "id": "edition-29-spark-evidence",
         "subjectType": "spark",
         "subjectId": "edition-29-spark",
         "sourceId": "target-001-source",
+        "claim": "Synthetic fixture integrity only.",
+        "locator": "generated fixture"
+      },
+      {
+        "id": "edition-30-step-evidence",
+        "subjectType": "step",
+        "subjectId": "edition-30-step-1",
+        "sourceId": "target-006-source",
         "claim": "Synthetic fixture integrity only.",
         "locator": "generated fixture"
       },
@@ -20535,7 +20781,28 @@
         "status": "unknown"
       }
     ],
-    "editorialReviews": [],
+    "editorialReviews": [
+      {
+        "id": "target-001-review",
+        "subjectType": "target",
+        "subjectId": "target-001",
+        "locale": "ms-MY",
+        "reviewerQualification": "unverified-synthetic",
+        "decision": "not-reviewed",
+        "date": null,
+        "notes": "Synthetic structural fixture only."
+      },
+      {
+        "id": "answer-001-review",
+        "subjectType": "answerVariant",
+        "subjectId": "edition-01-step-1-answer-1",
+        "locale": "en-MY",
+        "reviewerQualification": "unverified-synthetic",
+        "decision": "not-reviewed",
+        "date": null,
+        "notes": "Synthetic structural fixture only."
+      }
+    ],
     "contentVersions": [
       {
         "id": "pack-version-1",
@@ -20544,6 +20811,15 @@
         "entityId": "synthetic-conformance-pack",
         "entityVersion": "1.0.0",
         "checksum": "1e323a4f39ae61b15f4202eb53f79c957a26317c6632bf71d1efd1429d41acce",
+        "status": "draft"
+      },
+      {
+        "id": "target-001-version-1",
+        "packId": "synthetic-conformance-pack",
+        "entityType": "target",
+        "entityId": "target-001",
+        "entityVersion": "1.0.0",
+        "checksum": "e0f84b1151be3ee3bcba8d07cffa0990d464a960b55c5c5d0842928b1436a233",
         "status": "draft"
       }
     ]
@@ -27122,6 +27398,278 @@
         "highlightRefIds": [
           "edition-30-highlight-1"
         ]
+      }
+    ],
+    "highlightRefs": [
+      {
+        "id": "edition-01-highlight-1",
+        "sparkId": "edition-01-spark",
+        "targetId": "target-001",
+        "locale": "ms-MY",
+        "startOffset": 10,
+        "endOffset": 15,
+        "bodyChecksum": "af5060abf7d43aa92da9e32e0d8c1e70029a11c2072bc91aa0b27c7f2de6dec1"
+      },
+      {
+        "id": "edition-02-highlight-1",
+        "sparkId": "edition-02-spark",
+        "targetId": "target-006",
+        "locale": "ms-MY",
+        "startOffset": 10,
+        "endOffset": 15,
+        "bodyChecksum": "d73ae842a90f6338d515a4d8c822150ac0d822a3a597ae87240f3552e6b9f44d"
+      },
+      {
+        "id": "edition-03-highlight-1",
+        "sparkId": "edition-03-spark",
+        "targetId": "target-011",
+        "locale": "ms-MY",
+        "startOffset": 10,
+        "endOffset": 15,
+        "bodyChecksum": "c6c12020819ca43fe20ffd3b074f4d60af5e978dec89257ebb26ca2c6b92d005"
+      },
+      {
+        "id": "edition-04-highlight-1",
+        "sparkId": "edition-04-spark",
+        "targetId": "target-016",
+        "locale": "ms-MY",
+        "startOffset": 10,
+        "endOffset": 15,
+        "bodyChecksum": "f5e8013c837ea0b1561395a113e081babbccafdbbdc37d255e74e8725d6a7f57"
+      },
+      {
+        "id": "edition-05-highlight-1",
+        "sparkId": "edition-05-spark",
+        "targetId": "target-021",
+        "locale": "ms-MY",
+        "startOffset": 10,
+        "endOffset": 15,
+        "bodyChecksum": "d142fbf6a0a4cd93fcfaf88670a7705c7665076e8e8063bde8d149637534f7f4"
+      },
+      {
+        "id": "edition-06-highlight-1",
+        "sparkId": "edition-06-spark",
+        "targetId": "target-026",
+        "locale": "ms-MY",
+        "startOffset": 10,
+        "endOffset": 15,
+        "bodyChecksum": "9c10ab60d3c9547629711abd6b7b0b079643c0bca105e3b3ea10f996763473e8"
+      },
+      {
+        "id": "edition-07-highlight-1",
+        "sparkId": "edition-07-spark",
+        "targetId": "target-031",
+        "locale": "ms-MY",
+        "startOffset": 10,
+        "endOffset": 15,
+        "bodyChecksum": "a931ed1e3c19c449654d85749d0f3c4ec8e38956e6592b0db982aed36a19b6c3"
+      },
+      {
+        "id": "edition-08-highlight-1",
+        "sparkId": "edition-08-spark",
+        "targetId": "target-036",
+        "locale": "ms-MY",
+        "startOffset": 10,
+        "endOffset": 15,
+        "bodyChecksum": "534e3f8c81ff41869b836a0f3ae1d7cdc877d17ab769ab5c15d819ca13135e6a"
+      },
+      {
+        "id": "edition-09-highlight-1",
+        "sparkId": "edition-09-spark",
+        "targetId": "target-041",
+        "locale": "ms-MY",
+        "startOffset": 10,
+        "endOffset": 15,
+        "bodyChecksum": "68b902da54459d98a2551c9ebd0d271271ce8181eaaea4999be354c23c529801"
+      },
+      {
+        "id": "edition-10-highlight-1",
+        "sparkId": "edition-10-spark",
+        "targetId": "target-046",
+        "locale": "ms-MY",
+        "startOffset": 10,
+        "endOffset": 15,
+        "bodyChecksum": "21be62ba11ca72c7a578c7462a01e3e0399d4ec32ab78e75f7149f7cf2966d96"
+      },
+      {
+        "id": "edition-11-highlight-1",
+        "sparkId": "edition-11-spark",
+        "targetId": "target-051",
+        "locale": "ms-MY",
+        "startOffset": 10,
+        "endOffset": 15,
+        "bodyChecksum": "048dea4bd48e6b1dcf6a9a6fcab757993c43e11896946a4fad279bc87268bd79"
+      },
+      {
+        "id": "edition-12-highlight-1",
+        "sparkId": "edition-12-spark",
+        "targetId": "target-056",
+        "locale": "ms-MY",
+        "startOffset": 10,
+        "endOffset": 15,
+        "bodyChecksum": "5353efe0648340ed55ce2ca3ee8daf2d71b5ea53fbe5d3bf84da1e9d48ef58e2"
+      },
+      {
+        "id": "edition-13-highlight-1",
+        "sparkId": "edition-13-spark",
+        "targetId": "target-061",
+        "locale": "ms-MY",
+        "startOffset": 10,
+        "endOffset": 15,
+        "bodyChecksum": "bc4784be05b0373781d6f26e31e815f4c0683b7bf87fd736c76621f357b59c97"
+      },
+      {
+        "id": "edition-14-highlight-1",
+        "sparkId": "edition-14-spark",
+        "targetId": "target-066",
+        "locale": "ms-MY",
+        "startOffset": 10,
+        "endOffset": 15,
+        "bodyChecksum": "94e9ef1dbea00ba1144d08fd9e956aff5f561803ea5ff97a1e09253a95242bea"
+      },
+      {
+        "id": "edition-15-highlight-1",
+        "sparkId": "edition-15-spark",
+        "targetId": "target-071",
+        "locale": "ms-MY",
+        "startOffset": 10,
+        "endOffset": 15,
+        "bodyChecksum": "83c6ac2d1b564119bd1efa5bc10a50a6ec1dc64e3f968584255f1df205a89f9e"
+      },
+      {
+        "id": "edition-16-highlight-1",
+        "sparkId": "edition-16-spark",
+        "targetId": "target-076",
+        "locale": "ms-MY",
+        "startOffset": 10,
+        "endOffset": 15,
+        "bodyChecksum": "2cb34713b27542bfa75db5a582bd8de9c8201893dd064c3e768d84693108c82a"
+      },
+      {
+        "id": "edition-17-highlight-1",
+        "sparkId": "edition-17-spark",
+        "targetId": "target-081",
+        "locale": "ms-MY",
+        "startOffset": 10,
+        "endOffset": 15,
+        "bodyChecksum": "7d2989fc87ab10d8a0d973ef2e1549c001a437f6739dd081a84d5a4a5091f031"
+      },
+      {
+        "id": "edition-18-highlight-1",
+        "sparkId": "edition-18-spark",
+        "targetId": "target-086",
+        "locale": "ms-MY",
+        "startOffset": 10,
+        "endOffset": 15,
+        "bodyChecksum": "7f35af43c02116be494f4ac6a742abe781e5e3450c95a410ce7cb2770435012f"
+      },
+      {
+        "id": "edition-19-highlight-1",
+        "sparkId": "edition-19-spark",
+        "targetId": "target-091",
+        "locale": "ms-MY",
+        "startOffset": 10,
+        "endOffset": 15,
+        "bodyChecksum": "0d776672ba172ea23c6f247c3cdd3fa7d0702dbf6d6f47b6c5de10324373ce2e"
+      },
+      {
+        "id": "edition-20-highlight-1",
+        "sparkId": "edition-20-spark",
+        "targetId": "target-096",
+        "locale": "ms-MY",
+        "startOffset": 10,
+        "endOffset": 15,
+        "bodyChecksum": "4a958cd1aa0273bb836d72c0b8f32a9df90d4c520d4a18e030f1f6e398d6881c"
+      },
+      {
+        "id": "edition-21-highlight-1",
+        "sparkId": "edition-21-spark",
+        "targetId": "target-101",
+        "locale": "ms-MY",
+        "startOffset": 10,
+        "endOffset": 15,
+        "bodyChecksum": "85602237c77c94ed73e21e46779d870a19eb44be2adf1e02ded4c26f1a816131"
+      },
+      {
+        "id": "edition-22-highlight-1",
+        "sparkId": "edition-22-spark",
+        "targetId": "target-106",
+        "locale": "ms-MY",
+        "startOffset": 10,
+        "endOffset": 15,
+        "bodyChecksum": "d349d2664ea21f96decd8f6e8bae9fba88e63047d2c3b1d6004a8a3706c1f644"
+      },
+      {
+        "id": "edition-23-highlight-1",
+        "sparkId": "edition-23-spark",
+        "targetId": "target-111",
+        "locale": "ms-MY",
+        "startOffset": 10,
+        "endOffset": 15,
+        "bodyChecksum": "108bbb51edd381b14208a16ad4c893a066fb7172bc10a6e4ee69e10ec06ecb6a"
+      },
+      {
+        "id": "edition-24-highlight-1",
+        "sparkId": "edition-24-spark",
+        "targetId": "target-116",
+        "locale": "ms-MY",
+        "startOffset": 10,
+        "endOffset": 15,
+        "bodyChecksum": "0b9a3e13177fb7e2f2beec726c42493a302fa42a8b8231b4b4c41e0da215a7f4"
+      },
+      {
+        "id": "edition-25-highlight-1",
+        "sparkId": "edition-25-spark",
+        "targetId": "target-121",
+        "locale": "ms-MY",
+        "startOffset": 10,
+        "endOffset": 15,
+        "bodyChecksum": "5033f5aad61d672e92d8d33f8371299849582e7bd924073cca9c93a57715c8c9"
+      },
+      {
+        "id": "edition-26-highlight-1",
+        "sparkId": "edition-26-spark",
+        "targetId": "target-126",
+        "locale": "ms-MY",
+        "startOffset": 10,
+        "endOffset": 15,
+        "bodyChecksum": "3f7e6f651c9aeeafee764527c3e0d560b429487827127e4c582dc644fe24e0c3"
+      },
+      {
+        "id": "edition-27-highlight-1",
+        "sparkId": "edition-27-spark",
+        "targetId": "target-131",
+        "locale": "ms-MY",
+        "startOffset": 10,
+        "endOffset": 15,
+        "bodyChecksum": "a5d8b7bc479b7ebe92b6cb6bb816b5b4b567a245d22d9d92b95fb2cfb7df81d4"
+      },
+      {
+        "id": "edition-28-highlight-1",
+        "sparkId": "edition-28-spark",
+        "targetId": "target-136",
+        "locale": "ms-MY",
+        "startOffset": 10,
+        "endOffset": 15,
+        "bodyChecksum": "2a27692c32adbc4c29b1d871a589ecf2562fecb11d7b67a5981ba60408f9afe9"
+      },
+      {
+        "id": "edition-29-highlight-1",
+        "sparkId": "edition-29-spark",
+        "targetId": "target-001",
+        "locale": "ms-MY",
+        "startOffset": 10,
+        "endOffset": 15,
+        "bodyChecksum": "490f64b9df8e8a1a4c975459ad4d1623d5ce066084af291c6b258d078ab7ca1a"
+      },
+      {
+        "id": "edition-30-highlight-1",
+        "sparkId": "edition-30-spark",
+        "targetId": "target-006",
+        "locale": "ms-MY",
+        "startOffset": 10,
+        "endOffset": 15,
+        "bodyChecksum": "5d2675ac48ef5620f41472dd35a1863d38b54e3eb5a6f4dd25c720e08709dcba"
       }
     ],
     "reviewPrompts": [
