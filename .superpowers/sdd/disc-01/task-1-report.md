@@ -17,4 +17,3 @@ Implemented the evidence-aware learner and product brief, linked it from the doc
 
 - Independent product review and same-reviewer recheck are still pending and are recorded as pending in [`artifacts/DISC-01/README.md`](../../../artifacts/DISC-01/README.md) and [`docs/planning/05-review-protocol-and-log.md`](../../../docs/planning/05-review-protocol-and-log.md).
 - The target learner, first scenario, visual direction, language quality, rights, and efficacy remain hypotheses or external gates; no direct participant evidence was invented.
-

@@ -80,4 +80,3 @@ This brief does not claim:
 ## Validation handoff
 
 DISC-01 supplies the evidence-aware input for DISC-02's interview guide and DISC-04's later product decisions. Until direct learner evidence exists, downstream work should preserve the target learner and first product job as hypotheses, cite the source documents above, and record changed assumptions explicitly. A qualified Malay editor, rights review, and learner validation remain independent gates even if this brief is accepted.
-

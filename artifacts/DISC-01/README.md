@@ -51,4 +51,3 @@ Run from the repository root:
 ```
 
 The author performed a self-review for source reconciliation and link hygiene only. It is not an independent review and cannot close this gate.
-
