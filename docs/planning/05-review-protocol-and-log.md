@@ -6,7 +6,19 @@ The product's risk is distributed across static content, changes over time, huma
 
 ### DISC-01 evidence packet status
 
-The evidence-aware learner brief is recorded at [`artifacts/DISC-01/README.md`](../../artifacts/DISC-01/README.md) and links [`docs/research/learner-brief.md`](../research/learner-brief.md). The author completed source reconciliation and link hygiene only. An independent product review and same-reviewer recheck remain **pending**; the packet must not be treated as accepted until a reviewer who did not author the brief records the exact artifact revision, findings, disposition, recheck, and gate result.
+The evidence-aware learner brief is recorded at [`artifacts/DISC-01/README.md`](../../artifacts/DISC-01/README.md) and links [`docs/research/learner-brief.md`](../research/learner-brief.md). Independent reviewer `/root/disc_01_reviewer` reviewed head `d3d083de43d8d10f554f689bbf28294ed7d51484` and brief blob `8d8ef6b04584b8967a64e001d42029eb314b7137` on 2026-12-06 UTC. The review found no Critical or Important findings and two Minor wording findings; both were corrected in the acceptance packet/report. Gate: **PASS / Approved (evidence complete)**. The review did not assess user behavior, learner validation, runtime accessibility, or app implementation behavior.
+
+#### REV-DISC-01 — independent product review and recheck
+
+- **Reviewer / lenses:** `/root/disc_01_reviewer`; A / D, with B / C / E implications.
+- **Exact reviewed revisions:** repository head `d3d083de43d8d10f554f689bbf28294ed7d51484`; learner-brief blob `8d8ef6b04584b8967a64e001d42029eb314b7137`.
+- **Findings and dispositions:** `DISC-01-MINOR-01` (S4) — acceptance packet placeholder “pending exact artifact revision” corrected to the exact head/blob. `DISC-01-MINOR-02` (S4) — task report’s “four changed Markdown documents” corrected to “five.” Both accepted and corrected; no blocking findings.
+- **Recheck / gate:** The corrected packet and report were checked against the reviewer’s contingent approval; exact revisions and corrections are now recorded. **PASS / Approved.**
+- **Static (A):** Evidence, assumptions, unknowns, decisions, provenance links, and internal-only workflow boundaries remain distinct; no content-pack or language-truth claim was made.
+- **Time (B):** The provisional pack timezone and time-related product decisions remain hypotheses; no scheduler or clock runtime behavior was checked.
+- **Journey (C):** First job, catch-up, offline, save, and transfer are scope/planning statements only; no participant journey or implemented learner behavior was observed.
+- **Process (D):** Independent review, exact revisions, findings, corrections, recheck, and gate are recorded; downstream DISC-02/DISC-04 work must preserve provisional assumptions.
+- **Portability/access (E):** Local Markdown links pass and static/local-first/access boundaries remain documented; no runtime portability or accessibility conformance test was performed.
 
 ## 2. Required review lenses
 
