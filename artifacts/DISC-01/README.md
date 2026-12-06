@@ -13,7 +13,7 @@
 - Artifact blob revision: `8d8ef6b04584b8967a64e001d42029eb314b7137`
 - Introduced in commit: `10c0a89c3fc855ff3d5a6bd3e7f4c74c5bdfc06e`
 - Author role: Product
-- Current gate: **PASS / Approved (evidence complete; no blocking findings)**
+- Current gate: **Review approved; evidence recheck pending**
 - Independent review location: this packet, under **Independent review record** below; reviewer `/root/disc_01_reviewer` did not author the brief.
 
 ## Acceptance mapping
@@ -24,7 +24,7 @@
 | Evidence, assumptions, unknowns, and decisions are separate | Brief sections with those exact boundaries; no fabricated interviews, market findings, or efficacy claims. |
 | Scope and technical constraints agree with source of truth | Product/platform decisions section cross-checks `PRODUCT.md`, charter, and architecture. |
 | Links resolve | Validation record below. |
-| Independent review is recorded | Completed record below; author self-review is not acceptance. |
+| Independent review is recorded | Review recorded below; same-reviewer evidence recheck is pending. Author self-review is not acceptance. |
 
 ## Validation record
 
@@ -46,8 +46,8 @@ Run from the repository root:
 - Findings: no Critical or Important findings. `DISC-01-MINOR-01` (S4): line 40 used “pending exact artifact revision” despite recording the exact revision; corrected to the reviewed head/blob. `DISC-01-MINOR-02` (S4): report said four changed Markdown documents while the diff contains five; corrected to five.
 - Author disposition: both Minor findings accepted and corrected in this evidence update; no blocking findings.
 - Fix evidence: this packet now names reviewed head `d3d083de43d8d10f554f689bbf28294ed7d51484` and brief blob `8d8ef6b04584b8967a64e001d42029eb314b7137`; the report now states five changed Markdown files.
-- Reviewer recheck: approval was contingent on these exact evidence corrections; the corrected packet/report were rechecked against the reviewer’s findings. No learner behavior, runtime accessibility, or app implementation behavior was assessed.
-- Gate: **PASS / Approved (contingent on evidence completion; completed here)**
+- Reviewer recheck: **pending**. The reviewer approved contingent on these exact evidence corrections, but no same-reviewer recheck has occurred yet. No learner behavior, runtime accessibility, or app implementation behavior was assessed.
+- Gate: **Review approved; evidence recheck pending**
 ```
 
 ### Review implications and boundaries
@@ -55,7 +55,7 @@ Run from the repository root:
 - **A — Static content/relationships:** Evidence and assumptions remain separated; source/provenance links and internal workflow boundaries are documented. This review did not validate a learner content pack or linguistic truth.
 - **B — Dynamic time:** The brief preserves the provisional `Asia/Kuala_Lumpur` pack timezone and treats calendar behavior as a product-data decision. No scheduler, clock, or time-dependent runtime behavior was tested.
 - **C — Journey:** The first product job, catch-up, offline, save, and transfer concepts are planning-level scope. No participant journey, usability session, or implemented learner behavior was observed.
-- **D — Process/handoff:** The independent product review is recorded against the exact reviewed head/blob, with both minor findings corrected and no blocking findings. DISC-02 and later decisions must preserve the brief’s provisional assumptions.
+- **D — Process/handoff:** The independent product review is recorded against the exact reviewed head/blob, with both minor findings corrected and no blocking findings; same-reviewer evidence recheck remains pending. DISC-02 and later decisions must preserve the brief’s provisional assumptions.
 - **E — Portability/access:** Relative Markdown links pass locally; static PWA, local-first, export/import, keyboard, screen-reader, and responsive boundaries remain documented constraints. No runtime accessibility or portability implementation test was performed.
 
 The author performed a self-review for source reconciliation and link hygiene only. It is not the independent review and does not replace the reviewer record above.

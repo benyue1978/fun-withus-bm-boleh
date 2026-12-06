@@ -15,5 +15,11 @@ Implemented the evidence-aware learner and product brief, linked it from the doc
 
 ## Concerns
 
-- Independent product review `/root/disc_01_reviewer` approved the exact reviewed head/blob with no blocking findings; the two Minor wording findings were corrected in the acceptance packet and this report. The review record is in [`artifacts/DISC-01/README.md`](../../../artifacts/DISC-01/README.md) and [`docs/planning/05-review-protocol-and-log.md`](../../../docs/planning/05-review-protocol-and-log.md).
+- Independent product review `/root/disc_01_reviewer` approved the exact reviewed head/blob with no blocking findings; the two Minor wording findings were corrected in the acceptance packet and this report. Same-reviewer evidence recheck is pending and has not occurred. The review record is in [`artifacts/DISC-01/README.md`](../../../artifacts/DISC-01/README.md) and [`docs/planning/05-review-protocol-and-log.md`](../../../docs/planning/05-review-protocol-and-log.md).
 - The target learner, first scenario, visual direction, language quality, rights, and efficacy remain hypotheses or external gates; no direct participant evidence was invented.
+
+## Round 1/5 evidence-integrity fix report
+
+- Corrected the acceptance packet and review log to state **review approved; evidence recheck pending**. No same-reviewer recheck has occurred yet; the learner brief was not changed.
+- `git diff --check` — **pass** (command produced no output).
+- Local relative-link check for `artifacts/DISC-01/README.md`, `docs/planning/05-review-protocol-and-log.md`, and `.superpowers/sdd/disc-01/task-1-report.md` — **pass**; exact output: `PASS: 3 modified Markdown files; all local links resolve.`
