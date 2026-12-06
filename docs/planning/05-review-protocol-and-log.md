@@ -4,6 +4,10 @@
 
 The product's risk is distributed across static content, changes over time, human journeys, production handoffs, and portability. A page-by-page visual pass misses broken references and due-date drift; schema validation misses confusing journeys; a successful flow misses rights or answer quality. Every material intermediate and final artifact therefore gets an independent review appropriate to its risks.
 
+### DISC-01 evidence packet status
+
+The evidence-aware learner brief is recorded at [`artifacts/DISC-01/README.md`](../../artifacts/DISC-01/README.md) and links [`docs/research/learner-brief.md`](../research/learner-brief.md). The author completed source reconciliation and link hygiene only. An independent product review and same-reviewer recheck remain **pending**; the packet must not be treated as accepted until a reviewer who did not author the brief records the exact artifact revision, findings, disposition, recheck, and gate result.
+
 ## 2. Required review lenses
 
 | Lens | Inspect | Minimum evidence to cite |
