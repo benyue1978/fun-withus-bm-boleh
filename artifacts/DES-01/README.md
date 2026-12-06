@@ -8,7 +8,7 @@
 
 | Artifact | Candidate revision | Git blob | SHA-256 |
 |---|---|---|---|
-| [`docs/design/LEARNER_JOURNEY_MAP.md`](../../docs/design/LEARNER_JOURNEY_MAP.md) | Candidate Git blob identity (commit recorded in task report) | `f38fbeadd57e63595571aef93c2d6fa98796b48c` | `f60bb9097df4b2bbdfc799f63f1b82912e63054cc526613e5c93eea5e12904f7` |
+| [`docs/design/LEARNER_JOURNEY_MAP.md`](../../docs/design/LEARNER_JOURNEY_MAP.md) | Candidate Git blob identity (commit recorded in task report) | `cd6824c950b501c3fdcabe04dade70a15c376780` | `cd7964d0226f544ab628504ed1a06b1e0d8aa06c4c7ac47316cca553de5f487e` |
 
 The candidate is a design contract only. Its review scope is journey completeness, static relationship clarity, time-dependent boundary handoff, portability, recovery truthfulness, and adherence to learner/content boundaries. Runtime implementation, actual accessibility, usability, efficacy, qualified Malay-editor approval, rights clearance, and learner validation are out of scope and unproven.
 
