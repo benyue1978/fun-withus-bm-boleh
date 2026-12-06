@@ -55,7 +55,7 @@ jobs:
       - run: corepack enable
       - run: corepack prepare pnpm@12.9.1 --activate
       - run: pnpm install --frozen-lockfile
-      - run: pnpm unit
+      - run: pnpm unit; exit 1
 
   content-audit:
     name: content-audit
