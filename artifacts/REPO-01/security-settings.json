@@ -1,0 +1,41 @@
+{
+  "verified_at_utc": "2026-12-06T11:25:46Z",
+  "repository": {
+    "name": "fun-withus-bm-boleh",
+    "visibility": "public",
+    "default_branch": "main",
+    "has_issues": true
+  },
+  "security_and_analysis": {
+    "dependabot_security_updates": {
+      "status": "enabled"
+    },
+    "secret_scanning": {
+      "status": "enabled"
+    },
+    "secret_scanning_non_provider_patterns": {
+      "status": "disabled"
+    },
+    "secret_scanning_push_protection": {
+      "status": "enabled"
+    },
+    "secret_scanning_validity_checks": {
+      "status": "disabled"
+    }
+  },
+  "private_vulnerability_reporting": {
+    "enabled": true
+  },
+  "vulnerability_alerts": {
+    "http_status": 204,
+    "enabled": true
+  },
+  "automated_security_fixes": {
+    "enabled": true,
+    "paused": false
+  },
+  "branch_protection": {
+    "enabled": true,
+    "evidence": "../REPO-03/README.md"
+  }
+}

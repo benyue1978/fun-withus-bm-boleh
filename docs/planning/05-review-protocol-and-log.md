@@ -330,4 +330,16 @@ The flow uses portable agent skills and GitHub Issue/artifact handoffs. Pull-req
 | `R03-04` / P2 — deployment review status | Candidate `5a006c1` marked the Production/Preview boundary review pending despite the same review confirming no deployment job/records and appropriately limiting the Vercel claim. Changed its disposition to PASS while retaining the project-level limitation. | `/root/repo03_settings_review`: **PASS** at `371f445483587cb0300adb328ec2984734d8abf8`. |
 | Production/Preview boundary | No deployment job or Preview requirement was added. GitHub deployment records were empty; external Vercel project settings were not read or changed, so no project-level disablement claim is made. A Production launch remains a distinct decision. | `/root/repo03_settings_review`: **PASS** at `5a006c1`. |
 
-**Status:** settings, fail/skip behavior, bounded deployment statements, and the corrected evidence statuses have passed independent review at `371f445483587cb0300adb328ec2984734d8abf8`; both temporary test PRs are closed. PR #16 closes Issue #4 when its required CI passes and it merges. `release-eligible` remains an internal content workflow status, not a learner-facing app state or a server-side state in this pure frontend MVP.
+**Status:** settings, fail/skip behavior, bounded deployment statements, and the corrected evidence statuses passed independent review at `371f445483587cb0300adb328ec2984734d8abf8`; both temporary test PRs are closed. PR #16 merged as `097c1821d821795497f856f46bf6c7bcfbccd50a` after required CI passed and closed Issue #4. `release-eligible` remains an internal content workflow status, not a learner-facing app state or a server-side state in this pure frontend MVP.
+
+## 19. REPO-01 public repository security baseline — 2026-12-06
+
+**Artifact:** `artifacts/REPO-01/README.md` and `security-settings.json`. GitHub reports the repository public with Issues enabled and `main` as default. Private vulnerability reporting, vulnerability alerts/dependency graph, Dependabot security updates, secret scanning, and push protection are enabled. Issue forms, project labels, `SECURITY.md`, and the origin/default branch were checked against the live repository. REPO-03 records the protected-branch rules and required `ci` context.
+
+**Independent review:** `/root/repo01_review` checked commit `eb421b3169c842c2ab05e6f9a02dbc8c15183ceb`, re-read the live repository/security settings, label catalog, issue fields and repository workflow evidence, and returned **PASS — no P0/P1/P2 findings**. The reviewer confirmed the snapshot was only a few minutes old and found no drift. The full report is summarized in [`artifacts/REPO-01/README.md`](../../artifacts/REPO-01/README.md#independent-review).
+
+| Review item | Finding / disposition | Independent review |
+|---|---|---|
+| Live settings, labels, forms, Issue #1, branch-protection references, scope and reproducibility | All claims matched the live repository; disabled security features and the Vercel project-level limit are accurately disclosed. | `/root/repo01_review`: **PASS**, no P0/P1/P2 findings at `eb421b3169c842c2ab05e6f9a02dbc8c15183ceb`. |
+
+**Status:** security settings and evidence passed independent review. Issue #1 remains open until the documentation PR passes required CI and merges.
