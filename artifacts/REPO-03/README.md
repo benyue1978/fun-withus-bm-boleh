@@ -29,7 +29,7 @@ The live settings are in place. Test PRs #14 and #15 have verified the failed- a
 | GitHub deployments endpoint | Pass at check time: no deployment records returned. This is not a Vercel project settings audit. |
 | Failing child PR | Pass: [PR #14](https://github.com/benyue1978/fun-withus-bm-boleh/pull/14) had `unit=FAILURE`, the other five child jobs passed, and aggregate [`ci=FAILURE`](https://github.com/benyue1978/fun-withus-bm-boleh/actions/runs/47641970047). GitHub reported `mergeStateStatus=BLOCKED`. The intentionally failing draft PR was closed without merging. |
 | Skipped child PR | Pass: [PR #15](https://github.com/benyue1978/fun-withus-bm-boleh/pull/15) had `unit=SKIPPED`, the other five child jobs passed, and aggregate [`ci=FAILURE`](https://github.com/benyue1978/fun-withus-bm-boleh/actions/runs/47642224311). GitHub reported `mergeStateStatus=BLOCKED`. The intentionally skipped draft PR was closed without merging. |
-| Independent repository-operations review | Pending final review of this evidence packet |
+| Independent repository-operations review | Pass: `/root/repo03_settings_review` reviewed candidate `84ca8c5098c994f54029b2cad7ad0ba67b974bc9`; no remaining findings. |
 
 The JSON file preserves the full branch-protection endpoint response, including nested `{ "enabled": ... }` values and disabled defaults such as signature requirements, linear history, branch creation blocking, branch locking, and fork syncing. It contains no locally added or normalized fields.
 
