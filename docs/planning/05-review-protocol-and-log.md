@@ -6,19 +6,26 @@ The product's risk is distributed across static content, changes over time, huma
 
 ### DISC-01 evidence packet status
 
-The evidence-aware learner brief is recorded at [`artifacts/DISC-01/README.md`](../../artifacts/DISC-01/README.md) and links [`docs/research/learner-brief.md`](../research/learner-brief.md). Independent reviewer `/root/disc_01_reviewer` reviewed head `d3d083de43d8d10f554f689bbf28294ed7d51484` and brief blob `8d8ef6b04584b8967a64e001d42029eb314b7137` on 2026-12-06 UTC. The review found no Critical or Important findings and two Minor wording findings; both were corrected in the acceptance packet/report. Gate: **Review approved; evidence recheck pending**. No same-reviewer recheck has occurred yet. The review did not assess user behavior, learner validation, runtime accessibility, or app implementation behavior.
+The evidence-aware learner brief is recorded at [`artifacts/DISC-01/README.md`](../../artifacts/DISC-01/README.md) and links [`docs/research/learner-brief.md`](../research/learner-brief.md). Independent reviewer `/root/disc_01_reviewer` first reviewed head `d3d083de43d8d10f554f689bbf28294ed7d51484` and brief blob `8d8ef6b04584b8967a64e001d42029eb314b7137` on 2026-12-06 UTC. The initial review found no Critical or Important findings and two Minor wording findings; both were corrected in the acceptance packet/report. The scoped re-review at head `cff11099c6b8aee44059108d1248a51efbb93df4` returned **PASS**, confirmed the prior IMPORTANT evidence-integrity finding addressed, and found no new breakage. Gate: **PASS / Approved (evidence complete)**. The review did not assess user behavior, learner validation, runtime accessibility, or app implementation behavior.
 
 #### REV-DISC-01 — independent product review and recheck
 
 - **Reviewer / lenses:** `/root/disc_01_reviewer`; A / D, with B / C / E implications.
 - **Exact reviewed revisions:** repository head `d3d083de43d8d10f554f689bbf28294ed7d51484`; learner-brief blob `8d8ef6b04584b8967a64e001d42029eb314b7137`.
 - **Findings and dispositions:** `DISC-01-MINOR-01` (S4) — acceptance packet placeholder “pending exact artifact revision” corrected to the exact head/blob. `DISC-01-MINOR-02` (S4) — task report’s “four changed Markdown documents” corrected to “five.” Both accepted and corrected; no blocking findings.
-- **Recheck / gate:** Corrections are recorded, but **same-reviewer evidence recheck is pending**; no recheck has occurred yet. Gate: **Review approved; evidence recheck pending.**
+- **Recheck / gate:** The initial record kept recheck pending; the latest scoped re-review at `cff11099c6b8aee44059108d1248a51efbb93df4` now records PASS with no new breakage. Gate: **PASS / Approved (evidence complete).**
 - **Static (A):** Evidence, assumptions, unknowns, decisions, provenance links, and internal-only workflow boundaries remain distinct; no content-pack or language-truth claim was made.
 - **Time (B):** The provisional pack timezone and time-related product decisions remain hypotheses; no scheduler or clock runtime behavior was checked.
 - **Journey (C):** First job, catch-up, offline, save, and transfer are scope/planning statements only; no participant journey or implemented learner behavior was observed.
-- **Process (D):** Independent review, exact revisions, findings, corrections, pending recheck, and provisional gate are recorded; downstream DISC-02/DISC-04 work must preserve provisional assumptions.
+- **Process (D):** Independent review, exact revisions, findings, corrections, scoped recheck, and final gate are recorded; downstream DISC-02/DISC-04 work must preserve provisional assumptions.
 - **Portability/access (E):** Local Markdown links pass and static/local-first/access boundaries remain documented; no runtime portability or accessibility conformance test was performed.
+
+#### REV-DISC-01-RECHECK — latest scoped evidence re-review
+
+- **Exact recheck head:** `cff11099c6b8aee44059108d1248a51efbb93df4`.
+- **Verdict:** **PASS** — prior IMPORTANT evidence-integrity finding addressed; no new breakage.
+- **Scope and binding:** Rechecked the corrected evidence claims in the acceptance packet, review log, and task report. The original learner-brief review remains bound to head `d3d083de43d8d10f554f689bbf28294ed7d51484` and blob `8d8ef6b04584b8967a64e001d42029eb314b7137`.
+- **Gate:** **PASS / Approved (evidence complete).**
 
 ## 2. Required review lenses
 
