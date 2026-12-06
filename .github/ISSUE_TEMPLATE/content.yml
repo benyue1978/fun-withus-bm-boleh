@@ -1,0 +1,44 @@
+name: Content or editorial issue
+description: Report a content relationship, language, source, rights, or editorial concern.
+title: "[CONTENT] "
+labels: ["type:content"]
+body:
+  - type: input
+    id: content_ids
+    attributes:
+      label: Content IDs and version
+      description: Prefer stable IDs and revision references; do not paste private learner data.
+    validations:
+      required: true
+  - type: dropdown
+    id: issue_kind
+    attributes:
+      label: Concern type
+      options:
+        - Language or naturalness
+        - Source or factual claim
+        - Rights or attribution
+        - Static relationship or version
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence and impact
+      description: Cite a public source or describe the broken relationship. Do not include private material.
+    validations:
+      required: true
+  - type: textarea
+    id: disposition
+    attributes:
+      label: Proposed disposition or reviewer role
+    validations:
+      required: false
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Public issue safety
+      options:
+        - label: This issue contains no credentials, personal learner data, raw answers, notes, or private research material.
+          required: true

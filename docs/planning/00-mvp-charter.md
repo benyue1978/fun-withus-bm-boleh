@@ -15,7 +15,7 @@ BM Boleh helps English-reading adult learners notice, understand, and use Malays
 | Learner | Adult beginner-to-intermediate learner; English is the first interface language, Malay is the learning language. | W1 discovery; revise the brief if the sample contradicts it. |
 | Surface | Responsive installable web/PWA; phone-first, complete desktop experience. | Concepts at 390×844, 768×1024, 1440×900; narrow fallback at 320×720. |
 | Calendar | One 30-edition learning pack released in four weekly arcs, followed by two synthesis days. `Asia/Kuala_Lumpur` is the provisional release timezone; event times are stored as UTC instants plus the original local date/timezone. | Test date-boundary and timezone-change cases before pilot. |
-| Persistence | Guest-first and local-first; no account or cloud sync in this MVP. | Refresh, offline, export/import, and migration acceptance evidence. |
+| Persistence | Guest-first and local-first; no account or cloud sync in this MVP. Static PWA hosted on Vercel; no application backend or database. | Refresh, offline, export/import, and migration acceptance evidence. |
 | Language quality | Agents draft and cross-review against cited sources. A qualified Malay editor is required before public beta. | Per-item review record; agent review is not represented as native-speaker approval. |
 | Validation | Learner participants are external research users, not team members or staffing assumptions. | Research gates below; if participants cannot be recruited, mark external validation pending. |
 
@@ -43,9 +43,9 @@ Today → choose today's edition or an older one → play → request optional h
 
 - Responsive PWA with keyboard operation, visible focus, screen-reader names/status, reduced-motion behavior, and verified narrow-phone fallback.
 - Versioned content pack (JSON as canonical interchange format) with schema, stable IDs, source/rights/review provenance, preview manifest, and completeness report. A full CMS is out of scope.
-- Domain/game logic is independent from browser storage. MVP storage uses an IndexedDB adapter; user progress has versioned JSON export/import. Cached released content and active answers are usable offline, and save failures are recoverable.
+- Domain/game logic is independent from browser storage. MVP storage uses an IndexedDB adapter with a local `pendingActions` journal so acknowledged pending writes can recover after reload; if the journal itself fails, the in-memory action is explicitly not reload-recoverable. User progress has versioned JSON export/import. Cached released content and active answers are usable offline.
 - Explicit loading, empty, offline, answer, hint, incorrect/correct feedback, save retry, review due, and archive states. A failed save never silently discards a response or saved phrase.
-- Privacy-minimal events for activation, edition start/completion, hint, Spark open, save, and delayed transfer. No raw free text, learner notes, or direct identifiers in analytics.
+- Optional, consented research-event export for session start, activation, edition start/completion, hint, Spark open, save, and delayed transfer. Events stay local until a participant explicitly exports them; there is no automatic transmission. Include no raw answer/free text, learner notes, direct identifiers, or learning text. If nobody consents or exports, report the corresponding metric as unavailable.
 
 ## Time rules and return behavior
 
@@ -59,7 +59,7 @@ Today → choose today's edition or an older one → play → request optional h
 
 ## Out of scope
 
-Native iOS/Android, paid plans, social/leaderboards, push notifications, accounts/cloud sync, full authoring CMS, runtime AI-generated puzzles, broad interface localization, and proficiency/retention efficacy claims. Do not reuse Unedo copy, artwork, puzzle content, or distinctive interface assets.
+Native iOS/Android, paid plans, social/leaderboards, push notifications, accounts/cloud sync, application API/database, full authoring CMS, runtime AI-generated puzzles, broad interface localization, and proficiency/retention efficacy claims. Do not reuse Unedo copy, artwork, puzzle content, or distinctive interface assets.
 
 ## External validation gates
 
@@ -80,7 +80,7 @@ The thresholds are hypotheses. Report every rate as `n/N`, define exclusions in 
 |---|---:|---|
 | Core task success | ≥80% | Participants who complete puzzle → feedback → Spark → save/review without moderator rescue, per task and viewport. |
 | First-session activation | ≥70% | Consenting pilot starters who finish one edition and open its Spark within 24h of first open. |
-| Seven-day return | ≥25% | Activated participants with a distinct second session on days 2–7 after activation; disclose censoring and beta sample. |
+| Seven-day return | ≥25% | Activated participants with a distinct `session-start` event on days 2–7 after activation, measured in the activation event's timezone; a session starts on first app open after consent and again after 30 minutes without foreground interaction. Disclose censoring, device-time limits, and beta sample. |
 | Delayed transfer | ≥70% | Acceptable answers among attempted target-specific reviews at the `review-v1` +3-local-date stage; report prompts offered, eligible/attempted items, defer/skip counts, and the rubric. This is a signal, not efficacy evidence. |
 | Content traceability | 100% | Released text/language/media records have source, rights state, version and review record. |
 | Release defects | 0 unresolved S1/S2 | Severity definitions and signed release checklist in quality gate. |

@@ -1,10 +1,10 @@
 # Portable MVP Architecture
 
-> **Status:** Proposed implementation contract for the 12-week MVP. It narrows existing platform exploration to a portable, local-first PWA. No framework or hosting provider is mandated here.
+> **Status:** Proposed implementation contract for the 12-week MVP. The selected runtime is a portable, local-first, static PWA hosted on Vercel. No frontend framework is mandated. There is no MVP application backend or database; the complete deployment boundary is in [ARCHITECTURE.md](../../ARCHITECTURE.md).
 
 ## 1. Architecture outcome
 
-Ship one 30-edition learning pack that runs in a modern browser, can be installed as a PWA, works through a network interruption, and preserves a learner's progress on that device. Keep content and learning rules portable so a future client, storage system, or native shell can reuse the contracts without importing this UI or IndexedDB implementation.
+Ship one 30-edition learning pack as a static Vercel-hosted PWA that runs in a modern browser, can be installed, works through a network interruption, and preserves a learner's progress on that device. Versioned JSON content ships as static assets and is cached by pack version. Keep content and learning rules portable so a future client, storage system, or native shell can reuse the contracts without importing this UI or IndexedDB implementation.
 
 ```mermaid
 flowchart LR
@@ -14,12 +14,13 @@ flowchart LR
   P --> UI[Responsive accessible PWA]
   UI --> D[Progress repository interface]
   D --> I[IndexedDB adapter]
-  D --> X[Versioned JSON export/import]
+  D --> X[Portable progress JSON export/import]
   UI --> E[Privacy-minimal event interface]
-  E --> N[No-op/local event sink MVP]
+  E --> N[Local event log]
+  N --> RX[Explicit consented research-events-v1.json export]
 ```
 
-The product has five seams: **content pack**, **domain rules**, **presentation**, **persistence adapter**, **optional event sink**. A seam is accepted only if one implementation can be replaced without changing language rules or content IDs.
+The product has five seams: **content pack**, **domain rules**, **presentation**, **persistence adapter**, **optional local research-event sink**. Research events stay on-device and are exported only after consent; they are not sent to an analytics service. A seam is accepted only if one implementation can be replaced without changing language rules or content IDs.
 
 ## 2. Domain boundaries and ownership
 
@@ -155,24 +156,30 @@ Once all 30 editions have all five puzzle steps completed and their Sparks opene
 ```text
 ProgressRepository
   readProfile() -> Profile | Empty
-  recordAttempt(Attempt) -> Persisted | RecoverableFailure
+  stageAction(LocalAction) -> JournaledPending | MemoryOnlyPending
+  commitAction(actionId) -> WriteOutcome
+  retryAction(actionId) -> WriteOutcome
+  recoverPendingActions() -> LocalAction[]
+  recordAttempt(Attempt) -> WriteOutcome
   listDue(nowUtc) -> ReviewItem[]  # reads the saved profile reviewTimezone and lastObservedNowUtc
-  deferReview(reviewId, nowUtc) -> Persisted | RecoverableFailure  # uses that same saved profile timezone
-  saveTarget(targetId, contextRef) -> Persisted | RecoverableFailure
+  deferReview(reviewId, nowUtc) -> WriteOutcome  # uses that same saved profile timezone
+  saveTarget(targetId, contextRef) -> WriteOutcome
   export(formatVersion) -> PortableProgressFile
   validateImport(file) -> Preview | ValidationErrors
   applyImport(preview) -> ImportReport
 ```
 
-The UI receives explicit persistence outcomes. While a save is pending, retain the action in memory and offer retry; show “saved” only after adapter acknowledgement. A duplicate retry is idempotent using an event UUID.
+`WriteOutcome = Persisted | JournaledPending | MemoryOnlyPending`; the UI can therefore distinguish a durable retry after reload from an unacknowledged action held only for the current session.
+
+The UI receives explicit persistence outcomes. First write the action to the IndexedDB `pendingActions` journal; after that write is acknowledged, the pending action survives reload and can be retried. Commit progress changes and remove the journal entry atomically. A duplicate retry is idempotent using the action event UUID. If the journal write cannot be acknowledged, retain the action in memory for this session only, state that a reload/close may lose it, and offer an immediate retry; never label it recoverable after reload.
 
 ### IndexedDB MVP adapter
 
-Use separate stores for `profile`, `attemptEvents`, `savedTargets`, `reviewEvents`, and `migrationMetadata`. Content pack cache is separate from progress. Keep an in-memory fallback only for the current session, with an explicit warning that progress is not durable. No domain module imports IndexedDB directly.
+Use separate stores for `profile`, `attemptEvents`, `savedTargets`, `reviewEvents`, `pendingActions`, and `migrationMetadata`. A consented research run may additionally use `researchConsent` and `researchEvents`; these are separate from the learner's progress and `PortableProgressFile`, can be cleared locally, and `researchEvents` is populated only after an acknowledged `researchConsent` record exists. Content pack cache is separate from progress. Keep an in-memory fallback only for the current session, with an explicit warning that progress is not durable. No domain module imports IndexedDB directly.
 
 ### Offline behavior
 
-The released content pack and its assets are cached as a versioned unit. The learner can read/play cached editions offline. A confirmed write persists locally offline; network is not needed. Future cloud sync is out of scope, so no queue should imply server sync. On an incomplete/corrupt cache, identify what is available and retain local progress.
+The released content pack and its assets are cached as a versioned unit. The learner can read/play cached editions offline. A confirmed write persists locally offline; network is not needed. `pendingActions` is only a local write-recovery journal and never synchronizes to a server. Future cloud sync is out of scope. On an incomplete/corrupt cache, identify what is available and retain local progress.
 
 ## 7. Portability map
 
@@ -185,9 +192,9 @@ The released content pack and its assets are cached as a versioned unit. The lea
 | Time | UTC instants + IANA timezone + local edition date | Server scheduling can reuse recorded timezone and algorithm ID. |
 | Locale | UI strings separate from Malay content; BCP 47 locale tags | Add UI locale packs without changing target IDs or learning content. |
 | Media | Asset ID, MIME type, checksum, rights, transcript, attribution | Replace CDN/storage path without changing story/puzzle references. |
-| Analytics | Allowlisted event schema, event port, no-op MVP sink | Replace sink with privacy-reviewed provider; do not leak domain content. |
+| Research events | Allowlisted event schema; local-only until a participant explicitly exports after consent | Replace the sink only after a privacy and scope review; do not leak raw answers, notes, identifiers, or learning text. |
 | Visual source | Figma tokens/components documented alongside plain token values | Export token JSON and implement the same behavior outside Figma. |
-| Deployment | Static web artifact, manifest/service worker, environment-neutral content pack | Host on another static/PWA-capable provider; no proprietary server functions in core. |
+| Deployment | Static web artifact, manifest/service worker, versioned content assets; Vercel is the selected host | Host the same artifact on another static/PWA-capable provider; no proprietary server functions or database in core. |
 
 ## 8. Accessibility and rendering boundaries
 
@@ -203,6 +210,7 @@ Every template maps to native semantic controls and supports keyboard-only compl
 | ADR-004 | Four fixed MVP template IDs; no runtime generated puzzles. | Bounds answer quality and lets content be reviewed. | A new learning objective cannot be represented without a new template. |
 | ADR-005 | Versioned export/import is the portability and recovery path. | Avoids account dependency while protecting user-owned progress. | Pilot shows users need secure multi-device sync. |
 | ADR-006 | `Asia/Kuala_Lumpur` provisional edition/review timezone; persist UTC plus IANA zone. | Concrete date behavior with an explicit replaceable policy. | Research or audience data supports another default. |
+| ADR-007 | Static client-side PWA hosted on Vercel; no Railway backend/database in the MVP. Content is versioned JSON; guest progress stays in IndexedDB and moves through JSON export/import. | Avoids accounts, sync conflicts, server secrets, and unnecessary runtime services while preserving offline use and portability. | Validated need for server-owned data, accounts, cloud sync, or collaborative content publishing; requires a scope and privacy review. |
 
 ## Related plans
 

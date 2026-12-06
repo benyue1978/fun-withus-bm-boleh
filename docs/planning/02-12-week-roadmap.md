@@ -25,6 +25,7 @@ The same agent may change roles between tasks, but no artifact author approves t
 
 | Week | Outcome and smallest meaningful proof | Review / gate |
 |---|---|---|
+| 0 — Repository bootstrap | Link the public GitHub repository; choose the frontend framework/package manager; establish Issues and public-repository security settings; build a static Vercel Preview and GitHub Actions checks; then apply branch rules to the actual check contexts. | No feature implementation starts until the repo is reachable, a clean static build works, checks have stable names, and branch rules protect the default branch. |
 | 1 — Understand | Product brief, assumptions log, research guide; first 8–10 learner discovery interviews if recruitable; static entity graph and initial schedule. | Product/discovery review checks real need, scope and claims. Do not freeze audience or content policy without evidence. |
 | 2 — Compare | Three editable Figma direction concepts on the same Day 08 task; full high-fidelity state/journey specification for the recommended direction; 5–8 concept sessions if recruitable; exact content fixture; schema v0 and portability map. | Five separate review lenses: static relationships, time, learner journey, production/handoff, and portability/access. Resolve P0/P1; choose a recommended direction or record why selection remains open. |
 | 3 — Contract | Schema v1, template contracts, event/progress port, time/review rules, export format, accessibility state inventory. | Engineering/DX and data-graph review; sample pack validates, dangling refs fail visibly. |
@@ -54,7 +55,7 @@ Each work package uses the issue fields in [Task backlog](03-task-backlog.md): I
 
 ## Critical path and scope cuts
 
-**Critical path:** learner/problem framing → exact fixture + editable comparison → content/progress contracts → vertical slice → four template conformance → full pack/rights → beta → release review.
+**Critical path:** repository/static-build bootstrap → learner/problem framing → exact fixture + editable comparison → content/progress contracts → vertical slice → four template conformance → full pack/rights → beta → release review. Runtime is a static Vercel PWA; there is no Railway service or database in the MVP.
 
 If schedule slips, protect: one complete journey, four distinct MVP objectives (or explicitly cut one with a scope decision), versioned IDs/progress export, content provenance, 30-day coherent pack, and accessibility. Cut in this order: optional audio, decorative scenes, nonessential analytics, secondary archive polish, then reduce pack breadth only through a reviewed scope decision. Never cut editor approval and present the result as publication-ready Malay.
 

@@ -50,12 +50,12 @@ Pairings to use by default: Ink on Canvas or Surface; Ink on Sun; Route or Ink o
 |---|---|---|
 | Route stop | upcoming, current, completed, due, unavailable-before-release | Name the place/content. Show completion with shape plus label; keep the current released edition reachable. |
 | Answer choice | default, keyboard focus, selected, submitted-correct, submitted-incorrect, disabled | Full-row 48 px minimum target; selected state uses border plus check/selected label; do not reveal correctness before submit. |
-| Primary action | idle, focus, pressed, submitting, disabled, offline-pending | Use one clear verb and name its result. Preserve the answer if submit/save fails. |
+| Primary action | idle, focus, pressed, submitting, disabled, journaled-pending, memory-only-pending | Use one clear verb and name its result. A journaled pending action can recover after reload; memory-only state cannot. Preserve the answer and explain the limit if local storage cannot confirm the journal. |
 | Hint | closed, open level 1, open level 2, exhausted | Optional and non-punitive. State exactly what the hint reveals. |
 | Feedback | correct, incorrect, hinted-correct, recoverable error | Plain statement, option-specific explanation, useful next step; use text and icon/shape as well as color. |
 | Phrase save | unsaved, saving, saved, failed/retry, undone | Confirm only after local repository acknowledgement; undo is explicit. |
 | Review | due, in progress, deferred, empty | One new-context item at a time; show queue position and local due date; defer never erases progress. |
-| Network state | online, offline with cached content, pending write, retry succeeded | Never claim an unacknowledged write was saved. Keep retry action and preserve input. |
+| Network/storage state | online, offline with cached content, journaled pending write, memory-only pending write, retry succeeded | Never claim an unacknowledged write was saved. Explain whether a pending action survives reload; keep retry action and preserve input. |
 
 Keyboard focus is visible and follows reading order. Screen readers receive the selected option, step position, feedback, save status, and retry outcome. Respect prefers-reduced-motion: transitions may shorten to a state change without movement. Touch targets are at least 44×44 px; design targets are 48 px high.
 
@@ -80,7 +80,7 @@ Keep task surfaces grounded and tactile: clean paper-like surface against a cool
 
 ## 9. Agent prompt and handoff guide
 
-Before implementation, use the exact flow and copy contract in docs/design/UX_REDESIGN_AND_LEARNER_JOURNEY.md and the content IDs/answer model in docs/design/MVP_GAME_UI_CONCEPTS.md. Treat Figma as a visual source; canonical strings, stable IDs, time rules, and behavior live in versioned repository documents and JSON content packs.
+Before implementation, use the exact flow and copy contract in docs/design/UX_REDESIGN_AND_LEARNER_JOURNEY.md and the content IDs/answer model in docs/design/MVP_GAME_UI_CONCEPTS.md. Treat Figma as a visual source; canonical strings, stable IDs, time rules, and behavior live in versioned repository documents and JSON content packs. The MVP is a static client-side PWA; keep sign-in, account, server-sync, and database UI out of the design unless a later product decision adds them. Runtime and deployment boundaries live in [ARCHITECTURE.md](ARCHITECTURE.md).
 
 Build design tokens as semantic CSS custom properties or the chosen platform's equivalent; do not require Tailwind, React, a proprietary component registry, or a Figma-only runtime. If Tailwind v4 is selected later, map only these semantic tokens and explicitly reset unused defaults. Reuse one implementation of route stop, answer choice, button, progress, feedback, and save state. Keep content and scheduling separate from view components.
 

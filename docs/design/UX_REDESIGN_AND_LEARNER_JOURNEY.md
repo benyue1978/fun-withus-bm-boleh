@@ -65,6 +65,7 @@ flowchart LR
 
 | 屏幕 | 玩家要完成什么 | 必须显示/操作 | 主要动作及离开条件 |
 |---|---|---|---|
+| Research consent / external study only | 知道研究记录哪些事件、保存多久、如何撤回。 | study-assigned pseudonymous participant code、consent version/time、字段/保留说明；不是普通产品 onboarding。 | 只有同意记录已写入本机后才记录研究事件；拒绝时正常使用 app 但不开事件记录；撤回会清除本机研究事件。 |
 | Pre-release / first open | 了解 pack 何时开放；不会误以为当前已有可玩的未来题目。 | Pack 开始日期、路线说明、不可开始的 upcoming stop；不出现可进入 Puzzle 的主 CTA。 | “See the route”打开 Route/Archive 说明；等首个发行时间后 Today 才可进入任务。 |
 | Today / first run after release | 知道这是一段可以从当前已发布 edition 开始的路线。 | 当前 edition、简短价值说明、今天一项真实任务、路线预览、实际 due count（如有）、无连续签到压力提示。 | “Start today’s route”进入任务；第一次打开不强迫过长 onboarding。 |
 | Today / returning | 选择今天内容或恢复旧进度。 | 当前 Day N、日历日期、完成步数、due 复习数、最早未完成 edition 的 catch-up 路径。 | “Continue today”优先；旧内容始终可选，不阻挡新内容。 |
@@ -75,7 +76,8 @@ flowchart LR
 | Edition complete | 知道这一期完成、保存了什么、下一步可做什么。 | 五步及 Spark 完成条件；保存数量取自实际状态；下次复习按规则计算；下一 edition 或退出。 | “Back to today”或前往 Review，不强制立即复习。 |
 | Review / due | 在新语境中再次回忆表达。 | 队列最早到期优先，一次一条新语境 prompt，位置/剩余数、当地到期时间、defer today。 | 答案后看解释并更新 schedule；错误或使用提示按 review-v1 规则安排重试。 |
 | Review / empty | 知道现在没有待复习项目。 | 清楚说明 no items due、已保存短语入口和 Today 入口；不假造紧迫感。 | 去 Today 或打开 Pocket，不留空白死路。 |
-| Offline / pending save | 弱网或断网时保留答案并恢复。 | 离线状态、待保存或保存失败的事实、已保留的选择、重试操作。 | Retry 后只有确认成功才改为 saved/completed。刷新时按持久化事实分支：未确认且本地草稿已保留则恢复 pending；已确认写入则持续显示 saved/completed；若草稿本身无法确认，清楚报告并保留内存态重试机会。 |
+| Offline / pending save | 弱网或断网时保留答案并恢复。 | 离线状态、待保存或保存失败的事实、已保留的选择、重试操作。 | Retry 后只有确认成功才改为 saved/completed。已写入本地 `pendingActions` journal 的动作，刷新后恢复 pending 并可重试；已确认的进度仍显示 saved/completed。若 journal 写入本身未确认，草稿只在当前内存中，必须提示刷新/关闭可能丢失，并提供当前会话内重试。 |
+| Research export / withdrawal (external study only) | 选择是否提供已同意的研究事件，或撤回并删除本机事件。 | 导出前显示 `research-events-v1.json` 范围和文件离开设备后的保留说明；与 progress export 分开。 | 用户明确下载才导出；撤回后停止记录并清除本机研究日志；没有同意/导出时相关 metrics 标记 unavailable。 |
 
 主导航建议为 Today、Route、Review、Pocket。Pocket 聚合保存的短语；Route 包含 Archive；任何导航重命名都要同步文案、Figma 和实现，不新造重复入口。
 

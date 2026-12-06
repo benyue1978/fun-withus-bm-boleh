@@ -199,6 +199,44 @@ Nine findings remain open at this snapshot; the table below is the complete set 
 
 **Current decision:** `Jalan Kata is a reviewed visual and product-flow proposal; Figma visual sign-off, cloud-sync confirmation, clickable-prototype verification, implementation/accessibility evidence, learner research, and qualified Malay editorial approval remain open.` Specification-level PASSes above do not close those separate gates. Sections 8–10 document the earlier UI concept review; this Section 11 is the current record for the new Page 02 direction.
 
+## 12. Static-PWA and repository readiness review — 2026-12-06
+
+**Review basis:** user-confirmed MVP choice of a pure frontend PWA; current working-tree architecture, charter, design and planning documents; GitHub issue forms, PR template, security policy, and label bootstrap script. This is a planning/specification review. No app source, GitHub Actions workflow, Vercel project, runtime behavior, or learner session exists yet.
+
+| Lens | Independent reviewer | Result and evidence boundary |
+|---|---|---|
+| Static relationships and portability | `/root/static_runtime_review`, `/root/infra_arch_review` | **Pass at contract level:** static versioned JSON is host-independent; IndexedDB owns guest progress; progress transfer and `research-events-v1.json` are separate; the local pending-action journal is not a network outbox. No runtime implementation was inspected. |
+| Dynamic time | `/root/journey_time_review`, `/root/infra_arch_review` | **Pass at contract level:** pending-write recovery is distinct from memory-only failure; review dates remain profile-timezone based; research session starts use the 30-minute rule; D7 uses days 2–7 in the activation event's timezone with device-clock limits disclosed. No scheduler or event runtime was executed. |
+| Learner journey | `/root/journey_time_review` | **Pass at specification level:** first-use consent for external studies, opt-out, withdrawal/deletion, explicit research export, local save/retry, and reload-recovery states have entry/result rules. No clickable prototype, implementation, or participant validation was reviewed. |
+| Production and handoff process | `/root/github_flow_review` | **Pass as target policy:** GitHub Issues are canonical; templates and label bootstrap are present; `ci` aggregates named checks; Vercel Preview and Production ordering is specified; bootstrap is split into REPO-01/02/03. Controls remain inactive until the repository, Actions, Vercel, and branch rules are configured and verified. |
+| Runtime architecture | `/root/infra_arch_review` | **Pass:** Vercel hosts a static PWA; MVP has no Railway service, application backend, database, account, or cloud progress sync. Server-side features require a later scope and privacy decision. |
+
+### Resolved during this review cycle
+
+| Finding | Lens / severity | Evidence and user consequence | Correction / recheck |
+|---|---|---|---|
+| `PREP-ARCH-01` | Architecture / S2 | Previous docs selected local-only IndexedDB and static hosting, while the initial infrastructure question named Railway backend/database. That would have changed auth, progress, offline and privacy contracts. | User confirmed a pure frontend MVP. Added root `ARCHITECTURE.md`, ADR-007, and matching charter/backlog/design guidance: Vercel static PWA, versioned JSON, IndexedDB, no Railway/backend/database/accounts/cloud sync. `/root/infra_arch_review` and `/root/static_runtime_review` rechecked consistency: PASS. |
+| `PREP-RESEARCH-01` | Privacy/time / S2 | A no-op event sink could not support the D7/event-report backlog; session boundaries and consent/export were unspecified. | Defined local-only, consent-gated `research-events-v1.json`, its allowlist and deletion/retention boundaries, initial and subsequent session-start events, 30-minute session boundary, activation-timezone D7 window, and opt-out/unavailable reporting. `/root/infra_arch_review` and `/root/journey_time_review` rechecked: PASS. |
+| `PREP-PERSIST-01` | Journey/portability / S2 | In-memory pending state could not recover on reload, and write APIs did not reveal whether an action was durable. | Added the IndexedDB `pendingActions` journal, atomic commit/removal, idempotent retry, shared `WriteOutcome`, and explicit memory-only warning. Aligned UX, charter, quality, VS-04 and OFF-01; `/root/static_runtime_review` and `/root/journey_time_review` rechecked: PASS. |
+| `PREP-CI-01` | Process/release / S2 | The repo had no remote, workflow, issue forms, or named merge status contexts. A passing-tests policy could not yet be enforced. | Added GitHub Issue/PR forms, security policy, label catalog/script, exact job names and `ci` aggregate policy, and REPO-01/02/03 sequencing. `/root/github_flow_review` rechecked: PASS. GitHub and Vercel controls remain future setup work. |
+
+### Open implementation gates
+
+- Create and link public `benyue1978/fun-withus-bm-boleh`; activate Issue/security settings and create the configured labels (REPO-01).
+- Select the frontend framework/package manager, add the static PWA scaffold and GitHub Actions checks, and connect Vercel Preview while Production remains disabled (STACK-01/REPO-02).
+- Apply branch protection to the actual `ci` and Vercel Preview contexts, then enable Production and verify a blocked-check PR and rollback (REPO-03).
+- Figma sync, known frame corrections, clickable journey paths, dated exports, accessibility evidence, qualified Malay editing, and external learner validation remain open as recorded in Section 11 and the linked backlog.
+- No application test was run because the repository still contains no app code or test suite. The following checks ran on the reviewed working tree:
+  - `git diff --check`: pass.
+  - Relative Markdown links: 23 files checked, 0 broken links.
+  - GitHub Issue-form YAML parsing: all four `.github/ISSUE_TEMPLATE/*.yml` files parsed.
+  - `bash -n scripts/github/bootstrap-labels.sh`: pass.
+  - High-confidence secret-pattern scan across working files and Git history: 0 matching paths.
+
+These are documentation/configuration checks only; they do not substitute for application tests or active GitHub/Vercel settings.
+
+**Current decision:** documentation and repository-bootstrap specifications are reviewed and ready to publish. Implementation readiness remains conditional on REPO-01/02/03 and resolution of the separate Figma/content/research gates; no runtime or public-beta readiness is claimed.
+
 ## Related documents
 
 - [MVP charter](00-mvp-charter.md)

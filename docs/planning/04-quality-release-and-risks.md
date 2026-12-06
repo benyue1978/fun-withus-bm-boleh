@@ -43,6 +43,16 @@ Before an edition enters a release pack, verify:
 
 ## 4. Product and platform quality gates
 
+### Pull request CI and static deployment
+
+- GitHub Actions is the required CI system. Protect the default branch, require pull requests, and require the latest commit to pass every configured status check before merge. Do not treat a skipped, stale, or missing check as passing.
+- GitHub Actions runs named jobs `lint`, `typecheck`, `unit`, `content-audit`, `build`, and `browser-smoke`, plus an always-running `ci` aggregate. Branch protection requires `ci` and Vercel Preview; `ci` fails if any child job fails or is skipped. The scaffold records the exact provider status context in the settings checklist. `REPO-03` applies rules only after these contexts exist.
+- Vercel Git integration creates PR Preview deployments while Production stays disabled. After branch rules are active, enable Production on the protected default branch; each release records commit SHA, Vercel deployment ID/URL, build ID, content-pack hash, and rollback target. Rollback promotes/redeploys the previous accepted deployment and repeats the smoke check.
+- The pack manifest, versioned content paths, hashed build assets, and cache headers prove immutability. `STACK-01` and `OFF-01` attach evidence for integrity, interrupted update, stale-cache recovery, browser storage restrictions/eviction, and clean-profile import.
+- Merge eligibility also requires independent review and no unresolved blocking S1/S2 finding. Qualified language-editor approval, rights status, privacy, and learner evidence remain release gates; a green CI run does not substitute for them.
+- Actions use read-only permissions by default, least privilege per job, and no production secrets in pull-request or fork workflows. Static content is public; never put credentials in client code or build output.
+- Public-repository bootstrap also enables secret scanning/push protection and dependency alerts, adds `SECURITY.md` with private vulnerability reporting, and warns issue reporters not to post learner data or secrets. Do not run privileged `pull_request_target` workflows over untrusted PR code. Until code and a GitHub remote exist, these are target policies, not active repository controls. REPO-01/REPO-02/REPO-03 in the [task backlog](03-task-backlog.md) produce the settings and workflow evidence.
+
 ### Functional journeys
 
 | Journey | Required check |
@@ -53,7 +63,7 @@ Before an edition enters a release pack, verify:
 | Review schedule boundaries | Verify local-date arithmetic, stage reset/advance, 05:00 due slot, 20:00 defer, deterministic tie ordering for equal effective deadlines, device-clock high-water behavior, DST/timezone change, and revised/withdrawn prompt migration. |
 | Edition release boundary | At one millisecond before pack-local 00:00, Today has no future puzzle; at exactly 00:00 it resolves the issued edition even when the profile review timezone is on the prior date. |
 | Missed days | Current edition remains startable; Archive and oldest incomplete catch-up work without replaying all gaps. |
-| Offline | Cached edition can be opened/played; confirmed local save survives reload; failed/incomplete save is explicit and retryable. |
+| Offline | Cached edition can be opened/played; confirmed local save survives reload; an acknowledged `pendingActions` journal restores pending work after reload and retries idempotently; an unacknowledged memory-only action clearly warns that reload may lose it. |
 | Export/import | Export validates; clean-profile import reconstructs history and due queue; conflict preview identifies incompatible updates. |
 | Version update | New pack does not change historical answer copy/version or erase saved target references. |
 | Pack completion | Until all five puzzle steps and Sparks are complete for Editions 01–30, Today keeps Day 30 current and the oldest-incomplete catch-up route available, even if Day 30 itself is finished; only then does it show pack completion and archive/library routes. Due reviews continue, with no fabricated Day 31. |
@@ -77,7 +87,7 @@ Report rates with numerator, denominator, dates, eligibility, missing data and s
 |---|---|---|
 | Task success | Participants who complete named task without moderator rescue / participants who attempted that task; report by task and viewport. | Pooling dissimilar tasks or counting an abandoned task as successful. |
 | Activation | Consenting first-time starters who complete an edition and open its Spark within 24h / consenting first-time starters with a full 24h observation window. | Including users with incomplete observation window in denominator. |
-| D7 return | Activated participants with a distinct second-session event on days 2–7 after activation / activated participants with full seven-day observation. | Confusing same-session events or censored recent participants with return. |
+| D7 return | Activated participants with a distinct `session-start` event on days 2–7 after activation, measured in the activation event's timezone / activated participants with full seven-day observation. First session starts on app open after consent; a later session starts after 30 minutes without foreground interaction. | Confusing same-session reloads or censored recent participants with return; treating device-clock evidence as server-verified. |
 | Delayed transfer | Acceptable responses to target-specific prompts at the `review-v1` +3-local-date stage / eligible attempted items. Report prompts offered, eligible/attempted counts, defer/skip counts and rubric version. | Reporting only accuracy while hiding skipped items, local-calendar spacing, or rubric changes. |
 | Data durability | Committed attempts/saves recovered after reload/offline/import / all committed test records. | Counting pending writes as confirmed saves. |
 
