@@ -1,6 +1,7 @@
 # REPO-02 local acceptance evidence
 
-**Reviewed source commit:** `3a9334d3c6219376ba67f0a306dfe6d521defb92` on `codex/repo-02-pwa-scaffold`  
+**Reviewed source commit:** `3a9334d3c6219376ba67f0a306dfe6d521defb92` on `codex/repo-02-pwa-scaffold`.
+
 **Result:** Local checks pass. GitHub-hosted Actions checks are pending the pull request. No Vercel deployment was created.
 
 ## Local checks
