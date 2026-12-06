@@ -19,7 +19,7 @@
 
 The always-running `ci` job in [`.github/workflows/ci.yml`](../../.github/workflows/ci.yml) depends on all six child jobs: `lint`, `typecheck`, `unit`, `content-audit`, `build`, and `browser-smoke`. It compares each `needs.<job>.result` with `success`; any `failure`, `cancelled`, or `skipped` result fails the aggregate. The branch rule requires that aggregate, not only the child jobs.
 
-The live settings are in place. A test PR that makes a child job fail or skip, followed by confirmation that `ci` fails and GitHub blocks merge, is still required to close this issue. Record its PR number, child result, aggregate result, and blocked merge state below, then obtain an independent repository-operations recheck.
+The live settings are in place. Test PRs #14 and #15 have verified the failed- and skipped-child paths; their child result, aggregate result, and blocked merge state are recorded below. Keep Issue #4 open until an independent repository-operations recheck is recorded.
 
 ## Verification log
 
