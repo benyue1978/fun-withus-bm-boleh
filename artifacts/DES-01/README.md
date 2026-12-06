@@ -2,7 +2,7 @@
 
 ## Review state
 
-**Fix-round review: Important findings addressed; durable-recording condition met.** `/root/des01_reviewer` rechecked the exact fix-round head recorded below and found no new breakage. This evidence-only packet update satisfies the reviewer’s durable-recording condition for the scoped journey document. A final evidence-only re-review by the same reviewer remains required; do not claim implementation, learner validation, or runtime proof.
+**Scoped design-document approval recorded.** `/root/des01_reviewer` confirmed REV-01/REV-02 addressed, the durable-recording condition satisfied, and approved the DES-01 design documentation at the final evidence-only review recorded below. This does not claim implementation, learner validation, or runtime proof.
 
 ## Candidate artifact identity
 
@@ -37,7 +37,16 @@ The candidate is a design contract only. Its review scope is journey completenes
 - **Journey map identity:** blob `56b2f0d0ccb6659491f9f0e67101af0d76880257`; SHA-256 `27c2016ee7468b5a2e4e317f0d3fa1d16fba893db21f0c7851117fe11c7c0a23`.
 - **Review packet identity at review time:** blob `a372af863b912f6b1afa6a062b8bf1164b14b0e4`; SHA-256 `c5f003175c58dee4517019f2579dec544f3b7acbc529dcc963342e1dfb1440a8`.
 - **Verdict:** `DES-01-REV-01 ADDRESSED`; `DES-01-REV-02 ADDRESSED`; no new breakage. Review scope was design-document only. Reviewer did not rerun tests or hashes.
-- **Disposition:** This packet entry now meets the reviewer’s durable-recording condition. A final evidence-only re-review by `/root/des01_reviewer` is still required.
+- **Disposition:** This packet entry met the reviewer’s durable-recording condition. The final evidence-only review below has since confirmed it.
+
+### Final evidence-only review
+
+- **Reviewer:** `/root/des01_reviewer`
+- **Reviewed head:** `a2a643b77ff92cf587750983dd53f69ee2afae17`
+- **Verdict:** `DES-01-REV-01` and `DES-01-REV-02` remain addressed; durable-recording condition satisfied; scoped approval of the DES-01 design documentation; no new breakage. Reviewer did not rerun tests or hashes.
+- **New finding:** `DES-01-REV-05` (Minor): “Packet links ignored, untracked `.superpowers/.../progress.md`; fails in a fresh checkout.”
+- **Disposition:** Deferred to final branch triage; not fixed by this evidence-only update.
+
 
 `DES-01-REV-03` and `DES-01-REV-04` remain deferred and unaddressed, not fixed in this round. See the final-branch triage ledger at [SDD progress.md](../../.superpowers/sdd/2026-12-06-engine-foundations/progress.md).
 
