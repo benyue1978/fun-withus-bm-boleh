@@ -147,6 +147,19 @@ const pack = {
 };
 
 const definitions = [{ name: 'valid-complete-pack.json', mutations: [], expected: { pass: true, errorIds: [] } }];
+const orphanPuzzle = structuredClone(puzzleInstances[0]);
+orphanPuzzle.id = 'orphan-puzzle';
+orphanPuzzle.editionId = 'edition-missing';
+orphanPuzzle.templateRef = { id: 'dialogue.v1', version: 1 };
+orphanPuzzle.stepIds = orphanPuzzle.steps.map((_, i) => `orphan-puzzle-step-${i + 1}`);
+orphanPuzzle.steps = orphanPuzzle.steps.map((step, i) => ({
+  ...step,
+  id: `orphan-puzzle-step-${i + 1}`,
+  options: step.options.map((option, optionIndex) => ({ ...option, id: `orphan-puzzle-step-${i + 1}-option-${optionIndex + 1}` })),
+  answerVariants: step.answerVariants.map((answer, answerIndex) => ({ ...answer, id: `orphan-puzzle-step-${i + 1}-answer-${answerIndex + 1}`, editorialReviewIds: undefined })),
+}));
+orphanPuzzle.targetIds = orphanPuzzle.steps.map((step) => step.targetId);
+
 const invalids = [
   ['invalid-arc-cardinality.json', [{ op: 'remove-last', path: '/pack/arcs' }], ['GRAPH-ARC-001', 'GRAPH-EDITION-ARC-001', 'GRAPH-PACK-REF-001']],
   ['invalid-template-reference.json', [{ op: 'replace', path: '/pack/puzzleInstances/0/templateRef/id', value: 'day08-unresolved' }], 'GRAPH-TEMPLATE-001'],
@@ -156,7 +169,7 @@ const invalids = [
   ['invalid-projection-workflow-field.json', [{ op: 'replace', path: '/learnerProjection/editions/0/status', value: 'released' }], ['PROJECTION-ALLOWLIST-001', 'PROJECTION-INTERNAL-001', 'PROJECTION-SCHEMA-001']],
   ['invalid-step-target-reference.json', [{ op: 'replace', path: '/pack/puzzleInstances/28/steps/0/targetId', value: 'target-missing' }, { op: 'replace', path: '/pack/puzzleInstances/28/targetIds/0', value: 'target-missing' }], ['GRAPH-TARGET-REF-001']],
   ['invalid-step-sequence.json', [{ op: 'replace', path: '/pack/puzzleInstances/0/steps/0/sequence', value: 2 }], ['GRAPH-STEP-SEQUENCE-001']],
-  ['invalid-edition-target-ownership.json', [{ op: 'replace', path: '/pack/editions/0/newTargetIds', value: ['target-006', 'target-007', 'target-008', 'target-009', 'target-010'] }, { op: 'replace', path: '/pack/editions/1/newTargetIds', value: ['target-001', 'target-002', 'target-003', 'target-004', 'target-005'] }], ['GRAPH-EDITION-OWNERSHIP-001', 'GRAPH-TRANSFER-OWNERSHIP-001']],
+  ['invalid-edition-target-ownership.json', [{ op: 'replace', path: '/pack/editions/0/newTargetIds', value: ['target-006', 'target-007', 'target-008', 'target-009', 'target-010'] }, { op: 'replace', path: '/pack/editions/1/newTargetIds', value: ['target-001', 'target-002', 'target-003', 'target-004', 'target-005'] }], ['GRAPH-EDITION-OWNERSHIP-001', 'GRAPH-TARGET-INTRO-001', 'GRAPH-TRANSFER-OWNERSHIP-001']],
   ['invalid-orphan-linguistic-record.json', [
     { op: 'append', path: '/pack/linguisticRecords', value: { id: 'orphan-linguistic-record', targetId: 'target-missing', kind: 'example', locale: 'en', text: 'Synthetic orphan record.', context: 'Synthetic context.', evidenceLinkIds: ['orphan-linguistic-evidence'] } },
     { op: 'append', path: '/pack/evidenceLinks', value: { id: 'orphan-linguistic-evidence', subjectType: 'linguisticRecord', subjectId: 'orphan-linguistic-record', sourceId: 'target-001-source', claim: 'Synthetic fixture integrity only.', locator: 'generated fixture' } },
@@ -170,6 +183,13 @@ const invalids = [
   ['invalid-version-entity-reference.json', [{ op: 'replace', path: '/pack/contentVersions/1/entityId', value: 'missing-target' }], ['VERSION-REF-001']],
   ['invalid-null-projection.json', [{ op: 'replace', path: '/learnerProjection', value: null }], ['PROJECTION-SCHEMA-001']],
   ['invalid-projection-collection-type.json', [{ op: 'replace', path: '/learnerProjection/editions', value: {} }], ['PROJECTION-SCHEMA-001']],
+  ['invalid-synthesis-introduction.json', [{ op: 'replace', path: '/pack/targets/0/introducedByStepId', value: 'edition-29-step-1' }], ['GRAPH-TARGET-INTRO-001']],
+  ['invalid-orphan-puzzle.json', [{ op: 'append', path: '/pack/puzzleInstances', value: orphanPuzzle }], ['GRAPH-PUZZLE-CARDINALITY-001', 'GRAPH-PUZZLE-EDITION-001']],
+  ['invalid-orphan-spark.json', [
+    { op: 'append', path: '/pack/sparks', value: { id: 'orphan-spark', editionId: 'edition-missing', title: 'Synthetic orphan Spark', body: 'Synthetic Spark narrative for orphan.', highlightRefIds: ['orphan-highlight'], evidenceLinkIds: ['orphan-spark-evidence'] } },
+    { op: 'append', path: '/pack/highlightRefs', value: { id: 'orphan-highlight', sparkId: 'orphan-spark', targetId: 'target-001', locale: 'ms-MY', startOffset: 10, endOffset: 15, bodyChecksum: checksum('Synthetic Spark narrative for orphan.') } },
+    { op: 'append', path: '/pack/evidenceLinks', value: { id: 'orphan-spark-evidence', subjectType: 'spark', subjectId: 'orphan-spark', sourceId: 'target-001-source', claim: 'Synthetic fixture integrity only.', locator: 'generated fixture' } },
+  ], ['GRAPH-SPARK-CARDINALITY-001', 'GRAPH-SPARK-EDITION-001']],
 ];
 for (const [name, mutations, errorIds] of invalids) definitions.push({ name, mutations, expected: { pass: false, errorIds: Array.isArray(errorIds) ? errorIds : [errorIds] } });
 

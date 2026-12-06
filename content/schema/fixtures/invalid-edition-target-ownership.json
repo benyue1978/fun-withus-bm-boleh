@@ -29,6 +29,7 @@
     "pass": false,
     "errorIds": [
       "GRAPH-EDITION-OWNERSHIP-001",
+      "GRAPH-TARGET-INTRO-001",
       "GRAPH-TRANSFER-OWNERSHIP-001"
     ]
   }

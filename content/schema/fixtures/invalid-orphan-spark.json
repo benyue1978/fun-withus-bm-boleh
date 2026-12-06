@@ -1,0 +1,54 @@
+{
+  "fixtureId": "invalid-orphan-spark",
+  "baseFixture": "valid-complete-pack.json",
+  "mutations": [
+    {
+      "op": "append",
+      "path": "/pack/sparks",
+      "value": {
+        "id": "orphan-spark",
+        "editionId": "edition-missing",
+        "title": "Synthetic orphan Spark",
+        "body": "Synthetic Spark narrative for orphan.",
+        "highlightRefIds": [
+          "orphan-highlight"
+        ],
+        "evidenceLinkIds": [
+          "orphan-spark-evidence"
+        ]
+      }
+    },
+    {
+      "op": "append",
+      "path": "/pack/highlightRefs",
+      "value": {
+        "id": "orphan-highlight",
+        "sparkId": "orphan-spark",
+        "targetId": "target-001",
+        "locale": "ms-MY",
+        "startOffset": 10,
+        "endOffset": 15,
+        "bodyChecksum": "8e5f269ba1a2536c1118cad0acaaf24f609d3b2ed48b3cda3fe7eab2dfb7dd75"
+      }
+    },
+    {
+      "op": "append",
+      "path": "/pack/evidenceLinks",
+      "value": {
+        "id": "orphan-spark-evidence",
+        "subjectType": "spark",
+        "subjectId": "orphan-spark",
+        "sourceId": "target-001-source",
+        "claim": "Synthetic fixture integrity only.",
+        "locator": "generated fixture"
+      }
+    }
+  ],
+  "expected": {
+    "pass": false,
+    "errorIds": [
+      "GRAPH-SPARK-CARDINALITY-001",
+      "GRAPH-SPARK-EDITION-001"
+    ]
+  }
+}

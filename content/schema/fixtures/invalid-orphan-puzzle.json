@@ -1,0 +1,184 @@
+{
+  "fixtureId": "invalid-orphan-puzzle",
+  "baseFixture": "valid-complete-pack.json",
+  "mutations": [
+    {
+      "op": "append",
+      "path": "/pack/puzzleInstances",
+      "value": {
+        "id": "orphan-puzzle",
+        "editionId": "edition-missing",
+        "templateRef": {
+          "id": "dialogue.v1",
+          "version": 1
+        },
+        "authoringLocale": "en-MY",
+        "learningLocale": "ms-MY",
+        "prompt": "Synthetic puzzle prompt for edition-01",
+        "stepIds": [
+          "orphan-puzzle-step-1",
+          "orphan-puzzle-step-2",
+          "orphan-puzzle-step-3",
+          "orphan-puzzle-step-4",
+          "orphan-puzzle-step-5"
+        ],
+        "targetIds": [
+          "target-001",
+          "target-002",
+          "target-003",
+          "target-004",
+          "target-005"
+        ],
+        "steps": [
+          {
+            "id": "orphan-puzzle-step-1",
+            "sequence": 1,
+            "targetId": "target-001",
+            "prompt": "Synthetic prompt edition-01-step-1",
+            "options": [
+              {
+                "id": "orphan-puzzle-step-1-option-1",
+                "label": "Synthetic correct choice",
+                "correct": true,
+                "rationale": "Synthetic rationale."
+              },
+              {
+                "id": "orphan-puzzle-step-1-option-2",
+                "label": "Synthetic distractor",
+                "correct": false,
+                "rationale": "Synthetic rationale."
+              }
+            ],
+            "answerVariants": [
+              {
+                "id": "orphan-puzzle-step-1-answer-1",
+                "normalizedValue": "synthetic",
+                "decision": "accept",
+                "rationale": "Synthetic rationale."
+              }
+            ]
+          },
+          {
+            "id": "orphan-puzzle-step-2",
+            "sequence": 2,
+            "targetId": "target-002",
+            "prompt": "Synthetic prompt edition-01-step-2",
+            "options": [
+              {
+                "id": "orphan-puzzle-step-2-option-1",
+                "label": "Synthetic correct choice",
+                "correct": true,
+                "rationale": "Synthetic rationale."
+              },
+              {
+                "id": "orphan-puzzle-step-2-option-2",
+                "label": "Synthetic distractor",
+                "correct": false,
+                "rationale": "Synthetic rationale."
+              }
+            ],
+            "answerVariants": [
+              {
+                "id": "orphan-puzzle-step-2-answer-1",
+                "normalizedValue": "synthetic",
+                "decision": "accept",
+                "rationale": "Synthetic rationale."
+              }
+            ]
+          },
+          {
+            "id": "orphan-puzzle-step-3",
+            "sequence": 3,
+            "targetId": "target-003",
+            "prompt": "Synthetic prompt edition-01-step-3",
+            "options": [
+              {
+                "id": "orphan-puzzle-step-3-option-1",
+                "label": "Synthetic correct choice",
+                "correct": true,
+                "rationale": "Synthetic rationale."
+              },
+              {
+                "id": "orphan-puzzle-step-3-option-2",
+                "label": "Synthetic distractor",
+                "correct": false,
+                "rationale": "Synthetic rationale."
+              }
+            ],
+            "answerVariants": [
+              {
+                "id": "orphan-puzzle-step-3-answer-1",
+                "normalizedValue": "synthetic",
+                "decision": "accept",
+                "rationale": "Synthetic rationale."
+              }
+            ]
+          },
+          {
+            "id": "orphan-puzzle-step-4",
+            "sequence": 4,
+            "targetId": "target-004",
+            "prompt": "Synthetic prompt edition-01-step-4",
+            "options": [
+              {
+                "id": "orphan-puzzle-step-4-option-1",
+                "label": "Synthetic correct choice",
+                "correct": true,
+                "rationale": "Synthetic rationale."
+              },
+              {
+                "id": "orphan-puzzle-step-4-option-2",
+                "label": "Synthetic distractor",
+                "correct": false,
+                "rationale": "Synthetic rationale."
+              }
+            ],
+            "answerVariants": [
+              {
+                "id": "orphan-puzzle-step-4-answer-1",
+                "normalizedValue": "synthetic",
+                "decision": "accept",
+                "rationale": "Synthetic rationale."
+              }
+            ]
+          },
+          {
+            "id": "orphan-puzzle-step-5",
+            "sequence": 5,
+            "targetId": "target-005",
+            "prompt": "Synthetic prompt edition-01-step-5",
+            "options": [
+              {
+                "id": "orphan-puzzle-step-5-option-1",
+                "label": "Synthetic correct choice",
+                "correct": true,
+                "rationale": "Synthetic rationale."
+              },
+              {
+                "id": "orphan-puzzle-step-5-option-2",
+                "label": "Synthetic distractor",
+                "correct": false,
+                "rationale": "Synthetic rationale."
+              }
+            ],
+            "answerVariants": [
+              {
+                "id": "orphan-puzzle-step-5-answer-1",
+                "normalizedValue": "synthetic",
+                "decision": "accept",
+                "rationale": "Synthetic rationale."
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "expected": {
+    "pass": false,
+    "errorIds": [
+      "GRAPH-PUZZLE-CARDINALITY-001",
+      "GRAPH-PUZZLE-EDITION-001"
+    ]
+  }
+}

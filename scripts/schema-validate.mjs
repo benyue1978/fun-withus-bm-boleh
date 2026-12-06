@@ -61,6 +61,9 @@ function checkPack(pack, errors) {
   if (pack.arcs?.length !== 4) issue(errors, 'GRAPH-ARC-001', 'Pack must contain exactly four Arcs.');
   if (pack.editions?.length !== 30) issue(errors, 'GRAPH-EDITION-001', 'Pack must contain exactly 30 editions.');
   if (pack.targets?.length !== 140) issue(errors, 'GRAPH-TARGET-001', 'Pack must contain exactly 140 primary targets.');
+  const totalSteps = (pack.puzzleInstances ?? []).reduce((total, puzzle) => total + puzzle.steps.length, 0);
+  if (pack.puzzleInstances?.length !== 30 || totalSteps !== 150) issue(errors, 'GRAPH-PUZZLE-CARDINALITY-001', 'Pack must contain exactly 30 puzzles and 150 steps.');
+  if (pack.sparks?.length !== 30) issue(errors, 'GRAPH-SPARK-CARDINALITY-001', 'Pack must contain exactly 30 Sparks.');
   if (pack.templates?.length !== 4) issue(errors, 'GRAPH-TEMPLATE-COUNT-001', 'Pack must contain four supported templates.');
 
   const templateCounts = new Map([...templates.keys()].map((id) => [id, 0]));
@@ -89,6 +92,7 @@ function checkPack(pack, errors) {
     }
   }
   for (const puzzle of pack.puzzleInstances ?? []) {
+    if (!editions.has(puzzle.editionId) || editions.get(puzzle.editionId).puzzleInstanceId !== puzzle.id) issue(errors, 'GRAPH-PUZZLE-EDITION-001', `Puzzle ${puzzle.id} is not the Puzzle owned by its Edition ${puzzle.editionId}.`);
     const template = templates.get(puzzle.templateRef.id);
     if (!template || template.version !== puzzle.templateRef.version) issue(errors, 'GRAPH-TEMPLATE-001', `Puzzle ${puzzle.id} references an unsupported template version.`);
     else templateCounts.set(template.id, (templateCounts.get(template.id) ?? 0) + 1);
@@ -103,7 +107,9 @@ function checkPack(pack, errors) {
   for (const [id, count] of templateCounts) if (count < 7 || count > 8) issue(errors, 'GRAPH-TEMPLATE-DISTRIBUTION-001', `Template ${id} is assigned ${count} times; expected 7–8.`);
   for (const target of pack.targets ?? []) {
     const introduction = steps.get(target.introducedByStepId);
-    if (!introduction || introduction.targetId !== target.id) issue(errors, 'GRAPH-TARGET-INTRO-001', `Target ${target.id} must resolve from its matching introduction step.`);
+    const introductionPuzzle = (pack.puzzleInstances ?? []).find((puzzle) => puzzle.steps.some((step) => step.id === target.introducedByStepId));
+    const introductionEdition = introductionPuzzle ? editions.get(introductionPuzzle.editionId) : undefined;
+    if (!introduction || introduction.targetId !== target.id || introductionEdition?.editionType !== 'daily' || !introductionEdition.newTargetIds.includes(target.id)) issue(errors, 'GRAPH-TARGET-INTRO-001', `Target ${target.id} must resolve from a matching step in its introducing daily Edition.`);
     const targetRecords = (pack.linguisticRecords ?? []).filter((record) => record.targetId === target.id);
     if (targetRecords.length < 2 || targetRecords.length > 3) issue(errors, 'GRAPH-LINGUISTIC-CARDINALITY-001', `Target ${target.id} needs 2–3 linguistic records.`);
     if (!pack.editions.some((edition) => edition.newTargetIds.includes(target.id))) issue(errors, 'GRAPH-EDITION-REF-001', `Target ${target.id} is not listed by an introducing edition.`);
@@ -123,6 +129,7 @@ function checkPack(pack, errors) {
   for (const target of pack.targets ?? []) if (target.evidenceLinkIds.length === 0) issue(errors, 'PROV-LINK-001', `Target ${target.id} has no evidence link.`);
   for (const record of pack.linguisticRecords ?? []) if (record.evidenceLinkIds.length === 0) issue(errors, 'PROV-LINK-001', `Record ${record.id} has no evidence link.`);
   for (const spark of pack.sparks ?? []) {
+    if (!editions.has(spark.editionId) || editions.get(spark.editionId).sparkId !== spark.id) issue(errors, 'GRAPH-SPARK-EDITION-001', `Spark ${spark.id} is not the Spark owned by its Edition ${spark.editionId}.`);
     if (spark.evidenceLinkIds.length === 0) issue(errors, 'PROV-LINK-001', `Spark ${spark.id} has no evidence link.`);
     for (const linkId of spark.evidenceLinkIds) if (evidence.get(linkId)?.subjectId !== spark.id) issue(errors, 'PROV-LINK-001', `Spark ${spark.id} has invalid evidence link ${linkId}.`);
   }
