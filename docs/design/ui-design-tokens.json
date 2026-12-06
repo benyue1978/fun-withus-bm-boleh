@@ -1,0 +1,108 @@
+{
+  "schemaVersion": "1.0.0",
+  "status": "design-proposal",
+  "sourceOfTruth": [
+    "This manifest alone is authoritative for machine-readable numeric token values; DESIGN.md and UX_REDESIGN_AND_LEARNER_JOURNEY.md explain their meaning and behavior."
+  ],
+  "units": {
+    "mvpCanonical": "CSS px",
+    "mvpPlatform": "responsive web / installable PWA",
+    "nativePort": {
+      "status": "out-of-scope-for-mvp",
+      "requiredBeforeNativeImplementation": [
+        "Define CSS px to iOS pt and Android dp mapping from the actual WebView viewport; do not assume 1:1.",
+        "Define dynamic text scaling and verify at 200% browser zoom / platform text scaling.",
+        "Define safe-area mapping for top, bottom, left, and right system insets.",
+        "Capture and review new device screenshots after the adapter is implemented."
+      ]
+    }
+  },
+  "colors": [
+    { "token": "color/ink", "cssVariable": "--color-ink", "value": "#112F37", "role": "primary text and dark surface" },
+    { "token": "color/canvas", "cssVariable": "--color-canvas", "value": "#EFF7F4", "role": "page background" },
+    { "token": "color/surface", "cssVariable": "--color-surface", "value": "#FFFDF3", "role": "reading and answer surfaces" },
+    { "token": "color/route", "cssVariable": "--color-route", "value": "#246C79", "role": "active route, links, selected border and positive state" },
+    { "token": "color/sun", "cssVariable": "--color-sun", "value": "#F3C94D", "role": "primary action and active destination marker" },
+    { "token": "color/pepper", "cssVariable": "--color-pepper", "value": "#B74635", "role": "incorrect state and controlled warm accent" }
+  ],
+  "spacingPx": [4, 8, 12, 16, 24, 32, 48, 64],
+  "shape": {
+    "controlRadiusPx": 12,
+    "readingSurfaceRadiusPx": 16,
+    "routeStopRadiusPx": 999,
+    "missionSlipRadiusPx": 12,
+    "missionSlipOneCornerCutPx": 10,
+    "defaultShadow": "none",
+    "overlayShadow": "0 8px 20px rgba(17, 47, 55, 0.12)"
+  },
+  "typography": [
+    {
+      "token": "type/display",
+      "family": "Barlow Condensed",
+      "roles": ["short display headings", "route labels", "edition markers"],
+      "weights": [600, 700],
+      "mobilePx": { "size": 36, "lineHeight": 40 },
+      "desktopPx": { "size": 44, "lineHeight": 48 },
+      "fallback": ["Arial Narrow", "sans-serif"],
+      "source": "https://github.com/google/fonts/tree/main/ofl/barlowcondensed",
+      "license": "SIL-OFL-1.1",
+      "licenseSource": "https://github.com/google/fonts/blob/main/ofl/barlowcondensed/OFL.txt",
+      "binaryVersion": null,
+      "binarySha256": null,
+      "glyphCoverage": "Pending check against the pinned font binary and Malay content strings before implementation",
+      "status": "design-reference-only; implementation blocked until binary version, SHA-256, notices, and Malay glyph coverage are pinned"
+    },
+    {
+      "token": "type/body",
+      "family": "Karla",
+      "roles": ["body", "question", "answer choice", "explanation", "reading"],
+      "weights": [400, 500, 700],
+      "mobilePx": { "size": 17, "lineHeight": 25 },
+      "supportingPx": { "size": 15, "lineHeight": 22 },
+      "metadataPx": { "size": 13, "lineHeight": 18 },
+      "questionPx": { "size": 28, "lineHeight": 34 },
+      "fallback": ["Arial", "sans-serif"],
+      "source": "https://github.com/google/fonts/tree/main/ofl/karla",
+      "license": "SIL-OFL-1.1",
+      "licenseSource": "https://github.com/google/fonts/blob/main/ofl/karla/OFL.txt",
+      "binaryVersion": null,
+      "binarySha256": null,
+      "glyphCoverage": "Pending check against the pinned font binary and Malay content strings before implementation",
+      "status": "design-reference-only; implementation blocked until binary version, SHA-256, notices, and Malay glyph coverage are pinned"
+    }
+  ],
+  "accessibility": {
+    "minimumTextContrast": "4.5:1 except qualifying large text uses 3:1",
+    "minimumMeaningfulStateGraphicContrast": "3:1",
+    "minimumTargetPx": 44,
+    "designTargetPx": 48,
+    "zoom": "Verify at 200% browser zoom with no loss of content or action",
+    "reducedMotion": "Every state remains clear without motion",
+    "stateCommunication": "Never rely on color alone"
+  },
+  "assets": {
+    "externalImagesAndIcons": [],
+    "inventoryStatus": "No third-party raster/image/icon assets are planned; route motif is made from editable native vector shapes and text.",
+    "futureAssetRecordFields": [
+      "assetId",
+      "mimeType",
+      "sourceNodeOrPath",
+      "sha256",
+      "rightsRecordId",
+      "licenseOrConsent",
+      "attribution",
+      "permittedUses",
+      "expiresAt",
+      "revokedAt",
+      "rightsStatus",
+      "attributionIfRequired"
+    ],
+    "rightsRule": "Any added image, icon, font binary, or illustration must have a ContentAsset and linked RightsRecord using the canonical fields in planning/01-portable-architecture.md; pending, unknown, expired, or revoked rights block public use."
+  },
+  "adapterRules": {
+    "css": "Map each semantic token to the listed CSS custom property. Reset unused framework defaults only after the project CSS framework is selected.",
+    "tailwind": "Tailwind is optional and is not an MVP architecture dependency.",
+    "native": "No native mapping is approved in this MVP. Follow units.nativePort before a native implementation.",
+    "content": "Content IDs, copy, date behavior and learning progress are not tokens and remain in versioned product/data contracts."
+  }
+}

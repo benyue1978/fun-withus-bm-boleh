@@ -26,7 +26,7 @@ The same agent may change roles between tasks, but no artifact author approves t
 | Week | Outcome and smallest meaningful proof | Review / gate |
 |---|---|---|
 | 1 — Understand | Product brief, assumptions log, research guide; first 8–10 learner discovery interviews if recruitable; static entity graph and initial schedule. | Product/discovery review checks real need, scope and claims. Do not freeze audience or content policy without evidence. |
-| 2 — Compare | Three editable Figma directions for the same seven-screen phone journey; 5–8 concept sessions if recruitable; exact content fixture; schema v0 and portability map. | Five separate review lenses: static relationships, time, learner journey, production/handoff, and portability/access. Resolve P0/P1; choose a recommended direction or record why selection remains open. |
+| 2 — Compare | Three editable Figma direction concepts on the same Day 08 task; full high-fidelity state/journey specification for the recommended direction; 5–8 concept sessions if recruitable; exact content fixture; schema v0 and portability map. | Five separate review lenses: static relationships, time, learner journey, production/handoff, and portability/access. Resolve P0/P1; choose a recommended direction or record why selection remains open. |
 | 3 — Contract | Schema v1, template contracts, event/progress port, time/review rules, export format, accessibility state inventory. | Engineering/DX and data-graph review; sample pack validates, dangling refs fail visibly. |
 | 4 — Vertical slice | Responsive Today → Puzzle → Feedback → Spark → Save → Review path for one candidate edition; local persistence and one content pack. | Independent end-to-end walkthrough, keyboard and offline interruption. Fix all critical journey blockers before expanding. |
 | 5 — Template 1 + content pipeline | Situation/register template; author preview and content audit command/report; Arc 1 content draft; prepare a qualified-editor packet. | Agent language review checks target–answer–source chain; engine reviewer checks answer determinism and variants. External approval is never inferred from agent review. |
@@ -42,7 +42,7 @@ Calendar dates are set at kickoff. A calendar week is not proof by itself: each 
 
 ## Milestone definitions
 
-- **M1 — Product/design baseline (end W2):** assumptions, exact fixture, three comparable editable concepts, current five-lens review, and scope decision.
+- **M1 — Product/design baseline (end W2):** assumptions, exact fixture, three comparable editable concepts plus one complete recommended-direction journey/state design, schema v0 and portability map, current five-lens review, and scope decision.
 - **M2 — Portable vertical slice (end W4):** canonical pack and progress contract, complete real journey, local save and keyboard/offline proof.
 - **M3 — Functional breadth (end W7):** all four templates and journeys; archive/catch-up; 30-day manifest; version/history behavior.
 - **M4 — Content complete, beta candidate (end W9):** all 30 editions/Sparks, target inventory and transfer review; content audit; offline/export/data recovery.

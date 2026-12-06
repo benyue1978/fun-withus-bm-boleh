@@ -160,6 +160,45 @@ This is an **author check**, not independent sign-off. The five-lens batch and s
 
 **Current status:** `Written planning specifications reviewed; UI visual sign-off and implementation evidence remain open`. Static relationships, time behavior (including equal-deadline ordering), learner journey, production handoff and portability contracts pass at the documentation and capture-contract level. Earlier A/B/C desktop exports show the corrected navigation count and `9 FEB · 05:00 MYT`; the refreshed B desktop export also shows `9 FEB 2027 · 05:00 MYT` and the Day 08 source date `8 Feb 2027`. Those dates are independently confirmed against the fixture for this one frame only. Independent visual review confirms the latest B button-label color and 5.407:1 contrast for that instance, but other contrast defects remain; A/C and mobile full dates are unverified, as are queue behavior at boundaries and the wider learner journey. The canonical-step mismatch, unbalanced B tablet layout, and missing journey states also block visual sign-off. Both the screenshot-ID wording and root-task seed-input corrections passed same-reviewer recheck. No UI or content-pack implementation evidence is present, so this package does not claim MVP implementation completion. Public-beta readiness remains separately gated on qualified editorial approvals, rights, and real learner validation.
 
+## 11. Jalan Kata current design review — 2026-12-06
+
+**Review basis:** current working-tree documents, the 42 numbered state/annotation frames visible on Figma page [02 — Jalan Kata / Product Journey](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=35-119), and the comparison board. The Figma UI reported “Some changes won't be synced until Figma is able to reconnect”; its page is visible in the connected Chrome session, but cloud persistence is unconfirmed. The Figma MCP Starter plan call limit prevented further source inspection/export and prototype wiring. No dated PNG export or browser implementation is included here.
+
+| Lens | Independent reviewer | Result and evidence boundary |
+|---|---|---|
+| Static content and relationships | `/root/final_static_graph` | **Pass after recheck:** `edition-08 → review-08-01 → lex-bm-bungkus-001` is closed; runtime relations remain distinct; Day 08 options remain candidates, not stable IDs. The user-supplied research body is byte-identical to the 34,215-byte attachment. Pre-release date and Hint 1 enabled-CTA defects remain open Figma findings. |
+| Dynamic time | `/root/final_process_visual_review` | **Pass at contract/vector level:** Day 09 05:00 MYT five-item oldest-first queue, first-answer result 4 remaining/position 2 of 5, isolated single-item empty branch, and 17:00 defer → 20:00 return agree with charter/architecture. Frame 01 and 24 mismatches remain open; non-MYT due and Day 30-with-backlog have specifications but no visual variant or runtime evidence. |
+| Learner journey | `/root/independent_portability_plan_review` | **Pass at specification level:** first-use, wrong/correct/hint, Spark/save/retry, return, catch-up, review/empty and offline recovery have entry/exit/recovery contracts. The 42 frames are not verified as a clickable prototype and do not constitute a learner session. |
+| Production and handoff process | `/root/final_process_visual_review` | **Pass at documentation level after recheck:** Week 2 schema-v0/portability deliverable now maps to ARC-00, ARC-01 depends on it, and M1 includes both artifacts. The 12-week estimate remains a planning hypothesis; UI task outputs/reviewers are explicit. Figma sync, prototype wiring and dated exports remain separate acceptance gates. |
+| Portability and accessibility | `/root/independent_portability_plan_review` | **Pass for handoff specification and file links:** frame inventory, relative document links, CSS/PWA scope, non-Figma behavioral authorities, and unsynced/prototype boundary are clear. Runtime portability, full contrast, zoom, keyboard and assistive-technology behavior are not verified. |
+
+### Resolved during this review cycle
+
+| Finding | Lens / severity | Evidence and user consequence | Correction / recheck |
+|---|---|---|---|
+| `JK-STATIC-03` | Static relationships / S3 | Content graph showed `review-08-01` linked to its Target but omitted the source Edition edge, making fixture provenance less clear. | Added `edition-08 → review-08-01`; `/root/final_static_graph` rechecked `edition-08 → review-08-01 → lex-bm-bungkus-001` against `reviewPromptIds` and `introducedByEditionId`: PASS. |
+| `JK-PROCESS-01` | Production/handoff / S3 | Week 2/M1 promised schema v0 and a portability map without assigning an output task/reviewer. | Added W2 `ARC-00`, made W3 `ARC-01` depend on it, and updated M1; `/root/final_process_visual_review` rechecked the deliverable, evidence and reviewer: PASS. |
+| `JK-LOG-01` | Portability / S2 | UX and plan linked to a Section 11 anchor before the current design-review section existed, breaking finding traceability. | Added this Section 11 and unified the anchor; `/root/independent_portability_plan_review` confirmed relative paths and anchor references resolve: PASS. |
+| `JK-RESEARCH-01` | Static archive / S3 | The preserved research body initially had a wrapper-added terminal line feed, so its bytes differed from the supplied attachment by one byte. | Removed only the wrapper line feed; `/root/final_static_graph` rechecked exact body length (34,215 bytes), SHA-256 and line count: PASS. |
+
+### Open findings and disposition
+
+Nine findings remain open at this snapshot; the table below is the complete set for this Figma handoff.
+
+| Finding | Lens / severity | Evidence and user consequence | Disposition / next evidence |
+|---|---|---|---|
+| `JK-SYNC-01` | Portability / S2 | Figma says changes will not sync until reconnect. A visible local canvas cannot establish that the shared source of truth is persisted. | Keep the design tab open; after reconnect, reopen Page 02 in a fresh session and confirm the 42 frames and listed IDs before treating it as a stable handoff. |
+| `JK-TIME-01` | Dynamic time / S2 | Frame `41:119` says 8 Feb 2027 at 00:00 MYT; the pack start fixture is 1 Feb 2027 at 00:00 MYT. This can give a learner the wrong release date. | Correct and re-export frame 01; time reviewer must recheck the rendered date and layout. |
+| `JK-STATE-01` | Static state / S2 | Frame `42:236` (numbered 08, Hint 1 open) has no selected answer but displays an enabled “Check answer”; the contract disables submit without a choice. | Use the neutral disabled button state and helper text; export and have the visual reviewer recheck. Check Hint 2 in the same pass. |
+| `JK-TIME-02` | Dynamic time / S2 | Frame `43:558` (numbered 24) offers “Review now” although the fixture’s next review is tomorrow. | Change to “View route” or an equivalent non-due action; recheck the due-time label and outgoing journey. |
+| `JK-LAYOUT-01` | Visual / S2 | The 1440×900 Today and Review frames have overlapping brand/navigation after desktop coordinate correction. | Re-space the header and export both frames for visual review. |
+| `JK-FLOW-01` | Journey / S2 | Five prototype flow start points and click paths have not been verified; no evidence proves a user can follow the first-run, hint, save-retry, due/empty, catch-up or offline paths. | Wire the five starts and named paths; record start/action/result and absence of dead ends. A static frame map is not a passed prototype. |
+| `JK-TIME-03` | Dynamic time / S3 | Non-MYT profile-local due and Day 30 complete with earlier incomplete edition exist only as text vectors, without explicit visual variants. | Keep visual sign-off scoped to the default MYT states, or add and review both variants. Preserve the written vector checks either way. |
+| `JK-EVIDENCE-01` | Accessibility / S3 | Dated repo PNGs, 200% zoom/reflow, safe-area, keyboard focus, screen-reader, reduced-motion, and all visible color-pair results are not included. | Add dated source-frame exports and implementation-side evidence to the named backlog tasks; do not claim runtime conformance. |
+| `JK-CONTENT-01` | Content / S3 | Step 2–5 screens are sample layout shells; Day 08 Malay copy is provisional, and Day 07/09 screens do not carry full edition copy or approved IDs. | Keep drafts visibly marked. A qualified Malay editor, stable content IDs, provenance and rights review are required before publication. |
+
+**Current decision:** `Jalan Kata is a reviewed visual and product-flow proposal; Figma visual sign-off, cloud-sync confirmation, clickable-prototype verification, implementation/accessibility evidence, learner research, and qualified Malay editorial approval remain open.` Specification-level PASSes above do not close those separate gates. Sections 8–10 document the earlier UI concept review; this Section 11 is the current record for the new Page 02 direction.
+
 ## Related documents
 
 - [MVP charter](00-mvp-charter.md)

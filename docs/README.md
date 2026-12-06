@@ -14,12 +14,16 @@
 8. [BM Boleh 设计策略](design/DESIGN_STRATEGY.md)：设计原则与长期设计流程的背景材料。
 9. [BM Boleh 产品与引擎架构深化](design/PRODUCT_AND_ENGINE_ARCHITECTURE.md)：更广泛的平台和架构演进选项。
 10. [BM Boleh 谜题系统设计](design/PUZZLE_SYSTEM_DESIGN.md)：题型、单题流程、判题/提示和内容审核的详细探索。
+11. [用户提供的 AI 界面工程化研究全文](research/AI_UI_ENGINEERING_PRACTICES_2026.md)：完整原文存档；[应用说明](research/AI_UI_ENGINEERING_PRACTICES_2026_APPLIED.md)区分项目采用的方法和未核实陈述。
+12. [Jalan Kata Design System](../DESIGN.md)：本轮提议的根目录设计约束与可移植交接基线；机器值在 [design token manifest](design/ui-design-tokens.json)。
+13. [UI 重设计与学习者旅程](design/UX_REDESIGN_AND_LEARNER_JOURNEY.md)：新提案的产品流程、时间状态、关系 ID、原型路径与验收规则；[视觉参考](design/VISUAL_REFERENCES.md)记录迁移方式与禁止照搬项；[Figma handoff/frame 清单](design/FIGMA_HANDOFF.md)记录方案、画板 ID、同步状态与验证边界。
+14. [UI 重设计与验证计划](planning/06-ui-redesign-and-validation-plan.md)：每项工作都有独立产出、可核验条件和 reviewer。
 
 ## 决策优先级
 
 - **MVP 交付范围与完成门槛：**以 `planning/00-mvp-charter.md` 为准。
 - **可移植数据/运行契约与 12 周任务：**分别以 `planning/01-portable-architecture.md`、`planning/02-12-week-roadmap.md` 和 `planning/03-task-backlog.md` 为准。
-- **界面原型与方案对比：**以 `design/MVP_GAME_UI_CONCEPTS.md` 及其 Figma 文件为准。三个方向都仍是候选稿，没有通过真实目标用户验证，也没有最终定稿。
+- **界面视觉提案：**以根目录 `DESIGN.md`、`design/UX_REDESIGN_AND_LEARNER_JOURNEY.md` 和[Figma 新页 `02 — Jalan Kata / Product Journey`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=35-119)为准；确切 frame ID 和当前验证边界见[handoff 清单](design/FIGMA_HANDOFF.md)。Jalan Kata 是待真实学习者比较的建议视觉，不是已确认品牌。`design/MVP_GAME_UI_CONCEPTS.md` 保留旧 A/B/C 视觉探索和 Day 08 fixture/历史截图；旧画板不再是当前视觉规格。数值 token 以 `design/ui-design-tokens.json` 为唯一机器权威。数据、时间、MVP 范围仍以章程和可移植架构为准。
 - **其他设计/研究文件：**提供设计依据和更远期选项；如果旧提案与 MVP 章程不一致，以章程为首发范围，并在评审日志记下被收敛或推后的事项。
 - **公开语言/文化发布：**agent 交叉审查与引用来源不能替代合格马来语编辑的批准；没有该批准时，只能标记内部 MVP/外部验证待完成。
 
@@ -29,3 +33,4 @@
 - 新增或调整设计/计划后同步更新本索引和评审日志。
 - 评审分别记录静态内容关系、动态时间、学习者旅程、制作/交接过程、可移植性/可访问性；写明被检查的 artifact revision 和证据。
 - Figma 用于可编辑视觉方案；内容、行为规则、token 数值、依赖与验收条件也必须有仓库内文本记录。
+- 新视觉提案与旧探索有冲突时，保留旧稿作为历史证据；以当前 UI journey 与设计 token manifest 作为新提案规格，不把未经学习者测试的 agent 推荐写成用户决策。

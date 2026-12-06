@@ -1,6 +1,8 @@
 # BM Boleh Design Strategy
 
-> **状态：设计原则与探索流程背景稿。** 本文记录的是设计原则、候选方向和建议流程；MVP 首发范围以 [MVP 产品章程](../planning/00-mvp-charter.md)为准。三个视觉方向的可编辑画板已放入 [Figma](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-MVP-Game-UI-Concepts)，但尚未经目标用户比较，也没有选定最终方向。
+> **状态：设计原则与探索流程背景稿。** 本文记录的是设计原则、候选方向和建议流程；MVP 首发范围以 [MVP 产品章程](../planning/00-mvp-charter.md)为准。旧 A/B/C 方向在 [Figma 历史页](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=0-1)中保留。当前推荐方向是新页面里的 Jalan Kata，但尚未经目标用户比较，也不是已确认的最终品牌。
+
+> **新旧提案顺序：**旧 Editorial Field Notes / Kopitiam Play World / Quiet Signal 画板仍作为历史探索保留。当前重设计提案是 [Jalan Kata](./UX_REDESIGN_AND_LEARNER_JOURNEY.md) 与根目录 [DESIGN.md](../../DESIGN.md)，它尚未经过真实学习者概念测试，不代表最终品牌决策。
 >
 > 整理日期：2026-12-05\
 > 来源：对“如何做出更有设计感的 UI/UX”的讨论
@@ -15,8 +17,8 @@ BM Boleh 的设计目标不应只是让页面“能用”或“看起来现代�
 
 ### 讨论中已明确的范围
 
-- 原始讨论沉淀的是设计方法与后续工作建议；本轮后续工作已补上 30 天 MVP 章程和三套可编辑 Figma 概念稿，精确稿件和证据见[游戏界面备选稿](./MVP_GAME_UI_CONCEPTS.md)。
-- Editorial Field Notes、Kopitiam Play World、Quiet Signal 是对应 A/B/C 的候选方向；没有选定最终视觉方向。
+- 原始讨论沉淀的是设计方法与后续工作建议；后续工作已补上 30 天 MVP 章程、旧版三方向探索和新版 Jalan Kata 全旅程状态规格；当前视觉稿及其验证状态见[Jalan Kata Figma handoff](./FIGMA_HANDOFF.md)。
+- Editorial Field Notes、Kopitiam Play World、Quiet Signal 是早期对应 A/B/C 的候选方向；Jalan Kata 是当前推荐提案，仍待学习者偏好测试。
 - 以马来西亚真实生活情境学习马来语已进入首发内容样例；较完整的场景探索仍是待验证方向。
 - Mobbin、Awwwards、Figma Make、v0 是讨论中提出的参考工具；不是必须购买或采用的工具。
 
