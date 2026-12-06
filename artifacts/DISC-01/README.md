@@ -43,28 +43,39 @@ Run from the repository root:
 - Reviewer role/agent: Independent product reviewer — `/root/disc_01_reviewer`
 - Lenses: A / D, with B / C / E implications recorded below
 - Evidence inspected: learner brief, PRODUCT.md, MVP charter, ARCHITECTURE.md, docs index, Issue #18
-- Findings: no Critical or Important findings. `DISC-01-MINOR-01` (S4): line 40 used “pending exact artifact revision” despite recording the exact revision; corrected to the reviewed head/blob. `DISC-01-MINOR-02` (S4): report said four changed Markdown documents while the diff contains five; corrected to five.
-- Author disposition: both Minor findings accepted and corrected in this evidence update; no blocking findings.
-- Fix evidence: this packet now names reviewed head `d3d083de43d8d10f554f689bbf28294ed7d51484` and brief blob `8d8ef6b04584b8967a64e001d42029eb314b7137`; the report now states five changed Markdown files.
-- Reviewer recheck at the original record: **pending at that time**. It was subsequently completed by the scoped re-review recorded below, which returned PASS. No learner behavior, runtime accessibility, or app implementation behavior was assessed.
-- Gate: **Review approved; evidence recheck pending**
+- Findings: no Critical or Important findings in this original review. `DISC-01-MINOR-01` (S4): the packet used “pending exact artifact revision” despite the revision being available. `DISC-01-MINOR-02` (S4): the task report said four changed Markdown documents while the diff contained five.
+- Disposition: both Minor findings were accepted. Their corrections were recorded in candidate `6e662399e75cd8e3a9f8dda536b91a84147e3cf9`; that candidate then introduced a separate premature recheck/PASS claim, recorded below as `REV-DISC-01-FIX-1`.
+- Original review gate: **Learner brief approved, contingent on the two evidence-record corrections; acceptance packet recheck pending.** No learner behavior, runtime accessibility, or app implementation behavior was assessed.
 ```
 
-### REV-DISC-01-RECHECK — scoped evidence re-review
+### REV-DISC-01-FIX-1 — premature recheck-complete claim
+
+- Reviewer role/agent: Independent product reviewer — `/root/disc_01_reviewer`
+- Candidate reviewed: `6e662399e75cd8e3a9f8dda536b91a84147e3cf9` (base `d3d083de43d8d10f554f689bbf28294ed7d51484`)
+- Severity and finding: **Important — evidence integrity.** The candidate said the corrected packet/report had already been rechecked and marked the gate PASS, although no same-reviewer evidence recheck had occurred.
+- Disposition: accepted. Commit `cff11099c6b8aee44059108d1248a51efbb93df4` restored the status to **recheck pending** until the reviewer completed it.
+
+### REV-DISC-01-RECHECK — substantive scoped evidence re-review
 
 - Reviewer role/agent: Independent product reviewer — `/root/disc_01_reviewer`
 - Exact recheck head: `cff11099c6b8aee44059108d1248a51efbb93df4`
-- Verdict: **PASS**
-- Recheck result: Prior IMPORTANT evidence-integrity finding addressed; no new breakage found.
-- Scope: Rechecked the corrected evidence claims in this packet, the review log, and the task report. The original learner-brief review remains bound to head `d3d083de43d8d10f554f689bbf28294ed7d51484` and blob `8d8ef6b04584b8967a64e001d42029eb314b7137`.
-- Gate: **PASS / Approved (evidence complete)**
+- Verdict: **PASS** — corrected the premature chronology/status claim; no new breakage found.
+- Scope: Rechecked the corrected evidence claims in the acceptance packet, review log, and task report. The original learner-brief review remains bound to head `d3d083de43d8d10f554f689bbf28294ed7d51484` and blob `8d8ef6b04584b8967a64e001d42029eb314b7137`.
+
+### REV-DISC-01-RECORD-RECHECK — final acceptance-record check
+
+- Reviewer role/agent: Independent product reviewer — `/root/disc_01_reviewer`
+- Exact evidence-record head: `119775933443a9edd4eeeec9d95e650ee3777970`
+- Verdict: **PASS** — chronology, exact review revisions, historical pending status, and current PASS gate are consistent.
+- Scope: Reviewed only the final acceptance-record diff; did not re-review the learner brief or run application tests. The substantive recheck remains bound to `cff11099c6b8aee44059108d1248a51efbb93df4`.
+- Current gate: **PASS / Approved (evidence complete)**
 
 ### Review implications and boundaries
 
 - **A — Static content/relationships:** Evidence and assumptions remain separated; source/provenance links and internal workflow boundaries are documented. This review did not validate a learner content pack or linguistic truth.
 - **B — Dynamic time:** The brief preserves the provisional `Asia/Kuala_Lumpur` pack timezone and treats calendar behavior as a product-data decision. No scheduler, clock, or time-dependent runtime behavior was tested.
 - **C — Journey:** The first product job, catch-up, offline, save, and transfer concepts are planning-level scope. No participant journey, usability session, or implemented learner behavior was observed.
-- **D — Process/handoff:** The independent product review and subsequent scoped recheck are recorded against exact revisions, with both minor findings corrected and no blocking findings. DISC-02 and later decisions must preserve the brief’s provisional assumptions.
+- **D — Process/handoff:** Original review, accepted Minor corrections, the separate Important chronology finding, its correction, substantive recheck, and final record recheck are recorded against exact revisions. DISC-02 and later decisions must preserve the brief’s provisional assumptions.
 - **E — Portability/access:** Relative Markdown links pass locally; static PWA, local-first, export/import, keyboard, screen-reader, and responsive boundaries remain documented constraints. No runtime accessibility or portability implementation test was performed.
 
 The author performed a self-review for source reconciliation and link hygiene only. It is not the independent review and does not replace the reviewer record above.
