@@ -29,6 +29,8 @@ The live settings are in place. A test PR that makes a child job fail or skip, f
 | Skipped child PR | Pending |
 | Independent repository-operations review | Pending |
 
+The JSON file records all settings fields returned by the branch-protection endpoint at the check time, including disabled defaults such as signature requirements, linear history, branch creation blocking, branch locking, and fork syncing.
+
 ## Portability and limits
 
 These settings are GitHub controls; the portable process contract remains in `AGENTS.md` and this document. A different Git host must translate the same outcomes: pull-request-only updates, a strict aggregate check, no force/deletion, and independent review evidence. `required_approving_review_count: 0` is specific to the agent-only repository model and must be revisited if human reviewers are introduced. GitHub's REST branch-protection endpoint requires repository administration permission; see the [official endpoint documentation](https://docs.github.com/en/rest/branches/branch-protection#update-branch-protection).

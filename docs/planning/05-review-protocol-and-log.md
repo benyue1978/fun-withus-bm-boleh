@@ -323,7 +323,7 @@ The flow uses portable agent skills and GitHub Issue/artifact handoffs. Pull-req
 
 | Review item | Finding / disposition | Independent review |
 |---|---|---|
-| Exact active settings | Captured a redacted, machine-readable settings snapshot and documented the required context, portability limits, and no-deployment scope. GitHub reports no deployment records at the check time. | Pending |
+| Exact active settings | Captured a machine-readable settings snapshot and documented the required context, portability limits, and no-deployment scope. GitHub reports no deployment records at the check time. Initial review found returned default fields omitted; they have now been added to the snapshot. | `/root/repo03_settings_review`: recheck pending |
 | Failure and skip enforcement | Workflow structure shows the always-running `ci` job checks every child result and fails any result other than `success`. The required live test PRs and merge-block confirmation are not yet recorded. | Pending |
 | Production/Preview boundary | No deployment job or Preview requirement was added. GitHub deployment records were empty; external Vercel project settings were not read or changed, so no project-level disablement claim is made. A Production launch remains a distinct decision. | Pending |
 
