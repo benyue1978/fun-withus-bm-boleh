@@ -11,7 +11,7 @@
 ## Revision and status
 
 - Artifact blob revision: `0ec8968ed16ca70b09f4750db08fa095bcac320a`
-- Introduced in commit: `TO-COMPUTE`
+- Introduced in commit: `10c0a89c3fc855ff3d5a6bd3e7f4c74c5bdfc06e`
 - Author role: Product
 - Current gate: **Pending independent product review**
 - Independent review location: this packet, under **Independent review record** below; the reviewer must be an agent who did not author the brief.
