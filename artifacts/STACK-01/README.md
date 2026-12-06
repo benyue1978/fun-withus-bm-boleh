@@ -55,7 +55,14 @@ dist/assets/index-D64VDMd1.css    4.10 kB │ gzip:  1.47 kB
 dist/assets/index-C1aSjDV5.js   221.92 kB │ gzip: 69.16 kB
 ✓ built in 187ms
 $ find dist -maxdepth 2 -type f -print | sort
-(dist contains index.html, hashed CSS/JS assets, public SVG/PNG assets)
+dist/assets/hero-CLDdwZDr.png
+dist/assets/index-C1aSjDV5.js
+dist/assets/index-D64VDMd1.css
+dist/assets/react-CHdo91hT.svg
+dist/assets/vite-BF8QNONU.svg
+dist/favicon.svg
+dist/icons.svg
+dist/index.html
 ```
 
 The created project had an install-generated lockfile; the spike validated that pnpm installs the template dependencies and produces static files in `dist/`. The command records the generated Vite/React package versions as observed on this date; application dependency versions and lockfile will be selected and committed by REPO-02. Output above includes the package installation/build lines used as acceptance evidence; progress animation and host-specific paths are omitted.
