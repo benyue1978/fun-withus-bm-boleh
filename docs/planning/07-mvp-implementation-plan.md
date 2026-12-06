@@ -43,7 +43,7 @@ Editorial workflow labels such as `draft`, `agent-review-pending`, `agent-review
 
 ### Bootstrap: canonical repository issues
 
-- `REPO-01` and `STACK-01` establish public-repository settings and the exact local toolchain. `REPO-02` depends on both and creates the static app scaffold plus stable local/CI commands. `REPO-03` applies branch rules only after `ci` exists; it does not enable Preview or Production.
+- `REPO-01` and `STACK-01` establish public-repository settings and the exact local toolchain. `REPO-02` depends on both and creates the static app scaffold plus stable local/CI commands. `REPO-03` protects `main` after `ci` exists; its verified settings are recorded at [`artifacts/REPO-03/`](../../artifacts/REPO-03/README.md). It does not enable Preview or Production.
 - Acceptance evidence belongs to each issue's `artifacts/<issue-id>/` path. Do not substitute branch state or a green build for an artifact/review record.
 
 ### Portable contracts and audit command

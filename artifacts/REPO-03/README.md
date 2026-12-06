@@ -1,0 +1,34 @@
+# REPO-03: protect `main`
+
+**Repository:** [`benyue1978/fun-withus-bm-boleh`](https://github.com/benyue1978/fun-withus-bm-boleh)  
+**Branch:** `main`  
+**Settings snapshot:** [`branch-protection.json`](branch-protection.json)  
+**GitHub API check:** `GET /repos/benyue1978/fun-withus-bm-boleh/branches/main` returned `protected: true`; `GET /repos/benyue1978/fun-withus-bm-boleh/branches/main/protection` returned the settings in the snapshot.  
+**Current task state:** the protection settings are active. The behavioral test PR evidence is pending; keep Issue [#4](https://github.com/benyue1978/fun-withus-bm-boleh/issues/4) open until the test is recorded and independently reviewed.
+
+## Active rules
+
+- PR required to update `main`. `required_pull_request_reviews` is enabled with `required_approving_review_count: 0`: no fictitious GitHub approval count is required for agent-operated work, while independent artifact review remains mandatory in the repository process and PR record.
+- The required status is the exact GitHub Actions context `ci`, with `strict: true` so the head must include current `main`.
+- Administrators are subject to the rules. Force pushes and branch deletion are disabled. PR conversation resolution is required. Stale approvals are dismissed if an approval is later added.
+- No Vercel Preview status is required. The repository CI workflow contains no deployment job. At the settings check, GitHub's deployments endpoint returned an empty list; no deployment was created by this task. Vercel project-level configuration was not read or changed. Production launch remains a separate decision and is not authorized by merge.
+
+## Why `ci` blocks failed or skipped work
+
+The always-running `ci` job in [`.github/workflows/ci.yml`](../../.github/workflows/ci.yml) depends on all six child jobs: `lint`, `typecheck`, `unit`, `content-audit`, `build`, and `browser-smoke`. It compares each `needs.<job>.result` with `success`; any `failure`, `cancelled`, or `skipped` result fails the aggregate. The branch rule requires that aggregate, not only the child jobs.
+
+The live settings are in place. A test PR that makes a child job fail or skip, followed by confirmation that `ci` fails and GitHub blocks merge, is still required to close this issue. Record its PR number, child result, aggregate result, and blocked merge state below, then obtain an independent repository-operations recheck.
+
+## Verification log
+
+| Evidence | Result |
+|---|---|
+| Protected-branch API read | Pass: `main` reports protected, `ci` strict, PR rule enabled, admin enforcement enabled, force push/deletion disabled. See the JSON snapshot. |
+| GitHub deployments endpoint | Pass at check time: no deployment records returned. This is not a Vercel project settings audit. |
+| Failing child PR | Pending |
+| Skipped child PR | Pending |
+| Independent repository-operations review | Pending |
+
+## Portability and limits
+
+These settings are GitHub controls; the portable process contract remains in `AGENTS.md` and this document. A different Git host must translate the same outcomes: pull-request-only updates, a strict aggregate check, no force/deletion, and independent review evidence. `required_approving_review_count: 0` is specific to the agent-only repository model and must be revisited if human reviewers are introduced. GitHub's REST branch-protection endpoint requires repository administration permission; see the [official endpoint documentation](https://docs.github.com/en/rest/branches/branch-protection#update-branch-protection).

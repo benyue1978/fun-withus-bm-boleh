@@ -1,0 +1,28 @@
+{
+  "repository": "benyue1978/fun-withus-bm-boleh",
+  "branch": "main",
+  "protected": true,
+  "required_status_checks": {
+    "strict": true,
+    "contexts": ["ci"],
+    "checks": [
+      {
+        "context": "ci",
+        "app_id": 15368
+      }
+    ]
+  },
+  "required_pull_request_reviews": {
+    "enabled": true,
+    "dismiss_stale_reviews": true,
+    "require_code_owner_reviews": false,
+    "required_approving_review_count": 0,
+    "require_last_push_approval": false
+  },
+  "enforce_admins": true,
+  "allow_force_pushes": false,
+  "allow_deletions": false,
+  "required_conversation_resolution": true,
+  "restrictions": null,
+  "verified_at_utc": "2026-12-06T11:01:00Z"
+}

@@ -316,3 +316,15 @@ The flow uses portable agent skills and GitHub Issue/artifact handoffs. Pull-req
 **Local verification on the reviewed worktree:** frozen pnpm install passed; `pnpm lint`, `pnpm typecheck`, `pnpm unit` (2 files / 9 tests), `pnpm content-audit` (`PASS smoke-pack@smoke-pack-1`), `pnpm build`, and `pnpm browser-smoke` (2 tests, including offline shell/content/icon fetch) passed. `git diff --check` passed. The current content-audit remains only the bootstrap smoke fixture guard; CONTENT-OPS-01–03 remain separate required future MVP tasks.
 
 **Reviewer assessment:** no Critical or remaining Important findings; the implementation is **ready to merge subject to the GitHub PR checks and independent PR review**. This is a neutral static PWA scaffold, not learner gameplay, full content authoring/review tooling, or launch approval.
+
+## 18. REPO-03 branch protection configured — 2026-12-06
+
+**Artifact:** `artifacts/REPO-03/README.md` and `branch-protection.json`. GitHub's live API reports `main` protected, requires a PR and strict `ci`, enforces the rule for administrators, disables force pushes/deletion, and requires conversation resolution. Required GitHub approval count is zero because this project has agent reviewers rather than real GitHub reviewer identities; the independent review process remains mandatory and is evidenced separately. No Preview check is required.
+
+| Review item | Finding / disposition | Independent review |
+|---|---|---|
+| Exact active settings | Captured a redacted, machine-readable settings snapshot and documented the required context, portability limits, and no-deployment scope. GitHub reports no deployment records at the check time. | Pending |
+| Failure and skip enforcement | Workflow structure shows the always-running `ci` job checks every child result and fails any result other than `success`. The required live test PRs and merge-block confirmation are not yet recorded. | Pending |
+| Production/Preview boundary | No deployment job or Preview requirement was added. GitHub deployment records were empty; external Vercel project settings were not read or changed, so no project-level disablement claim is made. A Production launch remains a distinct decision. | Pending |
+
+**Status:** settings are active, but Issue #4 remains open until both failing- and skipped-child PR behavior is verified and an independent repository-operations reviewer rechecks the evidence. `release-eligible` remains an internal content workflow status, not a learner-facing app state or a server-side state in this pure frontend MVP.

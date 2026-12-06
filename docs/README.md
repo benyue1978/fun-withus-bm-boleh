@@ -1,8 +1,10 @@
 # BM Boleh 文档索引
 
-本目录保存产品研究、体验/游戏设计、架构提案和 MVP 执行计划。内容会区分来源事实、假设、建议和审查状态。当前仓库没有应用源码，因此执行计划里的实现任务是未来工作规格，不代表已经实现或验证。
+本目录保存产品研究、体验/游戏设计、架构提案和 MVP 执行计划。内容会区分来源事实、假设、建议和审查状态。仓库另有一个中性的 PWA 冒烟框架；它不是已完成的游戏 UI 或学习者体验。
 
-仓库根目录的 [ARCHITECTURE.md](../ARCHITECTURE.md) 定义静态 PWA 运行和部署边界；[AGENTS.md](../AGENTS.md) 定义 agent 的 Issue/PR 工作流。两份文件描述目标规则，GitHub branch protection、Actions 和 Vercel project 需要另行配置并验证。
+仓库根目录的 [ARCHITECTURE.md](../ARCHITECTURE.md) 定义静态 PWA 运行和部署边界；[AGENTS.md](../AGENTS.md) 定义 agent 的 Issue/PR 工作流。GitHub Actions 和 `main` 分支保护已实际配置并通过检查；设置证据见 [`artifacts/REPO-03/`](../artifacts/REPO-03/README.md)。Vercel 项目配置和 Production 发布仍是单独事项。
+
+当前 GitHub branch protection 已要求 PR 与严格的 `ci` 汇总检查。失败/跳过任务阻止合并的行为测试还在进行，Issue #4 完成前以 [`artifacts/REPO-03/`](../artifacts/REPO-03/README.md) 的验证记录为准。
 
 ## 建议阅读顺序
 
@@ -25,7 +27,7 @@
 
 - **MVP 交付范围与完成门槛：**以 `planning/00-mvp-charter.md` 为准。
 - **可移植数据/运行契约与 12 周任务：**分别以 `planning/01-portable-architecture.md`、`planning/02-12-week-roadmap.md` 和 `planning/03-task-backlog.md` 为准。
-- **运行/部署架构与 agent 工作流：**以仓库根目录 [ARCHITECTURE.md](../ARCHITECTURE.md) 和 [AGENTS.md](../AGENTS.md) 为准；MVP 是 Vercel 上的纯前端 PWA，不依赖 Railway 或数据库。GitHub repository rules、Actions 和 Vercel project settings 需要在仓库中实际配置，Markdown 规则本身不代表配置已启用。
+- **运行/部署架构与 agent 工作流：**以仓库根目录 [ARCHITECTURE.md](../ARCHITECTURE.md) 和 [AGENTS.md](../AGENTS.md) 为准；MVP 是可移植的纯前端 PWA，不依赖 Railway 或数据库。GitHub Actions 与 `main` 分支保护已启用；Vercel 部署目标尚未授权上线。
 - **界面视觉提案：**以根目录 `DESIGN.md`、`design/UX_REDESIGN_AND_LEARNER_JOURNEY.md` 和[Figma 新页 `02 — Jalan Kata / Product Journey`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=35-119)为准；确切 frame ID 和当前验证边界见[handoff 清单](design/FIGMA_HANDOFF.md)。Jalan Kata 是待真实学习者比较的建议视觉，不是已确认品牌。`design/MVP_GAME_UI_CONCEPTS.md` 保留旧 A/B/C 视觉探索和 Day 08 fixture/历史截图；旧画板不再是当前视觉规格。数值 token 以 `design/ui-design-tokens.json` 为唯一机器权威。数据、时间、MVP 范围仍以章程和可移植架构为准。
 - **其他设计/研究文件：**提供设计依据和更远期选项；如果旧提案与 MVP 章程不一致，以章程为首发范围，并在评审日志记下被收敛或推后的事项。
 - **公开语言/文化发布：**agent 交叉审查与引用来源不能替代合格马来语编辑的批准；没有该批准时，只能标记内部 MVP/外部验证待完成。
