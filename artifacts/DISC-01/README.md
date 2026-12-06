@@ -10,7 +10,7 @@
 
 ## Revision and status
 
-- Artifact blob revision: `0ec8968ed16ca70b09f4750db08fa095bcac320a`
+- Artifact blob revision: `8d8ef6b04584b8967a64e001d42029eb314b7137`
 - Introduced in commit: `10c0a89c3fc855ff3d5a6bd3e7f4c74c5bdfc06e`
 - Author role: Product
 - Current gate: **Pending independent product review**
