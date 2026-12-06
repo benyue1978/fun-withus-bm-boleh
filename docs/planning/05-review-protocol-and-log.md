@@ -336,10 +336,10 @@ The flow uses portable agent skills and GitHub Issue/artifact handoffs. Pull-req
 
 **Artifact:** `artifacts/REPO-01/README.md` and `security-settings.json`. GitHub reports the repository public with Issues enabled and `main` as default. Private vulnerability reporting, vulnerability alerts/dependency graph, Dependabot security updates, secret scanning, and push protection are enabled. Issue forms, project labels, `SECURITY.md`, and the origin/default branch were checked against the live repository. REPO-03 records the protected-branch rules and required `ci` context.
 
+**Independent review:** `/root/repo01_review` checked commit `eb421b3169c842c2ab05e6f9a02dbc8c15183ceb`, re-read the live repository/security settings, label catalog, issue fields and repository workflow evidence, and returned **PASS — no P0/P1/P2 findings**. The reviewer confirmed the snapshot was only a few minutes old and found no drift. The full report is summarized in [`artifacts/REPO-01/README.md`](../../artifacts/REPO-01/README.md#independent-review).
+
 | Review item | Finding / disposition | Independent review |
 |---|---|---|
-| Settings snapshot | Live API values are recorded with observed time; disabled non-provider pattern scans/validity checks are explicitly not claimed. | Pending |
-| Issue workflow | Bug, content, and task templates, issue settings, expected labels, sample Issue fields, and private reporting guidance are present. | Pending |
-| Branch protection reference | `main` is protected and requires PR plus strict `ci`; complete controls and behavior evidence are linked to REPO-03. | Pending |
+| Live settings, labels, forms, Issue #1, branch-protection references, scope and reproducibility | All claims matched the live repository; disabled security features and the Vercel project-level limit are accurately disclosed. | `/root/repo01_review`: **PASS**, no P0/P1/P2 findings at `eb421b3169c842c2ab05e6f9a02dbc8c15183ceb`. |
 
-**Status:** settings were read back after enablement. Issue #1 remains open until an independent repository-operations reviewer verifies this evidence packet and its PR passes required CI.
+**Status:** security settings and evidence passed independent review. Issue #1 remains open until the documentation PR passes required CI and merges.

@@ -29,3 +29,7 @@ GitHub's private vulnerability reporting, dependency alert, and automated securi
 The API also reports secret scanning for non-provider patterns and secret validity checks as disabled. They are outside this issue's acceptance criteria and are not represented as enabled. Branch protection is verified separately in REPO-03 to keep required status contexts and failure/skip behavior evidence together.
 
 See [GitHub's repository REST endpoints](https://docs.github.com/en/rest/repos/repos), [private vulnerability reporting setup](https://docs.github.com/en/code-security/how-tos/report-and-fix-vulnerabilities/configure-vulnerability-reporting/configure-for-a-repository), and [public repository security guidance](https://docs.github.com/en/repositories/creating-and-managing-repositories/about-repositories).
+
+## Independent review
+
+`/root/repo01_review` independently checked commit `eb421b3169c842c2ab05e6f9a02dbc8c15183ceb`, including live GitHub settings, issue fields, labels, issue forms, branch protection references, scope limits, and reproducibility. Result: **PASS**, no P0/P1/P2 findings. The reviewer observed the security-settings snapshot at `11:25:46 UTC` and live values at approximately `11:29–11:30 UTC`; no drift was found. The review report is recorded in `docs/planning/05-review-protocol-and-log.md` §19.
