@@ -4,6 +4,29 @@
 
 The product's risk is distributed across static content, changes over time, human journeys, production handoffs, and portability. A page-by-page visual pass misses broken references and due-date drift; schema validation misses confusing journeys; a successful flow misses rights or answer quality. Every material intermediate and final artifact therefore gets an independent review appropriate to its risks.
 
+### DISC-01 evidence packet status
+
+The evidence-aware learner brief is recorded at [`artifacts/DISC-01/README.md`](../../artifacts/DISC-01/README.md) and links [`docs/research/learner-brief.md`](../research/learner-brief.md). Independent reviewer `/root/disc_01_reviewer` first reviewed head `d3d083de43d8d10f554f689bbf28294ed7d51484` and brief blob `8d8ef6b04584b8967a64e001d42029eb314b7137` on 2026-12-06 UTC. The initial review found no Critical or Important findings and two Minor wording findings; both were corrected in the acceptance packet/report. The scoped re-review at head `cff11099c6b8aee44059108d1248a51efbb93df4` returned **PASS**, confirmed the prior IMPORTANT evidence-integrity finding addressed, and found no new breakage. Gate: **PASS / Approved (evidence complete)**. The review did not assess user behavior, learner validation, runtime accessibility, or app implementation behavior.
+
+#### REV-DISC-01 — independent product review and recheck
+
+- **Reviewer / lenses:** `/root/disc_01_reviewer`; A / D, with B / C / E implications.
+- **Exact reviewed revisions:** repository head `d3d083de43d8d10f554f689bbf28294ed7d51484`; learner-brief blob `8d8ef6b04584b8967a64e001d42029eb314b7137`.
+- **Findings and dispositions:** `DISC-01-MINOR-01` (S4) — acceptance packet placeholder “pending exact artifact revision” corrected to the exact head/blob. `DISC-01-MINOR-02` (S4) — task report’s “four changed Markdown documents” corrected to “five.” Both accepted and corrected; no blocking findings.
+- **Recheck / gate:** The initial record kept recheck pending; the latest scoped re-review at `cff11099c6b8aee44059108d1248a51efbb93df4` now records PASS with no new breakage. Gate: **PASS / Approved (evidence complete).**
+- **Static (A):** Evidence, assumptions, unknowns, decisions, provenance links, and internal-only workflow boundaries remain distinct; no content-pack or language-truth claim was made.
+- **Time (B):** The provisional pack timezone and time-related product decisions remain hypotheses; no scheduler or clock runtime behavior was checked.
+- **Journey (C):** First job, catch-up, offline, save, and transfer are scope/planning statements only; no participant journey or implemented learner behavior was observed.
+- **Process (D):** Independent review, exact revisions, findings, corrections, scoped recheck, and final gate are recorded; downstream DISC-02/DISC-04 work must preserve provisional assumptions.
+- **Portability/access (E):** Local Markdown links pass and static/local-first/access boundaries remain documented; no runtime portability or accessibility conformance test was performed.
+
+#### REV-DISC-01-RECHECK — latest scoped evidence re-review
+
+- **Exact recheck head:** `cff11099c6b8aee44059108d1248a51efbb93df4`.
+- **Verdict:** **PASS** — prior IMPORTANT evidence-integrity finding addressed; no new breakage.
+- **Scope and binding:** Rechecked the corrected evidence claims in the acceptance packet, review log, and task report. The original learner-brief review remains bound to head `d3d083de43d8d10f554f689bbf28294ed7d51484` and blob `8d8ef6b04584b8967a64e001d42029eb314b7137`.
+- **Gate:** **PASS / Approved (evidence complete).**
+
 ## 2. Required review lenses
 
 | Lens | Inspect | Minimum evidence to cite |
@@ -342,4 +365,12 @@ The flow uses portable agent skills and GitHub Issue/artifact handoffs. Pull-req
 |---|---|---|
 | Live settings, labels, forms, Issue #1, branch-protection references, scope and reproducibility | All claims matched the live repository; disabled security features and the Vercel project-level limit are accurately disclosed. | `/root/repo01_review`: **PASS**, no P0/P1/P2 findings at `eb421b3169c842c2ab05e6f9a02dbc8c15183ceb`. |
 
-**Status:** security settings and evidence passed independent review. Issue #1 remains open until the documentation PR passes required CI and merges.
+**Status:** security settings and evidence passed independent review. PR #17 passed all required CI checks and merged as `84b41632b50623789dd87e3bdbf6c9d97ba114d0`; Issue #1 is closed.
+
+## 20. PRODUCT.md product brief — 2026-12-06
+
+**Artifact:** root [`PRODUCT.md`](../../PRODUCT.md). It records the intended product and audience, pure frontend boundary, planned agent content author/review/release capabilities, public-beta gates, research/privacy constraints, and current implementation status. Unknown cohort, timezone, and visual preference remain labeled as assumptions.
+
+**Independent review:** `/root/product_brief_review` first reviewed the pre-fix working-tree draft and raised two P1 and three P2 wording/completeness findings. The corrected brief was committed as `b3a208e5dcb5fc5c5e0974f293df99930a353e58` and rechecked at that exact revision. Result: **PASS**, no residual P1/P2 findings. In particular, the brief distinguishes target MVP from the current neutral smoke shell, qualifies Vercel as a future host, states the `CONTENT-OPS-03` prerequisite, records Figma/runtime evidence gaps, and covers narrow layout and consent-gated research data.
+
+**Status:** product truth and assumptions passed independent review. This does not approve a visual direction or assert that the planned app/workflows have been implemented.
