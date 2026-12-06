@@ -6,7 +6,7 @@
 **Retrieved:** 2026-12-06 11:09:23 UTC
 
 **GitHub API check:** `GET /repos/benyue1978/fun-withus-bm-boleh/branches/main` returned `protected: true`; `GET /repos/benyue1978/fun-withus-bm-boleh/branches/main/protection` returned the settings in the snapshot.
-**Current task state:** the protection settings are active. The behavioral test PR evidence is pending; keep Issue [#4](https://github.com/benyue1978/fun-withus-bm-boleh/issues/4) open until the test is recorded and independently reviewed.
+**Current task state:** the protection settings are active. Both fail/skip behavior tests passed as expected and their temporary PRs were closed without merging. Keep Issue [#4](https://github.com/benyue1978/fun-withus-bm-boleh/issues/4) open until this final evidence packet receives independent review.
 
 ## Active rules
 
@@ -27,9 +27,9 @@ The live settings are in place. A test PR that makes a child job fail or skip, f
 |---|---|
 | Protected-branch API read | Pass: `main` reports protected, `ci` strict, PR rule enabled, admin enforcement enabled, force push/deletion disabled. See the JSON snapshot. |
 | GitHub deployments endpoint | Pass at check time: no deployment records returned. This is not a Vercel project settings audit. |
-| Failing child PR | Pending |
-| Skipped child PR | Pending |
-| Independent repository-operations review | Pending |
+| Failing child PR | Pass: [PR #14](https://github.com/benyue1978/fun-withus-bm-boleh/pull/14) had `unit=FAILURE`, the other five child jobs passed, and aggregate [`ci=FAILURE`](https://github.com/benyue1978/fun-withus-bm-boleh/actions/runs/47641970047). GitHub reported `mergeStateStatus=BLOCKED`. The intentionally failing draft PR was closed without merging. |
+| Skipped child PR | Pass: [PR #15](https://github.com/benyue1978/fun-withus-bm-boleh/pull/15) had `unit=SKIPPED`, the other five child jobs passed, and aggregate [`ci=FAILURE`](https://github.com/benyue1978/fun-withus-bm-boleh/actions/runs/47642224311). GitHub reported `mergeStateStatus=BLOCKED`. The intentionally skipped draft PR was closed without merging. |
+| Independent repository-operations review | Pending final review of this evidence packet |
 
 The JSON file preserves the full branch-protection endpoint response, including nested `{ "enabled": ... }` values and disabled defaults such as signature requirements, linear history, branch creation blocking, branch locking, and fork syncing. It contains no locally added or normalized fields.
 
