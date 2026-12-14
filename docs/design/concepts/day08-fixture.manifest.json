@@ -1,0 +1,13 @@
+{
+  "fixtureId": "edition-08-puzzle-01-step-01",
+  "editionId": "edition-08",
+  "reviewPromptId": "review-08-01",
+  "learningTargetId": "lex-bm-bungkus-001",
+  "contentVersion": "day08-concept-fixture-v1",
+  "fixturePath": "day08-fixture.json",
+  "payloadSha256": "4f52de72213e32975c1f312c35b2a85061d815648db4ad95f6d7e137913877f4",
+  "canonicalSource": "../MVP_GAME_UI_CONCEPTS.md#shared-concept-test-fixture",
+  "purpose": "Deterministic design comparison and journey preview only; not a production release pack.",
+  "runtimeProjectionRule": "Only the fixture JSON is loaded by the prototype. Design identifiers, source references, editorial review notes, reviewer identities, and release metadata remain in this sidecar and outside the learner payload.",
+  "scoringDisclosure": "The fixture's options[].correct field is needed for deterministic client-side scoring and is inspectable by anyone who can access the static client assets; it is not a secret or an editorial workflow status."
+}
