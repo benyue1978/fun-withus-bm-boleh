@@ -1,6 +1,6 @@
 # DISC-04 — Product decision record
 
-**Issue:** [#23 — DISC-04](https://github.com/benyue1978/fun-withus-bm-boleh/issues/23). **Status:** REV-02's accepted-dependency pointer and REV-03's self-hash checklist are corrected in this integration candidate. An independent exact-revision review is pending. The record preserves provisional assumptions and success hypotheses; it contains no participant evidence or efficacy result. Issue #23 is open.
+**Issue:** [#23 — DISC-04](https://github.com/benyue1978/fun-withus-bm-boleh/issues/23). **Status:** REV-02's accepted-dependency pointer and REV-03's self-hash checklist are corrected in this integration candidate. Independent exact-revision review passed for the scoped repository artifact; REV-02 and REV-03 are addressed. The record preserves provisional assumptions and success hypotheses; it contains no participant evidence or efficacy result. Issue #23 remains open for PR integration.
 
 ## Deliverable
 
@@ -23,7 +23,7 @@ DISC-03 records that human discovery was unavailable in that work; it contains n
 
 ## Current integration candidate
 
-Pre-review author candidate commit: `8e65829e9992e50553cc90165ed381cbea5878e4`. At that revision, the [product decision record](../../docs/research/product-decisions.md) is Git blob `14c505c651d78da4af5c4b7c78e1874ed442f069`, SHA-256 `0dba47a2094aace02698cfa6b6ce48de59c4413c27ab8945816f5c27afe97f99`; the review packet is blob `d3694dbbca45483a6d9b48cf5b035778bd9a6a65`, SHA-256 `ed2610fa6d834b250d8fd307a7478d8ea9bd21aead943ca2883e395658d2693c`. The candidate refreshes all source pins to accepted `main` at `5fab2db927b98785049d11f58ca1adc82e32c267`, fixes REV-02/REV-03, and leaves all learner and efficacy claims provisional. Independent exact-revision review is pending.
+Pre-review author candidate commit: `8e65829e9992e50553cc90165ed381cbea5878e4`. At that revision, the [product decision record](../../docs/research/product-decisions.md) is Git blob `14c505c651d78da4af5c4b7c78e1874ed442f069`, SHA-256 `0dba47a2094aace02698cfa6b6ce48de59c4413c27ab8945816f5c27afe97f99`; the review packet is blob `d3694dbbca45483a6d9b48cf5b035778bd9a6a65`, SHA-256 `ed2610fa6d834b250d8fd307a7478d8ea9bd21aead943ca2883e395658d2693c`. The candidate refreshes all source pins to accepted `main` at `5fab2db927b98785049d11f58ca1adc82e32c267`, fixes REV-02/REV-03, and leaves all learner and efficacy claims provisional. Independent exact-revision review passed with scope limits as recorded below; Issue #23 remains open for PR integration.
 
 ## Review record
 
@@ -34,8 +34,8 @@ Pre-review author candidate commit: `8e65829e9992e50553cc90165ed381cbea5878e4`. 
 | Finding | Severity | Author disposition / fix reference | Independent recheck |
 |---|---|---|---|
 | DISC-04-REV-01 — Durable review evidence pending: the packet contained only pending-review prose and did not record this independent review. | Important | Addressed by recording the exact reviewed head/document/packet identities, reviewer verdict, finding, disposition, and fix revision. Evidence update commits: `a908c8d97ca3a2d999f941e680a2d9f2d446ff4b` and `f29e3ddd6c475b5341eb1e6a4a5e9c2c5f01856c`. | **ADDRESSED** by the same-reviewer recheck below; the durable-recording condition is now satisfied. |
-| DISC-04-REV-02 — The product-decision document pointed to a DISC-03 checksum location that did not bind the accepted artifact. | Minor. Found by `/root/disc04_reviewer` at the initial review. | Fixed in this integration candidate by pinning the accepted PR #35 commit, Git blob and SHA-256 directly in the document at the dependency paragraph and the source table. | Independent exact-revision recheck pending. |
-| DISC-04-REV-03 — The packet checklist required its final packet hash to be written inside the same packet. | Minor. Found by `/root/disc04_reviewer` at the initial review. | Fixed in this candidate: the packet no longer asks for a self-hash; its exact review snapshot is pinned externally in Issue #23/PR evidence after the review commit. | Independent exact-revision recheck pending. |
+| DISC-04-REV-02 — The product-decision document pointed to a DISC-03 checksum location that did not bind the accepted artifact. | Minor. Found by `/root/disc04_reviewer` at the initial review. | Fixed in this integration candidate by pinning the accepted PR #35 commit, Git blob and SHA-256 directly in the document at the dependency paragraph and the source table. | **ADDRESSED / PASS** in the independent integration review below; no new findings. |
+| DISC-04-REV-03 — The packet checklist required its final packet hash to be written inside the same packet. | Minor. Found by `/root/disc04_reviewer` at the initial review. | Fixed in this candidate: the packet no longer asks for a self-hash; its exact review snapshot is pinned externally in Issue #23/PR evidence after the review commit. | **ADDRESSED / PASS** in the independent integration review below; no new findings. |
 
 The initial author checklist asked the packet to contain its own final hash. This is self-referential and is not a valid acceptance condition. The corrected workflow records the exact review candidate in Issue #23 and PR evidence; the final packet hash is recorded externally after the reviewer commits the evidence.
 
@@ -43,7 +43,7 @@ The initial author checklist asked the packet to contain its own final hash. Thi
 
 Reviewer `/root/disc04_reviewer` rechecked fix head `f29e3ddd6c475b5341eb1e6a4a5e9c2c5f01856c`, packet Git blob `b4c6638381038aba2ef1dcbd6fd83af08d41b3f5`, SHA-256 `c9dd703807976d5ad36292b8184c18f715e2eb4278d8ab589bc8e0533572fbd0`. Verdict: **DISC-04-REV-01 — ADDRESSED.** New breakage: **none.** Reviewer did not rerun tests or hashes. The prior condition to durably record this independent recheck is now satisfied by this entry.
 
-Any task acceptance is limited to the repository product-decision artifacts. This review does not establish learner validation, qualified editor or cultural approval, rights clearance, learning efficacy, or release authorization. REV-02 and REV-03 were previously deferred; their complete findings and current fixes are recorded above. They remain open until an independent reviewer verifies the exact candidate and records a recheck.
+Any task acceptance is limited to the repository product-decision artifacts. This review does not establish learner validation, qualified editor or cultural approval, rights clearance, learning efficacy, or release authorization. REV-02 and REV-03 were previously deferred; their complete findings and current fixes are recorded above. The independent integration review below verified the exact candidate and recorded both fixes as addressed. Issue #23 remains open for PR integration.
 
 The intended review scope is the repository product-decision artifact only. It cannot establish learner fit, human language/cultural approval, legal rights, learning efficacy, or public-release authorization. The static front-end boundary and internal-only agent workflow statuses are product requirements; they must not be presented to learners.
 
