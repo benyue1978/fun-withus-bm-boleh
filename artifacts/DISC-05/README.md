@@ -56,8 +56,9 @@ The prior approval is limited to this candidate documentation. It does not appro
 This section records the candidate for independent exact-revision review.
 
 - Author fix commits: `0ad6bbf9424fb6e5492fa67e7e1d51e2b59bb67b` (REV-03 wording) and `624ec1301167e3ec7dfd2fd25c6b4dfebe8b3349` (fixture and packet handoff).
-- Current candidate commit: pending this pin-alignment commit.
-- Current graph Git blob and SHA-256: pending this pin-alignment commit.
+- Current graph candidate revision: `db8b250`; full commit `db8b250f91a248e8e20315e94863793e72015e85`.
+- Current graph Git blob: `a7816e5112ce01ac8096f0255e2226f4c35e058c`.
+- Current graph SHA-256: `c6ad3e04bc82093c5f63ca0bac121c7248f1e9b3ab5197ce10a44ea2ecff9f8e`.
 - The graph now states that the example `Edition.status` is internal release-manifest metadata, not learner-pack content, and frames schema/projection enforcement as a downstream ARC-00/ARC-01 handoff rather than a policy conflict. The source snapshot now points to the exact accepted DISC-01 brief and review packet merged by PR #20.
 - `git diff --check` and the relative Markdown-link scan passes (47 links, 0 missing). The pinned Day 08 JSON payload and sidecar are included in this integration branch, with their expected hashes recorded above. Independent data-model recheck of this exact candidate and packet is pending; `/root/disc05_reviewer` from the original run is unavailable in the active session, so a documented independent substitute will review the final candidate.
 - The issue remains open until this recheck and a task-scoped PR complete.
