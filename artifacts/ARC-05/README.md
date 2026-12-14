@@ -8,7 +8,7 @@
 
 | Artifact | Candidate revision | Git blob | SHA-256 |
 |---|---|---|---|
-| [`docs/architecture/review-v1.md`](../../docs/architecture/review-v1.md) | Pending author commit | Pending | Pending |
+| [`docs/architecture/review-v1.md`](../../docs/architecture/review-v1.md) | `a7bbf429f7fc0f27e9ba6b6d5a978d424255bd92` | `5e725c412b4c154f6739ba535dd1fa2ebc44823b` | `8a67d88b7246a189aef33f2fffc4419ed25ff12f591cfc8ae3108d9da59154c2` |
 
 ## Accepted inputs
 
@@ -18,6 +18,8 @@
 | DISC-04 review packet | `f11e53f011614bececeba76b646673e8898ad0b0` | `0002f1f9a2ebb9d8e676a154d6386bc7f5b364b4` | `922d2e36b64d8060208ea8012339fd93fd61d68c3d4a3759b237f0dcec29fc9e` |
 | MVP charter | `f11e53f011614bececeba76b646673e8898ad0b0` | `97a13b86b9d3ae92e45a62a0e1071ae5d3d67789` | `73430bded3542a85e20b5dd68f86cc8600fec1742fc4da393bea8fd450008ecd` |
 | Portable architecture map | `d07d4644a1ef85c5ed98f8cf6322e8ce141d2af7` | `467121b6cce819554d8a5a0f6a22fbf3a2d4fb7e` | `adf041f8c8c1afa567e065653848faeb16f1267860247b26e3f99f07b6aca7e3` |
+
+The packet revision is pinned externally in Issue #30 after the independent review and final same-reviewer recheck.
 
 ## Review checklist and finding record
 
