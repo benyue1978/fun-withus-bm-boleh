@@ -75,3 +75,9 @@ This section records the candidate for independent exact-revision review.
 - **Checks run:** both fixture JSON files parse; relative Markdown links in the graph and packet resolve (16 links, 0 missing); `git diff --check` passes for the candidate changes.
 - **Findings:** `DISC-05-REV-01` remains **ADDRESSED** (template relationship and unresolved Day 08 mapping are present); `DISC-05-REV-02` remains **ADDRESSED** (prior independent review identities, exact revisions, findings and rechecks are durably recorded); `DISC-05-REV-03` is **ADDRESSED** (internal-manifest wording and ARC-00/ARC-01 enforcement handoff are accurate). No new blocking or non-blocking findings.
 - **Verdict:** PASS for this candidate documentation and its data-model/portability mapping only. This does not approve production content, schema freeze, rights, Malay accuracy, learner validation or release.
+
+### Same-reviewer evidence-only recheck
+
+- **Reviewer:** `/root/disc05_integration_reviewer`.
+- **Reviewed packet commit:** `1b7f71aba12ef2ef7607db8b7113afbe274de899`; packet Git blob `af91d5936870ffbf2ef664476ab6581ffdeee8de`.
+- **Recheck:** PASS. The evidence addition records the candidate head, correct graph commit/blob/hash, accepted DISC-01 dependency pins, fixture blob/hash identities, checks, finding dispositions and scope limits. The graph and fixture content did not change. `git diff --check` passes for the evidence commit; no new findings.
