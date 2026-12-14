@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import Ajv2020 from 'ajv/dist/2020.js';
 import { createHash } from 'node:crypto';
 import { spawnSync } from 'node:child_process';
 import { readdirSync, readFileSync } from 'node:fs';
@@ -61,4 +62,37 @@ test('canonical checksums use portable UTF-8 JSON, code-unit key order, and safe
   assert.equal(canonicalChecksum({ '2': 'two', '10': 'ten' }), digest);
   assert.throws(() => canonicalChecksum({ text: String.fromCharCode(0xd800) }), /ill-formed Unicode/);
   assert.throws(() => canonicalChecksum({ version: Number.MAX_SAFE_INTEGER + 1 }), /non-portable number/);
+});
+
+test('v1.1.0 safe-integer schema bounds reject every field independently', () => {
+  const fixturePath = path.join(fixturesDir, 'v1.1.0/valid-complete-pack.json');
+  const fixture = JSON.parse(readFileSync(fixturePath, 'utf8'));
+  const schemaDir = path.join(root, 'content/schema');
+  const ajv = new Ajv2020({ allErrors: true, strict: true });
+  const contentSchema = JSON.parse(readFileSync(path.join(schemaDir, 'content.schema.v1.1.0.json'), 'utf8'));
+  const projectionSchema = JSON.parse(readFileSync(path.join(schemaDir, 'learner-projection.v1.1.0.schema.json'), 'utf8'));
+  ajv.addSchema(contentSchema);
+  const validators = {
+    pack: ajv.compile(contentSchema),
+    learnerProjection: ajv.compile(projectionSchema),
+  };
+  const cases = [
+    { artifact: 'pack', path: ['templates', 0, 'version'], label: 'template definition version' },
+    { artifact: 'pack', path: ['puzzleInstances', 0, 'templateRef', 'version'], label: 'puzzle template reference version' },
+    { artifact: 'pack', path: ['highlightRefs', 0, 'startOffset'], label: 'pack HighlightRef startOffset' },
+    { artifact: 'pack', path: ['highlightRefs', 0, 'endOffset'], label: 'pack HighlightRef endOffset' },
+    { artifact: 'learnerProjection', path: ['puzzles', 0, 'templateRef', 'version'], label: 'projection puzzle template reference version' },
+    { artifact: 'learnerProjection', path: ['highlightRefs', 0, 'startOffset'], label: 'projection HighlightRef startOffset' },
+    { artifact: 'learnerProjection', path: ['highlightRefs', 0, 'endOffset'], label: 'projection HighlightRef endOffset' },
+  ];
+
+  assert.equal(validators.pack(fixture.pack), true, 'positive pack should satisfy its schema');
+  assert.equal(validators.learnerProjection(fixture.learnerProjection), true, 'positive learner projection should satisfy its schema');
+  for (const { artifact, path: propertyPath, label } of cases) {
+    const candidate = structuredClone(fixture[artifact]);
+    let target = candidate;
+    for (const part of propertyPath.slice(0, -1)) target = target[part];
+    target[propertyPath.at(-1)] = Number.MAX_SAFE_INTEGER + 1;
+    assert.equal(validators[artifact](candidate), false, `${label} must be rejected by its schema alone`);
+  }
 });
