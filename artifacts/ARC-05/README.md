@@ -48,7 +48,7 @@ The reviewer must check boundary equality, local-date anchoring, interval cap/re
 
 - Same reviewer rechecked that the recorded PASS is attached to candidate `54526634561adeffeee052472f6d4969b18061a7`, and that the scope limits distinguish the completed independent temporal review from outstanding PR CI/integration and implementation evidence. The schedule contract was not changed.
 - `git diff --check`: passed. Packet-only change; no new temporal findings.
-- Final evidence commit: `168b3f32cb62ac755f9f2dfdecb94cbb9c6218d9` (review evidence commit); final packet blob and SHA-256 are recorded by the recheck commit.
+- Final evidence commit: `168b3f32cb62ac755f9f2dfdecb94cbb9c6218d9` (review evidence commit). The final packet identity is pinned in Issue #30 after this evidence commit.
 
 ## Scope limits
 
