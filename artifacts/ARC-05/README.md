@@ -19,7 +19,7 @@
 | MVP charter | `f11e53f011614bececeba76b646673e8898ad0b0` | `97a13b86b9d3ae92e45a62a0e1071ae5d3d67789` | `73430bded3542a85e20b5dd68f86cc8600fec1742fc4da393bea8fd450008ecd` |
 | Portable architecture map | `d07d4644a1ef85c5ed98f8cf6322e8ce141d2af7` | `467121b6cce819554d8a5a0f6a22fbf3a2d4fb7e` | `adf041f8c8c1afa567e065653848faeb16f1267860247b26e3f99f07b6aca7e3` |
 
-The packet revision is pinned externally in Issue #30 after the independent review and final same-reviewer recheck.
+The packet revision is pinned externally in Issue #30 after the independent review passed on the candidate and the final same-reviewer packet consistency recheck. PR CI and integration checks remain separate gates.
 
 ## Review checklist and finding record
 
@@ -42,7 +42,13 @@ The reviewer must check boundary equality, local-date anchoring, interval cap/re
 - Local conversion cross-check: Python standard-library `zoneinfo`, installed data `2026e-rearguard`, matched every printed historical New York 2025 and Kuala Lumpur 2026 UTC/local boundary used in R01–R22. The source data version is recorded; the current IANA 2026f files were separately checked for the governing historical rules.
 - Relative Markdown links in `docs/README.md`, this record, and `artifacts/ARC-05/README.md`: 0 missing.
 - `git diff --check`: passed.
-- No runtime code or scheduler tests are part of this documentation task. GitHub CI runs the repository's normal aggregate checks on the linked PR; the exact time vectors are the future engine conformance oracle. Independent review remains a separate gate.
+- No runtime code or scheduler tests are part of this documentation task. Independent temporal review passed on the pinned candidate; GitHub PR CI and integration checks remain separate gates. The exact time vectors are the future engine conformance oracle.
+
+### Final packet consistency recheck
+
+- Same reviewer rechecked that the recorded PASS is attached to candidate `54526634561adeffeee052472f6d4969b18061a7`, and that the scope limits distinguish the completed independent temporal review from outstanding PR CI/integration and implementation evidence. The schedule contract was not changed.
+- `git diff --check`: passed. Packet-only change; no new temporal findings.
+- Final evidence commit: `168b3f32cb62ac755f9f2dfdecb94cbb9c6218d9` (review evidence commit); final packet blob and SHA-256 are recorded by the recheck commit.
 
 ## Scope limits
 
