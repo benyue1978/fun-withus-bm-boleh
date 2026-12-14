@@ -8,7 +8,7 @@
 
 | Artifact | Candidate revision | Git blob | SHA-256 |
 |---|---|---|---|
-| [`docs/design/LEARNER_JOURNEY_MAP.md`](../../docs/design/LEARNER_JOURNEY_MAP.md) | `966bbc6243749e07cf59c804cb612731bd2c618c` | `b03f632eca73ebdbc34b676a17d273465aa92284` | `ac74444f4c5dbb108924ad423cc185ca1eec338e3ca88567c4738f5581d563b3` |
+| [`docs/design/LEARNER_JOURNEY_MAP.md`](../../docs/design/LEARNER_JOURNEY_MAP.md) | `eff48380430f2156535fbb0a65c0f2c2e79d8438` | `1397cbe28e7cea8120e17ec97f193c9ffe104e6d` | `677f764d1e78c32480d9d3b32cbdad26e808ba462e3bc9de70eba93bbe4bc970` |
 
 Coverage verifier `scripts/verify_des01_coverage.py` at the same author candidate commit is blob `c76a6937ff86568c4bf50014900c5539e0ddf437`, SHA-256 `755ad89dc4d34026917188abfb106d2308d5bfaaabce23b5c5bbf5a8c8b7a18f`. The review packet itself is versioned and pinned externally in Issue #25.
 
@@ -37,9 +37,9 @@ Historical reviews addressed REV-01/02 on the prior candidate only. They are not
 
 | Finding | Severity | Evidence | Author disposition in this candidate | Independent recheck |
 |---|---|---|---|---|
-| DES-01-REV-03 | Minor | Generic J-05 described mutually exclusive choices although the accepted charter supports ordering and matching too. | Replaced with J-05a single-choice, J-05b ordering, J-05c matching. Shared journey phases remain, with no engine scoring/serialization contract. | Pending; author does not close finding. |
-| DES-01-REV-04 | Minor | Earlier report omitted an exact reproducible coverage command/concept list. | Added `python3 scripts/verify_des01_coverage.py`, fixed required concept set and stable success output to map and script. | Pending; author does not close finding. |
-| DES-01-REV-05 | Minor | Packet linked ignored `.superpowers/.../progress.md`, unavailable in a clean checkout. | Removed all scratch links; this tracked packet contains the evidence and disposition. | Pending; author does not close finding. |
+| DES-01-REV-03 | Minor | Generic J-05 described mutually exclusive choices although the accepted charter supports ordering and matching too. | Replaced with J-05a single-choice, J-05b ordering, J-05c matching. Shared journey phases remain, with no engine scoring/serialization contract. | The reviewer closed the prior fix at `d7244d229c6fcd9d5bd367734f346c762922dfde`; exact current candidate recheck pending. |
+| DES-01-REV-04 | Minor | Earlier report omitted an exact reproducible coverage command/concept list. | Added `python3 scripts/verify_des01_coverage.py`, fixed required concept set and stable success output to map and script. | The reviewer closed the prior fix at `d7244d229c6fcd9d5bd367734f346c762922dfde`; exact current candidate recheck pending. |
+| DES-01-REV-05 | Minor | Packet linked ignored `.superpowers/.../progress.md`, unavailable in a clean checkout. | Removed all scratch links; this tracked packet contains the evidence and disposition. | The reviewer closed the prior fix at `d7244d229c6fcd9d5bd367734f346c762922dfde`; exact current candidate recheck pending. |
 
 The portable handoff is tracked here: exact inputs, candidate hashes, command and outcome, boundaries and open independent review status. No `.superpowers` artifact is required.
 
@@ -57,7 +57,7 @@ The coverage command verifies required concept-to-transition IDs and titles in t
 - Relative Markdown links in `docs/README.md`, this map, and this packet — 0 missing.
 - `git diff --check` — passed.
 
-These results establish repository and structural checks only, not semantic journey completeness or learner usability; independent review is pending.
+These results were rerun after the current map fix on author candidate `eff48380430f2156535fbb0a65c0f2c2e79d8438`. They establish repository and structural checks only, not semantic journey completeness or learner usability; independent recheck is pending.
 
 ## Time-rule ownership
 
@@ -81,8 +81,8 @@ The map carries the accepted charter baselines: pack release at inclusive pack-l
 - **Severity:** Minor.
 - **Lens:** Static relationships and cross-template journey consistency.
 - **Evidence:** In the exact candidate map, the static relationship table says each step binds its “choices” (line 24). J-05b and J-05c correctly introduce ordering and pairing responses (lines 83–84), but the shared outcome transitions still say “correct choice” and “incorrect choice” (lines 86–87). This wording leaves the shared response/result model inconsistent with the newly explicit non-choice templates and can be read as requiring a choice-set contract.
-- **Disposition:** Open; candidate is not approved pending author clarification/generalization of the shared response and step relationship language.
-- **Fix reference:** Pending author change.
+- **Disposition:** Author fix applied at `eff48380430f2156535fbb0a65c0f2c2e79d8438`: shared steps now bind declared input and accepted-response contracts; transitions use response/answer-variant language and no longer describe every template as a choice.
+- **Fix reference:** [`docs/design/LEARNER_JOURNEY_MAP.md`](../../docs/design/LEARNER_JOURNEY_MAP.md), static relationship, Puzzle state, J-06–J-08, J-13–J-14, and accessibility handoff.
 - **Independent recheck:** Pending; same reviewer must recheck the fix revision.
 
 ## Independent reviewer lenses and checks
