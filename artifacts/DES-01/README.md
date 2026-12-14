@@ -2,13 +2,13 @@
 
 ## Review state
 
-**Author update; same-reviewer recheck pending** for map candidate `f48bdbe79bc14ef5da4aeb7d6d07df799ab47818` (map blob `dede4b1b0aa9b4b3dd59856957bb9ff8e97733c2`, SHA-256 `aef0720676fe4bcaae38a2c99552d083e745a7bfa6fb30b1551fac3026c39794`). The previous map candidate was accepted after REV-03 through REV-06 closed; this update applies the now-accepted ARC-05 contract and preserves the design-contract scope, not implementation, learner validation, or runtime proof.
+**Author update; same-reviewer recheck pending** for map candidate `86d2fa93f75f4eae37dfb106818605ab00f4c603` (map blob `97d9079d9c2463b8aedda187620c7b17c10bf710`, SHA-256 `7e51734ca6ca09b9cc60fe68c17f22ea220ac7495be6fd39fc0adf0b84a4e213`). The previous map candidate was accepted after REV-03 through REV-06 closed; this update applies the now-accepted ARC-05 contract and preserves the design-contract scope, not implementation, learner validation, or runtime proof.
 
 ## Candidate artifact identity
 
 | Artifact | Candidate revision | Git blob | SHA-256 |
 |---|---|---|---|
-| [`docs/design/LEARNER_JOURNEY_MAP.md`](../../docs/design/LEARNER_JOURNEY_MAP.md) | `f48bdbe79bc14ef5da4aeb7d6d07df799ab47818` | `dede4b1b0aa9b4b3dd59856957bb9ff8e97733c2` | `aef0720676fe4bcaae38a2c99552d083e745a7bfa6fb30b1551fac3026c39794` |
+| [`docs/design/LEARNER_JOURNEY_MAP.md`](../../docs/design/LEARNER_JOURNEY_MAP.md) | `86d2fa93f75f4eae37dfb106818605ab00f4c603` | `97d9079d9c2463b8aedda187620c7b17c10bf710` | `7e51734ca6ca09b9cc60fe68c17f22ea220ac7495be6fd39fc0adf0b84a4e213` |
 
 Coverage verifier `scripts/verify_des01_coverage.py` at the same author candidate commit is blob `c76a6937ff86568c4bf50014900c5539e0ddf437`, SHA-256 `755ad89dc4d34026917188abfb106d2308d5bfaaabce23b5c5bbf5a8c8b7a18f`. The review packet itself is versioned and pinned externally in Issue #25.
 
@@ -59,7 +59,7 @@ The coverage command verifies required concept-to-transition IDs and titles in t
 - Relative Markdown links in `docs/README.md`, this map, and this packet — 0 missing.
 - `git diff --check` — passed.
 
-These results were rerun after the ARC-05 alignment on author candidate `f48bdbe79bc14ef5da4aeb7d6d07df799ab47818`. They establish repository and structural checks only, not semantic journey completeness or learner usability; independent recheck of this dependency update is pending.
+These results were rerun after the ARC-05 alignment on author candidate `86d2fa93f75f4eae37dfb106818605ab00f4c603`. They establish repository and structural checks only, not semantic journey completeness or learner usability; independent recheck of this dependency update is pending.
 
 ## Time-rule ownership
 
