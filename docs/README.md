@@ -6,24 +6,26 @@
 
 公开仓库的漏洞私密报告、依赖告警、Dependabot 安全更新、secret scanning 与 push protection 的当前设置记录在 [`artifacts/REPO-01/`](../artifacts/REPO-01/README.md)。
 
-当前 GitHub branch protection 已要求 PR 与严格的 `ci` 汇总检查。失败和跳过两种子任务的测试 PR 均验证为 `ci` 失败且 GitHub 阻止合并；临时测试 PR 已关闭，证据包通过独立复核并已合并，Issue #4 已关闭。REPO-01 security settings 已开启并记录；Issue #1 保持打开，等待独立复核与 PR 合并。
+当前 GitHub branch protection 已要求 PR 与严格的 `ci` 汇总检查。失败和跳过两种子任务的测试 PR 均验证为 `ci` 失败且 GitHub 阻止合并；临时测试 PR 已关闭，证据包通过独立复核并已合并，Issue #4 已关闭。REPO-01 security settings 已独立复核并通过 PR #17 合并；Issue #1 已关闭。
 
 ## 建议阅读顺序
 
-1. [Unedo 产品拆解与马来语迁移研究](research/unedo-product-teardown.md)：公开资料、素材来源/许可风险、产品机制与内容规模的研究底稿。
-2. [MVP 产品章程](planning/00-mvp-charter.md)：30 天首发范围、明确假设、时序、外部验证门槛和完成定义。
-3. [游戏界面备选稿](design/MVP_GAME_UI_CONCEPTS.md)：同一题目在三个视觉方向中的确切文案、关系图、七屏流程和评审标准；[Figma 可编辑稿](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-MVP-Game-UI-Concepts)是视觉源文件。
-4. [可移植架构](planning/01-portable-architecture.md)：稳定 ID、JSON 内容包、时间/复习、存储接口、离线、导入导出与迁移方案。
-5. [12 周路线图](planning/02-12-week-roadmap.md)、[逐项验收 Backlog](planning/03-task-backlog.md)与[逐项 MVP 实施计划](planning/07-mvp-implementation-plan.md)：按代理能力角色分工，不假设真人团队人数；内容生成 skill、独立 agent 评审和内部候选发布闸门都是开发任务，每个任务都有产出、依赖和可核验证据。
-6. [质量、发布与风险](planning/04-quality-release-and-risks.md)：内容/语言、静态关系、时间行为、用户旅程、可访问性、隐私和发布闸门。
-7. [评审流程与记录](planning/05-review-protocol-and-log.md)：静态关系、动态时间、学习者旅程、制作交接、可移植性/无障碍五项视角，独立 reviewer 规则、首轮意见和复审状态。
-8. [BM Boleh 设计策略](design/DESIGN_STRATEGY.md)：设计原则与长期设计流程的背景材料。
-9. [BM Boleh 产品与引擎架构深化](design/PRODUCT_AND_ENGINE_ARCHITECTURE.md)：更广泛的平台和架构演进选项。
-10. [BM Boleh 谜题系统设计](design/PUZZLE_SYSTEM_DESIGN.md)：题型、单题流程、判题/提示和内容审核的详细探索。
-11. [用户提供的 AI 界面工程化研究全文](research/AI_UI_ENGINEERING_PRACTICES_2026.md)：完整原文存档；[应用说明](research/AI_UI_ENGINEERING_PRACTICES_2026_APPLIED.md)区分项目采用的方法和未核实陈述。
-12. [Jalan Kata Design System](../DESIGN.md)：本轮提议的根目录设计约束与可移植交接基线；机器值在 [design token manifest](design/ui-design-tokens.json)。
-13. [UI 重设计与学习者旅程](design/UX_REDESIGN_AND_LEARNER_JOURNEY.md)：新提案的产品流程、时间状态、关系 ID、原型路径与验收规则；[视觉参考](design/VISUAL_REFERENCES.md)记录迁移方式与禁止照搬项；[Figma handoff/frame 清单](design/FIGMA_HANDOFF.md)记录方案、画板 ID、同步状态与验证边界。
-14. [UI 重设计与验证计划](planning/06-ui-redesign-and-validation-plan.md)：每项工作都有独立产出、可核验条件和 reviewer。
+1. [产品简报](../PRODUCT.md)：已知产品真相、目标与当前实施状态，并明确尚未验证的假设。
+2. [学习者与产品简报](research/learner-brief.md)：DISC-01 的证据、假设、未知、首个产品任务与边界；明确没有直接学习者/市场证据。
+3. [MVP 产品章程](planning/00-mvp-charter.md)：30 天首发范围、明确假设、时序、外部验证门槛和完成定义。
+4. [Unedo 产品拆解与马来语迁移研究](research/unedo-product-teardown.md)：公开资料、素材来源/许可风险、产品机制与内容规模的研究底稿。
+5. [可移植架构](planning/01-portable-architecture.md)：稳定 ID、JSON 内容包、时间/复习、存储接口、离线、导入导出与迁移方案。
+6. [12 周路线图](planning/02-12-week-roadmap.md)、[逐项验收 Backlog](planning/03-task-backlog.md)与[逐项 MVP 实施计划](planning/07-mvp-implementation-plan.md)：按代理能力角色分工，不假设真人团队人数；内容生成 skill、独立 agent 评审和内部候选发布闸门都是开发任务，每个任务都有产出、依赖和可核验证据。
+7. [质量、发布与风险](planning/04-quality-release-and-risks.md)：内容/语言、静态关系、时间行为、用户旅程、可访问性、隐私和发布闸门。
+8. [评审流程与记录](planning/05-review-protocol-and-log.md)：静态关系、动态时间、学习者旅程、制作交接、可移植性/无障碍五项视角，独立 reviewer 规则、首轮意见和复审状态。
+9. [游戏界面备选稿](design/MVP_GAME_UI_CONCEPTS.md)：同一题目在三个视觉方向中的确切文案、关系图、七屏流程和评审标准；[Figma 可编辑稿](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-MVP-Game-UI-Concepts)是视觉源文件。
+10. [BM Boleh 设计策略](design/DESIGN_STRATEGY.md)：设计原则与长期设计流程的背景材料。
+11. [BM Boleh 产品与引擎架构深化](design/PRODUCT_AND_ENGINE_ARCHITECTURE.md)：更广泛的平台和架构演进选项。
+12. [BM Boleh 谜题系统设计](design/PUZZLE_SYSTEM_DESIGN.md)：题型、单题流程、判题/提示和内容审核的详细探索。
+13. [用户提供的 AI 界面工程化研究全文](research/AI_UI_ENGINEERING_PRACTICES_2026.md)：完整原文存档；[应用说明](research/AI_UI_ENGINEERING_PRACTICES_2026_APPLIED.md)区分项目采用的方法和未核实陈述。
+14. [Jalan Kata Design System](../DESIGN.md)：本轮提议的根目录设计约束与可移植交接基线；机器值在 [design token manifest](design/ui-design-tokens.json)。
+15. [UI 重设计与学习者旅程](design/UX_REDESIGN_AND_LEARNER_JOURNEY.md)：新提案的产品流程、时间状态、关系 ID、原型路径与验收规则；[视觉参考](design/VISUAL_REFERENCES.md)记录迁移方式与禁止照搬项；[Figma handoff/frame 清单](design/FIGMA_HANDOFF.md)记录方案、画板 ID、同步状态与验证边界。
+16. [UI 重设计与验证计划](planning/06-ui-redesign-and-validation-plan.md)：每项工作都有独立产出、可核验条件和 reviewer。
 
 ## 决策优先级
 
