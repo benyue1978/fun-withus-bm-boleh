@@ -1,6 +1,6 @@
 # DISC-05 — Candidate content entity graph
 
-**Issue:** [#24 — DISC-05](https://github.com/benyue1978/fun-withus-bm-boleh/issues/24). **Status:** The prior graph candidate received scoped data-model approval at fix head `c9d747b15657def4bf8572d7ca1eb6d105d1ed50`. This integration candidate corrects the deferred editorial-status wording finding and awaits independent exact-revision recheck. Issue #24 is open. No Day 08 production-content or production-schema approval is implied.
+**Issue:** [#24 — DISC-05](https://github.com/benyue1978/fun-withus-bm-boleh/issues/24). **Status:** Substitute reviewer `/root/disc05_integration_reviewer` passed the integration candidate at head `529609525f5fbcd863892dde5dc20aeb9afbc476`, with exact-revision review and evidence-only recheck recorded below. Issue #24 remains open pending its task-scoped PR. No Day 08 production-content or production-schema approval is implied.
 
 ## Accepted dependency
 
@@ -53,14 +53,14 @@ The prior approval is limited to this candidate documentation. It does not appro
 
 ## Current integration candidate — REV-03 wording and dependency pins
 
-This section records the candidate for independent exact-revision review.
+This section records the candidate that received independent exact-revision review.
 
 - Author fix commits: `0ad6bbf9424fb6e5492fa67e7e1d51e2b59bb67b` (REV-03 wording) and `624ec1301167e3ec7dfd2fd25c6b4dfebe8b3349` (fixture and packet handoff).
 - Current graph candidate revision: `db8b250b4783123d48b17ae7cdd57bb89bf644f6`.
 - Current graph Git blob: `a7816e5112ce01ac8096f0255e2226f4c35e058c`.
 - Current graph SHA-256: `c6ad3e04bc82093c5f63ca0bac121c7248f1e9b3ab5197ce10a44ea2ecff9f8e`.
 - The graph now states that the example `Edition.status` is internal release-manifest metadata, not learner-pack content, and frames schema/projection enforcement as a downstream ARC-00/ARC-01 handoff rather than a policy conflict. The source snapshot now points to the exact accepted DISC-01 brief and review packet merged by PR #20.
-- `git diff --check` and the relative Markdown-link scan passes (47 links, 0 missing). The pinned Day 08 JSON payload and sidecar are included in this integration branch, with their expected hashes recorded above. Independent data-model recheck of this exact candidate and packet is pending; `/root/disc05_reviewer` from the original run is unavailable in the active session, so a documented independent substitute will review the final candidate.
+- `git diff --check` and the relative Markdown-link scan pass. The pinned Day 08 JSON payload and sidecar are included in this integration branch, with their expected hashes recorded above. Substitute reviewer `/root/disc05_integration_reviewer` completed the exact-candidate review and packet evidence recheck below.
 - The issue remains open until this recheck and a task-scoped PR complete.
 
 ### Substitute independent exact-revision recheck
