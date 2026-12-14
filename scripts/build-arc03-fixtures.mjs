@@ -3,7 +3,7 @@ import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import process from 'node:process';
 import { fileURLToPath } from 'node:url';
-import { buildEvaluationManifest, evaluateResponse } from './evaluation-manifest.mjs';
+import { packContentChecksum } from './canonical-content.mjs';
 import { projectLearnerPack } from './learner-projection.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -39,6 +39,15 @@ function getWrongKindResponse(response) {
   return { ...response, kind: otherKinds[0] };
 }
 
+function expectedSourceRoute(variants, response) {
+  const route = variants.find(({ response: candidate }) => JSON.stringify(candidate) === JSON.stringify(response));
+  if (!route) return { outcome: 'unmatched' };
+  return {
+    outcome: route.decision === 'accept' ? 'accepted' : 'rejected',
+    feedbackRefId: route.feedbackRefId,
+  };
+}
+
 export function buildArc03Fixture() {
   const contract = readJson(contractPath);
   const sourceFixturePath = path.join(root, contract.sourceContract.sourceFixture.path);
@@ -52,7 +61,7 @@ export function buildArc03Fixture() {
   if (pack.schemaVersion !== contract.schemaVersion) throw new Error(`ARC-03 requires schema ${contract.schemaVersion}; fixture contains ${pack.schemaVersion}.`);
 
   const templates = pack.templates ?? [];
-  const evaluationManifest = buildEvaluationManifest(pack);
+  const contentChecksum = packContentChecksum(pack);
   const learnerProjection = projectLearnerPack(pack);
   const cases = contract.templates.map((templateContract) => {
     const sourceTemplate = templates.find((item) => sameTemplateRef(item, templateContract.templateRef));
@@ -75,8 +84,7 @@ export function buildArc03Fixture() {
     const accepted = sourceStep.answerVariants.find(({ decision }) => decision === 'accept');
     const rejected = sourceStep.answerVariants.find(({ decision }) => decision === 'reject');
     const templatesCases = [];
-    const addCase = (caseId, response, responseSchemaValid = true) => {
-      const expected = evaluateResponse(evaluationManifest, puzzle.id, sourceStep.id, response);
+    const addCase = (caseId, response, expected, responseSchemaValid = true) => {
       const expectedFeedback = expected.feedbackRefId
         ? projectedStep.feedbackMessages.find(({ id }) => id === expected.feedbackRefId)
         : null;
@@ -90,29 +98,29 @@ export function buildArc03Fixture() {
       });
     };
 
-    addCase('accepted-route', accepted.response);
-    addCase('rejected-route', rejected.response);
-    addCase('unknown-item-id', getUnsupportedResponse(accepted.response));
-    addCase('wrong-interaction-kind', getWrongKindResponse(accepted.response), false);
-    addCase('unexpected-response-field', { ...accepted.response, arc03UnexpectedField: true }, false);
+    addCase('accepted-route', accepted.response, expectedSourceRoute(sourceStep.answerVariants, accepted.response));
+    addCase('rejected-route', rejected.response, expectedSourceRoute(sourceStep.answerVariants, rejected.response));
+    addCase('unknown-item-id', getUnsupportedResponse(accepted.response), { outcome: 'unmatched' });
+    addCase('wrong-interaction-kind', getWrongKindResponse(accepted.response), { outcome: 'unmatched' }, false);
+    addCase('unexpected-response-field', { ...accepted.response, arc03UnexpectedField: true }, { outcome: 'unmatched' }, false);
 
     if (templateContract.interactionKind === 'sentence-ordering') {
       const reversed = { ...accepted.response, orderedItemIds: [...accepted.response.orderedItemIds].reverse() };
       if (JSON.stringify(reversed.orderedItemIds) !== JSON.stringify(accepted.response.orderedItemIds)) {
-        const reversedResult = evaluateResponse(evaluationManifest, puzzle.id, sourceStep.id, reversed);
-        if (reversedResult.outcome === 'accepted') throw new Error('Reversing an accepted sentence order must not remain accepted.');
-        addCase('reversed-order-is-distinct', reversed);
+        const reversedExpected = expectedSourceRoute(sourceStep.answerVariants, reversed);
+        if (reversedExpected.outcome === 'accepted') throw new Error('Reversing an accepted sentence order must not remain accepted.');
+        addCase('reversed-order-is-distinct', reversed, reversedExpected);
       }
-      addCase('partial-sequence-is-incomplete', { ...accepted.response, orderedItemIds: accepted.response.orderedItemIds.slice(1) });
+      addCase('partial-sequence-is-incomplete', { ...accepted.response, orderedItemIds: accepted.response.orderedItemIds.slice(1) }, { outcome: 'unmatched' });
     }
 
     if (templateContract.interactionKind === 'context-expression-matching') {
       const reorderedPairs = { ...accepted.response, pairs: [...accepted.response.pairs].reverse() };
-      addCase('pair-record-order-is-insignificant', reorderedPairs);
+      addCase('pair-record-order-is-insignificant', reorderedPairs, expectedSourceRoute(sourceStep.answerVariants, accepted.response));
       const repeatedEndpoint = { ...accepted.response, pairs: accepted.response.pairs.map((pair) => ({ ...pair })) };
       if (repeatedEndpoint.pairs.length > 1) repeatedEndpoint.pairs[1].leftItemId = repeatedEndpoint.pairs[0].leftItemId;
-      addCase('reused-context-is-invalid', repeatedEndpoint);
-      addCase('partial-matching-is-incomplete', { ...accepted.response, pairs: accepted.response.pairs.slice(1) });
+      addCase('reused-context-is-invalid', repeatedEndpoint, { outcome: 'unmatched' });
+      addCase('partial-matching-is-incomplete', { ...accepted.response, pairs: accepted.response.pairs.slice(1) }, { outcome: 'unmatched' });
     }
 
     return {
@@ -134,7 +142,7 @@ export function buildArc03Fixture() {
       packVersion: pack.packVersion,
       sourceFixturePath: contract.sourceContract.sourceFixture.path,
       sourceFixtureSha256: actualFixtureChecksum,
-      contentChecksum: evaluationManifest.contentRef.checksum,
+      contentChecksum,
     },
     templates: cases,
   };
