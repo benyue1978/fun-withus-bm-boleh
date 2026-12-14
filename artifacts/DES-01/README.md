@@ -83,7 +83,13 @@ The map carries the accepted charter baselines: pack release at inclusive pack-l
 - **Evidence:** In the exact candidate map, the static relationship table says each step binds its “choices” (line 24). J-05b and J-05c correctly introduce ordering and pairing responses (lines 83–84), but the shared outcome transitions still say “correct choice” and “incorrect choice” (lines 86–87). This wording leaves the shared response/result model inconsistent with the newly explicit non-choice templates and can be read as requiring a choice-set contract.
 - **Disposition:** Author fix applied at `eff48380430f2156535fbb0a65c0f2c2e79d8438`: shared steps now bind declared input and accepted-response contracts; transitions use response/answer-variant language and no longer describe every template as a choice.
 - **Fix reference:** [`docs/design/LEARNER_JOURNEY_MAP.md`](../../docs/design/LEARNER_JOURNEY_MAP.md), static relationship, Puzzle state, J-06–J-08, J-13–J-14, and accessibility handoff.
-- **Independent recheck:** Pending; same reviewer must recheck the fix revision.
+- **Independent recheck:** Closed by `/root/des01_final_reviewer` on `77975b21bc911ded9a1bf3a8fd6a5637ac8da6bd`; all three template response paths were checked.
+
+## Same-reviewer evidence revision
+
+- Review head: `77975b21bc911ded9a1bf3a8fd6a5637ac8da6bd`.
+- Evidence-only review commit: `ae4d13a613c59f5c607b61789a080b3357603c97`.
+- Review packet at that commit: blob `e3b8b9ab75beea771ebafc2fa4e8ae556f4634ea`; SHA-256 `1ad8f689a5436cf2496ed5f9695fd8dfd9b356e67f622e8a853aefc73c01b4c4`.
 
 ## Independent reviewer lenses and checks
 
