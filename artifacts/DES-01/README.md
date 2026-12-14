@@ -2,7 +2,7 @@
 
 ## Review state
 
-**Author update; same-reviewer recheck pending** for map candidate `86d2fa93f75f4eae37dfb106818605ab00f4c603` (map blob `97d9079d9c2463b8aedda187620c7b17c10bf710`, SHA-256 `7e51734ca6ca09b9cc60fe68c17f22ea220ac7495be6fd39fc0adf0b84a4e213`). The previous map candidate was accepted after REV-03 through REV-06 closed; this update applies the now-accepted ARC-05 contract and preserves the design-contract scope, not implementation, learner validation, or runtime proof.
+**Accepted after same-reviewer recheck** for map candidate `86d2fa93f75f4eae37dfb106818605ab00f4c603` (map blob `97d9079d9c2463b8aedda187620c7b17c10bf710`, SHA-256 `7e51734ca6ca09b9cc60fe68c17f22ea220ac7495be6fd39fc0adf0b84a4e213`). The previous map candidate was accepted after REV-03 through REV-06 closed; this update applies the now-accepted ARC-05 contract and preserves the design-contract scope, not implementation, learner validation, or runtime proof.
 
 ## Candidate artifact identity
 
@@ -67,7 +67,7 @@ The map carries the accepted charter baselines and defers exact behavior to ARC-
 
 ## ARC-05 accepted alignment update
 
-ARC-05 PR #39 was merged to `main` at `f06f98c09303ceb1b7604114a5c4f28461a55efa`; the exact contract and review-packet blobs are listed in Accepted inputs. The journey map now links that contract, distinguishes accepted design vectors from future runtime acceptance evidence, and updates the relevant journey and recovery text. The runtime scheduler, displayed timezone labels, persistence/reload behavior, offline recovery, and accessible UI remain unimplemented and unverified. The same independent reviewer must recheck this exact map revision before the Issue can be accepted.
+ARC-05 PR #39 was merged to `main` at `f06f98c09303ceb1b7604114a5c4f28461a55efa`; the exact contract and review-packet blobs are listed in Accepted inputs. The journey map now links that contract, distinguishes accepted design vectors from future runtime acceptance evidence, and updates the relevant journey and recovery text. The runtime scheduler, displayed timezone labels, persistence/reload behavior, offline recovery, and accessible UI remain unimplemented and unverified. The same independent reviewer rechecked this exact map revision; evidence is recorded below.
 
 ## Scope and limitations
 
@@ -93,17 +93,19 @@ ARC-05 PR #39 was merged to `main` at `f06f98c09303ceb1b7604114a5c4f28461a55efa`
 
 ## Same-reviewer evidence revision
 
+Latest ARC-05 alignment recheck: candidate map commit `86d2fa93f75f4eae37dfb106818605ab00f4c603`, branch review head `59b5021d04da43534257a1da9bef6a071aea241d`; map blob `97d9079d9c2463b8aedda187620c7b17c10bf710`, SHA-256 `7e51734ca6ca09b9cc60fe68c17f22ea220ac7495be6fd39fc0adf0b84a4e213`. Accepted ARC-05 merge `f06f98c09303ceb1b7604114a5c4f28461a55efa`; contract blob `5e725c412b4c154f6739ba535dd1fa2ebc44823b` / SHA-256 `8a67d88b7246a189aef33f2fffc4419ed25ff12f591cfc8ae3108d9da59154c2`; packet blob `4f3196dd82e8a7539e866e60735f26a3456c4583` / SHA-256 `b4d4bcc6f15e2f77201ada34602fcaacf437b4678a250c2818e3141d8cf63521`. Verdict: accepted; no new findings; REV-03/04/05/06 remain closed.
+
 - Review head: `77975b21bc911ded9a1bf3a8fd6a5637ac8da6bd`.
 - Evidence-only review commit: `ae4d13a613c59f5c607b61789a080b3357603c97`.
 - Review packet at that commit: blob `e3b8b9ab75beea771ebafc2fa4e8ae556f4634ea`; SHA-256 `1ad8f689a5436cf2496ed5f9695fd8dfd9b356e67f622e8a853aefc73c01b4c4`.
 
 ## Independent reviewer lenses and checks
 
-Rechecked exact author fix `eff48380430f2156535fbb0a65c0f2c2e79d8438` from immutable review head `77975b21bc911ded9a1bf3a8fd6a5637ac8da6bd`; verified its map, verifier, packet, and docs index; compared issue #25’s accepted input pins and acceptance criteria against the candidate. Lenses: static content/progress relationship model; first/current/daily, retry/hint, Spark/save, due/empty review, missed-day catch-up, Archive, offline/cache and save-recovery journeys; time ownership and ARC-05 handoff; learner versus internal production-state boundary; portability/local-first boundary; accessibility requirements versus evidence; and deferred REV-03/04/05 closure plus REV-06 fix. Scope excludes runtime behavior, usability, accessibility conformance, learner validation, qualified Malay-editor approval, content truth, rights clearance, and ARC-05’s still-pending deterministic vectors.
+Rechecked exact ARC-05-aligned map candidate `86d2fa93f75f4eae37dfb106818605ab00f4c603` from branch head `59b5021d04da43534257a1da9bef6a071aea241d`; verified its map, verifier, packet, and docs index; compared issue #25’s accepted input pins and acceptance criteria against the candidate. Lenses: static content/progress relationship model; first/current/daily, retry/hint, Spark/save, due/empty review, missed-day catch-up, Archive, offline/cache and save-recovery journeys; time ownership and ARC-05 handoff; learner versus internal production-state boundary; portability/local-first boundary; accessibility requirements versus evidence; and deferred REV-03/04/05 closure plus REV-06 fix. Scope excludes runtime behavior, usability, accessibility conformance, learner validation, qualified Malay-editor approval, content truth, rights clearance, and ARC-05 deterministic vectors, which remain design/engine conformance oracles rather than implementation evidence.
 
 - `python3 scripts/verify_des01_coverage.py` — passed: `10/10 concepts present; 28/28 transition rows valid`.
 - Relative Markdown links in `docs/README.md`, the journey map, and this packet — 0 missing.
-- `git diff --check` — passed on the same-reviewer evidence commit after the packet update.
+- `git diff --check origin/main...HEAD` — passed for the candidate branch.
 - Candidate SHA-256 recomputed from the immutable commit object — matches the map pin above.
 
-The time model consistently delegates exact timezone, DST, clock, equality, tie-order, and migration vectors to ARC-05. Accessibility language is stated as future requirements and explicitly not conformance evidence. Learner progress remains local-first and distinct from author/reviewer/rights/release workflow evidence. The initial report of a candidate mismatch was withdrawn after `git show` of the pinned commit confirmed matching content and hash; it is not a finding.
+The time model matches accepted ARC-05 boundaries for release and due inclusivity, 05:00/20:00 scheduling, timezone changes, DST gap/fold, clock high-water, queue ordering, Day 30/backlog, and prompt migration/withdrawal. Accessibility language is stated as future requirements and explicitly not conformance evidence. Learner progress remains local-first and distinct from author/reviewer/rights/release workflow evidence. The initial report of a candidate mismatch was withdrawn after `git show` of the pinned commit confirmed matching content and hash; it is not a finding.
