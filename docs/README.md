@@ -31,6 +31,7 @@
 13. [用户提供的 AI 界面工程化研究全文](research/AI_UI_ENGINEERING_PRACTICES_2026.md)：完整原文存档；[应用说明](research/AI_UI_ENGINEERING_PRACTICES_2026_APPLIED.md)区分项目采用的方法和未核实陈述。
 14. [Jalan Kata Design System](../DESIGN.md)：本轮提议的根目录设计约束与可移植交接基线；机器值在 [design token manifest](design/ui-design-tokens.json)。
 15. [UI 重设计与学习者旅程](design/UX_REDESIGN_AND_LEARNER_JOURNEY.md)：新提案的产品流程、时间状态、关系 ID、原型路径与验收规则；[视觉参考](design/VISUAL_REFERENCES.md)记录迁移方式与禁止照搬项；[Figma handoff/frame 清单](design/FIGMA_HANDOFF.md)记录方案、画板 ID、同步状态与验证边界。
+   - [学习者旅程与恢复契约](design/LEARNER_JOURNEY_MAP.md)及 [DES-01 复核包](../artifacts/DES-01/README.md)：明确静态关系、动态日期/复习状态和错误/离线恢复；属于设计契约，不是运行时或学习者验证证据。
 16. [UI 重设计与验证计划](planning/06-ui-redesign-and-validation-plan.md)：每项工作都有独立产出、可核验条件和 reviewer。
 
 ## 决策优先级
