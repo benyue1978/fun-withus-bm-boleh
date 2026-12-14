@@ -67,3 +67,7 @@ The record keeps audience, language, cadence, visual direction, and thresholds a
 ### Same-reviewer evidence-only recheck
 
 Reviewer `/root/disc04_integration_reviewer` rechecked the packet-only review-evidence commit `6b013b9d5499f503fa722f65a0f4a380287dd9d8`. Packet Git blob: `81d7ab6436e3d27d50ed45ec5565956853631087`; SHA-256: `9f7ecd42ce395e2a549cdfdb41eba71390b9b30a6f998cbf11d30b1c2b0cce68`. Confirmed this commit changes only this packet; `git diff --check HEAD^ HEAD` passes. The candidate identities, source-pin results, link-scan scope/results, check result, findings, and approval limits above accurately describe the completed review. Verdict: **recheck PASS; no new findings**.
+
+### Same-reviewer status cleanup recheck
+
+Reviewer `/root/disc04_integration_reviewer` rechecked status-cleanup commit `986b9e350b016afcfdab048b9facf6a6935542d8`. It changes only this packet; `git diff --check HEAD^ HEAD` passes. Confirmed current status states the scoped review PASS, REV-02/REV-03 as addressed, and Issue #23 open for PR integration; historical review records and approval limits remain intact. No new findings. Verdict: **recheck PASS**.
