@@ -152,3 +152,9 @@ At code candidate `47dcad92a8f33a829b4c7e004aedd6491af584db`, the independent Lu
 The packet's 31 output pins match the exact blobs and SHA-256 digests in that code candidate; a scan of its local Markdown links found 11 relative links and no missing targets.
 
 At hosted PR head `47dcad92a8f33a829b4c7e004aedd6491af584db`, required `ci`, all six child checks, both Socket Security checks, and the CodeRabbit status passed. `mergeStateStatus` remained `BLOCKED` because the evidence-packet candidate-pin thread was unresolved; no branch protection was bypassed. This is a code-candidate checkpoint; the packet-only revision and latest GitHub status are recorded in PR #41 and Issue #32 after the independent packet recheck.
+
+## Packet lineage and hosted checkpoint
+
+The preceding evidence packet revision was commit `3520308bbba594b7b7ffb38d6c38aff77bd9f079`, blob `8cdad48e38d0299598996b3400fba9961ee654a0`, SHA-256 `9a918415e6bed3a51e6b0774d51b6a0cdbe20698f4372066628b02a1fc66d53b`. At that exact PR head, `ci`, all six child jobs, CodeRabbit, and both Socket Security checks passed; `mergeStateStatus` was `CLEAN`, and all 15 inline review threads were resolved.
+
+An evidence packet cannot embed its own Git blob digest or commit ID without changing the content-addressed identity it is trying to state. The accepted packet revision is therefore pinned externally in Issue #32 and PR #41; this revision records the prior packet identity above, and its independent review result records the exact revision under review.
