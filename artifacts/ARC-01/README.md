@@ -32,4 +32,4 @@ Commands independently run at the exact candidate: `pnpm schema:validate` PASS (
 
 ### Review packet recheck
 
-Reviewer rechecked this evidence-only packet at commit `b6fb845e2e58cbc243d1c1c919d69c23d4520989`; REV-08 reconciliation and finding ARC-01-REVIEW-07 are closed. Final packet blob/SHA-256 are pinned in the subsequent same-reviewer evidence commit.
+Reviewer rechecked this evidence-only packet at commit `b6fb845e2e58cbc243d1c1c919d69c23d4520989`; REV-08 reconciliation and finding ARC-01-REVIEW-07 are closed. The final packet identity for this review evidence commit is pinned externally in Issue #27.
