@@ -163,7 +163,8 @@ The inputs below are bound to Task 5 base `c518990ea577537aee5df1514b35ec44d2c28
 
 | Input | Exact revision | Git blob at revision | SHA-256 |
 |---|---|---|---|
-| Accepted [DISC-01 learner brief](../research/learner-brief.md) | `9611947c54529ac3ca87545b688837b740c699e8` | `2a714b7f151a3189a3baac2927334481d7d3fbb9` | `35c9f1b5e7fd459a014e00e74e316f195a65d19ac5a4ba9cb0fb72014c9f0240` |
+| Accepted [DISC-01 learner brief](../research/learner-brief.md) | `d285fe6258ee086b6498f9bfa04bed80b82d0de7` | `8d8ef6b04584b8967a64e001d42029eb314b7137` | `1c6c5cd1142aa04143599876dd9e64332f7ad0318552417da52775324a89f4aa` |
+| [DISC-01 accepted review packet](../../artifacts/DISC-01/README.md) | `d285fe6258ee086b6498f9bfa04bed80b82d0de7` | `2e9b975feb9ca261782b51e0875ae8cd8b342adc` | `630f3c2e3d2b4f4ae538442be3f5008ee1060a097c0691df75bb315233b60afe` |
 | [Portable architecture](../planning/01-portable-architecture.md) | `c518990ea577537aee5df1514b35ec44d2c28201` | `d06ee3efdbd62473f30a8696207c91682f3ab04a` | `79c592ca6850d572bd87aecd7b1d1fa3937a03c3215ded279fc906f15470c099` |
 | [Shared UI fixture contract](../design/MVP_GAME_UI_CONCEPTS.md) | `c518990ea577537aee5df1514b35ec44d2c28201` | `651ff6f96965d9f68afdc02dcf246a5c8d89b1f9` | `d13285443768eca400b3b984c1372c6eb32e8638e6e48706f70e2d390c4d8579` |
 | [Day 08 JSON payload](../design/concepts/day08-fixture.json) | `c518990ea577537aee5df1514b35ec44d2c28201` | `5dcee7c081342ce16af39305197e8137e61a90e8` | `4f52de72213e32975c1f312c35b2a85061d815648db4ad95f6d7e137913877f4` |

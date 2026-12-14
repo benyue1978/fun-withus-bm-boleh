@@ -6,18 +6,20 @@
 
 | Dependency | Exact accepted revision | Git blob | SHA-256 |
 |---|---|---|---|
-| [DISC-01 learner brief](../../docs/research/learner-brief.md) | `9611947c54529ac3ca87545b688837b740c699e8` | `2a714b7f151a3189a3baac2927334481d7d3fbb9` | `35c9f1b5e7fd459a014e00e74e316f195a65d19ac5a4ba9cb0fb72014c9f0240` |
-| [DISC-01 accepted review packet](../DISC-01/README.md) | `2717bf5dae08ebd78ea22b1f166476cebbef4d67` | `f1ea59b6f7f26374eb4ee39c8d209e29a3feae02` | `c90456d97bdbe7b26e89a3a96acdb192b440de107281ed0c5669fda71721764d` |
+| [DISC-01 learner brief](../../docs/research/learner-brief.md) | `d285fe6258ee086b6498f9bfa04bed80b82d0de7` | `8d8ef6b04584b8967a64e001d42029eb314b7137` | `1c6c5cd1142aa04143599876dd9e64332f7ad0318552417da52775324a89f4aa` |
+| [DISC-01 accepted review packet](../DISC-01/README.md) | `d285fe6258ee086b6498f9bfa04bed80b82d0de7` | `2e9b975feb9ca261782b51e0875ae8cd8b342adc` | `630f3c2e3d2b4f4ae538442be3f5008ee1060a097c0691df75bb315233b60afe` |
 
 DISC-01's adult/English-reading learner profile remains an assumption. It does not imply a human learner study or approve this graph's sample content.
 
-## Candidate deliverable
+## Historical candidate deliverable
+
+The dependency pins above point to the exact DISC-01 files integrated by PR #20 at merge revision `d285fe6258ee086b6498f9bfa04bed80b82d0de7`; older task-branch snapshots are historical only.
 
 - Graph: [content entity graph and provenance map](../../docs/architecture/content-entity-graph.md)
-- Candidate graph Git blob: `933d2ad823ac1b5035d15c88272988072fb791ea`.
-- Candidate graph SHA-256: `71f6abbda5e41647fb57b1124fdab4a2a4763841e3f9d649b6b700541958a319`.
-- Exact candidate content commit: `4786fe785e65dd0e08a525632440aca61e90751f`.
-- The graph source snapshot and Day 08 fixture/manifest blob/hash identities are listed in the graph document. The fixture remains design-only.
+- Historical fix-round 1 graph Git blob: `933d2ad823ac1b5035d15c88272988072fb791ea`.
+- Historical fix-round 1 graph SHA-256: `71f6abbda5e41647fb57b1124fdab4a2a4763841e3f9d649b6b700541958a319`.
+- Historical candidate content commit: `4786fe785e65dd0e08a525632440aca61e90751f`.
+- This identity is retained as historical review evidence; it does not identify the current integration candidate.
 
 ## Independent review and fix disposition
 
@@ -49,11 +51,13 @@ The original fix-head recheck above approved the graph change but required an ev
 The prior approval is limited to this candidate documentation. It does not approve production content, establish Malay accuracy, grant content rights, freeze the schema, or authorize a release. ARC-00/ARC-01 remain responsible for resolving the explicit open questions before production-shaped content authoring.
 
 
-## Integration triage candidate — REV-03 wording fix
+## Current integration candidate — REV-03 wording and dependency pins
 
-- Fix commit: `0ad6bbf9424fb6e5492fa67e7e1d51e2b59bb67b`.
-- Updated graph Git blob: `b3bea778f47d03f2b3e001698ab0598354a74209`.
-- Updated graph SHA-256: `ecab0e6e20290d52d1abd40eee26c4b1d165c689d5ec4c2c0f68c1e123702e55`.
-- The graph now states that the example `Edition.status` is internal release-manifest metadata, not learner-pack content, and frames schema/projection enforcement as a downstream ARC-00/ARC-01 handoff rather than a policy conflict.
-- `git diff --check` and the relative Markdown-link scan pass (46 links, 0 missing). The pinned Day 08 JSON payload and sidecar are included in this integration branch, with their expected hashes recorded above. Independent data-model recheck of this exact candidate and packet is pending; `/root/disc05_reviewer` from the original run is unavailable in the active session, so a documented independent substitute will review the final candidate.
+This section records the candidate for independent exact-revision review.
+
+- Author fix commits: `0ad6bbf9424fb6e5492fa67e7e1d51e2b59bb67b` (REV-03 wording) and `624ec1301167e3ec7dfd2fd25c6b4dfebe8b3349` (fixture and packet handoff).
+- Current candidate commit: pending this pin-alignment commit.
+- Current graph Git blob and SHA-256: pending this pin-alignment commit.
+- The graph now states that the example `Edition.status` is internal release-manifest metadata, not learner-pack content, and frames schema/projection enforcement as a downstream ARC-00/ARC-01 handoff rather than a policy conflict. The source snapshot now points to the exact accepted DISC-01 brief and review packet merged by PR #20.
+- `git diff --check` and the relative Markdown-link scan passes (47 links, 0 missing). The pinned Day 08 JSON payload and sidecar are included in this integration branch, with their expected hashes recorded above. Independent data-model recheck of this exact candidate and packet is pending; `/root/disc05_reviewer` from the original run is unavailable in the active session, so a documented independent substitute will review the final candidate.
 - The issue remains open until this recheck and a task-scoped PR complete.
