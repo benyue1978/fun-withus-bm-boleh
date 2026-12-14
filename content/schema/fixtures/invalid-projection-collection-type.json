@@ -1,0 +1,17 @@
+{
+  "fixtureId": "invalid-projection-collection-type",
+  "baseFixture": "valid-complete-pack.json",
+  "mutations": [
+    {
+      "op": "replace",
+      "path": "/learnerProjection/editions",
+      "value": {}
+    }
+  ],
+  "expected": {
+    "pass": false,
+    "errorIds": [
+      "PROJECTION-SCHEMA-001"
+    ]
+  }
+}

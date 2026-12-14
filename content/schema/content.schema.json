@@ -1,0 +1,73 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://bm-boleh.example/schemas/content-v1.schema.json",
+  "title": "BM Boleh portable content pack v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["format", "schemaVersion", "packId", "packVersion", "locale", "editionTimezone", "editionReleaseLocalTime", "arcIds", "editionIds", "arcs", "editions", "targets", "linguisticRecords", "templates", "puzzleInstances", "sparks", "highlightRefs", "reviewPrompts", "sources", "contentAssets", "evidenceLinks", "rightsRecords", "editorialReviews", "contentVersions"],
+  "properties": {
+    "format": { "const": "bm-boleh-content-pack" },
+    "schemaVersion": { "const": "1.0.0" },
+    "packId": { "$ref": "#/$defs/id" },
+    "packVersion": { "$ref": "#/$defs/semver" },
+    "locale": { "$ref": "#/$defs/locale" },
+    "editionTimezone": { "type": "string", "minLength": 1 },
+    "editionReleaseLocalTime": { "const": "00:00" },
+    "arcIds": { "type": "array", "minItems": 4, "maxItems": 4, "uniqueItems": true, "items": { "$ref": "#/$defs/id" } },
+    "editionIds": { "type": "array", "minItems": 30, "maxItems": 30, "uniqueItems": true, "items": { "$ref": "#/$defs/id" } },
+    "arcs": { "type": "array", "items": { "$ref": "#/$defs/arc" } },
+    "editions": { "type": "array", "items": { "$ref": "#/$defs/edition" } },
+    "targets": { "type": "array", "items": { "$ref": "#/$defs/target" } },
+    "linguisticRecords": { "type": "array", "items": { "$ref": "#/$defs/linguisticRecord" } },
+    "templates": { "type": "array", "items": { "$ref": "#/$defs/template" } },
+    "puzzleInstances": { "type": "array", "items": { "$ref": "#/$defs/puzzle" } },
+    "sparks": { "type": "array", "items": { "$ref": "#/$defs/spark" } },
+    "highlightRefs": { "type": "array", "items": { "$ref": "#/$defs/highlightRef" } },
+    "reviewPrompts": { "type": "array", "items": { "$ref": "#/$defs/reviewPrompt" } },
+    "sources": { "type": "array", "items": { "$ref": "#/$defs/source" } },
+    "contentAssets": { "type": "array", "items": { "$ref": "#/$defs/contentAsset" } },
+    "evidenceLinks": { "type": "array", "items": { "$ref": "#/$defs/evidenceLink" } },
+    "rightsRecords": { "type": "array", "items": { "$ref": "#/$defs/rightsRecord" } },
+    "editorialReviews": { "type": "array", "items": { "$ref": "#/$defs/editorialReview" } },
+    "contentVersions": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/contentVersion" } }
+  },
+  "$defs": {
+    "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9._-]*$", "minLength": 1 },
+    "semver": { "type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$" },
+    "locale": { "type": "string", "pattern": "^[a-z]{2,3}(-[A-Za-z0-9]{2,8})*$" },
+    "stringList": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "type": "string", "minLength": 1 } },
+    "linkList": { "type": "array", "uniqueItems": true, "items": { "$ref": "#/$defs/id" } },
+    "arc": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "title", "sequence", "editionIds"],
+      "properties": { "id": { "$ref": "#/$defs/id" }, "title": { "type": "string", "minLength": 1 }, "sequence": { "type": "integer", "minimum": 1, "maximum": 4 }, "editionIds": { "type": "array", "minItems": 7, "maxItems": 7, "uniqueItems": true, "items": { "$ref": "#/$defs/id" } } }
+    },
+    "edition": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "releaseLocalDate", "editionType", "arcId", "puzzleInstanceId", "sparkId", "newTargetIds", "reviewPromptIds"],
+      "properties": { "id": { "$ref": "#/$defs/id" }, "releaseLocalDate": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" }, "editionType": { "enum": ["daily", "synthesis"] }, "arcId": { "oneOf": [{ "$ref": "#/$defs/id" }, { "type": "null" }] }, "puzzleInstanceId": { "$ref": "#/$defs/id" }, "sparkId": { "$ref": "#/$defs/id" }, "newTargetIds": { "$ref": "#/$defs/linkList" }, "reviewPromptIds": { "$ref": "#/$defs/linkList" } }
+    },
+    "target": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "kind", "forms", "glosses", "register", "region", "introducedByStepId", "evidenceLinkIds"],
+      "properties": { "id": { "$ref": "#/$defs/id" }, "kind": { "enum": ["word", "expression", "phrase", "pattern"] }, "forms": { "$ref": "#/$defs/stringList" }, "glosses": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/gloss" } }, "register": { "$ref": "#/$defs/stringList" }, "region": { "$ref": "#/$defs/stringList" }, "introducedByStepId": { "$ref": "#/$defs/id" }, "evidenceLinkIds": { "$ref": "#/$defs/linkList" }, "editorialReviewIds": { "$ref": "#/$defs/linkList" } }
+    },
+    "gloss": { "type": "object", "additionalProperties": false, "required": ["locale", "text"], "properties": { "locale": { "$ref": "#/$defs/locale" }, "text": { "type": "string", "minLength": 1 } } },
+    "linguisticRecord": { "type": "object", "additionalProperties": false, "required": ["id", "targetId", "kind", "locale", "text", "context", "evidenceLinkIds"], "properties": { "id": { "$ref": "#/$defs/id" }, "targetId": { "$ref": "#/$defs/id" }, "kind": { "enum": ["example", "variant", "usage-note"] }, "locale": { "$ref": "#/$defs/locale" }, "text": { "type": "string", "minLength": 1 }, "context": { "type": "string", "minLength": 1 }, "evidenceLinkIds": { "$ref": "#/$defs/linkList" }, "editorialReviewIds": { "$ref": "#/$defs/linkList" } } },
+    "template": { "type": "object", "additionalProperties": false, "required": ["id", "version", "inputKind", "normalizationPolicy", "evaluationPolicy", "a11yContract"], "properties": { "id": { "$ref": "#/$defs/id" }, "version": { "type": "integer", "minimum": 1 }, "inputKind": { "type": "string", "minLength": 1 }, "normalizationPolicy": { "type": "string", "minLength": 1 }, "evaluationPolicy": { "type": "string", "minLength": 1 }, "a11yContract": { "type": "string", "minLength": 1 } } },
+    "option": { "type": "object", "additionalProperties": false, "required": ["id", "label", "correct", "rationale"], "properties": { "id": { "$ref": "#/$defs/id" }, "label": { "type": "string", "minLength": 1 }, "correct": { "type": "boolean" }, "rationale": { "type": "string", "minLength": 1 } } },
+    "answerVariant": { "type": "object", "additionalProperties": false, "required": ["id", "normalizedValue", "decision", "rationale"], "properties": { "id": { "$ref": "#/$defs/id" }, "normalizedValue": { "type": "string", "minLength": 1 }, "decision": { "enum": ["accept", "reject"] }, "rationale": { "type": "string", "minLength": 1 }, "editorialReviewIds": { "$ref": "#/$defs/linkList" } } },
+    "step": { "type": "object", "additionalProperties": false, "required": ["id", "sequence", "targetId", "prompt", "options", "answerVariants"], "properties": { "id": { "$ref": "#/$defs/id" }, "sequence": { "type": "integer", "minimum": 1 }, "targetId": { "$ref": "#/$defs/id" }, "prompt": { "type": "string", "minLength": 1 }, "options": { "type": "array", "minItems": 2, "items": { "$ref": "#/$defs/option" } }, "answerVariants": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/answerVariant" } } } },
+    "templateRef": { "type": "object", "additionalProperties": false, "required": ["id", "version"], "properties": { "id": { "$ref": "#/$defs/id" }, "version": { "type": "integer", "minimum": 1 } } },
+    "puzzle": { "type": "object", "additionalProperties": false, "required": ["id", "editionId", "templateRef", "authoringLocale", "learningLocale", "prompt", "stepIds", "targetIds", "steps"], "properties": { "id": { "$ref": "#/$defs/id" }, "editionId": { "$ref": "#/$defs/id" }, "templateRef": { "$ref": "#/$defs/templateRef" }, "authoringLocale": { "$ref": "#/$defs/locale" }, "learningLocale": { "$ref": "#/$defs/locale" }, "prompt": { "type": "string", "minLength": 1 }, "stepIds": { "type": "array", "minItems": 5, "maxItems": 5, "items": { "$ref": "#/$defs/id" } }, "targetIds": { "type": "array", "minItems": 5, "maxItems": 5, "items": { "$ref": "#/$defs/id" } }, "steps": { "type": "array", "minItems": 5, "maxItems": 5, "items": { "$ref": "#/$defs/step" } } } },
+    "spark": { "type": "object", "additionalProperties": false, "required": ["id", "editionId", "title", "body", "highlightRefIds", "evidenceLinkIds"], "properties": { "id": { "$ref": "#/$defs/id" }, "editionId": { "$ref": "#/$defs/id" }, "title": { "type": "string", "minLength": 1 }, "body": { "type": "string", "minLength": 1 }, "highlightRefIds": { "$ref": "#/$defs/linkList" }, "evidenceLinkIds": { "$ref": "#/$defs/linkList" }, "editorialReviewIds": { "$ref": "#/$defs/linkList" } } },
+    "highlightRef": { "type": "object", "additionalProperties": false, "required": ["id", "sparkId", "targetId", "locale", "startOffset", "endOffset", "bodyChecksum"], "properties": { "id": { "$ref": "#/$defs/id" }, "sparkId": { "$ref": "#/$defs/id" }, "targetId": { "$ref": "#/$defs/id" }, "locale": { "$ref": "#/$defs/locale" }, "startOffset": { "type": "integer", "minimum": 0 }, "endOffset": { "type": "integer", "minimum": 1 }, "bodyChecksum": { "type": "string", "pattern": "^[a-f0-9]{64}$" } } },
+    "reviewPrompt": { "type": "object", "additionalProperties": false, "required": ["id", "targetId", "transferContext", "answerModel", "introducedByEditionId"], "properties": { "id": { "$ref": "#/$defs/id" }, "targetId": { "$ref": "#/$defs/id" }, "transferContext": { "type": "string", "minLength": 1 }, "answerModel": { "type": "string", "minLength": 1 }, "introducedByEditionId": { "$ref": "#/$defs/id" }, "editorialReviewIds": { "$ref": "#/$defs/linkList" } } },
+    "source": { "type": "object", "additionalProperties": false, "required": ["id", "title", "creatorAttribution", "accessDate", "attributionText", "usageMode", "rightsRecordIds"], "properties": { "id": { "$ref": "#/$defs/id" }, "title": { "type": "string", "minLength": 1 }, "creatorAttribution": { "type": "string", "minLength": 1 }, "publisher": { "type": ["string", "null"] }, "canonicalUrl": { "type": ["string", "null"] }, "publishedAt": { "type": ["string", "null"] }, "accessDate": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" }, "attributionText": { "type": "string", "minLength": 1 }, "usageMode": { "type": "string", "minLength": 1 }, "rightsRecordIds": { "$ref": "#/$defs/linkList" } } },
+    "contentAsset": { "type": "object", "additionalProperties": false, "required": ["id", "kind", "mimeType", "checksum", "attribution", "rightsRecordIds"], "properties": { "id": { "$ref": "#/$defs/id" }, "kind": { "type": "string", "minLength": 1 }, "mimeType": { "type": "string", "minLength": 1 }, "checksum": { "type": "string", "pattern": "^[a-f0-9]{64}$" }, "attribution": { "type": "string", "minLength": 1 }, "rightsRecordIds": { "$ref": "#/$defs/linkList" }, "transcriptId": { "$ref": "#/$defs/id" } } },
+    "evidenceLink": { "type": "object", "additionalProperties": false, "required": ["id", "subjectType", "subjectId", "sourceId", "claim", "locator"], "properties": { "id": { "$ref": "#/$defs/id" }, "subjectType": { "enum": ["target", "linguisticRecord", "spark", "step", "reviewPrompt"] }, "subjectId": { "$ref": "#/$defs/id" }, "sourceId": { "$ref": "#/$defs/id" }, "claim": { "type": "string", "minLength": 1 }, "locator": { "type": "string", "minLength": 1 } } },
+    "rightsRecord": { "type": "object", "additionalProperties": false, "required": ["id", "subjectType", "subjectId", "licenseOrConsent", "attribution", "permittedUses", "status"], "properties": { "id": { "$ref": "#/$defs/id" }, "subjectType": { "enum": ["sourceRecord", "contentAsset"] }, "subjectId": { "$ref": "#/$defs/id" }, "licenseOrConsent": { "type": "string", "minLength": 1 }, "attribution": { "type": "string", "minLength": 1 }, "permittedUses": { "type": "array", "uniqueItems": true, "items": { "type": "string" } }, "expiresAt": { "type": "string" }, "revokedAt": { "type": "string" }, "status": { "enum": ["unknown", "pending", "eligible", "revoked", "expired"] } } },
+    "editorialReview": { "type": "object", "additionalProperties": false, "required": ["id", "subjectType", "subjectId", "locale", "reviewerQualification", "decision", "date", "notes"], "properties": { "id": { "$ref": "#/$defs/id" }, "subjectType": { "enum": ["target", "linguisticRecord", "spark", "step", "reviewPrompt", "answerVariant"] }, "subjectId": { "$ref": "#/$defs/id" }, "locale": { "$ref": "#/$defs/locale" }, "reviewerQualification": { "type": "string", "minLength": 1 }, "decision": { "enum": ["not-reviewed", "revise", "approve", "reject"] }, "date": { "type": ["string", "null"], "pattern": "^$|^\\d{4}-\\d{2}-\\d{2}$" }, "notes": { "type": "string" } } },
+    "contentVersion": { "type": "object", "additionalProperties": false, "required": ["id", "packId", "entityType", "entityId", "entityVersion", "checksum", "status"], "properties": { "id": { "$ref": "#/$defs/id" }, "packId": { "$ref": "#/$defs/id" }, "entityType": { "enum": ["pack", "arc", "edition", "target", "puzzle", "spark", "reviewPrompt"] }, "entityId": { "$ref": "#/$defs/id" }, "entityVersion": { "$ref": "#/$defs/semver" }, "checksum": { "type": "string", "pattern": "^[a-f0-9]{64}$" }, "status": { "enum": ["draft", "candidate", "immutable"] } } }
+  }
+}

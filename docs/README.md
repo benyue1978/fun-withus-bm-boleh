@@ -18,6 +18,7 @@
 4. [Unedo 产品拆解与马来语迁移研究](research/unedo-product-teardown.md)：公开资料、素材来源/许可风险、产品机制与内容规模的研究底稿。
 5. [可移植架构](planning/01-portable-architecture.md)：稳定 ID、JSON 内容包、时间/复习、存储接口、离线、导入导出与迁移方案。
    - [ARC-00 可移植 JSON 设计样例](../content/packs/arc-00-portable-sample.v0.json) 与 [边界图评审包](../artifacts/ARC-00/README.md)：区分只读 learner pack、内部 release manifest 与独立的本地 progress export。
+   - [ARC-01 内容包 Schema v1 与验证证据](../artifacts/ARC-01/README.md)：固定 2020-12 Schema、离线 fixture/validator 与 learner projection allowlist；synthetic 结构有效不等于语言、权利或内容批准。
    - [学习内容实体图与来源图谱](architecture/content-entity-graph.md)：DISC-05 的稳定 ID、关系方向/基数、Day 08 设计夹具边界、来源/权利与待定 schema 决策。
 6. [12 周路线图](planning/02-12-week-roadmap.md)、[逐项验收 Backlog](planning/03-task-backlog.md)与[逐项 MVP 实施计划](planning/07-mvp-implementation-plan.md)：按代理能力角色分工，不假设真人团队人数；内容生成 skill、独立 agent 评审和内部候选发布闸门都是开发任务，每个任务都有产出、依赖和可核验证据。
 7. [质量、发布与风险](planning/04-quality-release-and-risks.md)：内容/语言、静态关系、时间行为、用户旅程、可访问性、隐私和发布闸门。

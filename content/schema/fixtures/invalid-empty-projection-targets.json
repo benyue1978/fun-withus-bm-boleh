@@ -1,0 +1,18 @@
+{
+  "fixtureId": "invalid-empty-projection-targets",
+  "baseFixture": "valid-complete-pack.json",
+  "mutations": [
+    {
+      "op": "replace",
+      "path": "/learnerProjection/targets",
+      "value": []
+    }
+  ],
+  "expected": {
+    "pass": false,
+    "errorIds": [
+      "PROJECTION-HIGHLIGHT-REF-001",
+      "PROJECTION-MISMATCH-001"
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "fixtureId": "invalid-template-reference",
+  "baseFixture": "valid-complete-pack.json",
+  "mutations": [
+    {
+      "op": "replace",
+      "path": "/pack/puzzleInstances/0/templateRef/id",
+      "value": "day08-unresolved"
+    }
+  ],
+  "expected": {
+    "pass": false,
+    "errorIds": [
+      "GRAPH-TEMPLATE-001"
+    ]
+  }
+}

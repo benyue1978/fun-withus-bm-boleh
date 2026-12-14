@@ -1,0 +1,17 @@
+{
+  "fixtureId": "invalid-synthesis-introduction",
+  "baseFixture": "valid-complete-pack.json",
+  "mutations": [
+    {
+      "op": "replace",
+      "path": "/pack/targets/0/introducedByStepId",
+      "value": "edition-29-step-1"
+    }
+  ],
+  "expected": {
+    "pass": false,
+    "errorIds": [
+      "GRAPH-TARGET-INTRO-001"
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "fixtureId": "invalid-projection-workflow-field",
+  "baseFixture": "valid-complete-pack.json",
+  "mutations": [
+    {
+      "op": "replace",
+      "path": "/learnerProjection/editions/0/status",
+      "value": "released"
+    }
+  ],
+  "expected": {
+    "pass": false,
+    "errorIds": [
+      "PROJECTION-ALLOWLIST-001",
+      "PROJECTION-INTERNAL-001",
+      "PROJECTION-SCHEMA-001"
+    ]
+  }
+}
