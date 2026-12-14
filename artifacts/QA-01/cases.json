@@ -1,0 +1,36 @@
+{
+  "format": "bm-boleh-content-audit-cases",
+  "version": "1.0.0",
+  "baseFixtures": {
+    "1.0.0": "content/schema/fixtures/valid-complete-pack.json",
+    "1.1.0": "content/schema/fixtures/v1.1.0/valid-complete-pack.json",
+    "1.2.0": "content/schema/fixtures/v1.2.0/valid-complete-pack.json"
+  },
+  "negativeCases": [
+    { "id": "required-field", "mutation": "remove-pack-version", "expectedFinding": "SCHEMA-001" },
+    { "id": "duplicate-global-id", "mutation": "duplicate-target-id", "expectedFinding": "GRAPH-ID-001" },
+    { "id": "dangling-evidence-subject", "mutation": "dangle-evidence-subject", "expectedFinding": "PROV-EVIDENCE-SUBJECT-001" },
+    { "id": "multiply-matched-evidence-link", "mutation": "reuse-evidence-link", "expectedFinding": "PROV-EVIDENCE-MULTI-001" },
+    { "id": "missing-source-attribution", "mutation": "remove-source-attribution", "expectedFinding": "PROV-ATTRIBUTION-001" },
+    { "id": "missing-usage-basis", "mutation": "remove-permitted-use", "expectedFinding": "PROV-USAGE-001" },
+    { "id": "non-nfc-authored-copy", "mutation": "decompose-authored-text", "expectedFinding": "NFC-STRING-001" },
+    { "id": "invalid-highlight-scalar-span", "mutation": "overflow-highlight-span", "expectedFinding": "GRAPH-HIGHLIGHT-001" },
+    { "id": "orphan-highlight-reference", "mutation": "orphan-highlight", "expectedFinding": "GRAPH-HIGHLIGHT-REF-001" },
+    { "id": "stale-highlight-checksum", "mutation": "stale-highlight-checksum", "expectedFinding": "GRAPH-HIGHLIGHT-001" },
+    { "id": "unresolved-rights", "mutation": "revoke-rights", "expectedFinding": "RIGHTS-STATUS-001" },
+    { "id": "unresolved-editorial-review", "mutation": "reject-review", "expectedFinding": "REVIEW-STATUS-001" },
+    { "id": "mismatched-editorial-review-reference", "mutation": "cross-reference-review", "expectedFinding": "REVIEW-SUBJECT-001" },
+    { "id": "spark-below-word-range", "mutation": "short-spark", "expectedFinding": "WORDCOUNT-SPARK-001" },
+    { "id": "spark-above-word-range", "mutation": "long-spark", "expectedFinding": "WORDCOUNT-SPARK-001" },
+    { "id": "typed-template-kind-mismatch", "mutation": "rebind-puzzle-template", "expectedFinding": "INTERACTION-TEMPLATE-001" },
+    { "id": "multiply-matched-rights-record", "mutation": "reuse-rights-record", "expectedFinding": "PROV-RIGHTS-MULTI-001" },
+    { "id": "duplicate-current-eligible-rights", "mutation": "duplicate-eligible-rights", "expectedFinding": "PROV-RIGHTS-MULTI-001" },
+    { "id": "duplicate-entity-version", "mutation": "duplicate-entity-version", "expectedFinding": "VERSION-DUPLICATE-001" }
+  ],
+  "scope": {
+    "supportedSchemaVersions": ["1.0.0", "1.1.0", "1.2.0"],
+    "sparkWordCount": { "min": 180, "max": 250, "unit": "unicode-word-token-v1" },
+    "arc03ContractVersion": "1.0.0",
+    "arc03ResponseCaseCount": 25
+  }
+}
