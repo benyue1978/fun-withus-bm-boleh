@@ -1,0 +1,17 @@
+{
+  "fixtureId": "invalid-null-projection",
+  "baseFixture": "valid-complete-pack.json",
+  "mutations": [
+    {
+      "op": "replace",
+      "path": "/learnerProjection",
+      "value": null
+    }
+  ],
+  "expected": {
+    "pass": false,
+    "errorIds": [
+      "PROJECTION-SCHEMA-001"
+    ]
+  }
+}

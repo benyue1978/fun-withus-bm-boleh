@@ -16,6 +16,7 @@
     "typecheck": "tsc -b --pretty false",
     "unit": "vitest run",
     "content-audit": "node scripts/content-audit.mjs",
+    "schema:validate": "node scripts/schema-validate.mjs",
     "browser-smoke": "playwright test"
   },
   "dependencies": {
@@ -31,6 +32,7 @@
     "@types/react": "19.3.2",
     "@types/react-dom": "19.3.0",
     "@vitejs/plugin-react": "6.3.1",
+    "ajv": "8.17.1",
     "eslint": "10.16.0",
     "jsdom": "31.0.1",
     "typescript": "6.0.3",

@@ -1,0 +1,18 @@
+{
+  "fixtureId": "invalid-arc-cardinality",
+  "baseFixture": "valid-complete-pack.json",
+  "mutations": [
+    {
+      "op": "remove-last",
+      "path": "/pack/arcs"
+    }
+  ],
+  "expected": {
+    "pass": false,
+    "errorIds": [
+      "GRAPH-ARC-001",
+      "GRAPH-EDITION-ARC-001",
+      "GRAPH-PACK-REF-001"
+    ]
+  }
+}
