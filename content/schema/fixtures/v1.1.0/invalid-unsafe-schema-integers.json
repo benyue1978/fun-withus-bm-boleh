@@ -16,6 +16,8 @@
   "expected": {
     "pass": false,
     "errorIds": [
+      "CONTENT-NUMBER-001",
+      "PROJECTION-NUMBER-001",
       "PROJECTION-SCHEMA-001",
       "SCHEMA-001"
     ]

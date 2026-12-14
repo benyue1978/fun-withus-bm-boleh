@@ -1,0 +1,18 @@
+{
+  "fixtureId": "invalid-rounded-add-mutation-token",
+  "baseFixture": "valid-complete-pack.json",
+  "mutations": [
+    {
+      "op": "add",
+      "path": "/pack/puzzleInstances/0/steps/0/sequenceAlias",
+      "value": 1.0000000000000000000001
+    }
+  ],
+  "expected": {
+    "pass": false,
+    "errorIds": [
+      "CONTENT-NUMBER-001",
+      "SCHEMA-001"
+    ]
+  }
+}

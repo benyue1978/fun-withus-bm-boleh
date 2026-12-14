@@ -1,0 +1,17 @@
+{
+  "fixtureId": "invalid-rounded-replace-mutation-token",
+  "baseFixture": "valid-complete-pack.json",
+  "mutations": [
+    {
+      "op": "replace",
+      "path": "/pack/puzzleInstances/0/steps/0/sequence",
+      "value": 1.0000000000000000000001
+    }
+  ],
+  "expected": {
+    "pass": false,
+    "errorIds": [
+      "CONTENT-NUMBER-001"
+    ]
+  }
+}

@@ -275,6 +275,40 @@ function writeMalformedUtf8Json(filename, value, marker) {
 writeMalformedUtf8Json('malformed-utf8-pack.json', pack, 'Synthetic arc 1');
 writeMalformedUtf8Json('malformed-utf8-projection.json', fixture.learnerProjection, 'Synthetic Spark');
 writeMalformedUtf8Json('malformed-utf8-evaluator.json', evaluationManifest, 'bm-boleh-evaluation-manifest');
+
+writeFileSync(path.join(outputDir, 'support/learner-projection-v1.1.0.json'), `${JSON.stringify(fixture.learnerProjection, null, 2)}\n`);
+const roundedExternalPackSource = JSON.stringify(pack, null, 2).replace(
+  '"sequence": 1,', '"sequence": 1.0000000000000000000001,',
+);
+if (roundedExternalPackSource === JSON.stringify(pack, null, 2)) throw new Error('Could not place a rounded fractional integer token in the external v1.1.0 pack.');
+writeFileSync(path.join(outputDir, 'support/external-pack-rounded-token-v1.1.0.json'), `${roundedExternalPackSource}\n`);
+
+const externalPackFixture = {
+  fixtureId: 'invalid-rounded-external-pack-v1.1.0',
+  packFile: 'support/external-pack-rounded-token-v1.1.0.json',
+  learnerProjectionFile: 'support/learner-projection-v1.1.0.json',
+  evaluationManifestFile: 'evaluator-manifest.v1.1.0.json',
+  expected: { pass: false, errorIds: ['CONTENT-NUMBER-001'] },
+};
+writeFileSync(path.join(outputDir, 'invalid-rounded-external-pack.json'), `${JSON.stringify(externalPackFixture, null, 2)}\n`);
+
+const roundedMutationToken = '1.0000000000000000000001';
+for (const { filename, op, mutationPath, expectedIds } of [
+  { filename: 'invalid-rounded-replace-mutation-token.json', op: 'replace', mutationPath: '/pack/puzzleInstances/0/steps/0/sequence', expectedIds: ['CONTENT-NUMBER-001'] },
+  { filename: 'invalid-rounded-add-mutation-token.json', op: 'add', mutationPath: '/pack/puzzleInstances/0/steps/0/sequenceAlias', expectedIds: ['CONTENT-NUMBER-001', 'SCHEMA-001'] },
+  { filename: 'invalid-rounded-append-mutation-token.json', op: 'append', mutationPath: '/pack/puzzleInstances/0/stepIds', expectedIds: ['CONTENT-NUMBER-001', 'SCHEMA-001'] },
+]) {
+  const mutationFixture = {
+    fixtureId: filename.replace(/\.json$/, ''),
+    baseFixture: 'valid-complete-pack.json',
+    mutations: [{ op, path: mutationPath, value: 1 }],
+    expected: { pass: false, errorIds: expectedIds },
+  };
+  const source = JSON.stringify(mutationFixture, null, 2).replace('"value": 1', `"value": ${roundedMutationToken}`);
+  if (!source.includes(`"value": ${roundedMutationToken}`)) throw new Error(`Could not place rounded numeric token in ${filename}.`);
+  writeFileSync(path.join(outputDir, filename), `${source}\n`);
+}
+
 const acceptedChoiceResponse = clone(pack.puzzleInstances[0].steps[0].answerVariants[0].response);
 const acceptedMatchingResponse = clone(pack.puzzleInstances[3].steps[0].answerVariants[0].response);
 acceptedMatchingResponse.pairs.reverse();
@@ -285,15 +319,15 @@ const invalids = [
   ['invalid-unsafe-template-version.json', [
     { op: 'replace', path: '/pack/templates/0/version', value: Number.MAX_SAFE_INTEGER + 1 },
     { op: 'replace', path: '/learnerProjection/puzzles/0/templateRef/version', value: Number.MAX_SAFE_INTEGER + 1 },
-  ], ['PROJECTION-SCHEMA-001', 'SCHEMA-001']],
+  ], ['CONTENT-NUMBER-001', 'PROJECTION-NUMBER-001', 'PROJECTION-SCHEMA-001', 'SCHEMA-001']],
   ['invalid-unsafe-schema-integers.json', [
     { op: 'replace', path: '/pack/highlightRefs/0/startOffset', value: Number.MAX_SAFE_INTEGER + 1 },
     { op: 'replace', path: '/learnerProjection/highlightRefs/0/startOffset', value: Number.MAX_SAFE_INTEGER + 1 },
-  ], ['PROJECTION-SCHEMA-001', 'SCHEMA-001']],
+  ], ['CONTENT-NUMBER-001', 'PROJECTION-NUMBER-001', 'PROJECTION-SCHEMA-001', 'SCHEMA-001']],
   ['invalid-unsafe-step-sequence.json', [
     { op: 'replace', path: '/pack/puzzleInstances/0/steps/0/sequence', value: Number.MAX_SAFE_INTEGER + 1 },
     { op: 'replace', path: '/learnerProjection/puzzles/0/steps/0/sequence', value: Number.MAX_SAFE_INTEGER + 1 },
-  ], ['PROJECTION-SCHEMA-001', 'SCHEMA-001']],
+  ], ['CONTENT-NUMBER-001', 'PROJECTION-NUMBER-001', 'PROJECTION-SCHEMA-001', 'SCHEMA-001']],
   ['invalid-empty-spark-highlights.json', [{ op: 'replace', path: '/pack/sparks/0/highlightRefIds', value: [] }], ['SCHEMA-001']],
   ['invalid-missing-puzzle-version.json', [{ op: 'remove-index', path: '/pack/contentVersions/2' }], ['VERSION-PUZZLE-CARDINALITY-001']],
   ['invalid-duplicate-interaction-id.json', [{ op: 'replace', path: '/pack/puzzleInstances/0/steps/0/interaction/options/1/id', value: 'edition-01-step-1-option-a' }], ['GRAPH-ID-001', 'VERSION-CHECKSUM-001']],

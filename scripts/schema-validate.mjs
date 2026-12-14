@@ -474,6 +474,23 @@ function fixtureNumberTokenErrorIds(scan, schemaVersion) {
   }, kind, schemaVersion));
 }
 
+function mutationNumberTokenErrorIds(scan, mutations, schemaVersion) {
+  if (schemaVersion !== '1.1.0') return [];
+  const errorIds = new Set();
+  for (const [index, mutation] of (mutations ?? []).entries()) {
+    if (!['replace', 'add', 'append'].includes(mutation.op)) continue;
+    const [, artifact] = /^\/(pack|learnerProjection|evaluationManifest)(?:\/|$)/.exec(mutation.path ?? '') ?? [];
+    if (!artifact) continue;
+    const valuePath = `$.mutations[${index}].value`;
+    const hasInvalidNumber = scan.numbers.some(({ path: numberPath, token }) => (
+      (numberPath === valuePath || numberPath.startsWith(`${valuePath}.`) || numberPath.startsWith(`${valuePath}[`))
+      && !isExactSafeIntegerToken(token)
+    ));
+    if (hasInvalidNumber) errorIds.add(`${{ pack: 'CONTENT', learnerProjection: 'PROJECTION', evaluationManifest: 'EVALUATOR' }[artifact]}-NUMBER-001`);
+  }
+  return [...errorIds];
+}
+
 function parseFixtureJson(buffer) {
   const source = buffer.toString('utf8');
   const value = JSON.parse(source);
@@ -490,8 +507,16 @@ function parseFixtureJson(buffer) {
 
 function readExternalArtifact(fullPath, kind, schemaVersion, fixture) {
   const buffer = readFileSync(fullPath);
+  let effectiveSchemaVersion = schemaVersion;
+  if (effectiveSchemaVersion === undefined && kind === 'CONTENT') {
+    try {
+      effectiveSchemaVersion = JSON.parse(buffer.toString('utf8')).schemaVersion;
+    } catch {
+      // The parse below emits the usual malformed JSON error; this probe only selects version-specific input rules.
+    }
+  }
   let source;
-  if (schemaVersion === '1.1.0') {
+  if (effectiveSchemaVersion === '1.1.0') {
     try {
       source = new TextDecoder('utf-8', { fatal: true }).decode(buffer);
     } catch {
@@ -505,7 +530,7 @@ function readExternalArtifact(fullPath, kind, schemaVersion, fixture) {
   const scan = scanJsonSource(source);
   const duplicateId = `${kind}-JSON-DUPLICATE-KEY-001`;
   if (scan.duplicates.length) fixture.parseErrorIds.push(duplicateId);
-  fixture.parseErrorIds.push(...numberTokenErrorIds(scan, kind, schemaVersion));
+  fixture.parseErrorIds.push(...numberTokenErrorIds(scan, kind, effectiveSchemaVersion));
   return value;
 }
 
@@ -513,7 +538,6 @@ function readFixture(fullPath) {
   const { value: fixture, scan, hasMalformedUtf8 } = parseFixtureJson(readFileSync(fullPath));
   fixture.parseErrorIds = scan.duplicates.map(duplicateMemberErrorId);
   if (hasMalformedUtf8) fixture.parseErrorIds.push('FIXTURE-UTF8-001');
-  fixture.parseErrorIds.push(...fixtureNumberTokenErrorIds(scan, fixture.pack?.schemaVersion));
   if (fixture.baseFixture) {
     const basePath = path.resolve(path.dirname(fullPath), fixture.baseFixture);
     if (!basePath.startsWith(`${fixtureDir}${path.sep}`)) throw new Error(`Base fixture path escapes fixture directory: ${fixture.baseFixture}`);
@@ -554,6 +578,8 @@ function readFixture(fullPath) {
     const manifest = readExternalArtifact(manifestPath, 'EVALUATOR', fixture.pack?.schemaVersion, fixture);
     if (manifest !== undefined) fixture.evaluationManifest = manifest;
   }
+  fixture.parseErrorIds.push(...fixtureNumberTokenErrorIds(scan, fixture.pack?.schemaVersion));
+  fixture.parseErrorIds.push(...mutationNumberTokenErrorIds(scan, fixture.mutations, fixture.pack?.schemaVersion));
   fixture.parseErrorIds = [...new Set(fixture.parseErrorIds)];
   return fixture;
 }
