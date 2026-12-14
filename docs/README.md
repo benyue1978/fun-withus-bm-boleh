@@ -12,6 +12,7 @@
 
 1. [产品简报](../PRODUCT.md)：已知产品真相、目标与当前实施状态，并明确尚未验证的假设。
 2. [学习者与产品简报](research/learner-brief.md)：DISC-01 的证据、假设、未知、首个产品任务与边界；明确没有直接学习者/市场证据。
+   - [学习者访谈指南](research/learner-interview-guide.md)与[隐私/数据最小化说明](research/learner-research-privacy.md)：DISC-02 研究准备材料，不表示已招募或访谈。
 3. [MVP 产品章程](planning/00-mvp-charter.md)：30 天首发范围、明确假设、时序、外部验证门槛和完成定义。
 4. [Unedo 产品拆解与马来语迁移研究](research/unedo-product-teardown.md)：公开资料、素材来源/许可风险、产品机制与内容规模的研究底稿。
 5. [可移植架构](planning/01-portable-architecture.md)：稳定 ID、JSON 内容包、时间/复习、存储接口、离线、导入导出与迁移方案。
