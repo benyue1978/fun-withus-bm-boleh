@@ -25,9 +25,10 @@ DISC-02's accepted guide and privacy protocol are preparation artifacts only. Be
 
 The dependency pins above identify the accepted DISC-02 artifacts integrated by PR #33 at `0a1de4b1b096afd833ff1b4f7772922a7b4a536b`. This packet refresh only corrects source identity and continues to report research unavailable; it does not add or infer learner evidence.
 
-- Candidate artifact revision: `ebcbbab513619c4faa7e619b672a2b68fcdeba88`.
-- Candidate artifact Git blob: `2b5967338d826904478759375d15b9d606f657e8`.
-- Candidate artifact SHA-256: `0147efc516a8e43321f68406cdeefc71a34733613629795049f754d3612eb631`.
+- Exact pre-review candidate snapshot: commit `6dcca9c719e7b0805e9834d48b41f53900ba10ae`.
+- Candidate packet/deliverable Git blob at that revision: `ebb07544417edaa2a65807acbc412b6ec83830c7`.
+- Candidate packet/deliverable SHA-256 at that revision: `cb982c374fff086ee78afc60a5047efa4c5d51f3508d7b80c18768b0878f2efd`.
+- This path is both the unavailable-evidence record and its review packet; reviewer evidence is appended after the exact pre-review snapshot and does not claim a self-hash.
 - Integration reviewer: pending exact-revision review.
 - Exact integration recheck and checks: pending.
 
