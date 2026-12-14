@@ -591,6 +591,12 @@ export function auditStandaloneFiles({ packPath, projectionPath, evaluatorPath }
   return { result, files };
 }
 
+export function standaloneExitCode(result) {
+  if (result.structuralStatus === 'fail') return 1;
+  if (result.candidateStatus === 'blocked') return 2;
+  return 0;
+}
+
 function readBytes(relative) {
   return readFileSync(path.join(REPO_ROOT, relative));
 }

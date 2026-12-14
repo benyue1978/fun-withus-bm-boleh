@@ -369,15 +369,15 @@
     },
     {
       "path": "tools/content-audit/audit.mjs",
-      "sha256": "46b2231431d5615a863377865bb9ef0d9058b2b0489610d40dd44b1087cb2ef7"
+      "sha256": "8596bcbffa30089ed37789fdb14ba259933d82d884ee8be511db3f679cd888a8"
     },
     {
       "path": "tools/content-audit/cli.mjs",
-      "sha256": "461b64712c80aed79bcf773930f6b699bc0ffe2f32425e80a7729977bf33b392"
+      "sha256": "13aa199f2db3d8e79bb345f00007d5c20b9c4fa39ab687de330907ebe86d6c68"
     },
     {
       "path": "tests/content-audit-qa01.test.mjs",
-      "sha256": "e147f37d4d16b3a86700162bb47851a1c2262e9982a90868ec8779420acfad99"
+      "sha256": "41608cc4355fe30f9d58284712a300529763777c2a8cc4a55c8ff78a263c3d3d"
     },
     {
       "path": "artifacts/QA-01/cases.json",

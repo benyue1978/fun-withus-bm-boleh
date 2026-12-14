@@ -3,7 +3,7 @@ import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import process from 'node:process';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { auditStandaloneFiles, buildSelfTestReport, REPO_ROOT, dependencyPins } from './audit.mjs';
+import { auditStandaloneFiles, buildSelfTestReport, REPO_ROOT, dependencyPins, standaloneExitCode } from './audit.mjs';
 
 const args = process.argv.slice(2);
 const valueAfter = (name) => {
@@ -53,7 +53,7 @@ function main() {
       if (output) writeJson(output, report);
       if (has('--json')) process.stdout.write(`${JSON.stringify(report, null, 2)}\n`);
       else process.stdout.write(`content-audit: ${result.candidateStatus === 'blocked' ? 'BLOCKED' : 'PASS'} ${files[0].path} (${result.structuralStatus}; ${result.errorIds.length} error IDs, ${result.blockerIds.length} blocker IDs).\n`);
-      if (result.candidateStatus === 'blocked') process.exitCode = 1;
+      process.exitCode = standaloneExitCode(result);
     } else {
       const expectedPath = valueAfter('--expected') ?? 'artifacts/QA-01/expected-report.json';
       const actual = buildSelfTestReport();

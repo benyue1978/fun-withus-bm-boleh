@@ -4,8 +4,10 @@ import { createHash } from 'node:crypto';
 import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
+import process from 'node:process';
+import { spawnSync } from 'node:child_process';
 import test from 'node:test';
-import { auditContentPack, auditStandaloneFiles, buildSelfTestReport, REPO_ROOT, WORD_COUNT_POLICY } from '../tools/content-audit/audit.mjs';
+import { auditContentPack, auditStandaloneFiles, buildSelfTestReport, REPO_ROOT, standaloneExitCode, WORD_COUNT_POLICY } from '../tools/content-audit/audit.mjs';
 import { canonicalChecksum, packContentChecksum } from '../scripts/canonical-content.mjs';
 import { runArc03Conformance } from '../scripts/arc03-conformance.mjs';
 
@@ -202,8 +204,25 @@ test('standalone audit accepts separate exact pack, projection, and evaluator in
   writeFileSync(evaluatorOutputPath, readFileSync(evaluatorPath));
   const result = auditStandaloneFiles({ packPath, projectionPath, evaluatorPath: evaluatorOutputPath });
   assert.equal(result.result.structuralStatus, 'pass');
+  assert.equal(standaloneExitCode(result.result), 2);
   assert.equal(result.files.length, 3);
   assert.ok(result.result.blockerIds.includes('RIGHTS-STATUS-001'));
+
+  const cliPath = path.join(REPO_ROOT, 'tools/content-audit/cli.mjs');
+  const blockedRun = spawnSync(process.execPath, [cliPath, '--pack', packPath], { encoding: 'utf8' });
+  assert.equal(blockedRun.status, 2, blockedRun.stderr);
+  const invalidPack = { ...fixture.pack };
+  delete invalidPack.packVersion;
+  const invalidPackPath = path.join(directory, 'invalid-pack.json');
+  writeFileSync(invalidPackPath, JSON.stringify(invalidPack));
+  const invalidRun = spawnSync(process.execPath, [cliPath, '--pack', invalidPackPath], { encoding: 'utf8' });
+  assert.equal(invalidRun.status, 1, invalidRun.stderr);
+});
+
+test('standalone exit codes distinguish structural failure from candidate blockers', () => {
+  assert.equal(standaloneExitCode({ structuralStatus: 'fail', candidateStatus: 'blocked' }), 1);
+  assert.equal(standaloneExitCode({ structuralStatus: 'pass', candidateStatus: 'blocked' }), 2);
+  assert.equal(standaloneExitCode({ structuralStatus: 'pass', candidateStatus: 'recorded-fields-clear' }), 0);
 });
 
 test('malformed collection shapes return stable schema findings without throwing', () => {

@@ -49,7 +49,7 @@ pnpm content-audit --pack path/to/content-pack.json --projection path/to/learner
 
 The default command is a deterministic self-test. Its expected report deliberately records that the synthetic schema fixtures are structurally valid while their recorded rights/editorial fields and short synthetic Sparks block candidate eligibility. The command passes when those known outcomes and exact dependency/input hashes reproduce. It does not silently treat those fixtures as releasable content.
 
-Standalone mode accepts a source pack JSON plus optional explicit learner-projection and evaluator JSON. Missing derived artifacts are generated from the source pack for validation. The command exits nonzero if structural checks fail or recorded candidate/content gates are blocked. `--json` writes the report to stdout; `--write-report` writes it to a repository-relative path.
+Standalone mode accepts a source pack JSON plus optional explicit learner-projection and evaluator JSON. Missing derived artifacts are generated from the source pack for validation. Exit code `0` means structural and recorded candidate checks are clear, `1` means structural/input validation failed, and `2` means structure passed but recorded candidate/content gates remain blocked. `--json` writes the report to stdout; `--write-report` writes it to a repository-relative path.
 
 ## Evidence
 
@@ -65,6 +65,13 @@ The sample complete-pack fixtures currently record 140 unknown rights entries, 5
 - **Portable handoff:** the audit is plain Node ESM over UTF-8 JSON, uses stable codes and relative paths, hashes exact inputs, and emits deterministic JSON suitable for local or CI use. No backend, database, hosted service, or model-specific runtime is required.
 - Agent checks do not establish Malay fluency, factual truth, qualified Malay-editor approval, copyright/license clearance, learner comprehension, or accessibility conformance. `recorded-fields-clear` is not `release-eligible`; merge and this tool never authorize Production.
 
+## Independent review record
+
+| Artifact/revision | Independent role | Result |
+|---|---|---|
+| Issue #31 dependency recheck | `/root/arc02_issue_plan_review` | ARC-03 merge and nine artifact pins match; no stale blocker. |
+| `8fe4b9ee4eb220d394e8159f7625701bcda63861` | `/root/qa01_independent_review` | Found `QA-01-R1` (P2): standalone exit status conflated structural failure and candidate blockers. Fixed with exit code 1 for structural/input failure and 2 for recorded candidate/content blockers; added exit-code assertions and this contract text. Recheck of the fix is pending. |
+
 ## Reproducible verification
 
 Toolchain pins remain Node `24.21.0` and pnpm `12.9.1` from `package.json`. Local verification at the implementation revision passed:
@@ -73,7 +80,7 @@ Toolchain pins remain Node `24.21.0` and pnpm `12.9.1` from `package.json`. Loca
 |---|---|
 | `pnpm lint` | Passed. |
 | `pnpm typecheck` | Passed. |
-| `pnpm unit` | Passed: Vitest 9/9 and Node tests 38/38, including 28 QA-01 cases. |
+| `pnpm unit` | Passed: Vitest 9/9 and Node tests 39/39, including 29 QA-01 cases and CLI exit-code assertions. |
 | `pnpm content-audit` | Passed deterministic expected-report check; 3/3 schemas structurally pass, synthetic candidate blockers and 90 short-Spark findings are retained in the report. |
 | `pnpm schema:validate` | Passed every existing positive/negative fixture against expected stable error IDs. |
 | `pnpm template:fixtures:arc03` | Passed; regenerated the accepted ARC-03 fixture without a tree change. |
