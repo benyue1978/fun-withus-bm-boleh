@@ -75,3 +75,23 @@ The map carries the accepted charter baselines: pack release at inclusive pack-l
 
 - The exact command, coverage mapping, and fresh results are listed above. It is a structural check, not a semantic journey review.
 - The journey, packet, and coverage script are tracked artifacts; no ignored scratch files are required. No UI/runtime/a11y/learner evidence is claimed.
+
+## Independent review detail — `DES-01-REV-06`
+
+- **Severity:** Minor.
+- **Lens:** Static relationships and cross-template journey consistency.
+- **Evidence:** In the exact candidate map, the static relationship table says each step binds its “choices” (line 24). J-05b and J-05c correctly introduce ordering and pairing responses (lines 83–84), but the shared outcome transitions still say “correct choice” and “incorrect choice” (lines 86–87). This wording leaves the shared response/result model inconsistent with the newly explicit non-choice templates and can be read as requiring a choice-set contract.
+- **Disposition:** Open; candidate is not approved pending author clarification/generalization of the shared response and step relationship language.
+- **Fix reference:** Pending author change.
+- **Independent recheck:** Pending; same reviewer must recheck the fix revision.
+
+## Independent reviewer lenses and checks
+
+Reviewed the exact immutable candidate commit `d7244d229c6fcd9d5bd367734f346c762922dfde` and its map, verifier, packet, and docs index; compared issue #25’s accepted input pins and acceptance criteria against the candidate. Lenses: static content/progress relationship model; first/current/daily, retry/hint, Spark/save, due/empty review, missed-day catch-up, Archive, offline/cache and save-recovery journeys; time ownership and ARC-05 handoff; learner versus internal production-state boundary; portability/local-first boundary; accessibility requirements versus evidence; and deferred REV-03/04/05 disposition. Scope excludes runtime behavior, usability, accessibility conformance, learner validation, qualified Malay-editor approval, content truth, rights clearance, and ARC-05’s still-pending deterministic vectors.
+
+- `python3 scripts/verify_des01_coverage.py` — passed: `10/10 concepts present; 28/28 transition rows valid`.
+- Relative Markdown links in `docs/README.md`, the journey map, and this packet — 0 missing.
+- `git diff --check` — passed before review-packet edit; rerun required on the review-evidence commit.
+- Candidate SHA-256 recomputed from the immutable commit object — matches the map pin above.
+
+The time model consistently delegates exact timezone, DST, clock, equality, tie-order, and migration vectors to ARC-05. Accessibility language is stated as future requirements and explicitly not conformance evidence. Learner progress remains local-first and distinct from author/reviewer/rights/release workflow evidence. The initial report of a candidate mismatch was withdrawn after `git show` of the pinned commit confirmed matching content and hash; it is not a finding.
