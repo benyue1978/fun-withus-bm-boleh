@@ -6,7 +6,7 @@ The generated positive fixture is synthetic conformance data only. It does not a
 
 Fix round 1 closes entity ownership, learner-projection parity and HighlightRef closure, typed evidence/review references, ContentVersion coverage, and malformed-projection handling with deterministic negative fixtures.
 
-Implementation and verification details, exact outputs, contract boundaries, and final review disposition are recorded in the [Task 8 report](../../.superpowers/sdd/2026-12-06-engine-foundations/task-8-report.md).
+Implementation and verification details, exact outputs, contract boundaries, and final review disposition are recorded in the [Task 8 report](task-8-report.md).
 
 ## Final review record
 
@@ -14,4 +14,11 @@ Implementation and verification details, exact outputs, contract boundaries, and
 - Round-1 recheck at `2b40288` closed findings 02–06 and left finding 01 open.
 - Round-2 recheck approved exact head `8c837871605e73c9bcb238dee182970a4c526e37`, closed finding 01, and found no new Critical or Important breakage.
 - Acceptance is scoped to the schema and validation contract. It does not establish language accuracy, rights clearance, learner validation, or release readiness. Issue acceptance is not public release approval.
-- Minor finding ARC-01-REVIEW-07 is deferred for final branch triage: the report introduction says editorial reviews are empty, while the synthetic fixture contains two `not-reviewed` records. No approval is implied.
+- Minor finding ARC-01-REVIEW-07: the report discrepancy is corrected in this revision; the report says the two synthetic records are `not-reviewed` and are not evidence of review or approval. Independent recheck of this exact wording is pending.
+
+
+## Accepted dependency
+
+Accepted ARC-00 PR #36 merge: `d07d4644a1ef85c5ed98f8cf6322e8ce141d2af7`. Its review packet `artifacts/ARC-00/README.md` is blob `c58760ed5ccda34467e2850d503ad3a5bcc1ab72`, SHA-256 `38de19738f7981805d094dd7035ceb267302fd7ed1fa7b17463a3b9f9f284924`; its partial design-only sample `content/packs/arc-00-portable-sample.v0.json` is blob `ed4595063343e23f00791ba7eae4e65c5b8e2558`, SHA-256 `b21e6321a0242fde5fd708f21685ef9e41858645f5ae55e4f810c4f4ddaf3d08`; its portable map `docs/planning/01-portable-architecture.md` is blob `467121b6cce819554d8a5a0f6a22fbf3a2d4fb7e`, SHA-256 `adf041f8c8c1afa567e065653848faeb16f1267860247b26e3f99f07b6aca7e3`. The Day 08 template identity remains unresolved.
+
+The earlier Issue #27 comment mentions `REV-08`, but the tracked historical review packet records no such finding; the final independent reviewer must verify and document that reconciliation.

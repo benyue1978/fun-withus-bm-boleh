@@ -6,7 +6,7 @@ Implemented the first portable content-pack contract at `content/schema/content.
 
 The positive fixture is a complete synthetic release-shaped pack: four Arcs, 30 Editions, 140 primary Targets, 280 LinguisticRecords, 140 first-transfer ReviewPrompts, 30 Puzzles, 30 Sparks, 4 versioned Templates, and synthetic Sources/EvidenceLinks/RightsRecords. Four Templates receive 7–8 editions each. The fixture also includes an explicit learner projection; the validator enforces its top-level and per-entity allowlists and rejects internal workflow fields and values there.
 
-All fixture copy, source attribution, evidence, editorial and rights values are synthetic. Editorial reviews are empty; rights records are `unknown` with no permitted uses. This is conformance data, not Malay validation, a real source citation, qualified-editor approval, rights clearance, learner validation, release eligibility, or a product release. The authoring pack's provenance/review records are not projected into learner content. The ARC-00 v0 sample was not used as a full-pack positive fixture; its Day 08 `templateRef` remains unresolved.
+All fixture copy, source attribution, evidence, editorial and rights values are synthetic. The complete synthetic positive fixture contains two `EditorialReview` records with `decision: "not-reviewed"` so typed review-reference closure is exercised; it contains no approved editorial review. A `not-reviewed` record is not evidence that any review took place or that content is approved. Rights records are `unknown` with no permitted uses. This is conformance data, not Malay validation, a real source citation, qualified-editor approval, rights clearance, learner validation, release eligibility, or a product release. The authoring pack's provenance/review records are not projected into learner content. The ARC-00 v0 sample was not used as a full-pack positive fixture; its Day 08 `templateRef` remains unresolved.
 
 ## Contract and deterministic checks
 
@@ -456,7 +456,7 @@ No dependencies or lockfile entries changed in this fix round, so the frozen-ins
 
 ### Minor report discrepancy for final branch triage
 
-**ARC-01-REVIEW-07 — Minor, deferred for final branch triage:** the earlier report introduction says editorial reviews are empty, but the synthetic positive fixture contains two `not-reviewed` EditorialReview records to exercise typed reference closure. The discrepancy is intentionally recorded without changing that introduction or implying approval.
+**ARC-01-REVIEW-07 — Minor. Author disposition: corrected in this revision.** The report now accurately describes the two synthetic records as `not-reviewed` and explicitly states they are not evidence of review or approval. Independent recheck of the wording and exact revised report is pending.
 
 ## Final independent review record
 
@@ -466,6 +466,13 @@ The same independent reviewer, `/root/arc01_reviewer`, recorded this sequence:
 2. Round-1 recheck at `2b40288` found 02–06 addressed and left 01 open.
 3. Round-2 recheck approved exact head `8c837871605e73c9bcb238dee182970a4c526e37`, found 01 addressed, closed all six S2 findings, and found no new Critical or Important breakage.
 
-Acceptance is scoped to the schema and validation contract only. The reviewer confirms this work does not establish language accuracy, rights clearance, learner validation, or release. Issue acceptance is not public release approval; Issue #27 remains open. ARC-01-REVIEW-07 remains deferred for final branch triage as recorded above.
+Acceptance is scoped to the schema and validation contract only. The reviewer confirms this work does not establish language accuracy, rights clearance, learner validation, or release. Issue acceptance is not public release approval. ARC-01-REVIEW-07 was deferred at that historical review revision and is corrected in the current candidate; independent recheck is pending in this task's final review packet. Issue #27 is open for this correction and protected-PR integration.
 
 Evidence-only packet update verification: `git diff --check` produced no output and exited 0. No schema, validator, or fixture semantics changed in this record update.
+
+
+## Accepted ARC-00 dependency
+
+This ARC-01 task is based on accepted ARC-00 PR #36 merge `d07d4644a1ef85c5ed98f8cf6322e8ce141d2af7`. The exact accepted inputs are: review packet `artifacts/ARC-00/README.md`, Git blob `c58760ed5ccda34467e2850d503ad3a5bcc1ab72`, SHA-256 `38de19738f7981805d094dd7035ceb267302fd7ed1fa7b17463a3b9f9f284924`; partial design-only sample `content/packs/arc-00-portable-sample.v0.json`, blob `ed4595063343e23f00791ba7eae4e65c5b8e2558`, SHA-256 `b21e6321a0242fde5fd708f21685ef9e41858645f5ae55e4f810c4f4ddaf3d08`; and portable architecture map `docs/planning/01-portable-architecture.md`, blob `467121b6cce819554d8a5a0f6a22fbf3a2d4fb7e`, SHA-256 `adf041f8c8c1afa567e065653848faeb16f1267860247b26e3f99f07b6aca7e3`. The Day 08 template identity in the sample remains unresolved.
+
+The earlier Issue #27 acceptance comment mentioned a `REV-08` in addition to the tracked REV-07 finding, but no REV-08 finding with evidence is present in the original review packet or report. This record does not invent a finding; the independent integration reviewer should confirm this reconciliation and note any correction needed to the historical Issue comment.
