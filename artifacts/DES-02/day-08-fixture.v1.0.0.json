@@ -206,6 +206,31 @@
       }
     ]
   },
+  "saveAction": {
+    "id": "save-target-lex-bm-bungkus-001",
+    "targetId": "lex-bm-bungkus-001",
+    "label": {
+      "locale": "en-MY",
+      "text": "Save bungkus",
+      "status": "layout-placeholder"
+    },
+    "savedTargetRecord": {
+      "recordId": "saved-target-lex-bm-bungkus-001",
+      "targetId": "lex-bm-bungkus-001",
+      "identityRule": "The saved record references the existing target ID; saving does not create a duplicate language target."
+    },
+    "journeyStates": [
+      "unsaved",
+      "write-pending",
+      "saved-after-write-acknowledgement"
+    ],
+    "failureRecovery": {
+      "state": "pending-retry",
+      "rule": "A failed or unacknowledged write must not be shown as saved; preserve the target reference and allow retry/resume.",
+      "runtimeProof": false
+    },
+    "status": "design-contract-only"
+  },
   "reviewPrompt": {
     "id": "review-08-01",
     "targetId": "lex-bm-bungkus-001",
@@ -299,7 +324,7 @@
   "reviewBoundaries": {
     "staticRelationships": "Every puzzle step, option, answer candidate, feedback message, Spark highlight, target, transfer prompt, source, evidence link, and rights record resolves by stable ID; candidate-answer links are not accepted evaluator routes.",
     "temporalVersioning": "The Day 08 date is fixture data only. fixtureVersion 1.0.0 pins this snapshot; edits require a new revision and a recheck of highlight offsets/checksum and all source/evidence references. No automatic source-rights expiry or editorial-validity clock is inferred.",
-    "learnerJourney": "The fixture describes selection, optional two-level hints, answer-specific feedback, Spark/save linkage, and a new-context transfer prompt. It does not prove runtime behavior, recovery, persistence, or learner comprehension.",
+    "learnerJourney": "The fixture describes selection, optional two-level hints, answer-specific feedback, Spark reading, save/write acknowledgement and pending-retry recovery, then a new-context transfer prompt. The saved record points to the existing target ID. It does not prove runtime behavior, recovery, persistence, or learner comprehension.",
     "processHandoff": "This artifact can be passed to a later authoring agent with exact upstream pins, source/evidence IDs, rights status, uncertainty, and required reviewer scope.",
     "portability": "UTF-8 JSON, locale-tagged copy, stable IDs, scalar-value highlight offsets, and no provider, browser, database, or Figma-only behavior.",
     "internalOnly": "The fixture, editorial status, actor identities, provenance, and rights notes live in artifacts and are not learner-pack or client-bundle content."

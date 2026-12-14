@@ -28,6 +28,12 @@ assert.equal(fixture.spark.editionId, fixture.edition.id);
 assert.equal(fixture.reviewPrompt.introducedByEditionId, fixture.edition.id);
 assert.equal(fixture.reviewPrompt.targetId, targetId);
 assert.deepEqual(fixture.spark.highlights.map(({ targetId: linkedTargetId }) => linkedTargetId), [targetId]);
+assert.equal(fixture.saveAction.targetId, targetId);
+assert.equal(fixture.saveAction.savedTargetRecord.targetId, targetId);
+assert.notEqual(fixture.saveAction.savedTargetRecord.recordId, targetId, 'saved record must reference, not duplicate, the target');
+assert.deepEqual(fixture.saveAction.journeyStates, ['unsaved', 'write-pending', 'saved-after-write-acknowledgement']);
+assert.equal(fixture.saveAction.failureRecovery.state, 'pending-retry');
+assert.equal(fixture.saveAction.failureRecovery.runtimeProof, false);
 
 for (const option of options) {
   assert.ok(fixture.puzzle.step.answerVariants.some(({ response }) => response.optionId === option.id), `missing answer candidate for ${option.id}`);
@@ -59,5 +65,5 @@ assert.equal(fixture.provenance.editorialReview.status, 'not-reviewed');
 assert.equal(fixture.reviewPrompt.answerModel.status, 'not-defined');
 assert.equal(fixture.puzzle.step.evaluation.status, 'not-generated');
 
-console.log('DES-02 fixture validation: PASS (IDs/references, ordered choices, answer/feedback closure, Unicode highlight/checksum, provisional editorial and rights gates).');
+console.log('DES-02 fixture validation: PASS (IDs/references, ordered choices, answer/feedback closure, Unicode highlight/checksum, save-to-target linkage and retry states, provisional editorial and rights gates).');
 console.log('DES-02 fixture validation: schemaConformance=none; learnerPackEligible=false; releaseEligibility=blocked.');

@@ -7,7 +7,7 @@
 
 ## Outputs
 
-- [`day-08-fixture.v1.0.0.json`](day-08-fixture.v1.0.0.json) — canonical internal fixture with stable candidate IDs, provisional interaction copy, source/evidence records, explicit rights/editorial state, and the linked Spark highlight.
+- [`day-08-fixture.v1.0.0.json`](day-08-fixture.v1.0.0.json) — canonical internal fixture with stable candidate IDs, provisional interaction copy, source/evidence records, explicit rights/editorial state, linked Spark highlight, and a save action that points to the existing target.
 - [`validate-fixture.mjs`](validate-fixture.mjs) — deterministic structural validator for ID/reference closure, ordered choices, answer/feedback mapping, highlight scalar offsets/checksum, and explicit blocked gates.
 - [`SHA256SUMS`](SHA256SUMS) — output checksums. It excludes this README and itself; the accepted Git commit identifies this packet revision.
 
@@ -43,7 +43,7 @@ shasum -a 256 -c artifacts/DES-02/SHA256SUMS
 Expected validator summary:
 
 ```text
-DES-02 fixture validation: PASS (IDs/references, ordered choices, answer/feedback closure, Unicode highlight/checksum, provisional editorial and rights gates).
+DES-02 fixture validation: PASS (IDs/references, ordered choices, answer/feedback closure, Unicode highlight/checksum, save-to-target linkage and retry states, provisional editorial and rights gates).
 DES-02 fixture validation: schemaConformance=none; learnerPackEligible=false; releaseEligibility=blocked.
 ```
 
@@ -51,9 +51,9 @@ This fixture is not a complete v1.2 content pack, so `schema:validate` and QA-01
 
 ## Review lenses
 
-- **Static relationships:** `edition-08` → `edition-08-puzzle-01` → step → ordered options/answer candidates/feedback → `lex-bm-bungkus-001`; `spark-08` highlights that target; `review-08-01` transfers the same target to a new context. The local validator checks every included ID/reference and the exact scalar span.
+- **Static relationships:** `edition-08` → `edition-08-puzzle-01` → step → ordered options/answer candidates/feedback → `lex-bm-bungkus-001`; `spark-08` highlights that target; `saveAction` creates a saved-target record referencing the same ID; `review-08-01` transfers that target to a new context. The local validator checks each included relationship and the exact scalar span.
 - **Time and version:** the `2027-02-08` date is deterministic fixture data, not a release date. `fixtureVersion` pins this snapshot. A wording/body change requires a new fixture revision and a renewed source, highlight, rights, and editorial review. No rights expiry or review-validity clock is inferred.
-- **Learner journey:** comparison copy describes selection/revision, optional hints in order, candidate-specific feedback, Spark/save linkage, and later transfer. The accepted-answer evaluator is deliberately absent while the language contract is unreviewed. This artifact does not prove runtime, save recovery, learner comprehension, or learning efficacy.
+- **Learner journey:** comparison copy describes selection/revision, optional hints in order, candidate-specific feedback, Spark reading, save → write pending → confirmed acknowledgement, pending-retry recovery, and later transfer. A saved record references the existing target; failed or unacknowledged writes are not shown as saved. The accepted-answer evaluator is deliberately absent while the language contract is unreviewed. This artifact does not prove runtime, save recovery, learner comprehension, or learning efficacy.
 - **Process and handoff:** the JSON carries exact upstream pins, source/claim/rights IDs, uncertainty, and a bounded reviewer scope so a later authoring task can consume it without guessing. Internal editorial/rights data stay in this `artifacts/` packet and do not enter the learner pack or client bundle.
 - **Portability and access:** UTF-8 JSON uses stable locale-tagged IDs and Unicode scalar offsets; it has no Figma-only behavior, framework/browser/database types, network dependency, or model call. Keyboard, screen reader, contrast, and responsive behavior are outside this content-only artifact and remain design/implementation checks.
 
