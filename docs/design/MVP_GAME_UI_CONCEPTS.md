@@ -10,7 +10,9 @@
 
 ## Comparison fixture — identical in every direction
 
-The concept test uses one fixed candidate, so visual comparison does not accidentally compare different learning tasks. All Malay wording is provisional pending a qualified Malay editor’s check of naturalness, register, spelling, and local context.
+The concept test uses one fixed candidate, so visual comparison does not accidentally compare different learning tasks. All prompt, hint, and feedback text is provisional design copy; Malay wording awaits a qualified editor’s check of naturalness, register, spelling, and local context.
+
+The canonical structured comparison input is the internal [DES-02 Day 08 fixture](../../artifacts/DES-02/day-08-fixture.v1.0.0.json). The table below is its readable design summary; keep IDs, option order, and copy aligned with that file. The artifact is provisional and is not a schema-valid learner pack or approved content.
 
 | Field | Shared value |
 |---|---|
@@ -23,8 +25,8 @@ The concept test uses one fixed candidate, so visual comparison does not acciden
 | Candidate A (target) | `Bungkus, ya.` |
 | Candidate B (distractor) | `Makan sini.` |
 | Candidate C (distractor) | `Kurang manis.` |
-| Candidate rationales | A requests takeaway/packing; B signals eating/drinking here; C requests less sweetness. Exact pragmatics and whether each is a natural response in this scenario must be confirmed by editor. |
-| Evidence state | [PRPM `bungkus`](https://prpm.dbp.gov.my/Cari1?d=72508&keyword=bungkus) supports the general wrap/pack meaning. It does not establish that `Bungkus, ya.` is a natural order response at this counter. `Makan sini.` is currently a compositional candidate; editor must confirm it. `Kurang manis` has a PRPM dictionary lookup, but this fixture's service-request use still needs editorial confirmation. |
+| Candidate rationales | Design intent: A is the takeaway/packing candidate; B is a dine-in contrast; C is a sweetness contrast. Exact pragmatics and whether each is a natural response in this scenario remain unverified pending an editor. |
+| Evidence state | [DBP/PRPM, Kamus Bahasa Melayu entry `bungkus`](https://prpm.dbp.gov.my/Cari1?d=178260&keyword=bungkus) supports the general wrapped/packaged meaning. It does not establish that `Bungkus, ya.` is a natural order response at this counter. No authoritative source for the exact cafe use of `Makan sini.` or `Kurang manis.` was retained in the bounded research. All three responses and their rationales remain provisional pending a qualified Malay editor. The PRPM page displays a copyright-reserved notice; no reuse permission has been established, so do not copy its definition or examples into learner content. |
 | Hint 1 | “Think about whether you will consume it here or take it away.” |
 | Hint 2 | “The target word is also used for wrapping or packing.” |
 | Correct feedback | “`Bungkus` points to packing it to take away. Use it when the takeaway context is clear.” |
