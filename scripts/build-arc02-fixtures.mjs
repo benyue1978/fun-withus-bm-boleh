@@ -99,6 +99,13 @@ function buildProjectionSchema(contentSchema) {
     replaceRefs(schema);
   }
   schema.properties.schemaVersion.const = '1.1.0';
+  const contentVersionRef = object(['id', 'checksum'], {
+    id: { $ref: `${contentSchema.$id}#/$defs/id` }, checksum: { type: 'string', pattern: '^[a-f0-9]{64}$' },
+  });
+  schema.required.push('contentVersionRef');
+  schema.properties.contentVersionRef = contentVersionRef;
+  schema.$defs.puzzle.required.push('contentVersionRef');
+  schema.$defs.puzzle.properties.contentVersionRef = contentVersionRef;
   schema.$defs.templateRef.properties.version.maximum = Number.MAX_SAFE_INTEGER;
   schema.$defs.highlightRef.properties.startOffset.maximum = Number.MAX_SAFE_INTEGER;
   schema.$defs.highlightRef.properties.endOffset.maximum = Number.MAX_SAFE_INTEGER;
@@ -255,6 +262,19 @@ const invalidSelectedManifest = clone(evaluationManifest);
 invalidSelectedManifest.puzzles[0].templateRef.version = 2;
 mkdirSync(path.join(outputDir, 'support'), { recursive: true });
 writeFileSync(path.join(outputDir, 'support/evaluator-manifest-invalid-selection.json'), `${JSON.stringify(invalidSelectedManifest, null, 2)}\n`);
+
+function writeMalformedUtf8Json(filename, value, marker) {
+  const bytes = Buffer.from(`${JSON.stringify(value, null, 2)}\n`, 'utf8');
+  const markerBytes = Buffer.from(marker, 'utf8');
+  const markerIndex = bytes.indexOf(markerBytes);
+  if (markerIndex < 0) throw new Error(`Could not find malformed-UTF-8 marker ${marker} in ${filename}.`);
+  bytes[markerIndex + Math.floor(markerBytes.length / 2)] = 0xff;
+  writeFileSync(path.join(outputDir, 'support', filename), bytes);
+}
+
+writeMalformedUtf8Json('malformed-utf8-pack.json', pack, 'Synthetic arc 1');
+writeMalformedUtf8Json('malformed-utf8-projection.json', fixture.learnerProjection, 'Synthetic Spark');
+writeMalformedUtf8Json('malformed-utf8-evaluator.json', evaluationManifest, 'bm-boleh-evaluation-manifest');
 const acceptedChoiceResponse = clone(pack.puzzleInstances[0].steps[0].answerVariants[0].response);
 const acceptedMatchingResponse = clone(pack.puzzleInstances[3].steps[0].answerVariants[0].response);
 acceptedMatchingResponse.pairs.reverse();
@@ -307,6 +327,27 @@ for (const [name, mutations, errorIds] of invalids) {
     expected: { pass: false, errorIds },
   }, null, 2)}\n`);
 }
+
+for (const [name, artifact, errorId] of [
+  ['invalid-utf8-pack.json', ['packFile', 'support/malformed-utf8-pack.json'], 'CONTENT-UTF8-001'],
+  ['invalid-utf8-projection.json', ['learnerProjectionFile', 'support/malformed-utf8-projection.json'], 'PROJECTION-UTF8-001'],
+  ['invalid-utf8-evaluator.json', ['evaluationManifestFile', 'support/malformed-utf8-evaluator.json'], 'EVALUATOR-UTF8-001'],
+]) {
+  writeFileSync(path.join(outputDir, name), `${JSON.stringify({
+    fixtureId: path.basename(name, '.json'), baseFixture: 'valid-complete-pack.json', mutations: [],
+    [artifact[0]]: artifact[1], expected: { pass: false, errorIds: [errorId] },
+  }, null, 2)}\n`);
+}
+
+const roundedIntegerFixture = {
+  ...fixture, fixtureId: 'invalid-rounded-integer-token-v1.1.0',
+  expected: { pass: false, errorIds: ['CONTENT-NUMBER-001'] },
+};
+const roundedIntegerSource = JSON.stringify(roundedIntegerFixture, null, 2).replace(
+  '"sequence": 1,', '"sequence": 1.0000000000000000000001,',
+);
+if (roundedIntegerSource === JSON.stringify(roundedIntegerFixture, null, 2)) throw new Error('Could not place a rounded fractional integer token in the v1.1.0 fixture.');
+writeFileSync(path.join(outputDir, 'invalid-rounded-integer-token.json'), `${roundedIntegerSource}\n`);
 
 writeFileSync(path.join(outputDir, 'valid-sequence-order-is-significant.json'), `${JSON.stringify({
   fixtureId: 'valid-sequence-order-is-significant-v1.1.0', baseFixture: 'valid-complete-pack.json', mutations: [],

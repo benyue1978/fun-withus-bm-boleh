@@ -19,6 +19,13 @@ function issue(errors, id, detail) {
   errors.push({ id, detail });
 }
 
+function inputDiagnostic(errorId) {
+  if (errorId === 'FIXTURE-UTF8-001') return 'A v1.1.0 fixture wrapper contains malformed UTF-8 bytes; decode without replacement before parsing.';
+  if (errorId.endsWith('-UTF8-001')) return 'JSON artifact contains malformed UTF-8 bytes; decode without replacement before parsing.';
+  if (errorId.endsWith('-NUMBER-001')) return 'JSON artifact contains a numeric token that is not an exact safe integer; reject it before JavaScript number rounding.';
+  return 'Input JSON contains a duplicate object member name; duplicate names are not portable canonical JSON.';
+}
+
 function sameSet(left, right) {
   const leftValues = [...left];
   const rightValues = [...right];
@@ -258,12 +265,14 @@ function checkProjection(projection, errors, validateProjection, expectedProject
   const schemaValid = validateProjection(projection);
   if (!schemaValid) issue(errors, 'PROJECTION-SCHEMA-001', `Learner projection failed its allowlist schema: ${ajv.errorsText(validateProjection.errors)}`);
   if (!projection || typeof projection !== 'object' || Array.isArray(projection)) return;
-  if (containsIllFormedUnicode(projection)) {
+  if (schemaVersion === '1.1.0' && containsIllFormedUnicode(projection)) {
     issue(errors, 'PROJECTION-UNICODE-001', 'Learner projection contains ill-formed Unicode; preserve valid Unicode scalar values without repair before validation.');
     return;
   }
 
-  if (Object.keys(projection).some((key) => !projectionKeys.has(key)) || [...projectionKeys].some((key) => !(key in projection))) issue(errors, 'PROJECTION-ALLOWLIST-001', 'Learner projection does not match the explicit top-level allowlist.');
+  const allowedProjectionKeys = new Set(projectionKeys);
+  if (schemaVersion === '1.1.0') allowedProjectionKeys.add('contentVersionRef');
+  if (Object.keys(projection).some((key) => !allowedProjectionKeys.has(key)) || [...allowedProjectionKeys].some((key) => !(key in projection))) issue(errors, 'PROJECTION-ALLOWLIST-001', 'Learner projection does not match the explicit top-level allowlist.');
   const checkItems = (items, allowed, label) => {
     if (!Array.isArray(items)) return;
     for (const item of items) {
@@ -277,7 +286,7 @@ function checkProjection(projection, errors, validateProjection, expectedProject
   const options = steps.flatMap((step) => Array.isArray(step?.options) ? step.options : []);
   checkItems(projection.editions, new Set(['id', 'releaseLocalDate', 'editionType', 'arcId', 'puzzleInstanceId', 'sparkId']), 'Edition projection');
   checkItems(projection.targets, new Set(['id', 'kind', 'forms', 'glosses', 'register', 'region']), 'Target projection');
-  checkItems(projection.puzzles, new Set(['id', 'editionId', 'templateRef', 'authoringLocale', 'learningLocale', 'prompt', 'steps']), 'Puzzle projection');
+  checkItems(projection.puzzles, new Set(['id', 'editionId', 'templateRef', 'authoringLocale', 'learningLocale', 'prompt', ...(schemaVersion === '1.1.0' ? ['contentVersionRef'] : []), 'steps']), 'Puzzle projection');
   if (schemaVersion === '1.0.0') {
     checkItems(steps, new Set(['id', 'sequence', 'targetId', 'prompt', 'options']), 'Step projection');
     checkItems(options, new Set(['id', 'label', 'correct', 'rationale']), 'Option projection');
@@ -361,9 +370,10 @@ function findFixtures(directory, prefix = '') {
   }).sort();
 }
 
-function duplicateJsonMemberPaths(source) {
+function scanJsonSource(source) {
   let index = 0;
   const duplicates = [];
+  const numbers = [];
   const skipWhitespace = () => { while (/\s/.test(source[index] ?? '')) index += 1; };
   const parseString = () => {
     const start = index;
@@ -411,10 +421,13 @@ function duplicateJsonMemberPaths(source) {
       }
       return;
     }
+    const start = index;
     while (index < source.length && !/[\s,}\]]/.test(source[index])) index += 1;
+    const token = source.slice(start, index);
+    if (/^-?(?:0|[1-9]\d*)(?:\.\d+)?(?:[eE][+-]?\d+)?$/.test(token)) numbers.push({ path: currentPath, token });
   };
   parseValue('$');
-  return duplicates;
+  return { duplicates, numbers };
 }
 
 function duplicateMemberErrorId(memberPath) {
@@ -424,10 +437,83 @@ function duplicateMemberErrorId(memberPath) {
   return 'FIXTURE-JSON-DUPLICATE-KEY-001';
 }
 
+function isExactSafeIntegerToken(token) {
+  const match = /^(-?)(\d+)(?:\.(\d+))?(?:[eE]([+-]?\d+))?$/.exec(token);
+  if (!match) return false;
+  const [, sign, whole, fraction = '', exponentText = '0'] = match;
+  const digits = `${whole}${fraction}`.replace(/^0+/, '');
+  if (!digits) return true;
+  const exponent = Number(exponentText);
+  if (!Number.isSafeInteger(exponent)) return false;
+  const scale = fraction.length - exponent;
+  let integerDigits;
+  if (scale > 0) {
+    if (scale > digits.length || !digits.endsWith('0'.repeat(scale))) return false;
+    integerDigits = digits.slice(0, -scale) || '0';
+  } else {
+    if (-scale > 16) return false;
+    integerDigits = `${digits}${'0'.repeat(-scale)}`;
+  }
+  const integer = BigInt(`${sign}${integerDigits}`);
+  return integer <= BigInt(Number.MAX_SAFE_INTEGER) && integer >= BigInt(Number.MIN_SAFE_INTEGER);
+}
+
+function numberTokenErrorIds(scan, kind, schemaVersion) {
+  if (schemaVersion !== '1.1.0') return [];
+  const prefix = { CONTENT: 'CONTENT', PROJECTION: 'PROJECTION', EVALUATOR: 'EVALUATOR' }[kind];
+  return scan.numbers.some(({ token }) => !isExactSafeIntegerToken(token)) ? [`${prefix}-NUMBER-001`] : [];
+}
+
+function fixtureNumberTokenErrorIds(scan, schemaVersion) {
+  if (schemaVersion !== '1.1.0') return [];
+  const kinds = [
+    ['CONTENT', '$.pack.'], ['PROJECTION', '$.learnerProjection.'], ['EVALUATOR', '$.evaluationManifest.'],
+  ];
+  return kinds.flatMap(([kind, pathPrefix]) => numberTokenErrorIds({
+    numbers: scan.numbers.filter(({ path: itemPath }) => itemPath.startsWith(pathPrefix)),
+  }, kind, schemaVersion));
+}
+
+function parseFixtureJson(buffer) {
+  const source = buffer.toString('utf8');
+  const value = JSON.parse(source);
+  let hasMalformedUtf8 = false;
+  if (value.pack?.schemaVersion === '1.1.0') {
+    try {
+      new TextDecoder('utf-8', { fatal: true }).decode(buffer);
+    } catch {
+      hasMalformedUtf8 = true;
+    }
+  }
+  return { value, scan: scanJsonSource(source), hasMalformedUtf8 };
+}
+
+function readExternalArtifact(fullPath, kind, schemaVersion, fixture) {
+  const buffer = readFileSync(fullPath);
+  let source;
+  if (schemaVersion === '1.1.0') {
+    try {
+      source = new TextDecoder('utf-8', { fatal: true }).decode(buffer);
+    } catch {
+      fixture.parseErrorIds.push(`${kind}-UTF8-001`);
+      return undefined;
+    }
+  } else {
+    source = buffer.toString('utf8');
+  }
+  const value = JSON.parse(source);
+  const scan = scanJsonSource(source);
+  const duplicateId = `${kind}-JSON-DUPLICATE-KEY-001`;
+  if (scan.duplicates.length) fixture.parseErrorIds.push(duplicateId);
+  fixture.parseErrorIds.push(...numberTokenErrorIds(scan, kind, schemaVersion));
+  return value;
+}
+
 function readFixture(fullPath) {
-  const source = readFileSync(fullPath, 'utf8');
-  const fixture = JSON.parse(source);
-  fixture.parseErrorIds = duplicateJsonMemberPaths(source).map(duplicateMemberErrorId);
+  const { value: fixture, scan, hasMalformedUtf8 } = parseFixtureJson(readFileSync(fullPath));
+  fixture.parseErrorIds = scan.duplicates.map(duplicateMemberErrorId);
+  if (hasMalformedUtf8) fixture.parseErrorIds.push('FIXTURE-UTF8-001');
+  fixture.parseErrorIds.push(...fixtureNumberTokenErrorIds(scan, fixture.pack?.schemaVersion));
   if (fixture.baseFixture) {
     const basePath = path.resolve(path.dirname(fullPath), fixture.baseFixture);
     if (!basePath.startsWith(`${fixtureDir}${path.sep}`)) throw new Error(`Base fixture path escapes fixture directory: ${fixture.baseFixture}`);
@@ -436,7 +522,7 @@ function readFixture(fullPath) {
       pack: structuredClone(base.pack), learnerProjection: structuredClone(base.learnerProjection),
       ...(base.evaluationManifest ? { evaluationManifest: structuredClone(base.evaluationManifest) } : {}),
     };
-    for (const mutation of fixture.mutations) {
+    for (const mutation of fixture.mutations ?? []) {
       const parts = mutation.path.slice(1).split('/').map((part) => part.replaceAll('~1', '/').replaceAll('~0', '~'));
       let parent = mutationRoot;
       for (const part of parts.slice(0, -1)) parent = parent[part];
@@ -455,12 +541,18 @@ function readFixture(fullPath) {
     if (Object.hasOwn(mutationRoot, 'evaluationManifest')) fixture.evaluationManifest = mutationRoot.evaluationManifest;
     else delete fixture.evaluationManifest;
   }
+  for (const [property, kind] of [['packFile', 'CONTENT'], ['learnerProjectionFile', 'PROJECTION']]) {
+    if (!fixture[property]) continue;
+    const artifactPath = path.resolve(path.dirname(fullPath), fixture[property]);
+    if (!artifactPath.startsWith(`${fixtureDir}${path.sep}`)) throw new Error(`${property} escapes fixture directory: ${fixture[property]}`);
+    const artifact = readExternalArtifact(artifactPath, kind, fixture.pack?.schemaVersion, fixture);
+    if (artifact !== undefined) fixture[kind === 'CONTENT' ? 'pack' : 'learnerProjection'] = artifact;
+  }
   if (fixture.evaluationManifestFile) {
     const manifestPath = path.resolve(path.dirname(fullPath), fixture.evaluationManifestFile);
     if (!manifestPath.startsWith(`${fixtureDir}${path.sep}`)) throw new Error(`Evaluator manifest path escapes fixture directory: ${fixture.evaluationManifestFile}`);
-    const manifestSource = readFileSync(manifestPath, 'utf8');
-    fixture.evaluationManifest = JSON.parse(manifestSource);
-    if (duplicateJsonMemberPaths(manifestSource).length) fixture.parseErrorIds.push('EVALUATOR-JSON-DUPLICATE-KEY-001');
+    const manifest = readExternalArtifact(manifestPath, 'EVALUATOR', fixture.pack?.schemaVersion, fixture);
+    if (manifest !== undefined) fixture.evaluationManifest = manifest;
   }
   fixture.parseErrorIds = [...new Set(fixture.parseErrorIds)];
   return fixture;
@@ -474,7 +566,7 @@ for (const name of names) {
   if (!fullPath.startsWith(`${fixtureDir}${path.sep}`)) throw new Error(`Fixture path escapes fixture directory: ${name}`);
   const fixture = readFixture(fullPath);
   const errors = [];
-  for (const errorId of fixture.parseErrorIds ?? []) issue(errors, errorId, 'Input JSON contains a duplicate object member name; duplicate names are not portable canonical JSON.');
+  for (const errorId of fixture.parseErrorIds ?? []) issue(errors, errorId, inputDiagnostic(errorId));
   const parseErrorIds = new Set(fixture.parseErrorIds ?? []);
   const hasAmbiguousContentJson = parseErrorIds.has('CONTENT-JSON-DUPLICATE-KEY-001');
   const hasAmbiguousProjectionJson = parseErrorIds.has('PROJECTION-JSON-DUPLICATE-KEY-001');
@@ -492,7 +584,7 @@ for (const name of names) {
   } else if (hasAmbiguousContentJson) {
     // A duplicate member name makes the source bytes ambiguous; do not hash the parsed last-value-wins object.
   } else if (!contract.validatePack(fixture.pack)) issue(errors, 'SCHEMA-001', `JSON Schema rejected pack: ${ajv.errorsText(contract.validatePack.errors)}`);
-  else if (containsIllFormedUnicode(fixture.pack)) issue(errors, 'CONTENT-UNICODE-001', 'Content pack contains ill-formed Unicode; preserve valid Unicode scalar values without repair before validation.');
+  else if (fixture.pack.schemaVersion === '1.1.0' && containsIllFormedUnicode(fixture.pack)) issue(errors, 'CONTENT-UNICODE-001', 'Content pack contains ill-formed Unicode; preserve valid Unicode scalar values without repair before validation.');
   else {
     const packErrors = [];
     checkUniqueIds(fixture.pack, packErrors);

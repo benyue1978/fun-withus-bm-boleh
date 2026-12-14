@@ -48,6 +48,12 @@ test('v1.1.0 answer keys stay in the evaluator artifact, outside the learner pro
   assert.ok(evaluatorSteps.every((step) => step.acceptedResponses.length > 0));
   assert.equal(manifest.contentRef.packId, fixture.pack.packId);
   assert.equal(manifest.contentRef.packVersion, fixture.pack.packVersion);
+  const packVersion = fixture.pack.contentVersions.find((item) => item.entityType === 'pack' && item.entityId === fixture.pack.packId);
+  assert.deepEqual(fixture.learnerProjection.contentVersionRef, { id: packVersion.id, checksum: packVersion.checksum });
+  for (const puzzle of fixture.learnerProjection.puzzles) {
+    const puzzleVersion = fixture.pack.contentVersions.find((item) => item.entityType === 'puzzle' && item.entityId === puzzle.id);
+    assert.deepEqual(puzzle.contentVersionRef, { id: puzzleVersion.id, checksum: puzzleVersion.checksum });
+  }
 });
 
 test('canonical checksums use portable UTF-8 JSON, code-unit key order, and safe numbers', () => {

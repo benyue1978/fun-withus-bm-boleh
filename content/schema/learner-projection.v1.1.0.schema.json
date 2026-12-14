@@ -17,7 +17,8 @@
     "puzzles",
     "sparks",
     "highlightRefs",
-    "reviewPrompts"
+    "reviewPrompts",
+    "contentVersionRef"
   ],
   "properties": {
     "format": {
@@ -76,6 +77,23 @@
       "type": "array",
       "items": {
         "$ref": "#/$defs/reviewPrompt"
+      }
+    },
+    "contentVersionRef": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "checksum"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "https://bm-boleh.example/schemas/content-v1.1.0.schema.json#/$defs/id"
+        },
+        "checksum": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        }
       }
     }
   },
@@ -268,7 +286,8 @@
         "authoringLocale",
         "learningLocale",
         "prompt",
-        "steps"
+        "steps",
+        "contentVersionRef"
       ],
       "properties": {
         "id": {
@@ -298,6 +317,23 @@
           "maxItems": 5,
           "items": {
             "$ref": "#/$defs/step"
+          }
+        },
+        "contentVersionRef": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "checksum"
+          ],
+          "properties": {
+            "id": {
+              "$ref": "https://bm-boleh.example/schemas/content-v1.1.0.schema.json#/$defs/id"
+            },
+            "checksum": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{64}$"
+            }
           }
         }
       }

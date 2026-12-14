@@ -199,3 +199,9 @@ for (const definition of definitions) {
     : { fixtureId: path.basename(definition.name, '.json'), baseFixture: 'valid-complete-pack.json', mutations: definition.mutations, expected: definition.expected };
   writeFileSync(path.join(output, definition.name), `${JSON.stringify(fixture, null, 2)}\n`);
 }
+
+writeFileSync(path.join(output, 'valid-v1.0-legacy-unicode.json'), `${JSON.stringify({
+  fixtureId: 'valid-v1.0-legacy-unicode', baseFixture: 'valid-complete-pack.json',
+  mutations: [{ op: 'replace', path: '/pack/puzzleInstances/0/steps/0/answerVariants/0/rationale', value: String.fromCharCode(0xd800) }],
+  expected: { pass: true, errorIds: [] },
+}, null, 2)}\n`);
