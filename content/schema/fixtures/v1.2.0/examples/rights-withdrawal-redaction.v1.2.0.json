@@ -1,0 +1,126 @@
+{
+  "exampleId": "rights-withdrawal-redaction-v1.2.0",
+  "restrictedText": "Synthetic rejected feedback for structural testing.",
+  "oldProjectionRef": {
+    "id": "pack-version-1",
+    "checksum": "be8f56343e8cf1950ddaed32f1becee976cd1adb41c3ba928ac1466948472ee1"
+  },
+  "newProjectionRef": {
+    "id": "pack-version-2",
+    "checksum": "abdcdc94ad8540d57434b7004b9b63072967115816f9b29318849785c8ed9949"
+  },
+  "oldAttemptBeforeWithdrawal": {
+    "packRef": {
+      "packId": "synthetic-conformance-pack",
+      "packVersion": "1.2.0",
+      "schemaVersion": "1.2.0",
+      "contentVersionId": "pack-version-1",
+      "checksum": "be8f56343e8cf1950ddaed32f1becee976cd1adb41c3ba928ac1466948472ee1"
+    },
+    "puzzleRef": {
+      "id": "edition-01-puzzle",
+      "contentVersionId": "edition-01-puzzle-version-1",
+      "checksum": "33345e328e7cba414498a62100ca4e817478fb77fb55f5d34e7e42a70ac65b88"
+    },
+    "templateRef": {
+      "id": "situation-register.v1",
+      "version": 1
+    },
+    "stepId": "edition-01-step-1",
+    "response": {
+      "kind": "situation-register-choice",
+      "optionId": "edition-01-step-1-option-b"
+    },
+    "feedbackRefId": "edition-01-step-1-feedback-reject",
+    "feedbackText": "Synthetic rejected feedback for structural testing."
+  },
+  "oldAttemptAfterWithdrawal": {
+    "packRef": {
+      "packId": "synthetic-conformance-pack",
+      "packVersion": "1.2.0",
+      "schemaVersion": "1.2.0",
+      "contentVersionId": "pack-version-1",
+      "checksum": "be8f56343e8cf1950ddaed32f1becee976cd1adb41c3ba928ac1466948472ee1"
+    },
+    "puzzleRef": {
+      "id": "edition-01-puzzle",
+      "contentVersionId": "edition-01-puzzle-version-1",
+      "checksum": "33345e328e7cba414498a62100ca4e817478fb77fb55f5d34e7e42a70ac65b88"
+    },
+    "templateRef": {
+      "id": "situation-register.v1",
+      "version": 1
+    },
+    "stepId": "edition-01-step-1",
+    "response": {
+      "kind": "situation-register-choice",
+      "optionId": "edition-01-step-1-option-b"
+    },
+    "feedbackRefId": "edition-01-step-1-feedback-reject",
+    "feedbackText": null,
+    "historyStatus": "rights-redacted",
+    "feedbackRefStatus": "redacted",
+    "redactedMessageIds": [
+      "edition-01-step-1-feedback-reject"
+    ]
+  },
+  "newProjectionExcerpt": {
+    "puzzleContentVersionRef": {
+      "id": "edition-01-puzzle-version-2",
+      "checksum": "dc9cdbc4a1c515de1ec1360855391fe1c7bb4f2a04f7cc0370060ced6126eae4"
+    },
+    "step": {
+      "id": "edition-01-step-1",
+      "sequence": 1,
+      "targetId": "target-001",
+      "prompt": "Synthetic prompt edition-01-step-1",
+      "interaction": {
+        "kind": "situation-register-choice",
+        "options": [
+          {
+            "id": "edition-01-step-1-option-a",
+            "label": "Synthetic correct choice",
+            "register": "casual"
+          },
+          {
+            "id": "edition-01-step-1-option-b",
+            "label": "Synthetic distractor",
+            "register": "formal"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "id": "edition-01-step-1-hint-1",
+          "level": 1,
+          "locale": "ms-MY",
+          "text": "Notice the relationship in the context."
+        },
+        {
+          "id": "edition-01-step-1-hint-2",
+          "level": 2,
+          "locale": "ms-MY",
+          "text": "Compare the register and the intended meaning."
+        }
+      ],
+      "feedbackMessages": [
+        {
+          "id": "edition-01-step-1-feedback-accept",
+          "locale": "ms-MY",
+          "text": "Synthetic accepted feedback for structural testing."
+        },
+        {
+          "id": "edition-01-step-1-feedback-reject",
+          "locale": "ms-MY",
+          "text": "Synthetic replacement after rights withdrawal; not for historical replay."
+        }
+      ]
+    }
+  },
+  "expected": {
+    "restrictedTextInNewProjection": false,
+    "historicalTextAfterWithdrawal": null,
+    "historicalPackRefPreserved": true,
+    "replacementTextAppliedToOldAttempt": false
+  }
+}

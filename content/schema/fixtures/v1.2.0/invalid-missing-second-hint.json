@@ -1,0 +1,21 @@
+{
+  "fixtureId": "invalid-missing-second-hint",
+  "baseFixture": "valid-complete-pack.json",
+  "mutations": [
+    {
+      "op": "remove-index",
+      "path": "/pack/puzzleInstances/0/steps/0/hints/1"
+    },
+    {
+      "op": "remove-index",
+      "path": "/learnerProjection/puzzles/0/steps/0/hints/1"
+    }
+  ],
+  "expected": {
+    "pass": false,
+    "errorIds": [
+      "PROJECTION-SCHEMA-001",
+      "SCHEMA-001"
+    ]
+  }
+}

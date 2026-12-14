@@ -1,0 +1,9 @@
+{
+  "fixtureId": "valid-hints-feedback-all-interactions-v1.2.0",
+  "baseFixture": "valid-complete-pack.json",
+  "mutations": [],
+  "expected": {
+    "pass": true,
+    "errorIds": []
+  }
+}

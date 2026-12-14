@@ -1,0 +1,23 @@
+{
+  "fixtureId": "invalid-feedback-reference",
+  "baseFixture": "valid-complete-pack.json",
+  "mutations": [
+    {
+      "op": "replace",
+      "path": "/pack/puzzleInstances/0/steps/0/answerVariants/0/feedbackRefId",
+      "value": "missing-feedback"
+    },
+    {
+      "op": "replace",
+      "path": "/evaluationManifest/puzzles/0/steps/0/responseRoutes/0/feedbackRefId",
+      "value": "missing-feedback"
+    }
+  ],
+  "expected": {
+    "pass": false,
+    "errorIds": [
+      "FEEDBACK-REF-001",
+      "VERSION-CHECKSUM-001"
+    ]
+  }
+}

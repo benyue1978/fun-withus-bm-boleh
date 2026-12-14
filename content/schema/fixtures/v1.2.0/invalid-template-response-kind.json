@@ -1,0 +1,35 @@
+{
+  "fixtureId": "invalid-template-response-kind",
+  "baseFixture": "valid-complete-pack.json",
+  "mutations": [
+    {
+      "op": "replace",
+      "path": "/pack/puzzleInstances/0/steps/0/answerVariants/0/response",
+      "value": {
+        "kind": "sentence-ordering",
+        "orderedItemIds": [
+          "unknown-a",
+          "unknown-b"
+        ]
+      }
+    },
+    {
+      "op": "replace",
+      "path": "/evaluationManifest/puzzles/0/steps/0/responseRoutes/0/response",
+      "value": {
+        "kind": "sentence-ordering",
+        "orderedItemIds": [
+          "unknown-a",
+          "unknown-b"
+        ]
+      }
+    }
+  ],
+  "expected": {
+    "pass": false,
+    "errorIds": [
+      "INTERACTION-ANSWER-KIND-001",
+      "VERSION-CHECKSUM-001"
+    ]
+  }
+}
