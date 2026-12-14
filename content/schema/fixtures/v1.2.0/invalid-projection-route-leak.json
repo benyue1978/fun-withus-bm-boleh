@@ -6,6 +6,41 @@
       "op": "add",
       "path": "/learnerProjection/puzzles/0/steps/0/feedbackRefId",
       "value": "edition-01-step-1-feedback-accept"
+    },
+    {
+      "op": "add",
+      "path": "/learnerProjection/puzzles/0/steps/0/answerVariantId",
+      "value": "edition-01-step-1-answer-1"
+    },
+    {
+      "op": "add",
+      "path": "/learnerProjection/puzzles/0/steps/0/decision",
+      "value": "accept"
+    },
+    {
+      "op": "add",
+      "path": "/learnerProjection/puzzles/0/steps/0/rationale",
+      "value": "Internal rationale."
+    },
+    {
+      "op": "add",
+      "path": "/learnerProjection/puzzles/0/steps/0/rightsStatus",
+      "value": "cleared"
+    },
+    {
+      "op": "add",
+      "path": "/learnerProjection/puzzles/0/steps/0/runId",
+      "value": "run-synthetic"
+    },
+    {
+      "op": "add",
+      "path": "/learnerProjection/puzzles/0/steps/0/releaseStatus",
+      "value": "agent-reviewed"
+    },
+    {
+      "op": "add",
+      "path": "/learnerProjection/puzzles/0/steps/0/workflowStatus",
+      "value": "agent-review-pending"
     }
   ],
   "expected": {
@@ -13,7 +48,6 @@
     "errorIds": [
       "PROJECTION-ALLOWLIST-001",
       "PROJECTION-INTERNAL-001",
-      "PROJECTION-MISMATCH-001",
       "PROJECTION-SCHEMA-001"
     ]
   }

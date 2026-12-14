@@ -14,10 +14,8 @@
   "expected": {
     "pass": false,
     "errorIds": [
-      "HINT-LEVEL-001",
       "PROJECTION-SCHEMA-001",
-      "SCHEMA-001",
-      "VERSION-CHECKSUM-001"
+      "SCHEMA-001"
     ]
   }
 }

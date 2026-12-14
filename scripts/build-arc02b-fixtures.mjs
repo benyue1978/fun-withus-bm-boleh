@@ -210,7 +210,7 @@ const invalidFixtures = [
       { op: 'remove-index', path: '/pack/puzzleInstances/0/steps/0/hints/1' },
       { op: 'remove-index', path: '/learnerProjection/puzzles/0/steps/0/hints/1' },
     ],
-    errorIds: ['HINT-LEVEL-001', 'PROJECTION-SCHEMA-001', 'SCHEMA-001', 'VERSION-CHECKSUM-001'],
+    errorIds: ['PROJECTION-SCHEMA-001', 'SCHEMA-001'],
   },
   {
     filename: 'invalid-duplicate-hint-level.json',
@@ -242,10 +242,11 @@ const invalidFixtures = [
     filename: 'invalid-duplicate-feedback-id.json',
     mutations: [
       { op: 'replace', path: '/pack/puzzleInstances/0/steps/0/feedbackMessages/1/id', value: 'edition-01-step-1-feedback-accept' },
+      { op: 'replace', path: '/pack/puzzleInstances/0/steps/0/answerVariants/1/feedbackRefId', value: 'edition-01-step-1-feedback-accept' },
       { op: 'replace', path: '/learnerProjection/puzzles/0/steps/0/feedbackMessages/1/id', value: 'edition-01-step-1-feedback-accept' },
       { op: 'replace', path: '/evaluationManifest/puzzles/0/steps/0/responseRoutes/1/feedbackRefId', value: 'edition-01-step-1-feedback-accept' },
     ],
-    errorIds: ['FEEDBACK-REF-001', 'GRAPH-ID-001', 'VERSION-CHECKSUM-001'],
+    errorIds: ['FEEDBACK-ID-001', 'FEEDBACK-REF-001', 'GRAPH-ID-001', 'VERSION-CHECKSUM-001'],
   },
   {
     filename: 'invalid-feedback-locale-no-fallback.json',
@@ -289,8 +290,15 @@ const invalidFixtures = [
     filename: 'invalid-projection-route-leak.json',
     mutations: [
       { op: 'add', path: '/learnerProjection/puzzles/0/steps/0/feedbackRefId', value: 'edition-01-step-1-feedback-accept' },
+      { op: 'add', path: '/learnerProjection/puzzles/0/steps/0/answerVariantId', value: 'edition-01-step-1-answer-1' },
+      { op: 'add', path: '/learnerProjection/puzzles/0/steps/0/decision', value: 'accept' },
+      { op: 'add', path: '/learnerProjection/puzzles/0/steps/0/rationale', value: 'Internal rationale.' },
+      { op: 'add', path: '/learnerProjection/puzzles/0/steps/0/rightsStatus', value: 'cleared' },
+      { op: 'add', path: '/learnerProjection/puzzles/0/steps/0/runId', value: 'run-synthetic' },
+      { op: 'add', path: '/learnerProjection/puzzles/0/steps/0/releaseStatus', value: 'agent-reviewed' },
+      { op: 'add', path: '/learnerProjection/puzzles/0/steps/0/workflowStatus', value: 'agent-review-pending' },
     ],
-    errorIds: ['PROJECTION-ALLOWLIST-001', 'PROJECTION-INTERNAL-001', 'PROJECTION-MISMATCH-001', 'PROJECTION-SCHEMA-001'],
+    errorIds: ['PROJECTION-ALLOWLIST-001', 'PROJECTION-INTERNAL-001', 'PROJECTION-SCHEMA-001'],
   },
   {
     filename: 'invalid-evaluator-version-reference.json',

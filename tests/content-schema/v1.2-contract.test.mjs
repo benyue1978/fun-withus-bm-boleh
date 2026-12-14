@@ -97,6 +97,22 @@ test('v1.2 projection exposes authored hints and feedback but no answer routing 
   }
 });
 
+test('v1.2 projection rebuilds each hint and feedback record from its explicit allowlist', () => {
+  const pack = makePack();
+  const step = pack.puzzleInstances[0].steps[0];
+  step.hints[0].authorNote = 'internal author note';
+  step.feedbackMessages[0].rightsStatus = 'unverified';
+  step.feedbackMessages[0].releaseStatus = 'agent-reviewed';
+
+  const projected = projectLearnerPack(pack).puzzles[0].steps[0];
+  assert.deepEqual(projected.hints[0], {
+    id: 'choice-step-hint-1', level: 1, locale: 'ms-MY', text: 'Notice the relationship.',
+  });
+  assert.deepEqual(projected.feedbackMessages[0], {
+    id: 'choice-step-accepted', locale: 'ms-MY', text: 'The response fits this context.',
+  });
+});
+
 test('v1.2 evaluator returns only accepted/rejected feedback references or explicit unmatched', () => {
   const pack = makePack();
   const manifest = buildEvaluationManifest(pack);
@@ -115,6 +131,16 @@ test('v1.2 evaluator returns only accepted/rejected feedback references or expli
   assert.deepEqual(
     evaluateResponse(manifest, 'puzzle-1', 'choice-step', { kind: 'situation-register-choice', optionId: 'unknown' }),
     { outcome: 'unmatched' },
+  );
+  assert.deepEqual(
+    evaluateResponse(manifest, 'puzzle-1', 'choice-step', { kind: 'situation-register-choice', optionId: 'formal', feedbackRefId: 'forged-reference' }),
+    { outcome: 'unmatched' },
+    'a response with fields outside the typed contract must not match a valid route',
+  );
+  assert.deepEqual(
+    evaluateResponse({ puzzles: 'malformed' }, 'puzzle-1', 'choice-step', { kind: 'situation-register-choice', optionId: 'formal' }),
+    { outcome: 'unmatched' },
+    'malformed evaluator input must recover as unmatched instead of crashing the learner flow',
   );
 
   const serializedResult = JSON.stringify(expected.map(([puzzleId, stepId, response]) => evaluateResponse(manifest, puzzleId, stepId, response)));
@@ -165,8 +191,11 @@ test('v1.2 schemas accept the complete four-interaction fixture and reject allow
 
 test('rights withdrawal redacts historical feedback and never substitutes the new snapshot text', () => {
   const example = readJson(path.join(fixtureDir, 'examples/rights-withdrawal-redaction.v1.2.0.json'));
+  const fixture = readJson(path.join(fixtureDir, 'valid-complete-pack.json'));
   const oldHistory = example.oldAttemptAfterWithdrawal;
   const newProjectionText = JSON.stringify(example.newProjectionExcerpt);
+  const sourcePuzzle = fixture.pack.puzzleInstances.find(({ id }) => id === oldHistory.puzzleRef.id);
+  const sourcePuzzleVersion = fixture.pack.contentVersions.find(({ entityType, entityId }) => entityType === 'puzzle' && entityId === sourcePuzzle.id);
 
   assert.equal(example.oldAttemptBeforeWithdrawal.feedbackText, example.restrictedText);
   assert.equal(oldHistory.feedbackText, null);
@@ -175,6 +204,10 @@ test('rights withdrawal redacts historical feedback and never substitutes the ne
   assert.equal(oldHistory.feedbackRefStatus, 'redacted', 'consumers must not resolve a withdrawn message from another snapshot');
   assert.ok(oldHistory.redactedMessageIds.includes(example.oldAttemptBeforeWithdrawal.feedbackRefId));
   assert.equal(oldHistory.packRef.checksum, example.oldProjectionRef.checksum, 'the original attempt pin is preserved');
+  assert.deepEqual(oldHistory.puzzleRef, {
+    id: sourcePuzzle.id, contentVersionId: sourcePuzzleVersion.id, checksum: sourcePuzzleVersion.checksum,
+  }, 'the attempt pins the exact puzzle version containing its displayed hint and feedback records');
+  assert.deepEqual(oldHistory.templateRef, sourcePuzzle.templateRef, 'the attempt pins the exact interaction template revision');
   assert.notEqual(example.newProjectionRef.checksum, example.oldProjectionRef.checksum, 'the new pack snapshot has a new checksum');
   assert.doesNotMatch(newProjectionText, new RegExp(example.restrictedText));
   assert.match(newProjectionText, /Synthetic replacement after rights withdrawal/);

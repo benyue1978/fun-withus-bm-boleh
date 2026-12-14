@@ -9,6 +9,11 @@
     },
     {
       "op": "replace",
+      "path": "/pack/puzzleInstances/0/steps/0/answerVariants/1/feedbackRefId",
+      "value": "edition-01-step-1-feedback-accept"
+    },
+    {
+      "op": "replace",
       "path": "/learnerProjection/puzzles/0/steps/0/feedbackMessages/1/id",
       "value": "edition-01-step-1-feedback-accept"
     },
@@ -21,6 +26,7 @@
   "expected": {
     "pass": false,
     "errorIds": [
+      "FEEDBACK-ID-001",
       "FEEDBACK-REF-001",
       "GRAPH-ID-001",
       "VERSION-CHECKSUM-001"
