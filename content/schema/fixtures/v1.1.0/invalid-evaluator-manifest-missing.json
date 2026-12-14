@@ -1,0 +1,16 @@
+{
+  "fixtureId": "invalid-evaluator-manifest-missing",
+  "baseFixture": "valid-complete-pack.json",
+  "mutations": [
+    {
+      "op": "remove",
+      "path": "/evaluationManifest"
+    }
+  ],
+  "expected": {
+    "pass": false,
+    "errorIds": [
+      "EVALUATOR-SCHEMA-001"
+    ]
+  }
+}

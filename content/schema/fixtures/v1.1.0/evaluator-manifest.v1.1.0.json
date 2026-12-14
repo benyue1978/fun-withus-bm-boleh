@@ -1,0 +1,2127 @@
+{
+  "format": "bm-boleh-evaluation-manifest",
+  "manifestVersion": "1.1.0",
+  "contentRef": {
+    "schemaVersion": "1.1.0",
+    "packId": "synthetic-conformance-pack",
+    "packVersion": "1.1.0",
+    "checksum": "7863adb56b06d9d9d0fc53b0b72b5d6c3ba24ca597eada4e4f18dc22de68a7d2"
+  },
+  "puzzles": [
+    {
+      "id": "edition-01-puzzle",
+      "templateRef": {
+        "id": "situation-register.v1",
+        "version": 1
+      },
+      "steps": [
+        {
+          "id": "edition-01-step-1",
+          "acceptedResponses": [
+            {
+              "kind": "situation-register-choice",
+              "optionId": "edition-01-step-1-option-a"
+            }
+          ]
+        },
+        {
+          "id": "edition-01-step-2",
+          "acceptedResponses": [
+            {
+              "kind": "situation-register-choice",
+              "optionId": "edition-01-step-2-option-a"
+            }
+          ]
+        },
+        {
+          "id": "edition-01-step-3",
+          "acceptedResponses": [
+            {
+              "kind": "situation-register-choice",
+              "optionId": "edition-01-step-3-option-a"
+            }
+          ]
+        },
+        {
+          "id": "edition-01-step-4",
+          "acceptedResponses": [
+            {
+              "kind": "situation-register-choice",
+              "optionId": "edition-01-step-4-option-a"
+            }
+          ]
+        },
+        {
+          "id": "edition-01-step-5",
+          "acceptedResponses": [
+            {
+              "kind": "situation-register-choice",
+              "optionId": "edition-01-step-5-option-a"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "edition-02-puzzle",
+      "templateRef": {
+        "id": "word-form-meaning.v1",
+        "version": 1
+      },
+      "steps": [
+        {
+          "id": "edition-02-step-1",
+          "acceptedResponses": [
+            {
+              "kind": "word-form-meaning",
+              "formId": "edition-02-step-1-form",
+              "meaningId": "edition-02-step-1-meaning-1"
+            }
+          ]
+        },
+        {
+          "id": "edition-02-step-2",
+          "acceptedResponses": [
+            {
+              "kind": "word-form-meaning",
+              "formId": "edition-02-step-2-form",
+              "meaningId": "edition-02-step-2-meaning-1"
+            }
+          ]
+        },
+        {
+          "id": "edition-02-step-3",
+          "acceptedResponses": [
+            {
+              "kind": "word-form-meaning",
+              "formId": "edition-02-step-3-form",
+              "meaningId": "edition-02-step-3-meaning-1"
+            }
+          ]
+        },
+        {
+          "id": "edition-02-step-4",
+          "acceptedResponses": [
+            {
+              "kind": "word-form-meaning",
+              "formId": "edition-02-step-4-form",
+              "meaningId": "edition-02-step-4-meaning-1"
+            }
+          ]
+        },
+        {
+          "id": "edition-02-step-5",
+          "acceptedResponses": [
+            {
+              "kind": "word-form-meaning",
+              "formId": "edition-02-step-5-form",
+              "meaningId": "edition-02-step-5-meaning-1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "edition-03-puzzle",
+      "templateRef": {
+        "id": "sentence-ordering.v1",
+        "version": 1
+      },
+      "steps": [
+        {
+          "id": "edition-03-step-1",
+          "acceptedResponses": [
+            {
+              "kind": "sentence-ordering",
+              "orderedItemIds": [
+                "edition-03-step-1-item-2",
+                "edition-03-step-1-item-1",
+                "edition-03-step-1-item-3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edition-03-step-2",
+          "acceptedResponses": [
+            {
+              "kind": "sentence-ordering",
+              "orderedItemIds": [
+                "edition-03-step-2-item-2",
+                "edition-03-step-2-item-1",
+                "edition-03-step-2-item-3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edition-03-step-3",
+          "acceptedResponses": [
+            {
+              "kind": "sentence-ordering",
+              "orderedItemIds": [
+                "edition-03-step-3-item-2",
+                "edition-03-step-3-item-1",
+                "edition-03-step-3-item-3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edition-03-step-4",
+          "acceptedResponses": [
+            {
+              "kind": "sentence-ordering",
+              "orderedItemIds": [
+                "edition-03-step-4-item-2",
+                "edition-03-step-4-item-1",
+                "edition-03-step-4-item-3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edition-03-step-5",
+          "acceptedResponses": [
+            {
+              "kind": "sentence-ordering",
+              "orderedItemIds": [
+                "edition-03-step-5-item-2",
+                "edition-03-step-5-item-1",
+                "edition-03-step-5-item-3"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "edition-04-puzzle",
+      "templateRef": {
+        "id": "context-expression-matching.v1",
+        "version": 1
+      },
+      "steps": [
+        {
+          "id": "edition-04-step-1",
+          "acceptedResponses": [
+            {
+              "kind": "context-expression-matching",
+              "pairs": [
+                {
+                  "leftItemId": "edition-04-step-1-context-1",
+                  "rightItemId": "edition-04-step-1-expression-1"
+                },
+                {
+                  "leftItemId": "edition-04-step-1-context-2",
+                  "rightItemId": "edition-04-step-1-expression-2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edition-04-step-2",
+          "acceptedResponses": [
+            {
+              "kind": "context-expression-matching",
+              "pairs": [
+                {
+                  "leftItemId": "edition-04-step-2-context-1",
+                  "rightItemId": "edition-04-step-2-expression-1"
+                },
+                {
+                  "leftItemId": "edition-04-step-2-context-2",
+                  "rightItemId": "edition-04-step-2-expression-2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edition-04-step-3",
+          "acceptedResponses": [
+            {
+              "kind": "context-expression-matching",
+              "pairs": [
+                {
+                  "leftItemId": "edition-04-step-3-context-1",
+                  "rightItemId": "edition-04-step-3-expression-1"
+                },
+                {
+                  "leftItemId": "edition-04-step-3-context-2",
+                  "rightItemId": "edition-04-step-3-expression-2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edition-04-step-4",
+          "acceptedResponses": [
+            {
+              "kind": "context-expression-matching",
+              "pairs": [
+                {
+                  "leftItemId": "edition-04-step-4-context-1",
+                  "rightItemId": "edition-04-step-4-expression-1"
+                },
+                {
+                  "leftItemId": "edition-04-step-4-context-2",
+                  "rightItemId": "edition-04-step-4-expression-2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edition-04-step-5",
+          "acceptedResponses": [
+            {
+              "kind": "context-expression-matching",
+              "pairs": [
+                {
+                  "leftItemId": "edition-04-step-5-context-1",
+                  "rightItemId": "edition-04-step-5-expression-1"
+                },
+                {
+                  "leftItemId": "edition-04-step-5-context-2",
+                  "rightItemId": "edition-04-step-5-expression-2"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "edition-05-puzzle",
+      "templateRef": {
+        "id": "situation-register.v1",
+        "version": 1
+      },
+      "steps": [
+        {
+          "id": "edition-05-step-1",
+          "acceptedResponses": [
+            {
+              "kind": "situation-register-choice",
+              "optionId": "edition-05-step-1-option-a"
+            }
+          ]
+        },
+        {
+          "id": "edition-05-step-2",
+          "acceptedResponses": [
+            {
+              "kind": "situation-register-choice",
+              "optionId": "edition-05-step-2-option-a"
+            }
+          ]
+        },
+        {
+          "id": "edition-05-step-3",
+          "acceptedResponses": [
+            {
+              "kind": "situation-register-choice",
+              "optionId": "edition-05-step-3-option-a"
+            }
+          ]
+        },
+        {
+          "id": "edition-05-step-4",
+          "acceptedResponses": [
+            {
+              "kind": "situation-register-choice",
+              "optionId": "edition-05-step-4-option-a"
+            }
+          ]
+        },
+        {
+          "id": "edition-05-step-5",
+          "acceptedResponses": [
+            {
+              "kind": "situation-register-choice",
+              "optionId": "edition-05-step-5-option-a"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "edition-06-puzzle",
+      "templateRef": {
+        "id": "word-form-meaning.v1",
+        "version": 1
+      },
+      "steps": [
+        {
+          "id": "edition-06-step-1",
+          "acceptedResponses": [
+            {
+              "kind": "word-form-meaning",
+              "formId": "edition-06-step-1-form",
+              "meaningId": "edition-06-step-1-meaning-1"
+            }
+          ]
+        },
+        {
+          "id": "edition-06-step-2",
+          "acceptedResponses": [
+            {
+              "kind": "word-form-meaning",
+              "formId": "edition-06-step-2-form",
+              "meaningId": "edition-06-step-2-meaning-1"
+            }
+          ]
+        },
+        {
+          "id": "edition-06-step-3",
+          "acceptedResponses": [
+            {
+              "kind": "word-form-meaning",
+              "formId": "edition-06-step-3-form",
+              "meaningId": "edition-06-step-3-meaning-1"
+            }
+          ]
+        },
+        {
+          "id": "edition-06-step-4",
+          "acceptedResponses": [
+            {
+              "kind": "word-form-meaning",
+              "formId": "edition-06-step-4-form",
+              "meaningId": "edition-06-step-4-meaning-1"
+            }
+          ]
+        },
+        {
+          "id": "edition-06-step-5",
+          "acceptedResponses": [
+            {
+              "kind": "word-form-meaning",
+              "formId": "edition-06-step-5-form",
+              "meaningId": "edition-06-step-5-meaning-1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "edition-07-puzzle",
+      "templateRef": {
+        "id": "sentence-ordering.v1",
+        "version": 1
+      },
+      "steps": [
+        {
+          "id": "edition-07-step-1",
+          "acceptedResponses": [
+            {
+              "kind": "sentence-ordering",
+              "orderedItemIds": [
+                "edition-07-step-1-item-2",
+                "edition-07-step-1-item-1",
+                "edition-07-step-1-item-3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edition-07-step-2",
+          "acceptedResponses": [
+            {
+              "kind": "sentence-ordering",
+              "orderedItemIds": [
+                "edition-07-step-2-item-2",
+                "edition-07-step-2-item-1",
+                "edition-07-step-2-item-3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edition-07-step-3",
+          "acceptedResponses": [
+            {
+              "kind": "sentence-ordering",
+              "orderedItemIds": [
+                "edition-07-step-3-item-2",
+                "edition-07-step-3-item-1",
+                "edition-07-step-3-item-3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edition-07-step-4",
+          "acceptedResponses": [
+            {
+              "kind": "sentence-ordering",
+              "orderedItemIds": [
+                "edition-07-step-4-item-2",
+                "edition-07-step-4-item-1",
+                "edition-07-step-4-item-3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edition-07-step-5",
+          "acceptedResponses": [
+            {
+              "kind": "sentence-ordering",
+              "orderedItemIds": [
+                "edition-07-step-5-item-2",
+                "edition-07-step-5-item-1",
+                "edition-07-step-5-item-3"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "edition-08-puzzle",
+      "templateRef": {
+        "id": "context-expression-matching.v1",
+        "version": 1
+      },
+      "steps": [
+        {
+          "id": "edition-08-step-1",
+          "acceptedResponses": [
+            {
+              "kind": "context-expression-matching",
+              "pairs": [
+                {
+                  "leftItemId": "edition-08-step-1-context-1",
+                  "rightItemId": "edition-08-step-1-expression-1"
+                },
+                {
+                  "leftItemId": "edition-08-step-1-context-2",
+                  "rightItemId": "edition-08-step-1-expression-2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edition-08-step-2",
+          "acceptedResponses": [
+            {
+              "kind": "context-expression-matching",
+              "pairs": [
+                {
+                  "leftItemId": "edition-08-step-2-context-1",
+                  "rightItemId": "edition-08-step-2-expression-1"
+                },
+                {
+                  "leftItemId": "edition-08-step-2-context-2",
+                  "rightItemId": "edition-08-step-2-expression-2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edition-08-step-3",
+          "acceptedResponses": [
+            {
+              "kind": "context-expression-matching",
+              "pairs": [
+                {
+                  "leftItemId": "edition-08-step-3-context-1",
+                  "rightItemId": "edition-08-step-3-expression-1"
+                },
+                {
+                  "leftItemId": "edition-08-step-3-context-2",
+                  "rightItemId": "edition-08-step-3-expression-2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edition-08-step-4",
+          "acceptedResponses": [
+            {
+              "kind": "context-expression-matching",
+              "pairs": [
+                {
+                  "leftItemId": "edition-08-step-4-context-1",
+                  "rightItemId": "edition-08-step-4-expression-1"
+                },
+                {
+                  "leftItemId": "edition-08-step-4-context-2",
+                  "rightItemId": "edition-08-step-4-expression-2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edition-08-step-5",
+          "acceptedResponses": [
+            {
+              "kind": "context-expression-matching",
+              "pairs": [
+                {
+                  "leftItemId": "edition-08-step-5-context-1",
+                  "rightItemId": "edition-08-step-5-expression-1"
+                },
+                {
+                  "leftItemId": "edition-08-step-5-context-2",
+                  "rightItemId": "edition-08-step-5-expression-2"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "edition-09-puzzle",
+      "templateRef": {
+        "id": "situation-register.v1",
+        "version": 1
+      },
+      "steps": [
+        {
+          "id": "edition-09-step-1",
+          "acceptedResponses": [
+            {
+              "kind": "situation-register-choice",
+              "optionId": "edition-09-step-1-option-a"
+            }
+          ]
+        },
+        {
+          "id": "edition-09-step-2",
+          "acceptedResponses": [
+            {
+              "kind": "situation-register-choice",
+              "optionId": "edition-09-step-2-option-a"
+            }
+          ]
+        },
+        {
+          "id": "edition-09-step-3",
+          "acceptedResponses": [
+            {
+              "kind": "situation-register-choice",
+              "optionId": "edition-09-step-3-option-a"
+            }
+          ]
+        },
+        {
+          "id": "edition-09-step-4",
+          "acceptedResponses": [
+            {
+              "kind": "situation-register-choice",
+              "optionId": "edition-09-step-4-option-a"
+            }
+          ]
+        },
+        {
+          "id": "edition-09-step-5",
+          "acceptedResponses": [
+            {
+              "kind": "situation-register-choice",
+              "optionId": "edition-09-step-5-option-a"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "edition-10-puzzle",
+      "templateRef": {
+        "id": "word-form-meaning.v1",
+        "version": 1
+      },
+      "steps": [
+        {
+          "id": "edition-10-step-1",
+          "acceptedResponses": [
+            {
+              "kind": "word-form-meaning",
+              "formId": "edition-10-step-1-form",
+              "meaningId": "edition-10-step-1-meaning-1"
+            }
+          ]
+        },
+        {
+          "id": "edition-10-step-2",
+          "acceptedResponses": [
+            {
+              "kind": "word-form-meaning",
+              "formId": "edition-10-step-2-form",
+              "meaningId": "edition-10-step-2-meaning-1"
+            }
+          ]
+        },
+        {
+          "id": "edition-10-step-3",
+          "acceptedResponses": [
+            {
+              "kind": "word-form-meaning",
+              "formId": "edition-10-step-3-form",
+              "meaningId": "edition-10-step-3-meaning-1"
+            }
+          ]
+        },
+        {
+          "id": "edition-10-step-4",
+          "acceptedResponses": [
+            {
+              "kind": "word-form-meaning",
+              "formId": "edition-10-step-4-form",
+              "meaningId": "edition-10-step-4-meaning-1"
+            }
+          ]
+        },
+        {
+          "id": "edition-10-step-5",
+          "acceptedResponses": [
+            {
+              "kind": "word-form-meaning",
+              "formId": "edition-10-step-5-form",
+              "meaningId": "edition-10-step-5-meaning-1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "edition-11-puzzle",
+      "templateRef": {
+        "id": "sentence-ordering.v1",
+        "version": 1
+      },
+      "steps": [
+        {
+          "id": "edition-11-step-1",
+          "acceptedResponses": [
+            {
+              "kind": "sentence-ordering",
+              "orderedItemIds": [
+                "edition-11-step-1-item-2",
+                "edition-11-step-1-item-1",
+                "edition-11-step-1-item-3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edition-11-step-2",
+          "acceptedResponses": [
+            {
+              "kind": "sentence-ordering",
+              "orderedItemIds": [
+                "edition-11-step-2-item-2",
+                "edition-11-step-2-item-1",
+                "edition-11-step-2-item-3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edition-11-step-3",
+          "acceptedResponses": [
+            {
+              "kind": "sentence-ordering",
+              "orderedItemIds": [
+                "edition-11-step-3-item-2",
+                "edition-11-step-3-item-1",
+                "edition-11-step-3-item-3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edition-11-step-4",
+          "acceptedResponses": [
+            {
+              "kind": "sentence-ordering",
+              "orderedItemIds": [
+                "edition-11-step-4-item-2",
+                "edition-11-step-4-item-1",
+                "edition-11-step-4-item-3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edition-11-step-5",
+          "acceptedResponses": [
+            {
+              "kind": "sentence-ordering",
+              "orderedItemIds": [
+                "edition-11-step-5-item-2",
+                "edition-11-step-5-item-1",
+                "edition-11-step-5-item-3"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "edition-12-puzzle",
+      "templateRef": {
+        "id": "context-expression-matching.v1",
+        "version": 1
+      },
+      "steps": [
+        {
+          "id": "edition-12-step-1",
+          "acceptedResponses": [
+            {
+              "kind": "context-expression-matching",
+              "pairs": [
+                {
+                  "leftItemId": "edition-12-step-1-context-1",
+                  "rightItemId": "edition-12-step-1-expression-1"
+                },
+                {
+                  "leftItemId": "edition-12-step-1-context-2",
+                  "rightItemId": "edition-12-step-1-expression-2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edition-12-step-2",
+          "acceptedResponses": [
+            {
+              "kind": "context-expression-matching",
+              "pairs": [
+                {
+                  "leftItemId": "edition-12-step-2-context-1",
+                  "rightItemId": "edition-12-step-2-expression-1"
+                },
+                {
+                  "leftItemId": "edition-12-step-2-context-2",
+                  "rightItemId": "edition-12-step-2-expression-2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edition-12-step-3",
+          "acceptedResponses": [
+            {
+              "kind": "context-expression-matching",
+              "pairs": [
+                {
+                  "leftItemId": "edition-12-step-3-context-1",
+                  "rightItemId": "edition-12-step-3-expression-1"
+                },
+                {
+                  "leftItemId": "edition-12-step-3-context-2",
+                  "rightItemId": "edition-12-step-3-expression-2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edition-12-step-4",
+          "acceptedResponses": [
+            {
+              "kind": "context-expression-matching",
+              "pairs": [
+                {
+                  "leftItemId": "edition-12-step-4-context-1",
+                  "rightItemId": "edition-12-step-4-expression-1"
+                },
+                {
+                  "leftItemId": "edition-12-step-4-context-2",
+                  "rightItemId": "edition-12-step-4-expression-2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edition-12-step-5",
+          "acceptedResponses": [
+            {
+              "kind": "context-expression-matching",
+              "pairs": [
+                {
+                  "leftItemId": "edition-12-step-5-context-1",
+                  "rightItemId": "edition-12-step-5-expression-1"
+                },
+                {
+                  "leftItemId": "edition-12-step-5-context-2",
+                  "rightItemId": "edition-12-step-5-expression-2"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "edition-13-puzzle",
+      "templateRef": {
+        "id": "situation-register.v1",
+        "version": 1
+      },
+      "steps": [
+        {
+          "id": "edition-13-step-1",
+          "acceptedResponses": [
+            {
+              "kind": "situation-register-choice",
+              "optionId": "edition-13-step-1-option-a"
+            }
+          ]
+        },
+        {
+          "id": "edition-13-step-2",
+          "acceptedResponses": [
+            {
+              "kind": "situation-register-choice",
+              "optionId": "edition-13-step-2-option-a"
+            }
+          ]
+        },
+        {
+          "id": "edition-13-step-3",
+          "acceptedResponses": [
+            {
+              "kind": "situation-register-choice",
+              "optionId": "edition-13-step-3-option-a"
+            }
+          ]
+        },
+        {
+          "id": "edition-13-step-4",
+          "acceptedResponses": [
+            {
+              "kind": "situation-register-choice",
+              "optionId": "edition-13-step-4-option-a"
+            }
+          ]
+        },
+        {
+          "id": "edition-13-step-5",
+          "acceptedResponses": [
+            {
+              "kind": "situation-register-choice",
+              "optionId": "edition-13-step-5-option-a"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "edition-14-puzzle",
+      "templateRef": {
+        "id": "word-form-meaning.v1",
+        "version": 1
+      },
+      "steps": [
+        {
+          "id": "edition-14-step-1",
+          "acceptedResponses": [
+            {
+              "kind": "word-form-meaning",
+              "formId": "edition-14-step-1-form",
+              "meaningId": "edition-14-step-1-meaning-1"
+            }
+          ]
+        },
+        {
+          "id": "edition-14-step-2",
+          "acceptedResponses": [
+            {
+              "kind": "word-form-meaning",
+              "formId": "edition-14-step-2-form",
+              "meaningId": "edition-14-step-2-meaning-1"
+            }
+          ]
+        },
+        {
+          "id": "edition-14-step-3",
+          "acceptedResponses": [
+            {
+              "kind": "word-form-meaning",
+              "formId": "edition-14-step-3-form",
+              "meaningId": "edition-14-step-3-meaning-1"
+            }
+          ]
+        },
+        {
+          "id": "edition-14-step-4",
+          "acceptedResponses": [
+            {
+              "kind": "word-form-meaning",
+              "formId": "edition-14-step-4-form",
+              "meaningId": "edition-14-step-4-meaning-1"
+            }
+          ]
+        },
+        {
+          "id": "edition-14-step-5",
+          "acceptedResponses": [
+            {
+              "kind": "word-form-meaning",
+              "formId": "edition-14-step-5-form",
+              "meaningId": "edition-14-step-5-meaning-1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "edition-15-puzzle",
+      "templateRef": {
+        "id": "sentence-ordering.v1",
+        "version": 1
+      },
+      "steps": [
+        {
+          "id": "edition-15-step-1",
+          "acceptedResponses": [
+            {
+              "kind": "sentence-ordering",
+              "orderedItemIds": [
+                "edition-15-step-1-item-2",
+                "edition-15-step-1-item-1",
+                "edition-15-step-1-item-3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edition-15-step-2",
+          "acceptedResponses": [
+            {
+              "kind": "sentence-ordering",
+              "orderedItemIds": [
+                "edition-15-step-2-item-2",
+                "edition-15-step-2-item-1",
+                "edition-15-step-2-item-3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edition-15-step-3",
+          "acceptedResponses": [
+            {
+              "kind": "sentence-ordering",
+              "orderedItemIds": [
+                "edition-15-step-3-item-2",
+                "edition-15-step-3-item-1",
+                "edition-15-step-3-item-3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edition-15-step-4",
+          "acceptedResponses": [
+            {
+              "kind": "sentence-ordering",
+              "orderedItemIds": [
+                "edition-15-step-4-item-2",
+                "edition-15-step-4-item-1",
+                "edition-15-step-4-item-3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edition-15-step-5",
+          "acceptedResponses": [
+            {
+              "kind": "sentence-ordering",
+              "orderedItemIds": [
+                "edition-15-step-5-item-2",
+                "edition-15-step-5-item-1",
+                "edition-15-step-5-item-3"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "edition-16-puzzle",
+      "templateRef": {
+        "id": "context-expression-matching.v1",
+        "version": 1
+      },
+      "steps": [
+        {
+          "id": "edition-16-step-1",
+          "acceptedResponses": [
+            {
+              "kind": "context-expression-matching",
+              "pairs": [
+                {
+                  "leftItemId": "edition-16-step-1-context-1",
+                  "rightItemId": "edition-16-step-1-expression-1"
+                },
+                {
+                  "leftItemId": "edition-16-step-1-context-2",
+                  "rightItemId": "edition-16-step-1-expression-2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edition-16-step-2",
+          "acceptedResponses": [
+            {
+              "kind": "context-expression-matching",
+              "pairs": [
+                {
+                  "leftItemId": "edition-16-step-2-context-1",
+                  "rightItemId": "edition-16-step-2-expression-1"
+                },
+                {
+                  "leftItemId": "edition-16-step-2-context-2",
+                  "rightItemId": "edition-16-step-2-expression-2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edition-16-step-3",
+          "acceptedResponses": [
+            {
+              "kind": "context-expression-matching",
+              "pairs": [
+                {
+                  "leftItemId": "edition-16-step-3-context-1",
+                  "rightItemId": "edition-16-step-3-expression-1"
+                },
+                {
+                  "leftItemId": "edition-16-step-3-context-2",
+                  "rightItemId": "edition-16-step-3-expression-2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edition-16-step-4",
+          "acceptedResponses": [
+            {
+              "kind": "context-expression-matching",
+              "pairs": [
+                {
+                  "leftItemId": "edition-16-step-4-context-1",
+                  "rightItemId": "edition-16-step-4-expression-1"
+                },
+                {
+                  "leftItemId": "edition-16-step-4-context-2",
+                  "rightItemId": "edition-16-step-4-expression-2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edition-16-step-5",
+          "acceptedResponses": [
+            {
+              "kind": "context-expression-matching",
+              "pairs": [
+                {
+                  "leftItemId": "edition-16-step-5-context-1",
+                  "rightItemId": "edition-16-step-5-expression-1"
+                },
+                {
+                  "leftItemId": "edition-16-step-5-context-2",
+                  "rightItemId": "edition-16-step-5-expression-2"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "edition-17-puzzle",
+      "templateRef": {
+        "id": "situation-register.v1",
+        "version": 1
+      },
+      "steps": [
+        {
+          "id": "edition-17-step-1",
+          "acceptedResponses": [
+            {
+              "kind": "situation-register-choice",
+              "optionId": "edition-17-step-1-option-a"
+            }
+          ]
+        },
+        {
+          "id": "edition-17-step-2",
+          "acceptedResponses": [
+            {
+              "kind": "situation-register-choice",
+              "optionId": "edition-17-step-2-option-a"
+            }
+          ]
+        },
+        {
+          "id": "edition-17-step-3",
+          "acceptedResponses": [
+            {
+              "kind": "situation-register-choice",
+              "optionId": "edition-17-step-3-option-a"
+            }
+          ]
+        },
+        {
+          "id": "edition-17-step-4",
+          "acceptedResponses": [
+            {
+              "kind": "situation-register-choice",
+              "optionId": "edition-17-step-4-option-a"
+            }
+          ]
+        },
+        {
+          "id": "edition-17-step-5",
+          "acceptedResponses": [
+            {
+              "kind": "situation-register-choice",
+              "optionId": "edition-17-step-5-option-a"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "edition-18-puzzle",
+      "templateRef": {
+        "id": "word-form-meaning.v1",
+        "version": 1
+      },
+      "steps": [
+        {
+          "id": "edition-18-step-1",
+          "acceptedResponses": [
+            {
+              "kind": "word-form-meaning",
+              "formId": "edition-18-step-1-form",
+              "meaningId": "edition-18-step-1-meaning-1"
+            }
+          ]
+        },
+        {
+          "id": "edition-18-step-2",
+          "acceptedResponses": [
+            {
+              "kind": "word-form-meaning",
+              "formId": "edition-18-step-2-form",
+              "meaningId": "edition-18-step-2-meaning-1"
+            }
+          ]
+        },
+        {
+          "id": "edition-18-step-3",
+          "acceptedResponses": [
+            {
+              "kind": "word-form-meaning",
+              "formId": "edition-18-step-3-form",
+              "meaningId": "edition-18-step-3-meaning-1"
+            }
+          ]
+        },
+        {
+          "id": "edition-18-step-4",
+          "acceptedResponses": [
+            {
+              "kind": "word-form-meaning",
+              "formId": "edition-18-step-4-form",
+              "meaningId": "edition-18-step-4-meaning-1"
+            }
+          ]
+        },
+        {
+          "id": "edition-18-step-5",
+          "acceptedResponses": [
+            {
+              "kind": "word-form-meaning",
+              "formId": "edition-18-step-5-form",
+              "meaningId": "edition-18-step-5-meaning-1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "edition-19-puzzle",
+      "templateRef": {
+        "id": "sentence-ordering.v1",
+        "version": 1
+      },
+      "steps": [
+        {
+          "id": "edition-19-step-1",
+          "acceptedResponses": [
+            {
+              "kind": "sentence-ordering",
+              "orderedItemIds": [
+                "edition-19-step-1-item-2",
+                "edition-19-step-1-item-1",
+                "edition-19-step-1-item-3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edition-19-step-2",
+          "acceptedResponses": [
+            {
+              "kind": "sentence-ordering",
+              "orderedItemIds": [
+                "edition-19-step-2-item-2",
+                "edition-19-step-2-item-1",
+                "edition-19-step-2-item-3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edition-19-step-3",
+          "acceptedResponses": [
+            {
+              "kind": "sentence-ordering",
+              "orderedItemIds": [
+                "edition-19-step-3-item-2",
+                "edition-19-step-3-item-1",
+                "edition-19-step-3-item-3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edition-19-step-4",
+          "acceptedResponses": [
+            {
+              "kind": "sentence-ordering",
+              "orderedItemIds": [
+                "edition-19-step-4-item-2",
+                "edition-19-step-4-item-1",
+                "edition-19-step-4-item-3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edition-19-step-5",
+          "acceptedResponses": [
+            {
+              "kind": "sentence-ordering",
+              "orderedItemIds": [
+                "edition-19-step-5-item-2",
+                "edition-19-step-5-item-1",
+                "edition-19-step-5-item-3"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "edition-20-puzzle",
+      "templateRef": {
+        "id": "context-expression-matching.v1",
+        "version": 1
+      },
+      "steps": [
+        {
+          "id": "edition-20-step-1",
+          "acceptedResponses": [
+            {
+              "kind": "context-expression-matching",
+              "pairs": [
+                {
+                  "leftItemId": "edition-20-step-1-context-1",
+                  "rightItemId": "edition-20-step-1-expression-1"
+                },
+                {
+                  "leftItemId": "edition-20-step-1-context-2",
+                  "rightItemId": "edition-20-step-1-expression-2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edition-20-step-2",
+          "acceptedResponses": [
+            {
+              "kind": "context-expression-matching",
+              "pairs": [
+                {
+                  "leftItemId": "edition-20-step-2-context-1",
+                  "rightItemId": "edition-20-step-2-expression-1"
+                },
+                {
+                  "leftItemId": "edition-20-step-2-context-2",
+                  "rightItemId": "edition-20-step-2-expression-2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edition-20-step-3",
+          "acceptedResponses": [
+            {
+              "kind": "context-expression-matching",
+              "pairs": [
+                {
+                  "leftItemId": "edition-20-step-3-context-1",
+                  "rightItemId": "edition-20-step-3-expression-1"
+                },
+                {
+                  "leftItemId": "edition-20-step-3-context-2",
+                  "rightItemId": "edition-20-step-3-expression-2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edition-20-step-4",
+          "acceptedResponses": [
+            {
+              "kind": "context-expression-matching",
+              "pairs": [
+                {
+                  "leftItemId": "edition-20-step-4-context-1",
+                  "rightItemId": "edition-20-step-4-expression-1"
+                },
+                {
+                  "leftItemId": "edition-20-step-4-context-2",
+                  "rightItemId": "edition-20-step-4-expression-2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edition-20-step-5",
+          "acceptedResponses": [
+            {
+              "kind": "context-expression-matching",
+              "pairs": [
+                {
+                  "leftItemId": "edition-20-step-5-context-1",
+                  "rightItemId": "edition-20-step-5-expression-1"
+                },
+                {
+                  "leftItemId": "edition-20-step-5-context-2",
+                  "rightItemId": "edition-20-step-5-expression-2"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "edition-21-puzzle",
+      "templateRef": {
+        "id": "situation-register.v1",
+        "version": 1
+      },
+      "steps": [
+        {
+          "id": "edition-21-step-1",
+          "acceptedResponses": [
+            {
+              "kind": "situation-register-choice",
+              "optionId": "edition-21-step-1-option-a"
+            }
+          ]
+        },
+        {
+          "id": "edition-21-step-2",
+          "acceptedResponses": [
+            {
+              "kind": "situation-register-choice",
+              "optionId": "edition-21-step-2-option-a"
+            }
+          ]
+        },
+        {
+          "id": "edition-21-step-3",
+          "acceptedResponses": [
+            {
+              "kind": "situation-register-choice",
+              "optionId": "edition-21-step-3-option-a"
+            }
+          ]
+        },
+        {
+          "id": "edition-21-step-4",
+          "acceptedResponses": [
+            {
+              "kind": "situation-register-choice",
+              "optionId": "edition-21-step-4-option-a"
+            }
+          ]
+        },
+        {
+          "id": "edition-21-step-5",
+          "acceptedResponses": [
+            {
+              "kind": "situation-register-choice",
+              "optionId": "edition-21-step-5-option-a"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "edition-22-puzzle",
+      "templateRef": {
+        "id": "word-form-meaning.v1",
+        "version": 1
+      },
+      "steps": [
+        {
+          "id": "edition-22-step-1",
+          "acceptedResponses": [
+            {
+              "kind": "word-form-meaning",
+              "formId": "edition-22-step-1-form",
+              "meaningId": "edition-22-step-1-meaning-1"
+            }
+          ]
+        },
+        {
+          "id": "edition-22-step-2",
+          "acceptedResponses": [
+            {
+              "kind": "word-form-meaning",
+              "formId": "edition-22-step-2-form",
+              "meaningId": "edition-22-step-2-meaning-1"
+            }
+          ]
+        },
+        {
+          "id": "edition-22-step-3",
+          "acceptedResponses": [
+            {
+              "kind": "word-form-meaning",
+              "formId": "edition-22-step-3-form",
+              "meaningId": "edition-22-step-3-meaning-1"
+            }
+          ]
+        },
+        {
+          "id": "edition-22-step-4",
+          "acceptedResponses": [
+            {
+              "kind": "word-form-meaning",
+              "formId": "edition-22-step-4-form",
+              "meaningId": "edition-22-step-4-meaning-1"
+            }
+          ]
+        },
+        {
+          "id": "edition-22-step-5",
+          "acceptedResponses": [
+            {
+              "kind": "word-form-meaning",
+              "formId": "edition-22-step-5-form",
+              "meaningId": "edition-22-step-5-meaning-1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "edition-23-puzzle",
+      "templateRef": {
+        "id": "sentence-ordering.v1",
+        "version": 1
+      },
+      "steps": [
+        {
+          "id": "edition-23-step-1",
+          "acceptedResponses": [
+            {
+              "kind": "sentence-ordering",
+              "orderedItemIds": [
+                "edition-23-step-1-item-2",
+                "edition-23-step-1-item-1",
+                "edition-23-step-1-item-3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edition-23-step-2",
+          "acceptedResponses": [
+            {
+              "kind": "sentence-ordering",
+              "orderedItemIds": [
+                "edition-23-step-2-item-2",
+                "edition-23-step-2-item-1",
+                "edition-23-step-2-item-3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edition-23-step-3",
+          "acceptedResponses": [
+            {
+              "kind": "sentence-ordering",
+              "orderedItemIds": [
+                "edition-23-step-3-item-2",
+                "edition-23-step-3-item-1",
+                "edition-23-step-3-item-3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edition-23-step-4",
+          "acceptedResponses": [
+            {
+              "kind": "sentence-ordering",
+              "orderedItemIds": [
+                "edition-23-step-4-item-2",
+                "edition-23-step-4-item-1",
+                "edition-23-step-4-item-3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edition-23-step-5",
+          "acceptedResponses": [
+            {
+              "kind": "sentence-ordering",
+              "orderedItemIds": [
+                "edition-23-step-5-item-2",
+                "edition-23-step-5-item-1",
+                "edition-23-step-5-item-3"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "edition-24-puzzle",
+      "templateRef": {
+        "id": "context-expression-matching.v1",
+        "version": 1
+      },
+      "steps": [
+        {
+          "id": "edition-24-step-1",
+          "acceptedResponses": [
+            {
+              "kind": "context-expression-matching",
+              "pairs": [
+                {
+                  "leftItemId": "edition-24-step-1-context-1",
+                  "rightItemId": "edition-24-step-1-expression-1"
+                },
+                {
+                  "leftItemId": "edition-24-step-1-context-2",
+                  "rightItemId": "edition-24-step-1-expression-2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edition-24-step-2",
+          "acceptedResponses": [
+            {
+              "kind": "context-expression-matching",
+              "pairs": [
+                {
+                  "leftItemId": "edition-24-step-2-context-1",
+                  "rightItemId": "edition-24-step-2-expression-1"
+                },
+                {
+                  "leftItemId": "edition-24-step-2-context-2",
+                  "rightItemId": "edition-24-step-2-expression-2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edition-24-step-3",
+          "acceptedResponses": [
+            {
+              "kind": "context-expression-matching",
+              "pairs": [
+                {
+                  "leftItemId": "edition-24-step-3-context-1",
+                  "rightItemId": "edition-24-step-3-expression-1"
+                },
+                {
+                  "leftItemId": "edition-24-step-3-context-2",
+                  "rightItemId": "edition-24-step-3-expression-2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edition-24-step-4",
+          "acceptedResponses": [
+            {
+              "kind": "context-expression-matching",
+              "pairs": [
+                {
+                  "leftItemId": "edition-24-step-4-context-1",
+                  "rightItemId": "edition-24-step-4-expression-1"
+                },
+                {
+                  "leftItemId": "edition-24-step-4-context-2",
+                  "rightItemId": "edition-24-step-4-expression-2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edition-24-step-5",
+          "acceptedResponses": [
+            {
+              "kind": "context-expression-matching",
+              "pairs": [
+                {
+                  "leftItemId": "edition-24-step-5-context-1",
+                  "rightItemId": "edition-24-step-5-expression-1"
+                },
+                {
+                  "leftItemId": "edition-24-step-5-context-2",
+                  "rightItemId": "edition-24-step-5-expression-2"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "edition-25-puzzle",
+      "templateRef": {
+        "id": "situation-register.v1",
+        "version": 1
+      },
+      "steps": [
+        {
+          "id": "edition-25-step-1",
+          "acceptedResponses": [
+            {
+              "kind": "situation-register-choice",
+              "optionId": "edition-25-step-1-option-a"
+            }
+          ]
+        },
+        {
+          "id": "edition-25-step-2",
+          "acceptedResponses": [
+            {
+              "kind": "situation-register-choice",
+              "optionId": "edition-25-step-2-option-a"
+            }
+          ]
+        },
+        {
+          "id": "edition-25-step-3",
+          "acceptedResponses": [
+            {
+              "kind": "situation-register-choice",
+              "optionId": "edition-25-step-3-option-a"
+            }
+          ]
+        },
+        {
+          "id": "edition-25-step-4",
+          "acceptedResponses": [
+            {
+              "kind": "situation-register-choice",
+              "optionId": "edition-25-step-4-option-a"
+            }
+          ]
+        },
+        {
+          "id": "edition-25-step-5",
+          "acceptedResponses": [
+            {
+              "kind": "situation-register-choice",
+              "optionId": "edition-25-step-5-option-a"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "edition-26-puzzle",
+      "templateRef": {
+        "id": "word-form-meaning.v1",
+        "version": 1
+      },
+      "steps": [
+        {
+          "id": "edition-26-step-1",
+          "acceptedResponses": [
+            {
+              "kind": "word-form-meaning",
+              "formId": "edition-26-step-1-form",
+              "meaningId": "edition-26-step-1-meaning-1"
+            }
+          ]
+        },
+        {
+          "id": "edition-26-step-2",
+          "acceptedResponses": [
+            {
+              "kind": "word-form-meaning",
+              "formId": "edition-26-step-2-form",
+              "meaningId": "edition-26-step-2-meaning-1"
+            }
+          ]
+        },
+        {
+          "id": "edition-26-step-3",
+          "acceptedResponses": [
+            {
+              "kind": "word-form-meaning",
+              "formId": "edition-26-step-3-form",
+              "meaningId": "edition-26-step-3-meaning-1"
+            }
+          ]
+        },
+        {
+          "id": "edition-26-step-4",
+          "acceptedResponses": [
+            {
+              "kind": "word-form-meaning",
+              "formId": "edition-26-step-4-form",
+              "meaningId": "edition-26-step-4-meaning-1"
+            }
+          ]
+        },
+        {
+          "id": "edition-26-step-5",
+          "acceptedResponses": [
+            {
+              "kind": "word-form-meaning",
+              "formId": "edition-26-step-5-form",
+              "meaningId": "edition-26-step-5-meaning-1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "edition-27-puzzle",
+      "templateRef": {
+        "id": "sentence-ordering.v1",
+        "version": 1
+      },
+      "steps": [
+        {
+          "id": "edition-27-step-1",
+          "acceptedResponses": [
+            {
+              "kind": "sentence-ordering",
+              "orderedItemIds": [
+                "edition-27-step-1-item-2",
+                "edition-27-step-1-item-1",
+                "edition-27-step-1-item-3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edition-27-step-2",
+          "acceptedResponses": [
+            {
+              "kind": "sentence-ordering",
+              "orderedItemIds": [
+                "edition-27-step-2-item-2",
+                "edition-27-step-2-item-1",
+                "edition-27-step-2-item-3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edition-27-step-3",
+          "acceptedResponses": [
+            {
+              "kind": "sentence-ordering",
+              "orderedItemIds": [
+                "edition-27-step-3-item-2",
+                "edition-27-step-3-item-1",
+                "edition-27-step-3-item-3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edition-27-step-4",
+          "acceptedResponses": [
+            {
+              "kind": "sentence-ordering",
+              "orderedItemIds": [
+                "edition-27-step-4-item-2",
+                "edition-27-step-4-item-1",
+                "edition-27-step-4-item-3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edition-27-step-5",
+          "acceptedResponses": [
+            {
+              "kind": "sentence-ordering",
+              "orderedItemIds": [
+                "edition-27-step-5-item-2",
+                "edition-27-step-5-item-1",
+                "edition-27-step-5-item-3"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "edition-28-puzzle",
+      "templateRef": {
+        "id": "context-expression-matching.v1",
+        "version": 1
+      },
+      "steps": [
+        {
+          "id": "edition-28-step-1",
+          "acceptedResponses": [
+            {
+              "kind": "context-expression-matching",
+              "pairs": [
+                {
+                  "leftItemId": "edition-28-step-1-context-1",
+                  "rightItemId": "edition-28-step-1-expression-1"
+                },
+                {
+                  "leftItemId": "edition-28-step-1-context-2",
+                  "rightItemId": "edition-28-step-1-expression-2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edition-28-step-2",
+          "acceptedResponses": [
+            {
+              "kind": "context-expression-matching",
+              "pairs": [
+                {
+                  "leftItemId": "edition-28-step-2-context-1",
+                  "rightItemId": "edition-28-step-2-expression-1"
+                },
+                {
+                  "leftItemId": "edition-28-step-2-context-2",
+                  "rightItemId": "edition-28-step-2-expression-2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edition-28-step-3",
+          "acceptedResponses": [
+            {
+              "kind": "context-expression-matching",
+              "pairs": [
+                {
+                  "leftItemId": "edition-28-step-3-context-1",
+                  "rightItemId": "edition-28-step-3-expression-1"
+                },
+                {
+                  "leftItemId": "edition-28-step-3-context-2",
+                  "rightItemId": "edition-28-step-3-expression-2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edition-28-step-4",
+          "acceptedResponses": [
+            {
+              "kind": "context-expression-matching",
+              "pairs": [
+                {
+                  "leftItemId": "edition-28-step-4-context-1",
+                  "rightItemId": "edition-28-step-4-expression-1"
+                },
+                {
+                  "leftItemId": "edition-28-step-4-context-2",
+                  "rightItemId": "edition-28-step-4-expression-2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edition-28-step-5",
+          "acceptedResponses": [
+            {
+              "kind": "context-expression-matching",
+              "pairs": [
+                {
+                  "leftItemId": "edition-28-step-5-context-1",
+                  "rightItemId": "edition-28-step-5-expression-1"
+                },
+                {
+                  "leftItemId": "edition-28-step-5-context-2",
+                  "rightItemId": "edition-28-step-5-expression-2"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "edition-29-puzzle",
+      "templateRef": {
+        "id": "situation-register.v1",
+        "version": 1
+      },
+      "steps": [
+        {
+          "id": "edition-29-step-1",
+          "acceptedResponses": [
+            {
+              "kind": "situation-register-choice",
+              "optionId": "edition-29-step-1-option-a"
+            }
+          ]
+        },
+        {
+          "id": "edition-29-step-2",
+          "acceptedResponses": [
+            {
+              "kind": "situation-register-choice",
+              "optionId": "edition-29-step-2-option-a"
+            }
+          ]
+        },
+        {
+          "id": "edition-29-step-3",
+          "acceptedResponses": [
+            {
+              "kind": "situation-register-choice",
+              "optionId": "edition-29-step-3-option-a"
+            }
+          ]
+        },
+        {
+          "id": "edition-29-step-4",
+          "acceptedResponses": [
+            {
+              "kind": "situation-register-choice",
+              "optionId": "edition-29-step-4-option-a"
+            }
+          ]
+        },
+        {
+          "id": "edition-29-step-5",
+          "acceptedResponses": [
+            {
+              "kind": "situation-register-choice",
+              "optionId": "edition-29-step-5-option-a"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "edition-30-puzzle",
+      "templateRef": {
+        "id": "word-form-meaning.v1",
+        "version": 1
+      },
+      "steps": [
+        {
+          "id": "edition-30-step-1",
+          "acceptedResponses": [
+            {
+              "kind": "word-form-meaning",
+              "formId": "edition-30-step-1-form",
+              "meaningId": "edition-30-step-1-meaning-1"
+            }
+          ]
+        },
+        {
+          "id": "edition-30-step-2",
+          "acceptedResponses": [
+            {
+              "kind": "word-form-meaning",
+              "formId": "edition-30-step-2-form",
+              "meaningId": "edition-30-step-2-meaning-1"
+            }
+          ]
+        },
+        {
+          "id": "edition-30-step-3",
+          "acceptedResponses": [
+            {
+              "kind": "word-form-meaning",
+              "formId": "edition-30-step-3-form",
+              "meaningId": "edition-30-step-3-meaning-1"
+            }
+          ]
+        },
+        {
+          "id": "edition-30-step-4",
+          "acceptedResponses": [
+            {
+              "kind": "word-form-meaning",
+              "formId": "edition-30-step-4-form",
+              "meaningId": "edition-30-step-4-meaning-1"
+            }
+          ]
+        },
+        {
+          "id": "edition-30-step-5",
+          "acceptedResponses": [
+            {
+              "kind": "word-form-meaning",
+              "formId": "edition-30-step-5-form",
+              "meaningId": "edition-30-step-5-meaning-1"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -4,6 +4,8 @@ import { readdirSync, readFileSync } from 'node:fs';
 import path from 'node:path';
 import { isDeepStrictEqual } from 'node:util';
 import { fileURLToPath } from 'node:url';
+import { canonicalChecksum, packContentChecksum } from './canonical-content.mjs';
+import { buildEvaluationManifest } from './evaluation-manifest.mjs';
 import { projectLearnerPack } from './learner-projection.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -12,14 +14,6 @@ const projectionKeys = new Set(['format', 'schemaVersion', 'packId', 'packVersio
 const forbiddenKeys = new Set(['status', 'reviewer', 'reviewerId', 'actorId', 'runId', 'findings', 'rightsStatus', 'workflowStatus', 'releaseStatus', 'decision', 'reviewerQualification']);
 const forbiddenValues = new Set(['draft', 'agent-review-pending', 'agent-reviewed', 'release-eligible', 'released']);
 const sha256 = (value) => createHash('sha256').update(value).digest('hex');
-
-function canonicalize(value) {
-  if (Array.isArray(value)) return value.map(canonicalize);
-  if (!value || typeof value !== 'object') return value;
-  return Object.fromEntries(Object.keys(value).sort().map((key) => [key, canonicalize(value[key])]));
-}
-
-const canonicalChecksum = (value) => sha256(JSON.stringify(canonicalize(value)));
 
 function issue(errors, id, detail) {
   errors.push({ id, detail });
@@ -218,10 +212,10 @@ function checkPack(pack, errors) {
     if (version.packId !== pack.packId || !versionEntities[version.entityType]?.has(version.entityId)) issue(errors, 'VERSION-REF-001', `Content version ${version.id} does not resolve to a supported entity in this pack.`);
     if (version.entityType === 'pack' && version.entityVersion !== pack.packVersion) issue(errors, 'VERSION-REF-001', `Content version ${version.id} does not match the current pack version.`);
     if (pack.schemaVersion === '1.1.0' && versionEntities[version.entityType]?.has(version.entityId)) {
-      const subject = version.entityType === 'pack'
-        ? Object.fromEntries(Object.entries(pack).filter(([key]) => key !== 'contentVersions'))
-        : versionEntities[version.entityType].get(version.entityId);
-      if (canonicalChecksum(subject) !== version.checksum) issue(errors, 'VERSION-CHECKSUM-001', `Content version ${version.id} checksum does not match its canonical entity snapshot.`);
+      const actualChecksum = version.entityType === 'pack'
+        ? packContentChecksum(pack)
+        : canonicalChecksum(versionEntities[version.entityType].get(version.entityId));
+      if (actualChecksum !== version.checksum) issue(errors, 'VERSION-CHECKSUM-001', `Content version ${version.id} checksum does not match its canonical entity snapshot.`);
     }
   }
 }
@@ -286,20 +280,35 @@ function checkProjection(projection, errors, validateProjection, expectedProject
   if (hasInvalidHighlightReference) issue(errors, 'PROJECTION-HIGHLIGHT-REF-001', 'A projected Spark HighlightRef is missing, duplicated, mismatched, or has an invalid Target/span/checksum.');
 }
 
+function checkEvaluationManifest(manifest, pack, errors, validateManifest) {
+  if (!manifest) {
+    issue(errors, 'EVALUATOR-SCHEMA-001', 'A v1.1.0 pack requires a separate evaluator-only manifest.');
+    return;
+  }
+  if (!validateManifest(manifest)) {
+    issue(errors, 'EVALUATOR-SCHEMA-001', `Evaluator manifest failed its allowlist schema: ${ajv.errorsText(validateManifest.errors)}`);
+    return;
+  }
+  if (!isDeepStrictEqual(manifest, buildEvaluationManifest(pack))) issue(errors, 'EVALUATOR-MISMATCH-001', 'Evaluator manifest does not exactly match the pack version, puzzle/template references, and accepted typed responses.');
+}
+
 const ajv = new Ajv2020({ allErrors: true, strict: true });
 const contracts = new Map();
-for (const [schemaVersion, schemaFile, projectionFile] of [
-  ['1.0.0', 'content.schema.json', 'learner-projection.schema.json'],
-  ['1.1.0', 'content.schema.v1.1.0.json', 'learner-projection.v1.1.0.schema.json'],
+for (const [schemaVersion, schemaFile, projectionFile, evaluatorFile] of [
+  ['1.0.0', 'content.schema.json', 'learner-projection.schema.json', null],
+  ['1.1.0', 'content.schema.v1.1.0.json', 'learner-projection.v1.1.0.schema.json', 'evaluation-manifest.v1.1.0.schema.json'],
 ]) {
   const contentSchema = JSON.parse(readFileSync(path.join(root, 'content/schema', schemaFile), 'utf8'));
   const projectionSchema = JSON.parse(readFileSync(path.join(root, 'content/schema', projectionFile), 'utf8'));
+  const evaluationSchema = evaluatorFile ? JSON.parse(readFileSync(path.join(root, 'content/schema', evaluatorFile), 'utf8')) : null;
   ajv.addSchema(contentSchema);
-  contracts.set(schemaVersion, { contentSchema, projectionSchema });
+  if (evaluationSchema) ajv.addSchema(evaluationSchema);
+  contracts.set(schemaVersion, { contentSchema, projectionSchema, evaluationSchema });
 }
 for (const contract of contracts.values()) {
   contract.validatePack = ajv.compile(contract.contentSchema);
   contract.validateProjection = ajv.compile(contract.projectionSchema);
+  if (contract.evaluationSchema) contract.validateEvaluation = ajv.compile(contract.evaluationSchema);
 }
 
 function findFixtures(directory, prefix = '') {
@@ -310,24 +319,28 @@ function findFixtures(directory, prefix = '') {
   }).sort();
 }
 
-const args = process.argv.slice(2).filter((arg) => arg !== '--');
-const names = args.length ? args : findFixtures(fixtureDir);
-let failed = false;
-for (const name of names) {
-  const fullPath = path.resolve(fixtureDir, name);
-  if (!fullPath.startsWith(`${fixtureDir}${path.sep}`)) throw new Error(`Fixture path escapes fixture directory: ${name}`);
+function readFixture(fullPath) {
   const fixture = JSON.parse(readFileSync(fullPath, 'utf8'));
+  if (fixture.evaluationManifestFile) {
+    const manifestPath = path.resolve(path.dirname(fullPath), fixture.evaluationManifestFile);
+    if (!manifestPath.startsWith(`${fixtureDir}${path.sep}`)) throw new Error(`Evaluator manifest path escapes fixture directory: ${fixture.evaluationManifestFile}`);
+    fixture.evaluationManifest = JSON.parse(readFileSync(manifestPath, 'utf8'));
+  }
   if (fixture.baseFixture) {
     const basePath = path.resolve(path.dirname(fullPath), fixture.baseFixture);
     if (!basePath.startsWith(`${fixtureDir}${path.sep}`)) throw new Error(`Base fixture path escapes fixture directory: ${fixture.baseFixture}`);
-    const base = JSON.parse(readFileSync(basePath, 'utf8'));
-    const mutationRoot = { pack: structuredClone(base.pack), learnerProjection: structuredClone(base.learnerProjection) };
+    const base = readFixture(basePath);
+    const mutationRoot = {
+      pack: structuredClone(base.pack), learnerProjection: structuredClone(base.learnerProjection),
+      ...(base.evaluationManifest ? { evaluationManifest: structuredClone(base.evaluationManifest) } : {}),
+    };
     for (const mutation of fixture.mutations) {
       const parts = mutation.path.slice(1).split('/').map((part) => part.replaceAll('~1', '/').replaceAll('~0', '~'));
       let parent = mutationRoot;
       for (const part of parts.slice(0, -1)) parent = parent[part];
       const key = parts.at(-1);
       if (mutation.op === 'replace') parent[key] = mutation.value;
+      else if (mutation.op === 'remove') delete parent[key];
       else if (mutation.op === 'remove-last') parent[key].pop();
       else if (mutation.op === 'append') parent[key].push(mutation.value);
       else if (mutation.op === 'add') parent[key] = mutation.value;
@@ -335,7 +348,18 @@ for (const name of names) {
     }
     fixture.pack = mutationRoot.pack;
     fixture.learnerProjection = mutationRoot.learnerProjection;
+    if (mutationRoot.evaluationManifest) fixture.evaluationManifest = mutationRoot.evaluationManifest;
   }
+  return fixture;
+}
+
+const args = process.argv.slice(2).filter((arg) => arg !== '--');
+const names = args.length ? args : findFixtures(fixtureDir);
+let failed = false;
+for (const name of names) {
+  const fullPath = path.resolve(fixtureDir, name);
+  if (!fullPath.startsWith(`${fixtureDir}${path.sep}`)) throw new Error(`Fixture path escapes fixture directory: ${name}`);
+  const fixture = readFixture(fullPath);
   const errors = [];
   let expectedProjection;
   const contract = contracts.get(fixture.pack?.schemaVersion);
@@ -346,7 +370,10 @@ for (const name of names) {
     checkUniqueIds(fixture.pack, packErrors);
     checkPack(fixture.pack, packErrors);
     errors.push(...packErrors);
-    if (packErrors.length === 0) expectedProjection = projectLearnerPack(fixture.pack);
+    if (packErrors.length === 0) {
+      expectedProjection = projectLearnerPack(fixture.pack);
+      if (contract.validateEvaluation) checkEvaluationManifest(fixture.evaluationManifest, fixture.pack, errors, contract.validateEvaluation);
+    }
   }
   if (contract) checkProjection(fixture.learnerProjection, errors, contract.validateProjection, expectedProjection, fixture.pack.schemaVersion);
   const actualIds = [...new Set(errors.map((error) => error.id))].sort();

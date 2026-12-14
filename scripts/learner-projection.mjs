@@ -8,9 +8,8 @@ function projectLearnerPackV11(sourcePack) {
     targets: sourcePack.targets.map(({ id, kind, forms, glosses, register, region }) => ({ id, kind, forms, glosses, register, region })),
     puzzles: sourcePack.puzzleInstances.map(({ id, editionId, templateRef, authoringLocale, learningLocale, prompt, steps }) => ({
       id, editionId, templateRef, authoringLocale, learningLocale, prompt,
-      steps: steps.map(({ id: stepId, sequence, targetId, prompt: stepPrompt, interaction, answerVariants }) => ({
+      steps: steps.map(({ id: stepId, sequence, targetId, prompt: stepPrompt, interaction }) => ({
         id: stepId, sequence, targetId, prompt: stepPrompt, interaction,
-        acceptedResponses: answerVariants.filter(({ decision }) => decision === 'accept').map(({ response }) => response),
       })),
     })),
     sparks: sourcePack.sparks.map(({ id, editionId, title, body, highlightRefIds }) => ({ id, editionId, title, body, highlightRefIds })),

@@ -234,8 +234,7 @@
         "sequence",
         "targetId",
         "prompt",
-        "interaction",
-        "acceptedResponses"
+        "interaction"
       ],
       "properties": {
         "id": {
@@ -254,13 +253,6 @@
         },
         "interaction": {
           "$ref": "https://bm-boleh.example/schemas/content-v1.1.0.schema.json#/$defs/interaction"
-        },
-        "acceptedResponses": {
-          "type": "array",
-          "minItems": 1,
-          "items": {
-            "$ref": "https://bm-boleh.example/schemas/content-v1.1.0.schema.json#/$defs/answerResponse"
-          }
         }
       }
     },

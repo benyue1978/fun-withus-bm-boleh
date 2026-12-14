@@ -1,20 +1,14 @@
-import { createHash } from 'node:crypto';
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { canonicalChecksum, packContentChecksum } from './canonical-content.mjs';
+import { buildEvaluationManifest } from './evaluation-manifest.mjs';
 import { projectLearnerPack } from './learner-projection.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const schemaDir = path.join(root, 'content/schema');
 const outputDir = path.join(schemaDir, 'fixtures/v1.1.0');
-const digest = (value) => createHash('sha256').update(value).digest('hex');
 const clone = (value) => structuredClone(value);
-const canonicalize = (value) => Array.isArray(value)
-  ? value.map(canonicalize)
-  : (!value || typeof value !== 'object'
-    ? value
-    : Object.fromEntries(Object.keys(value).sort().map((key) => [key, canonicalize(value[key])])));
-const canonicalChecksum = (value) => digest(JSON.stringify(canonicalize(value)));
 const object = (required, properties) => ({ type: 'object', additionalProperties: false, required, properties });
 const ref = (name) => ({ $ref: `#/$defs/${name}` });
 const array = (items, minItems, maxItems) => ({ type: 'array', minItems, ...(maxItems ? { maxItems } : {}), items });
@@ -99,13 +93,36 @@ function buildProjectionSchema(contentSchema) {
     replaceRefs(schema);
   }
   schema.properties.schemaVersion.const = '1.1.0';
-  schema.$defs.step = object(['id', 'sequence', 'targetId', 'prompt', 'interaction', 'acceptedResponses'], {
+  schema.$defs.step = object(['id', 'sequence', 'targetId', 'prompt', 'interaction'], {
     id: { $ref: `${contentSchema.$id}#/$defs/id` }, sequence: { type: 'integer', minimum: 1 },
     targetId: { $ref: `${contentSchema.$id}#/$defs/id` }, prompt: { type: 'string', minLength: 1 },
     interaction: { $ref: `${contentSchema.$id}#/$defs/interaction` },
-    acceptedResponses: array({ $ref: `${contentSchema.$id}#/$defs/answerResponse` }, 1),
   });
   return schema;
+}
+
+function buildEvaluationSchema(contentSchema) {
+  const id = { $ref: `${contentSchema.$id}#/$defs/id` };
+  const semver = { $ref: `${contentSchema.$id}#/$defs/semver` };
+  const templateRef = { $ref: `${contentSchema.$id}#/$defs/templateRef` };
+  return {
+    $schema: 'https://json-schema.org/draft/2020-12/schema',
+    $id: 'https://bm-boleh.example/schemas/evaluation-manifest-v1.1.0.schema.json',
+    title: 'BM Boleh v1.1.0 evaluator-only manifest',
+    ...object(['format', 'manifestVersion', 'contentRef', 'puzzles'], {
+      format: { const: 'bm-boleh-evaluation-manifest' }, manifestVersion: { const: '1.1.0' },
+      contentRef: object(['schemaVersion', 'packId', 'packVersion', 'checksum'], {
+        schemaVersion: { const: '1.1.0' }, packId: id, packVersion: semver,
+        checksum: { type: 'string', pattern: '^[a-f0-9]{64}$' },
+      }),
+      puzzles: array(object(['id', 'templateRef', 'steps'], {
+        id, templateRef, steps: array(object(['id', 'acceptedResponses'], {
+          id,
+          acceptedResponses: array({ $ref: `${contentSchema.$id}#/$defs/answerResponse` }, 1),
+        }), 5, 5),
+      }), 30, 30),
+    }),
+  };
 }
 
 function migrateFixturePack(source) {
@@ -183,27 +200,29 @@ function migrateFixturePack(source) {
     ...pack.reviewPrompts.map((entity) => [`reviewPrompt:${entity.id}`, entity]),
   ]);
   pack.contentVersions = pack.contentVersions.map((version) => {
-    const subject = version.entityType === 'pack'
-      ? Object.fromEntries(Object.entries(pack).filter(([key]) => key !== 'contentVersions'))
-      : versionEntities.get(`${version.entityType}:${version.entityId}`);
-    return { ...version, checksum: canonicalChecksum(subject) };
+    const subject = versionEntities.get(`${version.entityType}:${version.entityId}`);
+    const checksum = version.entityType === 'pack' ? packContentChecksum(pack) : canonicalChecksum(subject);
+    return { ...version, checksum };
   });
   return pack;
 }
 
 const contentSchema = buildContentSchema();
 const projectionSchema = buildProjectionSchema(contentSchema);
+const evaluationSchema = buildEvaluationSchema(contentSchema);
 writeFileSync(path.join(schemaDir, 'content.schema.v1.1.0.json'), `${JSON.stringify(contentSchema, null, 2)}\n`);
 writeFileSync(path.join(schemaDir, 'learner-projection.v1.1.0.schema.json'), `${JSON.stringify(projectionSchema, null, 2)}\n`);
+writeFileSync(path.join(schemaDir, 'evaluation-manifest.v1.1.0.schema.json'), `${JSON.stringify(evaluationSchema, null, 2)}\n`);
 
 const baseFixture = JSON.parse(readFileSync(path.join(schemaDir, 'fixtures/valid-complete-pack.json'), 'utf8'));
 const pack = migrateFixturePack(baseFixture.pack);
 mkdirSync(outputDir, { recursive: true });
 const fixture = {
   fixtureId: 'valid-complete-pack-v1.1.0', pack,
-  learnerProjection: projectLearnerPack(pack), expected: { pass: true, errorIds: [] },
+  learnerProjection: projectLearnerPack(pack), evaluationManifestFile: 'evaluator-manifest.v1.1.0.json', expected: { pass: true, errorIds: [] },
 };
 writeFileSync(path.join(outputDir, 'valid-complete-pack.json'), `${JSON.stringify(fixture, null, 2)}\n`);
+writeFileSync(path.join(outputDir, 'evaluator-manifest.v1.1.0.json'), `${JSON.stringify(buildEvaluationManifest(pack), null, 2)}\n`);
 
 const invalids = [
   ['invalid-unsupported-version.json', [{ op: 'replace', path: '/pack/schemaVersion', value: '9.0.0' }], ['VERSION-UNSUPPORTED-001']],
@@ -214,6 +233,9 @@ const invalids = [
   ['invalid-duplicate-match-pair.json', [{ op: 'replace', path: '/pack/puzzleInstances/3/steps/0/answerVariants/0/response/pairs/1/leftItemId', value: 'edition-04-step-1-context-1' }], ['INTERACTION-MATCH-COVERAGE-001', 'INTERACTION-MATCH-PAIR-001', 'VERSION-CHECKSUM-001']],
   ['invalid-highlight-checksum.json', [{ op: 'replace', path: '/pack/highlightRefs/0/bodyChecksum', value: '0'.repeat(64) }], ['GRAPH-HIGHLIGHT-001', 'VERSION-CHECKSUM-001']],
   ['invalid-template-version-reference.json', [{ op: 'replace', path: '/pack/puzzleInstances/0/templateRef/version', value: 2 }], ['GRAPH-TEMPLATE-001', 'VERSION-CHECKSUM-001']],
+  ['invalid-evaluator-manifest-mismatch.json', [{ op: 'replace', path: '/evaluationManifest/puzzles/0/steps/0/acceptedResponses/0/optionId', value: 'missing-option' }], ['EVALUATOR-MISMATCH-001']],
+  ['invalid-evaluator-manifest-missing.json', [{ op: 'remove', path: '/evaluationManifest' }], ['EVALUATOR-SCHEMA-001']],
+  ['invalid-evaluator-manifest-workflow.json', [{ op: 'add', path: '/evaluationManifest/puzzles/0/workflowStatus', value: 'agent-reviewed' }], ['EVALUATOR-SCHEMA-001']],
   ['invalid-response-kind.json', [{ op: 'replace', path: '/pack/puzzleInstances/1/steps/0/answerVariants/0/response/kind', value: 'sentence-ordering' }], ['SCHEMA-001']],
   ['invalid-workflow-projection.json', [{ op: 'add', path: '/learnerProjection/puzzles/0/steps/0/workflowStatus', value: 'agent-review-pending' }], ['PROJECTION-ALLOWLIST-001', 'PROJECTION-INTERNAL-001', 'PROJECTION-SCHEMA-001']],
 ];
