@@ -14,7 +14,7 @@ Implementation and verification details, exact outputs, contract boundaries, and
 - Round-1 recheck at `2b40288` closed findings 02–06 and left finding 01 open.
 - Round-2 recheck approved exact head `8c837871605e73c9bcb238dee182970a4c526e37`, closed finding 01, and found no new Critical or Important breakage.
 - Acceptance is scoped to the schema and validation contract. It does not establish language accuracy, rights clearance, learner validation, or release readiness. Issue acceptance is not public release approval.
-- Minor finding ARC-01-REVIEW-07: the report discrepancy is corrected in this revision; the report says the two synthetic records are `not-reviewed` and are not evidence of review or approval. Independent recheck of this exact wording is pending.
+- Minor finding ARC-01-REVIEW-07: the report discrepancy is corrected in this revision; the report says the two synthetic records are `not-reviewed` and are not evidence of review or approval. Closed by independent recheck of exact candidate `18b585b5b30b0faf8131144d4bd6fb33f527ae68`: the report wording was verified; no further change required.
 
 
 ## Accepted dependency
@@ -28,3 +28,8 @@ The earlier Issue #27 comment mentions `REV-08`, but the tracked historical revi
 Reviewer: Codex independent reviewer (not author). Verdict: PASS, scoped to portable schema/validation contract. Reviewed content schema, learner projection schema, validator/build scripts, fixtures, report and Issue #27 historical finding reference. ARC-00 pins were checked against accepted commit `d07d4644a1ef85c5ed98f8cf6322e8ce141d2af7`; Ajv is exactly pinned at 8.17.1. Fixture has two synthetic editorial records, both `not-reviewed`; report expressly states they are not evidence of review or approval. Learner projection is constructed via an explicit allowlist, validated against its schema, and compared with fixture projection. Repository-relative paths derive from the script location; validation is offline. Historical Issue mention of REV-08 has no matching tracked finding; report records that discrepancy without inventing a finding, while tracked REV-07 is the corrected not-reviewed wording.
 
 Commands independently run at the exact candidate: `pnpm schema:validate` PASS (all declared fixtures expected outcomes); `pnpm unit` PASS (2 files, 9 tests); `git diff --check d07d4644a1ef85c5ed98f8cf6322e8ce141d2af7..18b585b5b30b0faf8131144d4bd6fb33f527ae68` PASS; local Markdown link target check PASS (the sole relative link resolves to `task-8-report.md`). Findings: none. No fixes or rechecks required. Scope limits: does not establish semantic truth, Malay fluency, actual editorial review, rights clearance, learner validation, or release readiness; validator checks structural records and allowlist boundaries, not runtime immutability against arbitrary consumers.
+
+
+### Review packet recheck
+
+Reviewer rechecked this evidence-only packet at commit `d8e1243fb5722d15fe93a80f2ac36f5926d9eb2d`; finding ARC-01-REVIEW-07 is closed. Packet blob and SHA-256 are recorded after this update.
