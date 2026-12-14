@@ -61,7 +61,13 @@ This fixture is not a complete v1.2 content pack, so `schema:validate` and QA-01
 
 The Issue #46 task scope was independently reviewed by `/root/contentops01_dependency_review` (`gpt-6-luna`). Finding `DES02-PLAN-01` (P2, incorrect attribution of the later ARC-00 sample to DISC-05) was fixed in Issue #46's dependency/source text and independently closed against its updated body. This is a plan review only, not the required independent review of this fixture.
 
-Fixture review: pending exact implementation revision.
+Fixture reviewer `/root/day08_fixture_independent_review` (`gpt-6-luna`) reviewed exact candidate `fe1ef87262425825b6267565cfdac75160a157fe` and reported one P2 finding. The finding was fixed and rechecked at exact revision `b2e5e8442f2bce4b12e0f222ea84948b3b38d100`. The reviewer found no other static, temporal, journey, source/rights, process, portability, or claim-boundary findings.
+
+| Finding | Severity and evidence | Disposition / fix | Independent recheck |
+|---|---|---|---|
+| `DES02-R1` — save journey not represented in canonical JSON. | P2. The concept summary promises `Save bungkus`, but the first fixture omitted a save action and `SavedTarget → target` edge. | Added `saveAction`, a distinct saved-record ID linked to `lex-bm-bungkus-001`, the write-pending/acknowledged states, and pending-retry recovery. The validator and this packet now check and describe that contract. Fixed in `b2e5e8442f2bce4b12e0f222ea84948b3b38d100`. | Closed by `/root/day08_fixture_independent_review` at the same exact revision. The reviewer reran the fixture validator and SHA256 manifest; no remaining findings. |
+
+The final content review is an agent review only. It does not replace qualified Malay-editor review, source-rights clearance, or learner validation.
 
 ## Limits
 
