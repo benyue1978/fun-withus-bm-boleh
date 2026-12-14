@@ -23,7 +23,13 @@ DISC-02's accepted guide and privacy protocol are preparation artifacts only. Be
 
 ## Current integration candidate
 
-The dependency pins above identify the accepted DISC-02 artifacts integrated by PR #33 at `0a1de4b1b096afd833ff1b4f7772922a7b4a536b`. This packet refresh only corrects source identity and continues to report research unavailable; it does not add or infer learner evidence. The exact candidate and reviewer recheck for this integration are recorded below.
+The dependency pins above identify the accepted DISC-02 artifacts integrated by PR #33 at `0a1de4b1b096afd833ff1b4f7772922a7b4a536b`. This packet refresh only corrects source identity and continues to report research unavailable; it does not add or infer learner evidence.
+
+- Candidate artifact revision: `ebcbbab513619c4faa7e619b672a2b68fcdeba88`.
+- Candidate artifact Git blob: `2b5967338d826904478759375d15b9d606f657e8`.
+- Candidate artifact SHA-256: `0147efc516a8e43321f68406cdeefc71a34733613629795049f754d3612eb631`.
+- Integration reviewer: pending exact-revision review.
+- Exact integration recheck and checks: pending.
 
 ## Independent review and disposition
 
@@ -31,7 +37,7 @@ The dependency pins above identify the accepted DISC-02 artifacts integrated by 
 
 | Finding | Severity | Author disposition / fix reference | Independent recheck |
 |---|---|---|---|
-| DISC-03-REV-01 — The cited `f7fa0af…` candidate guide/privacy dependency contained retention and publication contradictions later fixed during DISC-02 review. | Important | Addressed by binding the guide/privacy dependency to accepted revision `f9576138c28def518eb444428f9cb193de5c882d`, where the accepted source files have the reviewed fixed contents. Exact guide and protocol hashes are recorded above. | **ADDRESSED** by independent recheck below. |
+| DISC-03-REV-01 — The cited `f7fa0af…` candidate guide/privacy dependency contained retention and publication contradictions later fixed during DISC-02 review. | Important | Addressed by binding to the fixed DISC-02 files at `f9576138c28def518eb444428f9cb193de5c882d`; for integration, the exact accepted PR #33 merge snapshot at `0a1de4b1b096afd833ff1b4f7772922a7b4a536b` is pinned above and its guide/privacy content must remain consistent with the accepted fixes. | Historical **ADDRESSED** by the prior recheck; integration reviewer will verify the merged snapshot. |
 | DISC-03-REV-02 — Independent review evidence was not durably recorded. | Important | Addressed in this review section: reviewer, initial verdict, exact candidate revision and artifact identities, findings, dispositions, and fix reference are now recorded. This record remains scoped to repository unavailability only. | **ADDRESSED** by independent recheck below. |
 
 Author self-review: the record makes no participant or recruitment-attempt claim, contains no simulated findings or participant material, distinguishes unavailable evidence from study results, and retains the future authorization and storage gates. Self-review is not independent approval.
