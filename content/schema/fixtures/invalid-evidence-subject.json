@@ -1,0 +1,18 @@
+{
+  "fixtureId": "invalid-evidence-subject",
+  "baseFixture": "valid-complete-pack.json",
+  "mutations": [
+    {
+      "op": "replace",
+      "path": "/pack/evidenceLinks/0/subjectId",
+      "value": "missing-target"
+    }
+  ],
+  "expected": {
+    "pass": false,
+    "errorIds": [
+      "PROV-SUBJECT-001",
+      "PROV-LINK-001"
+    ]
+  }
+}

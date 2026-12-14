@@ -1,0 +1,18 @@
+{
+  "fixtureId": "invalid-transfer-cardinality",
+  "baseFixture": "valid-complete-pack.json",
+  "mutations": [
+    {
+      "op": "remove-last",
+      "path": "/pack/reviewPrompts"
+    }
+  ],
+  "expected": {
+    "pass": false,
+    "errorIds": [
+      "GRAPH-TRANSFER-001",
+      "GRAPH-EDITION-REF-001",
+      "GRAPH-TRANSFER-OWNERSHIP-001"
+    ]
+  }
+}

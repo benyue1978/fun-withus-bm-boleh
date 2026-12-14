@@ -1,0 +1,17 @@
+{
+  "fixtureId": "invalid-schema-type",
+  "baseFixture": "valid-complete-pack.json",
+  "mutations": [
+    {
+      "op": "replace",
+      "path": "/pack/locale",
+      "value": 42
+    }
+  ],
+  "expected": {
+    "pass": false,
+    "errorIds": [
+      "SCHEMA-001"
+    ]
+  }
+}

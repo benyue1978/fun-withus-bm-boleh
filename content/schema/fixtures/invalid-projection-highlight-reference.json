@@ -1,0 +1,18 @@
+{
+  "fixtureId": "invalid-projection-highlight-reference",
+  "baseFixture": "valid-complete-pack.json",
+  "mutations": [
+    {
+      "op": "replace",
+      "path": "/learnerProjection/highlightRefs",
+      "value": []
+    }
+  ],
+  "expected": {
+    "pass": false,
+    "errorIds": [
+      "PROJECTION-HIGHLIGHT-REF-001",
+      "PROJECTION-MISMATCH-001"
+    ]
+  }
+}

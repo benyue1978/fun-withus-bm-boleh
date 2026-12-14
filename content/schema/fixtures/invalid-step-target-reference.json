@@ -1,0 +1,22 @@
+{
+  "fixtureId": "invalid-step-target-reference",
+  "baseFixture": "valid-complete-pack.json",
+  "mutations": [
+    {
+      "op": "replace",
+      "path": "/pack/puzzleInstances/28/steps/0/targetId",
+      "value": "target-missing"
+    },
+    {
+      "op": "replace",
+      "path": "/pack/puzzleInstances/28/targetIds/0",
+      "value": "target-missing"
+    }
+  ],
+  "expected": {
+    "pass": false,
+    "errorIds": [
+      "GRAPH-TARGET-REF-001"
+    ]
+  }
+}

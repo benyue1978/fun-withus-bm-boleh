@@ -1,0 +1,17 @@
+{
+  "fixtureId": "invalid-step-sequence",
+  "baseFixture": "valid-complete-pack.json",
+  "mutations": [
+    {
+      "op": "replace",
+      "path": "/pack/puzzleInstances/0/steps/0/sequence",
+      "value": 2
+    }
+  ],
+  "expected": {
+    "pass": false,
+    "errorIds": [
+      "GRAPH-STEP-SEQUENCE-001"
+    ]
+  }
+}

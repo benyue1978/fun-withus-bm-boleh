@@ -1,0 +1,17 @@
+{
+  "fixtureId": "invalid-projection-content",
+  "baseFixture": "valid-complete-pack.json",
+  "mutations": [
+    {
+      "op": "replace",
+      "path": "/learnerProjection/packId",
+      "value": "unrelated-pack"
+    }
+  ],
+  "expected": {
+    "pass": false,
+    "errorIds": [
+      "PROJECTION-MISMATCH-001"
+    ]
+  }
+}

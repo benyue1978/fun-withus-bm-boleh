@@ -1,0 +1,17 @@
+{
+  "fixtureId": "invalid-empty-content-versions",
+  "baseFixture": "valid-complete-pack.json",
+  "mutations": [
+    {
+      "op": "replace",
+      "path": "/pack/contentVersions",
+      "value": []
+    }
+  ],
+  "expected": {
+    "pass": false,
+    "errorIds": [
+      "SCHEMA-001"
+    ]
+  }
+}
