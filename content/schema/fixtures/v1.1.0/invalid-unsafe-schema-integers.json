@@ -1,0 +1,33 @@
+{
+  "fixtureId": "invalid-unsafe-schema-integers",
+  "baseFixture": "valid-complete-pack.json",
+  "mutations": [
+    {
+      "op": "replace",
+      "path": "/pack/puzzleInstances/0/steps/0/sequence",
+      "value": 9007199254740992
+    },
+    {
+      "op": "replace",
+      "path": "/learnerProjection/puzzles/0/steps/0/sequence",
+      "value": 9007199254740992
+    },
+    {
+      "op": "replace",
+      "path": "/pack/highlightRefs/0/startOffset",
+      "value": 9007199254740992
+    },
+    {
+      "op": "replace",
+      "path": "/learnerProjection/highlightRefs/0/startOffset",
+      "value": 9007199254740992
+    }
+  ],
+  "expected": {
+    "pass": false,
+    "errorIds": [
+      "PROJECTION-SCHEMA-001",
+      "SCHEMA-001"
+    ]
+  }
+}

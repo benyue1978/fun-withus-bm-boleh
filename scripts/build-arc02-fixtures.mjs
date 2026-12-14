@@ -40,6 +40,9 @@ function buildContentSchema() {
   });
   defs.templateRef.properties.version = safeVersion;
   defs.spark.properties.highlightRefIds = { type: 'array', minItems: 1, uniqueItems: true, items: id };
+  defs.step.properties.sequence.maximum = Number.MAX_SAFE_INTEGER;
+  defs.highlightRef.properties.startOffset.maximum = Number.MAX_SAFE_INTEGER;
+  defs.highlightRef.properties.endOffset.maximum = Number.MAX_SAFE_INTEGER;
   defs.situationRegisterChoice = object(['kind', 'options'], {
     kind: { const: 'situation-register-choice' }, options: array(ref('interactionOption'), 2, 6),
   });
@@ -97,6 +100,9 @@ function buildProjectionSchema(contentSchema) {
   }
   schema.properties.schemaVersion.const = '1.1.0';
   schema.$defs.templateRef.properties.version.maximum = Number.MAX_SAFE_INTEGER;
+  schema.$defs.step.properties.sequence.maximum = Number.MAX_SAFE_INTEGER;
+  schema.$defs.highlightRef.properties.startOffset.maximum = Number.MAX_SAFE_INTEGER;
+  schema.$defs.highlightRef.properties.endOffset.maximum = Number.MAX_SAFE_INTEGER;
   schema.$defs.step = object(['id', 'sequence', 'targetId', 'prompt', 'interaction'], {
     id: { $ref: `${contentSchema.$id}#/$defs/id` }, sequence: { type: 'integer', minimum: 1 },
     targetId: { $ref: `${contentSchema.$id}#/$defs/id` }, prompt: { type: 'string', minLength: 1 },
@@ -259,6 +265,12 @@ const invalids = [
   ['invalid-unsafe-template-version.json', [
     { op: 'replace', path: '/pack/templates/0/version', value: Number.MAX_SAFE_INTEGER + 1 },
     { op: 'replace', path: '/learnerProjection/puzzles/0/templateRef/version', value: Number.MAX_SAFE_INTEGER + 1 },
+  ], ['PROJECTION-SCHEMA-001', 'SCHEMA-001']],
+  ['invalid-unsafe-schema-integers.json', [
+    { op: 'replace', path: '/pack/puzzleInstances/0/steps/0/sequence', value: Number.MAX_SAFE_INTEGER + 1 },
+    { op: 'replace', path: '/learnerProjection/puzzles/0/steps/0/sequence', value: Number.MAX_SAFE_INTEGER + 1 },
+    { op: 'replace', path: '/pack/highlightRefs/0/startOffset', value: Number.MAX_SAFE_INTEGER + 1 },
+    { op: 'replace', path: '/learnerProjection/highlightRefs/0/startOffset', value: Number.MAX_SAFE_INTEGER + 1 },
   ], ['PROJECTION-SCHEMA-001', 'SCHEMA-001']],
   ['invalid-empty-spark-highlights.json', [{ op: 'replace', path: '/pack/sparks/0/highlightRefIds', value: [] }], ['SCHEMA-001']],
   ['invalid-missing-puzzle-version.json', [{ op: 'remove-index', path: '/pack/contentVersions/2' }], ['VERSION-PUZZLE-CARDINALITY-001']],

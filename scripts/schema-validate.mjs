@@ -241,10 +241,15 @@ function checkPack(pack, errors) {
     if (version.packId !== pack.packId || !versionEntities[version.entityType]?.has(version.entityId)) issue(errors, 'VERSION-REF-001', `Content version ${version.id} does not resolve to a supported entity in this pack.`);
     if (version.entityType === 'pack' && version.entityVersion !== pack.packVersion) issue(errors, 'VERSION-REF-001', `Content version ${version.id} does not match the current pack version.`);
     if (pack.schemaVersion === '1.1.0' && versionEntities[version.entityType]?.has(version.entityId)) {
-      const actualChecksum = version.entityType === 'pack'
-        ? packContentChecksum(pack)
-        : canonicalChecksum(versionEntities[version.entityType].get(version.entityId));
-      if (actualChecksum !== version.checksum) issue(errors, 'VERSION-CHECKSUM-001', `Content version ${version.id} checksum does not match its canonical entity snapshot.`);
+      try {
+        const actualChecksum = version.entityType === 'pack'
+          ? packContentChecksum(pack)
+          : canonicalChecksum(versionEntities[version.entityType].get(version.entityId));
+        if (actualChecksum !== version.checksum) issue(errors, 'VERSION-CHECKSUM-001', `Content version ${version.id} checksum does not match its canonical entity snapshot.`);
+      } catch (error) {
+        if (!(error instanceof TypeError) || !error.message.startsWith('Canonical JSON contains')) throw error;
+        issue(errors, 'VERSION-CANONICAL-INPUT-001', 'Canonical checksum input contains a non-portable number or Unicode value.');
+      }
     }
   }
 }
