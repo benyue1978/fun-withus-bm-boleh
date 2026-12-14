@@ -1,0 +1,54 @@
+# ARC-00 — Portable JSON sample and boundary map
+
+**Issue:** [#26](https://github.com/benyue1978/fun-withus-bm-boleh/issues/26)
+**Status:** Prior scoped portability review approved the data-map/sample work. Integration updates now pin the accepted DISC-05 merge and move Task 7 evidence into this tracked artifact directory. `ARC-00-REVIEW-01` is addressed; `REVIEW-02` anchor mismatch and `REVIEW-03` attribution wording are fixed in the candidate. Independent exact-revision recheck is pending. Issue #26 is open.
+
+## Deliverables
+
+- [Versioned design-only content-pack sample](../../content/packs/arc-00-portable-sample.v0.json)
+- [Portable architecture and boundary map](../../docs/planning/01-portable-architecture.md)
+- Author implementation/self-review report: [Task 7 report](task-7-report.md)
+
+The pack sample and progress-export example are separate artifacts/contracts. The progress example appears only in the architecture map; it references stable content IDs and is neither nested in nor projected from the content pack. Both examples omit editorial/release/review workflow state, agent/editor identities, and run identifiers. The Day 08 data stays design-only. The unresolved template identity is not guessed or added.
+
+## Pinned inputs
+
+| Input | Exact revision | Blob / SHA-256 |
+|---|---|---|
+| Accepted DISC-05 graph (`docs/architecture/content-entity-graph.md`) | `07607a425d638c447633fc4c4b3136850feb642e` | blob `a7816e5112ce01ac8096f0255e2226f4c35e058c`; SHA-256 `c6ad3e04bc82093c5f63ca0bac121c7248f1e9b3ab5197ce10a44ea2ecff9f8e` |
+| Day 08 fixture concept contract (`docs/design/MVP_GAME_UI_CONCEPTS.md`) | `07607a425d638c447633fc4c4b3136850feb642e` | blob `de1dbfcfab5e28298f30074aa6f9176745ec8af7`; SHA-256 `b8963325532e279bdb773715e863d269f7b9fea518dab3fe7970510f49aab6bd` |
+| Day 08 fixture payload (`docs/design/concepts/day08-fixture.json`) | `07607a425d638c447633fc4c4b3136850feb642e` | blob `5dcee7c081342ce16af39305197e8137e61a90e8`; SHA-256 `4f52de72213e32975c1f312c35b2a85061d815648db4ad95f6d7e137913877f4` |
+| Day 08 fixture sidecar (`docs/design/concepts/day08-fixture.manifest.json`) | `07607a425d638c447633fc4c4b3136850feb642e` | blob `4af84d76b2adff62f6c1efbc8a3df78da7dfd6fe`; SHA-256 `f8c794575a8cc5a6f39cc1610ad3ee2070a97ffd74fd342dda0d908d86820df9` |
+| Accepted architecture handoff base (`docs/planning/01-portable-architecture.md`) | `07607a425d638c447633fc4c4b3136850feb642e` | blob `3d4fb7df37dcf105eb5de7bdc9c1d97395fdeb57`; SHA-256 `b917ae900a41d84ca9964dfcf71ed7614caecc7ac0096254e4296ee4cdf25463` |
+
+## Sample identity and validation
+
+- Content sample SHA-256: `b21e6321a0242fde5fd708f21685ef9e41858645f5ae55e4f810c4f4ddaf3d08`.
+- JSON parse: `python3 -m json.tool content/packs/arc-00-portable-sample.v0.json >/dev/null` — **PASS**.
+- Fixture references, local sample relationships, payload checksum, and projection-boundary check — **PASS**. The exact command and observed output are in [Task 7 report](task-7-report.md#fixture-reference-and-projection-boundary-check).
+- Fresh link check covering the architecture map, packet, and tracked report (including local heading fragments) — **PASS**, 16 local Markdown links checked, 0 failures. Exact executable command, scope, output, and fix-round disposition are recorded in the [Task 7 report](task-7-report.md#fix-round-1-link-check-evidence-and-recheck).
+- `git diff --check` — **PASS**.
+
+The content sample demonstrates a portable envelope and exact fixture IDs; it is intentionally not a full 30-edition pack or a production-schema fixture. It includes one of the five Day 08 review prompts. Option keys `a`, `b`, and `c` are fixture-local choice keys, not stable product IDs. `arc-02`, `edition-08`, `edition-08-puzzle-01`, `edition-08-puzzle-01-step-01`, `lex-bm-bungkus-001`, `spark-08`, `review-08-01`, and `day08-concept-fixture-v1` are used only within the design/example boundary defined by the accepted inputs. No template ID/version, source ID, rights record, editorial review record, or unprovided answer-variant ID is minted.
+
+## Current integration candidate
+
+Exact candidate revision and output hashes will be pinned after the author integration commit. The architecture base, accepted graph, fixture contract, payload and sidecar are pinned above to the merged DISC-05 revision. The tracked Task 7 report contains the reproducible link-and-anchor check, and the prior S3 findings have been corrected in the current candidate. Independent exact-revision review is pending.
+
+## Author self-review and findings
+
+| Finding | Severity | Evidence / disposition |
+|---|---|---|
+| ARC-00-AUTHOR-01 — Sample is intentionally partial and does not satisfy production cardinalities. | Informational | Explicitly labeled incomplete/design-only in the map and packet; ARC-01 defines schema v1, and no production-pack claim is made. |
+| ARC-00-AUTHOR-02 — Fixture template identity remains unresolved. | Open dependency, no defect | Omitted from the sample. No identifier was inferred; ARC-03 and schema work retain the unresolved contract. |
+| ARC-00-AUTHOR-03 — Malay copy, rights and learner suitability are unapproved. | Open gate, no defect | The sample remains a design-only fixture; it does not imply qualified Malay-editor approval, rights clearance, or learner validation. |
+
+## Review findings and recheck
+
+| Finding | Severity / evidence | Author disposition | Recheck |
+|---|---|---|---|
+| `ARC-00-REVIEW-01` — Reproducible link-check evidence missing. The original report used a placeholder command and reported an unsupported count. | S2. Independent reviewer found the placeholder in `task-7-report.md` and the unsupported PASS in this packet. | Addressed in fix round 1: discarded the unsupported historical count, performed a fresh deterministic check over the architecture document and this packet, and recorded the complete runnable command, scope, and observed output in the linked report section. | `/root/arc00_reviewer` re-reviewed exact head `a0b192a084b0640ed71060ca8dc6ed7baee3cc14`: **ADDRESSED**. Reviewer confirmed the command/output are reproducible and granted scoped portability recheck approval. Reviewer did not rerun checks. |
+| `ARC-00-REVIEW-02` — The report heading's punctuation generated a fragment that did not match the packet's link. | S3 / Minor. Found in the fix diff by `/root/arc00_reviewer`. | Fixed by changing the tracked report heading to `Fix round 1 link-check evidence and recheck`, which generates the linked fragment. | Exact-revision independent recheck pending. |
+| `ARC-00-REVIEW-03` — The packet/report attributed a durable-recording condition to the reviewer, but the reviewer granted scoped approval without stating that condition. | S3 / Minor. Found in evidence-only review of exact head `b010c0e2121464de593b704ef691d4a57113a4bd` by `/root/arc00_reviewer`. | Corrected by stating the reviewer's scoped approval separately from the repository workflow requirement to record review evidence. No content sample or architecture semantics changed. | Exact-revision independent recheck pending. |
+
+The reviewer granted scoped approval for the portability recheck; the reviewer did not state durable recording as an additional condition. Repository workflow requires the review, findings, dispositions, and rechecks to be recorded in this tracked packet. The exact current candidate awaits independent recheck before Issue #26 can be accepted. Deterministic checks establish parse/link/whitespace properties only; they do not establish semantic truth, content rights, editorial quality, or reviewer performance.
