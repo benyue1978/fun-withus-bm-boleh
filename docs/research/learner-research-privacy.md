@@ -1,6 +1,6 @@
 # DISC-02 — Learner research privacy and data minimization
 
-**Status:** Proposed future study protocol, research preparation only. No person is recruited or studied, no contact list is created, and no answers or learner records are collected in DISC-02. The [guide](learner-interview-guide.md) and [evidence packet](../../artifacts/DISC-02/README.md) remain subject to independent research review. This is an operational minimization proposal, not a claim of legal or institutional approval.
+**Status:** Proposed future study protocol, research preparation only. No person is recruited or studied, no contact list is created, and no answers or learner records are collected in DISC-02. The [guide](learner-interview-guide.md) and this protocol were independently reviewed and accepted as repository research-preparation artifacts; this is not legal or institutional approval. See the [evidence packet](../../artifacts/DISC-02/README.md). This is an operational minimization proposal, not a claim of legal or institutional approval.
 
 ## Authorization and responsibility
 

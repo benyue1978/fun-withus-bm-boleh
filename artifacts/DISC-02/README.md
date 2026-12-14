@@ -105,3 +105,14 @@ Author self-review checked this transcription against the controller-supplied re
 | DISC-02-REV-04 — Stale review status. The guide says independent research review is “pending”; the privacy note says the guide and packet “remain subject to independent research review”; this packet records acceptance of the guide and privacy hashes after independent recheck. | S3 | **OPEN** | Fix and independent recheck pending. |
 
 **Checks and scope:** `git diff --check` passed with no output. Relative Markdown-link scan found 0 broken links among 15 local links in the three DISC-02 outputs; the docs index links to both documents. Hashes and Git blob IDs for the guide and privacy note match those recorded above. No other issues were found in the requested static coherence, time/consent/retention journey, process/reviewer provenance, portability/accessibility, or participant-claim/privacy checks. No files other than this evidence packet were changed for this review record.
+
+## Integration review fix — status wording
+
+The author corrected the two stale status statements identified in `DISC-02-REV-04`. The guide and privacy note now say the repository preparation artifacts were independently reviewed and accepted, while still stating that no recruitment or study is authorized and that this is not legal or institutional approval. No research policy, participant data, or study claim changed. Historical hashes above remain bound to their original reviewed candidates.
+
+| Current status-corrected output | Git blob | SHA-256 |
+|---|---|---|
+| `docs/research/learner-interview-guide.md` | `755f9dd77990ee9df0c3f77b7cf78e02c740db9e` | `03865171711dfb811cdd9da4de43b34ece966cc742c4c6a69a9f0ce315883ebc` |
+| `docs/research/learner-research-privacy.md` | `39913148ee4956a13fc3f71b3b08e9545881eedf` | `bb49914878821bd6195e96600a3e04edf45b16e19e0ba03368e5c0014969d14e` |
+
+Author verification: `git diff --check` passes. Relative Markdown links in the changed documents still target the same local files; the source-aware review recheck is pending. `DISC-02-REV-04` remains **OPEN** until `/root/disc02_pr_reviewer` rechecks this exact fix revision.

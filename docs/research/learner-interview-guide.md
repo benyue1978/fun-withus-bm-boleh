@@ -1,6 +1,6 @@
 # DISC-02 — Learner interview guide
 
-**Status:** Research preparation only; no recruitment, participants, interviews, recordings, answers, or study findings are available or authorized in this task. Agents are contributors and reviewers, never participants. The cohort and product hypotheses remain provisional. Independent research review is pending in the [evidence packet](../../artifacts/DISC-02/README.md).
+**Status:** Research preparation only; no recruitment, participants, interviews, recordings, answers, or study findings are available or authorized in this task. Agents are contributors and reviewers, never participants. The cohort and product hypotheses remain provisional. This preparation protocol was independently reviewed and accepted as a repository artifact; it does not authorize recruitment or establish participant findings. See the [evidence packet](../../artifacts/DISC-02/README.md).
 
 **Intake:** [Issue #21](https://github.com/benyue1978/fun-withus-bm-boleh/issues/21). **Dependency:** accepted [DISC-01 learner brief](learner-brief.md), candidate `9611947c54529ac3ca87545b688837b740c699e8`, acceptance evidence at `2717bf5dae08ebd78ea22b1f166476cebbef4d67`. This guide prepares later discovery; it does not change the [MVP charter](../planning/00-mvp-charter.md) or authorize a study or release.
 
