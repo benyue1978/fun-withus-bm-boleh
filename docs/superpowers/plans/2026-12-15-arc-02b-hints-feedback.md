@@ -41,10 +41,10 @@
 - Consumes: ARC-02 v1.1.0 input/response types and projection/privacy rules.
 - Produces: exact v1.2.0 fields and a typed matched/unmatched evaluator result.
 
-- [ ] Define source step `hints[]`, source feedback-message records, answer-variant feedback references, projection allowlist, and evaluator-only response/outcome mapping.
-- [ ] Specify locale parity and no-fallback behavior, plus all four template routes including unordered matching-pair identity and significant sentence order.
-- [ ] Define hint/submit/feedback/retry/unmatched/re-entry, versioned attempt replay, malformed-content recovery, and rights-redaction boundaries.
-- [ ] Self-check every example field against the proposed strict JSON shapes; do not use browser, cloud, Figma, or workflow types.
+- [x] Define source step `hints[]`, source feedback-message records, answer-variant feedback references, projection allowlist, and evaluator-only response/outcome mapping.
+- [x] Specify locale parity and no-fallback behavior, plus all four template routes including unordered matching-pair identity and significant sentence order.
+- [x] Define hint/submit/feedback/retry/unmatched/re-entry, versioned attempt replay, malformed-content recovery, and rights-redaction boundaries.
+- [x] Self-check every example field against the proposed strict JSON shapes; do not use browser, cloud, Figma, or workflow types.
 
 ### Task 2: Generate and pin immutable v1.2.0 schemas
 
@@ -60,11 +60,11 @@
 - Consumes: v1.1.0 accepted schemas/generator source and Task 1's field contract.
 - Produces: deterministic v1.2.0 schema and synthetic fixture generator command `pnpm schema:fixtures:arc02b`.
 
-- [ ] Generate v1.2.0 schemas without editing v1.0.0/v1.1.0 files.
-- [ ] Generate a complete positive pack/projection/evaluator set covering both hint levels and accepted/rejected feedback routing for all four interaction kinds.
-- [ ] Generate focused negatives for hint cardinality/order, feedback identity/reference/locale, projection leakage, and invalid routing/versions.
-- [ ] Add deterministic checksum, attempt-reference, and rights-withdrawal/redaction fixtures.
-- [ ] Run the generator twice and verify the second run has no diff; directly compare all v1.0.0/v1.1.0 schema and fixture pins to the accepted ARC-02 merge.
+- [x] Generate v1.2.0 schemas without editing v1.0.0/v1.1.0 files.
+- [x] Generate a complete positive pack/projection/evaluator set covering both hint levels and accepted/rejected feedback routing for all four interaction kinds.
+- [x] Generate focused negatives for hint cardinality/order, feedback identity/reference/locale, projection leakage, and invalid routing/versions.
+- [x] Add deterministic checksum, attempt-reference, and rights-withdrawal/redaction fixtures.
+- [x] Run the generator twice and verify the second run has no diff; directly compare all v1.0.0/v1.1.0 schema and fixture pins to the accepted ARC-02 merge.
 
 ### Task 3: Route and validate v1.2.0 artifacts
 
@@ -79,12 +79,12 @@
 - Consumes: Task 2 v1.2.0 schemas/fixtures.
 - Produces: schema-version-selected validation and projection/evaluator checks that preserve the intended information boundary.
 
-- [ ] Register v1.2.0 explicitly while leaving v1.0.0/v1.1.0 dispatch and historical fixture outcomes unchanged.
-- [ ] Project only `{id, level, locale, text}` hints and `{id, locale, text}` feedback records; prove all answer/workflow mappings are excluded.
-- [ ] Build evaluator-only response/decision/feedback-reference records and validate their closure to learner-visible text.
-- [ ] Expose and test the typed result union: matched accepted/rejected outcome with one reference; unmatched outcome with no reference.
-- [ ] Include v1.2.0 schema/fixture validation in the existing stable `schema:validate` and `unit`/CI paths without renaming required GitHub check contexts.
-- [ ] Run `pnpm schema:validate`, `pnpm unit`, and direct v1.0.0/v1.1.0 regression fixtures.
+- [x] Register v1.2.0 explicitly while leaving v1.0.0/v1.1.0 dispatch and historical fixture outcomes unchanged.
+- [x] Project only `{id, level, locale, text}` hints and `{id, locale, text}` feedback records; prove all answer/workflow mappings are excluded.
+- [x] Build evaluator-only response/decision/feedback-reference records and validate their closure to learner-visible text.
+- [x] Expose and test the typed result union: matched accepted/rejected outcome with one reference; unmatched outcome with no reference.
+- [x] Include v1.2.0 schema/fixture validation in the existing stable `schema:validate` and `unit`/CI paths without renaming required GitHub check contexts.
+- [x] Run `pnpm schema:validate`, `pnpm unit`, and direct v1.0.0/v1.1.0 regression fixtures.
 
 ### Task 4: Update the portable MVP dependency plan
 
@@ -96,10 +96,10 @@
 - Consumes: accepted ARC-02 v1.1.0 and this ARC-02B dependency/acceptance evidence.
 - Produces: explicit ARC-02B → ARC-03 → QA-01/VS-02 hard gates and a reforecastable W3/W4 plan.
 
-- [ ] Add the ARC-02B size M row, the updated ARC-03 and QA-01 hard dependencies, and ARC-02B → VS-02.
-- [ ] Distinguish accepted ARC-02 v1.1.0 from new v1.2.0 work in W3; require ARC-02B acceptance before ARC-03.
-- [ ] State that the W4 template-dependent slice moves at reforecast if ARC-02B/ARC-03 are not accepted; allow independent shell/storage/design work to continue.
-- [ ] Keep the 12-week target described as a hypothesis, not a capacity guarantee.
+- [x] Add the ARC-02B size M row, the updated ARC-03 and QA-01 hard dependencies, and ARC-02B → VS-02.
+- [x] Distinguish accepted ARC-02 v1.1.0 from new v1.2.0 work in W3; require ARC-02B acceptance before ARC-03.
+- [x] State that the W4 template-dependent slice moves at reforecast if ARC-02B/ARC-03 are not accepted; allow independent shell/storage/design work to continue.
+- [x] Keep the 12-week target described as a hypothesis, not a capacity guarantee.
 
 ### Task 5: Record verification and independent findings
 
