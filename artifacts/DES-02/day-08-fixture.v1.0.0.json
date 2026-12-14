@@ -1,0 +1,332 @@
+{
+  "format": "bm-boleh-day08-design-fixture",
+  "fixtureVersion": "1.0.0",
+  "backlogId": "DES-02",
+  "status": "provisional",
+  "learnerPackEligible": false,
+  "releaseEligibility": "blocked",
+  "schemaConformance": {
+    "claim": "none",
+    "reason": "This is a design fixture, not a complete content pack or learner projection. Its identifiers reference accepted contracts, but this object is not asserted to conform to ARC-01 JSON Schema."
+  },
+  "sourcePins": {
+    "acceptedGraph": {
+      "acceptedBy": "DISC-05 PR #34",
+      "commit": "07607a425d638c447633fc4c4b3136850feb642e",
+      "path": "artifacts/DISC-05/README.md",
+      "gitBlob": "93560b45e9bd404ef59b00f9e757fb20cf4e2e70",
+      "sha256": "2edb8b7f1c9639a155829bc6e3541387157ce6a68b6342be86b632d7478e0a23"
+    },
+    "provisionalDesignCopy": {
+      "commit": "3dde71e5662cc855e98b13221379e0cc9cd2d313",
+      "path": "docs/design/MVP_GAME_UI_CONCEPTS.md",
+      "gitBlob": "de1dbfcfab5e28298f30074aa6f9176745ec8af7",
+      "sha256": "b8963325532e279bdb773715e863d269f7b9fea518dab3fe7970510f49aab6bd",
+      "status": "provisional-design-source"
+    },
+    "templateIdentity": {
+      "path": "content/templates/puzzle-template-contracts.v1.0.0.json",
+      "gitBlob": "da8caaa13c4e5c05aeea393edaec75ff1055f1d0",
+      "sha256": "a41d302bc3ec921339bb69df0b150912fea354888d6a60915ee568b218559cab",
+      "templateId": "situation-register.v1",
+      "version": 1,
+      "note": "The template identity is read from ARC-03. No template identity is inferred from the legacy ARC-00 sample."
+    }
+  },
+  "edition": {
+    "id": "edition-08",
+    "sequence": 8,
+    "arcId": "arc-02",
+    "arcName": "Food & Markets",
+    "releaseLocalDate": "2027-02-08",
+    "timezone": "Asia/Kuala_Lumpur",
+    "dateMeaning": "Deterministic design fixture only; not a release schedule or launch-date commitment."
+  },
+  "target": {
+    "id": "lex-bm-bungkus-001",
+    "locale": "ms-MY",
+    "form": "bungkus",
+    "kind": "expression",
+    "glossCandidate": "pack/wrap; possible takeaway use is unverified",
+    "editorialStatus": "not-reviewed",
+    "regionStatus": "unverified",
+    "stableIdPolicy": "Keep this ID for references to the same target. A changed meaning or target requires an explicit version/migration decision."
+  },
+  "puzzle": {
+    "id": "edition-08-puzzle-01",
+    "editionId": "edition-08",
+    "templateRef": {
+      "id": "situation-register.v1",
+      "version": 1
+    },
+    "authoringLocale": "en-MY",
+    "learningLocale": "ms-MY",
+    "scenario": "You are ordering a drink at a Malaysian kopitiam counter and want to take it away.",
+    "step": {
+      "id": "edition-08-puzzle-01-step-01",
+      "sequence": 1,
+      "targetId": "lex-bm-bungkus-001",
+      "prompt": {
+        "locale": "en-MY",
+        "text": "Which reply tells the server you want the drink packed to go?",
+        "status": "layout-placeholder"
+      },
+      "interaction": {
+        "kind": "situation-register-choice",
+        "options": [
+          {
+            "id": "edition-08-puzzle-01-step-01-option-a",
+            "key": "a",
+            "label": "Bungkus, ya.",
+            "designRole": "primary-answer-candidate",
+            "reviewStatus": "not-reviewed",
+            "rationale": "Intended as the takeaway/packing candidate. PRPM supports the general wrap/pack meaning, not this conversational use."
+          },
+          {
+            "id": "edition-08-puzzle-01-step-01-option-b",
+            "key": "b",
+            "label": "Makan sini.",
+            "designRole": "dine-in-contrast-candidate",
+            "reviewStatus": "not-reviewed",
+            "rationale": "Intended as a dine-in contrast. This exact conversational use was not substantiated in the bounded source search."
+          },
+          {
+            "id": "edition-08-puzzle-01-step-01-option-c",
+            "key": "c",
+            "label": "Kurang manis.",
+            "designRole": "sweetness-contrast-candidate",
+            "reviewStatus": "not-reviewed",
+            "rationale": "Intended to contrast sweetness with serving method. This exact cafe-request use was not substantiated in the bounded source search."
+          }
+        ]
+      },
+      "answerVariants": [
+        {
+          "id": "edition-08-puzzle-01-step-01-answer-a-candidate",
+          "response": {
+            "kind": "situation-register-choice",
+            "optionId": "edition-08-puzzle-01-step-01-option-a"
+          },
+          "designDisposition": "provisional-primary-candidate",
+          "editorialDecision": "not-reviewed"
+        },
+        {
+          "id": "edition-08-puzzle-01-step-01-answer-b-candidate",
+          "response": {
+            "kind": "situation-register-choice",
+            "optionId": "edition-08-puzzle-01-step-01-option-b"
+          },
+          "designDisposition": "provisional-distractor-candidate",
+          "editorialDecision": "not-reviewed"
+        },
+        {
+          "id": "edition-08-puzzle-01-step-01-answer-c-candidate",
+          "response": {
+            "kind": "situation-register-choice",
+            "optionId": "edition-08-puzzle-01-step-01-option-c"
+          },
+          "designDisposition": "provisional-distractor-candidate",
+          "editorialDecision": "not-reviewed"
+        }
+      ],
+      "evaluation": {
+        "status": "not-generated",
+        "reason": "No accepted/rejected route is authoritative until the conversational answer set and rationales are independently qualified."
+      },
+      "hints": [
+        {
+          "id": "edition-08-puzzle-01-step-01-hint-1",
+          "level": 1,
+          "locale": "en-MY",
+          "text": "Think about whether you will consume it here or take it away.",
+          "status": "layout-placeholder"
+        },
+        {
+          "id": "edition-08-puzzle-01-step-01-hint-2",
+          "level": 2,
+          "locale": "en-MY",
+          "text": "The target word is also used for wrapping or packing.",
+          "status": "layout-placeholder; wording must not be taken as proof of the transactional sense"
+        }
+      ],
+      "feedbackMessages": [
+        {
+          "id": "edition-08-puzzle-01-step-01-feedback-a-candidate",
+          "optionId": "edition-08-puzzle-01-step-01-option-a",
+          "locale": "en-MY",
+          "text": "Bungkus points to packing it to take away. Use it when the takeaway context is clear.",
+          "status": "layout-placeholder; depends on unverified conversational use"
+        },
+        {
+          "id": "edition-08-puzzle-01-step-01-feedback-b-candidate",
+          "optionId": "edition-08-puzzle-01-step-01-option-b",
+          "locale": "en-MY",
+          "text": "This points toward having it here. Look for the option about packing it to go.",
+          "status": "layout-placeholder; depends on unverified conversational use"
+        },
+        {
+          "id": "edition-08-puzzle-01-step-01-feedback-c-candidate",
+          "optionId": "edition-08-puzzle-01-step-01-option-c",
+          "locale": "en-MY",
+          "text": "This changes the drink’s sweetness. It does not say where you will have it.",
+          "status": "layout-placeholder; depends on unverified conversational use"
+        }
+      ]
+    }
+  },
+  "spark": {
+    "id": "spark-08",
+    "editionId": "edition-08",
+    "title": {
+      "locale": "en-MY",
+      "text": "A small word for takeaway",
+      "status": "layout-placeholder"
+    },
+    "bodyExcerpt": {
+      "locale": "en-MY",
+      "text": "A drink to go carries a small change: where it will be enjoyed. At a busy counter, one word can make the request easy to catch. Bungkus connects the order to packing it for the journey. Listen to the whole exchange; nearby words and gestures complete the meaning. Local habits vary, so read the context rather than memorizing a fixed script.",
+      "status": "layout-placeholder; not the required full Malay Spark"
+    },
+    "requiredFinalContent": {
+      "locale": "ms-MY",
+      "wordCount": "180–250 Unicode word tokens under the accepted QA-01 tokenizer",
+      "status": "not-authored"
+    },
+    "highlights": [
+      {
+        "id": "spark-08-highlight-bungkus-001",
+        "sparkId": "spark-08",
+        "targetId": "lex-bm-bungkus-001",
+        "surfaceText": "Bungkus",
+        "startOffset": 128,
+        "endOffset": 135,
+        "offsetUnit": "Unicode scalar values; start inclusive, end exclusive",
+        "bodyChecksumAlgorithm": "SHA-256",
+        "bodyChecksum": "ac0bbb3af7b5e2ecfd802ca920da9bda1437722bcca46869f6d9ac67cacb96e0"
+      }
+    ]
+  },
+  "saveAction": {
+    "id": "save-target-lex-bm-bungkus-001",
+    "targetId": "lex-bm-bungkus-001",
+    "label": {
+      "locale": "en-MY",
+      "text": "Save bungkus",
+      "status": "layout-placeholder"
+    },
+    "savedTargetRecord": {
+      "recordId": "saved-target-lex-bm-bungkus-001",
+      "targetId": "lex-bm-bungkus-001",
+      "identityRule": "The saved record references the existing target ID; saving does not create a duplicate language target."
+    },
+    "journeyStates": [
+      "unsaved",
+      "write-pending",
+      "saved-after-write-acknowledgement"
+    ],
+    "failureRecovery": {
+      "state": "pending-retry",
+      "rule": "A failed or unacknowledged write must not be shown as saved; preserve the target reference and allow retry/resume.",
+      "runtimeProof": false
+    },
+    "status": "design-contract-only"
+  },
+  "reviewPrompt": {
+    "id": "review-08-01",
+    "targetId": "lex-bm-bungkus-001",
+    "introducedByEditionId": "edition-08",
+    "transferContext": {
+      "locale": "en-MY",
+      "text": "At a snack stall, you want to take a kuih with you for the bus. What would you say?",
+      "status": "layout-placeholder; answer set not authored or reviewed"
+    },
+    "answerModel": {
+      "status": "not-defined",
+      "reason": "A transfer answer must not be inferred from the general dictionary meaning."
+    }
+  },
+  "provenance": {
+    "sourceRecords": [
+      {
+        "id": "source-prpm-bungkus-001",
+        "creator": "Dewan Bahasa dan Pustaka (DBP)",
+        "title": "Pusat Rujukan Persuratan Melayu (PRPM), Kamus Bahasa Melayu entry: bungkus",
+        "url": "https://prpm.dbp.gov.my/Cari1?d=178260&keyword=bungkus",
+        "accessedOn": "2026-12-15",
+        "accessTimezone": "Asia/Shanghai",
+        "sourceClaim": "The entry supports the general wrapped/packaged sense and related wrapping meaning.",
+        "doesNotSupport": [
+          "that ‘Bungkus, ya.’ is a natural drink takeaway order",
+          "that ‘Makan sini.’ is a natural dine-in reply in this scenario",
+          "that ‘Kurang manis.’ is appropriate for this cafe exchange",
+          "the transfer prompt or its expected answer"
+        ],
+        "attribution": "Attribute the lexical lookup to DBP/PRPM and identify the dictionary entry; do not copy its definition or examples into learner content.",
+        "copyrightNoticeObserved": "The page displays ‘© 2017 Hak Cipta Terpelihara - Dewan Bahasa dan Pustaka.’",
+        "reusePermission": "not-established"
+      }
+    ],
+    "evidenceLinks": [
+      {
+        "id": "evidence-bungkus-general-meaning-001",
+        "subjectType": "target",
+        "subjectId": "lex-bm-bungkus-001",
+        "sourceId": "source-prpm-bungkus-001",
+        "claim": "General wrapped/packaged meaning of bungkus.",
+        "supportStatus": "supported-within-stated-scope",
+        "scopeLimit": "This lexical source does not establish a conversational takeaway-order use."
+      },
+      {
+        "id": "evidence-takeaway-conversation-001",
+        "subjectType": "answerVariant",
+        "subjectId": "edition-08-puzzle-01-step-01-answer-a-candidate",
+        "sourceId": null,
+        "claim": "‘Bungkus, ya.’ is a natural reply when ordering a takeaway drink.",
+        "supportStatus": "unverified",
+        "scopeLimit": "No authoritative source for this exact pragmatic use was retained in the bounded research."
+      }
+    ],
+    "boundedSearch": {
+      "actor": "/root/day08_source_research",
+      "role": "independent-source-research-agent",
+      "date": "2026-12-15",
+      "probes": [
+        "PRPM bungkus",
+        "PRPM ‘Makan sini’",
+        "PRPM ‘Kurang manis’ cafe/order use",
+        "bungkus in takeaway drink ordering",
+        "kuih takeaway transfer wording"
+      ],
+      "resultLimit": "Only the general lexical meaning was supported by a retained primary source. Searches not finding support are not proof that the phrase is invalid."
+    },
+    "rightsRecord": {
+      "id": "rights-prpm-bungkus-001",
+      "subjectType": "sourceRecord",
+      "subjectId": "source-prpm-bungkus-001",
+      "status": "unknown",
+      "permittedUses": [],
+      "blocker": "No reuse license or written permission was established. The DBP page displays a copyright-reserved notice. Do not distribute source-derived learner text until usage is cleared or independently re-authored from a source with suitable rights.",
+      "textHandling": "No dictionary definition or source example is copied into this fixture. The summary above is a short factual paraphrase for internal evidence."
+    },
+    "editorialReview": {
+      "status": "not-reviewed",
+      "qualifiedMalayEditor": false,
+      "scopeRequired": [
+        "meaning and pragmatics in the kopitiam scenario",
+        "naturalness/register/region for each answer choice",
+        "hint and feedback accuracy",
+        "transfer answer and context suitability",
+        "Malay Spark content and any source-derived text"
+      ],
+      "agentResearchIsNotApproval": true
+    }
+  },
+  "reviewBoundaries": {
+    "staticRelationships": "Every puzzle step, option, answer candidate, feedback message, Spark highlight, target, transfer prompt, source, evidence link, and rights record resolves by stable ID; candidate-answer links are not accepted evaluator routes.",
+    "temporalVersioning": "The Day 08 date is fixture data only. fixtureVersion 1.0.0 pins this snapshot; edits require a new revision and a recheck of highlight offsets/checksum and all source/evidence references. No automatic source-rights expiry or editorial-validity clock is inferred.",
+    "learnerJourney": "The fixture describes selection, optional two-level hints, answer-specific feedback, Spark reading, save/write acknowledgement and pending-retry recovery, then a new-context transfer prompt. The saved record points to the existing target ID. It does not prove runtime behavior, recovery, persistence, or learner comprehension.",
+    "processHandoff": "This artifact can be passed to a later authoring agent with exact upstream pins, source/evidence IDs, rights status, uncertainty, and required reviewer scope.",
+    "portability": "UTF-8 JSON, locale-tagged copy, stable IDs, scalar-value highlight offsets, and no provider, browser, database, or Figma-only behavior.",
+    "internalOnly": "The fixture, editorial status, actor identities, provenance, and rights notes live in artifacts and are not learner-pack or client-bundle content."
+  }
+}
