@@ -1,0 +1,40 @@
+{
+  "issueDate": "2027-02-08",
+  "dayNumber": 8,
+  "editionTotal": 30,
+  "stepNumber": 1,
+  "stepTotal": 5,
+  "scenario": "You are ordering a drink at a Malaysian kopitiam counter and want to take it away.",
+  "speaker": "SERVER",
+  "speakerLine": "A drink for the road?",
+  "prompt": "Which reply tells the server you want the drink packed to go?",
+  "options": [
+    {
+      "id": "a",
+      "text": "Bungkus, ya.",
+      "correct": true,
+      "feedback": "Bungkus points to packing it to take away. Use it when the takeaway context is clear."
+    },
+    {
+      "id": "b",
+      "text": "Makan sini.",
+      "correct": false,
+      "feedback": "This points toward having it here. Look for the option about packing it to go."
+    },
+    {
+      "id": "c",
+      "text": "Kurang manis.",
+      "correct": false,
+      "feedback": "This changes the drink’s sweetness. It does not say where you will have it."
+    }
+  ],
+  "hints": [
+    "Think about whether you will consume it here or take it away.",
+    "The target word is also used for wrapping or packing."
+  ],
+  "sparkTitle": "A small word for takeaway",
+  "sparkHighlight": "bungkus",
+  "sparkOpeningExcerpt": "A drink to go carries a small change: where it will be enjoyed. At a busy counter, one word can make the request easy to catch. Bungkus connects the order to packing it for the journey. Listen to the whole exchange; nearby words and gestures complete the meaning. Local habits vary, so read the context rather than memorizing a fixed script.",
+  "sparkBodyPreview": "A drink to go carries a small change: where it will be enjoyed. At a busy counter, one word can make the request easy to catch. Bungkus connects the order to packing it for the journey. Listen to the whole exchange; nearby words and gestures complete the meaning. Local habits vary, so read the context rather than memorizing a fixed script.\n\nImagine the server has asked what you would like. You name the drink, then say “Bungkus, ya.” The request points to a drink packed for later rather than one to have at the table. The short reply works here because the situation has already supplied the missing details.\n\nTry moving the same word to another moment. At a bakery counter, you may ask for a bun to be packed. If you are carrying a container, say so clearly; a listener may need more information about what should be wrapped. The surrounding words shape the request.\n\nLanguage does not work like a one-word code. Tone, relationship, place, and what has already been said all matter. Use the phrase as a starting point, then listen to the answer. If the other person asks a follow-up, add the detail they need. In this scene, the goal is simple: make the takeaway request clear and continue the conversation.",
+  "transferPrompt": "At a snack stall, you want to take a kuih with you for the bus. What would you say?"
+}
