@@ -1,0 +1,12 @@
+{
+  "fixtureId": "invalid-utf8-projection",
+  "baseFixture": "valid-complete-pack.json",
+  "mutations": [],
+  "learnerProjectionFile": "support/malformed-utf8-projection.json",
+  "expected": {
+    "pass": false,
+    "errorIds": [
+      "PROJECTION-UTF8-001"
+    ]
+  }
+}

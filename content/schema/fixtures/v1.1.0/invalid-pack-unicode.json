@@ -1,0 +1,17 @@
+{
+  "fixtureId": "invalid-pack-unicode",
+  "baseFixture": "valid-complete-pack.json",
+  "mutations": [
+    {
+      "op": "replace",
+      "path": "/pack/puzzleInstances/0/steps/0/prompt",
+      "value": "\ud800"
+    }
+  ],
+  "expected": {
+    "pass": false,
+    "errorIds": [
+      "CONTENT-UNICODE-001"
+    ]
+  }
+}

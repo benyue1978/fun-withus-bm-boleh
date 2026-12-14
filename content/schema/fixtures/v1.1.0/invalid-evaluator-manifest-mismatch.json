@@ -1,0 +1,17 @@
+{
+  "fixtureId": "invalid-evaluator-manifest-mismatch",
+  "baseFixture": "valid-complete-pack.json",
+  "mutations": [
+    {
+      "op": "replace",
+      "path": "/evaluationManifest/puzzles/0/steps/0/acceptedResponses/0/optionId",
+      "value": "missing-option"
+    }
+  ],
+  "expected": {
+    "pass": false,
+    "errorIds": [
+      "EVALUATOR-MISMATCH-001"
+    ]
+  }
+}

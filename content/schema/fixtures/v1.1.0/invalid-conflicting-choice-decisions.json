@@ -1,0 +1,26 @@
+{
+  "fixtureId": "invalid-conflicting-choice-decisions",
+  "baseFixture": "valid-complete-pack.json",
+  "mutations": [
+    {
+      "op": "append",
+      "path": "/pack/puzzleInstances/0/steps/0/answerVariants",
+      "value": {
+        "id": "edition-01-step-1-answer-conflict",
+        "response": {
+          "kind": "situation-register-choice",
+          "optionId": "edition-01-step-1-option-a"
+        },
+        "decision": "reject",
+        "rationale": "Synthetic conflicting decision."
+      }
+    }
+  ],
+  "expected": {
+    "pass": false,
+    "errorIds": [
+      "INTERACTION-ANSWER-CONFLICT-001",
+      "VERSION-CHECKSUM-001"
+    ]
+  }
+}

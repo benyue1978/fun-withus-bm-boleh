@@ -1,0 +1,12 @@
+{
+  "fixtureId": "invalid-utf8-evaluator",
+  "baseFixture": "valid-complete-pack.json",
+  "mutations": [],
+  "evaluationManifestFile": "support/malformed-utf8-evaluator.json",
+  "expected": {
+    "pass": false,
+    "errorIds": [
+      "EVALUATOR-UTF8-001"
+    ]
+  }
+}

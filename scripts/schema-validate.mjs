@@ -4,14 +4,12 @@ import { readdirSync, readFileSync } from 'node:fs';
 import path from 'node:path';
 import { isDeepStrictEqual } from 'node:util';
 import { fileURLToPath } from 'node:url';
+import { canonicalChecksum, containsIllFormedUnicode, packContentChecksum } from './canonical-content.mjs';
+import { buildEvaluationManifest } from './evaluation-manifest.mjs';
 import { projectLearnerPack } from './learner-projection.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const fixtureDir = path.join(root, 'content/schema/fixtures');
-const schemaPath = path.join(root, 'content/schema/content.schema.json');
-const projectionSchemaPath = path.join(root, 'content/schema/learner-projection.schema.json');
-const schema = JSON.parse(readFileSync(schemaPath, 'utf8'));
-const projectionSchema = JSON.parse(readFileSync(projectionSchemaPath, 'utf8'));
 const projectionKeys = new Set(['format', 'schemaVersion', 'packId', 'packVersion', 'locale', 'editionTimezone', 'editionReleaseLocalTime', 'editions', 'targets', 'puzzles', 'sparks', 'highlightRefs', 'reviewPrompts']);
 const forbiddenKeys = new Set(['status', 'reviewer', 'reviewerId', 'actorId', 'runId', 'findings', 'rightsStatus', 'workflowStatus', 'releaseStatus', 'decision', 'reviewerQualification']);
 const forbiddenValues = new Set(['draft', 'agent-review-pending', 'agent-reviewed', 'release-eligible', 'released']);
@@ -21,12 +19,39 @@ function issue(errors, id, detail) {
   errors.push({ id, detail });
 }
 
+function inputDiagnostic(errorId) {
+  if (errorId === 'FIXTURE-UTF8-001') return 'A v1.1.0 fixture wrapper contains malformed UTF-8 bytes; decode without replacement before parsing.';
+  if (errorId.endsWith('-UTF8-001')) return 'JSON artifact contains malformed UTF-8 bytes; decode without replacement before parsing.';
+  if (errorId.endsWith('-NUMBER-001')) return 'JSON artifact contains a numeric token that is not an exact safe integer; reject it before JavaScript number rounding.';
+  return 'Input JSON contains a duplicate object member name; duplicate names are not portable canonical JSON.';
+}
+
 function sameSet(left, right) {
   const leftValues = [...left];
   const rightValues = [...right];
   const leftSet = new Set(leftValues);
   const rightSet = new Set(rightValues);
   return leftSet.size === leftValues.length && rightSet.size === rightValues.length && leftSet.size === rightSet.size && [...leftSet].every((value) => rightSet.has(value));
+}
+
+function responseIdentity(response) {
+  switch (response.kind) {
+    case 'situation-register-choice':
+      return JSON.stringify([response.kind, response.optionId]);
+    case 'word-form-meaning':
+      return JSON.stringify([response.kind, response.formId, response.meaningId]);
+    case 'sentence-ordering':
+      return JSON.stringify([response.kind, response.orderedItemIds]);
+    case 'context-expression-matching': {
+      const pairs = [...response.pairs].sort((left, right) => (
+        left.leftItemId < right.leftItemId ? -1 : left.leftItemId > right.leftItemId ? 1
+          : left.rightItemId < right.rightItemId ? -1 : left.rightItemId > right.rightItemId ? 1 : 0
+      ));
+      return JSON.stringify([response.kind, pairs.map(({ leftItemId, rightItemId }) => [leftItemId, rightItemId])]);
+    }
+    default:
+      return null;
+  }
 }
 
 function checkUniqueIds(pack, errors) {
@@ -38,10 +63,58 @@ function checkUniqueIds(pack, errors) {
       seen.add(item.id);
     }
   }
-  const nested = (pack.puzzleInstances ?? []).flatMap((puzzle) => (puzzle.steps ?? []).flatMap((step) => [step, ...(step.options ?? []), ...(step.answerVariants ?? [])]));
+  const nested = (pack.puzzleInstances ?? []).flatMap((puzzle) => (puzzle.steps ?? []).flatMap((step) => [
+    step,
+    ...(step.options ?? []),
+    ...Object.values(step.interaction ?? {}).filter(Array.isArray).flat(),
+    ...(step.answerVariants ?? []),
+  ]));
   for (const item of nested) {
     if (seen.has(item.id)) issue(errors, 'GRAPH-ID-001', `Duplicate ID ${item.id}`);
     seen.add(item.id);
+  }
+}
+
+function checkInteractionStep(step, template, errors) {
+  const interaction = step.interaction;
+  const kind = interaction.kind;
+  if (template && template.interactionKind !== kind) issue(errors, 'INTERACTION-TEMPLATE-001', `Step ${step.id} uses ${kind}, but template ${template.id}@${template.version} requires ${template.interactionKind}.`);
+  let ids;
+  if (kind === 'situation-register-choice') ids = new Set(interaction.options.map((item) => item.id));
+  if (kind === 'word-form-meaning') ids = {
+    forms: new Set(interaction.forms.map((item) => item.id)),
+    meanings: new Set(interaction.meanings.map((item) => item.id)),
+  };
+  if (kind === 'sentence-ordering') ids = new Set(interaction.items.map((item) => item.id));
+  if (kind === 'context-expression-matching') ids = {
+    left: new Set(interaction.leftItems.map((item) => item.id)),
+    right: new Set(interaction.rightItems.map((item) => item.id)),
+  };
+  if (!step.answerVariants.some((answer) => answer.decision === 'accept')) issue(errors, 'INTERACTION-ANSWER-001', `Step ${step.id} needs at least one accepted response variant.`);
+  const decisionByResponse = new Map();
+  for (const answer of step.answerVariants) {
+    const response = answer.response;
+    if (response.kind !== kind) {
+      issue(errors, 'INTERACTION-ANSWER-KIND-001', `Answer variant ${answer.id} has ${response.kind}; step ${step.id} uses ${kind}.`);
+      continue;
+    }
+    const identity = responseIdentity(response);
+    const priorDecision = decisionByResponse.get(identity);
+    if (priorDecision && priorDecision !== answer.decision) issue(errors, 'INTERACTION-ANSWER-CONFLICT-001', `Step ${step.id} assigns conflicting decisions to the same typed response.`);
+    else decisionByResponse.set(identity, answer.decision);
+    if (kind === 'situation-register-choice' && !ids.has(response.optionId)) issue(errors, 'INTERACTION-ITEM-REF-001', `Answer variant ${answer.id} references missing option ${response.optionId}.`);
+    if (kind === 'word-form-meaning' && (!ids.forms.has(response.formId) || !ids.meanings.has(response.meaningId))) issue(errors, 'INTERACTION-ITEM-REF-001', `Answer variant ${answer.id} references a missing form or meaning.`);
+    if (kind === 'sentence-ordering') {
+      if (response.orderedItemIds.some((id) => !ids.has(id))) issue(errors, 'INTERACTION-ITEM-REF-001', `Answer variant ${answer.id} references a missing ordering item.`);
+      if (answer.decision === 'accept' && !sameSet(response.orderedItemIds, ids)) issue(errors, 'INTERACTION-ORDER-CARDINALITY-001', `Accepted response ${answer.id} must order every item exactly once.`);
+    }
+    if (kind === 'context-expression-matching') {
+      const left = response.pairs.map(({ leftItemId }) => leftItemId);
+      const right = response.pairs.map(({ rightItemId }) => rightItemId);
+      if (response.pairs.some(({ leftItemId, rightItemId }) => !ids.left.has(leftItemId) || !ids.right.has(rightItemId))) issue(errors, 'INTERACTION-ITEM-REF-001', `Answer variant ${answer.id} references a missing context or expression.`);
+      if (new Set(left).size !== left.length || new Set(right).size !== right.length) issue(errors, 'INTERACTION-MATCH-PAIR-001', `Answer variant ${answer.id} repeats a context or expression.`);
+      if (answer.decision === 'accept' && (!sameSet(left, ids.left) || !sameSet(right, ids.right))) issue(errors, 'INTERACTION-MATCH-COVERAGE-001', `Accepted response ${answer.id} must pair every context and expression exactly once.`);
+    }
   }
 }
 
@@ -100,8 +173,11 @@ function checkPack(pack, errors) {
     for (const [index, step] of puzzle.steps.entries()) {
       if (step.sequence !== index + 1) issue(errors, 'GRAPH-STEP-SEQUENCE-001', `Puzzle ${puzzle.id} step ${step.id} has sequence ${step.sequence}; expected ${index + 1}.`);
       if (!targets.has(step.targetId)) issue(errors, 'GRAPH-TARGET-REF-001', `Step ${step.id} references missing target ${step.targetId}.`);
-      if (step.options.filter((option) => option.correct).length !== 1) issue(errors, 'GRAPH-ANSWER-001', `Step ${step.id} must have exactly one correct option.`);
-      if (step.options.some((option) => !option.rationale.trim()) || step.answerVariants.some((answer) => !answer.rationale.trim())) issue(errors, 'GRAPH-ANSWER-001', `Step ${step.id} has an answer without a rationale.`);
+      if (pack.schemaVersion === '1.0.0') {
+        if (step.options.filter((option) => option.correct).length !== 1) issue(errors, 'GRAPH-ANSWER-001', `Step ${step.id} must have exactly one correct option.`);
+        if (step.options.some((option) => !option.rationale.trim())) issue(errors, 'GRAPH-ANSWER-001', `Step ${step.id} has an option without a rationale.`);
+      } else checkInteractionStep(step, template, errors);
+      if (step.answerVariants.some((answer) => !answer.rationale.trim())) issue(errors, 'GRAPH-ANSWER-001', `Step ${step.id} has an answer without a rationale.`);
     }
   }
   for (const [id, count] of templateCounts) if (count < 7 || count > 8) issue(errors, 'GRAPH-TEMPLATE-DISTRIBUTION-001', `Template ${id} is assigned ${count} times; expected 7–8.`);
@@ -164,18 +240,39 @@ function checkPack(pack, errors) {
   };
   const matchingPackVersions = (pack.contentVersions ?? []).filter((version) => version.entityType === 'pack' && version.entityId === pack.packId && version.entityVersion === pack.packVersion);
   if (matchingPackVersions.length !== 1) issue(errors, 'VERSION-CARDINALITY-001', 'Pack requires exactly one ContentVersion matching its current pack ID and version.');
+  if (pack.schemaVersion === '1.1.0') for (const puzzle of pack.puzzleInstances ?? []) {
+    const puzzleVersions = (pack.contentVersions ?? []).filter((version) => version.entityType === 'puzzle' && version.entityId === puzzle.id);
+    if (puzzleVersions.length !== 1) issue(errors, 'VERSION-PUZZLE-CARDINALITY-001', `Puzzle ${puzzle.id} requires exactly one ContentVersion for attempt snapshots.`);
+  }
   for (const version of pack.contentVersions ?? []) {
     if (version.packId !== pack.packId || !versionEntities[version.entityType]?.has(version.entityId)) issue(errors, 'VERSION-REF-001', `Content version ${version.id} does not resolve to a supported entity in this pack.`);
     if (version.entityType === 'pack' && version.entityVersion !== pack.packVersion) issue(errors, 'VERSION-REF-001', `Content version ${version.id} does not match the current pack version.`);
+    if (pack.schemaVersion === '1.1.0' && versionEntities[version.entityType]?.has(version.entityId)) {
+      try {
+        const actualChecksum = version.entityType === 'pack'
+          ? packContentChecksum(pack)
+          : canonicalChecksum(versionEntities[version.entityType].get(version.entityId));
+        if (actualChecksum !== version.checksum) issue(errors, 'VERSION-CHECKSUM-001', `Content version ${version.id} checksum does not match its canonical entity snapshot.`);
+      } catch (error) {
+        if (!(error instanceof TypeError) || !error.message.startsWith('Canonical JSON contains')) throw error;
+        issue(errors, 'VERSION-CANONICAL-INPUT-001', 'Canonical checksum input contains a non-portable number or Unicode value.');
+      }
+    }
   }
 }
 
-function checkProjection(projection, errors, validateProjection, expectedProjection) {
+function checkProjection(projection, errors, validateProjection, expectedProjection, schemaVersion) {
   const schemaValid = validateProjection(projection);
   if (!schemaValid) issue(errors, 'PROJECTION-SCHEMA-001', `Learner projection failed its allowlist schema: ${ajv.errorsText(validateProjection.errors)}`);
   if (!projection || typeof projection !== 'object' || Array.isArray(projection)) return;
+  if (schemaVersion === '1.1.0' && containsIllFormedUnicode(projection)) {
+    issue(errors, 'PROJECTION-UNICODE-001', 'Learner projection contains ill-formed Unicode; preserve valid Unicode scalar values without repair before validation.');
+    return;
+  }
 
-  if (Object.keys(projection).some((key) => !projectionKeys.has(key)) || [...projectionKeys].some((key) => !(key in projection))) issue(errors, 'PROJECTION-ALLOWLIST-001', 'Learner projection does not match the explicit top-level allowlist.');
+  const allowedProjectionKeys = new Set(projectionKeys);
+  if (schemaVersion === '1.1.0') allowedProjectionKeys.add('contentVersionRef');
+  if (Object.keys(projection).some((key) => !allowedProjectionKeys.has(key)) || [...allowedProjectionKeys].some((key) => !(key in projection))) issue(errors, 'PROJECTION-ALLOWLIST-001', 'Learner projection does not match the explicit top-level allowlist.');
   const checkItems = (items, allowed, label) => {
     if (!Array.isArray(items)) return;
     for (const item of items) {
@@ -189,9 +286,11 @@ function checkProjection(projection, errors, validateProjection, expectedProject
   const options = steps.flatMap((step) => Array.isArray(step?.options) ? step.options : []);
   checkItems(projection.editions, new Set(['id', 'releaseLocalDate', 'editionType', 'arcId', 'puzzleInstanceId', 'sparkId']), 'Edition projection');
   checkItems(projection.targets, new Set(['id', 'kind', 'forms', 'glosses', 'register', 'region']), 'Target projection');
-  checkItems(projection.puzzles, new Set(['id', 'editionId', 'templateRef', 'authoringLocale', 'learningLocale', 'prompt', 'steps']), 'Puzzle projection');
-  checkItems(steps, new Set(['id', 'sequence', 'targetId', 'prompt', 'options']), 'Step projection');
-  checkItems(options, new Set(['id', 'label', 'correct', 'rationale']), 'Option projection');
+  checkItems(projection.puzzles, new Set(['id', 'editionId', 'templateRef', 'authoringLocale', 'learningLocale', 'prompt', ...(schemaVersion === '1.1.0' ? ['contentVersionRef'] : []), 'steps']), 'Puzzle projection');
+  if (schemaVersion === '1.0.0') {
+    checkItems(steps, new Set(['id', 'sequence', 'targetId', 'prompt', 'options']), 'Step projection');
+    checkItems(options, new Set(['id', 'label', 'correct', 'rationale']), 'Option projection');
+  } else checkItems(steps, new Set(['id', 'sequence', 'targetId', 'prompt', 'interaction', 'acceptedResponses']), 'Step projection');
   checkItems(projection.sparks, new Set(['id', 'editionId', 'title', 'body', 'highlightRefIds']), 'Spark projection');
   checkItems(projection.highlightRefs, new Set(['id', 'sparkId', 'targetId', 'locale', 'startOffset', 'endOffset', 'bodyChecksum']), 'HighlightRef projection');
   checkItems(projection.reviewPrompts, new Set(['id', 'targetId', 'transferContext', 'answerModel', 'introducedByEditionId']), 'Transfer projection');
@@ -228,43 +327,301 @@ function checkProjection(projection, errors, validateProjection, expectedProject
   if (hasInvalidHighlightReference) issue(errors, 'PROJECTION-HIGHLIGHT-REF-001', 'A projected Spark HighlightRef is missing, duplicated, mismatched, or has an invalid Target/span/checksum.');
 }
 
+function checkEvaluationManifest(manifest, pack, errors, validateManifest) {
+  if (!manifest) {
+    issue(errors, 'EVALUATOR-SCHEMA-001', 'A v1.1.0 pack requires a separate evaluator-only manifest.');
+    return;
+  }
+  if (containsIllFormedUnicode(manifest)) {
+    issue(errors, 'EVALUATOR-UNICODE-001', 'Evaluator manifest contains ill-formed Unicode; preserve valid Unicode scalar values without repair before validation.');
+    return;
+  }
+  if (!validateManifest(manifest)) {
+    issue(errors, 'EVALUATOR-SCHEMA-001', `Evaluator manifest failed its allowlist schema: ${ajv.errorsText(validateManifest.errors)}`);
+    return;
+  }
+  if (!isDeepStrictEqual(manifest, buildEvaluationManifest(pack))) issue(errors, 'EVALUATOR-MISMATCH-001', 'Evaluator manifest does not exactly match the pack version, puzzle/template references, and accepted typed responses.');
+}
+
 const ajv = new Ajv2020({ allErrors: true, strict: true });
-ajv.addSchema(schema);
-const validateSchema = ajv.compile(schema);
-const validateProjection = ajv.compile(projectionSchema);
-const args = process.argv.slice(2).filter((arg) => arg !== '--');
-const names = args.length ? args : readdirSync(fixtureDir).filter((name) => name.endsWith('.json')).sort();
-let failed = false;
-for (const name of names) {
-  const fullPath = path.join(fixtureDir, path.basename(name));
-  const fixture = JSON.parse(readFileSync(fullPath, 'utf8'));
+const contracts = new Map();
+for (const [schemaVersion, schemaFile, projectionFile, evaluatorFile] of [
+  ['1.0.0', 'content.schema.json', 'learner-projection.schema.json', null],
+  ['1.1.0', 'content.schema.v1.1.0.json', 'learner-projection.v1.1.0.schema.json', 'evaluation-manifest.v1.1.0.schema.json'],
+]) {
+  const contentSchema = JSON.parse(readFileSync(path.join(root, 'content/schema', schemaFile), 'utf8'));
+  const projectionSchema = JSON.parse(readFileSync(path.join(root, 'content/schema', projectionFile), 'utf8'));
+  const evaluationSchema = evaluatorFile ? JSON.parse(readFileSync(path.join(root, 'content/schema', evaluatorFile), 'utf8')) : null;
+  ajv.addSchema(contentSchema);
+  if (evaluationSchema) ajv.addSchema(evaluationSchema);
+  contracts.set(schemaVersion, { contentSchema, projectionSchema, evaluationSchema });
+}
+for (const contract of contracts.values()) {
+  contract.validatePack = ajv.compile(contract.contentSchema);
+  contract.validateProjection = ajv.compile(contract.projectionSchema);
+  if (contract.evaluationSchema) contract.validateEvaluation = ajv.compile(contract.evaluationSchema);
+}
+
+function findFixtures(directory, prefix = '') {
+  return readdirSync(directory, { withFileTypes: true }).flatMap((entry) => {
+    const relative = path.join(prefix, entry.name);
+    if (entry.isDirectory()) return findFixtures(path.join(directory, entry.name), relative);
+    return /^(valid|invalid)-.*\.json$/.test(entry.name) ? [relative] : [];
+  }).sort();
+}
+
+function scanJsonSource(source) {
+  let index = 0;
+  const duplicates = [];
+  const numbers = [];
+  const skipWhitespace = () => { while (/\s/.test(source[index] ?? '')) index += 1; };
+  const parseString = () => {
+    const start = index;
+    index += 1;
+    while (index < source.length) {
+      if (source[index] === '\\') index += 2;
+      else if (source[index++] === '"') break;
+    }
+    return JSON.parse(source.slice(start, index));
+  };
+  const parseValue = (currentPath) => {
+    skipWhitespace();
+    if (source[index] === '"') { parseString(); return; }
+    if (source[index] === '{') {
+      index += 1;
+      skipWhitespace();
+      if (source[index] === '}') { index += 1; return; }
+      const names = new Set();
+      while (index < source.length) {
+        skipWhitespace();
+        const key = parseString();
+        const childPath = `${currentPath}.${key}`;
+        if (names.has(key)) duplicates.push(childPath);
+        names.add(key);
+        skipWhitespace();
+        index += 1;
+        parseValue(childPath);
+        skipWhitespace();
+        if (source[index] === '}') { index += 1; return; }
+        index += 1;
+      }
+      return;
+    }
+    if (source[index] === '[') {
+      index += 1;
+      skipWhitespace();
+      if (source[index] === ']') { index += 1; return; }
+      let itemIndex = 0;
+      while (index < source.length) {
+        parseValue(`${currentPath}[${itemIndex}]`);
+        itemIndex += 1;
+        skipWhitespace();
+        if (source[index] === ']') { index += 1; return; }
+        index += 1;
+      }
+      return;
+    }
+    const start = index;
+    while (index < source.length && !/[\s,}\]]/.test(source[index])) index += 1;
+    const token = source.slice(start, index);
+    if (/^-?(?:0|[1-9]\d*)(?:\.\d+)?(?:[eE][+-]?\d+)?$/.test(token)) numbers.push({ path: currentPath, token });
+  };
+  parseValue('$');
+  return { duplicates, numbers };
+}
+
+function duplicateMemberErrorId(memberPath) {
+  if (memberPath.startsWith('$.pack.')) return 'CONTENT-JSON-DUPLICATE-KEY-001';
+  if (memberPath.startsWith('$.learnerProjection.')) return 'PROJECTION-JSON-DUPLICATE-KEY-001';
+  if (memberPath.startsWith('$.evaluationManifest.')) return 'EVALUATOR-JSON-DUPLICATE-KEY-001';
+  return 'FIXTURE-JSON-DUPLICATE-KEY-001';
+}
+
+function isExactSafeIntegerToken(token) {
+  const match = /^(-?)(\d+)(?:\.(\d+))?(?:[eE]([+-]?\d+))?$/.exec(token);
+  if (!match) return false;
+  const [, sign, whole, fraction = '', exponentText = '0'] = match;
+  const digits = `${whole}${fraction}`.replace(/^0+/, '');
+  if (!digits) return true;
+  const exponent = Number(exponentText);
+  if (!Number.isSafeInteger(exponent)) return false;
+  const scale = fraction.length - exponent;
+  let integerDigits;
+  if (scale > 0) {
+    if (scale > digits.length || !digits.endsWith('0'.repeat(scale))) return false;
+    integerDigits = digits.slice(0, -scale) || '0';
+  } else {
+    if (-scale > 16) return false;
+    integerDigits = `${digits}${'0'.repeat(-scale)}`;
+  }
+  const integer = BigInt(`${sign}${integerDigits}`);
+  return integer <= BigInt(Number.MAX_SAFE_INTEGER) && integer >= BigInt(Number.MIN_SAFE_INTEGER);
+}
+
+function numberTokenErrorIds(scan, kind, schemaVersion) {
+  if (schemaVersion !== '1.1.0') return [];
+  const prefix = { CONTENT: 'CONTENT', PROJECTION: 'PROJECTION', EVALUATOR: 'EVALUATOR' }[kind];
+  return scan.numbers.some(({ token }) => !isExactSafeIntegerToken(token)) ? [`${prefix}-NUMBER-001`] : [];
+}
+
+function fixtureNumberTokenErrorIds(scan, schemaVersion) {
+  if (schemaVersion !== '1.1.0') return [];
+  const kinds = [
+    ['CONTENT', '$.pack.'], ['PROJECTION', '$.learnerProjection.'], ['EVALUATOR', '$.evaluationManifest.'],
+  ];
+  return kinds.flatMap(([kind, pathPrefix]) => numberTokenErrorIds({
+    numbers: scan.numbers.filter(({ path: itemPath }) => itemPath.startsWith(pathPrefix)),
+  }, kind, schemaVersion));
+}
+
+function mutationNumberTokenErrorIds(scan, mutations, schemaVersion) {
+  if (schemaVersion !== '1.1.0') return [];
+  const errorIds = new Set();
+  for (const [index, mutation] of (mutations ?? []).entries()) {
+    if (!['replace', 'add', 'append'].includes(mutation.op)) continue;
+    const [, artifact] = /^\/(pack|learnerProjection|evaluationManifest)(?:\/|$)/.exec(mutation.path ?? '') ?? [];
+    if (!artifact) continue;
+    const valuePath = `$.mutations[${index}].value`;
+    const hasInvalidNumber = scan.numbers.some(({ path: numberPath, token }) => (
+      (numberPath === valuePath || numberPath.startsWith(`${valuePath}.`) || numberPath.startsWith(`${valuePath}[`))
+      && !isExactSafeIntegerToken(token)
+    ));
+    if (hasInvalidNumber) errorIds.add(`${{ pack: 'CONTENT', learnerProjection: 'PROJECTION', evaluationManifest: 'EVALUATOR' }[artifact]}-NUMBER-001`);
+  }
+  return [...errorIds];
+}
+
+function parseFixtureJson(buffer) {
+  const source = buffer.toString('utf8');
+  const value = JSON.parse(source);
+  let hasMalformedUtf8 = false;
+  if (value.pack?.schemaVersion === '1.1.0') {
+    try {
+      new TextDecoder('utf-8', { fatal: true }).decode(buffer);
+    } catch {
+      hasMalformedUtf8 = true;
+    }
+  }
+  return { value, scan: scanJsonSource(source), hasMalformedUtf8 };
+}
+
+function readExternalArtifact(fullPath, kind, schemaVersion, fixture) {
+  const buffer = readFileSync(fullPath);
+  let effectiveSchemaVersion = schemaVersion;
+  if (kind === 'CONTENT') {
+    try {
+      effectiveSchemaVersion = JSON.parse(buffer.toString('utf8')).schemaVersion;
+    } catch {
+      // The parse below emits the usual malformed JSON error; this probe only selects version-specific input rules.
+    }
+  }
+  let source;
+  if (effectiveSchemaVersion === '1.1.0') {
+    try {
+      source = new TextDecoder('utf-8', { fatal: true }).decode(buffer);
+    } catch {
+      fixture.parseErrorIds.push(`${kind}-UTF8-001`);
+      return undefined;
+    }
+  } else {
+    source = buffer.toString('utf8');
+  }
+  const value = JSON.parse(source);
+  const scan = scanJsonSource(source);
+  const duplicateId = `${kind}-JSON-DUPLICATE-KEY-001`;
+  if (scan.duplicates.length) fixture.parseErrorIds.push(duplicateId);
+  fixture.parseErrorIds.push(...numberTokenErrorIds(scan, kind, effectiveSchemaVersion));
+  return value;
+}
+
+function readFixture(fullPath) {
+  const { value: fixture, scan, hasMalformedUtf8 } = parseFixtureJson(readFileSync(fullPath));
+  fixture.parseErrorIds = scan.duplicates.map(duplicateMemberErrorId);
+  if (hasMalformedUtf8) fixture.parseErrorIds.push('FIXTURE-UTF8-001');
   if (fixture.baseFixture) {
-    const base = JSON.parse(readFileSync(path.join(fixtureDir, fixture.baseFixture), 'utf8'));
-    const mutationRoot = { pack: structuredClone(base.pack), learnerProjection: structuredClone(base.learnerProjection) };
-    for (const mutation of fixture.mutations) {
+    const basePath = path.resolve(path.dirname(fullPath), fixture.baseFixture);
+    if (!basePath.startsWith(`${fixtureDir}${path.sep}`)) throw new Error(`Base fixture path escapes fixture directory: ${fixture.baseFixture}`);
+    const base = readFixture(basePath);
+    const mutationRoot = {
+      pack: structuredClone(base.pack), learnerProjection: structuredClone(base.learnerProjection),
+      ...(base.evaluationManifest ? { evaluationManifest: structuredClone(base.evaluationManifest) } : {}),
+    };
+    for (const mutation of fixture.mutations ?? []) {
       const parts = mutation.path.slice(1).split('/').map((part) => part.replaceAll('~1', '/').replaceAll('~0', '~'));
       let parent = mutationRoot;
       for (const part of parts.slice(0, -1)) parent = parent[part];
       const key = parts.at(-1);
       if (mutation.op === 'replace') parent[key] = mutation.value;
+      else if (mutation.op === 'remove') delete parent[key];
+      else if (mutation.op === 'remove-index') parent.splice(Number(key), 1);
       else if (mutation.op === 'remove-last') parent[key].pop();
       else if (mutation.op === 'append') parent[key].push(mutation.value);
+      else if (mutation.op === 'add') parent[key] = mutation.value;
       else throw new Error(`Unsupported fixture mutation ${mutation.op}`);
     }
     fixture.pack = mutationRoot.pack;
     fixture.learnerProjection = mutationRoot.learnerProjection;
+    fixture.parseErrorIds.push(...(base.parseErrorIds ?? []));
+    if (Object.hasOwn(mutationRoot, 'evaluationManifest')) fixture.evaluationManifest = mutationRoot.evaluationManifest;
+    else delete fixture.evaluationManifest;
   }
+  for (const [property, kind] of [['packFile', 'CONTENT'], ['learnerProjectionFile', 'PROJECTION']]) {
+    if (!fixture[property]) continue;
+    const artifactPath = path.resolve(path.dirname(fullPath), fixture[property]);
+    if (!artifactPath.startsWith(`${fixtureDir}${path.sep}`)) throw new Error(`${property} escapes fixture directory: ${fixture[property]}`);
+    const artifact = readExternalArtifact(artifactPath, kind, fixture.pack?.schemaVersion, fixture);
+    if (artifact !== undefined) fixture[kind === 'CONTENT' ? 'pack' : 'learnerProjection'] = artifact;
+  }
+  if (fixture.evaluationManifestFile) {
+    const manifestPath = path.resolve(path.dirname(fullPath), fixture.evaluationManifestFile);
+    if (!manifestPath.startsWith(`${fixtureDir}${path.sep}`)) throw new Error(`Evaluator manifest path escapes fixture directory: ${fixture.evaluationManifestFile}`);
+    const manifest = readExternalArtifact(manifestPath, 'EVALUATOR', fixture.pack?.schemaVersion, fixture);
+    if (manifest !== undefined) fixture.evaluationManifest = manifest;
+  }
+  fixture.parseErrorIds.push(...fixtureNumberTokenErrorIds(scan, fixture.pack?.schemaVersion));
+  fixture.parseErrorIds.push(...mutationNumberTokenErrorIds(scan, fixture.mutations, fixture.pack?.schemaVersion));
+  fixture.parseErrorIds = [...new Set(fixture.parseErrorIds)];
+  return fixture;
+}
+
+const args = process.argv.slice(2).filter((arg) => arg !== '--');
+const names = args.length ? args : findFixtures(fixtureDir);
+let failed = false;
+for (const name of names) {
+  const fullPath = path.resolve(fixtureDir, name);
+  if (!fullPath.startsWith(`${fixtureDir}${path.sep}`)) throw new Error(`Fixture path escapes fixture directory: ${name}`);
+  const fixture = readFixture(fullPath);
   const errors = [];
+  for (const errorId of fixture.parseErrorIds ?? []) issue(errors, errorId, inputDiagnostic(errorId));
+  const parseErrorIds = new Set(fixture.parseErrorIds ?? []);
+  const hasAmbiguousContentJson = parseErrorIds.has('CONTENT-JSON-DUPLICATE-KEY-001');
+  const hasAmbiguousProjectionJson = parseErrorIds.has('PROJECTION-JSON-DUPLICATE-KEY-001');
+  const hasAmbiguousEvaluatorJson = parseErrorIds.has('EVALUATOR-JSON-DUPLICATE-KEY-001');
   let expectedProjection;
-  if (!validateSchema(fixture.pack)) issue(errors, 'SCHEMA-001', `JSON Schema rejected pack: ${ajv.errorsText(validateSchema.errors)}`);
+  const contract = contracts.get(fixture.pack?.schemaVersion);
+  if (!contract) {
+    const version = fixture.pack?.schemaVersion;
+    const detail = typeof version === 'string'
+      ? `Unsupported content schemaVersion "${version}".`
+      : version === undefined || version === null
+        ? 'Missing content schemaVersion.'
+        : `Unsupported non-string content schemaVersion (type ${typeof version}).`;
+    issue(errors, 'VERSION-UNSUPPORTED-001', detail);
+  } else if (hasAmbiguousContentJson) {
+    // A duplicate member name makes the source bytes ambiguous; do not hash the parsed last-value-wins object.
+  } else if (!contract.validatePack(fixture.pack)) issue(errors, 'SCHEMA-001', `JSON Schema rejected pack: ${ajv.errorsText(contract.validatePack.errors)}`);
+  else if (fixture.pack.schemaVersion === '1.1.0' && containsIllFormedUnicode(fixture.pack)) issue(errors, 'CONTENT-UNICODE-001', 'Content pack contains ill-formed Unicode; preserve valid Unicode scalar values without repair before validation.');
   else {
     const packErrors = [];
     checkUniqueIds(fixture.pack, packErrors);
     checkPack(fixture.pack, packErrors);
     errors.push(...packErrors);
-    if (packErrors.length === 0) expectedProjection = projectLearnerPack(fixture.pack);
+    if (packErrors.length === 0) {
+      expectedProjection = projectLearnerPack(fixture.pack);
+      if (contract.validateEvaluation && !hasAmbiguousEvaluatorJson) checkEvaluationManifest(fixture.evaluationManifest, fixture.pack, errors, contract.validateEvaluation);
+    }
   }
-  checkProjection(fixture.learnerProjection, errors, validateProjection, expectedProjection);
+  if (contract && !hasAmbiguousContentJson && !hasAmbiguousProjectionJson) checkProjection(fixture.learnerProjection, errors, contract.validateProjection, expectedProjection, fixture.pack.schemaVersion);
   const actualIds = [...new Set(errors.map((error) => error.id))].sort();
   const expectedIds = [...fixture.expected.errorIds].sort();
   const pass = errors.length === 0;

@@ -1,0 +1,18 @@
+{
+  "fixtureId": "invalid-template-interaction-kind",
+  "baseFixture": "valid-complete-pack.json",
+  "mutations": [
+    {
+      "op": "replace",
+      "path": "/pack/templates/0/interactionKind",
+      "value": "sentence-ordering"
+    }
+  ],
+  "expected": {
+    "pass": false,
+    "errorIds": [
+      "INTERACTION-TEMPLATE-001",
+      "VERSION-CHECKSUM-001"
+    ]
+  }
+}

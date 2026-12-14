@@ -1,0 +1,18 @@
+{
+  "fixtureId": "invalid-dangling-answer-reference",
+  "baseFixture": "valid-complete-pack.json",
+  "mutations": [
+    {
+      "op": "replace",
+      "path": "/pack/puzzleInstances/0/steps/0/answerVariants/0/response/optionId",
+      "value": "missing-option"
+    }
+  ],
+  "expected": {
+    "pass": false,
+    "errorIds": [
+      "INTERACTION-ITEM-REF-001",
+      "VERSION-CHECKSUM-001"
+    ]
+  }
+}

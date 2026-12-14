@@ -1,0 +1,35 @@
+{
+  "fixtureId": "invalid-conflicting-matching-decisions",
+  "baseFixture": "valid-complete-pack.json",
+  "mutations": [
+    {
+      "op": "append",
+      "path": "/pack/puzzleInstances/3/steps/0/answerVariants",
+      "value": {
+        "id": "edition-04-step-1-answer-conflict",
+        "response": {
+          "kind": "context-expression-matching",
+          "pairs": [
+            {
+              "leftItemId": "edition-04-step-1-context-2",
+              "rightItemId": "edition-04-step-1-expression-2"
+            },
+            {
+              "leftItemId": "edition-04-step-1-context-1",
+              "rightItemId": "edition-04-step-1-expression-1"
+            }
+          ]
+        },
+        "decision": "reject",
+        "rationale": "Synthetic conflicting pair order."
+      }
+    }
+  ],
+  "expected": {
+    "pass": false,
+    "errorIds": [
+      "INTERACTION-ANSWER-CONFLICT-001",
+      "VERSION-CHECKSUM-001"
+    ]
+  }
+}

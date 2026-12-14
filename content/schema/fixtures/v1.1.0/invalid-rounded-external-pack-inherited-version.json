@@ -1,0 +1,13 @@
+{
+  "fixtureId": "invalid-rounded-external-pack-inherited-version-v1.1.0",
+  "packFile": "support/external-pack-rounded-token-v1.1.0.json",
+  "learnerProjectionFile": "support/learner-projection-v1.1.0.json",
+  "evaluationManifestFile": "evaluator-manifest.v1.1.0.json",
+  "expected": {
+    "pass": false,
+    "errorIds": [
+      "CONTENT-NUMBER-001"
+    ]
+  },
+  "baseFixture": "../valid-complete-pack.json"
+}

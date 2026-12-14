@@ -1,4 +1,33 @@
+function projectLearnerPackV11(sourcePack) {
+  const contentVersionRef = (entityType, entityId) => {
+    const version = sourcePack.contentVersions.find((item) => item.entityType === entityType && item.entityId === entityId);
+    return version ? { id: version.id, checksum: version.checksum } : undefined;
+  };
+  return {
+    format: sourcePack.format, schemaVersion: sourcePack.schemaVersion, packId: sourcePack.packId,
+    packVersion: sourcePack.packVersion, locale: sourcePack.locale,
+    contentVersionRef: contentVersionRef('pack', sourcePack.packId),
+    editionTimezone: sourcePack.editionTimezone, editionReleaseLocalTime: sourcePack.editionReleaseLocalTime,
+    editions: sourcePack.editions.map(({ id, releaseLocalDate, editionType, arcId, puzzleInstanceId, sparkId }) =>
+      ({ id, releaseLocalDate, editionType, arcId, puzzleInstanceId, sparkId })),
+    targets: sourcePack.targets.map(({ id, kind, forms, glosses, register, region }) => ({ id, kind, forms, glosses, register, region })),
+    puzzles: sourcePack.puzzleInstances.map(({ id, editionId, templateRef, authoringLocale, learningLocale, prompt, steps }) => ({
+      id, editionId, templateRef, authoringLocale, learningLocale, prompt,
+      contentVersionRef: contentVersionRef('puzzle', id),
+      steps: steps.map(({ id: stepId, sequence, targetId, prompt: stepPrompt, interaction }) => ({
+        id: stepId, sequence, targetId, prompt: stepPrompt, interaction,
+      })),
+    })),
+    sparks: sourcePack.sparks.map(({ id, editionId, title, body, highlightRefIds }) => ({ id, editionId, title, body, highlightRefIds })),
+    highlightRefs: sourcePack.highlightRefs.map(({ id, sparkId, targetId, locale, startOffset, endOffset, bodyChecksum }) =>
+      ({ id, sparkId, targetId, locale, startOffset, endOffset, bodyChecksum })),
+    reviewPrompts: sourcePack.reviewPrompts.map(({ id, targetId, transferContext, answerModel, introducedByEditionId }) =>
+      ({ id, targetId, transferContext, answerModel, introducedByEditionId })),
+  };
+}
+
 export function projectLearnerPack(sourcePack) {
+  if (sourcePack.schemaVersion === '1.1.0') return projectLearnerPackV11(sourcePack);
   return {
     format: sourcePack.format, schemaVersion: sourcePack.schemaVersion, packId: sourcePack.packId,
     packVersion: sourcePack.packVersion, locale: sourcePack.locale,

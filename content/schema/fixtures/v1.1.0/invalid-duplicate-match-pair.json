@@ -1,0 +1,19 @@
+{
+  "fixtureId": "invalid-duplicate-match-pair",
+  "baseFixture": "valid-complete-pack.json",
+  "mutations": [
+    {
+      "op": "replace",
+      "path": "/pack/puzzleInstances/3/steps/0/answerVariants/0/response/pairs/1/leftItemId",
+      "value": "edition-04-step-1-context-1"
+    }
+  ],
+  "expected": {
+    "pass": false,
+    "errorIds": [
+      "INTERACTION-MATCH-COVERAGE-001",
+      "INTERACTION-MATCH-PAIR-001",
+      "VERSION-CHECKSUM-001"
+    ]
+  }
+}

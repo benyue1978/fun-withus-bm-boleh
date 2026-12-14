@@ -1,0 +1,25 @@
+{
+  "fixtureId": "invalid-unsafe-template-version",
+  "baseFixture": "valid-complete-pack.json",
+  "mutations": [
+    {
+      "op": "replace",
+      "path": "/pack/templates/0/version",
+      "value": 9007199254740992
+    },
+    {
+      "op": "replace",
+      "path": "/learnerProjection/puzzles/0/templateRef/version",
+      "value": 9007199254740992
+    }
+  ],
+  "expected": {
+    "pass": false,
+    "errorIds": [
+      "CONTENT-NUMBER-001",
+      "PROJECTION-NUMBER-001",
+      "PROJECTION-SCHEMA-001",
+      "SCHEMA-001"
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "fixtureId": "invalid-utf8-pack",
+  "baseFixture": "valid-complete-pack.json",
+  "mutations": [],
+  "packFile": "support/malformed-utf8-pack.json",
+  "expected": {
+    "pass": false,
+    "errorIds": [
+      "CONTENT-UTF8-001"
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "fixtureId": "invalid-evaluator-manifest-workflow",
+  "baseFixture": "valid-complete-pack.json",
+  "mutations": [
+    {
+      "op": "add",
+      "path": "/evaluationManifest/puzzles/0/workflowStatus",
+      "value": "agent-reviewed"
+    }
+  ],
+  "expected": {
+    "pass": false,
+    "errorIds": [
+      "EVALUATOR-SCHEMA-001"
+    ]
+  }
+}

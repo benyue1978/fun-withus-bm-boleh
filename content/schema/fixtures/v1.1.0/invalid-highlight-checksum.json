@@ -1,0 +1,18 @@
+{
+  "fixtureId": "invalid-highlight-checksum",
+  "baseFixture": "valid-complete-pack.json",
+  "mutations": [
+    {
+      "op": "replace",
+      "path": "/pack/highlightRefs/0/bodyChecksum",
+      "value": "0000000000000000000000000000000000000000000000000000000000000000"
+    }
+  ],
+  "expected": {
+    "pass": false,
+    "errorIds": [
+      "GRAPH-HIGHLIGHT-001",
+      "VERSION-CHECKSUM-001"
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "fixtureId": "invalid-duplicate-json-key-v1.1.0",
+  "pack": {
+    "schemaVersion": "1.1.0",
+    "schemaVersion": "1.1.0"
+  },
+  "learnerProjection": null,
+  "expected": {
+    "pass": false,
+    "errorIds": [
+      "CONTENT-JSON-DUPLICATE-KEY-001"
+    ]
+  }
+}

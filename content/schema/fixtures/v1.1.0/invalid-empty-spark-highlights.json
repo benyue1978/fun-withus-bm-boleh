@@ -1,0 +1,17 @@
+{
+  "fixtureId": "invalid-empty-spark-highlights",
+  "baseFixture": "valid-complete-pack.json",
+  "mutations": [
+    {
+      "op": "replace",
+      "path": "/pack/sparks/0/highlightRefIds",
+      "value": []
+    }
+  ],
+  "expected": {
+    "pass": false,
+    "errorIds": [
+      "SCHEMA-001"
+    ]
+  }
+}
