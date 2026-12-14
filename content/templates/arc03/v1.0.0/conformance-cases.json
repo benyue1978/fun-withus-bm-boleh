@@ -1,0 +1,540 @@
+{
+  "format": "bm-boleh-puzzle-template-conformance-fixture",
+  "fixtureVersion": "1.0.0",
+  "sourceRef": {
+    "acceptedMergeCommit": "e4bb163e9d55449a264e2cd32fb939dee8593602",
+    "schemaVersion": "1.2.0",
+    "packId": "synthetic-conformance-pack",
+    "packVersion": "1.2.0",
+    "sourceFixturePath": "content/schema/fixtures/v1.2.0/valid-complete-pack.json",
+    "sourceFixtureSha256": "69eff23c308a56525e4fd12974f0988148a58f80002ff6e299f6fc5179763165",
+    "contentChecksum": "be8f56343e8cf1950ddaed32f1becee976cd1adb41c3ba928ac1466948472ee1"
+  },
+  "templates": [
+    {
+      "templateRef": {
+        "id": "situation-register.v1",
+        "version": 1
+      },
+      "interactionKind": "situation-register-choice",
+      "sourceRef": {
+        "puzzleId": "edition-01-puzzle",
+        "stepId": "edition-01-step-1"
+      },
+      "interaction": {
+        "kind": "situation-register-choice",
+        "options": [
+          {
+            "id": "edition-01-step-1-option-a",
+            "label": "Synthetic correct choice",
+            "register": "casual"
+          },
+          {
+            "id": "edition-01-step-1-option-b",
+            "label": "Synthetic distractor",
+            "register": "formal"
+          }
+        ]
+      },
+      "cases": [
+        {
+          "caseId": "accepted-route",
+          "response": {
+            "kind": "situation-register-choice",
+            "optionId": "edition-01-step-1-option-a"
+          },
+          "responseSchemaValid": true,
+          "expected": {
+            "outcome": "accepted",
+            "feedbackRefId": "edition-01-step-1-feedback-accept"
+          },
+          "expectedFeedbackText": "Synthetic accepted feedback for structural testing."
+        },
+        {
+          "caseId": "rejected-route",
+          "response": {
+            "kind": "situation-register-choice",
+            "optionId": "edition-01-step-1-option-b"
+          },
+          "responseSchemaValid": true,
+          "expected": {
+            "outcome": "rejected",
+            "feedbackRefId": "edition-01-step-1-feedback-reject"
+          },
+          "expectedFeedbackText": "Synthetic rejected feedback for structural testing."
+        },
+        {
+          "caseId": "unknown-item-id",
+          "response": {
+            "kind": "situation-register-choice",
+            "optionId": "arc03-unknown-option"
+          },
+          "responseSchemaValid": true,
+          "expected": {
+            "outcome": "unmatched"
+          }
+        },
+        {
+          "caseId": "wrong-interaction-kind",
+          "response": {
+            "kind": "word-form-meaning",
+            "optionId": "edition-01-step-1-option-a"
+          },
+          "responseSchemaValid": false,
+          "expected": {
+            "outcome": "unmatched"
+          }
+        },
+        {
+          "caseId": "unexpected-response-field",
+          "response": {
+            "kind": "situation-register-choice",
+            "optionId": "edition-01-step-1-option-a",
+            "arc03UnexpectedField": true
+          },
+          "responseSchemaValid": false,
+          "expected": {
+            "outcome": "unmatched"
+          }
+        }
+      ]
+    },
+    {
+      "templateRef": {
+        "id": "word-form-meaning.v1",
+        "version": 1
+      },
+      "interactionKind": "word-form-meaning",
+      "sourceRef": {
+        "puzzleId": "edition-02-puzzle",
+        "stepId": "edition-02-step-1"
+      },
+      "interaction": {
+        "kind": "word-form-meaning",
+        "forms": [
+          {
+            "id": "edition-02-step-1-form",
+            "text": "Synthetic word form"
+          }
+        ],
+        "meanings": [
+          {
+            "id": "edition-02-step-1-meaning-1",
+            "text": "Synthetic correct choice"
+          },
+          {
+            "id": "edition-02-step-1-meaning-2",
+            "text": "Synthetic distractor"
+          }
+        ]
+      },
+      "cases": [
+        {
+          "caseId": "accepted-route",
+          "response": {
+            "kind": "word-form-meaning",
+            "formId": "edition-02-step-1-form",
+            "meaningId": "edition-02-step-1-meaning-1"
+          },
+          "responseSchemaValid": true,
+          "expected": {
+            "outcome": "accepted",
+            "feedbackRefId": "edition-02-step-1-feedback-accept"
+          },
+          "expectedFeedbackText": "Synthetic accepted feedback for structural testing."
+        },
+        {
+          "caseId": "rejected-route",
+          "response": {
+            "kind": "word-form-meaning",
+            "formId": "edition-02-step-1-form",
+            "meaningId": "edition-02-step-1-meaning-2"
+          },
+          "responseSchemaValid": true,
+          "expected": {
+            "outcome": "rejected",
+            "feedbackRefId": "edition-02-step-1-feedback-reject"
+          },
+          "expectedFeedbackText": "Synthetic rejected feedback for structural testing."
+        },
+        {
+          "caseId": "unknown-item-id",
+          "response": {
+            "kind": "word-form-meaning",
+            "formId": "edition-02-step-1-form",
+            "meaningId": "arc03-unknown-meaning"
+          },
+          "responseSchemaValid": true,
+          "expected": {
+            "outcome": "unmatched"
+          }
+        },
+        {
+          "caseId": "wrong-interaction-kind",
+          "response": {
+            "kind": "situation-register-choice",
+            "formId": "edition-02-step-1-form",
+            "meaningId": "edition-02-step-1-meaning-1"
+          },
+          "responseSchemaValid": false,
+          "expected": {
+            "outcome": "unmatched"
+          }
+        },
+        {
+          "caseId": "unexpected-response-field",
+          "response": {
+            "kind": "word-form-meaning",
+            "formId": "edition-02-step-1-form",
+            "meaningId": "edition-02-step-1-meaning-1",
+            "arc03UnexpectedField": true
+          },
+          "responseSchemaValid": false,
+          "expected": {
+            "outcome": "unmatched"
+          }
+        }
+      ]
+    },
+    {
+      "templateRef": {
+        "id": "sentence-ordering.v1",
+        "version": 1
+      },
+      "interactionKind": "sentence-ordering",
+      "sourceRef": {
+        "puzzleId": "edition-03-puzzle",
+        "stepId": "edition-03-step-1"
+      },
+      "interaction": {
+        "kind": "sentence-ordering",
+        "items": [
+          {
+            "id": "edition-03-step-1-item-1",
+            "text": "Synthetic segment 1"
+          },
+          {
+            "id": "edition-03-step-1-item-2",
+            "text": "Synthetic segment 2"
+          },
+          {
+            "id": "edition-03-step-1-item-3",
+            "text": "Synthetic segment 3"
+          }
+        ]
+      },
+      "cases": [
+        {
+          "caseId": "accepted-route",
+          "response": {
+            "kind": "sentence-ordering",
+            "orderedItemIds": [
+              "edition-03-step-1-item-2",
+              "edition-03-step-1-item-1",
+              "edition-03-step-1-item-3"
+            ]
+          },
+          "responseSchemaValid": true,
+          "expected": {
+            "outcome": "accepted",
+            "feedbackRefId": "edition-03-step-1-feedback-accept"
+          },
+          "expectedFeedbackText": "Synthetic accepted feedback for structural testing."
+        },
+        {
+          "caseId": "rejected-route",
+          "response": {
+            "kind": "sentence-ordering",
+            "orderedItemIds": [
+              "edition-03-step-1-item-3",
+              "edition-03-step-1-item-1",
+              "edition-03-step-1-item-2"
+            ]
+          },
+          "responseSchemaValid": true,
+          "expected": {
+            "outcome": "rejected",
+            "feedbackRefId": "edition-03-step-1-feedback-reject"
+          },
+          "expectedFeedbackText": "Synthetic rejected feedback for structural testing."
+        },
+        {
+          "caseId": "unknown-item-id",
+          "response": {
+            "kind": "sentence-ordering",
+            "orderedItemIds": [
+              "arc03-unknown-item",
+              "edition-03-step-1-item-1",
+              "edition-03-step-1-item-3"
+            ]
+          },
+          "responseSchemaValid": true,
+          "expected": {
+            "outcome": "unmatched"
+          }
+        },
+        {
+          "caseId": "wrong-interaction-kind",
+          "response": {
+            "kind": "situation-register-choice",
+            "orderedItemIds": [
+              "edition-03-step-1-item-2",
+              "edition-03-step-1-item-1",
+              "edition-03-step-1-item-3"
+            ]
+          },
+          "responseSchemaValid": false,
+          "expected": {
+            "outcome": "unmatched"
+          }
+        },
+        {
+          "caseId": "unexpected-response-field",
+          "response": {
+            "kind": "sentence-ordering",
+            "orderedItemIds": [
+              "edition-03-step-1-item-2",
+              "edition-03-step-1-item-1",
+              "edition-03-step-1-item-3"
+            ],
+            "arc03UnexpectedField": true
+          },
+          "responseSchemaValid": false,
+          "expected": {
+            "outcome": "unmatched"
+          }
+        },
+        {
+          "caseId": "reversed-order-is-distinct",
+          "response": {
+            "kind": "sentence-ordering",
+            "orderedItemIds": [
+              "edition-03-step-1-item-3",
+              "edition-03-step-1-item-1",
+              "edition-03-step-1-item-2"
+            ]
+          },
+          "responseSchemaValid": true,
+          "expected": {
+            "outcome": "rejected",
+            "feedbackRefId": "edition-03-step-1-feedback-reject"
+          },
+          "expectedFeedbackText": "Synthetic rejected feedback for structural testing."
+        },
+        {
+          "caseId": "partial-sequence-is-incomplete",
+          "response": {
+            "kind": "sentence-ordering",
+            "orderedItemIds": [
+              "edition-03-step-1-item-1",
+              "edition-03-step-1-item-3"
+            ]
+          },
+          "responseSchemaValid": true,
+          "expected": {
+            "outcome": "unmatched"
+          }
+        }
+      ]
+    },
+    {
+      "templateRef": {
+        "id": "context-expression-matching.v1",
+        "version": 1
+      },
+      "interactionKind": "context-expression-matching",
+      "sourceRef": {
+        "puzzleId": "edition-04-puzzle",
+        "stepId": "edition-04-step-1"
+      },
+      "interaction": {
+        "kind": "context-expression-matching",
+        "leftItems": [
+          {
+            "id": "edition-04-step-1-context-1",
+            "text": "Synthetic context 1"
+          },
+          {
+            "id": "edition-04-step-1-context-2",
+            "text": "Synthetic context 2"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "edition-04-step-1-expression-1",
+            "text": "Synthetic expression 1"
+          },
+          {
+            "id": "edition-04-step-1-expression-2",
+            "text": "Synthetic expression 2"
+          }
+        ]
+      },
+      "cases": [
+        {
+          "caseId": "accepted-route",
+          "response": {
+            "kind": "context-expression-matching",
+            "pairs": [
+              {
+                "leftItemId": "edition-04-step-1-context-1",
+                "rightItemId": "edition-04-step-1-expression-1"
+              },
+              {
+                "leftItemId": "edition-04-step-1-context-2",
+                "rightItemId": "edition-04-step-1-expression-2"
+              }
+            ]
+          },
+          "responseSchemaValid": true,
+          "expected": {
+            "outcome": "accepted",
+            "feedbackRefId": "edition-04-step-1-feedback-accept"
+          },
+          "expectedFeedbackText": "Synthetic accepted feedback for structural testing."
+        },
+        {
+          "caseId": "rejected-route",
+          "response": {
+            "kind": "context-expression-matching",
+            "pairs": [
+              {
+                "leftItemId": "edition-04-step-1-context-1",
+                "rightItemId": "edition-04-step-1-expression-2"
+              },
+              {
+                "leftItemId": "edition-04-step-1-context-2",
+                "rightItemId": "edition-04-step-1-expression-1"
+              }
+            ]
+          },
+          "responseSchemaValid": true,
+          "expected": {
+            "outcome": "rejected",
+            "feedbackRefId": "edition-04-step-1-feedback-reject"
+          },
+          "expectedFeedbackText": "Synthetic rejected feedback for structural testing."
+        },
+        {
+          "caseId": "unknown-item-id",
+          "response": {
+            "kind": "context-expression-matching",
+            "pairs": [
+              {
+                "leftItemId": "edition-04-step-1-context-1",
+                "rightItemId": "arc03-unknown-expression"
+              },
+              {
+                "leftItemId": "edition-04-step-1-context-2",
+                "rightItemId": "edition-04-step-1-expression-2"
+              }
+            ]
+          },
+          "responseSchemaValid": true,
+          "expected": {
+            "outcome": "unmatched"
+          }
+        },
+        {
+          "caseId": "wrong-interaction-kind",
+          "response": {
+            "kind": "situation-register-choice",
+            "pairs": [
+              {
+                "leftItemId": "edition-04-step-1-context-1",
+                "rightItemId": "edition-04-step-1-expression-1"
+              },
+              {
+                "leftItemId": "edition-04-step-1-context-2",
+                "rightItemId": "edition-04-step-1-expression-2"
+              }
+            ]
+          },
+          "responseSchemaValid": false,
+          "expected": {
+            "outcome": "unmatched"
+          }
+        },
+        {
+          "caseId": "unexpected-response-field",
+          "response": {
+            "kind": "context-expression-matching",
+            "pairs": [
+              {
+                "leftItemId": "edition-04-step-1-context-1",
+                "rightItemId": "edition-04-step-1-expression-1"
+              },
+              {
+                "leftItemId": "edition-04-step-1-context-2",
+                "rightItemId": "edition-04-step-1-expression-2"
+              }
+            ],
+            "arc03UnexpectedField": true
+          },
+          "responseSchemaValid": false,
+          "expected": {
+            "outcome": "unmatched"
+          }
+        },
+        {
+          "caseId": "pair-record-order-is-insignificant",
+          "response": {
+            "kind": "context-expression-matching",
+            "pairs": [
+              {
+                "leftItemId": "edition-04-step-1-context-2",
+                "rightItemId": "edition-04-step-1-expression-2"
+              },
+              {
+                "leftItemId": "edition-04-step-1-context-1",
+                "rightItemId": "edition-04-step-1-expression-1"
+              }
+            ]
+          },
+          "responseSchemaValid": true,
+          "expected": {
+            "outcome": "accepted",
+            "feedbackRefId": "edition-04-step-1-feedback-accept"
+          },
+          "expectedFeedbackText": "Synthetic accepted feedback for structural testing."
+        },
+        {
+          "caseId": "reused-context-is-invalid",
+          "response": {
+            "kind": "context-expression-matching",
+            "pairs": [
+              {
+                "leftItemId": "edition-04-step-1-context-1",
+                "rightItemId": "edition-04-step-1-expression-1"
+              },
+              {
+                "leftItemId": "edition-04-step-1-context-1",
+                "rightItemId": "edition-04-step-1-expression-2"
+              }
+            ]
+          },
+          "responseSchemaValid": true,
+          "expected": {
+            "outcome": "unmatched"
+          }
+        },
+        {
+          "caseId": "partial-matching-is-incomplete",
+          "response": {
+            "kind": "context-expression-matching",
+            "pairs": [
+              {
+                "leftItemId": "edition-04-step-1-context-2",
+                "rightItemId": "edition-04-step-1-expression-2"
+              }
+            ]
+          },
+          "responseSchemaValid": true,
+          "expected": {
+            "outcome": "unmatched"
+          }
+        }
+      ]
+    }
+  ]
+}
