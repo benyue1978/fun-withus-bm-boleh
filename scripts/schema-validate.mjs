@@ -508,7 +508,7 @@ function parseFixtureJson(buffer) {
 function readExternalArtifact(fullPath, kind, schemaVersion, fixture) {
   const buffer = readFileSync(fullPath);
   let effectiveSchemaVersion = schemaVersion;
-  if (effectiveSchemaVersion === undefined && kind === 'CONTENT') {
+  if (kind === 'CONTENT') {
     try {
       effectiveSchemaVersion = JSON.parse(buffer.toString('utf8')).schemaVersion;
     } catch {

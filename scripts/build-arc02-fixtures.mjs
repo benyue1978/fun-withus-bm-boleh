@@ -291,6 +291,11 @@ const externalPackFixture = {
   expected: { pass: false, errorIds: ['CONTENT-NUMBER-001'] },
 };
 writeFileSync(path.join(outputDir, 'invalid-rounded-external-pack.json'), `${JSON.stringify(externalPackFixture, null, 2)}\n`);
+writeFileSync(path.join(outputDir, 'invalid-rounded-external-pack-inherited-version.json'), `${JSON.stringify({
+  ...externalPackFixture,
+  fixtureId: 'invalid-rounded-external-pack-inherited-version-v1.1.0',
+  baseFixture: '../valid-complete-pack.json',
+}, null, 2)}\n`);
 
 const roundedMutationToken = '1.0000000000000000000001';
 for (const { filename, op, mutationPath, expectedIds } of [
