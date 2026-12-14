@@ -2,7 +2,7 @@
 
 ## Review status
 
-**Author candidate; independent temporal-logic review pending.** The time rules and exact vectors are design/engine contract examples, not implemented-runtime, learner, cognitive-science, or efficacy evidence.
+**Independent temporal-logic review passed for the pinned candidate.** The time rules and exact vectors are design/engine contract examples, not implemented-runtime, learner, cognitive-science, or efficacy evidence.
 
 ## Candidate artifact identity
 
@@ -27,7 +27,14 @@ The reviewer must check boundary equality, local-date anchoring, interval cap/re
 
 | Reviewer role / ID | Exact candidate revision | Verdict | Finding IDs/severity/evidence | Disposition/fix reference | Independent recheck |
 |---|---|---|---|---|---|
-| Independent temporal-logic reviewer, not author | Pending | Pending | Pending | Pending | Pending |
+| Independent temporal-logic reviewer, not author | `54526634561adeffeee052472f6d4969b18061a7` (candidate artifact unchanged) | PASS | No findings. Independently checked R01–R29 arithmetic/semantics and focal conversions using Python 3 `zoneinfo`; exact candidate artifact SHA-256 verified. Checks include inclusive release/due/defer boundaries, local-date anchoring/cap/reset/late answers, max high-water clock behavior, immutable due instants across zone/rule changes, NY gap/fold, tie ordering, Day 30/backlog, prompt version pinning/migration/withdrawal, and offline-rights limit. | No fix required. Scope pass is contract consistency only; no runtime implementation, learner, rights clearance, or release approval. | Not applicable; no findings. |
+
+### Independent review evidence (2026-12-14)
+
+- Reviewer checked out exact candidate `54526634561adeffeee052472f6d4969b18061a7`; `docs/architecture/review-v1.md` SHA-256 is `8a67d88b7246a189aef33f2fffc4419ed25ff12f591cfc8ae3108d9da59154c2` (matches pinned blob/revision). Review packet candidate input SHA-256 before this review was `626cab6e5e20f9fd41f0665ca162bb68ced4710b2e81de894ebf0ae81ee2c4b6`.
+- Reproducible checks: Python 3 standard-library `zoneinfo` conversion of Kuala Lumpur release/defer and schedule instants and New York 2025 spring/fall instants; explicit `fold=0/1` round-trip inspection showed 01:30 fold candidates at 05:30Z/06:30Z, and 02:30 gap normalization requires selecting first valid instant 03:00/-04 (07:00Z), consistent with stated policy. Hand recalculation confirmed day additions are calendar dates, not 24-hour offsets. `git diff --check` passed; artifact SHA-256 checked with `sha256sum`.
+- Semantic review: max(now,lastObserved) prevents rollback from un-dueing a due item; forward jump can expose overdue queue without fabricating events. Profile timezone changes relabel fixed absolute due instants and apply only to future event-date calculations. tzdb changes preserve prior instants and version future events. Queue tuple ordering and ASCII tie-break are deterministic. Day 30 release remains independent from oldest incomplete edition. Revisions remain version-pinned unless immutable migration is recorded; withdrawal does not imply completion or substitution. Offline clients cannot receive revocation, and text rights must permit cache retention or public release remains blocked. Inputs (UTC instant, zones, high-water instant, rules version) and chosen resolution make the contract portable, while actual runtime must supply pinned/versioned rules.
+- Findings: none (PASS). Static contract and vector review only; no runtime implementation correctness, rights clearance, editorial approval, or learner evidence is established.
 
 ## Author verification
 
