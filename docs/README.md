@@ -19,6 +19,7 @@
 5. [可移植架构](planning/01-portable-architecture.md)：稳定 ID、JSON 内容包、时间/复习、存储接口、离线、导入导出与迁移方案。
    - [ARC-00 可移植 JSON 设计样例](../content/packs/arc-00-portable-sample.v0.json) 与 [边界图评审包](../artifacts/ARC-00/README.md)：区分只读 learner pack、内部 release manifest 与独立的本地 progress export。
    - [ARC-01 内容包 Schema v1 与验证证据](../artifacts/ARC-01/README.md)：固定 2020-12 Schema、离线 fixture/validator 与 learner projection allowlist；synthetic 结构有效不等于语言、权利或内容批准。
+   - [ARC-05 review-v1 时间与队列契约](architecture/review-v1.md)及 [ARC-05 复核包](../artifacts/ARC-05/README.md)：用注入 UTC 时间、IANA 时区/规则版本和确定性向量定义发行、复习、DST、设备时钟与版本撤回行为；这些仍是待学习者验证的假设。
    - [学习内容实体图与来源图谱](architecture/content-entity-graph.md)：DISC-05 的稳定 ID、关系方向/基数、Day 08 设计夹具边界、来源/权利与待定 schema 决策。
 6. [12 周路线图](planning/02-12-week-roadmap.md)、[逐项验收 Backlog](planning/03-task-backlog.md)与[逐项 MVP 实施计划](planning/07-mvp-implementation-plan.md)：按代理能力角色分工，不假设真人团队人数；内容生成 skill、独立 agent 评审和内部候选发布闸门都是开发任务，每个任务都有产出、依赖和可核验证据。
 7. [质量、发布与风险](planning/04-quality-release-and-risks.md)：内容/语言、静态关系、时间行为、用户旅程、可访问性、隐私和发布闸门。
@@ -30,6 +31,7 @@
 13. [用户提供的 AI 界面工程化研究全文](research/AI_UI_ENGINEERING_PRACTICES_2026.md)：完整原文存档；[应用说明](research/AI_UI_ENGINEERING_PRACTICES_2026_APPLIED.md)区分项目采用的方法和未核实陈述。
 14. [Jalan Kata Design System](../DESIGN.md)：本轮提议的根目录设计约束与可移植交接基线；机器值在 [design token manifest](design/ui-design-tokens.json)。
 15. [UI 重设计与学习者旅程](design/UX_REDESIGN_AND_LEARNER_JOURNEY.md)：新提案的产品流程、时间状态、关系 ID、原型路径与验收规则；[视觉参考](design/VISUAL_REFERENCES.md)记录迁移方式与禁止照搬项；[Figma handoff/frame 清单](design/FIGMA_HANDOFF.md)记录方案、画板 ID、同步状态与验证边界。
+   - [学习者旅程与恢复契约](design/LEARNER_JOURNEY_MAP.md)及 [DES-01 复核包](../artifacts/DES-01/README.md)：明确静态关系、动态日期/复习状态和错误/离线恢复；属于设计契约，不是运行时或学习者验证证据。
 16. [UI 重设计与验证计划](planning/06-ui-redesign-and-validation-plan.md)：每项工作都有独立产出、可核验条件和 reviewer。
 
 ## 决策优先级
