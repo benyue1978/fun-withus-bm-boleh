@@ -1,6 +1,6 @@
 # ARC-03 — Four portable puzzle template contracts
 
-> **Status:** implementation reviewed at `3811d56`; packet-only recheck of this review-record update is pending. Source dependency is accepted ARC-02B v1.2.0; no learner UI or content publication is included.
+> **Status:** implementation and packet review passed with no open findings. `ARC03-R1` was fixed and rechecked; packet-only review passed at `58ec430`. Source dependency is accepted ARC-02B v1.2.0; no learner UI or content publication is included.
 
 ## Issue and scope
 
@@ -72,9 +72,9 @@ Reviewer `/root/arc03_independent_review` (`gpt-6-luna`) inspected exact impleme
 
 | Finding | Severity | Evidence | Disposition and fix | Recheck |
 |---|---|---|---|---|
-| `ARC03-R1` — circular conformance oracle | S2 | The first fixture generator derived expected outcomes by calling the same `evaluateResponse` used by the runner; a route regression could change the tested result and generated expectation together. | Fixed in `d9a9727` (`fix: derive ARC-03 expected routes from source contract`). Expected accepted/rejected results now come from the pinned source `answerVariants`; unmatched/malformed cases have explicit expected outcomes; ordering reversals use exact source-route equality, and pair-list permutation expects the accepted source route. The generator no longer imports or calls `evaluateResponse`. | Closed by `/root/arc03_independent_review` at exact revision `3811d56c1c874fa50664b1a5ffef08d894e9a93e`; no new findings. Reviewer confirmed all 25 cases, independent expectations, conformance/unit/lint/hash/diff checks, and the static/time/journey/accessibility/portability lenses. Packet-only recheck of this final README record is pending. |
+| `ARC03-R1` — circular conformance oracle | S2 | The first fixture generator derived expected outcomes by calling the same `evaluateResponse` used by the runner; a route regression could change the tested result and generated expectation together. | Fixed in `d9a9727` (`fix: derive ARC-03 expected routes from source contract`). Expected accepted/rejected results now come from the pinned source `answerVariants`; unmatched/malformed cases have explicit expected outcomes; ordering reversals use exact source-route equality, and pair-list permutation expects the accepted source route. The generator no longer imports or calls `evaluateResponse`. | Closed by `/root/arc03_independent_review` at exact revision `3811d56c1c874fa50664b1a5ffef08d894e9a93e`; no new findings. Reviewer confirmed all 25 cases, independent expectations, conformance/unit/lint/hash/diff checks, and the static/time/journey/accessibility/portability lenses. Packet-only recheck at `58ec4309e5ecbd158ac668259e7643d489a2576a` found no findings and confirmed this review record, scoped claims, and all output hashes. |
 
-The independent reviewer reported the other static, version/history, journey, accessibility, portability, and pin areas coherent at the reviewed commit. The fix and implementation were rechecked with no findings; only a packet-only recheck of this final review-record update remains.
+The independent reviewer reported the other static, version/history, journey, accessibility, portability, and pin areas coherent at the reviewed commit. The fix and implementation were rechecked with no findings. The packet-only recheck confirmed the issue disposition, hash manifest, and explicit README/manifest exclusions.
 
 ## Disposition
 
