@@ -23,7 +23,7 @@ The implementation is based on ARC-01 PR #38 merge `735ca1e3096db7d9b0170cce42c1
 
 ARC-02 plan review `/root/arc02_issue_plan_review` approved the bounded issue with no blocking finding. Its nonblocking request for supported/unsupported compatibility directions and explicit migration examples is addressed in [the contract](../../docs/architecture/content-versioning-and-interactions.md).
 
-## Outputs at author candidate `9981c4bb4bec743bedaba775d18efb9acd34df08`
+## Implementation outputs at code candidate `9981c4bb4bec743bedaba775d18efb9acd34df08`
 
 | Output | Git blob | SHA-256 |
 |---|---|---|
@@ -34,10 +34,10 @@ ARC-02 plan review `/root/arc02_issue_plan_review` approved the bounded issue wi
 | `scripts/schema-validate.mjs` | — | `5a135fa16502bf7552ebaf21555ecb2032731200b8f325edc712531ac8d1f6a1` |
 | `scripts/build-arc02-fixtures.mjs` | — | `f4fa989b86f1a8325d77194d08c6457624e1c0e4395b9ca67290be9f49231530` |
 | `scripts/evaluation-manifest.mjs` | — | `99d9ac9d6b62724f6ec83403bc07300f44c9eaf17fd077de3f83f565568d7c5c` |
-| v1.1.0 full positive fixture | — | `7eb5de9f637b07b5b1ca67a080d604b2c23a0acc6bf7b649106adfa8296b796b` |
-| v1.1.0 evaluator manifest fixture | — | `49cd7b01b9333b5f44005af23ca08caa1be9484a3c0ec0f640a02077e1ebde93` |
+| [`content/schema/fixtures/v1.1.0/valid-complete-pack.json`](../../content/schema/fixtures/v1.1.0/valid-complete-pack.json) | `23d93bc8dac3b6ce42d3811c764841276c8e0d0b` | `7eb5de9f637b07b5b1ca67a080d604b2c23a0acc6bf7b649106adfa8296b796b` |
+| [`content/schema/fixtures/v1.1.0/evaluator-manifest.v1.1.0.json`](../../content/schema/fixtures/v1.1.0/evaluator-manifest.v1.1.0.json) | `6997c19d6f1a770bb650e3f2f8295cf3f76c8e22` | `49cd7b01b9333b5f44005af23ca08caa1be9484a3c0ec0f640a02077e1ebde93` |
 
-The full candidate is `codex/32-arc-02-versioned-interaction-schema`. The author candidate is based on the ARC-01 merge and includes the accepted DES-01 PR #40 merge `1ccd538e792a8c82591c9567b50e6c8d27b43b7c`. No ARC-01 v1.0.0 schema, projection schema, or root-level fixture was changed; the v1.1.0 generator writes only versioned schema/fixture files.
+The implementation candidate is `9981c4bb4bec743bedaba775d18efb9acd34df08` on `codex/32-arc-02-versioned-interaction-schema`; it is based on the ARC-01 merge and includes accepted DES-01 PR #40 merge `1ccd538e792a8c82591c9567b50e6c8d27b43b7c`. This evidence packet was first committed at `d1a918a9e6ce7ed1f94c8c6c96c3a81623c2ff34`; the packet commit is distinct from the implementation candidate. No ARC-01 v1.0.0 schema, projection schema, or root-level fixture was changed; the v1.1.0 generator writes only versioned schema/fixture files.
 
 ## Contracts and deterministic evidence
 
@@ -56,10 +56,11 @@ The v1.1.0 positive pack contains 30 editions and 150 steps. Template assignment
 |---|---|---|---|
 | `/root/arc02_contract_review` | Initial candidate `da1883e2ee686eced09f38ea51082579518e601f` | Changes requested | `ARC02-REV-01` (S2): accepted answer responses appeared in v1.1 learner projection. Fixed in `9981c4bb4bec743bedaba775d18efb9acd34df08`: moved keys to a separate evaluator-only schema/manifest; added exact pack/version binding, mismatch/missing/workflow negative fixtures, a projection-separation test, and the static-client secrecy limitation. |
 | `/root/arc02_contract_review` | `9981c4bb4bec743bedaba775d18efb9acd34df08` | Recheck passed; no remaining findings | Verified v1.1 learner steps contain only `id`, `sequence`, `targetId`, `prompt`, and `interaction`; accepted responses remain in the separate evaluator artifact. Reviewed schema/fixture/unit checks. The reviewer confirmed the static-client limitation is stated accurately. |
+| `/root/arc02_final_review` | `d1a918a9e6ce7ed1f94c8c6c96c3a81623c2ff34` | Changes requested | `ARC02-REV-02` (S2): the positive pack/evaluator hashes lacked exact paths, and the packet conflated code candidate `9981c4b` with packet commit `d1a918a`. Fixed here by linking both exact files and separating the two revisions; independent packet-only recheck is pending. |
 
 The plan review and data-contract review are independent of the implementation author. Agent review is structural/technical evidence; it is not Malay-editor approval, rights clearance, accessibility evidence, or learner validation.
 
-## Author verification at `9981c4bb4bec743bedaba775d18efb9acd34df08`
+## Author verification at implementation candidate `9981c4bb4bec743bedaba775d18efb9acd34df08`
 
 - `pnpm schema:fixtures:arc02` — passed; generator completed.
 - `pnpm schema:validate` — passed all v1.0.0 and v1.1.0 fixture expectations, including exact error sets and learner/evaluator separation.
@@ -72,4 +73,4 @@ The plan review and data-contract review are independent of the implementation a
 - `git diff --check` — passed.
 - Root-level v1.0.0 content/projection schemas and fixtures were compared with ARC-01 merge `735ca1e3096db7d9b0170cce42c1bbe5443f417c`; no changes.
 
-These checks establish deterministic structure and local shell operation only. They do not qualify v1.1.0 content for public release. The exact final evidence packet and PR revision remain to be pinned after independent review of this packet.
+These checks establish deterministic structure and local shell operation only. They do not qualify v1.1.0 content for public release. The evidence packet revision that includes the packet-only recheck, and the eventual PR revision, will be pinned in Issue #32 after the independent recheck.
