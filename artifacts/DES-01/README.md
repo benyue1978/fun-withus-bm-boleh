@@ -2,7 +2,7 @@
 
 ## Review state
 
-**Author candidate; independent review pending.** Earlier scoped approval applied to the historical candidate only. This revision fixes deferred findings; an independent reviewer must assess these exact hashes. It is not implementation, learner validation, or runtime proof.
+**Accepted by independent recheck** for map candidate `eff48380430f2156535fbb0a65c0f2c2e79d8438` (map blob `1397cbe28e7cea8120e17ec97f193c9ffe104e6d`, SHA-256 `677f764d1e78c32480d9d3b32cbdad26e808ba462e3bc9de70eba93bbe4bc970`). REV-03 through REV-06 are closed on this exact candidate. This is a design-contract review, not implementation, learner validation, or runtime proof.
 
 ## Candidate artifact identity
 
@@ -37,9 +37,9 @@ Historical reviews addressed REV-01/02 on the prior candidate only. They are not
 
 | Finding | Severity | Evidence | Author disposition in this candidate | Independent recheck |
 |---|---|---|---|---|
-| DES-01-REV-03 | Minor | Generic J-05 described mutually exclusive choices although the accepted charter supports ordering and matching too. | Replaced with J-05a single-choice, J-05b ordering, J-05c matching. Shared journey phases remain, with no engine scoring/serialization contract. | The reviewer closed the prior fix at `d7244d229c6fcd9d5bd367734f346c762922dfde`; exact current candidate recheck pending. |
-| DES-01-REV-04 | Minor | Earlier report omitted an exact reproducible coverage command/concept list. | Added `python3 scripts/verify_des01_coverage.py`, fixed required concept set and stable success output to map and script. | The reviewer closed the prior fix at `d7244d229c6fcd9d5bd367734f346c762922dfde`; exact current candidate recheck pending. |
-| DES-01-REV-05 | Minor | Packet linked ignored `.superpowers/.../progress.md`, unavailable in a clean checkout. | Removed all scratch links; this tracked packet contains the evidence and disposition. | The reviewer closed the prior fix at `d7244d229c6fcd9d5bd367734f346c762922dfde`; exact current candidate recheck pending. |
+| DES-01-REV-03 | Minor | Generic J-05 described mutually exclusive choices although the accepted charter supports ordering and matching too. | Replaced with J-05a single-choice, J-05b ordering, J-05c matching. | Rechecked on `77975b2`: closed; three interaction paths remain explicit and distinct. |
+| DES-01-REV-04 | Minor | Earlier report omitted an exact reproducible coverage command/concept list. | Added `python3 scripts/verify_des01_coverage.py`, fixed required concept set and stable success output to map and script. | Rechecked on `77975b2`: closed; exact command passes 10/10 concepts and 28/28 transition rows. |
+| DES-01-REV-05 | Minor | Packet linked ignored `.superpowers/.../progress.md`, unavailable in a clean checkout. | Removed all scratch links; this tracked packet contains the evidence and disposition. | Rechecked on `77975b2`: closed; tracked packet has no scratch-file dependency. |
 
 The portable handoff is tracked here: exact inputs, candidate hashes, command and outcome, boundaries and open independent review status. No `.superpowers` artifact is required.
 
@@ -57,7 +57,7 @@ The coverage command verifies required concept-to-transition IDs and titles in t
 - Relative Markdown links in `docs/README.md`, this map, and this packet — 0 missing.
 - `git diff --check` — passed.
 
-These results were rerun after the current map fix on author candidate `eff48380430f2156535fbb0a65c0f2c2e79d8438`. They establish repository and structural checks only, not semantic journey completeness or learner usability; independent recheck is pending.
+These results were rerun after the current map fix on author candidate `eff48380430f2156535fbb0a65c0f2c2e79d8438`. They establish repository and structural checks only, not semantic journey completeness or learner usability; independent recheck is recorded below.
 
 ## Time-rule ownership
 
@@ -87,11 +87,11 @@ The map carries the accepted charter baselines: pack release at inclusive pack-l
 
 ## Independent reviewer lenses and checks
 
-Reviewed the exact immutable candidate commit `d7244d229c6fcd9d5bd367734f346c762922dfde` and its map, verifier, packet, and docs index; compared issue #25’s accepted input pins and acceptance criteria against the candidate. Lenses: static content/progress relationship model; first/current/daily, retry/hint, Spark/save, due/empty review, missed-day catch-up, Archive, offline/cache and save-recovery journeys; time ownership and ARC-05 handoff; learner versus internal production-state boundary; portability/local-first boundary; accessibility requirements versus evidence; and deferred REV-03/04/05 disposition. Scope excludes runtime behavior, usability, accessibility conformance, learner validation, qualified Malay-editor approval, content truth, rights clearance, and ARC-05’s still-pending deterministic vectors.
+Rechecked exact author fix `eff48380430f2156535fbb0a65c0f2c2e79d8438` from immutable review head `77975b21bc911ded9a1bf3a8fd6a5637ac8da6bd`; verified its map, verifier, packet, and docs index; compared issue #25’s accepted input pins and acceptance criteria against the candidate. Lenses: static content/progress relationship model; first/current/daily, retry/hint, Spark/save, due/empty review, missed-day catch-up, Archive, offline/cache and save-recovery journeys; time ownership and ARC-05 handoff; learner versus internal production-state boundary; portability/local-first boundary; accessibility requirements versus evidence; and deferred REV-03/04/05 closure plus REV-06 fix. Scope excludes runtime behavior, usability, accessibility conformance, learner validation, qualified Malay-editor approval, content truth, rights clearance, and ARC-05’s still-pending deterministic vectors.
 
 - `python3 scripts/verify_des01_coverage.py` — passed: `10/10 concepts present; 28/28 transition rows valid`.
 - Relative Markdown links in `docs/README.md`, the journey map, and this packet — 0 missing.
-- `git diff --check` — passed before review-packet edit; rerun required on the review-evidence commit.
+- `git diff --check` — passed on the same-reviewer evidence commit after the packet update.
 - Candidate SHA-256 recomputed from the immutable commit object — matches the map pin above.
 
 The time model consistently delegates exact timezone, DST, clock, equality, tie-order, and migration vectors to ARC-05. Accessibility language is stated as future requirements and explicitly not conformance evidence. Learner progress remains local-first and distinct from author/reviewer/rights/release workflow evidence. The initial report of a candidate mismatch was withdrawn after `git show` of the pinned commit confirmed matching content and hash; it is not a finding.
