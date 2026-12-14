@@ -150,4 +150,3 @@ The accepted [ARC-05 `review-v1` contract](../architecture/review-v1.md) owns de
 - The first release date is unresolved. The pack timezone and time rules are provisional product baselines, not a public schedule commitment.
 - This map does not prove usability, learning efficacy, technical persistence, content accuracy, rights clearance, screen-reader behavior, production readiness, or release eligibility.
 - No backend, account, cloud sync, automatic upload, social/streak mechanic, or learner-visible editorial/release workflow is introduced.
-
