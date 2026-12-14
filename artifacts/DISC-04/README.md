@@ -46,3 +46,20 @@ Reviewer `/root/disc04_reviewer` rechecked fix head `f29e3ddd6c475b5341eb1e6a4a5
 Any task acceptance is limited to the repository product-decision artifacts. This review does not establish learner validation, qualified editor or cultural approval, rights clearance, learning efficacy, or release authorization. REV-02 and REV-03 were previously deferred; their complete findings and current fixes are recorded above. They remain open until an independent reviewer verifies the exact candidate and records a recheck.
 
 The intended review scope is the repository product-decision artifact only. It cannot establish learner fit, human language/cultural approval, legal rights, learning efficacy, or public-release authorization. The static front-end boundary and internal-only agent workflow statuses are product requirements; they must not be presented to learners.
+
+### Independent integration review — approved with scope limits
+
+**Reviewer:** `/root/disc04_integration_reviewer`. **Verdict:** PASS for the repository product-decision artifact. **Exact reviewed candidate commit:** `8e65829e9992e50553cc90165ed381cbea5878e4`. **Product document:** Git blob `14c505c651d78da4af5c4b7c78e1874ed442f069`, SHA-256 `0dba47a2094aace02698cfa6b6ce48de59c4413c27ab8945816f5c27afe97f99`. **Packet at candidate:** Git blob `d3694dbbca45483a6d9b48cf5b035778bd9a6a65`, SHA-256 `ed2610fa6d834b250d8fd307a7478d8ea9bd21aead943ca2883e395658d2693c`.
+
+**Dependency verification:** accepted DISC-03 PR #35 merge `5fab2db927b98785049d11f58ca1adc82e32c267`; dependency artifact blob `9f2e7fe092203944c4fedebb08478a5a336edae7`, SHA-256 `f256b94e788f77c18e9fe663fd572b1ebff73a2a45b56f38c6b9783518dbe920`. I compared every one of the 9 source records in the product decision source table against that exact commit. All 9 Git blob IDs and SHA-256 values match.
+
+**Checks performed:** scanned relative Markdown links in `docs/research/product-decisions.md`, `artifacts/DISC-04/README.md`, and `docs/README.md`: 53 links, 0 missing. `git diff --check origin/main...HEAD` passed. Candidate packet and product record contain no ignored `.superpowers` link. No tests were run as part of this review.
+
+| Finding | Disposition / independent recheck |
+|---|---|
+| DISC-04-REV-01 — Durable review evidence pending | Addressed by the earlier reviewer's recorded evidence and recheck; this integration review adds exact candidate evidence below. |
+| DISC-04-REV-02 — Dependency pointer did not bind the accepted DISC-03 artifact | **Addressed.** The product record and packet pin accepted PR #35 merge `5fab2db...` and the artifact blob/SHA above; all source-table pins independently verified. |
+| DISC-04-REV-03 — Packet requested a self-hash | **Addressed.** The candidate removes the self-hash condition and uses external Issue/PR candidate pins. |
+| New findings | **None.** |
+
+The record keeps audience, language, cadence, visual direction, and thresholds as assumptions or hypotheses; participant evidence and efficacy claims are explicitly absent. It preserves the static client and internal-only agent workflow boundary, and assigns deterministic DST/clock/order vectors to ARC-05. Approval is limited to the repository product-decision artifact and its recorded evidence. This review does not establish learner fit, Malay-editor or cultural approval, rights clearance, efficacy, learner validation, or release authorization.
