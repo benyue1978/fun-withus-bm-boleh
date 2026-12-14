@@ -1,0 +1,17 @@
+{
+  "fixtureId": "invalid-evaluator-version-reference",
+  "baseFixture": "valid-complete-pack.json",
+  "mutations": [
+    {
+      "op": "replace",
+      "path": "/evaluationManifest/contentRef/packVersion",
+      "value": "9.9.9"
+    }
+  ],
+  "expected": {
+    "pass": false,
+    "errorIds": [
+      "EVALUATOR-MISMATCH-001"
+    ]
+  }
+}

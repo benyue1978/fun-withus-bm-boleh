@@ -1,0 +1,39 @@
+{
+  "fixtureId": "invalid-conflicting-feedback-route",
+  "baseFixture": "valid-complete-pack.json",
+  "mutations": [
+    {
+      "op": "append",
+      "path": "/pack/puzzleInstances/0/steps/0/answerVariants",
+      "value": {
+        "id": "edition-01-step-1-answer-conflict",
+        "response": {
+          "kind": "situation-register-choice",
+          "optionId": "edition-01-step-1-option-a"
+        },
+        "decision": "reject",
+        "rationale": "Synthetic conflicting route.",
+        "feedbackRefId": "edition-01-step-1-feedback-reject"
+      }
+    },
+    {
+      "op": "append",
+      "path": "/evaluationManifest/puzzles/0/steps/0/responseRoutes",
+      "value": {
+        "response": {
+          "kind": "situation-register-choice",
+          "optionId": "edition-01-step-1-option-a"
+        },
+        "outcome": "rejected",
+        "feedbackRefId": "edition-01-step-1-feedback-reject"
+      }
+    }
+  ],
+  "expected": {
+    "pass": false,
+    "errorIds": [
+      "INTERACTION-ANSWER-CONFLICT-001",
+      "VERSION-CHECKSUM-001"
+    ]
+  }
+}

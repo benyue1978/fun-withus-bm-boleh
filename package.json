@@ -18,6 +18,7 @@
     "content-audit": "node scripts/content-audit.mjs",
     "schema:validate": "node scripts/schema-validate.mjs",
     "schema:fixtures:arc02": "node scripts/build-arc02-fixtures.mjs",
+    "schema:fixtures:arc02b": "node scripts/build-arc02b-fixtures.mjs",
     "browser-smoke": "playwright test"
   },
   "dependencies": {

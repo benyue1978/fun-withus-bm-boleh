@@ -1,0 +1,33 @@
+{
+  "fixtureId": "invalid-hint-order",
+  "baseFixture": "valid-complete-pack.json",
+  "mutations": [
+    {
+      "op": "replace",
+      "path": "/pack/puzzleInstances/0/steps/0/hints/0/level",
+      "value": 2
+    },
+    {
+      "op": "replace",
+      "path": "/pack/puzzleInstances/0/steps/0/hints/1/level",
+      "value": 1
+    },
+    {
+      "op": "replace",
+      "path": "/learnerProjection/puzzles/0/steps/0/hints/0/level",
+      "value": 2
+    },
+    {
+      "op": "replace",
+      "path": "/learnerProjection/puzzles/0/steps/0/hints/1/level",
+      "value": 1
+    }
+  ],
+  "expected": {
+    "pass": false,
+    "errorIds": [
+      "HINT-LEVEL-001",
+      "VERSION-CHECKSUM-001"
+    ]
+  }
+}

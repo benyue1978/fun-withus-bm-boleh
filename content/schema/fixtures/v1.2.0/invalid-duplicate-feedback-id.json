@@ -1,0 +1,29 @@
+{
+  "fixtureId": "invalid-duplicate-feedback-id",
+  "baseFixture": "valid-complete-pack.json",
+  "mutations": [
+    {
+      "op": "replace",
+      "path": "/pack/puzzleInstances/0/steps/0/feedbackMessages/1/id",
+      "value": "edition-01-step-1-feedback-accept"
+    },
+    {
+      "op": "replace",
+      "path": "/learnerProjection/puzzles/0/steps/0/feedbackMessages/1/id",
+      "value": "edition-01-step-1-feedback-accept"
+    },
+    {
+      "op": "replace",
+      "path": "/evaluationManifest/puzzles/0/steps/0/responseRoutes/1/feedbackRefId",
+      "value": "edition-01-step-1-feedback-accept"
+    }
+  ],
+  "expected": {
+    "pass": false,
+    "errorIds": [
+      "FEEDBACK-REF-001",
+      "GRAPH-ID-001",
+      "VERSION-CHECKSUM-001"
+    ]
+  }
+}

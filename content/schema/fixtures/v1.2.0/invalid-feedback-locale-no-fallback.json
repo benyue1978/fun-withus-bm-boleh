@@ -1,0 +1,23 @@
+{
+  "fixtureId": "invalid-feedback-locale-no-fallback",
+  "baseFixture": "valid-complete-pack.json",
+  "mutations": [
+    {
+      "op": "replace",
+      "path": "/pack/puzzleInstances/0/steps/0/feedbackMessages/1/locale",
+      "value": "en-MY"
+    },
+    {
+      "op": "replace",
+      "path": "/learnerProjection/puzzles/0/steps/0/feedbackMessages/1/locale",
+      "value": "en-MY"
+    }
+  ],
+  "expected": {
+    "pass": false,
+    "errorIds": [
+      "FEEDBACK-LOCALE-001",
+      "VERSION-CHECKSUM-001"
+    ]
+  }
+}
