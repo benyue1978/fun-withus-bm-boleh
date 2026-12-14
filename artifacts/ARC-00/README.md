@@ -75,3 +75,7 @@ Reviewer: `/root/arc00_final_reviewer` (independent of author). Reviewed the exa
 **Finding dispositions:** `ARC-00-REVIEW-01` (S2) addressed: unsupported original link evidence was replaced with an executable scoped script and recorded result. `ARC-00-REVIEW-02` (S3) addressed: report heading now generates the linked fragment. `ARC-00-REVIEW-03` (S3) addressed: reviewer approval is stated separately from the repository's durable-recording requirement. No new findings.
 
 **Verdict:** scoped portability review **PASS** for the Issue #26 ARC-00 deliverables at candidate `394057499758d1810a6e7be58540e853616850e`, subject to the explicitly recorded design-only and partial-sample limits. This is not content, rights, Malay-editor, learner, or production-schema approval. Packet evidence update commit and same-reviewer recheck follow below.
+
+### Same-reviewer recheck of review-evidence packet
+
+Reviewer `/root/arc00_final_reviewer` rechecked the evidence-only packet commit `c85d280d61c7a14715642b70a00fd570d231b4cb` (README blob `d74beedb94031138dcbc222be7ca40801251db18`; packet-only diff: 14 lines added). Recheck confirmed the reviewed candidate and source pins remain unchanged, the recorded verdict is scoped to ARC-00, and the finding dispositions accurately describe the review. Re-ran `git diff --check origin/main...HEAD`: PASS; reran local link/heading validation across the same three files: 20 checked, 0 failures. No new findings; review-evidence packet recheck **PASS**.
