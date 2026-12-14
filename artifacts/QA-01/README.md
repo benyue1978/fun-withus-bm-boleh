@@ -70,11 +70,12 @@ The sample complete-pack fixtures currently record 140 unknown rights entries, 5
 | Artifact/revision | Independent role | Result |
 |---|---|---|
 | Issue #31 dependency recheck | `/root/arc02_issue_plan_review` | ARC-03 merge and nine artifact pins match; no stale blocker. |
-| `8fe4b9ee4eb220d394e8159f7625701bcda63861` | `/root/qa01_independent_review` | Found `QA-01-R1` (P2): standalone exit status conflated structural failure and candidate blockers. Fixed with exit code 1 for structural/input failure and 2 for recorded candidate/content blockers; added exit-code assertions and this contract text. Recheck of the fix is pending. |
+| `8fe4b9ee4eb220d394e8159f7625701bcda63861` | `/root/qa01_independent_review` | Found `QA-01-R1` (P2): standalone exit status conflated structural failure and candidate blockers. Fixed in `b55d3ef42f746ec64b0b2708dec56d19743845c2` with exit code 1 for structural/input failure and 2 for recorded candidate/content blockers; added CLI-level exit assertions and this contract text. |
+| `b55d3ef42f746ec64b0b2708dec56d19743845c2` | `/root/qa01_independent_review` | Independently rechecked `QA-01-R1`: closed. Confirmed missing input exits 1, structural-invalid exits 1, structurally valid candidate-blocked exits 2, default self-test and packet hashes pass, all 29 QA-01 tests pass. No remaining blocking findings across the requested review lenses. |
 
 ## Reproducible verification
 
-Toolchain pins remain Node `24.21.0` and pnpm `12.9.1` from `package.json`. Local verification at the implementation revision passed:
+Toolchain pins remain Node `24.21.0` and pnpm `12.9.1` from `package.json`. Local verification at fix revision `b55d3ef42f746ec64b0b2708dec56d19743845c2` passed:
 
 | Command | Result |
 |---|---|
@@ -89,7 +90,7 @@ Toolchain pins remain Node `24.21.0` and pnpm `12.9.1` from `package.json`. Loca
 | `pnpm browser-smoke` | Passed 2/2 neutral-shell offline/recovery browser checks; this is not game UI verification. |
 | `git diff --check` | Passed. |
 
-The independent QA/tooling review and hosted PR checks are still required before acceptance; this table is local author verification only.
+The independent QA/tooling review is complete at the revisions above. Hosted PR checks are still required before acceptance; this table is local author verification only.
 
 Verify the packet hashes from the repository root with:
 
