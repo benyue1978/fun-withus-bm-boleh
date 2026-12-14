@@ -2,13 +2,13 @@
 
 ## Review state
 
-**Accepted by independent recheck** for map candidate `eff48380430f2156535fbb0a65c0f2c2e79d8438` (map blob `1397cbe28e7cea8120e17ec97f193c9ffe104e6d`, SHA-256 `677f764d1e78c32480d9d3b32cbdad26e808ba462e3bc9de70eba93bbe4bc970`). REV-03 through REV-06 are closed on this exact candidate. This is a design-contract review, not implementation, learner validation, or runtime proof.
+**Author update; same-reviewer recheck pending** for map candidate `f48bdbe79bc14ef5da4aeb7d6d07df799ab47818` (map blob `dede4b1b0aa9b4b3dd59856957bb9ff8e97733c2`, SHA-256 `aef0720676fe4bcaae38a2c99552d083e745a7bfa6fb30b1551fac3026c39794`). The previous map candidate was accepted after REV-03 through REV-06 closed; this update applies the now-accepted ARC-05 contract and preserves the design-contract scope, not implementation, learner validation, or runtime proof.
 
 ## Candidate artifact identity
 
 | Artifact | Candidate revision | Git blob | SHA-256 |
 |---|---|---|---|
-| [`docs/design/LEARNER_JOURNEY_MAP.md`](../../docs/design/LEARNER_JOURNEY_MAP.md) | `eff48380430f2156535fbb0a65c0f2c2e79d8438` | `1397cbe28e7cea8120e17ec97f193c9ffe104e6d` | `677f764d1e78c32480d9d3b32cbdad26e808ba462e3bc9de70eba93bbe4bc970` |
+| [`docs/design/LEARNER_JOURNEY_MAP.md`](../../docs/design/LEARNER_JOURNEY_MAP.md) | `f48bdbe79bc14ef5da4aeb7d6d07df799ab47818` | `dede4b1b0aa9b4b3dd59856957bb9ff8e97733c2` | `aef0720676fe4bcaae38a2c99552d083e745a7bfa6fb30b1551fac3026c39794` |
 
 Coverage verifier `scripts/verify_des01_coverage.py` at the same author candidate commit is blob `c76a6937ff86568c4bf50014900c5539e0ddf437`, SHA-256 `755ad89dc4d34026917188abfb106d2308d5bfaaabce23b5c5bbf5a8c8b7a18f`. The review packet itself is versioned and pinned externally in Issue #25.
 
@@ -24,6 +24,8 @@ The candidate is a design contract only. Its review scope is journey completenes
 | DESIGN.md | `f11e53f011614bececeba76b646673e8898ad0b0` | `fa72e571c544cb473a1efb3b638d598de17d3c8c` | `41983a920396c3ac5b609e101a48131bd4d8be4683dcd8f8d2600c0d73f15e6e` | Design authority |
 | ARCHITECTURE.md | `f11e53f011614bececeba76b646673e8898ad0b0` | `6ed6a487dfb39c91212e9e2471b1ce0324fe916e` | `17bd01838756278d4125c3ad2605fe6b5d11d1ebba3efa141caef78610d51fe2` | Local-first persistence and recovery boundary |
 | Portable architecture map | `f11e53f011614bececeba76b646673e8898ad0b0` | `467121b6cce819554d8a5a0f6a22fbf3a2d4fb7e` | `adf041f8c8c1afa567e065653848faeb16f1267860247b26e3f99f07b6aca7e3` | Portable boundaries and offline model |
+| ARC-05 `review-v1` contract | `f06f98c09303ceb1b7604114a5c4f28461a55efa` | `5e725c412b4c154f6739ba535dd1fa2ebc44823b` | `8a67d88b7246a189aef33f2fffc4419ed25ff12f591cfc8ae3108d9da59154c2` | Accepted release/review boundaries, due instants, clock and timezone vectors, stable queue ordering, and prompt-version time behavior |
+| ARC-05 temporal review packet | `f06f98c09303ceb1b7604114a5c4f28461a55efa` | `4f3196dd82e8a7539e866e60735f26a3456c4583` | `b4d4bcc6f15e2f77201ada34602fcaacf437b4678a250c2818e3141d8cf63521` | Independent temporal review and scope limitations |
 
 ## Review record
 
@@ -57,11 +59,15 @@ The coverage command verifies required concept-to-transition IDs and titles in t
 - Relative Markdown links in `docs/README.md`, this map, and this packet — 0 missing.
 - `git diff --check` — passed.
 
-These results were rerun after the current map fix on author candidate `eff48380430f2156535fbb0a65c0f2c2e79d8438`. They establish repository and structural checks only, not semantic journey completeness or learner usability; independent recheck is recorded below.
+These results were rerun after the ARC-05 alignment on author candidate `f48bdbe79bc14ef5da4aeb7d6d07df799ab47818`. They establish repository and structural checks only, not semantic journey completeness or learner usability; independent recheck of this dependency update is pending.
 
 ## Time-rule ownership
 
-The map carries the accepted charter baselines: pack release at inclusive pack-local midnight in `Asia/Kuala_Lumpur`; review-v1 uses the saved profile timezone (initially Kuala Lumpur), next-date 05:00 first slot, +3 then capped +7 dates for correct unhinted review, +1 after wrong/hinted review, and defer before 20:00 to same-date 20:00 or at/after 20:00 to next-date 05:00. Existing absolute due/defer instants are not rewritten on timezone change. The map does not define deterministic timezone/DST/clock/tie-order vectors. ARC-05 owns those vectors; they are pending and must be reconciled before freezing engine behavior.
+The map carries the accepted charter baselines and defers exact behavior to ARC-05 `review-v1`: inclusive pack-local midnight in `Asia/Kuala_Lumpur`; review dates in the saved profile timezone; next-date 05:00 first slot; +3 then capped +7 dates for correct unhinted review; +1 after wrong/hinted review; defer before 20:00 to same-date 20:00 or at/after 20:00 to next-date 05:00; and preservation of absolute due/defer instants across timezone changes. The accepted vector contract also specifies DST resolution, clock high-water handling, stable queue order, Day 30/backlog, and revised/withdrawn prompt behavior. This map does not claim the runtime implements those vectors.
+
+## ARC-05 accepted alignment update
+
+ARC-05 PR #39 was merged to `main` at `f06f98c09303ceb1b7604114a5c4f28461a55efa`; the exact contract and review-packet blobs are listed in Accepted inputs. The journey map now links that contract, distinguishes accepted design vectors from future runtime acceptance evidence, and updates the relevant journey and recovery text. The runtime scheduler, displayed timezone labels, persistence/reload behavior, offline recovery, and accessible UI remain unimplemented and unverified. The same independent reviewer must recheck this exact map revision before the Issue can be accepted.
 
 ## Scope and limitations
 
