@@ -81,3 +81,9 @@ This section records the candidate that received independent exact-revision revi
 - **Reviewer:** `/root/disc05_integration_reviewer`.
 - **Reviewed packet commit:** `1b7f71aba12ef2ef7607db8b7113afbe274de899`; packet Git blob `af91d5936870ffbf2ef664476ab6581ffdeee8de`.
 - **Recheck:** PASS. The evidence addition records the candidate head, correct graph commit/blob/hash, accepted DISC-01 dependency pins, fixture blob/hash identities, checks, finding dispositions and scope limits. The graph and fixture content did not change. `git diff --check` passes for the evidence commit; no new findings.
+
+### Status wording cleanup recheck
+
+- **Reviewer:** `/root/disc05_integration_reviewer`.
+- **Reviewed packet commit:** `d81142ccd70f359c34d2cd1f6f823662279fec72`; packet Git blob `2bbadd9395d5332c2d9df14932b68177f3219241`.
+- **Recheck:** PASS. The top-level status now reflects the exact candidate PASS, and the current-candidate section identifies the substitute reviewer without pending-review language. Historical review notes remain intact. Graph and packet relative Markdown-link scan: 15 links, 0 missing. `git diff --check` passes. No new findings.
