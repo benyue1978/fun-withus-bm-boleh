@@ -56,9 +56,22 @@ The prior approval is limited to this candidate documentation. It does not appro
 This section records the candidate for independent exact-revision review.
 
 - Author fix commits: `0ad6bbf9424fb6e5492fa67e7e1d51e2b59bb67b` (REV-03 wording) and `624ec1301167e3ec7dfd2fd25c6b4dfebe8b3349` (fixture and packet handoff).
-- Current graph candidate revision: `db8b250`; full commit `db8b250f91a248e8e20315e94863793e72015e85`.
+- Current graph candidate revision: `db8b250b4783123d48b17ae7cdd57bb89bf644f6`.
 - Current graph Git blob: `a7816e5112ce01ac8096f0255e2226f4c35e058c`.
 - Current graph SHA-256: `c6ad3e04bc82093c5f63ca0bac121c7248f1e9b3ab5197ce10a44ea2ecff9f8e`.
 - The graph now states that the example `Edition.status` is internal release-manifest metadata, not learner-pack content, and frames schema/projection enforcement as a downstream ARC-00/ARC-01 handoff rather than a policy conflict. The source snapshot now points to the exact accepted DISC-01 brief and review packet merged by PR #20.
 - `git diff --check` and the relative Markdown-link scan passes (47 links, 0 missing). The pinned Day 08 JSON payload and sidecar are included in this integration branch, with their expected hashes recorded above. Independent data-model recheck of this exact candidate and packet is pending; `/root/disc05_reviewer` from the original run is unavailable in the active session, so a documented independent substitute will review the final candidate.
 - The issue remains open until this recheck and a task-scoped PR complete.
+
+### Substitute independent exact-revision recheck
+
+- **Reviewer:** `/root/disc05_integration_reviewer` (substitute data-model/portability reviewer; did not author the graph or candidate packet before this review).
+- **Reviewed candidate head:** `529609525f5fbcd863892dde5dc20aeb9afbc476`.
+- **Reviewed graph commit:** `db8b250b4783123d48b17ae7cdd57bb89bf644f6`; Git blob `a7816e5112ce01ac8096f0255e2226f4c35e058c`; SHA-256 `c6ad3e04bc82093c5f63ca0bac121c7248f1e9b3ab5197ce10a44ea2ecff9f8e`.
+- **Reviewed packet before this evidence addition:** Git blob `c657cc3f9d342c5bf82489e0dd2f77b2b0127100`.
+- **Dependency verification:** at accepted DISC-01 merge `d285fe6258ee086b6498f9bfa04bed80b82d0de7`, learner brief blob/hash are `8d8ef6b04584b8967a64e001d42029eb314b7137` / `1c6c5cd1142aa04143599876dd9e64332f7ad0318552417da52775324a89f4aa`; review packet blob/hash are `2e9b975feb9ca261782b51e0875ae8cd8b342adc` / `630f3c2e3d2b4f4ae538442be3f5008ee1060a097c0691df75bb315233b60afe`. Both match the accepted revision.
+- **Fixture verification:** Day 08 payload and sidecar are present. Payload Git blob/SHA-256 are `5dcee7c081342ce16af39305197e8137e61a90e8` / `4f52de72213e32975c1f312c35b2a85061d815648db4ad95f6d7e137913877f4`; sidecar Git blob/SHA-256 are `4af84d76b2adff62f6c1efbc8a3df78da7dfd6fe` / `f8c794575a8cc5a6f39cc1610ad3ee2070a97ffd74fd342dda0d908d86820df9`. Sidecar payload hash matches the JSON bytes. Exact fixture IDs map to the graph; the template reference remains explicitly unresolved pending ARC-03 and ARC-00/ARC-01.
+- **Relationship, portability and scope review:** relationship directions, proposed cardinalities, source-of-truth candidates, version boundaries and separate progress/provenance entities are explicit. `PuzzleInstance.templateRef` is versioned and resolves against the supported registry. Static-pack projection excludes internal review/workflow metadata; the `Edition.status` example is clearly internal release-manifest metadata, with learner-projection enforcement handed to ARC-00/ARC-01. No Day 08 production, Malay-editor, learner, rights or release approval is implied.
+- **Checks run:** both fixture JSON files parse; relative Markdown links in the graph and packet resolve (16 links, 0 missing); `git diff --check` passes for the candidate changes.
+- **Findings:** `DISC-05-REV-01` remains **ADDRESSED** (template relationship and unresolved Day 08 mapping are present); `DISC-05-REV-02` remains **ADDRESSED** (prior independent review identities, exact revisions, findings and rechecks are durably recorded); `DISC-05-REV-03` is **ADDRESSED** (internal-manifest wording and ARC-00/ARC-01 enforcement handoff are accurate). No new blocking or non-blocking findings.
+- **Verdict:** PASS for this candidate documentation and its data-model/portability mapping only. This does not approve production content, schema freeze, rights, Malay accuracy, learner validation or release.
