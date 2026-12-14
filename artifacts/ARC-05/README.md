@@ -1,0 +1,40 @@
+# ARC-05 — Review calendar and due-order evidence
+
+## Review status
+
+**Author candidate; independent temporal-logic review pending.** The time rules and exact vectors are design/engine contract examples, not implemented-runtime, learner, cognitive-science, or efficacy evidence.
+
+## Candidate artifact identity
+
+| Artifact | Candidate revision | Git blob | SHA-256 |
+|---|---|---|---|
+| [`docs/architecture/review-v1.md`](../../docs/architecture/review-v1.md) | Pending author commit | Pending | Pending |
+
+## Accepted inputs
+
+| Input | Accepted revision | Git blob | SHA-256 |
+|---|---|---|---|
+| DISC-04 product decisions | `f11e53f011614bececeba76b646673e8898ad0b0` | `14c505c651d78da4af5c4b7c78e1874ed442f069` | `0dba47a2094aace02698cfa6b6ce48de59c4413c27ab8945816f5c27afe97f99` |
+| DISC-04 review packet | `f11e53f011614bececeba76b646673e8898ad0b0` | `0002f1f9a2ebb9d8e676a154d6386bc7f5b364b4` | `922d2e36b64d8060208ea8012339fd93fd61d68c3d4a3759b237f0dcec29fc9e` |
+| MVP charter | `f11e53f011614bececeba76b646673e8898ad0b0` | `97a13b86b9d3ae92e45a62a0e1071ae5d3d67789` | `73430bded3542a85e20b5dd68f86cc8600fec1742fc4da393bea8fd450008ecd` |
+| Portable architecture map | `d07d4644a1ef85c5ed98f8cf6322e8ce141d2af7` | `467121b6cce819554d8a5a0f6a22fbf3a2d4fb7e` | `adf041f8c8c1afa567e065653848faeb16f1267860247b26e3f99f07b6aca7e3` |
+
+## Review checklist and finding record
+
+The reviewer must check boundary equality, local-date anchoring, interval cap/reset, defer behavior, forward/backward clock handling, timezone change, DST gaps/folds, rule-version persistence, stable tie order, Day 30 backlog, revision/withdrawal behavior, portability of injected inputs, and the rights/offline limitation.
+
+| Reviewer role / ID | Exact candidate revision | Verdict | Finding IDs/severity/evidence | Disposition/fix reference | Independent recheck |
+|---|---|---|---|---|---|
+| Independent temporal-logic reviewer, not author | Pending | Pending | Pending | Pending | Pending |
+
+## Author verification
+
+- IANA source review: release history identifies `2026f` as the latest release on 2026-12-14. The versioned `northamerica` file specifies US transitions at 02:00 local and (from 2007) the second Sunday in March / first Sunday in November. The versioned `asia`/`backward` files map `Asia/Kuala_Lumpur` to `Asia/Singapore` and show the current +08 rule. Primary source links are in the decision record.
+- Local conversion cross-check: Python standard-library `zoneinfo`, installed data `2026e-rearguard`, matched every printed historical New York 2025 and Kuala Lumpur 2026 UTC/local boundary used in R01–R22. The source data version is recorded; the current IANA 2026f files were separately checked for the governing historical rules.
+- Relative Markdown links in `docs/README.md`, this record, and `artifacts/ARC-05/README.md`: 0 missing.
+- `git diff --check`: passed.
+- No runtime code or scheduler tests are part of this documentation task. GitHub CI runs the repository's normal aggregate checks on the linked PR; the exact time vectors are the future engine conformance oracle. Independent review remains a separate gate.
+
+## Scope limits
+
+This packet does not establish learner preference, schedule usefulness, learning efficacy, implementation correctness, language/editorial approval, rights clearance, or release authorization. An offline static client cannot receive a withdrawal update while disconnected; rights terms must cover that retention or public distribution stays blocked.
