@@ -91,3 +91,17 @@ This recheck is now durably recorded in this packet, satisfying the reviewer's r
 ## Fix round 2 author verification
 
 Author self-review checked this transcription against the controller-supplied reviewer recheck and confirmed that acceptance applies only to the preparation artifact. The guide and privacy note are unchanged. The three-file local Markdown-link scan passed (3 files, 15 local links, 0 broken); `git diff --check` and `git diff --cached --check` passed with no output. These are author-run checks, not tests or hash recomputation by the independent reviewer.
+
+## Independent integration review — changes requested
+
+**Reviewer role / run identity:** Independent UX research reviewer `/root/disc02_pr_reviewer`. The reviewer did not author the guide or privacy note.
+
+**Exact reviewed revision:** integration commit `b408db82963ca5569b635ae253c3b11a7e3f1a9c`.
+
+**Finding:**
+
+| Finding and evidence at reviewed revision | Severity | Disposition | Fix / independent recheck |
+|---|---|---|---|
+| DISC-02-REV-04 — Stale review status. The guide says independent research review is “pending”; the privacy note says the guide and packet “remain subject to independent research review”; this packet records acceptance of the guide and privacy hashes after independent recheck. | S3 | **OPEN** | Fix and independent recheck pending. |
+
+**Checks and scope:** `git diff --check` passed with no output. Relative Markdown-link scan found 0 broken links among 15 local links in the three DISC-02 outputs; the docs index links to both documents. Hashes and Git blob IDs for the guide and privacy note match those recorded above. No other issues were found in the requested static coherence, time/consent/retention journey, process/reviewer provenance, portability/accessibility, or participant-claim/privacy checks. No files other than this evidence packet were changed for this review record.
