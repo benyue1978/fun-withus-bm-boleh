@@ -1,0 +1,393 @@
+{
+  "format": "bm-boleh-content-audit-report",
+  "auditVersion": "1.0.0",
+  "runMode": "deterministic-self-test",
+  "acceptedSchemaVersions": [
+    "1.0.0",
+    "1.1.0",
+    "1.2.0"
+  ],
+  "policies": {
+    "sparkWordCount": {
+      "min": 180,
+      "max": 250,
+      "unit": "unicode-word-token-v1"
+    },
+    "candidateStatus": "Recorded source rights and editorial fields are gates; this tool does not verify their truth, reviewer qualification, language quality, or legal rights.",
+    "temporalStatus": "Dates are recorded but not interpreted as current rights or review validity; the accepted schema does not define complete effective-date and review-expiry semantics.",
+    "release": "A clear recorded-field result is not release authorization. Production and learner release remain separate decisions."
+  },
+  "status": "pass",
+  "caseManifest": {
+    "path": "artifacts/QA-01/cases.json",
+    "sha256": "eab87712469d7f253f444c26bdc76f31940f6dc8ceb535243c2e135902045481",
+    "negativeCases": [
+      {
+        "id": "required-field",
+        "mutation": "remove-pack-version",
+        "expectedFinding": "SCHEMA-001"
+      },
+      {
+        "id": "duplicate-global-id",
+        "mutation": "duplicate-target-id",
+        "expectedFinding": "GRAPH-ID-001"
+      },
+      {
+        "id": "dangling-evidence-subject",
+        "mutation": "dangle-evidence-subject",
+        "expectedFinding": "PROV-EVIDENCE-SUBJECT-001"
+      },
+      {
+        "id": "multiply-matched-evidence-link",
+        "mutation": "reuse-evidence-link",
+        "expectedFinding": "PROV-EVIDENCE-MULTI-001"
+      },
+      {
+        "id": "missing-source-attribution",
+        "mutation": "remove-source-attribution",
+        "expectedFinding": "PROV-ATTRIBUTION-001"
+      },
+      {
+        "id": "missing-usage-basis",
+        "mutation": "remove-permitted-use",
+        "expectedFinding": "PROV-USAGE-001"
+      },
+      {
+        "id": "non-nfc-authored-copy",
+        "mutation": "decompose-authored-text",
+        "expectedFinding": "NFC-STRING-001"
+      },
+      {
+        "id": "invalid-highlight-scalar-span",
+        "mutation": "overflow-highlight-span",
+        "expectedFinding": "GRAPH-HIGHLIGHT-001"
+      },
+      {
+        "id": "orphan-highlight-reference",
+        "mutation": "orphan-highlight",
+        "expectedFinding": "GRAPH-HIGHLIGHT-REF-001"
+      },
+      {
+        "id": "stale-highlight-checksum",
+        "mutation": "stale-highlight-checksum",
+        "expectedFinding": "GRAPH-HIGHLIGHT-001"
+      },
+      {
+        "id": "unresolved-rights",
+        "mutation": "revoke-rights",
+        "expectedFinding": "RIGHTS-STATUS-001"
+      },
+      {
+        "id": "unresolved-editorial-review",
+        "mutation": "reject-review",
+        "expectedFinding": "REVIEW-STATUS-001"
+      },
+      {
+        "id": "mismatched-editorial-review-reference",
+        "mutation": "cross-reference-review",
+        "expectedFinding": "REVIEW-SUBJECT-001"
+      },
+      {
+        "id": "spark-below-word-range",
+        "mutation": "short-spark",
+        "expectedFinding": "WORDCOUNT-SPARK-001"
+      },
+      {
+        "id": "spark-above-word-range",
+        "mutation": "long-spark",
+        "expectedFinding": "WORDCOUNT-SPARK-001"
+      },
+      {
+        "id": "typed-template-kind-mismatch",
+        "mutation": "rebind-puzzle-template",
+        "expectedFinding": "INTERACTION-TEMPLATE-001"
+      },
+      {
+        "id": "multiply-matched-rights-record",
+        "mutation": "reuse-rights-record",
+        "expectedFinding": "PROV-RIGHTS-MULTI-001"
+      },
+      {
+        "id": "duplicate-current-eligible-rights",
+        "mutation": "duplicate-eligible-rights",
+        "expectedFinding": "PROV-RIGHTS-MULTI-001"
+      },
+      {
+        "id": "duplicate-entity-version",
+        "mutation": "duplicate-entity-version",
+        "expectedFinding": "VERSION-DUPLICATE-001"
+      }
+    ]
+  },
+  "neutralRuntimeSmoke": {
+    "status": "pass",
+    "path": "content/packs/smoke-pack.v1.json",
+    "sha256": "bc91ff0d8d17fcb820be79cea5d2c94e9ade75b432cdbeb25cb9d219f937c319",
+    "errors": []
+  },
+  "schemaCases": [
+    {
+      "schemaVersion": "1.0.0",
+      "structuralStatus": "pass",
+      "candidateStatus": "blocked",
+      "input": {
+        "path": "content/schema/fixtures/valid-complete-pack.json",
+        "sha256": "d58fb2fdefb8003fc4fea751e00cc0bcf70aeec6e607d6d443c11741e3704253"
+      },
+      "errorIds": [
+        "PROV-USAGE-001",
+        "WORDCOUNT-SPARK-001"
+      ],
+      "blockerIds": [
+        "REVIEW-STATUS-001",
+        "RIGHTS-STATUS-001"
+      ],
+      "wordCountOutOfRange": 30,
+      "findingCounts": {
+        "PROV-USAGE-001": 140,
+        "REVIEW-STATUS-001": 890,
+        "RIGHTS-STATUS-001": 140,
+        "WORDCOUNT-SPARK-001": 30
+      },
+      "wordCountRange": [
+        5,
+        5
+      ],
+      "templateAssignments": {
+        "choice.v1": 8,
+        "dialogue.v1": 7,
+        "recall.v1": 8,
+        "reorder.v1": 7
+      }
+    },
+    {
+      "schemaVersion": "1.1.0",
+      "structuralStatus": "pass",
+      "candidateStatus": "blocked",
+      "input": {
+        "path": "content/schema/fixtures/v1.1.0/valid-complete-pack.json",
+        "sha256": "d33111123bfc2375945d01949dbcadb931c5f798748760e406101b29e42f3d14"
+      },
+      "evaluator": {
+        "path": "content/schema/fixtures/v1.1.0/evaluator-manifest.v1.1.0.json",
+        "sha256": "fee7fb99ff8b74a97b13f1a111ebe7001bd5edcaefc0f6e91cdeb679df389de6"
+      },
+      "errorIds": [
+        "PROV-USAGE-001",
+        "WORDCOUNT-SPARK-001"
+      ],
+      "blockerIds": [
+        "REVIEW-STATUS-001",
+        "RIGHTS-STATUS-001"
+      ],
+      "wordCountOutOfRange": 30,
+      "findingCounts": {
+        "PROV-USAGE-001": 140,
+        "REVIEW-STATUS-001": 891,
+        "RIGHTS-STATUS-001": 140,
+        "WORDCOUNT-SPARK-001": 30
+      },
+      "wordCountRange": [
+        5,
+        5
+      ],
+      "templateAssignments": {
+        "context-expression-matching.v1": 7,
+        "sentence-ordering.v1": 7,
+        "situation-register.v1": 8,
+        "word-form-meaning.v1": 8
+      }
+    },
+    {
+      "schemaVersion": "1.2.0",
+      "structuralStatus": "pass",
+      "candidateStatus": "blocked",
+      "input": {
+        "path": "content/schema/fixtures/v1.2.0/valid-complete-pack.json",
+        "sha256": "69eff23c308a56525e4fd12974f0988148a58f80002ff6e299f6fc5179763165"
+      },
+      "evaluator": {
+        "path": "content/schema/fixtures/v1.2.0/evaluator-manifest.v1.2.0.json",
+        "sha256": "45505ae33e67179370e30a0783fc64e38b79d0a85d1d3d4465f438d68065f59c"
+      },
+      "errorIds": [
+        "PROV-USAGE-001",
+        "WORDCOUNT-SPARK-001"
+      ],
+      "blockerIds": [
+        "REVIEW-STATUS-001",
+        "RIGHTS-STATUS-001"
+      ],
+      "wordCountOutOfRange": 30,
+      "findingCounts": {
+        "PROV-USAGE-001": 140,
+        "REVIEW-STATUS-001": 1040,
+        "RIGHTS-STATUS-001": 140,
+        "WORDCOUNT-SPARK-001": 30
+      },
+      "wordCountRange": [
+        5,
+        5
+      ],
+      "templateAssignments": {
+        "context-expression-matching.v1": 7,
+        "sentence-ordering.v1": 7,
+        "situation-register.v1": 8,
+        "word-form-meaning.v1": 8
+      }
+    }
+  ],
+  "arc03": {
+    "status": "pass",
+    "contractVersion": "1.0.0",
+    "templates": 4,
+    "responseCases": 25,
+    "outcomes": {
+      "accepted": 5,
+      "rejected": 5,
+      "unmatched": 15
+    },
+    "inputPins": [
+      {
+        "path": "content/templates/puzzle-template-contracts.v1.0.0.json",
+        "sha256": "a41d302bc3ec921339bb69df0b150912fea354888d6a60915ee568b218559cab"
+      },
+      {
+        "path": "content/templates/arc03/v1.0.0/conformance-cases.json",
+        "sha256": "d8471368b930c254b0b7a56b349ef57168128e3dda180f410a6a7712e84b546c"
+      }
+    ]
+  },
+  "dependencies": [
+    {
+      "path": "package.json",
+      "sha256": "105b4d06c0fb831b468d6ccc6ab6ae9e15444fdce28b7699e2a37d3cbd8b5046"
+    },
+    {
+      "path": "pnpm-lock.yaml",
+      "sha256": "8b7babb5207c1875eb50929ca396292f517e0f8bbb1da8d21dcc094b35075586"
+    },
+    {
+      "path": "docs/architecture/content-entity-graph.md",
+      "sha256": "c6ad3e04bc82093c5f63ca0bac121c7248f1e9b3ab5197ce10a44ea2ecff9f8e"
+    },
+    {
+      "path": "docs/architecture/content-versioning-and-interactions.md",
+      "sha256": "7fec1ff2dfa897848df15090a4c741616ec8a3988c85600336ebc2f6b75b9d27"
+    },
+    {
+      "path": "docs/architecture/learner-feedback-and-hints-v1.2.md",
+      "sha256": "2590296c244faba1f5c42338afc5cfc92e98db58046989bd6797ffce2bc2d69b"
+    },
+    {
+      "path": "docs/architecture/puzzle-template-contracts.md",
+      "sha256": "3f20c1eac01967699b4d2ae6cfdcb40b932e8604e2fc92bc02c754ba16c1b10a"
+    },
+    {
+      "path": "content/schema/content.schema.json",
+      "sha256": "7f283d6043fa67e7c53627c7c85b75e7699f8b9a54e119834356d7463c1432a1"
+    },
+    {
+      "path": "content/schema/learner-projection.schema.json",
+      "sha256": "fd982ec75ba67be3a7aa3fe089fa188ed9ec1356d59d02f48c759de650d73545"
+    },
+    {
+      "path": "content/schema/content.schema.v1.1.0.json",
+      "sha256": "6d3ce3c72c1afd57515d0f18ba6f78df04d872eca5413abbe61f3a236414ff47"
+    },
+    {
+      "path": "content/schema/learner-projection.v1.1.0.schema.json",
+      "sha256": "9432d91dc5c71302d92ad8e737a214a61439952043e139c2410a56bf6b797f08"
+    },
+    {
+      "path": "content/schema/evaluation-manifest.v1.1.0.schema.json",
+      "sha256": "6e67737aeaf42869a97eb85d11ca9312c36c62d0ea13c06cfd6cee612f539b3a"
+    },
+    {
+      "path": "content/schema/content.schema.v1.2.0.json",
+      "sha256": "559b3a031ff2a80edd860faa1d672ec91e11bf8dafb79511ced72a1485f4a8c8"
+    },
+    {
+      "path": "content/schema/learner-projection.v1.2.0.schema.json",
+      "sha256": "bb11dacca301dc5cd91dd24c592463a3e795bf4e6a6807c0c83f346ab6f732ca"
+    },
+    {
+      "path": "content/schema/evaluation-manifest.v1.2.0.schema.json",
+      "sha256": "3e3fd34dd8d3d7f86e98ff9a05e0fb2ebd961cceba0cc245ec6ae3072a889aea"
+    },
+    {
+      "path": "scripts/schema-validate.mjs",
+      "sha256": "fab6498210ecee1a029d99317f64f68f4597a5726ce6467fbb8994bf96f8f4ec"
+    },
+    {
+      "path": "scripts/content-audit.mjs",
+      "sha256": "906a662418b970ab0ae9e3bdbd1b33049dc4ca80ff19d426202b59edfd44f6b1"
+    },
+    {
+      "path": "scripts/canonical-content.mjs",
+      "sha256": "90fc28e4850f60dd018907056874ee60e82c2e5fc695c97c0097a5ecf812d434"
+    },
+    {
+      "path": "scripts/learner-projection.mjs",
+      "sha256": "2de3c643de9fa80c25f4aa4eb263fa9784e0b01872e66f161d88a68d6cf8b809"
+    },
+    {
+      "path": "scripts/evaluation-manifest.mjs",
+      "sha256": "05806c8bdfdfa89ac596e3ec5e87bfe787f3d07b6be9e7b9f41f98d205bc8f61"
+    },
+    {
+      "path": "content/templates/puzzle-template-contracts.v1.0.0.json",
+      "sha256": "a41d302bc3ec921339bb69df0b150912fea354888d6a60915ee568b218559cab"
+    },
+    {
+      "path": "content/templates/arc03/v1.0.0/conformance-cases.json",
+      "sha256": "d8471368b930c254b0b7a56b349ef57168128e3dda180f410a6a7712e84b546c"
+    },
+    {
+      "path": "scripts/arc03-conformance.mjs",
+      "sha256": "ba52bf5059e5075e69fd3fbccd031efb218455b6ea98af0da4b5fde0ddcc53c8"
+    },
+    {
+      "path": "artifacts/ARC-02/README.md",
+      "sha256": "4a3bb65b9f39866752e83b64222124a818d536818bf26891279ed51de10fe776"
+    },
+    {
+      "path": "artifacts/ARC-02B/README.md",
+      "sha256": "4fc2a66f382dc21b6e79793775179b3e7540144d5131449cc00a1d6ba8fe9f6a"
+    },
+    {
+      "path": "artifacts/ARC-02B/SHA256SUMS",
+      "sha256": "a945c0658befafb94cbd1f5b83cd5bd5dacdabc1ac483eeee415c0d091430a72"
+    },
+    {
+      "path": "artifacts/ARC-03/README.md",
+      "sha256": "e7ab8c1d96c4e55d114e99c0b17a1e635bf9ef6b4330b6ef64bfcc6e566cb1b2"
+    },
+    {
+      "path": "artifacts/ARC-03/SHA256SUMS",
+      "sha256": "7d3338b466133f1b3e2565ebd8dc10b2c162f17b5559c306bbbeec385ffdd8dd"
+    },
+    {
+      "path": "tools/content-audit/audit.mjs",
+      "sha256": "46b2231431d5615a863377865bb9ef0d9058b2b0489610d40dd44b1087cb2ef7"
+    },
+    {
+      "path": "tools/content-audit/cli.mjs",
+      "sha256": "461b64712c80aed79bcf773930f6b699bc0ffe2f32425e80a7729977bf33b392"
+    },
+    {
+      "path": "tests/content-audit-qa01.test.mjs",
+      "sha256": "e147f37d4d16b3a86700162bb47851a1c2262e9982a90868ec8779420acfad99"
+    },
+    {
+      "path": "artifacts/QA-01/cases.json",
+      "sha256": "eab87712469d7f253f444c26bdc76f31940f6dc8ceb535243c2e135902045481"
+    }
+  ],
+  "totals": {
+    "schemaCases": 3,
+    "structuralPass": 3,
+    "recordedCandidatesBlocked": 3,
+    "sparkWordCountFindings": 90
+  }
+}
