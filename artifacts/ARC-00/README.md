@@ -33,7 +33,16 @@ The content sample demonstrates a portable envelope and exact fixture IDs; it is
 
 ## Current integration candidate
 
-Exact candidate revision and output hashes will be pinned after the author integration commit. The architecture base, accepted graph, fixture contract, payload and sidecar are pinned above to the merged DISC-05 revision. The tracked Task 7 report contains the reproducible link-and-anchor check, and the prior S3 findings have been corrected in the current candidate. Independent exact-revision review is pending.
+Pre-review author candidate: commit `394057499758d1810a6e7be58540e853616850e0`. Output identities at that commit:
+
+| Output | Git blob | SHA-256 |
+|---|---|---|
+| [`docs/planning/01-portable-architecture.md`](../../docs/planning/01-portable-architecture.md) | `467121b6cce819554d8a5a0f6a22fbf3a2d4fb7e` | `adf041f8c8c1afa567e065653848faeb16f1267860247b26e3f99f07b6aca7e3` |
+| [`content/packs/arc-00-portable-sample.v0.json`](../../content/packs/arc-00-portable-sample.v0.json) | `ed4595063343e23f00791ba7eae4e65c5b8e2558` | `b21e6321a0242fde5fd708f21685ef9e41858645f5ae55e4f810c4f4ddaf3d08` |
+| [`artifacts/ARC-00/task-7-report.md`](task-7-report.md) | `320af4b0ab0f80e9eb9b02d993affd9c9b8bd0c0` | `22f95b6f5ae7854f6b9f4556b20400b664a30f10f53d2dd5c27bbbfceae7b7f0` |
+| [`docs/README.md`](../../docs/README.md) index | `75c8fbddaa3d3ceb1e3dba2f83c08c18dfdde900` | `08487273ec006062ae318c5cef33a908e4341cc8c156b8ba5ad8f3a7f2e989fd` |
+
+The review packet file is updated in a later evidence-only commit and is not self-hashed. The architecture base, accepted graph, fixture contract, payload and sidecar are pinned above to the merged DISC-05 revision. The tracked Task 7 report contains the reproducible link-and-anchor and fixture-reference checks, and the prior S3 findings have been corrected in this candidate. Independent exact-revision review is pending.
 
 ## Author self-review and findings
 
