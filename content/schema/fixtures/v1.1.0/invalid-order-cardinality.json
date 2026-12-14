@@ -1,0 +1,17 @@
+{
+  "fixtureId": "invalid-order-cardinality",
+  "baseFixture": "valid-complete-pack.json",
+  "mutations": [
+    {
+      "op": "remove-last",
+      "path": "/pack/puzzleInstances/2/steps/0/answerVariants/0/response/orderedItemIds"
+    }
+  ],
+  "expected": {
+    "pass": false,
+    "errorIds": [
+      "INTERACTION-ORDER-CARDINALITY-001",
+      "VERSION-CHECKSUM-001"
+    ]
+  }
+}

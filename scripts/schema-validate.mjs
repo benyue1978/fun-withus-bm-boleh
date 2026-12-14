@@ -8,14 +8,18 @@ import { projectLearnerPack } from './learner-projection.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const fixtureDir = path.join(root, 'content/schema/fixtures');
-const schemaPath = path.join(root, 'content/schema/content.schema.json');
-const projectionSchemaPath = path.join(root, 'content/schema/learner-projection.schema.json');
-const schema = JSON.parse(readFileSync(schemaPath, 'utf8'));
-const projectionSchema = JSON.parse(readFileSync(projectionSchemaPath, 'utf8'));
 const projectionKeys = new Set(['format', 'schemaVersion', 'packId', 'packVersion', 'locale', 'editionTimezone', 'editionReleaseLocalTime', 'editions', 'targets', 'puzzles', 'sparks', 'highlightRefs', 'reviewPrompts']);
 const forbiddenKeys = new Set(['status', 'reviewer', 'reviewerId', 'actorId', 'runId', 'findings', 'rightsStatus', 'workflowStatus', 'releaseStatus', 'decision', 'reviewerQualification']);
 const forbiddenValues = new Set(['draft', 'agent-review-pending', 'agent-reviewed', 'release-eligible', 'released']);
 const sha256 = (value) => createHash('sha256').update(value).digest('hex');
+
+function canonicalize(value) {
+  if (Array.isArray(value)) return value.map(canonicalize);
+  if (!value || typeof value !== 'object') return value;
+  return Object.fromEntries(Object.keys(value).sort().map((key) => [key, canonicalize(value[key])]));
+}
+
+const canonicalChecksum = (value) => sha256(JSON.stringify(canonicalize(value)));
 
 function issue(errors, id, detail) {
   errors.push({ id, detail });
@@ -38,10 +42,53 @@ function checkUniqueIds(pack, errors) {
       seen.add(item.id);
     }
   }
-  const nested = (pack.puzzleInstances ?? []).flatMap((puzzle) => (puzzle.steps ?? []).flatMap((step) => [step, ...(step.options ?? []), ...(step.answerVariants ?? [])]));
+  const nested = (pack.puzzleInstances ?? []).flatMap((puzzle) => (puzzle.steps ?? []).flatMap((step) => [
+    step,
+    ...(step.options ?? []),
+    ...Object.values(step.interaction ?? {}).filter(Array.isArray).flat(),
+    ...(step.answerVariants ?? []),
+  ]));
   for (const item of nested) {
     if (seen.has(item.id)) issue(errors, 'GRAPH-ID-001', `Duplicate ID ${item.id}`);
     seen.add(item.id);
+  }
+}
+
+function checkInteractionStep(step, template, errors) {
+  const interaction = step.interaction;
+  const kind = interaction.kind;
+  if (template && template.interactionKind !== kind) issue(errors, 'INTERACTION-TEMPLATE-001', `Step ${step.id} uses ${kind}, but template ${template.id}@${template.version} requires ${template.interactionKind}.`);
+  let ids;
+  if (kind === 'situation-register-choice') ids = new Set(interaction.options.map((item) => item.id));
+  if (kind === 'word-form-meaning') ids = {
+    forms: new Set(interaction.forms.map((item) => item.id)),
+    meanings: new Set(interaction.meanings.map((item) => item.id)),
+  };
+  if (kind === 'sentence-ordering') ids = new Set(interaction.items.map((item) => item.id));
+  if (kind === 'context-expression-matching') ids = {
+    left: new Set(interaction.leftItems.map((item) => item.id)),
+    right: new Set(interaction.rightItems.map((item) => item.id)),
+  };
+  if (!step.answerVariants.some((answer) => answer.decision === 'accept')) issue(errors, 'INTERACTION-ANSWER-001', `Step ${step.id} needs at least one accepted response variant.`);
+  for (const answer of step.answerVariants) {
+    const response = answer.response;
+    if (response.kind !== kind) {
+      issue(errors, 'INTERACTION-ANSWER-KIND-001', `Answer variant ${answer.id} has ${response.kind}; step ${step.id} uses ${kind}.`);
+      continue;
+    }
+    if (kind === 'situation-register-choice' && !ids.has(response.optionId)) issue(errors, 'INTERACTION-ITEM-REF-001', `Answer variant ${answer.id} references missing option ${response.optionId}.`);
+    if (kind === 'word-form-meaning' && (!ids.forms.has(response.formId) || !ids.meanings.has(response.meaningId))) issue(errors, 'INTERACTION-ITEM-REF-001', `Answer variant ${answer.id} references a missing form or meaning.`);
+    if (kind === 'sentence-ordering') {
+      if (response.orderedItemIds.some((id) => !ids.has(id))) issue(errors, 'INTERACTION-ITEM-REF-001', `Answer variant ${answer.id} references a missing ordering item.`);
+      if (answer.decision === 'accept' && !sameSet(response.orderedItemIds, ids)) issue(errors, 'INTERACTION-ORDER-CARDINALITY-001', `Accepted response ${answer.id} must order every item exactly once.`);
+    }
+    if (kind === 'context-expression-matching') {
+      const left = response.pairs.map(({ leftItemId }) => leftItemId);
+      const right = response.pairs.map(({ rightItemId }) => rightItemId);
+      if (response.pairs.some(({ leftItemId, rightItemId }) => !ids.left.has(leftItemId) || !ids.right.has(rightItemId))) issue(errors, 'INTERACTION-ITEM-REF-001', `Answer variant ${answer.id} references a missing context or expression.`);
+      if (new Set(left).size !== left.length || new Set(right).size !== right.length) issue(errors, 'INTERACTION-MATCH-PAIR-001', `Answer variant ${answer.id} repeats a context or expression.`);
+      if (answer.decision === 'accept' && (!sameSet(left, ids.left) || !sameSet(right, ids.right))) issue(errors, 'INTERACTION-MATCH-COVERAGE-001', `Accepted response ${answer.id} must pair every context and expression exactly once.`);
+    }
   }
 }
 
@@ -100,8 +147,11 @@ function checkPack(pack, errors) {
     for (const [index, step] of puzzle.steps.entries()) {
       if (step.sequence !== index + 1) issue(errors, 'GRAPH-STEP-SEQUENCE-001', `Puzzle ${puzzle.id} step ${step.id} has sequence ${step.sequence}; expected ${index + 1}.`);
       if (!targets.has(step.targetId)) issue(errors, 'GRAPH-TARGET-REF-001', `Step ${step.id} references missing target ${step.targetId}.`);
-      if (step.options.filter((option) => option.correct).length !== 1) issue(errors, 'GRAPH-ANSWER-001', `Step ${step.id} must have exactly one correct option.`);
-      if (step.options.some((option) => !option.rationale.trim()) || step.answerVariants.some((answer) => !answer.rationale.trim())) issue(errors, 'GRAPH-ANSWER-001', `Step ${step.id} has an answer without a rationale.`);
+      if (pack.schemaVersion === '1.0.0') {
+        if (step.options.filter((option) => option.correct).length !== 1) issue(errors, 'GRAPH-ANSWER-001', `Step ${step.id} must have exactly one correct option.`);
+        if (step.options.some((option) => !option.rationale.trim())) issue(errors, 'GRAPH-ANSWER-001', `Step ${step.id} has an option without a rationale.`);
+      } else checkInteractionStep(step, template, errors);
+      if (step.answerVariants.some((answer) => !answer.rationale.trim())) issue(errors, 'GRAPH-ANSWER-001', `Step ${step.id} has an answer without a rationale.`);
     }
   }
   for (const [id, count] of templateCounts) if (count < 7 || count > 8) issue(errors, 'GRAPH-TEMPLATE-DISTRIBUTION-001', `Template ${id} is assigned ${count} times; expected 7–8.`);
@@ -167,10 +217,16 @@ function checkPack(pack, errors) {
   for (const version of pack.contentVersions ?? []) {
     if (version.packId !== pack.packId || !versionEntities[version.entityType]?.has(version.entityId)) issue(errors, 'VERSION-REF-001', `Content version ${version.id} does not resolve to a supported entity in this pack.`);
     if (version.entityType === 'pack' && version.entityVersion !== pack.packVersion) issue(errors, 'VERSION-REF-001', `Content version ${version.id} does not match the current pack version.`);
+    if (pack.schemaVersion === '1.1.0' && versionEntities[version.entityType]?.has(version.entityId)) {
+      const subject = version.entityType === 'pack'
+        ? Object.fromEntries(Object.entries(pack).filter(([key]) => key !== 'contentVersions'))
+        : versionEntities[version.entityType].get(version.entityId);
+      if (canonicalChecksum(subject) !== version.checksum) issue(errors, 'VERSION-CHECKSUM-001', `Content version ${version.id} checksum does not match its canonical entity snapshot.`);
+    }
   }
 }
 
-function checkProjection(projection, errors, validateProjection, expectedProjection) {
+function checkProjection(projection, errors, validateProjection, expectedProjection, schemaVersion) {
   const schemaValid = validateProjection(projection);
   if (!schemaValid) issue(errors, 'PROJECTION-SCHEMA-001', `Learner projection failed its allowlist schema: ${ajv.errorsText(validateProjection.errors)}`);
   if (!projection || typeof projection !== 'object' || Array.isArray(projection)) return;
@@ -190,8 +246,10 @@ function checkProjection(projection, errors, validateProjection, expectedProject
   checkItems(projection.editions, new Set(['id', 'releaseLocalDate', 'editionType', 'arcId', 'puzzleInstanceId', 'sparkId']), 'Edition projection');
   checkItems(projection.targets, new Set(['id', 'kind', 'forms', 'glosses', 'register', 'region']), 'Target projection');
   checkItems(projection.puzzles, new Set(['id', 'editionId', 'templateRef', 'authoringLocale', 'learningLocale', 'prompt', 'steps']), 'Puzzle projection');
-  checkItems(steps, new Set(['id', 'sequence', 'targetId', 'prompt', 'options']), 'Step projection');
-  checkItems(options, new Set(['id', 'label', 'correct', 'rationale']), 'Option projection');
+  if (schemaVersion === '1.0.0') {
+    checkItems(steps, new Set(['id', 'sequence', 'targetId', 'prompt', 'options']), 'Step projection');
+    checkItems(options, new Set(['id', 'label', 'correct', 'rationale']), 'Option projection');
+  } else checkItems(steps, new Set(['id', 'sequence', 'targetId', 'prompt', 'interaction', 'acceptedResponses']), 'Step projection');
   checkItems(projection.sparks, new Set(['id', 'editionId', 'title', 'body', 'highlightRefIds']), 'Spark projection');
   checkItems(projection.highlightRefs, new Set(['id', 'sparkId', 'targetId', 'locale', 'startOffset', 'endOffset', 'bodyChecksum']), 'HighlightRef projection');
   checkItems(projection.reviewPrompts, new Set(['id', 'targetId', 'transferContext', 'answerModel', 'introducedByEditionId']), 'Transfer projection');
@@ -229,17 +287,40 @@ function checkProjection(projection, errors, validateProjection, expectedProject
 }
 
 const ajv = new Ajv2020({ allErrors: true, strict: true });
-ajv.addSchema(schema);
-const validateSchema = ajv.compile(schema);
-const validateProjection = ajv.compile(projectionSchema);
+const contracts = new Map();
+for (const [schemaVersion, schemaFile, projectionFile] of [
+  ['1.0.0', 'content.schema.json', 'learner-projection.schema.json'],
+  ['1.1.0', 'content.schema.v1.1.0.json', 'learner-projection.v1.1.0.schema.json'],
+]) {
+  const contentSchema = JSON.parse(readFileSync(path.join(root, 'content/schema', schemaFile), 'utf8'));
+  const projectionSchema = JSON.parse(readFileSync(path.join(root, 'content/schema', projectionFile), 'utf8'));
+  ajv.addSchema(contentSchema);
+  contracts.set(schemaVersion, { contentSchema, projectionSchema });
+}
+for (const contract of contracts.values()) {
+  contract.validatePack = ajv.compile(contract.contentSchema);
+  contract.validateProjection = ajv.compile(contract.projectionSchema);
+}
+
+function findFixtures(directory, prefix = '') {
+  return readdirSync(directory, { withFileTypes: true }).flatMap((entry) => {
+    const relative = path.join(prefix, entry.name);
+    if (entry.isDirectory()) return findFixtures(path.join(directory, entry.name), relative);
+    return /^(valid|invalid)-.*\.json$/.test(entry.name) ? [relative] : [];
+  }).sort();
+}
+
 const args = process.argv.slice(2).filter((arg) => arg !== '--');
-const names = args.length ? args : readdirSync(fixtureDir).filter((name) => name.endsWith('.json')).sort();
+const names = args.length ? args : findFixtures(fixtureDir);
 let failed = false;
 for (const name of names) {
-  const fullPath = path.join(fixtureDir, path.basename(name));
+  const fullPath = path.resolve(fixtureDir, name);
+  if (!fullPath.startsWith(`${fixtureDir}${path.sep}`)) throw new Error(`Fixture path escapes fixture directory: ${name}`);
   const fixture = JSON.parse(readFileSync(fullPath, 'utf8'));
   if (fixture.baseFixture) {
-    const base = JSON.parse(readFileSync(path.join(fixtureDir, fixture.baseFixture), 'utf8'));
+    const basePath = path.resolve(path.dirname(fullPath), fixture.baseFixture);
+    if (!basePath.startsWith(`${fixtureDir}${path.sep}`)) throw new Error(`Base fixture path escapes fixture directory: ${fixture.baseFixture}`);
+    const base = JSON.parse(readFileSync(basePath, 'utf8'));
     const mutationRoot = { pack: structuredClone(base.pack), learnerProjection: structuredClone(base.learnerProjection) };
     for (const mutation of fixture.mutations) {
       const parts = mutation.path.slice(1).split('/').map((part) => part.replaceAll('~1', '/').replaceAll('~0', '~'));
@@ -249,6 +330,7 @@ for (const name of names) {
       if (mutation.op === 'replace') parent[key] = mutation.value;
       else if (mutation.op === 'remove-last') parent[key].pop();
       else if (mutation.op === 'append') parent[key].push(mutation.value);
+      else if (mutation.op === 'add') parent[key] = mutation.value;
       else throw new Error(`Unsupported fixture mutation ${mutation.op}`);
     }
     fixture.pack = mutationRoot.pack;
@@ -256,7 +338,9 @@ for (const name of names) {
   }
   const errors = [];
   let expectedProjection;
-  if (!validateSchema(fixture.pack)) issue(errors, 'SCHEMA-001', `JSON Schema rejected pack: ${ajv.errorsText(validateSchema.errors)}`);
+  const contract = contracts.get(fixture.pack?.schemaVersion);
+  if (!contract) issue(errors, 'VERSION-UNSUPPORTED-001', `Unsupported or missing content schemaVersion ${fixture.pack?.schemaVersion ?? '(missing)'}.`);
+  else if (!contract.validatePack(fixture.pack)) issue(errors, 'SCHEMA-001', `JSON Schema rejected pack: ${ajv.errorsText(contract.validatePack.errors)}`);
   else {
     const packErrors = [];
     checkUniqueIds(fixture.pack, packErrors);
@@ -264,7 +348,7 @@ for (const name of names) {
     errors.push(...packErrors);
     if (packErrors.length === 0) expectedProjection = projectLearnerPack(fixture.pack);
   }
-  checkProjection(fixture.learnerProjection, errors, validateProjection, expectedProjection);
+  if (contract) checkProjection(fixture.learnerProjection, errors, contract.validateProjection, expectedProjection, fixture.pack.schemaVersion);
   const actualIds = [...new Set(errors.map((error) => error.id))].sort();
   const expectedIds = [...fixture.expected.errorIds].sort();
   const pass = errors.length === 0;

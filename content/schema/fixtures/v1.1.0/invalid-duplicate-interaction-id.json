@@ -1,0 +1,18 @@
+{
+  "fixtureId": "invalid-duplicate-interaction-id",
+  "baseFixture": "valid-complete-pack.json",
+  "mutations": [
+    {
+      "op": "replace",
+      "path": "/pack/puzzleInstances/0/steps/0/interaction/options/1/id",
+      "value": "edition-01-step-1-option-a"
+    }
+  ],
+  "expected": {
+    "pass": false,
+    "errorIds": [
+      "GRAPH-ID-001",
+      "VERSION-CHECKSUM-001"
+    ]
+  }
+}

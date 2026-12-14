@@ -1,0 +1,19 @@
+{
+  "fixtureId": "invalid-workflow-projection",
+  "baseFixture": "valid-complete-pack.json",
+  "mutations": [
+    {
+      "op": "add",
+      "path": "/learnerProjection/puzzles/0/steps/0/workflowStatus",
+      "value": "agent-review-pending"
+    }
+  ],
+  "expected": {
+    "pass": false,
+    "errorIds": [
+      "PROJECTION-ALLOWLIST-001",
+      "PROJECTION-INTERNAL-001",
+      "PROJECTION-SCHEMA-001"
+    ]
+  }
+}

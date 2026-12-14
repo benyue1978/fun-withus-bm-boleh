@@ -1,0 +1,17 @@
+{
+  "fixtureId": "invalid-response-kind",
+  "baseFixture": "valid-complete-pack.json",
+  "mutations": [
+    {
+      "op": "replace",
+      "path": "/pack/puzzleInstances/1/steps/0/answerVariants/0/response/kind",
+      "value": "sentence-ordering"
+    }
+  ],
+  "expected": {
+    "pass": false,
+    "errorIds": [
+      "SCHEMA-001"
+    ]
+  }
+}
