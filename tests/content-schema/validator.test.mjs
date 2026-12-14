@@ -1,9 +1,11 @@
 import assert from 'node:assert/strict';
+import { createHash } from 'node:crypto';
 import { spawnSync } from 'node:child_process';
 import { readdirSync, readFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import test from 'node:test';
+import { canonicalChecksum } from '../../scripts/canonical-content.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const fixturesDir = path.join(root, 'content/schema/fixtures');
@@ -46,4 +48,11 @@ test('v1.1.0 answer keys stay in the evaluator artifact, outside the learner pro
   assert.ok(evaluatorSteps.every((step) => step.acceptedResponses.length > 0));
   assert.equal(manifest.contentRef.packId, fixture.pack.packId);
   assert.equal(manifest.contentRef.packVersion, fixture.pack.packVersion);
+});
+
+test('canonical checksums use portable UTF-8 JSON, code-unit key order, and safe numbers', () => {
+  const digest = createHash('sha256').update('{"10":"ten","2":"two"}', 'utf8').digest('hex');
+  assert.equal(canonicalChecksum({ '2': 'two', '10': 'ten' }), digest);
+  assert.throws(() => canonicalChecksum({ text: String.fromCharCode(0xd800) }), /ill-formed Unicode/);
+  assert.throws(() => canonicalChecksum({ version: Number.MAX_SAFE_INTEGER + 1 }), /non-portable number/);
 });

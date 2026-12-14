@@ -1,0 +1,12 @@
+{
+  "fixtureId": "invalid-selected-evaluator-manifest",
+  "baseFixture": "valid-complete-pack.json",
+  "mutations": [],
+  "evaluationManifestFile": "support/evaluator-manifest-invalid-selection.json",
+  "expected": {
+    "pass": false,
+    "errorIds": [
+      "EVALUATOR-MISMATCH-001"
+    ]
+  }
+}

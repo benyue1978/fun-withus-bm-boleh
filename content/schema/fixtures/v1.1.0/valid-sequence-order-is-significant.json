@@ -1,0 +1,9 @@
+{
+  "fixtureId": "valid-sequence-order-is-significant-v1.1.0",
+  "baseFixture": "valid-complete-pack.json",
+  "mutations": [],
+  "expected": {
+    "pass": true,
+    "errorIds": []
+  }
+}

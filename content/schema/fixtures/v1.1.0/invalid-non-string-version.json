@@ -1,0 +1,19 @@
+{
+  "fixtureId": "invalid-non-string-version",
+  "baseFixture": "valid-complete-pack.json",
+  "mutations": [
+    {
+      "op": "replace",
+      "path": "/pack/schemaVersion",
+      "value": {
+        "toString": 0
+      }
+    }
+  ],
+  "expected": {
+    "pass": false,
+    "errorIds": [
+      "VERSION-UNSUPPORTED-001"
+    ]
+  }
+}

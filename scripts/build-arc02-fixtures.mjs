@@ -27,6 +27,7 @@ function buildContentSchema() {
   const defs = schema.$defs;
   const id = { $ref: '#/$defs/id' };
   const text = { type: 'string', minLength: 1 };
+  const safeVersion = { type: 'integer', minimum: 1, maximum: Number.MAX_SAFE_INTEGER };
   const item = object(['id', 'text'], { id, text });
   const option = object(['id', 'label', 'register'], {
     id, label: text, register: { enum: ['casual', 'neutral', 'formal'] },
@@ -34,9 +35,11 @@ function buildContentSchema() {
   const matchingPair = object(['leftItemId', 'rightItemId'], { leftItemId: id, rightItemId: id });
 
   defs.template = object(['id', 'version', 'interactionKind', 'normalizationPolicy', 'evaluationPolicy', 'a11yContract'], {
-    id, version: { type: 'integer', minimum: 1 }, interactionKind: { enum: interactionKinds },
+    id, version: safeVersion, interactionKind: { enum: interactionKinds },
     normalizationPolicy: text, evaluationPolicy: text, a11yContract: text,
   });
+  defs.templateRef.properties.version = safeVersion;
+  defs.spark.properties.highlightRefIds = { type: 'array', minItems: 1, uniqueItems: true, items: id };
   defs.situationRegisterChoice = object(['kind', 'options'], {
     kind: { const: 'situation-register-choice' }, options: array(ref('interactionOption'), 2, 6),
   });
@@ -93,6 +96,7 @@ function buildProjectionSchema(contentSchema) {
     replaceRefs(schema);
   }
   schema.properties.schemaVersion.const = '1.1.0';
+  schema.$defs.templateRef.properties.version.maximum = Number.MAX_SAFE_INTEGER;
   schema.$defs.step = object(['id', 'sequence', 'targetId', 'prompt', 'interaction'], {
     id: { $ref: `${contentSchema.$id}#/$defs/id` }, sequence: { type: 'integer', minimum: 1 },
     targetId: { $ref: `${contentSchema.$id}#/$defs/id` }, prompt: { type: 'string', minLength: 1 },
@@ -185,10 +189,17 @@ function migrateFixturePack(source) {
     ...(version.entityType === 'pack' ? { entityVersion: pack.packVersion } : {}),
     status: 'immutable',
   }));
-  pack.contentVersions.push({
-    id: `${pack.puzzleInstances[0].id}-version-1`, packId: pack.packId, entityType: 'puzzle',
-    entityId: pack.puzzleInstances[0].id, entityVersion: '1.1.0',
-    checksum: '', status: 'immutable',
+  for (const puzzle of pack.puzzleInstances) pack.contentVersions.push({
+    id: `${puzzle.id}-version-1`, packId: pack.packId, entityType: 'puzzle',
+    entityId: puzzle.id, entityVersion: '1.1.0', checksum: '', status: 'immutable',
+  });
+  const orderingPuzzle = pack.puzzleInstances.find(({ templateRef }) => templateRef.id === 'sentence-ordering.v1');
+  const orderingStep = orderingPuzzle.steps[0];
+  const orderingItems = orderingStep.interaction.items;
+  orderingStep.answerVariants.push({
+    id: `${orderingStep.id}-answer-reject-alt-order`,
+    response: { kind: 'sentence-ordering', orderedItemIds: [orderingItems[0].id, orderingItems[1].id, orderingItems[2].id] },
+    decision: 'reject', rationale: 'Synthetic rejected alternative order.',
   });
   const versionEntities = new Map([
     [`pack:${pack.packId}`, pack],
@@ -222,10 +233,35 @@ const fixture = {
   learnerProjection: projectLearnerPack(pack), evaluationManifestFile: 'evaluator-manifest.v1.1.0.json', expected: { pass: true, errorIds: [] },
 };
 writeFileSync(path.join(outputDir, 'valid-complete-pack.json'), `${JSON.stringify(fixture, null, 2)}\n`);
-writeFileSync(path.join(outputDir, 'evaluator-manifest.v1.1.0.json'), `${JSON.stringify(buildEvaluationManifest(pack), null, 2)}\n`);
+const duplicateMemberFixture = {
+  fixtureId: 'invalid-duplicate-json-key-v1.1.0', pack: { schemaVersion: '1.1.0' }, learnerProjection: null,
+  expected: { pass: false, errorIds: ['CONTENT-JSON-DUPLICATE-KEY-001'] },
+};
+const duplicateMemberSource = JSON.stringify(duplicateMemberFixture, null, 2).replace(
+  '"schemaVersion": "1.1.0"',
+  '"schemaVersion": "1.1.0",\n    "schemaVersion": "1.1.0"',
+);
+if (duplicateMemberSource === JSON.stringify(duplicateMemberFixture, null, 2)) throw new Error('Could not place duplicate JSON member in the v1.1.0 fixture.');
+writeFileSync(path.join(outputDir, 'invalid-duplicate-json-key.json'), `${duplicateMemberSource}\n`);
+const evaluationManifest = buildEvaluationManifest(pack);
+writeFileSync(path.join(outputDir, 'evaluator-manifest.v1.1.0.json'), `${JSON.stringify(evaluationManifest, null, 2)}\n`);
+const invalidSelectedManifest = clone(evaluationManifest);
+invalidSelectedManifest.puzzles[0].templateRef.version = 2;
+mkdirSync(path.join(outputDir, 'support'), { recursive: true });
+writeFileSync(path.join(outputDir, 'support/evaluator-manifest-invalid-selection.json'), `${JSON.stringify(invalidSelectedManifest, null, 2)}\n`);
+const acceptedChoiceResponse = clone(pack.puzzleInstances[0].steps[0].answerVariants[0].response);
+const acceptedMatchingResponse = clone(pack.puzzleInstances[3].steps[0].answerVariants[0].response);
+acceptedMatchingResponse.pairs.reverse();
 
 const invalids = [
   ['invalid-unsupported-version.json', [{ op: 'replace', path: '/pack/schemaVersion', value: '9.0.0' }], ['VERSION-UNSUPPORTED-001']],
+  ['invalid-non-string-version.json', [{ op: 'replace', path: '/pack/schemaVersion', value: { toString: 0 } }], ['VERSION-UNSUPPORTED-001']],
+  ['invalid-unsafe-template-version.json', [
+    { op: 'replace', path: '/pack/templates/0/version', value: Number.MAX_SAFE_INTEGER + 1 },
+    { op: 'replace', path: '/learnerProjection/puzzles/0/templateRef/version', value: Number.MAX_SAFE_INTEGER + 1 },
+  ], ['PROJECTION-SCHEMA-001', 'SCHEMA-001']],
+  ['invalid-empty-spark-highlights.json', [{ op: 'replace', path: '/pack/sparks/0/highlightRefIds', value: [] }], ['SCHEMA-001']],
+  ['invalid-missing-puzzle-version.json', [{ op: 'remove-index', path: '/pack/contentVersions/2' }], ['VERSION-PUZZLE-CARDINALITY-001']],
   ['invalid-duplicate-interaction-id.json', [{ op: 'replace', path: '/pack/puzzleInstances/0/steps/0/interaction/options/1/id', value: 'edition-01-step-1-option-a' }], ['GRAPH-ID-001', 'VERSION-CHECKSUM-001']],
   ['invalid-dangling-answer-reference.json', [{ op: 'replace', path: '/pack/puzzleInstances/0/steps/0/answerVariants/0/response/optionId', value: 'missing-option' }], ['INTERACTION-ITEM-REF-001', 'VERSION-CHECKSUM-001']],
   ['invalid-template-interaction-kind.json', [{ op: 'replace', path: '/pack/templates/0/interactionKind', value: 'sentence-ordering' }], ['INTERACTION-TEMPLATE-001', 'VERSION-CHECKSUM-001']],
@@ -236,12 +272,29 @@ const invalids = [
   ['invalid-evaluator-manifest-mismatch.json', [{ op: 'replace', path: '/evaluationManifest/puzzles/0/steps/0/acceptedResponses/0/optionId', value: 'missing-option' }], ['EVALUATOR-MISMATCH-001']],
   ['invalid-evaluator-manifest-missing.json', [{ op: 'remove', path: '/evaluationManifest' }], ['EVALUATOR-SCHEMA-001']],
   ['invalid-evaluator-manifest-workflow.json', [{ op: 'add', path: '/evaluationManifest/puzzles/0/workflowStatus', value: 'agent-reviewed' }], ['EVALUATOR-SCHEMA-001']],
-  ['invalid-response-kind.json', [{ op: 'replace', path: '/pack/puzzleInstances/1/steps/0/answerVariants/0/response/kind', value: 'sentence-ordering' }], ['SCHEMA-001']],
+  ['invalid-response-kind.json', [{ op: 'replace', path: '/pack/puzzleInstances/1/steps/0/answerVariants/0/response', value: { kind: 'sentence-ordering', orderedItemIds: ['foreign-item'] } }], ['INTERACTION-ANSWER-KIND-001', 'VERSION-CHECKSUM-001']],
+  ['invalid-conflicting-choice-decisions.json', [{ op: 'append', path: '/pack/puzzleInstances/0/steps/0/answerVariants', value: {
+    id: 'edition-01-step-1-answer-conflict', response: acceptedChoiceResponse,
+    decision: 'reject', rationale: 'Synthetic conflicting decision.',
+  } }], ['INTERACTION-ANSWER-CONFLICT-001', 'VERSION-CHECKSUM-001']],
+  ['invalid-conflicting-matching-decisions.json', [{ op: 'append', path: '/pack/puzzleInstances/3/steps/0/answerVariants', value: {
+    id: 'edition-04-step-1-answer-conflict', response: acceptedMatchingResponse,
+    decision: 'reject', rationale: 'Synthetic conflicting pair order.',
+  } }], ['INTERACTION-ANSWER-CONFLICT-001', 'VERSION-CHECKSUM-001']],
+  ['invalid-pack-unicode.json', [{ op: 'replace', path: '/pack/puzzleInstances/0/steps/0/prompt', value: String.fromCharCode(0xd800) }], ['CONTENT-UNICODE-001']],
+  ['invalid-projection-unicode.json', [{ op: 'replace', path: '/learnerProjection/puzzles/0/steps/0/prompt', value: String.fromCharCode(0xd800) }], ['PROJECTION-UNICODE-001']],
+  ['invalid-selected-evaluator-manifest.json', [], ['EVALUATOR-MISMATCH-001']],
   ['invalid-workflow-projection.json', [{ op: 'add', path: '/learnerProjection/puzzles/0/steps/0/workflowStatus', value: 'agent-review-pending' }], ['PROJECTION-ALLOWLIST-001', 'PROJECTION-INTERNAL-001', 'PROJECTION-SCHEMA-001']],
 ];
 for (const [name, mutations, errorIds] of invalids) {
   writeFileSync(path.join(outputDir, name), `${JSON.stringify({
     fixtureId: path.basename(name, '.json'), baseFixture: 'valid-complete-pack.json', mutations,
+    ...(name === 'invalid-selected-evaluator-manifest.json' ? { evaluationManifestFile: 'support/evaluator-manifest-invalid-selection.json' } : {}),
     expected: { pass: false, errorIds },
   }, null, 2)}\n`);
 }
+
+writeFileSync(path.join(outputDir, 'valid-sequence-order-is-significant.json'), `${JSON.stringify({
+  fixtureId: 'valid-sequence-order-is-significant-v1.1.0', baseFixture: 'valid-complete-pack.json', mutations: [],
+  expected: { pass: true, errorIds: [] },
+}, null, 2)}\n`);

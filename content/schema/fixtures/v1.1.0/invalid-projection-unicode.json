@@ -1,0 +1,17 @@
+{
+  "fixtureId": "invalid-projection-unicode",
+  "baseFixture": "valid-complete-pack.json",
+  "mutations": [
+    {
+      "op": "replace",
+      "path": "/learnerProjection/puzzles/0/steps/0/prompt",
+      "value": "\ud800"
+    }
+  ],
+  "expected": {
+    "pass": false,
+    "errorIds": [
+      "PROJECTION-UNICODE-001"
+    ]
+  }
+}

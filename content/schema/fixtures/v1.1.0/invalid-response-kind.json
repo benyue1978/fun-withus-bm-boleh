@@ -4,14 +4,20 @@
   "mutations": [
     {
       "op": "replace",
-      "path": "/pack/puzzleInstances/1/steps/0/answerVariants/0/response/kind",
-      "value": "sentence-ordering"
+      "path": "/pack/puzzleInstances/1/steps/0/answerVariants/0/response",
+      "value": {
+        "kind": "sentence-ordering",
+        "orderedItemIds": [
+          "foreign-item"
+        ]
+      }
     }
   ],
   "expected": {
     "pass": false,
     "errorIds": [
-      "SCHEMA-001"
+      "INTERACTION-ANSWER-KIND-001",
+      "VERSION-CHECKSUM-001"
     ]
   }
 }

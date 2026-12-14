@@ -29,13 +29,16 @@ Every v1.1.0 template declares one `interactionKind`; each puzzle pins `{id, ver
 
 The v1.1.0 source pack stores typed `answerVariants` with response, decision, rationale, and optional editorial-review references. Its learner projection copies each `interaction` structure and contains no answer key. Accepted typed responses go to a separate `evaluation-manifest.v1.1.0.json`, which has its own allowlist and an exact pack checksum/version reference. The offline evaluator consumes this evaluator-only artifact; the learner renderer consumes only the learner projection. Neither answer variants nor evaluator metadata may be rendered, inserted into the DOM, or announced through the accessibility tree. Because this is a static client, a technically capable learner can inspect a downloaded evaluator artifact; separation prevents accidental UI leakage but does not provide anti-cheat or answer secrecy. The v1.0.0 projection remains unchanged and retains its original contract.
 
+Within a step, one normalized typed response cannot be both accepted and rejected. Choice and word-form/meaning responses compare their exact stable IDs; sentence-ordering compares the ordered ID sequence; context-expression-matching compares the set of left/right ID pairs regardless of pair-array order. This preserves ordering semantics while making matching relations portable across serializers.
+
 ## Identity, immutable versions, and checksums
 
 - IDs are stable product references and are never reassigned to a different concept. A text correction to the same concept keeps its entity ID and creates a new immutable entity/content version; a genuinely different concept gets a new ID. Templates are immutable by `{id, version}`.
 - A pack publication creates a new `packVersion` and a new `ContentVersion`. A prior pack snapshot is retained as its own repository/static artifact; a new pack does not overwrite or relabel it. Progress and attempts refer to the exact snapshot used.
-- In v1.1.0, `ContentVersion.checksum` is SHA-256 of UTF-8 canonical JSON: recursively sort object keys by code-unit order, preserve array order, serialize with JSON, then hash the resulting bytes. A pack checksum hashes the complete canonical pack with only its `contentVersions` collection omitted, avoiding a recursive hash. An entity checksum hashes that exact entity record; a puzzle includes its ordered step and interaction records.
+- In v1.1.0, `ContentVersion.checksum` uses a deterministic JSON canonicalization profile based on RFC 8785 (JCS): recursively sort object keys by UTF-16 code-unit order, preserve array order, serialize compactly with ECMAScript JSON rules, encode the result as UTF-8, then hash those bytes with SHA-256. Canonical input rejects duplicate object member names, ill-formed Unicode (including lone surrogates), non-finite numbers, and integers outside JavaScript's safe-integer range; it never repairs or normalizes text. Only fields that explicitly require NFC, such as Spark bodies, are normalized by their content contract. A pack checksum hashes the complete canonical pack with only its `contentVersions` collection omitted, avoiding a recursive hash. An entity checksum hashes that exact entity record; a puzzle includes its ordered step and interaction records. See [RFC 8785](https://www.rfc-editor.org/rfc/rfc8785).
 - The validator checks v1.1.0 ContentVersion references and hashes. The existing v1.0.0 fixture/checksum behavior is preserved and is not silently upgraded by this rule.
-- A retired schema or template version remains identifiable and readable by consumers that claim support for it. If a client cannot resolve a historical snapshot, it reports that state and keeps the portable source/progress artifact; it does not substitute the current wording or template.
+- Every playable puzzle in a v1.1.0 pack has exactly one puzzle `ContentVersion`, so an attempt can pin the precise puzzle snapshot as well as the pack and template versions. The validator enforces that cardinality and checksum.
+- A retired schema or template version remains identifiable and readable by consumers that claim support for it. If its pinned snapshot is still available and access is permitted, replay that historical version. Report an unavailable reference only when it cannot be resolved or access is no longer permitted; preserve the portable source/progress artifact and never substitute the current wording or template.
 
 ### Attempt snapshot reference
 
@@ -45,7 +48,7 @@ Progress is a separate portable format from the content pack. This fragment stat
 {
   "attemptId": "attempt-8f1",
   "packRef": { "packId": "synthetic-conformance-pack", "packVersion": "1.1.0", "schemaVersion": "1.1.0" },
-  "puzzleRef": { "id": "edition-01-puzzle", "contentVersionId": "edition-01-puzzle-version-1", "checksum": "<64 lowercase hex characters>" },
+  "puzzleRef": { "id": "edition-01-puzzle", "contentVersionId": "edition-01-puzzle-version-1", "checksum": "6f3192056ddbc291bf4b18588adcfeadf093a7247800ca6ee69f8ccc1b8be6ef" },
   "templateRef": { "id": "situation-register.v1", "version": 1 },
   "stepId": "edition-01-step-1",
   "response": { "kind": "situation-register-choice", "optionId": "edition-01-step-1-option-a" },
@@ -74,7 +77,7 @@ Migration event example (conceptual progress metadata, not a runtime implementat
   "eventType": "review-prompt-migrated",
   "eventId": "migration-2027-02-10-01",
   "from": { "promptId": "review-08-01", "contentVersionId": "prompt-v1" },
-  "to": { "promptId": "review-08-01-v2", "contentVersionId": "prompt-v2" },
+  "to": { "promptId": "review-08-01", "contentVersionId": "prompt-v2" },
   "reason": "corrected-context",
   "occurredAtUtc": "2027-02-10T04:30:00Z",
   "preservedSchedule": { "stage": 2, "dueAt": "2027-02-11T21:00:00Z" }
@@ -104,6 +107,6 @@ Do not auto-migrate v1.0 free-text records into word-form/meaning pairs, infer o
 
 ## Portable conformance evidence
 
-`pnpm schema:fixtures:arc02` deterministically regenerates the v1.1.0 schemas and fixtures from the accepted v1.0.0 synthetic positive fixture. `pnpm schema:validate` routes and validates both versions plus the separate evaluator manifest. `content/schema/fixtures/v1.1.0/valid-complete-pack.json` contains 30 editions, 150 steps, and all four interaction contracts assigned 8/8/7/7. Focused negative fixtures cover unsupported schema versions, duplicate IDs, unresolved answer IDs, template-kind and template-version mismatches, order cardinality, duplicate matching use, response-kind mismatch, highlight checksum failure, missing/mismatched evaluator manifests, evaluator workflow leakage, and learner projection workflow leakage. Every fixture records its expected stable validation error IDs.
+`pnpm schema:fixtures:arc02` deterministically regenerates the v1.1.0 schemas and fixtures from the accepted v1.0.0 synthetic positive fixture. `pnpm schema:validate` routes and validates both versions plus the separate evaluator manifest. `content/schema/fixtures/v1.1.0/valid-complete-pack.json` contains 30 editions, 150 steps, 30 puzzle ContentVersions, and all four interaction contracts assigned 8/8/7/7. Focused negative fixtures cover unsupported and non-string schema versions, unsafe template versions, duplicate IDs and JSON member names, unresolved answer IDs, opposite decisions for the same typed response, template-kind and template-version mismatches, order cardinality, duplicate matching use, response-kind mismatch, ill-formed Unicode, highlight cardinality/checksum failures, missing/mismatched/explicitly selected evaluator manifests, evaluator workflow leakage, and learner projection workflow leakage. The positive pack also demonstrates that a different sentence ordering remains a distinct response. Every fixture records its expected stable validation error IDs.
 
 The deterministic report validates structure, typed references, projection equality/isolation, highlight integrity, and v1.1.0 snapshot checksums only. It does not verify agent behavior, Malay fluency/truth, rights in the real world, qualified editorial approval, product release, or learner outcomes. `release-eligible` remains an internal candidate state and is never part of learner content.

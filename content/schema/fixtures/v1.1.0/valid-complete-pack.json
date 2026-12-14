@@ -7529,6 +7529,19 @@
                     "edition-03-step-1-item-3"
                   ]
                 }
+              },
+              {
+                "id": "edition-03-step-1-answer-reject-alt-order",
+                "response": {
+                  "kind": "sentence-ordering",
+                  "orderedItemIds": [
+                    "edition-03-step-1-item-1",
+                    "edition-03-step-1-item-2",
+                    "edition-03-step-1-item-3"
+                  ]
+                },
+                "decision": "reject",
+                "rationale": "Synthetic rejected alternative order."
               }
             ],
             "interaction": {
@@ -22415,7 +22428,7 @@
         "entityType": "pack",
         "entityId": "synthetic-conformance-pack",
         "entityVersion": "1.1.0",
-        "checksum": "7863adb56b06d9d9d0fc53b0b72b5d6c3ba24ca597eada4e4f18dc22de68a7d2",
+        "checksum": "686baaf0b5fb52ed5f9414a8c17b907cbe8cafe3b2fe75d5c64ae19e4be1f03b",
         "status": "immutable"
       },
       {
@@ -22434,6 +22447,267 @@
         "entityId": "edition-01-puzzle",
         "entityVersion": "1.1.0",
         "checksum": "6f3192056ddbc291bf4b18588adcfeadf093a7247800ca6ee69f8ccc1b8be6ef",
+        "status": "immutable"
+      },
+      {
+        "id": "edition-02-puzzle-version-1",
+        "packId": "synthetic-conformance-pack",
+        "entityType": "puzzle",
+        "entityId": "edition-02-puzzle",
+        "entityVersion": "1.1.0",
+        "checksum": "f7e0ee6411e9dbc436cd8cf46db9fa39ab7dfa57196f1d18cea0b3a2fef93695",
+        "status": "immutable"
+      },
+      {
+        "id": "edition-03-puzzle-version-1",
+        "packId": "synthetic-conformance-pack",
+        "entityType": "puzzle",
+        "entityId": "edition-03-puzzle",
+        "entityVersion": "1.1.0",
+        "checksum": "12a923235197ed734247f71cd72af33e47ed1d58979cda7e122e95b25a8bdd63",
+        "status": "immutable"
+      },
+      {
+        "id": "edition-04-puzzle-version-1",
+        "packId": "synthetic-conformance-pack",
+        "entityType": "puzzle",
+        "entityId": "edition-04-puzzle",
+        "entityVersion": "1.1.0",
+        "checksum": "b22d827b9ebb64bd76dce8f5e4fa3f00a98b0e18be7183d16a59b76fbaa7ed9d",
+        "status": "immutable"
+      },
+      {
+        "id": "edition-05-puzzle-version-1",
+        "packId": "synthetic-conformance-pack",
+        "entityType": "puzzle",
+        "entityId": "edition-05-puzzle",
+        "entityVersion": "1.1.0",
+        "checksum": "b83e4ccb89c06b8e9e2bd1587a2c52b0e22e93812ce2c6937462d2fb5da5ce8f",
+        "status": "immutable"
+      },
+      {
+        "id": "edition-06-puzzle-version-1",
+        "packId": "synthetic-conformance-pack",
+        "entityType": "puzzle",
+        "entityId": "edition-06-puzzle",
+        "entityVersion": "1.1.0",
+        "checksum": "ec93913e936b0175baf1f4e26aa29faf0166f39b26609959a90aa904fe527e41",
+        "status": "immutable"
+      },
+      {
+        "id": "edition-07-puzzle-version-1",
+        "packId": "synthetic-conformance-pack",
+        "entityType": "puzzle",
+        "entityId": "edition-07-puzzle",
+        "entityVersion": "1.1.0",
+        "checksum": "224e1510251b42fcca3fdb30ba9618a1389d67b6a2f1c075fb90bf78e5e99be9",
+        "status": "immutable"
+      },
+      {
+        "id": "edition-08-puzzle-version-1",
+        "packId": "synthetic-conformance-pack",
+        "entityType": "puzzle",
+        "entityId": "edition-08-puzzle",
+        "entityVersion": "1.1.0",
+        "checksum": "5cb435e484a1f5061358db10697329d0ceffb6481cfcb6d8b9ecd35afb17fa67",
+        "status": "immutable"
+      },
+      {
+        "id": "edition-09-puzzle-version-1",
+        "packId": "synthetic-conformance-pack",
+        "entityType": "puzzle",
+        "entityId": "edition-09-puzzle",
+        "entityVersion": "1.1.0",
+        "checksum": "e06e884d5feb1319d2aef119aea3769e628f7d5ff79cf347fe0d4ce6296a334e",
+        "status": "immutable"
+      },
+      {
+        "id": "edition-10-puzzle-version-1",
+        "packId": "synthetic-conformance-pack",
+        "entityType": "puzzle",
+        "entityId": "edition-10-puzzle",
+        "entityVersion": "1.1.0",
+        "checksum": "756eba193fdd87144907f9b6288aa1a7a390f9facec39f67105b197a573213d7",
+        "status": "immutable"
+      },
+      {
+        "id": "edition-11-puzzle-version-1",
+        "packId": "synthetic-conformance-pack",
+        "entityType": "puzzle",
+        "entityId": "edition-11-puzzle",
+        "entityVersion": "1.1.0",
+        "checksum": "6bb64783a0e94ce12b07667b7f384398ea8501d2da6c556d8317b7cc924e58d0",
+        "status": "immutable"
+      },
+      {
+        "id": "edition-12-puzzle-version-1",
+        "packId": "synthetic-conformance-pack",
+        "entityType": "puzzle",
+        "entityId": "edition-12-puzzle",
+        "entityVersion": "1.1.0",
+        "checksum": "4496747521f75db573c486cbb2a68568c3eb61d93d15ebeaff6537a288d89b8c",
+        "status": "immutable"
+      },
+      {
+        "id": "edition-13-puzzle-version-1",
+        "packId": "synthetic-conformance-pack",
+        "entityType": "puzzle",
+        "entityId": "edition-13-puzzle",
+        "entityVersion": "1.1.0",
+        "checksum": "5a09ce56f5cf013ac181f6fb1686a7d31214a4f939e52726e5a0e72ab9825672",
+        "status": "immutable"
+      },
+      {
+        "id": "edition-14-puzzle-version-1",
+        "packId": "synthetic-conformance-pack",
+        "entityType": "puzzle",
+        "entityId": "edition-14-puzzle",
+        "entityVersion": "1.1.0",
+        "checksum": "8ddebb077b6ab003b41330c808bde3503b674b5cb3eb5be05fc263d0d18bd297",
+        "status": "immutable"
+      },
+      {
+        "id": "edition-15-puzzle-version-1",
+        "packId": "synthetic-conformance-pack",
+        "entityType": "puzzle",
+        "entityId": "edition-15-puzzle",
+        "entityVersion": "1.1.0",
+        "checksum": "022dd8a6aac8fd7e7906b3fbdf3031ad3c9157e00eda9915780211bdaf7d0930",
+        "status": "immutable"
+      },
+      {
+        "id": "edition-16-puzzle-version-1",
+        "packId": "synthetic-conformance-pack",
+        "entityType": "puzzle",
+        "entityId": "edition-16-puzzle",
+        "entityVersion": "1.1.0",
+        "checksum": "5b55aafa2a8114609aa038a8b588ca20b1b1e3b7b57f4e5dec12980c58da0c73",
+        "status": "immutable"
+      },
+      {
+        "id": "edition-17-puzzle-version-1",
+        "packId": "synthetic-conformance-pack",
+        "entityType": "puzzle",
+        "entityId": "edition-17-puzzle",
+        "entityVersion": "1.1.0",
+        "checksum": "f00d7f663dd49194646f88cce1703a28c8b927c6d6d9402510f7fd1058c60f5d",
+        "status": "immutable"
+      },
+      {
+        "id": "edition-18-puzzle-version-1",
+        "packId": "synthetic-conformance-pack",
+        "entityType": "puzzle",
+        "entityId": "edition-18-puzzle",
+        "entityVersion": "1.1.0",
+        "checksum": "e66998ffc40531cde6598cd973e9cdba53b40ad3beb72d63d009ef52d6cf1402",
+        "status": "immutable"
+      },
+      {
+        "id": "edition-19-puzzle-version-1",
+        "packId": "synthetic-conformance-pack",
+        "entityType": "puzzle",
+        "entityId": "edition-19-puzzle",
+        "entityVersion": "1.1.0",
+        "checksum": "806b3b140cf132a16c9948168b092722ee36700f4f66a9e9e18a92efaf488c9a",
+        "status": "immutable"
+      },
+      {
+        "id": "edition-20-puzzle-version-1",
+        "packId": "synthetic-conformance-pack",
+        "entityType": "puzzle",
+        "entityId": "edition-20-puzzle",
+        "entityVersion": "1.1.0",
+        "checksum": "05b7fe7d5234ee48853ad484c1048acd39ada70d508ec0963a33828ca9f42bec",
+        "status": "immutable"
+      },
+      {
+        "id": "edition-21-puzzle-version-1",
+        "packId": "synthetic-conformance-pack",
+        "entityType": "puzzle",
+        "entityId": "edition-21-puzzle",
+        "entityVersion": "1.1.0",
+        "checksum": "aa38208af380a3c08edd35894e2107a3ee956563246ef3b1f7977e66fbbec396",
+        "status": "immutable"
+      },
+      {
+        "id": "edition-22-puzzle-version-1",
+        "packId": "synthetic-conformance-pack",
+        "entityType": "puzzle",
+        "entityId": "edition-22-puzzle",
+        "entityVersion": "1.1.0",
+        "checksum": "433f8baad34907d1a929d537f44f46491f7bfcef85b1dce34fa98965a0370bb7",
+        "status": "immutable"
+      },
+      {
+        "id": "edition-23-puzzle-version-1",
+        "packId": "synthetic-conformance-pack",
+        "entityType": "puzzle",
+        "entityId": "edition-23-puzzle",
+        "entityVersion": "1.1.0",
+        "checksum": "b7f55aef79d0246cbd80f96d55af897a6d744b41137913d9c329c08ecc9788ec",
+        "status": "immutable"
+      },
+      {
+        "id": "edition-24-puzzle-version-1",
+        "packId": "synthetic-conformance-pack",
+        "entityType": "puzzle",
+        "entityId": "edition-24-puzzle",
+        "entityVersion": "1.1.0",
+        "checksum": "b34fd3a7f6ca57c839fe41277867ff7a467bbd2d6b6cc07cf68c69b074522b4c",
+        "status": "immutable"
+      },
+      {
+        "id": "edition-25-puzzle-version-1",
+        "packId": "synthetic-conformance-pack",
+        "entityType": "puzzle",
+        "entityId": "edition-25-puzzle",
+        "entityVersion": "1.1.0",
+        "checksum": "55f2819aaa79d5024e17e23cf260eaad5cd037a6367f319a8e11d010171c0ca0",
+        "status": "immutable"
+      },
+      {
+        "id": "edition-26-puzzle-version-1",
+        "packId": "synthetic-conformance-pack",
+        "entityType": "puzzle",
+        "entityId": "edition-26-puzzle",
+        "entityVersion": "1.1.0",
+        "checksum": "ab6dc0b8a93adb880188c892a8b81960a1eb21b7e76e8ff73d0d05f3dad3046c",
+        "status": "immutable"
+      },
+      {
+        "id": "edition-27-puzzle-version-1",
+        "packId": "synthetic-conformance-pack",
+        "entityType": "puzzle",
+        "entityId": "edition-27-puzzle",
+        "entityVersion": "1.1.0",
+        "checksum": "746a90d2c219f49710e56a99f5b0923c7897182f4d4ab7816c36206ff78cc146",
+        "status": "immutable"
+      },
+      {
+        "id": "edition-28-puzzle-version-1",
+        "packId": "synthetic-conformance-pack",
+        "entityType": "puzzle",
+        "entityId": "edition-28-puzzle",
+        "entityVersion": "1.1.0",
+        "checksum": "007fbed747c8ea9db6ef3f742dd0ab17d03e491cefd2acfc6b3c5076c1196878",
+        "status": "immutable"
+      },
+      {
+        "id": "edition-29-puzzle-version-1",
+        "packId": "synthetic-conformance-pack",
+        "entityType": "puzzle",
+        "entityId": "edition-29-puzzle",
+        "entityVersion": "1.1.0",
+        "checksum": "a995fdc1064ca6b29e74bdc86561a27bef411687c1911a0b7ea7b75bc037fc21",
+        "status": "immutable"
+      },
+      {
+        "id": "edition-30-puzzle-version-1",
+        "packId": "synthetic-conformance-pack",
+        "entityType": "puzzle",
+        "entityId": "edition-30-puzzle",
+        "entityVersion": "1.1.0",
+        "checksum": "e6c457d0537a8e1be1111b137eb66afde0b9d6137cb68bb8602547d43c9d275d",
         "status": "immutable"
       }
     ]

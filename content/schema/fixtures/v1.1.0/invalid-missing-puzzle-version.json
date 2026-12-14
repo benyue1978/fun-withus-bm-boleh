@@ -1,0 +1,16 @@
+{
+  "fixtureId": "invalid-missing-puzzle-version",
+  "baseFixture": "valid-complete-pack.json",
+  "mutations": [
+    {
+      "op": "remove-index",
+      "path": "/pack/contentVersions/2"
+    }
+  ],
+  "expected": {
+    "pass": false,
+    "errorIds": [
+      "VERSION-PUZZLE-CARDINALITY-001"
+    ]
+  }
+}
