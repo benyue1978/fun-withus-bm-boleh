@@ -78,7 +78,7 @@ Reviewer: `/root/arc00_final_reviewer` (independent of author). Reviewed the exa
 
 ### Same-reviewer recheck of review-evidence packet
 
-Reviewer `/root/arc00_final_reviewer` rechecked the evidence-only packet commit `c85d280d61c7a14715642b70a00fd570d231b4cb` (README blob `d74beedb94031138dcbc222be7ca40801251db18`; packet-only diff: 14 lines added). Recheck confirmed the reviewed candidate and source pins remain unchanged, the recorded verdict is scoped to ARC-00, and the finding dispositions accurately describe the review. Re-ran `git diff --check origin/main...HEAD`: PASS; reran local link/heading validation across the same three files: 20 checked, 0 failures. No new findings; review-evidence packet recheck **PASS**.
+Reviewer `/root/arc00_final_reviewer` rechecked the evidence-only packet commit `c85d280d61c7a14715642b70a00fd570d231b4cb` (README blob `d74beedb94031138dcbc222be7ca40801251db18`; packet-only diff: 14 lines added). Recheck confirmed the reviewed candidate and source pins remain unchanged, the recorded verdict is scoped to ARC-00, and the finding dispositions accurately describe the review. Re-ran `git diff --check origin/main...HEAD`: PASS; the earlier 20-link count in this paragraph was erroneous and is superseded by correction commit `cc59ca09e746f5ed1bf94ce86ff763213683617b`, which records the reproducible 16-link result. No new findings; review-evidence packet recheck **PASS**.
 
 ### Same-reviewer recheck of corrected evidence packet
 
