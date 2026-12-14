@@ -115,4 +115,3 @@
 - [ ] Run generator, schema validation, lint, typecheck, unit, content audit, build, browser smoke, and `git diff --check`; record exact outputs without claiming unrun checks.
 - [ ] Request independent static, temporal, learner-journey/process, and portability/access review at the exact candidate revision.
 - [ ] Fix every finding, request independent rechecks, update Issue #42 pins, and only then prepare the protected PR.
-
