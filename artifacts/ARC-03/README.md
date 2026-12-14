@@ -1,6 +1,6 @@
 # ARC-03 — Four portable puzzle template contracts
 
-> **Status:** implementation packet ready for independent review. Source dependency is accepted ARC-02B v1.2.0; no learner UI or content publication is included.
+> **Status:** review finding ARC03-R1 is fixed at `d9a9727`; independent recheck of the completed packet is pending. Source dependency is accepted ARC-02B v1.2.0; no learner UI or content publication is included.
 
 ## Issue and scope
 
@@ -55,6 +55,8 @@ Toolchain pins are Node `24.21.0` and pnpm `12.9.1` from `package.json`; no depe
 | `pnpm browser-smoke` | Passed 2/2 neutral-shell offline/recovery browser tests; this is not a puzzle-player UI test. |
 | `git diff --check` | Passed. |
 
+All commands in this table were rerun after the independent-review fix commit `d9a9727`; results remained passing. The ARC-03 response case counts remained unchanged.
+
 See [`SHA256SUMS`](SHA256SUMS) for output file hashes. It excludes this README and itself to avoid recursive/self-referential hashes; the protected commit and independent review record identify the exact README revision.
 
 ## Static, time, journey, and portability limits
@@ -66,7 +68,13 @@ See [`SHA256SUMS`](SHA256SUMS) for output file hashes. It excludes this README a
 
 ## Independent review record
 
-Pending independent review of the exact implementation commit. Findings, dispositions, fixes, and rechecks will be added here before the PR is eligible to merge.
+Reviewer `/root/arc03_independent_review` (`gpt-6-luna`) inspected exact implementation commit `f8b1e733a10f292a6c020b27d016dfbea4ddc71b`.
+
+| Finding | Severity | Evidence | Disposition and fix | Recheck |
+|---|---|---|---|---|
+| `ARC03-R1` — circular conformance oracle | S2 | The first fixture generator derived expected outcomes by calling the same `evaluateResponse` used by the runner; a route regression could change the tested result and generated expectation together. | Fixed in `d9a9727` (`fix: derive ARC-03 expected routes from source contract`). Expected accepted/rejected results now come from the pinned source `answerVariants`; unmatched/malformed cases have explicit expected outcomes; ordering reversals use exact source-route equality, and pair-list permutation expects the accepted source route. The generator no longer imports or calls `evaluateResponse`. | Pending independent recheck of the final packet revision. After the fix: `pnpm template:conformance:arc03`, `pnpm unit`, `pnpm lint`, `shasum -a 256 -c artifacts/ARC-03/SHA256SUMS`, and `git diff --check` passed. |
+
+The independent reviewer reported the other static, version/history, journey, portability, and pin areas coherent at the reviewed commit. Final no-findings disposition is pending recheck of the fix and evidence packet.
 
 ## Disposition
 
