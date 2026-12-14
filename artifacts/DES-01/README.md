@@ -8,7 +8,9 @@
 
 | Artifact | Candidate revision | Git blob | SHA-256 |
 |---|---|---|---|
-| [`docs/design/LEARNER_JOURNEY_MAP.md`](../../docs/design/LEARNER_JOURNEY_MAP.md) | Pending final commit | Pending | Pending |
+| [`docs/design/LEARNER_JOURNEY_MAP.md`](../../docs/design/LEARNER_JOURNEY_MAP.md) | `966bbc6243749e07cf59c804cb612731bd2c618c` | `b03f632eca73ebdbc34b676a17d273465aa92284` | `ac74444f4c5dbb108924ad423cc185ca1eec338e3ca88567c4738f5581d563b3` |
+
+Coverage verifier `scripts/verify_des01_coverage.py` at the same author candidate commit is blob `c76a6937ff86568c4bf50014900c5539e0ddf437`, SHA-256 `755ad89dc4d34026917188abfb106d2308d5bfaaabce23b5c5bbf5a8c8b7a18f`. The review packet itself is versioned and pinned externally in Issue #25.
 
 The candidate is a design contract only. Its review scope is journey completeness, static relationship clarity, time-dependent boundary handoff, portability, recovery truthfulness, and adherence to learner/content boundaries. Runtime implementation, actual accessibility, usability, efficacy, qualified Malay-editor approval, rights clearance, and learner validation are out of scope and unproven.
 
