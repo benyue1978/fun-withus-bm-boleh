@@ -4,7 +4,7 @@
 
 ## Purpose and boundary
 
-This map describes the visible learner journey from first open through practice, saving, delayed review, catch-up, archive, offline use, and recovery. It uses the accepted [MVP charter](../planning/00-mvp-charter.md), [product decisions](../research/product-decisions.md), [Subtitle Stage experience contract](./SUBTITLE_STAGE_EXPERIENCE.md), [design authority](../../DESIGN.md), and [local-first architecture](../../ARCHITECTURE.md). The [candidate entity graph](../architecture/content-entity-graph.md) helps name static relationships; it remains a candidate model, not a frozen production schema.
+This map describes the visible learner journey from first open through practice, saving, delayed review, catch-up, archive, offline use, and recovery. It uses the accepted [MVP charter](../planning/00-mvp-charter.md), [product decisions](../research/product-decisions.md), [design authority](../../DESIGN.md), [local-first architecture](../../ARCHITECTURE.md), and [portable architecture map](../planning/01-portable-architecture.md). The [candidate entity graph](../architecture/content-entity-graph.md) helps name static relationships; it remains a candidate model, not a frozen production schema.
 
 The design distinguishes three things that must not collapse into one status:
 
@@ -69,6 +69,8 @@ The product does not render `draft`, `agent-review-pending`, `agent-reviewed`, `
 
 ## Static journey and transition contract
 
+The transition routes below are shared journey phases; response interaction is selected by the released step template. These are learner-facing behaviors only and do not prescribe engine scoring or serialization details.
+
 Each row is a planned transition with a visible state and an explicit persistence/recovery result. “Persisted” describes the intended local-first contract, not tested runtime behavior.
 
 | ID | Trigger and entry state | Visible state and learner action | Intended persisted outcome | Exit or recovery |
@@ -77,7 +79,9 @@ Each row is a planned transition with a visible state and an explicit persistenc
 | J-02 Before first release | Today resolves before the pack's first configured date. | Show the not-yet-started state; allow a short product introduction, with no playable future edition or answer. | No edition/attempt progress is created. | Re-resolve at a later open or date boundary. |
 | J-03 Today resolution | App opens or returns to foreground. | Resolve the current edition from the pack-local date; show its actual availability and any due count. | No historical edition dates or learner history are rewritten. | Start the current released edition, open catch-up, or go to Review/Pocket. |
 | J-04 Start / resume edition | Learner chooses Today or a released edition. | Show the selected edition and its next actionable step; preserve the distinction between current and older editions. | Persist an edition-start event/progress only when the local write is acknowledged. | Enter the puzzle; on a read/cache error offer retry or return to the last usable view. |
-| J-05 Select/reselect answer | Puzzle is ready and no result is submitted. | Show one scene/task and mutually exclusive choices; selection is visible without revealing correctness. | No completed attempt until submission is committed. | Submit, change the selection, optionally request a hint, or exit. |
+| J-05a Choose response (single-choice template) | A released step declares one answer from a set of alternatives. | Present the scene and alternatives; learner selects one, with selection visible and correctness concealed until submit. | No completed attempt until submission is committed. | Submit, change selection, request a hint, or exit. |
+| J-05b Order response (ordering template) | A released step declares an ordered sequence task. | Present its items and an explicit order-entry interaction; learner arranges/reorders items to express a sequence. No choice-set or scoring mechanics are implied beyond the template's declared task. | No completed attempt until submission is committed; persist the submitted response with the step/content version after acknowledgement. | Submit the order, revise it, request a hint, or exit. |
+| J-05c Match response (matching template) | A released step declares a matching task with paired sets. | Present both sets and let the learner create/revise pairings; do not imply mutually exclusive single-choice selection. | No completed attempt until submission is committed; persist the submitted pairings with the step/content version after acknowledgement. | Submit pairings, revise them, request a hint, or exit. |
 | J-06 Request optional hint | Puzzle is open and learner requests a hint. | Reveal the next hint level without disabling the answer or forcing a failure state. | Record the hint and its content version after local acknowledgement; for a due review, a hinted correct response follows the review reset rule. | Return to the same step/review prompt with the selected context intact. If the write is pending, show truthful save status. |
 | J-07 Submit correct answer | Learner submits a correct choice. | Show answer-specific feedback and why the expression fits the scene; offer the next step/Spark action. | Append the attempt/result, version, and step progress after local commit. Schedule the target's first review only when its primary-target step is completed. | Continue to next step, open Spark, or leave and resume later. |
 | J-08 Submit incorrect answer | Learner submits an incorrect choice. | Preserve the scene and response context; show specific feedback and a clear retry action. Error is not conveyed by color alone. | Append the incorrect attempt after local commit; do not mark the step complete or erase earlier history. A due review resets its stage under `review-v1`. | Reselect/retry, request a hint, or exit. A failed write uses J-22/J-23 recovery. |
@@ -146,16 +150,4 @@ ARC-05 owns deterministic inputs and expected `state`, `dueAt`, `deferUntil`, qu
 - The first release date is unresolved. The pack timezone and time rules are provisional product baselines, not a public schedule commitment.
 - This map does not prove usability, learning efficacy, technical persistence, content accuracy, rights clearance, screen-reader behavior, production readiness, or release eligibility.
 - No backend, account, cloud sync, automatic upload, social/streak mechanic, or learner-visible editorial/release workflow is introduced.
-
-## Source revisions
-
-| Input | Exact accepted revision | Git blob | SHA-256 |
-|---|---|---|---|
-| Accepted [DISC-04 product decisions](../research/product-decisions.md) | `eabb6339c044ac14cd247e2f3c491670f23632d3` | `f9ea33b11ab3d3dc1eacb31dec4a3cdba213343e` | `c042ab1260f495022857ae0851d987cfdb32686963b8cb019602e43ddd654aea` |
-| Accepted [DISC-04 review packet](../../artifacts/DISC-04/README.md) | `eabb6339c044ac14cd247e2f3c491670f23632d3` | `2d01c4a036abbf060b6670461af1680306aca1ea` | `2c695485d5411ea10323ec25e3071adf99f49f80e1e67549712e0b74f10efda0` |
-| [MVP charter](../planning/00-mvp-charter.md) | `28d8d31f4f3ff37d62b42947e6c1d7aad8685e12` | `3f457c4cb26c41d547c87ce89754add07a411dae` | `32dc83ccd21e28a4c088161cf8ac859df10d58c74a3f09fd9f8d8a1b2a00bfe4` |
-| [Subtitle Stage experience contract](./SUBTITLE_STAGE_EXPERIENCE.md) | `28d8d31f4f3ff37d62b42947e6c1d7aad8685e12` | `666c09a1a640ebb11828b081a4ce86d60f94b762` | `fd3f34339c3a52ec2f9eb74a12143ffdbfa2b5b29b129a5f04298ac1dd24eff6` |
-| [Design authority](../../DESIGN.md) | `28d8d31f4f3ff37d62b42947e6c1d7aad8685e12` | `e5d0cef14db7090ec4e2ccd65258a6ec304b71e2` | `d8da7c7bb0ddf921b69c43944b0dfd8c85352a79c07c81122bcc227530258cad` |
-| [Runtime/local recovery architecture](../../ARCHITECTURE.md) | `28d8d31f4f3ff37d62b42947e6c1d7aad8685e12` | `91f3566db88eca443733e6506c09a8c04d6da862` | `c8e46093a458b8cc7e9d190fc439c5d77ed1bca6d0926592c322e09682552d90` |
-| Related [candidate content entity graph](../architecture/content-entity-graph.md) | `483034b4e3174976c392e3b38a5659bb0b102e8a` | `933d2ad823ac1b5035d15c88272988072fb791ea` | `71f6abbda5e41647fb57b1124fdab4a2a4763841e3f9d649b6b700541958a319` |
 

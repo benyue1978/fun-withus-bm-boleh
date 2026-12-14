@@ -2,13 +2,13 @@
 
 ## Review state
 
-**Scoped design-document approval recorded.** `/root/des01_reviewer` confirmed REV-01/REV-02 addressed, the durable-recording condition satisfied, and approved the DES-01 design documentation at the final evidence-only review recorded below. This does not claim implementation, learner validation, or runtime proof.
+**Author candidate; independent review pending.** Earlier scoped approval applied to the historical candidate only. This revision fixes deferred findings; an independent reviewer must assess these exact hashes. It is not implementation, learner validation, or runtime proof.
 
 ## Candidate artifact identity
 
 | Artifact | Candidate revision | Git blob | SHA-256 |
 |---|---|---|---|
-| [`docs/design/LEARNER_JOURNEY_MAP.md`](../../docs/design/LEARNER_JOURNEY_MAP.md) | Candidate Git blob identity (commit recorded in task report) | `56b2f0d0ccb6659491f9f0e67101af0d76880257` | `27c2016ee7468b5a2e4e317f0d3fa1d16fba893db21f0c7851117fe11c7c0a23` |
+| [`docs/design/LEARNER_JOURNEY_MAP.md`](../../docs/design/LEARNER_JOURNEY_MAP.md) | Pending final commit | Pending | Pending |
 
 The candidate is a design contract only. Its review scope is journey completeness, static relationship clarity, time-dependent boundary handoff, portability, recovery truthfulness, and adherence to learner/content boundaries. Runtime implementation, actual accessibility, usability, efficacy, qualified Malay-editor approval, rights clearance, and learner validation are out of scope and unproven.
 
@@ -16,13 +16,12 @@ The candidate is a design contract only. Its review scope is journey completenes
 
 | Input | Accepted revision | Git blob | SHA-256 | Use |
 |---|---|---|---|---|
-| DISC-04 product decisions | `eabb6339c044ac14cd247e2f3c491670f23632d3` | `f9ea33b11ab3d3dc1eacb31dec4a3cdba213343e` | `c042ab1260f495022857ae0851d987cfdb32686963b8cb019602e43ddd654aea` | Learner/problem assumptions and time semantics |
-| DISC-04 review packet | `eabb6339c044ac14cd247e2f3c491670f23632d3` | `2d01c4a036abbf060b6670461af1680306aca1ea` | `2c695485d5411ea10323ec25e3071adf99f49f80e1e67549712e0b74f10efda0` | Accepted decision evidence and limitations |
-| MVP charter | `28d8d31f4f3ff37d62b42947e6c1d7aad8685e12` | `3f457c4cb26c41d547c87ce89754add07a411dae` | `32dc83ccd21e28a4c088161cf8ac859df10d58c74a3f09fd9f8d8a1b2a00bfe4` | MVP boundaries, release dates and review-v1 rules |
-| Subtitle Stage experience | `28d8d31f4f3ff37d62b42947e6c1d7aad8685e12` | `666c09a1a640ebb11828b081a4ce86d60f94b762` | `fd3f34339c3a52ec2f9eb74a12143ffdbfa2b5b29b129a5f04298ac1dd24eff6` | Step/Spark interaction relationship |
-| DESIGN.md | `28d8d31f4f3ff37d62b42947e6c1d7aad8685e12` | `e5d0cef14db7090ec4e2ccd65258a6ec304b71e2` | `d8da7c7bb0ddf921b69c43944b0dfd8c85352a79c07c81122bcc227530258cad` | Design authority |
-| ARCHITECTURE.md | `28d8d31f4f3ff37d62b42947e6c1d7aad8685e12` | `91f3566db88eca443733e6506c09a8c04d6da862` | `c8e46093a458b8cc7e9d190fc439c5d77ed1bca6d0926592c322e09682552d90` | Local-first persistence and recovery boundary |
-| Candidate content entity graph (related source, not task dependency) | `483034b4e3174976c392e3b38a5659bb0b102e8a` | `933d2ad823ac1b5035d15c88272988072fb791ea` | `71f6abbda5e41647fb57b1124fdab4a2a4763841e3f9d649b6b700541958a319` | Static entity names/links only |
+| DISC-04 product decisions | `f11e53f011614bececeba76b646673e8898ad0b0` | `14c505c651d78da4af5c4b7c78e1874ed442f069` | `0dba47a2094aace02698cfa6b6ce48de59c4413c27ab8945816f5c27afe97f99` | Learner/problem assumptions and time semantics |
+| DISC-04 review packet | `f11e53f011614bececeba76b646673e8898ad0b0` | `0002f1f9a2ebb9d8e676a154d6386bc7f5b364b4` | `922d2e36b64d8060208ea8012339fd93fd61d68c3d4a3759b237f0dcec29fc9e` | Accepted decision evidence and limitations |
+| MVP charter | `f11e53f011614bececeba76b646673e8898ad0b0` | `97a13b86b9d3ae92e45a62a0e1071ae5d3d67789` | `73430bded3542a85e20b5dd68f86cc8600fec1742fc4da393bea8fd450008ecd` | MVP boundaries, release dates and review-v1 rules |
+| DESIGN.md | `f11e53f011614bececeba76b646673e8898ad0b0` | `fa72e571c544cb473a1efb3b638d598de17d3c8c` | `41983a920396c3ac5b609e101a48131bd4d8be4683dcd8f8d2600c0d73f15e6e` | Design authority |
+| ARCHITECTURE.md | `f11e53f011614bececeba76b646673e8898ad0b0` | `6ed6a487dfb39c91212e9e2471b1ce0324fe916e` | `17bd01838756278d4125c3ad2605fe6b5d11d1ebba3efa141caef78610d51fe2` | Local-first persistence and recovery boundary |
+| Portable architecture map | `f11e53f011614bececeba76b646673e8898ad0b0` | `467121b6cce819554d8a5a0f6a22fbf3a2d4fb7e` | `adf041f8c8c1afa567e065653848faeb16f1267860247b26e3f99f07b6aca7e3` | Portable boundaries and offline model |
 
 ## Review record
 
@@ -30,27 +29,33 @@ The candidate is a design contract only. Its review scope is journey completenes
 |---|---|---|---|---|---|
 | `/root/des01_reviewer` | Initial review: head `c45b7a1943c55bf9b2528e89fada2673b5b5df0e`; journey blob `cd6824c950b501c3fdcabe04dade70a15c376780` / SHA-256 `cd7964d0226f544ab628504ed1a06b1e0d8aa06c4c7ac47316cca553de5f487e`; packet blob `eccac818c73f732353f9ebdcc66c64aca0e50800` / SHA-256 `dae3d98b8c2e752f88b8955dbe380579fef55125d2d42438ef13319c03918e09` | Changes requested | `DES-01-REV-01` (Important): incorrect recovery/empty-queue edges. `DES-01-REV-02` (Important): independent review evidence absent. | REV-01 fixed in `a50c797`; REV-02 recorded below. | Fix-round recheck below. |
 
-### Same-reviewer fix-round recheck
+## Historical reviews and author disposition
 
-- **Reviewer:** `/root/des01_reviewer`
-- **Reviewed fix head:** `a50c7974c8274cf58499449dfd6f9cd6bb0cadc0`
-- **Journey map identity:** blob `56b2f0d0ccb6659491f9f0e67101af0d76880257`; SHA-256 `27c2016ee7468b5a2e4e317f0d3fa1d16fba893db21f0c7851117fe11c7c0a23`.
-- **Review packet identity at review time:** blob `a372af863b912f6b1afa6a062b8bf1164b14b0e4`; SHA-256 `c5f003175c58dee4517019f2579dec544f3b7acbc529dcc963342e1dfb1440a8`.
-- **Verdict:** `DES-01-REV-01 ADDRESSED`; `DES-01-REV-02 ADDRESSED`; no new breakage. Review scope was design-document only. Reviewer did not rerun tests or hashes.
-- **Disposition:** This packet entry met the reviewer’s durable-recording condition. The final evidence-only review below has since confirmed it.
+Historical reviews addressed REV-01/02 on the prior candidate only. They are not approval of this revision. The prior reviewer deferred these findings:
 
-### Final evidence-only review
+| Finding | Severity | Evidence | Author disposition in this candidate | Independent recheck |
+|---|---|---|---|---|
+| DES-01-REV-03 | Minor | Generic J-05 described mutually exclusive choices although the accepted charter supports ordering and matching too. | Replaced with J-05a single-choice, J-05b ordering, J-05c matching. Shared journey phases remain, with no engine scoring/serialization contract. | Pending; author does not close finding. |
+| DES-01-REV-04 | Minor | Earlier report omitted an exact reproducible coverage command/concept list. | Added `python3 scripts/verify_des01_coverage.py`, fixed required concept set and stable success output to map and script. | Pending; author does not close finding. |
+| DES-01-REV-05 | Minor | Packet linked ignored `.superpowers/.../progress.md`, unavailable in a clean checkout. | Removed all scratch links; this tracked packet contains the evidence and disposition. | Pending; author does not close finding. |
 
-- **Reviewer:** `/root/des01_reviewer`
-- **Reviewed head:** `a2a643b77ff92cf587750983dd53f69ee2afae17`
-- **Verdict:** `DES-01-REV-01` and `DES-01-REV-02` remain addressed; durable-recording condition satisfied; scoped approval of the DES-01 design documentation; no new breakage. Reviewer did not rerun tests or hashes.
-- **New finding:** `DES-01-REV-05` (Minor): “Packet links ignored, untracked `.superpowers/.../progress.md`; fails in a fresh checkout.”
-- **Disposition:** Deferred to final branch triage; not fixed by this evidence-only update.
+The portable handoff is tracked here: exact inputs, candidate hashes, command and outcome, boundaries and open independent review status. No `.superpowers` artifact is required.
 
+## Author verification
 
-`DES-01-REV-03` and `DES-01-REV-04` remain deferred and unaddressed, not fixed in this round. See the final-branch triage ledger at [SDD progress.md](../../.superpowers/sdd/2026-12-06-engine-foundations/progress.md).
+The coverage command verifies required concept-to-transition IDs and titles in the tracked route table; it is a deterministic structural check, not a semantic journey review. These commands were freshly run on the author worktree after the current map, packet, and coverage-script edits:
 
-The initial review also logged two Minor findings, deferred to final whole-branch triage and not fixed or claimed fixed here: `DES-01-REV-03` — generic puzzle path assumes single-choice input although the charter includes ordering and matching; make it template-specific. `DES-01-REV-04` — coverage verification is not reproducible from the task report because the exact script and required concepts were omitted. Record recheck findings with stable IDs, severity, evidence, disposition, fix commit/artifact reference, and same-reviewer recheck. The author must not review or close their own findings.
+- `pnpm install --frozen-lockfile` — passed; lockfile was current.
+- `python3 scripts/verify_des01_coverage.py` — `DES-01 coverage: 10/10 concepts present; 28/28 transition rows valid`.
+- `pnpm lint` — passed.
+- `pnpm typecheck` — passed.
+- `pnpm unit` — passed; 2 files, 9 tests.
+- `pnpm content-audit` — passed; `smoke-pack@smoke-pack-1`.
+- `pnpm build` — passed.
+- Relative Markdown links in `docs/README.md`, this map, and this packet — 0 missing.
+- `git diff --check` — passed.
+
+These results establish repository and structural checks only, not semantic journey completeness or learner usability; independent review is pending.
 
 ## Time-rule ownership
 
@@ -62,3 +67,9 @@ The map carries the accepted charter baselines: pack release at inclusive pack-l
 - Local-first pure frontend; no backend, account, or cloud sync.
 - Learner projections contain released content and learner progress only. Agent author/review/rights/release evidence stays in repository/build artifacts and cannot appear in pack, browser storage, learner copy, DOM, or accessibility tree.
 - Adult/English-reading assumptions remain provisional. No participant or qualified editor validation is claimed.
+
+
+## Portable verification and handoff
+
+- The exact command, coverage mapping, and fresh results are listed above. It is a structural check, not a semantic journey review.
+- The journey, packet, and coverage script are tracked artifacts; no ignored scratch files are required. No UI/runtime/a11y/learner evidence is claimed.
