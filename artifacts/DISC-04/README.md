@@ -23,7 +23,7 @@ DISC-03 records that human discovery was unavailable in that work; it contains n
 
 ## Current integration candidate
 
-The author integration candidate commit and exact document/packet hashes will be added after the author fix commit. It refreshes all source pins to accepted `main` at `5fab2db927b98785049d11f58ca1adc82e32c267`, fixes REV-02/REV-03, and leaves all learner and efficacy claims provisional. Independent exact-revision review is pending.
+Pre-review author candidate commit: `8e65829e9992e50553cc90165ed381cbea5878e4`. At that revision, the [product decision record](../../docs/research/product-decisions.md) is Git blob `14c505c651d78da4af5c4b7c78e1874ed442f069`, SHA-256 `0dba47a2094aace02698cfa6b6ce48de59c4413c27ab8945816f5c27afe97f99`; the review packet is blob `d3694dbbca45483a6d9b48cf5b035778bd9a6a65`, SHA-256 `ed2610fa6d834b250d8fd307a7478d8ea9bd21aead943ca2883e395658d2693c`. The candidate refreshes all source pins to accepted `main` at `5fab2db927b98785049d11f58ca1adc82e32c267`, fixes REV-02/REV-03, and leaves all learner and efficacy claims provisional. Independent exact-revision review is pending.
 
 ## Review record
 
