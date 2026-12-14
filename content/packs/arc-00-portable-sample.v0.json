@@ -1,0 +1,101 @@
+{
+  "format": "bm-boleh-content-pack",
+  "schemaVersion": "0.1.0",
+  "packId": "arc-00-portable-sample",
+  "packVersion": "0.1.0",
+  "locale": "en-MY",
+  "editionTimezone": "Asia/Kuala_Lumpur",
+  "arcIds": ["arc-02"],
+  "editionIds": ["edition-08"],
+  "arcs": [
+    {
+      "id": "arc-02",
+      "sequence": 2,
+      "editionIds": ["edition-08"]
+    }
+  ],
+  "editions": [
+    {
+      "id": "edition-08",
+      "releaseLocalDate": "2027-02-08",
+      "editionType": "daily",
+      "arcId": "arc-02",
+      "puzzleInstanceId": "edition-08-puzzle-01",
+      "sparkId": "spark-08",
+      "newTargetIds": ["lex-bm-bungkus-001"],
+      "reviewPromptIds": ["review-08-01"]
+    }
+  ],
+  "puzzleInstances": [
+    {
+      "id": "edition-08-puzzle-01",
+      "editionId": "edition-08",
+      "stepIds": ["edition-08-puzzle-01-step-01"],
+      "targetIds": ["lex-bm-bungkus-001"],
+      "steps": [
+        {
+          "id": "edition-08-puzzle-01-step-01",
+          "sequence": 1,
+          "targetId": "lex-bm-bungkus-001",
+          "prompt": "Which reply tells the server you want the drink packed to go?",
+          "options": [
+            {
+              "key": "a",
+              "label": "Bungkus, ya.",
+              "correct": true,
+              "feedback": "Bungkus points to packing it to take away. Use it when the takeaway context is clear."
+            },
+            {
+              "key": "b",
+              "label": "Makan sini.",
+              "correct": false,
+              "feedback": "This points toward having it here. Look for the option about packing it to go."
+            },
+            {
+              "key": "c",
+              "label": "Kurang manis.",
+              "correct": false,
+              "feedback": "This changes the drink’s sweetness. It does not say where you will have it."
+            }
+          ],
+          "hints": [
+            "Think about whether you will consume it here or take it away.",
+            "The target word is also used for wrapping or packing."
+          ]
+        }
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "id": "lex-bm-bungkus-001",
+      "kind": "expression",
+      "forms": ["bungkus"],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "pack/wrap for takeaway; provisional"
+        }
+      ],
+      "register": ["colloquial-provisional"],
+      "region": ["MY-provisional"],
+      "introducedByStepId": "edition-08-puzzle-01-step-01"
+    }
+  ],
+  "sparks": [
+    {
+      "id": "spark-08",
+      "editionId": "edition-08",
+      "title": "A small word for takeaway",
+      "body": "A drink to go carries a small change: where it will be enjoyed. At a busy counter, one word can make the request easy to catch. Bungkus connects the order to packing it for the journey. Listen to the whole exchange; nearby words and gestures complete the meaning. Local habits vary, so read the context rather than memorizing a fixed script.\n\nImagine the server has asked what you would like. You name the drink, then say “Bungkus, ya.” The request points to a drink packed for later rather than one to have at the table. The short reply works here because the situation has already supplied the missing details.\n\nTry moving the same word to another moment. At a bakery counter, you may ask for a bun to be packed. If you are carrying a container, say so clearly; a listener may need more information about what should be wrapped. The surrounding words shape the request.\n\nLanguage does not work like a one-word code. Tone, relationship, place, and what has already been said all matter. Use the phrase as a starting point, then listen to the answer. If the other person asks a follow-up, add the detail they need. In this scene, the goal is simple: make the takeaway request clear and continue the conversation."
+    }
+  ],
+  "reviewPrompts": [
+    {
+      "id": "review-08-01",
+      "targetId": "lex-bm-bungkus-001",
+      "transferContext": "At a snack stall, you want to take a kuih with you for the bus. What would you say?",
+      "introducedByEditionId": "edition-08"
+    }
+  ]
+}

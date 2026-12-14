@@ -46,7 +46,7 @@ Content operations use repository artifacts, not a runtime CMS: generation and r
 |---|---|---|
 | Pack | `id`, `version`, `schemaVersion`, `editionTimezone`, `editionReleaseLocalTime`, `arcIds`, `editionIds` | One pack has four 7-edition Arcs plus two `synthesis` editions; `editionReleaseLocalTime` is fixed to `00:00` in `editionTimezone`; the release manifest fixes exact entity versions. |
 | Arc | `id`, `title`, `sequence`, `editionIds` | Exactly four Arcs; each contains seven regular editions. Days 29–30 are synthesis editions and have `arcId: null`. |
-| Edition | `id`, `releaseLocalDate`, `editionType`, `arcId?`, `puzzleInstanceId`, `sparkId`, `newTargetIds`, `reviewPromptIds`, `status` | Exactly 30 dated editions, each with one puzzle and Spark. Editions 01–28 each introduce five new targets and five first-transfer prompts. Synthesis Days 29–30 reuse targets and add no new target/prompt IDs. Only `daily` editions have an `arcId`. Edition date is immutable. |
+| Edition | `id`, `releaseLocalDate`, `editionType`, `arcId?`, `puzzleInstanceId`, `sparkId`, `newTargetIds`, `reviewPromptIds` | Exactly 30 dated editions, each with one puzzle and Spark. Editions 01–28 each introduce five new targets and five first-transfer prompts. Synthesis Days 29–30 reuse targets and add no new target/prompt IDs. Only `daily` editions have an `arcId`. Edition date is immutable. |
 | Target | `id`, `kind`, `forms`, `glosses`, `register`, `region`, `introducedByStepId`, `editorialReviewIds`, `evidenceLinkIds` | Exactly 140 unique primary target IDs; each is first introduced by one step and has one transfer prompt plus 2–3 linked linguistic records. Capstone steps may reference those target IDs again. |
 | Linguistic record | `id`, `targetId`, `kind`, `locale`, `text`, `context`, `reviewIds` | An Example, accepted Variant, or UsageNote belongs to one target. Each target has 2–3 such records; the pack has 280–420 total, excluding target/source/rights/review metadata. |
 | Puzzle template | `id`, `version`, `inputKind`, `normalizationPolicy`, `evaluationPolicy`, `a11yContract` | Four MVP templates; the 30-edition manifest assigns 7–8 editions to each and reports the per-template counts. Executable behavior is named by a stable supported template ID/version. |
@@ -58,7 +58,7 @@ Content operations use repository artifacts, not a runtime CMS: generation and r
 | Source record / evidence link | `SourceRecord(id, title, creatorAttribution, publisher?, canonicalUrl?, publishedAt?, accessDate, attributionText, usageMode, rightsRecordIds)`; `EvidenceLink(id, subjectType, subjectId, sourceId, claim, locator)` | Each link identifies exactly one subject type (`target`, `linguisticRecord`, `spark`, `step`, or `reviewPrompt`) and its matching stable subject ID, one source ID, and the specific claim/locator. Any subject with a factual/source-backed claim has one or more links; a source may support many links. Every source record names creator/attribution, citation details and usage mode; reused excerpts/media also link to an explicit rights decision. |
 | Rights record | `id`, `subjectType`, `subjectId`, `licenseOrConsent`, `attribution`, `permittedUses`, `expiresAt?`, `revokedAt?`, `status` | The typed subject is exactly one `sourceRecord` or `contentAsset`; `subjectId` must resolve to that type. Rights are separate from factual citations and editorial decisions. Unknown, pending, expired or revoked rights block public use of that source material or asset. |
 | Editorial review | `id`, `subjectType`, `subjectId`, `locale`, `reviewerQualification`, `decision`, `date`, `notes` | Review evidence is versioned and distinct from agent review or source citation. Required human/editorial approval is a separate release gate. |
-| Content version | `id`, `packId`, `entityId`, `entityVersion`, `checksum`, `status` | Immutable release reference used by attempts, prompts and migration records; an ID alone is not historical content. |
+| Content version | `id`, `packId`, `entityId`, `entityVersion`, `checksum` | Immutable release reference used by attempts, prompts and migration records; an ID alone is not historical content. |
 | Review schedule (current projection) | `id`, `profileId`, `reviewPromptId`, `targetId`, `contentVersionId`, `promptSnapshot`, `stage`, `intervalDays`, `dueAt`, `deferUntil?`, `scheduledAt`, `lastEventId` | At most one active schedule per profile/target; derived from append-only review events. `scheduledAt` is the immutable UTC instant of its initial schedule-created event, retained across answer, defer and same-schedule prompt migration. `promptSnapshot` or immutable-version lookup keeps the due prompt portable after a pack-cache update. |
 | Review event | `id`, `scheduleId`, `eventType`, `occurredAt`, `outcome?`, `answeredAt?`, `timezone`, `localDate`, `timezoneRulesVersion`, `reviewAlgorithmId`, `intervalDays?`, `dueAt?`, `migratedFrom?`, `reason?` | Schedule, answer, defer, migration and withdrawal are immutable events. `occurredAt` is the UTC event instant; due calculations can be replayed from their stored input and output, including the timezone-rules version used to resolve a wall time. |
 | Profile | `id`, `reviewTimezone`, `lastObservedNowUtc`, `createdAt`, `exportVersion` | MVP has one local guest profile; timezone and monotonic clock state travel with its progress export/import. |
@@ -68,40 +68,34 @@ Content operations use repository artifacts, not a runtime CMS: generation and r
 
 ### Example content fragment
 
+The versioned, deliberately small sample is [`content/packs/arc-00-portable-sample.v0.json`](../../content/packs/arc-00-portable-sample.v0.json). It uses the stable Day 08 fixture IDs and visible fixture copy as a **design-only example**, not as an approved or released content pack. It is incomplete: it includes one of the five Day 08 prompts and one target, and does not claim to satisfy the full pack cardinalities or production schema. The template identity remains unresolved and is therefore omitted; no template ID is inferred. The sample has no editorial/release status, reviewer or actor identity, workflow finding, or run identifier. The option keys `a`, `b`, and `c` are local choice keys, not canonical IDs.
+
+The sample is separate from learner progress. A compact export envelope for progress is shown below as its own portable format example. It references stable content IDs and the exact design fixture version while remaining outside the pack file; it is not nested in, generated from, or projected into the learner content pack. `profile-local-01` and `attempt-local-01` are illustrative progress-record IDs. Neither example serializes agent/editorial/release workflow state, actor IDs, or run IDs.
+
 ```json
 {
-  "schemaVersion": "1.0.0",
-  "packId": "bm-boleh-core-30",
-  "packVersion": "0.1.0",
-  "editionTimezone": "Asia/Kuala_Lumpur",
-  "arcIds": ["arc-02"],
-  "arcs": [{"id": "arc-02", "sequence": 2, "editionIds": ["edition-08"]}],
-  "editions": [{
-    "id": "edition-08",
-    "releaseLocalDate": "2027-02-08",
-    "editionType": "daily",
-    "arcId": "arc-02",
-    "puzzleInstanceId": "edition-08-puzzle-01",
-    "sparkId": "spark-08",
-    "newTargetIds": ["lex-bm-bungkus-001"],
-    "reviewPromptIds": ["review-08-01", "review-08-02", "review-08-03", "review-08-04", "review-08-05"],
-    "status": "editorial-review"
-  }],
-  "targets": [{
-    "id": "lex-bm-bungkus-001",
-    "kind": "expression",
-    "forms": ["bungkus"],
-    "glosses": [{"locale": "en", "text": "pack/wrap for takeaway; provisional"}],
-    "register": ["colloquial-provisional"],
-    "region": ["MY-provisional"],
-    "introducedByStepId": "edition-08-puzzle-01-step-01",
-    "evidenceLinkIds": ["evidence-bungkus-01"],
-    "editorialReviewIds": ["editorial-bungkus-01"]
-  }]
+  "format": "bm-boleh-progress-export",
+  "formatVersion": "0.1.0",
+  "exportedAt": "2027-02-08T06:05:00Z",
+  "profile": {
+    "id": "profile-local-01",
+    "reviewTimezone": "Asia/Kuala_Lumpur"
+  },
+  "attempts": [
+    {
+      "id": "attempt-local-01",
+      "stepId": "edition-08-puzzle-01-step-01",
+      "contentVersionId": "day08-concept-fixture-v1",
+      "outcome": "correct",
+      "answeredAt": "2027-02-08T06:00:00Z"
+    }
+  ]
 }
 ```
 
-This JSON excerpt demonstrates entity shape only; it is not a complete pack and is not a valid schema fixture by itself. It also is not approved language content. The release manifest carries four Arc records, the other 29 editions, five new target IDs and prompt IDs per regular edition, synthesis references for Days 29–30, linguistic records, evidence links, rights records and editorial-review records. The schema rejects a public release while any required review/rights state is pending.
+This progress example is illustrative and intentionally tiny; it is not a validated schema fixture or evidence of a persisted learner record. Real export/import must include the history and profile fields required by the versioned progress contract, validate references, preview conflicts, and apply only after confirmation. Stable content references must resolve to an immutable version or an adequate historical snapshot. The content pack is a static read-only asset; progress is locally produced and stored separately.
+
+Release, editorial-review, rights-decision, and agent-review workflow statuses belong to internal repository/build metadata, not learner content entities or content-pack JSON. The release manifest and projection gate are internal build inputs. They may record source, evidence, rights, qualified editorial review, agent-review evidence and release decisions. The learner-pack projection emits only the allowlisted learner content. Never serialize editorial or release workflow states, reviewer identities, findings, rights workflow status, or run IDs into learner content, learner progress, UI, DOM, or accessibility output. The sample and progress export below contain none of these internal fields.
 
 ## 4. Stable history and versioning
 
@@ -184,6 +178,30 @@ Use separate stores for `profile`, `attemptEvents`, `savedTargets`, `reviewEvent
 The released content pack and its assets are cached as a versioned unit. The learner can read/play cached editions offline. A confirmed write persists locally offline; network is not needed. `pendingActions` is only a local write-recovery journal and never synchronizes to a server. Future cloud sync is out of scope. On an incomplete/corrupt cache, identify what is available and retain local progress.
 
 ## 7. Portability map
+
+The two portable files have different producers, consumers, and source-of-truth rules:
+
+```mermaid
+flowchart LR
+  A[Repository source + accepted internal release manifest] -->|allowlisted build projection| P[Versioned static content pack JSON]
+  P -->|fetch/cache by pack version| CR[ContentRepository port]
+  CR --> UI[Domain rules and learner UI]
+  UI -->|progress events with stable content refs| PR[ProgressRepository port]
+  PR -->|local persistence adapter| LS[(Device-local progress storage)]
+  PR -->|explicit export| X[Standalone progress JSON]
+  X -->|validate + preview + apply| PR
+  LS -. never rewrites .-> P
+```
+
+| Boundary | Producer / source of truth | Consumer | Storage | Export/import | Future migration |
+|---|---|---|---|---|---|
+| Authoring graph → learner pack | Repository-owned source records and accepted internal release manifest; the deterministic allowlist projection produces the learner pack | Content validator, static build, then `ContentRepository` | Versioned JSON asset and browser cache keyed by pack/version; deployed as a static file | No learner-side content editing/import. Rebuild a new immutable pack version from accepted repository sources | Pure content-schema migration creates a new pack version; historical attempts keep their content version/snapshot and IDs |
+| Pack → domain/UI | `ContentRepository` resolves stable IDs from the selected pack version | Puzzle runner, scheduler and presentation through domain ports | Pack cache is replaceable; domain/UI holds references and transient view state | Not exported as learner progress | Another client/renderer implements the same repository and domain contracts; browser APIs stay in the client adapter |
+| Domain → learner progress | Progress events produced by local domain actions; learner progress is its own source of truth, separate from content | `ProgressRepository` and accessible UI state | MVP: device-local IndexedDB adapter; session-only memory fallback is reported as non-durable | Explicit `bm-boleh-progress-export` JSON export; import validates, previews conflicts, then applies; no automatic upload/sync | Versioned deterministic migration from `formatVersion` to a new version; preserve source export until successful apply |
+| Repository port → device/provider | Port interfaces are defined by the application domain; adapters own concrete APIs | Content/progress domain services | Browser cache and IndexedDB are adapter choices only | Export format does not expose IndexedDB keys or provider-specific types | Replace with another browser store, file, SQLite or future sync adapter without changing IDs or export meaning; backend/cloud sync is outside this MVP |
+| Optional research events | Allowlisted local event port after explicit research consent | Local research-event store and explicit research export | Separate local store, not learner progress | Distinct consented research export | New sink requires privacy and scope review; do not add raw answers, notes, learner identity, learning text or workflow metadata |
+
+No browser, IndexedDB, Cache API, service-worker, Figma, hosting-provider, or future vendor database type enters either canonical JSON contract. Those APIs live behind replaceable adapters. There is no application backend or database in this MVP.
 
 | Portability dimension | Contract now | Future replacement path |
 |---|---|---|
