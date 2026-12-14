@@ -81,6 +81,7 @@ The v1.1.0 positive pack contains 30 editions, 150 steps, 30 puzzle ContentVersi
 | `/root/arc02_luna_recheck` (`gpt-6-luna`) | `bdf9fba22ff771fd553b037893ffd0fbc7b7bba8` | Recheck passed; `ARC02-REV-03` closed | Confirmed safe integer maxima in both generated step schemas, a dedicated unsafe sequence fixture separate from offset fixtures, preserved offset bounds, the stable canonical-input catch, and an empty v1.0.0 baseline diff. The fixture batch continued after validation. |
 | `/root/arc02_packet_luna_review` (`gpt-6-luna`) | `d27c4287fbf3ff0e589184052644ee802b12228e` | Changes requested | Identified three valid architecture gaps later recorded as `ARC02-REV-04`–`ARC02-REV-06`: attempt writer had no projection handoff for pack/puzzle ContentVersion references; replacement UTF-8 decoding and JSON number rounding could certify changed source meaning; v1.0.0 strict Unicode checks changed frozen behavior. |
 | `/root/arc02_luna_recheck` (`gpt-6-luna`) | `f0986bb96f8599184f4202ec2093c7e41063f3dd` | Pass; `ARC02-REV-04`–`ARC02-REV-06` closed; no remaining S1/S2 findings | Verified pack and puzzle version/checksum references in the learner projection and attempt example; strict v1.1.0 UTF-8 decoding and exact safe-integer token checks; and the v1.0.0 legacy Unicode regression. Reviewed static references, time/version replay, process/error recovery, and patch regressions. `pnpm schema:validate` and `pnpm unit` passed; original v1.0.0 schemas and fixtures were unchanged. |
+| `/root/arc02_packet_luna_review` (`gpt-6-luna`) | `b849450ff98c6bb4132ccd46799fd1fc97656d11` | Pass; no packet findings remain | Packet blob `00820bdc3b81d4d960c4a10d88aca5e52c190c0d`; SHA-256 `73d5b9895909987bf8a4bc111e5fd606a567b75eed7f9b805f09375f4404a4c3`. The updated output pins match `f0986bb`; the 24/31 fixture counts, ARC02-REV-04–06 dispositions, exact Luna code recheck, links, v1.0.0 compatibility scope, and recorded PR state are consistent. |
 | `/root/arc02_packet_luna_review` (`gpt-6-luna`) | `e6597313f11fe47329631b3a5a202cbce18ec2ff` | Recheck passed; no packet findings remain | Packet blob `2905199bccf024a269cea6da6314c240c12a7320`; SHA-256 `b8b2dbeeec93959502f2aa848e1e86c462b5baf9beb526c4de6dcf485d0de59c`. The packet records the earlier review and observed PR status; listed hashes, links, severities, dispositions, and verification counts were checked. |
 
 The plan review and data-contract review are independent of the implementation author. Agent review is structural/technical evidence; it is not Malay-editor approval, rights clearance, accessibility evidence, or learner validation.
@@ -111,11 +112,14 @@ All eleven CodeRabbit inline threads were replied to and resolved after exact-re
 
 At implementation head `f0986bb96f8599184f4202ec2093c7e41063f3dd`, PR #41 was open and `mergeStateStatus` was `CLEAN`. Its required aggregate `ci`, all six child jobs (`lint`, `typecheck`, `unit`, `content-audit`, `build`, `browser-smoke`), and both Socket Security checks passed. CodeRabbit's aggregate status was `skipping`; all eleven inline threads were resolved, and the three architecture findings have independent Luna rechecks recorded above. The evidence packet update changes the PR head and therefore needs fresh required checks before merge.
 
-The packet-path/revision corrections and review history are recorded above. A separate final packet review will verify this packet at its exact blob and commit before merge.
+At packet commit `b849450ff98c6bb4132ccd46799fd1fc97656d11`, PR #41 remained open and `CLEAN`; `ci`, all six child jobs, and both Socket Security checks passed. CodeRabbit remained skipped and all eleven inline threads were resolved. The packet reviewer `/root/arc02_packet_luna_review` passed this exact packet revision with no findings. This next packet-only update changes the PR head and therefore needs another fresh required-check run before merge.
+
+The packet-path/revision corrections and review history are recorded above. Issue #32 will pin the final packet revision after a separate final packet/Issue/PR record review.
 
 ## Author verification at implementation candidate `f0986bb96f8599184f4202ec2093c7e41063f3dd`
 
 - `pnpm schema:fixtures:arc02` — passed; generator completed.
+- `node scripts/build-schema-fixtures.mjs` — passed; generated the v1.0.0 compatibility fixture without changing accepted baseline files.
 - `pnpm schema:validate` — passed all 24 v1.0.0 and 31 v1.1.0 fixture expectations, including exact error sets, v1.0.0 compatibility, malformed-byte rejection, exact numeric-token checks, and learner/evaluator separation.
 - `pnpm lint` — passed.
 - `pnpm typecheck` — passed.
