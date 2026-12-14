@@ -1,0 +1,179 @@
+{
+  "format": "bm-boleh-puzzle-template-contracts",
+  "contractVersion": "1.0.0",
+  "schemaVersion": "1.2.0",
+  "sourceContract": {
+    "acceptedMergeCommit": "e4bb163e9d55449a264e2cd32fb939dee8593602",
+    "contentSchema": {
+      "path": "content/schema/content.schema.v1.2.0.json",
+      "sha256": "559b3a031ff2a80edd860faa1d672ec91e11bf8dafb79511ced72a1485f4a8c8"
+    },
+    "learnerProjectionSchema": {
+      "path": "content/schema/learner-projection.v1.2.0.schema.json",
+      "sha256": "bb11dacca301dc5cd91dd24c592463a3e795bf4e6a6807c0c83f346ab6f732ca"
+    },
+    "evaluationManifestSchema": {
+      "path": "content/schema/evaluation-manifest.v1.2.0.schema.json",
+      "sha256": "3e3fd34dd8d3d7f86e98ff9a05e0fb2ebd961cceba0cc245ec6ae3072a889aea"
+    },
+    "sourceFixture": {
+      "path": "content/schema/fixtures/v1.2.0/valid-complete-pack.json",
+      "sha256": "69eff23c308a56525e4fd12974f0988148a58f80002ff6e299f6fc5179763165"
+    },
+    "schemaValidator": {
+      "path": "scripts/schema-validate.mjs",
+      "sha256": "fab6498210ecee1a029d99317f64f68f4597a5726ce6467fbb8994bf96f8f4ec"
+    },
+    "learnerProjectionTool": {
+      "path": "scripts/learner-projection.mjs",
+      "sha256": "2de3c643de9fa80c25f4aa4eb263fa9784e0b01872e66f161d88a68d6cf8b809"
+    },
+    "evaluationManifestTool": {
+      "path": "scripts/evaluation-manifest.mjs",
+      "sha256": "05806c8bdfdfa89ac596e3ec5e87bfe787f3d07b6be9e7b9f41f98d205bc8f61"
+    },
+    "canonicalContentTool": {
+      "path": "scripts/canonical-content.mjs",
+      "sha256": "90fc28e4850f60dd018907056874ee60e82c2e5fc695c97c0097a5ecf812d434"
+    },
+    "portableContract": {
+      "path": "docs/architecture/learner-feedback-and-hints-v1.2.md",
+      "sha256": "2590296c244faba1f5c42338afc5cfc92e98db58046989bd6797ffce2bc2d69b"
+    },
+    "sourceEvidencePacket": {
+      "path": "artifacts/ARC-02B/README.md",
+      "sha256": "4fc2a66f382dc21b6e79793775179b3e7540144d5131449cc00a1d6ba8fe9f6a"
+    },
+    "sourceEvidenceManifest": {
+      "path": "artifacts/ARC-02B/SHA256SUMS",
+      "sha256": "a945c0658befafb94cbd1f5b83cd5bd5dacdabc1ac483eeee415c0d091430a72"
+    }
+  },
+  "evaluatorResultSchema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "oneOf": [
+      {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["outcome", "feedbackRefId"],
+        "properties": {
+          "outcome": { "enum": ["accepted", "rejected"] },
+          "feedbackRefId": { "type": "string", "minLength": 1 }
+        }
+      },
+      {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["outcome"],
+        "properties": {
+          "outcome": { "const": "unmatched" }
+        }
+      }
+    ]
+  },
+  "attemptSnapshotRequired": [
+    "pack.schemaVersion",
+    "pack.contentVersionId",
+    "pack.checksum",
+    "puzzle.id",
+    "puzzle.contentVersionId",
+    "puzzle.checksum",
+    "templateRef.id",
+    "templateRef.version",
+    "stepId",
+    "response",
+    "submittedAtUtc"
+  ],
+  "journeyStates": [
+    "step-ready",
+    "input-in-progress",
+    "hint-1-shown",
+    "hint-2-shown",
+    "submitted",
+    "accepted",
+    "rejected",
+    "unmatched",
+    "retry-or-exit",
+    "debrief-or-exit",
+    "attempt-saved",
+    "recovered-from-interruption"
+  ],
+  "internalFieldsNeverRendered": [
+    "answerVariants",
+    "answerVariantId",
+    "responseRoutes",
+    "decision",
+    "rationale",
+    "feedbackRefId",
+    "reviewer",
+    "rightsStatus",
+    "workflowStatus",
+    "releaseStatus",
+    "runId"
+  ],
+  "internalValuesNeverRendered": [
+    "draft",
+    "agent-review-pending",
+    "agent-reviewed",
+    "release-eligible",
+    "released"
+  ],
+  "templates": [
+    {
+      "templateRef": { "id": "situation-register.v1", "version": 1 },
+      "interactionKind": "situation-register-choice",
+      "objective": "Choose an option that fits the situation, audience, relationship, and intended register.",
+      "interactionSchemaRef": "content.schema.v1.2.0.json#/$defs/situationRegisterChoice",
+      "responseSchemaRef": "content.schema.v1.2.0.json#/$defs/answerResponse/oneOf/0",
+      "normalizationPolicy": "option-id-exact",
+      "evaluationPolicy": "single-response",
+      "a11yContract": "semantic-option-list",
+      "completionRule": "Submit exactly one offered optionId; an incomplete selection is not submitted.",
+      "identityRule": "Compare the exact optionId. Do not normalize, translate, trim, case-fold, or compare the visible label.",
+      "keyboardSemantics": "Use one labelled semantic radio group. Arrow keys move among options, Space selects, Tab enters and leaves; announce the selected option without relying on color.",
+      "invalidInputRule": "An unknown optionId or extra response field produces unmatched and a generic retry-or-exit path."
+    },
+    {
+      "templateRef": { "id": "word-form-meaning.v1", "version": 1 },
+      "interactionKind": "word-form-meaning",
+      "objective": "Match the displayed word form to the intended meaning in the current prompt context.",
+      "interactionSchemaRef": "content.schema.v1.2.0.json#/$defs/wordFormMeaning",
+      "responseSchemaRef": "content.schema.v1.2.0.json#/$defs/answerResponse/oneOf/1",
+      "normalizationPolicy": "id-pair-exact",
+      "evaluationPolicy": "single-pair",
+      "a11yContract": "semantic-form-and-meaning",
+      "completionRule": "Submit the exact formId and one offered meaningId together. A missing selection is not submitted.",
+      "identityRule": "Compare both stable IDs as a pair. Do not compare or normalize the visible word or meaning text.",
+      "keyboardSemantics": "Keep the fixed form available in the labelled prompt and expose meanings as a labelled semantic radio group; preserve the selected meaning and focus on validation errors.",
+      "invalidInputRule": "An unknown formId/meaningId, mismatched response kind, or extra field produces unmatched and a generic retry-or-exit path."
+    },
+    {
+      "templateRef": { "id": "sentence-ordering.v1", "version": 1 },
+      "interactionKind": "sentence-ordering",
+      "objective": "Arrange all supplied segments into the intended sentence sequence.",
+      "interactionSchemaRef": "content.schema.v1.2.0.json#/$defs/sentenceOrdering",
+      "responseSchemaRef": "content.schema.v1.2.0.json#/$defs/answerResponse/oneOf/2",
+      "normalizationPolicy": "id-sequence-exact",
+      "evaluationPolicy": "full-order",
+      "a11yContract": "keyboard-reorder",
+      "completionRule": "Submit every offered item ID exactly once. An incomplete sequence is not submitted.",
+      "identityRule": "Compare the orderedItemIds sequence exactly. Order matters; do not sort, normalize, or compare segment text.",
+      "keyboardSemantics": "Provide explicit Move up and Move down controls for each segment, plus keyboard operation that does not depend on dragging; announce position and move result.",
+      "invalidInputRule": "Missing, duplicate, extra, or unknown item IDs and extra fields produce unmatched and a generic retry-or-exit path."
+    },
+    {
+      "templateRef": { "id": "context-expression-matching.v1", "version": 1 },
+      "interactionKind": "context-expression-matching",
+      "objective": "Pair each context with one fitting expression, using each context and expression once.",
+      "interactionSchemaRef": "content.schema.v1.2.0.json#/$defs/contextExpressionMatching",
+      "responseSchemaRef": "content.schema.v1.2.0.json#/$defs/answerResponse/oneOf/3",
+      "normalizationPolicy": "id-pairs-exact",
+      "evaluationPolicy": "one-to-one-matching",
+      "a11yContract": "keyboard-pairing",
+      "completionRule": "Submit all offered left and right IDs exactly once in pairs; a partial matching is not submitted.",
+      "identityRule": "Pair direction and membership matter; the order of pair records does not. Compare stable IDs, never display text.",
+      "keyboardSemantics": "Expose labelled context/expression controls with keyboard pairing, prevent reuse of a paired item, and announce each created or removed pair and remaining item count.",
+      "invalidInputRule": "Unknown IDs, repeated left/right IDs, incomplete coverage, mismatched response kind, or extra fields produce unmatched and a generic retry-or-exit path."
+    }
+  ]
+}

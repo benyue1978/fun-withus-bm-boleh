@@ -12,13 +12,15 @@
     "dev": "vite",
     "build": "tsc -b --pretty false && vite build",
     "preview": "vite preview --host 127.0.0.1",
-    "lint": "eslint src",
+    "lint": "eslint src && eslint scripts/arc03-conformance.mjs scripts/build-arc03-fixtures.mjs tests/content-schema/arc03-contract.test.mjs",
     "typecheck": "tsc -b --pretty false",
-    "unit": "vitest run && node --test tests/content-schema/validator.test.mjs tests/content-schema/v1.2-contract.test.mjs",
+    "unit": "vitest run && node --test tests/content-schema/validator.test.mjs tests/content-schema/v1.2-contract.test.mjs tests/content-schema/arc03-contract.test.mjs",
     "content-audit": "node scripts/content-audit.mjs",
     "schema:validate": "node scripts/schema-validate.mjs",
     "schema:fixtures:arc02": "node scripts/build-arc02-fixtures.mjs",
     "schema:fixtures:arc02b": "node scripts/build-arc02b-fixtures.mjs",
+    "template:fixtures:arc03": "node scripts/build-arc03-fixtures.mjs",
+    "template:conformance:arc03": "node scripts/arc03-conformance.mjs",
     "browser-smoke": "playwright test"
   },
   "dependencies": {
