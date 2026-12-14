@@ -56,8 +56,10 @@
       "kind": "situation-register-choice",
       "optionId": "edition-01-step-1-option-b"
     },
+    "feedbackRefId": "edition-01-step-1-feedback-reject",
     "feedbackText": null,
     "historyStatus": "rights-redacted",
+    "feedbackRefStatus": "redacted",
     "redactedMessageIds": [
       "edition-01-step-1-feedback-reject"
     ]

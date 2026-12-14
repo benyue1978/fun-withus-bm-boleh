@@ -335,10 +335,10 @@ const newProjectedPuzzle = newProjection.puzzles.find(({ id }) => id === withdra
 const redactedHistoricalAttempt = {
   ...historicalAttemptBeforeWithdrawal,
   historyStatus: 'rights-redacted',
+  feedbackRefStatus: 'redacted',
   feedbackText: null,
   redactedMessageIds: [restrictedMessage.id],
 };
-delete redactedHistoricalAttempt.feedbackRefId;
 mkdirSync(path.join(fixtureDir, 'examples'), { recursive: true });
 writeFileSync(path.join(fixtureDir, 'examples/rights-withdrawal-redaction.v1.2.0.json'), `${JSON.stringify({
   exampleId: 'rights-withdrawal-redaction-v1.2.0', restrictedText,
