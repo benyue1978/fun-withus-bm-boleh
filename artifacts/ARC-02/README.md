@@ -23,32 +23,36 @@ The implementation is based on ARC-01 PR #38 merge `735ca1e3096db7d9b0170cce42c1
 
 ARC-02 plan review `/root/arc02_issue_plan_review` approved the bounded issue with no blocking finding. Its nonblocking request for supported/unsupported compatibility directions and explicit migration examples is addressed in [the contract](../../docs/architecture/content-versioning-and-interactions.md).
 
-## Implementation outputs at code candidate `9981c4bb4bec743bedaba775d18efb9acd34df08`
+## Implementation outputs at code candidate `ccee278fd932a9c0a22127400988e377a563034b`
 
 | Output | Git blob | SHA-256 |
 |---|---|---|
-| `content/schema/content.schema.v1.1.0.json` | `1028ca6e0b00c339d36257efd44b94636e9beebd` | `f37453de52144888c6653ff61b22695875c991cc26fbf6df8ee371a7aa79d85c` |
-| `content/schema/learner-projection.v1.1.0.schema.json` | `d892f977fba300919cbd169872be79102794947f` | `cf2b29181a853bd22d9889792fee71cb572cda62c4fff70e132bdcab7bcfe679` |
+| `content/schema/content.schema.v1.1.0.json` | `088c00f1ff5a8d71c81441f9c3801d327d7b8a66` | `9a2ef8ab928179d43db8325c86e7b98feb4dc1ab4237b2cb0589cc2b68a7ccfd` |
+| `content/schema/learner-projection.v1.1.0.schema.json` | `8b3180d62ee964390890b4e0f779c9b352038f4b` | `e33f55d65b5b2f1e555220227a9f191bc5d9e54e48a0ff36eedcd26f65aeba51` |
 | `content/schema/evaluation-manifest.v1.1.0.schema.json` | `bf4221056dad9bae4962d84bf7b29a45ebe88f00` | `6e67737aeaf42869a97eb85d11ca9312c36c62d0ea13c06cfd6cee612f539b3a` |
-| `docs/architecture/content-versioning-and-interactions.md` | `56ccf930076c3fae8bf8d88a5c263563fcd9c408` | `5895a451ad0b081a0af4e1b28abecc82e5db21867ed8bc1a971c14a2e3763cc0` |
-| `scripts/schema-validate.mjs` | — | `5a135fa16502bf7552ebaf21555ecb2032731200b8f325edc712531ac8d1f6a1` |
-| `scripts/build-arc02-fixtures.mjs` | — | `f4fa989b86f1a8325d77194d08c6457624e1c0e4395b9ca67290be9f49231530` |
-| `scripts/evaluation-manifest.mjs` | — | `99d9ac9d6b62724f6ec83403bc07300f44c9eaf17fd077de3f83f565568d7c5c` |
-| [`content/schema/fixtures/v1.1.0/valid-complete-pack.json`](../../content/schema/fixtures/v1.1.0/valid-complete-pack.json) | `23d93bc8dac3b6ce42d3811c764841276c8e0d0b` | `7eb5de9f637b07b5b1ca67a080d604b2c23a0acc6bf7b649106adfa8296b796b` |
-| [`content/schema/fixtures/v1.1.0/evaluator-manifest.v1.1.0.json`](../../content/schema/fixtures/v1.1.0/evaluator-manifest.v1.1.0.json) | `6997c19d6f1a770bb650e3f2f8295cf3f76c8e22` | `49cd7b01b9333b5f44005af23ca08caa1be9484a3c0ec0f640a02077e1ebde93` |
+| `docs/architecture/content-versioning-and-interactions.md` | `78015bcadcdb1d7b6eaa4e2862601bed10b0dc76` | `785ffeb022bac11750f25728bb2c8b59247e5b6ab3d870fc16d75d6a79c7ebbc` |
+| `scripts/schema-validate.mjs` | `0c2ac1afd4167ed72d6d49f0294da936a1a896ee` | `f3f488a36c48b611dff3d260226aa22df3d5c7f81c5e656d71388158a6eb4061` |
+| `scripts/canonical-content.mjs` | `1d3c09a2dd0e5fe32d14316848fc4627076e1ba8` | `90fc28e4850f60dd018907056874ee60e82c2e5fc695c97c0097a5ecf812d434` |
+| `scripts/build-arc02-fixtures.mjs` | `7ffa707f5b3ebcb16fe176e5a1bfbc191c6437b9` | `d7aa1bf43db179df261d96b7b9841c84d279e2407e89ad0549cfea25e10fb8c1` |
+| `scripts/evaluation-manifest.mjs` | `4e5c1f4c964f0f29fe0b603fd706c461ab1a1f57` | `99d9ac9d6b62724f6ec83403bc07300f44c9eaf17fd077de3f83f565568d7c5c` |
+| `tests/content-schema/validator.test.mjs` | `25c5a77a7ec11df3fe04b42839f78b9f44d1d9b4` | `bad53e7f60bda89c346afbac050cf647bb3a1e4da3db8305a4fef6077d963906` |
+| [`content/schema/fixtures/v1.1.0/valid-complete-pack.json`](../../content/schema/fixtures/v1.1.0/valid-complete-pack.json) | `0748d6313a177e4c0d14d3308babd2fa32e4af45` | `e2c3f8d67c31f89a15039168b60b8247d2b8584b8afab4131c993dbc7228ea49` |
+| [`content/schema/fixtures/v1.1.0/evaluator-manifest.v1.1.0.json`](../../content/schema/fixtures/v1.1.0/evaluator-manifest.v1.1.0.json) | `5ed84c75aa5871fbf7574ff5065a4fe147ae49b1` | `fee7fb99ff8b74a97b13f1a111ebe7001bd5edcaefc0f6e91cdeb679df389de6` |
 
-The implementation candidate is `9981c4bb4bec743bedaba775d18efb9acd34df08` on `codex/32-arc-02-versioned-interaction-schema`; it is based on the ARC-01 merge and includes accepted DES-01 PR #40 merge `1ccd538e792a8c82591c9567b50e6c8d27b43b7c`. This evidence packet was first committed at `d1a918a9e6ce7ed1f94c8c6c96c3a81623c2ff34`; the packet commit is distinct from the implementation candidate. No ARC-01 v1.0.0 schema, projection schema, or root-level fixture was changed; the v1.1.0 generator writes only versioned schema/fixture files.
+The implementation candidate is `ccee278fd932a9c0a22127400988e377a563034b` on `codex/32-arc-02-versioned-interaction-schema`; it is based on the ARC-01 merge and includes accepted DES-01 PR #40 merge `1ccd538e792a8c82591c9567b50e6c8d27b43b7c`. This packet update is a separate documentation artifact. No ARC-01 v1.0.0 schema, projection schema, or root-level fixture was changed; the v1.1.0 generator writes only versioned schema/fixture files.
 
 ## Contracts and deterministic evidence
 
 - `schemaVersion` selects only a registered schema. v1.0.0 remains supported; an unsupported or missing value fails with `VERSION-UNSUPPORTED-001`. There is no fallback inference, implicit migration, or downgrade.
 - v1.1.0 binds each puzzle to `{templateId, version}` and each step to one of `situation-register-choice`, `word-form-meaning`, `sentence-ordering`, or `context-expression-matching`. Stable IDs and typed response objects are validated against the step's declared items; sequence cardinality, one-to-one match coverage, and template-kind agreement have stable error IDs.
 - Learner projection preserves interaction inputs but contains no answer variants or accepted responses. Accepted responses live in a separate strict evaluator manifest bound to the same pack version/checksum. It contains no review, rights, agent, run, or workflow state.
-- v1.1.0 `ContentVersion.checksum` uses SHA-256 over canonical UTF-8 JSON (recursively code-unit-sort object keys, preserve array order). Pack snapshots omit only the recursive `contentVersions` collection. Puzzle and Target records hash their exact canonical entity payload.
-- Highlight references retain the accepted NFC/code-point/exclusive-end/UTF-8-SHA-256 rule. Attempt snapshot references and migration events are documented as portable design examples, not claimed as runtime progress schemas.
-- `pnpm schema:fixtures:arc02` regenerates the v1.1.0 schema and synthetic examples from the accepted ARC-01 fixture. `pnpm schema:validate` checks expected outcomes and exact error ID sets for 23 v1.0.0 fixtures and 14 v1.1.0 fixtures, and validates the separate evaluator manifest.
+- v1.1.0 `ContentVersion.checksum` uses a deterministic RFC 8785 based JSON profile and SHA-256 over UTF-8 bytes. It rejects duplicate member names, malformed Unicode, non-finite numbers, and integers outside the safe-integer range; it preserves strings without repair or normalization. The validator serializes keys in UTF-16 code-unit order and preserves array order. Pack snapshots omit only the recursive `contentVersions` collection. Each playable puzzle has exactly one pinned puzzle ContentVersion, required by the validator, and its entity checksum includes ordered steps and typed interactions.
+- Each step rejects opposite decisions for an identical normalized typed response. Matching-pair relation order is ignored; sentence-order ID sequence order is significant. A positive conformance example records a distinct rejected sentence ordering.
+- Highlight references retain the accepted NFC/code-point/exclusive-end/UTF-8-SHA-256 rule. Attempt snapshot references and migration events are documented as portable design examples, not claimed as runtime progress schemas; the attempt example references a real v1.1.0 puzzle ContentVersion ID and checksum.
+- Derived fixtures load the base manifest, then let an explicit `evaluationManifestFile` override it; manifest removal mutations are preserved. Non-string schema versions produce safe fixed-type diagnostics.
+- `pnpm schema:fixtures:arc02` regenerates the v1.1.0 schema and synthetic examples from the accepted ARC-01 fixture. `pnpm schema:validate` checks expected outcomes and exact error ID sets for 23 v1.0.0 fixtures and 25 v1.1.0 fixtures, and validates the separate evaluator manifest.
 
-The v1.1.0 positive pack contains 30 editions and 150 steps. Template assignment is situation/register choice 8, word-form/meaning 8, sentence ordering 7, and context/expression matching 7. Negative examples cover unsupported versions, duplicate IDs, dangling answer references, template mismatches, invalid order cardinality, duplicate matching use, highlight checksum failure, unsupported template versions, response-kind mismatch, absent or mismatched evaluator manifests, evaluator workflow-field leakage, and learner-projection workflow-field leakage.
+The v1.1.0 positive pack contains 30 editions, 150 steps, and 30 puzzle ContentVersions. Template assignment is situation/register choice 8, word-form/meaning 8, sentence ordering 7, and context/expression matching 7. Negative examples cover unsupported/non-string schema versions, duplicate IDs and JSON member names, dangling answer references, unsafe template versions, missing puzzle snapshots, empty Spark highlights, conflicting choice or pair decisions, template mismatches, invalid order cardinality, duplicate matching use, malformed Unicode, highlight checksum failure, schema-valid response-kind mismatch, absent/mismatched/explicitly selected evaluator manifests, evaluator workflow-field leakage, and learner-projection workflow-field leakage.
 
 ## Independent review and finding disposition
 
@@ -58,22 +62,40 @@ The v1.1.0 positive pack contains 30 editions and 150 steps. Template assignment
 | `/root/arc02_contract_review` | `9981c4bb4bec743bedaba775d18efb9acd34df08` | Recheck passed; no remaining findings | Verified v1.1 learner steps contain only `id`, `sequence`, `targetId`, `prompt`, and `interaction`; accepted responses remain in the separate evaluator artifact. Reviewed schema/fixture/unit checks. The reviewer confirmed the static-client limitation is stated accurately. |
 | `/root/arc02_final_review` | `d1a918a9e6ce7ed1f94c8c6c96c3a81623c2ff34` | Changes requested | `ARC02-REV-02` (S2): the positive pack/evaluator hashes lacked exact paths, and the packet conflated code candidate `9981c4b` with packet commit `d1a918a`. Fixed at `0976597113ad821f15c0c92a0e0e57148fce101c` by linking both exact files and separating code and packet revisions. |
 | `/root/arc02_final_review` | `0976597113ad821f15c0c92a0e0e57148fce101c` | Recheck passed; `ARC02-REV-02` closed | Packet blob `ce163bb98e61bcdeecd0ed1455db45d790970490`; SHA-256 `31b32abe1619e8ec376fc0ecaa74a2ba6fee101f46d08b048d4e09284dc7da81`. Both linked fixture paths exist and match their listed blob IDs and SHA-256 values; code candidate `9981c4b`, packet commit `d1a918a`, and path-recheck commit `0976597` are distinguished. No remaining issue in the packet-path/revision scope. |
+| `/root/arc02_luna_recheck` (`gpt-6-luna`) | `ccee278fd932a9c0a22127400988e377a563034b` | Pass; no remaining S1/S2 findings | Independent review covered the ten CodeRabbit findings plus static ownership/projection checks, version and retirement behavior, failure diagnostics, portability, and accessibility-neutral data. The reviewer confirmed matching relation order is ignored, sentence-order order is preserved, and v1.0.0 is unchanged. Exact revision checks passed. |
 
 The plan review and data-contract review are independent of the implementation author. Agent review is structural/technical evidence; it is not Malay-editor approval, rights clearance, accessibility evidence, or learner validation.
 
+### CodeRabbit findings fixed at `ccee278fd932a9c0a22127400988e377a563034b`
+
+| CodeRabbit thread | Severity | Fix and disposition | Independent recheck |
+|---|---|---|---|
+| `PRRT_kwDOWIviuM7Dx6SH` | Minor | Added safe-integer maximums to v1.1 template and template-reference schemas; added an unsafe-version fixture. v1.0.0 remains unchanged. | `/root/arc02_luna_recheck` passed exact commit. |
+| `PRRT_kwDOWIviuM7Dx6SL` | Minor | Required at least one `highlightRefId` in the v1.1 source Spark schema and added an empty-list fixture. | Passed exact commit. |
+| `PRRT_kwDOWIviuM7Dx6SQ` | Minor | Generated and required one puzzle ContentVersion per playable puzzle; pinned the attempt example to a real snapshot checksum. | Passed exact commit. |
+| `PRRT_kwDOWIviuM7Dx6ST` | Minor | Clarified historical replay: use a retained supported version; report unavailable only if unresolved or access is prohibited; never substitute current content. | Passed exact commit. |
+| `PRRT_kwDOWIviuM7Dx6SX` | Minor | Kept `review-08-01` stable across the migration event and changed only `contentVersionId`. | Passed exact commit. |
+| `PRRT_kwDOWIviuM7Dx6Sc` | Minor | Replaced the malformed-kind fixture with a schema-valid typed response of the wrong kind; it now exercises the semantic mismatch diagnostic. | Passed exact commit. |
+| `PRRT_kwDOWIviuM7Dx6Sm` | Minor | Added RFC 8785 based UTF-8 canonicalization safeguards, duplicate-member rejection, well-formed Unicode validation before pack/projection hashing and offsets, and negative fixtures/unit checks. | Passed exact commit. |
+| `PRRT_kwDOWIviuM7Dx6Sq` | Major | Added conflict detection by typed response identity; pair-array order is canonicalized for matching, sequence order remains significant. Added conflicting choice/matching negatives and a distinct valid ordering case. | Passed exact commit. |
+| `PRRT_kwDOWIviuM7Dx6St` | Minor | Fixed derived-fixture manifest precedence/removal and added a selected external manifest mismatch fixture. | Passed exact commit. |
+| `PRRT_kwDOWIviuM7Dx6Sw` | Minor | Replaced unsafe value interpolation in unsupported schema-version diagnostics with type-aware fixed text; added a hostile object fixture. | Passed exact commit. |
+
+All ten CodeRabbit threads were replied to and resolved after the exact-revision Luna recheck.
+
 The packet-path/revision fix was independently rechecked on `0976597113ad821f15c0c92a0e0e57148fce101c`. This packet records that result; its exact resulting revision is pinned in Issue #32 after an independent final packet check.
 
-## Author verification at implementation candidate `9981c4bb4bec743bedaba775d18efb9acd34df08`
+## Author verification at implementation candidate `ccee278fd932a9c0a22127400988e377a563034b`
 
 - `pnpm schema:fixtures:arc02` — passed; generator completed.
-- `pnpm schema:validate` — passed all v1.0.0 and v1.1.0 fixture expectations, including exact error sets and learner/evaluator separation.
+- `pnpm schema:validate` — passed all 23 v1.0.0 and 25 v1.1.0 fixture expectations, including exact error sets and learner/evaluator separation.
 - `pnpm lint` — passed.
 - `pnpm typecheck` — passed.
-- `pnpm unit` — passed: Vitest 2 files / 9 tests; Node schema tests 2 / 2.
+- `pnpm unit` — passed: Vitest 2 files / 9 tests; Node schema tests 3 / 3.
 - `pnpm content-audit` — passed (`smoke-pack@smoke-pack-1`).
 - `pnpm build` — passed.
 - `pnpm browser-smoke` — passed (2 tests).
 - `git diff --check` — passed.
 - Root-level v1.0.0 content/projection schemas and fixtures were compared with ARC-01 merge `735ca1e3096db7d9b0170cce42c1bbe5443f417c`; no changes.
 
-These checks establish deterministic structure and local shell operation only. They do not qualify v1.1.0 content for public release. The evidence packet revision that includes the packet-only recheck, and the eventual PR revision, will be pinned in Issue #32 after the independent recheck.
+These checks establish deterministic structure and local shell operation only. They do not qualify v1.1.0 content for public release. The protected PR checks at implementation head `ccee278fd932a9c0a22127400988e377a563034b` passed: `ci`, `lint`, `typecheck`, `unit`, `content-audit`, `build`, `browser-smoke`, and both Socket Security contexts. The CodeRabbit findings above were replied to and resolved. The final packet commit, final PR head, and merged revision will be pinned in Issue #32 after independent packet review.
