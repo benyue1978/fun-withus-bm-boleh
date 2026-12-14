@@ -115,4 +115,17 @@ The author corrected the two stale status statements identified in `DISC-02-REV-
 | `docs/research/learner-interview-guide.md` | `755f9dd77990ee9df0c3f77b7cf78e02c740db9e` | `03865171711dfb811cdd9da4de43b34ece966cc742c4c6a69a9f0ce315883ebc` |
 | `docs/research/learner-research-privacy.md` | `39913148ee4956a13fc3f71b3b08e9545881eedf` | `bb49914878821bd6195e96600a3e04edf45b16e19e0ba03368e5c0014969d14e` |
 
-Author verification: `git diff --check` passes. Relative Markdown links in the changed documents still target the same local files; the source-aware review recheck is pending. `DISC-02-REV-04` remains **OPEN** until `/root/disc02_pr_reviewer` rechecks this exact fix revision.
+Author verification at fix preparation: `git diff --check` passed. Relative Markdown links in the changed documents still targeted the same local files; the source-aware review recheck was pending at that time. The reviewer's subsequent result is recorded below.
+
+## Independent integration review recheck — accepted
+
+Independent UX research reviewer `/root/disc02_pr_reviewer` rechecked exact fix commit `df48fd1228b7420c6cb51723d1d1bd41f307a6a5`. **DISC-02-REV-04 is ADDRESSED.** The guide and privacy note state that the preparation artifacts were independently reviewed and accepted, while retaining the limits that no recruitment or study is authorized and that the protocol is not legal or institutional approval. No new contradictions, unsupported claims or other findings were identified. The original finding and its **OPEN** disposition above describe the initial review at `b408db82963ca5569b635ae253c3b11a7e3f1a9c` and remain as historical evidence.
+
+The reviewer recomputed the current output identities; they match the values recorded above:
+
+| Rechecked output at `df48fd1228b7420c6cb51723d1d1bd41f307a6a5` | Git blob | SHA-256 |
+|---|---|---|
+| `docs/research/learner-interview-guide.md` | `755f9dd77990ee9df0c3f77b7cf78e02c740db9e` | `03865171711dfb811cdd9da4de43b34ece966cc742c4c6a69a9f0ce315883ebc` |
+| `docs/research/learner-research-privacy.md` | `39913148ee4956a13fc3f71b3b08e9545881eedf` | `bb49914878821bd6195e96600a3e04edf45b16e19e0ba03368e5c0014969d14e` |
+
+Reviewer verification: `git diff --check` passed with no output. Relative Markdown link scan over the evidence packet, guide, privacy note and docs index checked 46 local links; 0 were broken. No files outside the requested review scope were changed by the reviewer.
