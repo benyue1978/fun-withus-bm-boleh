@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-15",
+  "browser": "Chromium 159.0.8154.6",
+  "entries": [
+    {
+      "name": "due-320.png",
+      "state": "first of five due, New York",
+      "viewport": [
+        320,
+        844
+      ],
+      "sha256": "551f96f00aed5696ea1c470107e2b251abd791f1a470b420dac7b86c0bfbcf6e"
+    },
+    {
+      "name": "due-390.png",
+      "state": "first of five due, New York",
+      "viewport": [
+        390,
+        844
+      ],
+      "sha256": "7151db4753fc157439908f8dee5c5941960914f084fbeeff7853fc4a9583c11f"
+    },
+    {
+      "name": "due-768.png",
+      "state": "first of five due, New York",
+      "viewport": [
+        768,
+        844
+      ],
+      "sha256": "ea74614501c42ec0bc5556f8f3ff6d2258fce10791fc85a3297e526744ae2258"
+    },
+    {
+      "name": "due-1440.png",
+      "state": "first of five due, New York",
+      "viewport": [
+        1440,
+        844
+      ],
+      "sha256": "58afc270eab3ac2f76dcb5b5e884d67c4eb11e862cf60e576188e6025995331f"
+    }
+  ]
+}
