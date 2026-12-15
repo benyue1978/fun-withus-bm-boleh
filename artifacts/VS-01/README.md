@@ -53,4 +53,6 @@ The unit tests cover the exact boundary against pinned timezone rules, direct ro
 
 ## Independent review
 
-Pending. A journey and accessibility reviewer who did not author this implementation must record the exact revision and findings. S1 and S2 findings block acceptance. Record S3 and S4 with owners and follow-up. Real assistive-technology user testing remains a separate evidence need.
+[Independent journey and accessibility review](https://github.com/benyue1978/fun-withus-bm-boleh/pull/91#issuecomment-7735149609) by /root/eng03_fix passed at `85082c055d0a50ee98f6efcbfa8b6b077dd5097e`. No S1 or S2 findings. The reviewer checked design, time boundaries, keyboard and focus behavior, responsive paths, test results and checksums. This record is the only change after the reviewed revision.
+
+VS01-R1 (S3, nonblocking) — Real assistive-technology testing and qualified Malay review remain unverified. Subsequent accessibility and content validation work owns these checks. The synthetic submission adapter is temporary and VS-02 owns evaluator integration.
