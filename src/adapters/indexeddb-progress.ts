@@ -3,7 +3,7 @@ import { TIME_ZONE_RULES_VERSION } from "../domain/calendar";
 import { effectiveReviewClock, type ReviewClockV1 } from "../domain/review-scheduling";
 import { replayReviewRecords, validateReviewRecord, type ReviewHead, type ReviewRecord } from "../domain/review-progress";
 import { ActionConflict, canonicalProgressValue, prepareAction } from "../domain/progress";
-import { planProgressImport, validateProgressFile } from "../domain/progress-transfer";
+import { planProgressImport, validatePortableAttempt, validateProgressFile } from "../domain/progress-transfer";
 import type { ImportPreview, ImportReport, PortableProgressFile, ProgressExport, ProgressProfile, ProgressTransferRepository, TransferEntry } from "../domain/progress-transfer";
 import type {
   Attempt, LocalAction, ProgressRepository, SavedTarget, WriteOutcome,
@@ -156,6 +156,8 @@ export class IndexedDBProgressRepository implements ProgressRepository, Progress
 
   private async stagePrepared(entry: Entry): Promise<WriteOutcome> {
     const action = entry.action;
+    if (action.kind === "record-attempt") validatePortableAttempt(action.attempt);
+    if (action.kind === "save-puzzle-session" && action.attempt) validatePortableAttempt(action.attempt);
     const record = action.kind === "record-attempt" ? action.attempt : action.kind === "record-review" ? action.review
       : action.kind === "save-puzzle-session" ? action.session : action.savedTarget;
     const previouslyDurable = this.confirmed.has(entry.id);
@@ -196,9 +198,9 @@ export class IndexedDBProgressRepository implements ProgressRepository, Progress
             : action.kind === "record-review" ? "reviewEvents" : action.kind === "save-puzzle-session" ? "puzzleSessions" : "savedTargets");
           const existing = await request<Attempt | SavedTarget | ReviewRecord | undefined>(domainStore.get(record.id));
           if (action.kind === "save-puzzle-session") {
-            await this.checkPuzzleSession(tx, action, existing as unknown as PuzzleSession | undefined);
+            await this.checkPuzzleSession(tx, action, existing as unknown as PuzzleSession | undefined, true);
           } else if (existing) same(entry.id, canonicalProgressValue(record), canonicalProgressValue(existing));
-          else if (action.kind === "record-review") await this.checkReviewHead(tx, action.review, true);
+          else if (action.kind === "record-review") await this.checkReviewHead(tx, action.review, true, action.puzzleSessionId);
           await request(journal.add(entry));
         }
         return false;
@@ -254,6 +256,7 @@ export class IndexedDBProgressRepository implements ProgressRepository, Progress
         if (known) same(id, known.fingerprint, entry.fingerprint);
         const action = entry.action;
         if (action.kind === "record-attempt") {
+          validatePortableAttempt(action.attempt);
           const attempts = tx.objectStore("attemptEvents");
           const prior = await request<Attempt | undefined>(attempts.get(action.attempt.id));
           if (prior) same(action.attempt.id, canonicalProgressValue(action.attempt), canonicalProgressValue(prior));
@@ -275,6 +278,7 @@ export class IndexedDBProgressRepository implements ProgressRepository, Progress
           const prior = await request<PuzzleSession | undefined>(sessions.get(action.session.id));
           await this.checkPuzzleSession(tx, action, prior);
           if (action.attempt) {
+            validatePortableAttempt(action.attempt);
             const attempts = tx.objectStore("attemptEvents");
             const previous = await request<Attempt | undefined>(attempts.get(action.attempt.id));
             if (previous) same(action.attempt.id, canonicalProgressValue(action.attempt), canonicalProgressValue(previous));
@@ -377,7 +381,7 @@ export class IndexedDBProgressRepository implements ProgressRepository, Progress
   unsaveTarget(action: Extract<LocalAction, { kind: "unsave-target" }>) { return this.write(action); }
 
   private async checkPuzzleSession(tx: IDBTransaction, action: Extract<LocalAction, { kind: "save-puzzle-session" }>,
-    prior: PuzzleSession | undefined): Promise<void> {
+    prior: PuzzleSession | undefined, staging = false): Promise<void> {
     try {
       const session = validatePuzzleSession(action.session);
       if (session.profileId !== action.profileId || session.revision !== (prior?.revision ?? 0) + 1) throw new Error();
@@ -386,22 +390,34 @@ export class IndexedDBProgressRepository implements ProgressRepository, Progress
       const priorSubmission = prior?.state.lastSubmission?.id ?? null;
       const nextSubmission = session.state.lastSubmission?.id ?? null;
       const sameStep = prior?.state.ref.stepId === session.state.ref.stepId;
+      if (nextSubmission === priorSubmission && session.scheduleAnchorUtc !== (prior?.scheduleAnchorUtc ?? null)) throw new Error();
+      if (nextSubmission !== null && nextSubmission !== priorSubmission && staging) {
+        const submitted = session.state.lastSubmission!.submittedAtUtc;
+        const anchor = new Date(Math.max(Date.parse(submitted), Date.parse(profile.lastObservedNowUtc))).toISOString();
+        if (session.scheduleAnchorUtc !== anchor) throw new Error();
+        // Reserve the effective clock with the journal so a later rollback or
+        // delayed recovery cannot change the first review's calendar date.
+        if (Date.parse(anchor) > Date.parse(profile.lastObservedNowUtc))
+          await request(tx.objectStore("profiles").put({ ...profile, lastObservedNowUtc: anchor }));
+      }
       if (sameStep && prior && (session.state.submissionCount < prior.state.submissionCount
         || (nextSubmission === priorSubmission && canonicalProgressValue(session.state.lastSubmission) !== canonicalProgressValue(prior.state.lastSubmission))
         || (nextSubmission !== priorSubmission && session.state.submissionCount !== prior.state.submissionCount + 1))) throw new Error();
       if (nextSubmission !== null && nextSubmission !== priorSubmission && !action.attempt) throw new Error();
-      if (action.attempt) {
-        const last = session.state.lastSubmission;
-        const response = last?.response as { kind?: string; optionId?: string } | undefined;
-        if (!last || last.id !== action.attempt.id || action.attempt.profileId !== action.profileId
-          || action.attempt.stepId !== session.state.ref.stepId
-          || action.attempt.contentVersionId !== session.state.ref.pack.contentVersionId
-          || action.attempt.answeredAt !== last.submittedAtUtc
-          || (response?.kind === "situation-register-choice" && action.attempt.answerVariantId !== response.optionId)
-          || !["accepted", "rejected"].includes(session.state.phase)
-          || action.attempt.outcome !== (session.state.phase === "accepted" ? "correct" : "incorrect")) throw new Error();
-        const existing = await request<Attempt | undefined>(tx.objectStore("attemptEvents").get(action.attempt.id));
-        if (existing) same(action.id, canonicalProgressValue(action.attempt), canonicalProgressValue(existing));
+      const last = session.state.lastSubmission;
+      if (action.attempt && (!last || last.id !== action.attempt.id || !["accepted", "rejected"].includes(session.state.phase)))
+        throw new Error();
+      if (last) {
+        const existing = await request<Attempt | undefined>(tx.objectStore("attemptEvents").get(last.id));
+        if (existing && action.attempt) same(action.id, canonicalProgressValue(action.attempt), canonicalProgressValue(existing));
+        const attempt = action.attempt ?? existing;
+        const response = last.response as { kind?: string; optionId?: string };
+        const phase = session.state.phase === "exited" ? session.state.exitedFrom : session.state.phase;
+        if (!attempt || attempt.profileId !== action.profileId || attempt.stepId !== session.state.ref.stepId
+          || attempt.contentVersionId !== session.state.ref.pack.contentVersionId || attempt.answeredAt !== last.submittedAtUtc
+          || (response.kind === "situation-register-choice" && attempt.answerVariantId !== response.optionId)
+          || ((phase === "accepted" || phase === "debrief-or-exit") && attempt.outcome !== "correct")
+          || (phase === "rejected" && attempt.outcome !== "incorrect")) throw new Error();
       }
     } catch { throw new ActionConflict(action.id); }
   }
@@ -413,14 +429,22 @@ export class IndexedDBProgressRepository implements ProgressRepository, Progress
       (await request<PuzzleSession[]>(tx.objectStore("puzzleSessions").getAll())).filter(x => x.profileId === profileId));
   }
 
-  private async checkReviewHead(tx: IDBTransaction, record: ReviewRecord, staging = false): Promise<ReviewHead> {
+  private async checkReviewHead(tx: IDBTransaction, record: ReviewRecord, staging = false, puzzleSessionId?: string): Promise<ReviewHead> {
     const profiles = tx.objectStore("profiles");
     const profile = await request<ProgressProfile | undefined>(profiles.get(record.profileId));
     if (!profile || !record.clock || !record.schedule || profile.reviewTimezone !== record.clock.profileTimezone)
       throw new ActionConflict(record.id);
     // A newly staged action must use the latest observed clock. A journal
     // already acknowledged before a later clock advance remains recoverable.
-    if (staging && (!record.event || Date.parse(record.event.effectiveNowUtc) < Date.parse(profile.lastObservedNowUtc)))
+    if (staging && puzzleSessionId) {
+      const source = await request<PuzzleSession | undefined>(tx.objectStore("puzzleSessions").get(puzzleSessionId));
+      const phase = source?.state.phase === "exited" ? source.state.exitedFrom : source?.state.phase;
+      if (!source || source.profileId !== record.profileId || !["accepted", "debrief-or-exit"].includes(phase ?? "")
+        || !source.state.lastSubmission || !source.scheduleAnchorUtc || record.event.kind !== "scheduled"
+        || source.state.ref.pack.contentVersionId !== record.schedule.promptContentVersionId
+        || Date.parse(record.clock.nowUtc) !== Date.parse(source.state.lastSubmission.submittedAtUtc)
+        || Date.parse(record.event.effectiveNowUtc) !== Date.parse(source.scheduleAnchorUtc)) throw new ActionConflict(record.id);
+    } else if (staging && (!record.event || Date.parse(record.event.effectiveNowUtc) < Date.parse(profile.lastObservedNowUtc)))
       throw new ActionConflict(record.id);
     const schedules = tx.objectStore("reviewSchedules");
     const prior = await request<ReviewHead | undefined>(schedules.index("profileTarget").get([record.profileId, record.schedule.targetId]));

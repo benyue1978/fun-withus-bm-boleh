@@ -29,7 +29,7 @@ export type LocalAction = {
   | { kind: "record-attempt"; attempt: Attempt }
   | { kind: "save-target"; savedTarget: SavedTarget }
   | { kind: "unsave-target"; savedTarget: SavedTarget }
-  | { kind: "record-review"; review: ReviewRecord }
+  | { kind: "record-review"; review: ReviewRecord; puzzleSessionId?: string }
   | { kind: "save-puzzle-session"; session: PuzzleSession; attempt: Attempt | null }
 );
 

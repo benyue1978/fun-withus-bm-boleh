@@ -80,6 +80,14 @@ function check(rule: Rule, value: unknown, path: string, issues: string[]): void
     }
   }
 }
+
+/** Apply the portable allowlist before any attempt is written to local storage. */
+export function validatePortableAttempt(value: unknown): Attempt {
+  const issues: string[] = [];
+  check((schema as Rule).properties!.attempts.items!, value, "/attempt", issues);
+  if (issues.length) throw new ProgressFileError(issues);
+  return JSON.parse(canonicalProgressValue(value)) as Attempt;
+}
 export function validateProgressFile(input: unknown): PortableProgressFile {
   let value = input;
   if (typeof value === "string") {
@@ -121,6 +129,8 @@ export function validateProgressFile(input: unknown): PortableProgressFile {
   if (file.puzzleSessions && (new Set(file.puzzleSessions.map(x => x.id)).size !== file.puzzleSessions.length
     || file.puzzleSessions.some(x => x.profileId !== file.profile.id))) issues.push("/puzzleSessions/identity");
   for (const session of file.puzzleSessions ?? []) {
+    if (session.scheduleAnchorUtc && Date.parse(session.scheduleAnchorUtc) > Date.parse(file.profile.lastObservedNowUtc))
+      issues.push("/profile/lastObservedNowUtc");
     const last = session.state.lastSubmission;
     if (!last) continue;
     const attempt = file.attempts.find(x => x.id === last.id);

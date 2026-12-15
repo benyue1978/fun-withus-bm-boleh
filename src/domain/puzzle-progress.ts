@@ -7,6 +7,8 @@ export interface PuzzleSession {
   id: string;
   profileId: string;
   revision: number;
+  /** Effective profile clock when the latest submission was staged. */
+  scheduleAnchorUtc: string | null;
   state: AttemptState;
 }
 
@@ -36,7 +38,7 @@ function ref(x: unknown): boolean {
 /** Structural allowlist only. resumeAttempt rechecks the exact content and evaluation. */
 export function validatePuzzleSession(input: unknown): PuzzleSession {
   const fail = (): never => { throw new RangeError("invalid-puzzle-session"); };
-  if (!object(input) || !keys(input, ["id", "profileId", "revision", "state"]) || !id(input.id) || !id(input.profileId)
+  if (!object(input) || !keys(input, ["id", "profileId", "revision", "scheduleAnchorUtc", "state"]) || !id(input.id) || !id(input.profileId)
     || !Number.isSafeInteger(input.revision) || (input.revision as number) < 1 || !object(input.state)) return fail();
   const s = input.state;
   if (!keys(s, ["modelVersion", "ref", "phase", "exitedFrom", "hintLevel", "draft", "submissionCount", "lastSubmission", "feedbackRefId"])
@@ -75,6 +77,8 @@ export function validatePuzzleSession(input: unknown): PuzzleSession {
       || ![0, 1, 2].includes(last.hintLevel as number) || (last.hintLevel as number) > (s.hintLevel as number)) return fail();
   }
   if ((s.submissionCount === 0) !== (s.lastSubmission === null)
+    || (s.lastSubmission === null ? input.scheduleAnchorUtc !== null : !instant(input.scheduleAnchorUtc)
+      || Date.parse(input.scheduleAnchorUtc as string) < Date.parse((s.lastSubmission as Record<string, string>).submittedAtUtc))
     || input.id !== puzzleSessionId(input.profileId, s.ref as AttemptRef)) return fail();
   return JSON.parse(canonicalProgressValue(input)) as PuzzleSession;
 }

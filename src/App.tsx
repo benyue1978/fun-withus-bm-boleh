@@ -78,7 +78,7 @@ export function LearnerJourney() {
   const [hasFeedback, setHasFeedback] = useState(false);
   const [sparkUnlocked, setSparkUnlocked] = useState(false);
   const [restoringSpark, setRestoringSpark] = useState(() => screenAtPath() === "spark" && firstStopAvailable(Date.now()));
-  const [sparkPending, setSparkPending] = useState(false);
+  const [progressPending, setProgressPending] = useState(false);
   const pendingRef = useRef(false);
   const requestedRef = useRef(requested);
   requestedRef.current = requested;
@@ -140,18 +140,18 @@ export function LearnerJourney() {
     previousScreen.current = screen;
   }, [requested, screen, navigate, restoringSpark]);
 
-  const setPending = useCallback((pending: boolean) => { pendingRef.current = pending; setSparkPending(pending); }, []);
+  const setPending = useCallback((pending: boolean) => { pendingRef.current = pending; setProgressPending(pending); }, []);
   const goToday = () => { if (pendingRef.current) return; setHasFeedback(false); setSparkUnlocked(false); navigate("today"); };
   const showFeedback = () => { setHasFeedback(true); navigate("feedback", true); };
   const resumePuzzle = () => { setHasFeedback(false); navigate("puzzle", true); };
 
   return <div className="learner-app">
     <header className="learner-header">
-      <a className="wordmark" href={learnPath} onClick={event => { event.preventDefault(); goToday(); }}>
+      <a className="wordmark" href={learnPath} aria-disabled={progressPending || undefined} onClick={event => { event.preventDefault(); goToday(); }}>
         <span className="brand-mark" aria-hidden="true"><i /><i /><i /></span>BM Boleh
       </a>
       <nav aria-label="Learning navigation">
-        <button disabled={sparkPending} className={screen === "today" ? "current-nav" : ""} aria-current={screen === "today" ? "page" : undefined} onClick={goToday}>Today</button>
+        <button disabled={progressPending} className={screen === "today" ? "current-nav" : ""} aria-current={screen === "today" ? "page" : undefined} onClick={goToday}>Today</button>
         {screen !== "today" && <span className="nav-context">{screen === "puzzle" ? "Puzzle" : screen === "spark" ? "Spark" : screen === "review" ? "Review" : "Feedback"}</span>}
       </nav>
     </header>

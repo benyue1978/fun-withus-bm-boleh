@@ -12,7 +12,8 @@ const ctx = openAttemptContext(manifest, projection, "edition-01-puzzle", "editi
 const time = "2026-12-15T10:00:00.000Z";
 const profileId = "local-profile";
 const session = (state: AttemptState, revision = 1) => ({
-  id: puzzleSessionId(profileId, state.ref), profileId, revision, state,
+  id: puzzleSessionId(profileId, state.ref), profileId, revision,
+  scheduleAnchorUtc: state.lastSubmission ? time : null, state,
 });
 const edit = (state: AttemptState, optionId: string) =>
   transitionAttempt(ctx, state, { kind: "edit", draft: { kind: "situation-register-choice", optionId } }).state;
@@ -63,6 +64,8 @@ describe("portable pinned puzzle checkpoints", () => {
     const { reviewRecords: _reviews, ...v10 } = v11;
     expect(validateProgressFile({ ...v10, formatVersion: "1.0.0" }).formatVersion).toBe("1.0.0");
     expect(() => validateProgressFile({ ...sample, attempts: [] })).toThrow("Invalid progress file");
+    expect(() => validateProgressFile({ ...sample, puzzleSessions: [{ ...sample.puzzleSessions![0],
+      scheduleAnchorUtc: "2026-12-16T10:00:00.000Z" }] })).toThrow("Invalid progress file");
     expect(() => validateProgressFile({ ...sample, attempts: [{ ...sample.attempts[0], answerVariantId: "other" }] })).toThrow();
   });
 

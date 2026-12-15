@@ -22,7 +22,7 @@ export type SituationPuzzleProps = {
   onReload?: () => void;
   onFeedback?: () => void;
   onRetry?: () => void;
-  onContinue: (state: AttemptState) => void;
+  onContinue: (state: AttemptState) => void | Promise<void>;
   onExit: (state: AttemptState | null) => void;
 };
 
@@ -90,6 +90,7 @@ function SituationPuzzleSession(props: SituationPuzzleProps) {
   const [pending, setPending] = useState(false);
   const [retryingSubmission, setRetryingSubmission] = useState(false);
   const [failedCheckpoint, setFailedCheckpoint] = useState(false);
+  const [failedContinuation, setFailedContinuation] = useState(false);
   const [optimisticOption, setOptimisticOption] = useState<string | null>(null);
   const checkpointRetry = useRef<{ state: AttemptState; done?: () => void } | null>(null);
   const submitting = useRef(false);
@@ -201,9 +202,28 @@ function SituationPuzzleSession(props: SituationPuzzleProps) {
     const next = transitionAttempt(context, state, { kind: "retry" }).state;
     void checkpoint(next, () => { props.onRetry?.(); focusInput(); });
   };
+  const finishContinue = async (nextState: AttemptState) => {
+    if (submitting.current) return;
+    submitting.current = true;
+    setPending(true);
+    setNotice("");
+    try {
+      await props.onContinue(nextState);
+      if (mounted.current) setFailedContinuation(false);
+    } catch (error) {
+      if (mounted.current) {
+        setFailedContinuation(true);
+        setNotice(error instanceof Error ? error.message : "The next step could not be saved. Try Continue again.");
+      }
+    } finally {
+      submitting.current = false;
+      if (mounted.current) setPending(false);
+    }
+  };
   const next = () => {
     const result = transitionAttempt(context, state, { kind: "continue" });
-    void checkpoint(result.state, () => props.onContinue(result.state));
+    if (failedContinuation) { void finishContinue(result.state); return; }
+    void checkpoint(result.state, () => queueMicrotask(() => void finishContinue(result.state)));
   };
   const exit = () => {
     const next = transitionAttempt(context, state, { kind: "exit" }).state;
@@ -264,7 +284,7 @@ function SituationPuzzleSession(props: SituationPuzzleProps) {
         if (retry) void checkpoint(retry.state, retry.done);
       }}>Retry saving progress</button>}
       {notice.includes("another tab") && props.onReload && <button type="button" onClick={props.onReload}>Reload saved progress</button>}
-      <button type="button" disabled={pending || retryingSubmission || failedCheckpoint} onClick={exit}>Return to route</button>
+      <button type="button" disabled={pending || retryingSubmission || failedCheckpoint || failedContinuation} onClick={exit}>Return to route</button>
     </section>
   );
 }

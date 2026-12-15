@@ -881,13 +881,25 @@
         },
         "state": {
           "$ref": "#/$defs/attemptState"
+        },
+        "scheduleAnchorUtc": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
         }
       },
       "required": [
         "id",
         "profileId",
         "revision",
-        "state"
+        "state",
+        "scheduleAnchorUtc"
       ],
       "additionalProperties": false
     }

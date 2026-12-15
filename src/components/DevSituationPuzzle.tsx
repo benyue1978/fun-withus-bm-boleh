@@ -1,10 +1,10 @@
 import { useEffect, useRef, useState } from "react";
-import { openAttemptContext, type AttemptContext, type AttemptEffect, type AttemptState } from "../domain/puzzle-attempt";
+import { initialAttempt, openAttemptContext, resumeAttempt, type AttemptContext, type AttemptEffect, type AttemptState } from "../domain/puzzle-attempt";
 import { PuzzleSessionStore, puzzleProfileId } from "../learner/puzzle-session";
 import type { PuzzleSession } from "../domain/puzzle-progress";
 import { SituationPuzzle } from "./SituationPuzzle";
 import { reviewSessionStore, type ReviewSourceProjection } from "../learner/review-session";
-import { rememberDevProjection } from "../learner/dev-projection-cache";
+import { loadDevPuzzleBundle } from "../learner/dev-projection-cache";
 
 type Props = {
   onFeedback: () => void;
@@ -46,29 +46,25 @@ export function DevSituationPuzzle({ onFeedback, onResume, onContinue, onExit, o
     if (!import.meta.env.DEV) return;
     const controller = new AbortController();
     const load = async () => {
-      const base = import.meta.env.BASE_URL;
-      const paths = [
-        base + "content/offline-example-v1.json",
-        base + "content/schema/fixtures/v1.2.0/evaluator-manifest.v1.2.0.json",
-      ];
-      const responses = await Promise.all(paths.map(path => fetch(path, { signal: controller.signal })));
-      if (responses.some(response => !response.ok)) throw new Error("fixture-unavailable");
-      const [projection, manifest] = await Promise.all(responses.map(response => response.json() as Promise<unknown>));
+      const { projection, manifest } = await loadDevPuzzleBundle(controller.signal);
       const context = openAttemptContext(manifest, projection, "edition-01-puzzle", "edition-01-step-1");
       if (!context) throw new Error("fixture-mismatch");
       const progress = await store.load(context.ref);
       const savedStep = progress.session?.state.ref.stepId;
       const match = savedStep && /^edition-01-step-([1-5])$/.exec(savedStep);
       if (progress.session && !match) throw new Error("saved-step-unavailable");
+      if (progress.session) {
+        const savedContext = openAttemptContext(manifest, projection, "edition-01-puzzle", progress.session.state.ref.stepId);
+        if (resumeAttempt(savedContext, progress.session.state).kind !== "resumed") throw new Error("saved-content-unavailable");
+      }
       // Load the review bridge while online so later navigation works offline.
       await import("./DevDueReview");
-      rememberDevProjection(projection);
       const savedPhase = progress.session?.state.phase === "exited"
         ? progress.session.state.exitedFrom : progress.session?.state.phase;
       if (progress.session && (savedPhase === "accepted" || savedPhase === "debrief-or-exit")) {
         // Recover a checkpoint committed before its review schedule was confirmed.
         await reviewSessionStore.schedulePrimary(projection as ReviewSourceProjection,
-          "edition-01-puzzle", progress.session.state.ref.stepId);
+          "edition-01-puzzle", progress.session.state.ref.stepId, progress.session);
       }
       if (!controller.signal.aborted) {
         setSaved(progress.session);
@@ -121,7 +117,7 @@ export function DevSituationPuzzle({ onFeedback, onResume, onContinue, onExit, o
         onPendingChange?.(true);
         try {
           await reviewSessionStore.schedulePrimary(data.projection as ReviewSourceProjection,
-            "edition-01-puzzle", effect.snapshot.ref.stepId);
+            "edition-01-puzzle", effect.snapshot.ref.stepId, store.get(effect.snapshot.ref));
         } finally {
           const pending = reviewSessionStore.hasPending();
           setPendingReview(pending);
@@ -131,8 +127,13 @@ export function DevSituationPuzzle({ onFeedback, onResume, onContinue, onExit, o
       records.current.set(effect.snapshot.id, effect);
     }}
     onFeedback={onFeedback} onRetry={onResume}
-    onContinue={state => {
+    onContinue={async state => {
       if (step < 5) {
+        const nextContext = openAttemptContext(manifest, data.projection, "edition-01-puzzle", "edition-01-step-" + (step + 1));
+        if (!nextContext) throw new Error("The next step is unavailable.");
+        onPendingChange?.(true);
+        try { await store.save(initialAttempt(nextContext), null); }
+        finally { onPendingChange?.(store.hasPending()); }
         setStep(step + 1);
         onResume();
       } else onContinue(state);

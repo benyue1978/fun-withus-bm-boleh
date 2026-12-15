@@ -13,7 +13,7 @@ const profile = { id: "local-profile", reviewTimezone: "Asia/Kuala_Lumpur", crea
 const url = "http://127.0.0.1:4174/tests/browser/progress-harness.html";
 function action(state: AttemptState, revision: number): Extract<LocalAction, { kind: "save-puzzle-session" }> {
   return { id: "write-" + revision, profileId: profile.id, occurredAt: time, kind: "save-puzzle-session",
-    session: { id: puzzleSessionId(profile.id, state.ref), profileId: profile.id, revision, state },
+    session: { id: puzzleSessionId(profile.id, state.ref), profileId: profile.id, revision, scheduleAnchorUtc: state.lastSubmission ? time : null, state },
     attempt: state.lastSubmission ? { id: state.lastSubmission.id, profileId: profile.id, stepId: state.ref.stepId,
       contentVersionId: state.ref.pack.contentVersionId, answerVariantId: "edition-01-step-1-option-b",
       outcome: "incorrect", answeredAt: time, snapshot: { prompt: "Synthetic question", options: ["A", "B"], feedback: "Synthetic feedback" } } : null };
@@ -26,9 +26,10 @@ test("checkpoint and attempt commit atomically after interruption and survive ex
   await page.goto(url);
   const result = await page.evaluate(async ({ profile, first, second }) => {
     const h = window.progressHarness;
-    await h.open("puzzle-atomic", ["during-commit"]);
+    await h.open("puzzle-atomic");
     await h.repo.initializeProfile(profile);
     await h.repo.savePuzzleSession(first);
+    await h.open("puzzle-atomic", ["during-commit"]);
     const interrupted = await h.repo.savePuzzleSession(second);
     const before = await h.repo.exportProgress(profile.id, profile.createdAt);
     await h.open("puzzle-atomic");
@@ -76,16 +77,70 @@ test("stale tabs cannot overwrite a checkpoint or duplicate a submission", async
   await other.close();
 });
 
+test("a mismatched answer variant cannot poison a portable export", async ({ page }) => {
+  await page.goto(url);
+  const result = await page.evaluate(async ({ profile, first, second }) => {
+    const h = window.progressHarness;
+    await h.open("puzzle-invalid-variant");
+    await h.repo.initializeProfile(profile);
+    await h.repo.savePuzzleSession(first);
+    second.attempt!.answerVariantId = "wrong-variant";
+    let error = "";
+    try { await h.repo.savePuzzleSession(second); } catch (e) { error = (e as Error).name; }
+    const exported = await h.repo.exportProgress(profile.id, profile.createdAt);
+    return { error, attempts: exported.file.attempts.length, revision: exported.file.puzzleSessions?.[0].revision };
+  }, { profile, first: action(draft, 1), second: action(rejected, 2) });
+  expect(result).toEqual({ error: "ActionConflict", attempts: 0, revision: 1 });
+});
+
+test("a checkpoint cannot change the outcome of a previously recorded submission", async ({ page }) => {
+  await page.goto(url);
+  const result = await page.evaluate(async ({ profile, first, second }) => {
+    const h = window.progressHarness;
+    await h.open("puzzle-invalid-outcome");
+    await h.repo.initializeProfile(profile);
+    await h.repo.savePuzzleSession(first);
+    await h.repo.savePuzzleSession(second);
+    const altered = structuredClone(second);
+    altered.id = "altered-write";
+    altered.session.revision++;
+    altered.session.state.phase = "accepted";
+    altered.session.state.feedbackRefId = "synthetic-accepted";
+    altered.attempt = null;
+    let error = "";
+    try { await h.repo.savePuzzleSession(altered); } catch (e) { error = (e as Error).name; }
+    const exported = await h.repo.exportProgress(profile.id, profile.createdAt);
+    return { error, phase: exported.file.puzzleSessions?.[0].state.phase };
+  }, { profile, first: action(draft, 1), second: action(rejected, 2) });
+  expect(result).toEqual({ error: "ActionConflict", phase: "rejected" });
+});
+
+test("private or incomplete attempt fields are rejected before journaling", async ({ page }) => {
+  await page.goto(url);
+  const result = await page.evaluate(async ({ profile, first, second }) => {
+    const h = window.progressHarness;
+    await h.open("puzzle-invalid-private");
+    await h.repo.initializeProfile(profile);
+    await h.repo.savePuzzleSession(first);
+    Reflect.set(second.attempt!.snapshot, "notes", "private text");
+    let error = "";
+    try { await h.repo.savePuzzleSession(second); } catch (e) { error = (e as Error).name; }
+    const exported = await h.repo.exportProgress(profile.id, profile.createdAt);
+    return { error, pending: exported.pending.journaled, attempts: exported.file.attempts.length };
+  }, { profile, first: action(draft, 1), second: action(rejected, 2) });
+  expect(result).toEqual({ error: "ProgressFileError", pending: 0, attempts: 0 });
+});
+
 test("puzzle resumes hints, rejected feedback and the next step after reload", async ({ page }) => {
   await page.clock.setFixedTime(new Date("2027-01-31T16:00:00.000Z"));
   await page.goto("http://127.0.0.1:4174/learn/puzzle");
   const wrong = page.getByRole("radio", { name: /Synthetic distractor/ });
   await wrong.check();
   await page.getByRole("button", { name: "Show hint" }).click();
-  await expect(page.getByText("Hint 1 of 2")).toBeVisible();
+  await expect(page.getByText("Hint 1 of 2", { exact: true })).toBeVisible();
   await page.reload();
   await expect(wrong).toBeChecked();
-  await expect(page.getByText("Hint 1 of 2")).toBeVisible();
+  await expect(page.getByText("Hint 1 of 2", { exact: true })).toBeVisible();
   await page.getByRole("button", { name: "Check answer" }).click();
   await expect(page.getByRole("heading", { name: "Try again" })).toBeVisible();
   await page.reload();
@@ -96,9 +151,9 @@ test("puzzle resumes hints, rejected feedback and the next step after reload", a
   await page.getByRole("button", { name: "Continue" }).click();
   await expect(page.getByText("Step 2 of 5")).toBeVisible();
   await page.getByRole("button", { name: "Show hint" }).click();
-  await expect(page.getByText("Hint 1 of 2")).toBeVisible();
+  await expect(page.getByText("Hint 1 of 2", { exact: true })).toBeVisible();
   await page.getByRole("button", { name: "Return to route" }).click();
   await page.getByRole("button", { name: "Start today’s route" }).click();
   await expect(page.getByText("Step 2 of 5")).toBeVisible();
-  await expect(page.getByText("Hint 1 of 2")).toBeVisible();
+  await expect(page.getByText("Hint 1 of 2", { exact: true })).toBeVisible();
 });
