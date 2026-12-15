@@ -1,0 +1,207 @@
+{
+  "reportVersion": "1.0.0",
+  "sourceIssue": "https://github.com/benyue1978/fun-withus-bm-boleh/issues/5",
+  "reviewIssue": "https://github.com/benyue1978/fun-withus-bm-boleh/issues/6",
+  "scope": "Day 08 target and step author packet; generated pack is synthetic scaffolding. Review is a workflow demonstration.",
+  "content": {
+    "path": "artifacts/CONTENT-OPS-01/sample-author-packet.v1.2.0.json",
+    "sha256": "191032508930fa4d9d17e292c9968bc7d067bfca643eb12641a5e35504b5e16f",
+    "schemaVersion": "1.2.0",
+    "contentVersion": "content-ops-01-sample-pack-version-1"
+  },
+  "author": {
+    "actorId": "/root/contentops01_sample_author",
+    "roleId": "content-author",
+    "runId": "not-exposed-by-runtime"
+  },
+  "reviewer": {
+    "actorId": "/root/content_ops02",
+    "roleId": "content-review",
+    "runId": "not-exposed-by-runtime"
+  },
+  "schema": {
+    "path": "content/schema/content.schema.v1.2.0.json",
+    "sha256": "559b3a031ff2a80edd860faa1d672ec91e11bf8dafb79511ced72a1485f4a8c8",
+    "revision": "61c62d63bf29af6047ed8f600e6080d654f5f5fc"
+  },
+  "authorSkill": {
+    "path": "skills/bm-boleh-content-author/SKILL.md",
+    "sha256": "76146556c651727b04780774620691bed79c7261b4e08c056346216e8fde522f",
+    "version": "1.0.0"
+  },
+  "reviewerSkill": {
+    "path": "skills/bm-boleh-content-review/SKILL.md",
+    "sha256": "e61d92f9bed3578ca7c10027de9720046eb18d3c8a6e7c2e1fa3ce7b104b27a2",
+    "version": "1.0.0"
+  },
+  "dependencies": [
+    {
+      "path": "artifacts/CONTENT-OPS-01/sample-author-packet.v1.2.0.json",
+      "sha256": "191032508930fa4d9d17e292c9968bc7d067bfca643eb12641a5e35504b5e16f",
+      "revision": "61c62d63bf29af6047ed8f600e6080d654f5f5fc"
+    },
+    {
+      "path": "artifacts/CONTENT-OPS-01/build-sample.mjs",
+      "sha256": "65e22a61674518ed4bc9dcfec15e08a024d798299147e977a04f835387e00af5",
+      "revision": "61c62d63bf29af6047ed8f600e6080d654f5f5fc"
+    },
+    {
+      "path": "artifacts/CONTENT-OPS-01/validation-report.json",
+      "sha256": "722fe72796fcff6ddb77bc453677fd53c1c3a1427c1c43230e1e40c8067d13c4",
+      "revision": "61c62d63bf29af6047ed8f600e6080d654f5f5fc"
+    },
+    {
+      "path": "docs/architecture/content-entity-graph.md",
+      "sha256": "c6ad3e04bc82093c5f63ca0bac121c7248f1e9b3ab5197ce10a44ea2ecff9f8e",
+      "revision": "61c62d63bf29af6047ed8f600e6080d654f5f5fc"
+    },
+    {
+      "path": "content/templates/puzzle-template-contracts.v1.0.0.json",
+      "sha256": "a41d302bc3ec921339bb69df0b150912fea354888d6a60915ee568b218559cab",
+      "revision": "61c62d63bf29af6047ed8f600e6080d654f5f5fc"
+    },
+    {
+      "path": "docs/architecture/review-v1.md",
+      "sha256": "8a67d88b7246a189aef33f2fffc4419ed25ff12f591cfc8ae3108d9da59154c2",
+      "revision": "61c62d63bf29af6047ed8f600e6080d654f5f5fc"
+    },
+    {
+      "path": "artifacts/VS-06/README.md",
+      "sha256": "1fbcc887c9a1f419b97f2d0186124dadfe591c98eaecf486ddb48a5f88b94f94",
+      "revision": "61c62d63bf29af6047ed8f600e6080d654f5f5fc"
+    },
+    {
+      "path": "content/schema/learner-projection.v1.2.0.schema.json",
+      "sha256": "bb11dacca301dc5cd91dd24c592463a3e795bf4e6a6807c0c83f346ab6f732ca",
+      "revision": "61c62d63bf29af6047ed8f600e6080d654f5f5fc"
+    },
+    {
+      "path": "content/schema/evaluation-manifest.v1.2.0.schema.json",
+      "sha256": "3e3fd34dd8d3d7f86e98ff9a05e0fb2ebd961cceba0cc245ec6ae3072a889aea",
+      "revision": "61c62d63bf29af6047ed8f600e6080d654f5f5fc"
+    }
+  ],
+  "artifactPaths": [
+    "artifacts/CONTENT-OPS-01/sample-author-packet.v1.2.0.json",
+    "artifacts/CONTENT-OPS-01/validation-report.json",
+    "artifacts/CONTENT-OPS-02/sample-review.json"
+  ],
+  "lenses": [
+    {
+      "lensId": "language-source-evidence",
+      "result": "blocked",
+      "evidence": [
+        "authoredPatch.source and evidenceLink: PRPM supports general sense only; workflow.uncertainties records unverified conversational register and unknown permission."
+      ],
+      "findingIds": [
+        "LANG-01",
+        "RECHECK-R1"
+      ]
+    },
+    {
+      "lensId": "static-graph-answer-integrity",
+      "result": "pass",
+      "evidence": [
+        "Rebuilt CONTENT-OPS-01 with node artifacts/CONTENT-OPS-01/build-sample.mjs --out /tmp/bm-content-ops02-sample. Structural pass; authored target, step and evidence are linked; audit reports source usage and synthetic Spark errors. Evaluator routes remain provisional."
+      ],
+      "findingIds": []
+    },
+    {
+      "lensId": "temporal-release-review-state",
+      "result": "blocked",
+      "evidence": [
+        "scope declares 2027-02-08 00:00 Asia/Kuala_Lumpur; synthetic only. Content version in validation-report.json is pinned. No verified transfer answer or live timing evidence is provided."
+      ],
+      "findingIds": [
+        "TIME-01"
+      ]
+    },
+    {
+      "lensId": "learner-journey-transfer-recovery",
+      "result": "blocked",
+      "evidence": [
+        "authoredPatch.step has two hints and accept/reject feedback references; workflow.uncertainties and handoff.transfer explicitly leave transfer unverified. VS-06 covers synthetic recovery only."
+      ],
+      "findingIds": [
+        "TRANSFER-01"
+      ]
+    },
+    {
+      "lensId": "process-portable-handoff",
+      "result": "pass",
+      "evidence": [
+        "Verified packet and builder hashes in validation-report.json, all packet input pins, and rebuilt outputs. Author and reviewer skill hashes and accepted dependencies are recorded below. This is reproducibility evidence only."
+      ],
+      "findingIds": []
+    }
+  ],
+  "findings": [
+    {
+      "id": "LANG-01",
+      "severity": "S2",
+      "lensId": "language-source-evidence",
+      "evidence": "PRPM lexical lookup cannot establish naturalness or regional suitability of Bungkus, ya.; source usage unknown.",
+      "disposition": "open",
+      "fixReference": "No fix; author and qualified Malay editor must resolve evidence and wording.",
+      "recheck": {
+        "actorId": "unassigned",
+        "roleId": "content-review",
+        "result": "pending",
+        "evidence": "Independent recheck required after revision.",
+        "contentSha256": "191032508930fa4d9d17e292c9968bc7d067bfca643eb12641a5e35504b5e16f"
+      }
+    },
+    {
+      "id": "TIME-01",
+      "severity": "S2",
+      "lensId": "temporal-release-review-state",
+      "evidence": "Synthetic transfer has no verified prompt answer or real release timing evidence; scope is insufficient for candidate use.",
+      "disposition": "open",
+      "fixReference": "No fix; author must supply version-bound prompt and timing evidence.",
+      "recheck": {
+        "actorId": "unassigned",
+        "roleId": "content-review",
+        "result": "pending",
+        "evidence": "Independent recheck required after revision.",
+        "contentSha256": "191032508930fa4d9d17e292c9968bc7d067bfca643eb12641a5e35504b5e16f"
+      }
+    },
+    {
+      "id": "TRANSFER-01",
+      "severity": "S2",
+      "lensId": "learner-journey-transfer-recovery",
+      "evidence": "Inherited transfer is synthetic; no authored answer is validated.",
+      "disposition": "open",
+      "fixReference": "No fix; author must supply new-context transfer and supported answers.",
+      "recheck": {
+        "actorId": "unassigned",
+        "roleId": "content-review",
+        "result": "pending",
+        "evidence": "Independent recheck required after revision.",
+        "contentSha256": "191032508930fa4d9d17e292c9968bc7d067bfca643eb12641a5e35504b5e16f"
+      }
+    },
+    {
+      "id": "RECHECK-R1",
+      "severity": "S2",
+      "lensId": "language-source-evidence",
+      "evidence": "Historical CONTENT-OPS-01 finding: learner feedback contained workflow language. See CONTENT-OPS-01 README independent review; this is a historical fix, not language approval.",
+      "disposition": "fixed",
+      "fixReference": "Corrected packet SHA-256 6fadda5eb72f99c090a30490ea5952b5ef20ed0191f44e6c60ebc73bb531e18c; final integration 446a89b43311486ab1bdcc431e330bef57f21179 retains the correction.",
+      "recheck": {
+        "actorId": "/root/contentops01_packet_review",
+        "roleId": "content-authoring-reviewer",
+        "result": "verified",
+        "evidence": "CONTENT-OPS-01 README records the packet reviewer recheck of corrected packet 6fadda5e\u2026 . Final integration of the current packet was separately reviewed at 446a89b; this historical recheck applies to the corrected packet hash.",
+        "contentSha256": "6fadda5eb72f99c090a30490ea5952b5ef20ed0191f44e6c60ebc73bb531e18c"
+      }
+    }
+  ],
+  "verdict": "blocked",
+  "nextOwner": "Content author for evidence and transfer fixes, then a different content-review actor; qualified Malay editor and rights reviewer for public beta.",
+  "limits": [
+    "Agent review cannot establish semantic truth, Malay fluency, legal rights or learner validation.",
+    "No qualified Malay-editor approval or public release is claimed. Historical recheck is limited to workflow language and recorded packet evidence.",
+    "Structural checks cannot prove a reviewer performed a review."
+  ]
+}
