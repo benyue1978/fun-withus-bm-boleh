@@ -72,6 +72,8 @@ function prepareOfflineBundle(): Plugin {
 export default defineConfig({
   base: process.env.VITE_BASE_PATH ?? "/",
   plugins: [react(), prepareOfflineBundle()],
+  // Prebundle the calendar dependency before browser conformance imports it.
+  optimizeDeps: { include: ["moment-timezone"] },
   define: {
     "import.meta.env.VITE_BUILD_ID": JSON.stringify(buildId),
     "import.meta.env.VITE_CONTENT_PACK_VERSION": JSON.stringify(runtimePack.version),
