@@ -1,0 +1,38 @@
+{
+  "format": "off-03-verification-v1",
+  "result": "pass",
+  "baseRevision": "8fe9dd56c35694868604a5e6fbce54118cde9f95",
+  "acceptance": {
+    "learnerRoutes": ["/", "/learn"],
+    "responsiveWidths": [320, 390, 768, 1440],
+    "liveRegion": "role=status, aria-live=polite, aria-atomic=true",
+    "offlineFailure": "evicted verified learner projection returns HTTP 503 and shows incomplete status",
+    "recovery": "online fetch revalidates pinned asset and worker reports complete cache; stale-update worker message is visible on the learner route",
+    "progress": "one completed Day 01 step remains visible before, during and after outage",
+    "smoke": "existing smoke route status presentation retained"
+  },
+  "evidence": [
+    "artifacts/OFF-03/captures/root-320.png",
+    "artifacts/OFF-03/captures/root-390.png",
+    "artifacts/OFF-03/captures/root-768.png",
+    "artifacts/OFF-03/captures/root-1440.png",
+    "artifacts/OFF-03/captures/learn-320.png",
+    "artifacts/OFF-03/captures/learn-390.png",
+    "artifacts/OFF-03/captures/learn-768.png",
+    "artifacts/OFF-03/captures/learn-1440.png"
+  ],
+  "commands": [
+    {"command": "pnpm lint", "result": "pass"},
+    {"command": "pnpm typecheck", "result": "pass"},
+    {"command": "pnpm unit", "result": "pass", "vitest": 107, "node": 48},
+    {"command": "pnpm content-audit", "result": "pass"},
+    {"command": "pnpm build", "result": "pass", "note": "Existing chunk-size warning for the main JavaScript chunk."},
+    {"command": "CI=1 pnpm browser-smoke", "result": "pass", "tests": 142},
+    {"command": "OFF03_CAPTURE=1 CI=1 pnpm exec playwright test tests/browser/internal-candidate.spec.ts --grep 'offline recovery' --workers=2", "result": "pass", "tests": 2},
+    {"command": "git diff --check", "result": "pass"}
+  ],
+  "limits": [
+    "Local Chromium production-preview checks only. Hosted Vercel/CDN behavior was not exercised.",
+    "No deployment performed."
+  ]
+}
