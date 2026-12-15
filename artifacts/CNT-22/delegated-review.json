@@ -1,0 +1,1052 @@
+[
+  {
+    "subjectType": "target",
+    "subjectId": "lex-bm-laut-001",
+    "objectSha256": "1542bddc5504065b5e3838f7c14f682280efaec44e8311a5bd6ee005130bdcf8",
+    "sourcePath": "content/drafts/cnt-08-arc3.json",
+    "sourceRevision": "f49f7e440d151e5ac28a5378dd6f1f9bf90f4ed0",
+    "reviewer": {
+      "actorId": "/root/design_merge",
+      "roleId": "content-review",
+      "runId": "not-exposed-by-runtime"
+    },
+    "decision": "approve",
+    "evidence": "The examples refer to the sea. The meaning distinguishes a wide saltwater area from a flowing freshwater stream; the transfer describes the sea seen from a ferry. Form laut / sea; register unreviewed and region unspecified. Lexical reference cnt08-evidence-laut.",
+    "findingIds": []
+  },
+  {
+    "subjectType": "linguisticRecord",
+    "subjectId": "lex-bm-laut-001-ling-1",
+    "objectSha256": "ba68ef4376a2032dbaea60718d753d297e4551dfc51dd158dc378392bfff9590",
+    "sourcePath": "content/drafts/cnt-08-arc3.json",
+    "sourceRevision": "f49f7e440d151e5ac28a5378dd6f1f9bf90f4ed0",
+    "reviewer": {
+      "actorId": "/root/design_merge",
+      "roleId": "content-review",
+      "runId": "not-exposed-by-runtime"
+    },
+    "decision": "approve",
+    "evidence": "The examples refer to the sea. The meaning distinguishes a wide saltwater area from a flowing freshwater stream; the transfer describes the sea seen from a ferry. Example “Laut itu luas.” in Original provisional example 1; original wording remains provisional.",
+    "findingIds": []
+  },
+  {
+    "subjectType": "linguisticRecord",
+    "subjectId": "lex-bm-laut-001-ling-2",
+    "objectSha256": "5d3ef99ee50072d65dfd41172580f9c299d05be94f451d31352b5b0721a21907",
+    "sourcePath": "content/drafts/cnt-08-arc3.json",
+    "sourceRevision": "f49f7e440d151e5ac28a5378dd6f1f9bf90f4ed0",
+    "reviewer": {
+      "actorId": "/root/design_merge",
+      "roleId": "content-review",
+      "runId": "not-exposed-by-runtime"
+    },
+    "decision": "approve",
+    "evidence": "The examples refer to the sea. The meaning distinguishes a wide saltwater area from a flowing freshwater stream; the transfer describes the sea seen from a ferry. Example “Kami melihat laut dari pantai.” in Original provisional example 2; original wording remains provisional.",
+    "findingIds": []
+  },
+  {
+    "subjectType": "step",
+    "subjectId": "edition-16-puzzle-01-step-01",
+    "objectSha256": "bc9cc4f9d9e0ae97b1ebab8829e830aa8c95f0bd6e1e4ca276533d767a388dc4",
+    "sourcePath": "content/drafts/cnt-08-arc3.json",
+    "sourceRevision": "f49f7e440d151e5ac28a5378dd6f1f9bf90f4ed0",
+    "reviewer": {
+      "actorId": "/root/design_merge",
+      "roleId": "content-review",
+      "runId": "not-exposed-by-runtime"
+    },
+    "decision": "approve",
+    "evidence": "The examples refer to the sea. The meaning distinguishes a wide saltwater area from a flowing freshwater stream; the transfer describes the sea seen from a ferry. Prompt “Pilih maksud laut.”; word-form-meaning; hints Perhatikan sama ada air itu masin atau tawar. / Cari kawasan air yang luas..",
+    "findingIds": []
+  },
+  {
+    "subjectType": "answerVariant",
+    "subjectId": "edition-16-puzzle-01-step-01-answer-accept",
+    "objectSha256": "692e779cc6fa0cd3655bd6a04821c516aaabbc120a40f40bf5ac932481af9a48",
+    "sourcePath": "content/drafts/cnt-08-arc3.json",
+    "sourceRevision": "f49f7e440d151e5ac28a5378dd6f1f9bf90f4ed0",
+    "reviewer": {
+      "actorId": "/root/design_merge",
+      "roleId": "content-review",
+      "runId": "not-exposed-by-runtime"
+    },
+    "decision": "approve",
+    "evidence": "The examples refer to the sea. The meaning distinguishes a wide saltwater area from a flowing freshwater stream; the transfer describes the sea seen from a ferry. accept route “laut = Kawasan air masin yang luas”; feedback edition-16-puzzle-01-step-01-feedback-accept and rationale “Pilihan ini sepadan dengan maksud yang diminta.”.",
+    "findingIds": []
+  },
+  {
+    "subjectType": "answerVariant",
+    "subjectId": "edition-16-puzzle-01-step-01-answer-reject",
+    "objectSha256": "dde302bee08e25f6d94c0a388347b6ef621444dfe64521338bb8f8760ec2912d",
+    "sourcePath": "content/drafts/cnt-08-arc3.json",
+    "sourceRevision": "f49f7e440d151e5ac28a5378dd6f1f9bf90f4ed0",
+    "reviewer": {
+      "actorId": "/root/design_merge",
+      "roleId": "content-review",
+      "runId": "not-exposed-by-runtime"
+    },
+    "decision": "approve",
+    "evidence": "The examples refer to the sea. The meaning distinguishes a wide saltwater area from a flowing freshwater stream; the transfer describes the sea seen from a ferry. reject route “laut = Aliran air tawar yang mengalir”; feedback edition-16-puzzle-01-step-01-feedback-reject and rationale “Pilihan ini menyatakan perkara yang berbeza. Semak maksud dalam situasi.”.",
+    "findingIds": []
+  },
+  {
+    "subjectType": "reviewPrompt",
+    "subjectId": "edition-16-review-1",
+    "objectSha256": "4d8cb3644a6d485c14218574c83b617b3abaa55ae0c9006e0ddb6b6fe860d2f0",
+    "sourcePath": "content/drafts/cnt-08-arc3.json",
+    "sourceRevision": "f49f7e440d151e5ac28a5378dd6f1f9bf90f4ed0",
+    "reviewer": {
+      "actorId": "/root/design_merge",
+      "roleId": "content-review",
+      "runId": "not-exposed-by-runtime"
+    },
+    "decision": "approve",
+    "evidence": "The examples refer to the sea. The meaning distinguishes a wide saltwater area from a flowing freshwater stream; the transfer describes the sea seen from a ferry. Context “Anda melihat laut dari tingkap feri. Tuliskan satu ayat baharu tentang laut.”; model “Laut kelihatan tenang.”.",
+    "findingIds": []
+  },
+  {
+    "subjectType": "target",
+    "subjectId": "lex-bm-sungai-001",
+    "objectSha256": "c9c793d7a2408aad99138d5fcf634130cf912cbe41998d1fa07bff9af4401530",
+    "sourcePath": "content/drafts/cnt-08-arc3.json",
+    "sourceRevision": "f49f7e440d151e5ac28a5378dd6f1f9bf90f4ed0",
+    "reviewer": {
+      "actorId": "/root/design_merge",
+      "roleId": "content-review",
+      "runId": "not-exposed-by-runtime"
+    },
+    "decision": "approve",
+    "evidence": "The examples refer to a river. The meaning is a watercourse through land rather than the sea; the transfer describes a river under a bridge. Form sungai / river; register unreviewed and region unspecified. Lexical reference cnt08-evidence-sungai.",
+    "findingIds": []
+  },
+  {
+    "subjectType": "linguisticRecord",
+    "subjectId": "lex-bm-sungai-001-ling-1",
+    "objectSha256": "c21c32f8219c94f640a5aaa40951829cb367f663fd33dd629914d46cc947d04c",
+    "sourcePath": "content/drafts/cnt-08-arc3.json",
+    "sourceRevision": "f49f7e440d151e5ac28a5378dd6f1f9bf90f4ed0",
+    "reviewer": {
+      "actorId": "/root/design_merge",
+      "roleId": "content-review",
+      "runId": "not-exposed-by-runtime"
+    },
+    "decision": "approve",
+    "evidence": "The examples refer to a river. The meaning is a watercourse through land rather than the sea; the transfer describes a river under a bridge. Example “Sungai itu mengalir di belakang kampung.” in Original provisional example 1; original wording remains provisional.",
+    "findingIds": []
+  },
+  {
+    "subjectType": "linguisticRecord",
+    "subjectId": "lex-bm-sungai-001-ling-2",
+    "objectSha256": "086224d6945f82a687b2c0ccb04d6b89486129c174979f12d5899b4339b4027d",
+    "sourcePath": "content/drafts/cnt-08-arc3.json",
+    "sourceRevision": "f49f7e440d151e5ac28a5378dd6f1f9bf90f4ed0",
+    "reviewer": {
+      "actorId": "/root/design_merge",
+      "roleId": "content-review",
+      "runId": "not-exposed-by-runtime"
+    },
+    "decision": "approve",
+    "evidence": "The examples refer to a river. The meaning is a watercourse through land rather than the sea; the transfer describes a river under a bridge. Example “Kami berjalan di tepi sungai.” in Original provisional example 2; original wording remains provisional.",
+    "findingIds": []
+  },
+  {
+    "subjectType": "step",
+    "subjectId": "edition-16-puzzle-01-step-02",
+    "objectSha256": "da7c334ad97a1216b974eb273115d6f93128909f407c1c48a306a89ba56a15a2",
+    "sourcePath": "content/drafts/cnt-08-arc3.json",
+    "sourceRevision": "f49f7e440d151e5ac28a5378dd6f1f9bf90f4ed0",
+    "reviewer": {
+      "actorId": "/root/design_merge",
+      "roleId": "content-review",
+      "runId": "not-exposed-by-runtime"
+    },
+    "decision": "approve",
+    "evidence": "The examples refer to a river. The meaning is a watercourse through land rather than the sea; the transfer describes a river under a bridge. Prompt “Pilih maksud sungai.”; word-form-meaning; hints Perhatikan bentuk aliran air itu. / Bezakan aliran di daratan dengan kawasan laut..",
+    "findingIds": []
+  },
+  {
+    "subjectType": "answerVariant",
+    "subjectId": "edition-16-puzzle-01-step-02-answer-accept",
+    "objectSha256": "0dd4dfb83dfe8c070df750c137f6877ad8ed48a45841da5648dada0d3126f2ec",
+    "sourcePath": "content/drafts/cnt-08-arc3.json",
+    "sourceRevision": "f49f7e440d151e5ac28a5378dd6f1f9bf90f4ed0",
+    "reviewer": {
+      "actorId": "/root/design_merge",
+      "roleId": "content-review",
+      "runId": "not-exposed-by-runtime"
+    },
+    "decision": "approve",
+    "evidence": "The examples refer to a river. The meaning is a watercourse through land rather than the sea; the transfer describes a river under a bridge. accept route “sungai = Aliran air yang mengalir melalui daratan”; feedback edition-16-puzzle-01-step-02-feedback-accept and rationale “Pilihan ini sepadan dengan maksud yang diminta.”.",
+    "findingIds": []
+  },
+  {
+    "subjectType": "answerVariant",
+    "subjectId": "edition-16-puzzle-01-step-02-answer-reject",
+    "objectSha256": "791be5667160a433a7546bd2296ab0db0f28a9c99e9108b5a09ecfe15fe469d8",
+    "sourcePath": "content/drafts/cnt-08-arc3.json",
+    "sourceRevision": "f49f7e440d151e5ac28a5378dd6f1f9bf90f4ed0",
+    "reviewer": {
+      "actorId": "/root/design_merge",
+      "roleId": "content-review",
+      "runId": "not-exposed-by-runtime"
+    },
+    "decision": "approve",
+    "evidence": "The examples refer to a river. The meaning is a watercourse through land rather than the sea; the transfer describes a river under a bridge. reject route “sungai = Kawasan air masin yang luas”; feedback edition-16-puzzle-01-step-02-feedback-reject and rationale “Pilihan ini menyatakan perkara yang berbeza. Semak maksud dalam situasi.”.",
+    "findingIds": []
+  },
+  {
+    "subjectType": "reviewPrompt",
+    "subjectId": "edition-16-review-2",
+    "objectSha256": "003dbd099b582da60756b170e8c80104d543fdf9e903a2b0afe72ef83a208d36",
+    "sourcePath": "content/drafts/cnt-08-arc3.json",
+    "sourceRevision": "f49f7e440d151e5ac28a5378dd6f1f9bf90f4ed0",
+    "reviewer": {
+      "actorId": "/root/design_merge",
+      "roleId": "content-review",
+      "runId": "not-exposed-by-runtime"
+    },
+    "decision": "approve",
+    "evidence": "The examples refer to a river. The meaning is a watercourse through land rather than the sea; the transfer describes a river under a bridge. Context “Anda melintasi sungai dalam perjalanan. Tuliskan satu ayat tentang sungai itu.”; model “Sungai itu mengalir di bawah jambatan.”.",
+    "findingIds": []
+  },
+  {
+    "subjectType": "target",
+    "subjectId": "lex-bm-jambatan-001",
+    "objectSha256": "029b8b6a5a6c5b0d8ac9b21c1083f6df33dc90a62e777ddae46104f1b35a14c3",
+    "sourcePath": "content/drafts/cnt-08-arc3.json",
+    "sourceRevision": "f49f7e440d151e5ac28a5378dd6f1f9bf90f4ed0",
+    "reviewer": {
+      "actorId": "/root/design_merge",
+      "roleId": "content-review",
+      "runId": "not-exposed-by-runtime"
+    },
+    "decision": "approve",
+    "evidence": "The examples describe a bridge crossing a river. The meaning is a structure for crossing rather than an island; the transfer mentions crossing a bridge. Form jambatan / bridge; register unreviewed and region unspecified. Lexical reference cnt08-evidence-jambatan.",
+    "findingIds": []
+  },
+  {
+    "subjectType": "linguisticRecord",
+    "subjectId": "lex-bm-jambatan-001-ling-1",
+    "objectSha256": "68396a2fdb8ca9ff8f6e2886ccad9710a9b685f9d17438b1aac3dd5399bfbc62",
+    "sourcePath": "content/drafts/cnt-08-arc3.json",
+    "sourceRevision": "f49f7e440d151e5ac28a5378dd6f1f9bf90f4ed0",
+    "reviewer": {
+      "actorId": "/root/design_merge",
+      "roleId": "content-review",
+      "runId": "not-exposed-by-runtime"
+    },
+    "decision": "approve",
+    "evidence": "The examples describe a bridge crossing a river. The meaning is a structure for crossing rather than an island; the transfer mentions crossing a bridge. Example “Jambatan itu merentasi sungai.” in Original provisional example 1; original wording remains provisional.",
+    "findingIds": []
+  },
+  {
+    "subjectType": "linguisticRecord",
+    "subjectId": "lex-bm-jambatan-001-ling-2",
+    "objectSha256": "dba730b5883c1fe242b8753567d6d5edcfefadf9ee86174c110a86cb9d12ceda",
+    "sourcePath": "content/drafts/cnt-08-arc3.json",
+    "sourceRevision": "f49f7e440d151e5ac28a5378dd6f1f9bf90f4ed0",
+    "reviewer": {
+      "actorId": "/root/design_merge",
+      "roleId": "content-review",
+      "runId": "not-exposed-by-runtime"
+    },
+    "decision": "approve",
+    "evidence": "The examples describe a bridge crossing a river. The meaning is a structure for crossing rather than an island; the transfer mentions crossing a bridge. Example “Kami berjalan di atas jambatan.” in Original provisional example 2; original wording remains provisional.",
+    "findingIds": []
+  },
+  {
+    "subjectType": "step",
+    "subjectId": "edition-16-puzzle-01-step-03",
+    "objectSha256": "6e20f48a29a06e23385d6b475842fb4ddc73164a8a74162b9cd2b408dd45e307",
+    "sourcePath": "content/drafts/cnt-08-arc3.json",
+    "sourceRevision": "f49f7e440d151e5ac28a5378dd6f1f9bf90f4ed0",
+    "reviewer": {
+      "actorId": "/root/design_merge",
+      "roleId": "content-review",
+      "runId": "not-exposed-by-runtime"
+    },
+    "decision": "approve",
+    "evidence": "The examples describe a bridge crossing a river. The meaning is a structure for crossing rather than an island; the transfer mentions crossing a bridge. Prompt “Pilih maksud jambatan.”; word-form-meaning; hints Cari binaan yang membolehkan orang menyeberang. / Bezakan binaan daripada kawasan darat..",
+    "findingIds": []
+  },
+  {
+    "subjectType": "answerVariant",
+    "subjectId": "edition-16-puzzle-01-step-03-answer-accept",
+    "objectSha256": "eab15f6bdd834901de7e7a0568a260642d9c9420bcfca970ea7189120fcf5f8b",
+    "sourcePath": "content/drafts/cnt-08-arc3.json",
+    "sourceRevision": "f49f7e440d151e5ac28a5378dd6f1f9bf90f4ed0",
+    "reviewer": {
+      "actorId": "/root/design_merge",
+      "roleId": "content-review",
+      "runId": "not-exposed-by-runtime"
+    },
+    "decision": "approve",
+    "evidence": "The examples describe a bridge crossing a river. The meaning is a structure for crossing rather than an island; the transfer mentions crossing a bridge. accept route “jambatan = Binaan untuk menyeberangi sungai atau laluan”; feedback edition-16-puzzle-01-step-03-feedback-accept and rationale “Pilihan ini sepadan dengan maksud yang diminta.”.",
+    "findingIds": []
+  },
+  {
+    "subjectType": "answerVariant",
+    "subjectId": "edition-16-puzzle-01-step-03-answer-reject",
+    "objectSha256": "d2dbd8f6981331058f524c3be8b3a4c8bf4fbdea131d46f641bed89141576727",
+    "sourcePath": "content/drafts/cnt-08-arc3.json",
+    "sourceRevision": "f49f7e440d151e5ac28a5378dd6f1f9bf90f4ed0",
+    "reviewer": {
+      "actorId": "/root/design_merge",
+      "roleId": "content-review",
+      "runId": "not-exposed-by-runtime"
+    },
+    "decision": "approve",
+    "evidence": "The examples describe a bridge crossing a river. The meaning is a structure for crossing rather than an island; the transfer mentions crossing a bridge. reject route “jambatan = Kawasan darat yang dikelilingi air”; feedback edition-16-puzzle-01-step-03-feedback-reject and rationale “Pilihan ini menyatakan perkara yang berbeza. Semak maksud dalam situasi.”.",
+    "findingIds": []
+  },
+  {
+    "subjectType": "reviewPrompt",
+    "subjectId": "edition-16-review-3",
+    "objectSha256": "8734468abeae419b289146519fd07b9274f25b089584fdf72c91689f72e39947",
+    "sourcePath": "content/drafts/cnt-08-arc3.json",
+    "sourceRevision": "f49f7e440d151e5ac28a5378dd6f1f9bf90f4ed0",
+    "reviewer": {
+      "actorId": "/root/design_merge",
+      "roleId": "content-review",
+      "runId": "not-exposed-by-runtime"
+    },
+    "decision": "approve",
+    "evidence": "The examples describe a bridge crossing a river. The meaning is a structure for crossing rather than an island; the transfer mentions crossing a bridge. Context “Anda hendak menyeberangi sungai. Tuliskan ayat yang menyebut jambatan.”; model “Kami menyeberangi jambatan itu.”.",
+    "findingIds": []
+  },
+  {
+    "subjectType": "target",
+    "subjectId": "lex-bm-pulau-001",
+    "objectSha256": "617ddf9b87882fb35c605a4fe04b5315dbbe9a11b9156ba4030370341627e086",
+    "sourcePath": "content/drafts/cnt-08-arc3.json",
+    "sourceRevision": "f49f7e440d151e5ac28a5378dd6f1f9bf90f4ed0",
+    "reviewer": {
+      "actorId": "/root/design_merge",
+      "roleId": "content-review",
+      "runId": "not-exposed-by-runtime"
+    },
+    "decision": "approve",
+    "evidence": "The examples describe an island. The meaning is land surrounded by water rather than a bridge; the transfer describes an island seen from a ferry. Form pulau / island; register unreviewed and region unspecified. Lexical reference cnt08-evidence-pulau.",
+    "findingIds": []
+  },
+  {
+    "subjectType": "linguisticRecord",
+    "subjectId": "lex-bm-pulau-001-ling-1",
+    "objectSha256": "3f50eb18134e15e03939537ea6b9b61c618fc35894c491951f156a4645fc1b16",
+    "sourcePath": "content/drafts/cnt-08-arc3.json",
+    "sourceRevision": "f49f7e440d151e5ac28a5378dd6f1f9bf90f4ed0",
+    "reviewer": {
+      "actorId": "/root/design_merge",
+      "roleId": "content-review",
+      "runId": "not-exposed-by-runtime"
+    },
+    "decision": "approve",
+    "evidence": "The examples describe an island. The meaning is land surrounded by water rather than a bridge; the transfer describes an island seen from a ferry. Example “Pulau itu kecil.” in Original provisional example 1; original wording remains provisional.",
+    "findingIds": []
+  },
+  {
+    "subjectType": "linguisticRecord",
+    "subjectId": "lex-bm-pulau-001-ling-2",
+    "objectSha256": "2839665e042630d30e5909466a1a31da9b9a92b03cb753b34f0ede5b0d58011d",
+    "sourcePath": "content/drafts/cnt-08-arc3.json",
+    "sourceRevision": "f49f7e440d151e5ac28a5378dd6f1f9bf90f4ed0",
+    "reviewer": {
+      "actorId": "/root/design_merge",
+      "roleId": "content-review",
+      "runId": "not-exposed-by-runtime"
+    },
+    "decision": "approve",
+    "evidence": "The examples describe an island. The meaning is land surrounded by water rather than a bridge; the transfer describes an island seen from a ferry. Example “Feri membawa kami ke pulau itu.” in Original provisional example 2; original wording remains provisional.",
+    "findingIds": []
+  },
+  {
+    "subjectType": "step",
+    "subjectId": "edition-16-puzzle-01-step-04",
+    "objectSha256": "cb043dc9ccabe60056e5cfd7c11c673f1bc7ffee534181336e1468e99c3102ad",
+    "sourcePath": "content/drafts/cnt-08-arc3.json",
+    "sourceRevision": "f49f7e440d151e5ac28a5378dd6f1f9bf90f4ed0",
+    "reviewer": {
+      "actorId": "/root/design_merge",
+      "roleId": "content-review",
+      "runId": "not-exposed-by-runtime"
+    },
+    "decision": "approve",
+    "evidence": "The examples describe an island. The meaning is land surrounded by water rather than a bridge; the transfer describes an island seen from a ferry. Prompt “Pilih maksud pulau.”; word-form-meaning; hints Perhatikan hubungan antara daratan dengan air. / Cari daratan yang dikelilingi air..",
+    "findingIds": []
+  },
+  {
+    "subjectType": "answerVariant",
+    "subjectId": "edition-16-puzzle-01-step-04-answer-accept",
+    "objectSha256": "e8dc47875264452ace456428b9bc778188b247e12b036a9a6f75b95abfeac77e",
+    "sourcePath": "content/drafts/cnt-08-arc3.json",
+    "sourceRevision": "f49f7e440d151e5ac28a5378dd6f1f9bf90f4ed0",
+    "reviewer": {
+      "actorId": "/root/design_merge",
+      "roleId": "content-review",
+      "runId": "not-exposed-by-runtime"
+    },
+    "decision": "approve",
+    "evidence": "The examples describe an island. The meaning is land surrounded by water rather than a bridge; the transfer describes an island seen from a ferry. accept route “pulau = Daratan yang dikelilingi air”; feedback edition-16-puzzle-01-step-04-feedback-accept and rationale “Pilihan ini sepadan dengan maksud yang diminta.”.",
+    "findingIds": []
+  },
+  {
+    "subjectType": "answerVariant",
+    "subjectId": "edition-16-puzzle-01-step-04-answer-reject",
+    "objectSha256": "87fc1b9da8066183a5c083fd9ddba43c12b095144b9b929f27a6028110fdf330",
+    "sourcePath": "content/drafts/cnt-08-arc3.json",
+    "sourceRevision": "f49f7e440d151e5ac28a5378dd6f1f9bf90f4ed0",
+    "reviewer": {
+      "actorId": "/root/design_merge",
+      "roleId": "content-review",
+      "runId": "not-exposed-by-runtime"
+    },
+    "decision": "approve",
+    "evidence": "The examples describe an island. The meaning is land surrounded by water rather than a bridge; the transfer describes an island seen from a ferry. reject route “pulau = Binaan untuk menyeberangi sungai”; feedback edition-16-puzzle-01-step-04-feedback-reject and rationale “Pilihan ini menyatakan perkara yang berbeza. Semak maksud dalam situasi.”.",
+    "findingIds": []
+  },
+  {
+    "subjectType": "reviewPrompt",
+    "subjectId": "edition-16-review-4",
+    "objectSha256": "433a851754f48802d0d88685c6893685913d61448e1211bef5cf28ec828a3dc6",
+    "sourcePath": "content/drafts/cnt-08-arc3.json",
+    "sourceRevision": "f49f7e440d151e5ac28a5378dd6f1f9bf90f4ed0",
+    "reviewer": {
+      "actorId": "/root/design_merge",
+      "roleId": "content-review",
+      "runId": "not-exposed-by-runtime"
+    },
+    "decision": "approve",
+    "evidence": "The examples describe an island. The meaning is land surrounded by water rather than a bridge; the transfer describes an island seen from a ferry. Context “Anda melihat sebuah pulau dari feri. Tuliskan satu ayat tentang pulau itu.”; model “Pulau itu kelihatan jauh.”.",
+    "findingIds": []
+  },
+  {
+    "subjectType": "target",
+    "subjectId": "lex-bm-pantai-001",
+    "objectSha256": "14c13566c9b43bacf02a2f37eed4ce971a20fa0e5e96faaaa512d20b38b18eef",
+    "sourcePath": "content/drafts/cnt-08-arc3.json",
+    "sourceRevision": "f49f7e440d151e5ac28a5378dd6f1f9bf90f4ed0",
+    "reviewer": {
+      "actorId": "/root/design_merge",
+      "roleId": "content-review",
+      "runId": "not-exposed-by-runtime"
+    },
+    "decision": "approve",
+    "evidence": "The examples refer to a beach or shore. The meaning identifies land at the sea rather than a river; the transfer states a plan to visit the beach. Form pantai / beach; register unreviewed and region unspecified. Lexical reference cnt08-evidence-pantai.",
+    "findingIds": []
+  },
+  {
+    "subjectType": "linguisticRecord",
+    "subjectId": "lex-bm-pantai-001-ling-1",
+    "objectSha256": "7d115dbf0ab397e23b224081fa997a7e8f20f42fe2ffa6663d3e7e74db05abc1",
+    "sourcePath": "content/drafts/cnt-08-arc3.json",
+    "sourceRevision": "f49f7e440d151e5ac28a5378dd6f1f9bf90f4ed0",
+    "reviewer": {
+      "actorId": "/root/design_merge",
+      "roleId": "content-review",
+      "runId": "not-exposed-by-runtime"
+    },
+    "decision": "approve",
+    "evidence": "The examples refer to a beach or shore. The meaning identifies land at the sea rather than a river; the transfer states a plan to visit the beach. Example “Pantai itu bersih.” in Original provisional example 1; original wording remains provisional.",
+    "findingIds": []
+  },
+  {
+    "subjectType": "linguisticRecord",
+    "subjectId": "lex-bm-pantai-001-ling-2",
+    "objectSha256": "9297aa9c2441d0b128879fc1b575d8bf9bfa0967c9c780a409fb256605d3bf43",
+    "sourcePath": "content/drafts/cnt-08-arc3.json",
+    "sourceRevision": "f49f7e440d151e5ac28a5378dd6f1f9bf90f4ed0",
+    "reviewer": {
+      "actorId": "/root/design_merge",
+      "roleId": "content-review",
+      "runId": "not-exposed-by-runtime"
+    },
+    "decision": "approve",
+    "evidence": "The examples refer to a beach or shore. The meaning identifies land at the sea rather than a river; the transfer states a plan to visit the beach. Example “Kanak-kanak bermain di pantai.” in Original provisional example 2; original wording remains provisional.",
+    "findingIds": []
+  },
+  {
+    "subjectType": "step",
+    "subjectId": "edition-16-puzzle-01-step-05",
+    "objectSha256": "8cc238c316664ac160067c4c875f85c96a636c6e2f30a2ba60233d6fe930223b",
+    "sourcePath": "content/drafts/cnt-08-arc3.json",
+    "sourceRevision": "f49f7e440d151e5ac28a5378dd6f1f9bf90f4ed0",
+    "reviewer": {
+      "actorId": "/root/design_merge",
+      "roleId": "content-review",
+      "runId": "not-exposed-by-runtime"
+    },
+    "decision": "approve",
+    "evidence": "The examples refer to a beach or shore. The meaning identifies land at the sea rather than a river; the transfer states a plan to visit the beach. Prompt “Pilih maksud pantai.”; word-form-meaning; hints Cari tempat di tepi laut. / Bezakan tempat itu daripada aliran sungai..",
+    "findingIds": []
+  },
+  {
+    "subjectType": "answerVariant",
+    "subjectId": "edition-16-puzzle-01-step-05-answer-accept",
+    "objectSha256": "4a81fa2558c4af81c0899be6d9bfd43e40bd068fa4ada7b901d682d3ee93224f",
+    "sourcePath": "content/drafts/cnt-08-arc3.json",
+    "sourceRevision": "f49f7e440d151e5ac28a5378dd6f1f9bf90f4ed0",
+    "reviewer": {
+      "actorId": "/root/design_merge",
+      "roleId": "content-review",
+      "runId": "not-exposed-by-runtime"
+    },
+    "decision": "approve",
+    "evidence": "The examples refer to a beach or shore. The meaning identifies land at the sea rather than a river; the transfer states a plan to visit the beach. accept route “pantai = Kawasan darat di tepi laut”; feedback edition-16-puzzle-01-step-05-feedback-accept and rationale “Pilihan ini sepadan dengan maksud yang diminta.”.",
+    "findingIds": []
+  },
+  {
+    "subjectType": "answerVariant",
+    "subjectId": "edition-16-puzzle-01-step-05-answer-reject",
+    "objectSha256": "ba63c4513ca5538b9b5641b925d07817d0382029b5a0a82e19f02a292339e94f",
+    "sourcePath": "content/drafts/cnt-08-arc3.json",
+    "sourceRevision": "f49f7e440d151e5ac28a5378dd6f1f9bf90f4ed0",
+    "reviewer": {
+      "actorId": "/root/design_merge",
+      "roleId": "content-review",
+      "runId": "not-exposed-by-runtime"
+    },
+    "decision": "approve",
+    "evidence": "The examples refer to a beach or shore. The meaning identifies land at the sea rather than a river; the transfer states a plan to visit the beach. reject route “pantai = Aliran air yang melalui daratan”; feedback edition-16-puzzle-01-step-05-feedback-reject and rationale “Pilihan ini menyatakan perkara yang berbeza. Semak maksud dalam situasi.”.",
+    "findingIds": []
+  },
+  {
+    "subjectType": "reviewPrompt",
+    "subjectId": "edition-16-review-5",
+    "objectSha256": "c78901235879e2e9bbf25fc9f984ca5dbad4aac65a13f682e639f80d0015eee1",
+    "sourcePath": "content/drafts/cnt-08-arc3.json",
+    "sourceRevision": "f49f7e440d151e5ac28a5378dd6f1f9bf90f4ed0",
+    "reviewer": {
+      "actorId": "/root/design_merge",
+      "roleId": "content-review",
+      "runId": "not-exposed-by-runtime"
+    },
+    "decision": "approve",
+    "evidence": "The examples refer to a beach or shore. The meaning identifies land at the sea rather than a river; the transfer states a plan to visit the beach. Context “Anda mahu pergi ke tepi laut esok. Tuliskan ayat menggunakan pantai.”; model “Esok kami pergi ke pantai.”.",
+    "findingIds": []
+  },
+  {
+    "subjectType": "target",
+    "subjectId": "lex-bm-tiba-001",
+    "objectSha256": "52558cfe26083a0f2a9406eefc257847bc651161201736c989a15a1e89544994",
+    "sourcePath": "content/drafts/cnt-08-arc3.json",
+    "sourceRevision": "f49f7e440d151e5ac28a5378dd6f1f9bf90f4ed0",
+    "reviewer": {
+      "actorId": "/root/design_merge",
+      "roleId": "content-review",
+      "runId": "not-exposed-by-runtime"
+    },
+    "decision": "approve",
+    "evidence": "The examples describe arrival. The accepted order states Bas tiba di stesen; the rejected route splits the place phrase. The transfer states arrival at a hotel at night. Form tiba / arrive; register unreviewed and region unspecified. Lexical reference cnt08-evidence-tiba.",
+    "findingIds": []
+  },
+  {
+    "subjectType": "linguisticRecord",
+    "subjectId": "lex-bm-tiba-001-ling-1",
+    "objectSha256": "9807f410743485d0b0583986667911b64293c44fe27705ca3060728ec5e13fce",
+    "sourcePath": "content/drafts/cnt-08-arc3.json",
+    "sourceRevision": "f49f7e440d151e5ac28a5378dd6f1f9bf90f4ed0",
+    "reviewer": {
+      "actorId": "/root/design_merge",
+      "roleId": "content-review",
+      "runId": "not-exposed-by-runtime"
+    },
+    "decision": "approve",
+    "evidence": "The examples describe arrival. The accepted order states Bas tiba di stesen; the rejected route splits the place phrase. The transfer states arrival at a hotel at night. Example “Bas tiba di stesen.” in Original provisional example 1; original wording remains provisional.",
+    "findingIds": []
+  },
+  {
+    "subjectType": "linguisticRecord",
+    "subjectId": "lex-bm-tiba-001-ling-2",
+    "objectSha256": "e8b89418a923a5379c94c6337393f5237f055700a636a19c50702917d2297139",
+    "sourcePath": "content/drafts/cnt-08-arc3.json",
+    "sourceRevision": "f49f7e440d151e5ac28a5378dd6f1f9bf90f4ed0",
+    "reviewer": {
+      "actorId": "/root/design_merge",
+      "roleId": "content-review",
+      "runId": "not-exposed-by-runtime"
+    },
+    "decision": "approve",
+    "evidence": "The examples describe arrival. The accepted order states Bas tiba di stesen; the rejected route splits the place phrase. The transfer states arrival at a hotel at night. Example “Mereka tiba pada waktu petang.” in Original provisional example 2; original wording remains provisional.",
+    "findingIds": []
+  },
+  {
+    "subjectType": "step",
+    "subjectId": "edition-17-puzzle-01-step-01",
+    "objectSha256": "b46ee7cc923dc11f010e4e3e39a0bc409f0ecc6018d811f6282f436842945dbe",
+    "sourcePath": "content/drafts/cnt-08-arc3.json",
+    "sourceRevision": "f49f7e440d151e5ac28a5378dd6f1f9bf90f4ed0",
+    "reviewer": {
+      "actorId": "/root/design_merge",
+      "roleId": "content-review",
+      "runId": "not-exposed-by-runtime"
+    },
+    "decision": "approve",
+    "evidence": "The examples describe arrival. The accepted order states Bas tiba di stesen; the rejected route splits the place phrase. The transfer states arrival at a hotel at night. Prompt “Susun perkataan untuk menyatakan ketibaan bas.”; sentence-ordering; hints Letakkan tiba selepas bas dan sebelum di stesen. / Letakkan di stesen selepas tiba..",
+    "findingIds": []
+  },
+  {
+    "subjectType": "answerVariant",
+    "subjectId": "edition-17-puzzle-01-step-01-answer-accept",
+    "objectSha256": "c98d9e4726caa68afa1d9c94433444fc71d07d57f7f493d22b964cb1b0a720b0",
+    "sourcePath": "content/drafts/cnt-08-arc3.json",
+    "sourceRevision": "f49f7e440d151e5ac28a5378dd6f1f9bf90f4ed0",
+    "reviewer": {
+      "actorId": "/root/design_merge",
+      "roleId": "content-review",
+      "runId": "not-exposed-by-runtime"
+    },
+    "decision": "approve",
+    "evidence": "The examples describe arrival. The accepted order states Bas tiba di stesen; the rejected route splits the place phrase. The transfer states arrival at a hotel at night. accept route “Bas tiba di stesen”; feedback edition-17-puzzle-01-step-01-feedback-accept and rationale “Susunan ini menyatakan tempat bas tiba.”.",
+    "findingIds": []
+  },
+  {
+    "subjectType": "answerVariant",
+    "subjectId": "edition-17-puzzle-01-step-01-answer-reject",
+    "objectSha256": "d625353f036b631cb11a343d8da31df8d62aa61933dd21d2d06ed8035db4ec94",
+    "sourcePath": "content/drafts/cnt-08-arc3.json",
+    "sourceRevision": "f49f7e440d151e5ac28a5378dd6f1f9bf90f4ed0",
+    "reviewer": {
+      "actorId": "/root/design_merge",
+      "roleId": "content-review",
+      "runId": "not-exposed-by-runtime"
+    },
+    "decision": "approve",
+    "evidence": "The examples describe arrival. The accepted order states Bas tiba di stesen; the rejected route splits the place phrase. The transfer states arrival at a hotel at night. reject route “Bas di tiba stesen”; feedback edition-17-puzzle-01-step-01-feedback-reject and rationale “Semak kedudukan kata kerja dan frasa tempat atau masa.”.",
+    "findingIds": []
+  },
+  {
+    "subjectType": "reviewPrompt",
+    "subjectId": "edition-17-review-1",
+    "objectSha256": "31fbd6d64cb377f75d9c60a00ba23f7498e605555113e88a5993212431dc68c8",
+    "sourcePath": "content/drafts/cnt-08-arc3.json",
+    "sourceRevision": "f49f7e440d151e5ac28a5378dd6f1f9bf90f4ed0",
+    "reviewer": {
+      "actorId": "/root/design_merge",
+      "roleId": "content-review",
+      "runId": "not-exposed-by-runtime"
+    },
+    "decision": "approve",
+    "evidence": "The examples describe arrival. The accepted order states Bas tiba di stesen; the rejected route splits the place phrase. The transfer states arrival at a hotel at night. Context “Anda tiba di hotel pada waktu malam. Tuliskan satu ayat tentang ketibaan anda.”; model “Saya tiba di hotel pada waktu malam.”.",
+    "findingIds": []
+  },
+  {
+    "subjectType": "target",
+    "subjectId": "lex-bm-pulang-001",
+    "objectSha256": "e36890c4ce6877464ebdcd07809d5b9ab6083a6a488ea274c62c23dbc9dc0d94",
+    "sourcePath": "content/drafts/cnt-08-arc3.json",
+    "sourceRevision": "f49f7e440d151e5ac28a5378dd6f1f9bf90f4ed0",
+    "reviewer": {
+      "actorId": "/root/design_merge",
+      "roleId": "content-review",
+      "runId": "not-exposed-by-runtime"
+    },
+    "decision": "approve",
+    "evidence": "The examples describe returning home. The accepted order is Kami pulang selepas kerja; the rejected route places selepas before the verb. The transfer states returning after an island visit. Form pulang / return home; register unreviewed and region unspecified. Lexical reference cnt08-evidence-pulang.",
+    "findingIds": []
+  },
+  {
+    "subjectType": "linguisticRecord",
+    "subjectId": "lex-bm-pulang-001-ling-1",
+    "objectSha256": "7a0b5409576ad4bedd91ece53cacee7a5b0eb7b53bc9b446d73e91ad41fc0549",
+    "sourcePath": "content/drafts/cnt-08-arc3.json",
+    "sourceRevision": "f49f7e440d151e5ac28a5378dd6f1f9bf90f4ed0",
+    "reviewer": {
+      "actorId": "/root/design_merge",
+      "roleId": "content-review",
+      "runId": "not-exposed-by-runtime"
+    },
+    "decision": "approve",
+    "evidence": "The examples describe returning home. The accepted order is Kami pulang selepas kerja; the rejected route places selepas before the verb. The transfer states returning after an island visit. Example “Kami pulang selepas kerja.” in Original provisional example 1; original wording remains provisional.",
+    "findingIds": []
+  },
+  {
+    "subjectType": "linguisticRecord",
+    "subjectId": "lex-bm-pulang-001-ling-2",
+    "objectSha256": "5485e20a115deef6976daefdc89253cd1771f59b23303169da65f260e0625755",
+    "sourcePath": "content/drafts/cnt-08-arc3.json",
+    "sourceRevision": "f49f7e440d151e5ac28a5378dd6f1f9bf90f4ed0",
+    "reviewer": {
+      "actorId": "/root/design_merge",
+      "roleId": "content-review",
+      "runId": "not-exposed-by-runtime"
+    },
+    "decision": "approve",
+    "evidence": "The examples describe returning home. The accepted order is Kami pulang selepas kerja; the rejected route places selepas before the verb. The transfer states returning after an island visit. Example “Dia pulang ke rumah.” in Original provisional example 2; original wording remains provisional.",
+    "findingIds": []
+  },
+  {
+    "subjectType": "step",
+    "subjectId": "edition-17-puzzle-01-step-02",
+    "objectSha256": "ac97e1943579b723105125ab50cace87bbe0055260e143731ea0919761238749",
+    "sourcePath": "content/drafts/cnt-08-arc3.json",
+    "sourceRevision": "f49f7e440d151e5ac28a5378dd6f1f9bf90f4ed0",
+    "reviewer": {
+      "actorId": "/root/design_merge",
+      "roleId": "content-review",
+      "runId": "not-exposed-by-runtime"
+    },
+    "decision": "approve",
+    "evidence": "The examples describe returning home. The accepted order is Kami pulang selepas kerja; the rejected route places selepas before the verb. The transfer states returning after an island visit. Prompt “Susun perkataan untuk menyatakan waktu kami pulang.”; sentence-ordering; hints Mulakan dengan kami, kemudian pulang. / Letakkan selepas kerja pada akhir ayat..",
+    "findingIds": []
+  },
+  {
+    "subjectType": "answerVariant",
+    "subjectId": "edition-17-puzzle-01-step-02-answer-accept",
+    "objectSha256": "20435ab74ca7d8ad0adba78b44c5a06afcf00d6db0dc3cd94f72d4682a84b5b3",
+    "sourcePath": "content/drafts/cnt-08-arc3.json",
+    "sourceRevision": "f49f7e440d151e5ac28a5378dd6f1f9bf90f4ed0",
+    "reviewer": {
+      "actorId": "/root/design_merge",
+      "roleId": "content-review",
+      "runId": "not-exposed-by-runtime"
+    },
+    "decision": "approve",
+    "evidence": "The examples describe returning home. The accepted order is Kami pulang selepas kerja; the rejected route places selepas before the verb. The transfer states returning after an island visit. accept route “Kami pulang selepas kerja”; feedback edition-17-puzzle-01-step-02-feedback-accept and rationale “Susunan ini menyatakan bila kami pulang.”.",
+    "findingIds": []
+  },
+  {
+    "subjectType": "answerVariant",
+    "subjectId": "edition-17-puzzle-01-step-02-answer-reject",
+    "objectSha256": "ed01073839a1885da7a4d9534d3261498fc7cced70e4b36d85a02c0f5a64b23a",
+    "sourcePath": "content/drafts/cnt-08-arc3.json",
+    "sourceRevision": "f49f7e440d151e5ac28a5378dd6f1f9bf90f4ed0",
+    "reviewer": {
+      "actorId": "/root/design_merge",
+      "roleId": "content-review",
+      "runId": "not-exposed-by-runtime"
+    },
+    "decision": "approve",
+    "evidence": "The examples describe returning home. The accepted order is Kami pulang selepas kerja; the rejected route places selepas before the verb. The transfer states returning after an island visit. reject route “Kami selepas pulang kerja”; feedback edition-17-puzzle-01-step-02-feedback-reject and rationale “Semak kedudukan kata kerja dan frasa tempat atau masa.”.",
+    "findingIds": []
+  },
+  {
+    "subjectType": "reviewPrompt",
+    "subjectId": "edition-17-review-2",
+    "objectSha256": "bf9410faed45b7168005a6c8c6b57242af796ee8173a4f6196dd3817dd346596",
+    "sourcePath": "content/drafts/cnt-08-arc3.json",
+    "sourceRevision": "f49f7e440d151e5ac28a5378dd6f1f9bf90f4ed0",
+    "reviewer": {
+      "actorId": "/root/design_merge",
+      "roleId": "content-review",
+      "runId": "not-exposed-by-runtime"
+    },
+    "decision": "approve",
+    "evidence": "The examples describe returning home. The accepted order is Kami pulang selepas kerja; the rejected route places selepas before the verb. The transfer states returning after an island visit. Context “Selepas melawat pulau, anda kembali ke rumah. Tuliskan satu ayat.”; model “Saya pulang ke rumah selepas melawat pulau.”.",
+    "findingIds": []
+  },
+  {
+    "subjectType": "target",
+    "subjectId": "lex-bm-singgah-001",
+    "objectSha256": "4a4992614af70292968912df433b0090a0103adf2819e04212db3fa2e999c919",
+    "sourcePath": "content/drafts/cnt-08-arc3.json",
+    "sourceRevision": "f49f7e440d151e5ac28a5378dd6f1f9bf90f4ed0",
+    "reviewer": {
+      "actorId": "/root/design_merge",
+      "roleId": "content-review",
+      "runId": "not-exposed-by-runtime"
+    },
+    "decision": "approve",
+    "evidence": "The examples describe stopping briefly. The accepted order is Kami singgah di kedai; the rejected route separates di from kedai. The transfer describes stopping at the station on the way home. Form singgah / stop over; register unreviewed and region unspecified. Lexical reference cnt08-evidence-singgah.",
+    "findingIds": []
+  },
+  {
+    "subjectType": "linguisticRecord",
+    "subjectId": "lex-bm-singgah-001-ling-1",
+    "objectSha256": "8a6507b5ad7bfb3e0bc40e59201861364ab7f608ffa0b6ed6a1ae84c7de16580",
+    "sourcePath": "content/drafts/cnt-08-arc3.json",
+    "sourceRevision": "f49f7e440d151e5ac28a5378dd6f1f9bf90f4ed0",
+    "reviewer": {
+      "actorId": "/root/design_merge",
+      "roleId": "content-review",
+      "runId": "not-exposed-by-runtime"
+    },
+    "decision": "approve",
+    "evidence": "The examples describe stopping briefly. The accepted order is Kami singgah di kedai; the rejected route separates di from kedai. The transfer describes stopping at the station on the way home. Example “Kami singgah di kedai.” in Original provisional example 1; original wording remains provisional.",
+    "findingIds": []
+  },
+  {
+    "subjectType": "linguisticRecord",
+    "subjectId": "lex-bm-singgah-001-ling-2",
+    "objectSha256": "e1724b72b02ea7278d70ebb8ce52794c55f047aa39ac59dad3ad4b8ade0f60a9",
+    "sourcePath": "content/drafts/cnt-08-arc3.json",
+    "sourceRevision": "f49f7e440d151e5ac28a5378dd6f1f9bf90f4ed0",
+    "reviewer": {
+      "actorId": "/root/design_merge",
+      "roleId": "content-review",
+      "runId": "not-exposed-by-runtime"
+    },
+    "decision": "approve",
+    "evidence": "The examples describe stopping briefly. The accepted order is Kami singgah di kedai; the rejected route separates di from kedai. The transfer describes stopping at the station on the way home. Example “Dia singgah sebelum pulang.” in Original provisional example 2; original wording remains provisional.",
+    "findingIds": []
+  },
+  {
+    "subjectType": "step",
+    "subjectId": "edition-17-puzzle-01-step-03",
+    "objectSha256": "8789ecab31bd84b7b1928811b001194552bd3a6bc9476b6a3cd2251ccfb49225",
+    "sourcePath": "content/drafts/cnt-08-arc3.json",
+    "sourceRevision": "f49f7e440d151e5ac28a5378dd6f1f9bf90f4ed0",
+    "reviewer": {
+      "actorId": "/root/design_merge",
+      "roleId": "content-review",
+      "runId": "not-exposed-by-runtime"
+    },
+    "decision": "approve",
+    "evidence": "The examples describe stopping briefly. The accepted order is Kami singgah di kedai; the rejected route separates di from kedai. The transfer describes stopping at the station on the way home. Prompt “Susun perkataan untuk menyatakan tempat kami singgah.”; sentence-ordering; hints Mulakan dengan kami dan singgah. / Letakkan di kedai selepas singgah..",
+    "findingIds": []
+  },
+  {
+    "subjectType": "answerVariant",
+    "subjectId": "edition-17-puzzle-01-step-03-answer-accept",
+    "objectSha256": "0270972cb7d5518b2de6d8de381620da1e1ca614b207ebbdc278a6d74fa37c1e",
+    "sourcePath": "content/drafts/cnt-08-arc3.json",
+    "sourceRevision": "f49f7e440d151e5ac28a5378dd6f1f9bf90f4ed0",
+    "reviewer": {
+      "actorId": "/root/design_merge",
+      "roleId": "content-review",
+      "runId": "not-exposed-by-runtime"
+    },
+    "decision": "approve",
+    "evidence": "The examples describe stopping briefly. The accepted order is Kami singgah di kedai; the rejected route separates di from kedai. The transfer describes stopping at the station on the way home. accept route “Kami singgah di kedai”; feedback edition-17-puzzle-01-step-03-feedback-accept and rationale “Susunan ini menyatakan tempat kami singgah.”.",
+    "findingIds": []
+  },
+  {
+    "subjectType": "answerVariant",
+    "subjectId": "edition-17-puzzle-01-step-03-answer-reject",
+    "objectSha256": "2abe4b5281b56933145844a8a6cd59e961ee3fd2a6b97b60a77173613c26b793",
+    "sourcePath": "content/drafts/cnt-08-arc3.json",
+    "sourceRevision": "f49f7e440d151e5ac28a5378dd6f1f9bf90f4ed0",
+    "reviewer": {
+      "actorId": "/root/design_merge",
+      "roleId": "content-review",
+      "runId": "not-exposed-by-runtime"
+    },
+    "decision": "approve",
+    "evidence": "The examples describe stopping briefly. The accepted order is Kami singgah di kedai; the rejected route separates di from kedai. The transfer describes stopping at the station on the way home. reject route “Kami di singgah kedai”; feedback edition-17-puzzle-01-step-03-feedback-reject and rationale “Semak kedudukan kata kerja dan frasa tempat atau masa.”.",
+    "findingIds": []
+  },
+  {
+    "subjectType": "reviewPrompt",
+    "subjectId": "edition-17-review-3",
+    "objectSha256": "72f7df0886b0a875cd0cd7637965f8b4df579a97431b206acb2de11e2ba80431",
+    "sourcePath": "content/drafts/cnt-08-arc3.json",
+    "sourceRevision": "f49f7e440d151e5ac28a5378dd6f1f9bf90f4ed0",
+    "reviewer": {
+      "actorId": "/root/design_merge",
+      "roleId": "content-review",
+      "runId": "not-exposed-by-runtime"
+    },
+    "decision": "approve",
+    "evidence": "The examples describe stopping briefly. The accepted order is Kami singgah di kedai; the rejected route separates di from kedai. The transfer describes stopping at the station on the way home. Context “Dalam perjalanan ke rumah, anda berhenti sebentar di stesen. Tuliskan ayat menggunakan singgah.”; model “Saya singgah di stesen sebelum pulang.”.",
+    "findingIds": []
+  },
+  {
+    "subjectType": "target",
+    "subjectId": "lex-bm-naik-001",
+    "objectSha256": "61b9a98123ace04e729fce77704b51e99806c6e99729bd6319c91d2f5e853e1e",
+    "sourcePath": "content/drafts/cnt-08-arc3.json",
+    "sourceRevision": "f49f7e440d151e5ac28a5378dd6f1f9bf90f4ed0",
+    "reviewer": {
+      "actorId": "/root/design_merge",
+      "roleId": "content-review",
+      "runId": "not-exposed-by-runtime"
+    },
+    "decision": "approve",
+    "evidence": "The examples use naik for ascending stairs. The accepted order is Kami naik tangga pagi ini; the rejected route puts tangga before naik. The transfer describes going up to the second floor. Form naik / ascend; register unreviewed and region unspecified. Lexical reference cnt08-evidence-naik.",
+    "findingIds": []
+  },
+  {
+    "subjectType": "linguisticRecord",
+    "subjectId": "lex-bm-naik-001-ling-1",
+    "objectSha256": "4c965fff5bf376da8ef8752aadb830de3374203300194278a9653a6c80cdfaa9",
+    "sourcePath": "content/drafts/cnt-08-arc3.json",
+    "sourceRevision": "f49f7e440d151e5ac28a5378dd6f1f9bf90f4ed0",
+    "reviewer": {
+      "actorId": "/root/design_merge",
+      "roleId": "content-review",
+      "runId": "not-exposed-by-runtime"
+    },
+    "decision": "approve",
+    "evidence": "The examples use naik for ascending stairs. The accepted order is Kami naik tangga pagi ini; the rejected route puts tangga before naik. The transfer describes going up to the second floor. Example “Kami naik tangga pagi ini.” in Going up stairs; original wording remains provisional.",
+    "findingIds": []
+  },
+  {
+    "subjectType": "linguisticRecord",
+    "subjectId": "lex-bm-naik-001-ling-2",
+    "objectSha256": "9edb8310a8ceeabd7a1586b995cc06a521e9ca038939c453894eea58c2a1c85b",
+    "sourcePath": "content/drafts/cnt-08-arc3.json",
+    "sourceRevision": "f49f7e440d151e5ac28a5378dd6f1f9bf90f4ed0",
+    "reviewer": {
+      "actorId": "/root/design_merge",
+      "roleId": "content-review",
+      "runId": "not-exposed-by-runtime"
+    },
+    "decision": "approve",
+    "evidence": "The examples use naik for ascending stairs. The accepted order is Kami naik tangga pagi ini; the rejected route puts tangga before naik. The transfer describes going up to the second floor. Example “Dia naik tangga ke tingkat dua.” in Going up to a floor; original wording remains provisional.",
+    "findingIds": []
+  },
+  {
+    "subjectType": "step",
+    "subjectId": "edition-17-puzzle-01-step-04",
+    "objectSha256": "93e9c4e5f7ab793a54142630eeb1d2b542735c766a668c96d6b8ea89740de594",
+    "sourcePath": "content/drafts/cnt-08-arc3.json",
+    "sourceRevision": "f49f7e440d151e5ac28a5378dd6f1f9bf90f4ed0",
+    "reviewer": {
+      "actorId": "/root/design_merge",
+      "roleId": "content-review",
+      "runId": "not-exposed-by-runtime"
+    },
+    "decision": "approve",
+    "evidence": "The examples use naik for ascending stairs. The accepted order is Kami naik tangga pagi ini; the rejected route puts tangga before naik. The transfer describes going up to the second floor. Prompt “Susun perkataan untuk menyatakan bahawa kami naik tangga.”; sentence-ordering; hints Mulakan dengan kami, kemudian naik dan tangga. / Letakkan pagi ini pada akhir ayat..",
+    "findingIds": []
+  },
+  {
+    "subjectType": "answerVariant",
+    "subjectId": "edition-17-puzzle-01-step-04-answer-accept",
+    "objectSha256": "7e489acb71d2a4470a337232a1dc066fc4468230da99b540bd5d2bca69a088a1",
+    "sourcePath": "content/drafts/cnt-08-arc3.json",
+    "sourceRevision": "f49f7e440d151e5ac28a5378dd6f1f9bf90f4ed0",
+    "reviewer": {
+      "actorId": "/root/design_merge",
+      "roleId": "content-review",
+      "runId": "not-exposed-by-runtime"
+    },
+    "decision": "approve",
+    "evidence": "The examples use naik for ascending stairs. The accepted order is Kami naik tangga pagi ini; the rejected route puts tangga before naik. The transfer describes going up to the second floor. accept route “Kami naik tangga pagi ini”; feedback edition-17-puzzle-01-step-04-feedback-accept and rationale “Susunan ini menyatakan siapa yang naik tangga dan bila.”.",
+    "findingIds": []
+  },
+  {
+    "subjectType": "answerVariant",
+    "subjectId": "edition-17-puzzle-01-step-04-answer-reject",
+    "objectSha256": "ec282366e0476df5a9895156312fba0d46c1818d9e2ba5a3970e47c3e0d8a1ff",
+    "sourcePath": "content/drafts/cnt-08-arc3.json",
+    "sourceRevision": "f49f7e440d151e5ac28a5378dd6f1f9bf90f4ed0",
+    "reviewer": {
+      "actorId": "/root/design_merge",
+      "roleId": "content-review",
+      "runId": "not-exposed-by-runtime"
+    },
+    "decision": "approve",
+    "evidence": "The examples use naik for ascending stairs. The accepted order is Kami naik tangga pagi ini; the rejected route puts tangga before naik. The transfer describes going up to the second floor. reject route “Kami tangga naik pagi ini”; feedback edition-17-puzzle-01-step-04-feedback-reject and rationale “Semak kedudukan kata kerja dan frasa tempat atau masa.”.",
+    "findingIds": []
+  },
+  {
+    "subjectType": "reviewPrompt",
+    "subjectId": "edition-17-review-4",
+    "objectSha256": "699e890c11b8543a8c341c5ac71567dfe3a2758f558d13f0738fc6a8dd7d851f",
+    "sourcePath": "content/drafts/cnt-08-arc3.json",
+    "sourceRevision": "f49f7e440d151e5ac28a5378dd6f1f9bf90f4ed0",
+    "reviewer": {
+      "actorId": "/root/design_merge",
+      "roleId": "content-review",
+      "runId": "not-exposed-by-runtime"
+    },
+    "decision": "approve",
+    "evidence": "The examples use naik for ascending stairs. The accepted order is Kami naik tangga pagi ini; the rejected route puts tangga before naik. The transfer describes going up to the second floor. Context “Anda hendak ke tingkat dua melalui tangga. Tuliskan satu ayat menggunakan naik.”; model “Saya naik tangga ke tingkat dua.”.",
+    "findingIds": []
+  },
+  {
+    "subjectType": "target",
+    "subjectId": "lex-bm-turun-001",
+    "objectSha256": "93ddba4f160572d9297400d8f678499ab6f46d25c7fcdc74f075a9932d8dd578",
+    "sourcePath": "content/drafts/cnt-08-arc3.json",
+    "sourceRevision": "f49f7e440d151e5ac28a5378dd6f1f9bf90f4ed0",
+    "reviewer": {
+      "actorId": "/root/design_merge",
+      "roleId": "content-review",
+      "runId": "not-exposed-by-runtime"
+    },
+    "decision": "approve",
+    "evidence": "The examples describe descending. The accepted order is Dia turun dari bukit; the rejected route splits dari bukit. The transfer describes descending stairs in the building. Form turun / descend; register unreviewed and region unspecified. Lexical reference cnt08-evidence-turun.",
+    "findingIds": []
+  },
+  {
+    "subjectType": "linguisticRecord",
+    "subjectId": "lex-bm-turun-001-ling-1",
+    "objectSha256": "674844c7df7b91e5fd3d7a1c07f7f752044fbcaf3c24a716052d5e37f233b6fb",
+    "sourcePath": "content/drafts/cnt-08-arc3.json",
+    "sourceRevision": "f49f7e440d151e5ac28a5378dd6f1f9bf90f4ed0",
+    "reviewer": {
+      "actorId": "/root/design_merge",
+      "roleId": "content-review",
+      "runId": "not-exposed-by-runtime"
+    },
+    "decision": "approve",
+    "evidence": "The examples describe descending. The accepted order is Dia turun dari bukit; the rejected route splits dari bukit. The transfer describes descending stairs in the building. Example “Dia turun dari bukit.” in Coming down a hill; original wording remains provisional.",
+    "findingIds": []
+  },
+  {
+    "subjectType": "linguisticRecord",
+    "subjectId": "lex-bm-turun-001-ling-2",
+    "objectSha256": "ab2770c95811f02195323161a74d0c1b86ba00f3b8f1704a8889f79e05d08902",
+    "sourcePath": "content/drafts/cnt-08-arc3.json",
+    "sourceRevision": "f49f7e440d151e5ac28a5378dd6f1f9bf90f4ed0",
+    "reviewer": {
+      "actorId": "/root/design_merge",
+      "roleId": "content-review",
+      "runId": "not-exposed-by-runtime"
+    },
+    "decision": "approve",
+    "evidence": "The examples describe descending. The accepted order is Dia turun dari bukit; the rejected route splits dari bukit. The transfer describes descending stairs in the building. Example “Kami turun melalui tangga.” in Going down stairs; original wording remains provisional.",
+    "findingIds": []
+  },
+  {
+    "subjectType": "step",
+    "subjectId": "edition-17-puzzle-01-step-05",
+    "objectSha256": "18cbe25446d1f84000a82d0fcb03d350c741bba40b2a6794b25eabe3e44a6d9b",
+    "sourcePath": "content/drafts/cnt-08-arc3.json",
+    "sourceRevision": "f49f7e440d151e5ac28a5378dd6f1f9bf90f4ed0",
+    "reviewer": {
+      "actorId": "/root/design_merge",
+      "roleId": "content-review",
+      "runId": "not-exposed-by-runtime"
+    },
+    "decision": "approve",
+    "evidence": "The examples describe descending. The accepted order is Dia turun dari bukit; the rejected route splits dari bukit. The transfer describes descending stairs in the building. Prompt “Susun perkataan untuk menyatakan bahawa dia turun dari bukit.”; sentence-ordering; hints Mulakan dengan dia, kemudian turun. / Letakkan dari bukit selepas turun..",
+    "findingIds": []
+  },
+  {
+    "subjectType": "answerVariant",
+    "subjectId": "edition-17-puzzle-01-step-05-answer-accept",
+    "objectSha256": "39d4a1e49b6a629bcfaf738c29bee523fd2ee58a1b9411c4c886f918a206104e",
+    "sourcePath": "content/drafts/cnt-08-arc3.json",
+    "sourceRevision": "f49f7e440d151e5ac28a5378dd6f1f9bf90f4ed0",
+    "reviewer": {
+      "actorId": "/root/design_merge",
+      "roleId": "content-review",
+      "runId": "not-exposed-by-runtime"
+    },
+    "decision": "approve",
+    "evidence": "The examples describe descending. The accepted order is Dia turun dari bukit; the rejected route splits dari bukit. The transfer describes descending stairs in the building. accept route “Dia turun dari bukit”; feedback edition-17-puzzle-01-step-05-feedback-accept and rationale “Susunan ini menyatakan siapa yang turun dan dari mana.”.",
+    "findingIds": []
+  },
+  {
+    "subjectType": "answerVariant",
+    "subjectId": "edition-17-puzzle-01-step-05-answer-reject",
+    "objectSha256": "120555bdd6f27f3ff4a144995b8b1d743acddba6dcb1f639f9623a6b2b43833e",
+    "sourcePath": "content/drafts/cnt-08-arc3.json",
+    "sourceRevision": "f49f7e440d151e5ac28a5378dd6f1f9bf90f4ed0",
+    "reviewer": {
+      "actorId": "/root/design_merge",
+      "roleId": "content-review",
+      "runId": "not-exposed-by-runtime"
+    },
+    "decision": "approve",
+    "evidence": "The examples describe descending. The accepted order is Dia turun dari bukit; the rejected route splits dari bukit. The transfer describes descending stairs in the building. reject route “Dia dari turun bukit”; feedback edition-17-puzzle-01-step-05-feedback-reject and rationale “Semak kedudukan kata kerja dan frasa tempat atau masa.”.",
+    "findingIds": []
+  },
+  {
+    "subjectType": "reviewPrompt",
+    "subjectId": "edition-17-review-5",
+    "objectSha256": "dff8f65fcfb62480eb9932e078eadff0a920a12b57f99c7e672e1cedf52ee6b7",
+    "sourcePath": "content/drafts/cnt-08-arc3.json",
+    "sourceRevision": "f49f7e440d151e5ac28a5378dd6f1f9bf90f4ed0",
+    "reviewer": {
+      "actorId": "/root/design_merge",
+      "roleId": "content-review",
+      "runId": "not-exposed-by-runtime"
+    },
+    "decision": "approve",
+    "evidence": "The examples describe descending. The accepted order is Dia turun dari bukit; the rejected route splits dari bukit. The transfer describes descending stairs in the building. Context “Anda turun melalui tangga di bangunan. Tuliskan satu ayat menggunakan turun.”; model “Saya turun melalui tangga di bangunan itu.”.",
+    "findingIds": []
+  }
+]

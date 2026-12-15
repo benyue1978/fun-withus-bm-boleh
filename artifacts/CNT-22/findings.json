@@ -1,0 +1,11 @@
+[
+  {
+    "id": "CNT22-R1",
+    "severity": "S3",
+    "evidence": "Original editorial records mark examples and contexts not reviewed; target register is unreviewed and region unspecified. Lexeme senses do not establish naturalness or suitability.",
+    "disposition": "deferred",
+    "owner": "qualified Malay editor and learner validation before public beta",
+    "fixReference": null,
+    "recheck": "Internal agent review checks bounded meaning and graph consistency only; public clearance and real learner validation remain open."
+  }
+]
