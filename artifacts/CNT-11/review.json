@@ -1,0 +1,256 @@
+{
+  "reportVersion": "1.0.0",
+  "sourceIssue": "https://github.com/benyue1978/fun-withus-bm-boleh/issues/146",
+  "reviewIssue": "https://github.com/benyue1978/fun-withus-bm-boleh/pull/171",
+  "scope": "Independent five-lens review of CNT-11 at e60d29b51a1c6679e497517e20e75b593386675e; original Sparks and highlight provenance for editions 18–21.",
+  "content": {
+    "path": "content/drafts/cnt-11-sparks.json",
+    "sha256": "02b6ceaadd0a03539cab57f2d226d9b58f9f8d5a10fabc8c4fe9eb097c91e0ca",
+    "schemaVersion": "1.2.0",
+    "contentVersion": "cnt-11-sparks-1.0.0"
+  },
+  "author": {
+    "actorId": "/root/design_merge",
+    "roleId": "content-author",
+    "runId": "not-exposed-by-runtime"
+  },
+  "reviewer": {
+    "actorId": "/root/eng04_finish",
+    "roleId": "content-review",
+    "runId": "not-exposed-by-runtime"
+  },
+  "schema": {
+    "path": "content/schema/content.schema.v1.2.0.json",
+    "sha256": "559b3a031ff2a80edd860faa1d672ec91e11bf8dafb79511ced72a1485f4a8c8",
+    "revision": "e4bb163e9d55449a264e2cd32fb939dee8593602"
+  },
+  "authorSkill": {
+    "path": "skills/bm-boleh-content-author/SKILL.md",
+    "sha256": "76146556c651727b04780774620691bed79c7261b4e08c056346216e8fde522f",
+    "version": "1.0.0"
+  },
+  "reviewerSkill": {
+    "path": "skills/bm-boleh-content-review/SKILL.md",
+    "sha256": "e61d92f9bed3578ca7c10027de9720046eb18d3c8a6e7c2e1fa3ce7b104b27a2",
+    "version": "1.0.0"
+  },
+  "dependencies": [
+    {
+      "path": "content/schema/content.schema.v1.2.0.json",
+      "sha256": "559b3a031ff2a80edd860faa1d672ec91e11bf8dafb79511ced72a1485f4a8c8",
+      "revision": "e4bb163e9d55449a264e2cd32fb939dee8593602"
+    },
+    {
+      "path": "content/schema/learner-projection.v1.2.0.schema.json",
+      "sha256": "bb11dacca301dc5cd91dd24c592463a3e795bf4e6a6807c0c83f346ab6f732ca",
+      "revision": "e4bb163e9d55449a264e2cd32fb939dee8593602"
+    },
+    {
+      "path": "content/schema/evaluation-manifest.v1.2.0.schema.json",
+      "sha256": "3e3fd34dd8d3d7f86e98ff9a05e0fb2ebd961cceba0cc245ec6ae3072a889aea",
+      "revision": "e4bb163e9d55449a264e2cd32fb939dee8593602"
+    },
+    {
+      "path": "content/schema/fixtures/v1.2.0/valid-complete-pack.json",
+      "sha256": "69eff23c308a56525e4fd12974f0988148a58f80002ff6e299f6fc5179763165",
+      "revision": "e4bb163e9d55449a264e2cd32fb939dee8593602"
+    },
+    {
+      "path": "content/templates/puzzle-template-contracts.v1.0.0.json",
+      "sha256": "a41d302bc3ec921339bb69df0b150912fea354888d6a60915ee568b218559cab",
+      "revision": "d347e20cfdf3d53803bf9c190b1d0baea0be5e14"
+    },
+    {
+      "path": "src/domain/response-evaluator.ts",
+      "sha256": "7f8de4498aee6532ecdfd565c12a2146e4e63f1ca14fa58baed22329b2c78091",
+      "revision": "0546409a4afa62989c6961a71f2480a9ca60bb34"
+    },
+    {
+      "path": "scripts/evaluation-manifest.mjs",
+      "sha256": "7ad44952f71819833aa26846aedf4d257d759e31f3da5924badc169448db9563",
+      "revision": "0546409a4afa62989c6961a71f2480a9ca60bb34"
+    },
+    {
+      "path": "scripts/learner-projection.mjs",
+      "sha256": "2de3c643de9fa80c25f4aa4eb263fa9784e0b01872e66f161d88a68d6cf8b809",
+      "revision": "e4bb163e9d55449a264e2cd32fb939dee8593602"
+    },
+    {
+      "path": "scripts/canonical-content.mjs",
+      "sha256": "90fc28e4850f60dd018907056874ee60e82c2e5fc695c97c0097a5ecf812d434",
+      "revision": "ac7d7c913cad2a41ece45e5e4a3156a99f41261f"
+    },
+    {
+      "path": "tools/content-audit/audit.mjs",
+      "sha256": "78edb36a59f729221a3c9f85146ddc0aabd55102145f0aafe03742ac2bdce94d",
+      "revision": "0546409a4afa62989c6961a71f2480a9ca60bb34"
+    },
+    {
+      "path": "skills/bm-boleh-content-author/SKILL.md",
+      "sha256": "76146556c651727b04780774620691bed79c7261b4e08c056346216e8fde522f",
+      "revision": "4f7ee8f99e849da7dc67d79e5b1a8bdf7837cde4"
+    },
+    {
+      "path": "skills/bm-boleh-content-review/SKILL.md",
+      "sha256": "e61d92f9bed3578ca7c10027de9720046eb18d3c8a6e7c2e1fa3ce7b104b27a2",
+      "revision": "de45ff8b85d3578a89bc408ada390c6ea6553b95"
+    },
+    {
+      "path": "skills/bm-boleh-content-operations/SKILL.md",
+      "sha256": "2da20060801145f77da0eef2649095bff4d98265dc3b6aefd2f38ff99150eb8d",
+      "revision": "e7b2737d90ea52d40caacfeac09c19a8f86a8ee2"
+    },
+    {
+      "path": "docs/content/workflow-runbook.md",
+      "sha256": "09c2041772561c0bc93b1e5b1ecca421fcfafe67f99a76d3cb389312b0fa5ae1",
+      "revision": "e7b2737d90ea52d40caacfeac09c19a8f86a8ee2"
+    },
+    {
+      "path": "artifacts/CONTENT-OPS-04/runner-contract.json",
+      "sha256": "8dfe83be5a4a85193ccdac7dea61bde444ee48e5552adf7cd72fc41de8fd9657",
+      "revision": "e7b2737d90ea52d40caacfeac09c19a8f86a8ee2"
+    },
+    {
+      "path": "content/drafts/cnt-10-arc3.json",
+      "sha256": "1a52a37d0efca8075d21cd66ffb428cf5412c1d7063229cbeef480c062f25f6c",
+      "revision": "cb44ceecc983ce133f8fe314a5db5743c21cc7b7"
+    },
+    {
+      "path": "artifacts/CNT-10/allocation.json",
+      "sha256": "047681d117fae5b1867b2222e6283cd6758132654951b9e374d15e87aa99a817",
+      "revision": "22d2946e16e0e8b8ec51a2a09128ca53519c54e5"
+    },
+    {
+      "path": "artifacts/CNT-10/author-manifest.json",
+      "sha256": "1a4889085df6dbb90f32253e4bd532cc1d6410d4eeb29d22386d89f3ab896f04",
+      "revision": "ec3f4d77030df81e9b32e1ce7cfd886a8b5ef8e3"
+    },
+    {
+      "path": "artifacts/CNT-10/review.json",
+      "sha256": "204d1461bdcac048c47b7c523857ab9a24fc2047025e39a13ddb821b34afb44c",
+      "revision": "ec3f4d77030df81e9b32e1ce7cfd886a8b5ef8e3"
+    },
+    {
+      "path": "artifacts/CNT-10/source-pins.json",
+      "sha256": "21ed8650763ab0781107e7c1407b809e00763045f07ec243f03d498452d872fe",
+      "revision": "22d2946e16e0e8b8ec51a2a09128ca53519c54e5"
+    },
+    {
+      "path": "artifacts/CNT-10/source-verification.json",
+      "sha256": "1588aa2ac18c3e88626b9e72b6428cc6bd29f602f9715bd6ab48571e92635d2b",
+      "revision": "22d2946e16e0e8b8ec51a2a09128ca53519c54e5"
+    },
+    {
+      "path": "artifacts/CNT-10/verify-sources.py",
+      "sha256": "8173865edf3096ec5ac1c9eabb8f5f0358dc2c0435606e3e597b5c33920d41f7",
+      "revision": "22d2946e16e0e8b8ec51a2a09128ca53519c54e5"
+    },
+    {
+      "path": "artifacts/CNT-10/verify.mjs",
+      "sha256": "0041973c4acee3574b5c0ea1c6220cb7c365b48e83fa978c0d351abe7537c43d",
+      "revision": "5b1ed2119fd39f3456750d6a03ef1008b1c8436d"
+    }
+  ],
+  "artifactPaths": [
+    "content/drafts/cnt-11-sparks.json",
+    "artifacts/CNT-11/author-manifest.json",
+    "artifacts/CNT-11/copy.json",
+    "artifacts/CNT-11/source-pins.json",
+    "artifacts/CNT-11/source-verification.json",
+    "artifacts/CNT-11/provenance-overlay.json",
+    "artifacts/CNT-11/authorship.json",
+    "artifacts/CNT-11/graph-report.json",
+    "artifacts/CNT-11/verification.json"
+  ],
+  "lenses": [
+    {
+      "lensId": "language-source-evidence",
+      "result": "pass",
+      "evidence": [
+        "Read all four narratives and matched 20 highlighted forms to CNT-10 target senses and the provenance overlay. Independently ran verify-sources.py: 20 pinned Malay Lexeme revisions, hashes, senses and inherited CC0 rights records matched.",
+        "Hotel directions, finding a training room, waiting for service and office contact provide original contexts. Lexical evidence does not establish narrative naturalness or Malaysian register. Original narrative rights remain pending."
+      ],
+      "findingIds": [
+        "CNT11-R2"
+      ]
+    },
+    {
+      "lensId": "static-graph-answer-integrity",
+      "result": "pass",
+      "evidence": [
+        "Rebuilt four Sparks and checked all 20 target references, NFC scalar spans and UTF-8 body checksums. Word counts are 202, 191, 196 and 184 under unicode-word-token-v1. Overlay links resolve to accepted CNT-10 sources.",
+        "verify.mjs exercised 40 typed routes and the actual CNT-10 graph plus these Sparks in a synthetic complete-pack audit. Structural status passed; synthetic surrounding content and pending rights/editorial states prevent release. Learner projection allowlists exclude provenance and editorial workflow fields."
+      ],
+      "findingIds": []
+    },
+    {
+      "lensId": "temporal-release-review-state",
+      "result": "pass",
+      "evidence": [
+        "Spark IDs and edition links correspond to editions 18–21 in the accepted graph. The corrected Spark 18 starts with travel to the hotel, follows the terminal and route, and then reaches the hotel. Its earlier opening placed arrival before the route.",
+        "Narrative weekdays are fictional and do not set release dates. The manifest pins CNT-10 merge 9906dde0 and schema and skills. Runtime scheduling, version continuity and withdrawal remain separate contracts. No public release is claimed."
+      ],
+      "findingIds": [
+        "CNT11-R1"
+      ]
+    },
+    {
+      "lensId": "learner-journey-transfer-recovery",
+      "result": "pass",
+      "evidence": [
+        "Read the four stories against their five target highlights each and the accepted CNT-10 puzzle and first-transfer records. The corrected Spark 19 title Mencari bilik latihan matches the search narrated in its opening.",
+        "The stories add reading contexts to the earlier steps. The synthetic audit does not establish learner comprehension, save/revisit or offline recovery in a real learner session."
+      ],
+      "findingIds": [
+        "CNT11-R1"
+      ]
+    },
+    {
+      "lensId": "process-portable-handoff",
+      "result": "pass",
+      "evidence": [
+        "Ran build.mjs, verify.mjs, make-manifest.mjs --check, SHA256SUMS and git diff --check. Independently ran source verification against pinned revisions. The manifest checks dependency bytes and Git revisions and records the accepted CNT-10 graph and skill hashes.",
+        "Author /root/design_merge and reviewer /root/eng04_finish are distinct. Original rights and editorial decisions remain pending. No model run ID was exposed. The reproducible harness uses synthetic surrounding content."
+      ],
+      "findingIds": []
+    }
+  ],
+  "findings": [
+    {
+      "id": "CNT11-R1",
+      "severity": "S2",
+      "lensId": "temporal-release-review-state",
+      "evidence": "At 7f6593b Spark 18 opened with Hana arriving at the hotel, then narrated the terminal-to-hotel route as if it followed arrival. Spark 19 title described finding the room while its opening described searching.",
+      "disposition": "fixed",
+      "fixReference": "e60d29b51a1c6679e497517e20e75b593386675e changes the opening to travel to the hotel and the title to Mencari bilik latihan.",
+      "recheck": {
+        "actorId": "/root/eng04_finish",
+        "roleId": "content-review",
+        "result": "verified",
+        "evidence": "Compared the corrected opening and title to their narratives, confirmed the route precedes arrival, and reran build, verify, manifest and SHA checks.",
+        "contentSha256": "02b6ceaadd0a03539cab57f2d226d9b58f9f8d5a10fabc8c4fe9eb097c91e0ca"
+      }
+    },
+    {
+      "id": "CNT11-R2",
+      "severity": "S3",
+      "lensId": "language-source-evidence",
+      "evidence": "Original Malay narrative phrasing and regional register in sparks 18–21 have not been assessed by a qualified Malay editor. Lexeme evidence establishes only bounded word senses.",
+      "disposition": "deferred",
+      "fixReference": "Qualified Malay editor to review narrative phrasing and register before public release; release evaluator to reconcile original rights.",
+      "recheck": {
+        "actorId": "unassigned",
+        "roleId": "qualified-malay-editor",
+        "result": "pending",
+        "evidence": "No qualified editorial review or learner validation is available.",
+        "contentSha256": "02b6ceaadd0a03539cab57f2d226d9b58f9f8d5a10fabc8c4fe9eb097c91e0ca"
+      }
+    }
+  ],
+  "verdict": "pass",
+  "nextOwner": "Release evaluator for full-pack rights reconciliation; qualified Malay editor and learner validation before public beta.",
+  "limits": [
+    "Scoped internal content review only. Agent review does not establish Malay fluency, legal clearance or learner outcomes.",
+    "No complete releasable pack or learner projection is produced. Synthetic audit blockers remain open."
+  ]
+}
