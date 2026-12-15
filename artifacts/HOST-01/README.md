@@ -12,6 +12,7 @@ The shell, service worker, offline manifest and web manifest request revalidatio
 
 - [Vite on Vercel](https://vercel.com/docs/frameworks/frontend/vite) describes the Vite preset and SPA rewrites. This configuration uses bounded routes instead of the example catch-all.
 - [Static configuration](https://vercel.com/docs/project-configuration/vercel-json) documents build/output settings, rewrite precedence and response headers.
+- [Git configuration](https://vercel.com/docs/project-configuration/git-configuration) documents that automatic Git deployments default to enabled and that `git.deploymentEnabled: false` disables them for all branches.
 - [Vercel JSON schema](https://openapi.vercel.sh/vercel.json) was downloaded and validated with a Draft 4 validator on 2026-12-16. Its SHA-256 at validation was `689d72a84b28ee5d488ce4ff8d0c206709de3bc95ff5ab0de99515f95bee77bb`.
 
 ## Local verification
@@ -30,7 +31,7 @@ The verifier models only the exact source patterns used here. It exercises missi
 
 ## Launch boundary
 
-No Vercel project, Preview, Production deployment or domain is created by this task. The internal candidate rejects `VERCEL_ENV=production`. A later separately authorized launch must establish the public content, qualified editorial, rights and learner-validation gates, review hosted routing and headers, and explicitly authorize a project and deployment. Merge alone grants no launch authorization.
+No Vercel project, Preview, Production deployment or domain is created by this task. Automatic Git deployments are disabled for all branches in `vercel.json`. Manual or CLI deployments require separate authorization and are outside this setting. The internal candidate rejects `VERCEL_ENV=production`. A later separately authorized launch must establish the public content, qualified editorial, rights and learner-validation gates, review hosted routing and headers, and explicitly authorize a project and deployment. Merge alone grants no launch authorization.
 
 ## Review
 
@@ -38,5 +39,7 @@ Independent review recorded on linked PR. No hosted checks have been performed.
 
 ## Findings and disposition
 
+- HOST01-R2 · S2 · fix implemented. The default Git configuration could trigger automatic deployments if the project were connected. `git.deploymentEnabled: false` disables automatic deployments for every branch, with a local regression assertion. Independent recheck is recorded on the linked PR.
+
 - HOST01-R1 · S3 · deferred. Hosted routing and CDN header behavior have not been observed because no Vercel project or deployment is authorized. The release reviewer should verify these during the separately authorized launch handoff. Local rule simulation and schema validation provide bounded evidence only.
-- No S1 or S2 findings were identified in the local checks. The linked PR records the independent static-host review and any recheck.
+- No additional S1 or S2 findings were identified in the local checks. The linked PR records the independent static-host review and any recheck.

@@ -6,5 +6,5 @@ it("keeps Vercel deep links, cache rules and production guards bounded", () => {
   const output = execFileSync(process.execPath, ["artifacts/HOST-01/verify.mjs", "--config-only"], {
     encoding: "utf8",
   });
-  expect(JSON.parse(output)).toMatchObject({ status: "pass", explicitRoutes: 9 });
+  expect(JSON.parse(output)).toMatchObject({ status: "pass", explicitRoutes: 9, automaticGitDeployments: false });
 });

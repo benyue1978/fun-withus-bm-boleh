@@ -35,6 +35,7 @@ function route(pathname, files) {
   const rewrite = config.rewrites.find(r => matches(r.source, pathname));
   return rewrite ? { kind: 'rewrite', path: rewrite.destination } : { kind: 'not-found' };
 }
+assert.equal(config.git?.deploymentEnabled, false, 'Automatic Git deployments must remain disabled');
 assert.equal(config.framework, 'vite');
 assert.equal(config.buildCommand, 'pnpm build');
 assert.equal(config.outputDirectory, 'dist');
@@ -67,7 +68,7 @@ try {
   else process.env.VERCEL_ENV = prior;
 }
 
-const result = { status: 'pass', configSha256: sha(read('vercel.json')), explicitRoutes: routes.length,
+const result = { status: 'pass', configSha256: sha(read('vercel.json')), explicitRoutes: routes.length, automaticGitDeployments: false,
   scope: 'Local configuration model and static build; hosted behavior remains unverified.' };
 if (!process.argv.includes('--config-only')) {
   const dir = mkdtempSync(path.join(tmpdir(), 'bm-host-01-'));
