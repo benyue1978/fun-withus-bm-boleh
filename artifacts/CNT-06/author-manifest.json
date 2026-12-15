@@ -9,7 +9,7 @@
   "runId": "not-exposed-by-runtime",
   "scope": "Arc 2 editions 08–14 target graph only",
   "schemaVersion": "1.2.0",
-  "status": "agent-review-pending",
+  "status": "agent-reviewed",
   "candidateStatus": "blocked",
   "qualifiedMalayEditor": false,
   "learnerValidation": false,
@@ -30,7 +30,7 @@
     "designFixture": "DES-02 PRPM rights unknown and pragmatic claims unverified. No PRPM text copied."
   },
   "blockers": [
-    "Independent five-lens review pending",
+    "CNT06-R3 modern takeaway pragmatics remain unverified",
     "Context, register and region unverified",
     "Historical source scope and public-release rights require separate review",
     "Historical PRPM rights remain unknown",
@@ -154,7 +154,11 @@
     },
     {
       "path": "artifacts/CNT-06/make-manifest.mjs",
-      "sha256": "b6c1b1d99485417204c6c661d6b74d7cbc89ec6cea3f1d6f10439e8dc67387b3"
+      "sha256": "be4f4ea36afa86ae282d00500a3bc4f952ac8a988ace766feec87e7a66d3a1df"
+    },
+    {
+      "path": "artifacts/CNT-06/review.json",
+      "sha256": "ca87e9d623168aecf02e72183ba102cfde03a3317dd692258c3e8428e9a00f4b"
     }
   ],
   "verification": [

@@ -33,7 +33,7 @@ const outputs = [
   "content/drafts/cnt-06-target-graph.json", "artifacts/CNT-06/allocation.json",
   "artifacts/CNT-06/graph-report.json", "artifacts/CNT-06/copy.json", "artifacts/CNT-06/source-pins.json",
   "artifacts/CNT-06/source-verification.json", "artifacts/CNT-06/build.mjs",
-  "artifacts/CNT-06/verify-sources.py", "artifacts/CNT-06/make-manifest.mjs"
+  "artifacts/CNT-06/verify-sources.py", "artifacts/CNT-06/make-manifest.mjs", "artifacts/CNT-06/review.json"
 ].map(path => ({ path, sha256: sha(path) }));
 const manifest = {
   sourceIssue: "https://github.com/benyue1978/fun-withus-bm-boleh/issues/140",
@@ -41,7 +41,7 @@ const manifest = {
   acceptedMergeRevisions: { "CNT-04": "b2247033673a8022a6c985692e1c34f0f82736b3" },
   actorId: "/root/eng04_finish", roleId: "content-author", runId: "not-exposed-by-runtime",
   scope: "Arc 2 editions 08–14 target graph only", schemaVersion: "1.2.0",
-  status: "agent-review-pending", candidateStatus: "blocked", qualifiedMalayEditor: false, learnerValidation: false,
+  status: "agent-reviewed", candidateStatus: "blocked", qualifiedMalayEditor: false, learnerValidation: false,
   counts: { newTargets: 35, originalExamples: 70, evidenceLinks: 105, sourceRecords: 35,
     wikidataSenses: 34, historicalScans: 1, arc1TargetsChecked: 35, editions: 7, targetsPerEdition: 5 },
   rights: {
@@ -49,7 +49,7 @@ const manifest = {
     historicalScan: "John Crawfurd, A Grammar and Dictionary of the Malay Language, vol. II (1852), printed p. 200, PDF p. 416. Original work term expired under Malaysia Copyright Act s17(1), author died 1868. Commons identifies life-plus-100-or-shorter public domain. Scoped to lexical reference for internal learner projection; no scan or transcription distributed. Public release requires separate review.",
     designFixture: "DES-02 PRPM rights unknown and pragmatic claims unverified. No PRPM text copied."
   },
-  blockers: ["Independent five-lens review pending", "Context, register and region unverified",
+  blockers: ["CNT06-R3 modern takeaway pragmatics remain unverified", "Context, register and region unverified",
     "Historical source scope and public-release rights require separate review",
     "Historical PRPM rights remain unknown", "CNT-07 puzzle, transfer and Spark content and full-pack validation remain outstanding",
     "Qualified Malay-editor review, rights clearance and real learner validation remain separate gates"],
