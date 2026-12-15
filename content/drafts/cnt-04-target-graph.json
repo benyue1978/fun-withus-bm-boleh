@@ -1,0 +1,1872 @@
+{
+  "targets": [
+    {
+      "id": "lex-bm-rumah-001",
+      "kind": "word",
+      "forms": [
+        "rumah"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "house"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-04-step-1",
+      "evidenceLinkIds": [
+        "cnt04-evidence-rumah"
+      ]
+    },
+    {
+      "id": "lex-bm-bilik-001",
+      "kind": "word",
+      "forms": [
+        "bilik"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "room"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-04-step-2",
+      "evidenceLinkIds": [
+        "cnt04-evidence-bilik"
+      ]
+    },
+    {
+      "id": "lex-bm-pintu-001",
+      "kind": "word",
+      "forms": [
+        "pintu"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "door"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-04-step-3",
+      "evidenceLinkIds": [
+        "cnt04-evidence-pintu"
+      ]
+    },
+    {
+      "id": "lex-bm-tingkap-001",
+      "kind": "word",
+      "forms": [
+        "tingkap"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "window"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-04-step-4",
+      "evidenceLinkIds": [
+        "cnt04-evidence-tingkap"
+      ]
+    },
+    {
+      "id": "lex-bm-meja-001",
+      "kind": "word",
+      "forms": [
+        "meja"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "table"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-04-step-5",
+      "evidenceLinkIds": [
+        "cnt04-evidence-meja"
+      ]
+    },
+    {
+      "id": "lex-bm-kerusi-001",
+      "kind": "word",
+      "forms": [
+        "kerusi"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "chair"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-05-step-1",
+      "evidenceLinkIds": [
+        "cnt04-evidence-kerusi"
+      ]
+    },
+    {
+      "id": "lex-bm-buku-001",
+      "kind": "word",
+      "forms": [
+        "buku"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "book"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-05-step-2",
+      "evidenceLinkIds": [
+        "cnt04-evidence-buku"
+      ]
+    },
+    {
+      "id": "lex-bm-pen-001",
+      "kind": "word",
+      "forms": [
+        "pen"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "pen"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-05-step-3",
+      "evidenceLinkIds": [
+        "cnt04-evidence-pen"
+      ]
+    },
+    {
+      "id": "lex-bm-beg-001",
+      "kind": "word",
+      "forms": [
+        "beg"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "bag"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-05-step-4",
+      "evidenceLinkIds": [
+        "cnt04-evidence-beg"
+      ]
+    },
+    {
+      "id": "lex-bm-kertas-001",
+      "kind": "word",
+      "forms": [
+        "kertas"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "paper"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-05-step-5",
+      "evidenceLinkIds": [
+        "cnt04-evidence-kertas"
+      ]
+    },
+    {
+      "id": "lex-bm-jalan-001",
+      "kind": "word",
+      "forms": [
+        "jalan"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "road"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-06-step-1",
+      "evidenceLinkIds": [
+        "cnt04-evidence-jalan"
+      ]
+    },
+    {
+      "id": "lex-bm-bas-001",
+      "kind": "word",
+      "forms": [
+        "bas"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "bus"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-06-step-2",
+      "evidenceLinkIds": [
+        "cnt04-evidence-bas"
+      ]
+    },
+    {
+      "id": "lex-bm-kereta-001",
+      "kind": "word",
+      "forms": [
+        "kereta"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "car"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-06-step-3",
+      "evidenceLinkIds": [
+        "cnt04-evidence-kereta"
+      ]
+    },
+    {
+      "id": "lex-bm-kereta-api-001",
+      "kind": "expression",
+      "forms": [
+        "kereta api"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "train"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-06-step-4",
+      "evidenceLinkIds": [
+        "cnt04-evidence-kereta-api"
+      ]
+    },
+    {
+      "id": "lex-bm-stesen-001",
+      "kind": "word",
+      "forms": [
+        "stesen"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "station"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-06-step-5",
+      "evidenceLinkIds": [
+        "cnt04-evidence-stesen"
+      ]
+    },
+    {
+      "id": "lex-bm-wang-001",
+      "kind": "word",
+      "forms": [
+        "wang"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "money"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-07-step-1",
+      "evidenceLinkIds": [
+        "cnt04-evidence-wang"
+      ]
+    },
+    {
+      "id": "lex-bm-harga-001",
+      "kind": "word",
+      "forms": [
+        "harga"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "price"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-07-step-2",
+      "evidenceLinkIds": [
+        "cnt04-evidence-harga"
+      ]
+    },
+    {
+      "id": "lex-bm-murah-001",
+      "kind": "word",
+      "forms": [
+        "murah"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "inexpensive"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-07-step-3",
+      "evidenceLinkIds": [
+        "cnt04-evidence-murah"
+      ]
+    },
+    {
+      "id": "lex-bm-mahal-001",
+      "kind": "word",
+      "forms": [
+        "mahal"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "expensive"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-07-step-4",
+      "evidenceLinkIds": [
+        "cnt04-evidence-mahal"
+      ]
+    },
+    {
+      "id": "lex-bm-beli-001",
+      "kind": "word",
+      "forms": [
+        "beli"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "buy"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-07-step-5",
+      "evidenceLinkIds": [
+        "cnt04-evidence-beli"
+      ]
+    }
+  ],
+  "linguisticRecords": [
+    {
+      "id": "lex-bm-rumah-001-ling-1",
+      "targetId": "lex-bm-rumah-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Rumah saya di hujung jalan.",
+      "context": "Locating a house",
+      "evidenceLinkIds": [
+        "cnt04-evidence-rumah-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-rumah-001-ling-2",
+      "targetId": "lex-bm-rumah-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Kami pulang ke rumah selepas makan.",
+      "context": "Returning home",
+      "evidenceLinkIds": [
+        "cnt04-evidence-rumah-ling-2"
+      ]
+    },
+    {
+      "id": "lex-bm-bilik-001-ling-1",
+      "targetId": "lex-bm-bilik-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Bilik itu kecil.",
+      "context": "Describing a room",
+      "evidenceLinkIds": [
+        "cnt04-evidence-bilik-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-bilik-001-ling-2",
+      "targetId": "lex-bm-bilik-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Saya menunggu di bilik ini.",
+      "context": "Waiting in a room",
+      "evidenceLinkIds": [
+        "cnt04-evidence-bilik-ling-2"
+      ]
+    },
+    {
+      "id": "lex-bm-pintu-001-ling-1",
+      "targetId": "lex-bm-pintu-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Tutup pintu itu.",
+      "context": "Asking someone to close a door",
+      "evidenceLinkIds": [
+        "cnt04-evidence-pintu-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-pintu-001-ling-2",
+      "targetId": "lex-bm-pintu-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Pintu bilik ini terbuka.",
+      "context": "Describing a door",
+      "evidenceLinkIds": [
+        "cnt04-evidence-pintu-ling-2"
+      ]
+    },
+    {
+      "id": "lex-bm-tingkap-001-ling-1",
+      "targetId": "lex-bm-tingkap-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Buka tingkap itu.",
+      "context": "Asking someone to open a window",
+      "evidenceLinkIds": [
+        "cnt04-evidence-tingkap-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-tingkap-001-ling-2",
+      "targetId": "lex-bm-tingkap-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Tingkap bilik itu bersih.",
+      "context": "Describing a window",
+      "evidenceLinkIds": [
+        "cnt04-evidence-tingkap-ling-2"
+      ]
+    },
+    {
+      "id": "lex-bm-meja-001-ling-1",
+      "targetId": "lex-bm-meja-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Buku itu di atas meja.",
+      "context": "Locating a book",
+      "evidenceLinkIds": [
+        "cnt04-evidence-meja-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-meja-001-ling-2",
+      "targetId": "lex-bm-meja-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Meja ini dekat tingkap.",
+      "context": "Locating a table",
+      "evidenceLinkIds": [
+        "cnt04-evidence-meja-ling-2"
+      ]
+    },
+    {
+      "id": "lex-bm-kerusi-001-ling-1",
+      "targetId": "lex-bm-kerusi-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Kerusi itu kosong.",
+      "context": "Describing a chair",
+      "evidenceLinkIds": [
+        "cnt04-evidence-kerusi-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-kerusi-001-ling-2",
+      "targetId": "lex-bm-kerusi-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Dia duduk di atas kerusi.",
+      "context": "Describing where someone sits",
+      "evidenceLinkIds": [
+        "cnt04-evidence-kerusi-ling-2"
+      ]
+    },
+    {
+      "id": "lex-bm-buku-001-ling-1",
+      "targetId": "lex-bm-buku-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Saya membaca buku.",
+      "context": "Describing reading",
+      "evidenceLinkIds": [
+        "cnt04-evidence-buku-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-buku-001-ling-2",
+      "targetId": "lex-bm-buku-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Buku itu tebal.",
+      "context": "Describing a book",
+      "evidenceLinkIds": [
+        "cnt04-evidence-buku-ling-2"
+      ]
+    },
+    {
+      "id": "lex-bm-pen-001-ling-1",
+      "targetId": "lex-bm-pen-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Saya menulis dengan pen.",
+      "context": "Naming a writing tool",
+      "evidenceLinkIds": [
+        "cnt04-evidence-pen-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-pen-001-ling-2",
+      "targetId": "lex-bm-pen-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Pen itu di dalam beg.",
+      "context": "Locating a pen",
+      "evidenceLinkIds": [
+        "cnt04-evidence-pen-ling-2"
+      ]
+    },
+    {
+      "id": "lex-bm-beg-001-ling-1",
+      "targetId": "lex-bm-beg-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Beg saya di bawah meja.",
+      "context": "Locating a bag",
+      "evidenceLinkIds": [
+        "cnt04-evidence-beg-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-beg-001-ling-2",
+      "targetId": "lex-bm-beg-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Dia membawa beg kecil.",
+      "context": "Describing a bag being carried",
+      "evidenceLinkIds": [
+        "cnt04-evidence-beg-ling-2"
+      ]
+    },
+    {
+      "id": "lex-bm-kertas-001-ling-1",
+      "targetId": "lex-bm-kertas-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Saya perlukan sehelai kertas.",
+      "context": "Asking for paper",
+      "evidenceLinkIds": [
+        "cnt04-evidence-kertas-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-kertas-001-ling-2",
+      "targetId": "lex-bm-kertas-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Tulis nama pada kertas ini.",
+      "context": "Giving a writing instruction",
+      "evidenceLinkIds": [
+        "cnt04-evidence-kertas-ling-2"
+      ]
+    },
+    {
+      "id": "lex-bm-jalan-001-ling-1",
+      "targetId": "lex-bm-jalan-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Jalan itu sibuk.",
+      "context": "Describing a road",
+      "evidenceLinkIds": [
+        "cnt04-evidence-jalan-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-jalan-001-ling-2",
+      "targetId": "lex-bm-jalan-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Kami berjalan di tepi jalan.",
+      "context": "Describing a walk beside a road",
+      "evidenceLinkIds": [
+        "cnt04-evidence-jalan-ling-2"
+      ]
+    },
+    {
+      "id": "lex-bm-bas-001-ling-1",
+      "targetId": "lex-bm-bas-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Bas itu sudah tiba.",
+      "context": "Describing a bus arriving",
+      "evidenceLinkIds": [
+        "cnt04-evidence-bas-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-bas-001-ling-2",
+      "targetId": "lex-bm-bas-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Saya menunggu bas di sini.",
+      "context": "Waiting for a bus",
+      "evidenceLinkIds": [
+        "cnt04-evidence-bas-ling-2"
+      ]
+    },
+    {
+      "id": "lex-bm-kereta-001-ling-1",
+      "targetId": "lex-bm-kereta-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Kereta itu berhenti.",
+      "context": "Describing a car stopping",
+      "evidenceLinkIds": [
+        "cnt04-evidence-kereta-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-kereta-001-ling-2",
+      "targetId": "lex-bm-kereta-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Dia memandu kereta ke pejabat.",
+      "context": "Describing a drive",
+      "evidenceLinkIds": [
+        "cnt04-evidence-kereta-ling-2"
+      ]
+    },
+    {
+      "id": "lex-bm-kereta-api-001-ling-1",
+      "targetId": "lex-bm-kereta-api-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Kereta api itu tiba pada pukul tiga.",
+      "context": "Describing a train arriving",
+      "evidenceLinkIds": [
+        "cnt04-evidence-kereta-api-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-kereta-api-001-ling-2",
+      "targetId": "lex-bm-kereta-api-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Kami naik kereta api ke bandar.",
+      "context": "Describing a train trip",
+      "evidenceLinkIds": [
+        "cnt04-evidence-kereta-api-ling-2"
+      ]
+    },
+    {
+      "id": "lex-bm-stesen-001-ling-1",
+      "targetId": "lex-bm-stesen-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Stesen itu di hujung jalan.",
+      "context": "Locating a station",
+      "evidenceLinkIds": [
+        "cnt04-evidence-stesen-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-stesen-001-ling-2",
+      "targetId": "lex-bm-stesen-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Saya menunggu di stesen.",
+      "context": "Waiting at a station",
+      "evidenceLinkIds": [
+        "cnt04-evidence-stesen-ling-2"
+      ]
+    },
+    {
+      "id": "lex-bm-wang-001-ling-1",
+      "targetId": "lex-bm-wang-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Saya menyimpan wang di dalam beg.",
+      "context": "Describing where money is kept",
+      "evidenceLinkIds": [
+        "cnt04-evidence-wang-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-wang-001-ling-2",
+      "targetId": "lex-bm-wang-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Dia mengira wang itu.",
+      "context": "Describing counting money",
+      "evidenceLinkIds": [
+        "cnt04-evidence-wang-ling-2"
+      ]
+    },
+    {
+      "id": "lex-bm-harga-001-ling-1",
+      "targetId": "lex-bm-harga-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Harga buku itu sepuluh ringgit.",
+      "context": "Stating a book price",
+      "evidenceLinkIds": [
+        "cnt04-evidence-harga-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-harga-001-ling-2",
+      "targetId": "lex-bm-harga-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Berapakah harga beg ini?",
+      "context": "Asking the price of a bag",
+      "evidenceLinkIds": [
+        "cnt04-evidence-harga-ling-2"
+      ]
+    },
+    {
+      "id": "lex-bm-murah-001-ling-1",
+      "targetId": "lex-bm-murah-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Buku itu murah.",
+      "context": "Describing a book price",
+      "evidenceLinkIds": [
+        "cnt04-evidence-murah-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-murah-001-ling-2",
+      "targetId": "lex-bm-murah-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Kedai ini menjual pen yang murah.",
+      "context": "Describing inexpensive pens",
+      "evidenceLinkIds": [
+        "cnt04-evidence-murah-ling-2"
+      ]
+    },
+    {
+      "id": "lex-bm-mahal-001-ling-1",
+      "targetId": "lex-bm-mahal-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Kereta itu mahal.",
+      "context": "Describing a car price",
+      "evidenceLinkIds": [
+        "cnt04-evidence-mahal-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-mahal-001-ling-2",
+      "targetId": "lex-bm-mahal-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Harga beg itu terlalu mahal bagi saya.",
+      "context": "Describing a price beyond one's budget",
+      "evidenceLinkIds": [
+        "cnt04-evidence-mahal-ling-2"
+      ]
+    },
+    {
+      "id": "lex-bm-beli-001-ling-1",
+      "targetId": "lex-bm-beli-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Saya mahu beli buku itu.",
+      "context": "Expressing an intention to buy",
+      "evidenceLinkIds": [
+        "cnt04-evidence-beli-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-beli-001-ling-2",
+      "targetId": "lex-bm-beli-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Di mana kamu beli beg itu?",
+      "context": "Asking where a bag was bought",
+      "evidenceLinkIds": [
+        "cnt04-evidence-beli-ling-2"
+      ]
+    }
+  ],
+  "evidenceLinks": [
+    {
+      "id": "cnt04-evidence-rumah",
+      "subjectType": "target",
+      "subjectId": "lex-bm-rumah-001",
+      "sourceId": "cnt04-source-l409049",
+      "locator": "L409049-S1, revision 2306411040",
+      "claim": "Lexical sense reference for rumah: house. Context and register remain unverified."
+    },
+    {
+      "id": "cnt04-evidence-rumah-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-rumah-001-ling-1",
+      "sourceId": "cnt04-source-l409049",
+      "locator": "L409049-S1, revision 2306411040",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt04-evidence-rumah-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-rumah-001-ling-2",
+      "sourceId": "cnt04-source-l409049",
+      "locator": "L409049-S1, revision 2306411040",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt04-evidence-bilik",
+      "subjectType": "target",
+      "subjectId": "lex-bm-bilik-001",
+      "sourceId": "cnt04-source-l408863",
+      "locator": "L408863-S1, revision 2300425985",
+      "claim": "Lexical sense reference for bilik: room. Context and register remain unverified."
+    },
+    {
+      "id": "cnt04-evidence-bilik-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-bilik-001-ling-1",
+      "sourceId": "cnt04-source-l408863",
+      "locator": "L408863-S1, revision 2300425985",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt04-evidence-bilik-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-bilik-001-ling-2",
+      "sourceId": "cnt04-source-l408863",
+      "locator": "L408863-S1, revision 2300425985",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt04-evidence-pintu",
+      "subjectType": "target",
+      "subjectId": "lex-bm-pintu-001",
+      "sourceId": "cnt04-source-l409432",
+      "locator": "L409432-S1, revision 2354661343",
+      "claim": "Lexical sense reference for pintu: door. Context and register remain unverified."
+    },
+    {
+      "id": "cnt04-evidence-pintu-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-pintu-001-ling-1",
+      "sourceId": "cnt04-source-l409432",
+      "locator": "L409432-S1, revision 2354661343",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt04-evidence-pintu-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-pintu-001-ling-2",
+      "sourceId": "cnt04-source-l409432",
+      "locator": "L409432-S1, revision 2354661343",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt04-evidence-tingkap",
+      "subjectType": "target",
+      "subjectId": "lex-bm-tingkap-001",
+      "sourceId": "cnt04-source-l310659",
+      "locator": "L310659-S1, revision 2296846165",
+      "claim": "Lexical sense reference for tingkap: window. Context and register remain unverified."
+    },
+    {
+      "id": "cnt04-evidence-tingkap-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-tingkap-001-ling-1",
+      "sourceId": "cnt04-source-l310659",
+      "locator": "L310659-S1, revision 2296846165",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt04-evidence-tingkap-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-tingkap-001-ling-2",
+      "sourceId": "cnt04-source-l310659",
+      "locator": "L310659-S1, revision 2296846165",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt04-evidence-meja",
+      "subjectType": "target",
+      "subjectId": "lex-bm-meja-001",
+      "sourceId": "cnt04-source-l297628",
+      "locator": "L297628-S1, revision 2528895882",
+      "claim": "Lexical sense reference for meja: table. Context and register remain unverified."
+    },
+    {
+      "id": "cnt04-evidence-meja-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-meja-001-ling-1",
+      "sourceId": "cnt04-source-l297628",
+      "locator": "L297628-S1, revision 2528895882",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt04-evidence-meja-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-meja-001-ling-2",
+      "sourceId": "cnt04-source-l297628",
+      "locator": "L297628-S1, revision 2528895882",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt04-evidence-kerusi",
+      "subjectType": "target",
+      "subjectId": "lex-bm-kerusi-001",
+      "sourceId": "cnt04-source-l480590",
+      "locator": "L480590-S1, revision 2296722864",
+      "claim": "Lexical sense reference for kerusi: chair. Context and register remain unverified."
+    },
+    {
+      "id": "cnt04-evidence-kerusi-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-kerusi-001-ling-1",
+      "sourceId": "cnt04-source-l480590",
+      "locator": "L480590-S1, revision 2296722864",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt04-evidence-kerusi-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-kerusi-001-ling-2",
+      "sourceId": "cnt04-source-l480590",
+      "locator": "L480590-S1, revision 2296722864",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt04-evidence-buku",
+      "subjectType": "target",
+      "subjectId": "lex-bm-buku-001",
+      "sourceId": "cnt04-source-l202837",
+      "locator": "L202837-S1, revision 2379056375",
+      "claim": "Lexical sense reference for buku: book. Context and register remain unverified."
+    },
+    {
+      "id": "cnt04-evidence-buku-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-buku-001-ling-1",
+      "sourceId": "cnt04-source-l202837",
+      "locator": "L202837-S1, revision 2379056375",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt04-evidence-buku-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-buku-001-ling-2",
+      "sourceId": "cnt04-source-l202837",
+      "locator": "L202837-S1, revision 2379056375",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt04-evidence-pen",
+      "subjectType": "target",
+      "subjectId": "lex-bm-pen-001",
+      "sourceId": "cnt04-source-l480620",
+      "locator": "L480620-S1, revision 2313912070",
+      "claim": "Lexical sense reference for pen: pen. Context and register remain unverified."
+    },
+    {
+      "id": "cnt04-evidence-pen-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-pen-001-ling-1",
+      "sourceId": "cnt04-source-l480620",
+      "locator": "L480620-S1, revision 2313912070",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt04-evidence-pen-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-pen-001-ling-2",
+      "sourceId": "cnt04-source-l480620",
+      "locator": "L480620-S1, revision 2313912070",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt04-evidence-beg",
+      "subjectType": "target",
+      "subjectId": "lex-bm-beg-001",
+      "sourceId": "cnt04-source-l1135573",
+      "locator": "L1135573-S1, revision 2296723852",
+      "claim": "Lexical sense reference for beg: bag. Context and register remain unverified."
+    },
+    {
+      "id": "cnt04-evidence-beg-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-beg-001-ling-1",
+      "sourceId": "cnt04-source-l1135573",
+      "locator": "L1135573-S1, revision 2296723852",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt04-evidence-beg-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-beg-001-ling-2",
+      "sourceId": "cnt04-source-l1135573",
+      "locator": "L1135573-S1, revision 2296723852",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt04-evidence-kertas",
+      "subjectType": "target",
+      "subjectId": "lex-bm-kertas-001",
+      "sourceId": "cnt04-source-l184552",
+      "locator": "L184552-S1, revision 2388923514",
+      "claim": "Lexical sense reference for kertas: paper. Context and register remain unverified."
+    },
+    {
+      "id": "cnt04-evidence-kertas-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-kertas-001-ling-1",
+      "sourceId": "cnt04-source-l184552",
+      "locator": "L184552-S1, revision 2388923514",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt04-evidence-kertas-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-kertas-001-ling-2",
+      "sourceId": "cnt04-source-l184552",
+      "locator": "L184552-S1, revision 2388923514",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt04-evidence-jalan",
+      "subjectType": "target",
+      "subjectId": "lex-bm-jalan-001",
+      "sourceId": "cnt04-source-l121377",
+      "locator": "L121377-S1, revision 2424396424",
+      "claim": "Lexical sense reference for jalan: road. Context and register remain unverified."
+    },
+    {
+      "id": "cnt04-evidence-jalan-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-jalan-001-ling-1",
+      "sourceId": "cnt04-source-l121377",
+      "locator": "L121377-S1, revision 2424396424",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt04-evidence-jalan-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-jalan-001-ling-2",
+      "sourceId": "cnt04-source-l121377",
+      "locator": "L121377-S1, revision 2424396424",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt04-evidence-bas",
+      "subjectType": "target",
+      "subjectId": "lex-bm-bas-001",
+      "sourceId": "cnt04-source-l184904",
+      "locator": "L184904-S1, revision 2347004138",
+      "claim": "Lexical sense reference for bas: bus. Context and register remain unverified."
+    },
+    {
+      "id": "cnt04-evidence-bas-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-bas-001-ling-1",
+      "sourceId": "cnt04-source-l184904",
+      "locator": "L184904-S1, revision 2347004138",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt04-evidence-bas-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-bas-001-ling-2",
+      "sourceId": "cnt04-source-l184904",
+      "locator": "L184904-S1, revision 2347004138",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt04-evidence-kereta",
+      "subjectType": "target",
+      "subjectId": "lex-bm-kereta-001",
+      "sourceId": "cnt04-source-l71370",
+      "locator": "L71370-S1, revision 2297125308",
+      "claim": "Lexical sense reference for kereta: car. Context and register remain unverified."
+    },
+    {
+      "id": "cnt04-evidence-kereta-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-kereta-001-ling-1",
+      "sourceId": "cnt04-source-l71370",
+      "locator": "L71370-S1, revision 2297125308",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt04-evidence-kereta-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-kereta-001-ling-2",
+      "sourceId": "cnt04-source-l71370",
+      "locator": "L71370-S1, revision 2297125308",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt04-evidence-kereta-api",
+      "subjectType": "target",
+      "subjectId": "lex-bm-kereta-api-001",
+      "sourceId": "cnt04-source-l71349",
+      "locator": "L71349-S1, revision 2436407654",
+      "claim": "Lexical sense reference for kereta api: train. Context and register remain unverified."
+    },
+    {
+      "id": "cnt04-evidence-kereta-api-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-kereta-api-001-ling-1",
+      "sourceId": "cnt04-source-l71349",
+      "locator": "L71349-S1, revision 2436407654",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt04-evidence-kereta-api-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-kereta-api-001-ling-2",
+      "sourceId": "cnt04-source-l71349",
+      "locator": "L71349-S1, revision 2436407654",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt04-evidence-stesen",
+      "subjectType": "target",
+      "subjectId": "lex-bm-stesen-001",
+      "sourceId": "cnt04-source-l409048",
+      "locator": "L409048-S1, revision 2297126508",
+      "claim": "Lexical sense reference for stesen: station. Context and register remain unverified."
+    },
+    {
+      "id": "cnt04-evidence-stesen-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-stesen-001-ling-1",
+      "sourceId": "cnt04-source-l409048",
+      "locator": "L409048-S1, revision 2297126508",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt04-evidence-stesen-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-stesen-001-ling-2",
+      "sourceId": "cnt04-source-l409048",
+      "locator": "L409048-S1, revision 2297126508",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt04-evidence-wang",
+      "subjectType": "target",
+      "subjectId": "lex-bm-wang-001",
+      "sourceId": "cnt04-source-l577686",
+      "locator": "L577686-S1, revision 2306414013",
+      "claim": "Lexical sense reference for wang: money. Context and register remain unverified."
+    },
+    {
+      "id": "cnt04-evidence-wang-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-wang-001-ling-1",
+      "sourceId": "cnt04-source-l577686",
+      "locator": "L577686-S1, revision 2306414013",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt04-evidence-wang-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-wang-001-ling-2",
+      "sourceId": "cnt04-source-l577686",
+      "locator": "L577686-S1, revision 2306414013",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt04-evidence-harga",
+      "subjectType": "target",
+      "subjectId": "lex-bm-harga-001",
+      "sourceId": "cnt04-source-l409435",
+      "locator": "L409435-S1, revision 2315120397",
+      "claim": "Lexical sense reference for harga: price. Context and register remain unverified."
+    },
+    {
+      "id": "cnt04-evidence-harga-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-harga-001-ling-1",
+      "sourceId": "cnt04-source-l409435",
+      "locator": "L409435-S1, revision 2315120397",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt04-evidence-harga-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-harga-001-ling-2",
+      "sourceId": "cnt04-source-l409435",
+      "locator": "L409435-S1, revision 2315120397",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt04-evidence-murah",
+      "subjectType": "target",
+      "subjectId": "lex-bm-murah-001",
+      "sourceId": "cnt04-source-l465086",
+      "locator": "L465086-S1, revision 2521696426",
+      "claim": "Lexical sense reference for murah: inexpensive. Context and register remain unverified."
+    },
+    {
+      "id": "cnt04-evidence-murah-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-murah-001-ling-1",
+      "sourceId": "cnt04-source-l465086",
+      "locator": "L465086-S1, revision 2521696426",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt04-evidence-murah-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-murah-001-ling-2",
+      "sourceId": "cnt04-source-l465086",
+      "locator": "L465086-S1, revision 2521696426",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt04-evidence-mahal",
+      "subjectType": "target",
+      "subjectId": "lex-bm-mahal-001",
+      "sourceId": "cnt04-source-l465087",
+      "locator": "L465087-S1, revision 2391388982",
+      "claim": "Lexical sense reference for mahal: expensive. Context and register remain unverified."
+    },
+    {
+      "id": "cnt04-evidence-mahal-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-mahal-001-ling-1",
+      "sourceId": "cnt04-source-l465087",
+      "locator": "L465087-S1, revision 2391388982",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt04-evidence-mahal-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-mahal-001-ling-2",
+      "sourceId": "cnt04-source-l465087",
+      "locator": "L465087-S1, revision 2391388982",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt04-evidence-beli",
+      "subjectType": "target",
+      "subjectId": "lex-bm-beli-001",
+      "sourceId": "cnt04-source-l480586",
+      "locator": "L480586-S1, revision 2315060293",
+      "claim": "Lexical sense reference for beli: buy. Context and register remain unverified."
+    },
+    {
+      "id": "cnt04-evidence-beli-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-beli-001-ling-1",
+      "sourceId": "cnt04-source-l480586",
+      "locator": "L480586-S1, revision 2315060293",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt04-evidence-beli-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-beli-001-ling-2",
+      "sourceId": "cnt04-source-l480586",
+      "locator": "L480586-S1, revision 2315060293",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    }
+  ],
+  "sources": [
+    {
+      "id": "cnt04-source-l409049",
+      "title": "Wikidata Lexeme L409049",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/wiki/Special:EntityData/L409049.json?revision=2306411040",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L409049-S1, revision 2306411040",
+      "usageMode": "CC0 structured Lexeme sense only",
+      "rightsRecordIds": [
+        "cnt04-rights-l409049"
+      ]
+    },
+    {
+      "id": "cnt04-source-l408863",
+      "title": "Wikidata Lexeme L408863",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/wiki/Special:EntityData/L408863.json?revision=2300425985",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L408863-S1, revision 2300425985",
+      "usageMode": "CC0 structured Lexeme sense only",
+      "rightsRecordIds": [
+        "cnt04-rights-l408863"
+      ]
+    },
+    {
+      "id": "cnt04-source-l409432",
+      "title": "Wikidata Lexeme L409432",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/wiki/Special:EntityData/L409432.json?revision=2354661343",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L409432-S1, revision 2354661343",
+      "usageMode": "CC0 structured Lexeme sense only",
+      "rightsRecordIds": [
+        "cnt04-rights-l409432"
+      ]
+    },
+    {
+      "id": "cnt04-source-l310659",
+      "title": "Wikidata Lexeme L310659",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/wiki/Special:EntityData/L310659.json?revision=2296846165",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L310659-S1, revision 2296846165",
+      "usageMode": "CC0 structured Lexeme sense only",
+      "rightsRecordIds": [
+        "cnt04-rights-l310659"
+      ]
+    },
+    {
+      "id": "cnt04-source-l297628",
+      "title": "Wikidata Lexeme L297628",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/wiki/Special:EntityData/L297628.json?revision=2528895882",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L297628-S1, revision 2528895882",
+      "usageMode": "CC0 structured Lexeme sense only",
+      "rightsRecordIds": [
+        "cnt04-rights-l297628"
+      ]
+    },
+    {
+      "id": "cnt04-source-l480590",
+      "title": "Wikidata Lexeme L480590",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/wiki/Special:EntityData/L480590.json?revision=2296722864",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L480590-S1, revision 2296722864",
+      "usageMode": "CC0 structured Lexeme sense only",
+      "rightsRecordIds": [
+        "cnt04-rights-l480590"
+      ]
+    },
+    {
+      "id": "cnt04-source-l202837",
+      "title": "Wikidata Lexeme L202837",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/wiki/Special:EntityData/L202837.json?revision=2379056375",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L202837-S1, revision 2379056375",
+      "usageMode": "CC0 structured Lexeme sense only",
+      "rightsRecordIds": [
+        "cnt04-rights-l202837"
+      ]
+    },
+    {
+      "id": "cnt04-source-l480620",
+      "title": "Wikidata Lexeme L480620",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/wiki/Special:EntityData/L480620.json?revision=2313912070",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L480620-S1, revision 2313912070",
+      "usageMode": "CC0 structured Lexeme sense only",
+      "rightsRecordIds": [
+        "cnt04-rights-l480620"
+      ]
+    },
+    {
+      "id": "cnt04-source-l1135573",
+      "title": "Wikidata Lexeme L1135573",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/wiki/Special:EntityData/L1135573.json?revision=2296723852",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L1135573-S1, revision 2296723852",
+      "usageMode": "CC0 structured Lexeme sense only",
+      "rightsRecordIds": [
+        "cnt04-rights-l1135573"
+      ]
+    },
+    {
+      "id": "cnt04-source-l184552",
+      "title": "Wikidata Lexeme L184552",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/wiki/Special:EntityData/L184552.json?revision=2388923514",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L184552-S1, revision 2388923514",
+      "usageMode": "CC0 structured Lexeme sense only",
+      "rightsRecordIds": [
+        "cnt04-rights-l184552"
+      ]
+    },
+    {
+      "id": "cnt04-source-l121377",
+      "title": "Wikidata Lexeme L121377",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/wiki/Special:EntityData/L121377.json?revision=2424396424",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L121377-S1, revision 2424396424",
+      "usageMode": "CC0 structured Lexeme sense only",
+      "rightsRecordIds": [
+        "cnt04-rights-l121377"
+      ]
+    },
+    {
+      "id": "cnt04-source-l184904",
+      "title": "Wikidata Lexeme L184904",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/wiki/Special:EntityData/L184904.json?revision=2347004138",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L184904-S1, revision 2347004138",
+      "usageMode": "CC0 structured Lexeme sense only",
+      "rightsRecordIds": [
+        "cnt04-rights-l184904"
+      ]
+    },
+    {
+      "id": "cnt04-source-l71370",
+      "title": "Wikidata Lexeme L71370",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/wiki/Special:EntityData/L71370.json?revision=2297125308",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L71370-S1, revision 2297125308",
+      "usageMode": "CC0 structured Lexeme sense only",
+      "rightsRecordIds": [
+        "cnt04-rights-l71370"
+      ]
+    },
+    {
+      "id": "cnt04-source-l71349",
+      "title": "Wikidata Lexeme L71349",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/wiki/Special:EntityData/L71349.json?revision=2436407654",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L71349-S1, revision 2436407654",
+      "usageMode": "CC0 structured Lexeme sense only",
+      "rightsRecordIds": [
+        "cnt04-rights-l71349"
+      ]
+    },
+    {
+      "id": "cnt04-source-l409048",
+      "title": "Wikidata Lexeme L409048",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/wiki/Special:EntityData/L409048.json?revision=2297126508",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L409048-S1, revision 2297126508",
+      "usageMode": "CC0 structured Lexeme sense only",
+      "rightsRecordIds": [
+        "cnt04-rights-l409048"
+      ]
+    },
+    {
+      "id": "cnt04-source-l577686",
+      "title": "Wikidata Lexeme L577686",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/wiki/Special:EntityData/L577686.json?revision=2306414013",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L577686-S1, revision 2306414013",
+      "usageMode": "CC0 structured Lexeme sense only",
+      "rightsRecordIds": [
+        "cnt04-rights-l577686"
+      ]
+    },
+    {
+      "id": "cnt04-source-l409435",
+      "title": "Wikidata Lexeme L409435",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/wiki/Special:EntityData/L409435.json?revision=2315120397",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L409435-S1, revision 2315120397",
+      "usageMode": "CC0 structured Lexeme sense only",
+      "rightsRecordIds": [
+        "cnt04-rights-l409435"
+      ]
+    },
+    {
+      "id": "cnt04-source-l465086",
+      "title": "Wikidata Lexeme L465086",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/wiki/Special:EntityData/L465086.json?revision=2521696426",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L465086-S1, revision 2521696426",
+      "usageMode": "CC0 structured Lexeme sense only",
+      "rightsRecordIds": [
+        "cnt04-rights-l465086"
+      ]
+    },
+    {
+      "id": "cnt04-source-l465087",
+      "title": "Wikidata Lexeme L465087",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/wiki/Special:EntityData/L465087.json?revision=2391388982",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L465087-S1, revision 2391388982",
+      "usageMode": "CC0 structured Lexeme sense only",
+      "rightsRecordIds": [
+        "cnt04-rights-l465087"
+      ]
+    },
+    {
+      "id": "cnt04-source-l480586",
+      "title": "Wikidata Lexeme L480586",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/wiki/Special:EntityData/L480586.json?revision=2315060293",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L480586-S1, revision 2315060293",
+      "usageMode": "CC0 structured Lexeme sense only",
+      "rightsRecordIds": [
+        "cnt04-rights-l480586"
+      ]
+    }
+  ],
+  "rightsRecords": [
+    {
+      "id": "cnt04-rights-l409049",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt04-source-l409049",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "cnt04-rights-l408863",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt04-source-l408863",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "cnt04-rights-l409432",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt04-source-l409432",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "cnt04-rights-l310659",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt04-source-l310659",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "cnt04-rights-l297628",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt04-source-l297628",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "cnt04-rights-l480590",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt04-source-l480590",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "cnt04-rights-l202837",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt04-source-l202837",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "cnt04-rights-l480620",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt04-source-l480620",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "cnt04-rights-l1135573",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt04-source-l1135573",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "cnt04-rights-l184552",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt04-source-l184552",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "cnt04-rights-l121377",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt04-source-l121377",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "cnt04-rights-l184904",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt04-source-l184904",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "cnt04-rights-l71370",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt04-source-l71370",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "cnt04-rights-l71349",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt04-source-l71349",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "cnt04-rights-l409048",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt04-source-l409048",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "cnt04-rights-l577686",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt04-source-l577686",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "cnt04-rights-l409435",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt04-source-l409435",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "cnt04-rights-l465086",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt04-source-l465086",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "cnt04-rights-l465087",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt04-source-l465087",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "cnt04-rights-l480586",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt04-source-l480586",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts"
+      ],
+      "status": "eligible"
+    }
+  ]
+}
