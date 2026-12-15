@@ -17,8 +17,10 @@ function browserModule(path: string, dependencies: Record<string, string> = {}) 
   let source = ts.transpileModule(readFileSync(path, "utf8"), {
     compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 },
   }).outputText;
-  for (const [specifier, url] of Object.entries(dependencies))
+  for (const [specifier, url] of Object.entries(dependencies)) {
     source = source.replaceAll(JSON.stringify(specifier), JSON.stringify(url));
+    source = source.replaceAll("'" + specifier + "'", JSON.stringify(url));
+  }
   return "data:text/javascript;base64," + Buffer.from(source).toString("base64");
 }
 const domainUrl = browserModule("src/domain/progress.ts");
@@ -30,6 +32,17 @@ const transferUrl = browserModule("src/domain/progress-transfer.ts", {
 });
 const adapterUrl = browserModule("src/adapters/indexeddb-progress.ts", {
   "../domain/progress": domainUrl, "../domain/progress-transfer": transferUrl,
+});
+// The evaluator's checksum builder is Node-only. Its response evaluation path is
+// portable and runs unmodified in the browser harness.
+const checksumStubUrl = "data:text/javascript;base64," + Buffer.from(
+  'export function packContentChecksum() { throw new Error("Build-time only"); }'
+).toString("base64");
+const evaluatorUrl = browserModule("scripts/evaluation-manifest.mjs", {
+  "./canonical-content.mjs": checksumStubUrl,
+});
+const harnessUrl = browserModule("tests/browser/offline-harness.ts", {
+  "../../scripts/evaluation-manifest.mjs": evaluatorUrl,
 });
 
 async function serveBundle() {
@@ -242,47 +255,81 @@ test("disabled IndexedDB reports memory-only and permits an online shell", async
   }, { adapterUrl, action: attemptAction() });
   expect(outcome.kind).toBe("memory-only-pending");
   expect(outcome.lossWarning).toContain("reload");
+  // A neutral test status demonstrates the warning can be presented to users.
+  await page.evaluate((warning) => {
+    const status = document.createElement("p");
+    status.setAttribute("role", "status");
+    status.textContent = warning;
+    document.body.append(status);
+  }, outcome.lossWarning);
+  await expect(page.getByRole("status").filter({ hasText: "reload" })).toBeVisible();
 });
 
-test("portable export imports into a clean profile after content cache eviction", async ({ page }) => {
+test("portable export imports into a clean profile after content cache eviction", async ({ page, context }) => {
   const file = JSON.parse(readFileSync("artifacts/EXP-01/synthetic-progress.v1.json", "utf8"));
   await page.goto("/");
   await page.waitForFunction(() => navigator.serviceWorker.controller !== null);
-  const result = await page.evaluate(async ({ adapterUrl, file }) => {
+  const exported = await page.evaluate(async ({ adapterUrl, file }) => {
     const { IndexedDBProgressRepository } = await import(adapterUrl);
     const original = new IndexedDBProgressRepository({ databaseName: "off-original" });
     await original.applyImport(await original.previewImport(file));
     const exported = await original.exportProgress(file.profile.id, file.exportedAt);
-    const clean = new IndexedDBProgressRepository({ databaseName: "off-clean" });
-    const preview = await clean.previewImport(JSON.stringify(exported.file));
-    const report = await clean.applyImport(preview);
-    const repeated = await clean.applyImport(await clean.previewImport(exported.file));
     await Promise.all((await caches.keys()).filter(x => x.startsWith("bm-boleh-shell-")).map(x => caches.delete(x)));
-    return { exported: exported.file, clean: (await clean.exportProgress(file.profile.id, file.exportedAt)).file,
-      original: (await original.exportProgress(file.profile.id, file.exportedAt)).file,
+    return exported.file;
+  }, { adapterUrl, file });
+  expect(exported).toEqual(file);
+  expect(await page.evaluate(async () => (await caches.keys()).filter(x => x.startsWith("bm-boleh-shell-")))).toEqual([]);
+  await context.setOffline(true);
+  const result = await page.evaluate(async ({ adapterUrl, exported }) => {
+    const { IndexedDBProgressRepository } = await import(adapterUrl);
+    const original = new IndexedDBProgressRepository({ databaseName: "off-original" });
+    const clean = new IndexedDBProgressRepository({ databaseName: "off-clean" });
+    const preview = await clean.previewImport(JSON.stringify(exported));
+    const report = await clean.applyImport(preview);
+    const repeated = await clean.applyImport(await clean.previewImport(exported));
+    return { online: navigator.onLine,
+      clean: (await clean.exportProgress(exported.profile.id, exported.exportedAt)).file,
+      original: (await original.exportProgress(exported.profile.id, exported.exportedAt)).file,
       additions: report.entries.map((x: { disposition: string }) => x.disposition),
       repeated: repeated.entries.map((x: { disposition: string }) => x.disposition) };
-  }, { adapterUrl, file });
-  expect(result.exported).toEqual(file);
+  }, { adapterUrl, exported });
+  expect(result.online).toBe(false);
   expect(result.clean).toEqual(file);
   expect(result.original).toEqual(file);
   expect(result.additions).toContain("addition");
+  expect(result.repeated.length).toBeGreaterThan(0);
   expect(result.repeated.every((x: string) => x === "duplicate")).toBe(true);
 });
 
-test("verified cached fixture supports reading and choosing while offline", async ({ page, context }) => {
+test("verified cached learner projection supports local selection and feedback offline", async ({ page, context }) => {
+  // The private evaluator manifest is supplied only by the test runner. It is
+  // absent from the public projection and the production build.
+  const manifest = JSON.parse(readFileSync("content/schema/fixtures/v1.2.0/evaluator-manifest.v1.2.0.json", "utf8"));
+  const source = JSON.parse(readFileSync("content/schema/fixtures/v1.2.0/valid-complete-pack.json", "utf8")).pack;
+  const { projectLearnerPack } = await import("../../scripts/learner-projection.mjs");
+  const { buildEvaluationManifest } = await import("../../scripts/evaluation-manifest.mjs");
+  const expectedProjection = projectLearnerPack(source);
+  expect(buildEvaluationManifest(source)).toEqual(manifest);
+  expect(JSON.parse(readFileSync("public/content/offline-example-v1.json", "utf8"))).toEqual(expectedProjection);
   await page.goto("/");
   await page.waitForFunction(() => navigator.serviceWorker.controller !== null);
   await context.setOffline(true);
   await page.reload();
-  const result = await page.evaluate(async () => {
+  const result = await page.evaluate(async ({ harnessUrl, manifest }) => {
+    const { chooseAndEvaluate } = await import(harnessUrl);
     const response = await fetch("/content/offline-example-v1.json");
     const pack = await response.json();
-    const example = pack.example;
-    return { version: pack.version, story: example.story,
-      first: example.choices[0].text, correct: example.choices[0].id === example.answerId,
-      incorrect: example.choices[1].id !== example.answerId };
-  });
-  expect(result).toEqual({ version: "1.0.0",
-    story: "A learner orders a drink to take away.", first: "Bungkus, ya.", correct: true, incorrect: true });
+    const puzzle = pack.puzzles.find((p: { id: string }) => p.id === "edition-01-puzzle");
+    const step = puzzle.steps[0];
+    const select = (id: string) => chooseAndEvaluate(pack, manifest, puzzle.id, step.id, id);
+    return { online: navigator.onLine, status: response.status, prompt: step.prompt,
+      accepted: select(step.interaction.options[0].id),
+      rejected: select(step.interaction.options[1].id),
+      invalid: select("missing-option"),
+      projectionHasRoutes: /"answerVariants"|"responseRoutes"|"feedbackRefId"|"answerId"/.test(JSON.stringify(pack)) };
+  }, { harnessUrl, manifest });
+  expect(result).toEqual({ online: false, status: 200, prompt: "Synthetic prompt edition-01-step-1",
+    accepted: { outcome: "accepted", feedback: "Synthetic accepted feedback for structural testing." },
+    rejected: { outcome: "rejected", feedback: "Synthetic rejected feedback for structural testing." },
+    invalid: { outcome: "unmatched", feedback: undefined }, projectionHasRoutes: false });
 });

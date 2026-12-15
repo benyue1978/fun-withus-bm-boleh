@@ -10,7 +10,7 @@ The worker verifies the manifest and each asset before marking the cache complet
 
 The shell reports failed updates and retains the stale notice across reload where local storage is available. The notice clears when a different verified build becomes active. Cache storage is separate from the progress database. The worker never deletes or rewrites progress.
 
-[Example build manifest](offline-manifest.example.json) was generated with `BUILD_ID=off01proof pnpm build`. Its SHA-256 is `3bd52f319d2d8682ec81c25088e50ed336ee553970b1b2ae6e826ea1fe973171`. A normal build uses its Git or CI build ID. The [offline example](../../public/content/offline-example-v1.json) and smoke pack are synthetic fixtures for reading and choosing offline. The neutral shell does not implement the learner screens or a released content pack.
+[Example build manifest](offline-manifest.example.json) was generated with `BUILD_ID=off01proof pnpm build`. Its SHA-256 is `b9f5b9fe84f9b1891fa041ceeef2ac6d32ccca0ca80e01936d541bd83f5a0efc`. A normal build uses its Git or CI build ID. The [offline example](../../public/content/offline-example-v1.json) is the learner projection of the pinned v1.2.0 synthetic complete-pack fixture. The browser test checks it against the accepted projector. The private evaluation manifest is supplied by the test runner only and is absent from the production build. The neutral shell does not implement learner screens or a released content pack.
 
 ## Interruption report
 
@@ -22,10 +22,10 @@ The shell reports failed updates and retains the stale notice across reload wher
 | Quota during install | Candidate cache is removed, old cache remains usable and confirmed progress is readable. |
 | Successful update | New bundle activates, previous cache remains available and confirmed progress survives offline reload. |
 | Evicted pack entry | Offline request returns 503 with a visible recovery notice. Reconnection repairs the verified entry and progress remains readable. |
-| Disabled IndexedDB | The shell remains available and the progress adapter returns a memory-only outcome with a reload loss warning. |
+| Disabled IndexedDB | The shell remains available and the progress adapter returns a memory-only outcome with a reload loss warning. A neutral test status presents the warning visibly. |
 | Journaled action followed by offline reload | The pending action is recovered and retried to persisted. An unjournaled memory-only action is absent after reload. |
-| Clean profile | The EXP-01 export is validated, previewed and applied to a clean progress store after content cache deletion. The exported file matches the original, and repeat import reports duplicates. |
-| Offline reading and choice | The cached synthetic example remains readable and its choice IDs can be evaluated without a network request. |
+| Clean profile | After deleting the content caches and taking the browser offline, the EXP-01 export is validated, previewed and applied to a clean progress store. Both stores export the original file without loss, and repeat import reports duplicates. |
+| Offline reading and choice | After an offline reload, a test-only browser harness reads the cached learner projection, submits valid and invalid selections to the accepted portable evaluator, and resolves the feedback copy. The projection has no answer routes or answer ID. The evaluator manifest is injected only for the test. |
 
 The tests use synthetic records. Storage eviction and quota are simulated by deleting a cache entry and throwing a quota exception. The disabled IndexedDB case simulates the browser restriction. These checks cover Chromium and cannot establish storage durability after device failure or browser eviction.
 
@@ -45,4 +45,6 @@ git diff --check
 
 The local run passed all six commands. The browser suite passed 31 tests. To run the focused interruption scenarios, use `pnpm exec playwright test tests/browser/offline-recovery.spec.ts --workers=2`.
 
-Independent offline review remains pending. Review static relationships, time behavior, the offline journey, recovery and portability against the accepted contracts.
+## Review fixes
+
+The independent review identified OFF-R1 (S2, selection and evaluation), OFF-R2 (S2, offline transfer ordering), and OFF-R3 (S3, visible warning evidence). The browser scenarios now exercise the portable evaluator and feedback through a test-only harness, perform transfer after eviction while offline, and show the memory-only warning in a neutral status element. Independent recheck remains pending.
