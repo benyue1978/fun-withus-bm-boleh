@@ -33,6 +33,8 @@ function copyRuntimePack(): Plugin {
 export default defineConfig({
   base: process.env.VITE_BASE_PATH ?? "/",
   plugins: [react(), copyRuntimePack()],
+  // Prebundle the calendar dependency before browser conformance imports it.
+  optimizeDeps: { include: ["moment-timezone"] },
   define: {
     "import.meta.env.VITE_BUILD_ID": JSON.stringify(currentBuildId()),
     "import.meta.env.VITE_CONTENT_PACK_VERSION": JSON.stringify(runtimePack.version),
