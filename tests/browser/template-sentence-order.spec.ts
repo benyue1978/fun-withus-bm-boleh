@@ -9,15 +9,17 @@ test("sentence order supports keyboard, hints, retry, exit and offline resume", 
   await page.getByRole("button", { name: "Show hint" }).click();
   await expect(page.getByText("Hint 2 of 2", { exact: true })).toBeVisible();
   if (process.env.TPL03_CAPTURE === "1") await page.screenshot({ path: "artifacts/TPL-03/captures/hints-390.png", fullPage: true });
-  const up = page.getByRole("button", { name: "Move tutup up" });
+  const up = page.getByRole("button", { name: "Move tutup down" });
   await up.focus();
   await page.keyboard.press("Enter");
-  await expect(page.getByRole("status")).toContainText("tutup, position 1 of 3");
+  await expect(page.getByRole("status")).toContainText("tutup, position 2 of 3");
   await expect(page.getByRole("button", { name: "Move tutup down" })).toBeFocused();
+  await page.getByRole("button", { name: "Move tutup up" }).click();
   await page.getByRole("button", { name: "Check answer" }).click();
   await expect(page.getByRole("heading", { name: "Try again" })).toBeVisible();
   if (process.env.TPL03_CAPTURE === "1") await page.screenshot({ path: "artifacts/TPL-03/captures/rejected-390.png", fullPage: true });
   await page.getByRole("button", { name: "Retry", exact: true }).click();
+  await expect(page.getByRole("button", { name: "Move tutup down" })).toBeFocused();
   await page.getByRole("button", { name: "Return to route" }).click();
   await context.setOffline(true);
   try {
@@ -34,6 +36,9 @@ test("sentence order supports keyboard, hints, retry, exit and offline resume", 
 
 test("accepts a documented alternate ordering", async ({ page }) => {
   await page.goto(base + "/tests/browser/fixtures/sentence-order.html");
+  await page.getByRole("button", { name: "Move pintu itu up" }).click();
+  await page.getByRole("button", { name: "Move pintu itu up" }).click();
+  await page.getByRole("button", { name: "Move tutup down" }).click();
   await page.getByRole("button", { name: "Check answer" }).click();
   await expect(page.getByRole("heading", { name: "That fits the sentence" })).toBeVisible();
 });
@@ -59,6 +64,7 @@ test("a second synthetic context uses its own segments and feedback", async ({ p
   await expect(page.getByText("You are asking a friend to open a book in the library.")).toBeVisible();
   await page.getByRole("button", { name: "Move buku itu up" }).click();
   await page.getByRole("button", { name: "Move buku itu up" }).click();
+  await page.getByRole("button", { name: "Move buka down" }).click();
   await page.getByRole("button", { name: "Check answer" }).click();
   await expect(page.getByRole("heading", { name: "That fits the sentence" })).toBeVisible();
 });

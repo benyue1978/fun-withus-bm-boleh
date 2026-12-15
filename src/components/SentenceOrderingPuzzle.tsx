@@ -73,6 +73,8 @@ function OrderingSession({ context, projection, savedAttempt, createSubmission, 
     <button onClick={() => onExit(null)}>Return to route</button></section>;
   const draft = state.draft as { kind?: string; orderedItemIds?: string[] } | null;
   const original = view.items.map(i => i.id);
+  // Present a deterministic starting order different from the source sequence.
+  [original[0], original[1]] = [original[1], original[0]];
   const candidate = draft?.kind === "sentence-ordering" ? draft.orderedItemIds : undefined;
   const order = candidate && candidate.length === original.length && new Set(candidate).size === original.length
     && candidate.every(i => original.includes(i)) ? candidate : original;
@@ -144,7 +146,9 @@ function OrderingSession({ context, projection, savedAttempt, createSubmission, 
       <p lang={view.locale}>{view.feedback.find(m => m.id === state.feedbackRefId)?.text ?? "We couldn’t check this order."}</p>
       <button disabled={pending || failed} onClick={() => accepted
         ? void persist(transitionAttempt(context, state, { kind: "continue" }).state, undefined, () => onContinue(transitionAttempt(context, state, { kind: "continue" }).state))
-        : void persist(transitionAttempt(context, state, { kind: "retry" }).state)}> {accepted ? "Continue" : "Retry"}</button></div>}
+        : void persist(transitionAttempt(context, state, { kind: "retry" }).state, undefined, () => {
+            requestAnimationFrame(() => controls.current.get(order[0] + "down")?.focus());
+          })}> {accepted ? "Continue" : "Retry"}</button></div>}
     <p role="status" aria-live="polite">{notice}</p>
     {failed && <button onClick={() => void retryAction.current?.()}>Retry saving progress</button>}
     <button disabled={pending || failed} onClick={() => {
