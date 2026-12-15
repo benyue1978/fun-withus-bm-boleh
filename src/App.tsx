@@ -1,7 +1,10 @@
-import { useCallback, useEffect, useRef, useState } from "react";
+import { lazy, Suspense, useCallback, useEffect, useRef, useState } from "react";
 import type { RuntimePack } from "./types";
-import { FirstStopPuzzle } from "./learner/FirstStopPuzzle";
-import { firstStop, firstStopAvailable, type FirstStopFeedback } from "./learner/first-stop";
+import { firstStopAvailable, firstStopReleaseAtUtc } from "./learner/route-release";
+
+const DevSituationPuzzle = import.meta.env.DEV
+  ? lazy(() => import("./components/DevSituationPuzzle").then(module => ({ default: module.DevSituationPuzzle })))
+  : null;
 import "./app.css";
 
 type AppProps = {
@@ -51,9 +54,10 @@ function Today({ available, onStart }: { available: boolean; onStart: () => void
       </div>
       <section className="mission">
         <p className="eyebrow">{available ? "Today’s mission" : "Route guide"}</p>
-        <h2>{available ? firstStop.title : "What happens at each stop"}</h2>
-        <p>{available ? firstStop.scenario : "Make a language choice, read the explanation, then open the linked story."}</p>
-        {available && <button className="primary-action" onClick={onStart}>Start today’s route</button>}
+        <h2>{available ? "Your first situation" : "What happens at each stop"}</h2>
+        <p>{available ? "Choose the response that fits the situation." : "Make a language choice, read the explanation, then open the linked story."}</p>
+        {available && DevSituationPuzzle && <button className="primary-action" onClick={onStart}>Start today’s route</button>}
+        {available && !DevSituationPuzzle && <p>This route is unavailable until an accepted content pack is connected.</p>}
       </section>
     </div>
   </>;
@@ -62,11 +66,11 @@ function Today({ available, onStart }: { available: boolean; onStart: () => void
 export function LearnerJourney() {
   const [now, setNow] = useState(() => Date.now());
   const [requested, setRequested] = useState<Screen>(screenAtPath);
-  const [feedback, setFeedback] = useState<FirstStopFeedback | null>(null);
+  const [hasFeedback, setHasFeedback] = useState(false);
   const headingContainer = useRef<HTMLElement>(null);
   const previousScreen = useRef<Screen | null>(null);
   const available = firstStopAvailable(now);
-  const screen = !available ? "today" : requested === "feedback" && !feedback ? "puzzle" : requested;
+  const screen = !available ? "today" : requested === "feedback" && !hasFeedback ? "puzzle" : requested;
 
   const navigate = useCallback((next: Screen, replace = false) => {
     window.history[replace ? "replaceState" : "pushState"]({}, "", screenPath(next));
@@ -81,7 +85,7 @@ export function LearnerJourney() {
 
   useEffect(() => {
     const refresh = () => setNow(Date.now());
-    const untilRelease = Date.parse(firstStop.releaseAtUtc) - Date.now();
+    const untilRelease = Date.parse(firstStopReleaseAtUtc) - Date.now();
     const timer = untilRelease > 0 ? window.setTimeout(refresh, Math.min(untilRelease, 2_147_483_647)) : undefined;
     window.addEventListener("focus", refresh);
     document.addEventListener("visibilitychange", refresh);
@@ -99,8 +103,9 @@ export function LearnerJourney() {
     previousScreen.current = screen;
   }, [requested, screen, navigate]);
 
-  const goToday = () => { setFeedback(null); navigate("today"); };
-  const showFeedback = (result: FirstStopFeedback) => { setFeedback(result); navigate("feedback"); };
+  const goToday = () => { setHasFeedback(false); navigate("today"); };
+  const showFeedback = () => { setHasFeedback(true); navigate("feedback", true); };
+  const resumePuzzle = () => { setHasFeedback(false); navigate("puzzle", true); };
 
   return <div className="learner-app">
     <header className="learner-header">
@@ -113,19 +118,17 @@ export function LearnerJourney() {
       </nav>
     </header>
     <main className="learner-main" ref={headingContainer}>
-      {screen === "today" && <Today available={available} onStart={() => { setFeedback(null); navigate("puzzle"); }} />}
-      {screen === "puzzle" && <FirstStopPuzzle onFeedback={showFeedback} onExit={goToday} />}
-      {screen === "feedback" && feedback && <>
-        <p className="eyebrow">Day 01 · Step 1 of 5</p>
-        <h1 tabIndex={-1} aria-describedby="feedback-message">{feedback.outcome === "accepted" ? "That fits the situation" : "Try again"}</h1>
-        <section className={"feedback-panel " + feedback.outcome} aria-label="Answer feedback">
-          <p className="eyebrow">{feedback.outcome === "accepted" ? "Answer accepted" : "Answer to revisit"}</p>
-          <p id="feedback-message">{feedback.message}</p>
+      {screen === "today" && <Today available={available} onStart={() => { setHasFeedback(false); navigate("puzzle"); }} />}
+      {(screen === "puzzle" || screen === "feedback") && (
+        DevSituationPuzzle ? <Suspense fallback={<p role="status">Loading puzzle…</p>}>
+          <DevSituationPuzzle onFeedback={showFeedback} onResume={resumePuzzle}
+            onContinue={() => { setHasFeedback(false); navigate("today", true); }} onExit={goToday} />
+        </Suspense> : <section aria-label="Puzzle">
+          <h1 tabIndex={-1}>Puzzle unavailable</h1>
+          <p role="alert">This puzzle is unavailable. Return to the route to continue.</p>
+          <button onClick={goToday}>Return to route</button>
         </section>
-        {feedback.outcome === "rejected"
-          ? <button className="primary-action" onClick={() => { setFeedback(null); navigate("puzzle"); }}>Retry question</button>
-          : <button className="primary-action" onClick={goToday}>Back to Today</button>}
-      </>}
+      )}
     </main>
   </div>;
 }
