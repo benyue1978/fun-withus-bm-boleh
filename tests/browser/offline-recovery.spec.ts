@@ -4,6 +4,7 @@ import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 import { extname, resolve, sep } from "node:path";
 import ts from "typescript";
+import { build } from "vite";
 import { attemptAction, saveAction } from "../progress-fixtures";
 
 type Failure = "none" | "valid" | "corrupt" | "version" | "quota";
@@ -23,16 +24,13 @@ function browserModule(path: string, dependencies: Record<string, string> = {}) 
   }
   return "data:text/javascript;base64," + Buffer.from(source).toString("base64");
 }
-const domainUrl = browserModule("src/domain/progress.ts");
-const schemaUrl = "data:text/javascript;base64," + Buffer.from(
-  "export default " + readFileSync("src/domain/progress-export.v1.schema.json", "utf8")
-).toString("base64");
-const transferUrl = browserModule("src/domain/progress-transfer.ts", {
-  "./progress": domainUrl, "./progress-export.v1.schema.json": schemaUrl,
-});
-const adapterUrl = browserModule("src/adapters/indexeddb-progress.ts", {
-  "../domain/progress": domainUrl, "../domain/progress-transfer": transferUrl,
-});
+// Bundle the real adapter and its timezone dependency into a self-contained
+// module. These tests import it from a data URL after the browser goes offline.
+const adapterBundle = await build({ configFile: false, logLevel: "silent",
+  build: { write: false, minify: false, lib: { entry: resolve("src/adapters/indexeddb-progress.ts"), formats: ["es"] } } });
+const adapterOutput = (Array.isArray(adapterBundle) ? adapterBundle[0] : adapterBundle).output[0];
+if (adapterOutput.type !== "chunk") throw new Error("Missing adapter test bundle");
+const adapterUrl = "data:text/javascript;base64," + Buffer.from(adapterOutput.code).toString("base64");
 const responseEvaluatorUrl = browserModule("src/domain/response-evaluator.ts");
 const harnessUrl = browserModule("tests/browser/offline-harness.ts", {
   "../../src/domain/response-evaluator.ts": responseEvaluatorUrl,
