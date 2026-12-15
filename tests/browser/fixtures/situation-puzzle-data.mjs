@@ -4,7 +4,7 @@ import { projectLearnerPack } from "../../../scripts/learner-projection.mjs";
 import { buildEvaluationManifest } from "../../../scripts/evaluation-manifest.mjs";
 
 // Test-only adaptation of the schema fixture. No editorial or release approval is implied.
-export function createSituationTestData() {
+export function createSituationTestData(scenario = "kopitiam") {
   const { pack } = JSON.parse(readFileSync("content/schema/fixtures/v1.2.0/valid-complete-pack.json", "utf8"));
   const puzzle = pack.puzzleInstances[0];
   const step = puzzle.steps[0];
@@ -27,6 +27,28 @@ export function createSituationTestData() {
   step.hints[1].text = "Pilih ungkapan untuk meminta minuman dibungkus.";
   step.feedbackMessages[0].text = "Permintaan ini sesuai untuk dibawa pulang.";
   step.feedbackMessages[1].text = "Makan sini bermaksud makan di sini. Cuba lagi.";
+  if (scenario === "office") {
+    puzzle.prompt = "You are a new employee speaking politely to a supervisor in an office.";
+    step.prompt = "How would you politely ask to borrow a pen?";
+    step.interaction.options[0].label = "Boleh saya pinjam pen ini?";
+    step.interaction.options[1].label = "Pen itu di mana?";
+    step.interaction.options[2].label = "Boleh saya pinjam pen?";
+    step.hints[0].text = "Ask for permission to borrow something.";
+    step.hints[1].text = "Look for a polite request using boleh saya.";
+    step.feedbackMessages[0].text = "Permintaan ini sesuai untuk meminta izin.";
+    step.feedbackMessages[1].text = "Soalan itu bertanya lokasi pen. Cuba lagi.";
+    const second = puzzle.steps[1];
+    second.prompt = "How would you ask permission to enter the meeting room?";
+    second.interaction.options[0].label = "Boleh saya masuk?";
+    second.interaction.options[1].label = "Bilik itu di mana?";
+    second.interaction.options[1].register = "casual";
+    second.hints[0].text = "You need permission before entering.";
+    second.hints[1].text = "Look for a request to enter.";
+    second.feedbackMessages[0].text = "Soalan ini meminta izin untuk masuk.";
+    second.feedbackMessages[1].text = "Soalan itu bertanya lokasi bilik. Cuba lagi.";
+  } else if (scenario !== "kopitiam") {
+    throw new Error("Unknown situation fixture");
+  }
   const entities = {
     pack: new Map([[pack.packId, pack]]),
     arc: new Map(pack.arcs.map(x => [x.id, x])),

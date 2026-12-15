@@ -35,6 +35,21 @@ type View = {
 const record = (x: unknown): x is Record<string, unknown> => typeof x === "object" && x !== null && !Array.isArray(x);
 const text = (x: unknown): x is string => typeof x === "string" && x.trim().length > 0;
 
+/** Presentation contract for the shared attempt model. Persistence and navigation
+ * remain caller-owned; the engine determines which transitions are valid. */
+export function situationPresentation(state: AttemptState) {
+  const phase = state.phase;
+  const feedback = phase === "accepted" || phase === "rejected" || phase === "unmatched" || phase === "debrief-or-exit";
+  return {
+    feedback,
+    editable: phase === "step-ready" || phase === "input-in-progress" || phase === "hint-1-shown" || phase === "hint-2-shown",
+    outcome: phase === "accepted" || phase === "debrief-or-exit" ? "accepted" as const
+      : phase === "rejected" ? "rejected" as const : phase === "unmatched" ? "unmatched" as const : null,
+    hintsShown: state.hintLevel,
+    canRevealHint: state.hintLevel < 2 && !feedback && phase !== "unavailable" && phase !== "exited",
+  };
+}
+
 /** Only allow learner fields from the same bound snapshot into the view. */
 export function situationView(context: AttemptContext | null, projection: unknown): View | null {
   if (!context || context.ref.template.id !== "situation-register.v1" || context.ref.template.version !== 1
@@ -113,9 +128,10 @@ function SituationPuzzleSession(props: SituationPuzzleProps) {
     </section>
   );
   const feedback = view.feedback.find(m => m.id === state.feedbackRefId);
-  const showingFeedback = state.phase === "accepted" || state.phase === "rejected" || state.phase === "unmatched" || state.phase === "debrief-or-exit";
+  const presentation = situationPresentation(state);
+  const showingFeedback = presentation.feedback;
   const selected = optimisticOption ?? (record(state.draft) && state.draft.kind === "situation-register-choice" ? state.draft.optionId : null);
-  const editable = !showingFeedback && state.phase !== "debrief-or-exit" && state.phase !== "unavailable" && state.phase !== "exited";
+  const editable = presentation.editable;
   const checkpoint = async (next: AttemptState, done?: () => void): Promise<boolean> => {
     if (submitting.current) return false;
     if (!props.onCheckpoint) { setState(next); setOptimisticOption(null); done?.(); return true; }
@@ -250,28 +266,26 @@ function SituationPuzzleSession(props: SituationPuzzleProps) {
               </label>
             ))}
           </fieldset>
-          {state.hintLevel > 0 && (
-            <div className="situation-puzzle__hints">
+            <div className="situation-puzzle__hints" aria-live="polite" aria-relevant="additions">
               {view.hints.slice(0, state.hintLevel).map((message, index) => (
                 <div key={message.id}><strong>Hint {index + 1} of 2</strong><p lang={message.locale}>{message.text}</p></div>
               ))}
             </div>
-          )}
           <div className="situation-puzzle__actions">
             <button type="button" className="situation-puzzle__primary" disabled={!selected || pending || failedCheckpoint} onClick={() => void submit()}>{pending ? "Checking answer…" : "Check answer"}</button>
-            {state.hintLevel < 2 && <button type="button" disabled={pending || retryingSubmission || failedCheckpoint} onClick={hint}>{state.hintLevel ? "Reveal a little more" : "Show hint"}</button>}
+            {presentation.canRevealHint && <button type="button" disabled={pending || retryingSubmission || failedCheckpoint} onClick={hint}>{state.hintLevel ? "Reveal a little more" : "Show hint"}</button>}
           </div>
           {!selected && <p>Choose an answer to continue.</p>}
         </>
       )}
       {showingFeedback && (
         <div className="situation-puzzle__feedback">
-          <h1 ref={feedbackHeading} tabIndex={-1}>{state.phase === "accepted" || state.phase === "debrief-or-exit" ? "That fits the situation" : state.phase === "rejected" ? "Try again" : "Check your answer"}</h1>
+          <h1 ref={feedbackHeading} tabIndex={-1}>{presentation.outcome === "accepted" ? "That fits the situation" : presentation.outcome === "rejected" ? "Try again" : "Check your answer"}</h1>
           {state.phase !== "unmatched" && feedback
             ? <p lang={feedback.locale}>{feedback.text}</p>
             : <p>We couldn’t check this answer. Try again or return to the route.</p>}
           {state.hintLevel > 0 && <p>Hint used.</p>}
-          {(state.phase === "accepted" || state.phase === "debrief-or-exit")
+          {presentation.outcome === "accepted"
             ? <button type="button" disabled={pending || failedCheckpoint} className="situation-puzzle__primary" onClick={next}>Continue</button>
             : <button type="button" disabled={pending || failedCheckpoint} className="situation-puzzle__primary" onClick={retry}>Retry</button>}
         </div>
