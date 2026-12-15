@@ -71,3 +71,14 @@ The non-MYT example uses R18's unchanged UTC due instant and New York label;
 its single-item queue is an independent design fixture. Capture assertions
 cover these controls at every width. DES09-R2 remains open for independent
 recheck of the refreshed source and captures.
+
+## Independent recheck
+
+Reviewer `/root` recorded a scoped PASS at
+`7bf9e2c28551b070fa3db38e5797eb7f1fb3f947`. The reviewer inspected pre-release,
+Today, Day 30, non-MYT review and desktop captures. DES09-R1 and DES09-R2
+(S2) were verified corrected. The R18 UTC/zone and queue evidence was coherent.
+The prior DES08-R3 (S3) heading margin was addressed by the responsive
+question typography and reading margins. Real assistive-technology, platform
+safe-area and browser zoom testing remain unverified. This verdict covers the
+design study only.
