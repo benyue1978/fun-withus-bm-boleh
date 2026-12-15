@@ -2,6 +2,7 @@ import { Buffer } from 'node:buffer';
 import { createHash } from 'node:crypto';
 import { readFileSync, realpathSync } from 'node:fs';
 import path from 'node:path';
+import process from 'node:process';
 import { evaluateRelease, repositoryResolver, assertCleanProjection } from '../tools/content-release/gate.mjs';
 import { buildEvaluationManifest } from './evaluation-manifest.mjs';
 
@@ -29,6 +30,10 @@ export async function prepareProductionPack(root, mode = 'configured') {
     const config = JSON.parse(readWithin(root, 'content/runtime-candidate.json'));
     if (config.formatVersion !== 1) throw new Error('Unsupported runtime candidate configuration');
     if (config.releaseReport === null && config.releaseBindings === null) return null;
+    if (config.purpose !== 'local-internal-draft-evaluation')
+      throw new Error('Unsupported runtime candidate purpose');
+    if (process.env.VERCEL_ENV === 'production')
+      throw new Error('Internal candidate is not authorized for Vercel Production');
     const report = JSON.parse(readWithin(root, config.releaseReport));
     const bindings = JSON.parse(readWithin(root, config.releaseBindings));
     request = { report, sourceIssue: bindings.sourceIssue, editorEvidence: bindings.editorEvidence ?? null,
