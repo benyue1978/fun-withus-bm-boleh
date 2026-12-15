@@ -2,13 +2,44 @@ import { useEffect, useState } from "react";
 import { IndexedDBProgressRepository } from "../adapters/indexeddb-progress";
 import { SparkReading } from "./SparkReading";
 
-type DevData = { projection: unknown; editionId: string; targetId: string };
+type DevData = { projection: unknown; editionId: string; targetId: string; versionId: string; highlightId: string };
 type Projection = {
+  contentVersionRef: { id: string };
   editions: { id: string; puzzleInstanceId: string; sparkId: string }[];
   puzzles: { id: string; steps: { targetId: string }[] }[];
   sparks: { id: string; highlightRefIds: string[] }[];
-  highlightRefs: { id: string; targetId: string }[];
+  highlightRefs: { id: string; sparkId: string; targetId: string }[];
 };
+
+async function loadDevSpark(signal?: AbortSignal): Promise<DevData> {
+  if (!import.meta.env.DEV) throw new Error("Development bridge unavailable");
+  const response = await fetch(import.meta.env.BASE_URL + "content/offline-example-v1.json", { signal });
+  if (!response.ok) throw new Error("Projection unavailable");
+  const projection = await response.json() as Projection;
+  const edition = projection.editions.find(e => e.id === "edition-01");
+  const puzzle = projection.puzzles.find(p => p.id === edition?.puzzleInstanceId);
+  const spark = projection.sparks.find(s => s.id === edition?.sparkId);
+  const ref = projection.highlightRefs.find(r => r.sparkId === spark?.id && spark.highlightRefIds.includes(r.id)
+    && puzzle?.steps.some(step => step.targetId === r.targetId));
+  if (!edition || !ref || !projection.contentVersionRef?.id) throw new Error("Linked target unavailable");
+  return { projection, editionId: edition.id, targetId: ref.targetId, versionId: projection.contentVersionRef.id, highlightId: ref.id };
+}
+
+/** Restore only an acknowledged journal entry for this exact linked development story. */
+export async function hasRecoverableDevSpark(): Promise<boolean> {
+  const repository = new IndexedDBProgressRepository();
+  try {
+    const data = await loadDevSpark();
+    const pending = await repository.recoverPendingActions();
+    return pending.some(action => (action.kind === "save-target" || action.kind === "unsave-target")
+      && action.profileId === "local-profile" && action.savedTarget.targetId === data.targetId
+      && action.savedTarget.contentVersionId === data.versionId && action.savedTarget.contextRef === data.highlightId);
+  } catch {
+    return false;
+  } finally {
+    await repository.close();
+  }
+}
 
 /** Development-only bridge to the existing synthetic projection. */
 export function DevSparkReading({ onFinish, onExit, onPendingChange }: { onFinish: () => void; onExit: () => void; onPendingChange: (pending: boolean) => void }) {
@@ -17,25 +48,16 @@ export function DevSparkReading({ onFinish, onExit, onPendingChange }: { onFinis
   const [failed, setFailed] = useState(false);
   useEffect(() => {
     const controller = new AbortController();
-    if (!import.meta.env.DEV) { setFailed(true); return; }
-    void (async () => {
-      const response = await fetch(import.meta.env.BASE_URL + "content/offline-example-v1.json", { signal: controller.signal });
-      if (!response.ok) throw new Error("projection unavailable");
-      const projection = await response.json() as Projection;
-      const edition = projection.editions.find(e => e.id === "edition-01");
-      const puzzle = projection.puzzles.find(p => p.id === edition?.puzzleInstanceId);
-      const spark = projection.sparks.find(s => s.id === edition?.sparkId);
-      const ref = projection.highlightRefs.find(r => spark?.highlightRefIds.includes(r.id)
-        && puzzle?.steps.some(step => step.targetId === r.targetId));
-      if (!edition || !ref) throw new Error("linked target unavailable");
-      if (!controller.signal.aborted) setData({ projection, editionId: edition.id, targetId: ref.targetId });
-    })().catch(() => { if (!controller.signal.aborted) setFailed(true); });
-    return () => controller.abort();
-  }, []);
+    void loadDevSpark(controller.signal).then(value => {
+      if (!controller.signal.aborted) setData(value);
+    }).catch(() => { if (!controller.signal.aborted) setFailed(true); });
+    return () => { controller.abort(); void repository.close(); };
+  }, [repository]);
   if (failed) return <section><h1>Spark unavailable</h1><p role="alert">The linked story could not be loaded.</p>
     <button type="button" onClick={onExit}>Back to today</button></section>;
   if (!data) return <p role="status">Loading Spark…</p>;
-  return <SparkReading {...data} profileId="local-profile" repository={repository}
+  return <SparkReading projection={data.projection} editionId={data.editionId} targetId={data.targetId}
+    profileId="local-profile" repository={repository}
     createId={() => crypto.randomUUID()} nowUtc={() => new Date().toISOString()}
     onFinish={onFinish} onExit={onExit} onPendingChange={onPendingChange} />;
 }

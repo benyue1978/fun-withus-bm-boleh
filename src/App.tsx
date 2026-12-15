@@ -72,6 +72,7 @@ export function LearnerJourney() {
   const [requested, setRequested] = useState<Screen>(screenAtPath);
   const [hasFeedback, setHasFeedback] = useState(false);
   const [sparkUnlocked, setSparkUnlocked] = useState(false);
+  const [restoringSpark, setRestoringSpark] = useState(() => screenAtPath() === "spark" && firstStopAvailable(Date.now()));
   const [sparkPending, setSparkPending] = useState(false);
   const pendingRef = useRef(false);
   const headingContainer = useRef<HTMLElement>(null);
@@ -83,6 +84,21 @@ export function LearnerJourney() {
     window.history[replace ? "replaceState" : "pushState"]({}, "", screenPath(next));
     setRequested(next);
   }, []);
+
+  useEffect(() => {
+    if (!restoringSpark) return;
+    let cancelled = false;
+    const restore = async () => {
+      let recoverable = false;
+      if (import.meta.env.DEV) {
+        const { hasRecoverableDevSpark } = await import("./components/DevSparkReading");
+        recoverable = await hasRecoverableDevSpark();
+      }
+      if (!cancelled) { setSparkUnlocked(recoverable); setRestoringSpark(false); }
+    };
+    void restore().catch(() => { if (!cancelled) setRestoringSpark(false); });
+    return () => { cancelled = true; };
+  }, [restoringSpark]);
 
   useEffect(() => {
     const onPop = () => {
@@ -111,11 +127,11 @@ export function LearnerJourney() {
   }, [now]);
 
   useEffect(() => {
-    if (requested !== screen) navigate(screen, true);
+    if (!restoringSpark && requested !== screen) navigate(screen, true);
     if (previousScreen.current !== null && previousScreen.current !== screen)
       headingContainer.current?.querySelector<HTMLElement>("h1")?.focus();
     previousScreen.current = screen;
-  }, [requested, screen, navigate]);
+  }, [requested, screen, navigate, restoringSpark]);
 
   const setPending = useCallback((pending: boolean) => { pendingRef.current = pending; setSparkPending(pending); }, []);
   const goToday = () => { if (pendingRef.current) return; setHasFeedback(false); setSparkUnlocked(false); navigate("today"); };
@@ -133,7 +149,8 @@ export function LearnerJourney() {
       </nav>
     </header>
     <main className="learner-main" ref={headingContainer}>
-      {screen === "today" && <Today available={available} onStart={() => { setHasFeedback(false); navigate("puzzle"); }} />}
+      {restoringSpark && <p role="status">Checking for a pending Spark change…</p>}
+      {!restoringSpark && screen === "today" && <Today available={available} onStart={() => { setHasFeedback(false); navigate("puzzle"); }} />}
       {(screen === "puzzle" || screen === "feedback") && (
         DevSituationPuzzle ? <Suspense fallback={<p role="status">Loading puzzle…</p>}>
           <DevSituationPuzzle onFeedback={showFeedback} onResume={resumePuzzle}

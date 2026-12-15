@@ -50,3 +50,11 @@ Screenshots use Chromium and the local fonts. Actual screen-reader, device and q
 ## Independent review
 
 Pending independent journey and accessibility review of the exact candidate revision. Record S1/S2 fixes and rechecks before acceptance. Record remaining S3/S4 with owner and follow-up.
+
+## Review findings
+
+VS03-R1 (S2) — Opposing save and undo actions could stage against the same target under different record IDs. The adapter now checks the journal for opposing actions on the same profile and target inside the staging transaction. A two-tab regression checks rejection, reload, recovery and a subsequent save.
+
+VS03-R2 (S2) — Reloading the Spark route previously lost its in-memory navigation guard. The development bridge now restores the route only for an acknowledged journal action matching the exact profile, content version, target and highlight. The view offers retry using the original action ID. The browser regression reloads the actual route offline and retries against native IndexedDB. Its test harness replays previously loaded Vite resources to model a cached shell because the development server has no service worker. Memory-only actions remain unrecoverable after reload.
+
+Independent recheck is pending.

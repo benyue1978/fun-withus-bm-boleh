@@ -166,6 +166,18 @@ export class IndexedDBProgressRepository implements ProgressRepository, Progress
           // this transaction scope, so conflicting records cannot poison the journal.
           const reserved = await request<Entry | undefined>(journal.index("recordKey").get(entry.recordKey));
           if (reserved) throw new ActionConflict(entry.id);
+          if (action.kind === "save-target" || action.kind === "unsave-target") {
+            // Serialize opposing changes for the same profile/target across tabs.
+            // The transaction also covers the journal, so a pending undo cannot
+            // race a second save even when their saved-record IDs differ.
+            const pending = await request<Entry[]>(journal.getAll());
+            const item = action.savedTarget;
+            if (pending.some(({ action: other }) =>
+              (other.kind === "save-target" || other.kind === "unsave-target")
+              && (action.kind === "unsave-target" || other.kind === "unsave-target")
+              && other.savedTarget.profileId === item.profileId && other.savedTarget.targetId === item.targetId))
+              throw new ActionConflict(entry.id);
+          }
           if ((entry.reviewTargetKey && await request(journal.index("reviewTargetKey").get(entry.reviewTargetKey))) ||
             (entry.reviewScheduleKey && await request(journal.index("reviewScheduleKey").get(entry.reviewScheduleKey))))
             throw new ActionConflict(entry.id);
