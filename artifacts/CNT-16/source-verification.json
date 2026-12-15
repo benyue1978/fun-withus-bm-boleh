@@ -1,0 +1,16 @@
+{
+  "result": "pass",
+  "verifiedSenses": [
+    "L269860-S1",
+    "L673725-S1",
+    "L409435-S1",
+    "L617896-S1",
+    "L408863-S1",
+    "L483510-S1",
+    "L310891-S1",
+    "L577684-S1",
+    "L625055-S1",
+    "L480582-S1"
+  ],
+  "scope": "Pinned lexical bytes, language, lemma and sense only. Original synthesis wording remains unreviewed."
+}

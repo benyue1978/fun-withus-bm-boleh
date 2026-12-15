@@ -1,0 +1,1457 @@
+{
+  "targets": [],
+  "linguisticRecords": [],
+  "sources": [],
+  "rightsRecords": [],
+  "reviewPrompts": [],
+  "puzzleInstances": [
+    {
+      "id": "edition-29-puzzle-01",
+      "editionId": "edition-29",
+      "templateRef": {
+        "id": "context-expression-matching.v1",
+        "version": 1
+      },
+      "authoringLocale": "ms-MY",
+      "learningLocale": "ms-MY",
+      "prompt": "Padankan setiap situasi dengan ayat yang sesuai.",
+      "stepIds": [
+        "edition-29-puzzle-01-step-01",
+        "edition-29-puzzle-01-step-02",
+        "edition-29-puzzle-01-step-03",
+        "edition-29-puzzle-01-step-04",
+        "edition-29-puzzle-01-step-05"
+      ],
+      "targetIds": [
+        "lex-bm-tiket-001",
+        "lex-bm-pemandu-001",
+        "lex-bm-harga-001",
+        "lex-bm-bayar-001",
+        "lex-bm-bilik-001"
+      ],
+      "steps": [
+        {
+          "id": "edition-29-puzzle-01-step-01",
+          "sequence": 1,
+          "targetId": "lex-bm-tiket-001",
+          "prompt": "Padankan setiap situasi dengan ayat yang sesuai.",
+          "interaction": {
+            "kind": "context-expression-matching",
+            "leftItems": [
+              {
+                "id": "edition-29-puzzle-01-step-01-context-1",
+                "text": "Anda perlu menunjukkan bukti perjalanan bas."
+              },
+              {
+                "id": "edition-29-puzzle-01-step-01-context-2",
+                "text": "Anda mahu mengetahui nombor bilik hotel."
+              }
+            ],
+            "rightItems": [
+              {
+                "id": "edition-29-puzzle-01-step-01-expression-1",
+                "text": "Ini tiket bas saya."
+              },
+              {
+                "id": "edition-29-puzzle-01-step-01-expression-2",
+                "text": "Apakah nombor bilik saya?"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "edition-29-puzzle-01-step-01-answer-accept",
+              "decision": "accept",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "edition-29-puzzle-01-step-01-context-1",
+                    "rightItemId": "edition-29-puzzle-01-step-01-expression-1"
+                  },
+                  {
+                    "leftItemId": "edition-29-puzzle-01-step-01-context-2",
+                    "rightItemId": "edition-29-puzzle-01-step-01-expression-2"
+                  }
+                ]
+              },
+              "rationale": "Ayat tiket menunjukkan bukti perjalanan, manakala soalan nombor mengenal pasti bilik.",
+              "feedbackRefId": "edition-29-puzzle-01-step-01-feedback-accept",
+              "editorialReviewIds": [
+                "edition-29-puzzle-01-step-01-answer-accept-editorial"
+              ]
+            },
+            {
+              "id": "edition-29-puzzle-01-step-01-answer-reject",
+              "decision": "reject",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "edition-29-puzzle-01-step-01-context-1",
+                    "rightItemId": "edition-29-puzzle-01-step-01-expression-2"
+                  },
+                  {
+                    "leftItemId": "edition-29-puzzle-01-step-01-context-2",
+                    "rightItemId": "edition-29-puzzle-01-step-01-expression-1"
+                  }
+                ]
+              },
+              "rationale": "Soalan nombor bilik tidak menunjukkan bukti perjalanan bas.",
+              "feedbackRefId": "edition-29-puzzle-01-step-01-feedback-reject",
+              "editorialReviewIds": [
+                "edition-29-puzzle-01-step-01-answer-reject-editorial"
+              ]
+            }
+          ],
+          "hints": [
+            {
+              "id": "edition-29-puzzle-01-step-01-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Cari bukti yang digunakan untuk perjalanan."
+            },
+            {
+              "id": "edition-29-puzzle-01-step-01-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Tiket membuktikan perjalanan, manakala nombor mengenal pasti bilik."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "edition-29-puzzle-01-step-01-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Ayat tiket menunjukkan bukti perjalanan, manakala soalan nombor mengenal pasti bilik."
+            },
+            {
+              "id": "edition-29-puzzle-01-step-01-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Soalan nombor bilik tidak menunjukkan bukti perjalanan bas."
+            }
+          ]
+        },
+        {
+          "id": "edition-29-puzzle-01-step-02",
+          "sequence": 2,
+          "targetId": "lex-bm-pemandu-001",
+          "prompt": "Padankan setiap situasi dengan ayat yang sesuai.",
+          "interaction": {
+            "kind": "context-expression-matching",
+            "leftItems": [
+              {
+                "id": "edition-29-puzzle-01-step-02-context-1",
+                "text": "Anda mahu menyebut orang yang memandu bas."
+              },
+              {
+                "id": "edition-29-puzzle-01-step-02-context-2",
+                "text": "Anda mahu menyebut orang yang menaiki bas sebagai penumpang."
+              }
+            ],
+            "rightItems": [
+              {
+                "id": "edition-29-puzzle-01-step-02-expression-2",
+                "text": "Penumpang itu menunggu di dalam bas."
+              },
+              {
+                "id": "edition-29-puzzle-01-step-02-expression-1",
+                "text": "Pemandu itu memandu bas."
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "edition-29-puzzle-01-step-02-answer-accept",
+              "decision": "accept",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "edition-29-puzzle-01-step-02-context-1",
+                    "rightItemId": "edition-29-puzzle-01-step-02-expression-1"
+                  },
+                  {
+                    "leftItemId": "edition-29-puzzle-01-step-02-context-2",
+                    "rightItemId": "edition-29-puzzle-01-step-02-expression-2"
+                  }
+                ]
+              },
+              "rationale": "Pemandu memandu bas, manakala penumpang berada di dalam bas sebagai penumpang.",
+              "feedbackRefId": "edition-29-puzzle-01-step-02-feedback-accept",
+              "editorialReviewIds": [
+                "edition-29-puzzle-01-step-02-answer-accept-editorial"
+              ]
+            },
+            {
+              "id": "edition-29-puzzle-01-step-02-answer-reject",
+              "decision": "reject",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "edition-29-puzzle-01-step-02-context-1",
+                    "rightItemId": "edition-29-puzzle-01-step-02-expression-2"
+                  },
+                  {
+                    "leftItemId": "edition-29-puzzle-01-step-02-context-2",
+                    "rightItemId": "edition-29-puzzle-01-step-02-expression-1"
+                  }
+                ]
+              },
+              "rationale": "Ayat tentang penumpang tidak menyebut orang yang memandu.",
+              "feedbackRefId": "edition-29-puzzle-01-step-02-feedback-reject",
+              "editorialReviewIds": [
+                "edition-29-puzzle-01-step-02-answer-reject-editorial"
+              ]
+            }
+          ],
+          "hints": [
+            {
+              "id": "edition-29-puzzle-01-step-02-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Perhatikan tugas setiap orang."
+            },
+            {
+              "id": "edition-29-puzzle-01-step-02-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Pemandu mengawal bas, penumpang menaikinya."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "edition-29-puzzle-01-step-02-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Pemandu memandu bas, manakala penumpang berada di dalam bas sebagai penumpang."
+            },
+            {
+              "id": "edition-29-puzzle-01-step-02-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Ayat tentang penumpang tidak menyebut orang yang memandu."
+            }
+          ]
+        },
+        {
+          "id": "edition-29-puzzle-01-step-03",
+          "sequence": 3,
+          "targetId": "lex-bm-harga-001",
+          "prompt": "Padankan setiap situasi dengan ayat yang sesuai.",
+          "interaction": {
+            "kind": "context-expression-matching",
+            "leftItems": [
+              {
+                "id": "edition-29-puzzle-01-step-03-context-1",
+                "text": "Anda mahu bertanya jumlah wang untuk membeli buku."
+              },
+              {
+                "id": "edition-29-puzzle-01-step-03-context-2",
+                "text": "Anda sudah memilih barang dan mahu membuat bayaran."
+              }
+            ],
+            "rightItems": [
+              {
+                "id": "edition-29-puzzle-01-step-03-expression-1",
+                "text": "Berapakah harga buku ini?"
+              },
+              {
+                "id": "edition-29-puzzle-01-step-03-expression-2",
+                "text": "Saya mahu bayar sekarang."
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "edition-29-puzzle-01-step-03-answer-accept",
+              "decision": "accept",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "edition-29-puzzle-01-step-03-context-1",
+                    "rightItemId": "edition-29-puzzle-01-step-03-expression-1"
+                  },
+                  {
+                    "leftItemId": "edition-29-puzzle-01-step-03-context-2",
+                    "rightItemId": "edition-29-puzzle-01-step-03-expression-2"
+                  }
+                ]
+              },
+              "rationale": "Soalan harga meminta jumlah wang, manakala ayat kedua menyatakan niat membayar.",
+              "feedbackRefId": "edition-29-puzzle-01-step-03-feedback-accept",
+              "editorialReviewIds": [
+                "edition-29-puzzle-01-step-03-answer-accept-editorial"
+              ]
+            },
+            {
+              "id": "edition-29-puzzle-01-step-03-answer-reject",
+              "decision": "reject",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "edition-29-puzzle-01-step-03-context-1",
+                    "rightItemId": "edition-29-puzzle-01-step-03-expression-2"
+                  },
+                  {
+                    "leftItemId": "edition-29-puzzle-01-step-03-context-2",
+                    "rightItemId": "edition-29-puzzle-01-step-03-expression-1"
+                  }
+                ]
+              },
+              "rationale": "Niat membayar tidak meminta harga buku.",
+              "feedbackRefId": "edition-29-puzzle-01-step-03-feedback-reject",
+              "editorialReviewIds": [
+                "edition-29-puzzle-01-step-03-answer-reject-editorial"
+              ]
+            }
+          ],
+          "hints": [
+            {
+              "id": "edition-29-puzzle-01-step-03-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Bezakan bertanya jumlah dengan membuat bayaran."
+            },
+            {
+              "id": "edition-29-puzzle-01-step-03-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Harga ialah jumlah yang perlu dibayar."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "edition-29-puzzle-01-step-03-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Soalan harga meminta jumlah wang, manakala ayat kedua menyatakan niat membayar."
+            },
+            {
+              "id": "edition-29-puzzle-01-step-03-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Niat membayar tidak meminta harga buku."
+            }
+          ]
+        },
+        {
+          "id": "edition-29-puzzle-01-step-04",
+          "sequence": 4,
+          "targetId": "lex-bm-bayar-001",
+          "prompt": "Padankan setiap situasi dengan ayat yang sesuai.",
+          "interaction": {
+            "kind": "context-expression-matching",
+            "leftItems": [
+              {
+                "id": "edition-29-puzzle-01-step-04-context-1",
+                "text": "Anda mahu membuat bayaran di kaunter."
+              },
+              {
+                "id": "edition-29-puzzle-01-step-04-context-2",
+                "text": "Anda mahu menyemak wang baki selepas membayar."
+              }
+            ],
+            "rightItems": [
+              {
+                "id": "edition-29-puzzle-01-step-04-expression-2",
+                "text": "Saya mahu semak baki wang."
+              },
+              {
+                "id": "edition-29-puzzle-01-step-04-expression-1",
+                "text": "Saya mahu bayar di kaunter."
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "edition-29-puzzle-01-step-04-answer-accept",
+              "decision": "accept",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "edition-29-puzzle-01-step-04-context-1",
+                    "rightItemId": "edition-29-puzzle-01-step-04-expression-1"
+                  },
+                  {
+                    "leftItemId": "edition-29-puzzle-01-step-04-context-2",
+                    "rightItemId": "edition-29-puzzle-01-step-04-expression-2"
+                  }
+                ]
+              },
+              "rationale": "Ayat pertama menyatakan tindakan bayar, manakala ayat kedua menyatakan semakan baki.",
+              "feedbackRefId": "edition-29-puzzle-01-step-04-feedback-accept",
+              "editorialReviewIds": [
+                "edition-29-puzzle-01-step-04-answer-accept-editorial"
+              ]
+            },
+            {
+              "id": "edition-29-puzzle-01-step-04-answer-reject",
+              "decision": "reject",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "edition-29-puzzle-01-step-04-context-1",
+                    "rightItemId": "edition-29-puzzle-01-step-04-expression-2"
+                  },
+                  {
+                    "leftItemId": "edition-29-puzzle-01-step-04-context-2",
+                    "rightItemId": "edition-29-puzzle-01-step-04-expression-1"
+                  }
+                ]
+              },
+              "rationale": "Menyemak baki berlaku selepas bayaran dan tidak menyatakan niat untuk bayar.",
+              "feedbackRefId": "edition-29-puzzle-01-step-04-feedback-reject",
+              "editorialReviewIds": [
+                "edition-29-puzzle-01-step-04-answer-reject-editorial"
+              ]
+            }
+          ],
+          "hints": [
+            {
+              "id": "edition-29-puzzle-01-step-04-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Cari tindakan membuat bayaran."
+            },
+            {
+              "id": "edition-29-puzzle-01-step-04-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Bayar berlaku sebelum baki disemak."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "edition-29-puzzle-01-step-04-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Ayat pertama menyatakan tindakan bayar, manakala ayat kedua menyatakan semakan baki."
+            },
+            {
+              "id": "edition-29-puzzle-01-step-04-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Menyemak baki berlaku selepas bayaran dan tidak menyatakan niat untuk bayar."
+            }
+          ]
+        },
+        {
+          "id": "edition-29-puzzle-01-step-05",
+          "sequence": 5,
+          "targetId": "lex-bm-bilik-001",
+          "prompt": "Padankan setiap situasi dengan ayat yang sesuai.",
+          "interaction": {
+            "kind": "context-expression-matching",
+            "leftItems": [
+              {
+                "id": "edition-29-puzzle-01-step-05-context-1",
+                "text": "Anda mahu meminta tempat tidur di hotel."
+              },
+              {
+                "id": "edition-29-puzzle-01-step-05-context-2",
+                "text": "Anda mahu memberitahu lokasi mesyuarat di tempat kerja."
+              }
+            ],
+            "rightItems": [
+              {
+                "id": "edition-29-puzzle-01-step-05-expression-1",
+                "text": "Saya mahu bilik untuk bermalam."
+              },
+              {
+                "id": "edition-29-puzzle-01-step-05-expression-2",
+                "text": "Mesyuarat itu di pejabat."
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "edition-29-puzzle-01-step-05-answer-accept",
+              "decision": "accept",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "edition-29-puzzle-01-step-05-context-1",
+                    "rightItemId": "edition-29-puzzle-01-step-05-expression-1"
+                  },
+                  {
+                    "leftItemId": "edition-29-puzzle-01-step-05-context-2",
+                    "rightItemId": "edition-29-puzzle-01-step-05-expression-2"
+                  }
+                ]
+              },
+              "rationale": "Bilik diminta untuk bermalam, manakala pejabat disebut sebagai lokasi mesyuarat.",
+              "feedbackRefId": "edition-29-puzzle-01-step-05-feedback-accept",
+              "editorialReviewIds": [
+                "edition-29-puzzle-01-step-05-answer-accept-editorial"
+              ]
+            },
+            {
+              "id": "edition-29-puzzle-01-step-05-answer-reject",
+              "decision": "reject",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "edition-29-puzzle-01-step-05-context-1",
+                    "rightItemId": "edition-29-puzzle-01-step-05-expression-2"
+                  },
+                  {
+                    "leftItemId": "edition-29-puzzle-01-step-05-context-2",
+                    "rightItemId": "edition-29-puzzle-01-step-05-expression-1"
+                  }
+                ]
+              },
+              "rationale": "Ayat tentang pejabat tidak meminta bilik untuk bermalam.",
+              "feedbackRefId": "edition-29-puzzle-01-step-05-feedback-reject",
+              "editorialReviewIds": [
+                "edition-29-puzzle-01-step-05-answer-reject-editorial"
+              ]
+            }
+          ],
+          "hints": [
+            {
+              "id": "edition-29-puzzle-01-step-05-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Fikirkan tempat untuk bermalam."
+            },
+            {
+              "id": "edition-29-puzzle-01-step-05-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Bilik boleh digunakan untuk tidur, pejabat ialah tempat urusan kerja."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "edition-29-puzzle-01-step-05-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Bilik diminta untuk bermalam, manakala pejabat disebut sebagai lokasi mesyuarat."
+            },
+            {
+              "id": "edition-29-puzzle-01-step-05-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Ayat tentang pejabat tidak meminta bilik untuk bermalam."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "edition-30-puzzle-01",
+      "editionId": "edition-30",
+      "templateRef": {
+        "id": "context-expression-matching.v1",
+        "version": 1
+      },
+      "authoringLocale": "ms-MY",
+      "learningLocale": "ms-MY",
+      "prompt": "Padankan setiap situasi dengan ayat yang sesuai.",
+      "stepIds": [
+        "edition-30-puzzle-01-step-01",
+        "edition-30-puzzle-01-step-02",
+        "edition-30-puzzle-01-step-03",
+        "edition-30-puzzle-01-step-04",
+        "edition-30-puzzle-01-step-05"
+      ],
+      "targetIds": [
+        "lex-bm-klinik-001",
+        "lex-bm-ubat-001",
+        "lex-bm-suhu-001",
+        "lex-bm-pemeriksaan-001",
+        "lex-bm-saiz-001"
+      ],
+      "steps": [
+        {
+          "id": "edition-30-puzzle-01-step-01",
+          "sequence": 1,
+          "targetId": "lex-bm-klinik-001",
+          "prompt": "Padankan setiap situasi dengan ayat yang sesuai.",
+          "interaction": {
+            "kind": "context-expression-matching",
+            "leftItems": [
+              {
+                "id": "edition-30-puzzle-01-step-01-context-1",
+                "text": "Anda mahu berjumpa doktor di tempat rawatan kecil."
+              },
+              {
+                "id": "edition-30-puzzle-01-step-01-context-2",
+                "text": "Anda mahu mendapatkan ubat di tempat yang menjualnya."
+              }
+            ],
+            "rightItems": [
+              {
+                "id": "edition-30-puzzle-01-step-01-expression-2",
+                "text": "Saya mahu ke farmasi untuk mendapatkan ubat."
+              },
+              {
+                "id": "edition-30-puzzle-01-step-01-expression-1",
+                "text": "Saya mahu ke klinik untuk berjumpa doktor."
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "edition-30-puzzle-01-step-01-answer-accept",
+              "decision": "accept",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "edition-30-puzzle-01-step-01-context-1",
+                    "rightItemId": "edition-30-puzzle-01-step-01-expression-1"
+                  },
+                  {
+                    "leftItemId": "edition-30-puzzle-01-step-01-context-2",
+                    "rightItemId": "edition-30-puzzle-01-step-01-expression-2"
+                  }
+                ]
+              },
+              "rationale": "Klinik sepadan dengan lawatan berjumpa doktor, farmasi dengan mendapatkan ubat.",
+              "feedbackRefId": "edition-30-puzzle-01-step-01-feedback-accept",
+              "editorialReviewIds": [
+                "edition-30-puzzle-01-step-01-answer-accept-editorial"
+              ]
+            },
+            {
+              "id": "edition-30-puzzle-01-step-01-answer-reject",
+              "decision": "reject",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "edition-30-puzzle-01-step-01-context-1",
+                    "rightItemId": "edition-30-puzzle-01-step-01-expression-2"
+                  },
+                  {
+                    "leftItemId": "edition-30-puzzle-01-step-01-context-2",
+                    "rightItemId": "edition-30-puzzle-01-step-01-expression-1"
+                  }
+                ]
+              },
+              "rationale": "Ayat ke farmasi menyatakan tujuan mendapatkan ubat, bukan berjumpa doktor.",
+              "feedbackRefId": "edition-30-puzzle-01-step-01-feedback-reject",
+              "editorialReviewIds": [
+                "edition-30-puzzle-01-step-01-answer-reject-editorial"
+              ]
+            }
+          ],
+          "hints": [
+            {
+              "id": "edition-30-puzzle-01-step-01-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Bezakan tujuan lawatan ke kedua-dua tempat."
+            },
+            {
+              "id": "edition-30-puzzle-01-step-01-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Klinik untuk berjumpa doktor, farmasi untuk mendapatkan ubat."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "edition-30-puzzle-01-step-01-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Klinik sepadan dengan lawatan berjumpa doktor, farmasi dengan mendapatkan ubat."
+            },
+            {
+              "id": "edition-30-puzzle-01-step-01-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Ayat ke farmasi menyatakan tujuan mendapatkan ubat, bukan berjumpa doktor."
+            }
+          ]
+        },
+        {
+          "id": "edition-30-puzzle-01-step-02",
+          "sequence": 2,
+          "targetId": "lex-bm-ubat-001",
+          "prompt": "Padankan setiap situasi dengan ayat yang sesuai.",
+          "interaction": {
+            "kind": "context-expression-matching",
+            "leftItems": [
+              {
+                "id": "edition-30-puzzle-01-step-02-context-1",
+                "text": "Anda mahu meminta petugas menunjukkan label ubat."
+              },
+              {
+                "id": "edition-30-puzzle-01-step-02-context-2",
+                "text": "Anda mahu bertanya waktu menerima rawatan."
+              }
+            ],
+            "rightItems": [
+              {
+                "id": "edition-30-puzzle-01-step-02-expression-1",
+                "text": "Boleh tunjukkan label ubat ini?"
+              },
+              {
+                "id": "edition-30-puzzle-01-step-02-expression-2",
+                "text": "Bilakah rawatan saya?"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "edition-30-puzzle-01-step-02-answer-accept",
+              "decision": "accept",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "edition-30-puzzle-01-step-02-context-1",
+                    "rightItemId": "edition-30-puzzle-01-step-02-expression-1"
+                  },
+                  {
+                    "leftItemId": "edition-30-puzzle-01-step-02-context-2",
+                    "rightItemId": "edition-30-puzzle-01-step-02-expression-2"
+                  }
+                ]
+              },
+              "rationale": "Permintaan pertama menyebut label ubat, manakala soalan kedua bertanya waktu rawatan.",
+              "feedbackRefId": "edition-30-puzzle-01-step-02-feedback-accept",
+              "editorialReviewIds": [
+                "edition-30-puzzle-01-step-02-answer-accept-editorial"
+              ]
+            },
+            {
+              "id": "edition-30-puzzle-01-step-02-answer-reject",
+              "decision": "reject",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "edition-30-puzzle-01-step-02-context-1",
+                    "rightItemId": "edition-30-puzzle-01-step-02-expression-2"
+                  },
+                  {
+                    "leftItemId": "edition-30-puzzle-01-step-02-context-2",
+                    "rightItemId": "edition-30-puzzle-01-step-02-expression-1"
+                  }
+                ]
+              },
+              "rationale": "Soalan waktu rawatan tidak meminta label ubat.",
+              "feedbackRefId": "edition-30-puzzle-01-step-02-feedback-reject",
+              "editorialReviewIds": [
+                "edition-30-puzzle-01-step-02-answer-reject-editorial"
+              ]
+            }
+          ],
+          "hints": [
+            {
+              "id": "edition-30-puzzle-01-step-02-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Cari benda yang mempunyai label."
+            },
+            {
+              "id": "edition-30-puzzle-01-step-02-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Ubat mempunyai label yang boleh ditunjukkan."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "edition-30-puzzle-01-step-02-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Permintaan pertama menyebut label ubat, manakala soalan kedua bertanya waktu rawatan."
+            },
+            {
+              "id": "edition-30-puzzle-01-step-02-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Soalan waktu rawatan tidak meminta label ubat."
+            }
+          ]
+        },
+        {
+          "id": "edition-30-puzzle-01-step-03",
+          "sequence": 3,
+          "targetId": "lex-bm-suhu-001",
+          "prompt": "Padankan setiap situasi dengan ayat yang sesuai.",
+          "interaction": {
+            "kind": "context-expression-matching",
+            "leftItems": [
+              {
+                "id": "edition-30-puzzle-01-step-03-context-1",
+                "text": "Anda mahu mengetahui bacaan panas atau sejuk badan."
+              },
+              {
+                "id": "edition-30-puzzle-01-step-03-context-2",
+                "text": "Anda mahu mengetahui nombor giliran anda."
+              }
+            ],
+            "rightItems": [
+              {
+                "id": "edition-30-puzzle-01-step-03-expression-2",
+                "text": "Berapakah nombor giliran saya?"
+              },
+              {
+                "id": "edition-30-puzzle-01-step-03-expression-1",
+                "text": "Berapakah suhu badan saya?"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "edition-30-puzzle-01-step-03-answer-accept",
+              "decision": "accept",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "edition-30-puzzle-01-step-03-context-1",
+                    "rightItemId": "edition-30-puzzle-01-step-03-expression-1"
+                  },
+                  {
+                    "leftItemId": "edition-30-puzzle-01-step-03-context-2",
+                    "rightItemId": "edition-30-puzzle-01-step-03-expression-2"
+                  }
+                ]
+              },
+              "rationale": "Soalan suhu meminta bacaan badan, manakala soalan nombor meminta giliran.",
+              "feedbackRefId": "edition-30-puzzle-01-step-03-feedback-accept",
+              "editorialReviewIds": [
+                "edition-30-puzzle-01-step-03-answer-accept-editorial"
+              ]
+            },
+            {
+              "id": "edition-30-puzzle-01-step-03-answer-reject",
+              "decision": "reject",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "edition-30-puzzle-01-step-03-context-1",
+                    "rightItemId": "edition-30-puzzle-01-step-03-expression-2"
+                  },
+                  {
+                    "leftItemId": "edition-30-puzzle-01-step-03-context-2",
+                    "rightItemId": "edition-30-puzzle-01-step-03-expression-1"
+                  }
+                ]
+              },
+              "rationale": "Nombor giliran tidak memberikan bacaan suhu badan.",
+              "feedbackRefId": "edition-30-puzzle-01-step-03-feedback-reject",
+              "editorialReviewIds": [
+                "edition-30-puzzle-01-step-03-answer-reject-editorial"
+              ]
+            }
+          ],
+          "hints": [
+            {
+              "id": "edition-30-puzzle-01-step-03-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Cari ukuran panas atau sejuk."
+            },
+            {
+              "id": "edition-30-puzzle-01-step-03-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Suhu ialah bacaan panas atau sejuk, nombor pula mengenal pasti giliran."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "edition-30-puzzle-01-step-03-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Soalan suhu meminta bacaan badan, manakala soalan nombor meminta giliran."
+            },
+            {
+              "id": "edition-30-puzzle-01-step-03-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Nombor giliran tidak memberikan bacaan suhu badan."
+            }
+          ]
+        },
+        {
+          "id": "edition-30-puzzle-01-step-04",
+          "sequence": 4,
+          "targetId": "lex-bm-pemeriksaan-001",
+          "prompt": "Padankan setiap situasi dengan ayat yang sesuai.",
+          "interaction": {
+            "kind": "context-expression-matching",
+            "leftItems": [
+              {
+                "id": "edition-30-puzzle-01-step-04-context-1",
+                "text": "Anda mahu bertanya waktu doktor menilai keadaan anda."
+              },
+              {
+                "id": "edition-30-puzzle-01-step-04-context-2",
+                "text": "Anda mahu bertanya waktu menerima rawatan."
+              }
+            ],
+            "rightItems": [
+              {
+                "id": "edition-30-puzzle-01-step-04-expression-1",
+                "text": "Bilakah pemeriksaan saya?"
+              },
+              {
+                "id": "edition-30-puzzle-01-step-04-expression-2",
+                "text": "Bilakah rawatan saya?"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "edition-30-puzzle-01-step-04-answer-accept",
+              "decision": "accept",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "edition-30-puzzle-01-step-04-context-1",
+                    "rightItemId": "edition-30-puzzle-01-step-04-expression-1"
+                  },
+                  {
+                    "leftItemId": "edition-30-puzzle-01-step-04-context-2",
+                    "rightItemId": "edition-30-puzzle-01-step-04-expression-2"
+                  }
+                ]
+              },
+              "rationale": "Pemeriksaan merujuk penilaian keadaan, manakala rawatan merujuk tindakan merawat.",
+              "feedbackRefId": "edition-30-puzzle-01-step-04-feedback-accept",
+              "editorialReviewIds": [
+                "edition-30-puzzle-01-step-04-answer-accept-editorial"
+              ]
+            },
+            {
+              "id": "edition-30-puzzle-01-step-04-answer-reject",
+              "decision": "reject",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "edition-30-puzzle-01-step-04-context-1",
+                    "rightItemId": "edition-30-puzzle-01-step-04-expression-2"
+                  },
+                  {
+                    "leftItemId": "edition-30-puzzle-01-step-04-context-2",
+                    "rightItemId": "edition-30-puzzle-01-step-04-expression-1"
+                  }
+                ]
+              },
+              "rationale": "Soalan rawatan tidak bertanya waktu pemeriksaan.",
+              "feedbackRefId": "edition-30-puzzle-01-step-04-feedback-reject",
+              "editorialReviewIds": [
+                "edition-30-puzzle-01-step-04-answer-reject-editorial"
+              ]
+            }
+          ],
+          "hints": [
+            {
+              "id": "edition-30-puzzle-01-step-04-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Bezakan penilaian keadaan daripada tindakan merawat."
+            },
+            {
+              "id": "edition-30-puzzle-01-step-04-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Pemeriksaan menilai keadaan, rawatan melibatkan usaha merawat."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "edition-30-puzzle-01-step-04-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Pemeriksaan merujuk penilaian keadaan, manakala rawatan merujuk tindakan merawat."
+            },
+            {
+              "id": "edition-30-puzzle-01-step-04-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Soalan rawatan tidak bertanya waktu pemeriksaan."
+            }
+          ]
+        },
+        {
+          "id": "edition-30-puzzle-01-step-05",
+          "sequence": 5,
+          "targetId": "lex-bm-saiz-001",
+          "prompt": "Padankan setiap situasi dengan ayat yang sesuai.",
+          "interaction": {
+            "kind": "context-expression-matching",
+            "leftItems": [
+              {
+                "id": "edition-30-puzzle-01-step-05-context-1",
+                "text": "Baju yang dicuba terlalu kecil. Minta ukuran yang lebih besar."
+              },
+              {
+                "id": "edition-30-puzzle-01-step-05-context-2",
+                "text": "Anda mahu bertanya sama ada baju itu berwarna biru."
+              }
+            ],
+            "rightItems": [
+              {
+                "id": "edition-30-puzzle-01-step-05-expression-2",
+                "text": "Ada baju warna biru?"
+              },
+              {
+                "id": "edition-30-puzzle-01-step-05-expression-1",
+                "text": "Ada saiz yang lebih besar?"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "edition-30-puzzle-01-step-05-answer-accept",
+              "decision": "accept",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "edition-30-puzzle-01-step-05-context-1",
+                    "rightItemId": "edition-30-puzzle-01-step-05-expression-1"
+                  },
+                  {
+                    "leftItemId": "edition-30-puzzle-01-step-05-context-2",
+                    "rightItemId": "edition-30-puzzle-01-step-05-expression-2"
+                  }
+                ]
+              },
+              "rationale": "Soalan saiz meminta ukuran lebih besar, manakala soalan warna meminta pilihan biru.",
+              "feedbackRefId": "edition-30-puzzle-01-step-05-feedback-accept",
+              "editorialReviewIds": [
+                "edition-30-puzzle-01-step-05-answer-accept-editorial"
+              ]
+            },
+            {
+              "id": "edition-30-puzzle-01-step-05-answer-reject",
+              "decision": "reject",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "edition-30-puzzle-01-step-05-context-1",
+                    "rightItemId": "edition-30-puzzle-01-step-05-expression-2"
+                  },
+                  {
+                    "leftItemId": "edition-30-puzzle-01-step-05-context-2",
+                    "rightItemId": "edition-30-puzzle-01-step-05-expression-1"
+                  }
+                ]
+              },
+              "rationale": "Soalan warna tidak meminta ukuran baju yang lebih besar.",
+              "feedbackRefId": "edition-30-puzzle-01-step-05-feedback-reject",
+              "editorialReviewIds": [
+                "edition-30-puzzle-01-step-05-answer-reject-editorial"
+              ]
+            }
+          ],
+          "hints": [
+            {
+              "id": "edition-30-puzzle-01-step-05-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Cari permintaan tentang ukuran pakaian."
+            },
+            {
+              "id": "edition-30-puzzle-01-step-05-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Saiz menerangkan ukuran, warna menerangkan rupa seperti biru."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "edition-30-puzzle-01-step-05-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Soalan saiz meminta ukuran lebih besar, manakala soalan warna meminta pilihan biru."
+            },
+            {
+              "id": "edition-30-puzzle-01-step-05-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Soalan warna tidak meminta ukuran baju yang lebih besar."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "evidenceLinks": [
+    {
+      "id": "cnt16-evidence-edition-29-puzzle-01-step-01",
+      "subjectType": "step",
+      "subjectId": "edition-29-puzzle-01-step-01",
+      "sourceId": "cnt08-source-l269860",
+      "locator": "L269860-S1, revision 2305398366",
+      "claim": "Lexical sense reference for tiket. Original synthesis wording and context remain unreviewed."
+    },
+    {
+      "id": "cnt16-evidence-edition-29-puzzle-01-step-02",
+      "subjectType": "step",
+      "subjectId": "edition-29-puzzle-01-step-02",
+      "sourceId": "cnt08-source-l673725",
+      "locator": "L673725-S1, revision 2347551752",
+      "claim": "Lexical sense reference for pemandu. Original synthesis wording and context remain unreviewed."
+    },
+    {
+      "id": "cnt16-evidence-edition-29-puzzle-01-step-03",
+      "subjectType": "step",
+      "subjectId": "edition-29-puzzle-01-step-03",
+      "sourceId": "cnt04-source-l409435",
+      "locator": "L409435-S1, revision 2315120397",
+      "claim": "Lexical sense reference for harga. Original synthesis wording and context remain unreviewed."
+    },
+    {
+      "id": "cnt16-evidence-edition-29-puzzle-01-step-04",
+      "subjectType": "step",
+      "subjectId": "edition-29-puzzle-01-step-04",
+      "sourceId": "cnt06-source-l617896",
+      "locator": "L617896-S1, revision 2297081803",
+      "claim": "Lexical sense reference for bayar. Original synthesis wording and context remain unreviewed."
+    },
+    {
+      "id": "cnt16-evidence-edition-29-puzzle-01-step-05",
+      "subjectType": "step",
+      "subjectId": "edition-29-puzzle-01-step-05",
+      "sourceId": "cnt04-source-l408863",
+      "locator": "L408863-S1, revision 2300425985",
+      "claim": "Lexical sense reference for bilik. Original synthesis wording and context remain unreviewed."
+    },
+    {
+      "id": "cnt16-evidence-edition-30-puzzle-01-step-01",
+      "subjectType": "step",
+      "subjectId": "edition-30-puzzle-01-step-01",
+      "sourceId": "cnt12-source-l483510",
+      "locator": "L483510-S1, revision 2330767321",
+      "claim": "Lexical sense reference for klinik. Original synthesis wording and context remain unreviewed."
+    },
+    {
+      "id": "cnt16-evidence-edition-30-puzzle-01-step-02",
+      "subjectType": "step",
+      "subjectId": "edition-30-puzzle-01-step-02",
+      "sourceId": "cnt12-source-l310891",
+      "locator": "L310891-S1, revision 2296782981",
+      "claim": "Lexical sense reference for ubat. Original synthesis wording and context remain unreviewed."
+    },
+    {
+      "id": "cnt16-evidence-edition-30-puzzle-01-step-03",
+      "subjectType": "step",
+      "subjectId": "edition-30-puzzle-01-step-03",
+      "sourceId": "cnt14-source-l577684",
+      "locator": "L577684-S1, revision 2297131248",
+      "claim": "Lexical sense reference for suhu. Original synthesis wording and context remain unreviewed."
+    },
+    {
+      "id": "cnt16-evidence-edition-30-puzzle-01-step-04",
+      "subjectType": "step",
+      "subjectId": "edition-30-puzzle-01-step-04",
+      "sourceId": "cnt14-source-l625055",
+      "locator": "L625055-S1, revision 2296855135",
+      "claim": "Lexical sense reference for pemeriksaan. Original synthesis wording and context remain unreviewed."
+    },
+    {
+      "id": "cnt16-evidence-edition-30-puzzle-01-step-05",
+      "subjectType": "step",
+      "subjectId": "edition-30-puzzle-01-step-05",
+      "sourceId": "cnt12-source-l480582",
+      "locator": "L480582-S1, revision 2306007374",
+      "claim": "Lexical sense reference for saiz. Original synthesis wording and context remain unreviewed."
+    }
+  ],
+  "editorialReviews": [
+    {
+      "id": "edition-29-puzzle-01-step-01-answer-accept-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-29-puzzle-01-step-01-answer-accept",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional synthesis copy. Context and register remain unverified."
+    },
+    {
+      "id": "edition-29-puzzle-01-step-01-answer-reject-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-29-puzzle-01-step-01-answer-reject",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional synthesis copy. Context and register remain unverified."
+    },
+    {
+      "id": "edition-29-puzzle-01-step-01-editorial",
+      "subjectType": "step",
+      "subjectId": "edition-29-puzzle-01-step-01",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional synthesis copy. Context and register remain unverified."
+    },
+    {
+      "id": "edition-29-puzzle-01-step-02-answer-accept-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-29-puzzle-01-step-02-answer-accept",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional synthesis copy. Context and register remain unverified."
+    },
+    {
+      "id": "edition-29-puzzle-01-step-02-answer-reject-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-29-puzzle-01-step-02-answer-reject",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional synthesis copy. Context and register remain unverified."
+    },
+    {
+      "id": "edition-29-puzzle-01-step-02-editorial",
+      "subjectType": "step",
+      "subjectId": "edition-29-puzzle-01-step-02",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional synthesis copy. Context and register remain unverified."
+    },
+    {
+      "id": "edition-29-puzzle-01-step-03-answer-accept-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-29-puzzle-01-step-03-answer-accept",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional synthesis copy. Context and register remain unverified."
+    },
+    {
+      "id": "edition-29-puzzle-01-step-03-answer-reject-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-29-puzzle-01-step-03-answer-reject",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional synthesis copy. Context and register remain unverified."
+    },
+    {
+      "id": "edition-29-puzzle-01-step-03-editorial",
+      "subjectType": "step",
+      "subjectId": "edition-29-puzzle-01-step-03",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional synthesis copy. Context and register remain unverified."
+    },
+    {
+      "id": "edition-29-puzzle-01-step-04-answer-accept-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-29-puzzle-01-step-04-answer-accept",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional synthesis copy. Context and register remain unverified."
+    },
+    {
+      "id": "edition-29-puzzle-01-step-04-answer-reject-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-29-puzzle-01-step-04-answer-reject",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional synthesis copy. Context and register remain unverified."
+    },
+    {
+      "id": "edition-29-puzzle-01-step-04-editorial",
+      "subjectType": "step",
+      "subjectId": "edition-29-puzzle-01-step-04",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional synthesis copy. Context and register remain unverified."
+    },
+    {
+      "id": "edition-29-puzzle-01-step-05-answer-accept-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-29-puzzle-01-step-05-answer-accept",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional synthesis copy. Context and register remain unverified."
+    },
+    {
+      "id": "edition-29-puzzle-01-step-05-answer-reject-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-29-puzzle-01-step-05-answer-reject",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional synthesis copy. Context and register remain unverified."
+    },
+    {
+      "id": "edition-29-puzzle-01-step-05-editorial",
+      "subjectType": "step",
+      "subjectId": "edition-29-puzzle-01-step-05",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional synthesis copy. Context and register remain unverified."
+    },
+    {
+      "id": "edition-30-puzzle-01-step-01-answer-accept-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-30-puzzle-01-step-01-answer-accept",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional synthesis copy. Context and register remain unverified."
+    },
+    {
+      "id": "edition-30-puzzle-01-step-01-answer-reject-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-30-puzzle-01-step-01-answer-reject",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional synthesis copy. Context and register remain unverified."
+    },
+    {
+      "id": "edition-30-puzzle-01-step-01-editorial",
+      "subjectType": "step",
+      "subjectId": "edition-30-puzzle-01-step-01",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional synthesis copy. Context and register remain unverified."
+    },
+    {
+      "id": "edition-30-puzzle-01-step-02-answer-accept-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-30-puzzle-01-step-02-answer-accept",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional synthesis copy. Context and register remain unverified."
+    },
+    {
+      "id": "edition-30-puzzle-01-step-02-answer-reject-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-30-puzzle-01-step-02-answer-reject",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional synthesis copy. Context and register remain unverified."
+    },
+    {
+      "id": "edition-30-puzzle-01-step-02-editorial",
+      "subjectType": "step",
+      "subjectId": "edition-30-puzzle-01-step-02",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional synthesis copy. Context and register remain unverified."
+    },
+    {
+      "id": "edition-30-puzzle-01-step-03-answer-accept-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-30-puzzle-01-step-03-answer-accept",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional synthesis copy. Context and register remain unverified."
+    },
+    {
+      "id": "edition-30-puzzle-01-step-03-answer-reject-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-30-puzzle-01-step-03-answer-reject",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional synthesis copy. Context and register remain unverified."
+    },
+    {
+      "id": "edition-30-puzzle-01-step-03-editorial",
+      "subjectType": "step",
+      "subjectId": "edition-30-puzzle-01-step-03",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional synthesis copy. Context and register remain unverified."
+    },
+    {
+      "id": "edition-30-puzzle-01-step-04-answer-accept-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-30-puzzle-01-step-04-answer-accept",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional synthesis copy. Context and register remain unverified."
+    },
+    {
+      "id": "edition-30-puzzle-01-step-04-answer-reject-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-30-puzzle-01-step-04-answer-reject",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional synthesis copy. Context and register remain unverified."
+    },
+    {
+      "id": "edition-30-puzzle-01-step-04-editorial",
+      "subjectType": "step",
+      "subjectId": "edition-30-puzzle-01-step-04",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional synthesis copy. Context and register remain unverified."
+    },
+    {
+      "id": "edition-30-puzzle-01-step-05-answer-accept-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-30-puzzle-01-step-05-answer-accept",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional synthesis copy. Context and register remain unverified."
+    },
+    {
+      "id": "edition-30-puzzle-01-step-05-answer-reject-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-30-puzzle-01-step-05-answer-reject",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional synthesis copy. Context and register remain unverified."
+    },
+    {
+      "id": "edition-30-puzzle-01-step-05-editorial",
+      "subjectType": "step",
+      "subjectId": "edition-30-puzzle-01-step-05",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional synthesis copy. Context and register remain unverified."
+    }
+  ]
+}

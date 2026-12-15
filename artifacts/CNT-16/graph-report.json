@@ -1,0 +1,62 @@
+{
+  "result": "pass",
+  "puzzles": 2,
+  "steps": 10,
+  "newTargets": 0,
+  "newFirstTransferPrompts": 0,
+  "reusedTargetIds": [
+    "lex-bm-tiket-001",
+    "lex-bm-pemandu-001",
+    "lex-bm-harga-001",
+    "lex-bm-bayar-001",
+    "lex-bm-bilik-001",
+    "lex-bm-klinik-001",
+    "lex-bm-ubat-001",
+    "lex-bm-suhu-001",
+    "lex-bm-pemeriksaan-001",
+    "lex-bm-saiz-001"
+  ],
+  "wordCounts": [
+    {
+      "stepId": "edition-29-puzzle-01-step-01",
+      "prompt": 7
+    },
+    {
+      "stepId": "edition-29-puzzle-01-step-02",
+      "prompt": 7
+    },
+    {
+      "stepId": "edition-29-puzzle-01-step-03",
+      "prompt": 7
+    },
+    {
+      "stepId": "edition-29-puzzle-01-step-04",
+      "prompt": 7
+    },
+    {
+      "stepId": "edition-29-puzzle-01-step-05",
+      "prompt": 7
+    },
+    {
+      "stepId": "edition-30-puzzle-01-step-01",
+      "prompt": 7
+    },
+    {
+      "stepId": "edition-30-puzzle-01-step-02",
+      "prompt": 7
+    },
+    {
+      "stepId": "edition-30-puzzle-01-step-03",
+      "prompt": 7
+    },
+    {
+      "stepId": "edition-30-puzzle-01-step-04",
+      "prompt": 7
+    },
+    {
+      "stepId": "edition-30-puzzle-01-step-05",
+      "prompt": 7
+    }
+  ],
+  "scope": "Only synthesis puzzles and step evidence. Earlier targets, source records and first-transfer prompts remain unchanged."
+}

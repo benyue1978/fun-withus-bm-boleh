@@ -1,0 +1,16 @@
+{
+  "overlaySha256": "0904c73d58ee6d71aa3479aa73ab97b2ae8a350b85060ba2af94d3a88141d115",
+  "capstoneSha256": "3db2e617e27bf5d799b52eb03a596518edf6c4285f3b6a2089da25459887d804",
+  "counts": {
+    "situation-register.v1": 7,
+    "word-form-meaning.v1": 7,
+    "sentence-ordering.v1": 8,
+    "context-expression-matching.v1": 8
+  },
+  "puzzles": 30,
+  "steps": 150,
+  "uniqueTargets": 140,
+  "uniqueFirstTransfers": 140,
+  "reusedCapstoneTargets": 10,
+  "newFirstTransfers": 0
+}
