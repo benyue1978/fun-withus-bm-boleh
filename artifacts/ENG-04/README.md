@@ -23,4 +23,6 @@ The [hash list](SHA256SUMS) pins source, tests and input fixtures. Run `shasum -
 
 ## Independent review
 
-Pending independent game journey and portability review. Review exact implementation revision above and record findings, evidence, disposition, fix revision and independent recheck here before merge.
+Independent game journey and portability reviewer /root reviewed `3dca21f` and raised ENG04-R1 (S2). Exit marked the state exited without preserving the phase, so resume returned a state that could not continue. Fix `78633aa8c9ffbfe0f741692974257fb82e0586f9` records the prior phase and restores it through the same snapshot validation, rejecting inconsistent exit snapshots. The regression covers hinted and rejected states and retry after recovery. /root independently rechecked that exact revision and returned PASS, closing ENG04-R1. The author did not perform the recheck.
+
+All six verification commands above were rerun after the fix and passed. Browser smoke passed 33 tests.
