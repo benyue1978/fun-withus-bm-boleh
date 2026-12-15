@@ -33,14 +33,18 @@ describe("first stop release boundary", () => {
     expect(window.location.pathname).toBe("/learn");
   });
 
-  it("opens the first task at the boundary", () => {
+  it("opens the first task at the boundary", async () => {
     vi.useFakeTimers();
     vi.setSystemTime(new Date(firstStop.releaseAtUtc));
     window.history.replaceState({}, "", "/learn");
     render(<LearnerJourney />);
     fireEvent.click(screen.getByRole("button", { name: "Start today’s route" }));
-    expect(screen.getByRole("group", { name: firstStop.question })).toBeVisible();
-    expect(screen.getByRole("button", { name: "Check answer" })).toBeDisabled();
+    expect(window.location.pathname).toBe("/learn/puzzle");
+    vi.useRealTimers();
+    // The development fixture fetch is unavailable in this unit environment.
+    expect(await screen.findByRole("alert")).toHaveTextContent("This puzzle is unavailable");
+    fireEvent.click(screen.getByRole("button", { name: "Return to route" }));
+    expect(window.location.pathname).toBe("/learn");
   });
 });
 

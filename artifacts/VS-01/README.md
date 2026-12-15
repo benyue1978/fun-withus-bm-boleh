@@ -22,6 +22,10 @@ The fixture opens at 00:00 Asia/Kuala_Lumpur on 1 February 2027, corresponding t
 
 The sample does not establish a content release, qualified Malay approval or rights clearance. This slice does not implement Spark, save or due review. No account or backend is required.
 
+## Subsequent integration
+
+VS-02 replaces the temporary first-stop adapter in App and updates the journey tests. The captures below remain the historical VS-01 baseline reviewed at `85082c055d0a50ee98f6efcbfa8b6b077dd5097e`. The live checksums track the current shared source and tests. The reviewed source remains available at that Git revision.
+
 ## Browser captures
 
 The [capture directory](captures/) contains full-page Chromium images at 390 × 844 and 1440 × 900. The browser test sets the clock just before and at the boundary, follows the puzzle, checks a wrong answer, retries and checks the correct answer.

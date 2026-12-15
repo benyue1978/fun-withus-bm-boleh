@@ -1,0 +1,102 @@
+.situation-puzzle {
+  font-family: var(--font-body, "Karla", Arial, sans-serif);
+  color: #112f37;
+  background: #eff7f4;
+  max-width: 44rem;
+  margin-inline: auto;
+  padding: clamp(1rem, 4vw, 2rem);
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.situation-puzzle h2 {
+  font-size: clamp(1.4rem, 4vw, 1.75rem);
+  line-height: 1.25;
+  margin: 1rem 0;
+}
+.situation-puzzle p { margin: 0 0 .75rem; }
+.situation-puzzle .situation-puzzle__step {
+  color: #246c79;
+  font-weight: 700;
+}
+.situation-puzzle__scene, .situation-puzzle__feedback, .situation-puzzle__hints {
+  background: #fffdf3;
+  border: 1px solid #246c79;
+  border-radius: .75rem;
+  padding: 1rem;
+}
+.situation-puzzle__scene h2 { margin: 0 0 .5rem; font-size: 1rem; color: #246c79; }
+.situation-puzzle__choices {
+  border: 0;
+  padding: 0;
+  margin: 1rem 0;
+  min-width: 0;
+  display: grid;
+  gap: .5rem;
+}
+.situation-puzzle__choice {
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+  min-height: 3.5rem;
+  padding: .75rem 1rem;
+  border: 1px solid #246c79;
+  border-radius: .75rem;
+  background: #fffdf3;
+  cursor: pointer;
+}
+.situation-puzzle__choice:has(input:checked) {
+  border: 2px solid #112f37;
+  padding: calc(.75rem - 1px) calc(1rem - 1px);
+  background: #f3c94d;
+}
+.situation-puzzle__choice input {
+  accent-color: #246c79;
+  flex: 0 0 auto;
+  width: 1.25rem;
+  height: 1.25rem;
+}
+.situation-puzzle button {
+  min-height: 2.75rem;
+  padding: .65rem 1rem;
+  font: inherit;
+  font-weight: 700;
+  color: #112f37;
+  background: #fffdf3;
+  border: 2px solid #246c79;
+  border-radius: .75rem;
+  cursor: pointer;
+}
+.situation-puzzle button.situation-puzzle__primary {
+  background: #f3c94d;
+  border-color: #112f37;
+}
+.situation-puzzle button:disabled {
+  color: #465b60;
+  background: #d8e1de;
+  border-color: #a9b9b6;
+  cursor: default;
+}
+.situation-puzzle :is(button, input, h2):focus-visible {
+  outline: 3px solid #246c79;
+  outline-offset: 3px;
+}
+.situation-puzzle__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75rem;
+  margin: 1rem 0;
+}
+.situation-puzzle__hints > div + div { margin-top: .75rem; }
+.situation-puzzle__hints strong { color: #246c79; }
+.situation-puzzle__notice:empty { margin: 0; }
+@media (max-width: 30rem) {
+  .situation-puzzle__actions { flex-direction: column; }
+  .situation-puzzle__actions button { width: 100%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .situation-puzzle *, .situation-puzzle *::before, .situation-puzzle *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
