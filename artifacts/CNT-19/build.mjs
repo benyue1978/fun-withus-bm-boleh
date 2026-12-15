@@ -10,7 +10,7 @@ const basePath = 'content/drafts/cnt-14-arc4.json';
 const base = read(basePath), rows = read('artifacts/CNT-19/copy.json');
 const originals = base.puzzleInstances.filter(p => ['edition-25', 'edition-26'].includes(p.editionId));
 assert.equal(originals.length, 2);
-const editorialReviews = [], supersededReviewIds = [], supersededAnswerIds = [];
+const editorialReviews = [], supersededReviewIds = [], supersededAnswerIds = [], originalEditorialChecksums = [];
 let i = 0;
 const puzzles = originals.map(original => {
   const puzzle = globalThis.structuredClone(original);
@@ -24,6 +24,7 @@ const puzzles = originals.map(original => {
     const previous = base.editorialReviews.filter(r => r.subjectType === 'step' && r.subjectId === step.id ||
       r.subjectType === 'answerVariant' && step.answerVariants.some(v => v.id === r.subjectId));
     supersededReviewIds.push(...previous.map(r => r.id));
+    originalEditorialChecksums.push(...previous.map(r => ({ id: r.id, checksum: canonicalChecksum(r) })));
     supersededAnswerIds.push(...step.answerVariants.map(v => v.id));
     const kind = 'context-expression-matching';
     step.prompt = puzzle.prompt;
@@ -56,6 +57,7 @@ write('content/overrides/cnt-19-template-balance.json', {
   intakeRevision: '62e1514c4bfd94113b0bf87d974a8443ad3c894e',
   inputs: pins,
   originalPuzzleChecksums: originals.map(p => ({ id: p.id, checksum: canonicalChecksum(p) })),
+  originalEditorialChecksums,
   supersedes: { puzzleIds: originals.map(p => p.id), answerVariantIds: supersededAnswerIds,
     editorialReviewIds: supersededReviewIds },
   puzzleInstances: puzzles, editorialReviews,

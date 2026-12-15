@@ -15,7 +15,14 @@ for (const pin of overlay.inputs) assert.equal(sha(pin.path), pin.sha256, 'Chang
 const base = read('content/drafts/cnt-14-arc4.json');
 const effective = applyPuzzleBalance(base, overlay);
 assert.equal(effective.puzzleInstances.length, 4);
-assert.throws(() => applyPuzzleBalance(effective, overlay), /Stale original/);
+assert.throws(() => applyPuzzleBalance(effective, overlay));
+const changedReview = globalThis.structuredClone(base);
+const reviewId = overlay.supersedes.editorialReviewIds[0];
+changedReview.editorialReviews.find(r => r.id === reviewId).notes = 'Changed after review';
+assert.throws(() => applyPuzzleBalance(changedReview, overlay), /Stale original editorial review/);
+const missingAnswer = globalThis.structuredClone(overlay);
+missingAnswer.supersedes.answerVariantIds.pop();
+assert.throws(() => applyPuzzleBalance(base, missingAnswer), /superseded answer IDs/);
 const ajv = new Ajv2020({ strict: false, validateFormats: false });
 ajv.addSchema(read('content/schema/content.schema.v1.2.0.json'), 'pack');
 for (const [def, items] of [['puzzle', overlay.puzzleInstances], ['editorialReview', overlay.editorialReviews]]) {

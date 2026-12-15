@@ -50,6 +50,128 @@
       "checksum": "8aa2e4db73a030de2bfffa20b3cd2ca231ca4caa64e228766571cd88e773e474"
     }
   ],
+  "originalEditorialChecksums": [
+    {
+      "id": "edition-25-puzzle-01-step-01-answer-accept-editorial",
+      "checksum": "3b80c4e9e576a7d3daa4aa24ebd3662a285a29f5cb7ff0499bea8ddaa724c983"
+    },
+    {
+      "id": "edition-25-puzzle-01-step-01-answer-reject-editorial",
+      "checksum": "1faad42ab8dd0e66adba7bded847231eb2e4744aa4cde36ccf06887649b38f73"
+    },
+    {
+      "id": "edition-25-puzzle-01-step-01-editorial",
+      "checksum": "161594b0c9cce8b1693e8a831064ec88c4bdf968511ed3a3dbcc063cd86fa190"
+    },
+    {
+      "id": "edition-25-puzzle-01-step-02-answer-accept-editorial",
+      "checksum": "a342928a4125c31df7382a748cf0912bce61dbdfa2ba98dd4831ed9897f4af39"
+    },
+    {
+      "id": "edition-25-puzzle-01-step-02-answer-reject-editorial",
+      "checksum": "2fb47c47fa5b7c9b9b163217f5b1ea284753e82b71a67f9d57c7cc4e09dd6e0b"
+    },
+    {
+      "id": "edition-25-puzzle-01-step-02-editorial",
+      "checksum": "9b23ca3f8a3236e733efae038dae8903d8c2a14333dd943ded4bf51d2b0c0839"
+    },
+    {
+      "id": "edition-25-puzzle-01-step-03-answer-accept-editorial",
+      "checksum": "2602eae18787ad49eadf975fd98f55453175b7a919a2014067a915a3c678f6a4"
+    },
+    {
+      "id": "edition-25-puzzle-01-step-03-answer-reject-editorial",
+      "checksum": "bcb4748eed312ed2db474615d542144faa63fe063dfa4c6dc79cf0795952453e"
+    },
+    {
+      "id": "edition-25-puzzle-01-step-03-editorial",
+      "checksum": "49cd573277bb6e25de8355355dff7dbc5a78a86252b96d4540ca3b2301cedd6c"
+    },
+    {
+      "id": "edition-25-puzzle-01-step-04-answer-accept-editorial",
+      "checksum": "35a59a0cddd598f5978d8f0cabdf01e1b6755ebc2e82b5cf9b53f06212751636"
+    },
+    {
+      "id": "edition-25-puzzle-01-step-04-answer-reject-editorial",
+      "checksum": "a5d4058a0503d080401f1c432984da763c17aaeecb8c2717c41deb9e7bb3d20a"
+    },
+    {
+      "id": "edition-25-puzzle-01-step-04-editorial",
+      "checksum": "dcd632287248b09ce9864e18a341800784dc768ef26b6d27a5d8e9c244f229f9"
+    },
+    {
+      "id": "edition-25-puzzle-01-step-05-answer-accept-editorial",
+      "checksum": "668ac737e2df49a2045e048758d24574c0794084415ac670ae9b2ce4d031bb21"
+    },
+    {
+      "id": "edition-25-puzzle-01-step-05-answer-reject-editorial",
+      "checksum": "3977319698a5748b2f8f259cab27eb39da40a776d6f0f93127ed8812037a84e4"
+    },
+    {
+      "id": "edition-25-puzzle-01-step-05-editorial",
+      "checksum": "4d9da550df6dfb637618ea2bdebe8b786ebcff708d91510b5da462bba0be789a"
+    },
+    {
+      "id": "edition-26-puzzle-01-step-01-answer-accept-editorial",
+      "checksum": "7f8e050a80e53b7d550121ffa793ba11abdb9da858a458837a90d505e8d77f0b"
+    },
+    {
+      "id": "edition-26-puzzle-01-step-01-answer-reject-editorial",
+      "checksum": "d4b615324468457afe0ad2935a0c7474cdbde54b4312a1d56acb5590c366f71a"
+    },
+    {
+      "id": "edition-26-puzzle-01-step-01-editorial",
+      "checksum": "feb4628d6dd4b2c98a5901f668a0fb5249e89f6174cfd15b06197391832b7b2c"
+    },
+    {
+      "id": "edition-26-puzzle-01-step-02-answer-accept-editorial",
+      "checksum": "31075e7024b8b4de27c32936f039a26f10bf7113077449076589f78d8bff8f1b"
+    },
+    {
+      "id": "edition-26-puzzle-01-step-02-answer-reject-editorial",
+      "checksum": "fda3e427cca436fb8a9c803be19223e9c8085c534ad7e44f4183dcf74fc598f9"
+    },
+    {
+      "id": "edition-26-puzzle-01-step-02-editorial",
+      "checksum": "67e3fdffd3dfc36b0bf64f0a4dbb5488b88d289686a69f83ece796514ce2be43"
+    },
+    {
+      "id": "edition-26-puzzle-01-step-03-answer-accept-editorial",
+      "checksum": "1cbda568854fd394d49587a6e8f74e056f8941e100c35474824cb89ffe9e6d28"
+    },
+    {
+      "id": "edition-26-puzzle-01-step-03-answer-reject-editorial",
+      "checksum": "3fed9c8c88bdb75370d5560551fce6fe2eb636b7a48b9daffd2d21dd40b320b8"
+    },
+    {
+      "id": "edition-26-puzzle-01-step-03-editorial",
+      "checksum": "ea7472ebf71c1b1f54b992f0854dfbf39ab247683773cef0a537829a81b4fcf1"
+    },
+    {
+      "id": "edition-26-puzzle-01-step-04-answer-accept-editorial",
+      "checksum": "c5e4a66069d04ef688b9a67768a6d02b9fe7b722fc6572fc694b09d05c46a42c"
+    },
+    {
+      "id": "edition-26-puzzle-01-step-04-answer-reject-editorial",
+      "checksum": "903085d5b9f102c16946d18e9a69dd49d1a5854f1a1fe09adc5dac7b4efb87b8"
+    },
+    {
+      "id": "edition-26-puzzle-01-step-04-editorial",
+      "checksum": "9a32d044520455b9dba77ea61b007c2b3bf144c50f2243d6cca92f169974ff9c"
+    },
+    {
+      "id": "edition-26-puzzle-01-step-05-answer-accept-editorial",
+      "checksum": "9ffede34e24f1e1952348e6de30167afb8d757ce676a71623f4c4ab66c2c62dc"
+    },
+    {
+      "id": "edition-26-puzzle-01-step-05-answer-reject-editorial",
+      "checksum": "05fa210c481b7cc28694a06f87654d65ac06c1ecce42a4f12325daad4c63cd3e"
+    },
+    {
+      "id": "edition-26-puzzle-01-step-05-editorial",
+      "checksum": "97e8f50912b8d74069f74e7f0db0b1fc9d497cfb91c74ff1534cfe83fc53baea"
+    }
+  ],
   "supersedes": {
     "puzzleIds": [
       "edition-25-puzzle-01",
