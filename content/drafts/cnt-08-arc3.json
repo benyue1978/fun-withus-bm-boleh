@@ -1,0 +1,3740 @@
+{
+  "targets": [
+    {
+      "id": "lex-bm-tiket-001",
+      "kind": "word",
+      "forms": [
+        "tiket"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "ticket"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-15-puzzle-01-step-01",
+      "evidenceLinkIds": [
+        "cnt08-evidence-tiket"
+      ]
+    },
+    {
+      "id": "lex-bm-penumpang-001",
+      "kind": "word",
+      "forms": [
+        "penumpang"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "passenger"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-15-puzzle-01-step-02",
+      "evidenceLinkIds": [
+        "cnt08-evidence-penumpang"
+      ]
+    },
+    {
+      "id": "lex-bm-pemandu-001",
+      "kind": "word",
+      "forms": [
+        "pemandu"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "driver"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-15-puzzle-01-step-03",
+      "evidenceLinkIds": [
+        "cnt08-evidence-pemandu"
+      ]
+    },
+    {
+      "id": "lex-bm-feri-001",
+      "kind": "word",
+      "forms": [
+        "feri"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "ferry"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-15-puzzle-01-step-04",
+      "evidenceLinkIds": [
+        "cnt08-evidence-feri"
+      ]
+    },
+    {
+      "id": "lex-bm-teksi-001",
+      "kind": "word",
+      "forms": [
+        "teksi"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "taxi"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-15-puzzle-01-step-05",
+      "evidenceLinkIds": [
+        "cnt08-evidence-teksi"
+      ]
+    },
+    {
+      "id": "lex-bm-laut-001",
+      "kind": "word",
+      "forms": [
+        "laut"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "sea"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-16-puzzle-01-step-01",
+      "evidenceLinkIds": [
+        "cnt08-evidence-laut"
+      ]
+    },
+    {
+      "id": "lex-bm-sungai-001",
+      "kind": "word",
+      "forms": [
+        "sungai"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "river"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-16-puzzle-01-step-02",
+      "evidenceLinkIds": [
+        "cnt08-evidence-sungai"
+      ]
+    },
+    {
+      "id": "lex-bm-jambatan-001",
+      "kind": "word",
+      "forms": [
+        "jambatan"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "bridge"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-16-puzzle-01-step-03",
+      "evidenceLinkIds": [
+        "cnt08-evidence-jambatan"
+      ]
+    },
+    {
+      "id": "lex-bm-pulau-001",
+      "kind": "word",
+      "forms": [
+        "pulau"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "island"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-16-puzzle-01-step-04",
+      "evidenceLinkIds": [
+        "cnt08-evidence-pulau"
+      ]
+    },
+    {
+      "id": "lex-bm-pantai-001",
+      "kind": "word",
+      "forms": [
+        "pantai"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "beach"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-16-puzzle-01-step-05",
+      "evidenceLinkIds": [
+        "cnt08-evidence-pantai"
+      ]
+    },
+    {
+      "id": "lex-bm-tiba-001",
+      "kind": "word",
+      "forms": [
+        "tiba"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "arrive"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-17-puzzle-01-step-01",
+      "evidenceLinkIds": [
+        "cnt08-evidence-tiba"
+      ]
+    },
+    {
+      "id": "lex-bm-pulang-001",
+      "kind": "word",
+      "forms": [
+        "pulang"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "return home"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-17-puzzle-01-step-02",
+      "evidenceLinkIds": [
+        "cnt08-evidence-pulang"
+      ]
+    },
+    {
+      "id": "lex-bm-singgah-001",
+      "kind": "word",
+      "forms": [
+        "singgah"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "stop over"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-17-puzzle-01-step-03",
+      "evidenceLinkIds": [
+        "cnt08-evidence-singgah"
+      ]
+    },
+    {
+      "id": "lex-bm-naik-001",
+      "kind": "word",
+      "forms": [
+        "naik"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "ascend"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-17-puzzle-01-step-04",
+      "evidenceLinkIds": [
+        "cnt08-evidence-naik"
+      ]
+    },
+    {
+      "id": "lex-bm-turun-001",
+      "kind": "word",
+      "forms": [
+        "turun"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "descend"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-17-puzzle-01-step-05",
+      "evidenceLinkIds": [
+        "cnt08-evidence-turun"
+      ]
+    }
+  ],
+  "linguisticRecords": [
+    {
+      "id": "lex-bm-tiket-001-ling-1",
+      "targetId": "lex-bm-tiket-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Tiket itu di dalam beg.",
+      "context": "Original provisional example 1",
+      "evidenceLinkIds": [
+        "cnt08-evidence-tiket-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-tiket-001-ling-2",
+      "targetId": "lex-bm-tiket-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Saya simpan tiket di poket.",
+      "context": "Original provisional example 2",
+      "evidenceLinkIds": [
+        "cnt08-evidence-tiket-ling-2"
+      ]
+    },
+    {
+      "id": "lex-bm-penumpang-001-ling-1",
+      "targetId": "lex-bm-penumpang-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Penumpang itu menunggu di pintu.",
+      "context": "Original provisional example 1",
+      "evidenceLinkIds": [
+        "cnt08-evidence-penumpang-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-penumpang-001-ling-2",
+      "targetId": "lex-bm-penumpang-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Semua penumpang sudah duduk.",
+      "context": "Original provisional example 2",
+      "evidenceLinkIds": [
+        "cnt08-evidence-penumpang-ling-2"
+      ]
+    },
+    {
+      "id": "lex-bm-pemandu-001-ling-1",
+      "targetId": "lex-bm-pemandu-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Pemandu itu membuka pintu kereta.",
+      "context": "Original provisional example 1",
+      "evidenceLinkIds": [
+        "cnt08-evidence-pemandu-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-pemandu-001-ling-2",
+      "targetId": "lex-bm-pemandu-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Kami bertanya kepada pemandu.",
+      "context": "Original provisional example 2",
+      "evidenceLinkIds": [
+        "cnt08-evidence-pemandu-ling-2"
+      ]
+    },
+    {
+      "id": "lex-bm-feri-001-ling-1",
+      "targetId": "lex-bm-feri-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Feri itu tiba di pulau.",
+      "context": "Original provisional example 1",
+      "evidenceLinkIds": [
+        "cnt08-evidence-feri-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-feri-001-ling-2",
+      "targetId": "lex-bm-feri-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Kami menaiki feri pada waktu pagi.",
+      "context": "Original provisional example 2",
+      "evidenceLinkIds": [
+        "cnt08-evidence-feri-ling-2"
+      ]
+    },
+    {
+      "id": "lex-bm-teksi-001-ling-1",
+      "targetId": "lex-bm-teksi-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Teksi itu berhenti di depan hotel.",
+      "context": "Original provisional example 1",
+      "evidenceLinkIds": [
+        "cnt08-evidence-teksi-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-teksi-001-ling-2",
+      "targetId": "lex-bm-teksi-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Dia menunggu teksi di sini.",
+      "context": "Original provisional example 2",
+      "evidenceLinkIds": [
+        "cnt08-evidence-teksi-ling-2"
+      ]
+    },
+    {
+      "id": "lex-bm-laut-001-ling-1",
+      "targetId": "lex-bm-laut-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Laut itu luas.",
+      "context": "Original provisional example 1",
+      "evidenceLinkIds": [
+        "cnt08-evidence-laut-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-laut-001-ling-2",
+      "targetId": "lex-bm-laut-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Kami melihat laut dari pantai.",
+      "context": "Original provisional example 2",
+      "evidenceLinkIds": [
+        "cnt08-evidence-laut-ling-2"
+      ]
+    },
+    {
+      "id": "lex-bm-sungai-001-ling-1",
+      "targetId": "lex-bm-sungai-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Sungai itu mengalir di belakang kampung.",
+      "context": "Original provisional example 1",
+      "evidenceLinkIds": [
+        "cnt08-evidence-sungai-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-sungai-001-ling-2",
+      "targetId": "lex-bm-sungai-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Kami berjalan di tepi sungai.",
+      "context": "Original provisional example 2",
+      "evidenceLinkIds": [
+        "cnt08-evidence-sungai-ling-2"
+      ]
+    },
+    {
+      "id": "lex-bm-jambatan-001-ling-1",
+      "targetId": "lex-bm-jambatan-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Jambatan itu merentasi sungai.",
+      "context": "Original provisional example 1",
+      "evidenceLinkIds": [
+        "cnt08-evidence-jambatan-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-jambatan-001-ling-2",
+      "targetId": "lex-bm-jambatan-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Kami berjalan di atas jambatan.",
+      "context": "Original provisional example 2",
+      "evidenceLinkIds": [
+        "cnt08-evidence-jambatan-ling-2"
+      ]
+    },
+    {
+      "id": "lex-bm-pulau-001-ling-1",
+      "targetId": "lex-bm-pulau-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Pulau itu kecil.",
+      "context": "Original provisional example 1",
+      "evidenceLinkIds": [
+        "cnt08-evidence-pulau-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-pulau-001-ling-2",
+      "targetId": "lex-bm-pulau-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Feri membawa kami ke pulau itu.",
+      "context": "Original provisional example 2",
+      "evidenceLinkIds": [
+        "cnt08-evidence-pulau-ling-2"
+      ]
+    },
+    {
+      "id": "lex-bm-pantai-001-ling-1",
+      "targetId": "lex-bm-pantai-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Pantai itu bersih.",
+      "context": "Original provisional example 1",
+      "evidenceLinkIds": [
+        "cnt08-evidence-pantai-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-pantai-001-ling-2",
+      "targetId": "lex-bm-pantai-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Kanak-kanak bermain di pantai.",
+      "context": "Original provisional example 2",
+      "evidenceLinkIds": [
+        "cnt08-evidence-pantai-ling-2"
+      ]
+    },
+    {
+      "id": "lex-bm-tiba-001-ling-1",
+      "targetId": "lex-bm-tiba-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Bas tiba di stesen.",
+      "context": "Original provisional example 1",
+      "evidenceLinkIds": [
+        "cnt08-evidence-tiba-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-tiba-001-ling-2",
+      "targetId": "lex-bm-tiba-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Mereka tiba pada waktu petang.",
+      "context": "Original provisional example 2",
+      "evidenceLinkIds": [
+        "cnt08-evidence-tiba-ling-2"
+      ]
+    },
+    {
+      "id": "lex-bm-pulang-001-ling-1",
+      "targetId": "lex-bm-pulang-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Kami pulang selepas kerja.",
+      "context": "Original provisional example 1",
+      "evidenceLinkIds": [
+        "cnt08-evidence-pulang-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-pulang-001-ling-2",
+      "targetId": "lex-bm-pulang-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Dia pulang ke rumah.",
+      "context": "Original provisional example 2",
+      "evidenceLinkIds": [
+        "cnt08-evidence-pulang-ling-2"
+      ]
+    },
+    {
+      "id": "lex-bm-singgah-001-ling-1",
+      "targetId": "lex-bm-singgah-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Kami singgah di kedai.",
+      "context": "Original provisional example 1",
+      "evidenceLinkIds": [
+        "cnt08-evidence-singgah-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-singgah-001-ling-2",
+      "targetId": "lex-bm-singgah-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Dia singgah sebelum pulang.",
+      "context": "Original provisional example 2",
+      "evidenceLinkIds": [
+        "cnt08-evidence-singgah-ling-2"
+      ]
+    },
+    {
+      "id": "lex-bm-naik-001-ling-1",
+      "targetId": "lex-bm-naik-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Kami naik tangga pagi ini.",
+      "context": "Going up stairs",
+      "evidenceLinkIds": [
+        "cnt08-evidence-naik-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-naik-001-ling-2",
+      "targetId": "lex-bm-naik-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Dia naik tangga ke tingkat dua.",
+      "context": "Going up to a floor",
+      "evidenceLinkIds": [
+        "cnt08-evidence-naik-ling-2"
+      ]
+    },
+    {
+      "id": "lex-bm-turun-001-ling-1",
+      "targetId": "lex-bm-turun-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Dia turun dari bukit.",
+      "context": "Coming down a hill",
+      "evidenceLinkIds": [
+        "cnt08-evidence-turun-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-turun-001-ling-2",
+      "targetId": "lex-bm-turun-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Kami turun melalui tangga.",
+      "context": "Going down stairs",
+      "evidenceLinkIds": [
+        "cnt08-evidence-turun-ling-2"
+      ]
+    }
+  ],
+  "evidenceLinks": [
+    {
+      "id": "cnt08-evidence-tiket",
+      "subjectType": "target",
+      "subjectId": "lex-bm-tiket-001",
+      "sourceId": "cnt08-source-l269860",
+      "locator": "L269860-S1, revision 2305398366",
+      "claim": "Lexical sense reference for tiket: ticket. Context and register remain unverified."
+    },
+    {
+      "id": "cnt08-evidence-tiket-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-tiket-001-ling-1",
+      "sourceId": "cnt08-source-l269860",
+      "locator": "L269860-S1, revision 2305398366",
+      "claim": "Lexical reference only. The original example and context remain unreviewed."
+    },
+    {
+      "id": "cnt08-evidence-tiket-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-tiket-001-ling-2",
+      "sourceId": "cnt08-source-l269860",
+      "locator": "L269860-S1, revision 2305398366",
+      "claim": "Lexical reference only. The original example and context remain unreviewed."
+    },
+    {
+      "id": "cnt08-evidence-edition-15-puzzle-01-step-01",
+      "subjectType": "step",
+      "subjectId": "edition-15-puzzle-01-step-01",
+      "sourceId": "cnt08-source-l269860",
+      "locator": "L269860-S1, revision 2305398366",
+      "claim": "Lexical reference for tiket. Original wording and context remain unreviewed."
+    },
+    {
+      "id": "cnt08-evidence-edition-15-review-1",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-15-review-1",
+      "sourceId": "cnt08-source-l269860",
+      "locator": "L269860-S1, revision 2305398366",
+      "claim": "Lexical reference for tiket. Original wording and context remain unreviewed."
+    },
+    {
+      "id": "cnt08-evidence-penumpang",
+      "subjectType": "target",
+      "subjectId": "lex-bm-penumpang-001",
+      "sourceId": "cnt08-source-l1453914",
+      "locator": "L1453914-S1, revision 2345810187",
+      "claim": "Lexical sense reference for penumpang: passenger. Context and register remain unverified."
+    },
+    {
+      "id": "cnt08-evidence-penumpang-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-penumpang-001-ling-1",
+      "sourceId": "cnt08-source-l1453914",
+      "locator": "L1453914-S1, revision 2345810187",
+      "claim": "Lexical reference only. The original example and context remain unreviewed."
+    },
+    {
+      "id": "cnt08-evidence-penumpang-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-penumpang-001-ling-2",
+      "sourceId": "cnt08-source-l1453914",
+      "locator": "L1453914-S1, revision 2345810187",
+      "claim": "Lexical reference only. The original example and context remain unreviewed."
+    },
+    {
+      "id": "cnt08-evidence-edition-15-puzzle-01-step-02",
+      "subjectType": "step",
+      "subjectId": "edition-15-puzzle-01-step-02",
+      "sourceId": "cnt08-source-l1453914",
+      "locator": "L1453914-S1, revision 2345810187",
+      "claim": "Lexical reference for penumpang. Original wording and context remain unreviewed."
+    },
+    {
+      "id": "cnt08-evidence-edition-15-review-2",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-15-review-2",
+      "sourceId": "cnt08-source-l1453914",
+      "locator": "L1453914-S1, revision 2345810187",
+      "claim": "Lexical reference for penumpang. Original wording and context remain unreviewed."
+    },
+    {
+      "id": "cnt08-evidence-pemandu",
+      "subjectType": "target",
+      "subjectId": "lex-bm-pemandu-001",
+      "sourceId": "cnt08-source-l673725",
+      "locator": "L673725-S1, revision 2347551752",
+      "claim": "Lexical sense reference for pemandu: driver. Context and register remain unverified."
+    },
+    {
+      "id": "cnt08-evidence-pemandu-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-pemandu-001-ling-1",
+      "sourceId": "cnt08-source-l673725",
+      "locator": "L673725-S1, revision 2347551752",
+      "claim": "Lexical reference only. The original example and context remain unreviewed."
+    },
+    {
+      "id": "cnt08-evidence-pemandu-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-pemandu-001-ling-2",
+      "sourceId": "cnt08-source-l673725",
+      "locator": "L673725-S1, revision 2347551752",
+      "claim": "Lexical reference only. The original example and context remain unreviewed."
+    },
+    {
+      "id": "cnt08-evidence-edition-15-puzzle-01-step-03",
+      "subjectType": "step",
+      "subjectId": "edition-15-puzzle-01-step-03",
+      "sourceId": "cnt08-source-l673725",
+      "locator": "L673725-S1, revision 2347551752",
+      "claim": "Lexical reference for pemandu. Original wording and context remain unreviewed."
+    },
+    {
+      "id": "cnt08-evidence-edition-15-review-3",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-15-review-3",
+      "sourceId": "cnt08-source-l673725",
+      "locator": "L673725-S1, revision 2347551752",
+      "claim": "Lexical reference for pemandu. Original wording and context remain unreviewed."
+    },
+    {
+      "id": "cnt08-evidence-feri",
+      "subjectType": "target",
+      "subjectId": "lex-bm-feri-001",
+      "sourceId": "cnt08-source-l310784",
+      "locator": "L310784-S1, revision 2334350069",
+      "claim": "Lexical sense reference for feri: ferry. Context and register remain unverified."
+    },
+    {
+      "id": "cnt08-evidence-feri-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-feri-001-ling-1",
+      "sourceId": "cnt08-source-l310784",
+      "locator": "L310784-S1, revision 2334350069",
+      "claim": "Lexical reference only. The original example and context remain unreviewed."
+    },
+    {
+      "id": "cnt08-evidence-feri-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-feri-001-ling-2",
+      "sourceId": "cnt08-source-l310784",
+      "locator": "L310784-S1, revision 2334350069",
+      "claim": "Lexical reference only. The original example and context remain unreviewed."
+    },
+    {
+      "id": "cnt08-evidence-edition-15-puzzle-01-step-04",
+      "subjectType": "step",
+      "subjectId": "edition-15-puzzle-01-step-04",
+      "sourceId": "cnt08-source-l310784",
+      "locator": "L310784-S1, revision 2334350069",
+      "claim": "Lexical reference for feri. Original wording and context remain unreviewed."
+    },
+    {
+      "id": "cnt08-evidence-edition-15-review-4",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-15-review-4",
+      "sourceId": "cnt08-source-l310784",
+      "locator": "L310784-S1, revision 2334350069",
+      "claim": "Lexical reference for feri. Original wording and context remain unreviewed."
+    },
+    {
+      "id": "cnt08-evidence-teksi",
+      "subjectType": "target",
+      "subjectId": "lex-bm-teksi-001",
+      "sourceId": "cnt08-source-l655218",
+      "locator": "L655218-S1, revision 2306034015",
+      "claim": "Lexical sense reference for teksi: taxi. Context and register remain unverified."
+    },
+    {
+      "id": "cnt08-evidence-teksi-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-teksi-001-ling-1",
+      "sourceId": "cnt08-source-l655218",
+      "locator": "L655218-S1, revision 2306034015",
+      "claim": "Lexical reference only. The original example and context remain unreviewed."
+    },
+    {
+      "id": "cnt08-evidence-teksi-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-teksi-001-ling-2",
+      "sourceId": "cnt08-source-l655218",
+      "locator": "L655218-S1, revision 2306034015",
+      "claim": "Lexical reference only. The original example and context remain unreviewed."
+    },
+    {
+      "id": "cnt08-evidence-edition-15-puzzle-01-step-05",
+      "subjectType": "step",
+      "subjectId": "edition-15-puzzle-01-step-05",
+      "sourceId": "cnt08-source-l655218",
+      "locator": "L655218-S1, revision 2306034015",
+      "claim": "Lexical reference for teksi. Original wording and context remain unreviewed."
+    },
+    {
+      "id": "cnt08-evidence-edition-15-review-5",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-15-review-5",
+      "sourceId": "cnt08-source-l655218",
+      "locator": "L655218-S1, revision 2306034015",
+      "claim": "Lexical reference for teksi. Original wording and context remain unreviewed."
+    },
+    {
+      "id": "cnt08-evidence-laut",
+      "subjectType": "target",
+      "subjectId": "lex-bm-laut-001",
+      "sourceId": "cnt08-source-l475094",
+      "locator": "L475094-S1, revision 2315119391",
+      "claim": "Lexical sense reference for laut: sea. Context and register remain unverified."
+    },
+    {
+      "id": "cnt08-evidence-laut-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-laut-001-ling-1",
+      "sourceId": "cnt08-source-l475094",
+      "locator": "L475094-S1, revision 2315119391",
+      "claim": "Lexical reference only. The original example and context remain unreviewed."
+    },
+    {
+      "id": "cnt08-evidence-laut-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-laut-001-ling-2",
+      "sourceId": "cnt08-source-l475094",
+      "locator": "L475094-S1, revision 2315119391",
+      "claim": "Lexical reference only. The original example and context remain unreviewed."
+    },
+    {
+      "id": "cnt08-evidence-edition-16-puzzle-01-step-01",
+      "subjectType": "step",
+      "subjectId": "edition-16-puzzle-01-step-01",
+      "sourceId": "cnt08-source-l475094",
+      "locator": "L475094-S1, revision 2315119391",
+      "claim": "Lexical reference for laut. Original wording and context remain unreviewed."
+    },
+    {
+      "id": "cnt08-evidence-edition-16-review-1",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-16-review-1",
+      "sourceId": "cnt08-source-l475094",
+      "locator": "L475094-S1, revision 2315119391",
+      "claim": "Lexical reference for laut. Original wording and context remain unreviewed."
+    },
+    {
+      "id": "cnt08-evidence-sungai",
+      "subjectType": "target",
+      "subjectId": "lex-bm-sungai-001",
+      "sourceId": "cnt08-source-l202840",
+      "locator": "L202840-S1, revision 2313991798",
+      "claim": "Lexical sense reference for sungai: river. Context and register remain unverified."
+    },
+    {
+      "id": "cnt08-evidence-sungai-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-sungai-001-ling-1",
+      "sourceId": "cnt08-source-l202840",
+      "locator": "L202840-S1, revision 2313991798",
+      "claim": "Lexical reference only. The original example and context remain unreviewed."
+    },
+    {
+      "id": "cnt08-evidence-sungai-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-sungai-001-ling-2",
+      "sourceId": "cnt08-source-l202840",
+      "locator": "L202840-S1, revision 2313991798",
+      "claim": "Lexical reference only. The original example and context remain unreviewed."
+    },
+    {
+      "id": "cnt08-evidence-edition-16-puzzle-01-step-02",
+      "subjectType": "step",
+      "subjectId": "edition-16-puzzle-01-step-02",
+      "sourceId": "cnt08-source-l202840",
+      "locator": "L202840-S1, revision 2313991798",
+      "claim": "Lexical reference for sungai. Original wording and context remain unreviewed."
+    },
+    {
+      "id": "cnt08-evidence-edition-16-review-2",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-16-review-2",
+      "sourceId": "cnt08-source-l202840",
+      "locator": "L202840-S1, revision 2313991798",
+      "claim": "Lexical reference for sungai. Original wording and context remain unreviewed."
+    },
+    {
+      "id": "cnt08-evidence-jambatan",
+      "subjectType": "target",
+      "subjectId": "lex-bm-jambatan-001",
+      "sourceId": "cnt08-source-l1398275",
+      "locator": "L1398275-S1, revision 2357403331",
+      "claim": "Lexical sense reference for jambatan: bridge. Context and register remain unverified."
+    },
+    {
+      "id": "cnt08-evidence-jambatan-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-jambatan-001-ling-1",
+      "sourceId": "cnt08-source-l1398275",
+      "locator": "L1398275-S1, revision 2357403331",
+      "claim": "Lexical reference only. The original example and context remain unreviewed."
+    },
+    {
+      "id": "cnt08-evidence-jambatan-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-jambatan-001-ling-2",
+      "sourceId": "cnt08-source-l1398275",
+      "locator": "L1398275-S1, revision 2357403331",
+      "claim": "Lexical reference only. The original example and context remain unreviewed."
+    },
+    {
+      "id": "cnt08-evidence-edition-16-puzzle-01-step-03",
+      "subjectType": "step",
+      "subjectId": "edition-16-puzzle-01-step-03",
+      "sourceId": "cnt08-source-l1398275",
+      "locator": "L1398275-S1, revision 2357403331",
+      "claim": "Lexical reference for jambatan. Original wording and context remain unreviewed."
+    },
+    {
+      "id": "cnt08-evidence-edition-16-review-3",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-16-review-3",
+      "sourceId": "cnt08-source-l1398275",
+      "locator": "L1398275-S1, revision 2357403331",
+      "claim": "Lexical reference for jambatan. Original wording and context remain unreviewed."
+    },
+    {
+      "id": "cnt08-evidence-pulau",
+      "subjectType": "target",
+      "subjectId": "lex-bm-pulau-001",
+      "sourceId": "cnt08-source-l258531",
+      "locator": "L258531-S1, revision 2447370083",
+      "claim": "Lexical sense reference for pulau: island. Context and register remain unverified."
+    },
+    {
+      "id": "cnt08-evidence-pulau-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-pulau-001-ling-1",
+      "sourceId": "cnt08-source-l258531",
+      "locator": "L258531-S1, revision 2447370083",
+      "claim": "Lexical reference only. The original example and context remain unreviewed."
+    },
+    {
+      "id": "cnt08-evidence-pulau-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-pulau-001-ling-2",
+      "sourceId": "cnt08-source-l258531",
+      "locator": "L258531-S1, revision 2447370083",
+      "claim": "Lexical reference only. The original example and context remain unreviewed."
+    },
+    {
+      "id": "cnt08-evidence-edition-16-puzzle-01-step-04",
+      "subjectType": "step",
+      "subjectId": "edition-16-puzzle-01-step-04",
+      "sourceId": "cnt08-source-l258531",
+      "locator": "L258531-S1, revision 2447370083",
+      "claim": "Lexical reference for pulau. Original wording and context remain unreviewed."
+    },
+    {
+      "id": "cnt08-evidence-edition-16-review-4",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-16-review-4",
+      "sourceId": "cnt08-source-l258531",
+      "locator": "L258531-S1, revision 2447370083",
+      "claim": "Lexical reference for pulau. Original wording and context remain unreviewed."
+    },
+    {
+      "id": "cnt08-evidence-pantai",
+      "subjectType": "target",
+      "subjectId": "lex-bm-pantai-001",
+      "sourceId": "cnt08-source-l408889",
+      "locator": "L408889-S1, revision 2315030065",
+      "claim": "Lexical sense reference for pantai: beach. Context and register remain unverified."
+    },
+    {
+      "id": "cnt08-evidence-pantai-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-pantai-001-ling-1",
+      "sourceId": "cnt08-source-l408889",
+      "locator": "L408889-S1, revision 2315030065",
+      "claim": "Lexical reference only. The original example and context remain unreviewed."
+    },
+    {
+      "id": "cnt08-evidence-pantai-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-pantai-001-ling-2",
+      "sourceId": "cnt08-source-l408889",
+      "locator": "L408889-S1, revision 2315030065",
+      "claim": "Lexical reference only. The original example and context remain unreviewed."
+    },
+    {
+      "id": "cnt08-evidence-edition-16-puzzle-01-step-05",
+      "subjectType": "step",
+      "subjectId": "edition-16-puzzle-01-step-05",
+      "sourceId": "cnt08-source-l408889",
+      "locator": "L408889-S1, revision 2315030065",
+      "claim": "Lexical reference for pantai. Original wording and context remain unreviewed."
+    },
+    {
+      "id": "cnt08-evidence-edition-16-review-5",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-16-review-5",
+      "sourceId": "cnt08-source-l408889",
+      "locator": "L408889-S1, revision 2315030065",
+      "claim": "Lexical reference for pantai. Original wording and context remain unreviewed."
+    },
+    {
+      "id": "cnt08-evidence-tiba",
+      "subjectType": "target",
+      "subjectId": "lex-bm-tiba-001",
+      "sourceId": "cnt08-source-l618695",
+      "locator": "L618695-S1, revision 2296845757",
+      "claim": "Lexical sense reference for tiba: to arrive. Context and register remain unverified."
+    },
+    {
+      "id": "cnt08-evidence-tiba-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-tiba-001-ling-1",
+      "sourceId": "cnt08-source-l618695",
+      "locator": "L618695-S1, revision 2296845757",
+      "claim": "Lexical reference only. The original example and context remain unreviewed."
+    },
+    {
+      "id": "cnt08-evidence-tiba-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-tiba-001-ling-2",
+      "sourceId": "cnt08-source-l618695",
+      "locator": "L618695-S1, revision 2296845757",
+      "claim": "Lexical reference only. The original example and context remain unreviewed."
+    },
+    {
+      "id": "cnt08-evidence-edition-17-puzzle-01-step-01",
+      "subjectType": "step",
+      "subjectId": "edition-17-puzzle-01-step-01",
+      "sourceId": "cnt08-source-l618695",
+      "locator": "L618695-S1, revision 2296845757",
+      "claim": "Lexical reference for tiba. Original wording and context remain unreviewed."
+    },
+    {
+      "id": "cnt08-evidence-edition-17-review-1",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-17-review-1",
+      "sourceId": "cnt08-source-l618695",
+      "locator": "L618695-S1, revision 2296845757",
+      "claim": "Lexical reference for tiba. Original wording and context remain unreviewed."
+    },
+    {
+      "id": "cnt08-evidence-pulang",
+      "subjectType": "target",
+      "subjectId": "lex-bm-pulang-001",
+      "sourceId": "cnt08-source-l676001",
+      "locator": "L676001-S1, revision 2355441690",
+      "claim": "Lexical sense reference for pulang: to return. Context and register remain unverified."
+    },
+    {
+      "id": "cnt08-evidence-pulang-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-pulang-001-ling-1",
+      "sourceId": "cnt08-source-l676001",
+      "locator": "L676001-S1, revision 2355441690",
+      "claim": "Lexical reference only. The original example and context remain unreviewed."
+    },
+    {
+      "id": "cnt08-evidence-pulang-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-pulang-001-ling-2",
+      "sourceId": "cnt08-source-l676001",
+      "locator": "L676001-S1, revision 2355441690",
+      "claim": "Lexical reference only. The original example and context remain unreviewed."
+    },
+    {
+      "id": "cnt08-evidence-edition-17-puzzle-01-step-02",
+      "subjectType": "step",
+      "subjectId": "edition-17-puzzle-01-step-02",
+      "sourceId": "cnt08-source-l676001",
+      "locator": "L676001-S1, revision 2355441690",
+      "claim": "Lexical reference for pulang. Original wording and context remain unreviewed."
+    },
+    {
+      "id": "cnt08-evidence-edition-17-review-2",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-17-review-2",
+      "sourceId": "cnt08-source-l676001",
+      "locator": "L676001-S1, revision 2355441690",
+      "claim": "Lexical reference for pulang. Original wording and context remain unreviewed."
+    },
+    {
+      "id": "cnt08-evidence-singgah",
+      "subjectType": "target",
+      "subjectId": "lex-bm-singgah-001",
+      "sourceId": "cnt08-source-l1711838",
+      "locator": "L1711838-S1, revision 2574757474",
+      "claim": "Lexical sense reference for singgah: stopover. Context and register remain unverified."
+    },
+    {
+      "id": "cnt08-evidence-singgah-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-singgah-001-ling-1",
+      "sourceId": "cnt08-source-l1711838",
+      "locator": "L1711838-S1, revision 2574757474",
+      "claim": "Lexical reference only. The original example and context remain unreviewed."
+    },
+    {
+      "id": "cnt08-evidence-singgah-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-singgah-001-ling-2",
+      "sourceId": "cnt08-source-l1711838",
+      "locator": "L1711838-S1, revision 2574757474",
+      "claim": "Lexical reference only. The original example and context remain unreviewed."
+    },
+    {
+      "id": "cnt08-evidence-edition-17-puzzle-01-step-03",
+      "subjectType": "step",
+      "subjectId": "edition-17-puzzle-01-step-03",
+      "sourceId": "cnt08-source-l1711838",
+      "locator": "L1711838-S1, revision 2574757474",
+      "claim": "Lexical reference for singgah. Original wording and context remain unreviewed."
+    },
+    {
+      "id": "cnt08-evidence-edition-17-review-3",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-17-review-3",
+      "sourceId": "cnt08-source-l1711838",
+      "locator": "L1711838-S1, revision 2574757474",
+      "claim": "Lexical reference for singgah. Original wording and context remain unreviewed."
+    },
+    {
+      "id": "cnt08-evidence-naik",
+      "subjectType": "target",
+      "subjectId": "lex-bm-naik-001",
+      "sourceId": "cnt08-source-l1321304",
+      "locator": "L1321304-S1, revision 2297136622",
+      "claim": "Lexical sense reference for naik: to ascend. Context and register remain unverified."
+    },
+    {
+      "id": "cnt08-evidence-naik-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-naik-001-ling-1",
+      "sourceId": "cnt08-source-l1321304",
+      "locator": "L1321304-S1, revision 2297136622",
+      "claim": "Lexical reference only. The original example and context remain unreviewed."
+    },
+    {
+      "id": "cnt08-evidence-naik-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-naik-001-ling-2",
+      "sourceId": "cnt08-source-l1321304",
+      "locator": "L1321304-S1, revision 2297136622",
+      "claim": "Lexical reference only. The original example and context remain unreviewed."
+    },
+    {
+      "id": "cnt08-evidence-edition-17-puzzle-01-step-04",
+      "subjectType": "step",
+      "subjectId": "edition-17-puzzle-01-step-04",
+      "sourceId": "cnt08-source-l1321304",
+      "locator": "L1321304-S1, revision 2297136622",
+      "claim": "Lexical reference for naik. Original wording and context remain unreviewed."
+    },
+    {
+      "id": "cnt08-evidence-edition-17-review-4",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-17-review-4",
+      "sourceId": "cnt08-source-l1321304",
+      "locator": "L1321304-S1, revision 2297136622",
+      "claim": "Lexical reference for naik. Original wording and context remain unreviewed."
+    },
+    {
+      "id": "cnt08-evidence-turun",
+      "subjectType": "target",
+      "subjectId": "lex-bm-turun-001",
+      "sourceId": "cnt08-source-l1320762",
+      "locator": "L1320762-S1, revision 2286134583",
+      "claim": "Lexical sense reference for turun: to descend; to go down. Context and register remain unverified."
+    },
+    {
+      "id": "cnt08-evidence-turun-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-turun-001-ling-1",
+      "sourceId": "cnt08-source-l1320762",
+      "locator": "L1320762-S1, revision 2286134583",
+      "claim": "Lexical reference only. The original example and context remain unreviewed."
+    },
+    {
+      "id": "cnt08-evidence-turun-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-turun-001-ling-2",
+      "sourceId": "cnt08-source-l1320762",
+      "locator": "L1320762-S1, revision 2286134583",
+      "claim": "Lexical reference only. The original example and context remain unreviewed."
+    },
+    {
+      "id": "cnt08-evidence-edition-17-puzzle-01-step-05",
+      "subjectType": "step",
+      "subjectId": "edition-17-puzzle-01-step-05",
+      "sourceId": "cnt08-source-l1320762",
+      "locator": "L1320762-S1, revision 2286134583",
+      "claim": "Lexical reference for turun. Original wording and context remain unreviewed."
+    },
+    {
+      "id": "cnt08-evidence-edition-17-review-5",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-17-review-5",
+      "sourceId": "cnt08-source-l1320762",
+      "locator": "L1320762-S1, revision 2286134583",
+      "claim": "Lexical reference for turun. Original wording and context remain unreviewed."
+    }
+  ],
+  "sources": [
+    {
+      "id": "cnt08-source-l269860",
+      "title": "Wikidata Lexeme L269860",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/wiki/Special:EntityData/L269860.json?revision=2305398366",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L269860-S1, revision 2305398366",
+      "usageMode": "CC0 structured Lexeme sense only",
+      "rightsRecordIds": [
+        "cnt08-source-l269860-rights"
+      ]
+    },
+    {
+      "id": "cnt08-source-l1453914",
+      "title": "Wikidata Lexeme L1453914",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/wiki/Special:EntityData/L1453914.json?revision=2345810187",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L1453914-S1, revision 2345810187",
+      "usageMode": "CC0 structured Lexeme sense only",
+      "rightsRecordIds": [
+        "cnt08-source-l1453914-rights"
+      ]
+    },
+    {
+      "id": "cnt08-source-l673725",
+      "title": "Wikidata Lexeme L673725",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/wiki/Special:EntityData/L673725.json?revision=2347551752",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L673725-S1, revision 2347551752",
+      "usageMode": "CC0 structured Lexeme sense only",
+      "rightsRecordIds": [
+        "cnt08-source-l673725-rights"
+      ]
+    },
+    {
+      "id": "cnt08-source-l310784",
+      "title": "Wikidata Lexeme L310784",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/wiki/Special:EntityData/L310784.json?revision=2334350069",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L310784-S1, revision 2334350069",
+      "usageMode": "CC0 structured Lexeme sense only",
+      "rightsRecordIds": [
+        "cnt08-source-l310784-rights"
+      ]
+    },
+    {
+      "id": "cnt08-source-l655218",
+      "title": "Wikidata Lexeme L655218",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/wiki/Special:EntityData/L655218.json?revision=2306034015",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L655218-S1, revision 2306034015",
+      "usageMode": "CC0 structured Lexeme sense only",
+      "rightsRecordIds": [
+        "cnt08-source-l655218-rights"
+      ]
+    },
+    {
+      "id": "cnt08-source-l475094",
+      "title": "Wikidata Lexeme L475094",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/wiki/Special:EntityData/L475094.json?revision=2315119391",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L475094-S1, revision 2315119391",
+      "usageMode": "CC0 structured Lexeme sense only",
+      "rightsRecordIds": [
+        "cnt08-source-l475094-rights"
+      ]
+    },
+    {
+      "id": "cnt08-source-l202840",
+      "title": "Wikidata Lexeme L202840",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/wiki/Special:EntityData/L202840.json?revision=2313991798",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L202840-S1, revision 2313991798",
+      "usageMode": "CC0 structured Lexeme sense only",
+      "rightsRecordIds": [
+        "cnt08-source-l202840-rights"
+      ]
+    },
+    {
+      "id": "cnt08-source-l1398275",
+      "title": "Wikidata Lexeme L1398275",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/wiki/Special:EntityData/L1398275.json?revision=2357403331",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L1398275-S1, revision 2357403331",
+      "usageMode": "CC0 structured Lexeme sense only",
+      "rightsRecordIds": [
+        "cnt08-source-l1398275-rights"
+      ]
+    },
+    {
+      "id": "cnt08-source-l258531",
+      "title": "Wikidata Lexeme L258531",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/wiki/Special:EntityData/L258531.json?revision=2447370083",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L258531-S1, revision 2447370083",
+      "usageMode": "CC0 structured Lexeme sense only",
+      "rightsRecordIds": [
+        "cnt08-source-l258531-rights"
+      ]
+    },
+    {
+      "id": "cnt08-source-l408889",
+      "title": "Wikidata Lexeme L408889",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/wiki/Special:EntityData/L408889.json?revision=2315030065",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L408889-S1, revision 2315030065",
+      "usageMode": "CC0 structured Lexeme sense only",
+      "rightsRecordIds": [
+        "cnt08-source-l408889-rights"
+      ]
+    },
+    {
+      "id": "cnt08-source-l618695",
+      "title": "Wikidata Lexeme L618695",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/wiki/Special:EntityData/L618695.json?revision=2296845757",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L618695-S1, revision 2296845757",
+      "usageMode": "CC0 structured Lexeme sense only",
+      "rightsRecordIds": [
+        "cnt08-source-l618695-rights"
+      ]
+    },
+    {
+      "id": "cnt08-source-l676001",
+      "title": "Wikidata Lexeme L676001",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/wiki/Special:EntityData/L676001.json?revision=2355441690",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L676001-S1, revision 2355441690",
+      "usageMode": "CC0 structured Lexeme sense only",
+      "rightsRecordIds": [
+        "cnt08-source-l676001-rights"
+      ]
+    },
+    {
+      "id": "cnt08-source-l1711838",
+      "title": "Wikidata Lexeme L1711838",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/wiki/Special:EntityData/L1711838.json?revision=2574757474",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L1711838-S1, revision 2574757474",
+      "usageMode": "CC0 structured Lexeme sense only",
+      "rightsRecordIds": [
+        "cnt08-source-l1711838-rights"
+      ]
+    },
+    {
+      "id": "cnt08-source-l1321304",
+      "title": "Wikidata Lexeme L1321304",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/wiki/Special:EntityData/L1321304.json?revision=2297136622",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L1321304-S1, revision 2297136622",
+      "usageMode": "CC0 structured Lexeme sense only",
+      "rightsRecordIds": [
+        "cnt08-source-l1321304-rights"
+      ]
+    },
+    {
+      "id": "cnt08-source-l1320762",
+      "title": "Wikidata Lexeme L1320762",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/wiki/Special:EntityData/L1320762.json?revision=2286134583",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L1320762-S1, revision 2286134583",
+      "usageMode": "CC0 structured Lexeme sense only",
+      "rightsRecordIds": [
+        "cnt08-source-l1320762-rights"
+      ]
+    }
+  ],
+  "rightsRecords": [
+    {
+      "id": "cnt08-source-l269860-rights",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt08-source-l269860",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts",
+        "learner-projection"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "cnt08-source-l1453914-rights",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt08-source-l1453914",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts",
+        "learner-projection"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "cnt08-source-l673725-rights",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt08-source-l673725",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts",
+        "learner-projection"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "cnt08-source-l310784-rights",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt08-source-l310784",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts",
+        "learner-projection"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "cnt08-source-l655218-rights",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt08-source-l655218",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts",
+        "learner-projection"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "cnt08-source-l475094-rights",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt08-source-l475094",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts",
+        "learner-projection"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "cnt08-source-l202840-rights",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt08-source-l202840",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts",
+        "learner-projection"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "cnt08-source-l1398275-rights",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt08-source-l1398275",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts",
+        "learner-projection"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "cnt08-source-l258531-rights",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt08-source-l258531",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts",
+        "learner-projection"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "cnt08-source-l408889-rights",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt08-source-l408889",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts",
+        "learner-projection"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "cnt08-source-l618695-rights",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt08-source-l618695",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts",
+        "learner-projection"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "cnt08-source-l676001-rights",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt08-source-l676001",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts",
+        "learner-projection"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "cnt08-source-l1711838-rights",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt08-source-l1711838",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts",
+        "learner-projection"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "cnt08-source-l1321304-rights",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt08-source-l1321304",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts",
+        "learner-projection"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "cnt08-source-l1320762-rights",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt08-source-l1320762",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts",
+        "learner-projection"
+      ],
+      "status": "eligible"
+    }
+  ],
+  "puzzleInstances": [
+    {
+      "id": "edition-15-puzzle-01",
+      "editionId": "edition-15",
+      "templateRef": {
+        "id": "situation-register.v1",
+        "version": 1
+      },
+      "authoringLocale": "ms-MY",
+      "learningLocale": "ms-MY",
+      "prompt": "Pilih ayat yang sesuai dengan situasi.",
+      "stepIds": [
+        "edition-15-puzzle-01-step-01",
+        "edition-15-puzzle-01-step-02",
+        "edition-15-puzzle-01-step-03",
+        "edition-15-puzzle-01-step-04",
+        "edition-15-puzzle-01-step-05"
+      ],
+      "targetIds": [
+        "lex-bm-tiket-001",
+        "lex-bm-penumpang-001",
+        "lex-bm-pemandu-001",
+        "lex-bm-feri-001",
+        "lex-bm-teksi-001"
+      ],
+      "steps": [
+        {
+          "id": "edition-15-puzzle-01-step-01",
+          "sequence": 1,
+          "targetId": "lex-bm-tiket-001",
+          "prompt": "Mahu memberitahu bahawa anda mempunyai tiket.",
+          "interaction": {
+            "kind": "situation-register-choice",
+            "options": [
+              {
+                "id": "edition-15-puzzle-01-step-01-option-a",
+                "label": "Saya ada tiket.",
+                "register": "neutral"
+              },
+              {
+                "id": "edition-15-puzzle-01-step-01-option-b",
+                "label": "Saya ada beg.",
+                "register": "neutral"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "edition-15-puzzle-01-step-01-answer-accept",
+              "response": {
+                "kind": "situation-register-choice",
+                "optionId": "edition-15-puzzle-01-step-01-option-a"
+              },
+              "decision": "accept",
+              "rationale": "Pilihan ini sepadan dengan maksud yang diminta.",
+              "feedbackRefId": "edition-15-puzzle-01-step-01-feedback-accept",
+              "editorialReviewIds": [
+                "edition-15-puzzle-01-step-01-answer-accept-editorial"
+              ]
+            },
+            {
+              "id": "edition-15-puzzle-01-step-01-answer-reject",
+              "response": {
+                "kind": "situation-register-choice",
+                "optionId": "edition-15-puzzle-01-step-01-option-b"
+              },
+              "decision": "reject",
+              "rationale": "Pilihan ini menyatakan perkara yang berbeza. Semak maksud dalam situasi.",
+              "feedbackRefId": "edition-15-puzzle-01-step-01-feedback-reject",
+              "editorialReviewIds": [
+                "edition-15-puzzle-01-step-01-answer-reject-editorial"
+              ]
+            }
+          ],
+          "hints": [
+            {
+              "id": "edition-15-puzzle-01-step-01-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Cari benda yang diperlukan untuk perjalanan."
+            },
+            {
+              "id": "edition-15-puzzle-01-step-01-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Bandingkan tiket dengan beg."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "edition-15-puzzle-01-step-01-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Pilihan ini sepadan dengan maksud yang diminta."
+            },
+            {
+              "id": "edition-15-puzzle-01-step-01-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Pilihan ini menyatakan perkara yang berbeza. Semak maksud dalam situasi."
+            }
+          ]
+        },
+        {
+          "id": "edition-15-puzzle-01-step-02",
+          "sequence": 2,
+          "targetId": "lex-bm-penumpang-001",
+          "prompt": "Mahu menyebut orang yang menaiki bas sebagai penumpang.",
+          "interaction": {
+            "kind": "situation-register-choice",
+            "options": [
+              {
+                "id": "edition-15-puzzle-01-step-02-option-a",
+                "label": "Pemandu itu sudah duduk.",
+                "register": "neutral"
+              },
+              {
+                "id": "edition-15-puzzle-01-step-02-option-b",
+                "label": "Penumpang itu sudah duduk.",
+                "register": "neutral"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "edition-15-puzzle-01-step-02-answer-accept",
+              "response": {
+                "kind": "situation-register-choice",
+                "optionId": "edition-15-puzzle-01-step-02-option-b"
+              },
+              "decision": "accept",
+              "rationale": "Pilihan ini sepadan dengan maksud yang diminta.",
+              "feedbackRefId": "edition-15-puzzle-01-step-02-feedback-accept",
+              "editorialReviewIds": [
+                "edition-15-puzzle-01-step-02-answer-accept-editorial"
+              ]
+            },
+            {
+              "id": "edition-15-puzzle-01-step-02-answer-reject",
+              "response": {
+                "kind": "situation-register-choice",
+                "optionId": "edition-15-puzzle-01-step-02-option-a"
+              },
+              "decision": "reject",
+              "rationale": "Pilihan ini menyatakan perkara yang berbeza. Semak maksud dalam situasi.",
+              "feedbackRefId": "edition-15-puzzle-01-step-02-feedback-reject",
+              "editorialReviewIds": [
+                "edition-15-puzzle-01-step-02-answer-reject-editorial"
+              ]
+            }
+          ],
+          "hints": [
+            {
+              "id": "edition-15-puzzle-01-step-02-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Cari ayat tentang orang yang menaiki kenderaan."
+            },
+            {
+              "id": "edition-15-puzzle-01-step-02-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Bezakan penumpang daripada orang yang memandu."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "edition-15-puzzle-01-step-02-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Pilihan ini sepadan dengan maksud yang diminta."
+            },
+            {
+              "id": "edition-15-puzzle-01-step-02-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Pilihan ini menyatakan perkara yang berbeza. Semak maksud dalam situasi."
+            }
+          ]
+        },
+        {
+          "id": "edition-15-puzzle-01-step-03",
+          "sequence": 3,
+          "targetId": "lex-bm-pemandu-001",
+          "prompt": "Mahu menyebut orang yang memandu kereta.",
+          "interaction": {
+            "kind": "situation-register-choice",
+            "options": [
+              {
+                "id": "edition-15-puzzle-01-step-03-option-a",
+                "label": "Pemandu itu memandu kereta.",
+                "register": "neutral"
+              },
+              {
+                "id": "edition-15-puzzle-01-step-03-option-b",
+                "label": "Penumpang itu duduk di belakang.",
+                "register": "neutral"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "edition-15-puzzle-01-step-03-answer-accept",
+              "response": {
+                "kind": "situation-register-choice",
+                "optionId": "edition-15-puzzle-01-step-03-option-a"
+              },
+              "decision": "accept",
+              "rationale": "Pilihan ini sepadan dengan maksud yang diminta.",
+              "feedbackRefId": "edition-15-puzzle-01-step-03-feedback-accept",
+              "editorialReviewIds": [
+                "edition-15-puzzle-01-step-03-answer-accept-editorial"
+              ]
+            },
+            {
+              "id": "edition-15-puzzle-01-step-03-answer-reject",
+              "response": {
+                "kind": "situation-register-choice",
+                "optionId": "edition-15-puzzle-01-step-03-option-b"
+              },
+              "decision": "reject",
+              "rationale": "Pilihan ini menyatakan perkara yang berbeza. Semak maksud dalam situasi.",
+              "feedbackRefId": "edition-15-puzzle-01-step-03-feedback-reject",
+              "editorialReviewIds": [
+                "edition-15-puzzle-01-step-03-answer-reject-editorial"
+              ]
+            }
+          ],
+          "hints": [
+            {
+              "id": "edition-15-puzzle-01-step-03-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Cari orang yang mengendalikan kereta."
+            },
+            {
+              "id": "edition-15-puzzle-01-step-03-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Perhatikan siapa yang memandu dalam setiap ayat."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "edition-15-puzzle-01-step-03-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Pilihan ini sepadan dengan maksud yang diminta."
+            },
+            {
+              "id": "edition-15-puzzle-01-step-03-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Pilihan ini menyatakan perkara yang berbeza. Semak maksud dalam situasi."
+            }
+          ]
+        },
+        {
+          "id": "edition-15-puzzle-01-step-04",
+          "sequence": 4,
+          "targetId": "lex-bm-feri-001",
+          "prompt": "Mahu memberitahu bahawa anda menaiki feri.",
+          "interaction": {
+            "kind": "situation-register-choice",
+            "options": [
+              {
+                "id": "edition-15-puzzle-01-step-04-option-a",
+                "label": "Kami naik teksi.",
+                "register": "neutral"
+              },
+              {
+                "id": "edition-15-puzzle-01-step-04-option-b",
+                "label": "Kami naik feri.",
+                "register": "neutral"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "edition-15-puzzle-01-step-04-answer-accept",
+              "response": {
+                "kind": "situation-register-choice",
+                "optionId": "edition-15-puzzle-01-step-04-option-b"
+              },
+              "decision": "accept",
+              "rationale": "Pilihan ini sepadan dengan maksud yang diminta.",
+              "feedbackRefId": "edition-15-puzzle-01-step-04-feedback-accept",
+              "editorialReviewIds": [
+                "edition-15-puzzle-01-step-04-answer-accept-editorial"
+              ]
+            },
+            {
+              "id": "edition-15-puzzle-01-step-04-answer-reject",
+              "response": {
+                "kind": "situation-register-choice",
+                "optionId": "edition-15-puzzle-01-step-04-option-a"
+              },
+              "decision": "reject",
+              "rationale": "Pilihan ini menyatakan perkara yang berbeza. Semak maksud dalam situasi.",
+              "feedbackRefId": "edition-15-puzzle-01-step-04-feedback-reject",
+              "editorialReviewIds": [
+                "edition-15-puzzle-01-step-04-answer-reject-editorial"
+              ]
+            }
+          ],
+          "hints": [
+            {
+              "id": "edition-15-puzzle-01-step-04-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Cari kenderaan yang membawa orang merentasi air."
+            },
+            {
+              "id": "edition-15-puzzle-01-step-04-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Bezakan perjalanan di air dengan perjalanan menggunakan teksi."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "edition-15-puzzle-01-step-04-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Pilihan ini sepadan dengan maksud yang diminta."
+            },
+            {
+              "id": "edition-15-puzzle-01-step-04-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Pilihan ini menyatakan perkara yang berbeza. Semak maksud dalam situasi."
+            }
+          ]
+        },
+        {
+          "id": "edition-15-puzzle-01-step-05",
+          "sequence": 5,
+          "targetId": "lex-bm-teksi-001",
+          "prompt": "Mahu menyebut teksi yang berhenti di hotel.",
+          "interaction": {
+            "kind": "situation-register-choice",
+            "options": [
+              {
+                "id": "edition-15-puzzle-01-step-05-option-a",
+                "label": "Teksi itu berhenti di hotel.",
+                "register": "neutral"
+              },
+              {
+                "id": "edition-15-puzzle-01-step-05-option-b",
+                "label": "Feri itu berhenti di pulau.",
+                "register": "neutral"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "edition-15-puzzle-01-step-05-answer-accept",
+              "response": {
+                "kind": "situation-register-choice",
+                "optionId": "edition-15-puzzle-01-step-05-option-a"
+              },
+              "decision": "accept",
+              "rationale": "Pilihan ini sepadan dengan maksud yang diminta.",
+              "feedbackRefId": "edition-15-puzzle-01-step-05-feedback-accept",
+              "editorialReviewIds": [
+                "edition-15-puzzle-01-step-05-answer-accept-editorial"
+              ]
+            },
+            {
+              "id": "edition-15-puzzle-01-step-05-answer-reject",
+              "response": {
+                "kind": "situation-register-choice",
+                "optionId": "edition-15-puzzle-01-step-05-option-b"
+              },
+              "decision": "reject",
+              "rationale": "Pilihan ini menyatakan perkara yang berbeza. Semak maksud dalam situasi.",
+              "feedbackRefId": "edition-15-puzzle-01-step-05-feedback-reject",
+              "editorialReviewIds": [
+                "edition-15-puzzle-01-step-05-answer-reject-editorial"
+              ]
+            }
+          ],
+          "hints": [
+            {
+              "id": "edition-15-puzzle-01-step-05-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Cari kenderaan yang berhenti di hotel."
+            },
+            {
+              "id": "edition-15-puzzle-01-step-05-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Bandingkan nama kenderaan dalam kedua-dua ayat."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "edition-15-puzzle-01-step-05-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Pilihan ini sepadan dengan maksud yang diminta."
+            },
+            {
+              "id": "edition-15-puzzle-01-step-05-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Pilihan ini menyatakan perkara yang berbeza. Semak maksud dalam situasi."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "edition-16-puzzle-01",
+      "editionId": "edition-16",
+      "templateRef": {
+        "id": "word-form-meaning.v1",
+        "version": 1
+      },
+      "authoringLocale": "ms-MY",
+      "learningLocale": "ms-MY",
+      "prompt": "Padankan perkataan dengan maksudnya.",
+      "stepIds": [
+        "edition-16-puzzle-01-step-01",
+        "edition-16-puzzle-01-step-02",
+        "edition-16-puzzle-01-step-03",
+        "edition-16-puzzle-01-step-04",
+        "edition-16-puzzle-01-step-05"
+      ],
+      "targetIds": [
+        "lex-bm-laut-001",
+        "lex-bm-sungai-001",
+        "lex-bm-jambatan-001",
+        "lex-bm-pulau-001",
+        "lex-bm-pantai-001"
+      ],
+      "steps": [
+        {
+          "id": "edition-16-puzzle-01-step-01",
+          "sequence": 1,
+          "targetId": "lex-bm-laut-001",
+          "prompt": "Pilih maksud laut.",
+          "interaction": {
+            "kind": "word-form-meaning",
+            "forms": [
+              {
+                "id": "edition-16-puzzle-01-step-01-form",
+                "text": "laut"
+              }
+            ],
+            "meanings": [
+              {
+                "id": "edition-16-puzzle-01-step-01-meaning-1",
+                "text": "Aliran air tawar yang mengalir"
+              },
+              {
+                "id": "edition-16-puzzle-01-step-01-meaning-2",
+                "text": "Kawasan air masin yang luas"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "edition-16-puzzle-01-step-01-answer-accept",
+              "response": {
+                "kind": "word-form-meaning",
+                "formId": "edition-16-puzzle-01-step-01-form",
+                "meaningId": "edition-16-puzzle-01-step-01-meaning-2"
+              },
+              "decision": "accept",
+              "rationale": "Pilihan ini sepadan dengan maksud yang diminta.",
+              "feedbackRefId": "edition-16-puzzle-01-step-01-feedback-accept",
+              "editorialReviewIds": [
+                "edition-16-puzzle-01-step-01-answer-accept-editorial"
+              ]
+            },
+            {
+              "id": "edition-16-puzzle-01-step-01-answer-reject",
+              "response": {
+                "kind": "word-form-meaning",
+                "formId": "edition-16-puzzle-01-step-01-form",
+                "meaningId": "edition-16-puzzle-01-step-01-meaning-1"
+              },
+              "decision": "reject",
+              "rationale": "Pilihan ini menyatakan perkara yang berbeza. Semak maksud dalam situasi.",
+              "feedbackRefId": "edition-16-puzzle-01-step-01-feedback-reject",
+              "editorialReviewIds": [
+                "edition-16-puzzle-01-step-01-answer-reject-editorial"
+              ]
+            }
+          ],
+          "hints": [
+            {
+              "id": "edition-16-puzzle-01-step-01-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Perhatikan sama ada air itu masin atau tawar."
+            },
+            {
+              "id": "edition-16-puzzle-01-step-01-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Cari kawasan air yang luas."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "edition-16-puzzle-01-step-01-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Pilihan ini sepadan dengan maksud yang diminta."
+            },
+            {
+              "id": "edition-16-puzzle-01-step-01-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Pilihan ini menyatakan perkara yang berbeza. Semak maksud dalam situasi."
+            }
+          ]
+        },
+        {
+          "id": "edition-16-puzzle-01-step-02",
+          "sequence": 2,
+          "targetId": "lex-bm-sungai-001",
+          "prompt": "Pilih maksud sungai.",
+          "interaction": {
+            "kind": "word-form-meaning",
+            "forms": [
+              {
+                "id": "edition-16-puzzle-01-step-02-form",
+                "text": "sungai"
+              }
+            ],
+            "meanings": [
+              {
+                "id": "edition-16-puzzle-01-step-02-meaning-1",
+                "text": "Aliran air yang mengalir melalui daratan"
+              },
+              {
+                "id": "edition-16-puzzle-01-step-02-meaning-2",
+                "text": "Kawasan air masin yang luas"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "edition-16-puzzle-01-step-02-answer-accept",
+              "response": {
+                "kind": "word-form-meaning",
+                "formId": "edition-16-puzzle-01-step-02-form",
+                "meaningId": "edition-16-puzzle-01-step-02-meaning-1"
+              },
+              "decision": "accept",
+              "rationale": "Pilihan ini sepadan dengan maksud yang diminta.",
+              "feedbackRefId": "edition-16-puzzle-01-step-02-feedback-accept",
+              "editorialReviewIds": [
+                "edition-16-puzzle-01-step-02-answer-accept-editorial"
+              ]
+            },
+            {
+              "id": "edition-16-puzzle-01-step-02-answer-reject",
+              "response": {
+                "kind": "word-form-meaning",
+                "formId": "edition-16-puzzle-01-step-02-form",
+                "meaningId": "edition-16-puzzle-01-step-02-meaning-2"
+              },
+              "decision": "reject",
+              "rationale": "Pilihan ini menyatakan perkara yang berbeza. Semak maksud dalam situasi.",
+              "feedbackRefId": "edition-16-puzzle-01-step-02-feedback-reject",
+              "editorialReviewIds": [
+                "edition-16-puzzle-01-step-02-answer-reject-editorial"
+              ]
+            }
+          ],
+          "hints": [
+            {
+              "id": "edition-16-puzzle-01-step-02-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Perhatikan bentuk aliran air itu."
+            },
+            {
+              "id": "edition-16-puzzle-01-step-02-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Bezakan aliran di daratan dengan kawasan laut."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "edition-16-puzzle-01-step-02-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Pilihan ini sepadan dengan maksud yang diminta."
+            },
+            {
+              "id": "edition-16-puzzle-01-step-02-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Pilihan ini menyatakan perkara yang berbeza. Semak maksud dalam situasi."
+            }
+          ]
+        },
+        {
+          "id": "edition-16-puzzle-01-step-03",
+          "sequence": 3,
+          "targetId": "lex-bm-jambatan-001",
+          "prompt": "Pilih maksud jambatan.",
+          "interaction": {
+            "kind": "word-form-meaning",
+            "forms": [
+              {
+                "id": "edition-16-puzzle-01-step-03-form",
+                "text": "jambatan"
+              }
+            ],
+            "meanings": [
+              {
+                "id": "edition-16-puzzle-01-step-03-meaning-1",
+                "text": "Kawasan darat yang dikelilingi air"
+              },
+              {
+                "id": "edition-16-puzzle-01-step-03-meaning-2",
+                "text": "Binaan untuk menyeberangi sungai atau laluan"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "edition-16-puzzle-01-step-03-answer-accept",
+              "response": {
+                "kind": "word-form-meaning",
+                "formId": "edition-16-puzzle-01-step-03-form",
+                "meaningId": "edition-16-puzzle-01-step-03-meaning-2"
+              },
+              "decision": "accept",
+              "rationale": "Pilihan ini sepadan dengan maksud yang diminta.",
+              "feedbackRefId": "edition-16-puzzle-01-step-03-feedback-accept",
+              "editorialReviewIds": [
+                "edition-16-puzzle-01-step-03-answer-accept-editorial"
+              ]
+            },
+            {
+              "id": "edition-16-puzzle-01-step-03-answer-reject",
+              "response": {
+                "kind": "word-form-meaning",
+                "formId": "edition-16-puzzle-01-step-03-form",
+                "meaningId": "edition-16-puzzle-01-step-03-meaning-1"
+              },
+              "decision": "reject",
+              "rationale": "Pilihan ini menyatakan perkara yang berbeza. Semak maksud dalam situasi.",
+              "feedbackRefId": "edition-16-puzzle-01-step-03-feedback-reject",
+              "editorialReviewIds": [
+                "edition-16-puzzle-01-step-03-answer-reject-editorial"
+              ]
+            }
+          ],
+          "hints": [
+            {
+              "id": "edition-16-puzzle-01-step-03-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Cari binaan yang membolehkan orang menyeberang."
+            },
+            {
+              "id": "edition-16-puzzle-01-step-03-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Bezakan binaan daripada kawasan darat."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "edition-16-puzzle-01-step-03-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Pilihan ini sepadan dengan maksud yang diminta."
+            },
+            {
+              "id": "edition-16-puzzle-01-step-03-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Pilihan ini menyatakan perkara yang berbeza. Semak maksud dalam situasi."
+            }
+          ]
+        },
+        {
+          "id": "edition-16-puzzle-01-step-04",
+          "sequence": 4,
+          "targetId": "lex-bm-pulau-001",
+          "prompt": "Pilih maksud pulau.",
+          "interaction": {
+            "kind": "word-form-meaning",
+            "forms": [
+              {
+                "id": "edition-16-puzzle-01-step-04-form",
+                "text": "pulau"
+              }
+            ],
+            "meanings": [
+              {
+                "id": "edition-16-puzzle-01-step-04-meaning-1",
+                "text": "Daratan yang dikelilingi air"
+              },
+              {
+                "id": "edition-16-puzzle-01-step-04-meaning-2",
+                "text": "Binaan untuk menyeberangi sungai"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "edition-16-puzzle-01-step-04-answer-accept",
+              "response": {
+                "kind": "word-form-meaning",
+                "formId": "edition-16-puzzle-01-step-04-form",
+                "meaningId": "edition-16-puzzle-01-step-04-meaning-1"
+              },
+              "decision": "accept",
+              "rationale": "Pilihan ini sepadan dengan maksud yang diminta.",
+              "feedbackRefId": "edition-16-puzzle-01-step-04-feedback-accept",
+              "editorialReviewIds": [
+                "edition-16-puzzle-01-step-04-answer-accept-editorial"
+              ]
+            },
+            {
+              "id": "edition-16-puzzle-01-step-04-answer-reject",
+              "response": {
+                "kind": "word-form-meaning",
+                "formId": "edition-16-puzzle-01-step-04-form",
+                "meaningId": "edition-16-puzzle-01-step-04-meaning-2"
+              },
+              "decision": "reject",
+              "rationale": "Pilihan ini menyatakan perkara yang berbeza. Semak maksud dalam situasi.",
+              "feedbackRefId": "edition-16-puzzle-01-step-04-feedback-reject",
+              "editorialReviewIds": [
+                "edition-16-puzzle-01-step-04-answer-reject-editorial"
+              ]
+            }
+          ],
+          "hints": [
+            {
+              "id": "edition-16-puzzle-01-step-04-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Perhatikan hubungan antara daratan dengan air."
+            },
+            {
+              "id": "edition-16-puzzle-01-step-04-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Cari daratan yang dikelilingi air."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "edition-16-puzzle-01-step-04-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Pilihan ini sepadan dengan maksud yang diminta."
+            },
+            {
+              "id": "edition-16-puzzle-01-step-04-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Pilihan ini menyatakan perkara yang berbeza. Semak maksud dalam situasi."
+            }
+          ]
+        },
+        {
+          "id": "edition-16-puzzle-01-step-05",
+          "sequence": 5,
+          "targetId": "lex-bm-pantai-001",
+          "prompt": "Pilih maksud pantai.",
+          "interaction": {
+            "kind": "word-form-meaning",
+            "forms": [
+              {
+                "id": "edition-16-puzzle-01-step-05-form",
+                "text": "pantai"
+              }
+            ],
+            "meanings": [
+              {
+                "id": "edition-16-puzzle-01-step-05-meaning-1",
+                "text": "Aliran air yang melalui daratan"
+              },
+              {
+                "id": "edition-16-puzzle-01-step-05-meaning-2",
+                "text": "Kawasan darat di tepi laut"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "edition-16-puzzle-01-step-05-answer-accept",
+              "response": {
+                "kind": "word-form-meaning",
+                "formId": "edition-16-puzzle-01-step-05-form",
+                "meaningId": "edition-16-puzzle-01-step-05-meaning-2"
+              },
+              "decision": "accept",
+              "rationale": "Pilihan ini sepadan dengan maksud yang diminta.",
+              "feedbackRefId": "edition-16-puzzle-01-step-05-feedback-accept",
+              "editorialReviewIds": [
+                "edition-16-puzzle-01-step-05-answer-accept-editorial"
+              ]
+            },
+            {
+              "id": "edition-16-puzzle-01-step-05-answer-reject",
+              "response": {
+                "kind": "word-form-meaning",
+                "formId": "edition-16-puzzle-01-step-05-form",
+                "meaningId": "edition-16-puzzle-01-step-05-meaning-1"
+              },
+              "decision": "reject",
+              "rationale": "Pilihan ini menyatakan perkara yang berbeza. Semak maksud dalam situasi.",
+              "feedbackRefId": "edition-16-puzzle-01-step-05-feedback-reject",
+              "editorialReviewIds": [
+                "edition-16-puzzle-01-step-05-answer-reject-editorial"
+              ]
+            }
+          ],
+          "hints": [
+            {
+              "id": "edition-16-puzzle-01-step-05-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Cari tempat di tepi laut."
+            },
+            {
+              "id": "edition-16-puzzle-01-step-05-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Bezakan tempat itu daripada aliran sungai."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "edition-16-puzzle-01-step-05-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Pilihan ini sepadan dengan maksud yang diminta."
+            },
+            {
+              "id": "edition-16-puzzle-01-step-05-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Pilihan ini menyatakan perkara yang berbeza. Semak maksud dalam situasi."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "edition-17-puzzle-01",
+      "editionId": "edition-17",
+      "templateRef": {
+        "id": "sentence-ordering.v1",
+        "version": 1
+      },
+      "authoringLocale": "ms-MY",
+      "learningLocale": "ms-MY",
+      "prompt": "Susun perkataan untuk membina ayat.",
+      "stepIds": [
+        "edition-17-puzzle-01-step-01",
+        "edition-17-puzzle-01-step-02",
+        "edition-17-puzzle-01-step-03",
+        "edition-17-puzzle-01-step-04",
+        "edition-17-puzzle-01-step-05"
+      ],
+      "targetIds": [
+        "lex-bm-tiba-001",
+        "lex-bm-pulang-001",
+        "lex-bm-singgah-001",
+        "lex-bm-naik-001",
+        "lex-bm-turun-001"
+      ],
+      "steps": [
+        {
+          "id": "edition-17-puzzle-01-step-01",
+          "sequence": 1,
+          "targetId": "lex-bm-tiba-001",
+          "prompt": "Susun perkataan untuk menyatakan ketibaan bas.",
+          "interaction": {
+            "kind": "sentence-ordering",
+            "items": [
+              {
+                "id": "edition-17-puzzle-01-step-01-item-2",
+                "text": "tiba"
+              },
+              {
+                "id": "edition-17-puzzle-01-step-01-item-1",
+                "text": "Bas"
+              },
+              {
+                "id": "edition-17-puzzle-01-step-01-item-3",
+                "text": "di"
+              },
+              {
+                "id": "edition-17-puzzle-01-step-01-item-4",
+                "text": "stesen"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "edition-17-puzzle-01-step-01-answer-accept",
+              "response": {
+                "kind": "sentence-ordering",
+                "orderedItemIds": [
+                  "edition-17-puzzle-01-step-01-item-1",
+                  "edition-17-puzzle-01-step-01-item-2",
+                  "edition-17-puzzle-01-step-01-item-3",
+                  "edition-17-puzzle-01-step-01-item-4"
+                ]
+              },
+              "decision": "accept",
+              "rationale": "Susunan ini menyatakan tempat bas tiba.",
+              "feedbackRefId": "edition-17-puzzle-01-step-01-feedback-accept",
+              "editorialReviewIds": [
+                "edition-17-puzzle-01-step-01-answer-accept-editorial"
+              ]
+            },
+            {
+              "id": "edition-17-puzzle-01-step-01-answer-reject",
+              "response": {
+                "kind": "sentence-ordering",
+                "orderedItemIds": [
+                  "edition-17-puzzle-01-step-01-item-1",
+                  "edition-17-puzzle-01-step-01-item-3",
+                  "edition-17-puzzle-01-step-01-item-2",
+                  "edition-17-puzzle-01-step-01-item-4"
+                ]
+              },
+              "decision": "reject",
+              "rationale": "Semak kedudukan kata kerja dan frasa tempat atau masa.",
+              "feedbackRefId": "edition-17-puzzle-01-step-01-feedback-reject",
+              "editorialReviewIds": [
+                "edition-17-puzzle-01-step-01-answer-reject-editorial"
+              ]
+            }
+          ],
+          "hints": [
+            {
+              "id": "edition-17-puzzle-01-step-01-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Letakkan tiba selepas bas dan sebelum di stesen."
+            },
+            {
+              "id": "edition-17-puzzle-01-step-01-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Letakkan di stesen selepas tiba."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "edition-17-puzzle-01-step-01-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Susunan ini menyatakan tempat bas tiba."
+            },
+            {
+              "id": "edition-17-puzzle-01-step-01-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Semak kedudukan kata kerja dan frasa tempat atau masa."
+            }
+          ]
+        },
+        {
+          "id": "edition-17-puzzle-01-step-02",
+          "sequence": 2,
+          "targetId": "lex-bm-pulang-001",
+          "prompt": "Susun perkataan untuk menyatakan waktu kami pulang.",
+          "interaction": {
+            "kind": "sentence-ordering",
+            "items": [
+              {
+                "id": "edition-17-puzzle-01-step-02-item-2",
+                "text": "pulang"
+              },
+              {
+                "id": "edition-17-puzzle-01-step-02-item-1",
+                "text": "Kami"
+              },
+              {
+                "id": "edition-17-puzzle-01-step-02-item-3",
+                "text": "selepas"
+              },
+              {
+                "id": "edition-17-puzzle-01-step-02-item-4",
+                "text": "kerja"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "edition-17-puzzle-01-step-02-answer-accept",
+              "response": {
+                "kind": "sentence-ordering",
+                "orderedItemIds": [
+                  "edition-17-puzzle-01-step-02-item-1",
+                  "edition-17-puzzle-01-step-02-item-2",
+                  "edition-17-puzzle-01-step-02-item-3",
+                  "edition-17-puzzle-01-step-02-item-4"
+                ]
+              },
+              "decision": "accept",
+              "rationale": "Susunan ini menyatakan bila kami pulang.",
+              "feedbackRefId": "edition-17-puzzle-01-step-02-feedback-accept",
+              "editorialReviewIds": [
+                "edition-17-puzzle-01-step-02-answer-accept-editorial"
+              ]
+            },
+            {
+              "id": "edition-17-puzzle-01-step-02-answer-reject",
+              "response": {
+                "kind": "sentence-ordering",
+                "orderedItemIds": [
+                  "edition-17-puzzle-01-step-02-item-1",
+                  "edition-17-puzzle-01-step-02-item-3",
+                  "edition-17-puzzle-01-step-02-item-2",
+                  "edition-17-puzzle-01-step-02-item-4"
+                ]
+              },
+              "decision": "reject",
+              "rationale": "Semak kedudukan kata kerja dan frasa tempat atau masa.",
+              "feedbackRefId": "edition-17-puzzle-01-step-02-feedback-reject",
+              "editorialReviewIds": [
+                "edition-17-puzzle-01-step-02-answer-reject-editorial"
+              ]
+            }
+          ],
+          "hints": [
+            {
+              "id": "edition-17-puzzle-01-step-02-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Mulakan dengan kami, kemudian pulang."
+            },
+            {
+              "id": "edition-17-puzzle-01-step-02-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Letakkan selepas kerja pada akhir ayat."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "edition-17-puzzle-01-step-02-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Susunan ini menyatakan bila kami pulang."
+            },
+            {
+              "id": "edition-17-puzzle-01-step-02-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Semak kedudukan kata kerja dan frasa tempat atau masa."
+            }
+          ]
+        },
+        {
+          "id": "edition-17-puzzle-01-step-03",
+          "sequence": 3,
+          "targetId": "lex-bm-singgah-001",
+          "prompt": "Susun perkataan untuk menyatakan tempat kami singgah.",
+          "interaction": {
+            "kind": "sentence-ordering",
+            "items": [
+              {
+                "id": "edition-17-puzzle-01-step-03-item-2",
+                "text": "singgah"
+              },
+              {
+                "id": "edition-17-puzzle-01-step-03-item-1",
+                "text": "Kami"
+              },
+              {
+                "id": "edition-17-puzzle-01-step-03-item-3",
+                "text": "di"
+              },
+              {
+                "id": "edition-17-puzzle-01-step-03-item-4",
+                "text": "kedai"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "edition-17-puzzle-01-step-03-answer-accept",
+              "response": {
+                "kind": "sentence-ordering",
+                "orderedItemIds": [
+                  "edition-17-puzzle-01-step-03-item-1",
+                  "edition-17-puzzle-01-step-03-item-2",
+                  "edition-17-puzzle-01-step-03-item-3",
+                  "edition-17-puzzle-01-step-03-item-4"
+                ]
+              },
+              "decision": "accept",
+              "rationale": "Susunan ini menyatakan tempat kami singgah.",
+              "feedbackRefId": "edition-17-puzzle-01-step-03-feedback-accept",
+              "editorialReviewIds": [
+                "edition-17-puzzle-01-step-03-answer-accept-editorial"
+              ]
+            },
+            {
+              "id": "edition-17-puzzle-01-step-03-answer-reject",
+              "response": {
+                "kind": "sentence-ordering",
+                "orderedItemIds": [
+                  "edition-17-puzzle-01-step-03-item-1",
+                  "edition-17-puzzle-01-step-03-item-3",
+                  "edition-17-puzzle-01-step-03-item-2",
+                  "edition-17-puzzle-01-step-03-item-4"
+                ]
+              },
+              "decision": "reject",
+              "rationale": "Semak kedudukan kata kerja dan frasa tempat atau masa.",
+              "feedbackRefId": "edition-17-puzzle-01-step-03-feedback-reject",
+              "editorialReviewIds": [
+                "edition-17-puzzle-01-step-03-answer-reject-editorial"
+              ]
+            }
+          ],
+          "hints": [
+            {
+              "id": "edition-17-puzzle-01-step-03-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Mulakan dengan kami dan singgah."
+            },
+            {
+              "id": "edition-17-puzzle-01-step-03-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Letakkan di kedai selepas singgah."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "edition-17-puzzle-01-step-03-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Susunan ini menyatakan tempat kami singgah."
+            },
+            {
+              "id": "edition-17-puzzle-01-step-03-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Semak kedudukan kata kerja dan frasa tempat atau masa."
+            }
+          ]
+        },
+        {
+          "id": "edition-17-puzzle-01-step-04",
+          "sequence": 4,
+          "targetId": "lex-bm-naik-001",
+          "prompt": "Susun perkataan untuk menyatakan bahawa kami naik tangga.",
+          "interaction": {
+            "kind": "sentence-ordering",
+            "items": [
+              {
+                "id": "edition-17-puzzle-01-step-04-item-2",
+                "text": "naik"
+              },
+              {
+                "id": "edition-17-puzzle-01-step-04-item-1",
+                "text": "Kami"
+              },
+              {
+                "id": "edition-17-puzzle-01-step-04-item-3",
+                "text": "tangga"
+              },
+              {
+                "id": "edition-17-puzzle-01-step-04-item-4",
+                "text": "pagi"
+              },
+              {
+                "id": "edition-17-puzzle-01-step-04-item-5",
+                "text": "ini"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "edition-17-puzzle-01-step-04-answer-accept",
+              "response": {
+                "kind": "sentence-ordering",
+                "orderedItemIds": [
+                  "edition-17-puzzle-01-step-04-item-1",
+                  "edition-17-puzzle-01-step-04-item-2",
+                  "edition-17-puzzle-01-step-04-item-3",
+                  "edition-17-puzzle-01-step-04-item-4",
+                  "edition-17-puzzle-01-step-04-item-5"
+                ]
+              },
+              "decision": "accept",
+              "rationale": "Susunan ini menyatakan siapa yang naik tangga dan bila.",
+              "feedbackRefId": "edition-17-puzzle-01-step-04-feedback-accept",
+              "editorialReviewIds": [
+                "edition-17-puzzle-01-step-04-answer-accept-editorial"
+              ]
+            },
+            {
+              "id": "edition-17-puzzle-01-step-04-answer-reject",
+              "response": {
+                "kind": "sentence-ordering",
+                "orderedItemIds": [
+                  "edition-17-puzzle-01-step-04-item-1",
+                  "edition-17-puzzle-01-step-04-item-3",
+                  "edition-17-puzzle-01-step-04-item-2",
+                  "edition-17-puzzle-01-step-04-item-4",
+                  "edition-17-puzzle-01-step-04-item-5"
+                ]
+              },
+              "decision": "reject",
+              "rationale": "Semak kedudukan kata kerja dan frasa tempat atau masa.",
+              "feedbackRefId": "edition-17-puzzle-01-step-04-feedback-reject",
+              "editorialReviewIds": [
+                "edition-17-puzzle-01-step-04-answer-reject-editorial"
+              ]
+            }
+          ],
+          "hints": [
+            {
+              "id": "edition-17-puzzle-01-step-04-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Mulakan dengan kami, kemudian naik dan tangga."
+            },
+            {
+              "id": "edition-17-puzzle-01-step-04-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Letakkan pagi ini pada akhir ayat."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "edition-17-puzzle-01-step-04-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Susunan ini menyatakan siapa yang naik tangga dan bila."
+            },
+            {
+              "id": "edition-17-puzzle-01-step-04-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Semak kedudukan kata kerja dan frasa tempat atau masa."
+            }
+          ]
+        },
+        {
+          "id": "edition-17-puzzle-01-step-05",
+          "sequence": 5,
+          "targetId": "lex-bm-turun-001",
+          "prompt": "Susun perkataan untuk menyatakan bahawa dia turun dari bukit.",
+          "interaction": {
+            "kind": "sentence-ordering",
+            "items": [
+              {
+                "id": "edition-17-puzzle-01-step-05-item-2",
+                "text": "turun"
+              },
+              {
+                "id": "edition-17-puzzle-01-step-05-item-1",
+                "text": "Dia"
+              },
+              {
+                "id": "edition-17-puzzle-01-step-05-item-3",
+                "text": "dari"
+              },
+              {
+                "id": "edition-17-puzzle-01-step-05-item-4",
+                "text": "bukit"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "edition-17-puzzle-01-step-05-answer-accept",
+              "response": {
+                "kind": "sentence-ordering",
+                "orderedItemIds": [
+                  "edition-17-puzzle-01-step-05-item-1",
+                  "edition-17-puzzle-01-step-05-item-2",
+                  "edition-17-puzzle-01-step-05-item-3",
+                  "edition-17-puzzle-01-step-05-item-4"
+                ]
+              },
+              "decision": "accept",
+              "rationale": "Susunan ini menyatakan siapa yang turun dan dari mana.",
+              "feedbackRefId": "edition-17-puzzle-01-step-05-feedback-accept",
+              "editorialReviewIds": [
+                "edition-17-puzzle-01-step-05-answer-accept-editorial"
+              ]
+            },
+            {
+              "id": "edition-17-puzzle-01-step-05-answer-reject",
+              "response": {
+                "kind": "sentence-ordering",
+                "orderedItemIds": [
+                  "edition-17-puzzle-01-step-05-item-1",
+                  "edition-17-puzzle-01-step-05-item-3",
+                  "edition-17-puzzle-01-step-05-item-2",
+                  "edition-17-puzzle-01-step-05-item-4"
+                ]
+              },
+              "decision": "reject",
+              "rationale": "Semak kedudukan kata kerja dan frasa tempat atau masa.",
+              "feedbackRefId": "edition-17-puzzle-01-step-05-feedback-reject",
+              "editorialReviewIds": [
+                "edition-17-puzzle-01-step-05-answer-reject-editorial"
+              ]
+            }
+          ],
+          "hints": [
+            {
+              "id": "edition-17-puzzle-01-step-05-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Mulakan dengan dia, kemudian turun."
+            },
+            {
+              "id": "edition-17-puzzle-01-step-05-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Letakkan dari bukit selepas turun."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "edition-17-puzzle-01-step-05-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Susunan ini menyatakan siapa yang turun dan dari mana."
+            },
+            {
+              "id": "edition-17-puzzle-01-step-05-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Semak kedudukan kata kerja dan frasa tempat atau masa."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewPrompts": [
+    {
+      "id": "edition-15-review-1",
+      "targetId": "lex-bm-tiket-001",
+      "transferContext": "Anda tiba di kaunter dan mahu membeli tiket. Apakah yang boleh anda katakan?",
+      "answerModel": "Saya mahu beli tiket.",
+      "introducedByEditionId": "edition-15",
+      "editorialReviewIds": [
+        "edition-15-review-1-editorial"
+      ]
+    },
+    {
+      "id": "edition-15-review-2",
+      "targetId": "lex-bm-penumpang-001",
+      "transferContext": "Di dalam feri, anda melihat seorang penumpang sedang menunggu. Tuliskan satu ayat tentangnya.",
+      "answerModel": "Penumpang itu sedang menunggu.",
+      "introducedByEditionId": "edition-15",
+      "editorialReviewIds": [
+        "edition-15-review-2-editorial"
+      ]
+    },
+    {
+      "id": "edition-15-review-3",
+      "targetId": "lex-bm-pemandu-001",
+      "transferContext": "Anda mahu bertanya kepada orang yang memandu teksi. Tuliskan ayat untuk menyapa pemandu.",
+      "answerModel": "Pemandu, boleh saya tanya?",
+      "introducedByEditionId": "edition-15",
+      "editorialReviewIds": [
+        "edition-15-review-3-editorial"
+      ]
+    },
+    {
+      "id": "edition-15-review-4",
+      "targetId": "lex-bm-feri-001",
+      "transferContext": "Anda melihat feri dari pantai. Tuliskan ayat tentang feri itu.",
+      "answerModel": "Feri itu dekat dengan pantai.",
+      "introducedByEditionId": "edition-15",
+      "editorialReviewIds": [
+        "edition-15-review-4-editorial"
+      ]
+    },
+    {
+      "id": "edition-15-review-5",
+      "targetId": "lex-bm-teksi-001",
+      "transferContext": "Anda berada di stesen dan mahu naik teksi. Tuliskan ayat tentang rancangan anda.",
+      "answerModel": "Saya mahu naik teksi.",
+      "introducedByEditionId": "edition-15",
+      "editorialReviewIds": [
+        "edition-15-review-5-editorial"
+      ]
+    },
+    {
+      "id": "edition-16-review-1",
+      "targetId": "lex-bm-laut-001",
+      "transferContext": "Anda melihat laut dari tingkap feri. Tuliskan satu ayat baharu tentang laut.",
+      "answerModel": "Laut kelihatan tenang.",
+      "introducedByEditionId": "edition-16",
+      "editorialReviewIds": [
+        "edition-16-review-1-editorial"
+      ]
+    },
+    {
+      "id": "edition-16-review-2",
+      "targetId": "lex-bm-sungai-001",
+      "transferContext": "Anda melintasi sungai dalam perjalanan. Tuliskan satu ayat tentang sungai itu.",
+      "answerModel": "Sungai itu mengalir di bawah jambatan.",
+      "introducedByEditionId": "edition-16",
+      "editorialReviewIds": [
+        "edition-16-review-2-editorial"
+      ]
+    },
+    {
+      "id": "edition-16-review-3",
+      "targetId": "lex-bm-jambatan-001",
+      "transferContext": "Anda hendak menyeberangi sungai. Tuliskan ayat yang menyebut jambatan.",
+      "answerModel": "Kami menyeberangi jambatan itu.",
+      "introducedByEditionId": "edition-16",
+      "editorialReviewIds": [
+        "edition-16-review-3-editorial"
+      ]
+    },
+    {
+      "id": "edition-16-review-4",
+      "targetId": "lex-bm-pulau-001",
+      "transferContext": "Anda melihat sebuah pulau dari feri. Tuliskan satu ayat tentang pulau itu.",
+      "answerModel": "Pulau itu kelihatan jauh.",
+      "introducedByEditionId": "edition-16",
+      "editorialReviewIds": [
+        "edition-16-review-4-editorial"
+      ]
+    },
+    {
+      "id": "edition-16-review-5",
+      "targetId": "lex-bm-pantai-001",
+      "transferContext": "Anda mahu pergi ke tepi laut esok. Tuliskan ayat menggunakan pantai.",
+      "answerModel": "Esok kami pergi ke pantai.",
+      "introducedByEditionId": "edition-16",
+      "editorialReviewIds": [
+        "edition-16-review-5-editorial"
+      ]
+    },
+    {
+      "id": "edition-17-review-1",
+      "targetId": "lex-bm-tiba-001",
+      "transferContext": "Anda tiba di hotel pada waktu malam. Tuliskan satu ayat tentang ketibaan anda.",
+      "answerModel": "Saya tiba di hotel pada waktu malam.",
+      "introducedByEditionId": "edition-17",
+      "editorialReviewIds": [
+        "edition-17-review-1-editorial"
+      ]
+    },
+    {
+      "id": "edition-17-review-2",
+      "targetId": "lex-bm-pulang-001",
+      "transferContext": "Selepas melawat pulau, anda kembali ke rumah. Tuliskan satu ayat.",
+      "answerModel": "Saya pulang ke rumah selepas melawat pulau.",
+      "introducedByEditionId": "edition-17",
+      "editorialReviewIds": [
+        "edition-17-review-2-editorial"
+      ]
+    },
+    {
+      "id": "edition-17-review-3",
+      "targetId": "lex-bm-singgah-001",
+      "transferContext": "Dalam perjalanan ke rumah, anda berhenti sebentar di stesen. Tuliskan ayat menggunakan singgah.",
+      "answerModel": "Saya singgah di stesen sebelum pulang.",
+      "introducedByEditionId": "edition-17",
+      "editorialReviewIds": [
+        "edition-17-review-3-editorial"
+      ]
+    },
+    {
+      "id": "edition-17-review-4",
+      "targetId": "lex-bm-naik-001",
+      "transferContext": "Anda hendak ke tingkat dua melalui tangga. Tuliskan satu ayat menggunakan naik.",
+      "answerModel": "Saya naik tangga ke tingkat dua.",
+      "introducedByEditionId": "edition-17",
+      "editorialReviewIds": [
+        "edition-17-review-4-editorial"
+      ]
+    },
+    {
+      "id": "edition-17-review-5",
+      "targetId": "lex-bm-turun-001",
+      "transferContext": "Anda turun melalui tangga di bangunan. Tuliskan satu ayat menggunakan turun.",
+      "answerModel": "Saya turun melalui tangga di bangunan itu.",
+      "introducedByEditionId": "edition-17",
+      "editorialReviewIds": [
+        "edition-17-review-5-editorial"
+      ]
+    }
+  ],
+  "editorialReviews": [
+    {
+      "id": "edition-15-puzzle-01-step-01-answer-accept-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-15-puzzle-01-step-01-answer-accept",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-15-puzzle-01-step-01-answer-reject-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-15-puzzle-01-step-01-answer-reject",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-15-puzzle-01-step-01-editorial",
+      "subjectType": "step",
+      "subjectId": "edition-15-puzzle-01-step-01",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-15-review-1-editorial",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-15-review-1",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-15-puzzle-01-step-02-answer-accept-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-15-puzzle-01-step-02-answer-accept",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-15-puzzle-01-step-02-answer-reject-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-15-puzzle-01-step-02-answer-reject",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-15-puzzle-01-step-02-editorial",
+      "subjectType": "step",
+      "subjectId": "edition-15-puzzle-01-step-02",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-15-review-2-editorial",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-15-review-2",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-15-puzzle-01-step-03-answer-accept-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-15-puzzle-01-step-03-answer-accept",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-15-puzzle-01-step-03-answer-reject-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-15-puzzle-01-step-03-answer-reject",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-15-puzzle-01-step-03-editorial",
+      "subjectType": "step",
+      "subjectId": "edition-15-puzzle-01-step-03",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-15-review-3-editorial",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-15-review-3",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-15-puzzle-01-step-04-answer-accept-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-15-puzzle-01-step-04-answer-accept",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-15-puzzle-01-step-04-answer-reject-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-15-puzzle-01-step-04-answer-reject",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-15-puzzle-01-step-04-editorial",
+      "subjectType": "step",
+      "subjectId": "edition-15-puzzle-01-step-04",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-15-review-4-editorial",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-15-review-4",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-15-puzzle-01-step-05-answer-accept-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-15-puzzle-01-step-05-answer-accept",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-15-puzzle-01-step-05-answer-reject-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-15-puzzle-01-step-05-answer-reject",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-15-puzzle-01-step-05-editorial",
+      "subjectType": "step",
+      "subjectId": "edition-15-puzzle-01-step-05",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-15-review-5-editorial",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-15-review-5",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-16-puzzle-01-step-01-answer-accept-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-16-puzzle-01-step-01-answer-accept",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-16-puzzle-01-step-01-answer-reject-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-16-puzzle-01-step-01-answer-reject",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-16-puzzle-01-step-01-editorial",
+      "subjectType": "step",
+      "subjectId": "edition-16-puzzle-01-step-01",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-16-review-1-editorial",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-16-review-1",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-16-puzzle-01-step-02-answer-accept-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-16-puzzle-01-step-02-answer-accept",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-16-puzzle-01-step-02-answer-reject-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-16-puzzle-01-step-02-answer-reject",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-16-puzzle-01-step-02-editorial",
+      "subjectType": "step",
+      "subjectId": "edition-16-puzzle-01-step-02",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-16-review-2-editorial",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-16-review-2",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-16-puzzle-01-step-03-answer-accept-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-16-puzzle-01-step-03-answer-accept",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-16-puzzle-01-step-03-answer-reject-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-16-puzzle-01-step-03-answer-reject",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-16-puzzle-01-step-03-editorial",
+      "subjectType": "step",
+      "subjectId": "edition-16-puzzle-01-step-03",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-16-review-3-editorial",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-16-review-3",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-16-puzzle-01-step-04-answer-accept-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-16-puzzle-01-step-04-answer-accept",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-16-puzzle-01-step-04-answer-reject-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-16-puzzle-01-step-04-answer-reject",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-16-puzzle-01-step-04-editorial",
+      "subjectType": "step",
+      "subjectId": "edition-16-puzzle-01-step-04",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-16-review-4-editorial",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-16-review-4",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-16-puzzle-01-step-05-answer-accept-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-16-puzzle-01-step-05-answer-accept",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-16-puzzle-01-step-05-answer-reject-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-16-puzzle-01-step-05-answer-reject",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-16-puzzle-01-step-05-editorial",
+      "subjectType": "step",
+      "subjectId": "edition-16-puzzle-01-step-05",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-16-review-5-editorial",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-16-review-5",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-17-puzzle-01-step-01-answer-accept-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-17-puzzle-01-step-01-answer-accept",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-17-puzzle-01-step-01-answer-reject-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-17-puzzle-01-step-01-answer-reject",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-17-puzzle-01-step-01-editorial",
+      "subjectType": "step",
+      "subjectId": "edition-17-puzzle-01-step-01",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-17-review-1-editorial",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-17-review-1",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-17-puzzle-01-step-02-answer-accept-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-17-puzzle-01-step-02-answer-accept",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-17-puzzle-01-step-02-answer-reject-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-17-puzzle-01-step-02-answer-reject",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-17-puzzle-01-step-02-editorial",
+      "subjectType": "step",
+      "subjectId": "edition-17-puzzle-01-step-02",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-17-review-2-editorial",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-17-review-2",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-17-puzzle-01-step-03-answer-accept-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-17-puzzle-01-step-03-answer-accept",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-17-puzzle-01-step-03-answer-reject-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-17-puzzle-01-step-03-answer-reject",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-17-puzzle-01-step-03-editorial",
+      "subjectType": "step",
+      "subjectId": "edition-17-puzzle-01-step-03",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-17-review-3-editorial",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-17-review-3",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-17-puzzle-01-step-04-answer-accept-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-17-puzzle-01-step-04-answer-accept",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-17-puzzle-01-step-04-answer-reject-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-17-puzzle-01-step-04-answer-reject",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-17-puzzle-01-step-04-editorial",
+      "subjectType": "step",
+      "subjectId": "edition-17-puzzle-01-step-04",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-17-review-4-editorial",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-17-review-4",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-17-puzzle-01-step-05-answer-accept-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-17-puzzle-01-step-05-answer-accept",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-17-puzzle-01-step-05-answer-reject-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-17-puzzle-01-step-05-answer-reject",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-17-puzzle-01-step-05-editorial",
+      "subjectType": "step",
+      "subjectId": "edition-17-puzzle-01-step-05",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-17-review-5-editorial",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-17-review-5",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    }
+  ]
+}
