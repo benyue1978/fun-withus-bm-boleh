@@ -1,5 +1,5 @@
 import { createRoot } from "react-dom/client";
-import { App } from "./App";
+import { ProductionEntry } from "./learner/ProductionEntry";
 import type { RuntimePack } from "./types";
 import { createJourneyBundleLoader } from "./learner/production-bundle";
 
@@ -25,12 +25,13 @@ async function start() {
       pack = (await response.json()) as RuntimePack;
     }
   } catch {
-    root.render(<p role="alert">The content cache is unavailable or incomplete. Reconnect to load the content. Your local progress remains on this device.</p>);
+    root.render(<main><p role="alert">The content cache is unavailable or incomplete. Reconnect to load the content. Your local progress remains on this device.</p>
+      <button onClick={() => window.location.reload()}>Try again</button></main>);
     return;
   }
 
   let cacheStatus = "";
-  const render = () => root.render(<App buildId={import.meta.env.VITE_BUILD_ID} pack={pack} offlineStatus={cacheStatus} journeySource={journeySource} />);
+  const render = () => root.render(<ProductionEntry buildId={import.meta.env.VITE_BUILD_ID} pack={pack} offlineStatus={cacheStatus} journeySource={journeySource} />);
   const report = (status: string) => { cacheStatus = status; render(); };
   render();
 
