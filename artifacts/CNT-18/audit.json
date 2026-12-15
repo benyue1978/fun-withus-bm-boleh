@@ -1,0 +1,159 @@
+{
+  "format": "bm-boleh-full-audit-v1",
+  "result": "pass",
+  "packPath": "content/packs/bm-boleh-internal-v1.json",
+  "packSha256": "889c214df6ada9f9e7e9b136515d682f036bb4cbd0b2171f34d97aa720d70e22",
+  "contentChecksum": "6b74f41a1faacd11653f0b2594d447f41b79b3dc9378620db25ef68c8dcdd732",
+  "allocationSha256": "679fb2695c2bc0ea319b7e6641d961ed936698b8ddc7ffa0e83996f9504a3fed",
+  "subjectBindingsSha256": "ec25ab53a1a2e3abe128fee72ddcc226cf435e689c8ffb1765f6ec887596ef08",
+  "totals": {
+    "editions": 30,
+    "puzzles": 30,
+    "steps": 150,
+    "targets": 140,
+    "linguisticRecords": 280,
+    "transfers": 140,
+    "sparks": 30,
+    "highlights": 150,
+    "sourceRecords": 140,
+    "reviewedSubjects": 1053
+  },
+  "templateAssignments": {
+    "situation-register.v1": 7,
+    "word-form-meaning.v1": 7,
+    "sentence-ordering.v1": 8,
+    "context-expression-matching.v1": 8
+  },
+  "typedRoutes": 313,
+  "negativeCases": 6,
+  "wordCounts": [
+    {
+      "index": 0,
+      "wordCount": 186
+    },
+    {
+      "index": 1,
+      "wordCount": 183
+    },
+    {
+      "index": 2,
+      "wordCount": 196
+    },
+    {
+      "index": 3,
+      "wordCount": 206
+    },
+    {
+      "index": 4,
+      "wordCount": 202
+    },
+    {
+      "index": 5,
+      "wordCount": 205
+    },
+    {
+      "index": 6,
+      "wordCount": 214
+    },
+    {
+      "index": 7,
+      "wordCount": 199
+    },
+    {
+      "index": 8,
+      "wordCount": 195
+    },
+    {
+      "index": 9,
+      "wordCount": 191
+    },
+    {
+      "index": 10,
+      "wordCount": 205
+    },
+    {
+      "index": 11,
+      "wordCount": 201
+    },
+    {
+      "index": 12,
+      "wordCount": 193
+    },
+    {
+      "index": 13,
+      "wordCount": 202
+    },
+    {
+      "index": 14,
+      "wordCount": 200
+    },
+    {
+      "index": 15,
+      "wordCount": 190
+    },
+    {
+      "index": 16,
+      "wordCount": 191
+    },
+    {
+      "index": 17,
+      "wordCount": 202
+    },
+    {
+      "index": 18,
+      "wordCount": 191
+    },
+    {
+      "index": 19,
+      "wordCount": 196
+    },
+    {
+      "index": 20,
+      "wordCount": 184
+    },
+    {
+      "index": 21,
+      "wordCount": 190
+    },
+    {
+      "index": 22,
+      "wordCount": 190
+    },
+    {
+      "index": 23,
+      "wordCount": 192
+    },
+    {
+      "index": 24,
+      "wordCount": 188
+    },
+    {
+      "index": 25,
+      "wordCount": 200
+    },
+    {
+      "index": 26,
+      "wordCount": 191
+    },
+    {
+      "index": 27,
+      "wordCount": 195
+    },
+    {
+      "index": 28,
+      "wordCount": 209
+    },
+    {
+      "index": 29,
+      "wordCount": 195
+    }
+  ],
+  "structuralStatus": "pass",
+  "candidateStatus": "recorded-fields-clear",
+  "errors": [],
+  "blockers": [],
+  "limits": [
+    "Internal provisional agent review only. Qualified Malay approval, public rights clearance and real learner validation remain pending.",
+    "The deterministic audit checks recorded structure and evidence. It cannot establish linguistic truth, actual reviewer identity or legal clearance."
+  ]
+}
