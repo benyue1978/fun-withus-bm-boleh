@@ -1,6 +1,6 @@
-5f869776e2af522f8665a0bb3e6c46079f139caa5a8165ccd084a348d028f2ae  src/domain/puzzle-attempt.ts
+2c9e767a3af754458efa703fd42885928d85766d352f743c56674ec3ee73cf92  src/domain/puzzle-attempt.ts
 7f8de4498aee6532ecdfd565c12a2146e4e63f1ca14fa58baed22329b2c78091  src/domain/response-evaluator.ts
-764c2ebbb25b88c209e1df799e0b53a03984bceb8c9fb278215960f7fd31ee2e  tests/puzzle-attempt.test.ts
+b09b28a612211a48c68cf9973337de082e6b6127a1f65aae7203e90321fef531  tests/puzzle-attempt.test.ts
 2e28c9b68eb2e5cf73fe8d4c8a93b5f611f6305cd68251d044893b3e8cb35c50  tests/browser/puzzle-attempt.spec.ts
 45505ae33e67179370e30a0783fc64e38b79d0a85d1d3d4465f438d68065f59c  content/schema/fixtures/v1.2.0/evaluator-manifest.v1.2.0.json
 ddff58a4faec0fe52e2513106f766e2f720c6229a5a29c1bebb833d8612970b6  public/content/offline-example-v1.json

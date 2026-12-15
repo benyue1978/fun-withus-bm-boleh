@@ -66,6 +66,24 @@ describe("portable puzzle attempt transitions", () => {
     });
   }
 
+  it("resumes the exact phase after exit and rejects inconsistent exit snapshots", () => {
+    const ctx = context("01");
+    const draft = edit(ctx, initialAttempt(ctx), vectors[0].rejected);
+    const hinted = transitionAttempt(ctx, draft, { kind: "hint" }).state;
+    const rejected = submit(ctx, hinted, "attempt-one").state;
+    for (const prior of [hinted, rejected]) {
+      const exited = transitionAttempt(ctx, prior, { kind: "exit" }).state;
+      const resumed = resumeAttempt(ctx, JSON.parse(JSON.stringify(exited)));
+      expect(resumed).toMatchObject({ kind: "resumed", state: prior });
+      if (resumed.kind !== "resumed") throw new Error("Resume failed");
+      expect(transitionAttempt(ctx, resumed.state, { kind: "retry" }).state.phase)
+        .toBe(prior.phase === "rejected" ? "input-in-progress" : prior.phase);
+      expect(resumeAttempt(ctx, { ...exited, exitedFrom: "exited" }).kind).toBe("unavailable");
+    }
+    const exited = transitionAttempt(ctx, rejected, { kind: "exit" }).state;
+    expect(resumeAttempt(ctx, { ...exited, exitedFrom: "accepted" }).kind).toBe("unavailable");
+  });
+
   it("does not count incomplete or unmatched input and never invents feedback", () => {
     const ctx = context("03");
     const partial = edit(ctx, initialAttempt(ctx), { kind: "sentence-ordering", orderedItemIds: ["edition-03-step-1-item-1"] });

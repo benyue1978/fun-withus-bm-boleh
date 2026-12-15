@@ -24,6 +24,7 @@ export type AttemptState = {
   modelVersion: typeof ATTEMPT_MODEL_VERSION;
   ref: AttemptRef;
   phase: Phase;
+  exitedFrom: Exclude<Phase, "exited"> | null;
   hintLevel: 0 | 1 | 2;
   draft: unknown;
   submissionCount: number;
@@ -119,7 +120,7 @@ export function openAttemptContext(manifest: unknown, projection: unknown, puzzl
 }
 
 export function initialAttempt(context: AttemptContext): AttemptState {
-  return { modelVersion: ATTEMPT_MODEL_VERSION, ref: copy(context.ref), phase: "step-ready",
+  return { modelVersion: ATTEMPT_MODEL_VERSION, ref: copy(context.ref), phase: "step-ready", exitedFrom: null,
     hintLevel: 0, draft: null, submissionCount: 0, lastSubmission: null, feedbackRefId: null };
 }
 
@@ -143,7 +144,7 @@ const editable = (phase: Phase) => ["step-ready", "input-in-progress", "hint-1-s
 export function transitionAttempt(context: AttemptContext, state: AttemptState, action: AttemptAction): AttemptTransition {
   const unchanged = (): AttemptTransition => ({ state, effects: [] });
   if (state.phase === "exited") return unchanged();
-  if (action.kind === "exit") return { state: { ...state, phase: "exited" }, effects: [focus("exit")] };
+  if (action.kind === "exit") return { state: { ...state, phase: "exited", exitedFrom: state.phase }, effects: [focus("exit")] };
   if (state.modelVersion !== ATTEMPT_MODEL_VERSION || !sameRef(context.ref, state.ref))
     return { state: { ...state, phase: "unavailable", draft: null, feedbackRefId: null },
       effects: [announce("unavailable"), focus("exit")] };
@@ -188,7 +189,12 @@ export function resumeAttempt(context: AttemptContext | null, saved: unknown):
   if (!context || !record(saved) || saved.modelVersion !== ATTEMPT_MODEL_VERSION || !record(saved.ref)
     || !record(saved.ref.pack) || !record(saved.ref.puzzle) || !record(saved.ref.template)) return unavailable();
   try {
-    const state = copy(saved) as unknown as AttemptState;
+    let state = copy(saved) as unknown as AttemptState;
+    if (state.phase === "exited") {
+      if (!state.exitedFrom || !["step-ready", "input-in-progress", "hint-1-shown", "hint-2-shown",
+        "accepted", "rejected", "unmatched", "debrief-or-exit"].includes(state.exitedFrom)) return unavailable();
+      state = { ...state, phase: state.exitedFrom, exitedFrom: null };
+    } else if (state.exitedFrom !== null) return unavailable();
     if (!sameRef(context.ref, state.ref) || !["step-ready", "input-in-progress", "hint-1-shown", "hint-2-shown",
       "accepted", "rejected", "unmatched", "debrief-or-exit", "exited"].includes(state.phase)
       || !Object.hasOwn(state, "draft") || ![0, 1, 2].includes(state.hintLevel) || !Number.isSafeInteger(state.submissionCount)
