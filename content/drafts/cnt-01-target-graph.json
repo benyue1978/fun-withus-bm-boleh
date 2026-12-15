@@ -1,0 +1,1377 @@
+{
+  "targets": [
+    {
+      "id": "lex-bm-pagi-001",
+      "kind": "word",
+      "forms": [
+        "pagi"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "morning"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-01-step-1",
+      "evidenceLinkIds": [
+        "evidence-pagi"
+      ]
+    },
+    {
+      "id": "lex-bm-terima-kasih-001",
+      "kind": "expression",
+      "forms": [
+        "terima kasih"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "thank you"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-01-step-2",
+      "evidenceLinkIds": [
+        "evidence-terima-kasih"
+      ]
+    },
+    {
+      "id": "lex-bm-maaf-001",
+      "kind": "word",
+      "forms": [
+        "maaf"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "sorry; apology"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-01-step-3",
+      "evidenceLinkIds": [
+        "evidence-maaf"
+      ]
+    },
+    {
+      "id": "lex-bm-sila-001",
+      "kind": "word",
+      "forms": [
+        "sila"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "please (inviting someone to act)"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-01-step-4",
+      "evidenceLinkIds": [
+        "evidence-sila"
+      ]
+    },
+    {
+      "id": "lex-bm-tolong-001",
+      "kind": "word",
+      "forms": [
+        "tolong"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "help; please (requesting help)"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-01-step-5",
+      "evidenceLinkIds": [
+        "evidence-tolong"
+      ]
+    },
+    {
+      "id": "lex-bm-makan-001",
+      "kind": "word",
+      "forms": [
+        "makan"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "eat"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-02-step-1",
+      "evidenceLinkIds": [
+        "evidence-makan"
+      ]
+    },
+    {
+      "id": "lex-bm-minum-001",
+      "kind": "word",
+      "forms": [
+        "minum"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "drink"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-02-step-2",
+      "evidenceLinkIds": [
+        "evidence-minum"
+      ]
+    },
+    {
+      "id": "lex-bm-air-001",
+      "kind": "word",
+      "forms": [
+        "air"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "water"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-02-step-3",
+      "evidenceLinkIds": [
+        "evidence-air"
+      ]
+    },
+    {
+      "id": "lex-bm-nasi-001",
+      "kind": "word",
+      "forms": [
+        "nasi"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "cooked rice"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-02-step-4",
+      "evidenceLinkIds": [
+        "evidence-nasi"
+      ]
+    },
+    {
+      "id": "lex-bm-kedai-001",
+      "kind": "word",
+      "forms": [
+        "kedai"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "shop; store"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-02-step-5",
+      "evidenceLinkIds": [
+        "evidence-kedai"
+      ]
+    },
+    {
+      "id": "lex-bm-kiri-001",
+      "kind": "word",
+      "forms": [
+        "kiri"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "left"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-03-step-1",
+      "evidenceLinkIds": [
+        "evidence-kiri"
+      ]
+    },
+    {
+      "id": "lex-bm-kanan-001",
+      "kind": "word",
+      "forms": [
+        "kanan"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "right"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-03-step-2",
+      "evidenceLinkIds": [
+        "evidence-kanan"
+      ]
+    },
+    {
+      "id": "lex-bm-depan-001",
+      "kind": "word",
+      "forms": [
+        "depan"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "front; ahead"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-03-step-3",
+      "evidenceLinkIds": [
+        "evidence-depan"
+      ]
+    },
+    {
+      "id": "lex-bm-belakang-001",
+      "kind": "word",
+      "forms": [
+        "belakang"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "back; behind"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-03-step-4",
+      "evidenceLinkIds": [
+        "evidence-belakang"
+      ]
+    },
+    {
+      "id": "lex-bm-dekat-001",
+      "kind": "word",
+      "forms": [
+        "dekat"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "near; close"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-03-step-5",
+      "evidenceLinkIds": [
+        "evidence-dekat"
+      ]
+    }
+  ],
+  "linguisticRecords": [
+    {
+      "id": "lex-bm-pagi-001-ling-1",
+      "targetId": "lex-bm-pagi-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Selamat pagi.",
+      "context": "Morning greeting",
+      "evidenceLinkIds": [
+        "evidence-pagi-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-pagi-001-ling-2",
+      "targetId": "lex-bm-pagi-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Saya bekerja pada waktu pagi.",
+      "context": "Time of day",
+      "evidenceLinkIds": [
+        "evidence-pagi-ling-2"
+      ]
+    },
+    {
+      "id": "lex-bm-terima-kasih-001-ling-1",
+      "targetId": "lex-bm-terima-kasih-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Terima kasih atas bantuan itu.",
+      "context": "After receiving help",
+      "evidenceLinkIds": [
+        "evidence-terima-kasih-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-terima-kasih-001-ling-2",
+      "targetId": "lex-bm-terima-kasih-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Saya mengucapkan terima kasih.",
+      "context": "Expressing thanks",
+      "evidenceLinkIds": [
+        "evidence-terima-kasih-ling-2"
+      ]
+    },
+    {
+      "id": "lex-bm-maaf-001-ling-1",
+      "targetId": "lex-bm-maaf-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Maaf, saya terlambat.",
+      "context": "Arriving late",
+      "evidenceLinkIds": [
+        "evidence-maaf-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-maaf-001-ling-2",
+      "targetId": "lex-bm-maaf-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Saya minta maaf.",
+      "context": "Apologizing",
+      "evidenceLinkIds": [
+        "evidence-maaf-ling-2"
+      ]
+    },
+    {
+      "id": "lex-bm-sila-001-ling-1",
+      "targetId": "lex-bm-sila-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Sila duduk di sini.",
+      "context": "Inviting someone to sit",
+      "evidenceLinkIds": [
+        "evidence-sila-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-sila-001-ling-2",
+      "targetId": "lex-bm-sila-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Sila tunggu sebentar.",
+      "context": "Asking someone to wait",
+      "evidenceLinkIds": [
+        "evidence-sila-ling-2"
+      ]
+    },
+    {
+      "id": "lex-bm-tolong-001-ling-1",
+      "targetId": "lex-bm-tolong-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Tolong buka pintu itu.",
+      "context": "Requesting help at a door",
+      "evidenceLinkIds": [
+        "evidence-tolong-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-tolong-001-ling-2",
+      "targetId": "lex-bm-tolong-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Tolong saya, boleh?",
+      "context": "Asking about help",
+      "evidenceLinkIds": [
+        "evidence-tolong-ling-2"
+      ]
+    },
+    {
+      "id": "lex-bm-makan-001-ling-1",
+      "targetId": "lex-bm-makan-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Saya makan nasi.",
+      "context": "Describing a meal",
+      "evidenceLinkIds": [
+        "evidence-makan-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-makan-001-ling-2",
+      "targetId": "lex-bm-makan-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Kami makan di kedai itu.",
+      "context": "Naming a place to eat",
+      "evidenceLinkIds": [
+        "evidence-makan-ling-2"
+      ]
+    },
+    {
+      "id": "lex-bm-minum-001-ling-1",
+      "targetId": "lex-bm-minum-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Saya minum air.",
+      "context": "Choosing a drink",
+      "evidenceLinkIds": [
+        "evidence-minum-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-minum-001-ling-2",
+      "targetId": "lex-bm-minum-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Dia minum selepas berjalan.",
+      "context": "After a walk",
+      "evidenceLinkIds": [
+        "evidence-minum-ling-2"
+      ]
+    },
+    {
+      "id": "lex-bm-air-001-ling-1",
+      "targetId": "lex-bm-air-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Saya mahu air.",
+      "context": "Ordering water",
+      "evidenceLinkIds": [
+        "evidence-air-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-air-001-ling-2",
+      "targetId": "lex-bm-air-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Air itu sejuk.",
+      "context": "Describing water",
+      "evidenceLinkIds": [
+        "evidence-air-ling-2"
+      ]
+    },
+    {
+      "id": "lex-bm-nasi-001-ling-1",
+      "targetId": "lex-bm-nasi-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Saya pesan nasi.",
+      "context": "Ordering a meal",
+      "evidenceLinkIds": [
+        "evidence-nasi-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-nasi-001-ling-2",
+      "targetId": "lex-bm-nasi-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Nasi itu masih panas.",
+      "context": "Describing food",
+      "evidenceLinkIds": [
+        "evidence-nasi-ling-2"
+      ]
+    },
+    {
+      "id": "lex-bm-kedai-001-ling-1",
+      "targetId": "lex-bm-kedai-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Kedai itu sudah tutup.",
+      "context": "Checking a shop",
+      "evidenceLinkIds": [
+        "evidence-kedai-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-kedai-001-ling-2",
+      "targetId": "lex-bm-kedai-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Saya pergi ke kedai.",
+      "context": "Going shopping",
+      "evidenceLinkIds": [
+        "evidence-kedai-ling-2"
+      ]
+    },
+    {
+      "id": "lex-bm-kiri-001-ling-1",
+      "targetId": "lex-bm-kiri-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Belok ke kiri.",
+      "context": "Giving a turn",
+      "evidenceLinkIds": [
+        "evidence-kiri-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-kiri-001-ling-2",
+      "targetId": "lex-bm-kiri-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Kedai itu di sebelah kiri.",
+      "context": "Locating a shop",
+      "evidenceLinkIds": [
+        "evidence-kiri-ling-2"
+      ]
+    },
+    {
+      "id": "lex-bm-kanan-001-ling-1",
+      "targetId": "lex-bm-kanan-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Belok ke kanan.",
+      "context": "Giving a turn",
+      "evidenceLinkIds": [
+        "evidence-kanan-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-kanan-001-ling-2",
+      "targetId": "lex-bm-kanan-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Pintu itu di sebelah kanan.",
+      "context": "Locating a door",
+      "evidenceLinkIds": [
+        "evidence-kanan-ling-2"
+      ]
+    },
+    {
+      "id": "lex-bm-depan-001-ling-1",
+      "targetId": "lex-bm-depan-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Tunggu di depan kedai.",
+      "context": "Meeting outside a shop",
+      "evidenceLinkIds": [
+        "evidence-depan-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-depan-001-ling-2",
+      "targetId": "lex-bm-depan-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Bas itu berhenti di depan hotel.",
+      "context": "Locating a bus",
+      "evidenceLinkIds": [
+        "evidence-depan-ling-2"
+      ]
+    },
+    {
+      "id": "lex-bm-belakang-001-ling-1",
+      "targetId": "lex-bm-belakang-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Pintu di belakang rumah.",
+      "context": "Locating a door",
+      "evidenceLinkIds": [
+        "evidence-belakang-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-belakang-001-ling-2",
+      "targetId": "lex-bm-belakang-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Dia duduk di belakang saya.",
+      "context": "Describing seating",
+      "evidenceLinkIds": [
+        "evidence-belakang-ling-2"
+      ]
+    },
+    {
+      "id": "lex-bm-dekat-001-ling-1",
+      "targetId": "lex-bm-dekat-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Stesen itu dekat.",
+      "context": "Discussing distance",
+      "evidenceLinkIds": [
+        "evidence-dekat-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-dekat-001-ling-2",
+      "targetId": "lex-bm-dekat-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Kedai itu dekat dengan rumah saya.",
+      "context": "Locating a shop",
+      "evidenceLinkIds": [
+        "evidence-dekat-ling-2"
+      ]
+    }
+  ],
+  "evidenceLinks": [
+    {
+      "id": "evidence-pagi",
+      "subjectType": "target",
+      "subjectId": "lex-bm-pagi-001",
+      "sourceId": "source-prpm-pagi",
+      "claim": "Lexical reference for pagi in the sense: morning. Context and register require review.",
+      "locator": "PRPM search for pagi"
+    },
+    {
+      "id": "evidence-pagi-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-pagi-001-ling-1",
+      "sourceId": "source-prpm-pagi",
+      "claim": "Lexical sense reference only; example is original and conversational suitability is unverified.",
+      "locator": "PRPM search for pagi"
+    },
+    {
+      "id": "evidence-pagi-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-pagi-001-ling-2",
+      "sourceId": "source-prpm-pagi",
+      "claim": "Lexical sense reference only; example is original and conversational suitability is unverified.",
+      "locator": "PRPM search for pagi"
+    },
+    {
+      "id": "evidence-terima-kasih",
+      "subjectType": "target",
+      "subjectId": "lex-bm-terima-kasih-001",
+      "sourceId": "source-prpm-terima-kasih",
+      "claim": "Lexical reference for terima kasih in the sense: thank you. Context and register require review.",
+      "locator": "PRPM search for terima kasih"
+    },
+    {
+      "id": "evidence-terima-kasih-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-terima-kasih-001-ling-1",
+      "sourceId": "source-prpm-terima-kasih",
+      "claim": "Lexical sense reference only; example is original and conversational suitability is unverified.",
+      "locator": "PRPM search for terima kasih"
+    },
+    {
+      "id": "evidence-terima-kasih-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-terima-kasih-001-ling-2",
+      "sourceId": "source-prpm-terima-kasih",
+      "claim": "Lexical sense reference only; example is original and conversational suitability is unverified.",
+      "locator": "PRPM search for terima kasih"
+    },
+    {
+      "id": "evidence-maaf",
+      "subjectType": "target",
+      "subjectId": "lex-bm-maaf-001",
+      "sourceId": "source-prpm-maaf",
+      "claim": "Lexical reference for maaf in the sense: sorry; apology. Context and register require review.",
+      "locator": "PRPM search for maaf"
+    },
+    {
+      "id": "evidence-maaf-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-maaf-001-ling-1",
+      "sourceId": "source-prpm-maaf",
+      "claim": "Lexical sense reference only; example is original and conversational suitability is unverified.",
+      "locator": "PRPM search for maaf"
+    },
+    {
+      "id": "evidence-maaf-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-maaf-001-ling-2",
+      "sourceId": "source-prpm-maaf",
+      "claim": "Lexical sense reference only; example is original and conversational suitability is unverified.",
+      "locator": "PRPM search for maaf"
+    },
+    {
+      "id": "evidence-sila",
+      "subjectType": "target",
+      "subjectId": "lex-bm-sila-001",
+      "sourceId": "source-prpm-sila",
+      "claim": "Lexical reference for sila in the sense: please (inviting someone to act). Context and register require review.",
+      "locator": "PRPM search for sila"
+    },
+    {
+      "id": "evidence-sila-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-sila-001-ling-1",
+      "sourceId": "source-prpm-sila",
+      "claim": "Lexical sense reference only; example is original and conversational suitability is unverified.",
+      "locator": "PRPM search for sila"
+    },
+    {
+      "id": "evidence-sila-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-sila-001-ling-2",
+      "sourceId": "source-prpm-sila",
+      "claim": "Lexical sense reference only; example is original and conversational suitability is unverified.",
+      "locator": "PRPM search for sila"
+    },
+    {
+      "id": "evidence-tolong",
+      "subjectType": "target",
+      "subjectId": "lex-bm-tolong-001",
+      "sourceId": "source-prpm-tolong",
+      "claim": "Lexical reference for tolong in the sense: help; please (requesting help). Context and register require review.",
+      "locator": "PRPM search for tolong"
+    },
+    {
+      "id": "evidence-tolong-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-tolong-001-ling-1",
+      "sourceId": "source-prpm-tolong",
+      "claim": "Lexical sense reference only; example is original and conversational suitability is unverified.",
+      "locator": "PRPM search for tolong"
+    },
+    {
+      "id": "evidence-tolong-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-tolong-001-ling-2",
+      "sourceId": "source-prpm-tolong",
+      "claim": "Lexical sense reference only; example is original and conversational suitability is unverified.",
+      "locator": "PRPM search for tolong"
+    },
+    {
+      "id": "evidence-makan",
+      "subjectType": "target",
+      "subjectId": "lex-bm-makan-001",
+      "sourceId": "source-prpm-makan",
+      "claim": "Lexical reference for makan in the sense: eat. Context and register require review.",
+      "locator": "PRPM search for makan"
+    },
+    {
+      "id": "evidence-makan-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-makan-001-ling-1",
+      "sourceId": "source-prpm-makan",
+      "claim": "Lexical sense reference only; example is original and conversational suitability is unverified.",
+      "locator": "PRPM search for makan"
+    },
+    {
+      "id": "evidence-makan-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-makan-001-ling-2",
+      "sourceId": "source-prpm-makan",
+      "claim": "Lexical sense reference only; example is original and conversational suitability is unverified.",
+      "locator": "PRPM search for makan"
+    },
+    {
+      "id": "evidence-minum",
+      "subjectType": "target",
+      "subjectId": "lex-bm-minum-001",
+      "sourceId": "source-prpm-minum",
+      "claim": "Lexical reference for minum in the sense: drink. Context and register require review.",
+      "locator": "PRPM search for minum"
+    },
+    {
+      "id": "evidence-minum-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-minum-001-ling-1",
+      "sourceId": "source-prpm-minum",
+      "claim": "Lexical sense reference only; example is original and conversational suitability is unverified.",
+      "locator": "PRPM search for minum"
+    },
+    {
+      "id": "evidence-minum-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-minum-001-ling-2",
+      "sourceId": "source-prpm-minum",
+      "claim": "Lexical sense reference only; example is original and conversational suitability is unverified.",
+      "locator": "PRPM search for minum"
+    },
+    {
+      "id": "evidence-air",
+      "subjectType": "target",
+      "subjectId": "lex-bm-air-001",
+      "sourceId": "source-prpm-air",
+      "claim": "Lexical reference for air in the sense: water. Context and register require review.",
+      "locator": "PRPM search for air"
+    },
+    {
+      "id": "evidence-air-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-air-001-ling-1",
+      "sourceId": "source-prpm-air",
+      "claim": "Lexical sense reference only; example is original and conversational suitability is unverified.",
+      "locator": "PRPM search for air"
+    },
+    {
+      "id": "evidence-air-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-air-001-ling-2",
+      "sourceId": "source-prpm-air",
+      "claim": "Lexical sense reference only; example is original and conversational suitability is unverified.",
+      "locator": "PRPM search for air"
+    },
+    {
+      "id": "evidence-nasi",
+      "subjectType": "target",
+      "subjectId": "lex-bm-nasi-001",
+      "sourceId": "source-prpm-nasi",
+      "claim": "Lexical reference for nasi in the sense: cooked rice. Context and register require review.",
+      "locator": "PRPM search for nasi"
+    },
+    {
+      "id": "evidence-nasi-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-nasi-001-ling-1",
+      "sourceId": "source-prpm-nasi",
+      "claim": "Lexical sense reference only; example is original and conversational suitability is unverified.",
+      "locator": "PRPM search for nasi"
+    },
+    {
+      "id": "evidence-nasi-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-nasi-001-ling-2",
+      "sourceId": "source-prpm-nasi",
+      "claim": "Lexical sense reference only; example is original and conversational suitability is unverified.",
+      "locator": "PRPM search for nasi"
+    },
+    {
+      "id": "evidence-kedai",
+      "subjectType": "target",
+      "subjectId": "lex-bm-kedai-001",
+      "sourceId": "source-prpm-kedai",
+      "claim": "Lexical reference for kedai in the sense: shop; store. Context and register require review.",
+      "locator": "PRPM search for kedai"
+    },
+    {
+      "id": "evidence-kedai-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-kedai-001-ling-1",
+      "sourceId": "source-prpm-kedai",
+      "claim": "Lexical sense reference only; example is original and conversational suitability is unverified.",
+      "locator": "PRPM search for kedai"
+    },
+    {
+      "id": "evidence-kedai-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-kedai-001-ling-2",
+      "sourceId": "source-prpm-kedai",
+      "claim": "Lexical sense reference only; example is original and conversational suitability is unverified.",
+      "locator": "PRPM search for kedai"
+    },
+    {
+      "id": "evidence-kiri",
+      "subjectType": "target",
+      "subjectId": "lex-bm-kiri-001",
+      "sourceId": "source-prpm-kiri",
+      "claim": "Lexical reference for kiri in the sense: left. Context and register require review.",
+      "locator": "PRPM search for kiri"
+    },
+    {
+      "id": "evidence-kiri-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-kiri-001-ling-1",
+      "sourceId": "source-prpm-kiri",
+      "claim": "Lexical sense reference only; example is original and conversational suitability is unverified.",
+      "locator": "PRPM search for kiri"
+    },
+    {
+      "id": "evidence-kiri-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-kiri-001-ling-2",
+      "sourceId": "source-prpm-kiri",
+      "claim": "Lexical sense reference only; example is original and conversational suitability is unverified.",
+      "locator": "PRPM search for kiri"
+    },
+    {
+      "id": "evidence-kanan",
+      "subjectType": "target",
+      "subjectId": "lex-bm-kanan-001",
+      "sourceId": "source-prpm-kanan",
+      "claim": "Lexical reference for kanan in the sense: right. Context and register require review.",
+      "locator": "PRPM search for kanan"
+    },
+    {
+      "id": "evidence-kanan-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-kanan-001-ling-1",
+      "sourceId": "source-prpm-kanan",
+      "claim": "Lexical sense reference only; example is original and conversational suitability is unverified.",
+      "locator": "PRPM search for kanan"
+    },
+    {
+      "id": "evidence-kanan-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-kanan-001-ling-2",
+      "sourceId": "source-prpm-kanan",
+      "claim": "Lexical sense reference only; example is original and conversational suitability is unverified.",
+      "locator": "PRPM search for kanan"
+    },
+    {
+      "id": "evidence-depan",
+      "subjectType": "target",
+      "subjectId": "lex-bm-depan-001",
+      "sourceId": "source-prpm-depan",
+      "claim": "Lexical reference for depan in the sense: front; ahead. Context and register require review.",
+      "locator": "PRPM search for depan"
+    },
+    {
+      "id": "evidence-depan-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-depan-001-ling-1",
+      "sourceId": "source-prpm-depan",
+      "claim": "Lexical sense reference only; example is original and conversational suitability is unverified.",
+      "locator": "PRPM search for depan"
+    },
+    {
+      "id": "evidence-depan-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-depan-001-ling-2",
+      "sourceId": "source-prpm-depan",
+      "claim": "Lexical sense reference only; example is original and conversational suitability is unverified.",
+      "locator": "PRPM search for depan"
+    },
+    {
+      "id": "evidence-belakang",
+      "subjectType": "target",
+      "subjectId": "lex-bm-belakang-001",
+      "sourceId": "source-prpm-belakang",
+      "claim": "Lexical reference for belakang in the sense: back; behind. Context and register require review.",
+      "locator": "PRPM search for belakang"
+    },
+    {
+      "id": "evidence-belakang-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-belakang-001-ling-1",
+      "sourceId": "source-prpm-belakang",
+      "claim": "Lexical sense reference only; example is original and conversational suitability is unverified.",
+      "locator": "PRPM search for belakang"
+    },
+    {
+      "id": "evidence-belakang-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-belakang-001-ling-2",
+      "sourceId": "source-prpm-belakang",
+      "claim": "Lexical sense reference only; example is original and conversational suitability is unverified.",
+      "locator": "PRPM search for belakang"
+    },
+    {
+      "id": "evidence-dekat",
+      "subjectType": "target",
+      "subjectId": "lex-bm-dekat-001",
+      "sourceId": "source-prpm-dekat",
+      "claim": "Lexical reference for dekat in the sense: near; close. Context and register require review.",
+      "locator": "PRPM search for dekat"
+    },
+    {
+      "id": "evidence-dekat-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-dekat-001-ling-1",
+      "sourceId": "source-prpm-dekat",
+      "claim": "Lexical sense reference only; example is original and conversational suitability is unverified.",
+      "locator": "PRPM search for dekat"
+    },
+    {
+      "id": "evidence-dekat-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-dekat-001-ling-2",
+      "sourceId": "source-prpm-dekat",
+      "claim": "Lexical sense reference only; example is original and conversational suitability is unverified.",
+      "locator": "PRPM search for dekat"
+    }
+  ],
+  "sources": [
+    {
+      "id": "source-prpm-pagi",
+      "title": "PRPM dictionary search: pagi",
+      "creatorAttribution": "Dewan Bahasa dan Pustaka",
+      "publisher": "Dewan Bahasa dan Pustaka",
+      "canonicalUrl": "https://prpm.dbp.gov.my/Cari1?keyword=pagi",
+      "accessDate": "2026-12-16",
+      "attributionText": "DBP/PRPM lexical reference for pagi; no dictionary text reproduced.",
+      "usageMode": "internal lexical reference; reuse permission unknown",
+      "rightsRecordIds": [
+        "rights-prpm-pagi"
+      ]
+    },
+    {
+      "id": "source-prpm-terima-kasih",
+      "title": "PRPM dictionary search: terima kasih",
+      "creatorAttribution": "Dewan Bahasa dan Pustaka",
+      "publisher": "Dewan Bahasa dan Pustaka",
+      "canonicalUrl": "https://prpm.dbp.gov.my/Cari1?keyword=terima+kasih",
+      "accessDate": "2026-12-16",
+      "attributionText": "DBP/PRPM lexical reference for terima kasih; no dictionary text reproduced.",
+      "usageMode": "internal lexical reference; reuse permission unknown",
+      "rightsRecordIds": [
+        "rights-prpm-terima-kasih"
+      ]
+    },
+    {
+      "id": "source-prpm-maaf",
+      "title": "PRPM dictionary search: maaf",
+      "creatorAttribution": "Dewan Bahasa dan Pustaka",
+      "publisher": "Dewan Bahasa dan Pustaka",
+      "canonicalUrl": "https://prpm.dbp.gov.my/Cari1?keyword=maaf",
+      "accessDate": "2026-12-16",
+      "attributionText": "DBP/PRPM lexical reference for maaf; no dictionary text reproduced.",
+      "usageMode": "internal lexical reference; reuse permission unknown",
+      "rightsRecordIds": [
+        "rights-prpm-maaf"
+      ]
+    },
+    {
+      "id": "source-prpm-sila",
+      "title": "PRPM dictionary search: sila",
+      "creatorAttribution": "Dewan Bahasa dan Pustaka",
+      "publisher": "Dewan Bahasa dan Pustaka",
+      "canonicalUrl": "https://prpm.dbp.gov.my/Cari1?keyword=sila",
+      "accessDate": "2026-12-16",
+      "attributionText": "DBP/PRPM lexical reference for sila; no dictionary text reproduced.",
+      "usageMode": "internal lexical reference; reuse permission unknown",
+      "rightsRecordIds": [
+        "rights-prpm-sila"
+      ]
+    },
+    {
+      "id": "source-prpm-tolong",
+      "title": "PRPM dictionary search: tolong",
+      "creatorAttribution": "Dewan Bahasa dan Pustaka",
+      "publisher": "Dewan Bahasa dan Pustaka",
+      "canonicalUrl": "https://prpm.dbp.gov.my/Cari1?keyword=tolong",
+      "accessDate": "2026-12-16",
+      "attributionText": "DBP/PRPM lexical reference for tolong; no dictionary text reproduced.",
+      "usageMode": "internal lexical reference; reuse permission unknown",
+      "rightsRecordIds": [
+        "rights-prpm-tolong"
+      ]
+    },
+    {
+      "id": "source-prpm-makan",
+      "title": "PRPM dictionary search: makan",
+      "creatorAttribution": "Dewan Bahasa dan Pustaka",
+      "publisher": "Dewan Bahasa dan Pustaka",
+      "canonicalUrl": "https://prpm.dbp.gov.my/Cari1?keyword=makan",
+      "accessDate": "2026-12-16",
+      "attributionText": "DBP/PRPM lexical reference for makan; no dictionary text reproduced.",
+      "usageMode": "internal lexical reference; reuse permission unknown",
+      "rightsRecordIds": [
+        "rights-prpm-makan"
+      ]
+    },
+    {
+      "id": "source-prpm-minum",
+      "title": "PRPM dictionary search: minum",
+      "creatorAttribution": "Dewan Bahasa dan Pustaka",
+      "publisher": "Dewan Bahasa dan Pustaka",
+      "canonicalUrl": "https://prpm.dbp.gov.my/Cari1?keyword=minum",
+      "accessDate": "2026-12-16",
+      "attributionText": "DBP/PRPM lexical reference for minum; no dictionary text reproduced.",
+      "usageMode": "internal lexical reference; reuse permission unknown",
+      "rightsRecordIds": [
+        "rights-prpm-minum"
+      ]
+    },
+    {
+      "id": "source-prpm-air",
+      "title": "PRPM dictionary search: air",
+      "creatorAttribution": "Dewan Bahasa dan Pustaka",
+      "publisher": "Dewan Bahasa dan Pustaka",
+      "canonicalUrl": "https://prpm.dbp.gov.my/Cari1?keyword=air",
+      "accessDate": "2026-12-16",
+      "attributionText": "DBP/PRPM lexical reference for air; no dictionary text reproduced.",
+      "usageMode": "internal lexical reference; reuse permission unknown",
+      "rightsRecordIds": [
+        "rights-prpm-air"
+      ]
+    },
+    {
+      "id": "source-prpm-nasi",
+      "title": "PRPM dictionary search: nasi",
+      "creatorAttribution": "Dewan Bahasa dan Pustaka",
+      "publisher": "Dewan Bahasa dan Pustaka",
+      "canonicalUrl": "https://prpm.dbp.gov.my/Cari1?keyword=nasi",
+      "accessDate": "2026-12-16",
+      "attributionText": "DBP/PRPM lexical reference for nasi; no dictionary text reproduced.",
+      "usageMode": "internal lexical reference; reuse permission unknown",
+      "rightsRecordIds": [
+        "rights-prpm-nasi"
+      ]
+    },
+    {
+      "id": "source-prpm-kedai",
+      "title": "PRPM dictionary search: kedai",
+      "creatorAttribution": "Dewan Bahasa dan Pustaka",
+      "publisher": "Dewan Bahasa dan Pustaka",
+      "canonicalUrl": "https://prpm.dbp.gov.my/Cari1?keyword=kedai",
+      "accessDate": "2026-12-16",
+      "attributionText": "DBP/PRPM lexical reference for kedai; no dictionary text reproduced.",
+      "usageMode": "internal lexical reference; reuse permission unknown",
+      "rightsRecordIds": [
+        "rights-prpm-kedai"
+      ]
+    },
+    {
+      "id": "source-prpm-kiri",
+      "title": "PRPM dictionary search: kiri",
+      "creatorAttribution": "Dewan Bahasa dan Pustaka",
+      "publisher": "Dewan Bahasa dan Pustaka",
+      "canonicalUrl": "https://prpm.dbp.gov.my/Cari1?keyword=kiri",
+      "accessDate": "2026-12-16",
+      "attributionText": "DBP/PRPM lexical reference for kiri; no dictionary text reproduced.",
+      "usageMode": "internal lexical reference; reuse permission unknown",
+      "rightsRecordIds": [
+        "rights-prpm-kiri"
+      ]
+    },
+    {
+      "id": "source-prpm-kanan",
+      "title": "PRPM dictionary search: kanan",
+      "creatorAttribution": "Dewan Bahasa dan Pustaka",
+      "publisher": "Dewan Bahasa dan Pustaka",
+      "canonicalUrl": "https://prpm.dbp.gov.my/Cari1?keyword=kanan",
+      "accessDate": "2026-12-16",
+      "attributionText": "DBP/PRPM lexical reference for kanan; no dictionary text reproduced.",
+      "usageMode": "internal lexical reference; reuse permission unknown",
+      "rightsRecordIds": [
+        "rights-prpm-kanan"
+      ]
+    },
+    {
+      "id": "source-prpm-depan",
+      "title": "PRPM dictionary search: depan",
+      "creatorAttribution": "Dewan Bahasa dan Pustaka",
+      "publisher": "Dewan Bahasa dan Pustaka",
+      "canonicalUrl": "https://prpm.dbp.gov.my/Cari1?keyword=depan",
+      "accessDate": "2026-12-16",
+      "attributionText": "DBP/PRPM lexical reference for depan; no dictionary text reproduced.",
+      "usageMode": "internal lexical reference; reuse permission unknown",
+      "rightsRecordIds": [
+        "rights-prpm-depan"
+      ]
+    },
+    {
+      "id": "source-prpm-belakang",
+      "title": "PRPM dictionary search: belakang",
+      "creatorAttribution": "Dewan Bahasa dan Pustaka",
+      "publisher": "Dewan Bahasa dan Pustaka",
+      "canonicalUrl": "https://prpm.dbp.gov.my/Cari1?keyword=belakang",
+      "accessDate": "2026-12-16",
+      "attributionText": "DBP/PRPM lexical reference for belakang; no dictionary text reproduced.",
+      "usageMode": "internal lexical reference; reuse permission unknown",
+      "rightsRecordIds": [
+        "rights-prpm-belakang"
+      ]
+    },
+    {
+      "id": "source-prpm-dekat",
+      "title": "PRPM dictionary search: dekat",
+      "creatorAttribution": "Dewan Bahasa dan Pustaka",
+      "publisher": "Dewan Bahasa dan Pustaka",
+      "canonicalUrl": "https://prpm.dbp.gov.my/Cari1?keyword=dekat",
+      "accessDate": "2026-12-16",
+      "attributionText": "DBP/PRPM lexical reference for dekat; no dictionary text reproduced.",
+      "usageMode": "internal lexical reference; reuse permission unknown",
+      "rightsRecordIds": [
+        "rights-prpm-dekat"
+      ]
+    }
+  ],
+  "rightsRecords": [
+    {
+      "id": "rights-prpm-pagi",
+      "subjectType": "sourceRecord",
+      "subjectId": "source-prpm-pagi",
+      "licenseOrConsent": "Reuse permission not established",
+      "attribution": "Dewan Bahasa dan Pustaka, PRPM",
+      "permittedUses": [],
+      "status": "unknown"
+    },
+    {
+      "id": "rights-prpm-terima-kasih",
+      "subjectType": "sourceRecord",
+      "subjectId": "source-prpm-terima-kasih",
+      "licenseOrConsent": "Reuse permission not established",
+      "attribution": "Dewan Bahasa dan Pustaka, PRPM",
+      "permittedUses": [],
+      "status": "unknown"
+    },
+    {
+      "id": "rights-prpm-maaf",
+      "subjectType": "sourceRecord",
+      "subjectId": "source-prpm-maaf",
+      "licenseOrConsent": "Reuse permission not established",
+      "attribution": "Dewan Bahasa dan Pustaka, PRPM",
+      "permittedUses": [],
+      "status": "unknown"
+    },
+    {
+      "id": "rights-prpm-sila",
+      "subjectType": "sourceRecord",
+      "subjectId": "source-prpm-sila",
+      "licenseOrConsent": "Reuse permission not established",
+      "attribution": "Dewan Bahasa dan Pustaka, PRPM",
+      "permittedUses": [],
+      "status": "unknown"
+    },
+    {
+      "id": "rights-prpm-tolong",
+      "subjectType": "sourceRecord",
+      "subjectId": "source-prpm-tolong",
+      "licenseOrConsent": "Reuse permission not established",
+      "attribution": "Dewan Bahasa dan Pustaka, PRPM",
+      "permittedUses": [],
+      "status": "unknown"
+    },
+    {
+      "id": "rights-prpm-makan",
+      "subjectType": "sourceRecord",
+      "subjectId": "source-prpm-makan",
+      "licenseOrConsent": "Reuse permission not established",
+      "attribution": "Dewan Bahasa dan Pustaka, PRPM",
+      "permittedUses": [],
+      "status": "unknown"
+    },
+    {
+      "id": "rights-prpm-minum",
+      "subjectType": "sourceRecord",
+      "subjectId": "source-prpm-minum",
+      "licenseOrConsent": "Reuse permission not established",
+      "attribution": "Dewan Bahasa dan Pustaka, PRPM",
+      "permittedUses": [],
+      "status": "unknown"
+    },
+    {
+      "id": "rights-prpm-air",
+      "subjectType": "sourceRecord",
+      "subjectId": "source-prpm-air",
+      "licenseOrConsent": "Reuse permission not established",
+      "attribution": "Dewan Bahasa dan Pustaka, PRPM",
+      "permittedUses": [],
+      "status": "unknown"
+    },
+    {
+      "id": "rights-prpm-nasi",
+      "subjectType": "sourceRecord",
+      "subjectId": "source-prpm-nasi",
+      "licenseOrConsent": "Reuse permission not established",
+      "attribution": "Dewan Bahasa dan Pustaka, PRPM",
+      "permittedUses": [],
+      "status": "unknown"
+    },
+    {
+      "id": "rights-prpm-kedai",
+      "subjectType": "sourceRecord",
+      "subjectId": "source-prpm-kedai",
+      "licenseOrConsent": "Reuse permission not established",
+      "attribution": "Dewan Bahasa dan Pustaka, PRPM",
+      "permittedUses": [],
+      "status": "unknown"
+    },
+    {
+      "id": "rights-prpm-kiri",
+      "subjectType": "sourceRecord",
+      "subjectId": "source-prpm-kiri",
+      "licenseOrConsent": "Reuse permission not established",
+      "attribution": "Dewan Bahasa dan Pustaka, PRPM",
+      "permittedUses": [],
+      "status": "unknown"
+    },
+    {
+      "id": "rights-prpm-kanan",
+      "subjectType": "sourceRecord",
+      "subjectId": "source-prpm-kanan",
+      "licenseOrConsent": "Reuse permission not established",
+      "attribution": "Dewan Bahasa dan Pustaka, PRPM",
+      "permittedUses": [],
+      "status": "unknown"
+    },
+    {
+      "id": "rights-prpm-depan",
+      "subjectType": "sourceRecord",
+      "subjectId": "source-prpm-depan",
+      "licenseOrConsent": "Reuse permission not established",
+      "attribution": "Dewan Bahasa dan Pustaka, PRPM",
+      "permittedUses": [],
+      "status": "unknown"
+    },
+    {
+      "id": "rights-prpm-belakang",
+      "subjectType": "sourceRecord",
+      "subjectId": "source-prpm-belakang",
+      "licenseOrConsent": "Reuse permission not established",
+      "attribution": "Dewan Bahasa dan Pustaka, PRPM",
+      "permittedUses": [],
+      "status": "unknown"
+    },
+    {
+      "id": "rights-prpm-dekat",
+      "subjectType": "sourceRecord",
+      "subjectId": "source-prpm-dekat",
+      "licenseOrConsent": "Reuse permission not established",
+      "attribution": "Dewan Bahasa dan Pustaka, PRPM",
+      "permittedUses": [],
+      "status": "unknown"
+    }
+  ]
+}

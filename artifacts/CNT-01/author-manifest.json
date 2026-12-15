@@ -1,0 +1,63 @@
+{
+  "sourceIssue": "https://github.com/benyue1978/fun-withus-bm-boleh/issues/121",
+  "scope": "Editions 01–03 target graph only",
+  "actorId": "/root/eng04_finish",
+  "roleId": "content-author",
+  "runId": "not-exposed-by-runtime",
+  "schemaVersion": "1.2.0",
+  "status": "agent-review-pending",
+  "candidateStatus": "blocked",
+  "qualifiedMalayEditor": false,
+  "learnerValidation": false,
+  "rights": "unknown",
+  "blockers": [
+    "Source reuse permission unknown",
+    "Independent graph review pending",
+    "Language, register and regional suitability unverified",
+    "Full pack, puzzle and transfer evidence deferred to CNT-02/03"
+  ],
+  "pins": [
+    {
+      "path": "content/schema/content.schema.v1.2.0.json",
+      "sha256": "559b3a031ff2a80edd860faa1d672ec91e11bf8dafb79511ced72a1485f4a8c8",
+      "revision": "e4bb163e9d55449a264e2cd32fb939dee8593602"
+    },
+    {
+      "path": "content/templates/puzzle-template-contracts.v1.0.0.json",
+      "sha256": "a41d302bc3ec921339bb69df0b150912fea354888d6a60915ee568b218559cab",
+      "revision": "d347e20cfdf3d53803bf9c190b1d0baea0be5e14"
+    },
+    {
+      "path": "skills/bm-boleh-content-author/SKILL.md",
+      "sha256": "76146556c651727b04780774620691bed79c7261b4e08c056346216e8fde522f",
+      "revision": "4f7ee8f99e849da7dc67d79e5b1a8bdf7837cde4"
+    },
+    {
+      "path": "skills/bm-boleh-content-review/SKILL.md",
+      "sha256": "e61d92f9bed3578ca7c10027de9720046eb18d3c8a6e7c2e1fa3ce7b104b27a2",
+      "revision": "de45ff8b85d3578a89bc408ada390c6ea6553b95"
+    },
+    {
+      "path": "skills/bm-boleh-content-operations/SKILL.md",
+      "sha256": "2da20060801145f77da0eef2649095bff4d98265dc3b6aefd2f38ff99150eb8d",
+      "revision": "e7b2737d90ea52d40caacfeac09c19a8f86a8ee2"
+    },
+    {
+      "path": "content/drafts/cnt-01-target-graph.json",
+      "sha256": "4e0168bbe98e9d4826827d68512e3017a13ba413a00cce4a4c91e51d8d87b934",
+      "revision": null
+    },
+    {
+      "path": "artifacts/CNT-01/allocation.json",
+      "sha256": "5e5ca32aae13d94627738b17959f166e392ab3bf9091ccb13cd54966cd7b8c9d",
+      "revision": null
+    },
+    {
+      "path": "artifacts/CNT-01/build.mjs",
+      "sha256": "89a944d9a95fe8b464b5b255f8b5ca2eb3242fd36ce2c5c2a2169054364e23c6",
+      "revision": null
+    }
+  ],
+  "verification": "node artifacts/CNT-01/build.mjs",
+  "limitations": "Fragment schema and internal reference checks only. No learner projection or release authorized."
+}
