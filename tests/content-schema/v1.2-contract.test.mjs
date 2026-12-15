@@ -4,7 +4,8 @@ import { readFileSync } from 'node:fs';
 import path from 'node:path';
 import test from 'node:test';
 import { fileURLToPath } from 'node:url';
-import { buildEvaluationManifest, evaluateResponse } from '../../scripts/evaluation-manifest.mjs';
+import { buildEvaluationManifest } from '../../scripts/evaluation-manifest.mjs';
+import { bindEvaluationManifest, evaluateResponse } from '../../src/domain/response-evaluator.ts';
 import { projectLearnerPack } from '../../scripts/learner-projection.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
@@ -114,38 +115,21 @@ test('v1.2 projection rebuilds each hint and feedback record from its explicit a
 });
 
 test('v1.2 evaluator returns only accepted/rejected feedback references or explicit unmatched', () => {
-  const pack = makePack();
+  const pack = readJson(path.join(fixtureDir, 'valid-complete-pack.json')).pack;
   const manifest = buildEvaluationManifest(pack);
-
-  assert.equal(manifest.manifestVersion, '1.2.0');
-  assert.match(manifest.contentRef.checksum, /^[a-f0-9]{64}$/);
-  const expected = [
-    ['puzzle-1', 'choice-step', { kind: 'situation-register-choice', optionId: 'formal' }, { outcome: 'accepted', feedbackRefId: 'choice-step-accepted' }],
-    ['puzzle-2', 'meaning-step', { kind: 'word-form-meaning', formId: 'form', meaningId: 'meaning-a' }, { outcome: 'rejected', feedbackRefId: 'meaning-step-rejected' }],
-    ['puzzle-3', 'ordering-step', { kind: 'sentence-ordering', orderedItemIds: ['second', 'first'] }, { outcome: 'rejected', feedbackRefId: 'ordering-step-rejected' }],
-    ['puzzle-4', 'matching-step', { kind: 'context-expression-matching', pairs: [{ leftItemId: 'left-b', rightItemId: 'right-b' }, { leftItemId: 'left-a', rightItemId: 'right-a' }] }, { outcome: 'accepted', feedbackRefId: 'matching-step-accepted' }],
-  ];
-  for (const [puzzleId, stepId, response, result] of expected) {
-    assert.deepEqual(evaluateResponse(manifest, puzzleId, stepId, response), result);
+  const bound = bindEvaluationManifest(manifest, projectLearnerPack(pack));
+  assert.ok(bound);
+  const examples = readJson(path.join(root, 'content/templates/arc03/v1.0.0/conformance-cases.json')).templates;
+  for (const example of examples) {
+    const request = { contentRef: manifest.contentRef, puzzleId: example.sourceRef.puzzleId,
+      stepId: example.sourceRef.stepId, templateRef: example.templateRef, response: null };
+    for (const item of example.cases) {
+      const result = evaluateResponse(bound, { ...request, response: item.response });
+      assert.deepEqual(result, item.expected);
+      assert.doesNotMatch(JSON.stringify(result), /answer-accepted|answer-rejected|rationale|optionId|formId|orderedItemIds|pairs/);
+    }
   }
-  assert.deepEqual(
-    evaluateResponse(manifest, 'puzzle-1', 'choice-step', { kind: 'situation-register-choice', optionId: 'unknown' }),
-    { outcome: 'unmatched' },
-  );
-  assert.deepEqual(
-    evaluateResponse(manifest, 'puzzle-1', 'choice-step', { kind: 'situation-register-choice', optionId: 'formal', feedbackRefId: 'forged-reference' }),
-    { outcome: 'unmatched' },
-    'a response with fields outside the typed contract must not match a valid route',
-  );
-  assert.deepEqual(
-    evaluateResponse({ puzzles: 'malformed' }, 'puzzle-1', 'choice-step', { kind: 'situation-register-choice', optionId: 'formal' }),
-    { outcome: 'unmatched' },
-    'malformed evaluator input must recover as unmatched instead of crashing the learner flow',
-  );
-
-  const serializedResult = JSON.stringify(expected.map(([puzzleId, stepId, response]) => evaluateResponse(manifest, puzzleId, stepId, response)));
-  assert.doesNotMatch(serializedResult, /answer-accepted|answer-rejected|rationale|optionId|formId|orderedItemIds|pairs/);
-  const serializedProjection = JSON.stringify(projectLearnerPack(pack));
+  const serializedProjection = JSON.stringify(projectLearnerPack(makePack()));
   assert.doesNotMatch(serializedProjection, /answer-accepted|answer-rejected|Internal accepted rationale|Internal rejected rationale|"decision"|"feedbackRefId"/);
 });
 
@@ -175,16 +159,16 @@ test('v1.2 schemas accept the complete four-interaction fixture and reject allow
     assert.ok(step.answerVariants.some(({ decision }) => decision === 'reject'));
   }
 
-  const missingHint = structuredClone(fixture.pack);
+  const missingHint = globalThis.structuredClone(fixture.pack);
   missingHint.puzzleInstances[0].steps[0].hints.pop();
   assert.equal(validatePack(missingHint), false, 'exactly two hint records are required');
-  const missingRouteReference = structuredClone(fixture.pack);
+  const missingRouteReference = globalThis.structuredClone(fixture.pack);
   delete missingRouteReference.puzzleInstances[0].steps[0].answerVariants[0].feedbackRefId;
   assert.equal(validatePack(missingRouteReference), false, 'every answer route requires a feedback reference');
-  const leakedProjection = structuredClone(fixture.learnerProjection);
+  const leakedProjection = globalThis.structuredClone(fixture.learnerProjection);
   leakedProjection.puzzles[0].steps[0].answerVariants = [];
   assert.equal(validateProjection(leakedProjection), false, 'answer routing cannot enter the learner projection');
-  const leakedEvaluator = structuredClone(evaluator);
+  const leakedEvaluator = globalThis.structuredClone(evaluator);
   leakedEvaluator.puzzles[0].steps[0].responseRoutes[0].rationale = 'private source rationale';
   assert.equal(validateEvaluator(leakedEvaluator), false, 'evaluator routes cannot carry author rationale');
 });
