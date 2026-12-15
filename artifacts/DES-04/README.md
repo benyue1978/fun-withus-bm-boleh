@@ -76,3 +76,14 @@ git diff --check
 The capture uses the pinned Barlow font for display text. The source has separate text and shape groups, an intact three-choice order, a selected A state and a separate Check answer action. The browser capture shows the condensed heading, readable scenario, and distinct selected/unselected rows. The 740 × 850 study is a comparison composition; responsive variants belong to DES-09.
 
 DES04-R1 (S2) concerned typography in the historical native export. Its native-only closure condition is superseded. The repository source and new capture provide the evidence for independent recheck of typography and shapes. DES04-R2 (S3) inventory was previously verified. Neither finding is closed by the author. The independent reviewer must verify fixture order, selection and action meaning, time and journey notes, source/capture consistency and record the exact revision and disposition. Runtime accessibility and learner preference remain unverified.
+
+## Independent recheck
+
+Reviewer `/root` passed scoped DES-04 at
+`716d21742c2da6233c289ee12d484f3b41d2ca03`. The reviewer inspected the
+capture, fixture order and selected-state semantics, reproduced the Chromium
+capture byte-identically and verified a clean diff. DES04-R1 (S2) native-only
+closure was superseded by DES-12 and repository typography and shape evidence
+passed recheck. DES04-R2 (S3) inventory was verified. The review applies to
+the comparison study and its recorded time/journey implications. Runtime
+accessibility and learner preference remain unverified.
