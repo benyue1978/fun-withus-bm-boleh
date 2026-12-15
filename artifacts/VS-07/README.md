@@ -27,6 +27,6 @@ git diff --check
 
 ## Review
 
-VS07-R1 (S2) concerned stale clocks on new actions. VS07-R2 (S2) concerned imported records with a different profile timezone. VS07-R3 (S2) concerned pending schedule IDs colliding with imports or other actions. The fix checks the high-water at staging, validates the profile zone, reserves schedule IDs and adds focused regressions. Previously acknowledged journals remain recoverable. Independent recheck is pending.
+VS07-R1 (S2) concerned stale clocks on new actions. VS07-R2 (S2) concerned imported records with a different profile timezone. VS07-R3 (S2) concerned pending schedule IDs colliding with imports or other actions. The fix checks the high-water at staging, validates the profile zone, reserves schedule IDs and adds focused regressions. Previously acknowledged journals remain recoverable. /root/eng03_fix independently rechecked R1–R3 at 58cb8d366f09623de5fdbccee9d05830cfe51987 and passed the native Chromium, domain, offline, checksum and diff checks. [Review evidence](https://github.com/benyue1978/fun-withus-bm-boleh/pull/95#issuecomment-7735994104).
 
 Independent review is recorded against the exact PR head in the linked PR. S1 and S2 findings block acceptance. VS-05 consumes this API after acceptance, and VS-06 verifies the integrated journey.
