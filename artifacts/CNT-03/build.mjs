@@ -85,7 +85,7 @@ for (let i=0; i<copy.length; i++) {
  if(!puzzles[day]) {
   const template=["situation-register.v1","word-form-meaning.v1","sentence-ordering.v1"][day];
   puzzles.push({id:edition+"-puzzle",editionId:edition,templateRef:{id:template,version:1},
-   authoringLocale:"en-MY",learningLocale:"ms-MY",
+   authoringLocale:"ms-MY",learningLocale:"ms-MY",
    prompt:["Pilih ucapan yang sesuai dengan situasi.","Padankan perkataan dengan maksudnya dalam konteks.","Susun bahagian ayat untuk menerangkan arah atau lokasi."][day],
    stepIds:[],targetIds:[],steps:[]});
  }
@@ -107,6 +107,7 @@ if(ids.size!==count) throw Error("Duplicate IDs");
 for(const e of evidenceLinks) if(!ids.has(e.sourceId)||!ids.has(e.subjectId)&&!graph.targets.some(t=>t.id===e.subjectId)) throw Error("Bad evidence link "+e.id);
 for(const r of rightsRecords) if(!ids.has(r.subjectId)) throw Error("Bad rights link");
 for(const p of puzzles) {
+ if(p.authoringLocale!=="ms-MY"||p.learningLocale!=="ms-MY") throw Error("Authored Malay locale mismatch");
  if(p.steps.length!==5 || p.stepIds.join()!==p.steps.map(s=>s.id).join() || p.targetIds.join()!==p.steps.map(s=>s.targetId).join()) throw Error("Bad puzzle");
  for(const s of p.steps) {
   if(s.hints.map(h=>h.level).join()!=="1,2"||s.hints.some(h=>h.locale!=="ms-MY")) throw Error("Bad hints");

@@ -38,8 +38,14 @@ const manifest = {
  blockers:["Independent five-lens language/game review pending","Contextual naturalness and register unverified",
  "Historical CNT-01 PRPM reuse rights unknown; deliberate assembly and rights reconciliation required",
  "Full pack validation and qualified Malay-editor, rights and learner-validation gates remain open"],
+ reviewFindings:[
+  {id:"CNT03-R1",severity:"S2",disposition:"fixed-awaiting-independent-recheck",
+   evidence:"Authoring locale now ms-MY; real component server-render checks all 15 scene/question lang tags."},
+  {id:"CNT03-R2",severity:"S2",disposition:"fixed-awaiting-independent-recheck",
+   evidence:"Makan and minum meanings, hints, feedback and transfer models now describe consumption; typed routes revalidated."}
+ ],
  dependencies,outputs,
- verification:["node artifacts/CNT-03/build.mjs","python3 artifacts/CNT-03/verify-sources.py","pnpm schema:validate","pnpm content-audit"],
+ verification:["node artifacts/CNT-03/build.mjs","python3 artifacts/CNT-03/verify-sources.py","node artifacts/CNT-03/verify-render.mjs","pnpm schema:validate","pnpm content-audit"],
  limits:"Fragment validation and fixed-source checks only. No release authorization or qualified language approval."
 };
 writeFileSync("artifacts/CNT-03/author-manifest.json",JSON.stringify(manifest,null,2)+"\n");

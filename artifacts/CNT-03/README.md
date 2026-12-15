@@ -24,9 +24,17 @@ All editorial decisions remain `not-reviewed`. Candidate inclusion remains block
 pnpm install --frozen-lockfile
 node artifacts/CNT-03/build.mjs
 python3 artifacts/CNT-03/verify-sources.py
+node artifacts/CNT-03/verify-render.mjs
 shasum -a 256 -c artifacts/CNT-03/SHA256SUMS
 ```
 
 The source check requires network access and sends an explicit User-Agent. Its byte and sense checks do not establish contextual accuracy. Set `CNT03_WRITE_SOURCE_REPORT=1` only when deliberately refreshing the recorded source report. The builder validates individual v1.2.0 records, target allocation, typed response identities and membership, feedback links and hint levels. Full-pack validation and word counts await the complete pack and Spark assembly.
 
 The standard repository checks and their results are recorded in the PR. Independent five-lens language/game review of the exact candidate remains pending. The author cannot close review findings.
+
+## Review findings
+
+The independent review of `ee039df77c0712366ae5eaec99d133e9b91813bd` identified two S2 findings. Both fixes await an independent recheck.
+
+- CNT03-R1: Set the authored puzzle locale to `ms-MY`. The [render verification](render-verification.json) checks the real components' scene and question language tags for all 15 steps using a synthetic binding. It does not test a screen reader.
+- CNT03-R2: Replace the ambiguous taking-food/drink meanings and models with consumption wording. The hints and feedback now distinguish preparing food or drink from consuming it. The typed routes and the two accepted meanings are checked again. Qualified Malay assessment remains open.

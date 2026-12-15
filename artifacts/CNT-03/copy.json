@@ -62,24 +62,24 @@
   {
     "form":"makan",
     "prompt":"Dalam ayat ‘Saya makan nasi’, apakah maksud makan?",
-    "formText":"makan","meaning":"Mengambil makanan","distractor":"Mengambil minuman",
-    "hint1":"Perhatikan perkara yang dilakukan dengan nasi.",
-    "hint2":"Bezakan mengambil makanan dengan mengambil minuman.",
-    "acceptReason":"Makan merujuk kepada mengambil makanan.",
-    "rejectReason":"Mengambil minuman lebih sesuai dengan minum dalam contoh ini.",
-    "transfer":"Lengkapkan maksud ‘Kami makan selepas kelas’ dengan menerangkan perbuatan itu.",
-    "model":"Kami mengambil makanan selepas kelas."
+    "formText":"makan","meaning":"Mengunyah dan menelan makanan","distractor":"Menyediakan makanan",
+    "hint1":"Perhatikan perbuatan apabila nasi masuk ke dalam mulut.",
+    "hint2":"Cari perbuatan mengunyah dan menelan makanan.",
+    "acceptReason":"Makan merujuk kepada perbuatan mengunyah dan menelan makanan.",
+    "rejectReason":"Menyediakan makanan belum bermakna seseorang itu memakannya.",
+    "transfer":"Selepas kelas, kami makan di kantin. Apakah yang kami lakukan?",
+    "model":"Kami mengunyah dan menelan makanan di kantin selepas kelas."
   },
   {
     "form":"minum",
     "prompt":"Dalam ayat ‘Dia minum air’, apakah maksud minum?",
-    "formText":"minum","meaning":"Mengambil minuman","distractor":"Menyediakan makanan",
-    "hint1":"Perhatikan perbuatan yang berkaitan dengan air.",
-    "hint2":"Pilih perbuatan mengambil minuman.",
-    "acceptReason":"Minum menerangkan perbuatan mengambil minuman.",
-    "rejectReason":"Menyediakan makanan ialah perbuatan yang berlainan.",
+    "formText":"minum","meaning":"Menelan cecair","distractor":"Menyediakan minuman",
+    "hint1":"Perhatikan cecair yang masuk ke dalam mulut.",
+    "hint2":"Cari perbuatan menelan cecair.",
+    "acceptReason":"Minum merujuk kepada perbuatan menelan cecair.",
+    "rejectReason":"Menyediakan minuman belum bermakna seseorang itu meminumnya.",
     "transfer":"Selepas berjalan jauh, Ali minum. Apakah yang dilakukan oleh Ali?",
-    "model":"Ali mengambil minuman."
+    "model":"Ali menelan cecair selepas berjalan jauh."
   },
   {
     "form":"air",
