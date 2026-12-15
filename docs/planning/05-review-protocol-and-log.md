@@ -416,4 +416,6 @@ Issue #75 changes future design acceptance to the versioned repository sources a
 
 **Nonblocking handoff finding:** DES11-R1 (S3) records that Issue #11 names docs/design/UI_CONCEPTS.md and docs/design/SUBTITLE_STAGE_EXPERIENCE.md, which are absent from this checkout. DES-11 records the current root DESIGN.md, MVP_GAME_UI_CONCEPTS.md and journey contract as the sources used. Independent confirmation is pending.
 
+**DES11-R2 (S2)** identified missing direct hashes for the DES-10 entry, styles and browser checker and the DES-08/09 reproduction tools. The author added those hashes to the manifest. /root adjudicated S2 for portable handoff integrity. Focused independent recheck is pending. DES11-R1 remains S3 with the author owning the source-path note and the coordinator owning any Issue reference follow-up.
+
 **Final review status:** pending. An independent five-lens reviewer must inspect this DES-11 candidate and append the exact revision, findings, dispositions, fixes and rechecks. This entry does not claim final acceptance, qualified Malay/editor review, rights clearance for learner content, learner preference, runtime behavior or launch readiness. FONT-01 remains a separate gate.

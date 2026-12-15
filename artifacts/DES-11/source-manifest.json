@@ -216,9 +216,57 @@
     },
     {
       "path": "docs/planning/05-review-protocol-and-log.md",
-      "gitBlob": "2866af2a25fcd34e7d413a1a7155ad2f7106a7ea",
-      "sha256": "320a74dcc62a37ff155f2d6859755722eac3d755bfa84c040ceca81f421e1dc0",
-      "bytes": 82665
+      "gitBlob": "9377d7ca79a33bbc693fe29b4975763d6746b119",
+      "sha256": "6d07af2579f35ed7fd8846235eab3f70ab2e20b2872baa895e145919ea63f9c8",
+      "bytes": 83066
+    },
+    {
+      "path": "artifacts/DES-08/generate.py",
+      "gitBlob": "8a122a560da8a759f6c4b4c6ba69271c51b7bdc2",
+      "sha256": "c7ebea849f05047bd5cd672021af6ffa0b6b294638303be70900790dcb01747c",
+      "bytes": 11085
+    },
+    {
+      "path": "artifacts/DES-08/check.py",
+      "gitBlob": "ce8520b0e2d58c318d2bf99696da405d5329c350",
+      "sha256": "98a67c658db520ecfe1ff0c7881a7849a0c60c74a1591db9dc0eece9f34cde3a",
+      "bytes": 3535
+    },
+    {
+      "path": "artifacts/DES-08/capture.mjs",
+      "gitBlob": "1dc4bbe723ee5d09eb1d6758e8bc5296bd051168",
+      "sha256": "c7ce3d86ee96bb4bcfddbd3c8def6b894e1a943f5339c0cdec86c2506699226d",
+      "bytes": 2036
+    },
+    {
+      "path": "artifacts/DES-09/capture.mjs",
+      "gitBlob": "bca028eeeb927ad8afaf5db932ec6fef01d4102b",
+      "sha256": "748a82d4c4289a9eb5157d32e6e8d1386a958ab2cf41eca0078e119549326382",
+      "bytes": 5601
+    },
+    {
+      "path": "artifacts/DES-09/contrast.py",
+      "gitBlob": "20a707cb2f5709730ed40baea33751e06571e302",
+      "sha256": "c9b734ba68d4ff0e4b5bd92944905721e55a7c3f1812c6453d7105816fc870ca",
+      "bytes": 1418
+    },
+    {
+      "path": "artifacts/DES-10/index.html",
+      "gitBlob": "c685c06e2a8f4d450d9898970da36a317a7942db",
+      "sha256": "3ccf8077106920784cafcee146dbdf2f2f3a3d775eb3cc7c35cc7ab1e0359708",
+      "bytes": 561
+    },
+    {
+      "path": "artifacts/DES-10/prototype.css",
+      "gitBlob": "f069285938f2a2afe467d8051e617c56882f1e65",
+      "sha256": "d79d45ec2331093ab6a0c75f1e3436a51e0529808f7b941f9fe71ccf60760d3f",
+      "bytes": 429
+    },
+    {
+      "path": "artifacts/DES-10/browser-check.mjs",
+      "gitBlob": "7871d16fd9dcf1b6ff8c82beeb14eba58581b516",
+      "sha256": "ebcb501bbe9c19f5236df1b89dbadfec4c9fab2986473a329843ee34fa19f6f4",
+      "bytes": 3497
     }
   ]
 }
