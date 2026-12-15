@@ -63,7 +63,7 @@ PNG files are source renders. SHA-256 identifies the local export bytes. The sou
 
 The comparison uses the same Day 08 kopitiam task and A/B/C options. Jalan Kata connects the route to real editions; City Signal emphasizes short arcade turns, and Pocket Quest Log emphasizes reading and saved phrases. The recommendation is an agent judgment. Learner research remains open.
 
-The source inventory contains 42 numbered frames/annotations, one comparison board and ten components. Representative native text and component instances were inspected through the Plugin API. The exports cover the comparison and frames 01–42. MCP stopped after frame 12 with the Starter limit. The authenticated editor then exported frames 13–42. The browser layer list showed the same 42 named frames and the same page as the server inventory; the editor exposed native frame controls and color variables. The fresh browser tab attempt timed out, so fresh-session sync remains unconfirmed. No source text or shapes were changed.
+The source inventory contains 42 numbered frames/annotations, one comparison board and ten components. Representative native text and component instances were inspected through the Plugin API. The exports cover the comparison and frames 01–42. MCP stopped after frame 12 with the Starter limit. The authenticated editor then exported frames 13–42. The browser layer list showed the same 42 named frames and the same page as the server inventory; the editor exposed native frame controls and color variables. A fresh Chrome tab initially timed out, then fully loaded the same page and 42 named frames with native controls. This corroborates visual source identity at inspection time; version history and cloud sync guarantees remain unverified. No source text or shapes were changed.
 
 Frame 01 and 36 launch-date/overlap, 08/09 unselected submit, 24 non-due action, and 29/30 desktop headers need correction. Non-MYT due and Day 30 backlog variants remain unrepresented. Frame map and behavior contracts are in [the handoff](../../docs/design/FIGMA_HANDOFF.md).
 
@@ -74,23 +74,23 @@ Frame 01 and 36 launch-date/overlap, 08/09 unselected submit, 24 non-due action,
 | Finding | Severity | Evidence and disposition |
 | --- | --- | --- |
 | DES03-R1 | S2 | Originally frames 13–42 lacked dated exports. Editor exports and source mapping are now recorded in the manifest; independent recheck is pending. |
-| DES03-R2 | S2 | Originally browser source and native-layer verification were unconfirmed. The authenticated editor now shows the same page and named frames as the server inventory, with native controls. A fresh tab timed out; independent recheck must decide whether the remaining fresh-session evidence blocks acceptance. See [source-inspection.json](source-inspection.json). |
+| DES03-R2 | S2 | Originally browser source and native-layer verification were unconfirmed. The authenticated editor now shows the same page and named frames as the server inventory, with native controls. A fresh Chrome tab loaded after an initial timeout and showed the same named frames and native controls. Independent recheck remains pending. See [source-inspection.json](source-inspection.json). |
 | DES03-R3 | S3 | `41:119` overlaps heading/date and shows the wrong first-stop date; `42:236` and `42:269` enable submit without selection. Route corrections to DES-08 and recheck the affected frames. |
 
-The reviewer confirmed the shared fixture and base handoff hashes and the comparison direction. DES-08–11 retain their separate correction, accessibility, prototype and final handoff gates. This evidence does not establish fresh browser sync, coverage of the additional variants, runnable prototypes, editorial approval, or learner preference.
+The reviewer confirmed the shared fixture and base handoff hashes and the comparison direction. DES-08–11 retain their separate correction, accessibility, prototype and final handoff gates. The fresh tab corroborates visual source identity at inspection time. This evidence does not establish cloud version history, coverage of the additional variants, runnable prototypes, editorial approval, or learner preference.
 
 ### Independent recheck and disposition
 
-`/root/des03_review` reviewed `5146694bf12808f0fed9bcef98b26b2376e4d9ef`. The scoped design proposal is accepted subject to recording the following dispositions. The reviewer checked the 30 new hashes, dimensions and frame mappings and visually inspected the exports with the earlier 13. The editor and server corroborate source identity; a fresh session was not verified.
+`/root/des03_review` reviewed `5146694bf12808f0fed9bcef98b26b2376e4d9ef`. The scoped design proposal is accepted subject to recording the following dispositions. The reviewer checked the 30 new hashes, dimensions and frame mappings and visually inspected the exports with the earlier 13. The editor and server corroborate source identity. A later fresh tab loaded the same named frames after an initial timeout; the updated evidence awaits independent recheck.
 
 | Finding | Severity | Disposition and owner |
 |---|---|---|
 | DES03-R1 | S2 | Closed for the existing 42 numbered frames plus comparison: source-linked exports and independent visual recheck complete. Additional variants remain DES-09. |
-| DES03-R2 | S2 | Closed for DES-03 source identity using server inventory and authenticated editor controls/exports. Fresh-session sync remains unverified and transfers to DES-08; it has not been passed. |
+| DES03-R2 | S2 | Closed for DES-03 source identity using server inventory and authenticated editor controls/exports. The fresh tab corroborates visual identity at inspection time. DES-08 must reopen after corrections and verify changed exports; cloud history remains unverified. |
 | DES03-R3 | S3 | Open in DES-08: `41:119` and `49:570` date/overlap; `42:236/269` unselected submit; `43:558` premature review action; `44:516/541` header overlap. Re-export and recheck after correction. |
 | DES03-R4 | S3 | Open in DES-08: `43:269/322/373/426`, `43:479`, `44:397/455` expose draft or editor labels in learner screen designs. Move them to annotations and recheck exports. |
 | DES03-R5 | S3 | Open in DES-08: `44:397/455` and `43:322` show enabled checks before a response. Disable until interaction and recheck. |
 
 The acceptance applies to the visual proposal and its evidence. It does not authorize player UI implementation; DES-11 and FONT-01 remain hard gates.
 
-Figma documents the [Starter MCP limits](https://developers.figma.com/docs/figma-mcp-server/rate-limits-access/) and [bulk static export in the editor](https://help.figma.com/hc/en-us/articles/360040028114-Export-static-designs-from-Figma). The authenticated editor bulk export succeeded. A new browser tab timed out; fresh-session sync is not established. Frame 01/36, 08/09, 24 and 29/30 still need DES-08 corrections. No prototype, learner validation, or accessibility conformance is claimed.
+Figma documents the [Starter MCP limits](https://developers.figma.com/docs/figma-mcp-server/rate-limits-access/) and [bulk static export in the editor](https://help.figma.com/hc/en-us/articles/360040028114-Export-static-designs-from-Figma). The authenticated editor bulk export succeeded. A new browser tab initially timed out, then loaded the same page and named frames with native controls. DES-08 still requires a fresh reopen after corrections. Frame 01/36, 08/09, 24 and 29/30 still need DES-08 corrections. No prototype, learner validation, or accessibility conformance is claimed.

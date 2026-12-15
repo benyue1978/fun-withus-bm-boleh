@@ -1,6 +1,6 @@
 # Jalan Kata Figma handoff
 
-> **Source inspection — 2026-12-15 (Asia/Shanghai).** The Figma MCP session returned page 35:119, 42 numbered frames/annotations and 10 local components. This confirms the server could read the source at inspection time. The authenticated Chrome editor displayed the same page and 42 named layers and exported frames 13–42. A fresh browser tab timed out, so fresh-session sync remains a DES-08 gate. MCP exported the comparison and frames 01–12. See [DES-03 evidence](../../artifacts/DES-03/README.md).
+> **Source inspection — 2026-12-15 (Asia/Shanghai).** The Figma MCP session returned page 35:119, 42 numbered frames/annotations and 10 local components. This confirms the server could read the source at inspection time. The authenticated Chrome editor displayed the same page and 42 named layers and exported frames 13–42. A fresh browser tab initially timed out, then loaded the same named frames and native controls. This corroborates visual source identity at inspection time. DES-08 requires a fresh reopen after corrections. MCP exported the comparison and frames 01–12. See [DES-03 evidence](../../artifacts/DES-03/README.md).
 
 ## Source and decision
 
@@ -86,7 +86,7 @@ Use [the journey contract](./UX_REDESIGN_AND_LEARNER_JOURNEY.md) and [architectu
 
 ## Verification and limitations
 
-The source inventory was read through Figma MCP on 2026-12-15. It returned 42 numbered frames including the annotation, a comparison board and 10 components. The editor showed the same named layers and exported frames 13–42; the export directory now contains the comparison and frames 01–42. The [editor manifest](../../artifacts/DES-03/editor-export-manifest.json) records the export mapping. The Starter limit prevented further MCP edits. A fresh browser tab timed out; the independent recheck of the updated evidence remains pending. DES-08 retains fresh sync and corrections.
+The source inventory was read through Figma MCP on 2026-12-15. It returned 42 numbered frames including the annotation, a comparison board and 10 components. The editor showed the same named layers and exported frames 13–42; the export directory now contains the comparison and frames 01–42. The [editor manifest](../../artifacts/DES-03/editor-export-manifest.json) records the export mapping. The Starter limit prevented further MCP edits. A fresh browser tab initially timed out, then loaded the same page and named frames. The independent recheck of the updated evidence remains pending. DES-08 retains corrections and a fresh reopen with changed exports.
 
 Known corrections remain open for DES-08. Frame 01 shows 8 Feb for the first stop and has heading/date overlap. Frame 36 repeats the date and overlap. Frames 08/09 show enabled submit without selection. Frame 24 offers “Review now” before the next due time. Desktop frames 29/30 have overlapping header text. The frame inventory describes intended state and does not establish runtime behavior.
 

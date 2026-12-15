@@ -38,7 +38,7 @@
     }
   ],
   "limits": [
-    "Server inventory and existing editor agree at inspection time; fresh browser session sync was not verified.",
+    "Server inventory and both editor views agree on visual source identity at inspection time. Version history and cloud sync guarantees remain unverified.",
     "No runtime, accessibility, prototype or learner validation is established."
   ],
   "browserInspection": {
@@ -51,7 +51,8 @@
       "Native frame controls and color variables visible",
       "Bulk export selected frames 13–42 at 1x PNG"
     ],
-    "freshTab": "Navigation timed out; fresh-session sync unverified",
-    "sourceChanges": "Export settings may have been added; no text or shape changes made"
+    "freshTab": "After an initial navigation timeout, a fresh Chrome tab fully loaded page 35:119 and displayed the same 42 named frames and native controls as the MCP inventory.",
+    "sourceChanges": "Export settings may have been added; no text or shape changes made",
+    "freshTabScope": "Visual source identity at inspection time only. DES-08 requires a fresh reopen after corrections and dated exports of changed frames."
   }
 }
