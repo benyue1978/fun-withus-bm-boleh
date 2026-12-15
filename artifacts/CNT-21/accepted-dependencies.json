@@ -1,0 +1,38 @@
+[
+  {
+    "task": "CNT-06",
+    "acceptedMergeRevision": "255ff86bff1a39e97e975d7de44505ee0c84c01c",
+    "path": "content/drafts/cnt-06-target-graph.json",
+    "sha256": "20fe349f6dd4e4cd0bb3c006dec51311dd6fd8a47e3b5c1a52df610f6582c8c8"
+  },
+  {
+    "task": "CNT-07",
+    "acceptedMergeRevision": "2c41b0f13da0efd8be239f4a20e0688f13af9741",
+    "path": "content/drafts/cnt-07-puzzles-sparks.json",
+    "sha256": "d7a75f112cfd9a9ad6ef4f9c7283fe3e55f10a79c054faee518bb9c0ff950b58"
+  },
+  {
+    "task": "CNT-08",
+    "acceptedMergeRevision": "7d85009b3dc103c46e1d86c5f5644afdbb021576",
+    "path": "content/drafts/cnt-08-arc3.json",
+    "sha256": "c1264086d99e60ef76c672460a9913c6a96f09a90bbe7bb22cbe96e48f83f082"
+  },
+  {
+    "task": "CNT-09",
+    "acceptedMergeRevision": "5539a02207532dbce529bd2a05d0e8cbf61deb94",
+    "path": "content/drafts/cnt-09-sparks.json",
+    "sha256": "7691086ea925ea33a4177cdef149472ee1cbcb6fdffbed5c32d78436c538a380"
+  },
+  {
+    "task": "CNT-26",
+    "acceptedMergeRevision": "114c8f0a3411b7082caf57739bc929fd3cf4762a",
+    "path": "content/overrides/cnt-26-answer-integrity.json",
+    "sha256": "7ea42b5778161d52f3b3417f30991eb837fcff293f69f040de725dcf7d65ed6f"
+  },
+  {
+    "task": "CNT-28",
+    "acceptedMergeRevision": "18e5847e1bfb3b8f0e78129d34716e921ad94464",
+    "path": "content/overrides/cnt-28-answer-routes.json",
+    "sha256": "c7e1507d730524917fc5bb646205f914696e91f9a716a7caf91d3dc9d9124c46"
+  }
+]
