@@ -1,0 +1,27 @@
+{
+  "result": "pass",
+  "accessDate": "2026-12-16",
+  "lexemeSensesVerified": [
+    "L409049-S1",
+    "L408863-S1",
+    "L409432-S1",
+    "L310659-S1",
+    "L297628-S1",
+    "L480590-S1",
+    "L202837-S1",
+    "L480620-S1",
+    "L1135573-S1",
+    "L184552-S1",
+    "L121377-S1",
+    "L184904-S1",
+    "L71370-S1",
+    "L71349-S1",
+    "L409048-S1",
+    "L577686-S1",
+    "L409435-S1",
+    "L465086-S1",
+    "L465087-S1",
+    "L480586-S1"
+  ],
+  "scope": "Byte, language, lemma and sense checks only. Context and naturalness remain unverified."
+}

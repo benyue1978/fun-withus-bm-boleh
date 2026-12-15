@@ -1,0 +1,22 @@
+[
+  {"form":"rumah","gloss":"house","examples":[["Rumah saya di hujung jalan.","Locating a house"],["Kami pulang ke rumah selepas makan.","Returning home"]]},
+  {"form":"bilik","gloss":"room","examples":[["Bilik itu kecil.","Describing a room"],["Saya menunggu di bilik ini.","Waiting in a room"]]},
+  {"form":"pintu","gloss":"door","examples":[["Tutup pintu itu.","Asking someone to close a door"],["Pintu bilik ini terbuka.","Describing a door"]]},
+  {"form":"tingkap","gloss":"window","examples":[["Buka tingkap itu.","Asking someone to open a window"],["Tingkap bilik itu bersih.","Describing a window"]]},
+  {"form":"meja","gloss":"table","examples":[["Buku itu di atas meja.","Locating a book"],["Meja ini dekat tingkap.","Locating a table"]]},
+  {"form":"kerusi","gloss":"chair","examples":[["Kerusi itu kosong.","Describing a chair"],["Dia duduk di atas kerusi.","Describing where someone sits"]]},
+  {"form":"buku","gloss":"book","examples":[["Saya membaca buku.","Describing reading"],["Buku itu tebal.","Describing a book"]]},
+  {"form":"pen","gloss":"pen","examples":[["Saya menulis dengan pen.","Naming a writing tool"],["Pen itu di dalam beg.","Locating a pen"]]},
+  {"form":"beg","gloss":"bag","examples":[["Beg saya di bawah meja.","Locating a bag"],["Dia membawa beg kecil.","Describing a bag being carried"]]},
+  {"form":"kertas","gloss":"paper","examples":[["Saya perlukan sehelai kertas.","Asking for paper"],["Tulis nama pada kertas ini.","Giving a writing instruction"]]},
+  {"form":"jalan","gloss":"road","examples":[["Jalan itu sibuk.","Describing a road"],["Kami berjalan di tepi jalan.","Describing a walk beside a road"]]},
+  {"form":"bas","gloss":"bus","examples":[["Bas itu sudah tiba.","Describing a bus arriving"],["Saya menunggu bas di sini.","Waiting for a bus"]]},
+  {"form":"kereta","gloss":"car","examples":[["Kereta itu berhenti.","Describing a car stopping"],["Dia memandu kereta ke pejabat.","Describing a drive"]]},
+  {"form":"kereta api","gloss":"train","examples":[["Kereta api itu tiba pada pukul tiga.","Describing a train arriving"],["Kami naik kereta api ke bandar.","Describing a train trip"]]},
+  {"form":"stesen","gloss":"station","examples":[["Stesen itu di hujung jalan.","Locating a station"],["Saya menunggu di stesen.","Waiting at a station"]]},
+  {"form":"wang","gloss":"money","examples":[["Saya menyimpan wang di dalam beg.","Describing where money is kept"],["Dia mengira wang itu.","Describing counting money"]]},
+  {"form":"harga","gloss":"price","examples":[["Harga buku itu sepuluh ringgit.","Stating a book price"],["Berapakah harga beg ini?","Asking the price of a bag"]]},
+  {"form":"murah","gloss":"inexpensive","examples":[["Buku itu murah.","Describing a book price"],["Kedai ini menjual pen yang murah.","Describing inexpensive pens"]]},
+  {"form":"mahal","gloss":"expensive","examples":[["Kereta itu mahal.","Describing a car price"],["Harga beg itu terlalu mahal bagi saya.","Describing a price beyond one's budget"]]},
+  {"form":"beli","gloss":"buy","examples":[["Saya mahu beli buku itu.","Expressing an intention to buy"],["Di mana kamu beli beg itu?","Asking where a bag was bought"]]}
+]
