@@ -231,3 +231,89 @@ for (const width of [320, 390, 768, 1440]) {
     await capture(page, `puzzle-${width}`);
   });
 }
+
+for (const [path, startWidth] of [["/", 320], ["/learn", 390]] as const) {
+  test(`real candidate exposes offline recovery at ${path} without blocking progress`, async ({ page, context }) => {
+    test.setTimeout(90_000);
+    await page.setViewportSize({ width: startWidth, height: 900 });
+    await page.clock.setFixedTime(new Date("2026-12-01T01:00:00Z"));
+    await page.goto(path);
+    await expect(page.getByRole("heading", { name: "Your daily route" })).toBeVisible();
+    await expect(page.getByRole("status").filter({ hasText: "Offline content is ready." })).toBeVisible();
+    await page.waitForFunction(() => navigator.serviceWorker.controller !== null);
+
+    const first = pack.puzzleInstances.find(puzzle => puzzle.editionId === "edition-01")!.steps[0];
+    const accepted = first.answerVariants.find(answer => answer.decision === "accept")!;
+    await page.getByRole("button", { name: "Open current stop" }).click();
+    await selectResponse(page, first, accepted.response);
+    await page.getByRole("button", { name: "Check answer" }).click();
+    await expect(page.getByRole("button", { name: "Continue", exact: true })).toBeVisible();
+    await page.getByRole("button", { name: "Today" }).click();
+    await expect(page.getByText("1 / 5 steps")).toBeVisible();
+
+    const assetPath = await page.evaluate(async () => {
+      const manifest = await (await fetch("/offline-manifest.json")).json();
+      const asset = manifest.files.find((file: { path: string }) => file.path === manifest.packPath);
+      if (!asset) throw new Error("Verified learner projection missing from offline manifest");
+      const cacheName = (await caches.keys()).find(name => name.startsWith("bm-boleh-shell-"));
+      if (!cacheName) throw new Error("Current shell cache is unavailable");
+      const cache = await caches.open(cacheName);
+      const url = new URL("/" + asset.path, location.origin);
+      if (!await cache.delete(url)) throw new Error("Could not evict the learner projection from cache");
+      return url.pathname;
+    });
+
+    const archive = page.getByRole("button", { name: "Archive" });
+    await archive.focus();
+    await context.setOffline(true);
+    const unavailable = await page.evaluate(async url => (await fetch(url)).status, assetPath);
+    expect(unavailable).toBe(503);
+    const warning = page.getByRole("status").filter({ hasText: "Some offline content is unavailable. Reconnect to repair the cache." });
+    await expect(warning).toBeVisible();
+    await expect(warning).toHaveAttribute("aria-live", "polite");
+    await expect(archive).toBeFocused();
+
+    for (const width of [320, 390, 768, 1440]) {
+      await page.setViewportSize({ width, height: 900 });
+      expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
+      const box = await warning.boundingBox();
+      expect(box?.width).toBeLessThanOrEqual(width);
+      await expect(warning).toBeVisible();
+      if (process.env.OFF03_CAPTURE === "1") {
+        await page.evaluate(() => document.fonts.ready);
+        const route = path === "/" ? "root" : "learn";
+        await page.screenshot({ path: `artifacts/OFF-03/captures/${route}-${width}.png`, fullPage: true,
+          animations: "disabled" });
+      }
+    }
+
+    await archive.click();
+    await expect(page.getByRole("heading", { name: "Archive" })).toBeVisible();
+    await page.getByRole("button", { name: "Back to today" }).click();
+    await expect(page.getByText("1 / 5 steps")).toBeVisible();
+    await page.getByRole("button", { name: "Resume current stop" }).click();
+    await expect(page.getByText("Step 1 of 5")).toBeVisible();
+    await page.getByRole("button", { name: "Today" }).click();
+    await expect(page.getByText("1 / 5 steps")).toBeVisible();
+
+    await context.setOffline(false);
+    const repaired = await page.evaluate(async url => {
+      const response = await fetch(url);
+      return { status: response.status, bytes: await response.arrayBuffer().then(value => value.byteLength) };
+    }, assetPath);
+    expect(repaired.status).toBe(200);
+    expect(repaired.bytes).toBeGreaterThan(0);
+    await expect(page.getByRole("status").filter({ hasText: "Offline content is ready." })).toBeVisible();
+    await expect(page.getByText("1 / 5 steps")).toBeVisible();
+    // Exercise the real learner listener for the existing stale-update event.
+    await page.evaluate(() => navigator.serviceWorker.dispatchEvent(new MessageEvent("message", {
+      data: { type: "OFFLINE_CACHE_UPDATE_FAILED" },
+    })));
+    const stale = page.getByRole("status").filter({ hasText: "The content update could not be saved. The previous cached version remains available if complete." });
+    await expect(stale).toBeVisible();
+    await page.setViewportSize({ width: 320, height: 900 });
+    expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(320);
+    expect((await stale.boundingBox())?.width).toBeLessThanOrEqual(320);
+    await inspect(page);
+  });
+}

@@ -131,6 +131,17 @@ body { margin: 0; }
   padding: 32px max(20px, env(safe-area-inset-right)) max(48px, env(safe-area-inset-bottom)) max(20px, env(safe-area-inset-left));
 }
 
+.learner-offline-status {
+  margin: 0 0 20px;
+  padding: 12px 16px;
+  border: 1px solid #246c79;
+  border-left-width: 5px;
+  border-radius: 8px;
+  color: #112f37;
+  background: #fffdf3;
+  overflow-wrap: anywhere;
+}
+
 .learner-main h1, .learner-main h2, .learner-main p { margin: 0 0 12px; overflow-wrap: anywhere; }
 .learner-main h1 {
   font: 700 2.25rem/1.1 var(--display);

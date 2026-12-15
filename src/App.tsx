@@ -100,7 +100,14 @@ function Today({ available, onStart, onReview }: { available: boolean; onStart: 
   </>;
 }
 
-export function LearnerJourney({ journeySource }: { journeySource?: JourneySource } = {}) {
+function OfflineRecoveryStatus({ message }: { message?: string }) {
+  if (!message) return null;
+  return <div className="learner-offline-status" role="status" aria-live="polite" aria-atomic="true">
+    {message}
+  </div>;
+}
+
+export function LearnerJourney({ journeySource, offlineStatus }: { journeySource?: JourneySource; offlineStatus?: string } = {}) {
   const source = journeySource ?? developmentSource;
   const loadBundle = source?.loadBundle;
   const [now, setNow] = useState(() => Date.now());
@@ -232,6 +239,7 @@ export function LearnerJourney({ journeySource }: { journeySource?: JourneySourc
   const resumePuzzle = () => { setHasFeedback(false); navigate("puzzle", true); };
 
   if (journeySource && !journey && requested !== "pocket") return <div className="learner-app"><main className="learner-main">
+    <OfflineRecoveryStatus message={offlineStatus} />
     {journeyFailed ? <><h1>Route unavailable</h1><p role="alert">The route could not be loaded. Your local progress is preserved.</p>
       <button onClick={() => { setJourneyFailed(false); setJourneyRetry(n => n + 1); }}>Try again</button>
       <button onClick={() => navigate("pocket")}>Pocket</button></>
@@ -253,6 +261,7 @@ export function LearnerJourney({ journeySource }: { journeySource?: JourneySourc
       </nav>
     </header>
     <main className="learner-main" ref={headingContainer}>
+      <OfflineRecoveryStatus message={offlineStatus} />
       {restoringSpark && <p role="status">Checking for a pending Spark change…</p>}
       {!restoringSpark && screen === "today" && (journey && (journeySource || (journey.current && (journey.current.ordinal > 1 || journey.packComplete
         || journey.current.status === "complete" || journey.current.status === "revised" || journey.current.status === "unavailable")))
@@ -301,7 +310,7 @@ export function LearnerJourney({ journeySource }: { journeySource?: JourneySourc
 export function App({ buildId, pack, offlineStatus, journeySource }: AppProps) {
   const pathname = window.location.pathname;
   if ((journeySource && pathname === basePath) || pathname === learnPath || pathname.startsWith(learnPath + "/"))
-    return <LearnerJourney journeySource={journeySource} />;
+    return <LearnerJourney journeySource={journeySource} offlineStatus={offlineStatus} />;
 
   return <main className="smoke-shell">
     <h1>BM Boleh PWA scaffold</h1>
