@@ -1,0 +1,21 @@
+{
+  "id": "offline-example",
+  "version": "1.0.0",
+  "example": {
+    "editionId": "synthetic-edition-1",
+    "stepId": "synthetic-step-1",
+    "story": "A learner orders a drink to take away.",
+    "question": "Which choice means take away?",
+    "choices": [
+      {
+        "id": "a",
+        "text": "Bungkus, ya."
+      },
+      {
+        "id": "b",
+        "text": "Makan sini."
+      }
+    ],
+    "answerId": "a"
+  }
+}
