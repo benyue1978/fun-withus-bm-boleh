@@ -1,0 +1,513 @@
+[
+  {
+    "form": "promosi",
+    "gloss": "promotion",
+    "examples": [
+      [
+        "Kedai itu mengadakan promosi minggu ini.",
+        "Original provisional example 1"
+      ],
+      [
+        "Saya membaca notis promosi di pintu kedai.",
+        "Original provisional example 2"
+      ]
+    ],
+    "prompt": "Anda nampak kempen khas kedai untuk menarik pembeli. Pilih ayat tentang promosi.",
+    "accept": "Kedai itu sedang mengadakan promosi.",
+    "reject": "Kedai itu sudah ditutup.",
+    "hint1": "Fikirkan kempen khas kedai.",
+    "hint2": "Bezakan kempen jualan dengan kedai yang ditutup.",
+    "transfer": "Di kedai, anda mahu mengetahui kempen khas yang sedang berjalan. Bina soalan.",
+    "model": "Apakah promosi minggu ini?",
+    "acceptReason": "Ayat ini menyebut kempen promosi kedai.",
+    "rejectReason": "Ayat itu hanya menyatakan kedai sudah ditutup."
+  },
+  {
+    "form": "tawaran",
+    "gloss": "offer",
+    "examples": [
+      [
+        "Saya membaca tawaran itu sebelum membeli.",
+        "Original provisional example 1"
+      ],
+      [
+        "Penjual menerangkan tawaran kepada pelanggan.",
+        "Original provisional example 2"
+      ]
+    ],
+    "prompt": "Anda mahu bertanya tentang tawaran yang diberikan penjual. Pilih soalan.",
+    "accept": "Apakah tawaran hari ini?",
+    "reject": "Di manakah kedai itu?",
+    "hint1": "Cari soalan tentang perkara yang ditawarkan.",
+    "hint2": "Bezakan soalan tawaran dengan soalan lokasi.",
+    "transfer": "Penjual sudah menerangkan tawaran. Beritahu dia bahawa anda mahu menerimanya.",
+    "model": "Saya terima tawaran itu.",
+    "acceptReason": "Soalan ini meminta maklumat tentang tawaran.",
+    "rejectReason": "Soalan itu meminta lokasi kedai, bukan butiran tawaran."
+  },
+  {
+    "form": "tukar",
+    "gloss": "change",
+    "examples": [
+      [
+        "Saya mahu tukar baju ini.",
+        "Original provisional example 1"
+      ],
+      [
+        "Tukar barang itu dengan yang lain.",
+        "Original provisional example 2"
+      ]
+    ],
+    "prompt": "Anda mahu menggantikan baju dengan saiz lain. Pilih permintaan.",
+    "accept": "Saya mahu tukar baju ini.",
+    "reject": "Saya mahu lihat baju ini.",
+    "hint1": "Fikirkan tindakan menggantikan barang.",
+    "hint2": "Bezakan menukar barang dengan melihatnya.",
+    "transfer": "Anda sudah menggantikan baju dengan saiz lain. Beritahu rakan apa yang berlaku.",
+    "model": "Saya tukar baju itu dengan saiz lain.",
+    "acceptReason": "Permintaan ini menyatakan pertukaran baju.",
+    "rejectReason": "Melihat baju tidak menyatakan bahawa baju perlu diganti."
+  },
+  {
+    "form": "belanja",
+    "gloss": "spend",
+    "examples": [
+      [
+        "Jangan belanja semua wang itu.",
+        "Original provisional example 1"
+      ],
+      [
+        "Saya tidak mahu belanja terlalu banyak hari ini.",
+        "Original provisional example 2"
+      ]
+    ],
+    "prompt": "Anda mahu mengingatkan rakan supaya tidak menggunakan semua wang. Pilih ayat.",
+    "accept": "Jangan belanja semua wang itu.",
+    "reject": "Simpan wang itu di dalam beg.",
+    "hint1": "Cari ayat tentang jumlah wang yang digunakan.",
+    "hint2": "Bezakan perbelanjaan dengan tempat menyimpan wang.",
+    "transfer": "Anda mahu mengawal wang semasa membeli barang. Beritahu rakan tentang rancangan anda.",
+    "model": "Saya tidak mahu belanja banyak hari ini.",
+    "acceptReason": "Ayat ini menyebut had perbelanjaan.",
+    "rejectReason": "Ayat itu menerangkan tempat wang disimpan."
+  },
+  {
+    "form": "barang",
+    "gloss": "things",
+    "examples": [
+      [
+        "Barang itu ada di dalam beg.",
+        "Original provisional example 1"
+      ],
+      [
+        "Kami membawa barang ke kaunter.",
+        "Original provisional example 2"
+      ]
+    ],
+    "prompt": "Anda mahu memberitahu tempat barang yang dibeli disimpan. Pilih ayat.",
+    "accept": "Barang itu ada di dalam beg.",
+    "reject": "Harga itu ada pada resit.",
+    "hint1": "Fikirkan benda yang dibawa pulang.",
+    "hint2": "Bezakan benda dengan harga yang dicatat.",
+    "transfer": "Penjual meminta anda membawa benda ke kaunter. Bina ayat tentang barang anda.",
+    "model": "Saya akan bawa barang ke kaunter.",
+    "acceptReason": "Ayat ini menunjukkan lokasi barang.",
+    "rejectReason": "Ayat itu menerangkan lokasi harga pada resit."
+  },
+  {
+    "form": "berat",
+    "gloss": "heavy",
+    "examples": [
+      [
+        "Beg itu berat.",
+        "Original provisional example 1"
+      ],
+      [
+        "Kotak ini lebih berat daripada beg itu.",
+        "Original provisional example 2"
+      ]
+    ],
+    "prompt": "Pilih maksud berat.",
+    "meaning": "Mempunyai bobot yang besar",
+    "distractor": "Mudah diangkat kerana bobotnya kecil",
+    "hint1": "Fikirkan bobot benda.",
+    "hint2": "Bezakan benda yang berat daripada benda yang ringan.",
+    "transfer": "Anda sukar mengangkat beg. Terangkan sebabnya kepada rakan.",
+    "model": "Beg ini terlalu berat untuk saya angkat.",
+    "acceptReason": "Berat menerangkan bobot yang besar.",
+    "rejectReason": "Mudah diangkat kerana bobot kecil menerangkan ringan."
+  },
+  {
+    "form": "ringan",
+    "gloss": "light",
+    "examples": [
+      [
+        "Beg kecil itu ringan.",
+        "Original provisional example 1"
+      ],
+      [
+        "Kotak ini lebih ringan daripada kotak besar.",
+        "Original provisional example 2"
+      ]
+    ],
+    "prompt": "Pilih maksud ringan.",
+    "meaning": "Mempunyai bobot yang kecil",
+    "distractor": "Mempunyai bobot yang besar",
+    "hint1": "Fikirkan bobot benda.",
+    "hint2": "Cari pilihan yang menerangkan benda mudah diangkat.",
+    "transfer": "Anda memilih beg untuk dibawa berjalan jauh. Terangkan pilihan anda.",
+    "model": "Saya pilih beg ini kerana ringan.",
+    "acceptReason": "Ringan menerangkan bobot yang kecil.",
+    "rejectReason": "Bobot yang besar menerangkan berat."
+  },
+  {
+    "form": "besar",
+    "gloss": "big",
+    "examples": [
+      [
+        "Kotak itu besar.",
+        "Original provisional example 1"
+      ],
+      [
+        "Kami perlukan beg yang lebih besar.",
+        "Original provisional example 2"
+      ]
+    ],
+    "prompt": "Pilih maksud besar.",
+    "meaning": "Mempunyai ukuran yang luas",
+    "distractor": "Mempunyai ukuran yang kecil",
+    "hint1": "Fikirkan ukuran ruang yang diambil.",
+    "hint2": "Bezakan ukuran besar dengan kecil.",
+    "transfer": "Baju ini sempit. Minta saiz yang sesuai kepada penjual.",
+    "model": "Ada baju yang lebih besar?",
+    "acceptReason": "Besar menunjukkan ukuran yang lebih luas.",
+    "rejectReason": "Ukuran kecil menerangkan kecil."
+  },
+  {
+    "form": "kecil",
+    "gloss": "small",
+    "examples": [
+      [
+        "Beg itu kecil.",
+        "Original provisional example 1"
+      ],
+      [
+        "Dia memilih kotak kecil untuk barangnya.",
+        "Original provisional example 2"
+      ]
+    ],
+    "prompt": "Pilih maksud kecil.",
+    "meaning": "Mempunyai ukuran yang tidak besar",
+    "distractor": "Mempunyai ukuran yang besar",
+    "hint1": "Fikirkan ukuran benda.",
+    "hint2": "Cari pilihan yang berlawanan dengan besar.",
+    "transfer": "Anda perlukan beg yang muat di ruang sempit. Terangkan pilihan anda.",
+    "model": "Saya perlukan beg kecil kerana ruang itu sempit.",
+    "acceptReason": "Kecil menunjukkan ukuran yang tidak besar.",
+    "rejectReason": "Ukuran besar menerangkan besar."
+  },
+  {
+    "form": "pakaian",
+    "gloss": "clothes",
+    "examples": [
+      [
+        "Pakaian itu disusun di rak.",
+        "Original provisional example 1"
+      ],
+      [
+        "Dia memilih pakaian untuk bekerja.",
+        "Original provisional example 2"
+      ]
+    ],
+    "prompt": "Pilih maksud pakaian.",
+    "meaning": "Benda yang dipakai pada badan",
+    "distractor": "Benda untuk menyimpan wang",
+    "hint1": "Fikirkan benda yang dipakai.",
+    "hint2": "Bezakan pakaian dengan dompet.",
+    "transfer": "Anda perlu bertanya tempat pakaian dijual. Bina satu soalan.",
+    "model": "Di manakah pakaian dijual?",
+    "acceptReason": "Pakaian merujuk benda yang dipakai pada badan.",
+    "rejectReason": "Tempat menyimpan wang ialah dompet."
+  },
+  {
+    "form": "batuk",
+    "gloss": "cough",
+    "examples": [
+      [
+        "Dia batuk sejak pagi.",
+        "Original provisional example 1"
+      ],
+      [
+        "Dia berhenti bercakap apabila mula batuk.",
+        "Original provisional example 2"
+      ]
+    ],
+    "prompt": "Susun perkataan untuk menyatakan bila dia batuk.",
+    "segments": [
+      "Dia",
+      "batuk",
+      "sejak",
+      "pagi"
+    ],
+    "hint1": "Mulakan dengan orang yang batuk.",
+    "hint2": "Letakkan sejak sebelum pagi, selepas batuk.",
+    "transfer": "Anda batuk dan mahu meminta tisu. Bina satu permintaan.",
+    "model": "Saya batuk. Boleh minta tisu?",
+    "acceptReason": "Dia diikuti batuk dan frasa sejak pagi.",
+    "rejectReason": "Letakkan batuk selepas dia dan sejak sebelum pagi."
+  },
+  {
+    "form": "sihat",
+    "gloss": "healthy",
+    "examples": [
+      [
+        "Dia sudah sihat.",
+        "Original provisional example 1"
+      ],
+      [
+        "Kami gembira melihatnya sihat semula.",
+        "Original provisional example 2"
+      ]
+    ],
+    "prompt": "Susun perkataan untuk menyatakan keadaannya sekarang.",
+    "segments": [
+      "Dia",
+      "sudah",
+      "sihat",
+      "sekarang"
+    ],
+    "hint1": "Mulakan dengan orang yang diterangkan.",
+    "hint2": "Sudah hadir sebelum sihat, kemudian sekarang.",
+    "transfer": "Anda sudah sihat dan boleh kembali bekerja. Beritahu rakan tentang rancangan anda.",
+    "model": "Saya sudah sihat dan boleh datang bekerja esok.",
+    "acceptReason": "Dia diikuti sudah sihat dan keterangan sekarang.",
+    "rejectReason": "Letakkan sudah sebelum sihat selepas dia."
+  },
+  {
+    "form": "sembuh",
+    "gloss": "recover",
+    "examples": [
+      [
+        "Dia mula sembuh.",
+        "Original provisional example 1"
+      ],
+      [
+        "Anak itu sembuh selepas berehat.",
+        "Original provisional example 2"
+      ]
+    ],
+    "prompt": "Susun perkataan untuk menyatakan pemulihan.",
+    "segments": [
+      "Dia",
+      "mula",
+      "sembuh",
+      "semalam"
+    ],
+    "hint1": "Mulakan dengan orang yang pulih.",
+    "hint2": "Letakkan mula sebelum sembuh dan semalam pada akhir.",
+    "transfer": "Anda mahu bertanya sama ada adik sudah pulih. Bina satu soalan.",
+    "model": "Adakah adik sudah sembuh?",
+    "acceptReason": "Dia diikuti mula sembuh dan waktu semalam.",
+    "rejectReason": "Letakkan mula sebelum sembuh selepas dia."
+  },
+  {
+    "form": "rawatan",
+    "gloss": "treatment",
+    "examples": [
+      [
+        "Dia menerima rawatan di klinik.",
+        "Original provisional example 1"
+      ],
+      [
+        "Rawatan itu dijadualkan pada hari Isnin.",
+        "Original provisional example 2"
+      ]
+    ],
+    "prompt": "Susun perkataan untuk menyatakan tempat dia menerima rawatan.",
+    "segments": [
+      "Dia",
+      "menerima",
+      "rawatan",
+      "di",
+      "klinik"
+    ],
+    "hint1": "Mulakan dengan orang yang menerima sesuatu.",
+    "hint2": "Letakkan rawatan selepas menerima dan di sebelum klinik.",
+    "transfer": "Anda mahu mengetahui waktu rawatan anda. Bina satu soalan.",
+    "model": "Bilakah rawatan saya?",
+    "acceptReason": "Dia menerima rawatan diikuti frasa tempat di klinik.",
+    "rejectReason": "Letakkan rawatan selepas menerima dan di sebelum klinik."
+  },
+  {
+    "form": "pesakit",
+    "gloss": "patient",
+    "examples": [
+      [
+        "Pesakit itu menunggu doktor.",
+        "Original provisional example 1"
+      ],
+      [
+        "Petugas memanggil pesakit ke bilik.",
+        "Original provisional example 2"
+      ]
+    ],
+    "prompt": "Susun perkataan untuk menyatakan siapa yang menunggu doktor.",
+    "segments": [
+      "Pesakit",
+      "itu",
+      "menunggu",
+      "doktor"
+    ],
+    "hint1": "Mulakan dengan orang yang menunggu.",
+    "hint2": "Letakkan itu selepas pesakit dan menunggu sebelum doktor.",
+    "transfer": "Anda mahu mencari ahli keluarga yang menerima rawatan. Tanya lokasi biliknya.",
+    "model": "Di manakah bilik pesakit itu?",
+    "acceptReason": "Pesakit itu diikuti menunggu doktor.",
+    "rejectReason": "Letakkan itu selepas pesakit dan menunggu sebelum doktor."
+  },
+  {
+    "form": "farmasi",
+    "gloss": "pharmacy",
+    "examples": [
+      [
+        "Saya pergi ke farmasi.",
+        "Original provisional example 1"
+      ],
+      [
+        "Farmasi itu berdekatan dengan klinik.",
+        "Original provisional example 2"
+      ]
+    ],
+    "prompt": "Padankan setiap situasi dengan ayat yang sesuai.",
+    "left": [
+      "Anda mahu mendapatkan ubat di tempat yang menjualnya.",
+      "Anda mahu berjumpa doktor di tempat rawatan."
+    ],
+    "right": [
+      "Saya perlu ke farmasi.",
+      "Saya mahu ke klinik."
+    ],
+    "hint1": "Cari tempat mendapatkan ubat.",
+    "hint2": "Bezakan farmasi daripada klinik.",
+    "transfer": "Anda mahu bertanya tempat mendapatkan ubat. Bina soalan.",
+    "model": "Di manakah farmasi terdekat?",
+    "acceptReason": "Farmasi sepadan dengan tempat mendapatkan ubat, klinik dengan tempat berjumpa doktor.",
+    "rejectReason": "Ayat ke klinik sesuai untuk berjumpa doktor, bukan mendapatkan ubat."
+  },
+  {
+    "form": "suhu",
+    "gloss": "temperature",
+    "examples": [
+      [
+        "Petugas menyemak suhu badan saya.",
+        "Original provisional example 1"
+      ],
+      [
+        "Suhu di bilik itu dicatat.",
+        "Original provisional example 2"
+      ]
+    ],
+    "prompt": "Padankan setiap situasi dengan ayat yang sesuai.",
+    "left": [
+      "Petugas mahu mengetahui bacaan panas atau sejuk badan.",
+      "Anda mahu mengetahui angka giliran."
+    ],
+    "right": [
+      "Berapakah suhu badan saya?",
+      "Berapakah nombor giliran saya?"
+    ],
+    "hint1": "Cari ukuran panas atau sejuk.",
+    "hint2": "Bezakan suhu daripada nombor giliran.",
+    "transfer": "Anda mahu memberitahu petugas bahawa bacaan panas atau sejuk bilik dicatat pada kertas. Bina ayat menggunakan suhu.",
+    "model": "Suhu bilik itu dicatat pada kertas.",
+    "acceptReason": "Soalan suhu meminta bacaan panas atau sejuk, manakala soalan nombor meminta giliran.",
+    "rejectReason": "Nombor giliran mengenal pasti giliran dan tidak menyatakan suhu."
+  },
+  {
+    "form": "jururawat",
+    "gloss": "nurse",
+    "examples": [
+      [
+        "Jururawat itu membantu pesakit.",
+        "Original provisional example 1"
+      ],
+      [
+        "Saya bertanya kepada jururawat di wad.",
+        "Original provisional example 2"
+      ]
+    ],
+    "prompt": "Padankan setiap situasi dengan ayat yang sesuai.",
+    "left": [
+      "Anda mahu menyebut petugas kejururawatan yang membantu pesakit.",
+      "Anda mahu menyebut doktor yang memeriksa pesakit."
+    ],
+    "right": [
+      "Jururawat itu membantu pesakit.",
+      "Doktor itu memeriksa pesakit."
+    ],
+    "hint1": "Cari peranan petugas kejururawatan.",
+    "hint2": "Bezakan jururawat daripada doktor dalam ayat.",
+    "transfer": "Anda mahu meminta bantuan daripada petugas kejururawatan. Bina permintaan.",
+    "model": "Boleh saya bercakap dengan jururawat?",
+    "acceptReason": "Ayat jururawat sepadan dengan petugas kejururawatan, ayat doktor dengan pemeriksaan doktor.",
+    "rejectReason": "Ayat doktor menyebut doktor, sedangkan situasi pertama menyebut jururawat."
+  },
+  {
+    "form": "kecemasan",
+    "gloss": "emergency",
+    "examples": [
+      [
+        "Pintu kecemasan ditandakan dengan jelas.",
+        "Original provisional example 1"
+      ],
+      [
+        "Petugas bersedia jika berlaku kecemasan.",
+        "Original provisional example 2"
+      ]
+    ],
+    "prompt": "Padankan setiap situasi dengan ayat yang sesuai.",
+    "left": [
+      "Keadaan berbahaya memerlukan bantuan segera.",
+      "Anda perlu menunggu sehingga nombor dipanggil."
+    ],
+    "right": [
+      "Ini satu kecemasan.",
+      "Saya menunggu giliran."
+    ],
+    "hint1": "Cari keadaan yang memerlukan tindakan segera.",
+    "hint2": "Bezakan kecemasan daripada menunggu giliran.",
+    "transfer": "Anda perlu mencari jalan keluar semasa kecemasan. Minta petugas menunjukkan pintu keluar.",
+    "model": "Di manakah pintu kecemasan? Boleh tunjukkan kepada saya?",
+    "acceptReason": "Kecemasan sepadan dengan keadaan berbahaya yang memerlukan bantuan segera.",
+    "rejectReason": "Menunggu giliran tidak menerangkan keadaan kecemasan."
+  },
+  {
+    "form": "pemeriksaan",
+    "gloss": "examination",
+    "examples": [
+      [
+        "Doktor menjalankan pemeriksaan.",
+        "Original provisional example 1"
+      ],
+      [
+        "Pemeriksaan itu dijadualkan pada waktu pagi.",
+        "Original provisional example 2"
+      ]
+    ],
+    "prompt": "Padankan setiap situasi dengan ayat yang sesuai.",
+    "left": [
+      "Doktor menilai keadaan pesakit terlebih dahulu.",
+      "Pesakit menerima tindakan rawatan yang telah dirancang."
+    ],
+    "right": [
+      "Doktor akan melakukan pemeriksaan.",
+      "Saya sedang menerima rawatan."
+    ],
+    "hint1": "Cari tindakan menilai keadaan.",
+    "hint2": "Bezakan pemeriksaan daripada rawatan.",
+    "transfer": "Anda mahu bertanya waktu pemeriksaan. Bina satu soalan.",
+    "model": "Bilakah pemeriksaan saya?",
+    "acceptReason": "Pemeriksaan menilai keadaan, manakala rawatan merujuk tindakan merawat.",
+    "rejectReason": "Ayat rawatan tidak menyatakan pemeriksaan keadaan pesakit."
+  }
+]
