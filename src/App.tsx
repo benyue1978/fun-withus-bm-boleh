@@ -4,9 +4,10 @@ import "./app.css";
 type AppProps = {
   buildId: string;
   pack: RuntimePack;
+  offlineStatus?: string;
 };
 
-export function App({ buildId, pack }: AppProps) {
+export function App({ buildId, pack, offlineStatus }: AppProps) {
   return (
     <main className="smoke-shell">
       <h1>BM Boleh PWA scaffold</h1>
@@ -22,6 +23,7 @@ export function App({ buildId, pack }: AppProps) {
         </div>
       </dl>
       <p role="status">Neutral smoke route ready.</p>
+      {offlineStatus && <p role="status">{offlineStatus}</p>}
     </main>
   );
 }
