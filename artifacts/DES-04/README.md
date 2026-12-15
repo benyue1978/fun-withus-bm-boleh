@@ -59,3 +59,7 @@ The independent visual reviewer should check fixture copy/order, hierarchy and s
 | DES04-R2 | S3 | `89b5dda` | Native PNG and import source were missing from the README inventory. | Documentation updated here; independent recheck pending. |
 
 Reviewer: independent visual and journey agent. The review covered fixture relationships, timing, the learner path, handoff and portable sources. The reviewer found no runtime or learner validation evidence; neither is asserted here. The original reviewer or a documented independent substitute must recheck each finding against the final revision.
+
+### Independent disposition at e4c350af5113043be14fd6aabde67f792a0a9f1f
+
+Independent visual and journey reviewer: DRAFT ONLY. Source hashes, fixture order, selection before checking, time and recovery are consistent. DES04-R1 (S2) remains open: the archived native PNG is frame 78:455, not replacement 84:62. DES04-R2 (S3) inventory correction is verified; final closure requires inspection of the matching native export. Native sync and version evidence remain required. No runtime or learner validation is claimed.
