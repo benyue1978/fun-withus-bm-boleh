@@ -1,0 +1,884 @@
+{
+  "evidenceLinks": [
+    {
+      "id": "cnt07-evidence-edition-08-puzzle-01-step-01",
+      "subjectType": "step",
+      "subjectId": "edition-08-puzzle-01-step-01",
+      "sourceId": "cnt06-source-crawfurd-1852-p200",
+      "locator": "1852 vol. II, printed p. 200, PDF p. 416",
+      "claim": "Lexical reference for bungkus only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-review-08-01",
+      "subjectType": "reviewPrompt",
+      "subjectId": "review-08-01",
+      "sourceId": "cnt06-source-crawfurd-1852-p200",
+      "locator": "1852 vol. II, printed p. 200, PDF p. 416",
+      "claim": "Lexical reference for bungkus only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-edition-08-puzzle-01-step-02",
+      "subjectType": "step",
+      "subjectId": "edition-08-puzzle-01-step-02",
+      "sourceId": "cnt06-source-l585278",
+      "locator": "L585278-S1, revision 2306004550",
+      "claim": "Lexical reference for manis only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-review-08-02",
+      "subjectType": "reviewPrompt",
+      "subjectId": "review-08-02",
+      "sourceId": "cnt06-source-l585278",
+      "locator": "L585278-S1, revision 2306004550",
+      "claim": "Lexical reference for manis only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-edition-08-puzzle-01-step-03",
+      "subjectType": "step",
+      "subjectId": "edition-08-puzzle-01-step-03",
+      "sourceId": "cnt06-source-l617912",
+      "locator": "L617912-S1, revision 2306102831",
+      "claim": "Lexical reference for panas only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-review-08-03",
+      "subjectType": "reviewPrompt",
+      "subjectId": "review-08-03",
+      "sourceId": "cnt06-source-l617912",
+      "locator": "L617912-S1, revision 2306102831",
+      "claim": "Lexical reference for panas only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-edition-08-puzzle-01-step-04",
+      "subjectType": "step",
+      "subjectId": "edition-08-puzzle-01-step-04",
+      "sourceId": "cnt06-source-l474846",
+      "locator": "L474846-S1, revision 2389915099",
+      "claim": "Lexical reference for cawan only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-review-08-04",
+      "subjectType": "reviewPrompt",
+      "subjectId": "review-08-04",
+      "sourceId": "cnt06-source-l474846",
+      "locator": "L474846-S1, revision 2389915099",
+      "claim": "Lexical reference for cawan only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-edition-08-puzzle-01-step-05",
+      "subjectType": "step",
+      "subjectId": "edition-08-puzzle-01-step-05",
+      "sourceId": "cnt06-source-l21697",
+      "locator": "L21697-S1, revision 2350892226",
+      "claim": "Lexical reference for teh only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-review-08-05",
+      "subjectType": "reviewPrompt",
+      "subjectId": "review-08-05",
+      "sourceId": "cnt06-source-l21697",
+      "locator": "L21697-S1, revision 2350892226",
+      "claim": "Lexical reference for teh only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-edition-09-puzzle-01-step-01",
+      "subjectType": "step",
+      "subjectId": "edition-09-puzzle-01-step-01",
+      "sourceId": "cnt06-source-l121576",
+      "locator": "L121576-S1, revision 2297075509",
+      "claim": "Lexical reference for kopi only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-review-09-01",
+      "subjectType": "reviewPrompt",
+      "subjectId": "review-09-01",
+      "sourceId": "cnt06-source-l121576",
+      "locator": "L121576-S1, revision 2297075509",
+      "claim": "Lexical reference for kopi only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-edition-09-puzzle-01-step-02",
+      "subjectType": "step",
+      "subjectId": "edition-09-puzzle-01-step-02",
+      "sourceId": "cnt06-source-l310595",
+      "locator": "L310595-S1, revision 2351038788",
+      "claim": "Lexical reference for gula only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-review-09-02",
+      "subjectType": "reviewPrompt",
+      "subjectId": "review-09-02",
+      "sourceId": "cnt06-source-l310595",
+      "locator": "L310595-S1, revision 2351038788",
+      "claim": "Lexical reference for gula only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-edition-09-puzzle-01-step-03",
+      "subjectType": "step",
+      "subjectId": "edition-09-puzzle-01-step-03",
+      "sourceId": "cnt06-source-l310590",
+      "locator": "L310590-S1, revision 2297075794",
+      "claim": "Lexical reference for susu only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-review-09-03",
+      "subjectType": "reviewPrompt",
+      "subjectId": "review-09-03",
+      "sourceId": "cnt06-source-l310590",
+      "locator": "L310590-S1, revision 2297075794",
+      "claim": "Lexical reference for susu only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-edition-09-puzzle-01-step-04",
+      "subjectType": "step",
+      "subjectId": "edition-09-puzzle-01-step-04",
+      "sourceId": "cnt06-source-l261607",
+      "locator": "L261607-S1, revision 2306423389",
+      "claim": "Lexical reference for garam only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-review-09-04",
+      "subjectType": "reviewPrompt",
+      "subjectId": "review-09-04",
+      "sourceId": "cnt06-source-l261607",
+      "locator": "L261607-S1, revision 2306423389",
+      "claim": "Lexical reference for garam only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-edition-09-puzzle-01-step-05",
+      "subjectType": "step",
+      "subjectId": "edition-09-puzzle-01-step-05",
+      "sourceId": "cnt06-source-l686395",
+      "locator": "L686395-S1, revision 2313994947",
+      "claim": "Lexical reference for roti only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-review-09-05",
+      "subjectType": "reviewPrompt",
+      "subjectId": "review-09-05",
+      "sourceId": "cnt06-source-l686395",
+      "locator": "L686395-S1, revision 2313994947",
+      "claim": "Lexical reference for roti only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-edition-10-puzzle-01-step-01",
+      "subjectType": "step",
+      "subjectId": "edition-10-puzzle-01-step-01",
+      "sourceId": "cnt06-source-l59607",
+      "locator": "L59607-S1, revision 2424244458",
+      "claim": "Lexical reference for ayam only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-review-10-01",
+      "subjectType": "reviewPrompt",
+      "subjectId": "review-10-01",
+      "sourceId": "cnt06-source-l59607",
+      "locator": "L59607-S1, revision 2424244458",
+      "claim": "Lexical reference for ayam only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-edition-10-puzzle-01-step-02",
+      "subjectType": "step",
+      "subjectId": "edition-10-puzzle-01-step-02",
+      "sourceId": "cnt06-source-l525383",
+      "locator": "L525383-S1, revision 2313990473",
+      "claim": "Lexical reference for ikan only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-review-10-02",
+      "subjectType": "reviewPrompt",
+      "subjectId": "review-10-02",
+      "sourceId": "cnt06-source-l525383",
+      "locator": "L525383-S1, revision 2313990473",
+      "claim": "Lexical reference for ikan only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-edition-10-puzzle-01-step-03",
+      "subjectType": "step",
+      "subjectId": "edition-10-puzzle-01-step-03",
+      "sourceId": "cnt06-source-l450411",
+      "locator": "L450411-S1, revision 2447375398",
+      "claim": "Lexical reference for sayur only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-review-10-03",
+      "subjectType": "reviewPrompt",
+      "subjectId": "review-10-03",
+      "sourceId": "cnt06-source-l450411",
+      "locator": "L450411-S1, revision 2447375398",
+      "claim": "Lexical reference for sayur only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-edition-10-puzzle-01-step-04",
+      "subjectType": "step",
+      "subjectId": "edition-10-puzzle-01-step-04",
+      "sourceId": "cnt06-source-l473469",
+      "locator": "L473469-S1, revision 2297475122",
+      "claim": "Lexical reference for telur only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-review-10-04",
+      "subjectType": "reviewPrompt",
+      "subjectId": "review-10-04",
+      "sourceId": "cnt06-source-l473469",
+      "locator": "L473469-S1, revision 2297475122",
+      "claim": "Lexical reference for telur only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-edition-10-puzzle-01-step-05",
+      "subjectType": "step",
+      "subjectId": "edition-10-puzzle-01-step-05",
+      "sourceId": "cnt06-source-l261621",
+      "locator": "L261621-S1, revision 2300479455",
+      "claim": "Lexical reference for sup only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-review-10-05",
+      "subjectType": "reviewPrompt",
+      "subjectId": "review-10-05",
+      "sourceId": "cnt06-source-l261621",
+      "locator": "L261621-S1, revision 2300479455",
+      "claim": "Lexical reference for sup only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-edition-11-puzzle-01-step-01",
+      "subjectType": "step",
+      "subjectId": "edition-11-puzzle-01-step-01",
+      "sourceId": "cnt06-source-l625680",
+      "locator": "L625680-S1, revision 2313992294",
+      "claim": "Lexical reference for pisang only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-review-11-01",
+      "subjectType": "reviewPrompt",
+      "subjectId": "review-11-01",
+      "sourceId": "cnt06-source-l625680",
+      "locator": "L625680-S1, revision 2313992294",
+      "claim": "Lexical reference for pisang only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-edition-11-puzzle-01-step-01-contrast",
+      "subjectType": "step",
+      "subjectId": "edition-11-puzzle-01-step-01",
+      "sourceId": "cnt06-source-l772",
+      "locator": "L772-S1, revision 2306039653",
+      "claim": "Lexical reference for durian only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-edition-11-puzzle-01-step-02",
+      "subjectType": "step",
+      "subjectId": "edition-11-puzzle-01-step-02",
+      "sourceId": "cnt06-source-l1083771",
+      "locator": "L1083771-S1, revision 2330019888",
+      "claim": "Lexical reference for mangga only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-review-11-02",
+      "subjectType": "reviewPrompt",
+      "subjectId": "review-11-02",
+      "sourceId": "cnt06-source-l1083771",
+      "locator": "L1083771-S1, revision 2330019888",
+      "claim": "Lexical reference for mangga only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-edition-11-puzzle-01-step-02-contrast",
+      "subjectType": "step",
+      "subjectId": "edition-11-puzzle-01-step-02",
+      "sourceId": "cnt06-source-l772",
+      "locator": "L772-S1, revision 2306039653",
+      "claim": "Lexical reference for durian only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-edition-11-puzzle-01-step-03",
+      "subjectType": "step",
+      "subjectId": "edition-11-puzzle-01-step-03",
+      "sourceId": "cnt06-source-l772",
+      "locator": "L772-S1, revision 2306039653",
+      "claim": "Lexical reference for durian only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-review-11-03",
+      "subjectType": "reviewPrompt",
+      "subjectId": "review-11-03",
+      "sourceId": "cnt06-source-l772",
+      "locator": "L772-S1, revision 2306039653",
+      "claim": "Lexical reference for durian only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-edition-11-puzzle-01-step-03-contrast",
+      "subjectType": "step",
+      "subjectId": "edition-11-puzzle-01-step-03",
+      "sourceId": "cnt06-source-l625680",
+      "locator": "L625680-S1, revision 2313992294",
+      "claim": "Lexical reference for pisang only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-edition-11-puzzle-01-step-04",
+      "subjectType": "step",
+      "subjectId": "edition-11-puzzle-01-step-04",
+      "sourceId": "cnt06-source-l450409",
+      "locator": "L450409-S1, revision 2355644724",
+      "claim": "Lexical reference for buah only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-review-11-04",
+      "subjectType": "reviewPrompt",
+      "subjectId": "review-11-04",
+      "sourceId": "cnt06-source-l450409",
+      "locator": "L450409-S1, revision 2355644724",
+      "claim": "Lexical reference for buah only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-edition-11-puzzle-01-step-04-contrast",
+      "subjectType": "step",
+      "subjectId": "edition-11-puzzle-01-step-04",
+      "sourceId": "cnt06-source-l1085618",
+      "locator": "L1085618-S1, revision 2313898747",
+      "claim": "Lexical reference for jagung only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-edition-11-puzzle-01-step-05",
+      "subjectType": "step",
+      "subjectId": "edition-11-puzzle-01-step-05",
+      "sourceId": "cnt06-source-l1085618",
+      "locator": "L1085618-S1, revision 2313898747",
+      "claim": "Lexical reference for jagung only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-review-11-05",
+      "subjectType": "reviewPrompt",
+      "subjectId": "review-11-05",
+      "sourceId": "cnt06-source-l1085618",
+      "locator": "L1085618-S1, revision 2313898747",
+      "claim": "Lexical reference for jagung only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-edition-11-puzzle-01-step-05-contrast",
+      "subjectType": "step",
+      "subjectId": "edition-11-puzzle-01-step-05",
+      "sourceId": "cnt06-source-l310789",
+      "locator": "L310789-S1, revision 2296815605",
+      "claim": "Lexical reference for kentang only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-edition-12-puzzle-01-step-01",
+      "subjectType": "step",
+      "subjectId": "edition-12-puzzle-01-step-01",
+      "sourceId": "cnt06-source-l310789",
+      "locator": "L310789-S1, revision 2296815605",
+      "claim": "Lexical reference for kentang only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-review-12-01",
+      "subjectType": "reviewPrompt",
+      "subjectId": "review-12-01",
+      "sourceId": "cnt06-source-l310789",
+      "locator": "L310789-S1, revision 2296815605",
+      "claim": "Lexical reference for kentang only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-edition-12-puzzle-01-step-02",
+      "subjectType": "step",
+      "subjectId": "edition-12-puzzle-01-step-02",
+      "sourceId": "cnt06-source-l310536",
+      "locator": "L310536-S1, revision 2298055758",
+      "claim": "Lexical reference for kari only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-review-12-02",
+      "subjectType": "reviewPrompt",
+      "subjectId": "review-12-02",
+      "sourceId": "cnt06-source-l310536",
+      "locator": "L310536-S1, revision 2298055758",
+      "claim": "Lexical reference for kari only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-edition-12-puzzle-01-step-03",
+      "subjectType": "step",
+      "subjectId": "edition-12-puzzle-01-step-03",
+      "sourceId": "cnt06-source-l578947",
+      "locator": "L578947-S1, revision 2315033926",
+      "claim": "Lexical reference for bawang only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-review-12-03",
+      "subjectType": "reviewPrompt",
+      "subjectId": "review-12-03",
+      "sourceId": "cnt06-source-l578947",
+      "locator": "L578947-S1, revision 2315033926",
+      "claim": "Lexical reference for bawang only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-edition-12-puzzle-01-step-04",
+      "subjectType": "step",
+      "subjectId": "edition-12-puzzle-01-step-04",
+      "sourceId": "cnt06-source-l626626",
+      "locator": "L626626-S1, revision 2296860060",
+      "claim": "Lexical reference for pedas only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-review-12-04",
+      "subjectType": "reviewPrompt",
+      "subjectId": "review-12-04",
+      "sourceId": "cnt06-source-l626626",
+      "locator": "L626626-S1, revision 2296860060",
+      "claim": "Lexical reference for pedas only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-edition-12-puzzle-01-step-05",
+      "subjectType": "step",
+      "subjectId": "edition-12-puzzle-01-step-05",
+      "sourceId": "cnt06-source-l1563532",
+      "locator": "L1563532-S1, revision 2520264870",
+      "claim": "Lexical reference for masin only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-review-12-05",
+      "subjectType": "reviewPrompt",
+      "subjectId": "review-12-05",
+      "sourceId": "cnt06-source-l1563532",
+      "locator": "L1563532-S1, revision 2520264870",
+      "claim": "Lexical reference for masin only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-edition-13-puzzle-01-step-01",
+      "subjectType": "step",
+      "subjectId": "edition-13-puzzle-01-step-01",
+      "sourceId": "cnt06-source-l617896",
+      "locator": "L617896-S1, revision 2297081803",
+      "claim": "Lexical reference for bayar only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-review-13-01",
+      "subjectType": "reviewPrompt",
+      "subjectId": "review-13-01",
+      "sourceId": "cnt06-source-l617896",
+      "locator": "L617896-S1, revision 2297081803",
+      "claim": "Lexical reference for bayar only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-edition-13-puzzle-01-step-02",
+      "subjectType": "step",
+      "subjectId": "edition-13-puzzle-01-step-02",
+      "sourceId": "cnt06-source-l315623",
+      "locator": "L315623-S1, revision 2334528854",
+      "claim": "Lexical reference for kad only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-review-13-02",
+      "subjectType": "reviewPrompt",
+      "subjectId": "review-13-02",
+      "sourceId": "cnt06-source-l315623",
+      "locator": "L315623-S1, revision 2334528854",
+      "claim": "Lexical reference for kad only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-edition-13-puzzle-01-step-03",
+      "subjectType": "step",
+      "subjectId": "edition-13-puzzle-01-step-03",
+      "sourceId": "cnt06-source-l735797",
+      "locator": "L735797-S1, revision 2450364952",
+      "claim": "Lexical reference for baki only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-review-13-03",
+      "subjectType": "reviewPrompt",
+      "subjectId": "review-13-03",
+      "sourceId": "cnt06-source-l735797",
+      "locator": "L735797-S1, revision 2450364952",
+      "claim": "Lexical reference for baki only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-edition-13-puzzle-01-step-04",
+      "subjectType": "step",
+      "subjectId": "edition-13-puzzle-01-step-04",
+      "sourceId": "cnt06-source-l475842",
+      "locator": "L475842-S1, revision 2483376785",
+      "claim": "Lexical reference for pilih only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-review-13-04",
+      "subjectType": "reviewPrompt",
+      "subjectId": "review-13-04",
+      "sourceId": "cnt06-source-l475842",
+      "locator": "L475842-S1, revision 2483376785",
+      "claim": "Lexical reference for pilih only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-edition-13-puzzle-01-step-05",
+      "subjectType": "step",
+      "subjectId": "edition-13-puzzle-01-step-05",
+      "sourceId": "cnt06-source-l617913",
+      "locator": "L617913-S1, revision 2297487840",
+      "claim": "Lexical reference for tambah only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-review-13-05",
+      "subjectType": "reviewPrompt",
+      "subjectId": "review-13-05",
+      "sourceId": "cnt06-source-l617913",
+      "locator": "L617913-S1, revision 2297487840",
+      "claim": "Lexical reference for tambah only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-edition-14-puzzle-01-step-01",
+      "subjectType": "step",
+      "subjectId": "edition-14-puzzle-01-step-01",
+      "sourceId": "cnt06-source-l476790",
+      "locator": "L476790-S1, revision 2297133004",
+      "claim": "Lexical reference for petang only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-review-14-01",
+      "subjectType": "reviewPrompt",
+      "subjectId": "review-14-01",
+      "sourceId": "cnt06-source-l476790",
+      "locator": "L476790-S1, revision 2297133004",
+      "claim": "Lexical reference for petang only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-edition-14-puzzle-01-step-02",
+      "subjectType": "step",
+      "subjectId": "edition-14-puzzle-01-step-02",
+      "sourceId": "cnt06-source-l476796",
+      "locator": "L476796-S1, revision 2313994260",
+      "claim": "Lexical reference for malam only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-review-14-02",
+      "subjectType": "reviewPrompt",
+      "subjectId": "review-14-02",
+      "sourceId": "cnt06-source-l476796",
+      "locator": "L476796-S1, revision 2313994260",
+      "claim": "Lexical reference for malam only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-edition-14-puzzle-01-step-03",
+      "subjectType": "step",
+      "subjectId": "edition-14-puzzle-01-step-03",
+      "sourceId": "cnt06-source-l202836",
+      "locator": "L202836-S1, revision 2540492189",
+      "claim": "Lexical reference for lapar only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-review-14-03",
+      "subjectType": "reviewPrompt",
+      "subjectId": "review-14-03",
+      "sourceId": "cnt06-source-l202836",
+      "locator": "L202836-S1, revision 2540492189",
+      "claim": "Lexical reference for lapar only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-edition-14-puzzle-01-step-04",
+      "subjectType": "step",
+      "subjectId": "edition-14-puzzle-01-step-04",
+      "sourceId": "cnt06-source-l1547478",
+      "locator": "L1547478-S1, revision 2452892310",
+      "claim": "Lexical reference for kenyang only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-review-14-04",
+      "subjectType": "reviewPrompt",
+      "subjectId": "review-14-04",
+      "sourceId": "cnt06-source-l1547478",
+      "locator": "L1547478-S1, revision 2452892310",
+      "claim": "Lexical reference for kenyang only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-edition-14-puzzle-01-step-05",
+      "subjectType": "step",
+      "subjectId": "edition-14-puzzle-01-step-05",
+      "sourceId": "cnt06-source-l1036605",
+      "locator": "L1036605-S1, revision 2297553601",
+      "claim": "Lexical reference for cukup only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-review-14-05",
+      "subjectType": "reviewPrompt",
+      "subjectId": "review-14-05",
+      "sourceId": "cnt06-source-l1036605",
+      "locator": "L1036605-S1, revision 2297553601",
+      "claim": "Lexical reference for cukup only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-spark-08-1",
+      "subjectType": "spark",
+      "subjectId": "spark-08",
+      "sourceId": "cnt06-source-crawfurd-1852-p200",
+      "locator": "1852 vol. II, printed p. 200, PDF p. 416",
+      "claim": "Lexical reference for bungkus only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-spark-08-2",
+      "subjectType": "spark",
+      "subjectId": "spark-08",
+      "sourceId": "cnt06-source-l585278",
+      "locator": "L585278-S1, revision 2306004550",
+      "claim": "Lexical reference for manis only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-spark-08-3",
+      "subjectType": "spark",
+      "subjectId": "spark-08",
+      "sourceId": "cnt06-source-l617912",
+      "locator": "L617912-S1, revision 2306102831",
+      "claim": "Lexical reference for panas only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-spark-08-4",
+      "subjectType": "spark",
+      "subjectId": "spark-08",
+      "sourceId": "cnt06-source-l474846",
+      "locator": "L474846-S1, revision 2389915099",
+      "claim": "Lexical reference for cawan only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-spark-08-5",
+      "subjectType": "spark",
+      "subjectId": "spark-08",
+      "sourceId": "cnt06-source-l21697",
+      "locator": "L21697-S1, revision 2350892226",
+      "claim": "Lexical reference for teh only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-spark-09-1",
+      "subjectType": "spark",
+      "subjectId": "spark-09",
+      "sourceId": "cnt06-source-l121576",
+      "locator": "L121576-S1, revision 2297075509",
+      "claim": "Lexical reference for kopi only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-spark-09-2",
+      "subjectType": "spark",
+      "subjectId": "spark-09",
+      "sourceId": "cnt06-source-l310595",
+      "locator": "L310595-S1, revision 2351038788",
+      "claim": "Lexical reference for gula only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-spark-09-3",
+      "subjectType": "spark",
+      "subjectId": "spark-09",
+      "sourceId": "cnt06-source-l310590",
+      "locator": "L310590-S1, revision 2297075794",
+      "claim": "Lexical reference for susu only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-spark-09-4",
+      "subjectType": "spark",
+      "subjectId": "spark-09",
+      "sourceId": "cnt06-source-l261607",
+      "locator": "L261607-S1, revision 2306423389",
+      "claim": "Lexical reference for garam only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-spark-09-5",
+      "subjectType": "spark",
+      "subjectId": "spark-09",
+      "sourceId": "cnt06-source-l686395",
+      "locator": "L686395-S1, revision 2313994947",
+      "claim": "Lexical reference for roti only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-spark-10-1",
+      "subjectType": "spark",
+      "subjectId": "spark-10",
+      "sourceId": "cnt06-source-l59607",
+      "locator": "L59607-S1, revision 2424244458",
+      "claim": "Lexical reference for ayam only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-spark-10-2",
+      "subjectType": "spark",
+      "subjectId": "spark-10",
+      "sourceId": "cnt06-source-l525383",
+      "locator": "L525383-S1, revision 2313990473",
+      "claim": "Lexical reference for ikan only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-spark-10-3",
+      "subjectType": "spark",
+      "subjectId": "spark-10",
+      "sourceId": "cnt06-source-l450411",
+      "locator": "L450411-S1, revision 2447375398",
+      "claim": "Lexical reference for sayur only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-spark-10-4",
+      "subjectType": "spark",
+      "subjectId": "spark-10",
+      "sourceId": "cnt06-source-l473469",
+      "locator": "L473469-S1, revision 2297475122",
+      "claim": "Lexical reference for telur only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-spark-10-5",
+      "subjectType": "spark",
+      "subjectId": "spark-10",
+      "sourceId": "cnt06-source-l261621",
+      "locator": "L261621-S1, revision 2300479455",
+      "claim": "Lexical reference for sup only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-spark-11-1",
+      "subjectType": "spark",
+      "subjectId": "spark-11",
+      "sourceId": "cnt06-source-l625680",
+      "locator": "L625680-S1, revision 2313992294",
+      "claim": "Lexical reference for pisang only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-spark-11-2",
+      "subjectType": "spark",
+      "subjectId": "spark-11",
+      "sourceId": "cnt06-source-l1083771",
+      "locator": "L1083771-S1, revision 2330019888",
+      "claim": "Lexical reference for mangga only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-spark-11-3",
+      "subjectType": "spark",
+      "subjectId": "spark-11",
+      "sourceId": "cnt06-source-l772",
+      "locator": "L772-S1, revision 2306039653",
+      "claim": "Lexical reference for durian only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-spark-11-4",
+      "subjectType": "spark",
+      "subjectId": "spark-11",
+      "sourceId": "cnt06-source-l450409",
+      "locator": "L450409-S1, revision 2355644724",
+      "claim": "Lexical reference for buah only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-spark-11-5",
+      "subjectType": "spark",
+      "subjectId": "spark-11",
+      "sourceId": "cnt06-source-l1085618",
+      "locator": "L1085618-S1, revision 2313898747",
+      "claim": "Lexical reference for jagung only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-spark-12-1",
+      "subjectType": "spark",
+      "subjectId": "spark-12",
+      "sourceId": "cnt06-source-l310789",
+      "locator": "L310789-S1, revision 2296815605",
+      "claim": "Lexical reference for kentang only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-spark-12-2",
+      "subjectType": "spark",
+      "subjectId": "spark-12",
+      "sourceId": "cnt06-source-l310536",
+      "locator": "L310536-S1, revision 2298055758",
+      "claim": "Lexical reference for kari only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-spark-12-3",
+      "subjectType": "spark",
+      "subjectId": "spark-12",
+      "sourceId": "cnt06-source-l578947",
+      "locator": "L578947-S1, revision 2315033926",
+      "claim": "Lexical reference for bawang only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-spark-12-4",
+      "subjectType": "spark",
+      "subjectId": "spark-12",
+      "sourceId": "cnt06-source-l626626",
+      "locator": "L626626-S1, revision 2296860060",
+      "claim": "Lexical reference for pedas only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-spark-12-5",
+      "subjectType": "spark",
+      "subjectId": "spark-12",
+      "sourceId": "cnt06-source-l1563532",
+      "locator": "L1563532-S1, revision 2520264870",
+      "claim": "Lexical reference for masin only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-spark-13-1",
+      "subjectType": "spark",
+      "subjectId": "spark-13",
+      "sourceId": "cnt06-source-l617896",
+      "locator": "L617896-S1, revision 2297081803",
+      "claim": "Lexical reference for bayar only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-spark-13-2",
+      "subjectType": "spark",
+      "subjectId": "spark-13",
+      "sourceId": "cnt06-source-l315623",
+      "locator": "L315623-S1, revision 2334528854",
+      "claim": "Lexical reference for kad only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-spark-13-3",
+      "subjectType": "spark",
+      "subjectId": "spark-13",
+      "sourceId": "cnt06-source-l735797",
+      "locator": "L735797-S1, revision 2450364952",
+      "claim": "Lexical reference for baki only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-spark-13-4",
+      "subjectType": "spark",
+      "subjectId": "spark-13",
+      "sourceId": "cnt06-source-l475842",
+      "locator": "L475842-S1, revision 2483376785",
+      "claim": "Lexical reference for pilih only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-spark-13-5",
+      "subjectType": "spark",
+      "subjectId": "spark-13",
+      "sourceId": "cnt06-source-l617913",
+      "locator": "L617913-S1, revision 2297487840",
+      "claim": "Lexical reference for tambah only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-spark-14-1",
+      "subjectType": "spark",
+      "subjectId": "spark-14",
+      "sourceId": "cnt06-source-l476790",
+      "locator": "L476790-S1, revision 2297133004",
+      "claim": "Lexical reference for petang only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-spark-14-2",
+      "subjectType": "spark",
+      "subjectId": "spark-14",
+      "sourceId": "cnt06-source-l476796",
+      "locator": "L476796-S1, revision 2313994260",
+      "claim": "Lexical reference for malam only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-spark-14-3",
+      "subjectType": "spark",
+      "subjectId": "spark-14",
+      "sourceId": "cnt06-source-l202836",
+      "locator": "L202836-S1, revision 2540492189",
+      "claim": "Lexical reference for lapar only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-spark-14-4",
+      "subjectType": "spark",
+      "subjectId": "spark-14",
+      "sourceId": "cnt06-source-l1547478",
+      "locator": "L1547478-S1, revision 2452892310",
+      "claim": "Lexical reference for kenyang only. Original wording, answer use and context remain unreviewed."
+    },
+    {
+      "id": "cnt07-evidence-spark-14-5",
+      "subjectType": "spark",
+      "subjectId": "spark-14",
+      "sourceId": "cnt06-source-l1036605",
+      "locator": "L1036605-S1, revision 2297553601",
+      "claim": "Lexical reference for cukup only. Original wording, answer use and context remain unreviewed."
+    }
+  ]
+}
