@@ -1,19 +1,24 @@
 {
   "accessDate": "2026-12-16",
   "wikidataLicenseUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
-  "wiktionaryLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
   "entries": [
     {
-      "type": "wiktionary",
+      "type": "historical-scan",
       "lemma": "bungkus",
-      "revision": 93474215,
-      "sense": "Malay / Verb / senses 1–2",
-      "sourceGloss": "wrap",
-      "url": "https://en.wiktionary.org/w/index.php?title=bungkus&oldid=93474215",
-      "verificationUrl": "https://en.wiktionary.org/api/rest_v1/page/html/bungkus/93474215",
-      "entityJsonSha256": null,
-      "htmlSha256": "da44c765442acf89284e15df03770f8c46ca0bd677fe65db6c952c6fe3b8af24",
-      "license": "CC BY-SA 4.0"
+      "editionYear": 1912,
+      "edition": "Second, revised and enlarged",
+      "author": "W. G. Shellabear",
+      "title": "Malay-English Vocabulary",
+      "printedPage": 22,
+      "pdfPage": 38,
+      "commonsPageRevision": 1021145855,
+      "fileVersionUtc": "2020-11-02T12:36:00Z",
+      "sourceGloss": "Base noun parcel or bundle; related bungkuskan means wrap up",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Malay-English_vocabulary%3B_containing_over_7000_Malay_words_or_phrases_with_their_English_equivalents_together_with_an_appendix_of_household%2C_nautical_and_medical_terms_%28IA_malayenglishvoca00sheliala%29.pdf#page=38",
+      "verificationUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Malay-English_vocabulary%3B_containing_over_7000_Malay_words_or_phrases_with_their_English_equivalents_together_with_an_appendix_of_household%2C_nautical_and_medical_terms_%28IA_malayenglishvoca00sheliala%29.pdf",
+      "pdfSha256": "96a40e882ffb92083a9c6ed2f482a102c53d4d006469032326b04cdf7d9d9815",
+      "license": "US public domain designation on Commons; other jurisdictions pending",
+      "commonsDescriptionUrl": "https://commons.wikimedia.org/w/index.php?oldid=1021145855"
     },
     {
       "type": "wikidata",

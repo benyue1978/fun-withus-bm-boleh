@@ -31,14 +31,14 @@ const manifest = {
   scope: "Arc 2 editions 08–14 target graph only", schemaVersion: "1.2.0",
   status: "agent-review-pending", candidateStatus: "blocked", qualifiedMalayEditor: false, learnerValidation: false,
   counts: { newTargets: 35, originalExamples: 70, evidenceLinks: 105, sourceRecords: 35,
-    wikidataSenses: 34, wiktionaryEntries: 1, arc1TargetsChecked: 35, editions: 7, targetsPerEdition: 5 },
+    wikidataSenses: 34, historicalScans: 1, arc1TargetsChecked: 35, editions: 7, targetsPerEdition: 5 },
   rights: {
     wikidata: "CC0 structured Lexeme facts only",
-    wiktionary: "English Wiktionary contributors, bungkus, oldid 93474215. CC BY-SA 4.0. Gloss paraphrased. Attribute, link source and license, indicate modifications, and apply share-alike to adaptations. Check downstream compatibility before inclusion.",
+    historicalScan: "W. G. Shellabear, Malay-English Vocabulary, second edition, 1912, printed p. 22, PDF p. 38. Commons identifies US public domain under PD-1923. Other jurisdictions require review; rights status pending and permitted uses empty.",
     designFixture: "DES-02 PRPM rights unknown and pragmatic claims unverified. No PRPM text copied."
   },
   blockers: ["Independent five-lens review pending", "Context, register and region unverified",
-    "CC BY-SA downstream handling and compatibility require review",
+    "Historical scan rights in relevant jurisdictions require review",
     "Historical PRPM rights remain unknown", "CNT-07 puzzle, transfer and Spark content and full-pack validation remain outstanding",
     "Qualified Malay-editor review, rights clearance and real learner validation remain separate gates"],
   dependencies, outputs,

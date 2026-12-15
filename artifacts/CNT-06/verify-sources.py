@@ -3,21 +3,15 @@ import hashlib
 import json
 import os
 import time
+import subprocess
+import tempfile
 import urllib.error
 import urllib.request
-from html.parser import HTMLParser
 from pathlib import Path
 
 directory = Path("artifacts/CNT-06")
 pins = json.loads((directory / "source-pins.json").read_text())
 copy = json.loads((directory / "copy.json").read_text())
-
-class Text(HTMLParser):
-    def __init__(self):
-        super().__init__()
-        self.parts = []
-    def handle_data(self, data):
-        self.parts.append(data)
 
 def fetch(url):
     request = urllib.request.Request(url, headers={"User-Agent": "BMBolehResearch/1.0 (repository content research)"})
@@ -44,15 +38,15 @@ for pin, row in zip(pins["entries"], copy, strict=True):
         verified.append({"type": "wikidata", "sense": pin["sense"], "revision": pin["revision"]})
     else:
         data = fetch(pin["verificationUrl"])
-        assert hashlib.sha256(data).hexdigest() == pin["htmlSha256"], pin["lemma"]
-        html = data.decode("utf-8")
-        assert 'id="Malay"' in html
-        section = html.split('id="Malay"', 1)[1].split("<h2", 1)[0]
-        text = Text()
-        text.feed(section)
-        words = " ".join(text.parts).casefold()
-        assert "wrap" in words and "pack" in words
-        verified.append({"type": "wiktionary", "section": pin["sense"], "revision": pin["revision"]})
+        assert hashlib.sha256(data).hexdigest() == pin["pdfSha256"], pin["lemma"]
+        with tempfile.NamedTemporaryFile(suffix=".pdf") as scan:
+            scan.write(data)
+            scan.flush()
+            page = subprocess.check_output(["pdftotext", "-f", str(pin["pdfPage"]), "-l", str(pin["pdfPage"]),
+                                            "-layout", scan.name, "-"], text=True)
+        assert "parcel, bundle" in page.lower() and "to wrap up" in page.lower()
+        verified.append({"type": "historical-scan", "editionYear": pin["editionYear"],
+                         "printedPage": pin["printedPage"], "pdfPage": pin["pdfPage"], "sha256": pin["pdfSha256"]})
     time.sleep(1)
 print("Verified", len(verified), "pinned Malay lexical source records")
 if os.environ.get("CNT06_WRITE_SOURCE_REPORT") == "1":

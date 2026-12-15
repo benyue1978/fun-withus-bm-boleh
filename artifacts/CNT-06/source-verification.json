@@ -3,9 +3,11 @@
   "accessDate": "2026-12-16",
   "verified": [
     {
-      "type": "wiktionary",
-      "section": "Malay / Verb / 1",
-      "revision": 93474215
+      "type": "historical-scan",
+      "editionYear": 1912,
+      "printedPage": 22,
+      "pdfPage": 38,
+      "sha256": "96a40e882ffb92083a9c6ed2f482a102c53d4d006469032326b04cdf7d9d9815"
     },
     {
       "type": "wikidata",

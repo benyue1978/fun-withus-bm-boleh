@@ -14,23 +14,25 @@ for (const [i, row] of copy.entries()) {
   const day = String(Math.floor(i / 5) + 8).padStart(2, "0"), position = String(i % 5 + 1).padStart(2, "0");
   const edition = "edition-" + day, puzzle = edition + "-puzzle-01", step = puzzle + "-step-" + position;
   const data = pin.type === "wikidata";
-  const source = data ? "cnt06-source-" + pin.lexeme.toLowerCase() : "cnt06-source-wiktionary-" + slug + "-" + pin.revision;
+  const source = data ? "cnt06-source-" + pin.lexeme.toLowerCase() : "cnt06-source-shellabear-1912-p22";
   const right = source + "-rights", ev = "cnt06-evidence-" + slug;
-  const locator = data ? pin.sense + ", revision " + pin.revision : pin.sense + ", oldid " + pin.revision;
-  sources.push({ id: source, title: data ? "Wikidata Lexeme " + pin.lexeme : "English Wiktionary: " + row.form + " (Malay section)",
-    creatorAttribution: data ? "Wikidata contributors" : "English Wiktionary contributors",
-    publisher: "Wikimedia Foundation", canonicalUrl: pin.url, accessDate: pins.accessDate,
-    attributionText: (data ? "Wikidata contributors, " : "English Wiktionary contributors, ") + locator + (data ? "" : "; lexical gloss paraphrased; examples are original"),
-    usageMode: data ? "CC0 structured Lexeme sense only" : "CC BY-SA 4.0 attributed lexical reference; adaptations must use the same or compatible license",
+  const locator = data ? pin.sense + ", revision " + pin.revision : "1912 second edition, printed p. 22, PDF p. 38";
+  sources.push({ id: source, title: data ? "Wikidata Lexeme " + pin.lexeme : "W. G. Shellabear, Malay-English Vocabulary, second edition (1912)",
+    creatorAttribution: data ? "Wikidata contributors" : "W. G. Shellabear",
+    publisher: data ? "Wikimedia Foundation" : "Methodist Publishing House, Singapore",
+    canonicalUrl: pin.url, accessDate: pins.accessDate,
+    attributionText: data ? "Wikidata contributors, " + locator : "W. G. Shellabear, Malay-English Vocabulary (1912), p. 22; Internet Archive scan via Wikimedia Commons",
+    usageMode: data ? "CC0 structured Lexeme sense only" : "Historical scan lexical reference; US public-domain designation, other jurisdictions pending",
     rightsRecordIds: [right] });
   rightsRecords.push({ id: right, subjectType: "sourceRecord", subjectId: source,
-    licenseOrConsent: data ? "Wikidata structured Lexeme data, CC0 1.0" : "CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/",
+    licenseOrConsent: data ? "Wikidata structured Lexeme data, CC0 1.0" : "Commons PD-1923 designation for United States; jurisdiction review pending",
     attribution: data ? "Wikidata contributors; " + pins.wikidataLicenseUrl
-      : "English Wiktionary contributors; " + pin.url + "; " + pins.wiktionaryLicenseUrl,
-    permittedUses: data ? ["structured lexical facts"] : ["attributed lexical reference; adaptations under CC BY-SA 4.0"],
-    status: "eligible" });
+      : "W. G. Shellabear, Malay-English Vocabulary, 2nd ed. (1912), p. 22; " + pin.url,
+    permittedUses: data ? ["structured lexical facts"] : [],
+    status: data ? "eligible" : "pending" });
   evidenceLinks.push({ id: ev, subjectType: "target", subjectId: id, sourceId: source, locator,
-    claim: "Lexical sense reference for " + row.form + ": " + row.gloss + ". Context and register remain unverified." });
+    claim: data ? "Lexical sense reference for " + row.form + ": " + row.gloss + ". Context and register remain unverified."
+      : "The historical entry gives the base noun as a parcel or bundle and the derived bungkuskan as wrapping. Bare-form verb use and modern takeaway context remain unverified." });
   targets.push({ id, kind: i === 0 ? "expression" : "word", forms: [row.form],
     glosses: [{ locale: "en", text: row.gloss }], register: ["unreviewed"], region: ["unspecified"],
     introducedByStepId: step, evidenceLinkIds: [ev] });

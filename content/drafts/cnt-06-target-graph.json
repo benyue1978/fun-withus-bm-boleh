@@ -9,7 +9,7 @@
       "glosses": [
         {
           "locale": "en",
-          "text": "wrap; pack"
+          "text": "wrap"
         }
       ],
       "register": [
@@ -1583,24 +1583,24 @@
       "id": "cnt06-evidence-bungkus",
       "subjectType": "target",
       "subjectId": "lex-bm-bungkus-001",
-      "sourceId": "cnt06-source-wiktionary-bungkus-93474215",
-      "locator": "Malay / Verb / senses 1–2, oldid 93474215",
-      "claim": "Lexical sense reference for bungkus: wrap; pack. Context and register remain unverified."
+      "sourceId": "cnt06-source-shellabear-1912-p22",
+      "locator": "1912 second edition, printed p. 22, PDF p. 38",
+      "claim": "The historical entry gives the base noun as a parcel or bundle and the derived bungkuskan as wrapping. Bare-form verb use and modern takeaway context remain unverified."
     },
     {
       "id": "cnt06-evidence-bungkus-ling-1",
       "subjectType": "linguisticRecord",
       "subjectId": "lex-bm-bungkus-001-ling-1",
-      "sourceId": "cnt06-source-wiktionary-bungkus-93474215",
-      "locator": "Malay / Verb / senses 1–2, oldid 93474215",
+      "sourceId": "cnt06-source-shellabear-1912-p22",
+      "locator": "1912 second edition, printed p. 22, PDF p. 38",
       "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
     },
     {
       "id": "cnt06-evidence-bungkus-ling-2",
       "subjectType": "linguisticRecord",
       "subjectId": "lex-bm-bungkus-001-ling-2",
-      "sourceId": "cnt06-source-wiktionary-bungkus-93474215",
-      "locator": "Malay / Verb / senses 1–2, oldid 93474215",
+      "sourceId": "cnt06-source-shellabear-1912-p22",
+      "locator": "1912 second edition, printed p. 22, PDF p. 38",
       "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
     },
     {
@@ -2422,16 +2422,16 @@
   ],
   "sources": [
     {
-      "id": "cnt06-source-wiktionary-bungkus-93474215",
-      "title": "English Wiktionary: bungkus (Malay section)",
-      "creatorAttribution": "English Wiktionary contributors",
-      "publisher": "Wikimedia Foundation",
-      "canonicalUrl": "https://en.wiktionary.org/w/index.php?title=bungkus&oldid=93474215",
+      "id": "cnt06-source-shellabear-1912-p22",
+      "title": "W. G. Shellabear, Malay-English Vocabulary, second edition (1912)",
+      "creatorAttribution": "W. G. Shellabear",
+      "publisher": "Methodist Publishing House, Singapore",
+      "canonicalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Malay-English_vocabulary%3B_containing_over_7000_Malay_words_or_phrases_with_their_English_equivalents_together_with_an_appendix_of_household%2C_nautical_and_medical_terms_%28IA_malayenglishvoca00sheliala%29.pdf#page=38",
       "accessDate": "2026-12-16",
-      "attributionText": "English Wiktionary contributors, Malay / Verb / senses 1–2, oldid 93474215; lexical gloss paraphrased; examples are original",
-      "usageMode": "CC BY-SA 4.0 attributed lexical reference; adaptations must use the same or compatible license",
+      "attributionText": "W. G. Shellabear, Malay-English Vocabulary (1912), p. 22; Internet Archive scan via Wikimedia Commons",
+      "usageMode": "Historical scan lexical reference; US public-domain designation, other jurisdictions pending",
       "rightsRecordIds": [
-        "cnt06-source-wiktionary-bungkus-93474215-rights"
+        "cnt06-source-shellabear-1912-p22-rights"
       ]
     },
     {
@@ -2879,15 +2879,13 @@
   ],
   "rightsRecords": [
     {
-      "id": "cnt06-source-wiktionary-bungkus-93474215-rights",
+      "id": "cnt06-source-shellabear-1912-p22-rights",
       "subjectType": "sourceRecord",
-      "subjectId": "cnt06-source-wiktionary-bungkus-93474215",
-      "licenseOrConsent": "CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/",
-      "attribution": "English Wiktionary contributors; https://en.wiktionary.org/w/index.php?title=bungkus&oldid=93474215; https://creativecommons.org/licenses/by-sa/4.0/",
-      "permittedUses": [
-        "attributed lexical reference; adaptations under CC BY-SA 4.0"
-      ],
-      "status": "eligible"
+      "subjectId": "cnt06-source-shellabear-1912-p22",
+      "licenseOrConsent": "Commons PD-1923 designation for United States; jurisdiction review pending",
+      "attribution": "W. G. Shellabear, Malay-English Vocabulary, 2nd ed. (1912), p. 22; https://upload.wikimedia.org/wikipedia/commons/a/a0/Malay-English_vocabulary%3B_containing_over_7000_Malay_words_or_phrases_with_their_English_equivalents_together_with_an_appendix_of_household%2C_nautical_and_medical_terms_%28IA_malayenglishvoca00sheliala%29.pdf#page=38",
+      "permittedUses": [],
+      "status": "pending"
     },
     {
       "id": "cnt06-source-l585278-rights",

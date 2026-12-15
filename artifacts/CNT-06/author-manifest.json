@@ -19,20 +19,20 @@
     "evidenceLinks": 105,
     "sourceRecords": 35,
     "wikidataSenses": 34,
-    "wiktionaryEntries": 1,
+    "historicalScans": 1,
     "arc1TargetsChecked": 35,
     "editions": 7,
     "targetsPerEdition": 5
   },
   "rights": {
     "wikidata": "CC0 structured Lexeme facts only",
-    "wiktionary": "English Wiktionary contributors, bungkus, oldid 93474215. CC BY-SA 4.0. Gloss paraphrased. Attribute, link source and license, indicate modifications, and apply share-alike to adaptations. Check downstream compatibility before inclusion.",
+    "historicalScan": "W. G. Shellabear, Malay-English Vocabulary, second edition, 1912, printed p. 22, PDF p. 38. Commons identifies US public domain under PD-1923. Other jurisdictions require review; rights status pending and permitted uses empty.",
     "designFixture": "DES-02 PRPM rights unknown and pragmatic claims unverified. No PRPM text copied."
   },
   "blockers": [
     "Independent five-lens review pending",
     "Context, register and region unverified",
-    "CC BY-SA downstream handling and compatibility require review",
+    "Historical scan rights in relevant jurisdictions require review",
     "Historical PRPM rights remain unknown",
     "CNT-07 puzzle, transfer and Spark content and full-pack validation remain outstanding",
     "Qualified Malay-editor review, rights clearance and real learner validation remain separate gates"
@@ -122,7 +122,7 @@
   "outputs": [
     {
       "path": "content/drafts/cnt-06-target-graph.json",
-      "sha256": "05d44ec230fd06ea464aa028b6579805c61851eb754319de32c57f3f303428cd"
+      "sha256": "be5bb61e8ce9d96a434b99e091059394e091cf4bf11a43529f8ccbeacb2b1399"
     },
     {
       "path": "artifacts/CNT-06/allocation.json",
@@ -134,27 +134,27 @@
     },
     {
       "path": "artifacts/CNT-06/copy.json",
-      "sha256": "24ab134e79dc3a724a7ff92e6307ccafb94f1fa4c46d2cdb3872072031bd2332"
+      "sha256": "5667a1a71ff49812cf40e69d00520603595584409b365b4db97a3e9b99e2b5c0"
     },
     {
       "path": "artifacts/CNT-06/source-pins.json",
-      "sha256": "f599254eb6149c98246f1e639893e6bda095620bdd809d157f5e6d2474a45505"
+      "sha256": "cfa195eba2b0fc824cb53923760280788238e357e871e6564f5b951a2288fbbe"
     },
     {
       "path": "artifacts/CNT-06/source-verification.json",
-      "sha256": "97f49498c62954c4c1757457a0f968fb894d2c52f237a05e2487116de42d0184"
+      "sha256": "cdb8f167ab715d769dd27b9479ef663b84c0f3cbef489dfbb05087bc1302af9b"
     },
     {
       "path": "artifacts/CNT-06/build.mjs",
-      "sha256": "4c1abd904c5118de0185d6c991f18203b2d20c1eeec31b87f476c70235ea9650"
+      "sha256": "48cbcacfd0cd1c128448e9d248b9e9c53ead893d3404b313bab750228645a2c8"
     },
     {
       "path": "artifacts/CNT-06/verify-sources.py",
-      "sha256": "ce810d4164b4a1850b292018902f1482d8f0c3ee8b927bcc8007c11fcb410d76"
+      "sha256": "0a00c0805ce41fd0da34c69b7a00ba9ecd757e4ec3725fc7c4d5a0a7eb095af1"
     },
     {
       "path": "artifacts/CNT-06/make-manifest.mjs",
-      "sha256": "e9b7fafa6742281ea6038c6851deae8fa623b1c1d6c56c2a23bb24f41fa3dff3"
+      "sha256": "57a73fee3e0bc77048ea21676d79527e621150c783d5aa3714712a3472ce5242"
     }
   ],
   "verification": [
