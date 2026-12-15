@@ -202,7 +202,7 @@
     "hint1": "Fikirkan ukuran benda.",
     "hint2": "Cari pilihan yang berlawanan dengan besar.",
     "transfer": "Anda perlukan beg yang muat di ruang sempit. Terangkan pilihan anda.",
-    "model": "Saya perlukan beg kecil.",
+    "model": "Saya perlukan beg kecil kerana ruang itu sempit.",
     "acceptReason": "Kecil menunjukkan ukuran yang tidak besar.",
     "rejectReason": "Ukuran besar menerangkan besar."
   },
@@ -225,7 +225,7 @@
     "hint1": "Fikirkan benda yang dipakai.",
     "hint2": "Bezakan pakaian dengan dompet.",
     "transfer": "Anda perlu bertanya tempat pakaian dijual. Bina satu soalan.",
-    "model": "Di manakah bahagian pakaian?",
+    "model": "Di manakah pakaian dijual?",
     "acceptReason": "Pakaian merujuk benda yang dipakai pada badan.",
     "rejectReason": "Tempat menyimpan wang ialah dompet."
   },
@@ -476,8 +476,8 @@
     ],
     "hint1": "Cari keadaan yang memerlukan tindakan segera.",
     "hint2": "Bezakan kecemasan daripada menunggu giliran.",
-    "transfer": "Anda mahu memberitahu petugas bahawa keadaan memerlukan bantuan segera. Bina ayat.",
-    "model": "Ada kecemasan di sini.",
+    "transfer": "Anda perlu mencari jalan keluar semasa kecemasan. Minta petugas menunjukkan pintu keluar.",
+    "model": "Di manakah pintu kecemasan? Boleh tunjukkan kepada saya?",
     "acceptReason": "Kecemasan sepadan dengan keadaan berbahaya yang memerlukan bantuan segera.",
     "rejectReason": "Menunggu giliran tidak menerangkan keadaan kecemasan."
   },

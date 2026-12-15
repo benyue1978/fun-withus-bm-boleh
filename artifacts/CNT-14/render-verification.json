@@ -2,6 +2,6 @@
   "result": "pass",
   "renderedSteps": 20,
   "locale": "ms-MY",
-  "draftSha256": "921e65df8cc79c675291e936f6e4ad7fa0bd6132f23e99ccc8f2e2dbb0ee5088",
+  "draftSha256": "f7fbb21d90520c7af378c9f3daae48b9fd217350b281d1e5d98809fdfb068e2e",
   "scope": "Real component server rendering with synthetic binding; no assistive-technology or qualified language validation."
 }

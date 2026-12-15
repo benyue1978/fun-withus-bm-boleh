@@ -237,11 +237,11 @@
   "outputs": [
     {
       "path": "content/drafts/cnt-14-arc4.json",
-      "sha256": "921e65df8cc79c675291e936f6e4ad7fa0bd6132f23e99ccc8f2e2dbb0ee5088"
+      "sha256": "f7fbb21d90520c7af378c9f3daae48b9fd217350b281d1e5d98809fdfb068e2e"
     },
     {
       "path": "artifacts/CNT-14/copy.json",
-      "sha256": "ef0a97fa9ec5da0e98b55ec23ed5de0e102a010374f05842555c786e2ae0ca15"
+      "sha256": "970461d0cc3f9d1195833d546b785ef6681507a779495faa05d16c68d3a8dbd9"
     },
     {
       "path": "artifacts/CNT-14/source-pins.json",
@@ -269,7 +269,7 @@
     },
     {
       "path": "artifacts/CNT-14/verification.json",
-      "sha256": "4877600c9b59720240510785c2e091333cb0c5597b58794582c67ea326ec6d7a"
+      "sha256": "12af371239a73d15c6848e30e4aa64332fdb1f4c59df5f803c77c543055bed81"
     },
     {
       "path": "artifacts/CNT-14/build.mjs",
@@ -289,7 +289,7 @@
     },
     {
       "path": "artifacts/CNT-14/render-verification.json",
-      "sha256": "92e6e8816bd3b392147cd79986ea71821961d9b8d69e6bdb0013ab29fbc4dd47"
+      "sha256": "c9d84c522e0afdcadac53634308269af55c2e5ffa248e2e4b9b83e6bee50faf8"
     },
     {
       "path": "artifacts/CNT-14/word-count.mjs",

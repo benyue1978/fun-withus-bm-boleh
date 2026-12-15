@@ -4150,7 +4150,7 @@
       "id": "edition-26-review-4",
       "targetId": "lex-bm-kecil-001",
       "transferContext": "Anda perlukan beg yang muat di ruang sempit. Terangkan pilihan anda.",
-      "answerModel": "Saya perlukan beg kecil.",
+      "answerModel": "Saya perlukan beg kecil kerana ruang itu sempit.",
       "introducedByEditionId": "edition-26",
       "editorialReviewIds": [
         "edition-26-review-4-editorial"
@@ -4160,7 +4160,7 @@
       "id": "edition-26-review-5",
       "targetId": "lex-bm-pakaian-001",
       "transferContext": "Anda perlu bertanya tempat pakaian dijual. Bina satu soalan.",
-      "answerModel": "Di manakah bahagian pakaian?",
+      "answerModel": "Di manakah pakaian dijual?",
       "introducedByEditionId": "edition-26",
       "editorialReviewIds": [
         "edition-26-review-5-editorial"
@@ -4249,8 +4249,8 @@
     {
       "id": "edition-28-review-4",
       "targetId": "lex-bm-kecemasan-001",
-      "transferContext": "Anda mahu memberitahu petugas bahawa keadaan memerlukan bantuan segera. Bina ayat.",
-      "answerModel": "Ada kecemasan di sini.",
+      "transferContext": "Anda perlu mencari jalan keluar semasa kecemasan. Minta petugas menunjukkan pintu keluar.",
+      "answerModel": "Di manakah pintu kecemasan? Boleh tunjukkan kepada saya?",
       "introducedByEditionId": "edition-28",
       "editorialReviewIds": [
         "edition-28-review-4-editorial"
