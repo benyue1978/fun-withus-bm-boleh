@@ -4,6 +4,7 @@ import { afterEach, describe, expect, it, vi } from "vitest";
 import { SparkReading, type SparkReadingProps } from "../src/components/SparkReading";
 import { sparkFixture } from "./fixtures/spark-reading";
 import type { SavedTarget } from "../src/domain/progress";
+import { EditionOpenPending } from "../src/domain/edition-progress";
 
 vi.stubGlobal("crypto", webcrypto);
 afterEach(cleanup);
@@ -23,6 +24,22 @@ function setup() {
   return props;
 }
 describe("Spark reading", () => {
+  it("records only a verified opening and retries an unconfirmed opening before finishing", async () => {
+    const props = setup();
+    const projection = { ...sparkFixture, contentVersionRef: { ...sparkFixture.contentVersionRef, checksum: "a".repeat(64) } };
+    const onOpened = vi.fn().mockRejectedValueOnce(new EditionOpenPending("memory-only")).mockResolvedValueOnce(undefined);
+    const { rerender } = render(<SparkReading {...props} projection={projection} targetId="other" onOpened={onOpened} />);
+    await screen.findByRole("heading", { name: "Spark unavailable" });
+    expect(onOpened).not.toHaveBeenCalled();
+    rerender(<SparkReading {...props} projection={projection} onOpened={onOpened} />);
+    await screen.findByText(/only in this session/);
+    expect(screen.getByRole("button", { name: "Finish edition" })).toBeDisabled();
+    fireEvent.click(screen.getByRole("button", { name: "Retry story progress" }));
+    await waitFor(() => expect(screen.getByRole("button", { name: "Finish edition" })).toBeEnabled());
+    expect(onOpened).toHaveBeenCalledTimes(2);
+    expect(onOpened).toHaveBeenLastCalledWith({ editionId: "edition-01", sparkId: "spark-01",
+      contentVersionId: "pack-test", packChecksum: "a".repeat(64) });
+  });
   it("links the Unicode-scalar highlight to its target gloss and confirms save and undo", async () => {
     const props = setup();
     render(<SparkReading {...props} />);

@@ -1,4 +1,5 @@
 import { validatePuzzleSession, type PuzzleSession } from "../domain/puzzle-progress";
+import { validateEditionOpen, type EditionOpen } from "../domain/edition-progress";
 import { TIME_ZONE_RULES_VERSION } from "../domain/calendar";
 import { effectiveReviewClock, type ReviewClockV1 } from "../domain/review-scheduling";
 import { replayReviewRecords, validateReviewRecord, type ReviewHead, type ReviewRecord } from "../domain/review-progress";
@@ -17,7 +18,7 @@ interface Options {
 }
 interface Entry { id: string; fingerprint: string; action: LocalAction; recordKey: string; reviewTargetKey?: string; reviewScheduleKey?: string; attemptRecordKey?: string }
 interface Receipt { id: string; fingerprint: string }
-const stores = ["pendingActions", "receipts", "attemptEvents", "savedTargets", "profiles", "reviewEvents", "reviewSchedules", "puzzleSessions"] as const;
+const stores = ["pendingActions", "receipts", "attemptEvents", "savedTargets", "profiles", "reviewEvents", "reviewSchedules", "puzzleSessions", "editionOpens"] as const;
 const warning = "Progress is only in this session and may be lost if you reload or close it.";
 
 function request<T>(req: IDBRequest<T>): Promise<T> {
@@ -44,7 +45,7 @@ export class IndexedDBProgressRepository implements ProgressRepository, Progress
   private open(): Promise<IDBDatabase> {
     if (!this.connection) {
       const opening = new Promise<IDBDatabase>((resolve, reject) => {
-        const req = indexedDB.open(this.options.databaseName ?? "bm-boleh-progress", 4);
+        const req = indexedDB.open(this.options.databaseName ?? "bm-boleh-progress", 5);
         let blocked = false;
         req.onupgradeneeded = () => {
           for (const store of stores) {
@@ -131,7 +132,8 @@ export class IndexedDBProgressRepository implements ProgressRepository, Progress
     }
     const record = prepared.action.kind === "record-attempt" ? prepared.action.attempt
       : prepared.action.kind === "record-review" ? prepared.action.review
-        : prepared.action.kind === "save-puzzle-session" ? prepared.action.session : prepared.action.savedTarget;
+        : prepared.action.kind === "save-puzzle-session" ? prepared.action.session
+          : prepared.action.kind === "record-edition-open" ? prepared.action.editionOpen : prepared.action.savedTarget;
     const entry: Entry = { ...prepared,
       recordKey: JSON.stringify([prepared.action.kind === "unsave-target" ? "save-target" : prepared.action.kind, record.id]),
       ...(prepared.action.kind === "record-attempt" ? { attemptRecordKey: prepared.action.attempt.id }
@@ -158,8 +160,10 @@ export class IndexedDBProgressRepository implements ProgressRepository, Progress
     const action = entry.action;
     if (action.kind === "record-attempt") validatePortableAttempt(action.attempt);
     if (action.kind === "save-puzzle-session" && action.attempt) validatePortableAttempt(action.attempt);
+    if (action.kind === "record-edition-open") validateEditionOpen(action.editionOpen);
     const record = action.kind === "record-attempt" ? action.attempt : action.kind === "record-review" ? action.review
-      : action.kind === "save-puzzle-session" ? action.session : action.savedTarget;
+      : action.kind === "save-puzzle-session" ? action.session
+        : action.kind === "record-edition-open" ? action.editionOpen : action.savedTarget;
     const previouslyDurable = this.confirmed.has(entry.id);
     let acknowledged: boolean | undefined;
     try {
@@ -195,10 +199,14 @@ export class IndexedDBProgressRepository implements ProgressRepository, Progress
             || await request(journal.index("recordKey").get(JSON.stringify(["record-attempt", entry.attemptRecordKey])))))
             throw new ActionConflict(entry.id);
           const domainStore = tx.objectStore(action.kind === "record-attempt" ? "attemptEvents"
-            : action.kind === "record-review" ? "reviewEvents" : action.kind === "save-puzzle-session" ? "puzzleSessions" : "savedTargets");
+            : action.kind === "record-review" ? "reviewEvents" : action.kind === "save-puzzle-session" ? "puzzleSessions"
+              : action.kind === "record-edition-open" ? "editionOpens" : "savedTargets");
           const existing = await request<Attempt | SavedTarget | ReviewRecord | undefined>(domainStore.get(record.id));
           if (action.kind === "save-puzzle-session") {
             await this.checkPuzzleSession(tx, action, existing as unknown as PuzzleSession | undefined, true);
+          } else if (action.kind === "record-edition-open") {
+            if (!await request(tx.objectStore("profiles").get(action.profileId))) throw new ActionConflict(action.id);
+            if (existing) same(entry.id, canonicalProgressValue(record), canonicalProgressValue(existing));
           } else if (existing) same(entry.id, canonicalProgressValue(record), canonicalProgressValue(existing));
           else if (action.kind === "record-review") await this.checkReviewHead(tx, action.review, true, action.puzzleSessionId);
           await request(journal.add(entry));
@@ -285,6 +293,13 @@ export class IndexedDBProgressRepository implements ProgressRepository, Progress
             else await request(attempts.add(action.attempt));
           }
           await request(sessions.put(action.session));
+        } else if (action.kind === "record-edition-open") {
+          const item = validateEditionOpen(action.editionOpen);
+          if (!await request(tx.objectStore("profiles").get(action.profileId))) throw new ActionConflict(action.id);
+          const opens = tx.objectStore("editionOpens");
+          const prior = await request<EditionOpen | undefined>(opens.get(item.id));
+          if (prior) same(action.id, canonicalProgressValue(item), canonicalProgressValue(prior));
+          else await request(opens.add(item));
         } else {
           const events = tx.objectStore("reviewEvents");
           const prior = await request<ReviewRecord | undefined>(events.get(action.review.id));
@@ -424,6 +439,13 @@ export class IndexedDBProgressRepository implements ProgressRepository, Progress
 
   savePuzzleSession(action: Extract<LocalAction, { kind: "save-puzzle-session" }>) { return this.write(action); }
 
+  recordEditionOpen(action: Extract<LocalAction, { kind: "record-edition-open" }>) { return this.write(action); }
+
+  async readEditionOpens(profileId: string): Promise<EditionOpen[]> {
+    return this.transaction(["editionOpens"], "readonly", async tx =>
+      (await request<EditionOpen[]>(tx.objectStore("editionOpens").getAll())).filter(x => x.profileId === profileId));
+  }
+
   async readPuzzleSessions(profileId: string): Promise<PuzzleSession[]> {
     return this.transaction(["puzzleSessions"], "readonly", async tx =>
       (await request<PuzzleSession[]>(tx.objectStore("puzzleSessions").getAll())).filter(x => x.profileId === profileId));
@@ -518,14 +540,17 @@ export class IndexedDBProgressRepository implements ProgressRepository, Progress
       const saved = await request<SavedTarget[]>(tx.objectStore("savedTargets").getAll());
       const reviews = await request<ReviewRecord[]>(tx.objectStore("reviewEvents").getAll());
       const sessions = await request<PuzzleSession[]>(tx.objectStore("puzzleSessions").getAll());
+      const opens = await request<EditionOpen[]>(tx.objectStore("editionOpens").getAll());
+      const ownOpens = opens.filter(x => x.profileId === profileId).sort((a, b) => a.id < b.id ? -1 : a.id > b.id ? 1 : 0);
       const ownSessions = sessions.filter(x => x.profileId === profileId).sort((a, b) => a.id < b.id ? -1 : a.id > b.id ? 1 : 0);
       const pending = await request<Entry[]>(tx.objectStore("pendingActions").getAll());
       const journaled = pending.filter(x => x.action.profileId === profileId);
       const memoryOnly = [...this.memory.values()].filter(x => x.action.profileId === profileId && !journaled.some(p => p.id === x.id));
       const file = validateProgressFile({
-        format: "bm-boleh-progress-export", formatVersion: ownSessions.length ? "1.2.0" : reviews.some(x => x.profileId === profileId) ? "1.1.0" : "1.0.0", exportedAt, profile,
-        ...(ownSessions.length ? { puzzleSessions: ownSessions } : {}),
-        ...(ownSessions.length || reviews.some(x => x.profileId === profileId) ? {
+        format: "bm-boleh-progress-export", formatVersion: ownOpens.length ? "1.3.0" : ownSessions.length ? "1.2.0" : reviews.some(x => x.profileId === profileId) ? "1.1.0" : "1.0.0", exportedAt, profile,
+        ...(ownOpens.length ? { editionOpens: ownOpens } : {}),
+        ...(ownSessions.length || ownOpens.length ? { puzzleSessions: ownSessions } : {}),
+        ...(ownSessions.length || ownOpens.length || reviews.some(x => x.profileId === profileId) ? {
           reviewRecords: reviews.filter(x => x.profileId === profileId).sort((a, b) => a.id < b.id ? -1 : a.id > b.id ? 1 : 0),
         } : {}),
         attempts: attempts.filter(x => x.profileId === profileId).sort((a, b) => a.id < b.id ? -1 : a.id > b.id ? 1 : 0),
@@ -542,11 +567,12 @@ export class IndexedDBProgressRepository implements ProgressRepository, Progress
     const pending = await request<Entry[]>(tx.objectStore("pendingActions").getAll());
     const reviews = await request<ReviewRecord[]>(tx.objectStore("reviewEvents").getAll());
     const sessions = await request<PuzzleSession[]>(tx.objectStore("puzzleSessions").getAll());
+    const opens = await request<EditionOpen[]>(tx.objectStore("editionOpens").getAll());
     // Include session-only actions and actions whose journal transaction has
     // not completed. They reserve both record IDs and saved target identities.
     const local = [...this.memory.values(), ...[...this.staging.values()].map(x => x.entry)];
     return planProgressImport(file, profile, attempts, saved, [...pending, ...local].map(x => x.action),
-      reviews, sessions);
+      reviews, sessions, opens);
   }
 
   async previewImport(input: unknown): Promise<ImportPreview> {
@@ -586,6 +612,8 @@ export class IndexedDBProgressRepository implements ProgressRepository, Progress
             await request(tx.objectStore("reviewEvents").add(file.reviewRecords!.find(x => x.id === entry.id)!));
           } else if (entry.collection === "puzzleSessions") {
             await request(tx.objectStore("puzzleSessions").add(file.puzzleSessions!.find(x => x.id === entry.id)!));
+          } else if (entry.collection === "editionOpens") {
+            await request(tx.objectStore("editionOpens").add(file.editionOpens!.find(x => x.id === entry.id)!));
           }
         }
         if (entries.some(entry => entry.collection === "reviewRecords" && entry.disposition === "addition")) {
