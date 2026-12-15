@@ -26,3 +26,7 @@ The [hash list](SHA256SUMS) pins source, tests and input fixtures. Run `shasum -
 Independent game journey and portability reviewer /root reviewed `3dca21f` and raised ENG04-R1 (S2). Exit marked the state exited without preserving the phase, so resume returned a state that could not continue. Fix `78633aa8c9ffbfe0f741692974257fb82e0586f9` records the prior phase and restores it through the same snapshot validation, rejecting inconsistent exit snapshots. The regression covers hinted and rejected states and retry after recovery. /root independently rechecked that exact revision and returned PASS, closing ENG04-R1. The author did not perform the recheck.
 
 All six verification commands above were rerun after the fix and passed. Browser smoke passed 33 tests.
+
+## Integration with ENG-03
+
+Merged main `7b357854` into this task branch. The backlog retains both ENG-03 and ENG-04, and their live backlog checksum references are refreshed. The integrated tree passed lint, typecheck, unit, content-audit, build and browser-smoke (34 tests). The integration record awaits independent consistency recheck. Existing scoped ENG-04 review remains bound to `78633aa8c9ffbfe0f741692974257fb82e0586f9`.
