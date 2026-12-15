@@ -261,7 +261,7 @@
   "dependencies": [
     {
       "path": "package.json",
-      "sha256": "06aac3deba841bd64f67633b017884010d11367488424ed7e586c420dcfd8f9a"
+      "sha256": "8804fa1bbcd540abe300a2c56689767ffb7574157f791ddfa4253fbd463c3e78"
     },
     {
       "path": "pnpm-lock.yaml",
@@ -333,6 +333,14 @@
     },
     {
       "path": "scripts/evaluation-manifest.mjs",
+      "sha256": "7ad44952f71819833aa26846aedf4d257d759e31f3da5924badc169448db9563"
+    },
+    {
+      "path": "src/domain/response-evaluator.ts",
+      "sha256": "7f8de4498aee6532ecdfd565c12a2146e4e63f1ca14fa58baed22329b2c78091"
+    },
+    {
+      "path": "artifacts/ENG-01/historical/evaluation-manifest.v1.2.mjs.txt",
       "sha256": "05806c8bdfdfa89ac596e3ec5e87bfe787f3d07b6be9e7b9f41f98d205bc8f61"
     },
     {
@@ -345,7 +353,7 @@
     },
     {
       "path": "scripts/arc03-conformance.mjs",
-      "sha256": "5d3a18e075c48375876a705ef0f4dedf7dcdefceb967f5d756857303b88f5f3d"
+      "sha256": "12b69a7ee5cf8f1141710fcede9620d3c9a10ea450b63602ef1c2d2cdb49a3a6"
     },
     {
       "path": "artifacts/ARC-02/README.md",
@@ -369,7 +377,7 @@
     },
     {
       "path": "tools/content-audit/audit.mjs",
-      "sha256": "8596bcbffa30089ed37789fdb14ba259933d82d884ee8be511db3f679cd888a8"
+      "sha256": "78edb36a59f729221a3c9f85146ddc0aabd55102145f0aafe03742ac2bdce94d"
     },
     {
       "path": "tools/content-audit/cli.mjs",

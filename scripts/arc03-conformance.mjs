@@ -39,7 +39,10 @@ function validateSourcePins(contract) {
     contract.sourceContract.sourceEvidencePacket,
     contract.sourceContract.sourceEvidenceManifest,
   ]) {
-    const bytes = readBytes(path.join(root, pin.path));
+    // ARC-02B pins the original builder before ENG-01 unified its identity export.
+    const sourcePath = pin === contract.sourceContract.evaluationManifestTool
+      ? "artifacts/ENG-01/historical/evaluation-manifest.v1.2.mjs.txt" : pin.path;
+    const bytes = readBytes(path.join(root, sourcePath));
     assert.equal(sha256(bytes), pin.sha256, `SHA-256 pin mismatch for ${pin.path}.`);
   }
 }

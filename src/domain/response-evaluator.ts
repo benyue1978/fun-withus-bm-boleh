@@ -125,7 +125,7 @@ function covers(values: readonly string[], offered: Set<string>): boolean {
 }
 
 /** Bind route membership to the same validated learner projection, including full ordering/pair coverage. */
-function belongs(response: unknown, interaction: Record<string, unknown>): boolean {
+function belongs(response: unknown, interaction: Record<string, unknown>, complete: boolean): boolean {
   if (!record(response) || response.kind !== interaction.kind || typedResponseIdentity(response) === null) return false;
   switch (response.kind) {
     case "situation-register-choice":
@@ -135,13 +135,16 @@ function belongs(response: unknown, interaction: Record<string, unknown>): boole
         && !!itemIds(interaction.forms)?.has(response.formId) && !!itemIds(interaction.meanings)?.has(response.meaningId);
     case "sentence-ordering": {
       const ids = itemIds(interaction.items);
-      return !!ids && Array.isArray(response.orderedItemIds) && covers(response.orderedItemIds as string[], ids);
+      return !!ids && Array.isArray(response.orderedItemIds)
+        && (complete ? covers(response.orderedItemIds as string[], ids) : response.orderedItemIds.every((item) => ids.has(item as string)));
     }
     case "context-expression-matching": {
       const left = itemIds(interaction.leftItems), right = itemIds(interaction.rightItems);
       if (!left || !right || !Array.isArray(response.pairs)) return false;
       const pairs = response.pairs as { leftItemId: string; rightItemId: string }[];
-      return covers(pairs.map((pair) => pair.leftItemId), left) && covers(pairs.map((pair) => pair.rightItemId), right);
+      return complete
+        ? covers(pairs.map((pair) => pair.leftItemId), left) && covers(pairs.map((pair) => pair.rightItemId), right)
+        : pairs.every((pair) => left.has(pair.leftItemId) && right.has(pair.rightItemId));
     }
     default: return false;
   }
@@ -196,13 +199,22 @@ export function bindEvaluationManifest(manifest: unknown, projection: unknown): 
         feedbackIds.add(message.id);
       }
       const routes: Record<string, Route> = Object.create(null) as Record<string, Route>;
+      const identities = new Set<string>();
       for (const route of step.responseRoutes) {
         if (!record(route) || !exact(route, ["response", "outcome", "feedbackRefId"])
           || (route.outcome !== "accepted" && route.outcome !== "rejected")
           || !id(route.feedbackRefId) || !feedbackIds.has(route.feedbackRefId)
-          || !belongs(route.response, sourceStep.interaction)) return null;
+          || !belongs(route.response, sourceStep.interaction, false)) return null;
         const identity = typedResponseIdentity(route.response);
-        if (identity === null || Object.hasOwn(routes, identity)) return null;
+        if (identity === null || identities.has(identity)) return null;
+        identities.add(identity);
+        // Source schemas permit partial rejected routes. They remain unreachable to
+        // the learner because incomplete input always resolves to unmatched.
+        const complete = belongs(route.response, sourceStep.interaction, true);
+        if (!complete) {
+          if (route.outcome === "accepted") return null;
+          continue;
+        }
         routes[identity] = Object.freeze({ outcome: route.outcome, feedbackRefId: route.feedbackRefId });
       }
       steps.push(Object.freeze({ id: step.id, routes: Object.freeze(routes) }));
