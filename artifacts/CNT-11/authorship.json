@@ -1,0 +1,30 @@
+{
+  "actorId": "/root/design_merge",
+  "roleId": "content-author",
+  "runId": "not-exposed-by-runtime",
+  "origin": "Original provisional agent-authored narratives and titles. Lexical evidence is pinned to CNT-10.",
+  "rightsStatus": "pending",
+  "permittedUses": [
+    "internal draft evaluation"
+  ],
+  "editorialDecision": "not-reviewed",
+  "items": [
+    {
+      "id": "spark-18",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "spark-19",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "spark-20",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "spark-21",
+      "rightsStatus": "pending"
+    }
+  ],
+  "limits": "No qualified Malay approval, legal clearance or public release is asserted."
+}

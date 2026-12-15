@@ -1,0 +1,320 @@
+{
+  "sparks": [
+    {
+      "id": "spark-18",
+      "editionId": "edition-18",
+      "title": "Bertemu di hotel",
+      "body": "Pada pagi Isnin, Hana tiba di sebuah hotel untuk menghadiri bengkel bersama kakaknya. Mereka turun dari bas di terminal dan mencari tempat untuk bertanya arah. Di pintu terminal, seorang petugas menunjukkan jalan menuju ke hotel. Dia menerangkan bahawa mereka perlu berjalan terus sehingga nampak sebuah kedai buku.\n\nHana membawa peta kecil yang diberikan oleh penganjur. Apabila sampai di simpang pertama, dia berhenti untuk melihat nama jalan. Kakaknya membaca papan tanda di tepi jalan dan menunjukkan laluan yang betul. Mereka meneruskan perjalanan sambil membawa beg masing-masing. Di sepanjang jalan, mereka melihat beberapa kedai yang baru dibuka. Kakaknya mengingatkan Hana supaya menyimpan kad pengenalan di tempat yang mudah dicapai apabila diperlukan.\n\nDi hotel, mereka menuju ke kaunter untuk bertanya tempat bengkel akan diadakan. Pekerja di situ meminta nama peserta dan menyemak senarai pada komputer. Dia kemudian memberikan kad bilik kepada kakak Hana yang akan bermalam di situ.\n\nSementara menunggu, Hana melihat beberapa orang peserta lain membaca jadual di ruang masuk. Dia memperkenalkan diri kepada mereka dan bertanya sama ada mereka juga datang untuk bengkel pagi itu. Seorang peserta menawarkan diri untuk menunjukkan bilik mesyuarat. Hana mengucapkan terima kasih dan menyimpan peta dalam beg. Mereka berjalan bersama menuju ke bilik itu sebelum sesi pertama bermula.",
+      "highlightRefIds": [
+        "spark-18-highlight-hotel-001",
+        "spark-18-highlight-terminal-001",
+        "spark-18-highlight-kaunter-001",
+        "spark-18-highlight-simpang-001",
+        "spark-18-highlight-peta-001"
+      ],
+      "evidenceLinkIds": [
+        "cnt11-evidence-spark-18-hotel",
+        "cnt11-evidence-spark-18-terminal",
+        "cnt11-evidence-spark-18-kaunter",
+        "cnt11-evidence-spark-18-simpang",
+        "cnt11-evidence-spark-18-peta"
+      ],
+      "editorialReviewIds": [
+        "spark-18-editorial"
+      ]
+    },
+    {
+      "id": "spark-19",
+      "editionId": "edition-19",
+      "title": "Menemukan bilik latihan",
+      "body": "Pada hari Selasa, Ravi perlu mencari bilik latihan di sebuah bangunan yang belum pernah dikunjunginya. Dia tiba awal dan berdiri di ruang masuk untuk membaca papan panduan. Di sebelah pintu terdapat lampu kecil yang menerangi senarai bilik. Dia mencari nama kumpulannya pada senarai itu. Di bawah nama kumpulan terdapat catatan tentang masa rehat. Ravi menyalin masa tersebut supaya dia boleh memberitahu rakan yang akan tiba kemudian.\n\nSeorang pekerja melihat Ravi sedang memeriksa nombor bilik. Dia menunjukkan satu isyarat pada papan tanda dan menerangkan arah yang perlu diikuti. Menurutnya, jarak dari ruang masuk ke lif tidak jauh. Ravi perlu membelok selepas melalui ruang menunggu yang besar.\n\nRavi berjalan mengikut panduan itu. Di hujung laluan, lampu di atas pintu lif menyala apabila lif tiba. Dia masuk bersama dua orang peserta lain. Mereka bertanya antara satu sama lain tentang tingkat tempat latihan akan berlangsung. Seorang daripada mereka menunjukkan kad jemputan yang mencatat tingkat tiga.\n\nApabila pintu terbuka, Ravi melihat anak panah pada dinding. Dia mengikut arah yang ditunjukkan sehingga sampai di bilik yang betul. Di dalam bilik, dia memilih tempat duduk dan mengeluarkan buku nota. Dia menulis satu soalan untuk ditanya semasa sesi bermula.",
+      "highlightRefIds": [
+        "spark-19-highlight-lampu-001",
+        "spark-19-highlight-isyarat-001",
+        "spark-19-highlight-arah-001",
+        "spark-19-highlight-jarak-001",
+        "spark-19-highlight-tingkat-001"
+      ],
+      "evidenceLinkIds": [
+        "cnt11-evidence-spark-19-lampu",
+        "cnt11-evidence-spark-19-isyarat",
+        "cnt11-evidence-spark-19-arah",
+        "cnt11-evidence-spark-19-jarak",
+        "cnt11-evidence-spark-19-tingkat"
+      ],
+      "editorialReviewIds": [
+        "spark-19-editorial"
+      ]
+    },
+    {
+      "id": "spark-20",
+      "editionId": "edition-20",
+      "title": "Menunggu giliran",
+      "body": "Pada petang Rabu, Mei dan adiknya pergi ke pusat komuniti untuk mengambil kad keahlian baharu. Mereka sampai lebih awal daripada waktu yang tercatat pada surat. Di ruang hadapan, seorang petugas meminta mereka menunggu sehingga nombor giliran dipanggil.\n\nMei membaca surat itu sekali lagi. Petugas berkata, “Tunggu di sini sehingga nombor dipanggil.” Mei memilih dua kerusi berhampiran pintu supaya mereka dapat mendengar pengumuman dengan jelas. Dia bimbang akan lewat kerana perlu kembali ke rumah sebelum senja. Adiknya mencadangkan supaya mereka menyediakan dokumen sementara menunggu. Mei mengeluarkan kad lama dan meletakkannya bersama surat di dalam satu fail.\n\nTidak lama kemudian, petugas membuka pintu dan memanggil nombor mereka. Mei dan adiknya masuk ke bilik urusan. Di situ, seorang pekerja memeriksa nama pada kad lama dan meminta Mei mengesahkan ejaan namanya. Selepas semuanya selesai, pekerja menyerahkan dua kad baharu dalam sampul berasingan.\n\nSebelum keluar, Mei bertanya sama ada kad itu boleh digunakan pada hari berikutnya. Pekerja menjelaskan waktu pusat dibuka dan mengingatkan mereka supaya membawa kad apabila datang lagi. Di luar bilik, Mei menyimpan kad dalam dompet. Dia dan adiknya berhenti sebentar di papan maklumat untuk melihat jadual kelas. Mereka memilih satu kelas hujung minggu dan mencatat waktunya sebelum pulang.",
+      "highlightRefIds": [
+        "spark-20-highlight-masuk-001",
+        "spark-20-highlight-keluar-001",
+        "spark-20-highlight-tunggu-001",
+        "spark-20-highlight-sampai-001",
+        "spark-20-highlight-lewat-001"
+      ],
+      "evidenceLinkIds": [
+        "cnt11-evidence-spark-20-masuk",
+        "cnt11-evidence-spark-20-keluar",
+        "cnt11-evidence-spark-20-tunggu",
+        "cnt11-evidence-spark-20-sampai",
+        "cnt11-evidence-spark-20-lewat"
+      ],
+      "editorialReviewIds": [
+        "spark-20-editorial"
+      ]
+    },
+    {
+      "id": "spark-21",
+      "editionId": "edition-21",
+      "title": "Menghubungi pejabat",
+      "body": "Pada pagi Khamis, Aisyah menerima pesanan daripada rakannya tentang sebuah mesyuarat kecil. Rakan itu meminta Aisyah membawa kunci bilik yang disimpan di rumah. Sebelum keluar, Aisyah memeriksa beg dan memastikan kunci itu sudah dimasukkan ke dalam poket yang selamat.\n\nDia juga mahu memastikan alamat tempat mesyuarat kerana lokasi pejabat baharu belum pernah dikunjunginya. Dalam buku nota, dia menemui nombor telefon yang diberikan oleh penganjur. Aisyah menelefon dan bertanya kepada pekerja di pejabat tentang jalan masuk ke bangunan.\n\nPekerja itu menerangkan bahawa pintu utama menghadap jalan besar. Dia menyebut nombor bangunan dan meminta Aisyah mencatat alamat penuh supaya mudah dicari. Aisyah mengulang alamat itu untuk memastikan setiap perkataan betul. Dia mencatat nama jalan pada sekeping kertas dan meletakkannya di dalam beg bersama buku nota. Selepas mengucapkan terima kasih, dia menyimpan nombor telefon tersebut dalam senarai kenalan.\n\nApabila tiba, Aisyah menunjukkan alamat pada telefonnya kepada petugas di pintu. Petugas menunjukkan bilik mesyuarat yang terbuka. Rakan Aisyah sudah menunggu di dalam bersama beberapa orang peserta. Aisyah menyerahkan kunci kepada penganjur dan meletakkan buku nota di atas meja. Mereka menyemak senarai perkara yang hendak dibincangkan sebelum mesyuarat bermula.",
+      "highlightRefIds": [
+        "spark-21-highlight-kunci-001",
+        "spark-21-highlight-alamat-001",
+        "spark-21-highlight-nombor-001",
+        "spark-21-highlight-telefon-001",
+        "spark-21-highlight-pejabat-001"
+      ],
+      "evidenceLinkIds": [
+        "cnt11-evidence-spark-21-kunci",
+        "cnt11-evidence-spark-21-alamat",
+        "cnt11-evidence-spark-21-nombor",
+        "cnt11-evidence-spark-21-telefon",
+        "cnt11-evidence-spark-21-pejabat"
+      ],
+      "editorialReviewIds": [
+        "spark-21-editorial"
+      ]
+    }
+  ],
+  "highlightRefs": [
+    {
+      "id": "spark-18-highlight-hotel-001",
+      "sparkId": "spark-18",
+      "targetId": "lex-bm-hotel-001",
+      "locale": "ms-MY",
+      "startOffset": 37,
+      "endOffset": 42,
+      "bodyChecksum": "83d2c9db7709b0b35947fadfae4244bd4e81acab7e0ee01240306a3d8dde6375"
+    },
+    {
+      "id": "spark-18-highlight-terminal-001",
+      "sparkId": "spark-18",
+      "targetId": "lex-bm-terminal-001",
+      "locale": "ms-MY",
+      "startOffset": 111,
+      "endOffset": 119,
+      "bodyChecksum": "83d2c9db7709b0b35947fadfae4244bd4e81acab7e0ee01240306a3d8dde6375"
+    },
+    {
+      "id": "spark-18-highlight-kaunter-001",
+      "sparkId": "spark-18",
+      "targetId": "lex-bm-kaunter-001",
+      "locale": "ms-MY",
+      "startOffset": 791,
+      "endOffset": 798,
+      "bodyChecksum": "83d2c9db7709b0b35947fadfae4244bd4e81acab7e0ee01240306a3d8dde6375"
+    },
+    {
+      "id": "spark-18-highlight-simpang-001",
+      "sparkId": "spark-18",
+      "targetId": "lex-bm-simpang-001",
+      "locale": "ms-MY",
+      "startOffset": 390,
+      "endOffset": 397,
+      "bodyChecksum": "83d2c9db7709b0b35947fadfae4244bd4e81acab7e0ee01240306a3d8dde6375"
+    },
+    {
+      "id": "spark-18-highlight-peta-001",
+      "sparkId": "spark-18",
+      "targetId": "lex-bm-peta-001",
+      "locale": "ms-MY",
+      "startOffset": 330,
+      "endOffset": 334,
+      "bodyChecksum": "83d2c9db7709b0b35947fadfae4244bd4e81acab7e0ee01240306a3d8dde6375"
+    },
+    {
+      "id": "spark-19-highlight-lampu-001",
+      "sparkId": "spark-19",
+      "targetId": "lex-bm-lampu-001",
+      "locale": "ms-MY",
+      "startOffset": 199,
+      "endOffset": 204,
+      "bodyChecksum": "c61bade0ab9c86fd59f7b962fad5244c2194af025b8c13d81d55f637cbeca930"
+    },
+    {
+      "id": "spark-19-highlight-isyarat-001",
+      "sparkId": "spark-19",
+      "targetId": "lex-bm-isyarat-001",
+      "locale": "ms-MY",
+      "startOffset": 518,
+      "endOffset": 525,
+      "bodyChecksum": "c61bade0ab9c86fd59f7b962fad5244c2194af025b8c13d81d55f637cbeca930"
+    },
+    {
+      "id": "spark-19-highlight-arah-001",
+      "sparkId": "spark-19",
+      "targetId": "lex-bm-arah-001",
+      "locale": "ms-MY",
+      "startOffset": 559,
+      "endOffset": 563,
+      "bodyChecksum": "c61bade0ab9c86fd59f7b962fad5244c2194af025b8c13d81d55f637cbeca930"
+    },
+    {
+      "id": "spark-19-highlight-jarak-001",
+      "sparkId": "spark-19",
+      "targetId": "lex-bm-jarak-001",
+      "locale": "ms-MY",
+      "startOffset": 596,
+      "endOffset": 601,
+      "bodyChecksum": "c61bade0ab9c86fd59f7b962fad5244c2194af025b8c13d81d55f637cbeca930"
+    },
+    {
+      "id": "spark-19-highlight-tingkat-001",
+      "sparkId": "spark-19",
+      "targetId": "lex-bm-tingkat-001",
+      "locale": "ms-MY",
+      "startOffset": 894,
+      "endOffset": 901,
+      "bodyChecksum": "c61bade0ab9c86fd59f7b962fad5244c2194af025b8c13d81d55f637cbeca930"
+    },
+    {
+      "id": "spark-20-highlight-masuk-001",
+      "sparkId": "spark-20",
+      "targetId": "lex-bm-masuk-001",
+      "locale": "ms-MY",
+      "startOffset": 757,
+      "endOffset": 762,
+      "bodyChecksum": "90240674e54e8732ffe8fa7433ca0a38e600eb8f06a322f96c1891c4e9fdb8df"
+    },
+    {
+      "id": "spark-20-highlight-keluar-001",
+      "sparkId": "spark-20",
+      "targetId": "lex-bm-keluar-001",
+      "locale": "ms-MY",
+      "startOffset": 972,
+      "endOffset": 978,
+      "bodyChecksum": "90240674e54e8732ffe8fa7433ca0a38e600eb8f06a322f96c1891c4e9fdb8df"
+    },
+    {
+      "id": "spark-20-highlight-tunggu-001",
+      "sparkId": "spark-20",
+      "targetId": "lex-bm-tunggu-001",
+      "locale": "ms-MY",
+      "startOffset": 308,
+      "endOffset": 314,
+      "bodyChecksum": "90240674e54e8732ffe8fa7433ca0a38e600eb8f06a322f96c1891c4e9fdb8df"
+    },
+    {
+      "id": "spark-20-highlight-sampai-001",
+      "sparkId": "spark-20",
+      "targetId": "lex-bm-sampai-001",
+      "locale": "ms-MY",
+      "startOffset": 102,
+      "endOffset": 108,
+      "bodyChecksum": "90240674e54e8732ffe8fa7433ca0a38e600eb8f06a322f96c1891c4e9fdb8df"
+    },
+    {
+      "id": "spark-20-highlight-lewat-001",
+      "sparkId": "spark-20",
+      "targetId": "lex-bm-lewat-001",
+      "locale": "ms-MY",
+      "startOffset": 464,
+      "endOffset": 469,
+      "bodyChecksum": "90240674e54e8732ffe8fa7433ca0a38e600eb8f06a322f96c1891c4e9fdb8df"
+    },
+    {
+      "id": "spark-21-highlight-kunci-001",
+      "sparkId": "spark-21",
+      "targetId": "lex-bm-kunci-001",
+      "locale": "ms-MY",
+      "startOffset": 125,
+      "endOffset": 130,
+      "bodyChecksum": "3f9529b9e151ae558c5575476dbbd97132e1a218f76cc8e7fd85b75f7c876e1f"
+    },
+    {
+      "id": "spark-21-highlight-alamat-001",
+      "sparkId": "spark-21",
+      "targetId": "lex-bm-alamat-001",
+      "locale": "ms-MY",
+      "startOffset": 295,
+      "endOffset": 301,
+      "bodyChecksum": "3f9529b9e151ae558c5575476dbbd97132e1a218f76cc8e7fd85b75f7c876e1f"
+    },
+    {
+      "id": "spark-21-highlight-nombor-001",
+      "sparkId": "spark-21",
+      "targetId": "lex-bm-nombor-001",
+      "locale": "ms-MY",
+      "startOffset": 405,
+      "endOffset": 411,
+      "bodyChecksum": "3f9529b9e151ae558c5575476dbbd97132e1a218f76cc8e7fd85b75f7c876e1f"
+    },
+    {
+      "id": "spark-21-highlight-telefon-001",
+      "sparkId": "spark-21",
+      "targetId": "lex-bm-telefon-001",
+      "locale": "ms-MY",
+      "startOffset": 412,
+      "endOffset": 419,
+      "bodyChecksum": "3f9529b9e151ae558c5575476dbbd97132e1a218f76cc8e7fd85b75f7c876e1f"
+    },
+    {
+      "id": "spark-21-highlight-pejabat-001",
+      "sparkId": "spark-21",
+      "targetId": "lex-bm-pejabat-001",
+      "locale": "ms-MY",
+      "startOffset": 333,
+      "endOffset": 340,
+      "bodyChecksum": "3f9529b9e151ae558c5575476dbbd97132e1a218f76cc8e7fd85b75f7c876e1f"
+    }
+  ],
+  "editorialReviews": [
+    {
+      "id": "spark-18-editorial",
+      "subjectType": "spark",
+      "subjectId": "spark-18",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "spark-19-editorial",
+      "subjectType": "spark",
+      "subjectId": "spark-19",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "spark-20-editorial",
+      "subjectType": "spark",
+      "subjectId": "spark-20",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "spark-21-editorial",
+      "subjectType": "spark",
+      "subjectId": "spark-21",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    }
+  ]
+}
