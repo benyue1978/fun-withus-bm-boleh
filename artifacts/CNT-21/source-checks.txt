@@ -1,0 +1,6 @@
+Independent source recheck on 2026-12-16
+$ python3 artifacts/CNT-06/verify-sources.py
+Verified 35 pinned Malay lexical source records
+$ python3 artifacts/CNT-08/verify-sources.py
+Verified 15 pinned Malay Lexeme senses
+Both commands exited 0. Checks cover pinned source bytes, language, lemma and lexical sense. They do not establish modern usage, rights for original copy, or public clearance.
