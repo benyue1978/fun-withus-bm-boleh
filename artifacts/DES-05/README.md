@@ -61,3 +61,7 @@ The compatibility derivative at `96420a7` uses explicit SVG attributes in place 
 | DES05-R2 | S3 | `027069f` | Native PNGs and import provenance were absent from the README inventory. | Documentation updated here; independent recheck pending. |
 
 Reviewer: independent visual and journey agent. Static fixture relationships, timing, learner path, process and portability were inspected. Runtime behavior and learner preference remain unverified. The original reviewer or a documented independent substitute must recheck each finding against the final revision.
+
+### Independent disposition at 58affa464675f83cdbe70e835818c4dc39cafffe
+
+Independent visual and journey reviewer: DRAFT ONLY. Source hashes, default and selected local renders, action ordering and recovery are consistent. DES05-R1 (S2) remains open: native selected frame 78:570 has a broad heading; the explicit attribute derivative needs a native replacement and dated export. DES05-R2 (S3) inventory correction is verified; final closure requires the native recheck. No runtime or learner validation is claimed.
