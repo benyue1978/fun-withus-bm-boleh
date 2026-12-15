@@ -516,6 +516,7 @@ function validateContentArtifacts({ pack, learnerProjection, evaluationManifest,
           if (answer.response.kind !== step.interaction.kind) report('INTERACTION-ANSWER-KIND-001', `${location}.answerVariants[${answerIndex}].response.kind`);
           if (answer.feedbackRefId && !feedbackIds.has(answer.feedbackRefId)) report('FEEDBACK-REF-001', `${location}.answerVariants[${answerIndex}].feedbackRefId`);
           const identity = typedResponseIdentity(answer.response);
+          if (identity === null) report('INTERACTION-ANSWER-IDENTITY-001', `${location}.answerVariants[${answerIndex}].response`);
           if (identity && decisions.has(identity) && decisions.get(identity) !== answer.decision) report('INTERACTION-ANSWER-CONFLICT-001', `${location}.answerVariants[${answerIndex}]`);
           if (identity) decisions.set(identity, answer.decision);
         }
@@ -622,6 +623,8 @@ export function dependencyPins() {
     'scripts/canonical-content.mjs',
     'scripts/learner-projection.mjs',
     'scripts/evaluation-manifest.mjs',
+    'src/domain/response-evaluator.ts',
+    'artifacts/ENG-01/historical/evaluation-manifest.v1.2.mjs.txt',
     'content/templates/puzzle-template-contracts.v1.0.0.json',
     'content/templates/arc03/v1.0.0/conformance-cases.json',
     'scripts/arc03-conformance.mjs',

@@ -46,7 +46,7 @@ The product uses recognizable everyday scenes, contextual decisions, and later t
 
 - Product scope and behavior: [`docs/planning/00-mvp-charter.md`](docs/planning/00-mvp-charter.md) and [`ARCHITECTURE.md`](ARCHITECTURE.md).
 - Supplied UI-engineering research, archived in full: [`docs/research/AI_UI_ENGINEERING_PRACTICES_2026.md`](docs/research/AI_UI_ENGINEERING_PRACTICES_2026.md), with the application record in [`docs/research/AI_UI_ENGINEERING_PRACTICES_2026_APPLIED.md`](docs/research/AI_UI_ENGINEERING_PRACTICES_2026_APPLIED.md).
-- A Figma file contains three candidate visual directions and a 42-frame journey proposal; it is agent-created design evidence, not learner testing or a user-approved brand decision. Cloud sync, prototype wiring, known frame corrections, dated exports, and runtime accessibility evidence remain open; see [`docs/design/FIGMA_HANDOFF.md`](docs/design/FIGMA_HANDOFF.md).
+- Historical Figma material contains three candidate visual directions and a 42-frame journey proposal. It is agent-created evidence, not learner testing or a user-approved brand decision. Repository sources, reproducible browser captures, journey paths and independent review remain the design acceptance requirements; runtime accessibility evidence remains separate. See [`docs/design/DESIGN_HANDOFF.md`](docs/design/DESIGN_HANDOFF.md).
 - No real participant findings, usage metrics, learner testimonials, qualified-editor approvals, or learning-efficacy evidence are currently available.
 
 ## Product Principles

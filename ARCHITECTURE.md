@@ -55,7 +55,7 @@ GitHub Actions is the authoritative CI system. Pull requests use local checks pl
 - Browser storage is behind `ProgressRepository`; domain logic does not import IndexedDB directly.
 - Content uses canonical JSON, stable IDs, and schema versions; it is not stored in provider-specific blobs or database rows.
 - Time rules use UTC instants, IANA timezone IDs, local edition dates, and versioned algorithms. They remain deterministic when hosted elsewhere.
-- UI tokens and behavior are recorded in repository documents and JSON; Figma is a design source, not a runtime dependency.
+- UI tokens, editable design sources and behavior are recorded in the repository. Browser evidence and the design handoff are the acceptance source. Figma is optional and has no runtime or acceptance dependency.
 
 ## Agent-operated content production
 
