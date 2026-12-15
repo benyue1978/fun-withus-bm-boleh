@@ -1,0 +1,208 @@
+{
+  "sourceIssue": "https://github.com/benyue1978/fun-withus-bm-boleh/issues/148",
+  "intakeRevision": "611742b86159142ecccec85dc938a315a747b1fa",
+  "acceptedMergeRevisions": {
+    "CNT-12": "611742b86159142ecccec85dc938a315a747b1fa"
+  },
+  "actorId": "/root/design_merge",
+  "roleId": "content-author",
+  "runId": "not-exposed-by-runtime",
+  "scope": "Three Arc 4 Sparks for editions 22–24",
+  "schemaVersion": "1.2.0",
+  "status": "agent-review-pending",
+  "candidateStatus": "blocked",
+  "qualifiedMalayEditor": false,
+  "learnerValidation": false,
+  "counts": {
+    "sparks": 3,
+    "highlights": 15,
+    "sourceRecords": 15,
+    "typedRoutes": 30
+  },
+  "wordCountPolicy": "unicode-word-token-v1",
+  "dependencies": [
+    {
+      "path": "content/schema/content.schema.v1.2.0.json",
+      "sha256": "559b3a031ff2a80edd860faa1d672ec91e11bf8dafb79511ced72a1485f4a8c8",
+      "revision": "e4bb163e9d55449a264e2cd32fb939dee8593602"
+    },
+    {
+      "path": "content/schema/learner-projection.v1.2.0.schema.json",
+      "sha256": "bb11dacca301dc5cd91dd24c592463a3e795bf4e6a6807c0c83f346ab6f732ca",
+      "revision": "e4bb163e9d55449a264e2cd32fb939dee8593602"
+    },
+    {
+      "path": "content/schema/evaluation-manifest.v1.2.0.schema.json",
+      "sha256": "3e3fd34dd8d3d7f86e98ff9a05e0fb2ebd961cceba0cc245ec6ae3072a889aea",
+      "revision": "e4bb163e9d55449a264e2cd32fb939dee8593602"
+    },
+    {
+      "path": "content/schema/fixtures/v1.2.0/valid-complete-pack.json",
+      "sha256": "69eff23c308a56525e4fd12974f0988148a58f80002ff6e299f6fc5179763165",
+      "revision": "e4bb163e9d55449a264e2cd32fb939dee8593602"
+    },
+    {
+      "path": "content/templates/puzzle-template-contracts.v1.0.0.json",
+      "sha256": "a41d302bc3ec921339bb69df0b150912fea354888d6a60915ee568b218559cab",
+      "revision": "d347e20cfdf3d53803bf9c190b1d0baea0be5e14"
+    },
+    {
+      "path": "src/domain/response-evaluator.ts",
+      "sha256": "7f8de4498aee6532ecdfd565c12a2146e4e63f1ca14fa58baed22329b2c78091",
+      "revision": "0546409a4afa62989c6961a71f2480a9ca60bb34"
+    },
+    {
+      "path": "scripts/evaluation-manifest.mjs",
+      "sha256": "7ad44952f71819833aa26846aedf4d257d759e31f3da5924badc169448db9563",
+      "revision": "0546409a4afa62989c6961a71f2480a9ca60bb34"
+    },
+    {
+      "path": "scripts/learner-projection.mjs",
+      "sha256": "2de3c643de9fa80c25f4aa4eb263fa9784e0b01872e66f161d88a68d6cf8b809",
+      "revision": "e4bb163e9d55449a264e2cd32fb939dee8593602"
+    },
+    {
+      "path": "scripts/canonical-content.mjs",
+      "sha256": "90fc28e4850f60dd018907056874ee60e82c2e5fc695c97c0097a5ecf812d434",
+      "revision": "ac7d7c913cad2a41ece45e5e4a3156a99f41261f"
+    },
+    {
+      "path": "tools/content-audit/audit.mjs",
+      "sha256": "78edb36a59f729221a3c9f85146ddc0aabd55102145f0aafe03742ac2bdce94d",
+      "revision": "0546409a4afa62989c6961a71f2480a9ca60bb34"
+    },
+    {
+      "path": "skills/bm-boleh-content-author/SKILL.md",
+      "sha256": "76146556c651727b04780774620691bed79c7261b4e08c056346216e8fde522f",
+      "revision": "4f7ee8f99e849da7dc67d79e5b1a8bdf7837cde4"
+    },
+    {
+      "path": "skills/bm-boleh-content-review/SKILL.md",
+      "sha256": "e61d92f9bed3578ca7c10027de9720046eb18d3c8a6e7c2e1fa3ce7b104b27a2",
+      "revision": "de45ff8b85d3578a89bc408ada390c6ea6553b95"
+    },
+    {
+      "path": "skills/bm-boleh-content-operations/SKILL.md",
+      "sha256": "2da20060801145f77da0eef2649095bff4d98265dc3b6aefd2f38ff99150eb8d",
+      "revision": "e7b2737d90ea52d40caacfeac09c19a8f86a8ee2"
+    },
+    {
+      "path": "docs/content/workflow-runbook.md",
+      "sha256": "09c2041772561c0bc93b1e5b1ecca421fcfafe67f99a76d3cb389312b0fa5ae1",
+      "revision": "e7b2737d90ea52d40caacfeac09c19a8f86a8ee2"
+    },
+    {
+      "path": "artifacts/CONTENT-OPS-04/runner-contract.json",
+      "sha256": "8dfe83be5a4a85193ccdac7dea61bde444ee48e5552adf7cd72fc41de8fd9657",
+      "revision": "e7b2737d90ea52d40caacfeac09c19a8f86a8ee2"
+    },
+    {
+      "path": "content/drafts/cnt-12-arc4.json",
+      "sha256": "2f896a5828563604360b840203ab7db79656a9be7272bf38bd2dc4a19963d145",
+      "revision": "010f92882129008c8cbc4eb4d29f11997061f13d"
+    },
+    {
+      "path": "artifacts/CNT-12/allocation.json",
+      "sha256": "7e1fd38aec17f501ad7864666cf6988c630cec7e706fc82ba093f536f030c690",
+      "revision": "dba9baa4c7b89bdb7fe6a3ca4d82fbe57b84cb4c"
+    },
+    {
+      "path": "artifacts/CNT-12/author-manifest.json",
+      "sha256": "c83699492ac4490ddc6a75f040653a981fbf09dbe41b6c4e9e58545f28e1796b",
+      "revision": "ddbde8cc2ab17f00a56bb6da3962c25e00697455"
+    },
+    {
+      "path": "artifacts/CNT-12/review.json",
+      "sha256": "27c6c6d2835886c1d7d93463812eafc78c7f524d53acd49d328b9d00d5172361",
+      "revision": "ddbde8cc2ab17f00a56bb6da3962c25e00697455"
+    },
+    {
+      "path": "artifacts/CNT-12/source-pins.json",
+      "sha256": "2505d684fa82acd875adcd5872e789977cf086e3685a7fc2048e89ba8f0b9e3a",
+      "revision": "dba9baa4c7b89bdb7fe6a3ca4d82fbe57b84cb4c"
+    },
+    {
+      "path": "artifacts/CNT-12/source-verification.json",
+      "sha256": "2e6f5924a7211981c550560f5c0485d7ac894358206a53909b2371332bfbc9e2",
+      "revision": "dba9baa4c7b89bdb7fe6a3ca4d82fbe57b84cb4c"
+    },
+    {
+      "path": "artifacts/CNT-12/verify-sources.py",
+      "sha256": "e0e8e0fa54c51e483aefc000fdbc6c8db6ba5df90effbd7b6dd2f0b80debcf75",
+      "revision": "dba9baa4c7b89bdb7fe6a3ca4d82fbe57b84cb4c"
+    },
+    {
+      "path": "artifacts/CNT-12/verify.mjs",
+      "sha256": "7d89febbfaca0f2be63c4baac0915b99089d8f88640f794ffe74e4bbd58a4045",
+      "revision": "dba9baa4c7b89bdb7fe6a3ca4d82fbe57b84cb4c"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "content/drafts/cnt-13-sparks.json",
+      "sha256": "a2a0f8dbed9c91905ce67c5521f7d76a8e940429183b46b8723e68f3214bf4fa"
+    },
+    {
+      "path": "artifacts/CNT-13/copy.json",
+      "sha256": "bb79b735c16519dbb9ee322613179878508a535f130ce0717857ccd880bf371d"
+    },
+    {
+      "path": "artifacts/CNT-13/source-pins.json",
+      "sha256": "9dcf6e35ffc7ac9fa410d70d123d8fcf808f480551fdaf27a675421a6784b162"
+    },
+    {
+      "path": "artifacts/CNT-13/source-verification.json",
+      "sha256": "da41612c05906a857c34405f53da985fec5e1c64a2ecf08b82469767885073a2"
+    },
+    {
+      "path": "artifacts/CNT-13/provenance-overlay.json",
+      "sha256": "11ed35771b6839f8136053d2eeb707037b0df301d08e3ede95219d9dd59f7cc9"
+    },
+    {
+      "path": "artifacts/CNT-13/authorship.json",
+      "sha256": "9466b905da55cfb3a79ae23d11cfd74d01c2793f4890f6a5246855b7a7f42e25"
+    },
+    {
+      "path": "artifacts/CNT-13/graph-report.json",
+      "sha256": "a48d5ed9b0fb47202ebfdd12c209788295cc8f7d5633c86914b18bb9352c34cb"
+    },
+    {
+      "path": "artifacts/CNT-13/verification.json",
+      "sha256": "3e31390edf386ee3895e0c90918c43e239cd9e7905710b408dd5e932f528ab1b"
+    },
+    {
+      "path": "artifacts/CNT-13/build.mjs",
+      "sha256": "f260c11592d28745c3a51f34cd7d65b25c4d61aeff972ff8d577c95a346f0630"
+    },
+    {
+      "path": "artifacts/CNT-13/verify.mjs",
+      "sha256": "10b3316f9c4b04b32dec9ed4c17adede77c975b4df6bfc7082d1765690af90cf"
+    },
+    {
+      "path": "artifacts/CNT-13/verify-sources.py",
+      "sha256": "abf990123e54527f30467f92106745a8fc93c8b9ea485564aac00cf76d4a3ec3"
+    },
+    {
+      "path": "artifacts/CNT-13/word-count.mjs",
+      "sha256": "a9fff46a5389ed16aab0e92274092c837a2b4c8fae5796567ddfd49e5d35f638"
+    },
+    {
+      "path": "artifacts/CNT-13/make-manifest.mjs",
+      "sha256": "87ca9d631e3e4a06ec8d5e3c55b7f565e1979ca786e09e4d187b919f78d58149"
+    }
+  ],
+  "blockers": [
+    "Independent five-lens review pending",
+    "Original narrative rights, context and register unreviewed",
+    "Qualified Malay-editor review, rights reconciliation and real learner validation remain separate gates"
+  ],
+  "verification": [
+    "node artifacts/CNT-13/build.mjs",
+    "python3 artifacts/CNT-13/verify-sources.py",
+    "node --experimental-strip-types artifacts/CNT-13/verify.mjs --write",
+    "node artifacts/CNT-13/make-manifest.mjs",
+    "node artifacts/CNT-13/make-manifest.mjs --check",
+    "shasum -a 256 -c artifacts/CNT-13/SHA256SUMS"
+  ],
+  "limits": "The synthetic pack audit is structural only. Lexical sources do not verify narrative naturalness or authorize public release."
+}
