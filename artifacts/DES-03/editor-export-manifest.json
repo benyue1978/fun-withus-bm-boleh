@@ -1,0 +1,278 @@
+{
+  "exportDate": "2026-12-15",
+  "method": "Figma editor bulk PNG export, 1x",
+  "fileKey": "cwUY3KdHl2cvPVztpe6Vu7",
+  "pageId": "35:119",
+  "frames": [
+    {
+      "frame": "13",
+      "title": "Template / word meaning / sample copy",
+      "node": "43:269",
+      "file": "43-269.png",
+      "width": 390,
+      "height": 844,
+      "sha256": "6cedc70880c3a122d670df938eeb4d6468245b08df4125f1f30eae97c70a25b0"
+    },
+    {
+      "frame": "14",
+      "title": "Feedback / word meaning / draft",
+      "node": "43:299",
+      "file": "43-299.png",
+      "width": 390,
+      "height": 844,
+      "sha256": "306fe85a0ab6d41ead8ced524315608429d17c40d3befa831eb245dea5ae7858"
+    },
+    {
+      "frame": "15",
+      "title": "Template / sentence order / sample",
+      "node": "43:322",
+      "file": "43-322.png",
+      "width": 390,
+      "height": 844,
+      "sha256": "b9e4d8d5dcea68148338a0fa564a9f92175270b7d56016f6ed390a899c6ee3b3"
+    },
+    {
+      "frame": "16",
+      "title": "Feedback / sentence order / draft",
+      "node": "43:350",
+      "file": "43-350.png",
+      "width": 390,
+      "height": 844,
+      "sha256": "8c941acdee0b2b5b465bba348a2ca437a97b15e7a8787548964c58d3aaa5bb12"
+    },
+    {
+      "frame": "17",
+      "title": "Template / context match / sample",
+      "node": "43:373",
+      "file": "43-373.png",
+      "width": 390,
+      "height": 844,
+      "sha256": "d0095a05e30b045c8eb1901b10ff34a5e49ccfd955d458c40e3b9915f82442dd"
+    },
+    {
+      "frame": "18",
+      "title": "Feedback / context match / draft",
+      "node": "43:403",
+      "file": "43-403.png",
+      "width": 390,
+      "height": 844,
+      "sha256": "ee3a5089cf35a1ff9332e48d3420d62fee1a305e4eabe85fa6198d394276b6e5"
+    },
+    {
+      "frame": "19",
+      "title": "Template / situation choice / sample",
+      "node": "43:426",
+      "file": "43-426.png",
+      "width": 390,
+      "height": 844,
+      "sha256": "3bb3db042e700b602455af69370b81250865378131bc0ccd896d8cba0f12c247"
+    },
+    {
+      "frame": "20",
+      "title": "Feedback / final step / draft copy",
+      "node": "43:456",
+      "file": "43-456.png",
+      "width": 390,
+      "height": 844,
+      "sha256": "ffbe7cefe9f2460854a52fe3eb6d5315c14ab39c14c29d504abc251122816edb"
+    },
+    {
+      "frame": "21",
+      "title": "Spark / unsaved",
+      "node": "43:479",
+      "file": "43-479.png",
+      "width": 390,
+      "height": 844,
+      "sha256": "c57048f2408d86a826725256e176bfa69534d1b928d1751196167c24507ae525"
+    },
+    {
+      "frame": "22",
+      "title": "Spark / saved after acknowledgement",
+      "node": "43:507",
+      "file": "43-507.png",
+      "width": 390,
+      "height": 844,
+      "sha256": "d15929f44afbdac99a86336ac1d57c52e4464cfc8d2fe5ed1246bb6a1d4ec852"
+    },
+    {
+      "frame": "23",
+      "title": "Offline / pending save / recovery",
+      "node": "43:534",
+      "file": "43-534.png",
+      "width": 390,
+      "height": 844,
+      "sha256": "c2bab786349cb04b2fa83e73713e840616cc8cef046e1f5cf983b6b0b066e6ce"
+    },
+    {
+      "frame": "24",
+      "title": "Edition complete / saved target / next review",
+      "node": "43:558",
+      "file": "43-558.png",
+      "width": 390,
+      "height": 844,
+      "sha256": "a90688f82c8b83512525c04dc8ee95e6a52d6dbe8734982434424f5faaf12731"
+    },
+    {
+      "frame": "25",
+      "title": "Review due / Day 09 / five-item queue",
+      "node": "44:397",
+      "file": "44-397.png",
+      "width": 390,
+      "height": 844,
+      "sha256": "b5cfc2de807ec66bdb99322217c4695446df77ccba7262935bc9367755af1c71"
+    },
+    {
+      "frame": "26",
+      "title": "Review answered / four remain",
+      "node": "44:430",
+      "file": "44-430.png",
+      "width": 390,
+      "height": 844,
+      "sha256": "c2aa96256c68cc1d2554856cc5ca303186c2725e94ef44a44f9473bc5db0c967"
+    },
+    {
+      "frame": "27",
+      "title": "Review due / single-item test branch",
+      "node": "44:455",
+      "file": "44-455.png",
+      "width": 390,
+      "height": 844,
+      "sha256": "b495467a4776e7298258470d8717a1bcf6b65301018a30cfbf04e4d169077c41"
+    },
+    {
+      "frame": "28",
+      "title": "Review empty / after single item",
+      "node": "44:488",
+      "file": "44-488.png",
+      "width": 390,
+      "height": 844,
+      "sha256": "0462a2b3e32b0abf9d3b41bf3b7646f5dde6b255a32fccd77649f2493c7dcd16"
+    },
+    {
+      "frame": "29",
+      "title": "Today / desktop",
+      "node": "44:516",
+      "file": "44-516.png",
+      "width": 1440,
+      "height": 900,
+      "sha256": "c7fff29c1a0f0843c653deb029660572f964ab2a7e63c2bd14390e57aa8f1703"
+    },
+    {
+      "frame": "30",
+      "title": "Review due / desktop",
+      "node": "44:541",
+      "file": "44-541.png",
+      "width": 1440,
+      "height": 900,
+      "sha256": "23029b8b3892b7652a173bdf2ec7f09387cf3f2a6281ce1117b8294cb817ff55"
+    },
+    {
+      "frame": "31",
+      "title": "Puzzle / tablet",
+      "node": "44:567",
+      "file": "44-567.png",
+      "width": 768,
+      "height": 1024,
+      "sha256": "b3a6c84c8682e80f5ab6659991a6221ed0259d0cd68252aea554e45cefa0925a"
+    },
+    {
+      "frame": "32",
+      "title": "Puzzle / step 1 default",
+      "node": "49:457",
+      "file": "49-457.png",
+      "width": 390,
+      "height": 844,
+      "sha256": "0c8848353d4ce553414c7a9d979284937631ea1abac27ed6c3de26f9c87328c9"
+    },
+    {
+      "frame": "33",
+      "title": "Puzzle / Hint 2 / selected A",
+      "node": "49:488",
+      "file": "49-488.png",
+      "width": 390,
+      "height": 844,
+      "sha256": "0e24c5bc1640b0bab7728461f62b8b8098ce1b58ee3e7867cdf6cf6b040b4865"
+    },
+    {
+      "frame": "34",
+      "title": "Feedback / correct with hint",
+      "node": "49:521",
+      "file": "49-521.png",
+      "width": 390,
+      "height": 844,
+      "sha256": "e99c83b5fe1d57b8a1d64ad86d1ea712d18f19db809649a3d8236f078820f30d"
+    },
+    {
+      "frame": "35",
+      "title": "Feedback / incorrect choice C",
+      "node": "49:546",
+      "file": "49-546.png",
+      "width": 390,
+      "height": 844,
+      "sha256": "8c3a801eb9d5dbb5a0971588bab81b500627c5fe4e7ca1d224eb740f08bf7955"
+    },
+    {
+      "frame": "36",
+      "title": "Pre-release / route explanation",
+      "node": "49:570",
+      "file": "49-570.png",
+      "width": 390,
+      "height": 844,
+      "sha256": "9f22e16699aa7b68b60bb053bdb313549301ec42ddc366e80262d957eecbebad"
+    },
+    {
+      "frame": "37",
+      "title": "Catch-up / Day 07 generic template shell",
+      "node": "49:596",
+      "file": "49-596.png",
+      "width": 390,
+      "height": 844,
+      "sha256": "bfd5cc96881a2e5d84aaa11ad3075f99727a87b74d94b1ec2517c0b50ef26639"
+    },
+    {
+      "frame": "38",
+      "title": "Review deferred / return at 20:00",
+      "node": "49:626",
+      "file": "49-626.png",
+      "width": 390,
+      "height": 844,
+      "sha256": "e9d840c107ffc1fada414108bb351c9bb841ecea86e1a40014fab4a207adfe9c"
+    },
+    {
+      "frame": "39",
+      "title": "Review / position 2 of 5 / four remain",
+      "node": "49:650",
+      "file": "49-650.png",
+      "width": 390,
+      "height": 844,
+      "sha256": "d454e99fb1034f77cef52f5718f0bc2cd4159ebb822d1b7ea3c9b96e085c186f"
+    },
+    {
+      "frame": "40",
+      "title": "Puzzle / step 1 / selected C",
+      "node": "51:547",
+      "file": "51-547.png",
+      "width": 390,
+      "height": 844,
+      "sha256": "08d8668ff6b2eac79ca7ac25642ddd8e649fa7b35d3b0b8c5136ea3e3e7edf1c"
+    },
+    {
+      "frame": "41",
+      "title": "Today / after Day 08 completion / review due tomorrow",
+      "node": "51:577",
+      "file": "51-577.png",
+      "width": 390,
+      "height": 844,
+      "sha256": "b0022ef90c605bfbf07b822dced70564400b4c91875ac5e88200fd439ccbb695"
+    },
+    {
+      "frame": "42",
+      "title": "Content and validation status annotation",
+      "node": "51:603",
+      "file": "51-603.png",
+      "width": 1480,
+      "height": 360,
+      "sha256": "0df7dda2269be5307d657602f59059c5449b529427caa59c04202d1d48637707"
+    }
+  ]
+}

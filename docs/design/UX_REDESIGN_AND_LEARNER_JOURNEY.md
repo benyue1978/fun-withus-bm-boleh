@@ -14,7 +14,7 @@
 | B. City Signal 街机 | 高对比城市告示牌和快速回合面板，强调短时挑战和节奏。 | 首屏冲击强、快速再玩直观。 | 容易滑向通用街机/排行榜，阅读与错误解释容易被挤压。 | 保留为候选视觉，不作为完整流程方向。 |
 | C. Pocket Quest Log 任务手册 | 用收集的车票/短笺、文字叙事和行程印记表现学习记录。 | 适合 Spark 长文和保存词句；数据易导出。 | 视觉可能退回阅读应用，答题玩法弱；与旧版 Editorial Field Notes 重叠。 | 保留为候选视觉，不作为完整流程方向。 |
 
-三种方向必须使用同一个内容 fixture 比较。选择 A 是本轮设计判断，不是用户偏好研究结果。Figma 先展示方向对照，再制作 A 的完整状态稿；若真实学习者测试显著偏好其他方向，应保留内容/时间契约并重新检查视觉提案。设计参考和禁止照搬项记录在[视觉参考](./VISUAL_REFERENCES.md)。本轮权威视觉稿位于现有 Figma 文件的新页面 [`02 — Jalan Kata / Product Journey`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=35-119)；[handoff/frame 清单](./FIGMA_HANDOFF.md)列出状态组、ID 和限制。旧 `Page 1` 仅用于历史方向探索。Figma 当前显示待重连同步状态，因此云端持久化尚未确认。
+三种方向必须使用同一个内容 fixture 比较。选择 A 是本轮设计判断，尚无真实学习者偏好证据。推荐方向覆盖完整状态稿，若真实学习者测试显著偏好其他方向，应保留内容/时间契约并重新检查视觉提案。设计参考和禁止照搬项记录在[视觉参考](./VISUAL_REFERENCES.md)。当前视觉验收以[仓库设计交接](./DESIGN_HANDOFF.md)为准，历史 Figma 画板见[历史清单](./FIGMA_HANDOFF.md)。
 
 ## 视觉方向：Jalan Kata
 
@@ -24,7 +24,7 @@
 - **字体：**Barlow Condensed 用作短标题与路线牌；Karla 用于正文、选项和解释。指定 fallback 与实现审查见根目录 DESIGN.md。
 - **层级：**今日任务 → 场景 → 问题和选项 → 解释 → Spark → 保存与复习。每屏只保留一个主要动作。
 - **动效：**任务开始时路线聚焦当前站；选择时边框/图标明确变化；提交后反馈进入视线。没有持续漂浮、卡片上浮和自动滚动动画。减少动态模式仍完整表达状态。
-- **token 数据：**语义颜色、尺寸、字体授权与状态记录在[ui-design-tokens.json](./ui-design-tokens.json)；Figma 不作为唯一规范。
+- **token 数据：**语义颜色、尺寸、字体授权与状态记录在[ui-design-tokens.json](./ui-design-tokens.json)；Figma 可选，仓库设计源码与交接记录用于验收。
 
 ## 共享内容 fixture 和关系图
 
@@ -79,7 +79,7 @@ flowchart LR
 | Offline / pending save | 弱网或断网时保留答案并恢复。 | 离线状态、待保存或保存失败的事实、已保留的选择、重试操作。 | Retry 后只有确认成功才改为 saved/completed。已写入本地 `pendingActions` journal 的动作，刷新后恢复 pending 并可重试；已确认的进度仍显示 saved/completed。若 journal 写入本身未确认，草稿只在当前内存中，必须提示刷新/关闭可能丢失，并提供当前会话内重试。 |
 | Research export / withdrawal (external study only) | 选择是否提供已同意的研究事件，或撤回并删除本机事件。 | 导出前显示 `research-events-v1.json` 范围和文件离开设备后的保留说明；与 progress export 分开。 | 用户明确下载才导出；撤回后停止记录并清除本机研究日志；没有同意/导出时相关 metrics 标记 unavailable。 |
 
-主导航建议为 Today、Route、Review、Pocket。Pocket 聚合保存的短语；Route 包含 Archive；任何导航重命名都要同步文案、Figma 和实现，不新造重复入口。
+主导航建议为 Today、Route、Review、Pocket。Pocket 聚合保存的短语；Route 包含 Archive；任何导航重命名都要同步文案、仓库设计源码和实现，不新造重复入口。
 
 ## 时间和状态矩阵
 
@@ -98,28 +98,28 @@ flowchart LR
 
 ## 过程和职责交接
 
-每个界面工作包都要有：输入 fixture IDs、Figma frame 名称/ID/视口、仓库中的 copy/行为出处、导出截图、reviewer、finding ID、修复和同 reviewer recheck。产出文件要让实现 agent 可以离开 Figma 继续工作；Figma 文件不可作为唯一的行为规格、时间算法或内容数据库。当前 Figma 状态稿和画板索引见[handoff 清单](./FIGMA_HANDOFF.md)；当前截图检视不等于带日期的导出、原型点击路径或云端同步确认。
+每个界面工作包都要有：输入 fixture IDs、可编辑源文件与 revision、视口、仓库中的 copy/行为出处、带日期的浏览器截图、reviewer、finding ID、修复和同 reviewer recheck。产出文件要让实现 agent 仅凭干净检出的仓库继续工作。具体要求见[设计交接](./DESIGN_HANDOFF.md)。
 
 协作顺序：设计 agent 提交 frame → 静态关系 reviewer 检查 ID/数据链 → 时间 reviewer 检查日期边界与回流 → 旅程 reviewer 走完首次、错答、复习和恢复流程 → 可移植性/无障碍 reviewer 检查 tokens/尺寸/交接 → 作者修正 → 同一 reviewer 复核作者的修复；不得作者自批。
 
-**原型验收目标（当前未完成）：**Figma Prototype 应提供五个可点选 flow starting point，并标注各自 fixture：① pack 发布前首次进入（只看路线，无 Puzzle CTA）；② Day 08 发布后的 released first run；③ Day 09 returning/catch-up（5 条 due 和最早未完成内容）；④独立单条 due-item 测试 fixture（只验证答完唯一一条后显示 empty，不替代 Day 09 五条队列）；⑤ offline/pending-save recovery。至少测试以下路径且没有死路：released first run → Puzzle → incorrect feedback → retry → correct feedback → Spark unsaved → saved → edition complete；hint open → submit → hinted feedback；offline save failure → pending recovery → retry success → saved；单条 due review → answered → empty queue；五条 Day 09 队列答完首条后仍显示 4 条 due、位置 2/5；returning Today → Route/Archive → oldest incomplete edition → Puzzle。另需加入非 MYT profile-local due 与 Day 30-complete-with-backlog 状态变体，或把视觉验收范围明确限制到默认 MYT 状态并把这两项留作规格向量。所有完整状态和分支以本文件屏幕契约为准，不再称“七屏”。Pre-release 起点只允许查看路线，不得连到未来 Puzzle。交互连接验证的是原型跳转，不证明本地存储、设备时钟或真实学习行为。
+**原型验收目标（待独立验收）：**可运行的仓库原型应提供五个可点选的旅程起点，并标注各自 fixture：① pack 发布前首次进入（只看路线，无 Puzzle CTA）；② Day 08 发布后的 released first run；③ Day 09 returning/catch-up（5 条 due 和最早未完成内容）；④独立单条 due-item 测试 fixture（只验证答完唯一一条后显示 empty，不替代 Day 09 五条队列）；⑤ offline/pending-save recovery。至少测试以下路径且没有死路：released first run → Puzzle → incorrect feedback → retry → correct feedback → Spark unsaved → saved → edition complete；hint open → submit → hinted feedback；offline save failure → pending recovery → retry success → saved；单条 due review → answered → empty queue；五条 Day 09 队列答完首条后仍显示 4 条 due、位置 2/5；returning Today → Route/Archive → oldest incomplete edition → Puzzle。另需加入非 MYT profile-local due 与 Day 30-complete-with-backlog 状态变体，并记录各自的时间输入与预期状态。所有完整状态和分支以本文件屏幕契约为准，不再称“七屏”。Pre-release 起点只允许查看路线，不得连到未来 Puzzle。交互连接验证的是原型跳转，不证明本地存储、设备时钟或真实学习行为。
 
 ## 可移植性约定
 
 - 所有机器可读 token 数值唯一以[ui-design-tokens.json](./ui-design-tokens.json)为准；根目录 DESIGN.md 解释语义、用法和无障碍约束。文档示例与 manifest 不一致时，manifest 胜出并需修作文档。MVP CSS/PWA 用 CSS px 与语义变量，保留原 token 名和值。未来 iOS/Android adapter 仅是后续平台映射方向，MVP 不承诺 native portability；pt/dp、动态字体缩放和 safe-area 映射须在 native 决策前另定，不能按 1:1 换算。
-- 页面 copy、稳定内容 ID、答题/反馈/保存/时间行为引用仓库文档与 JSON schema；不得只写进 Figma text layer。
+- 页面 copy、稳定内容 ID、答题/反馈/保存/时间行为引用仓库文档与 JSON schema；不得只写在视觉稿中。
 - 按 320/390/768/1440 CSS px 记录内容顺序、伸缩规则、滚动和浏览器 safe-area；MVP 验证 200% browser zoom 与文字重排；UI 不绑定 Figma page coordinate。
-- Figma 只承载可编辑视觉层和原型关系；重复选项、按钮、路线点作为组件实例，不能用整页位图伪装编辑稿。
+- 可编辑源码须保留重复选项、按钮和路线点的结构与行为；不能用整页位图代替。Figma 可选。
 - 图像/字体依赖记录来源、许可证和 fallback；无外部插画也能读懂场景和完成任务。
 - 运行时层不依赖 Figma、Tailwind、远端 CDN 或在线 AI 才可显示已发布题目。
 
 ## 验收证据
 
-1. Figma 中方向对比画板和推荐方向的全部屏幕/状态契约（含发布前、首访、回流、错答/重试、提示、保存失败、复习与恢复分支）可编辑并引用共享 fixture。
+1. 仓库内方向对比源码和推荐方向的全部屏幕/状态契约（含发布前、首访、回流、错答/重试、提示、保存失败、复习与恢复分支）可编辑、可复现并引用共享 fixture。
 2. 320、390、768、1440 px 的关键布局无截断、溢出、遮挡；至少完整检查 320/390 的 Puzzle 和 390/1440 的 Today/Review。
 3. 记录根目录 DESIGN.md 六组语义颜色的指定组合的未四舍五入对比计算，并对实际可见 text/control/state pair 做独立核查；所有状态不只靠颜色。
-4. Figma 可点 prototype 按钮覆盖 first run、错答、hint、save error/retry、return/catch-up、due/empty 等路径；每个核心任务都能指出入口、下一步、可退出位置、恢复方式和完成触发条件。timezone change、Day 30 完成-with-backlog 作为状态规格向量验证，不把静态画板冒称为可运行日历/本地存储。
-5. 记录无法由 Figma 原型证明的内容，包括真实键盘焦点顺序、屏幕阅读器播报、200% zoom、实际 IndexedDB durability、设备时钟变更和真实学习者理解；这些进入后续实现/backlog，而不是冒称通过。
+4. 可运行原型的按钮覆盖 first run、错答、hint、save error/retry、return/catch-up、due/empty 等路径；每个核心任务都能指出入口、下一步、可退出位置、恢复方式和完成触发条件。timezone change、Day 30 完成-with-backlog 作为状态规格向量验证，不把静态画板冒称为可运行日历/本地存储。
+5. 记录无法由设计原型证明的内容，包括真实键盘焦点顺序、屏幕阅读器播报、200% zoom、实际 IndexedDB durability、设备时钟变更和真实学习者理解；这些进入后续实现/backlog，而不是冒称通过。
 6. 完成五视角独立 agent review 和修复后 recheck。外部学习者或合格编辑未参与时，明示外部验证待完成。
 
 ## 当前设计验证状态（2026-12-06）
