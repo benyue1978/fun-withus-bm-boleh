@@ -1,0 +1,142 @@
+{
+  "result": "pass",
+  "draftSha256": "3db2e617e27bf5d799b52eb03a596518edf6c4285f3b6a2089da25459887d804",
+  "puzzles": 2,
+  "steps": 10,
+  "reusedTargets": 10,
+  "templateCounts": {
+    "situation-register.v1": 8,
+    "word-form-meaning.v1": 8,
+    "sentence-ordering.v1": 8,
+    "context-expression-matching.v1": 6
+  },
+  "wholePackTemplateBalance": false,
+  "newTargets": 0,
+  "newFirstTransferPrompts": 0,
+  "priorUniqueTargets": 140,
+  "priorFirstTransferPrompts": 140,
+  "typedRoutes": 20,
+  "wordCounts": [
+    {
+      "stepId": "edition-29-puzzle-01-step-01",
+      "prompt": 7,
+      "hints": [
+        6,
+        8
+      ],
+      "feedback": [
+        11,
+        8
+      ]
+    },
+    {
+      "stepId": "edition-29-puzzle-01-step-02",
+      "prompt": 7,
+      "hints": [
+        4,
+        5
+      ],
+      "feedback": [
+        11,
+        8
+      ]
+    },
+    {
+      "stepId": "edition-29-puzzle-01-step-03",
+      "prompt": 7,
+      "hints": [
+        6,
+        6
+      ],
+      "feedback": [
+        11,
+        6
+      ]
+    },
+    {
+      "stepId": "edition-29-puzzle-01-step-04",
+      "prompt": 7,
+      "hints": [
+        4,
+        5
+      ],
+      "feedback": [
+        11,
+        11
+      ]
+    },
+    {
+      "stepId": "edition-29-puzzle-01-step-05",
+      "prompt": 7,
+      "hints": [
+        4,
+        10
+      ],
+      "feedback": [
+        10,
+        8
+      ]
+    },
+    {
+      "stepId": "edition-30-puzzle-01-step-01",
+      "prompt": 7,
+      "hints": [
+        6,
+        8
+      ],
+      "feedback": [
+        10,
+        10
+      ]
+    },
+    {
+      "stepId": "edition-30-puzzle-01-step-02",
+      "prompt": 7,
+      "hints": [
+        5,
+        6
+      ],
+      "feedback": [
+        11,
+        7
+      ]
+    },
+    {
+      "stepId": "edition-30-puzzle-01-step-03",
+      "prompt": 7,
+      "hints": [
+        5,
+        11
+      ],
+      "feedback": [
+        10,
+        7
+      ]
+    },
+    {
+      "stepId": "edition-30-puzzle-01-step-04",
+      "prompt": 7,
+      "hints": [
+        6,
+        7
+      ],
+      "feedback": [
+        9,
+        6
+      ]
+    },
+    {
+      "stepId": "edition-30-puzzle-01-step-05",
+      "prompt": 7,
+      "hints": [
+        5,
+        8
+      ],
+      "feedback": [
+        12,
+        9
+      ]
+    }
+  ],
+  "scope": "Direct graph, source and target references checked against accepted graphs. Real evaluator uses an otherwise synthetic 30-puzzle projection. No Spark text is authored."
+}

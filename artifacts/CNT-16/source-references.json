@@ -1,0 +1,184 @@
+[
+  {
+    "targetId": "lex-bm-tiket-001",
+    "graphPath": "content/drafts/cnt-08-arc3.json",
+    "sourceId": "cnt08-source-l269860",
+    "rightsId": "cnt08-source-l269860-rights",
+    "rightsStatus": "eligible",
+    "pinPath": "artifacts/CNT-08/source-pins.json",
+    "pin": {
+      "lemma": "tiket",
+      "language": "Q9237",
+      "lexeme": "L269860",
+      "revision": 2305398366,
+      "sense": "L269860-S1",
+      "sourceGloss": "ticket",
+      "entityJsonSha256": "598119aae38bf4068cfedfbc2a4e038c3a3544ee1af91a2ab9063e6cdd394fe3",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/L269860.json?revision=2305398366"
+    }
+  },
+  {
+    "targetId": "lex-bm-pemandu-001",
+    "graphPath": "content/drafts/cnt-08-arc3.json",
+    "sourceId": "cnt08-source-l673725",
+    "rightsId": "cnt08-source-l673725-rights",
+    "rightsStatus": "eligible",
+    "pinPath": "artifacts/CNT-08/source-pins.json",
+    "pin": {
+      "lemma": "pemandu",
+      "language": "Q9237",
+      "lexeme": "L673725",
+      "revision": 2347551752,
+      "sense": "L673725-S1",
+      "sourceGloss": "driver",
+      "entityJsonSha256": "c7d8b0cd1707026250728609ac13c352837ba5704517cae1f9f429113c079b32",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/L673725.json?revision=2347551752"
+    }
+  },
+  {
+    "targetId": "lex-bm-harga-001",
+    "graphPath": "content/drafts/cnt-04-target-graph.json",
+    "sourceId": "cnt04-source-l409435",
+    "rightsId": "cnt04-rights-l409435",
+    "rightsStatus": "eligible",
+    "pinPath": "artifacts/CNT-04/source-pins.json",
+    "pin": {
+      "lemma": "harga",
+      "language": "Q9237",
+      "lexeme": "L409435",
+      "revision": 2315120397,
+      "sense": "L409435-S1",
+      "sourceGloss": "price",
+      "entityJsonSha256": "4c72c3d6f7ebf017d22a93679cb1df2c10c84cbfaba2c515b400b9613d3c1fc2",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/L409435.json?revision=2315120397"
+    }
+  },
+  {
+    "targetId": "lex-bm-bayar-001",
+    "graphPath": "content/drafts/cnt-06-target-graph.json",
+    "sourceId": "cnt06-source-l617896",
+    "rightsId": "cnt06-source-l617896-rights",
+    "rightsStatus": "eligible",
+    "pinPath": "artifacts/CNT-06/source-pins.json",
+    "pin": {
+      "type": "wikidata",
+      "lemma": "bayar",
+      "language": "Q9237",
+      "lexeme": "L617896",
+      "revision": 2297081803,
+      "sense": "L617896-S1",
+      "sourceGloss": "to pay",
+      "entityJsonSha256": "60b0e18019c703a5310492e669d1985c76100159185688d17e813aefa22e2e0b",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/L617896.json?revision=2297081803",
+      "license": "CC0 1.0"
+    }
+  },
+  {
+    "targetId": "lex-bm-bilik-001",
+    "graphPath": "content/drafts/cnt-04-target-graph.json",
+    "sourceId": "cnt04-source-l408863",
+    "rightsId": "cnt04-rights-l408863",
+    "rightsStatus": "eligible",
+    "pinPath": "artifacts/CNT-04/source-pins.json",
+    "pin": {
+      "lemma": "bilik",
+      "language": "Q9237",
+      "lexeme": "L408863",
+      "revision": 2300425985,
+      "sense": "L408863-S1",
+      "sourceGloss": "room",
+      "entityJsonSha256": "4e2368b1ab298f9ff82c8ce522b0d1c3c784c490cf47a456f4b25685da9c07f9",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/L408863.json?revision=2300425985"
+    }
+  },
+  {
+    "targetId": "lex-bm-klinik-001",
+    "graphPath": "content/drafts/cnt-12-arc4.json",
+    "sourceId": "cnt12-source-l483510",
+    "rightsId": "cnt12-source-l483510-rights",
+    "rightsStatus": "eligible",
+    "pinPath": "artifacts/CNT-12/source-pins.json",
+    "pin": {
+      "lemma": "klinik",
+      "language": "Q9237",
+      "lexeme": "L483510",
+      "revision": 2330767321,
+      "sense": "L483510-S1",
+      "sourceGloss": "clinic (medical treatment facility)",
+      "entityJsonSha256": "060f60bc66541c134efb2d966216ceb9968d4233a3879136e68eab4a685e964b",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/L483510.json?revision=2330767321"
+    }
+  },
+  {
+    "targetId": "lex-bm-ubat-001",
+    "graphPath": "content/drafts/cnt-12-arc4.json",
+    "sourceId": "cnt12-source-l310891",
+    "rightsId": "cnt12-source-l310891-rights",
+    "rightsStatus": "eligible",
+    "pinPath": "artifacts/CNT-12/source-pins.json",
+    "pin": {
+      "lemma": "ubat",
+      "language": "Q9237",
+      "lexeme": "L310891",
+      "revision": 2296782981,
+      "sense": "L310891-S1",
+      "sourceGloss": "medicine",
+      "entityJsonSha256": "012d1f55654ed61ce0ef017a4f3e60b824616e266c3c569a17be6dd2f770b65b",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/L310891.json?revision=2296782981"
+    }
+  },
+  {
+    "targetId": "lex-bm-suhu-001",
+    "graphPath": "content/drafts/cnt-14-arc4.json",
+    "sourceId": "cnt14-source-l577684",
+    "rightsId": "cnt14-source-l577684-rights",
+    "rightsStatus": "eligible",
+    "pinPath": "artifacts/CNT-14/source-pins.json",
+    "pin": {
+      "lemma": "suhu",
+      "language": "Q9237",
+      "lexeme": "L577684",
+      "revision": 2297131248,
+      "sense": "L577684-S1",
+      "sourceGloss": "temperature",
+      "entityJsonSha256": "ffdfa58603354ad5ba1919e32b3320c826e7707a0f209ddf4859b102f40d1a00",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/L577684.json?revision=2297131248"
+    }
+  },
+  {
+    "targetId": "lex-bm-pemeriksaan-001",
+    "graphPath": "content/drafts/cnt-14-arc4.json",
+    "sourceId": "cnt14-source-l625055",
+    "rightsId": "cnt14-source-l625055-rights",
+    "rightsStatus": "eligible",
+    "pinPath": "artifacts/CNT-14/source-pins.json",
+    "pin": {
+      "lemma": "pemeriksaan",
+      "language": "Q9237",
+      "lexeme": "L625055",
+      "revision": 2296855135,
+      "sense": "L625055-S1",
+      "sourceGloss": "process of examination, inspection",
+      "entityJsonSha256": "f20eb5205e1cd625b2be3269906aac8ea1094ad66c2094f9853874a477271071",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/L625055.json?revision=2296855135"
+    }
+  },
+  {
+    "targetId": "lex-bm-saiz-001",
+    "graphPath": "content/drafts/cnt-12-arc4.json",
+    "sourceId": "cnt12-source-l480582",
+    "rightsId": "cnt12-source-l480582-rights",
+    "rightsStatus": "eligible",
+    "pinPath": "artifacts/CNT-12/source-pins.json",
+    "pin": {
+      "lemma": "saiz",
+      "language": "Q9237",
+      "lexeme": "L480582",
+      "revision": 2306007374,
+      "sense": "L480582-S1",
+      "sourceGloss": "size",
+      "entityJsonSha256": "82cd9606064c99773f316168f35172f8c1c794eeba30be43e23475a6b90753ba",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/L480582.json?revision=2306007374"
+    }
+  }
+]

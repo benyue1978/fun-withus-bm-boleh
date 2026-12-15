@@ -1,0 +1,92 @@
+[
+  {
+    "form": "tiket",
+    "left": ["Anda perlu menunjukkan bukti perjalanan bas.", "Anda mahu mengetahui nombor bilik hotel."],
+    "right": ["Ini tiket bas saya.", "Apakah nombor bilik saya?"],
+    "hint1": "Cari bukti yang digunakan untuk perjalanan.",
+    "hint2": "Tiket membuktikan perjalanan, manakala nombor mengenal pasti bilik.",
+    "acceptReason": "Ayat tiket menunjukkan bukti perjalanan, manakala soalan nombor mengenal pasti bilik.",
+    "rejectReason": "Soalan nombor bilik tidak menunjukkan bukti perjalanan bas."
+  },
+  {
+    "form": "pemandu",
+    "left": ["Anda mahu menyebut orang yang memandu bas.", "Anda mahu menyebut orang yang menaiki bas sebagai penumpang."],
+    "right": ["Pemandu itu memandu bas.", "Penumpang itu menunggu di dalam bas."],
+    "hint1": "Perhatikan tugas setiap orang.",
+    "hint2": "Pemandu mengawal bas, penumpang menaikinya.",
+    "acceptReason": "Pemandu memandu bas, manakala penumpang berada di dalam bas sebagai penumpang.",
+    "rejectReason": "Ayat tentang penumpang tidak menyebut orang yang memandu."
+  },
+  {
+    "form": "harga",
+    "left": ["Anda mahu bertanya jumlah wang untuk membeli buku.", "Anda sudah memilih barang dan mahu membuat bayaran."],
+    "right": ["Berapakah harga buku ini?", "Saya mahu bayar sekarang."],
+    "hint1": "Bezakan bertanya jumlah dengan membuat bayaran.",
+    "hint2": "Harga ialah jumlah yang perlu dibayar.",
+    "acceptReason": "Soalan harga meminta jumlah wang, manakala ayat kedua menyatakan niat membayar.",
+    "rejectReason": "Niat membayar tidak meminta harga buku."
+  },
+  {
+    "form": "bayar",
+    "left": ["Anda mahu membuat bayaran di kaunter.", "Anda mahu menyemak wang baki selepas membayar."],
+    "right": ["Saya mahu bayar di kaunter.", "Saya mahu semak baki wang."],
+    "hint1": "Cari tindakan membuat bayaran.",
+    "hint2": "Bayar berlaku sebelum baki disemak.",
+    "acceptReason": "Ayat pertama menyatakan tindakan bayar, manakala ayat kedua menyatakan semakan baki.",
+    "rejectReason": "Menyemak baki berlaku selepas bayaran dan tidak menyatakan niat untuk bayar."
+  },
+  {
+    "form": "bilik",
+    "left": ["Anda mahu meminta tempat tidur di hotel.", "Anda mahu memberitahu lokasi mesyuarat di tempat kerja."],
+    "right": ["Saya mahu bilik untuk bermalam.", "Mesyuarat itu di pejabat."],
+    "hint1": "Fikirkan tempat untuk bermalam.",
+    "hint2": "Bilik boleh digunakan untuk tidur, pejabat ialah tempat urusan kerja.",
+    "acceptReason": "Bilik diminta untuk bermalam, manakala pejabat disebut sebagai lokasi mesyuarat.",
+    "rejectReason": "Ayat tentang pejabat tidak meminta bilik untuk bermalam."
+  },
+  {
+    "form": "klinik",
+    "left": ["Anda mahu berjumpa doktor di tempat rawatan kecil.", "Anda mahu mendapatkan ubat di tempat yang menjualnya."],
+    "right": ["Saya mahu ke klinik untuk berjumpa doktor.", "Saya mahu ke farmasi untuk mendapatkan ubat."],
+    "hint1": "Bezakan tujuan lawatan ke kedua-dua tempat.",
+    "hint2": "Klinik untuk berjumpa doktor, farmasi untuk mendapatkan ubat.",
+    "acceptReason": "Klinik sepadan dengan lawatan berjumpa doktor, farmasi dengan mendapatkan ubat.",
+    "rejectReason": "Ayat ke farmasi menyatakan tujuan mendapatkan ubat, bukan berjumpa doktor."
+  },
+  {
+    "form": "ubat",
+    "left": ["Anda mahu meminta petugas menunjukkan label ubat.", "Anda mahu bertanya waktu menerima rawatan."],
+    "right": ["Boleh tunjukkan label ubat ini?", "Bilakah rawatan saya?"],
+    "hint1": "Cari benda yang mempunyai label.",
+    "hint2": "Ubat mempunyai label yang boleh ditunjukkan.",
+    "acceptReason": "Permintaan pertama menyebut label ubat, manakala soalan kedua bertanya waktu rawatan.",
+    "rejectReason": "Soalan waktu rawatan tidak meminta label ubat."
+  },
+  {
+    "form": "suhu",
+    "left": ["Anda mahu mengetahui bacaan panas atau sejuk badan.", "Anda mahu mengetahui nombor giliran anda."],
+    "right": ["Berapakah suhu badan saya?", "Berapakah nombor giliran saya?"],
+    "hint1": "Cari ukuran panas atau sejuk.",
+    "hint2": "Suhu ialah bacaan panas atau sejuk, nombor pula mengenal pasti giliran.",
+    "acceptReason": "Soalan suhu meminta bacaan badan, manakala soalan nombor meminta giliran.",
+    "rejectReason": "Nombor giliran tidak memberikan bacaan suhu badan."
+  },
+  {
+    "form": "pemeriksaan",
+    "left": ["Anda mahu bertanya waktu doktor menilai keadaan anda.", "Anda mahu bertanya waktu menerima rawatan."],
+    "right": ["Bilakah pemeriksaan saya?", "Bilakah rawatan saya?"],
+    "hint1": "Bezakan penilaian keadaan daripada tindakan merawat.",
+    "hint2": "Pemeriksaan menilai keadaan, rawatan melibatkan usaha merawat.",
+    "acceptReason": "Pemeriksaan merujuk penilaian keadaan, manakala rawatan merujuk tindakan merawat.",
+    "rejectReason": "Soalan rawatan tidak bertanya waktu pemeriksaan."
+  },
+  {
+    "form": "saiz",
+    "left": ["Baju yang dicuba terlalu kecil. Minta ukuran yang lebih besar.", "Anda mahu bertanya sama ada baju itu berwarna biru."],
+    "right": ["Ada saiz yang lebih besar?", "Ada baju warna biru?"],
+    "hint1": "Cari permintaan tentang ukuran pakaian.",
+    "hint2": "Saiz menerangkan ukuran, warna menerangkan rupa seperti biru.",
+    "acceptReason": "Soalan saiz meminta ukuran lebih besar, manakala soalan warna meminta pilihan biru.",
+    "rejectReason": "Soalan warna tidak meminta ukuran baju yang lebih besar."
+  }
+]
