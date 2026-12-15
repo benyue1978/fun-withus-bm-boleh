@@ -1,6 +1,6 @@
 # ENG-03 — Headless review scheduling
 
-Issue [#69](https://github.com/benyue1978/fun-withus-bm-boleh/issues/69) supplies pure, versioned review transitions. Independent temporal and portability review is pending. This work adds no player UI, persistence, network path or release action. REV-01 retains its VS-05 dependency.
+Issue [#69](https://github.com/benyue1978/fun-withus-bm-boleh/issues/69) supplies pure, versioned review transitions. Independent temporal and portability review passed for the implementation revision recorded below. This work adds no player UI, persistence, network path or release action. REV-01 retains its VS-05 dependency.
 
 ## Accepted inputs
 
@@ -14,7 +14,7 @@ Issue [#69](https://github.com/benyue1978/fun-withus-bm-boleh/issues/69) supplie
 
 [review-scheduling.ts](../../src/domain/review-scheduling.ts) exports versioned input, output, schedule and event types. Callers supply the UTC now, previous high-water UTC, profile zone and rules version. `effectiveReviewClock` takes the later instant and returns the next high-water value. The caller owns persistence of that value.
 
-`firstReviewSchedule` creates stage 1 on the next local date at 05:00. `answerReview` advances correct unhinted answers from stage 1 to 2 at +3 dates and from stages 2/3 to capped stage 3 at +7 dates. Wrong or hinted answers reset to stage 1 at +1 date. `deferReview` preserves the original due instant and stage and sets a separate deadline at 20:00 today or 05:00 tomorrow when the event is at or after 20:00. Answer and defer require the item to be due by the effective clock. The effective clock determines the local date and time for new slots, including after rollback. The event retains the observed UTC instant and its local date for audit, even when the effective clock is later.
+`firstReviewSchedule` creates stage 1 on the next local date at 05:00. `answerReview` advances correct unhinted answers from stage 1 to 2 at +3 dates and from stages 2/3 to capped stage 3 at +7 dates. Wrong or hinted answers reset to stage 1 at +1 date. `deferReview` preserves the original due instant and stage and sets a separate deadline at 20:00 today or 05:00 tomorrow when the event is at or after 20:00. Answer and defer require the item to be due by the effective clock. The effective clock determines the local date and time for new slots. For normal late answers this is the event date. After rollback the high-water date and time govern new slots and the defer cutoff. The event retains the observed UTC instant and its local date for audit, even when the effective clock is later.
 
 `listDueReviews` compares the effective deadline inclusively and sorts by deadline, edition ordinal and ASCII target ID as specified in ARC-05 R24. A timezone change affects future calculations and labels, and leaves existing UTC deadlines and prompt version IDs unchanged. New events retain the chosen wall-time resolution, zone and rules version. Invalid versions, dates, zones, duplicate active targets and premature actions fail with a RangeError.
 
@@ -36,6 +36,12 @@ The caller supplies stable IDs, ensures one active schedule per profile/target, 
 
 ## Independent review
 
-Review is pending from a separate temporal and portability reviewer. Review the exact proposed revision for static identity/version preservation, calendar boundaries and high-water behavior, due order, journey implications, and portable handoff. Record finding IDs, severity, fix references and independent recheck before acceptance.
+Independent temporal and portability reviewer: coordinator `/root`, in this session. Reviewed implementation revision `e24ecef205a1a0455aa42adf3c8cdeeebe5bf41f`. Result PASS.
+
+| Finding | Severity | Evidence | Disposition | Fix and independent recheck |
+|---|---|---|---|---|
+| ENG-03-REVIEW-01 | S2 | At `3e4ad97`, raw device time could create a deadline already due under the high-water clock. | Fixed | `e24ecef` anchors new slots and the defer cutoff to effective time, retains observed event time, and adds rollback vectors. The independent reviewer rechecked the exact revision above and passed it. |
+
+The subsequent packet-only commit records this review without changing the reviewed implementation.
 
 [SHA256SUMS](SHA256SUMS) pins the inputs and changed implementation/test files.
