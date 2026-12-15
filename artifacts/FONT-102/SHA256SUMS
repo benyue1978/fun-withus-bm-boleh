@@ -1,0 +1,6 @@
+9421bc71385d073b4ed7966c8ea8a3f9ac38f4f0d7412c83a81499cc20dc8192  scripts/font-requirements.txt
+b86fc1f0b72b0aa6124a676ec38ff7b7074321cb2c4b87346babd754877473aa  scripts/font-glyph-audit.py
+c8e880fdc7fac650a7c27ed1f8f6ef9797638b69d35542630a867f1d9d88d08e  artifacts/FONT-102/glyph-report.json
+94da0cc2f34ef233776c7fab6650a730dd737242c1a9e2d98d066fce41640bf4  artifacts/FONT-01/manifest.json
+9e1dc4b00e7d8a41b9e8ac3fe2f263ca026dd02cef31b6d0866ab2a80268faac  artifacts/FONT-01/ui-copy.txt
+f851a39f71e5ed9abd579b6d439c59e69b7c2f30940f59367a4159c81cb8c673  artifacts/DES-02/day-08-fixture.v1.0.0.json
