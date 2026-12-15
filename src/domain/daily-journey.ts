@@ -1,0 +1,82 @@
+import { localDateTimeAt, TIME_ZONE_RULES_VERSION } from "./calendar";
+import type { EditionOpen } from "./edition-progress";
+import type { Attempt } from "./progress";
+import type { PuzzleSession } from "./puzzle-progress";
+
+export interface JourneyProjection {
+  contentVersionRef: { id: string; checksum: string };
+  editionTimezone: string;
+  editions: { id: string; releaseLocalDate: string; puzzleInstanceId: string; sparkId: string }[];
+  puzzles: { id: string; editionId: string; steps: { id: string; sequence: number; targetId: string }[] }[];
+}
+
+export interface JourneyProgress {
+  profileId: string;
+  attempts: readonly Attempt[];
+  sessions: readonly PuzzleSession[];
+  opens: readonly EditionOpen[];
+  dueCount: number;
+}
+
+export interface JourneyStop {
+  id: string;
+  ordinal: number;
+  releaseLocalDate: string;
+  puzzleId: string;
+  sparkId: string;
+  status: "upcoming" | "not-started" | "in-progress" | "complete" | "revised" | "unavailable";
+  completedSteps: number;
+  totalSteps: number;
+}
+
+export interface DailyJourney {
+  localDate: string;
+  timeZone: string;
+  effectiveNowUtc: string;
+  stops: JourneyStop[];
+  current: JourneyStop | null;
+  catchUp: JourneyStop | null;
+  packComplete: boolean;
+  dueCount: number;
+}
+
+/** Resolve dates in the pack zone and count only progress bound to this pack and puzzle. */
+export function deriveDailyJourney(projection: JourneyProjection, progress: JourneyProgress,
+  deviceNowUtc: string, lastObservedNowUtc: string): DailyJourney {
+  const device = Date.parse(deviceNowUtc), observed = Date.parse(lastObservedNowUtc);
+  if (!Number.isFinite(device) || !Number.isFinite(observed)) throw new RangeError("invalid-journey-clock");
+  const effectiveNowUtc = new Date(Math.max(device, observed)).toISOString();
+  const localDate = localDateTimeAt(effectiveNowUtc, projection.editionTimezone, TIME_ZONE_RULES_VERSION).localDate;
+  const version = projection.contentVersionRef;
+  const editions = [...projection.editions].sort((a, b) => a.releaseLocalDate.localeCompare(b.releaseLocalDate) || a.id.localeCompare(b.id));
+  if (new Set(editions.map(e => e.id)).size !== editions.length
+    || new Set(editions.map(e => e.releaseLocalDate)).size !== editions.length) throw new RangeError("invalid-journey-editions");
+  const stops = editions.map((edition, index): JourneyStop => {
+    const matches = projection.puzzles.filter(p => p.id === edition.puzzleInstanceId && p.editionId === edition.id);
+    const puzzle = matches.length === 1 ? matches[0] : null;
+    const steps = puzzle?.steps ?? [];
+    const base = { id: edition.id, ordinal: index + 1, releaseLocalDate: edition.releaseLocalDate,
+      puzzleId: edition.puzzleInstanceId, sparkId: edition.sparkId, totalSteps: steps.length };
+    if (edition.releaseLocalDate > localDate) return { ...base, status: "upcoming", completedSteps: 0 };
+    if (!puzzle || steps.length !== 5 || new Set(steps.map(s => s.id)).size !== 5)
+      return { ...base, status: "unavailable", completedSteps: 0 };
+    const related = progress.sessions.filter(s => s.profileId === progress.profileId && s.state.ref.puzzle.id === puzzle.id);
+    const bound = related.some(s => s.state.ref.pack.contentVersionId === version.id
+      && s.state.ref.pack.checksum === version.checksum);
+    const correct = new Set(progress.attempts.filter(a => bound && a.profileId === progress.profileId
+      && a.contentVersionId === version.id && a.outcome === "correct").map(a => a.stepId));
+    const completedSteps = steps.filter(s => correct.has(s.id)).length;
+    const opened = progress.opens.some(o => o.profileId === progress.profileId && o.editionId === edition.id
+      && o.sparkId === edition.sparkId && o.contentVersionId === version.id && o.packChecksum === version.checksum);
+    const status = completedSteps === 5 && opened ? "complete"
+      : !bound && related.length ? "revised"
+      : completedSteps || bound || opened ? "in-progress" : "not-started";
+    return { ...base, status, completedSteps };
+  });
+  const released = stops.filter(s => s.status !== "upcoming");
+  const current = released.at(-1) ?? null;
+  const packComplete = stops.length === 30 && stops.every(s => s.status === "complete");
+  const catchUp = released.find(s => s.id !== current?.id && s.status !== "complete" && s.status !== "unavailable") ?? null;
+  return { localDate, timeZone: projection.editionTimezone, effectiveNowUtc, stops, current, catchUp, packComplete,
+    dueCount: Math.max(0, Math.floor(progress.dueCount)) };
+}

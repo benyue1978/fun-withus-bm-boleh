@@ -1,6 +1,15 @@
 import { lazy, Suspense, useCallback, useEffect, useRef, useState } from "react";
 import type { RuntimePack } from "./types";
 import { firstStopAvailable, firstStopReleaseAtUtc } from "./learner/route-release";
+import { JourneyArchive, JourneyTodayDetails } from "./components/JourneyOverview";
+import { loadJourneyOverview } from "./learner/journey-overview";
+import { resolveWallTime, TIME_ZONE_RULES_VERSION } from "./domain/calendar";
+import type { DailyJourney } from "./domain/daily-journey";
+
+const JourneyEditionPlayer = import.meta.env.DEV ? lazy(() => import("./components/JourneyEditionPlayer")
+  .then(module => ({ default: module.JourneyEditionPlayer }))) : null;
+const JourneyEditionSpark = import.meta.env.DEV ? lazy(() => import("./components/JourneyEditionSpark")
+  .then(module => ({ default: module.JourneyEditionSpark }))) : null;
 
 const DevSituationPuzzle = import.meta.env.DEV
   ? lazy(() => import("./components/DevSituationPuzzle").then(module => ({ default: module.DevSituationPuzzle })))
@@ -19,17 +28,23 @@ type AppProps = {
   offlineStatus?: string;
 };
 
-type Screen = "today" | "puzzle" | "feedback" | "spark" | "review";
+type Screen = "today" | "archive" | "puzzle" | "feedback" | "spark" | "review";
 
 const basePath = new URL(import.meta.env.BASE_URL, window.location.origin).pathname;
 const learnPath = basePath + "learn";
 
 function screenAtPath(): Screen {
+  if (window.location.pathname === learnPath + "/archive") return "archive";
   if (window.location.pathname === learnPath + "/puzzle") return "puzzle";
   if (window.location.pathname === learnPath + "/feedback") return "feedback";
   if (window.location.pathname === learnPath + "/spark") return "spark";
   if (window.location.pathname === learnPath + "/review") return "review";
   return "today";
+}
+
+function selectedAtPath(): string | null {
+  const id = new URLSearchParams(window.location.search).get("edition");
+  return id && /^[a-z0-9][a-z0-9._-]*$/.test(id) ? id : null;
 }
 
 function screenPath(screen: Screen) {
@@ -75,6 +90,11 @@ function Today({ available, onStart, onReview }: { available: boolean; onStart: 
 export function LearnerJourney() {
   const [now, setNow] = useState(() => Date.now());
   const [requested, setRequested] = useState<Screen>(screenAtPath);
+  const [selected, setSelected] = useState<string | null>(selectedAtPath);
+  const selectedRef = useRef(selected);
+  selectedRef.current = selected;
+  const [journey, setJourney] = useState<DailyJourney | null>(null);
+  const [journeyFailed, setJourneyFailed] = useState(false);
   const [hasFeedback, setHasFeedback] = useState(false);
   const [sparkUnlocked, setSparkUnlocked] = useState(false);
   const [restoringSpark, setRestoringSpark] = useState(() => screenAtPath() === "spark" && firstStopAvailable(Date.now()));
@@ -84,22 +104,53 @@ export function LearnerJourney() {
   requestedRef.current = requested;
   const headingContainer = useRef<HTMLElement>(null);
   const previousScreen = useRef<Screen | null>(null);
-  const available = firstStopAvailable(now);
-  const screen = !available ? "today" : requested === "spark" && !sparkUnlocked ? "today" : requested === "feedback" && !hasFeedback ? "puzzle" : requested;
+  const available = journey ? !!journey.current : firstStopAvailable(now);
+  const selectedStop = journey?.stops.find(s => s.id === selected);
+  const blockedSelection = !!selected && !!journey && (!selectedStop || selectedStop.status === "upcoming" || selectedStop.status === "unavailable");
+  const screen = requested === "archive" ? "archive"
+    : !available || blockedSelection ? "today"
+    : requested === "spark" && !sparkUnlocked ? "today"
+    : requested === "feedback" && !hasFeedback ? "puzzle" : requested;
 
-  const navigate = useCallback((next: Screen, replace = false) => {
-    window.history[replace ? "replaceState" : "pushState"]({}, "", screenPath(next));
+  const navigate = useCallback((next: Screen, replace = false, editionId?: string | null) => {
+    const id = next === "today" || next === "archive" || next === "review" ? null
+      : editionId === undefined ? selectedRef.current : editionId;
+    selectedRef.current = id;
+    setSelected(id);
+    const query = id ? "?edition=" + encodeURIComponent(id) : "";
+    window.history[replace ? "replaceState" : "pushState"]({}, "", screenPath(next) + query);
     setRequested(next);
   }, []);
+
+  useEffect(() => {
+    if (!import.meta.env.DEV) return;
+    let cancelled = false;
+    const refresh = () => {
+      void loadJourneyOverview().then(result => {
+        if (!cancelled) { setJourney(result.journey); setJourneyFailed(false); }
+      }).catch(() => { if (!cancelled) setJourneyFailed(true); });
+    };
+    refresh();
+    window.addEventListener("focus", refresh);
+    document.addEventListener("visibilitychange", refresh);
+    return () => { cancelled = true; window.removeEventListener("focus", refresh); document.removeEventListener("visibilitychange", refresh); };
+  }, [requested, now]);
 
   useEffect(() => {
     if (!restoringSpark) return;
     let cancelled = false;
     const restore = async () => {
       let recoverable = false;
-      if (import.meta.env.DEV) {
+      if (import.meta.env.DEV && selectedRef.current && selectedRef.current !== "edition-01") {
+        const { journey: restored } = await loadJourneyOverview();
+        recoverable = restored.stops.some(s => s.id === selectedRef.current && s.completedSteps === 5);
+      } else if (import.meta.env.DEV) {
         const { hasRecoverableDevSpark } = await import("./components/DevSparkReading");
         recoverable = await hasRecoverableDevSpark();
+        if (!recoverable) {
+          const { journey: restored } = await loadJourneyOverview();
+          recoverable = restored.stops.some(s => s.id === "edition-01" && s.completedSteps === 5);
+        }
       }
       if (!cancelled) { setSparkUnlocked(recoverable); setRestoringSpark(false); }
     };
@@ -110,11 +161,12 @@ export function LearnerJourney() {
   useEffect(() => {
     const onPop = () => {
       if (pendingRef.current) {
-        window.history.pushState({}, "", screenPath(requestedRef.current));
+        const query = selectedRef.current ? "?edition=" + encodeURIComponent(selectedRef.current) : "";
+        window.history.pushState({}, "", screenPath(requestedRef.current) + query);
         setRequested(requestedRef.current);
         return;
       }
-      setNow(Date.now()); setRequested(screenAtPath());
+      setNow(Date.now()); setSelected(selectedAtPath()); selectedRef.current = selectedAtPath(); setRequested(screenAtPath());
     };
     window.addEventListener("popstate", onPop);
     return () => window.removeEventListener("popstate", onPop);
@@ -122,7 +174,10 @@ export function LearnerJourney() {
 
   useEffect(() => {
     const refresh = () => setNow(Date.now());
-    const untilRelease = Date.parse(firstStopReleaseAtUtc) - Date.now();
+    const next = journey?.stops.find(s => s.status === "upcoming");
+    const release = next && journey ? resolveWallTime(next.releaseLocalDate, "00:00", journey.timeZone,
+      TIME_ZONE_RULES_VERSION).instantUtc : firstStopReleaseAtUtc;
+    const untilRelease = Date.parse(release) - Date.now();
     const timer = untilRelease > 0 ? window.setTimeout(refresh, Math.min(untilRelease, 2_147_483_647)) : undefined;
     window.addEventListener("focus", refresh);
     document.addEventListener("visibilitychange", refresh);
@@ -131,7 +186,7 @@ export function LearnerJourney() {
       window.removeEventListener("focus", refresh);
       document.removeEventListener("visibilitychange", refresh);
     };
-  }, [now]);
+  }, [now, journey]);
 
   useEffect(() => {
     if (!restoringSpark && requested !== screen) navigate(screen, true);
@@ -142,6 +197,11 @@ export function LearnerJourney() {
 
   const setPending = useCallback((pending: boolean) => { pendingRef.current = pending; setProgressPending(pending); }, []);
   const goToday = () => { if (pendingRef.current) return; setHasFeedback(false); setSparkUnlocked(false); navigate("today"); };
+  const selectEdition = (id: string) => {
+    if (pendingRef.current) return;
+    setHasFeedback(false); setSparkUnlocked(false);
+    navigate("puzzle", false, id === "edition-01" ? null : id);
+  };
   const showFeedback = () => { setHasFeedback(true); navigate("feedback", true); };
   const resumePuzzle = () => { setHasFeedback(false); navigate("puzzle", true); };
 
@@ -152,14 +212,27 @@ export function LearnerJourney() {
       </a>
       <nav aria-label="Learning navigation">
         <button disabled={progressPending} className={screen === "today" ? "current-nav" : ""} aria-current={screen === "today" ? "page" : undefined} onClick={goToday}>Today</button>
-        {screen !== "today" && <span className="nav-context">{screen === "puzzle" ? "Puzzle" : screen === "spark" ? "Spark" : screen === "review" ? "Review" : "Feedback"}</span>}
+        <button disabled={progressPending} className={screen === "archive" ? "current-nav" : ""}
+          aria-current={screen === "archive" ? "page" : undefined} onClick={() => navigate("archive")}>Archive</button>
+        {screen !== "today" && screen !== "archive" && <span className="nav-context">{screen === "puzzle" ? "Puzzle" : screen === "spark" ? "Spark" : screen === "review" ? "Review" : "Feedback"}</span>}
       </nav>
     </header>
     <main className="learner-main" ref={headingContainer}>
       {restoringSpark && <p role="status">Checking for a pending Spark change…</p>}
-      {!restoringSpark && screen === "today" && <Today available={available} onStart={() => { setHasFeedback(false); navigate("puzzle"); }} onReview={() => navigate("review")} />}
+      {!restoringSpark && screen === "today" && (journey?.current && (journey.current.ordinal > 1 || journey.packComplete
+        || journey.current.status === "complete" || journey.current.status === "revised" || journey.current.status === "unavailable")
+        ? <JourneyTodayDetails journey={journey} onSelect={selectEdition} onReview={() => navigate("review")} />
+        : <Today available={available} onStart={() => { setHasFeedback(false); navigate("puzzle", false, null); }} onReview={() => navigate("review")} />)}
+      {screen === "archive" && (journey ? <JourneyArchive journey={journey} onSelect={selectEdition} onToday={goToday} />
+        : journeyFailed || !import.meta.env.DEV ? <section><h1>Archive unavailable</h1>
+          <p role="alert">Connect an accepted content pack to view the archive.</p><button onClick={goToday}>Back to today</button></section>
+        : <p role="status">Loading archive…</p>)}
       {(screen === "puzzle" || screen === "feedback") && (
-        DevSituationPuzzle ? <Suspense fallback={<p role="status">Loading puzzle…</p>}>
+        selected && JourneyEditionPlayer ? <Suspense fallback={<p role="status">Loading puzzle…</p>}>
+          {!journey ? <p role="status">Checking stop availability…</p> : <JourneyEditionPlayer key={selected} editionId={selected}
+            onFeedback={showFeedback} onResume={resumePuzzle} onPendingChange={setPending} onExit={goToday}
+            onContinue={() => { setHasFeedback(false); setSparkUnlocked(true); navigate("spark", true); }} />}
+        </Suspense> : DevSituationPuzzle ? <Suspense fallback={<p role="status">Loading puzzle…</p>}>
           <DevSituationPuzzle onFeedback={showFeedback} onResume={resumePuzzle}
             onContinue={() => { setHasFeedback(false); setSparkUnlocked(true); navigate("spark", true); }} onExit={goToday} onPendingChange={setPending} />
         </Suspense> : <section aria-label="Puzzle">
@@ -168,7 +241,9 @@ export function LearnerJourney() {
           <button onClick={goToday}>Return to route</button>
         </section>
       )}
-      {screen === "spark" && (DevSparkReading ? <Suspense fallback={<p role="status">Loading Spark…</p>}>
+      {screen === "spark" && (selected && JourneyEditionSpark ? <Suspense fallback={<p role="status">Loading Spark…</p>}>
+        <JourneyEditionSpark key={selected} editionId={selected} onExit={goToday} onPendingChange={setPending} />
+      </Suspense> : DevSparkReading ? <Suspense fallback={<p role="status">Loading Spark…</p>}>
         <DevSparkReading onFinish={goToday} onExit={goToday} onPendingChange={setPending} />
       </Suspense> : <p role="alert">This story is unavailable. Return to today to continue.</p>)}
       {screen === "review" && (DevDueReview ? <Suspense fallback={<p role="status">Loading review…</p>}>
