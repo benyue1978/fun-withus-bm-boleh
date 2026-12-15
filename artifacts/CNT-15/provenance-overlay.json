@@ -1,0 +1,164 @@
+{
+  "evidenceLinks": [
+    {
+      "id": "cnt15-evidence-spark-25-promosi",
+      "subjectType": "spark",
+      "subjectId": "spark-25",
+      "sourceId": "cnt14-source-l733295",
+      "locator": "L733295-S1, revision 2496328734",
+      "claim": "Lexical reference for promosi only. Original narrative and usage remain unreviewed."
+    },
+    {
+      "id": "cnt15-evidence-spark-25-tawaran",
+      "subjectType": "spark",
+      "subjectId": "spark-25",
+      "sourceId": "cnt14-source-l691978",
+      "locator": "L691978-S1, revision 2388922723",
+      "claim": "Lexical reference for tawaran only. Original narrative and usage remain unreviewed."
+    },
+    {
+      "id": "cnt15-evidence-spark-25-tukar",
+      "subjectType": "spark",
+      "subjectId": "spark-25",
+      "sourceId": "cnt14-source-l691981",
+      "locator": "L691981-S1, revision 2389915233",
+      "claim": "Lexical reference for tukar only. Original narrative and usage remain unreviewed."
+    },
+    {
+      "id": "cnt15-evidence-spark-25-belanja",
+      "subjectType": "spark",
+      "subjectId": "spark-25",
+      "sourceId": "cnt14-source-l617878",
+      "locator": "L617878-S1, revision 2297325014",
+      "claim": "Lexical reference for belanja only. Original narrative and usage remain unreviewed."
+    },
+    {
+      "id": "cnt15-evidence-spark-25-barang",
+      "subjectType": "spark",
+      "subjectId": "spark-25",
+      "sourceId": "cnt14-source-l457403",
+      "locator": "L457403-S1, revision 2447365817",
+      "claim": "Lexical reference for barang only. Original narrative and usage remain unreviewed."
+    },
+    {
+      "id": "cnt15-evidence-spark-26-berat",
+      "subjectType": "spark",
+      "subjectId": "spark-26",
+      "sourceId": "cnt14-source-l481482",
+      "locator": "L481482-S1, revision 2424398855",
+      "claim": "Lexical reference for berat only. Original narrative and usage remain unreviewed."
+    },
+    {
+      "id": "cnt15-evidence-spark-26-ringan",
+      "subjectType": "spark",
+      "subjectId": "spark-26",
+      "sourceId": "cnt14-source-l481501",
+      "locator": "L481501-S1, revision 2351918244",
+      "claim": "Lexical reference for ringan only. Original narrative and usage remain unreviewed."
+    },
+    {
+      "id": "cnt15-evidence-spark-26-besar",
+      "subjectType": "spark",
+      "subjectId": "spark-26",
+      "sourceId": "cnt14-source-l410412",
+      "locator": "L410412-S1, revision 2424398314",
+      "claim": "Lexical reference for besar only. Original narrative and usage remain unreviewed."
+    },
+    {
+      "id": "cnt15-evidence-spark-26-kecil",
+      "subjectType": "spark",
+      "subjectId": "spark-26",
+      "sourceId": "cnt14-source-l410413",
+      "locator": "L410413-S1, revision 2306031210",
+      "claim": "Lexical reference for kecil only. Original narrative and usage remain unreviewed."
+    },
+    {
+      "id": "cnt15-evidence-spark-26-pakaian",
+      "subjectType": "spark",
+      "subjectId": "spark-26",
+      "sourceId": "cnt14-source-l481510",
+      "locator": "L481510-S1, revision 2315059929",
+      "claim": "Lexical reference for pakaian only. Original narrative and usage remain unreviewed."
+    },
+    {
+      "id": "cnt15-evidence-spark-27-batuk",
+      "subjectType": "spark",
+      "subjectId": "spark-27",
+      "sourceId": "cnt14-source-l685962",
+      "locator": "L685962-S1, revision 2424321819",
+      "claim": "Lexical reference for batuk only. Original narrative and usage remain unreviewed."
+    },
+    {
+      "id": "cnt15-evidence-spark-27-sihat",
+      "subjectType": "spark",
+      "subjectId": "spark-27",
+      "sourceId": "cnt14-source-l617956",
+      "locator": "L617956-S1, revision 2447376024",
+      "claim": "Lexical reference for sihat only. Original narrative and usage remain unreviewed."
+    },
+    {
+      "id": "cnt15-evidence-spark-27-sembuh",
+      "subjectType": "spark",
+      "subjectId": "spark-27",
+      "sourceId": "cnt14-source-l1159119",
+      "locator": "L1159119-S1, revision 2297482337",
+      "claim": "Lexical reference for sembuh only. Original narrative and usage remain unreviewed."
+    },
+    {
+      "id": "cnt15-evidence-spark-27-rawatan",
+      "subjectType": "spark",
+      "subjectId": "spark-27",
+      "sourceId": "cnt14-source-l675898",
+      "locator": "L675898-S1, revision 2296733659",
+      "claim": "Lexical reference for rawatan only. Original narrative and usage remain unreviewed."
+    },
+    {
+      "id": "cnt15-evidence-spark-27-pesakit",
+      "subjectType": "spark",
+      "subjectId": "spark-27",
+      "sourceId": "cnt14-source-l486518",
+      "locator": "L486518-S1, revision 2438311579",
+      "claim": "Lexical reference for pesakit only. Original narrative and usage remain unreviewed."
+    },
+    {
+      "id": "cnt15-evidence-spark-28-farmasi",
+      "subjectType": "spark",
+      "subjectId": "spark-28",
+      "sourceId": "cnt14-source-l1014116",
+      "locator": "L1014116-S1, revision 2327414575",
+      "claim": "Lexical reference for farmasi only. Original narrative and usage remain unreviewed."
+    },
+    {
+      "id": "cnt15-evidence-spark-28-suhu",
+      "subjectType": "spark",
+      "subjectId": "spark-28",
+      "sourceId": "cnt14-source-l577684",
+      "locator": "L577684-S1, revision 2297131248",
+      "claim": "Lexical reference for suhu only. Original narrative and usage remain unreviewed."
+    },
+    {
+      "id": "cnt15-evidence-spark-28-jururawat",
+      "subjectType": "spark",
+      "subjectId": "spark-28",
+      "sourceId": "cnt14-source-l675897",
+      "locator": "L675897-S1, revision 2296811955",
+      "claim": "Lexical reference for jururawat only. Original narrative and usage remain unreviewed."
+    },
+    {
+      "id": "cnt15-evidence-spark-28-kecemasan",
+      "subjectType": "spark",
+      "subjectId": "spark-28",
+      "sourceId": "cnt14-source-l1319291",
+      "locator": "L1319291-S1, revision 2296732983",
+      "claim": "Lexical reference for kecemasan only. Original narrative and usage remain unreviewed."
+    },
+    {
+      "id": "cnt15-evidence-spark-28-pemeriksaan",
+      "subjectType": "spark",
+      "subjectId": "spark-28",
+      "sourceId": "cnt14-source-l625055",
+      "locator": "L625055-S1, revision 2296855135",
+      "claim": "Lexical reference for pemeriksaan only. Original narrative and usage remain unreviewed."
+    }
+  ]
+}
