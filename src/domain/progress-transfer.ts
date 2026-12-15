@@ -1,7 +1,7 @@
 import schema from "./progress-export.v1.schema.json";
 import { canonicalProgressValue } from "./progress";
 import type { Attempt, LocalAction, SavedTarget } from "./progress";
-import { validatePuzzleSession, type PuzzleSession } from "./puzzle-progress";
+import { attemptVariantId, validatePuzzleSession, type PuzzleSession } from "./puzzle-progress";
 import { validateEditionOpen, type EditionOpen } from "./edition-progress";
 import { replayReviewRecords, type ReviewRecord } from "./review-progress";
 
@@ -143,9 +143,9 @@ export function validateProgressFile(input: unknown): PortableProgressFile {
     if (!last) continue;
     const attempt = file.attempts.find(x => x.id === last.id);
     const phase = session.state.phase === "exited" ? session.state.exitedFrom : session.state.phase;
-    const response = last.response as { kind?: string; optionId?: string };
+    const variant = attemptVariantId(last.response);
     if (!attempt || attempt.stepId !== session.state.ref.stepId || attempt.contentVersionId !== session.state.ref.pack.contentVersionId
-      || attempt.answeredAt !== last.submittedAtUtc || (response.kind === "situation-register-choice" && attempt.answerVariantId !== response.optionId)
+      || attempt.answeredAt !== last.submittedAtUtc || !variant || attempt.answerVariantId !== variant
       || ((phase === "accepted" || phase === "debrief-or-exit") && attempt.outcome !== "correct")
       || (phase === "rejected" && attempt.outcome !== "incorrect")) issues.push("/puzzleSessions/submission");
   }
