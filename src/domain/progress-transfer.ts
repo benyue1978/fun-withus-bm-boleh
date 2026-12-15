@@ -1,0 +1,146 @@
+import schema from "./progress-export.v1.schema.json";
+import { canonicalProgressValue } from "./progress";
+import type { Attempt, LocalAction, SavedTarget } from "./progress";
+
+export interface ProgressProfile {
+  id: string;
+  reviewTimezone: string;
+  createdAt: string;
+  lastObservedNowUtc: string;
+}
+export interface PortableProgressFile {
+  format: "bm-boleh-progress-export";
+  formatVersion: "1.0.0";
+  exportedAt: string;
+  profile: ProgressProfile;
+  attempts: Attempt[];
+  savedTargets: SavedTarget[];
+}
+export interface TransferEntry {
+  collection: "profile" | "attempts" | "savedTargets";
+  id: string;
+  disposition: "addition" | "duplicate" | "update" | "conflict";
+  reason?: string;
+}
+export interface ImportPreview { file: PortableProgressFile; fileFingerprint: string; entries: TransferEntry[] }
+export interface ImportReport { entries: TransferEntry[] }
+export interface ProgressExport {
+  file: PortableProgressFile;
+  pending: { journaled: number; memoryOnly: number };
+}
+export interface ProgressTransferRepository {
+  initializeProfile(profile: ProgressProfile): Promise<void>;
+  exportProgress(profileId: string, exportedAt: string): Promise<ProgressExport>;
+  previewImport(input: unknown): Promise<ImportPreview>;
+  applyImport(preview: ImportPreview): Promise<ImportReport>;
+}
+
+export class ProgressFileError extends Error {
+  constructor(readonly issues: string[]) {
+    super("Invalid progress file");
+    this.name = "ProgressFileError";
+  }
+}
+
+// Validate the subset of JSON Schema used by the portable file. Reject unknown
+// properties so private workflow metadata cannot enter the progress contract.
+interface Rule {
+  type?: string;
+  properties?: Record<string, Rule>;
+  required?: string[];
+  additionalProperties?: boolean;
+  items?: Rule;
+  minLength?: number;
+  format?: string;
+  const?: string;
+  enum?: string[];
+}
+function check(rule: Rule, value: unknown, path: string, issues: string[]): void {
+  if (rule.type === "string") {
+    if (typeof value !== "string" || value.length < (rule.minLength ?? 0)) { issues.push(path); return; }
+    if (rule.const !== undefined && value !== rule.const) issues.push(path);
+    if (rule.enum && !rule.enum.includes(value)) issues.push(path);
+    if (rule.format === "date-time" && (!/^\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d(?:\.\d{3})?Z$/.test(value)
+      || !Number.isFinite(Date.parse(value)) || new Date(value).toISOString().replace(".000Z", "Z") !== value.replace(".000Z", "Z"))) issues.push(path);
+  } else if (rule.type === "array") {
+    if (!Array.isArray(value)) { issues.push(path); return; }
+    value.forEach((item, index) => check(rule.items!, item, `${path}/${index}`, issues));
+  } else if (rule.type === "object") {
+    if (value === null || typeof value !== "object" || Array.isArray(value)) { issues.push(path); return; }
+    const record = value as Record<string, unknown>;
+    for (const key of rule.required ?? []) if (!Object.hasOwn(record, key)) issues.push(`${path}/${key}`);
+    for (const [key, item] of Object.entries(record)) {
+      const child = rule.properties && Object.hasOwn(rule.properties, key) ? rule.properties[key] : undefined;
+      if (!child) { if (rule.additionalProperties === false) issues.push(`${path}/${key}`); }
+      else check(child, item, `${path}/${key}`, issues);
+    }
+  }
+}
+export function validateProgressFile(input: unknown): PortableProgressFile {
+  let value = input;
+  if (typeof value === "string") {
+    try { value = JSON.parse(value) as unknown; } catch { throw new ProgressFileError(["/ JSON"]); }
+  }
+  const issues: string[] = [];
+  check(schema as Rule, value, "", issues);
+  if (issues.length) throw new ProgressFileError(issues);
+  const file = value as PortableProgressFile;
+  try { new Intl.DateTimeFormat("en", { timeZone: file.profile.reviewTimezone }); }
+  catch { issues.push("/profile/reviewTimezone"); }
+  for (const [name, records] of [["attempts", file.attempts], ["savedTargets", file.savedTargets]] as const) {
+    const ids = new Set<string>();
+    for (const item of records) {
+      if (ids.has(item.id)) issues.push(`/${name}/duplicate-id/${item.id}`);
+      if (item.profileId !== file.profile.id) issues.push(`/${name}/profileId`);
+      ids.add(item.id);
+    }
+  }
+  if (new Set(file.savedTargets.map(x => x.targetId)).size !== file.savedTargets.length)
+    issues.push("/savedTargets/duplicate-target");
+  if (issues.length) throw new ProgressFileError(issues);
+  return JSON.parse(canonicalProgressValue(file)) as PortableProgressFile;
+}
+
+export function serializeProgressFile(file: PortableProgressFile): string {
+  return JSON.stringify(validateProgressFile(file), null, 2) + "\n";
+}
+
+export function planProgressImport(
+  file: PortableProgressFile, profile: ProgressProfile | undefined, attempts: Attempt[], saved: SavedTarget[],
+  pendingActions: LocalAction[],
+): TransferEntry[] {
+  const equal = (a: unknown, b: unknown) => canonicalProgressValue(a) === canonicalProgressValue(b);
+  const profileConflict = profile && (profile.id !== file.profile.id || profile.createdAt !== file.profile.createdAt
+    || profile.reviewTimezone !== file.profile.reviewTimezone);
+  const newerClock = profile && Date.parse(file.profile.lastObservedNowUtc) > Date.parse(profile.lastObservedNowUtc);
+  const entries: TransferEntry[] = [{
+    collection: "profile", id: file.profile.id,
+    disposition: !profile ? "addition" : profileConflict ? "conflict" : newerClock ? "update" : "duplicate",
+    ...(profileConflict ? { reason: "Profile identity or timezone differs" }
+      : newerClock ? { reason: "Advance the observed clock high-water mark" } : {}),
+  }];
+  for (const [collection, kind, incoming, existing] of [
+    ["attempts", "record-attempt", file.attempts, attempts],
+    ["savedTargets", "save-target", file.savedTargets, saved],
+  ] as const) {
+    for (const item of incoming) {
+      const prior = existing.find(x => x.id === item.id);
+      const target = collection === "savedTargets" ? saved.find(x => x.profileId === item.profileId && x.targetId === (item as SavedTarget).targetId) : undefined;
+      const reserved = pendingActions.some(action => action.kind === kind &&
+        (action.kind === "record-attempt" ? action.attempt.id : action.savedTarget.id) === item.id);
+      const pendingTarget = collection === "savedTargets" && pendingActions.some(action =>
+        action.kind === "save-target" && action.savedTarget.profileId === item.profileId
+        && action.savedTarget.targetId === (item as SavedTarget).targetId);
+      const reason = reserved ? "Pending local action owns this record ID"
+        : pendingTarget ? "Pending local action owns this target"
+        : prior && !equal(prior, item) ? "Record ID has different content"
+        : target && target.id !== item.id ? "Target already saved under another record ID" : undefined;
+      entries.push({ collection, id: item.id, disposition: reason ? "conflict" : prior ? "duplicate" : "addition",
+        ...(reason ? { reason } : {}) });
+    }
+  }
+  if (entries[0].disposition === "conflict") {
+    return entries.map(entry => ({ ...entry, disposition: "conflict", reason: "Profile metadata differs" }));
+  }
+  return entries;
+}

@@ -394,3 +394,8 @@ The flow uses portable agent skills and GitHub Issue/artifact handoffs. Pull-req
 **Independent review:** `/root/product_brief_review` first reviewed the pre-fix working-tree draft and raised two P1 and three P2 wording/completeness findings. The corrected brief was committed as `b3a208e5dcb5fc5c5e0974f293df99930a353e58` and rechecked at that exact revision. Result: **PASS**, no residual P1/P2 findings. In particular, the brief distinguishes target MVP from the current neutral smoke shell, qualifies Vercel as a future host, states the `CONTENT-OPS-03` prerequisite, records Figma/runtime evidence gaps, and covers narrow layout and consent-gated research data.
 
 **Status:** product truth and assumptions passed independent review. This does not approve a visual direction or assert that the planned app/workflows have been implemented.
+
+
+## Design acceptance without Figma — DES-12
+
+Issue #75 changes future design acceptance to the versioned repository sources and reproducible browser evidence described in [Design handoff](../design/DESIGN_HANDOFF.md). Existing Figma records remain historical evidence. DES-11 and FONT-01 still require independent acceptance before player-facing implementation. This decision does not certify the existing prototype or establish learner preference. The DES-12 review and verification are recorded in [its acceptance packet](../../artifacts/DES-12/README.md).

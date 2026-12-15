@@ -1,6 +1,8 @@
 # Jalan Kata Figma handoff
 
-> **Review snapshot:** 2026-12-06, Asia/Kuala_Lumpur. The Figma page and frames were visible in the connected Chrome session. Figma displayed “Some changes won't be synced until Figma is able to reconnect”; cloud persistence is therefore **unconfirmed**. The design is not ready to be treated as a production handoff until that status clears and a fresh session confirms the page.
+> Historical evidence only. The current acceptance authority is [Design handoff](DESIGN_HANDOFF.md). Figma is optional and cloud sync is no longer a sign-off gate. Existing frame references remain available for historical comparison.
+
+> **Source inspection — 2026-12-15 (Asia/Shanghai).** The Figma MCP session returned page 35:119, 42 numbered frames/annotations and 10 local components. This confirms the server could read the source at inspection time. The authenticated Chrome editor displayed the same page and 42 named layers and exported frames 13–42. A fresh browser tab initially timed out, then loaded the same named frames and native controls. This corroborates visual source identity at inspection time. DES-08 requires a fresh reopen after corrections. MCP exported the comparison and frames 01–12. See [DES-03 evidence](../../artifacts/DES-03/README.md).
 
 ## Source and decision
 
@@ -10,7 +12,7 @@
 - **Recommended direction:** Jalan Kata, a route-based language task with neighborhood stops, contextual choices, explanation, a short reading/Spark, and later review in a different setting.
 - **Alternatives shown:** City Signal (high-contrast arcade signage) and Pocket Quest Log (editorial travel notes). A is an agent design recommendation, not a learner-tested preference or approved brand.
 - **Editable construction:** Figma-native text, shapes, and reusable controls; no whole-screen bitmap is used as a design layer. The visual uses one shared Day 08 kopitiam fixture for direction comparison.
-- **Portable behavioral authority:** product copy/IDs, runtime states, due scheduling, persistence, and token values remain in this repository. See [learner journey](./UX_REDESIGN_AND_LEARNER_JOURNEY.md), [design tokens](./ui-design-tokens.json), [MVP charter](../planning/00-mvp-charter.md), and [portable architecture](../planning/01-portable-architecture.md).
+- **Portable behavioral authority:** product copy/IDs, runtime states, due scheduling, persistence, and token values remain in this repository. See [learner journey](./LEARNER_JOURNEY_MAP.md), [design tokens](./ui-design-tokens.json), [MVP charter](../planning/00-mvp-charter.md), and [portable architecture](../planning/01-portable-architecture.md).
 
 ## Frame inventory
 
@@ -24,12 +26,12 @@ Frame links use the Figma node ID. Sizes are canvas sizes in CSS px. Frames with
 | 04 | Route / archive / older stop available | [`41:229`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=41-229) | 390×844 mobile |
 | 05 | Catch-up / Day 07 content-version entry | [`41:263`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=41-263) | 390×844 mobile |
 | 06 | Puzzle / step 1 default | [`42:176`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=42-176) | 320×720 narrow mobile |
-| 07 | Puzzle / selected B / wrong-answer branch | [`42:206`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=42-206) | 320×720 narrow mobile |
-| 08 | Puzzle / Hint 1 open | [`42:236`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=42-236) | 320×720 narrow mobile |
-| 09 | Puzzle / Hint 2 open | [`42:269`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=42-269) | 320×720 narrow mobile |
-| 10 | Feedback / incorrect choice B | [`42:302`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=42-302) | 320×720 narrow mobile |
-| 11 | Puzzle / retry with A selected | [`42:330`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=42-330) | 320×720 narrow mobile |
-| 12 | Feedback / correct step 1 | [`42:360`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=42-360) | 320×720 narrow mobile |
+| 07 | Puzzle / selected B / wrong-answer branch | [`42:206`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=42-206) | 390×844 mobile |
+| 08 | Puzzle / Hint 1 open | [`42:236`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=42-236) | 390×844 mobile |
+| 09 | Puzzle / Hint 2 open | [`42:269`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=42-269) | 390×844 mobile |
+| 10 | Feedback / incorrect choice B | [`42:302`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=42-302) | 390×844 mobile |
+| 11 | Puzzle / retry with A selected | [`42:330`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=42-330) | 390×844 mobile |
+| 12 | Feedback / correct step 1 | [`42:360`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=42-360) | 390×844 mobile |
 | 13 | Template / word meaning / sample copy | [`43:269`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=43-269) | 390×844 mobile; sample shell |
 | 14 | Feedback / word meaning / draft | [`43:299`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=43-299) | 390×844 mobile; draft copy |
 | 15 | Template / sentence order / sample | [`43:322`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=43-322) | 390×844 mobile; sample shell |
@@ -61,19 +63,38 @@ Frame links use the Figma node ID. Sizes are canvas sizes in CSS px. Frames with
 | 41 | Today / after Day 08 completion / review due tomorrow | [`51:577`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=51-577) | 390×844 mobile |
 | 42 | Content and validation status annotation | [`51:603`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=51-603) | Annotation, not player-facing UI |
 
-## Validation actually completed
+## Source and contract trace
 
-- **Visible and editable design structure:** the Figma page appeared in the connected Chrome session with 42 numbered top-level frames/annotation. The comparison board and responsive/state boards were visible; the key frame IDs above were matched to their layer names. A screenshot inspection confirmed the 320×720 disabled-submit state, the Hint 1 open state, the Spark reading layout, an edition-complete state, a five-item review state, and desktop/tablet boards. This is visual inspection evidence from the open Figma canvas, not a fresh export artifact.
-- **Product/time specification:** reviewers checked the written static graph, Day 09 five-item queue vs isolated one-item empty branch, MYT/UTC boundary rules, catch-up and completion conditions. These are contract-level checks, not a scheduler or storage run.
-- **Design comparison:** three visual alternatives were present on one comparison board using the shared Day 08 fixture. Jalan Kata was selected as the proposed current direction.
+The current page title is **02 — Jalan Kata / Product Journey**. The comparison at `38:119` labels A Jalan Kata, B City Signal and C Pocket Quest Log. The old Page 1 is historical exploration. The board and numbered page establish the naming used by DES-03; DES-04 and DES-05 remain separate deliverables. The recommendation is an agent design judgment. Real learner preference and comprehension require DES-06.
 
-## Not verified / handoff blockers
+The [pinned Day 08 fixture](../../artifacts/DES-02/day-08-fixture.v1.0.0.json) supplies the common kopitiam task, option order A “Bungkus, ya.”, B “Makan sini.”, C “Kurang manis.”, and provisional prompt, feedback, Spark and transfer context. The comparison abbreviates the prompt for space. The full prompt appears in the puzzle frames. The fixture has no authoritative evaluator or transfer answer. Candidate outcomes shown in the design are illustrative pending qualified Malay review and rights clearance.
 
-1. **Cloud sync:** Figma explicitly reported pending reconnect/sync. The page is visible locally in the connected browser, but the final cloud copy has not been re-opened from a fresh session. Keep the browser tab open until sync is confirmed.
-2. **Prototype wiring:** this deliverable is a state/frame map. Five flow starting points and the click paths specified in the learner-journey document were not verified as connected or runnable. Figma Starter MCP calls hit their plan limit; no claim of click-path validation is made.
-3. **Known visual corrections:** frame 01 currently shows 8 Feb 2027 at 00:00 MYT, while the pack launch fixture is 1 Feb 2027; update the date and reflow the overlapping heading/date text. Frame 08 Hint 1 has no selected answer but still shows an enabled “Check answer”; use the disabled state from the contract. Frame 24 currently says “Review now” although the next review is tomorrow; change to “View route” or another non-due action. Desktop Today/Review headers overlap after coordinate correction; re-space navigation. Hint 2 needs the same disabled-state check. These edits were not possible after the Figma tool quota was reached.
-4. **Responsive/accessibility export:** key sizes exist, but dated PNG exports are not included in the repository. 200% zoom, safe-area behavior, keyboard focus, screen-reader output, reduced-motion behavior, and runtime target-size/contrast remain implementation or exported-visual checks.
-5. **Content/editorial gate:** steps 2–5 are layout samples only, with draft wording; no step IDs or qualified editor sign-off. Day 07 and Day 09 are package-driven template shells without actual edition copy. Day 08 Malay copy remains provisional pending a qualified editor.
+The page contains native text, shapes and local components. Examples include text `42:240`, primary button component `35:151`, selected choice `35:158`, and disabled button `47:457`. Instances in `42:236` reference the choice and button components. The source remains editable. The comparison and frame exports in the evidence directory are rendered references only.
+
+## State and relationship map
+
+| Contract | Frame references | Interpretation |
+|---|---|---|
+| Content graph | 38:119, 42:176, 43:479, 44:397 | Edition 08 references puzzle and Spark; step references target and option/answer candidates; Spark highlight and review prompt reference the same target `lex-bm-bungkus-001`. The saved record references that target. Runtime attempt, saved record and review schedule are separate user state. |
+| First open and release | 41:119, 49:570, 41:149, 44:516 | Before pack-local launch there is no playable puzzle. At release, Today offers the current edition. The fixture's Day 08 date is 8 Feb; pack launch is 1 Feb 2027. |
+| Returning and catch-up | 41:188, 41:229, 41:263, 49:596, 51:577 | Today and the archive allow optional older editions. Resume uses the pinned edition version. Completion and due counts derive from recorded state. |
+| Puzzle and feedback | 42:176, 49:457, 42:206, 42:236, 42:269, 42:330, 42:360, 49:488, 49:521, 49:546, 51:547 | Select or change an answer, optionally reveal two hints, submit, read targeted feedback and retry when wrong. Without a selection submit is disabled. A correct answer with a hint remains distinguishable. |
+| Four template families | 43:269 / 43:299, 43:322 / 43:350, 43:373 / 43:403, 43:426 / 43:456 | Word meaning, sentence order, context match and situation choice each pair interaction with feedback. These are sample shells; full versioned input/output and keyboard semantics come from ARC-03. |
+| Spark and completion | 43:479, 43:507, 43:534, 43:558 | Show the linked target in the story, save only after write acknowledgement, preserve pending work for retry, then show completion and the next due time. Undo and failure require the portable persistence contract. |
+| Review | 44:397, 44:430, 44:455, 44:488, 49:626, 49:650, 44:541 | Day 09 at 05:00 MYT has five due in oldest-first order; answering one leaves four. The single-item test branch leads to empty. Defer at 17:00 returns at 20:00 in the deterministic example. |
+| Responsive | 42:176 (320), 49:457 (390), 44:567 (768), 44:516 / 44:541 (1440) | Narrow single column, mobile state screens, tablet puzzle and desktop Today/Review. Coverage is representative; all states at all widths are still unverified. |
+
+Use [the journey contract](./LEARNER_JOURNEY_MAP.md) and [architecture time and offline rules](../planning/01-portable-architecture.md) for precise behavior. Pack-local midnight controls edition release. Profile-local review formatting does not change absolute due instants. Day 30 completion with earlier backlog still offers catch-up. Non-MYT due and Day 30 backlog visual variants remain missing. An unacknowledged save stays pending; a confirmed journal can recover after reload, while a failed journal requires a warning about memory-only work.
+
+## Verification and limitations
+
+The source inventory was read through Figma MCP on 2026-12-15. It returned 42 numbered frames including the annotation, a comparison board and 10 components. The editor showed the same named layers and exported frames 13–42; the export directory now contains the comparison and frames 01–42. The [editor manifest](../../artifacts/DES-03/editor-export-manifest.json) records the export mapping. The Starter limit prevented further MCP edits. A fresh browser tab initially timed out, then loaded the same page and named frames. The independent recheck of the updated evidence remains pending. DES-08 retains corrections and a fresh reopen with changed exports.
+
+Known corrections remain open for DES-08. Frame 01 shows 8 Feb for the first stop and has heading/date overlap. Frame 36 repeats the date and overlap. Frames 08/09 show enabled submit without selection. Frame 24 offers “Review now” before the next due time. Desktop frames 29/30 have overlapping header text. The frame inventory describes intended state and does not establish runtime behavior.
+
+Prototype connections and five starting points remain unverified. The source does not establish screen-reader output, focus order, 200% zoom, reduced motion, safe areas or complete contrast/target-size results. Day 07/09 are content shells; Day 08 copy and conversational usage remain provisional. The full Malay Spark and transfer answer are not approved.
+
+The evidence package records the source IDs, export gaps and independent review findings. DES-09 owns responsive/time/accessibility variants, DES-10 owns prototype paths and DES-11 owns independent handoff review. These gates remain open.
 
 ## Next small tasks
 

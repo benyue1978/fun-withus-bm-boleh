@@ -1,0 +1,55 @@
+{
+  "browser": "159.0.8154.59",
+  "selected": {
+    "h1": [
+      {
+        "familyName": "Barlow Condensed",
+        "postScriptName": "BarlowCondensed-Bold",
+        "isCustomFont": true,
+        "glyphCount": 19
+      }
+    ],
+    "h2": [
+      {
+        "familyName": "Barlow Condensed",
+        "postScriptName": "BarlowCondensed-SemiBold",
+        "isCustomFont": true,
+        "glyphCount": 29
+      }
+    ],
+    "section:nth-of-type(2) p": [
+      {
+        "familyName": "Karla",
+        "postScriptName": "Karla-Regular",
+        "isCustomFont": true,
+        "glyphCount": 82
+      }
+    ],
+    ".fallback": [
+      {
+        "familyName": "Arial Narrow",
+        "postScriptName": "ArialNarrow-Bold",
+        "isCustomFont": false,
+        "glyphCount": 29
+      }
+    ],
+    ".body-fallback": [
+      {
+        "familyName": "Arial",
+        "postScriptName": "ArialMT",
+        "isCustomFont": false,
+        "glyphCount": 42
+      }
+    ]
+  },
+  "externalRequests": [],
+  "requests": [
+    "artifacts/FONT-01/font-proof.html",
+    "public/fonts/fonts.css",
+    "public/fonts/karla/Karla[wght].ttf",
+    "public/fonts/barlowcondensed/BarlowCondensed-Bold.ttf",
+    "public/fonts/barlowcondensed/BarlowCondensed-SemiBold.ttf",
+    "public/fonts/fonts.css"
+  ],
+  "note": "File URLs are local. Fallback rows explicitly select system fonts."
+}
