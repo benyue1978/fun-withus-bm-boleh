@@ -36,15 +36,15 @@ The calculation composites solid ancestor backgrounds over white, converts sRGB 
 
 | ID | Severity | Evidence | Disposition |
 | --- | --- | --- | --- |
-| ACC01-R1 | S2 | At 320px the feedback states have scroll width 343px, and at 390px 441px. Review also overflows. A CSS zoom simulation also showed header overflow. Actual browser zoom is checked separately after the fix. See baseline observations and captures. | PACK-01 adds header wrapping at ≤480px. Fixed in candidate f2cc3da; independently recheck before closure. |
-| ACC01-R2 | S3 | Today’s Review due words button measures 153.734375 × 31.5px, below the project target. | PACK-01 sets mission button minimum dimensions to 44px. Fixed in candidate f2cc3da; independently recheck before closure. |
+| ACC01-R1 | S2 | At 320px the feedback states have scroll width 343px, and at 390px 441px. Review also overflows. A CSS zoom simulation also showed header overflow. Actual browser zoom is checked separately after the fix. See baseline observations and captures. | PACK-01 adds header wrapping at ≤480px. Fixed in candidate f2cc3da, retested at c11a657; independently recheck before closure. |
+| ACC01-R2 | S3 | Today’s Review due words button measures 153.734375 × 31.5px, below the project target. | PACK-01 sets mission button minimum dimensions to 44px. Fixed in candidate f2cc3da, retested at c11a657; independently recheck before closure. |
 | ACC01-R3 | S3 | Selecting a puzzle radio via Space briefly disables its fieldset and focus falls to body after the checkpoint. The next Tab reaches Check answer, while arrow navigation needs refocus. | Open S3. Reported for shared UI follow-up. No shared UI edits are included here. The next Tab still reaches Check answer. A fix should retain focus during a checkpoint without stealing focus after navigation. |
 
 S1 denotes a core journey blocker, S2 a substantial barrier, S3 a limited usability issue and S4 a minor observation. No S1 or S4 finding was observed in this bounded pass. Findings require independent recheck before closure.
 
 ## Final verification
 
-The tested source is PACK-01 candidate `f2cc3da00783f68b4b8162ba1b5376c38e4d4037`, based on main `d34b49f602178400be08dfca00a0fd5bb335fcc9`. This report depends on that candidate's integration. The ACC change itself contains evidence and scripts only.
+The tested source is PACK-01 candidate `c11a65783aca94b0d599d3e0bb87313ece144b69`, based on main `d34b49f602178400be08dfca00a0fd5bb335fcc9`. The visual fixes originated at `f2cc3da00783f68b4b8162ba1b5376c38e4d4037`. The follow-up adds the production entry guard and leaves the learner components and styles unchanged. The audit uses the development synthetic route, which the guard continues to allow. This report depends on that candidate's integration. The ACC change itself contains evidence and scripts only.
 
 - `node artifacts/ACC-01/audit.mjs` recorded 68 states. No sampled text contrast failures or horizontal overflows remained. All enabled non-inline targets met the 44 × 44px project target. The inline Spark glossary remains exempt.
 - `node artifacts/ACC-01/summarize.mjs` generated the full-precision [contrast report](contrast.csv). For example, route on canvas is 5.514886681920768:1, route on surface is 5.891172036793501:1, and selected ink on sun is 8.934231348812183:1. Focus on a radio has a 5.891172036793501:1 outline against its adjacent surface. The selected border against canvas is 12.978383208566811:1. Disabled borders are excluded from meaningful-state requirements.
