@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Local font proof</title>
+<link rel="stylesheet" href="../../public/fonts/fonts.css">
+<style>
+body { margin: 32px; background: #f2f6ea; color: #152b37; font: 17px/1.5 var(--font-body); }
+main { max-width: 760px; margin: auto; }
+h1, h2 { font-family: var(--font-display); line-height: 1.1; margin: 12px 0; }
+h1 { font-weight: 700; font-size: 44px; } h2 { font-weight: 600; font-size: 36px; }
+section { padding: 20px; margin: 16px 0; background: #fffdf5; border: 1px solid #76878e; }
+.fallback { font-family: "Arial Narrow", Arial, sans-serif; }
+.body-fallback { font-family: Arial, sans-serif; }
+small { color: #405863; }
+</style></head><body><main>
+<small>FONT-01 · Local selection proof</small>
+<section><small>Barlow Condensed · 700</small><h1>Jalan Kata · Day 08</h1>
+<small>Barlow Condensed · 600</small><h2>Which reply tells the server?</h2></section>
+<section><small>Karla · variable 400 / 500 / 700</small>
+<p style="font-weight:400">You are ordering a drink at a Malaysian kopitiam counter and want to take it away.</p>
+<p style="font-weight:500">Bungkus, ya. · Makan sini. · Kurang manis.</p>
+<p style="font-weight:700">Save bungkus</p></section>
+<section><small>Explicit fallback sample · local system fonts</small>
+<h2 class="fallback">Which reply tells the server?</h2>
+<p class="body-fallback">Bungkus, ya. · Makan sini. · Kurang manis.</p></section>
+</main></body></html>
