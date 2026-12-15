@@ -1,0 +1,46 @@
+# DES-04 · City Signal
+
+**Draft — native Figma verification blocked.** This is a portable comparison study for [Issue #57](https://github.com/benyue1978/fun-withus-bm-boleh/issues/57). It is not an accepted Figma frame or a product implementation.
+
+## Source and export
+
+| Artifact | Reference |
+| --- | --- |
+| DES-01 journey | `docs/design/UX_REDESIGN_AND_LEARNER_JOURNEY.md` · blob `a7e6067a66a03f8cef98dae086055dfe6e4d62e4` · SHA-256 `3976f99900d21cd07233506676351062b98feea5e06e22c140a3df220f5ffaa5` |
+| DES-02 fixture | [Day 08](../DES-02/day-08-fixture.v1.0.0.json) · blob `152df7eb73ca261a1e8aa8178993cac655ef52e5` · SHA-256 `f851a39f71e5ed9abd579b6d439c59e69b7c2f30940f59367a4159c81cb8c673` |
+| Comparison reference | [Figma board 38:119](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=38-119), file `cwUY3KdHl2cvPVztpe6Vu7`, page `35:119`; dated board export in [draft PR #55](https://github.com/benyue1978/fun-withus-bm-boleh/pull/55). The board is a reference, not the source of this SVG. |
+| Editable source | [city-signal.svg](city-signal.svg) · SHA-256 `3deebfde0b176a3e7e5c48d66c3626f4a668be87f43376913db65bf831eec4da` |
+| Render · 2026-12-15 | [PNG, 740 × 850](2026-12-15/city-signal.png) · SHA-256 `accdc8c60f58a45b4141f6efd78f5ed3b661b0401664e51de615ef6cc316d521` |
+
+The SVG keeps text as text and uses separately named groups for navigation, round banner, progress, question, choices and actions. The render used `rsvg-convert` 2.63.4. Reproduce from the repository root with `rsvg-convert artifacts/DES-04/city-signal.svg -o artifacts/DES-04/2026-12-15/city-signal.png`. Font availability can affect rendering. The display stack requests Barlow Condensed with local fallbacks; the text is editable and no font binaries are included.
+
+## Visual decision
+
+The red counter banner establishes the scene. A large question leads into three full-width response signals, with a yellow selected state and a separate check action. Five small bars show progress within the edition. The visible selected state is a choice awaiting submission. The label and check mark indicate selection only. The first choice is the fixture's provisional candidate, and the other two retain their original order. The full scenario and question are preserved in the screen.
+
+City Signal gives the quickest visual read of the active turn. The heavy banner and repeated saturated choices compete with the language explanation, and the contrast between selected and unselected states needs attention in other states. Keep the explanation surface quieter after submission. Compared with Jalan Kata, this direction gives less space to the relationship between the route and the language task. Retain it as an energy-focused comparison candidate. This is an agent design judgment, with learner preference untested.
+
+## Relationships and time
+
+The screen represents `edition-08` → `edition-08-puzzle-01` → `edition-08-puzzle-01-step-01`. The three options are the fixture's A/B/C labels for the corresponding option IDs. A selection maps to the associated answer-variant candidate; the displayed labels are not stable IDs. The edition also references `spark-08` independently of the puzzle. Its highlight and the review prompt refer to `lex-bm-bungkus-001`. Attempts, saved targets and review events are learner state, and the SVG contains no persisted learner record.
+
+The edition's fixture date is 2027-02-08 in Asia/Kuala_Lumpur. Before release, show the start date and route without a playable action. At the pack-local midnight boundary, the edition becomes available. A profile-zone change affects review display and future scheduling, and leaves the edition date and existing UTC deadlines fixed. After a target step, review-v1 schedules +1 local date at 05:00, then +3 and +7 after correct unhinted reviews. Defer before 20:00 returns at 20:00, and at or after 20:00 returns at 05:00 the next local date. Backlog never blocks the current edition. Day 30 remains available alongside the oldest incomplete route until all required work is complete.
+
+## Journey and recovery review
+
+| State | Proposed behavior |
+| --- | --- |
+| First entry | Today opens the released edition. The first step starts unselected with Check answer disabled. The render shows the selected state. Choices remain changeable until checking. |
+| Hints and wrong answer | Show hint levels in order, preserve the choice, and make the explanation available in text. A wrong choice leads to its explanation and a retry. A hinted correct response retains its hint status. |
+| Correct and Spark | Continue to the related explanation and Spark. Open the highlight for its target gloss. Show saved only after local acknowledgement; offer undo. Finish the edition after five steps and Spark open. |
+| Review | Offer the oldest due prompt or return to Today. Show position, local time and zone. Defer preserves the stage. A single completed due item leads to the empty state; a five-item queue leaves four. |
+| Offline and failure | Cached content stays usable. Retain the action in the local journal when acknowledged, and offer retry. If journaling cannot be confirmed, warn that closing may lose the in-memory action. Never show saved before commit acknowledgement. |
+| Return and catch-up | Today and the oldest incomplete edition remain independently accessible. Route/Archive opens released editions and marks future stops unavailable. |
+
+Use native grouped choices with visible focus, accessible selection state and keyboard navigation. Announce feedback and persistence changes once. Keep the progress label visible with the bars. At 320/390 CSS px, wrap the scenario, question and choices; at 768/1440 constrain reading width and preserve focus order. At 200% zoom keep actions reachable. Reduced motion removes signal transitions while preserving state. Check actual adjacent colors, text sizes, hit areas and focus indicators in DES-09/ACC-01.
+
+## Native handoff and review
+
+Figma MCP capacity is exhausted. No new native node, synced browser source, native layer inspection or Figma export was verified for this study. The SVG is editable as a vector source; import may change text or grouping. A later authorized Figma session must create or import a native frame, inspect text and shapes, compare the rendered result to the SVG, verify browser sync, and record the file/node/version and a dated native export. Route visual differences back for correction and independent recheck. DES-04 remains draft until that evidence exists. No player-facing code, runtime accessibility test, qualified Malay approval or learner validation is claimed.
+
+The independent visual reviewer should check fixture copy/order, hierarchy and selected-state meaning, static links, time boundaries, journey and recovery, and the native-source limitation. Record the exact reviewed revision, findings, dispositions and recheck.
