@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { openAttemptContext, type AttemptContext, type AttemptEffect, type AttemptState } from "../domain/puzzle-attempt";
 import { SituationPuzzle } from "./SituationPuzzle";
 import { reviewSessionStore, type ReviewSourceProjection } from "../learner/review-session";
+import { rememberDevProjection } from "../learner/dev-projection-cache";
 
 type Props = {
   onFeedback: () => void;
@@ -49,7 +50,11 @@ export function DevSituationPuzzle({ onFeedback, onResume, onContinue, onExit, o
       const [projection, manifest] = await Promise.all(responses.map(response => response.json() as Promise<unknown>));
       const context = openAttemptContext(manifest, projection, "edition-01-puzzle", "edition-01-step-1");
       if (!context) throw new Error("fixture-mismatch");
+      // Load the review bridge while online so a later route change can work
+      // offline in this development session.
+      await import("./DevDueReview");
       if (!controller.signal.aborted) {
+        rememberDevProjection(projection);
         setManifest(manifest);
         setData({ context, projection });
       }

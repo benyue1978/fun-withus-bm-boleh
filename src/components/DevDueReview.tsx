@@ -1,6 +1,8 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { DueReview, type ReviewProjection } from "./DueReview";
 import { localReviewProfile, reviewSessionStore } from "../learner/review-session";
+import { cachedDevProjection, rememberDevProjection } from "../learner/dev-projection-cache";
+import { openAttemptContext } from "../domain/puzzle-attempt";
 import type { ReviewClockV1, ReviewScheduleV1 } from "../domain/review-scheduling";
 
 type Projection = Omit<ReviewProjection, "reviewPrompts"> & {
@@ -25,21 +27,29 @@ export function DevDueReview({ onExit, onPendingChange }: { onExit: () => void; 
   const [pending, setPending] = useState(false);
   const generation = useRef(0);
   const mounted = useRef(true);
-  const cachedProjection = useRef<Projection | null>(null);
+  const container = useRef<HTMLDivElement>(null);
+  const focused = useRef(false);
   const refresh = useCallback(async (signal?: AbortSignal) => {
     const current = ++generation.current;
     try {
       let projection: unknown;
       try {
-        const response = await fetch(import.meta.env.BASE_URL + "content/offline-example-v1.json", { signal });
-        if (!response.ok) throw new Error("Projection unavailable");
-        projection = await response.json();
+        const base = import.meta.env.BASE_URL;
+        const [response, manifestResponse] = await Promise.all([
+          fetch(base + "content/offline-example-v1.json", { signal }),
+          fetch(base + "content/schema/fixtures/v1.2.0/evaluator-manifest.v1.2.0.json", { signal }),
+        ]);
+        if (!response.ok || !manifestResponse.ok) throw new Error("Projection unavailable");
+        const [source, manifest] = await Promise.all([response.json(), manifestResponse.json()]);
+        if (!openAttemptContext(manifest, source, "edition-01-puzzle", "edition-01-step-1"))
+          throw new Error("Projection binding failed");
+        projection = source;
       } catch (error) {
-        if (signal?.aborted || navigator.onLine || !cachedProjection.current) throw error;
-        projection = cachedProjection.current;
+        if (signal?.aborted || navigator.onLine || !cachedDevProjection()) throw error;
+        projection = cachedDevProjection();
       }
       if (!isProjection(projection)) throw new Error("Invalid projection");
-      cachedProjection.current = projection;
+      rememberDevProjection(projection);
       const { clock, heads } = await reviewSessionStore.load();
       if (!mounted.current || current !== generation.current) return;
       setSession({ projection, clock, schedules: heads.map(h => h.schedule) });
@@ -73,6 +83,12 @@ export function DevDueReview({ onExit, onPendingChange }: { onExit: () => void; 
     const timer = window.setTimeout(() => { void refresh(); }, Math.min(Math.min(...future) - effective, 2_147_483_647));
     return () => window.clearTimeout(timer);
   }, [session, refresh]);
+  useEffect(() => {
+    if (session && !focused.current) {
+      container.current?.querySelector<HTMLElement>("h1")?.focus();
+      focused.current = true;
+    }
+  }, [session]);
   const perform = async <T,>(operation: () => Promise<T>): Promise<T> => {
     setPending(true);
     onPendingChange(true);
@@ -100,7 +116,7 @@ export function DevDueReview({ onExit, onPendingChange }: { onExit: () => void; 
     <button type="button" onClick={() => void refresh()}>Try again</button>
     <button type="button" disabled={pending} onClick={onExit}>Back to today</button></section>;
   if (!session) return <p role="status">Loading review…</p>;
-  return <DueReview profileId={localReviewProfile} projection={session.projection} clock={session.clock}
+  return <div ref={container}><DueReview profileId={localReviewProfile} projection={session.projection} clock={session.clock}
     schedules={session.schedules} selfCheck exitBlocked={pending} onExit={() => { if (!pending) onExit(); }}
     onAnswer={({ schedule, response, assessment }) => perform(async () => {
       const prompts = session.projection.reviewPrompts.filter(p => p.id === schedule.reviewPromptId && p.targetId === schedule.targetId);
@@ -108,5 +124,5 @@ export function DevDueReview({ onExit, onPendingChange }: { onExit: () => void; 
         throw new Error("Review content unavailable");
       return reviewSessionStore.answer(schedule, response, prompts[0].answerModel, assessment);
     })}
-    onDefer={schedule => perform(() => reviewSessionStore.defer(schedule))} />;
+    onDefer={schedule => perform(() => reviewSessionStore.defer(schedule))} /></div>;
 }
