@@ -3111,8 +3111,8 @@
     {
       "id": "edition-24-review-4",
       "targetId": "lex-bm-sakit-001",
-      "transferContext": "Anda mahu menerangkan keadaan tangan selepas bekerja. Bina ayat.",
-      "answerModel": "Tangan saya sakit selepas bekerja.",
+      "transferContext": "Tangan anda sakit ketika mengangkat kotak. Minta rakan membantu anda mengangkatnya.",
+      "answerModel": "Tangan saya sakit. Boleh tolong angkat kotak ini?",
       "introducedByEditionId": "edition-24",
       "editorialReviewIds": [
         "edition-24-review-4-editorial"

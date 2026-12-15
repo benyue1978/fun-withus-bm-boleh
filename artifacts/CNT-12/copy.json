@@ -332,8 +332,8 @@
     ],
     "hint1": "Mulakan dengan bahagian badan yang sakit.",
     "hint2": "Letakkan saya selepas kaki dan masih sebelum sakit.",
-    "transfer": "Anda mahu menerangkan keadaan tangan selepas bekerja. Bina ayat.",
-    "model": "Tangan saya sakit selepas bekerja.",
+    "transfer": "Tangan anda sakit ketika mengangkat kotak. Minta rakan membantu anda mengangkatnya.",
+    "model": "Tangan saya sakit. Boleh tolong angkat kotak ini?",
     "acceptReason": "Kaki saya diikuti masih sakit untuk menerangkan keadaan kaki.",
     "rejectReason": "Saya mengikuti kaki, bukan masih. Masih hadir sebelum sakit."
   },

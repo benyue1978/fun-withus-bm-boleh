@@ -217,11 +217,11 @@
   "outputs": [
     {
       "path": "content/drafts/cnt-12-arc4.json",
-      "sha256": "76a858334fef688958c8b66ee8eee5f6688e0e5e97725e0b591d385b714218f4"
+      "sha256": "2f896a5828563604360b840203ab7db79656a9be7272bf38bd2dc4a19963d145"
     },
     {
       "path": "artifacts/CNT-12/copy.json",
-      "sha256": "528cc760a3e6a3fb1be8fef0dc4f4244b81b9045b8f008a726010eda4b32503a"
+      "sha256": "e7e0ba668060e91c07b666e4f1000a4fc2e5ad5514a69b08783a2545bde3286c"
     },
     {
       "path": "artifacts/CNT-12/source-pins.json",
@@ -249,7 +249,7 @@
     },
     {
       "path": "artifacts/CNT-12/verification.json",
-      "sha256": "f0f209ec9ef8f1c95bb591b15ac4ddccc1620282e70264e3f9870065df91b634"
+      "sha256": "a780482fc7a8ef33ec0005783fcb67765ae4e202d918ad1141d16078882808d8"
     },
     {
       "path": "artifacts/CNT-12/build.mjs",
@@ -269,7 +269,7 @@
     },
     {
       "path": "artifacts/CNT-12/render-verification.json",
-      "sha256": "d7aeea46f33937165d377314c6562626809b0991721635f78e7ca7eb934ae049"
+      "sha256": "26760ce2d04f6492f50584e83f6b4072136b5e3efe45f557e7446d82241f9b84"
     },
     {
       "path": "artifacts/CNT-12/word-count.mjs",
@@ -281,11 +281,20 @@
     },
     {
       "path": "artifacts/CNT-12/make-manifest.mjs",
-      "sha256": "25821366c67d966396b953bdd5c0d8a85db492a9ceca3c024709d648df84f14d"
+      "sha256": "676e9253862c706a461fb81e6878fb83eea0168ce853fe3c031a195d603ca44e"
     },
     {
       "path": "artifacts/CNT-12/reconcile.mjs",
       "sha256": "518ea9d5ff43a2e7b01bc5abff91750fd3cd592223b09ee84ef0004a23057f57"
+    }
+  ],
+  "reviewFindings": [
+    {
+      "id": "CNT12-R1",
+      "severity": "S2",
+      "priorRevision": "dba9baa4c7b89bdb7fe6a3ca4d82fbe57b84cb4c",
+      "disposition": "fixed-awaiting-independent-recheck",
+      "evidence": "Transfer now asks for help lifting a box when the learner has hand pain."
     }
   ],
   "blockers": [
