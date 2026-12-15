@@ -35,7 +35,9 @@ No S1 or S2 finding was identified in this review. The integrated test initially
 | VS06-R2 | S3 | Synthetic placeholders and development bridges cannot establish Malay accuracy, rights or public release readiness. Production route is guarded in App. | Open, nonblocking for this slice. Content operations and PACK-01 own approved content integration; qualified editor and rights clearance remain separate gates. |
 | VS06-R3 | S3 | Offline development reload requires cached app modules; the dev harness simulates resource replay. Native production offline shell behavior is tested separately in [shell tests](../../tests/browser/shell-offline.spec.ts). | Open, nonblocking. OFF-01 and subsequent pack/offline work own production integration validation. |
 
-No blocking fixes require recheck. The independent PR reviewer should verify this evidence and the new regression at the PR head before merge.
+VS06-R4 (S2) — Independent PR review found that the initial regression changed the clock twice without observing the later time and never exercised a backward jump. The test now reloads at 2 Feb 12:00 UTC, verifies the persisted profile high-water, rolls back to 1 Feb 16:00 UTC, reloads, and verifies all five due items and the unchanged high-water before completing a self-check. The original finding remains open pending independent recheck of the fix at the updated PR head.
+
+The independent PR reviewer should verify this evidence and the regression at the PR head before merge.
 
 ## Verification
 

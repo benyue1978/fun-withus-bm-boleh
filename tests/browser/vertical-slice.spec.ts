@@ -1,5 +1,15 @@
 import { expect, test } from "@playwright/test";
 
+async function observedClock(page: import("@playwright/test").Page) {
+  return page.evaluate(async () => {
+    const modulePath = "/src/adapters/indexeddb-progress.ts";
+    const { IndexedDBProgressRepository } = await import(modulePath);
+    const repo = new IndexedDBProgressRepository();
+    try { return (await repo.readProfile("local-profile"))?.lastObservedNowUtc as string | undefined; }
+    finally { await repo.close(); }
+  });
+}
+
 test("vertical slice preserves accepted work, save and review across reload and clock rollback", async ({ page }) => {
   await page.clock.setFixedTime(new Date("2027-01-31T15:59:59.999Z"));
   await page.goto("http://127.0.0.1:4174/learn");
@@ -44,9 +54,18 @@ test("vertical slice preserves accepted work, save and review across reload and 
   }
   await page.reload();
   await expect(page.getByRole("heading", { name: "No reviews due" })).toBeVisible();
-  await page.clock.setFixedTime(new Date("2027-02-01T16:00:00.000Z"));
   await page.clock.setFixedTime(new Date("2027-02-02T12:00:00.000Z"));
   await page.reload();
+  await expect(page.getByText("Position 1 of 5 · 5 due")).toBeVisible();
+  await expect.poll(() => observedClock(page)).toBe("2027-02-02T12:00:00.000Z");
+
+  // Move the device clock before the original due instant after persisting
+  // the later observation. Due work must remain available after reload.
+  await page.clock.setFixedTime(new Date("2027-02-01T16:00:00.000Z"));
+  await page.reload();
+  await expect(page.getByRole("heading", { name: "A word in a new setting" })).toBeFocused();
+  await expect(page.getByText("Position 1 of 5 · 5 due")).toBeVisible();
+  await expect.poll(() => observedClock(page)).toBe("2027-02-02T12:00:00.000Z");
   await page.getByLabel("Your reply").fill("Synthetic alternative");
   await page.getByRole("button", { name: "Check answer" }).click();
   await page.getByRole("button", { name: "It fits" }).click();
