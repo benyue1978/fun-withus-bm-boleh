@@ -9,7 +9,8 @@
   "runId": "not-exposed-by-runtime",
   "scope": "Editions 08–14, seven puzzles, 35 transfer prompts and seven Sparks",
   "schemaVersion": "1.2.0",
-  "status": "agent-review-pending",
+  "contentVersion": "cnt-07-puzzles-sparks-1.0.0",
+  "status": "agent-reviewed",
   "candidateStatus": "blocked",
   "qualifiedMalayEditor": false,
   "learnerValidation": false,
@@ -34,6 +35,11 @@
   ],
   "wordCountPolicy": "unicode-word-token-v1",
   "dependencies": [
+    {
+      "path": "content/reviews/review-report.schema.json",
+      "sha256": "1951ccde748fa6ae5ca79ad2216ab81fa1b136639d60b454caf0d94f100d1e5c",
+      "revision": "de45ff8b85d3578a89bc408ada390c6ea6553b95"
+    },
     {
       "path": "content/schema/content.schema.v1.2.0.json",
       "sha256": "559b3a031ff2a80edd860faa1d672ec91e11bf8dafb79511ced72a1485f4a8c8",
@@ -185,21 +191,34 @@
       "sha256": "1fef44eaa7094e0ed30ad17a0ec41e66fdbed558091cf6b61ebdeffbef318fad"
     },
     {
+      "path": "artifacts/CNT-07/verify-review-record.mjs",
+      "sha256": "f8919d8df7dd1d0f5d89d3f60d88714f9d0eb573c797c909ae3fe178a03846e5"
+    },
+    {
+      "path": "artifacts/CNT-07/review.json",
+      "sha256": "a5c623c8c6d2b7ea824b8c09327f2599f55884cfd7f5f355fea4b63b65f95fe9"
+    },
+    {
       "path": "artifacts/CNT-07/make-manifest.mjs",
-      "sha256": "66ce2d04c941a4329913577aa914269136dfc230e68e92098ee85d92c57f08c6"
+      "sha256": "73e62a1e4a5a515f4b6b044104c1b46db868a72cd3b31bdff5f6fce6b2b717a6"
     }
   ],
   "reviewFindings": [
     {
       "id": "CNT07-R1",
       "severity": "S2",
-      "disposition": "fixed-awaiting-independent-recheck",
+      "disposition": "fixed-independently-verified",
       "priorDraftSha256": "40452bfb95a710a1235dbf674352c304b909e5993f9288485fe1d0a9b1ac7b69",
       "evidence": "Edition 10 reviews 01 and 02 now request serving and recommending. Review 05 requests storage, and edition 14 review 03 explains ordering. Spark 13 punctuation was corrected."
     }
   ],
+  "reviewReport": {
+    "path": "artifacts/CNT-07/review.json",
+    "sha256": "a5c623c8c6d2b7ea824b8c09327f2599f55884cfd7f5f355fea4b63b65f95fe9",
+    "reviewer": "/root/eng04_finish"
+  },
   "blockers": [
-    "Independent five-lens review of this exact draft is pending.",
+    "Scoped independent review passed. Candidate eligibility remains blocked by the separate gates below.",
     "Original wording rights, contextual use, register and Malay suitability remain unverified.",
     "The DES-02 PRPM permission remains unknown. The separate Crawfurd lexical source does not establish modern usage.",
     "Complete-pack assembly and internal release evaluation remain separate.",
@@ -211,6 +230,7 @@
     "node artifacts/CNT-07/verify-render.mjs --write",
     "node artifacts/CNT-07/make-manifest.mjs",
     "node artifacts/CNT-07/make-manifest.mjs --check",
+    "node artifacts/CNT-07/verify-review-record.mjs",
     "shasum -a 256 -c artifacts/CNT-07/SHA256SUMS"
   ],
   "limits": "Lexical references establish bounded senses only. No qualified language approval, legal clearance or learner validation is claimed."

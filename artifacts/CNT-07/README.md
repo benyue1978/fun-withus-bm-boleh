@@ -16,6 +16,7 @@ node artifacts/CNT-07/build.mjs
 node artifacts/CNT-07/verify.mjs
 node artifacts/CNT-07/verify-render.mjs
 node artifacts/CNT-07/make-manifest.mjs --check
+node artifacts/CNT-07/verify-review-record.mjs
 shasum -a 256 -c artifacts/CNT-07/SHA256SUMS
 ```
 
@@ -23,4 +24,4 @@ The [verification](verification.json) checks fragment schemas, graph references,
 
 ## Review and limits
 
-A distinct agent must review the exact draft hash across language/source, static relationships, time, journey and portable process. Original text rights remain pending and editorial decisions remain not reviewed. The source evidence does not establish conversational naturalness, register, regional use or learner comprehension. Candidate inclusion is blocked pending independent review, rights reconciliation and complete-pack evaluation. Qualified Malay-editor review and real learner validation remain separate public-beta gates. No learner projection or release is authorized here.
+The [independent review](review.json) by `/root/eng04_finish` covers the exact corrected draft hash across all five lenses. CNT07-R1 was fixed and independently verified. CNT07-R2 remains deferred for qualified language review. The earlier design review is recorded on the linked PR. Original text rights remain pending and editorial decisions remain not reviewed. The source evidence does not establish conversational naturalness, register, regional use or learner comprehension. Candidate inclusion is blocked pending independent review, rights reconciliation and complete-pack evaluation. Qualified Malay-editor review and real learner validation remain separate public-beta gates. No learner projection or release is authorized here.
