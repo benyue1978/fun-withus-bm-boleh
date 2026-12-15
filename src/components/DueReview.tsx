@@ -1,5 +1,6 @@
 import { useRef, useState } from "react";
 import { localDateTimeAt } from "../domain/calendar";
+import { matchesReviewModel } from "../domain/review-response";
 import { deferReview, listDueReviews, type ReviewClockV1, type ReviewScheduleV1 } from "../domain/review-scheduling";
 import "./DueReview.css";
 
@@ -12,6 +13,7 @@ export interface ReviewProjection {
     targetId: string;
     transferContext: string;
     introducedByEditionId: string;
+    answerModel?: string;
   }[];
 }
 export interface DueReviewProps {
@@ -20,10 +22,14 @@ export interface DueReviewProps {
   profileId: string;
   projection: ReviewProjection;
   /** Evaluate and commit through the caller's progress adapter before returning feedback. */
-  onAnswer: (request: { schedule: ReviewScheduleV1; response: string }) => { feedback: string } | Promise<{ feedback: string }>;
+  onAnswer: (request: { schedule: ReviewScheduleV1; response: string; assessment?: "correct" | "wrong" }) => { feedback: string } | Promise<{ feedback: string }>;
   /** Commit the review-v1 deferral through the caller's progress adapter. */
-  onDefer: (schedule: ReviewScheduleV1) => void | Promise<void>;
+  onDefer: (schedule: ReviewScheduleV1) => void | { untilUtc: string; clock: ReviewClockV1 }
+    | Promise<void | { untilUtc: string; clock: ReviewClockV1 }>;
   onExit: () => void;
+  exitBlocked?: boolean;
+  /** Offer a learner self-check for replies that differ from the model. */
+  selfCheck?: boolean;
 }
 
 function localLabel(instant: string, clock: ReviewClockV1) {
@@ -45,14 +51,16 @@ export function DueReview(props: DueReviewProps) {
   return <ReviewSession key={`${props.profileId}:${props.projection.contentVersionRef.id}`} {...props} />;
 }
 
-function ReviewSession({ schedules, clock, profileId, projection, onAnswer, onDefer, onExit }: DueReviewProps) {
+function ReviewSession({ schedules, clock, profileId, projection, onAnswer, onDefer, onExit, exitBlocked, selfCheck }: DueReviewProps) {
   const [completed, setCompleted] = useState<string[]>([]);
   const [receipt, setReceipt] = useState<Receipt | null>(null);
   const [draft, setDraft] = useState({ scheduleId: "", text: "" });
+  const [comparisonId, setComparisonId] = useState("");
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
   const inFlight = useRef(false);
   const heading = useRef<HTMLHeadingElement>(null);
+  const comparisonHeading = useRef<HTMLHeadingElement>(null);
   let due: ReviewScheduleV1[];
   try {
     due = listDueReviews(schedules, clock, profileId).filter(item => !completed.includes(item.scheduleId));
@@ -73,20 +81,28 @@ function ReviewSession({ schedules, clock, profileId, projection, onAnswer, onDe
   const position = completed.length + 1;
   const total = completed.length + due.length;
   const focusHeading = () => { requestAnimationFrame(() => heading.current?.focus()); };
-  const act = async (kind: "answered" | "deferred") => {
+  const comparing = !!item && comparisonId === item.scheduleId;
+  const act = async (kind: "answered" | "deferred", assessment?: "correct" | "wrong") => {
     if (!item || !prompt || inFlight.current || (kind === "answered" && !response.trim())) return;
+    if (kind === "answered" && selfCheck && !assessment && prompt.answerModel
+      && !matchesReviewModel(response, prompt.answerModel)) {
+      setComparisonId(item.scheduleId);
+      requestAnimationFrame(() => comparisonHeading.current?.focus());
+      return;
+    }
     inFlight.current = true;
     setBusy(true);
     setError("");
     try {
       if (kind === "answered") {
-        const result = await onAnswer({ schedule: item, response: response.trim() });
+        const result = await onAnswer({ schedule: item, response: response.trim(), assessment });
         setReceipt({ kind, scheduleId: item.scheduleId, position, total, feedback: result.feedback });
       } else {
         // The preview uses the same calendar rule as the committed transition.
         const transition = deferReview({ clock, eventId: "defer-preview", schedule: item });
-        const until = localLabel(transition.schedule.deferUntilUtc!, clock);
-        await onDefer(item);
+        const result = await onDefer(item);
+        const until = result ? localLabel(result.untilUtc, result.clock)
+          : localLabel(transition.schedule.deferUntilUtc!, clock);
         setReceipt({ kind, scheduleId: item.scheduleId, position, total, until });
       }
       focusHeading();
@@ -102,6 +118,7 @@ function ReviewSession({ schedules, clock, profileId, projection, onAnswer, onDe
     setCompleted(previous => [...previous, receipt.scheduleId]);
     setReceipt(null);
     setDraft({ scheduleId: "", text: "" });
+    setComparisonId("");
     setError("");
     focusHeading();
   };
@@ -116,7 +133,7 @@ function ReviewSession({ schedules, clock, profileId, projection, onAnswer, onDe
       <h1 ref={heading} tabIndex={-1}>No reviews due</h1>
       <p role="status">There are no reviews due right now.</p>
       <button type="button" onClick={onExit}>Back to today</button>
-    </> : !prompt || !introduction ? <>
+    </> : !prompt || !introduction || (selfCheck && !prompt.answerModel) ? <>
       <h1 ref={heading} tabIndex={-1}>Review unavailable</h1>
       <p role="status">This review’s original content is unavailable. Return to today and try again.</p>
       <button type="button" onClick={onExit}>Back to today</button>
@@ -125,12 +142,26 @@ function ReviewSession({ schedules, clock, profileId, projection, onAnswer, onDe
       <p className="due-review__position">Position {position} of {total} · {due.length} due</p>
       <div className="due-review__layout">
       <div className="due-review__card">
-        <form onSubmit={event => { event.preventDefault(); void act("answered"); }}>
+        {comparing ? <>
+          <h2 ref={comparisonHeading} tabIndex={-1}>Compare your reply</h2>
+          <p>{prompt.transferContext}</p>
+          <p>Your reply</p><p>{response}</p>
+          <p>Model reply</p><p>{prompt.answerModel}</p>
+          <p>Does your reply fit the situation?</p>
+          <div className="due-review__actions">
+            <button type="button" disabled={busy} onClick={() => void act("answered", "correct")}>It fits</button>
+            <button type="button" disabled={busy} onClick={() => void act("answered", "wrong")}>Needs practice</button>
+            <button type="button" disabled={busy || exitBlocked} onClick={() => {
+              setComparisonId("");
+              focusHeading();
+            }}>Edit reply</button>
+          </div>
+        </> : <form onSubmit={event => { event.preventDefault(); void act("answered"); }}>
           <p>{prompt.transferContext}</p>
           <label htmlFor="due-review-answer">Your reply</label>
           <textarea id="due-review-answer" value={response} onChange={event => setDraft({ scheduleId: item.scheduleId, text: event.target.value })} disabled={busy} />
           <button className="due-review__primary" type="submit" disabled={busy || !response.trim()}>Check answer</button>
-        </form>
+        </form>}
       </div>
       <aside className="due-review__reason">
         <h2>Why this is due</h2>
@@ -141,7 +172,8 @@ function ReviewSession({ schedules, clock, profileId, projection, onAnswer, onDe
       </div>
       {error && <p role="alert">{error}</p>}
       {busy && <p role="status">Saving your review…</p>}
-      <button type="button" disabled={busy} onClick={onExit}>Back to today</button>
+      {exitBlocked && !busy && <p role="alert">A review change is awaiting confirmation. Retry the same action before leaving.</p>}
+      <button type="button" disabled={busy || exitBlocked} onClick={onExit}>Back to today</button>
     </>}
   </section>;
 }

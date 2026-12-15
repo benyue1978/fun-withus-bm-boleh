@@ -36,6 +36,7 @@
   margin-bottom: 1rem;
 }
 .due-review__card form { display: grid; gap: .75rem; }
+.due-review__actions { display: flex; flex-wrap: wrap; gap: .5rem; }
 .due-review label { font-weight: 700; }
 .due-review textarea {
   width: 100%;
