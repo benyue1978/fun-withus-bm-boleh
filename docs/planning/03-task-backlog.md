@@ -86,7 +86,7 @@
 
 | ID | Role | Depends | Size | Output and acceptance evidence | Independent reviewer |
 |---|---|---|---|---|---|
-| TPL-01 | Client + game | VS-06, DES-11, FONT-01 | M | Situation/register template finalized with reusable state contract; two distinct fixtures conform without UI-specific content copy. | Template reviewer |
+| TPL-01 | Client + game | VS-06, DES-11, FONT-01 | M | Issue [#104](https://github.com/benyue1978/fun-withus-bm-boleh/issues/104). Situation/register template finalized with reusable state contract; two distinct fixtures conform without UI-specific content copy. | Template reviewer |
 | CNT-01 | Content author | ARC-01, ARC-03, CONTENT-OPS-03 | M | Editions 01–03 introduce 15 unique target IDs (five each); 2–3 linked linguistic records per target, evidence links, first-step IDs and an allocation manifest pass schema/reference audit and the accepted agent content-release gate. | Content graph reviewer |
 | CNT-02 | Content author | CNT-01 | S | Sparks 01–03 written to 180–250 Malay words each, linked highlights and scene sources; editor status explicit. | Malay/content reviewer |
 | CNT-03 | Content author | CNT-01 | M | Puzzle steps 01–03 with accepted answers, two-level hints, distractor rationale and one new-context transfer prompt per unique target. | Language/game reviewer |
@@ -111,7 +111,8 @@
 | ID | Role | Depends | Size | Output and acceptance evidence | Independent reviewer |
 |---|---|---|---|---|---|
 | TPL-04 | Client + game | ARC-03, TPL-01, DES-11, FONT-01 | M | Context-to-expression matching template; same learning target references and same completion contract. | Template reviewer |
-| JOUR-01 | UX + client | DES-01, DES-11, VS-06 | M | Today, Archive and catch-up journeys for first-time/current/missed-week states; linked frame and implemented states. | Journey reviewer |
+| JOUR-00 | Client + persistence | VS-03, VS-04, VS-07, VS-09 | M | Issue [#107](https://github.com/benyue1978/fun-withus-bm-boleh/issues/107). Persist the verified linked Spark open with version and checksum, journal and retry it, and preserve it in portable progress v1.3 with legacy readers. `artifacts/JOUR-00/` records evidence. | Independent persistence and journey reviewer |
+| JOUR-01 | UX + client | DES-01, DES-11, VS-06, JOUR-00 | M | Issue [#105](https://github.com/benyue1978/fun-withus-bm-boleh/issues/105). Today, Archive and catch-up journeys for first-time/current/missed-week states; linked frame and implemented states. | Journey reviewer |
 | CNT-06 | Content author | CNT-04 | M | Arc 2 editions 08–14; allocate 35 new target IDs and five per edition, 2–3 linguistic records per target, evidence links, and exact Day 08 IDs reconciled with the design fixture. | Static/time reviewer |
 | CNT-07 | Content author | CNT-06 | M | Sparks and five-step puzzles for Editions 08–14; five prompt records per edition, 35 new-context reviews, per-item rationale, source/version refs, 180–250-word checks and pack audit; agent-reviewed, editor-pending. | Malay/editorial reviewer |
 | LANG-02 | Qualified Malay editor (external gate) | CNT-07 | M | Per-item decisions for Arc 2's targets, linguistic records, puzzle copy, transfer prompts and Sparks; signed manifest or explicit unavailable/revision blocker. | Independent language QA reviewer |

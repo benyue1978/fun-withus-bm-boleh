@@ -3,6 +3,7 @@ import { afterEach, describe, expect, it, vi } from "vitest";
 import { cleanup, fireEvent, render, screen, waitFor } from "@testing-library/react";
 import { ContextExpressionPuzzle, contextExpressionView } from "../src/components/ContextExpressionPuzzle";
 import { openAttemptContext } from "../src/domain/puzzle-attempt";
+import { attemptVariantId } from "../src/domain/puzzle-progress";
 import { contextScenario, type ContextScenario } from "./fixtures/context-expression";
 
 const source: unknown = JSON.parse(readFileSync("public/content/offline-example-v1.json", "utf8"));
@@ -18,6 +19,13 @@ function setup(scenario: ContextScenario = "kopitiam") {
 }
 afterEach(cleanup);
 describe("context expression matching", () => {
+  it("keeps stable response identities across pair order and rejects malformed responses", () => {
+    const pairs = [{ leftItemId: "a", rightItemId: "b" }, { leftItemId: "c", rightItemId: "d" }];
+    expect(attemptVariantId({ kind: "context-expression-matching", pairs }))
+      .toBe(attemptVariantId({ kind: "context-expression-matching", pairs: [...pairs].reverse() }));
+    expect(attemptVariantId({ kind: "context-expression-matching", pairs: [pairs[0], pairs[0]] })).toBeNull();
+    expect(attemptVariantId({ kind: "situation-register-choice", optionId: "option-a" })).toBe("option-a");
+  });
   it("binds separate scenes and rejects mismatched versions, malformed hints and duplicate items", () => {
     const a = setup(), b = setup("office");
     expect(contextExpressionView(a.context, a.projection)?.scene).toContain("kopitiam");
