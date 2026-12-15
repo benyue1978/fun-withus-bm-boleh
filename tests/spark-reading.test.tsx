@@ -1,0 +1,90 @@
+import { webcrypto } from "node:crypto";
+import { cleanup, fireEvent, render, screen, waitFor } from "@testing-library/react";
+import { afterEach, describe, expect, it, vi } from "vitest";
+import { SparkReading, type SparkReadingProps } from "../src/components/SparkReading";
+import { sparkFixture } from "./fixtures/spark-reading";
+import type { SavedTarget } from "../src/domain/progress";
+
+vi.stubGlobal("crypto", webcrypto);
+afterEach(cleanup);
+function setup() {
+  let saved: SavedTarget[] = [];
+  const repository: SparkReadingProps["repository"] = {
+    readSavedTargets: vi.fn(async () => saved),
+    recoverPendingActions: vi.fn(async () => []),
+    saveTarget: vi.fn(async action => { saved = [action.savedTarget]; return { kind: "persisted", actionId: action.id }; }),
+    unsaveTarget: vi.fn(async action => { saved = []; return { kind: "persisted", actionId: action.id }; }),
+    retryAction: vi.fn(async id => ({ kind: "persisted", actionId: id })),
+  };
+  let id = 0;
+  const props: SparkReadingProps = { projection: sparkFixture, editionId: "edition-01", targetId: "target-01",
+    profileId: "profile", repository, createId: () => String(++id), nowUtc: () => "2027-02-01T00:00:00Z",
+    onFinish: vi.fn(), onExit: vi.fn() };
+  return props;
+}
+describe("Spark reading", () => {
+  it("links the Unicode-scalar highlight to its target gloss and confirms save and undo", async () => {
+    const props = setup();
+    render(<SparkReading {...props} />);
+    const highlight = await screen.findByRole("button", { name: "dibungkus" });
+    fireEvent.click(highlight);
+    expect(screen.getByText("to be wrapped for takeaway")).toBeVisible();
+    await waitFor(() => expect(screen.getByRole("button", { name: "Save to Pocket" })).toBeEnabled());
+    fireEvent.click(screen.getByRole("button", { name: "Save to Pocket" }));
+    await screen.findByText("Saved to Pocket.");
+    expect(props.repository.saveTarget).toHaveBeenCalledWith(expect.objectContaining({
+      kind: "save-target", savedTarget: expect.objectContaining({ targetId: "target-01", contextRef: "highlight-01" }),
+    }));
+    fireEvent.click(screen.getByRole("button", { name: "Undo save" }));
+    await screen.findByText("Not saved to Pocket.");
+    expect(props.repository.unsaveTarget).toHaveBeenCalledOnce();
+  });
+  it("keeps an unconfirmed save pending and retries the same action", async () => {
+    const props = setup();
+    const originalSave = vi.mocked(props.repository.saveTarget).getMockImplementation()!;
+    let pendingAction: Parameters<typeof props.repository.saveTarget>[0];
+    vi.mocked(props.repository.saveTarget).mockImplementationOnce(async action => {
+      pendingAction = action;
+      return { kind: "memory-only-pending", actionId: action.id, reason: "Unavailable", lossWarning: "May be lost" };
+    });
+    vi.mocked(props.repository.retryAction).mockImplementationOnce(async id => {
+      await originalSave(pendingAction);
+      return { kind: "persisted", actionId: id };
+    });
+    render(<SparkReading {...props} />);
+    await waitFor(() => expect(screen.getByRole("button", { name: "Save to Pocket" })).toBeEnabled());
+    fireEvent.click(screen.getByRole("button", { name: "Save to Pocket" }));
+    await screen.findByText(/only in this session/);
+    expect(screen.queryByText("Saved to Pocket.")).toBeNull();
+    expect(screen.getByRole("button", { name: "Finish edition" })).toBeDisabled();
+    fireEvent.click(screen.getByRole("button", { name: "Retry save" }));
+    await screen.findByText("Saved to Pocket.");
+    const action = vi.mocked(props.repository.saveTarget).mock.calls[0][0];
+    expect(props.repository.retryAction).toHaveBeenCalledWith(action.id);
+  });
+  it("keeps the last confirmed save visible until an undo is acknowledged", async () => {
+    const props = setup();
+    vi.mocked(props.repository.unsaveTarget).mockResolvedValueOnce({
+      kind: "journaled-pending", actionId: "undo", reason: "Commit pending",
+    });
+    render(<SparkReading {...props} />);
+    await waitFor(() => expect(screen.getByRole("button", { name: "Save to Pocket" })).toBeEnabled());
+    fireEvent.click(screen.getByRole("button", { name: "Save to Pocket" }));
+    await screen.findByText("Saved to Pocket.");
+    fireEvent.click(screen.getByRole("button", { name: "Undo save" }));
+    await screen.findByText(/pending in the local journal/);
+    expect(screen.queryByText("Not saved to Pocket.")).toBeNull();
+    expect(screen.getByRole("button", { name: "Retry undo" })).toBeEnabled();
+    expect(screen.getByRole("button", { name: "Back to today" })).toBeDisabled();
+  });
+  it("rejects a mismatched target or altered body", async () => {
+    const props = setup();
+    const { rerender } = render(<SparkReading {...props} targetId="other" />);
+    await screen.findByRole("heading", { name: "Spark unavailable" });
+    const altered = structuredClone(sparkFixture);
+    altered.sparks[0].body += " Changed.";
+    rerender(<SparkReading {...props} projection={altered} />);
+    await screen.findByRole("heading", { name: "Spark unavailable" });
+    expect(props.repository.saveTarget).not.toHaveBeenCalled();
+  });
+});

@@ -28,6 +28,7 @@ export type LocalAction = {
 } & (
   | { kind: "record-attempt"; attempt: Attempt }
   | { kind: "save-target"; savedTarget: SavedTarget }
+  | { kind: "unsave-target"; savedTarget: SavedTarget }
   | { kind: "record-review"; review: ReviewRecord }
   | { kind: "save-puzzle-session"; session: PuzzleSession; attempt: Attempt | null }
 );
@@ -52,6 +53,7 @@ export interface ProgressRepository {
   recoveryConflicts(): string[];
   recordAttempt(action: Extract<LocalAction, { kind: "record-attempt" }>): Promise<WriteOutcome>;
   saveTarget(action: Extract<LocalAction, { kind: "save-target" }>): Promise<WriteOutcome>;
+  unsaveTarget(action: Extract<LocalAction, { kind: "unsave-target" }>): Promise<WriteOutcome>;
   readAttempts(profileId: string): Promise<Attempt[]>;
   readSavedTargets(profileId: string): Promise<SavedTarget[]>;
 }
@@ -71,7 +73,8 @@ export function canonicalProgressValue(value: unknown): string {
 
 export function prepareAction(action: LocalAction) {
   if (!action.id || !action.profileId ||
-      (action.kind === "record-attempt" ? action.attempt.profileId : action.kind === "save-target" ? action.savedTarget.profileId : action.kind === "record-review" ? action.review.profileId : action.session.profileId) !== action.profileId)
+      (action.kind === "record-attempt" ? action.attempt.profileId : action.kind === "record-review" ? action.review.profileId
+        : action.kind === "save-puzzle-session" ? action.session.profileId : action.savedTarget.profileId) !== action.profileId)
     throw new TypeError("Action and record must have matching profile IDs");
   const fingerprint = canonicalProgressValue(action);
   // Snapshot caller-owned data before the first asynchronous operation.
