@@ -1,0 +1,22 @@
+{
+  "result": "pass",
+  "editions": [
+    "edition-15",
+    "edition-16",
+    "edition-17",
+    "edition-18",
+    "edition-19",
+    "edition-20",
+    "edition-21"
+  ],
+  "targetCount": 35,
+  "puzzleCount": 7,
+  "stepCount": 35,
+  "transferCount": 35,
+  "cumulativeDistinctForms": 105,
+  "inputs": [
+    "content/drafts/cnt-08-arc3.json",
+    "content/drafts/cnt-10-arc3.json"
+  ],
+  "scope": "Arc 3 target, puzzle and transfer allocation only. Spark copy is a separate CNT-09 and CNT-11 deliverable."
+}

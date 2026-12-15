@@ -1,0 +1,334 @@
+{
+  "reportVersion": "1.0.0",
+  "sourceIssue": "https://github.com/benyue1978/fun-withus-bm-boleh/issues/145",
+  "reviewIssue": "https://github.com/benyue1978/fun-withus-bm-boleh/pull/169",
+  "scope": "Independent five-lens recheck at cb44ceecc983ce133f8fe314a5db5743c21cc7b7; bounded Arc 3 editions 18–21. Prior review at 22d2946e16e0e8b8ec51a2a09128ca53519c54e5.",
+  "content": {
+    "path": "content/drafts/cnt-10-arc3.json",
+    "sha256": "1a52a37d0efca8075d21cd66ffb428cf5412c1d7063229cbeef480c062f25f6c",
+    "schemaVersion": "1.2.0",
+    "contentVersion": "cnt-10-arc3-1.0.0"
+  },
+  "author": {
+    "actorId": "/root",
+    "roleId": "content-author",
+    "runId": "not-exposed-by-runtime"
+  },
+  "reviewer": {
+    "actorId": "/root/content_ops02",
+    "roleId": "content-review",
+    "runId": "not-exposed-by-runtime"
+  },
+  "schema": {
+    "path": "content/schema/content.schema.v1.2.0.json",
+    "sha256": "559b3a031ff2a80edd860faa1d672ec91e11bf8dafb79511ced72a1485f4a8c8",
+    "revision": "e4bb163e9d55449a264e2cd32fb939dee8593602"
+  },
+  "authorSkill": {
+    "path": "skills/bm-boleh-content-author/SKILL.md",
+    "sha256": "76146556c651727b04780774620691bed79c7261b4e08c056346216e8fde522f",
+    "version": "1.0.0"
+  },
+  "reviewerSkill": {
+    "path": "skills/bm-boleh-content-review/SKILL.md",
+    "sha256": "e61d92f9bed3578ca7c10027de9720046eb18d3c8a6e7c2e1fa3ce7b104b27a2",
+    "version": "1.0.0"
+  },
+  "dependencies": [
+    {
+      "path": "content/schema/content.schema.v1.2.0.json",
+      "sha256": "559b3a031ff2a80edd860faa1d672ec91e11bf8dafb79511ced72a1485f4a8c8",
+      "revision": "e4bb163e9d55449a264e2cd32fb939dee8593602"
+    },
+    {
+      "path": "content/schema/learner-projection.v1.2.0.schema.json",
+      "sha256": "bb11dacca301dc5cd91dd24c592463a3e795bf4e6a6807c0c83f346ab6f732ca",
+      "revision": "e4bb163e9d55449a264e2cd32fb939dee8593602"
+    },
+    {
+      "path": "content/schema/evaluation-manifest.v1.2.0.schema.json",
+      "sha256": "3e3fd34dd8d3d7f86e98ff9a05e0fb2ebd961cceba0cc245ec6ae3072a889aea",
+      "revision": "e4bb163e9d55449a264e2cd32fb939dee8593602"
+    },
+    {
+      "path": "content/schema/fixtures/v1.2.0/valid-complete-pack.json",
+      "sha256": "69eff23c308a56525e4fd12974f0988148a58f80002ff6e299f6fc5179763165",
+      "revision": "e4bb163e9d55449a264e2cd32fb939dee8593602"
+    },
+    {
+      "path": "content/templates/puzzle-template-contracts.v1.0.0.json",
+      "sha256": "a41d302bc3ec921339bb69df0b150912fea354888d6a60915ee568b218559cab",
+      "revision": "d347e20cfdf3d53803bf9c190b1d0baea0be5e14"
+    },
+    {
+      "path": "src/domain/response-evaluator.ts",
+      "sha256": "7f8de4498aee6532ecdfd565c12a2146e4e63f1ca14fa58baed22329b2c78091",
+      "revision": "0546409a4afa62989c6961a71f2480a9ca60bb34"
+    },
+    {
+      "path": "scripts/evaluation-manifest.mjs",
+      "sha256": "7ad44952f71819833aa26846aedf4d257d759e31f3da5924badc169448db9563",
+      "revision": "0546409a4afa62989c6961a71f2480a9ca60bb34"
+    },
+    {
+      "path": "scripts/learner-projection.mjs",
+      "sha256": "2de3c643de9fa80c25f4aa4eb263fa9784e0b01872e66f161d88a68d6cf8b809",
+      "revision": "e4bb163e9d55449a264e2cd32fb939dee8593602"
+    },
+    {
+      "path": "tools/content-audit/audit.mjs",
+      "sha256": "78edb36a59f729221a3c9f85146ddc0aabd55102145f0aafe03742ac2bdce94d",
+      "revision": "0546409a4afa62989c6961a71f2480a9ca60bb34"
+    },
+    {
+      "path": "skills/bm-boleh-content-author/SKILL.md",
+      "sha256": "76146556c651727b04780774620691bed79c7261b4e08c056346216e8fde522f",
+      "revision": "4f7ee8f99e849da7dc67d79e5b1a8bdf7837cde4"
+    },
+    {
+      "path": "skills/bm-boleh-content-review/SKILL.md",
+      "sha256": "e61d92f9bed3578ca7c10027de9720046eb18d3c8a6e7c2e1fa3ce7b104b27a2",
+      "revision": "de45ff8b85d3578a89bc408ada390c6ea6553b95"
+    },
+    {
+      "path": "skills/bm-boleh-content-operations/SKILL.md",
+      "sha256": "2da20060801145f77da0eef2649095bff4d98265dc3b6aefd2f38ff99150eb8d",
+      "revision": "e7b2737d90ea52d40caacfeac09c19a8f86a8ee2"
+    },
+    {
+      "path": "docs/content/workflow-runbook.md",
+      "sha256": "09c2041772561c0bc93b1e5b1ecca421fcfafe67f99a76d3cb389312b0fa5ae1",
+      "revision": "e7b2737d90ea52d40caacfeac09c19a8f86a8ee2"
+    },
+    {
+      "path": "artifacts/CONTENT-OPS-04/runner-contract.json",
+      "sha256": "8dfe83be5a4a85193ccdac7dea61bde444ee48e5552adf7cd72fc41de8fd9657",
+      "revision": "e7b2737d90ea52d40caacfeac09c19a8f86a8ee2"
+    },
+    {
+      "path": "artifacts/CNT-01/author-manifest.json",
+      "sha256": "c07871ae2dd4a444be437acd4ddc9a60b5b287148abc7c1cb3e593daeb59cc48",
+      "revision": "fbec1b1db40eed8c1f85525e28650343d9fadc90"
+    },
+    {
+      "path": "content/drafts/cnt-01-target-graph.json",
+      "sha256": "45146b48e0d468d2f825b6c4b5f850ca34f844bdfa54bfa257b7bd308e1acac7",
+      "revision": "247f41fccc7f051bcd70a19defa93fc3559b635c"
+    },
+    {
+      "path": "artifacts/CNT-01/allocation.json",
+      "sha256": "5e5ca32aae13d94627738b17959f166e392ab3bf9091ccb13cd54966cd7b8c9d",
+      "revision": "a89457875bab7dc9979b37599391d6c5f3160e58"
+    },
+    {
+      "path": "content/drafts/cnt-04-target-graph.json",
+      "sha256": "36ebc5d29bac9f4d97e62e84a12f3894cdb0fb7155304d56160f7891f23fa6ae",
+      "revision": "5cd6360ea9bb89d10ca2bb56f873cbe32eb7c640"
+    },
+    {
+      "path": "artifacts/CNT-04/allocation.json",
+      "sha256": "14b9b45309c067eeb4afd908c989ea278d2dbfbb76059fe2d7289c1e2a031750",
+      "revision": "5cd6360ea9bb89d10ca2bb56f873cbe32eb7c640"
+    },
+    {
+      "path": "artifacts/CNT-04/source-pins.json",
+      "sha256": "a6bea58536fff28b4175568b2a38087d20e6eeda1b428e58a05d7ffe0bf0332c",
+      "revision": "5cd6360ea9bb89d10ca2bb56f873cbe32eb7c640"
+    },
+    {
+      "path": "artifacts/CNT-04/source-verification.json",
+      "sha256": "f0206fab662d8eb3a172c9aa161b14381ba126b6154b83f6569b92f32ce487ea",
+      "revision": "5cd6360ea9bb89d10ca2bb56f873cbe32eb7c640"
+    },
+    {
+      "path": "artifacts/CNT-04/review.json",
+      "sha256": "e7dbc880531f96d6196665d036556c412a624d5daf4ed590a4e97c608f222590",
+      "revision": "e617588ff11d16c9a2a59c66090688d4028852ec"
+    },
+    {
+      "path": "content/drafts/cnt-06-target-graph.json",
+      "sha256": "20fe349f6dd4e4cd0bb3c006dec51311dd6fd8a47e3b5c1a52df610f6582c8c8",
+      "revision": "f959a51d3aae641ab55c9a0a64d296e78b9cebbd"
+    },
+    {
+      "path": "artifacts/CNT-06/allocation.json",
+      "sha256": "d1d4e1fb7e041da48477032521b18c1d47324951d59d1b7d141ac08dd49fbaf0",
+      "revision": "5aa7e3253a8085dcb178cc51af9521f6db89066e"
+    },
+    {
+      "path": "artifacts/CNT-06/source-pins.json",
+      "sha256": "995a838a58aabda93a4c93f790557d8b1d6a68edeb74ce57b7ef3352a093186d",
+      "revision": "f959a51d3aae641ab55c9a0a64d296e78b9cebbd"
+    },
+    {
+      "path": "artifacts/CNT-06/source-verification.json",
+      "sha256": "18e1876568f1adfd7aa370e276fb9613cb8a49ade79fd6bdd1cf6af73edb4a9f",
+      "revision": "f959a51d3aae641ab55c9a0a64d296e78b9cebbd"
+    },
+    {
+      "path": "artifacts/CNT-06/review.json",
+      "sha256": "ca87e9d623168aecf02e72183ba102cfde03a3317dd692258c3e8428e9a00f4b",
+      "revision": "41fb52613426743a4d7689f5fe49e59cf7b8793e"
+    },
+    {
+      "path": "content/drafts/cnt-08-arc3.json",
+      "sha256": "c1264086d99e60ef76c672460a9913c6a96f09a90bbe7bb22cbe96e48f83f082",
+      "revision": "f49f7e440d151e5ac28a5378dd6f1f9bf90f4ed0"
+    },
+    {
+      "path": "artifacts/CNT-08/allocation.json",
+      "sha256": "869cf304be3b6669664fd23df2952a68200dd9781736918ae349f1e41e006825",
+      "revision": "dae906ceab323eea010a5bdcba8ad31fd852e7a7"
+    },
+    {
+      "path": "artifacts/CNT-08/source-pins.json",
+      "sha256": "64a3355d1fea0a42756c9c70657dd880b24c34514c4db4899347f17318adacaa",
+      "revision": "dae906ceab323eea010a5bdcba8ad31fd852e7a7"
+    },
+    {
+      "path": "artifacts/CNT-08/source-verification.json",
+      "sha256": "c43d03600b930323ec155009c56a4c543673a51edeac2487a43c70eccb8b9ada",
+      "revision": "dae906ceab323eea010a5bdcba8ad31fd852e7a7"
+    },
+    {
+      "path": "artifacts/CNT-08/review.json",
+      "sha256": "2abb99d66b923bd1fc992b52ab648531a7ce1b098bbea703aea9956489c4d6af",
+      "revision": "755a046b71a8f85ce08a3c42bfc2ba1225ad9d35"
+    }
+  ],
+  "artifactPaths": [
+    "content/drafts/cnt-10-arc3.json",
+    "artifacts/CNT-10/copy.json",
+    "artifacts/CNT-10/source-pins.json",
+    "artifacts/CNT-10/source-verification.json",
+    "artifacts/CNT-10/allocation.json",
+    "artifacts/CNT-10/arc3-reconciliation.json",
+    "artifacts/CNT-10/graph-report.json",
+    "artifacts/CNT-10/authorship.json",
+    "artifacts/CNT-10/verification.json",
+    "artifacts/CNT-10/build.mjs",
+    "artifacts/CNT-10/verify.mjs",
+    "artifacts/CNT-10/verify-sources.py",
+    "artifacts/CNT-10/verify-render.mjs",
+    "artifacts/CNT-10/render-verification.json",
+    "artifacts/CNT-10/word-count.mjs",
+    "artifacts/CNT-10/make-authorship.mjs",
+    "artifacts/CNT-10/make-manifest.mjs"
+  ],
+  "lenses": [
+    {
+      "lensId": "language-source-evidence",
+      "result": "pass",
+      "evidence": [
+        "Ran verify-sources.py: 20 pinned Malay Lexeme senses verified. Compared examples and contextual usage with source scope. Lexeme facts do not establish modern pragmatic accuracy; original copy remains provisional and qualified editorial/rights review is outstanding."
+      ],
+      "findingIds": []
+    },
+    {
+      "lensId": "static-graph-answer-integrity",
+      "result": "pass",
+      "evidence": [
+        "Ran build.mjs and verify.mjs: 20 targets, 40 examples, four puzzles and 40 typed routes. Compared all response-specific rationales and feedback, including ordering and both matching pairs. Synthetic pack structural status passes while candidate status remains blocked."
+      ],
+      "findingIds": [
+        "CNT10-R1",
+        "CNT10-R4"
+      ]
+    },
+    {
+      "lensId": "temporal-release-review-state",
+      "result": "pass",
+      "evidence": [
+        "Compared editions 18–21 and transfer origins with accepted Arc 3 allocation. This batch adds no new runtime schedule. Status remains agent-review-pending and candidate blocked; scheduling and version semantics depend on accepted runtime contracts."
+      ],
+      "findingIds": []
+    },
+    {
+      "lensId": "learner-journey-transfer-recovery",
+      "result": "pass",
+      "evidence": [
+        "Read all 20 transfer prompts and models alongside their originating steps. Junction, waiting and exit tasks now require distinct communicative actions. Address model supplies the requested location. Checked ordered hints and feedback references. Render verification passed 20 Malay steps; offline recovery relies on the accepted runtime contracts."
+      ],
+      "findingIds": [
+        "CNT10-R2",
+        "CNT10-R3"
+      ]
+    },
+    {
+      "lensId": "process-portable-handoff",
+      "result": "pass",
+      "evidence": [
+        "make-manifest.mjs --check and SHA256SUMS passed. Reviewed dependency pins and source/rights limits. Author /root and reviewer /root/content_ops02 are distinct. Runtime run ID was unavailable. Synthetic audit remains blocked and does not establish release eligibility."
+      ],
+      "findingIds": []
+    }
+  ],
+  "findings": [
+    {
+      "id": "CNT10-R1",
+      "severity": "S2",
+      "lensId": "static-graph-answer-integrity",
+      "evidence": "All 20 rows in artifacts/CNT-10/copy.json use the same acceptReason and rejectReason. build.mjs assigns these to every answer rationale and feedback message. Neither identifies why the particular typed response is correct or how the rejected ordering/pairing differs. The author skill requires provisional decision/rationale for each candidate.",
+      "disposition": "fixed",
+      "fixReference": "5b1ed2119fd39f3456750d6a03ef1008b1c8436d and cb44ceecc983ce133f8fe314a5db5743c21cc7b7",
+      "recheck": {
+        "actorId": "/root/content_ops02",
+        "roleId": "content-review",
+        "result": "verified",
+        "evidence": "Specific accept/reject rationales and feedback now identify the relevant response, ordering or relationship for each of the 20 steps.",
+        "contentSha256": "1a52a37d0efca8075d21cd66ffb428cf5412c1d7063229cbeef480c062f25f6c"
+      }
+    },
+    {
+      "id": "CNT10-R2",
+      "severity": "S2",
+      "lensId": "learner-journey-transfer-recovery",
+      "evidence": "edition-18-review-4 repeats the original junction-turn task (Belok di simpang itu → Belok kiri di simpang seterusnya); edition-20-review-3 repeats the waiting request with bus/station substitutions. Both need a distinct communicative task using the target.",
+      "disposition": "fixed",
+      "fixReference": "5b1ed2119fd39f3456750d6a03ef1008b1c8436d and cb44ceecc983ce133f8fe314a5db5743c21cc7b7",
+      "recheck": {
+        "actorId": "/root/content_ops02",
+        "roleId": "content-review",
+        "result": "verified",
+        "evidence": "Junction asks for the location of a shop, waiting asks for an action while a hotel room is prepared, and exit instructs a guest through a specified door. Read all 20 transfers against originating steps.",
+        "contentSha256": "1a52a37d0efca8075d21cd66ffb428cf5412c1d7063229cbeef480c062f25f6c"
+      }
+    },
+    {
+      "id": "CNT10-R3",
+      "severity": "S2",
+      "lensId": "learner-journey-transfer-recovery",
+      "evidence": "edition-21-review-2 asks for the location/address of the learner’s home. Saya boleh tulis alamat rumah saya only offers to write the address, without giving a location.",
+      "disposition": "fixed",
+      "fixReference": "5b1ed2119fd39f3456750d6a03ef1008b1c8436d and cb44ceecc983ce133f8fe314a5db5743c21cc7b7",
+      "recheck": {
+        "actorId": "/root/content_ops02",
+        "roleId": "content-review",
+        "result": "verified",
+        "evidence": "The address model now provides the fictional location Jalan Melur in response to the prompt.",
+        "contentSha256": "1a52a37d0efca8075d21cd66ffb428cf5412c1d7063229cbeef480c062f25f6c"
+      }
+    },
+    {
+      "id": "CNT10-R4",
+      "severity": "S3",
+      "lensId": "static-graph-answer-integrity",
+      "evidence": "At 5b1ed2119fd39f3456750d6a03ef1008b1c8436d, the lewat rejection feedback stated only that lewat precedes hari ini, which also holds for the rejected sequence.",
+      "disposition": "fixed",
+      "fixReference": "cb44ceecc983ce133f8fe314a5db5743c21cc7b7",
+      "recheck": {
+        "actorId": "/root/content_ops02",
+        "roleId": "content-review",
+        "result": "verified",
+        "evidence": "The feedback now specifies itu follows bas in bas itu and lewat precedes hari ini.",
+        "contentSha256": "1a52a37d0efca8075d21cd66ffb428cf5412c1d7063229cbeef480c062f25f6c"
+      }
+    }
+  ],
+  "verdict": "pass",
+  "nextOwner": "Full-pack release evaluator and qualified Malay editor. Resolve original rights and validate contextual use before release.",
+  "limits": [
+    "Agent review does not establish qualified Malay approval, legal rights clearance or learner validation.",
+    "No complete releasable pack is produced. Synthetic harness checks structural relationships only."
+  ]
+}

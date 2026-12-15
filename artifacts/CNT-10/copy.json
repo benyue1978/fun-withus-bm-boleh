@@ -1,0 +1,514 @@
+[
+  {
+    "form": "hotel",
+    "gloss": "hotel",
+    "examples": [
+      [
+        "Kami menginap di hotel itu.",
+        "Original provisional example 1"
+      ],
+      [
+        "Hotel itu dekat dengan stesen.",
+        "Original provisional example 2"
+      ]
+    ],
+    "prompt": "Anda mahu memberitahu tempat anda menginap. Pilih ayat tentang hotel.",
+    "accept": "Saya menginap di hotel.",
+    "reject": "Saya menginap di rumah.",
+    "hint1": "Cari ayat yang menyebut tempat penginapan.",
+    "hint2": "Bandingkan hotel dengan rumah.",
+    "transfer": "Anda perlu bertanya tentang lokasi hotel kepada pemandu. Bina satu soalan.",
+    "model": "Di manakah hotel itu?",
+    "acceptReason": "Ayat ini menyatakan hotel sebagai tempat menginap.",
+    "rejectReason": "Ayat itu menyebut rumah sebagai tempat menginap."
+  },
+  {
+    "form": "terminal",
+    "gloss": "terminal",
+    "examples": [
+      [
+        "Bas berhenti di terminal.",
+        "Original provisional example 1"
+      ],
+      [
+        "Kami menunggu di terminal bas.",
+        "Original provisional example 2"
+      ]
+    ],
+    "prompt": "Anda menunggu bas di pusat tempat bas berhenti. Pilih ayat yang sesuai.",
+    "accept": "Kami di terminal bas.",
+    "reject": "Kami di dalam bas.",
+    "hint1": "Cari tempat untuk menunggu bas.",
+    "hint2": "Bezakan tempat berhenti dengan bahagian dalam bas.",
+    "transfer": "Anda mahu memberitahu rakan tempat anda akan bertemu sebelum menaiki bas. Bina ayat.",
+    "model": "Kita jumpa di terminal bas.",
+    "acceptReason": "Ayat ini meletakkan penutur di terminal bas.",
+    "rejectReason": "Ayat itu meletakkan penutur di dalam bas, bukan di terminal."
+  },
+  {
+    "form": "kaunter",
+    "gloss": "counter",
+    "examples": [
+      [
+        "Saya bertanya di kaunter.",
+        "Original provisional example 1"
+      ],
+      [
+        "Kaunter itu dibuka pada waktu pagi.",
+        "Original provisional example 2"
+      ]
+    ],
+    "prompt": "Anda mahu menyebut tempat bertanya kepada pekerja di hadapan kedai. Pilih ayat.",
+    "accept": "Saya bertanya di kaunter.",
+    "reject": "Saya bertanya di dalam bilik.",
+    "hint1": "Cari tempat pekerja melayani pelanggan.",
+    "hint2": "Bezakan kaunter dengan bilik.",
+    "transfer": "Di hotel, anda mahu meminta bantuan di tempat layanan. Bina satu ayat.",
+    "model": "Saya perlukan bantuan di kaunter.",
+    "acceptReason": "Ayat ini menyebut kaunter sebagai tempat bertanya.",
+    "rejectReason": "Ayat itu menyebut bilik sebagai tempat bertanya."
+  },
+  {
+    "form": "simpang",
+    "gloss": "junction",
+    "examples": [
+      [
+        "Belok di simpang itu.",
+        "Original provisional example 1"
+      ],
+      [
+        "Ada kedai di tepi simpang.",
+        "Original provisional example 2"
+      ]
+    ],
+    "prompt": "Anda mahu menyebut tempat dua jalan bertemu. Pilih ayat tentang simpang.",
+    "accept": "Belok di simpang itu.",
+    "reject": "Berhenti di hadapan hotel.",
+    "hint1": "Cari tempat jalan bertemu.",
+    "hint2": "Bandingkan tempat membelok dengan bangunan.",
+    "transfer": "Anda melihat sebuah kedai di tempat dua jalan bertemu. Terangkan lokasi kedai itu.",
+    "model": "Kedai itu di simpang jalan.",
+    "acceptReason": "Ayat ini menyebut simpang sebagai tempat membelok.",
+    "rejectReason": "Ayat itu menyebut bahagian hadapan hotel sebagai tempat berhenti."
+  },
+  {
+    "form": "peta",
+    "gloss": "map",
+    "examples": [
+      [
+        "Saya melihat peta bandar.",
+        "Original provisional example 1"
+      ],
+      [
+        "Peta itu menunjukkan jalan ke hotel.",
+        "Original provisional example 2"
+      ]
+    ],
+    "prompt": "Anda mahu melihat gambaran jalan di bandar. Pilih ayat yang sesuai.",
+    "accept": "Saya perlukan peta.",
+    "reject": "Saya perlukan tiket.",
+    "hint1": "Cari benda yang menunjukkan jalan.",
+    "hint2": "Bezakan peta daripada bukti perjalanan.",
+    "transfer": "Anda mahu meminta sesuatu untuk mencari jalan ke stesen. Bina permintaan.",
+    "model": "Boleh saya minta peta?",
+    "acceptReason": "Peta menunjukkan jalan yang boleh dilihat.",
+    "rejectReason": "Tiket ialah bukti perjalanan dan tidak menunjukkan jalan."
+  },
+  {
+    "form": "lampu",
+    "gloss": "lamp",
+    "examples": [
+      [
+        "Lampu di bilik itu terang.",
+        "Original provisional example 1"
+      ],
+      [
+        "Dia menyalakan lampu sebelum membaca.",
+        "Original provisional example 2"
+      ]
+    ],
+    "prompt": "Pilih maksud lampu.",
+    "meaning": "Alat untuk menerangi ruang",
+    "distractor": "Tanda untuk menyampaikan mesej",
+    "hint1": "Cari benda yang membantu menerangi ruang.",
+    "hint2": "Bezakan alat penerang dengan tanda isyarat.",
+    "transfer": "Anda masuk ke bilik yang gelap. Minta seseorang menyalakan alat penerang.",
+    "model": "Tolong hidupkan lampu.",
+    "acceptReason": "Lampu ialah alat yang menerangi ruang.",
+    "rejectReason": "Tanda yang menyampaikan mesej ialah isyarat."
+  },
+  {
+    "form": "isyarat",
+    "gloss": "signal",
+    "examples": [
+      [
+        "Pemandu memberi isyarat untuk berhenti.",
+        "Original provisional example 1"
+      ],
+      [
+        "Kami menunggu isyarat sebelum bergerak.",
+        "Original provisional example 2"
+      ]
+    ],
+    "prompt": "Pilih maksud isyarat.",
+    "meaning": "Tanda untuk menyampaikan mesej",
+    "distractor": "Ukuran jauh antara dua tempat",
+    "hint1": "Fikirkan cara menyampaikan arahan.",
+    "hint2": "Cari tanda yang membawa mesej.",
+    "transfer": "Anda mahu menerangkan tanda yang diberikan sebelum bas bergerak. Bina ayat.",
+    "model": "Pemandu memberi isyarat untuk bergerak.",
+    "acceptReason": "Isyarat ialah tanda yang menyampaikan mesej.",
+    "rejectReason": "Ukuran jauh antara tempat menerangkan jarak."
+  },
+  {
+    "form": "arah",
+    "gloss": "direction",
+    "examples": [
+      [
+        "Dia berjalan ke arah hotel.",
+        "Original provisional example 1"
+      ],
+      [
+        "Kami bertanya arah ke stesen.",
+        "Original provisional example 2"
+      ]
+    ],
+    "prompt": "Pilih maksud arah.",
+    "meaning": "Hala yang dituju",
+    "distractor": "Tempat orang menunggu bas",
+    "hint1": "Fikirkan hala pergerakan.",
+    "hint2": "Cari perkataan yang berkaitan dengan hala tujuan.",
+    "transfer": "Seorang pelawat bertanya tentang jalan ke terminal. Bina soalan menggunakan arah.",
+    "model": "Boleh tunjukkan arah ke terminal?",
+    "acceptReason": "Arah menunjukkan hala yang dituju.",
+    "rejectReason": "Tempat menunggu bas tidak menerangkan hala tujuan."
+  },
+  {
+    "form": "jarak",
+    "gloss": "distance",
+    "examples": [
+      [
+        "Jarak dari rumah ke stesen ialah dua kilometer.",
+        "Original provisional example 1"
+      ],
+      [
+        "Kami mengukur jarak antara dua tempat.",
+        "Original provisional example 2"
+      ]
+    ],
+    "prompt": "Pilih maksud jarak.",
+    "meaning": "Ukuran jauh antara dua tempat",
+    "distractor": "Hala yang dituju",
+    "hint1": "Fikirkan sejauh mana dua tempat terpisah.",
+    "hint2": "Cari ukuran jauh, bukan nama tempat.",
+    "transfer": "Anda mahu bertanya sejauh mana hotel dari stesen. Bina soalan.",
+    "model": "Berapakah jarak dari stesen ke hotel?",
+    "acceptReason": "Jarak mengukur sejauh mana dua tempat terpisah.",
+    "rejectReason": "Hala tujuan menerangkan arah, bukan jarak."
+  },
+  {
+    "form": "tingkat",
+    "gloss": "floor",
+    "examples": [
+      [
+        "Bilik itu di tingkat dua.",
+        "Original provisional example 1"
+      ],
+      [
+        "Pejabat kami di tingkat atas.",
+        "Original provisional example 2"
+      ]
+    ],
+    "prompt": "Pilih maksud tingkat dalam bangunan.",
+    "meaning": "Aras dalam bangunan",
+    "distractor": "Jalan yang menghubungkan tempat",
+    "hint1": "Fikirkan kedudukan dalam bangunan.",
+    "hint2": "Cari aras seperti tingkat satu atau dua.",
+    "transfer": "Anda mahu bertanya lokasi bilik di sebuah bangunan. Bina soalan.",
+    "model": "Bilik itu di tingkat berapa?",
+    "acceptReason": "Tingkat merujuk kepada aras dalam bangunan.",
+    "rejectReason": "Jalan menghubungkan tempat dan tidak merujuk kepada aras bangunan."
+  },
+  {
+    "form": "masuk",
+    "gloss": "enter",
+    "examples": [
+      [
+        "Kami masuk ke hotel.",
+        "Original provisional example 1"
+      ],
+      [
+        "Sila masuk ke bilik ini.",
+        "Original provisional example 2"
+      ]
+    ],
+    "prompt": "Susun perkataan untuk menyatakan kami memasuki hotel.",
+    "segments": [
+      "Kami",
+      "masuk",
+      "ke",
+      "hotel"
+    ],
+    "hint1": "Mulakan dengan orang yang bergerak.",
+    "hint2": "Letakkan ke hotel selepas masuk.",
+    "transfer": "Anda mahu memberitahu rakan bahawa anda akan memasuki bilik selepas mengetuk pintu.",
+    "model": "Saya masuk ke bilik selepas mengetuk pintu.",
+    "acceptReason": "Ayat bermula dengan kami, diikuti masuk ke hotel.",
+    "rejectReason": "Kata ke perlu hadir sebelum hotel, selepas masuk."
+  },
+  {
+    "form": "keluar",
+    "gloss": "exit",
+    "examples": [
+      [
+        "Dia keluar dari rumah.",
+        "Original provisional example 1"
+      ],
+      [
+        "Kami keluar melalui pintu depan.",
+        "Original provisional example 2"
+      ]
+    ],
+    "prompt": "Susun perkataan untuk menyatakan dia meninggalkan rumah.",
+    "segments": [
+      "Dia",
+      "keluar",
+      "dari",
+      "rumah"
+    ],
+    "hint1": "Mulakan dengan orang yang bergerak.",
+    "hint2": "Letakkan dari rumah selepas keluar.",
+    "transfer": "Anda mahu mengarahkan tetamu menggunakan pintu di sebelah kanan untuk keluar. Bina satu arahan.",
+    "model": "Sila keluar melalui pintu di sebelah kanan.",
+    "acceptReason": "Ayat menyebut dia, keluar, kemudian dari rumah.",
+    "rejectReason": "Frasa dari rumah mengikuti kata kerja keluar."
+  },
+  {
+    "form": "tunggu",
+    "gloss": "wait",
+    "examples": [
+      [
+        "Sila tunggu di kaunter.",
+        "Original provisional example 1"
+      ],
+      [
+        "Tolong tunggu sebentar di sini.",
+        "Original provisional example 2"
+      ]
+    ],
+    "prompt": "Susun perkataan untuk meminta seseorang menunggu di kaunter.",
+    "segments": [
+      "Sila",
+      "tunggu",
+      "di",
+      "kaunter"
+    ],
+    "hint1": "Mulakan dengan kata permintaan sopan.",
+    "hint2": "Letakkan di kaunter selepas tunggu.",
+    "transfer": "Anda tiba di hotel sebelum bilik siap. Terangkan apa yang akan anda lakukan sementara menunggu.",
+    "model": "Saya akan tunggu di lobi sehingga bilik siap.",
+    "acceptReason": "Kata sila mendahului tunggu, diikuti tempat di kaunter.",
+    "rejectReason": "Letakkan tunggu selepas sila dan di sebelum kaunter."
+  },
+  {
+    "form": "sampai",
+    "gloss": "arrive",
+    "examples": [
+      [
+        "Bas itu sampai di stesen.",
+        "Original provisional example 1"
+      ],
+      [
+        "Kami sampai di hotel pada waktu petang.",
+        "Original provisional example 2"
+      ]
+    ],
+    "prompt": "Susun perkataan untuk menyatakan ketibaan bas di stesen.",
+    "segments": [
+      "Bas",
+      "itu",
+      "sampai",
+      "di",
+      "stesen"
+    ],
+    "hint1": "Mulakan dengan nama kenderaan dan itu.",
+    "hint2": "Letakkan di stesen selepas sampai.",
+    "transfer": "Anda mahu memberitahu keluarga tentang ketibaan anda di rumah.",
+    "model": "Saya sampai di rumah pada waktu malam.",
+    "acceptReason": "Frasa bas itu diikuti sampai di stesen.",
+    "rejectReason": "Letakkan itu selepas bas dan di sebelum stesen."
+  },
+  {
+    "form": "lewat",
+    "gloss": "late",
+    "examples": [
+      [
+        "Bas itu lewat hari ini.",
+        "Original provisional example 1"
+      ],
+      [
+        "Dia datang lewat ke pejabat.",
+        "Original provisional example 2"
+      ]
+    ],
+    "prompt": "Susun perkataan untuk menyatakan bas lewat hari ini.",
+    "segments": [
+      "Bas",
+      "itu",
+      "lewat",
+      "hari",
+      "ini"
+    ],
+    "hint1": "Mulakan dengan bas itu.",
+    "hint2": "Letakkan hari ini selepas lewat.",
+    "transfer": "Anda mahu memberitahu rakan bahawa anda akan tiba lewat di hotel.",
+    "model": "Saya akan tiba lewat di hotel.",
+    "acceptReason": "Frasa bas itu diikuti lewat hari ini.",
+    "rejectReason": "Dalam frasa bas itu, itu mengikuti bas. Letakkan lewat sebelum hari ini."
+  },
+  {
+    "form": "kunci",
+    "gloss": "key",
+    "examples": [
+      [
+        "Kunci bilik ada dalam beg.",
+        "Original provisional example 1"
+      ],
+      [
+        "Saya mencari kunci pintu.",
+        "Original provisional example 2"
+      ]
+    ],
+    "prompt": "Padankan setiap situasi dengan ayat yang sesuai.",
+    "left": [
+      "Anda perlu membuka pintu bilik yang berkunci.",
+      "Anda mahu menutup laluan masuk ke bilik."
+    ],
+    "right": [
+      "Saya perlukan kunci bilik.",
+      "Tolong tutup pintu."
+    ],
+    "hint1": "Cari alat untuk membuka pintu.",
+    "hint2": "Padankan alat itu dengan pintu yang berkunci.",
+    "transfer": "Anda tidak menemui benda untuk membuka rumah. Beritahu ahli keluarga.",
+    "model": "Saya tidak jumpa kunci rumah.",
+    "acceptReason": "Ayat tentang kunci sesuai dengan pintu berkunci, manakala ayat kedua meminta pintu ditutup.",
+    "rejectReason": "Permintaan menutup pintu tidak sepadan dengan keperluan membuka pintu."
+  },
+  {
+    "form": "alamat",
+    "gloss": "address",
+    "examples": [
+      [
+        "Alamat rumah itu ada pada surat.",
+        "Original provisional example 1"
+      ],
+      [
+        "Saya tulis alamat hotel.",
+        "Original provisional example 2"
+      ]
+    ],
+    "prompt": "Padankan setiap situasi dengan ayat yang sesuai.",
+    "left": [
+      "Anda mahu menghantar surat ke rumah rakan.",
+      "Anda mahu pulang ke tempat tinggal anda."
+    ],
+    "right": [
+      "Apakah alamat rumah itu?",
+      "Saya mahu pulang ke rumah."
+    ],
+    "hint1": "Cari maklumat tempat surat dihantar.",
+    "hint2": "Padankan pertanyaan alamat dengan penghantaran surat.",
+    "transfer": "Di kaunter, pekerja meminta lokasi tempat tinggal anda. Jawab dengan ayat yang menyebut alamat.",
+    "model": "Alamat rumah saya di Jalan Melur.",
+    "acceptReason": "Pertanyaan alamat membantu menentukan tempat surat dihantar.",
+    "rejectReason": "Ayat tentang pulang ke rumah tidak meminta alamat penerima."
+  },
+  {
+    "form": "nombor",
+    "gloss": "number",
+    "examples": [
+      [
+        "Nombor tiket itu jelas.",
+        "Original provisional example 1"
+      ],
+      [
+        "Dia menulis nombor pada kertas.",
+        "Original provisional example 2"
+      ]
+    ],
+    "prompt": "Padankan setiap situasi dengan ayat yang sesuai.",
+    "left": [
+      "Di kaunter, anda mahu mengetahui angka pada tiket.",
+      "Anda mahu menunjukkan bukti perjalanan anda."
+    ],
+    "right": [
+      "Apakah nombor tiket ini?",
+      "Ini tiket saya."
+    ],
+    "hint1": "Cari pertanyaan tentang angka.",
+    "hint2": "Padankan nombor dengan angka pada tiket.",
+    "transfer": "Anda melihat bilik hotel dan mahu bertanya angka pengenalannya.",
+    "model": "Apakah nombor bilik itu?",
+    "acceptReason": "Pertanyaan nombor meminta angka pada tiket dan ayat kedua menunjukkan tiket.",
+    "rejectReason": "Menunjukkan tiket tidak menjawab situasi yang meminta angkanya."
+  },
+  {
+    "form": "telefon",
+    "gloss": "telephone",
+    "examples": [
+      [
+        "Telefon saya ada di dalam beg.",
+        "Original provisional example 1"
+      ],
+      [
+        "Dia menggunakan telefon untuk menghubungi ibu.",
+        "Original provisional example 2"
+      ]
+    ],
+    "prompt": "Padankan setiap situasi dengan ayat yang sesuai.",
+    "left": [
+      "Anda mahu menggunakan alat untuk menghubungi rakan.",
+      "Anda mahu mencari laluan di bandar."
+    ],
+    "right": [
+      "Saya perlu menggunakan telefon.",
+      "Saya perlukan peta."
+    ],
+    "hint1": "Cari alat untuk menghubungi seseorang.",
+    "hint2": "Bezakan telefon daripada peta yang menunjukkan jalan.",
+    "transfer": "Anda mahu meminjam alat untuk menghubungi keluarga. Bina permintaan.",
+    "model": "Boleh saya pinjam telefon?",
+    "acceptReason": "Ayat tentang telefon sepadan dengan alat untuk menghubungi orang, manakala peta membantu mencari laluan.",
+    "rejectReason": "Peta membantu mencari laluan dan tidak digunakan untuk menghubungi rakan."
+  },
+  {
+    "form": "pejabat",
+    "gloss": "office",
+    "examples": [
+      [
+        "Ibu bekerja di pejabat.",
+        "Original provisional example 1"
+      ],
+      [
+        "Pejabat itu dekat dengan stesen.",
+        "Original provisional example 2"
+      ]
+    ],
+    "prompt": "Padankan setiap situasi dengan ayat yang sesuai.",
+    "left": [
+      "Anda berada di tempat urusan syarikat.",
+      "Anda menunggu kereta api."
+    ],
+    "right": [
+      "Saya di pejabat.",
+      "Saya di stesen."
+    ],
+    "hint1": "Cari tempat untuk urusan syarikat.",
+    "hint2": "Padankan pejabat dengan tempat bekerja.",
+    "transfer": "Anda mahu memberitahu rakan tempat mesyuarat diadakan.",
+    "model": "Mesyuarat itu di pejabat.",
+    "acceptReason": "Ayat tentang pejabat sepadan dengan tempat urusan syarikat, manakala stesen ialah tempat menunggu kereta api.",
+    "rejectReason": "Ayat tentang stesen tidak menyatakan tempat urusan syarikat."
+  }
+]

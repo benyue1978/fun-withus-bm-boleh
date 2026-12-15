@@ -1,0 +1,101 @@
+{
+  "result": "pass",
+  "schemaVersion": "1.2.0",
+  "targets": 20,
+  "linguisticRecords": 40,
+  "evidenceLinks": 100,
+  "puzzles": 4,
+  "steps": 20,
+  "transferPrompts": 20,
+  "priorDistinctFormsChecked": 85,
+  "cumulativeDistinctForms": 105,
+  "editionCounts": {
+    "edition-18": 5,
+    "edition-19": 5,
+    "edition-20": 5,
+    "edition-21": 5
+  },
+  "promptWordCounts": [
+    {
+      "id": "edition-18-puzzle-01-step-01",
+      "words": 10
+    },
+    {
+      "id": "edition-18-puzzle-01-step-02",
+      "words": 12
+    },
+    {
+      "id": "edition-18-puzzle-01-step-03",
+      "words": 12
+    },
+    {
+      "id": "edition-18-puzzle-01-step-04",
+      "words": 11
+    },
+    {
+      "id": "edition-18-puzzle-01-step-05",
+      "words": 11
+    },
+    {
+      "id": "edition-19-puzzle-01-step-01",
+      "words": 3
+    },
+    {
+      "id": "edition-19-puzzle-01-step-02",
+      "words": 3
+    },
+    {
+      "id": "edition-19-puzzle-01-step-03",
+      "words": 3
+    },
+    {
+      "id": "edition-19-puzzle-01-step-04",
+      "words": 3
+    },
+    {
+      "id": "edition-19-puzzle-01-step-05",
+      "words": 5
+    },
+    {
+      "id": "edition-20-puzzle-01-step-01",
+      "words": 7
+    },
+    {
+      "id": "edition-20-puzzle-01-step-02",
+      "words": 7
+    },
+    {
+      "id": "edition-20-puzzle-01-step-03",
+      "words": 8
+    },
+    {
+      "id": "edition-20-puzzle-01-step-04",
+      "words": 8
+    },
+    {
+      "id": "edition-20-puzzle-01-step-05",
+      "words": 8
+    },
+    {
+      "id": "edition-21-puzzle-01-step-01",
+      "words": 7
+    },
+    {
+      "id": "edition-21-puzzle-01-step-02",
+      "words": 7
+    },
+    {
+      "id": "edition-21-puzzle-01-step-03",
+      "words": 7
+    },
+    {
+      "id": "edition-21-puzzle-01-step-04",
+      "words": 7
+    },
+    {
+      "id": "edition-21-puzzle-01-step-05",
+      "words": 7
+    }
+  ],
+  "limits": "No Spark is authored here. Word counts for step prompts are informational; Spark bounds apply to CNT-11."
+}

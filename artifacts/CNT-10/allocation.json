@@ -1,0 +1,370 @@
+{
+  "priorGraphs": [
+    "content/drafts/cnt-01-target-graph.json",
+    "content/drafts/cnt-04-target-graph.json",
+    "content/drafts/cnt-06-target-graph.json",
+    "content/drafts/cnt-08-arc3.json"
+  ],
+  "current": [
+    {
+      "editionId": "edition-18",
+      "puzzleId": "edition-18-puzzle-01",
+      "targetId": "lex-bm-hotel-001",
+      "firstStepId": "edition-18-puzzle-01-step-01",
+      "reviewPromptId": "edition-18-review-1",
+      "linguisticRecordIds": [
+        "lex-bm-hotel-001-ling-1",
+        "lex-bm-hotel-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt10-evidence-hotel",
+        "cnt10-evidence-hotel-ling-1",
+        "cnt10-evidence-hotel-ling-2",
+        "cnt10-evidence-edition-18-puzzle-01-step-01",
+        "cnt10-evidence-edition-18-review-1"
+      ]
+    },
+    {
+      "editionId": "edition-18",
+      "puzzleId": "edition-18-puzzle-01",
+      "targetId": "lex-bm-terminal-001",
+      "firstStepId": "edition-18-puzzle-01-step-02",
+      "reviewPromptId": "edition-18-review-2",
+      "linguisticRecordIds": [
+        "lex-bm-terminal-001-ling-1",
+        "lex-bm-terminal-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt10-evidence-terminal",
+        "cnt10-evidence-terminal-ling-1",
+        "cnt10-evidence-terminal-ling-2",
+        "cnt10-evidence-edition-18-puzzle-01-step-02",
+        "cnt10-evidence-edition-18-review-2"
+      ]
+    },
+    {
+      "editionId": "edition-18",
+      "puzzleId": "edition-18-puzzle-01",
+      "targetId": "lex-bm-kaunter-001",
+      "firstStepId": "edition-18-puzzle-01-step-03",
+      "reviewPromptId": "edition-18-review-3",
+      "linguisticRecordIds": [
+        "lex-bm-kaunter-001-ling-1",
+        "lex-bm-kaunter-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt10-evidence-kaunter",
+        "cnt10-evidence-kaunter-ling-1",
+        "cnt10-evidence-kaunter-ling-2",
+        "cnt10-evidence-edition-18-puzzle-01-step-03",
+        "cnt10-evidence-edition-18-review-3"
+      ]
+    },
+    {
+      "editionId": "edition-18",
+      "puzzleId": "edition-18-puzzle-01",
+      "targetId": "lex-bm-simpang-001",
+      "firstStepId": "edition-18-puzzle-01-step-04",
+      "reviewPromptId": "edition-18-review-4",
+      "linguisticRecordIds": [
+        "lex-bm-simpang-001-ling-1",
+        "lex-bm-simpang-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt10-evidence-simpang",
+        "cnt10-evidence-simpang-ling-1",
+        "cnt10-evidence-simpang-ling-2",
+        "cnt10-evidence-edition-18-puzzle-01-step-04",
+        "cnt10-evidence-edition-18-review-4"
+      ]
+    },
+    {
+      "editionId": "edition-18",
+      "puzzleId": "edition-18-puzzle-01",
+      "targetId": "lex-bm-peta-001",
+      "firstStepId": "edition-18-puzzle-01-step-05",
+      "reviewPromptId": "edition-18-review-5",
+      "linguisticRecordIds": [
+        "lex-bm-peta-001-ling-1",
+        "lex-bm-peta-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt10-evidence-peta",
+        "cnt10-evidence-peta-ling-1",
+        "cnt10-evidence-peta-ling-2",
+        "cnt10-evidence-edition-18-puzzle-01-step-05",
+        "cnt10-evidence-edition-18-review-5"
+      ]
+    },
+    {
+      "editionId": "edition-19",
+      "puzzleId": "edition-19-puzzle-01",
+      "targetId": "lex-bm-lampu-001",
+      "firstStepId": "edition-19-puzzle-01-step-01",
+      "reviewPromptId": "edition-19-review-1",
+      "linguisticRecordIds": [
+        "lex-bm-lampu-001-ling-1",
+        "lex-bm-lampu-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt10-evidence-lampu",
+        "cnt10-evidence-lampu-ling-1",
+        "cnt10-evidence-lampu-ling-2",
+        "cnt10-evidence-edition-19-puzzle-01-step-01",
+        "cnt10-evidence-edition-19-review-1"
+      ]
+    },
+    {
+      "editionId": "edition-19",
+      "puzzleId": "edition-19-puzzle-01",
+      "targetId": "lex-bm-isyarat-001",
+      "firstStepId": "edition-19-puzzle-01-step-02",
+      "reviewPromptId": "edition-19-review-2",
+      "linguisticRecordIds": [
+        "lex-bm-isyarat-001-ling-1",
+        "lex-bm-isyarat-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt10-evidence-isyarat",
+        "cnt10-evidence-isyarat-ling-1",
+        "cnt10-evidence-isyarat-ling-2",
+        "cnt10-evidence-edition-19-puzzle-01-step-02",
+        "cnt10-evidence-edition-19-review-2"
+      ]
+    },
+    {
+      "editionId": "edition-19",
+      "puzzleId": "edition-19-puzzle-01",
+      "targetId": "lex-bm-arah-001",
+      "firstStepId": "edition-19-puzzle-01-step-03",
+      "reviewPromptId": "edition-19-review-3",
+      "linguisticRecordIds": [
+        "lex-bm-arah-001-ling-1",
+        "lex-bm-arah-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt10-evidence-arah",
+        "cnt10-evidence-arah-ling-1",
+        "cnt10-evidence-arah-ling-2",
+        "cnt10-evidence-edition-19-puzzle-01-step-03",
+        "cnt10-evidence-edition-19-review-3"
+      ]
+    },
+    {
+      "editionId": "edition-19",
+      "puzzleId": "edition-19-puzzle-01",
+      "targetId": "lex-bm-jarak-001",
+      "firstStepId": "edition-19-puzzle-01-step-04",
+      "reviewPromptId": "edition-19-review-4",
+      "linguisticRecordIds": [
+        "lex-bm-jarak-001-ling-1",
+        "lex-bm-jarak-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt10-evidence-jarak",
+        "cnt10-evidence-jarak-ling-1",
+        "cnt10-evidence-jarak-ling-2",
+        "cnt10-evidence-edition-19-puzzle-01-step-04",
+        "cnt10-evidence-edition-19-review-4"
+      ]
+    },
+    {
+      "editionId": "edition-19",
+      "puzzleId": "edition-19-puzzle-01",
+      "targetId": "lex-bm-tingkat-001",
+      "firstStepId": "edition-19-puzzle-01-step-05",
+      "reviewPromptId": "edition-19-review-5",
+      "linguisticRecordIds": [
+        "lex-bm-tingkat-001-ling-1",
+        "lex-bm-tingkat-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt10-evidence-tingkat",
+        "cnt10-evidence-tingkat-ling-1",
+        "cnt10-evidence-tingkat-ling-2",
+        "cnt10-evidence-edition-19-puzzle-01-step-05",
+        "cnt10-evidence-edition-19-review-5"
+      ]
+    },
+    {
+      "editionId": "edition-20",
+      "puzzleId": "edition-20-puzzle-01",
+      "targetId": "lex-bm-masuk-001",
+      "firstStepId": "edition-20-puzzle-01-step-01",
+      "reviewPromptId": "edition-20-review-1",
+      "linguisticRecordIds": [
+        "lex-bm-masuk-001-ling-1",
+        "lex-bm-masuk-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt10-evidence-masuk",
+        "cnt10-evidence-masuk-ling-1",
+        "cnt10-evidence-masuk-ling-2",
+        "cnt10-evidence-edition-20-puzzle-01-step-01",
+        "cnt10-evidence-edition-20-review-1"
+      ]
+    },
+    {
+      "editionId": "edition-20",
+      "puzzleId": "edition-20-puzzle-01",
+      "targetId": "lex-bm-keluar-001",
+      "firstStepId": "edition-20-puzzle-01-step-02",
+      "reviewPromptId": "edition-20-review-2",
+      "linguisticRecordIds": [
+        "lex-bm-keluar-001-ling-1",
+        "lex-bm-keluar-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt10-evidence-keluar",
+        "cnt10-evidence-keluar-ling-1",
+        "cnt10-evidence-keluar-ling-2",
+        "cnt10-evidence-edition-20-puzzle-01-step-02",
+        "cnt10-evidence-edition-20-review-2"
+      ]
+    },
+    {
+      "editionId": "edition-20",
+      "puzzleId": "edition-20-puzzle-01",
+      "targetId": "lex-bm-tunggu-001",
+      "firstStepId": "edition-20-puzzle-01-step-03",
+      "reviewPromptId": "edition-20-review-3",
+      "linguisticRecordIds": [
+        "lex-bm-tunggu-001-ling-1",
+        "lex-bm-tunggu-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt10-evidence-tunggu",
+        "cnt10-evidence-tunggu-ling-1",
+        "cnt10-evidence-tunggu-ling-2",
+        "cnt10-evidence-edition-20-puzzle-01-step-03",
+        "cnt10-evidence-edition-20-review-3"
+      ]
+    },
+    {
+      "editionId": "edition-20",
+      "puzzleId": "edition-20-puzzle-01",
+      "targetId": "lex-bm-sampai-001",
+      "firstStepId": "edition-20-puzzle-01-step-04",
+      "reviewPromptId": "edition-20-review-4",
+      "linguisticRecordIds": [
+        "lex-bm-sampai-001-ling-1",
+        "lex-bm-sampai-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt10-evidence-sampai",
+        "cnt10-evidence-sampai-ling-1",
+        "cnt10-evidence-sampai-ling-2",
+        "cnt10-evidence-edition-20-puzzle-01-step-04",
+        "cnt10-evidence-edition-20-review-4"
+      ]
+    },
+    {
+      "editionId": "edition-20",
+      "puzzleId": "edition-20-puzzle-01",
+      "targetId": "lex-bm-lewat-001",
+      "firstStepId": "edition-20-puzzle-01-step-05",
+      "reviewPromptId": "edition-20-review-5",
+      "linguisticRecordIds": [
+        "lex-bm-lewat-001-ling-1",
+        "lex-bm-lewat-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt10-evidence-lewat",
+        "cnt10-evidence-lewat-ling-1",
+        "cnt10-evidence-lewat-ling-2",
+        "cnt10-evidence-edition-20-puzzle-01-step-05",
+        "cnt10-evidence-edition-20-review-5"
+      ]
+    },
+    {
+      "editionId": "edition-21",
+      "puzzleId": "edition-21-puzzle-01",
+      "targetId": "lex-bm-kunci-001",
+      "firstStepId": "edition-21-puzzle-01-step-01",
+      "reviewPromptId": "edition-21-review-1",
+      "linguisticRecordIds": [
+        "lex-bm-kunci-001-ling-1",
+        "lex-bm-kunci-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt10-evidence-kunci",
+        "cnt10-evidence-kunci-ling-1",
+        "cnt10-evidence-kunci-ling-2",
+        "cnt10-evidence-edition-21-puzzle-01-step-01",
+        "cnt10-evidence-edition-21-review-1"
+      ]
+    },
+    {
+      "editionId": "edition-21",
+      "puzzleId": "edition-21-puzzle-01",
+      "targetId": "lex-bm-alamat-001",
+      "firstStepId": "edition-21-puzzle-01-step-02",
+      "reviewPromptId": "edition-21-review-2",
+      "linguisticRecordIds": [
+        "lex-bm-alamat-001-ling-1",
+        "lex-bm-alamat-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt10-evidence-alamat",
+        "cnt10-evidence-alamat-ling-1",
+        "cnt10-evidence-alamat-ling-2",
+        "cnt10-evidence-edition-21-puzzle-01-step-02",
+        "cnt10-evidence-edition-21-review-2"
+      ]
+    },
+    {
+      "editionId": "edition-21",
+      "puzzleId": "edition-21-puzzle-01",
+      "targetId": "lex-bm-nombor-001",
+      "firstStepId": "edition-21-puzzle-01-step-03",
+      "reviewPromptId": "edition-21-review-3",
+      "linguisticRecordIds": [
+        "lex-bm-nombor-001-ling-1",
+        "lex-bm-nombor-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt10-evidence-nombor",
+        "cnt10-evidence-nombor-ling-1",
+        "cnt10-evidence-nombor-ling-2",
+        "cnt10-evidence-edition-21-puzzle-01-step-03",
+        "cnt10-evidence-edition-21-review-3"
+      ]
+    },
+    {
+      "editionId": "edition-21",
+      "puzzleId": "edition-21-puzzle-01",
+      "targetId": "lex-bm-telefon-001",
+      "firstStepId": "edition-21-puzzle-01-step-04",
+      "reviewPromptId": "edition-21-review-4",
+      "linguisticRecordIds": [
+        "lex-bm-telefon-001-ling-1",
+        "lex-bm-telefon-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt10-evidence-telefon",
+        "cnt10-evidence-telefon-ling-1",
+        "cnt10-evidence-telefon-ling-2",
+        "cnt10-evidence-edition-21-puzzle-01-step-04",
+        "cnt10-evidence-edition-21-review-4"
+      ]
+    },
+    {
+      "editionId": "edition-21",
+      "puzzleId": "edition-21-puzzle-01",
+      "targetId": "lex-bm-pejabat-001",
+      "firstStepId": "edition-21-puzzle-01-step-05",
+      "reviewPromptId": "edition-21-review-5",
+      "linguisticRecordIds": [
+        "lex-bm-pejabat-001-ling-1",
+        "lex-bm-pejabat-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt10-evidence-pejabat",
+        "cnt10-evidence-pejabat-ling-1",
+        "cnt10-evidence-pejabat-ling-2",
+        "cnt10-evidence-edition-21-puzzle-01-step-05",
+        "cnt10-evidence-edition-21-review-5"
+      ]
+    }
+  ]
+}
