@@ -1,0 +1,34 @@
+{
+  "format": "cnt23-verification-v1",
+  "result": "pass",
+  "acceptedMainRevision": "5f777ce3d01bac2473f35069e2da9fb96f69c76c",
+  "subjectCounts": {
+    "target": 20,
+    "linguistic": 40,
+    "step": 20,
+    "answerVariant": 48,
+    "transfer": 20,
+    "highlight": 20,
+    "spark": 4
+  },
+  "sourceCount": 20,
+  "findings": [
+    {"id": "CNT23-R1", "severity": "S2", "disposition": "fixed-verified", "fix": "CNT-27 / 12bc37bf68bfb57fa8c5fb0179c54d785f976242"},
+    {"id": "CNT23-R2", "severity": "S2", "disposition": "fixed-verified", "fix": "CNT-28 / 18e5847e1bfb3b8f0e78129d34716e921ad94464"},
+    {"id": "CNT23-R3", "severity": "S2", "disposition": "fixed-verified", "fix": "CNT-28 / 18e5847e1bfb3b8f0e78129d34716e921ad94464"},
+    {"id": "CNT23-R4", "severity": "S2", "disposition": "fixed-verified", "fix": "CNT-28 / 18e5847e1bfb3b8f0e78129d34716e921ad94464"},
+    {"id": "CNT23-R5", "severity": "S2", "disposition": "fixed-verified", "fix": "CNT-28 / 18e5847e1bfb3b8f0e78129d34716e921ad94464"}
+  ],
+  "checks": [
+    "python3 artifacts/CNT-23/verify-sources.py: pass, 20 pinned sources",
+    "node artifacts/CNT-23/validate.mjs --self-test: pass, 9 negative fixtures",
+    "node artifacts/CNT-27/verify.mjs and verify-review-record.mjs: pass",
+    "node artifacts/CNT-28/verify.mjs and verify-review-record.mjs: pass, 22 typed routes",
+    "pnpm exec eslint artifacts/CNT-23/build.mjs artifacts/CNT-23/validate.mjs: pass",
+    "pnpm lint, typecheck, unit, content-audit and build: pass"
+  ],
+  "limits": [
+    "Qualified Malay-editor approval, public rights clearance and learner validation remain pending.",
+    "Browser smoke is left to hosted CI; this packet changes no UI."
+  ]
+}
