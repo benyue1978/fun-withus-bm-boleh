@@ -1,0 +1,246 @@
+{
+  "sparks": [
+    {
+      "id": "spark-29",
+      "editionId": "edition-29",
+      "title": "Dari terminal ke hotel",
+      "body": "Pada petang Jumaat, Lina tiba di terminal bersama abangnya. Mereka hendak pergi ke bandar untuk menghadiri majlis keluarga pada hari esok. Di kaunter, Lina membeli tiket bas dan menyimpan satu salinan dalam telefon. Dia memeriksa nombor tempat duduk sebelum mereka berjalan ke tempat menunggu. Apabila bas tiba, pemandu membuka pintu dan membantu seorang penumpang mengangkat beg yang besar. Lina menunjukkan tiketnya sebelum naik. Sepanjang perjalanan, dia melihat kedai dan rumah di tepi jalan. Abangnya membaca mesej daripada sepupu mereka yang sudah sampai di hotel.\n\nSetibanya di bandar, mereka berjalan ke hotel yang tidak jauh dari terminal. Pekerja di kaunter bertanya sama ada mereka sudah membuat tempahan. Lina menunjukkan mesej pengesahan pada telefon. Dia juga bertanya tentang harga sarapan kerana mereka mungkin perlu keluar awal. Pekerja itu menerangkan pilihan yang tersedia dan menunjukkan jumlah bayaran untuk bilik mereka. Abangnya berkata mereka akan bayar dengan kad. Sebelum keluar dari kaunter, mereka meminta peta kawasan itu. Pekerja menunjukkan tempat makan yang masih dibuka pada waktu petang. Lina menyimpan peta itu di dalam beg kecilnya. Selepas menerima resit, mereka naik ke bilik untuk menyimpan beg. Lina membuka langsir dan melihat halaman kecil di bawah. Dia menghantar mesej kepada sepupunya untuk memberitahu bahawa mereka sudah tiba dan akan turun ke lobi selepas berehat sebentar.",
+      "highlightRefIds": [
+        "spark-29-highlight-tiket-001",
+        "spark-29-highlight-pemandu-001",
+        "spark-29-highlight-harga-001",
+        "spark-29-highlight-bayar-001",
+        "spark-29-highlight-bilik-001"
+      ],
+      "evidenceLinkIds": [
+        "cnt17-evidence-spark-29-tiket-001",
+        "cnt17-evidence-spark-29-pemandu-001",
+        "cnt17-evidence-spark-29-harga-001",
+        "cnt17-evidence-spark-29-bayar-001",
+        "cnt17-evidence-spark-29-bilik-001"
+      ],
+      "editorialReviewIds": [
+        "spark-29-editorial"
+      ]
+    },
+    {
+      "id": "spark-30",
+      "editionId": "edition-30",
+      "title": "Teman di ruang menunggu",
+      "body": "Pada pagi Sabtu, Nabil menemani rakannya, Sara, ke klinik berhampiran rumah. Sara sudah membuat janji temu dan membawa kad pengenalannya. Di kaunter, petugas meminta mereka menunggu sementara nama Sara dicatat dalam senarai. Nabil duduk di sebelah pintu dan membaca notis tentang waktu operasi. Tidak lama kemudian, seorang petugas memanggil Sara untuk mengukur suhu badannya. Sara kembali ke ruang menunggu dan menyimpan kad itu dalam beg. Apabila tiba gilirannya, dia masuk untuk menjalani pemeriksaan. Sebelum pintu ditutup, Sara meminta Nabil menyimpan begnya sekejap. Nabil meletakkan beg itu di sebelah kerusinya. Nabil terus menunggu sambil menghantar mesej kepada keluarga Sara bahawa mereka masih berada di situ.\n\nSelepas keluar, Sara singgah di kaunter untuk bertanya tentang label ubat yang diterimanya. Petugas menunjukkan bahagian label yang mengandungi namanya. Sara mengucapkan terima kasih dan menyimpan bungkusan itu dengan kemas. Dalam perjalanan pulang, mereka berhenti di sebuah kedai pakaian kerana Sara mahu mengambil baju yang ditempahnya. Dia mencuba baju itu di bilik persalinan. Bahunya terasa sempit, jadi dia bertanya sama ada ada saiz yang lebih besar. Pekerja membawa sehelai baju lain untuk dicuba. Sara memeriksa lengannya di hadapan cermin dan memilih baju yang selesa. Mereka kemudian pulang dengan membawa barang masing-masing.",
+      "highlightRefIds": [
+        "spark-30-highlight-klinik-001",
+        "spark-30-highlight-ubat-001",
+        "spark-30-highlight-suhu-001",
+        "spark-30-highlight-pemeriksaan-001",
+        "spark-30-highlight-saiz-001"
+      ],
+      "evidenceLinkIds": [
+        "cnt17-evidence-spark-30-klinik-001",
+        "cnt17-evidence-spark-30-ubat-001",
+        "cnt17-evidence-spark-30-suhu-001",
+        "cnt17-evidence-spark-30-pemeriksaan-001",
+        "cnt17-evidence-spark-30-saiz-001"
+      ],
+      "editorialReviewIds": [
+        "spark-30-editorial"
+      ]
+    }
+  ],
+  "highlightRefs": [
+    {
+      "id": "spark-29-highlight-tiket-001",
+      "sparkId": "spark-29",
+      "targetId": "lex-bm-tiket-001",
+      "locale": "ms-MY",
+      "startOffset": 164,
+      "endOffset": 169,
+      "bodyChecksum": "79b08ee1a06d169a75f4716368c97e0a9bf0f94c29d3551ee715445c1d1be7c8"
+    },
+    {
+      "id": "spark-29-highlight-pemandu-001",
+      "sparkId": "spark-29",
+      "targetId": "lex-bm-pemandu-001",
+      "locale": "ms-MY",
+      "startOffset": 312,
+      "endOffset": 319,
+      "bodyChecksum": "79b08ee1a06d169a75f4716368c97e0a9bf0f94c29d3551ee715445c1d1be7c8"
+    },
+    {
+      "id": "spark-29-highlight-harga-001",
+      "sparkId": "spark-29",
+      "targetId": "lex-bm-harga-001",
+      "locale": "ms-MY",
+      "startOffset": 791,
+      "endOffset": 796,
+      "bodyChecksum": "79b08ee1a06d169a75f4716368c97e0a9bf0f94c29d3551ee715445c1d1be7c8"
+    },
+    {
+      "id": "spark-29-highlight-bayar-001",
+      "sparkId": "spark-29",
+      "targetId": "lex-bm-bayar-001",
+      "locale": "ms-MY",
+      "startOffset": 972,
+      "endOffset": 977,
+      "bodyChecksum": "79b08ee1a06d169a75f4716368c97e0a9bf0f94c29d3551ee715445c1d1be7c8"
+    },
+    {
+      "id": "spark-29-highlight-bilik-001",
+      "sparkId": "spark-29",
+      "targetId": "lex-bm-bilik-001",
+      "locale": "ms-MY",
+      "startOffset": 929,
+      "endOffset": 934,
+      "bodyChecksum": "79b08ee1a06d169a75f4716368c97e0a9bf0f94c29d3551ee715445c1d1be7c8"
+    },
+    {
+      "id": "spark-30-highlight-klinik-001",
+      "sparkId": "spark-30",
+      "targetId": "lex-bm-klinik-001",
+      "locale": "ms-MY",
+      "startOffset": 51,
+      "endOffset": 57,
+      "bodyChecksum": "a0fabf1dc350dcd3b3c3625849d6ef40b9583d3aad9889a03246baed2444e6b3"
+    },
+    {
+      "id": "spark-30-highlight-ubat-001",
+      "sparkId": "spark-30",
+      "targetId": "lex-bm-ubat-001",
+      "locale": "ms-MY",
+      "startOffset": 792,
+      "endOffset": 796,
+      "bodyChecksum": "a0fabf1dc350dcd3b3c3625849d6ef40b9583d3aad9889a03246baed2444e6b3"
+    },
+    {
+      "id": "spark-30-highlight-suhu-001",
+      "sparkId": "spark-30",
+      "targetId": "lex-bm-suhu-001",
+      "locale": "ms-MY",
+      "startOffset": 362,
+      "endOffset": 366,
+      "bodyChecksum": "a0fabf1dc350dcd3b3c3625849d6ef40b9583d3aad9889a03246baed2444e6b3"
+    },
+    {
+      "id": "spark-30-highlight-pemeriksaan-001",
+      "sparkId": "spark-30",
+      "targetId": "lex-bm-pemeriksaan-001",
+      "locale": "ms-MY",
+      "startOffset": 492,
+      "endOffset": 503,
+      "bodyChecksum": "a0fabf1dc350dcd3b3c3625849d6ef40b9583d3aad9889a03246baed2444e6b3"
+    },
+    {
+      "id": "spark-30-highlight-saiz-001",
+      "sparkId": "spark-30",
+      "targetId": "lex-bm-saiz-001",
+      "locale": "ms-MY",
+      "startOffset": 1159,
+      "endOffset": 1163,
+      "bodyChecksum": "a0fabf1dc350dcd3b3c3625849d6ef40b9583d3aad9889a03246baed2444e6b3"
+    }
+  ],
+  "evidenceLinks": [
+    {
+      "id": "cnt17-evidence-spark-29-tiket-001",
+      "subjectType": "spark",
+      "subjectId": "spark-29",
+      "sourceId": "cnt08-source-l269860",
+      "locator": "L269860-S1, revision 2305398366",
+      "claim": "Lexical reference for tiket only. Original narrative and contextual use remain unreviewed."
+    },
+    {
+      "id": "cnt17-evidence-spark-29-pemandu-001",
+      "subjectType": "spark",
+      "subjectId": "spark-29",
+      "sourceId": "cnt08-source-l673725",
+      "locator": "L673725-S1, revision 2347551752",
+      "claim": "Lexical reference for pemandu only. Original narrative and contextual use remain unreviewed."
+    },
+    {
+      "id": "cnt17-evidence-spark-29-harga-001",
+      "subjectType": "spark",
+      "subjectId": "spark-29",
+      "sourceId": "cnt04-source-l409435",
+      "locator": "L409435-S1, revision 2315120397",
+      "claim": "Lexical reference for harga only. Original narrative and contextual use remain unreviewed."
+    },
+    {
+      "id": "cnt17-evidence-spark-29-bayar-001",
+      "subjectType": "spark",
+      "subjectId": "spark-29",
+      "sourceId": "cnt06-source-l617896",
+      "locator": "L617896-S1, revision 2297081803",
+      "claim": "Lexical reference for bayar only. Original narrative and contextual use remain unreviewed."
+    },
+    {
+      "id": "cnt17-evidence-spark-29-bilik-001",
+      "subjectType": "spark",
+      "subjectId": "spark-29",
+      "sourceId": "cnt04-source-l408863",
+      "locator": "L408863-S1, revision 2300425985",
+      "claim": "Lexical reference for bilik only. Original narrative and contextual use remain unreviewed."
+    },
+    {
+      "id": "cnt17-evidence-spark-30-klinik-001",
+      "subjectType": "spark",
+      "subjectId": "spark-30",
+      "sourceId": "cnt12-source-l483510",
+      "locator": "L483510-S1, revision 2330767321",
+      "claim": "Lexical reference for klinik only. Original narrative and contextual use remain unreviewed."
+    },
+    {
+      "id": "cnt17-evidence-spark-30-ubat-001",
+      "subjectType": "spark",
+      "subjectId": "spark-30",
+      "sourceId": "cnt12-source-l310891",
+      "locator": "L310891-S1, revision 2296782981",
+      "claim": "Lexical reference for ubat only. Original narrative and contextual use remain unreviewed."
+    },
+    {
+      "id": "cnt17-evidence-spark-30-suhu-001",
+      "subjectType": "spark",
+      "subjectId": "spark-30",
+      "sourceId": "cnt14-source-l577684",
+      "locator": "L577684-S1, revision 2297131248",
+      "claim": "Lexical reference for suhu only. Original narrative and contextual use remain unreviewed."
+    },
+    {
+      "id": "cnt17-evidence-spark-30-pemeriksaan-001",
+      "subjectType": "spark",
+      "subjectId": "spark-30",
+      "sourceId": "cnt14-source-l625055",
+      "locator": "L625055-S1, revision 2296855135",
+      "claim": "Lexical reference for pemeriksaan only. Original narrative and contextual use remain unreviewed."
+    },
+    {
+      "id": "cnt17-evidence-spark-30-saiz-001",
+      "subjectType": "spark",
+      "subjectId": "spark-30",
+      "sourceId": "cnt12-source-l480582",
+      "locator": "L480582-S1, revision 2306007374",
+      "claim": "Lexical reference for saiz only. Original narrative and contextual use remain unreviewed."
+    }
+  ],
+  "editorialReviews": [
+    {
+      "id": "spark-29-editorial",
+      "subjectType": "spark",
+      "subjectId": "spark-29",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional synthesis narrative. Context and register remain unverified."
+    },
+    {
+      "id": "spark-30-editorial",
+      "subjectType": "spark",
+      "subjectId": "spark-30",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional synthesis narrative. Context and register remain unverified."
+    }
+  ]
+}
