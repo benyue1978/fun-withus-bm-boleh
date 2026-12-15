@@ -10,7 +10,7 @@
   "runId": "not-exposed-by-runtime",
   "scope": "Two capstone Sparks for editions 29–30",
   "schemaVersion": "1.2.0",
-  "status": "agent-review-pending",
+  "status": "agent-reviewed",
   "candidateStatus": "blocked",
   "qualifiedMalayEditor": false,
   "learnerValidation": false,
@@ -233,11 +233,19 @@
     },
     {
       "path": "artifacts/CNT-17/make-manifest.mjs",
-      "sha256": "b818c7955de35f1ffc4bcb7d2da1943ecd1a43939301d9e02f4d6053030ce091"
+      "sha256": "c764c4915e81a2ada6251940cb80b48c4bbc5d087c1d4fa91770605e2add04de"
+    },
+    {
+      "path": "artifacts/CNT-17/review.json",
+      "sha256": "6033057038be86084ba496bd7874005bfdc9ca61be2cdffbc7f5dc1881275490"
+    },
+    {
+      "path": "artifacts/CNT-17/verify-review-record.mjs",
+      "sha256": "9cd2eb12f9620a75dc45c4e69848f70666d49b2fba3d0fa11cb77f68a8455daa"
     }
   ],
   "blockers": [
-    "Independent five-lens review pending",
+    "CNT17-R1 clothing-fit wording deferred to qualified editor",
     "Original narrative rights, context and register unreviewed",
     "Qualified Malay review, rights reconciliation and real learner validation remain separate gates"
   ],
@@ -247,6 +255,7 @@
     "node --experimental-strip-types artifacts/CNT-17/verify.mjs --write",
     "node artifacts/CNT-17/make-manifest.mjs",
     "node artifacts/CNT-17/make-manifest.mjs --check",
+    "node artifacts/CNT-17/verify-review-record.mjs",
     "shasum -a 256 -c artifacts/CNT-17/SHA256SUMS"
   ],
   "limits": "The synthetic evaluator shell does not establish full-pack eligibility. Lexical sources support only named senses."

@@ -59,11 +59,11 @@ const manifest = {
   qualifiedMalayEditor: false, learnerValidation: false,
   counts: { sparks: 2, highlights: 10, sourceRecords: 10, typedRoutes: 20, newTargets: 0, newFirstTransferPrompts: 0 },
   wordCountPolicy: "unicode-word-token-v1", dependencies, outputs: outputs.map(path => ({ path, sha256: sha(path) })),
-  blockers: ["Independent five-lens review pending", "Original narrative rights, context and register unreviewed",
+  blockers: ["CNT17-R1 clothing-fit wording deferred to qualified editor", "Original narrative rights, context and register unreviewed",
     "Qualified Malay review, rights reconciliation and real learner validation remain separate gates"],
   verification: ["node artifacts/CNT-17/build.mjs", "python3 artifacts/CNT-17/verify-sources.py",
     "node --experimental-strip-types artifacts/CNT-17/verify.mjs --write", "node artifacts/CNT-17/make-manifest.mjs",
-    "node artifacts/CNT-17/make-manifest.mjs --check", "shasum -a 256 -c artifacts/CNT-17/SHA256SUMS"],
+    "node artifacts/CNT-17/make-manifest.mjs --check", "node artifacts/CNT-17/verify-review-record.mjs", "shasum -a 256 -c artifacts/CNT-17/SHA256SUMS"],
   limits: "The synthetic evaluator shell does not establish full-pack eligibility. Lexical sources support only named senses."
 };
 writeFileSync(file, JSON.stringify(manifest, null, 2) + "\n");
