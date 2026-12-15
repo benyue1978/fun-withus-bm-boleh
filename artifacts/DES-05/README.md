@@ -8,11 +8,11 @@
 - [DES-02 fixture](../DES-02/day-08-fixture.v1.0.0.json), blob `152df7eb73ca261a1e8aa8178993cac655ef52e5`, SHA-256 `f851a39f71e5ed9abd579b6d439c59e69b7c2f30940f59367a4159c81cb8c673`.
 - [Comparison board 38:119](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=38-119) and [dated reference export](../DES-03/2026-12-15/38-119.png) from draft PR #55. Fresh native source sync remains unverified.
 
-The screen uses the fixture scenario, exact question and A/B/C order. No answer is selected. The comparison is a design study with provisional copy. The Day 08 date is fixture data, and the screen does not establish a release schedule or validated Malay teaching content.
+Both screens use the fixture scenario, exact question and A/B/C order. The default has no selection and Check answer is disabled. The selected variant shows A selected before submission, with Check answer enabled. Both use a 390 × 844 CSS px viewport. The comparison is a design study with provisional copy. The Day 08 date is fixture data, and the screen does not establish a release schedule or validated Malay teaching content.
 
 ## Direction and recommendation
 
-The reading order is edition and step, situation, question, choices, then check and hint. The cut corner identifies the situation slip. The five-stop line makes the current step visible and the yellow action provides the game cue. Choice rows have equal weight so the initial state does not reveal the answer.
+The reading order is edition and step, situation, question, choices, then check and hint. The cut corner identifies the situation slip. The five-stop line makes the current step visible and the yellow action provides the game cue. Choice rows have equal weight in the initial state so the screen does not reveal the answer. The selected variant uses a filled radio indicator to show the learner’s choice without implying correctness. The footer is a static journal caption.
 
 C gives the situation and later phrase notes a natural place in the same visual language. The cost is vertical space before the choices. Recommend C for the reading and save flow if a narrow viewport keeps the question and choices easy to reach. The comparison board recommends A for the wider route journey; a learner study is needed to choose a direction.
 
@@ -28,6 +28,16 @@ From the repository root, using librsvg:
 
 ```sh
 rsvg-convert -o /tmp/pocket-quest-log.png artifacts/DES-05/pocket-quest-log.svg
+rsvg-convert -o /tmp/pocket-quest-log-selected.png artifacts/DES-05/pocket-quest-log-selected.svg
 ```
 
 The dated PNG was rendered locally from the SVG. Review the SVG and render together. Independent visual review and native verification remain pending.
+
+## Revision evidence
+
+| State | Editable SVG SHA-256 | Dated PNG SHA-256 |
+| --- | --- | --- |
+| No selection, disabled check | `2608f59c4faebd18f886c505f709289727da60ca15daa9a5f7805fb570ea1f8b` | `df1d179bf6020eb7040a892d71fbb02e151b1464e079104c487ec7dc49c4a225` |
+| A selected, enabled check | `b452ab78b348675785ff7062407bdc538d1c84522649620888b769c813956b81` | `0b550b4f9ab39a9c0cb554c4fa9532448ef3cb04ebcb30ea5fdad0df8036b2ee` |
+
+Selected source and render are [SVG](pocket-quest-log-selected.svg) and [PNG](2026-12-15/pocket-quest-log-selected.png). Both variants were visually inspected at the specified viewport.
