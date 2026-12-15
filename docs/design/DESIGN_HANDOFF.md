@@ -23,3 +23,7 @@ The source and capture inventory must show the corrected pre-release date and ov
 A reviewer who did not author the artifact records the exact revision, commands, evidence paths and findings. Review static content and relationships, dynamic time behavior, the learner journey, the production/handoff process, and portability/accessibility. Record each finding with ID, severity, evidence, disposition, fix revision and independent recheck. Resolve all blocking S1/S2 findings before DES-11 acceptance. Link the result from the task packet and review log.
 
 Design evidence establishes the proposed interaction. Production browser behavior, local persistence, real assistive technology, qualified Malay editing and learner validation each require their own evidence. Record unavailable checks explicitly.
+
+## Existing draft work
+
+Draft PRs #70 (DES-04), #71 (DES-05) and #72 (DES-08) predate this decision. Their packet statements requiring native Figma edits, exports or cloud synchronization are superseded for acceptance by this handoff. Preserve those observations as historical evidence. Before any of these PRs is accepted, bring its packet up to date with the repository source, reproducible browser captures and outstanding findings, then obtain an independent recheck at the new revision. Existing local studies and historical screenshots do not by themselves satisfy the remaining acceptance criteria. Update the linked Issues and PR descriptions to match this decision after DES-12 merges.
