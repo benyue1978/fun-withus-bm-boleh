@@ -56,7 +56,7 @@ for (const [day,draft] of drafts.entries()) {
  }
  const sceneIds=['1720','1818','1249'];
  const sceneClaims=['The corpus records a polite request to wait; the reading-room scene is original.',
-  'The corpus aligns a request to drink water; the lunch scene is original.',
+  'The corpus aligns an expression of wanting to drink water; the lunch scene is original.',
   'The corpus uses di depan spatially; the station scene is original.'];
  const sceneId=id+'-scene-evidence';
  evidenceLinks.push({id:sceneId,subjectType:'spark',subjectId:id,sourceId:corpus,claim:sceneClaims[day],

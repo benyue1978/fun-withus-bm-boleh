@@ -304,7 +304,7 @@
       "subjectType": "spark",
       "subjectId": "spark-02",
       "sourceId": "source-talpco",
-      "claim": "The corpus aligns a request to drink water; the lunch scene is original.",
+      "claim": "The corpus aligns an expression of wanting to drink water; the lunch scene is original.",
       "locator": "TALPCo eb4746249830e2c0a8b192a464a74616da3e0453 zsm/data_zsm.txt and eng/data_eng.txt sentence 1818"
     },
     {
