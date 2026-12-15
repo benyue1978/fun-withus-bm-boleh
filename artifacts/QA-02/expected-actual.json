@@ -1,0 +1,650 @@
+{
+  "format": "bm-boleh-qa02-conformance",
+  "version": 1,
+  "pins": [
+    {
+      "path": "content/templates/puzzle-template-contracts.v1.0.0.json",
+      "sha256": "a41d302bc3ec921339bb69df0b150912fea354888d6a60915ee568b218559cab",
+      "revision": "8e9f296d92ce7bb30bf05b1291c8f2a562257c6d"
+    },
+    {
+      "path": "content/templates/arc03/v1.0.0/conformance-cases.json",
+      "sha256": "d8471368b930c254b0b7a56b349ef57168128e3dda180f410a6a7712e84b546c",
+      "revision": "8e9f296d92ce7bb30bf05b1291c8f2a562257c6d"
+    },
+    {
+      "path": "content/schema/fixtures/v1.2.0/valid-complete-pack.json",
+      "sha256": "69eff23c308a56525e4fd12974f0988148a58f80002ff6e299f6fc5179763165",
+      "revision": "8e9f296d92ce7bb30bf05b1291c8f2a562257c6d"
+    },
+    {
+      "path": "src/domain/response-evaluator.ts",
+      "sha256": "7f8de4498aee6532ecdfd565c12a2146e4e63f1ca14fa58baed22329b2c78091",
+      "revision": "8e9f296d92ce7bb30bf05b1291c8f2a562257c6d"
+    },
+    {
+      "path": "src/domain/puzzle-attempt.ts",
+      "sha256": "2c9e767a3af754458efa703fd42885928d85766d352f743c56674ec3ee73cf92",
+      "revision": "8e9f296d92ce7bb30bf05b1291c8f2a562257c6d"
+    },
+    {
+      "path": "src/components/WordFormMeaning.tsx",
+      "sha256": "36da2009fbc171832155a9b50cd0cf5c109845fbefac00848feab905f21d941c",
+      "revision": "8e9f296d92ce7bb30bf05b1291c8f2a562257c6d"
+    },
+    {
+      "path": "src/components/SentenceOrderingPuzzle.tsx",
+      "sha256": "feb73834e7323e594c57fc5d1250d55969846ef161aa78f3a4360e6ea68feed4",
+      "revision": "8e9f296d92ce7bb30bf05b1291c8f2a562257c6d"
+    },
+    {
+      "path": "tests/browser/fixtures/word-form-data.mjs",
+      "sha256": "242d5ea8ca905e93de0979979eb8b8c532204c95aff7bb497c38ab1b4b71309c",
+      "revision": "8e9f296d92ce7bb30bf05b1291c8f2a562257c6d"
+    },
+    {
+      "path": "tests/browser/fixtures/sentence-order-data.mjs",
+      "sha256": "d90a61f5cfc521d6b716a61172b90b7907bedcefe527116a8105f7b7b38874c8",
+      "revision": "8e9f296d92ce7bb30bf05b1291c8f2a562257c6d"
+    }
+  ],
+  "normalization": "Typed IDs are exact and case/punctuation sensitive. Display text is not an answer identity. Matching pairs are sorted by ID; sentence order is significant.",
+  "results": [
+    {
+      "id": "situation-register.v1/accepted-route",
+      "expected": {
+        "outcome": "accepted",
+        "feedbackRefId": "edition-01-step-1-feedback-accept"
+      },
+      "actual": {
+        "outcome": "accepted",
+        "feedbackRefId": "edition-01-step-1-feedback-accept"
+      },
+      "pass": true
+    },
+    {
+      "id": "situation-register.v1/rejected-route",
+      "expected": {
+        "outcome": "rejected",
+        "feedbackRefId": "edition-01-step-1-feedback-reject"
+      },
+      "actual": {
+        "outcome": "rejected",
+        "feedbackRefId": "edition-01-step-1-feedback-reject"
+      },
+      "pass": true
+    },
+    {
+      "id": "situation-register.v1/unknown-item-id",
+      "expected": {
+        "outcome": "unmatched"
+      },
+      "actual": {
+        "outcome": "unmatched"
+      },
+      "pass": true
+    },
+    {
+      "id": "situation-register.v1/wrong-interaction-kind",
+      "expected": {
+        "outcome": "unmatched"
+      },
+      "actual": {
+        "outcome": "unmatched"
+      },
+      "pass": true
+    },
+    {
+      "id": "situation-register.v1/unexpected-response-field",
+      "expected": {
+        "outcome": "unmatched"
+      },
+      "actual": {
+        "outcome": "unmatched"
+      },
+      "pass": true
+    },
+    {
+      "id": "situation-register.v1/hint-1",
+      "expected": [
+        1,
+        "hint-1-shown"
+      ],
+      "actual": [
+        1,
+        "hint-1-shown"
+      ],
+      "pass": true
+    },
+    {
+      "id": "situation-register.v1/hint-2",
+      "expected": [
+        2,
+        "hint-2-shown"
+      ],
+      "actual": [
+        2,
+        "hint-2-shown"
+      ],
+      "pass": true
+    },
+    {
+      "id": "situation-register.v1/hint-limit",
+      "expected": 2,
+      "actual": 2,
+      "pass": true
+    },
+    {
+      "id": "situation-register.v1/rejected",
+      "expected": "rejected",
+      "actual": "rejected",
+      "pass": true
+    },
+    {
+      "id": "situation-register.v1/retry",
+      "expected": [
+        "input-in-progress",
+        2,
+        1
+      ],
+      "actual": [
+        "input-in-progress",
+        2,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "id": "situation-register.v1/accepted-after-retry",
+      "expected": [
+        "accepted",
+        2
+      ],
+      "actual": [
+        "accepted",
+        2
+      ],
+      "pass": true
+    },
+    {
+      "id": "situation-register.v1/resume",
+      "expected": "accepted",
+      "actual": "accepted",
+      "pass": true
+    },
+    {
+      "id": "word-form-meaning.v1/accepted-route",
+      "expected": {
+        "outcome": "accepted",
+        "feedbackRefId": "edition-02-step-1-feedback-accept"
+      },
+      "actual": {
+        "outcome": "accepted",
+        "feedbackRefId": "edition-02-step-1-feedback-accept"
+      },
+      "pass": true
+    },
+    {
+      "id": "word-form-meaning.v1/rejected-route",
+      "expected": {
+        "outcome": "rejected",
+        "feedbackRefId": "edition-02-step-1-feedback-reject"
+      },
+      "actual": {
+        "outcome": "rejected",
+        "feedbackRefId": "edition-02-step-1-feedback-reject"
+      },
+      "pass": true
+    },
+    {
+      "id": "word-form-meaning.v1/unknown-item-id",
+      "expected": {
+        "outcome": "unmatched"
+      },
+      "actual": {
+        "outcome": "unmatched"
+      },
+      "pass": true
+    },
+    {
+      "id": "word-form-meaning.v1/wrong-interaction-kind",
+      "expected": {
+        "outcome": "unmatched"
+      },
+      "actual": {
+        "outcome": "unmatched"
+      },
+      "pass": true
+    },
+    {
+      "id": "word-form-meaning.v1/unexpected-response-field",
+      "expected": {
+        "outcome": "unmatched"
+      },
+      "actual": {
+        "outcome": "unmatched"
+      },
+      "pass": true
+    },
+    {
+      "id": "word-form-meaning.v1/hint-1",
+      "expected": [
+        1,
+        "hint-1-shown"
+      ],
+      "actual": [
+        1,
+        "hint-1-shown"
+      ],
+      "pass": true
+    },
+    {
+      "id": "word-form-meaning.v1/hint-2",
+      "expected": [
+        2,
+        "hint-2-shown"
+      ],
+      "actual": [
+        2,
+        "hint-2-shown"
+      ],
+      "pass": true
+    },
+    {
+      "id": "word-form-meaning.v1/hint-limit",
+      "expected": 2,
+      "actual": 2,
+      "pass": true
+    },
+    {
+      "id": "word-form-meaning.v1/rejected",
+      "expected": "rejected",
+      "actual": "rejected",
+      "pass": true
+    },
+    {
+      "id": "word-form-meaning.v1/retry",
+      "expected": [
+        "input-in-progress",
+        2,
+        1
+      ],
+      "actual": [
+        "input-in-progress",
+        2,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "id": "word-form-meaning.v1/accepted-after-retry",
+      "expected": [
+        "accepted",
+        2
+      ],
+      "actual": [
+        "accepted",
+        2
+      ],
+      "pass": true
+    },
+    {
+      "id": "word-form-meaning.v1/resume",
+      "expected": "accepted",
+      "actual": "accepted",
+      "pass": true
+    },
+    {
+      "id": "sentence-ordering.v1/accepted-route",
+      "expected": {
+        "outcome": "accepted",
+        "feedbackRefId": "edition-03-step-1-feedback-accept"
+      },
+      "actual": {
+        "outcome": "accepted",
+        "feedbackRefId": "edition-03-step-1-feedback-accept"
+      },
+      "pass": true
+    },
+    {
+      "id": "sentence-ordering.v1/rejected-route",
+      "expected": {
+        "outcome": "rejected",
+        "feedbackRefId": "edition-03-step-1-feedback-reject"
+      },
+      "actual": {
+        "outcome": "rejected",
+        "feedbackRefId": "edition-03-step-1-feedback-reject"
+      },
+      "pass": true
+    },
+    {
+      "id": "sentence-ordering.v1/unknown-item-id",
+      "expected": {
+        "outcome": "unmatched"
+      },
+      "actual": {
+        "outcome": "unmatched"
+      },
+      "pass": true
+    },
+    {
+      "id": "sentence-ordering.v1/wrong-interaction-kind",
+      "expected": {
+        "outcome": "unmatched"
+      },
+      "actual": {
+        "outcome": "unmatched"
+      },
+      "pass": true
+    },
+    {
+      "id": "sentence-ordering.v1/unexpected-response-field",
+      "expected": {
+        "outcome": "unmatched"
+      },
+      "actual": {
+        "outcome": "unmatched"
+      },
+      "pass": true
+    },
+    {
+      "id": "sentence-ordering.v1/reversed-order-is-distinct",
+      "expected": {
+        "outcome": "rejected",
+        "feedbackRefId": "edition-03-step-1-feedback-reject"
+      },
+      "actual": {
+        "outcome": "rejected",
+        "feedbackRefId": "edition-03-step-1-feedback-reject"
+      },
+      "pass": true
+    },
+    {
+      "id": "sentence-ordering.v1/partial-sequence-is-incomplete",
+      "expected": {
+        "outcome": "unmatched"
+      },
+      "actual": {
+        "outcome": "unmatched"
+      },
+      "pass": true
+    },
+    {
+      "id": "sentence-ordering.v1/hint-1",
+      "expected": [
+        1,
+        "hint-1-shown"
+      ],
+      "actual": [
+        1,
+        "hint-1-shown"
+      ],
+      "pass": true
+    },
+    {
+      "id": "sentence-ordering.v1/hint-2",
+      "expected": [
+        2,
+        "hint-2-shown"
+      ],
+      "actual": [
+        2,
+        "hint-2-shown"
+      ],
+      "pass": true
+    },
+    {
+      "id": "sentence-ordering.v1/hint-limit",
+      "expected": 2,
+      "actual": 2,
+      "pass": true
+    },
+    {
+      "id": "sentence-ordering.v1/rejected",
+      "expected": "rejected",
+      "actual": "rejected",
+      "pass": true
+    },
+    {
+      "id": "sentence-ordering.v1/retry",
+      "expected": [
+        "input-in-progress",
+        2,
+        1
+      ],
+      "actual": [
+        "input-in-progress",
+        2,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "id": "sentence-ordering.v1/accepted-after-retry",
+      "expected": [
+        "accepted",
+        2
+      ],
+      "actual": [
+        "accepted",
+        2
+      ],
+      "pass": true
+    },
+    {
+      "id": "sentence-ordering.v1/resume",
+      "expected": "accepted",
+      "actual": "accepted",
+      "pass": true
+    },
+    {
+      "id": "context-expression-matching.v1/accepted-route",
+      "expected": {
+        "outcome": "accepted",
+        "feedbackRefId": "edition-04-step-1-feedback-accept"
+      },
+      "actual": {
+        "outcome": "accepted",
+        "feedbackRefId": "edition-04-step-1-feedback-accept"
+      },
+      "pass": true
+    },
+    {
+      "id": "context-expression-matching.v1/rejected-route",
+      "expected": {
+        "outcome": "rejected",
+        "feedbackRefId": "edition-04-step-1-feedback-reject"
+      },
+      "actual": {
+        "outcome": "rejected",
+        "feedbackRefId": "edition-04-step-1-feedback-reject"
+      },
+      "pass": true
+    },
+    {
+      "id": "context-expression-matching.v1/unknown-item-id",
+      "expected": {
+        "outcome": "unmatched"
+      },
+      "actual": {
+        "outcome": "unmatched"
+      },
+      "pass": true
+    },
+    {
+      "id": "context-expression-matching.v1/wrong-interaction-kind",
+      "expected": {
+        "outcome": "unmatched"
+      },
+      "actual": {
+        "outcome": "unmatched"
+      },
+      "pass": true
+    },
+    {
+      "id": "context-expression-matching.v1/unexpected-response-field",
+      "expected": {
+        "outcome": "unmatched"
+      },
+      "actual": {
+        "outcome": "unmatched"
+      },
+      "pass": true
+    },
+    {
+      "id": "context-expression-matching.v1/pair-record-order-is-insignificant",
+      "expected": {
+        "outcome": "accepted",
+        "feedbackRefId": "edition-04-step-1-feedback-accept"
+      },
+      "actual": {
+        "outcome": "accepted",
+        "feedbackRefId": "edition-04-step-1-feedback-accept"
+      },
+      "pass": true
+    },
+    {
+      "id": "context-expression-matching.v1/reused-context-is-invalid",
+      "expected": {
+        "outcome": "unmatched"
+      },
+      "actual": {
+        "outcome": "unmatched"
+      },
+      "pass": true
+    },
+    {
+      "id": "context-expression-matching.v1/partial-matching-is-incomplete",
+      "expected": {
+        "outcome": "unmatched"
+      },
+      "actual": {
+        "outcome": "unmatched"
+      },
+      "pass": true
+    },
+    {
+      "id": "context-expression-matching.v1/hint-1",
+      "expected": [
+        1,
+        "hint-1-shown"
+      ],
+      "actual": [
+        1,
+        "hint-1-shown"
+      ],
+      "pass": true
+    },
+    {
+      "id": "context-expression-matching.v1/hint-2",
+      "expected": [
+        2,
+        "hint-2-shown"
+      ],
+      "actual": [
+        2,
+        "hint-2-shown"
+      ],
+      "pass": true
+    },
+    {
+      "id": "context-expression-matching.v1/hint-limit",
+      "expected": 2,
+      "actual": 2,
+      "pass": true
+    },
+    {
+      "id": "context-expression-matching.v1/rejected",
+      "expected": "rejected",
+      "actual": "rejected",
+      "pass": true
+    },
+    {
+      "id": "context-expression-matching.v1/retry",
+      "expected": [
+        "input-in-progress",
+        2,
+        1
+      ],
+      "actual": [
+        "input-in-progress",
+        2,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "id": "context-expression-matching.v1/accepted-after-retry",
+      "expected": [
+        "accepted",
+        2
+      ],
+      "actual": [
+        "accepted",
+        2
+      ],
+      "pass": true
+    },
+    {
+      "id": "context-expression-matching.v1/resume",
+      "expected": "accepted",
+      "actual": "accepted",
+      "pass": true
+    },
+    {
+      "id": "exact-id/edition-01-step-1-option-a.",
+      "expected": {
+        "outcome": "unmatched"
+      },
+      "actual": {
+        "outcome": "unmatched"
+      },
+      "pass": true
+    },
+    {
+      "id": "exact-id/Edition-01-step-1-option-a",
+      "expected": {
+        "outcome": "unmatched"
+      },
+      "actual": {
+        "outcome": "unmatched"
+      },
+      "pass": true
+    },
+    {
+      "id": "exact-id/ edition-01-step-1-option-a ",
+      "expected": {
+        "outcome": "unmatched"
+      },
+      "actual": {
+        "outcome": "unmatched"
+      },
+      "pass": true
+    },
+    {
+      "id": "matching/pair-order",
+      "expected": "[\"context-expression-matching\",[[\"edition-04-step-1-context-1\",\"edition-04-step-1-expression-1\"],[\"edition-04-step-1-context-2\",\"edition-04-step-1-expression-2\"]]]",
+      "actual": "[\"context-expression-matching\",[[\"edition-04-step-1-context-1\",\"edition-04-step-1-expression-1\"],[\"edition-04-step-1-context-2\",\"edition-04-step-1-expression-2\"]]]",
+      "pass": true
+    },
+    {
+      "id": "word-form/bound-accept",
+      "expected": "accepted",
+      "actual": "accepted",
+      "pass": true
+    },
+    {
+      "id": "sentence/bound-accept",
+      "expected": "accepted",
+      "actual": "accepted",
+      "pass": true
+    },
+    {
+      "id": "sentence/explicit-alternate",
+      "expected": "accepted",
+      "actual": "accepted",
+      "pass": true
+    }
+  ]
+}
