@@ -37,6 +37,17 @@ for (const [i, a] of allocation.entries()) {
   assert(evidence.some(e => e.subjectId === step.id && graph.sources.some(s => s.id === e.sourceId)));
   assert(evidence.some(e => e.subjectId === prompt.id && graph.sources.some(s => s.id === e.sourceId)));
 }
+// CNT07-R1 checks the revised transfer models against the original ordering answers.
+const transferRegression = [
+  ["review-10-01", "Tolong hidangkan ayam yang sudah masak dahulu.", "Ayam itu sudah masak"],
+  ["review-10-02", "Pilih ikan ini kerana masih segar.", "Ikan itu segar"],
+  ["review-10-05", "Tolong simpan sup yang tinggal di dalam peti sejuk.", "Sup itu ada di atas meja"],
+  ["review-14-03", "Saya mahu makan sekarang kerana lapar.", "Saya masih lapar"]
+];
+for (const [id, model, original] of transferRegression) {
+  const prompt = draft.reviewPrompts.find(p => p.id === id);
+  assert(prompt && prompt.answerModel === model && prompt.answerModel !== original);
+}
 const counts = [];
 for (const spark of draft.sparks) {
   assert.equal(spark.body, spark.body.normalize("NFC"));
@@ -83,7 +94,7 @@ assert.equal(draft.sparks[0].id, fixture.spark.id);
 assert.equal(draft.highlightRefs[0].id, fixture.spark.highlights[0].id);
 assert.equal(draft.reviewPrompts[0].id, fixture.reviewPrompt.id);
 const result = { result: "pass", puzzles: 7, steps: 35, transfers: 35, sparks: counts, highlights: 35,
-  typedRoutes: routes, evidenceLinks: evidence.length, authoredItems: authorship.items.length, draftSha256: sha(readFileSync(path)),
+  transferRegression: transferRegression.map(([id]) => id), typedRoutes: routes, evidenceLinks: evidence.length, authoredItems: authorship.items.length, draftSha256: sha(readFileSync(path)),
   scope: "Fragment schema, graph, Day 08 identity, NFC highlights, word counts and typed evaluator in a synthetic fixture. Full-pack and language validation remain separate." };
 if (process.argv.includes("--write")) writeFileSync("artifacts/CNT-07/verification.json", JSON.stringify(result, null, 2) + "\n");
 console.log(JSON.stringify(result));

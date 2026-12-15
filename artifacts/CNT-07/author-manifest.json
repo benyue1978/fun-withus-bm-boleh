@@ -138,15 +138,15 @@
   "outputs": [
     {
       "path": "content/drafts/cnt-07-puzzles-sparks.json",
-      "sha256": "40452bfb95a710a1235dbf674352c304b909e5993f9288485fe1d0a9b1ac7b69"
+      "sha256": "d7a75f112cfd9a9ad6ef4f9c7283fe3e55f10a79c054faee518bb9c0ff950b58"
     },
     {
       "path": "artifacts/CNT-07/copy.json",
-      "sha256": "e1abc8d0a74efa39e619b43c34bd18fffdac66f085c0f0561d1376a1c96e58ed"
+      "sha256": "3024def386155446f05551a956b6bdfe49c8eaef03e4de0fbc924777e3c82d32"
     },
     {
       "path": "artifacts/CNT-07/transfer-rationales.json",
-      "sha256": "059b9fe554c226a1d6fefb8c16db24db997f009f3f84cdf4cd9bd0671c8a11e2"
+      "sha256": "e6314f36828cbf10e39435ef1617ccf59dd1340903ec2cff029b08d804eeff34"
     },
     {
       "path": "artifacts/CNT-07/provenance-overlay.json",
@@ -154,7 +154,7 @@
     },
     {
       "path": "artifacts/CNT-07/rationales.json",
-      "sha256": "5b203822fecefa9537091f130061ab2ea07143c32f05f6183ad8e0de0d9de030"
+      "sha256": "5508677607c995188b1f22c394a3ae13118c2cf5740b11378dfffa6f8845e5b2"
     },
     {
       "path": "artifacts/CNT-07/authorship.json",
@@ -162,11 +162,11 @@
     },
     {
       "path": "artifacts/CNT-07/verification.json",
-      "sha256": "b9d4cbeb875ab24786987bfb1ebbe220734fc1521c96b39098b141c92d777972"
+      "sha256": "04c938795fcca40960b8dbef4e7cee14007c276e97976996ba8a7d5bf5b04439"
     },
     {
       "path": "artifacts/CNT-07/render-verification.json",
-      "sha256": "aa8b68449b9d470409660e7fe65b77edd2f73d976ca239bb07c58737dd92b44a"
+      "sha256": "b93d2326435ecc950f1c754825182247c96fbcc4039285fddfeedf6dc90598e1"
     },
     {
       "path": "artifacts/CNT-07/build.mjs",
@@ -178,7 +178,7 @@
     },
     {
       "path": "artifacts/CNT-07/verify.mjs",
-      "sha256": "c51101647843a7a5ffc3fde2a2bf07134a4d5911a542bcddb754036b953b3140"
+      "sha256": "3b66ceb357ce1ae72a64efe121bfdf8e5abfe453817b8ceaa746e65d576d6625"
     },
     {
       "path": "artifacts/CNT-07/verify-render.mjs",
@@ -186,7 +186,16 @@
     },
     {
       "path": "artifacts/CNT-07/make-manifest.mjs",
-      "sha256": "163379aad0630e6f6a6e2ff969f3aebed61a2fb74dc8bc2911f6bff3dd3bd01d"
+      "sha256": "66ce2d04c941a4329913577aa914269136dfc230e68e92098ee85d92c57f08c6"
+    }
+  ],
+  "reviewFindings": [
+    {
+      "id": "CNT07-R1",
+      "severity": "S2",
+      "disposition": "fixed-awaiting-independent-recheck",
+      "priorDraftSha256": "40452bfb95a710a1235dbf674352c304b909e5993f9288485fe1d0a9b1ac7b69",
+      "evidence": "Edition 10 reviews 01 and 02 now request serving and recommending. Review 05 requests storage, and edition 14 review 03 explains ordering. Spark 13 punctuation was corrected."
     }
   ],
   "blockers": [

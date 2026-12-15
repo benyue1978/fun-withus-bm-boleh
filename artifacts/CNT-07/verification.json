@@ -34,9 +34,15 @@
     }
   ],
   "highlights": 35,
+  "transferRegression": [
+    "review-10-01",
+    "review-10-02",
+    "review-10-05",
+    "review-14-03"
+  ],
   "typedRoutes": 71,
   "evidenceLinks": 110,
   "authoredItems": 148,
-  "draftSha256": "40452bfb95a710a1235dbf674352c304b909e5993f9288485fe1d0a9b1ac7b69",
+  "draftSha256": "d7a75f112cfd9a9ad6ef4f9c7283fe3e55f10a79c054faee518bb9c0ff950b58",
   "scope": "Fragment schema, graph, Day 08 identity, NFC highlights, word counts and typed evaluator in a synthetic fixture. Full-pack and language validation remain separate."
 }

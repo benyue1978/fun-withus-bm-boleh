@@ -3238,8 +3238,8 @@
     {
       "id": "review-10-01",
       "targetId": "lex-bm-ayam-001",
-      "transferContext": "Di gerai, anda mahu memberitahu rakan bahawa hidangan ayam sudah tersedia. Bina satu ayat.",
-      "answerModel": "Ayam itu sudah masak.",
+      "transferContext": "Di jamuan, anda mahu meminta pekerja menghidangkan ayam yang sudah dimasak terlebih dahulu. Bina satu permintaan.",
+      "answerModel": "Tolong hidangkan ayam yang sudah masak dahulu.",
       "introducedByEditionId": "edition-10",
       "editorialReviewIds": [
         "review-10-01-editorial"
@@ -3248,8 +3248,8 @@
     {
       "id": "review-10-02",
       "targetId": "lex-bm-ikan-001",
-      "transferContext": "Anda memilih bahan di pasar. Terangkan keadaan ikan yang anda pilih.",
-      "answerModel": "Ikan ini segar.",
+      "transferContext": "Seorang pembeli mahu memilih ikan yang baru diterima. Cadangkan ikan yang sesuai dan nyatakan keadaannya.",
+      "answerModel": "Pilih ikan ini kerana masih segar.",
       "introducedByEditionId": "edition-10",
       "editorialReviewIds": [
         "review-10-02-editorial"
@@ -3278,8 +3278,8 @@
     {
       "id": "review-10-05",
       "targetId": "lex-bm-sup-001",
-      "transferContext": "Seorang tetamu mahu tahu tempat mengambil sup. Berikan petunjuk.",
-      "answerModel": "Sup boleh diambil dari meja itu.",
+      "transferContext": "Selepas makan, anda mahu meminta rakan menyimpan baki hidangan sup. Bina satu arahan.",
+      "answerModel": "Tolong simpan sup yang tinggal di dalam peti sejuk.",
       "introducedByEditionId": "edition-10",
       "editorialReviewIds": [
         "review-10-05-editorial"
@@ -3458,8 +3458,8 @@
     {
       "id": "review-14-03",
       "targetId": "lex-bm-lapar-001",
-      "transferContext": "Sebelum memesan makanan, beritahu rakan bahawa anda lapar.",
-      "answerModel": "Saya lapar.",
+      "transferContext": "Sebelum memesan makanan, anda mahu menerangkan sebab anda mahu makan sekarang. Bina satu ayat.",
+      "answerModel": "Saya mahu makan sekarang kerana lapar.",
       "introducedByEditionId": "edition-14",
       "editorialReviewIds": [
         "review-14-03-editorial"
@@ -3606,7 +3606,7 @@
       "id": "spark-13",
       "editionId": "edition-13",
       "title": "Membayar di gerai",
-      "body": "Pada hari pasar, Hakim membawa wang dalam beg kecil. Dia mahu membeli beberapa bahan untuk makan tengah hari. Di gerai pertama, dia pilih sayur dan bertanya harga semuanya. Penjual menyebut jumlah yang perlu dibayar. Hakim mengeluarkan wang dan mengira baki selepas menerima wang pulangan. Dia menyimpan resit dalam poket beg. Di gerai sebelah, seorang pembeli bertanya sama ada boleh bayar dengan kad. Penjual menunjukkan tempat untuk membuat bayaran. Hakim melihat senarai barang sekali lagi. Dia masih memerlukan bawang dan kentang. Dia memilih dua biji bawang dan beberapa biji kentang. Sebelum membayar, dia berkata, “Tolong tambah satu lagi kentang.”. Jumlah harga berubah sedikit dan penjual mengira semula. Hakim memastikan wangnya cukup untuk tambang pulang. Dia memasukkan semua barang ke dalam beg supaya mudah dibawa. Di tempat menunggu bas, dia menghubungi kakaknya untuk memberitahu bahawa pembelian sudah selesai. Kakaknya meminta Hakim menyimpan resit supaya jumlah belanja dapat dicatat. Hakim kemudian duduk dan menunggu bas sambil memeriksa waktu ketibaan pada papan jadual. Sebelum pulang, Hakim singgah di gerai buah. Penjual berkata dia boleh pilih buah sendiri. Hakim memeriksa wang yang tinggal dan memutuskan untuk datang semula esok. Dia tidak mahu menggunakan wang yang diperlukan untuk tambang.",
+      "body": "Pada hari pasar, Hakim membawa wang dalam beg kecil. Dia mahu membeli beberapa bahan untuk makan tengah hari. Di gerai pertama, dia pilih sayur dan bertanya harga semuanya. Penjual menyebut jumlah yang perlu dibayar. Hakim mengeluarkan wang dan mengira baki selepas menerima wang pulangan. Dia menyimpan resit dalam poket beg. Di gerai sebelah, seorang pembeli bertanya sama ada boleh bayar dengan kad. Penjual menunjukkan tempat untuk membuat bayaran. Hakim melihat senarai barang sekali lagi. Dia masih memerlukan bawang dan kentang. Dia memilih dua biji bawang dan beberapa biji kentang. Sebelum membayar, dia berkata, “Tolong tambah satu lagi kentang.” Jumlah harga berubah sedikit dan penjual mengira semula. Hakim memastikan wangnya cukup untuk tambang pulang. Dia memasukkan semua barang ke dalam beg supaya mudah dibawa. Di tempat menunggu bas, dia menghubungi kakaknya untuk memberitahu bahawa pembelian sudah selesai. Kakaknya meminta Hakim menyimpan resit supaya jumlah belanja dapat dicatat. Hakim kemudian duduk dan menunggu bas sambil memeriksa waktu ketibaan pada papan jadual. Sebelum pulang, Hakim singgah di gerai buah. Penjual berkata dia boleh pilih buah sendiri. Hakim memeriksa wang yang tinggal dan memutuskan untuk datang semula esok. Dia tidak mahu menggunakan wang yang diperlukan untuk tambang.",
       "highlightRefIds": [
         "spark-13-highlight-bayar-001",
         "spark-13-highlight-kad-001",
@@ -3882,7 +3882,7 @@
       "locale": "ms-MY",
       "startOffset": 385,
       "endOffset": 390,
-      "bodyChecksum": "373dcb7ab24dc0b023403758925d002656e4f0f7a46ee204d182b84f31f69ed0"
+      "bodyChecksum": "b1851b52678633688efc244cd5f99943cf63ddd720ad1688b606d53146accdcf"
     },
     {
       "id": "spark-13-highlight-kad-001",
@@ -3891,7 +3891,7 @@
       "locale": "ms-MY",
       "startOffset": 398,
       "endOffset": 401,
-      "bodyChecksum": "373dcb7ab24dc0b023403758925d002656e4f0f7a46ee204d182b84f31f69ed0"
+      "bodyChecksum": "b1851b52678633688efc244cd5f99943cf63ddd720ad1688b606d53146accdcf"
     },
     {
       "id": "spark-13-highlight-baki-001",
@@ -3900,7 +3900,7 @@
       "locale": "ms-MY",
       "startOffset": 253,
       "endOffset": 257,
-      "bodyChecksum": "373dcb7ab24dc0b023403758925d002656e4f0f7a46ee204d182b84f31f69ed0"
+      "bodyChecksum": "b1851b52678633688efc244cd5f99943cf63ddd720ad1688b606d53146accdcf"
     },
     {
       "id": "spark-13-highlight-pilih-001",
@@ -3909,7 +3909,7 @@
       "locale": "ms-MY",
       "startOffset": 132,
       "endOffset": 137,
-      "bodyChecksum": "373dcb7ab24dc0b023403758925d002656e4f0f7a46ee204d182b84f31f69ed0"
+      "bodyChecksum": "b1851b52678633688efc244cd5f99943cf63ddd720ad1688b606d53146accdcf"
     },
     {
       "id": "spark-13-highlight-tambah-001",
@@ -3918,7 +3918,7 @@
       "locale": "ms-MY",
       "startOffset": 630,
       "endOffset": 636,
-      "bodyChecksum": "373dcb7ab24dc0b023403758925d002656e4f0f7a46ee204d182b84f31f69ed0"
+      "bodyChecksum": "b1851b52678633688efc244cd5f99943cf63ddd720ad1688b606d53146accdcf"
     },
     {
       "id": "spark-14-highlight-petang-001",

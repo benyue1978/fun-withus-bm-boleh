@@ -139,8 +139,8 @@
       "hint2": "Letakkan itu selepas ayam.",
       "acceptReason": "Ayam itu sudah masak menerangkan keadaan ayam.",
       "rejectReason": "Itu mengikuti ayam dalam susunan ini.",
-      "transfer": "Di gerai, anda mahu memberitahu rakan bahawa hidangan ayam sudah tersedia. Bina satu ayat.",
-      "model": "Ayam itu sudah masak."
+      "transfer": "Di jamuan, anda mahu meminta pekerja menghidangkan ayam yang sudah dimasak terlebih dahulu. Bina satu permintaan.",
+      "model": "Tolong hidangkan ayam yang sudah masak dahulu."
     },
     {
       "form": "ikan",
@@ -159,8 +159,8 @@
       "hint2": "Letakkan itu selepas ikan.",
       "acceptReason": "Ikan itu segar menerangkan keadaan ikan.",
       "rejectReason": "Itu perlu mengikuti ikan dalam ayat ini.",
-      "transfer": "Anda memilih bahan di pasar. Terangkan keadaan ikan yang anda pilih.",
-      "model": "Ikan ini segar."
+      "transfer": "Seorang pembeli mahu memilih ikan yang baru diterima. Cadangkan ikan yang sesuai dan nyatakan keadaannya.",
+      "model": "Pilih ikan ini kerana masih segar."
     },
     {
       "form": "sayur",
@@ -221,8 +221,8 @@
       "hint2": "Letakkan itu selepas sup dan tempat selepas ada.",
       "acceptReason": "Sup itu ada di atas meja menyatakan lokasi sup.",
       "rejectReason": "Itu merujuk kepada sup dalam ayat ini.",
-      "transfer": "Seorang tetamu mahu tahu tempat mengambil sup. Berikan petunjuk.",
-      "model": "Sup boleh diambil dari meja itu."
+      "transfer": "Selepas makan, anda mahu meminta rakan menyimpan baki hidangan sup. Bina satu arahan.",
+      "model": "Tolong simpan sup yang tinggal di dalam peti sejuk."
     },
     {
       "form": "pisang",
@@ -496,8 +496,8 @@
       "hint2": "Letakkan masih sebelum lapar.",
       "acceptReason": "Saya masih lapar menyatakan keadaan yang berterusan.",
       "rejectReason": "Susunan ini meletakkan lapar sebelum subjek dalam ayat yang diminta.",
-      "transfer": "Sebelum memesan makanan, beritahu rakan bahawa anda lapar.",
-      "model": "Saya lapar."
+      "transfer": "Sebelum memesan makanan, anda mahu menerangkan sebab anda mahu makan sekarang. Bina satu ayat.",
+      "model": "Saya mahu makan sekarang kerana lapar."
     },
     {
       "form": "kenyang",
@@ -563,7 +563,7 @@
     },
     {
       "title": "Membayar di gerai",
-      "body": "Pada hari pasar, Hakim membawa wang dalam beg kecil. Dia mahu membeli beberapa bahan untuk makan tengah hari. Di gerai pertama, dia pilih sayur dan bertanya harga semuanya. Penjual menyebut jumlah yang perlu dibayar. Hakim mengeluarkan wang dan mengira baki selepas menerima wang pulangan. Dia menyimpan resit dalam poket beg. Di gerai sebelah, seorang pembeli bertanya sama ada boleh bayar dengan kad. Penjual menunjukkan tempat untuk membuat bayaran. Hakim melihat senarai barang sekali lagi. Dia masih memerlukan bawang dan kentang. Dia memilih dua biji bawang dan beberapa biji kentang. Sebelum membayar, dia berkata, “Tolong tambah satu lagi kentang.”. Jumlah harga berubah sedikit dan penjual mengira semula. Hakim memastikan wangnya cukup untuk tambang pulang. Dia memasukkan semua barang ke dalam beg supaya mudah dibawa. Di tempat menunggu bas, dia menghubungi kakaknya untuk memberitahu bahawa pembelian sudah selesai. Kakaknya meminta Hakim menyimpan resit supaya jumlah belanja dapat dicatat. Hakim kemudian duduk dan menunggu bas sambil memeriksa waktu ketibaan pada papan jadual. Sebelum pulang, Hakim singgah di gerai buah. Penjual berkata dia boleh pilih buah sendiri. Hakim memeriksa wang yang tinggal dan memutuskan untuk datang semula esok. Dia tidak mahu menggunakan wang yang diperlukan untuk tambang."
+      "body": "Pada hari pasar, Hakim membawa wang dalam beg kecil. Dia mahu membeli beberapa bahan untuk makan tengah hari. Di gerai pertama, dia pilih sayur dan bertanya harga semuanya. Penjual menyebut jumlah yang perlu dibayar. Hakim mengeluarkan wang dan mengira baki selepas menerima wang pulangan. Dia menyimpan resit dalam poket beg. Di gerai sebelah, seorang pembeli bertanya sama ada boleh bayar dengan kad. Penjual menunjukkan tempat untuk membuat bayaran. Hakim melihat senarai barang sekali lagi. Dia masih memerlukan bawang dan kentang. Dia memilih dua biji bawang dan beberapa biji kentang. Sebelum membayar, dia berkata, “Tolong tambah satu lagi kentang.” Jumlah harga berubah sedikit dan penjual mengira semula. Hakim memastikan wangnya cukup untuk tambang pulang. Dia memasukkan semua barang ke dalam beg supaya mudah dibawa. Di tempat menunggu bas, dia menghubungi kakaknya untuk memberitahu bahawa pembelian sudah selesai. Kakaknya meminta Hakim menyimpan resit supaya jumlah belanja dapat dicatat. Hakim kemudian duduk dan menunggu bas sambil memeriksa waktu ketibaan pada papan jadual. Sebelum pulang, Hakim singgah di gerai buah. Penjual berkata dia boleh pilih buah sendiri. Hakim memeriksa wang yang tinggal dan memutuskan untuk datang semula esok. Dia tidak mahu menggunakan wang yang diperlukan untuk tambang."
     },
     {
       "title": "Dari sarapan hingga malam",

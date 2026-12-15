@@ -9,11 +9,11 @@
   "The question asks whether milk is available for purchase.",
   "The request asks someone to pass the salt at the table.",
   "The model orders bread for breakfast.",
-  "The sentence describes cooked chicken as available for serving.",
-  "The model describes the selected fish as fresh.",
+  "The request asks for cooked chicken to be served first.",
+  "The recommendation identifies fresh fish for a buyer.",
   "The model tells the cook that the washed vegetables are ready to use.",
   "The model locates the cooked eggs for a guest.",
-  "The model directs the guest to the table for soup.",
+  "The instruction asks a friend to refrigerate the remaining soup.",
   "The answer names the selected banana in a breakfast list.",
   "The question asks whether the mango is still young.",
   "The model identifies durian as the fruit purchased.",
@@ -31,7 +31,7 @@
   "The request asks for another serving to be added.",
   "The model gives an afternoon appointment time.",
   "The model gives the stall's closing time after sunset.",
-  "The model tells a friend that the speaker is hungry before ordering.",
+  "The model explains the decision to order food by stating hunger.",
   "The model politely declines another serving because the speaker is full.",
   "The model reassures the guest that the soup will serve two people."
 ]

@@ -74,14 +74,14 @@
     {
       "id": "review-10-01",
       "targetId": "lex-bm-ayam-001",
-      "rationale": "The sentence describes cooked chicken as available for serving.",
+      "rationale": "The request asks for cooked chicken to be served first.",
       "evidenceLinkId": "cnt07-evidence-review-10-01",
       "decision": "provisional"
     },
     {
       "id": "review-10-02",
       "targetId": "lex-bm-ikan-001",
-      "rationale": "The model describes the selected fish as fresh.",
+      "rationale": "The recommendation identifies fresh fish for a buyer.",
       "evidenceLinkId": "cnt07-evidence-review-10-02",
       "decision": "provisional"
     },
@@ -102,7 +102,7 @@
     {
       "id": "review-10-05",
       "targetId": "lex-bm-sup-001",
-      "rationale": "The model directs the guest to the table for soup.",
+      "rationale": "The instruction asks a friend to refrigerate the remaining soup.",
       "evidenceLinkId": "cnt07-evidence-review-10-05",
       "decision": "provisional"
     },
@@ -228,7 +228,7 @@
     {
       "id": "review-14-03",
       "targetId": "lex-bm-lapar-001",
-      "rationale": "The model tells a friend that the speaker is hungry before ordering.",
+      "rationale": "The model explains the decision to order food by stating hunger.",
       "evidenceLinkId": "cnt07-evidence-review-14-03",
       "decision": "provisional"
     },
