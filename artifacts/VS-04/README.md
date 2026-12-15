@@ -1,6 +1,6 @@
 # VS-04 local progress persistence
 
-Issue [#53](https://github.com/benyue1978/fun-withus-bm-boleh/issues/53) implements the attempt/save subset of [ARC-04](../../docs/architecture/progress-and-event-ports.md). Dependency main revision `11898c2c1f4f4f9f688a66a3890d85bc2e0f0a35` provides the contract. Independent persistence review remains pending.
+Issue [#53](https://github.com/benyue1978/fun-withus-bm-boleh/issues/53) implements the attempt/save subset of [ARC-04](../../docs/architecture/progress-and-event-ports.md). Dependency main revision `11898c2c1f4f4f9f688a66a3890d85bc2e0f0a35` provides the contract. Independent review results are below.
 
 ## Behavior and boundaries
 
@@ -27,8 +27,10 @@ The initial attempt to use a new IndexedDB emulation dependency invalidated QA-0
 
 ## Review disposition
 
-VS04-R01 — the write path now commits the acknowledged staged action ID rather than rereading the caller-owned object after an asynchronous boundary. The browser regression mutates both the caller's ID and payload during the write and verifies the original snapshot is committed. Independent recheck remains pending.
+VS04-R01 (S2) — the write path now commits the acknowledged staged action ID rather than rereading the caller-owned object after an asynchronous boundary. The browser regression mutates both the caller's ID and payload during the write and verifies the original snapshot is committed.
 
-VS04-R02 — concurrent staging reserves the action ID before awaiting storage, and memory/confirmed maps recheck fingerprints before updates. A conflicting caller fails without replacing the original pending action. The browser regression exercises concurrent failure and retry.
+VS04-R02 (S2) — concurrent staging reserves the action ID before awaiting storage, and memory/confirmed maps recheck fingerprints before updates. A conflicting caller fails without replacing the original pending action. The browser regression exercises concurrent failure and retry.
 
-VS04-R03 — staging checks the existing domain record and reserves its typed record ID in a unique journal index within the same transaction. Concurrent tabs with distinct action IDs cannot stage conflicting records under the same domain ID. The browser regression checks both pending and committed collisions and recovery of the valid action. This prevents collisions through the adapter; externally corrupted storage is outside this initial schema contract. Independent recheck remains pending.
+VS04-R03 (S3) — staging checks the existing domain record and reserves its typed record ID in a unique journal index within the same transaction. Concurrent tabs with distinct action IDs cannot stage conflicting records under the same domain ID. The browser regression checks both pending and committed collisions and recovery of the valid action. This prevents collisions through the adapter; externally corrupted storage is outside this initial schema contract.
+
+`/root/arc04_review` independently rechecked R01–R03 at `840e3952826cbbd569a2f2c340ad650c2440d309`: pass, eight targeted Chromium tests plus typecheck, lint and diff check. The reviewer also passed merge head `201a974d074930a3dcce89a5a7c7df32ba65b8fc`; only upstream ARC-06 files changed. No blocking findings remain for this task.
