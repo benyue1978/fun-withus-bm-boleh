@@ -10,7 +10,7 @@ The [verification report](verification.json) checks 140 earlier targets and 140 
 
 ## Whole-pack template allocation
 
-The accepted 28 editions use situation, word-meaning and ordering templates eight times each, and matching four times. Both capstones use matching, bringing the counts to 8/8/8/6. The charter calls for seven or eight editions per template. That balance requires coordinated revision of earlier accepted puzzles and remains open for whole-pack review. This task preserves the earlier artifacts.
+The original 28 editions used situation, word-meaning and ordering eight times each, and matching four times. The accepted CNT-19 overlay at `fa97d74b75e5c91027405f954f9418349ea1e07b` changes two earlier puzzles. Applying it and the two matching capstones yields 7/7/8/8. [Verification](verification.json) checks the effective graph and [independent evidence](template-balance-recheck.json) binds the overlay and capstone hashes. The original drafts remain unchanged. Full-pack evaluation remains a separate gate.
 
 ## Reproduce
 
@@ -30,4 +30,4 @@ Source verification requires network access. The manifest verifies historical Gi
 
 ## Review and limits
 
-The author is `/root/content_ops02`. The runtime did not expose a model run ID. Independent five-lens review is pending. Source rights cover structured lexical facts. Original text requires rights reconciliation, qualified Malay review and real learner validation before public release. Candidate inclusion remains blocked.
+The author is `/root/content_ops02`. The runtime did not expose a model run ID. The [independent five-lens report](review.json) records the scoped review and the [template recheck](template-balance-recheck.json). CNT-19 supplies the accepted earlier-puzzle overlay. Qualified language review remains outstanding. Source rights cover structured lexical facts. Original text requires rights reconciliation, qualified Malay review and real learner validation before public release. Candidate inclusion remains blocked.

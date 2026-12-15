@@ -4,13 +4,19 @@
   "puzzles": 2,
   "steps": 10,
   "reusedTargets": 10,
-  "templateCounts": {
+  "baseTemplateCounts": {
     "situation-register.v1": 8,
     "word-form-meaning.v1": 8,
     "sentence-ordering.v1": 8,
     "context-expression-matching.v1": 6
   },
-  "wholePackTemplateBalance": false,
+  "templateCounts": {
+    "situation-register.v1": 7,
+    "word-form-meaning.v1": 7,
+    "sentence-ordering.v1": 8,
+    "context-expression-matching.v1": 8
+  },
+  "wholePackTemplateBalance": true,
   "newTargets": 0,
   "newFirstTransferPrompts": 0,
   "priorUniqueTargets": 140,

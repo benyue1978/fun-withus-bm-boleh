@@ -1,3 +1,4 @@
+import { applyPuzzleBalance } from '../CNT-19/apply.mjs';
 import process from 'node:process';
 import console from 'node:console';
 import assert from 'node:assert/strict';
@@ -70,9 +71,24 @@ assert.equal(priorPuzzles.length,28);
 const templateCounts=[...priorPuzzles,...graph.puzzleInstances].reduce((c,p)=>{
  c[p.templateRef.id]=(c[p.templateRef.id]??0)+1; return c;
 },{});
-const wholePackTemplateBalance=Object.values(templateCounts).every(n=>n>=7&&n<=8);
+const baseTemplateCounts=templateCounts;
+const overlay=read('content/overrides/cnt-19-template-balance.json');
+const effective=applyPuzzleBalance({puzzleInstances:priorPuzzles,editorialReviews:
+ [...previous,...promptPaths.map(read)].flatMap(g=>g.editorialReviews??[])},overlay);
+const effectivePuzzles=[...effective.puzzleInstances,...graph.puzzleInstances];
+const effectiveCounts=effectivePuzzles.reduce((c,p)=>{
+ c[p.templateRef.id]=(c[p.templateRef.id]??0)+1; return c;
+},{});
+const wholePackTemplateBalance=Object.values(effectiveCounts).every(n=>n>=7&&n<=8);
+assert(wholePackTemplateBalance);
+const recheck=read('artifacts/CNT-16/template-balance-recheck.json');
+assert.equal(recheck.overlaySha256,sha('content/overrides/cnt-19-template-balance.json'));
+assert.equal(recheck.capstoneSha256,sha('content/drafts/cnt-16-capstones.json'));
+assert.deepEqual(effectiveCounts,recheck.counts);
+assert.equal(new Set(effectivePuzzles.map(p=>p.id)).size,30);
+assert.equal(new Set(effectivePuzzles.flatMap(p=>p.steps.map(s=>s.id))).size,150);
 const result={result:'pass',draftSha256:sha('content/drafts/cnt-16-capstones.json'),puzzles:2,steps:10,reusedTargets:10,
- templateCounts,wholePackTemplateBalance,newTargets:0,newFirstTransferPrompts:0,priorUniqueTargets:140,priorFirstTransferPrompts:140,typedRoutes:routes,
+ baseTemplateCounts,templateCounts:effectiveCounts,wholePackTemplateBalance,newTargets:0,newFirstTransferPrompts:0,priorUniqueTargets:140,priorFirstTransferPrompts:140,typedRoutes:routes,
  wordCounts:graph.puzzleInstances.flatMap(p=>p.steps.map(s=>({stepId:s.id,prompt:countWords(s.prompt),
   hints:s.hints.map(h=>countWords(h.text)),feedback:s.feedbackMessages.map(f=>countWords(f.text))}))),
  scope:'Direct graph, source and target references checked against accepted graphs. Real evaluator uses an otherwise synthetic 30-puzzle projection. No Spark text is authored.'};

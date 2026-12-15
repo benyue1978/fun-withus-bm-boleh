@@ -9,7 +9,7 @@
   "runId": "not-exposed-by-runtime",
   "scope": "Synthesis editions 29–30, ten steps reusing existing targets",
   "schemaVersion": "1.2.0",
-  "status": "agent-review-pending",
+  "status": "agent-reviewed",
   "candidateStatus": "blocked",
   "qualifiedMalayEditor": false,
   "learnerValidation": false,
@@ -278,6 +278,28 @@
       "revision": "a8736920f5868a8d28e65afff09c2ad330f72acd"
     }
   ],
+  "integrationEvidence": [
+    {
+      "path": "content/overrides/cnt-19-template-balance.json",
+      "sha256": "0904c73d58ee6d71aa3479aa73ab97b2ae8a350b85060ba2af94d3a88141d115",
+      "revision": "fa97d74b75e5c91027405f954f9418349ea1e07b"
+    },
+    {
+      "path": "artifacts/CNT-19/apply.mjs",
+      "sha256": "01263b4399474e50f5ff41a45971a6e1b01a0bd6abfb303b8c40179db3cd343f",
+      "revision": "fa97d74b75e5c91027405f954f9418349ea1e07b"
+    },
+    {
+      "path": "artifacts/CNT-19/verification.json",
+      "sha256": "a15a16d3a465fe0bbe6012ba9e01260d9a2ad0f2cd0a2552d387581b941ca5b7",
+      "revision": "fa97d74b75e5c91027405f954f9418349ea1e07b"
+    },
+    {
+      "path": "artifacts/CNT-19/review.json",
+      "sha256": "0695a0e3c30247fe6d3ca1c4e243df477f039b104a87a0acd628922317cca5ad",
+      "revision": "fa97d74b75e5c91027405f954f9418349ea1e07b"
+    }
+  ],
   "outputs": [
     {
       "path": "content/drafts/cnt-16-capstones.json",
@@ -309,7 +331,7 @@
     },
     {
       "path": "artifacts/CNT-16/verification.json",
-      "sha256": "a73e9f18688778310e254f02d08ddfdf34a2d027ba435d2b4189243925eebeda"
+      "sha256": "43c831981ed9d370b7d124412ccea3ecdaf3fb63d19d9492d2ba6304ea5a2589"
     },
     {
       "path": "artifacts/CNT-16/render-verification.json",
@@ -321,7 +343,7 @@
     },
     {
       "path": "artifacts/CNT-16/verify.mjs",
-      "sha256": "7c04be3b7c92da434d0ba065cfe72e44c44ee0b8fbabb65adcfc4298b256861b"
+      "sha256": "52bb585bda4308dc86a1a6786c7e983a1355f98b1ef06dd2e76e673ab99f423a"
     },
     {
       "path": "artifacts/CNT-16/verify-render.mjs",
@@ -341,13 +363,40 @@
     },
     {
       "path": "artifacts/CNT-16/make-manifest.mjs",
-      "sha256": "8495a17cbfd98cb6db34727afc8513e6efbf4b8a130c07b41ad5332cbf7d11ea"
+      "sha256": "1fc7f8ffe528c623f14a5c2b1422f56d4e56b23613e5d2976c581be41d45ac89"
+    },
+    {
+      "path": "artifacts/CNT-16/template-balance-recheck.json",
+      "sha256": "a94ed1b4cb05e431d34302baef26dab5a4e675fc26bf74e4252f6f5d92b9c4fa"
+    },
+    {
+      "path": "artifacts/CNT-16/review.json",
+      "sha256": "6e675e0d17ca5aedab5c56b0b6d76c99f029de205e7dea1e89bc44a1a03c7901"
+    },
+    {
+      "path": "artifacts/CNT-16/verify-review-record.mjs",
+      "sha256": "1b77dfbeccc06502fa090eb549e331de53a99512a6df7f2f1ff948df38487078"
     }
   ],
-  "reviewFindings": [],
+  "reviewFindings": [
+    {
+      "id": "CNT16-R1",
+      "severity": "S2",
+      "disposition": "fixed-verified",
+      "fixReference": "Issue #177 / CNT-19 merged at fa97d74b75e5c91027405f954f9418349ea1e07b. content/overrides/cnt-19-template-balance.json SHA-256 0904c73d58ee6d71aa3479aa73ab97b2ae8a350b85060ba2af94d3a88141d115.",
+      "evidence": "Independently extracted the accepted main and the original b6c66e0 capstone bytes. Applied CNT-19 applyPuzzleBalance with original checksum and identity guards, then combined 28 effective puzzles with the two original matching capstones. Counted 7 situation, 7 word-meaning, 8 ordering, 8 matching. Verified 30 unique puzzles/editions, 150 unique steps, 140 unique targets and 140 distinct first-transfer prompts with equal target sets. Capstones reuse 10 targets and add no first-transfer prompts. Evidence is bound to overlay SHA 0904c73d58ee6d71aa3479aa73ab97b2ae8a350b85060ba2af94d3a88141d115 and capstone SHA 3db2e617e27bf5d799b52eb03a596518edf6c4285f3b6a2089da25459887d804. #153 must verify the integrated full pack."
+    },
+    {
+      "id": "CNT16-R2",
+      "severity": "S3",
+      "disposition": "deferred",
+      "fixReference": "Qualified Malay editor to assess wording and register before public beta.",
+      "evidence": "No qualified editor review or learner validation is available."
+    }
+  ],
   "blockers": [
     "Qualified Malay review, original rights clearance and real learner validation remain separate gates.",
-    "Existing 28 editions allocate 8/8/8/4 templates. Two matching capstones produce 8/8/8/6, leaving whole-pack template balance unresolved."
+    "Accepted CNT-19 overlay plus two matching capstones yields 7/7/8/8. Full-pack release evaluation remains outstanding."
   ],
   "verification": [
     "node --experimental-strip-types artifacts/CNT-16/build.mjs",
