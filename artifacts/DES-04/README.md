@@ -6,7 +6,8 @@
 
 | Artifact | Reference |
 | --- | --- |
-| DES-01 journey | `docs/design/UX_REDESIGN_AND_LEARNER_JOURNEY.md` · blob `a7e6067a66a03f8cef98dae086055dfe6e4d62e4` · SHA-256 `3976f99900d21cd07233506676351062b98feea5e06e22c140a3df220f5ffaa5` |
+| DES-01 accepted journey map | `docs/design/LEARNER_JOURNEY_MAP.md` · blob `97d9079d9c2463b8aedda187620c7b17c10bf710` · SHA-256 `7e51734ca6ca09b9cc60fe68c17f22ea220ac7495be6fd39fc0adf0b84a4e213` |
+| Supporting UX proposal (historical reference) | `docs/design/UX_REDESIGN_AND_LEARNER_JOURNEY.md` · blob `a7e6067a66a03f8cef98dae086055dfe6e4d62e4` · SHA-256 `3976f99900d21cd07233506676351062b98feea5e06e22c140a3df220f5ffaa5` |
 | DES-02 fixture | [Day 08](../DES-02/day-08-fixture.v1.0.0.json) · blob `152df7eb73ca261a1e8aa8178993cac655ef52e5` · SHA-256 `f851a39f71e5ed9abd579b6d439c59e69b7c2f30940f59367a4159c81cb8c673` |
 | Comparison reference | [Figma board 38:119](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=38-119), file `cwUY3KdHl2cvPVztpe6Vu7`, page `35:119`; dated board export in [draft PR #55](https://github.com/benyue1978/fun-withus-bm-boleh/pull/55). The board is a reference, not the source of this SVG. |
 | Editable source | [city-signal.svg](city-signal.svg) · SHA-256 `3deebfde0b176a3e7e5c48d66c3626f4a668be87f43376913db65bf831eec4da` |
