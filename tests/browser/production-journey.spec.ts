@@ -65,6 +65,14 @@ test("a corrupted learner asset fails closed before showing the route", async ({
   await context.close();
 });
 
+test("the neutral smoke route remains separate from the learner landing", async ({ page }) => {
+  await page.goto("/smoke");
+  await expect(page.getByRole("heading", { name: "BM Boleh PWA scaffold" })).toBeVisible();
+  await expect(page.getByRole("button", { name: "Open current stop" })).toHaveCount(0);
+  await page.goto("/");
+  await expect(page.getByRole("heading", { name: "Your daily route" })).toBeVisible();
+});
+
 for (const width of [320, 390, 768, 1440]) {
   test(`production route and keyboard navigation at ${width}px`, async ({ page }) => {
     await page.setViewportSize({ width, height: 900 });

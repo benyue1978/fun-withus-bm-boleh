@@ -64,7 +64,7 @@ async function serveBundle() {
       res.writeHead(200, { "Content-Type": "application/json" }).end(JSON.stringify(manifest) + "\n");
       return;
     }
-    const path = resolve(dist, "." + (pathname === "/" ? "/index.html" : pathname));
+    const path = resolve(dist, "." + (pathname === "/" || pathname === "/smoke" ? "/index.html" : pathname));
     if (!path.startsWith(dist + sep)) { res.writeHead(403).end(); return; }
     try {
       const bytes = readFileSync(path);
@@ -86,7 +86,7 @@ for (const failure of ["corrupt", "version", "quota"] as const) {
   test(`failed ${failure} update retains the previous complete cache and progress`, async ({ page, context }) => {
     const { server, state, origin } = await serveBundle();
     try {
-      await page.goto(origin);
+      await page.goto(origin + "/smoke");
       await page.waitForFunction(() => navigator.serviceWorker.controller !== null);
       const before = await page.evaluate(() => caches.keys());
       const saved = await page.evaluate(async ({ adapterUrl, action }) => {
@@ -136,7 +136,7 @@ for (const failure of ["corrupt", "version", "quota"] as const) {
 test("successful update activates a complete bundle and retains confirmed progress", async ({ page, context }) => {
   const { server, state, origin } = await serveBundle();
   try {
-    await page.goto(origin);
+    await page.goto(origin + "/smoke");
     await page.waitForFunction(() => navigator.serviceWorker.controller !== null);
     const before = await page.evaluate(async ({ adapterUrl, action }) => {
       const { IndexedDBProgressRepository } = await import(adapterUrl);
@@ -176,7 +176,7 @@ test("successful update activates a complete bundle and retains confirmed progre
 });
 
 test("evicted content reports incomplete and repairs online without touching progress", async ({ page, context }) => {
-  await page.goto("/");
+  await page.goto("/smoke");
   await page.waitForFunction(() => navigator.serviceWorker.controller !== null);
   const saved = await page.evaluate(async ({ adapterUrl, action }) => {
     const { IndexedDBProgressRepository } = await import(adapterUrl);
@@ -205,7 +205,7 @@ test("evicted content reports incomplete and repairs online without touching pro
 });
 
 test("offline reload retries journaled writes and warns for memory-only work", async ({ page, context }) => {
-  await page.goto("/");
+  await page.goto("/smoke");
   await page.waitForFunction(() => navigator.serviceWorker.controller !== null);
   const staged = await page.evaluate(async ({ adapterUrl, attempt, save }) => {
     const { IndexedDBProgressRepository } = await import(adapterUrl);
@@ -239,7 +239,7 @@ test("disabled IndexedDB reports memory-only and permits an online shell", async
   await page.addInitScript(() => Object.defineProperty(window, "indexedDB", {
     configurable: true, get() { throw new DOMException("Disabled", "SecurityError"); },
   }));
-  await page.goto("/");
+  await page.goto("/smoke");
   await expect(page.getByRole("heading", { name: "BM Boleh PWA scaffold" })).toBeVisible();
   const outcome = await page.evaluate(async ({ adapterUrl, action }) => {
     const { IndexedDBProgressRepository } = await import(adapterUrl);
@@ -259,7 +259,7 @@ test("disabled IndexedDB reports memory-only and permits an online shell", async
 
 test("portable export imports into a clean profile after content cache eviction", async ({ page, context }) => {
   const file = JSON.parse(readFileSync("artifacts/EXP-01/synthetic-progress.v1.json", "utf8"));
-  await page.goto("/");
+  await page.goto("/smoke");
   await page.waitForFunction(() => navigator.serviceWorker.controller !== null);
   const exported = await page.evaluate(async ({ adapterUrl, file }) => {
     const { IndexedDBProgressRepository } = await import(adapterUrl);
@@ -303,7 +303,7 @@ test("verified cached learner projection supports local selection and feedback o
   const expectedProjection = projectLearnerPack(source);
   expect(buildEvaluationManifest(source)).toEqual(manifest);
   expect(JSON.parse(readFileSync("public/content/offline-example-v1.json", "utf8"))).toEqual(expectedProjection);
-  await page.goto("/");
+  await page.goto("/smoke");
   await page.waitForFunction(() => navigator.serviceWorker.controller !== null);
   await context.setOffline(true);
   await page.reload();
@@ -327,7 +327,7 @@ test("verified cached learner projection supports local selection and feedback o
 });
 
 test("incomplete warnings survive reordered events until the latest verification succeeds", async ({ page }) => {
-  await page.goto("/");
+  await page.goto("/smoke");
   await page.waitForFunction(() => navigator.serviceWorker.controller !== null);
   await expect(page.getByText("Offline content is ready.")).toBeVisible();
   const ids = await page.evaluate(() => {
