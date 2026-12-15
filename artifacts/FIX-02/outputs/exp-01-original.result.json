@@ -1,0 +1,21 @@
+{
+  "name": "exp-01-original",
+  "inputVersion": "1.0.0",
+  "outputVersion": "1.0.0",
+  "inputSha256": "a93bb39a29e7785baadec5fac5fce2b267837c84bec9bf29ad85bc40401dbc69",
+  "outputSha256": "66a2274004b0e5ca365a867e606e051c269712117c2a68e5c54fecd6061c03f5",
+  "records": {
+    "attempts": 1,
+    "savedTargets": 1,
+    "reviewRecords": 0,
+    "puzzleSessions": 0,
+    "editionOpens": 0
+  },
+  "first": [
+    "addition"
+  ],
+  "repeated": [
+    "duplicate"
+  ],
+  "conflict": "conflict"
+}

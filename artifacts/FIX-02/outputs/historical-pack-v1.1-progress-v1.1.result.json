@@ -1,0 +1,21 @@
+{
+  "name": "historical-pack-v1.1-progress-v1.1",
+  "inputVersion": "1.1.0",
+  "outputVersion": "1.1.0",
+  "inputSha256": "304393708b473ffce13c442a766313120919b0ab15b7aad085784e51e70906cc",
+  "outputSha256": "2950ae806ee92314d7ef6c392bdb620fa2c514a51edb1c4e92830b964ad94953",
+  "records": {
+    "attempts": 1,
+    "savedTargets": 1,
+    "reviewRecords": 1,
+    "puzzleSessions": 0,
+    "editionOpens": 0
+  },
+  "first": [
+    "addition"
+  ],
+  "repeated": [
+    "duplicate"
+  ],
+  "conflict": "conflict"
+}
