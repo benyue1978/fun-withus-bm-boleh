@@ -1,6 +1,7 @@
 import { createRoot } from "react-dom/client";
 import { App } from "./App";
 import type { RuntimePack } from "./types";
+import { createJourneyBundleLoader } from "./learner/production-bundle";
 
 const rootElement = document.getElementById("root");
 
@@ -9,24 +10,27 @@ if (!rootElement) {
 }
 
 const root = createRoot(rootElement);
+const bundle = import.meta.env.VITE_JOURNEY_BUNDLE;
+const journeySource = bundle ? { loadBundle: createJourneyBundleLoader(bundle) } : undefined;
 const contentUrl = new URL(`content/smoke-pack/${import.meta.env.VITE_CONTENT_PACK_VERSION}.json`, new URL(import.meta.env.BASE_URL, window.location.origin));
 
 async function start() {
   let pack: RuntimePack;
   try {
-    const response = await fetch(contentUrl);
-    if (!response.ok) {
-      throw new Error(`Content fixture request failed with ${response.status}.`);
+    if (bundle) {
+      pack = { id: bundle.packId, version: bundle.packVersion, displayName: "Learner pack" };
+    } else {
+      const response = await fetch(contentUrl);
+      if (!response.ok) throw new Error(`Content fixture request failed with ${response.status}.`);
+      pack = (await response.json()) as RuntimePack;
     }
-
-    pack = (await response.json()) as RuntimePack;
   } catch {
     root.render(<p role="alert">The content cache is unavailable or incomplete. Reconnect to load the content. Your local progress remains on this device.</p>);
     return;
   }
 
   let cacheStatus = "";
-  const render = () => root.render(<App buildId={import.meta.env.VITE_BUILD_ID} pack={pack} offlineStatus={cacheStatus} />);
+  const render = () => root.render(<App buildId={import.meta.env.VITE_BUILD_ID} pack={pack} offlineStatus={cacheStatus} journeySource={journeySource} />);
   const report = (status: string) => { cacheStatus = status; render(); };
   render();
 

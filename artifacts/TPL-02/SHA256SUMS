@@ -1,4 +1,4 @@
-36da2009fbc171832155a9b50cd0cf5c109845fbefac00848feab905f21d941c  src/components/WordFormMeaning.tsx
+c1d0472c5838d70fee5955d246ad88341b1cade96add08b9ae73fbd19947e7c8  src/components/WordFormMeaning.tsx
 242d5ea8ca905e93de0979979eb8b8c532204c95aff7bb497c38ab1b4b71309c  tests/browser/fixtures/word-form-data.mjs
 b040c635dd28282d74481e13dc3b5379a7c4796db653f9547aeadcb351b7b422  tests/browser/fixtures/word-form.tsx
 124b40ee6ee4819925d023e57448eff0a71d25fd1e829d336d16bfa85e292974  tests/browser/fixtures/word-form.html

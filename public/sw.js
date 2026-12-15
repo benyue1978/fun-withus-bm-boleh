@@ -60,7 +60,9 @@ self.addEventListener("install", event => {
         const response = await verified(await fetch(new Request(url, { cache: "no-store" })), file.sha256);
         if (file.path === manifest.packPath) {
           const pack = await response.clone().json();
-          if (pack.id !== manifest.packId || pack.version !== manifest.packVersion)
+          const id = manifest.packFormat === "learner-projection" ? pack.packId : pack.id;
+          const version = manifest.packFormat === "learner-projection" ? pack.packVersion : pack.version;
+          if (id !== manifest.packId || version !== manifest.packVersion)
             throw new Error("Offline pack version mismatch");
         }
         if (file.path === "index.html") await cache.put(scopeUrl.href, response.clone());
