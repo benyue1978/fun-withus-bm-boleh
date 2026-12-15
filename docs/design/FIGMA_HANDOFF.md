@@ -10,7 +10,7 @@
 - **Recommended direction:** Jalan Kata, a route-based language task with neighborhood stops, contextual choices, explanation, a short reading/Spark, and later review in a different setting.
 - **Alternatives shown:** City Signal (high-contrast arcade signage) and Pocket Quest Log (editorial travel notes). A is an agent design recommendation, not a learner-tested preference or approved brand.
 - **Editable construction:** Figma-native text, shapes, and reusable controls; no whole-screen bitmap is used as a design layer. The visual uses one shared Day 08 kopitiam fixture for direction comparison.
-- **Portable behavioral authority:** product copy/IDs, runtime states, due scheduling, persistence, and token values remain in this repository. See [learner journey](./UX_REDESIGN_AND_LEARNER_JOURNEY.md), [design tokens](./ui-design-tokens.json), [MVP charter](../planning/00-mvp-charter.md), and [portable architecture](../planning/01-portable-architecture.md).
+- **Portable behavioral authority:** product copy/IDs, runtime states, due scheduling, persistence, and token values remain in this repository. See [learner journey](./LEARNER_JOURNEY_MAP.md), [design tokens](./ui-design-tokens.json), [MVP charter](../planning/00-mvp-charter.md), and [portable architecture](../planning/01-portable-architecture.md).
 
 ## Frame inventory
 
@@ -82,7 +82,7 @@ The page contains native text, shapes and local components. Examples include tex
 | Review | 44:397, 44:430, 44:455, 44:488, 49:626, 49:650, 44:541 | Day 09 at 05:00 MYT has five due in oldest-first order; answering one leaves four. The single-item test branch leads to empty. Defer at 17:00 returns at 20:00 in the deterministic example. |
 | Responsive | 42:176 (320), 49:457 (390), 44:567 (768), 44:516 / 44:541 (1440) | Narrow single column, mobile state screens, tablet puzzle and desktop Today/Review. Coverage is representative; all states at all widths are still unverified. |
 
-Use [the journey contract](./UX_REDESIGN_AND_LEARNER_JOURNEY.md) and [architecture time and offline rules](../planning/01-portable-architecture.md) for precise behavior. Pack-local midnight controls edition release. Profile-local review formatting does not change absolute due instants. Day 30 completion with earlier backlog still offers catch-up. Non-MYT due and Day 30 backlog visual variants remain missing. An unacknowledged save stays pending; a confirmed journal can recover after reload, while a failed journal requires a warning about memory-only work.
+Use [the journey contract](./LEARNER_JOURNEY_MAP.md) and [architecture time and offline rules](../planning/01-portable-architecture.md) for precise behavior. Pack-local midnight controls edition release. Profile-local review formatting does not change absolute due instants. Day 30 completion with earlier backlog still offers catch-up. Non-MYT due and Day 30 backlog visual variants remain missing. An unacknowledged save stays pending; a confirmed journal can recover after reload, while a failed journal requires a warning about memory-only work.
 
 ## Verification and limitations
 

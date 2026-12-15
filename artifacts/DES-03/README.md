@@ -94,3 +94,7 @@ The reviewer confirmed the shared fixture and base handoff hashes and the compar
 The acceptance applies to the visual proposal and its evidence. It does not authorize player UI implementation; DES-11 and FONT-01 remain hard gates.
 
 Figma documents the [Starter MCP limits](https://developers.figma.com/docs/figma-mcp-server/rate-limits-access/) and [bulk static export in the editor](https://help.figma.com/hc/en-us/articles/360040028114-Export-static-designs-from-Figma). The authenticated editor bulk export succeeded. A new browser tab initially timed out, then loaded the same page and named frames with native controls. DES-08 still requires a fresh reopen after corrections. Frame 01/36, 08/09, 24 and 29/30 still need DES-08 corrections. No prototype, learner validation, or accessibility conformance is claimed.
+
+## Review comment disposition
+
+The importer now specifies UTF-8 for text reads and writes. The Figma handoff links to the accepted learner journey map. The earlier scoped review and the later browser observation remain recorded separately; the updated evidence awaits independent recheck.

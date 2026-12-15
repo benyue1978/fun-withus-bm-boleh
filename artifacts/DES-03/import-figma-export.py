@@ -21,7 +21,7 @@ def main():
     if len(sys.argv) != 2:
         raise SystemExit('Pass the Figma editor export ZIP path')
     frames = {}
-    for line in HANDOFF.read_text().splitlines():
+    for line in HANDOFF.read_text(encoding="utf-8").splitlines():
         match = re.match(r'\| (\d{2}) \| (.*?) \| \[`(\d+:\d+)`\]', line)
         if match:
             number, title, node = match.groups()
@@ -53,7 +53,7 @@ def main():
     manifest = {'exportDate': '2026-12-15', 'method': 'Figma editor bulk PNG export, 1x',
         'fileKey': 'cwUY3KdHl2cvPVztpe6Vu7', 'pageId': '35:119',
         'frames': [records[n][1] for n in sorted(records)]}
-    (PACKET / 'editor-export-manifest.json').write_text(json.dumps(manifest, indent=2, ensure_ascii=False) + '\n')
+    (PACKET / 'editor-export-manifest.json').write_text(json.dumps(manifest, indent=2, ensure_ascii=False) + '\n', encoding="utf-8")
     print(f'Imported {len(records)} numbered PNGs; wrote editor-export-manifest.json')
 
 
