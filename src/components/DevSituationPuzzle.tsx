@@ -3,6 +3,8 @@ import { openAttemptContext, type AttemptContext, type AttemptEffect, type Attem
 import { PuzzleSessionStore, puzzleProfileId } from "../learner/puzzle-session";
 import type { PuzzleSession } from "../domain/puzzle-progress";
 import { SituationPuzzle } from "./SituationPuzzle";
+import { reviewSessionStore, type ReviewSourceProjection } from "../learner/review-session";
+import { rememberDevProjection } from "../learner/dev-projection-cache";
 
 type Props = {
   onFeedback: () => void;
@@ -28,11 +30,18 @@ export function DevSituationPuzzle({ onFeedback, onResume, onContinue, onExit, o
   const [saved, setSaved] = useState<PuzzleSession | null>(null);
   const [newVersion, setNewVersion] = useState(false);
   const [reload, setReload] = useState(0);
+  const [pendingReview, setPendingReview] = useState(false);
   const records = useRef(new Map<string, RecordEffect>());
   const container = useRef<HTMLDivElement>(null);
   useEffect(() => {
     if (data) container.current?.querySelector<HTMLElement>("h1")?.focus();
   }, [data]);
+  useEffect(() => {
+    if (!pendingReview) return;
+    const warn = (event: BeforeUnloadEvent) => { event.preventDefault(); event.returnValue = ""; };
+    window.addEventListener("beforeunload", warn);
+    return () => window.removeEventListener("beforeunload", warn);
+  }, [pendingReview]);
   useEffect(() => {
     if (!import.meta.env.DEV) return;
     const controller = new AbortController();
@@ -51,6 +60,16 @@ export function DevSituationPuzzle({ onFeedback, onResume, onContinue, onExit, o
       const savedStep = progress.session?.state.ref.stepId;
       const match = savedStep && /^edition-01-step-([1-5])$/.exec(savedStep);
       if (progress.session && !match) throw new Error("saved-step-unavailable");
+      // Load the review bridge while online so later navigation works offline.
+      await import("./DevDueReview");
+      rememberDevProjection(projection);
+      const savedPhase = progress.session?.state.phase === "exited"
+        ? progress.session.state.exitedFrom : progress.session?.state.phase;
+      if (progress.session && (savedPhase === "accepted" || savedPhase === "debrief-or-exit")) {
+        // Recover a checkpoint committed before its review schedule was confirmed.
+        await reviewSessionStore.schedulePrimary(projection as ReviewSourceProjection,
+          "edition-01-puzzle", progress.session.state.ref.stepId);
+      }
       if (!controller.signal.aborted) {
         setSaved(progress.session);
         setNewVersion(progress.previousVersion);
@@ -97,12 +116,25 @@ export function DevSituationPuzzle({ onFeedback, onResume, onContinue, onExit, o
       id: "attempt-" + Array.from(crypto.getRandomValues(new Uint8Array(16)), n => n.toString(16).padStart(2, "0")).join(""),
       submittedAtUtc: new Date().toISOString(),
     })}
-    onRecordAttempt={effect => { records.current.set(effect.snapshot.id, effect); }}
+    onRecordAttempt={async effect => {
+      if (effect.result.outcome === "accepted") {
+        onPendingChange?.(true);
+        try {
+          await reviewSessionStore.schedulePrimary(data.projection as ReviewSourceProjection,
+            "edition-01-puzzle", effect.snapshot.ref.stepId);
+        } finally {
+          const pending = reviewSessionStore.hasPending();
+          setPendingReview(pending);
+          onPendingChange?.(pending);
+        }
+      }
+      records.current.set(effect.snapshot.id, effect);
+    }}
     onFeedback={onFeedback} onRetry={onResume}
     onContinue={state => {
       if (step < 5) {
         setStep(step + 1);
         onResume();
       } else onContinue(state);
-    }} onExit={onExit} /></div>;
+    }} onExit={state => { if (!pendingReview) onExit(state); }} /></div>;
 }

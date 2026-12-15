@@ -8,6 +8,9 @@ const DevSituationPuzzle = import.meta.env.DEV
 const DevSparkReading = import.meta.env.DEV
   ? lazy(() => import("./components/DevSparkReading").then(module => ({ default: module.DevSparkReading })))
   : null;
+const DevDueReview = import.meta.env.DEV
+  ? lazy(() => import("./components/DevDueReview").then(module => ({ default: module.DevDueReview })))
+  : null;
 import "./app.css";
 
 type AppProps = {
@@ -16,7 +19,7 @@ type AppProps = {
   offlineStatus?: string;
 };
 
-type Screen = "today" | "puzzle" | "feedback" | "spark";
+type Screen = "today" | "puzzle" | "feedback" | "spark" | "review";
 
 const basePath = new URL(import.meta.env.BASE_URL, window.location.origin).pathname;
 const learnPath = basePath + "learn";
@@ -25,6 +28,7 @@ function screenAtPath(): Screen {
   if (window.location.pathname === learnPath + "/puzzle") return "puzzle";
   if (window.location.pathname === learnPath + "/feedback") return "feedback";
   if (window.location.pathname === learnPath + "/spark") return "spark";
+  if (window.location.pathname === learnPath + "/review") return "review";
   return "today";
 }
 
@@ -43,7 +47,7 @@ function RouteTrack({ available }: { available: boolean }) {
   </section>;
 }
 
-function Today({ available, onStart }: { available: boolean; onStart: () => void }) {
+function Today({ available, onStart, onReview }: { available: boolean; onStart: () => void; onReview: () => void }) {
   return <>
     <p className="eyebrow">Today · Day 01 / 30</p>
     <h1 tabIndex={-1}>{available ? "Your first stop" : "The route opens 1 Feb 2027"}</h1>
@@ -61,6 +65,7 @@ function Today({ available, onStart }: { available: boolean; onStart: () => void
         <h2>{available ? "Your first situation" : "What happens at each stop"}</h2>
         <p>{available ? "Choose the response that fits the situation." : "Make a language choice, read the explanation, then open the linked story."}</p>
         {available && DevSituationPuzzle && <button className="primary-action" onClick={onStart}>Start today’s route</button>}
+        {available && DevDueReview && <button type="button" onClick={onReview}>Review due words</button>}
         {available && !DevSituationPuzzle && <p>This route is unavailable until an accepted content pack is connected.</p>}
       </section>
     </div>
@@ -75,6 +80,8 @@ export function LearnerJourney() {
   const [restoringSpark, setRestoringSpark] = useState(() => screenAtPath() === "spark" && firstStopAvailable(Date.now()));
   const [sparkPending, setSparkPending] = useState(false);
   const pendingRef = useRef(false);
+  const requestedRef = useRef(requested);
+  requestedRef.current = requested;
   const headingContainer = useRef<HTMLElement>(null);
   const previousScreen = useRef<Screen | null>(null);
   const available = firstStopAvailable(now);
@@ -103,8 +110,8 @@ export function LearnerJourney() {
   useEffect(() => {
     const onPop = () => {
       if (pendingRef.current) {
-        window.history.pushState({}, "", screenPath("spark"));
-        setRequested("spark");
+        window.history.pushState({}, "", screenPath(requestedRef.current));
+        setRequested(requestedRef.current);
         return;
       }
       setNow(Date.now()); setRequested(screenAtPath());
@@ -145,16 +152,16 @@ export function LearnerJourney() {
       </a>
       <nav aria-label="Learning navigation">
         <button disabled={sparkPending} className={screen === "today" ? "current-nav" : ""} aria-current={screen === "today" ? "page" : undefined} onClick={goToday}>Today</button>
-        {screen !== "today" && <span className="nav-context">{screen === "puzzle" ? "Puzzle" : screen === "spark" ? "Spark" : "Feedback"}</span>}
+        {screen !== "today" && <span className="nav-context">{screen === "puzzle" ? "Puzzle" : screen === "spark" ? "Spark" : screen === "review" ? "Review" : "Feedback"}</span>}
       </nav>
     </header>
     <main className="learner-main" ref={headingContainer}>
       {restoringSpark && <p role="status">Checking for a pending Spark change…</p>}
-      {!restoringSpark && screen === "today" && <Today available={available} onStart={() => { setHasFeedback(false); navigate("puzzle"); }} />}
+      {!restoringSpark && screen === "today" && <Today available={available} onStart={() => { setHasFeedback(false); navigate("puzzle"); }} onReview={() => navigate("review")} />}
       {(screen === "puzzle" || screen === "feedback") && (
         DevSituationPuzzle ? <Suspense fallback={<p role="status">Loading puzzle…</p>}>
           <DevSituationPuzzle onFeedback={showFeedback} onResume={resumePuzzle}
-            onContinue={() => { setHasFeedback(false); setSparkUnlocked(true); navigate("spark", true); }} onExit={goToday} />
+            onContinue={() => { setHasFeedback(false); setSparkUnlocked(true); navigate("spark", true); }} onExit={goToday} onPendingChange={setPending} />
         </Suspense> : <section aria-label="Puzzle">
           <h1 tabIndex={-1}>Puzzle unavailable</h1>
           <p role="alert">This puzzle is unavailable. Return to the route to continue.</p>
@@ -164,6 +171,9 @@ export function LearnerJourney() {
       {screen === "spark" && (DevSparkReading ? <Suspense fallback={<p role="status">Loading Spark…</p>}>
         <DevSparkReading onFinish={goToday} onExit={goToday} onPendingChange={setPending} />
       </Suspense> : <p role="alert">This story is unavailable. Return to today to continue.</p>)}
+      {screen === "review" && (DevDueReview ? <Suspense fallback={<p role="status">Loading review…</p>}>
+        <DevDueReview onExit={goToday} onPendingChange={setPending} />
+      </Suspense> : <p role="alert">Review is unavailable until an accepted content pack is connected.</p>)}
     </main>
   </div>;
 }

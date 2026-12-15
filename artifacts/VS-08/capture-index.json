@@ -1,0 +1,68 @@
+{
+  "fixture": "synthetic conformance pack",
+  "clockUtc": "2027-02-01T21:00:00Z",
+  "timezone": "Asia/Kuala_Lumpur",
+  "reducedMotion": true,
+  "captures": [
+    {
+      "width": 320,
+      "height": 900,
+      "state": "due",
+      "file": "captures/320-due.png"
+    },
+    {
+      "width": 390,
+      "height": 900,
+      "state": "due",
+      "file": "captures/390-due.png"
+    },
+    {
+      "width": 390,
+      "height": 900,
+      "state": "self-check",
+      "file": "captures/390-self-check.png"
+    },
+    {
+      "width": 390,
+      "height": 900,
+      "state": "deferred",
+      "file": "captures/390-deferred.png"
+    },
+    {
+      "width": 390,
+      "height": 900,
+      "state": "empty",
+      "file": "captures/390-empty.png"
+    },
+    {
+      "width": 768,
+      "height": 900,
+      "state": "due",
+      "file": "captures/768-due.png"
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "state": "due",
+      "file": "captures/1440-due.png"
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "state": "self-check",
+      "file": "captures/1440-self-check.png"
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "state": "deferred",
+      "file": "captures/1440-deferred.png"
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "state": "empty",
+      "file": "captures/1440-empty.png"
+    }
+  ]
+}
