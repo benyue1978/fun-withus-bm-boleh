@@ -151,8 +151,8 @@ function eventFor(
     resultingStage: schedule.stage, dueAtUtc: schedule.dueAtUtc, deferUntilUtc: schedule.deferUntilUtc, wallTime };
 }
 
-function slot(clock: ReviewClockV1, days: number, time: string): ResolvedWallTime {
-  const local = localDateTimeAt(clock.nowUtc, clock.profileTimezone, clock.timezoneRulesVersion);
+function slot(clock: ReviewClockV1, effective: EffectiveClockV1, days: number, time: string): ResolvedWallTime {
+  const local = localDateTimeAt(effective.effectiveNowUtc, clock.profileTimezone, clock.timezoneRulesVersion);
   return resolveWallTime(addLocalDays(local.localDate, days), time, clock.profileTimezone, clock.timezoneRulesVersion);
 }
 
@@ -163,7 +163,7 @@ export function firstReviewSchedule(input: FirstScheduleV1): ReviewTransitionV1 
     input.reviewPromptId, input.promptContentVersionId]) requireId(value);
   if (!/^[a-z0-9][a-z0-9._-]*$/.test(input.targetId)) throw new RangeError("invalid-review-target-id");
   requireOrdinal(input.editionOrdinal);
-  const wallTime = slot(input.clock, 1, "05:00");
+  const wallTime = slot(input.clock, clock, 1, "05:00");
   const schedule: ReviewScheduleV1 = { version: REVIEW_TRANSITION_VERSION, algorithm: REVIEW_ALGORITHM,
     scheduleId: input.scheduleId, profileId: input.profileId, targetId: input.targetId,
     reviewPromptId: input.reviewPromptId, promptContentVersionId: input.promptContentVersionId,
@@ -181,7 +181,7 @@ function prepareDue(input: ReviewActionV1): EffectiveClockV1 {
   return clock;
 }
 
-/** Answer dates anchor to the actual event's local date, including late answers. */
+/** Future slots use the effective clock's local date, including after rollback. */
 export function answerReview(input: ReviewAnswerActionV1): ReviewTransitionV1 {
   const clock = prepareDue(input);
   if ((input.answer !== "correct" && input.answer !== "wrong") || typeof input.hintUsed !== "boolean")
@@ -189,7 +189,7 @@ export function answerReview(input: ReviewAnswerActionV1): ReviewTransitionV1 {
   const advance = input.answer === "correct" && !input.hintUsed;
   const stage: ReviewStage = advance ? input.schedule.stage === 1 ? 2 : 3 : 1;
   const days = advance ? input.schedule.stage === 1 ? 3 : 7 : 1;
-  const wallTime = slot(input.clock, days, "05:00");
+  const wallTime = slot(input.clock, clock, days, "05:00");
   const schedule = { ...input.schedule, stage, dueAtUtc: wallTime.instantUtc, deferUntilUtc: null };
   return { version: REVIEW_TRANSITION_VERSION, clock, schedule,
     event: eventFor(input, clock, schedule, "answered", wallTime, input.schedule.stage, input.answer, input.hintUsed) };
@@ -198,9 +198,9 @@ export function answerReview(input: ReviewAnswerActionV1): ReviewTransitionV1 {
 /** Deferral leaves the original due instant and stage unchanged. */
 export function deferReview(input: ReviewActionV1): ReviewTransitionV1 {
   const clock = prepareDue(input);
-  const local = localDateTimeAt(input.clock.nowUtc, input.clock.profileTimezone, input.clock.timezoneRulesVersion);
+  const local = localDateTimeAt(clock.effectiveNowUtc, input.clock.profileTimezone, input.clock.timezoneRulesVersion);
   const before20 = local.localTime < "20:00:00.000";
-  const wallTime = slot(input.clock, before20 ? 0 : 1, before20 ? "20:00" : "05:00");
+  const wallTime = slot(input.clock, clock, before20 ? 0 : 1, before20 ? "20:00" : "05:00");
   const schedule = { ...input.schedule, deferUntilUtc: wallTime.instantUtc };
   return { version: REVIEW_TRANSITION_VERSION, clock, schedule,
     event: eventFor(input, clock, schedule, "deferred", wallTime, input.schedule.stage, null, null) };

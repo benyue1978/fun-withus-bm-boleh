@@ -82,6 +82,25 @@ describe("review-v1 independent ARC-05 vectors", () => {
     expect(prior.dueAtUtc).toBe("2026-01-03T21:00:00Z");
   });
 
+  it("anchors new slots to the high-water clock after rollback and retains observed event time", () => {
+    const rolledBack = clock("2026-01-03T12:00:00Z", "2026-01-05T13:00:00Z");
+    const prior = schedule();
+    const first = firstReviewSchedule({ clock: rolledBack, eventId: "e-first", scheduleId: "s",
+      profileId: "p", targetId: "t", reviewPromptId: "r", promptContentVersionId: "v", editionOrdinal: 1 });
+    expect(first.schedule.dueAtUtc).toBe("2026-01-05T21:00:00.000Z");
+    expect(first.schedule.scheduledAtUtc).toBe("2026-01-03T12:00:00.000Z");
+    const answered = answerReview({ clock: rolledBack, eventId: "e-answer", schedule: prior,
+      answer: "correct", hintUsed: false });
+    expect(answered.schedule.dueAtUtc).toBe("2026-01-07T21:00:00.000Z");
+    const deferred = deferReview({ clock: rolledBack, eventId: "e-defer", schedule: prior });
+    expect(deferred.schedule.deferUntilUtc).toBe("2026-01-05T21:00:00.000Z");
+    for (const result of [first, answered, deferred]) {
+      expect(result.event).toMatchObject({ occurredAtUtc: "2026-01-03T12:00:00.000Z",
+        effectiveNowUtc: "2026-01-05T13:00:00.000Z", localDate: "2026-01-03" });
+      expect(listDueReviews([result.schedule], rolledBack, result.schedule.profileId)).toHaveLength(0);
+    }
+  });
+
   it("R18: changing the profile zone preserves the stored instant and prompt", () => {
     const prior = schedule({ dueAtUtc: "2026-01-04T21:00:00Z" });
     const changed = clock("2026-01-04T21:00:00Z", undefined, ny);
