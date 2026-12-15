@@ -1,0 +1,139 @@
+{
+  "format": "bm-boleh-content-operations-run",
+  "version": "1.0.0",
+  "contractSha256": "8dfe83be5a4a85193ccdac7dea61bde444ee48e5552adf7cd72fc41de8fd9657",
+  "capabilities": [
+    "read-repository",
+    "dispatch-distinct-agents",
+    "return-actor-and-dispatch-evidence",
+    "read-write-bounded-artifacts",
+    "run-local-commands"
+  ],
+  "reviewerRole": "content-review",
+  "sourceIssue": {
+    "url": "https://github.com/benyue1978/fun-withus-bm-boleh/issues/117",
+    "backlogId": "CONTENT-OPS-04-FIXTURE",
+    "snapshot": {
+      "path": "artifacts/CONTENT-OPS-04/fixture/trigger-issue.json",
+      "sha256": "cacfe28504cdedb03a16973ee58a12830c110cef21b243c419cf16fa361abbf3"
+    }
+  },
+  "scope": "Bounded replay of the accepted Day 08 packet for #117; no CNT authoring.",
+  "outputPaths": [
+    "artifacts/CONTENT-OPS-04/fixture/fixed-packet.json",
+    "artifacts/CONTENT-OPS-04/candidate-manifest.json"
+  ],
+  "dependencies": [
+    {
+      "id": "CONTENT-OPS-01",
+      "path": "skills/bm-boleh-content-author/SKILL.md",
+      "sha256": "76146556c651727b04780774620691bed79c7261b4e08c056346216e8fde522f",
+      "revision": "8a1b04ea1adee50ebb29f2f845b74e6737073fd3"
+    },
+    {
+      "id": "CONTENT-OPS-01",
+      "path": "artifacts/CONTENT-OPS-01/sample-author-packet.v1.2.0.json",
+      "sha256": "191032508930fa4d9d17e292c9968bc7d067bfca643eb12641a5e35504b5e16f",
+      "revision": "8a1b04ea1adee50ebb29f2f845b74e6737073fd3"
+    },
+    {
+      "id": "CONTENT-OPS-01",
+      "path": "docs/content/authoring-guide.md",
+      "sha256": "99b74547dbedbe7d961691a1cdf469de1a702697b3d4684452b33d0d230417db",
+      "revision": "8a1b04ea1adee50ebb29f2f845b74e6737073fd3"
+    },
+    {
+      "id": "CONTENT-OPS-02",
+      "path": "skills/bm-boleh-content-review/SKILL.md",
+      "sha256": "e61d92f9bed3578ca7c10027de9720046eb18d3c8a6e7c2e1fa3ce7b104b27a2",
+      "revision": "8a1b04ea1adee50ebb29f2f845b74e6737073fd3"
+    },
+    {
+      "id": "CONTENT-OPS-02",
+      "path": "skills/bm-boleh-content-review/checklists.md",
+      "sha256": "099dc2be5310e6c091f5eca17463dedcc05ed048b4bfe0b3e3138c173d025512",
+      "revision": "8a1b04ea1adee50ebb29f2f845b74e6737073fd3"
+    },
+    {
+      "id": "CONTENT-OPS-02",
+      "path": "content/reviews/review-report.schema.json",
+      "sha256": "1951ccde748fa6ae5ca79ad2216ab81fa1b136639d60b454caf0d94f100d1e5c",
+      "revision": "8a1b04ea1adee50ebb29f2f845b74e6737073fd3"
+    },
+    {
+      "id": "CONTENT-OPS-03",
+      "path": "tools/content-release/gate.mjs",
+      "sha256": "c96991ad48598f964b10e7f4c0b8db9efa76eb0640031a6b3804e09d0ccd7ce0",
+      "revision": "8a1b04ea1adee50ebb29f2f845b74e6737073fd3"
+    },
+    {
+      "id": "CONTENT-OPS-03",
+      "path": "artifacts/CONTENT-OPS-03/test-report.json",
+      "sha256": "99ded41bfd3cb836eeac2ae73b857ba517b10c985f2b732810d80a2823881a47",
+      "revision": "8a1b04ea1adee50ebb29f2f845b74e6737073fd3"
+    },
+    {
+      "id": "ARC-01",
+      "path": "content/schema/content.schema.json",
+      "sha256": "7f283d6043fa67e7c53627c7c85b75e7699f8b9a54e119834356d7463c1432a1",
+      "revision": "8a1b04ea1adee50ebb29f2f845b74e6737073fd3"
+    },
+    {
+      "id": "ARC-03",
+      "path": "content/templates/puzzle-template-contracts.v1.0.0.json",
+      "sha256": "a41d302bc3ec921339bb69df0b150912fea354888d6a60915ee568b218559cab",
+      "revision": "8a1b04ea1adee50ebb29f2f845b74e6737073fd3"
+    },
+    {
+      "id": "ARC-05",
+      "path": "docs/architecture/review-v1.md",
+      "sha256": "8a67d88b7246a189aef33f2fffc4419ed25ff12f591cfc8ae3108d9da59154c2",
+      "revision": "8a1b04ea1adee50ebb29f2f845b74e6737073fd3"
+    },
+    {
+      "id": "QA-01",
+      "path": "artifacts/QA-01/expected-report.json",
+      "sha256": "1c239037ed39b5e97b8aa7634ed1d56ae0fecec264875fd9ef286ffef93966c9",
+      "revision": "8a1b04ea1adee50ebb29f2f845b74e6737073fd3"
+    },
+    {
+      "id": "REPO-02",
+      "path": "artifacts/REPO-02/README.md",
+      "sha256": "71e3c81ac2ae7e6650e726d1a19c76191fb65df11a74c1b6dc076783167ffe59",
+      "revision": "8a1b04ea1adee50ebb29f2f845b74e6737073fd3"
+    }
+  ],
+  "pullRequest": "https://github.com/benyue1978/fun-withus-bm-boleh/pull/119",
+  "events": [
+    {
+      "path": "artifacts/CONTENT-OPS-04/fixture/author.json",
+      "sha256": "c40b9971e83c0235cf4f58971a91176d0f53f39ada04e72b7629df1ca348a2a1"
+    },
+    {
+      "path": "artifacts/CONTENT-OPS-04/fixture/review-index.json",
+      "sha256": "31907b930d2dd32d34825ed37cd0549dc4c0c7ec1b5edf8c2c0cf9739b2f1e1b"
+    },
+    {
+      "path": "artifacts/CONTENT-OPS-04/fixture/fix.json",
+      "sha256": "80f9b9947da161511ac4bb680bcf973bd7cb58493c062caac75cbc565b99e8bd"
+    },
+    {
+      "path": "artifacts/CONTENT-OPS-04/fixture/recheck-index.json",
+      "sha256": "8389e242fc47347ab0ecfd98fe60022d368083fde378c9e7a720e3b0adf2742c"
+    }
+  ],
+  "finalPacket": "artifacts/CONTENT-OPS-04/fixture/fixed-packet.json",
+  "gateEvidence": {
+    "path": "artifacts/CONTENT-OPS-04/gate-evidence.json",
+    "sha256": "87bab5f345007d1e6923550d8584f56ba636b5f7211911fb05488e9aa2e47cd1"
+  },
+  "replayAudit": {
+    "path": "artifacts/CONTENT-OPS-04/replay-audit.json",
+    "sha256": "1f8c19dad10de1b06c0f16cd2fb5c792002430bb472a42fb9baa195c2bc8b3f1"
+  },
+  "candidateManifest": {
+    "path": "artifacts/CONTENT-OPS-04/candidate-manifest.json",
+    "sha256": "8b251fb208742d8d661b4dc137e08a130c9227e8931e53ed971398cb20fd8685"
+  },
+  "status": "blocked"
+}
