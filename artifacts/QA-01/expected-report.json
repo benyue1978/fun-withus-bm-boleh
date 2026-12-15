@@ -381,7 +381,7 @@
     },
     {
       "path": "tools/content-audit/cli.mjs",
-      "sha256": "13aa199f2db3d8e79bb345f00007d5c20b9c4fa39ab687de330907ebe86d6c68"
+      "sha256": "2292d80489ea9f135d5311a14a889a70a4d4b4c7244aea1e049706d615e74d8d"
     },
     {
       "path": "tests/content-audit-qa01.test.mjs",
