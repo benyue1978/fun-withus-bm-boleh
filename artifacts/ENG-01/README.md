@@ -1,6 +1,6 @@
 # ENG-01 — Portable response evaluator
 
-Issue [#65](https://github.com/benyue1978/fun-withus-bm-boleh/issues/65) delivers a headless, pure TypeScript evaluator. Independent game-system and portability review is pending. No player screen, persistence, network request or release action is included.
+Issue [#65](https://github.com/benyue1978/fun-withus-bm-boleh/issues/65) delivers a headless, pure TypeScript evaluator. Independent game-system and portability review passed at `a8d6180e24d7bd009cdd7b0dab7fedfa061314ec` after both S2 findings were closed. The packet-only disposition update awaits final consistency recheck. No player screen, persistence, network request or release action is included.
 
 ## Accepted inputs
 
@@ -38,16 +38,16 @@ The QA-01 expected report and checksum list were refreshed for changed package s
 
 ## Independent findings and fixes
 
-The independent game-system / portability review of `d232daa75c1e4ca2bd34e939ad44accb77f89d94` raised two S2 findings. Fix implementation is `5c7524b20a22f592a22f09f40beacc4ea18c2482`. Independent recheck by `arc04_review` remains pending.
+The independent game-system / portability review of `d232daa75c1e4ca2bd34e939ad44accb77f89d94` raised two S2 findings. Fix implementation is `5c7524b20a22f592a22f09f40beacc4ea18c2482`. Independent reviewer `arc04_review` rechecked exact revision `a8d6180e24d7bd009cdd7b0dab7fedfa061314ec` and returned PASS with both S2 findings closed.
 
 | Finding | Evidence | Fix and recheck status |
 |---|---|---|
-| ENG-R1 / S2 | Live schema validation and audit used a separate identity implementation, allowing divergent handling of duplicate ordering IDs, whitespace and repeated matching endpoints. | Fixed in `5c7524b`. All live identity consumers share the TypeScript function. Removed the old live unbound evaluator, added invalid-identity audit reporting and cross-consumer tests. Historical source bytes remain available in the pinned text snapshot. Independent recheck pending. |
-| ENG-R2 / S2 | Full-coverage checks on rejected ordering and matching routes rejected packs allowed by the source contract. | Fixed in `5c7524b`. Bind partial rejected routes without indexing them; partial submissions return unmatched and complete accepted routes remain usable. Regression constructs a checksummed pack and verifies audit structural pass and evaluation. Independent recheck pending. |
+| ENG-R1 / S2 | Live schema validation and audit used a separate identity implementation, allowing divergent handling of duplicate ordering IDs, whitespace and repeated matching endpoints. | Fixed in `5c7524b`. All live identity consumers share the TypeScript function. Removed the old live unbound evaluator, added invalid-identity audit reporting and cross-consumer tests. Historical source bytes remain available in the pinned text snapshot. Closed by `arc04_review` at `a8d6180`. |
+| ENG-R2 / S2 | Full-coverage checks on rejected ordering and matching routes rejected packs allowed by the source contract. | Fixed in `5c7524b`. Bind partial rejected routes without indexing them; partial submissions return unmatched and complete accepted routes remain usable. Regression constructs a checksummed pack and verifies audit structural pass and evaluation. Closed by `arc04_review` at `a8d6180`. |
 
 ## Independent review handoff
 
-The reviewer should inspect the exact proposed commit across the following lenses and record findings, fixes and independent rechecks.
+The independent game-system / portability recheck at `a8d6180e24d7bd009cdd7b0dab7fedfa061314ec` passed. The following lenses define the portable review scope. This packet-only update records that verdict and awaits final consistency recheck.
 
 | Lens | Review focus |
 |---|---|
