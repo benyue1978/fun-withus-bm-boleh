@@ -13,4 +13,4 @@ node artifacts/CNT-27/verify.mjs --write
 shasum -a 256 -c artifacts/CNT-27/SHA256SUMS
 ```
 
-[Input revisions](input-revisions.json) pin the source files. [Verification](verification.json) checks the four target relationships and stale-input rejection. No qualified Malay approval, public rights clearance or learner validation is implied.
+[Input revisions](input-revisions.json) pin the source files. [Verification](verification.json) checks the four target relationships and stale-input rejection. The [independent review](review.json) records the corrected shop model. Run `node artifacts/CNT-27/verify-review-record.mjs` to check the review. No qualified Malay approval, public rights clearance or learner validation is implied.
