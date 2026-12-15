@@ -17,7 +17,7 @@ function pin(kind, id) {
 for (const [id, model] of [
   ['edition-02-review-1', 'Kami makan di kantin selepas kelas.'],
   ['edition-02-review-2', 'Ali minum selepas berjalan jauh.'],
-  ['edition-02-review-5', 'Kedai ialah tempat orang menjual barang.'],
+  ['edition-02-review-5', 'Saya pergi ke kedai untuk membeli sabun.'],
   ['edition-28-review-3', 'Boleh jururawat bantu saya?'],
 ]) {
   const original = pin('reviewPrompts', id);

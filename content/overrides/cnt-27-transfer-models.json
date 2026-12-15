@@ -194,7 +194,7 @@
         "id": "edition-02-review-5",
         "targetId": "lex-bm-kedai-001",
         "transferContext": "Anda membeli sabun di kedai. Apakah jenis tempat yang dikunjungi?",
-        "answerModel": "Kedai ialah tempat orang menjual barang.",
+        "answerModel": "Saya pergi ke kedai untuk membeli sabun.",
         "introducedByEditionId": "edition-02",
         "editorialReviewIds": [
           "edition-02-review-5-editorial-cnt27"
