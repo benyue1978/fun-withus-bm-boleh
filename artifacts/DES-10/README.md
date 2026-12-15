@@ -66,3 +66,14 @@ The browser check uses a loopback Python server on port 18766. It exercises the 
 ## Independent review
 
 A reviewer independent of the author must follow the five starts and named branches, verify the fixed time inputs and both queue boundaries, inspect source/capture consistency and record the exact revision, findings and rechecks. DES-11 remains the separate five-lens acceptance gate.
+
+## Independent recheck
+
+Reviewer `/root` passed the DES-10 prototype at
+`7b8717141846c94a198785eb194df64590fc038d`. The reviewer checked the five
+starts, action guards, release lock, hint/retry/save paths, five-to-four and
+single-to-empty queue behavior, time/zone inputs and visible captures. They
+reproduced all seven node tests and Chromium path captures byte-identically,
+and verified a clean diff. No S1 or S2 findings were recorded. Persistence,
+assistive-technology behavior and learner validation remain outside this
+design prototype's evidence.
