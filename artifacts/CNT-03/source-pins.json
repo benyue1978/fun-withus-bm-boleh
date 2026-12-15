@@ -1,0 +1,135 @@
+{
+  "accessDate": "2026-12-16",
+  "wikidata": [
+    {
+      "lexeme": "L476788",
+      "revision": 2347547496,
+      "sense": "L476788-S1",
+      "englishGloss": "morning",
+      "entityJsonSha256": "36a039a82f02d052ebbbb76621d41c4907a2d9defdf8547e09caf45f8ebfb7f0",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/L476788.json?revision=2347547496"
+    },
+    {
+      "lexeme": "L1149432",
+      "revision": 2296730137,
+      "sense": "L1149432-S1",
+      "englishGloss": "thank you",
+      "entityJsonSha256": "3d5fdc552663a77197c042866dd16435526f948cad0ab52bc09a4a0b07ef24af",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/L1149432.json?revision=2296730137"
+    },
+    {
+      "lexeme": "L664911",
+      "revision": 2452883959,
+      "sense": "L664911-S1",
+      "englishGloss": "apology",
+      "entityJsonSha256": "aab92a564352ee4a69d2a66ac4c2a356a91ff93f2cb7f47db3dbd619ff246fda",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/L664911.json?revision=2452883959"
+    },
+    {
+      "lexeme": "L1413123",
+      "revision": 2347448460,
+      "sense": "L1413123-S1",
+      "englishGloss": "please",
+      "entityJsonSha256": "db2cb06193a88b3058e88dc7a22f2e99023d67a5682f371fe16600f9ecfa24e7",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/L1413123.json?revision=2347448460"
+    },
+    {
+      "lexeme": "L691973",
+      "revision": 2448092869,
+      "sense": "L691973-S1",
+      "englishGloss": "to help",
+      "entityJsonSha256": "38d017cba8f99ff76450199957fde2f5ed589b9295704a86b2bf2c27e58cd012",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/L691973.json?revision=2448092869"
+    },
+    {
+      "lexeme": "L692",
+      "revision": 2484136176,
+      "sense": "L692-S1",
+      "englishGloss": "to eat",
+      "entityJsonSha256": "ecdbb8db1d38adb5e8bd9c23dcfe3327effe803005136b79629e53e64ad003c8",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/L692.json?revision=2484136176"
+    },
+    {
+      "lexeme": "L121404",
+      "revision": 2354652359,
+      "sense": "L121404-S1",
+      "englishGloss": "to drink",
+      "entityJsonSha256": "2d98738e4d0a5cef227b885457878c7d1432b6fa940936ef0f9aff26f6c1df40",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/L121404.json?revision=2354652359"
+    },
+    {
+      "lexeme": "L1037",
+      "revision": 2383969204,
+      "sense": "L1037-S1",
+      "englishGloss": "water",
+      "entityJsonSha256": "f5b69002e2d32d06d3a72f65dfaf56de46a028bde21a401109dd0fea23900b38",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/L1037.json?revision=2383969204"
+    },
+    {
+      "lexeme": "L785",
+      "revision": 2306022654,
+      "sense": "L785-S1",
+      "englishGloss": "cooked rice",
+      "entityJsonSha256": "165c17300e64aa23807faa9e2f6d5ef9bbcce206019328409ed6f00b7d2334b4",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/L785.json?revision=2306022654"
+    },
+    {
+      "lexeme": "L311430",
+      "revision": 2467983229,
+      "sense": "L311430-S1",
+      "englishGloss": "shop",
+      "entityJsonSha256": "ae9ef34b63a690f9a3aff0edbc3466b686fefe0823e10df7f18c723ed31b3f00",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/L311430.json?revision=2467983229"
+    },
+    {
+      "lexeme": "L643280",
+      "revision": 2456275582,
+      "sense": "L643280-S1",
+      "englishGloss": "left",
+      "entityJsonSha256": "b3cdcb590ec4e670c37d334475b829391a28952d2304f53b19e7c245d2d1bda9",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/L643280.json?revision=2456275582"
+    },
+    {
+      "lexeme": "L643277",
+      "revision": 2299269955,
+      "sense": "L643277-S1",
+      "englishGloss": "right",
+      "entityJsonSha256": "b6f9981658d8076a3da8e3240221528ac216035ef23e5abbc47a2e5984c7dc08",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/L643277.json?revision=2299269955"
+    },
+    {
+      "lexeme": "L483783",
+      "revision": 2297078580,
+      "sense": "L483783-S1",
+      "englishGloss": "behind",
+      "entityJsonSha256": "1333a91e55706fd6b919813bfbc4537b3e8408efffd319920a497f8db4a45818",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/L483783.json?revision=2297078580"
+    },
+    {
+      "lexeme": "L474862",
+      "revision": 2424397552,
+      "sense": "L474862-S1",
+      "englishGloss": "near",
+      "entityJsonSha256": "6b15d26fbf0bf80dc305ae1481a922d186440c51536df02e4a23fb5e1495e230",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/L474862.json?revision=2424397552"
+    }
+  ],
+  "corpus": {
+    "revision": "eb4746249830e2c0a8b192a464a74616da3e0453",
+    "sentenceId": 1249,
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Nomoto, Okano, Moeljadi & Sawada (2018), TUFS Asian Language Parallel Corpus",
+    "files": [
+      {
+        "path": "zsm/data_zsm.txt",
+        "sha256": "1a9a73a6d5c4f50b3e8487685d4853f9ba896bc11cff2c67331b16731f8b63b2"
+      },
+      {
+        "path": "eng/data_eng.txt",
+        "sha256": "11b6d7820b7a1fa36c19578a0f4bc3ab3baa46392c6c2d5b2e0488e81a1cd5cc"
+      }
+    ],
+    "changes": "Original task contexts; no corpus sentence reproduced."
+  }
+}

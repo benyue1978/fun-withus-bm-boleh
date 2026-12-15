@@ -1,0 +1,147 @@
+{
+  "sourceIssue": "https://github.com/benyue1978/fun-withus-bm-boleh/issues/130",
+  "intakeRevision": "b8ed880ae24581c0324f94ffbbf796337896f6e7",
+  "actorId": "/root/design_merge",
+  "roleId": "content-author",
+  "runId": "not-exposed-by-runtime",
+  "scope": "Editions 01–03 puzzles and transfer prompts with separate provenance overlay",
+  "schemaVersion": "1.2.0",
+  "status": "agent-review-pending",
+  "candidateStatus": "blocked",
+  "qualifiedMalayEditor": false,
+  "learnerValidation": false,
+  "counts": {
+    "puzzles": 3,
+    "steps": 15,
+    "transferPrompts": 15,
+    "answerVariants": 30,
+    "hints": 30,
+    "evidenceLinks": 45,
+    "lexemeSenses": 14,
+    "corpusSentences": 1
+  },
+  "blockers": [
+    "Independent five-lens language/game review pending",
+    "Contextual naturalness and register unverified",
+    "Historical CNT-01 PRPM reuse rights unknown; deliberate assembly and rights reconciliation required",
+    "Full pack validation and qualified Malay-editor, rights and learner-validation gates remain open"
+  ],
+  "reviewFindings": [
+    {
+      "id": "CNT03-R1",
+      "severity": "S2",
+      "disposition": "fixed-awaiting-independent-recheck",
+      "evidence": "Authoring locale now ms-MY; real component server-render checks all 15 scene/question lang tags."
+    },
+    {
+      "id": "CNT03-R2",
+      "severity": "S2",
+      "disposition": "fixed-awaiting-independent-recheck",
+      "evidence": "Makan and minum meanings, hints, feedback and transfer models now describe consumption; typed routes revalidated."
+    }
+  ],
+  "dependencies": [
+    {
+      "path": "content/schema/content.schema.v1.2.0.json",
+      "sha256": "559b3a031ff2a80edd860faa1d672ec91e11bf8dafb79511ced72a1485f4a8c8",
+      "revision": "e4bb163e9d55449a264e2cd32fb939dee8593602"
+    },
+    {
+      "path": "content/schema/learner-projection.v1.2.0.schema.json",
+      "sha256": "bb11dacca301dc5cd91dd24c592463a3e795bf4e6a6807c0c83f346ab6f732ca",
+      "revision": "e4bb163e9d55449a264e2cd32fb939dee8593602"
+    },
+    {
+      "path": "content/schema/evaluation-manifest.v1.2.0.schema.json",
+      "sha256": "3e3fd34dd8d3d7f86e98ff9a05e0fb2ebd961cceba0cc245ec6ae3072a889aea",
+      "revision": "e4bb163e9d55449a264e2cd32fb939dee8593602"
+    },
+    {
+      "path": "content/templates/puzzle-template-contracts.v1.0.0.json",
+      "sha256": "a41d302bc3ec921339bb69df0b150912fea354888d6a60915ee568b218559cab",
+      "revision": "d347e20cfdf3d53803bf9c190b1d0baea0be5e14"
+    },
+    {
+      "path": "src/domain/response-evaluator.ts",
+      "sha256": "7f8de4498aee6532ecdfd565c12a2146e4e63f1ca14fa58baed22329b2c78091",
+      "revision": "0546409a4afa62989c6961a71f2480a9ca60bb34"
+    },
+    {
+      "path": "skills/bm-boleh-content-author/SKILL.md",
+      "sha256": "76146556c651727b04780774620691bed79c7261b4e08c056346216e8fde522f",
+      "revision": "4f7ee8f99e849da7dc67d79e5b1a8bdf7837cde4"
+    },
+    {
+      "path": "skills/bm-boleh-content-review/SKILL.md",
+      "sha256": "e61d92f9bed3578ca7c10027de9720046eb18d3c8a6e7c2e1fa3ce7b104b27a2",
+      "revision": "de45ff8b85d3578a89bc408ada390c6ea6553b95"
+    },
+    {
+      "path": "skills/bm-boleh-content-operations/SKILL.md",
+      "sha256": "2da20060801145f77da0eef2649095bff4d98265dc3b6aefd2f38ff99150eb8d",
+      "revision": "e7b2737d90ea52d40caacfeac09c19a8f86a8ee2"
+    },
+    {
+      "path": "docs/content/workflow-runbook.md",
+      "sha256": "09c2041772561c0bc93b1e5b1ecca421fcfafe67f99a76d3cb389312b0fa5ae1",
+      "revision": "e7b2737d90ea52d40caacfeac09c19a8f86a8ee2"
+    },
+    {
+      "path": "artifacts/CONTENT-OPS-04/runner-contract.json",
+      "sha256": "8dfe83be5a4a85193ccdac7dea61bde444ee48e5552adf7cd72fc41de8fd9657",
+      "revision": "e7b2737d90ea52d40caacfeac09c19a8f86a8ee2"
+    },
+    {
+      "path": "content/drafts/cnt-01-target-graph.json",
+      "sha256": "45146b48e0d468d2f825b6c4b5f850ca34f844bdfa54bfa257b7bd308e1acac7",
+      "revision": "247f41fccc7f051bcd70a19defa93fc3559b635c"
+    },
+    {
+      "path": "artifacts/CNT-01/allocation.json",
+      "sha256": "5e5ca32aae13d94627738b17959f166e392ab3bf9091ccb13cd54966cd7b8c9d",
+      "revision": "a89457875bab7dc9979b37599391d6c5f3160e58"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "content/drafts/cnt-03-puzzles-transfer.json",
+      "sha256": "7531650f529d00aacd5962b81867fb1fd30a8a1a80cf5d94762cb8058e66ea49"
+    },
+    {
+      "path": "artifacts/CNT-03/provenance-overlay.json",
+      "sha256": "8dcd231d46f63ee0aca294d6ffb899006e0a3f81c11adde584bd9322788faefd"
+    },
+    {
+      "path": "artifacts/CNT-03/copy.json",
+      "sha256": "5e8d810352f71b5e63f35884a003c04699e52995fb8cbd817e76d957204f370d"
+    },
+    {
+      "path": "artifacts/CNT-03/source-pins.json",
+      "sha256": "8de143235fe1537309d6df2bad9a55993561ac9cee6340f3db2aee3b06f98a47"
+    },
+    {
+      "path": "artifacts/CNT-03/source-verification.json",
+      "sha256": "6603f2a6a132822a6c904143ef0540631bc3b1c8e159b3c5a88ae6655ca9dab7"
+    },
+    {
+      "path": "artifacts/CNT-03/build.mjs",
+      "sha256": "1a9b50bf9169145d9a94c31f0b8cb6b36d6f265dc704aeaa8a46030ea1d48716"
+    },
+    {
+      "path": "artifacts/CNT-03/verify-sources.py",
+      "sha256": "578736708070fb507a9733da8716d6f7c1d2b04acfb0414e92e4e04d783c5fb7"
+    },
+    {
+      "path": "artifacts/CNT-03/make-manifest.mjs",
+      "sha256": "2e3dfe682c71ed917221cd8e25c326216b14c7f94f970262970cd4843a43d1a9"
+    }
+  ],
+  "verification": [
+    "node artifacts/CNT-03/build.mjs",
+    "python3 artifacts/CNT-03/verify-sources.py",
+    "node artifacts/CNT-03/verify-render.mjs",
+    "pnpm schema:validate",
+    "pnpm content-audit"
+  ],
+  "limits": "Fragment validation and fixed-source checks only. No release authorization or qualified language approval."
+}

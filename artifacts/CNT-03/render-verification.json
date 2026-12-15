@@ -1,0 +1,11 @@
+{
+  "result": "pass",
+  "renderedSteps": 15,
+  "renderedLanguage": "ms-MY",
+  "consumptionMeaningSteps": [
+    "edition-02-step-1",
+    "edition-02-step-2"
+  ],
+  "draftSha256": "7531650f529d00aacd5962b81867fb1fd30a8a1a80cf5d94762cb8058e66ea49",
+  "scope": "Server-rendered real components with a synthetic binding; not a screen-reader or qualified language review."
+}
