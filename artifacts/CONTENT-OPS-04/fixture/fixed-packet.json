@@ -1,0 +1,274 @@
+{
+  "packetId": "CONTENT-OPS-01-SAMPLE-DAY08-001",
+  "packetVersion": "1.0.0",
+  "sourceIssue": "https://github.com/benyue1978/fun-withus-bm-boleh/issues/117",
+  "scope": {
+    "editionId": "edition-08",
+    "targetId": "lex-bm-bungkus-001",
+    "puzzleId": "edition-08-puzzle-01",
+    "stepId": "edition-08-puzzle-01-step-01",
+    "locale": "ms-MY",
+    "templateRef": {
+      "id": "situation-register.v1",
+      "version": 1
+    },
+    "editionDate": "2027-02-08",
+    "editionTimezone": "Asia/Kuala_Lumpur",
+    "releaseLocalTime": "00:00",
+    "temporalScope": "Synthetic fixture only; no live release schedule implied."
+  },
+  "schemaBinding": {
+    "schemaVersion": "1.2.0",
+    "schemaPath": "content/schema/content.schema.v1.2.0.json",
+    "baseFixture": "content/schema/fixtures/v1.2.0/valid-complete-pack.json",
+    "baseFixtureStatus": "synthetic structural scaffold; authored patch is not yet merged into a complete pack",
+    "basePackId": "synthetic-conformance-pack",
+    "basePackVersion": "1.2.0",
+    "contentVersionId": "pack-version-1",
+    "newContentVersionStatus": "pending integration; builder must allocate immutable version and checksum"
+  },
+  "inputs": {
+    "skill": {
+      "version": "1.0.0",
+      "commit": "b6b07ec10f826d252e3831e23a684eb2b3c91634",
+      "path": "skills/bm-boleh-content-author/SKILL.md"
+    },
+    "designFixture": {
+      "version": "1.0.0",
+      "path": "artifacts/DES-02/day-08-fixture.v1.0.0.json",
+      "status": "provisional; not schema conformant"
+    },
+    "source": {
+      "id": "source-prpm-bungkus-001",
+      "title": "PRPM Kamus Bahasa Melayu entry: bungkus",
+      "url": "https://prpm.dbp.gov.my/Cari1?d=178260&keyword=bungkus",
+      "accessedOn": "2026-12-15",
+      "supportedClaim": "General wrapped/packaged sense only.",
+      "unsupportedClaims": [
+        "Naturalness of ‘Bungkus, ya.’ in a drink takeaway exchange.",
+        "Any proposed reply's pragmatic or regional suitability."
+      ],
+      "rightsStatus": "unknown",
+      "reusePermission": "not-established",
+      "copyrightNotice": "Page displays DBP copyright notice."
+    },
+    "pins": [
+      {
+        "path": "skills/bm-boleh-content-author/SKILL.md",
+        "sha256": "76146556c651727b04780774620691bed79c7261b4e08c056346216e8fde522f",
+        "gitBlob": "34a186af7e4c2fa943a6707e8cae1653d1a101f0",
+        "commit": "b6b07ec10f826d252e3831e23a684eb2b3c91634"
+      },
+      {
+        "path": "artifacts/DES-02/day-08-fixture.v1.0.0.json",
+        "sha256": "f851a39f71e5ed9abd579b6d439c59e69b7c2f30940f59367a4159c81cb8c673",
+        "gitBlob": "152df7eb73ca261a1e8aa8178993cac655ef52e5",
+        "commit": "b6b07ec10f826d252e3831e23a684eb2b3c91634"
+      },
+      {
+        "path": "content/schema/content.schema.v1.2.0.json",
+        "sha256": "559b3a031ff2a80edd860faa1d672ec91e11bf8dafb79511ced72a1485f4a8c8",
+        "gitBlob": "7a055c71f5728cc8a3994f1c708e8f8137fa4587",
+        "commit": "b6b07ec10f826d252e3831e23a684eb2b3c91634"
+      },
+      {
+        "path": "content/schema/learner-projection.v1.2.0.schema.json",
+        "sha256": "bb11dacca301dc5cd91dd24c592463a3e795bf4e6a6807c0c83f346ab6f732ca",
+        "gitBlob": "2b7db4b14e4a1118f0f21193ef10f307eae9b4bc",
+        "commit": "b6b07ec10f826d252e3831e23a684eb2b3c91634"
+      },
+      {
+        "path": "content/schema/evaluation-manifest.v1.2.0.schema.json",
+        "sha256": "3e3fd34dd8d3d7f86e98ff9a05e0fb2ebd961cceba0cc245ec6ae3072a889aea",
+        "gitBlob": "0a1f27e2b5d7526529a2c9707b3a5bf3d1de903d",
+        "commit": "b6b07ec10f826d252e3831e23a684eb2b3c91634"
+      },
+      {
+        "path": "content/templates/puzzle-template-contracts.v1.0.0.json",
+        "sha256": "a41d302bc3ec921339bb69df0b150912fea354888d6a60915ee568b218559cab",
+        "gitBlob": "da8caaa13c4e5c05aeea393edaec75ff1055f1d0",
+        "commit": "b6b07ec10f826d252e3831e23a684eb2b3c91634"
+      },
+      {
+        "path": "content/schema/fixtures/v1.2.0/valid-complete-pack.json",
+        "sha256": "69eff23c308a56525e4fd12974f0988148a58f80002ff6e299f6fc5179763165",
+        "gitBlob": "21f07460e17a40cd28640cd5831221a7e3144549",
+        "commit": "b6b07ec10f826d252e3831e23a684eb2b3c91634"
+      }
+    ]
+  },
+  "authoredPatch": {
+    "target": {
+      "id": "lex-bm-bungkus-001",
+      "kind": "expression",
+      "forms": [
+        "bungkus"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "wrap; package"
+        }
+      ],
+      "register": [
+        "unspecified"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "evidenceLinkIds": [
+        "evidence-bungkus-general-meaning-001"
+      ],
+      "introducedByStepId": "edition-08-puzzle-01-step-01"
+    },
+    "evidenceLink": {
+      "id": "evidence-bungkus-general-meaning-001",
+      "subjectType": "target",
+      "subjectId": "lex-bm-bungkus-001",
+      "sourceId": "source-prpm-bungkus-001",
+      "claim": "The word bungkus has a general wrapped/packaged sense.",
+      "locator": "PRPM Kamus Bahasa Melayu entry: bungkus"
+    },
+    "rightsRecord": {
+      "id": "rights-prpm-bungkus-001",
+      "subjectType": "sourceRecord",
+      "subjectId": "source-prpm-bungkus-001",
+      "licenseOrConsent": "not-established",
+      "attribution": "Identify DBP/PRPM and the entry; do not reproduce its text.",
+      "permittedUses": [],
+      "status": "unknown"
+    },
+    "step": {
+      "id": "edition-08-puzzle-01-step-01",
+      "sequence": 1,
+      "targetId": "lex-bm-bungkus-001",
+      "prompt": "At a drink stall, you want your drink packed to take away. Which reply would you try?",
+      "interaction": {
+        "kind": "situation-register-choice",
+        "options": [
+          {
+            "id": "edition-08-puzzle-01-step-01-option-a",
+            "label": "Bungkus, ya.",
+            "register": "neutral"
+          },
+          {
+            "id": "edition-08-puzzle-01-step-01-option-b",
+            "label": "Makan sini.",
+            "register": "neutral"
+          }
+        ]
+      },
+      "answerVariants": [
+        {
+          "id": "bungkus-answer-candidate",
+          "response": {
+            "kind": "situation-register-choice",
+            "optionId": "edition-08-puzzle-01-step-01-option-a"
+          },
+          "decision": "accept",
+          "rationale": "Structural hypothesis only: the lexical sense suggests the intended takeaway meaning; conversational naturalness is unverified.",
+          "feedbackRefId": "edition-08-puzzle-01-step-01-feedback-accept"
+        },
+        {
+          "id": "bungkus-answer-alternative",
+          "response": {
+            "kind": "situation-register-choice",
+            "optionId": "edition-08-puzzle-01-step-01-option-b"
+          },
+          "decision": "reject",
+          "rationale": "Provisional contrast with the intended takeaway situation; suitability requires review.",
+          "feedbackRefId": "edition-08-puzzle-01-step-01-feedback-reject"
+        }
+      ],
+      "hints": [
+        {
+          "id": "edition-08-puzzle-01-step-01-hint-1",
+          "level": 1,
+          "locale": "ms-MY",
+          "text": "Fikirkan tempat anda akan minum."
+        },
+        {
+          "id": "edition-08-puzzle-01-step-01-hint-2",
+          "level": 2,
+          "locale": "ms-MY",
+          "text": "Cari pilihan yang berkaitan dengan membungkus."
+        }
+      ],
+      "feedbackMessages": [
+        {
+          "id": "edition-08-puzzle-01-step-01-feedback-accept",
+          "locale": "ms-MY",
+          "text": "Pilihan ini berkaitan dengan membungkus."
+        },
+        {
+          "id": "edition-08-puzzle-01-step-01-feedback-reject",
+          "locale": "ms-MY",
+          "text": "Cari pilihan yang berkaitan dengan membungkus."
+        }
+      ]
+    },
+    "source": {
+      "id": "source-prpm-bungkus-001",
+      "title": "PRPM Kamus Bahasa Melayu entry: bungkus",
+      "creatorAttribution": "Dewan Bahasa dan Pustaka",
+      "publisher": "Dewan Bahasa dan Pustaka",
+      "canonicalUrl": "https://prpm.dbp.gov.my/Cari1?d=178260&keyword=bungkus",
+      "accessDate": "2026-12-15",
+      "attributionText": "DBP/PRPM, Kamus Bahasa Melayu, bungkus; lexical lookup only.",
+      "usageMode": "internal lexical reference; reuse permission unknown",
+      "rightsRecordIds": [
+        "rights-prpm-bungkus-001"
+      ]
+    }
+  },
+  "workflow": {
+    "editorialStatus": "not-reviewed",
+    "qualifiedMalayEditor": false,
+    "releaseEligibility": "blocked",
+    "learnerProjectionAllowed": false,
+    "agentRole": "content-author",
+    "actor": "/root/vs06_audit",
+    "runId": "not-exposed-by-runtime",
+    "requiredIndependentReviewer": "content-authoring-reviewer (different agent)",
+    "uncertainties": [
+      "Candidate conversational wording unverified.",
+      "Register and regional suitability unverified.",
+      "Source reuse permission not established.",
+      "No transfer answer authored.",
+      "Evaluator accept/reject routes are structural hypotheses only; not verified teaching answers.",
+      "Other targets, Spark, transfer and remaining steps are inherited synthetic scaffold unless explicitly authored; no transfer answer is validated."
+    ]
+  },
+  "handoff": {
+    "reproduceFrom": "pinned schema and fixture plus authoredPatch",
+    "requiredBeforeCandidateUse": [
+      "Independent agent reviews exact packet revision and schema-bound integration.",
+      "Qualified Malay-editor review of wording, meaning, register, hints, feedback and transfer.",
+      "Rights clearance for any source use.",
+      "Learner validation."
+    ],
+    "projectionRule": "Keep this packet and all workflow/provenance/rights/editorial metadata out of learner pack, client bundle, browser storage, DOM and accessibility tree.",
+    "integration": {
+      "status": "pending",
+      "outputPath": "artifacts/CONTENT-OPS-01/",
+      "outputHash": null,
+      "mapping": [
+        "Replace target-036 with authoredPatch.target; remap all references to lex-bm-bungkus-001.",
+        "Replace first Day 08 step with authoredPatch.step; rename puzzle to edition-08-puzzle-01 and set templateRef. Convert remaining steps to template-compatible synthetic scaffold.",
+        "Replace target-036 source, evidence and rights records with authoredPatch.source, evidenceLink and rightsRecord; remap references.",
+        "Recompute content versions and checksums, projection and evaluator; record output paths and hashes after validation."
+      ],
+      "transfer": "Inherited synthetic scaffold; no authored or verified transfer answer."
+    },
+    "fixtureReplay": {
+      "sourcePath": "artifacts/CONTENT-OPS-01/sample-author-packet.v1.2.0.json",
+      "sourceSha256": "191032508930fa4d9d17e292c9968bc7d067bfca643eb12641a5e35504b5e16f",
+      "originalAuthor": "/root/contentops01_sample_author",
+      "scope": "Synthetic replay of the existing Day 08 packet; no new language claims or source research.",
+      "authorSkillSha256": "76146556c651727b04780774620691bed79c7261b4e08c056346216e8fde522f",
+      "validationEvidencePath": "artifacts/CONTENT-OPS-01/validation-report.json",
+      "validationEvidenceSha256": "722fe72796fcff6ddb77bc453677fd53c1c3a1427c1c43230e1e40c8067d13c4",
+      "originalSourceIssue": "https://github.com/benyue1978/fun-withus-bm-boleh/issues/5"
+    }
+  }
+}

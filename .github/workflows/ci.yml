@@ -71,6 +71,7 @@ jobs:
       - run: pnpm install --frozen-lockfile
       - run: pnpm content-audit
       - run: node --test tests/content-release/gate.test.mjs
+      - run: node --test tests/content-operations/coordinator.test.mjs
 
   build:
     name: build

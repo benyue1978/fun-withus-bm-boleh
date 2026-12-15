@@ -1,0 +1,49 @@
+{
+  "stage": "review",
+  "actorId": "/root/design_merge",
+  "roleId": "content-review",
+  "runId": "not-exposed-by-runtime",
+  "dispatchId": "/root/design_merge",
+  "dispatchIdSource": "runner-exposed agent identifier",
+  "inputs": [
+    {
+      "path": "artifacts/CONTENT-OPS-04/fixture/packet.json",
+      "sha256": "80575844febedfd63571bb1ab70357789c03cdbb54fe9e627af211118cedced3"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "artifacts/CONTENT-OPS-04/fixture/review.json",
+      "sha256": "03fe845149f71ddc190bb6ad91d21c0b6b3a68cb498fe38d96294ce079bc26f6"
+    }
+  ],
+  "reviewedHash": "80575844febedfd63571bb1ab70357789c03cdbb54fe9e627af211118cedced3",
+  "lenses": [
+    "language-source-evidence",
+    "static-graph-answer-integrity",
+    "temporal-release-review-state",
+    "learner-journey-transfer-recovery",
+    "process-portable-handoff"
+  ],
+  "findings": [
+    {
+      "id": "OPS04-LANG-01",
+      "severity": "S2",
+      "disposition": "open",
+      "fixReference": "Content author to resolve usage evidence and wording or retain explicit blocked status; qualified Malay review and rights clearance remain separate."
+    },
+    {
+      "id": "OPS04-TRANSFER-01",
+      "severity": "S2",
+      "disposition": "open",
+      "fixReference": "Content author must supply a version-bound new-context transfer and supported answer before candidate use, or retain blocked fixture scope."
+    },
+    {
+      "id": "OPS04-SOURCE-01",
+      "severity": "S2",
+      "disposition": "open",
+      "fixReference": "Author /root/vs06_audit must bind the replay and source-issue evidence to #117, preserve #5 as original provenance, and refresh affected hashes and evidence."
+    }
+  ],
+  "evidenceSource": "Derived from the independently authored review report; see outputs."
+}

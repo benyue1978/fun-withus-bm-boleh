@@ -1,0 +1,216 @@
+{
+  "reportVersion": "1.0.0",
+  "sourceIssue": "https://github.com/benyue1978/fun-withus-bm-boleh/issues/117",
+  "reviewIssue": "https://github.com/benyue1978/fun-withus-bm-boleh/issues/117",
+  "scope": "CONTENT-OPS-04 synthetic replay of the Day 08 author packet; review of exact original fixture bytes, without candidate or public release authorization.",
+  "content": {
+    "path": "artifacts/CONTENT-OPS-04/fixture/fixed-packet.json",
+    "sha256": "03ed6889a4a4dbe350deb95af9be6823c66b9a81c954d02386f4c2c411017378",
+    "schemaVersion": "1.2.0",
+    "contentVersion": "1.0.0"
+  },
+  "author": {
+    "actorId": "/root/vs06_audit",
+    "roleId": "content-author",
+    "runId": "not-exposed-by-runtime"
+  },
+  "reviewer": {
+    "actorId": "/root/design_merge",
+    "roleId": "content-review",
+    "runId": "not-exposed-by-runtime"
+  },
+  "schema": {
+    "path": "content/schema/content.schema.v1.2.0.json",
+    "sha256": "559b3a031ff2a80edd860faa1d672ec91e11bf8dafb79511ced72a1485f4a8c8",
+    "revision": "8a1b04ea1adee50ebb29f2f845b74e6737073fd3"
+  },
+  "authorSkill": {
+    "path": "skills/bm-boleh-content-author/SKILL.md",
+    "sha256": "76146556c651727b04780774620691bed79c7261b4e08c056346216e8fde522f",
+    "version": "1.0.0"
+  },
+  "reviewerSkill": {
+    "path": "skills/bm-boleh-content-review/SKILL.md",
+    "sha256": "e61d92f9bed3578ca7c10027de9720046eb18d3c8a6e7c2e1fa3ce7b104b27a2",
+    "version": "1.0.0"
+  },
+  "dependencies": [
+    {
+      "path": "skills/bm-boleh-content-author/SKILL.md",
+      "sha256": "76146556c651727b04780774620691bed79c7261b4e08c056346216e8fde522f",
+      "revision": "b6b07ec10f826d252e3831e23a684eb2b3c91634"
+    },
+    {
+      "path": "artifacts/DES-02/day-08-fixture.v1.0.0.json",
+      "sha256": "f851a39f71e5ed9abd579b6d439c59e69b7c2f30940f59367a4159c81cb8c673",
+      "revision": "b6b07ec10f826d252e3831e23a684eb2b3c91634"
+    },
+    {
+      "path": "content/schema/content.schema.v1.2.0.json",
+      "sha256": "559b3a031ff2a80edd860faa1d672ec91e11bf8dafb79511ced72a1485f4a8c8",
+      "revision": "b6b07ec10f826d252e3831e23a684eb2b3c91634"
+    },
+    {
+      "path": "content/schema/learner-projection.v1.2.0.schema.json",
+      "sha256": "bb11dacca301dc5cd91dd24c592463a3e795bf4e6a6807c0c83f346ab6f732ca",
+      "revision": "b6b07ec10f826d252e3831e23a684eb2b3c91634"
+    },
+    {
+      "path": "content/schema/evaluation-manifest.v1.2.0.schema.json",
+      "sha256": "3e3fd34dd8d3d7f86e98ff9a05e0fb2ebd961cceba0cc245ec6ae3072a889aea",
+      "revision": "b6b07ec10f826d252e3831e23a684eb2b3c91634"
+    },
+    {
+      "path": "content/templates/puzzle-template-contracts.v1.0.0.json",
+      "sha256": "a41d302bc3ec921339bb69df0b150912fea354888d6a60915ee568b218559cab",
+      "revision": "b6b07ec10f826d252e3831e23a684eb2b3c91634"
+    },
+    {
+      "path": "content/schema/fixtures/v1.2.0/valid-complete-pack.json",
+      "sha256": "69eff23c308a56525e4fd12974f0988148a58f80002ff6e299f6fc5179763165",
+      "revision": "b6b07ec10f826d252e3831e23a684eb2b3c91634"
+    },
+    {
+      "path": "artifacts/CONTENT-OPS-01/sample-author-packet.v1.2.0.json",
+      "sha256": "191032508930fa4d9d17e292c9968bc7d067bfca643eb12641a5e35504b5e16f",
+      "revision": "8a1b04ea1adee50ebb29f2f845b74e6737073fd3"
+    },
+    {
+      "path": "artifacts/CONTENT-OPS-01/validation-report.json",
+      "sha256": "722fe72796fcff6ddb77bc453677fd53c1c3a1427c1c43230e1e40c8067d13c4",
+      "revision": "8a1b04ea1adee50ebb29f2f845b74e6737073fd3"
+    },
+    {
+      "path": "artifacts/CONTENT-OPS-01/build-sample.mjs",
+      "sha256": "65e22a61674518ed4bc9dcfec15e08a024d798299147e977a04f835387e00af5",
+      "revision": "8a1b04ea1adee50ebb29f2f845b74e6737073fd3"
+    },
+    {
+      "path": "skills/bm-boleh-content-review/checklists.md",
+      "sha256": "099dc2be5310e6c091f5eca17463dedcc05ed048b4bfe0b3e3138c173d025512",
+      "revision": "8a1b04ea1adee50ebb29f2f845b74e6737073fd3"
+    },
+    {
+      "path": "content/reviews/review-report.schema.json",
+      "sha256": "1951ccde748fa6ae5ca79ad2216ab81fa1b136639d60b454caf0d94f100d1e5c",
+      "revision": "8a1b04ea1adee50ebb29f2f845b74e6737073fd3"
+    },
+    {
+      "path": "docs/architecture/review-v1.md",
+      "sha256": "8a67d88b7246a189aef33f2fffc4419ed25ff12f591cfc8ae3108d9da59154c2",
+      "revision": "8a1b04ea1adee50ebb29f2f845b74e6737073fd3"
+    }
+  ],
+  "artifactPaths": [
+    "artifacts/CONTENT-OPS-04/fixture/fixed-packet.json",
+    "artifacts/CONTENT-OPS-04/fixture/packet.json",
+    "artifacts/CONTENT-OPS-04/fixture/review.json",
+    "artifacts/CONTENT-OPS-04/fixture/fix.json",
+    "artifacts/CONTENT-OPS-04/fixture/trigger-issue.json",
+    "artifacts/CONTENT-OPS-04/fixture/author.json",
+    "artifacts/CONTENT-OPS-04/fixture/learner-projection.json",
+    "artifacts/CONTENT-OPS-04/fixture/recheck.json"
+  ],
+  "lenses": [
+    {
+      "lensId": "language-source-evidence",
+      "result": "blocked",
+      "evidence": [
+        "packet.json authoredPatch.source links the PRPM bungkus entry and access date 2026-12-15. evidenceLink supports the general wrapped/packaged sense only. The options and hints/feedback are provisional and no pragmatic or regional evidence is supplied. rightsRecord.status is unknown with no permitted uses. This is a review of recorded evidence, not a fresh linguistic or rights determination."
+      ],
+      "findingIds": [
+        "OPS04-LANG-01"
+      ]
+    },
+    {
+      "lensId": "static-graph-answer-integrity",
+      "result": "pass",
+      "evidence": [
+        "packet.json scope and authoredPatch link lex-bm-bungkus-001 to step 01, evidence and source, and link both option IDs to typed accept/reject variants and existing feedback IDs. These are structural hypotheses. The separate learner-projection.json is synthetic scaffold, with Day 08 target-036 and a matching highlight checksum, not the authored patch. assertCleanProjection passed on that scaffold. node artifacts/CONTENT-OPS-01/build-sample.mjs --out /tmp/boleh-contentops04-review passed structural validation for the original sample but reported PROV-USAGE-001 and WORDCOUNT-SPARK-001, with REVIEW-STATUS-001 and RIGHTS-STATUS-001 blockers. The pending integration remains unverified."
+      ],
+      "findingIds": []
+    },
+    {
+      "lensId": "temporal-release-review-state",
+      "result": "pass",
+      "evidence": [
+        "packet.json scope specifies 2027-02-08 00:00 Asia/Kuala_Lumpur and declares synthetic-only scope. schemaBinding marks the new immutable content version pending; the projection retains the scaffold version. No live release, due-time execution, or revised/withdrawn prompt continuity is established. workflow keeps eligibility blocked and projection disallowed."
+      ],
+      "findingIds": []
+    },
+    {
+      "lensId": "learner-journey-transfer-recovery",
+      "result": "blocked",
+      "evidence": [
+        "packet.json authoredPatch.step has sequential hints and feedback refs for each option. handoff.transfer says no authored or verified transfer answer; inherited scaffold cannot demonstrate the same-target new-context journey. Offline recovery and revisit behavior are outside this packet and no learner validation is claimed."
+      ],
+      "findingIds": [
+        "OPS04-TRANSFER-01"
+      ]
+    },
+    {
+      "lensId": "process-portable-handoff",
+      "result": "pass",
+      "evidence": [
+        "Focused recheck of OPS04-SOURCE-01: fixed-packet.json sourceIssue matches trigger-issue.json and GitHub issue #117. Original #5 is retained in handoff.fixtureReplay.originalSourceIssue. fix.json input/output hashes match, and all other packet sections except handoff are unchanged. Original review.json preserves the initial blocked review and hash. The prior review verified dependency pins and structural sample rebuild. No candidate-use approval is implied."
+      ],
+      "findingIds": [
+        "OPS04-SOURCE-01"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "OPS04-LANG-01",
+      "severity": "S2",
+      "lensId": "language-source-evidence",
+      "evidence": "packet.json authoredPatch.source, evidenceLink and rightsRecord limit PRPM to the general bungkus sense. The accepted option Bungkus, ya. and its regional/pragmatic suitability remain hypotheses; permission is unknown. No candidate use is supported.",
+      "disposition": "open",
+      "fixReference": "Content author to resolve usage evidence and wording or retain explicit blocked status; qualified Malay review and rights clearance remain separate.",
+      "recheck": {
+        "actorId": "unassigned",
+        "roleId": "content-review",
+        "result": "pending",
+        "evidence": "Independent reviewer must recheck the corrected packet hash and affected lens.",
+        "contentSha256": "03ed6889a4a4dbe350deb95af9be6823c66b9a81c954d02386f4c2c411017378"
+      }
+    },
+    {
+      "id": "OPS04-TRANSFER-01",
+      "severity": "S2",
+      "lensId": "learner-journey-transfer-recovery",
+      "evidence": "packet.json handoff.transfer and workflow.uncertainties explicitly leave the same-target transfer answer unauthored. Step 1 has two hints and linked accept/reject feedback, but inherited synthetic review prompts do not establish a supported transfer answer.",
+      "disposition": "open",
+      "fixReference": "Content author must supply a version-bound new-context transfer and supported answer before candidate use, or retain blocked fixture scope.",
+      "recheck": {
+        "actorId": "unassigned",
+        "roleId": "content-review",
+        "result": "pending",
+        "evidence": "Independent reviewer must recheck the corrected packet hash and affected lens.",
+        "contentSha256": "03ed6889a4a4dbe350deb95af9be6823c66b9a81c954d02386f4c2c411017378"
+      }
+    },
+    {
+      "id": "OPS04-SOURCE-01",
+      "severity": "S2",
+      "lensId": "process-portable-handoff",
+      "evidence": "packet.json sourceIssue is issue #5, the original CONTENT-OPS-01 author-skill issue. Actual #117 explicitly requires this Issue as the source for the CONTENT-OPS-04-FIXTURE replay. source-issue.json also contains #5. The replay provenance is valid only as a separate original-source reference.",
+      "disposition": "fixed",
+      "fixReference": "fixture/fixed-packet.json SHA-256 03ed6889a4a4dbe350deb95af9be6823c66b9a81c954d02386f4c2c411017378; fixture/fix.json records author handoff.",
+      "recheck": {
+        "actorId": "/root/design_merge",
+        "roleId": "content-review",
+        "result": "verified",
+        "evidence": "Compared original 80575844febedfd63571bb1ab70357789c03cdbb54fe9e627af211118cedced3 with fixed packet. sourceIssue now matches trigger-issue.json #117 and live gh issue view 117; original #5 retained as originalSourceIssue. Other top-level sections unchanged except handoff. All fix input/output hashes match.",
+        "contentSha256": "03ed6889a4a4dbe350deb95af9be6823c66b9a81c954d02386f4c2c411017378"
+      }
+    }
+  ],
+  "verdict": "blocked",
+  "nextOwner": "Content author for candidate-use evidence and transfer if candidate use is proposed; coordinator retains blocked synthetic replay. Independent review required for future changes.",
+  "limits": [
+    "Agent review does not establish semantic truth, Malay fluency, qualified-editor approval, legal rights or learner validation.",
+    "Synthetic workflow fixture only. The separate scaffold projection is not a released or candidate-ready authored pack.",
+    "Structural audit and release self-test validate recorded conditions only."
+  ]
+}
