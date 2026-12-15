@@ -1,0 +1,207 @@
+{
+  "accessDate": "2026-12-16",
+  "license": "CC0 1.0 structured Lexeme data",
+  "licenseUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+  "wikidata": [
+    {
+      "lemma": "hotel",
+      "language": "Q9237",
+      "lexeme": "L481499",
+      "revision": 2351016447,
+      "sense": "L481499-S1",
+      "sourceGloss": "hotel",
+      "entityJsonSha256": "4f4f203b1a09ebd8144fbd07280645bcf5483d8c9d0a46bfaefbe39a529284c6",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/L481499.json?revision=2351016447"
+    },
+    {
+      "lemma": "terminal",
+      "language": "Q9237",
+      "lexeme": "L750376",
+      "revision": 2306023213,
+      "sense": "L750376-S1",
+      "sourceGloss": "terminal",
+      "entityJsonSha256": "cbe30aad2f922f9df02565933958e303bcad6f76331ebf8b4f9cb892e1f1ea55",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/L750376.json?revision=2306023213"
+    },
+    {
+      "lemma": "kaunter",
+      "language": "Q9237",
+      "lexeme": "L940940",
+      "revision": 2306021808,
+      "sense": "L940940-S1",
+      "sourceGloss": "counter",
+      "entityJsonSha256": "4b0a6f3d0fcdbb9d7e59f6ba791c1290ef6db3b6717f5a3212ca29a895e30085",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/L940940.json?revision=2306021808"
+    },
+    {
+      "lemma": "simpang",
+      "language": "Q9237",
+      "lexeme": "L1556639",
+      "revision": 2466016037,
+      "sense": "L1556639-S1",
+      "sourceGloss": "junction",
+      "entityJsonSha256": "05a0a02a9306f414f013d11e89204ab88fdd8af4769980ad3dd2f72f950beddf",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/L1556639.json?revision=2466016037"
+    },
+    {
+      "lemma": "peta",
+      "language": "Q9237",
+      "lexeme": "L689608",
+      "revision": 2297326323,
+      "sense": "L689608-S1",
+      "sourceGloss": "map",
+      "entityJsonSha256": "dd4dd1fe65caafc225c75199aff27d71b2730521046875d8960f4b2fe96e88e4",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/L689608.json?revision=2297326323"
+    },
+    {
+      "lemma": "lampu",
+      "language": "Q9237",
+      "lexeme": "L686522",
+      "revision": 2323376381,
+      "sense": "L686522-S1",
+      "sourceGloss": "lamp",
+      "entityJsonSha256": "de8ebae9e94c789c46797fa0a5385fc3f7991cdeabdfd678e717dcbf5ead8671",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/L686522.json?revision=2323376381"
+    },
+    {
+      "lemma": "isyarat",
+      "language": "Q9237",
+      "lexeme": "L652931",
+      "revision": 2296802983,
+      "sense": "L652931-S1",
+      "sourceGloss": "signal",
+      "entityJsonSha256": "10c908da1ec6aaaa1c74a0965e0fe373af3ad2e2f3f468371330a7cdaf4c1ea2",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/L652931.json?revision=2296802983"
+    },
+    {
+      "lemma": "arah",
+      "language": "Q9237",
+      "lexeme": "L664899",
+      "revision": 2424320941,
+      "sense": "L664899-S1",
+      "sourceGloss": "direction",
+      "entityJsonSha256": "89bb991325551ff8f7e0376320fa8ba0fcf30f7d5489ba7fb8857b1a93577bb5",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/L664899.json?revision=2424320941"
+    },
+    {
+      "lemma": "jarak",
+      "language": "Q9237",
+      "lexeme": "L473493",
+      "revision": 2306979253,
+      "sense": "L473493-S1",
+      "sourceGloss": "distance",
+      "entityJsonSha256": "347b8eb043fefe694a56c30392f7d24f27f924f32d69e666f58890fc568d000b",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/L473493.json?revision=2306979253"
+    },
+    {
+      "lemma": "tingkat",
+      "language": "Q9237",
+      "lexeme": "L690614",
+      "revision": 2303209548,
+      "sense": "L690614-S1",
+      "sourceGloss": "level; floor; tier",
+      "entityJsonSha256": "453b6c9196c9fd625b554842a55f00dc0da4940243fcc9dc6c83067855144814",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/L690614.json?revision=2303209548"
+    },
+    {
+      "lemma": "masuk",
+      "language": "Q9237",
+      "lexeme": "L479832",
+      "revision": 2483288099,
+      "sense": "L479832-S1",
+      "sourceGloss": "to enter",
+      "entityJsonSha256": "1b1aa0aed87624f1f731df9c258e5314b479b4e38b7a8364e9d9ad4b4080ab4c",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/L479832.json?revision=2483288099"
+    },
+    {
+      "lemma": "keluar",
+      "language": "Q9237",
+      "lexeme": "L31549",
+      "revision": 2296814930,
+      "sense": "L31549-S1",
+      "sourceGloss": "to exit",
+      "entityJsonSha256": "6909469342b5cb97a16c10c62b91a601a9b58e8b7e0dfb8571c4017bc1ec2511",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/L31549.json?revision=2296814930"
+    },
+    {
+      "lemma": "tunggu",
+      "language": "Q9237",
+      "lexeme": "L691922",
+      "revision": 2287730240,
+      "sense": "L691922-S1",
+      "sourceGloss": "to wait",
+      "entityJsonSha256": "f04e1b422c9dfb0b7df5eeb1a20765063d2e1cec9f35bdf350463ef510a490e4",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/L691922.json?revision=2287730240"
+    },
+    {
+      "lemma": "sampai",
+      "language": "Q9237",
+      "lexeme": "L1196218",
+      "revision": 2297467569,
+      "sense": "L1196218-S1",
+      "sourceGloss": "to reach; to arrive",
+      "entityJsonSha256": "bf7d325bb9acd1f300be1e2c9b64f1eeec7decf249ef1dd3d46076df9f8bc88a",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/L1196218.json?revision=2297467569"
+    },
+    {
+      "lemma": "lewat",
+      "language": "Q9237",
+      "lexeme": "L1420650",
+      "revision": 2329381050,
+      "sense": "L1420650-S1",
+      "sourceGloss": "late",
+      "entityJsonSha256": "c9fcf4e87c20fa74a27e259b5651fabbdb77db11ab67723516eb8d466fb4f38c",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/L1420650.json?revision=2329381050"
+    },
+    {
+      "lemma": "kunci",
+      "language": "Q9237",
+      "lexeme": "L457406",
+      "revision": 2290553115,
+      "sense": "L457406-S1",
+      "sourceGloss": "key",
+      "entityJsonSha256": "ba8f1d83bddc486f404708134815cbe33608ddce66aa0a9bbfa0c33f1f23968a",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/L457406.json?revision=2290553115"
+    },
+    {
+      "lemma": "alamat",
+      "language": "Q9237",
+      "lexeme": "L1562777",
+      "revision": 2515047711,
+      "sense": "L1562777-S1",
+      "sourceGloss": "address",
+      "entityJsonSha256": "d391cbd1fa7bb6c42091ca15e0c7893d0a1f9ffea931a6932729c807d0beec8f",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/L1562777.json?revision=2515047711"
+    },
+    {
+      "lemma": "nombor",
+      "language": "Q9237",
+      "lexeme": "L482192",
+      "revision": 2336342805,
+      "sense": "L482192-S1",
+      "sourceGloss": "number",
+      "entityJsonSha256": "9303c902b03bf99de89bfe63cde9caf20ae4a20896d44f7b3346c36a3c050dae",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/L482192.json?revision=2336342805"
+    },
+    {
+      "lemma": "telefon",
+      "language": "Q9237",
+      "lexeme": "L313311",
+      "revision": 2311408912,
+      "sense": "L313311-S1",
+      "sourceGloss": "telephone",
+      "entityJsonSha256": "dcf06219aeab2ce13442b4443af0459648465fc2d3a531e4fadb6a1f195f434e",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/L313311.json?revision=2311408912"
+    },
+    {
+      "lemma": "pejabat",
+      "language": "Q9237",
+      "lexeme": "L676847",
+      "revision": 2315270307,
+      "sense": "L676847-S1",
+      "sourceGloss": "office",
+      "entityJsonSha256": "db32693d1e7e6b31f423b89f2dfa82eb67c4c326cab65ddf6b02bc7be7900c43",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/L676847.json?revision=2315270307"
+    }
+  ]
+}
