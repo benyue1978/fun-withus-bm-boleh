@@ -33,12 +33,42 @@ async function start() {
   if (import.meta.env.PROD && "serviceWorker" in navigator) {
     const staleKey = "bm-boleh-offline-stale-build";
     const staleBuild = () => { try { return localStorage.getItem(staleKey); } catch { return null; } };
+    let incomplete = false;
     const updateFailed = () => {
       try { localStorage.setItem(staleKey, import.meta.env.VITE_BUILD_ID); } catch { /* Storage may be disabled. */ }
-      report("The content update could not be saved. The previous cached version remains available if complete.");
+      if (!incomplete) report("The content update could not be saved. The previous cached version remains available if complete.");
     };
-    const statusFor = (type: string, build?: string) => {
-      if (type === "OFFLINE_CACHE_READY") {
+    // Only a response to the latest verification request can clear a warning.
+    // Unsolicited worker messages invalidate any earlier verification in flight.
+    let verification = 0;
+    const incompleteNotice = () => {
+      incomplete = true;
+      report("Some offline content is unavailable. Reconnect to repair the cache.");
+    };
+    const requestStatus = () => {
+      const controller = navigator.serviceWorker.controller;
+      if (controller) controller.postMessage({ type: "OFFLINE_CACHE_STATUS", requestId: ++verification });
+    };
+    const statusFor = (type: string, build?: string, requestId?: number) => {
+      if (type === "OFFLINE_CACHE_UPDATE_FAILED") {
+        updateFailed();
+        return;
+      }
+      if (requestId === undefined) {
+        if (type === "OFFLINE_CACHE_INVALIDATED" || type === "OFFLINE_CACHE_INCOMPLETE") {
+          ++verification;
+          incompleteNotice();
+          if (type === "OFFLINE_CACHE_INVALIDATED") requestStatus();
+        } else if (type === "OFFLINE_CACHE_CHANGED") {
+          requestStatus();
+        }
+        return;
+      }
+      if (requestId !== verification) return;
+      if (type === "OFFLINE_CACHE_INCOMPLETE") {
+        incompleteNotice();
+      } else if (type === "OFFLINE_CACHE_READY") {
+        incomplete = false;
         const stale = staleBuild();
         if (stale && build && stale !== build) {
           try { localStorage.removeItem(staleKey); } catch { /* Storage may be disabled. */ }
@@ -47,16 +77,16 @@ async function start() {
           report("The content update could not be saved. The previous cached version remains available if complete.");
         else report(navigator.onLine ? "Offline content is ready." : "Offline. Cached content is available.");
       }
-      if (type === "OFFLINE_CACHE_UPDATE_FAILED") updateFailed();
-      if (type === "OFFLINE_CACHE_INCOMPLETE")
-        report("Some offline content is unavailable. Reconnect to repair the cache.");
     };
     navigator.serviceWorker.addEventListener("message", event => {
-      if (event.data && typeof event.data.type === "string") statusFor(event.data.type, event.data.buildId);
+      if (event.data && typeof event.data.type === "string")
+        statusFor(event.data.type, event.data.buildId, event.data.requestId);
     });
-    const requestStatus = () => navigator.serviceWorker.controller?.postMessage({ type: "OFFLINE_CACHE_STATUS" });
     navigator.serviceWorker.addEventListener("controllerchange", requestStatus);
-    window.addEventListener("offline", () => report("Offline. Checking cached content."));
+    window.addEventListener("offline", () => {
+      if (!incomplete) report("Offline. Checking cached content.");
+      requestStatus();
+    });
     window.addEventListener("online", requestStatus);
     requestStatus();
     if (!navigator.onLine && navigator.serviceWorker.controller) return;
@@ -68,7 +98,7 @@ async function start() {
         installing?.addEventListener("statechange", () => {
           if (installing.state === "redundant") {
             if (registration.active) updateFailed();
-            else report("Offline caching is unavailable. Reconnect to try again.");
+            else if (!incomplete) report("Offline caching is unavailable. Reconnect to try again.");
           }
           if (installing.state === "activated") requestStatus();
         });
@@ -77,7 +107,7 @@ async function start() {
       registration.addEventListener("updatefound", watch);
       requestStatus();
     } catch {
-      report("Offline caching is unavailable. Reconnect to try again.");
+      if (!incomplete) report("Offline caching is unavailable. Reconnect to try again.");
     }
   }
 }

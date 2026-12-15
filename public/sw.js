@@ -85,7 +85,7 @@ self.addEventListener("activate", event => {
     await Promise.all(names.filter(name => name !== CACHE_NAME && name !== previous)
       .map(name => caches.delete(name)));
     await self.clients.claim();
-    await notify("OFFLINE_CACHE_READY");
+    await notify("OFFLINE_CACHE_CHANGED");
   })());
 });
 
@@ -98,9 +98,9 @@ self.addEventListener("message", event => {
       for (const file of manifest.files) {
         await verified(await cache.match(assetUrl(file.path)), file.sha256);
       }
-      event.source?.postMessage({ type: "OFFLINE_CACHE_READY", packVersion: PACK_VERSION, buildId: BUILD_ID });
+      event.source?.postMessage({ type: "OFFLINE_CACHE_READY", packVersion: PACK_VERSION, buildId: BUILD_ID, requestId: event.data.requestId });
     } catch {
-      event.source?.postMessage({ type: "OFFLINE_CACHE_INCOMPLETE", packVersion: PACK_VERSION });
+      event.source?.postMessage({ type: "OFFLINE_CACHE_INCOMPLETE", packVersion: PACK_VERSION, requestId: event.data.requestId });
     }
   })());
 });
@@ -116,12 +116,13 @@ self.addEventListener("fetch", event => {
     try {
       manifest = await readManifest(cache);
     } catch {
-      await notify("OFFLINE_CACHE_INCOMPLETE");
+      await notify("OFFLINE_CACHE_INVALIDATED");
       try {
         // Restore only the manifest pinned by this worker. Each asset is verified below.
         const response = await verified(await fetch(new Request(manifestUrl, { cache: "no-store" })), MANIFEST_SHA256);
         await cache.put(manifestUrl, response);
         manifest = await readManifest(cache);
+        await notify("OFFLINE_CACHE_CHANGED");
       } catch {
         return new Response("Offline cache unavailable. Reconnect to repair it.", { status: 503 });
       }
@@ -150,10 +151,11 @@ self.addEventListener("fetch", event => {
     try {
       return await verified(await cache.match(target), file.sha256);
     } catch {
-      await notify("OFFLINE_CACHE_INCOMPLETE");
+      await notify("OFFLINE_CACHE_INVALIDATED");
       try {
         const response = await verified(await fetch(new Request(target, { cache: "no-store" })), file.sha256);
         await cache.put(target, response.clone());
+        await notify("OFFLINE_CACHE_CHANGED");
         return response;
       } catch {
         return new Response("This part of the offline cache is unavailable. Reconnect to repair it.", { status: 503 });

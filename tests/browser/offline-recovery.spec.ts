@@ -198,6 +198,7 @@ test("evicted content reports incomplete and repairs online without touching pro
   await context.setOffline(false);
   const repaired = await page.evaluate(async () => (await fetch("/content/smoke-pack/smoke-pack-1.json")).json());
   expect(repaired.version).toBe("smoke-pack-1");
+  await expect(page.getByText("Offline content is ready.")).toBeVisible();
   const count = await page.evaluate(async adapterUrl => {
     const { IndexedDBProgressRepository } = await import(adapterUrl);
     return (await new IndexedDBProgressRepository().readAttempts("profile-1")).length;
@@ -325,4 +326,46 @@ test("verified cached learner projection supports local selection and feedback o
     accepted: { outcome: "accepted", feedback: "Synthetic accepted feedback for structural testing." },
     rejected: { outcome: "rejected", feedback: "Synthetic rejected feedback for structural testing." },
     invalid: { outcome: "unmatched", feedback: undefined }, projectionHasRoutes: false });
+});
+
+test("incomplete warnings survive reordered events until the latest verification succeeds", async ({ page }) => {
+  await page.goto("/");
+  await page.waitForFunction(() => navigator.serviceWorker.controller !== null);
+  await expect(page.getByText("Offline content is ready.")).toBeVisible();
+  const ids = await page.evaluate(() => {
+    const controller = navigator.serviceWorker.controller!;
+    const requests: number[] = [];
+    // Hold status requests so the test can deliver responses in any order.
+    Object.defineProperty(controller, "postMessage", { configurable: true,
+      value: (message: { type: string; requestId: number }) => {
+        if (message.type === "OFFLINE_CACHE_STATUS") requests.push(message.requestId);
+      } });
+    const send = (data: object) => navigator.serviceWorker.dispatchEvent(new MessageEvent("message", { data }));
+    send({ type: "OFFLINE_CACHE_CHANGED" }); // A change requests verification.
+    send({ type: "OFFLINE_CACHE_INVALIDATED" }); // Invalidates the earlier request.
+    window.dispatchEvent(new Event("offline"));
+    return requests;
+  });
+  expect(ids).toHaveLength(3);
+  const warning = page.getByText("Some offline content is unavailable. Reconnect to repair the cache.");
+  await expect(warning).toBeVisible();
+  await page.evaluate(id => {
+    navigator.serviceWorker.dispatchEvent(new MessageEvent("message", {
+      data: { type: "OFFLINE_CACHE_READY", requestId: id },
+    }));
+    navigator.serviceWorker.dispatchEvent(new MessageEvent("message", { data: { type: "OFFLINE_CACHE_CHANGED" } }));
+  }, ids[0]);
+  await expect(warning).toBeVisible();
+  const latest = await page.evaluate(() => {
+    const controller = navigator.serviceWorker.controller!;
+    const received: number[] = [];
+    Object.defineProperty(controller, "postMessage", { configurable: true,
+      value: (message: { requestId: number }) => received.push(message.requestId) });
+    navigator.serviceWorker.dispatchEvent(new MessageEvent("message", { data: { type: "OFFLINE_CACHE_CHANGED" } }));
+    return received[0];
+  });
+  await page.evaluate(id => navigator.serviceWorker.dispatchEvent(new MessageEvent("message", {
+    data: { type: "OFFLINE_CACHE_READY", requestId: id },
+  })), latest);
+  await expect(page.getByText("Offline content is ready.")).toBeVisible();
 });
