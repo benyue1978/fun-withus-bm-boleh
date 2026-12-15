@@ -27,3 +27,7 @@ Design evidence establishes the proposed interaction. Production browser behavio
 ## Existing draft work
 
 Draft PRs #70 (DES-04), #71 (DES-05) and #72 (DES-08) predate this decision. Their packet statements requiring native Figma edits, exports or cloud synchronization are superseded for acceptance by this handoff. Preserve those observations as historical evidence. Before any of these PRs is accepted, bring its packet up to date with the repository source, reproducible browser captures and outstanding findings, then obtain an independent recheck at the new revision. Existing local studies and historical screenshots do not by themselves satisfy the remaining acceptance criteria. Update the linked Issues and PR descriptions to match this decision after DES-12 merges.
+
+## DES-11 final handoff
+
+The DES-08, DES-09 and DES-10 accepted revisions, source hashes, capture indexes, five review lenses, prior findings and evidence limits are assembled in [the DES-11 packet](../../artifacts/DES-11/README.md) and its [source manifest](../../artifacts/DES-11/source-manifest.json). The independent five-lens review passed at 5ae88366f8c488af2181a3003a0fc45bd86726c8. DES11-R2 is closed and DES11-R1 is deferred as a nonblocking source-reference follow-up. FONT-01 was accepted separately. The handoff covers design evidence and does not establish learner preference, language approval or production behavior.
