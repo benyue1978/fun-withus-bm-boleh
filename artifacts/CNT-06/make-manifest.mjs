@@ -2,6 +2,18 @@ import { readFileSync, writeFileSync } from "node:fs";
 import { createHash } from "node:crypto";
 import { execFileSync } from "node:child_process";
 const sha = path => createHash("sha256").update(readFileSync(path)).digest("hex");
+if (process.argv.includes("--check")) {
+  const manifest = JSON.parse(readFileSync("artifacts/CNT-06/author-manifest.json", "utf8"));
+  for (const item of [...manifest.dependencies, ...manifest.outputs]) {
+    if (sha(item.path) !== item.sha256) throw Error("Manifest hash mismatch: " + item.path);
+  }
+  for (const item of manifest.dependencies) {
+    const bytes = execFileSync("git", ["show", item.revision + ":" + item.path]);
+    if (createHash("sha256").update(bytes).digest("hex") !== item.sha256) throw Error("Manifest revision mismatch: " + item.path);
+  }
+  console.log("Verified manifest dependency revisions and output hashes");
+  process.exit(0);
+}
 const paths = [
   "content/schema/content.schema.v1.2.0.json", "content/schema/learner-projection.v1.2.0.schema.json",
   "content/schema/evaluation-manifest.v1.2.0.schema.json", "content/templates/puzzle-template-contracts.v1.0.0.json",
@@ -43,7 +55,7 @@ const manifest = {
     "Qualified Malay-editor review, rights clearance and real learner validation remain separate gates"],
   dependencies, outputs,
   verification: ["node artifacts/CNT-06/build.mjs", "python3 artifacts/CNT-06/verify-sources.py",
-    "node artifacts/CNT-06/make-manifest.mjs", "shasum -a 256 -c artifacts/CNT-06/SHA256SUMS"],
+    "node artifacts/CNT-06/make-manifest.mjs", "node artifacts/CNT-06/make-manifest.mjs --check", "shasum -a 256 -c artifacts/CNT-06/SHA256SUMS"],
   limits: "Fragment schema and lexical-source checks do not establish naturalness, legal clearance for other assets, or release eligibility."
 };
 writeFileSync("artifacts/CNT-06/author-manifest.json", JSON.stringify(manifest, null, 2) + "\n");

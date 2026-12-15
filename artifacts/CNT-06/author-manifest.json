@@ -142,7 +142,7 @@
     },
     {
       "path": "artifacts/CNT-06/source-verification.json",
-      "sha256": "cdb8f167ab715d769dd27b9479ef663b84c0f3cbef489dfbb05087bc1302af9b"
+      "sha256": "18e1876568f1adfd7aa370e276fb9613cb8a49ade79fd6bdd1cf6af73edb4a9f"
     },
     {
       "path": "artifacts/CNT-06/build.mjs",
@@ -154,13 +154,14 @@
     },
     {
       "path": "artifacts/CNT-06/make-manifest.mjs",
-      "sha256": "163c0b7271d6279903dc2dcd10957affd68cd134eb02e9c1adda9e6c3d8cee63"
+      "sha256": "b6c1b1d99485417204c6c661d6b74d7cbc89ec6cea3f1d6f10439e8dc67387b3"
     }
   ],
   "verification": [
     "node artifacts/CNT-06/build.mjs",
     "python3 artifacts/CNT-06/verify-sources.py",
     "node artifacts/CNT-06/make-manifest.mjs",
+    "node artifacts/CNT-06/make-manifest.mjs --check",
     "shasum -a 256 -c artifacts/CNT-06/SHA256SUMS"
   ],
   "limits": "Fragment schema and lexical-source checks do not establish naturalness, legal clearance for other assets, or release eligibility."

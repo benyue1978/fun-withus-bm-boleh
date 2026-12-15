@@ -25,6 +25,7 @@ pnpm install --frozen-lockfile
 node artifacts/CNT-06/build.mjs
 python3 artifacts/CNT-06/verify-sources.py
 node artifacts/CNT-06/make-manifest.mjs
+node artifacts/CNT-06/make-manifest.mjs --check
 shasum -a 256 -c artifacts/CNT-06/SHA256SUMS
 ```
 
