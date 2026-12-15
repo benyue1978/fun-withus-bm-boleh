@@ -10,8 +10,10 @@
 | Supporting UX proposal (historical reference) | `docs/design/UX_REDESIGN_AND_LEARNER_JOURNEY.md` · blob `a7e6067a66a03f8cef98dae086055dfe6e4d62e4` · SHA-256 `3976f99900d21cd07233506676351062b98feea5e06e22c140a3df220f5ffaa5` |
 | DES-02 fixture | [Day 08](../DES-02/day-08-fixture.v1.0.0.json) · blob `152df7eb73ca261a1e8aa8178993cac655ef52e5` · SHA-256 `f851a39f71e5ed9abd579b6d439c59e69b7c2f30940f59367a4159c81cb8c673` |
 | Comparison reference | [Figma board 38:119](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=38-119), file `cwUY3KdHl2cvPVztpe6Vu7`, page `35:119`; dated board export in [draft PR #55](https://github.com/benyue1978/fun-withus-bm-boleh/pull/55). The board is a reference, not the source of this SVG. |
-| Native frame | [City Signal · selected A](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=78-455) · page 03, node `78:454` · frame `78:455` |
+| Native frame | [City Signal · selected A](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=84-62) · page 03, node `78:454` · frame `84:62` |
 | Portable vector source | [city-signal.svg](city-signal.svg) · SHA-256 `3deebfde0b176a3e7e5c48d66c3626f4a668be87f43376913db65bf831eec4da` |
+| Figma import source | [city-signal-figma.svg](city-signal-figma.svg) · SHA-256 `5152c4cd49e0d76d8c12c471e11052d8efbfad4dbc2a97805bd6a592759f14b9` |
+| Historical native export · 2026-12-15 | [PNG, 740 × 850](2026-12-15/figma-city-signal.png) · SHA-256 `3fae09f901277b0b09f1294cca61f8ff4b6c12cd3f310212523d6c19a18f606e` · old frame `78:455` |
 | Render · 2026-12-15 | [PNG, 740 × 850](2026-12-15/city-signal.png) · SHA-256 `accdc8c60f58a45b4141f6efd78f5ed3b661b0401664e51de615ef6cc316d521` |
 
 The SVG keeps text as text and uses separately named groups for navigation, round banner, progress, question, choices and actions. The render used `rsvg-convert` 2.63.4. Reproduce from the repository root with `rsvg-convert artifacts/DES-04/city-signal.svg -o artifacts/DES-04/2026-12-15/city-signal.png`. Font availability can affect rendering. The display stack requests Barlow Condensed with local fallbacks; the text is editable and no font binaries are included.
@@ -43,10 +45,17 @@ Use native grouped choices with visible focus, accessible selection state and ke
 
 ## Native handoff and review
 
-The coordinator imported the [SVG](city-signal.svg) into the native frame on page 03 and visually inspected the full City Signal selected-A render in the editor. A fresh Chrome tab showed the page and layer names. The frame position was aligned to X 0 / Y 0. This establishes visual presence and the observed layer names. Full text editability, exact native object structure and version history remain unverified.
+The old frame `78:455` was exported through Figma's File → Export dialog. Its display typography differed from the portable render because the import did not preserve the CSS class. The explicit-attribute source renders identically to the original under `rsvg-convert`. The coordinator replaced the old frame with `84:62`, named it and aligned it to X 0 / Y 0. The title was inspected as an editable Text layer using Barlow Condensed Bold. A fresh tab showed the replacement frame and its PNG export setting.
 
-The native PNG export attempt yielded no downloaded file. The dated [PNG](2026-12-15/city-signal.png) is the local `rsvg-convert` render of the portable SVG, with the hash recorded above. It is not a native Figma export. The SVG keeps text and shapes separate in its own source, but import can change text or grouping.
-
-DES-04 remains draft pending independent visual review and the remaining native verification. Inspect native text and shapes, compare a native export with the SVG render, and record the file/node/version and dated export when available. Route differences back for correction and independent recheck. No player-facing code, runtime accessibility test, qualified Malay approval or learner validation is claimed.
+The historical native PNG above does **not** represent the replacement frame. A dated native export of `84:62` and a named version after that replacement remain outstanding. The local PNG is a separate portable render. Record the new export hash, inspect its text and shapes, and route the final revision for independent recheck before acceptance. No player-facing code, runtime accessibility test, qualified Malay approval or learner validation is claimed.
 
 The independent visual reviewer should check fixture copy/order, hierarchy and selected-state meaning, static links, time boundaries, journey and recovery, and the native-source limitation. Record the exact reviewed revision, findings, dispositions and recheck.
+
+## Independent review record
+
+| ID | Severity | Reviewed revision | Evidence | Disposition |
+| --- | --- | --- | --- | --- |
+| DES04-R1 | S2 | `89b5dda` | Native export of `78:455` has a broad display face; portable source requests Barlow Condensed. | Open. Replacement `84:62` has a verified Barlow title; matching native export and shape inspection remain required. |
+| DES04-R2 | S3 | `89b5dda` | Native PNG and import source were missing from the README inventory. | Documentation updated here; independent recheck pending. |
+
+Reviewer: independent visual and journey agent. The review covered fixture relationships, timing, the learner path, handoff and portable sources. The reviewer found no runtime or learner validation evidence; neither is asserted here. The original reviewer or a documented independent substitute must recheck each finding against the final revision.
