@@ -1,0 +1,64 @@
+{
+  "format": "bm-boleh-content-author-sample-validation",
+  "version": "1.0.0",
+  "scope": "Day 08 target and step 1 author patch in a synthetic complete-pack scaffold; internal audit only.",
+  "inputs": [
+    {
+      "path": "artifacts/CONTENT-OPS-01/sample-author-packet.v1.2.0.json",
+      "sha256": "191032508930fa4d9d17e292c9968bc7d067bfca643eb12641a5e35504b5e16f"
+    },
+    {
+      "path": "artifacts/CONTENT-OPS-01/build-sample.mjs",
+      "sha256": "65e22a61674518ed4bc9dcfec15e08a024d798299147e977a04f835387e00af5"
+    }
+  ],
+  "generated": [
+    {
+      "role": "pack",
+      "filename": "sample-pack.v1.2.0.json",
+      "sha256": "d972d196f97b40225a01be62152e6ab88ebe11da26eee28ed4c61d977c10f1e0"
+    },
+    {
+      "role": "learnerProjection",
+      "filename": "learner-projection.v1.2.0.json",
+      "sha256": "2305f2783606c4e862047adfc8e07002f805152038a65ab3958f1abc1d5010f4"
+    },
+    {
+      "role": "evaluationManifest",
+      "filename": "evaluation-manifest.v1.2.0.json",
+      "sha256": "9e0763a5465f383784a40b2abb4d834862d8297185c0a79a635302c9c8970b90"
+    }
+  ],
+  "contentVersion": {
+    "id": "content-ops-01-sample-pack-version-1",
+    "packId": "content-ops-01-sample-pack",
+    "packVersion": "1.2.1",
+    "canonicalChecksum": "59d9abf227aaff7e74efc3712735753525bd044dedb56763e7bb43e27afe2827",
+    "puzzleVersionId": "edition-08-puzzle-01-version-1",
+    "puzzleChecksum": "34c0ef2cc10c3204c254680d007ab9fb66c7108f7339549af3a5b1183918ca38"
+  },
+  "audit": {
+    "structuralStatus": "pass",
+    "candidateStatus": "blocked",
+    "errorIds": [
+      "PROV-USAGE-001",
+      "WORDCOUNT-SPARK-001"
+    ],
+    "blockerIds": [
+      "REVIEW-STATUS-001",
+      "RIGHTS-STATUS-001"
+    ],
+    "findingCounts": {
+      "PROV-USAGE-001": 141,
+      "REVIEW-STATUS-001": 1040,
+      "RIGHTS-STATUS-001": 141,
+      "WORDCOUNT-SPARK-001": 30
+    }
+  },
+  "limits": [
+    "Synthetic scaffold is not teaching content.",
+    "Spark word counts and source usage remain audit errors.",
+    "Unknown rights and missing qualified review block candidate use.",
+    "No Malay accuracy, rights clearance or learner validation is established."
+  ]
+}
