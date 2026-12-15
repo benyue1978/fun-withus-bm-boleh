@@ -1,0 +1,43 @@
+{
+  "format": "bm-boleh-cnt20-verification-v1",
+  "result": "pass",
+  "subjectCounts": {
+    "target": 35,
+    "linguistic": 70,
+    "step": 35,
+    "answerVariant": 70,
+    "transfer": 35,
+    "highlight": 35,
+    "spark": 7
+  },
+  "sourceChecks": {
+    "pinnedSources": 35,
+    "networkVerification": "source-verification.json",
+    "historicalPrpmUnknown": 15
+  },
+  "finding": {
+    "id": "CNT20-R1",
+    "severity": "S2",
+    "originalSubject": "edition-06-review-2",
+    "disposition": "fixed-verified",
+    "acceptedMergeRevision": "55146e3887d6c5346a8de6d34018babbf5c35e24",
+    "recheckRecord": "sidecar.json#/findings/0/recheck"
+  },
+  "checks": [
+    "node artifacts/CNT-20/validate.mjs --self-test: pass, 8 negative fixtures",
+    "sh artifacts/CNT-20/verify-archive.sh: pass, staged Git archive without Git environment or history",
+    "python3 artifacts/CNT-20/verify-sources.py: pass, 35 pinned public sources",
+    "pnpm exec eslint artifacts/CNT-20/build.mjs artifacts/CNT-20/validate.mjs: pass",
+    "pnpm lint: pass",
+    "pnpm typecheck: pass",
+    "pnpm unit: pass, 95 Vitest tests and 48 Node tests",
+    "pnpm content-audit: pass, deterministic fixtures",
+    "pnpm build: pass, existing large-chunk warning",
+    "git diff --cached --check: pass"
+  ],
+  "limits": [
+    "Browser smoke was not run locally because the shared browser ports are reserved. The required hosted CI runs it.",
+    "No qualified Malay-editor approval, legal clearance or learner validation is established.",
+    "The sidecar requires independent PR review before acceptance."
+  ]
+}

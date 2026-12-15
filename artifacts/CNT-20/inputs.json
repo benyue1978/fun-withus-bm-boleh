@@ -1,0 +1,122 @@
+[
+  {
+    "path": "content/drafts/cnt-01-target-graph.json",
+    "sha256": "45146b48e0d468d2f825b6c4b5f850ca34f844bdfa54bfa257b7bd308e1acac7",
+    "revision": "247f41fccc7f051bcd70a19defa93fc3559b635c"
+  },
+  {
+    "path": "content/drafts/cnt-02-sparks.json",
+    "sha256": "11c7990815ab4cc36eadc050f0382ea8f4aae0c721d7804f136ca7c6f512230b",
+    "revision": "4049166a1075b1bc0c48d06bf5e01393e0aa4a63"
+  },
+  {
+    "path": "content/drafts/cnt-03-puzzles-transfer.json",
+    "sha256": "7531650f529d00aacd5962b81867fb1fd30a8a1a80cf5d94762cb8058e66ea49",
+    "revision": "5b199d637aea5fd4900b95f3cdedb8e5a6ada5bf"
+  },
+  {
+    "path": "content/drafts/cnt-04-target-graph.json",
+    "sha256": "36ebc5d29bac9f4d97e62e84a12f3894cdb0fb7155304d56160f7891f23fa6ae",
+    "revision": "5cd6360ea9bb89d10ca2bb56f873cbe32eb7c640"
+  },
+  {
+    "path": "content/drafts/cnt-05-puzzles-sparks.json",
+    "sha256": "bcd7a763cea40dfc3c725d16389e75fb18596e7143133af40f29ddd274dbc70d",
+    "revision": "09be57d4545e0bf9c6be529642596b171aadfb40"
+  },
+  {
+    "path": "artifacts/CNT-03/provenance-overlay.json",
+    "sha256": "8dcd231d46f63ee0aca294d6ffb899006e0a3f81c11adde584bd9322788faefd",
+    "revision": "ee039df77c0712366ae5eaec99d133e9b91813bd"
+  },
+  {
+    "path": "artifacts/CNT-05/provenance-overlay.json",
+    "sha256": "401a3f86f8f6280490ca1ab3716b8a74ab33b1b6f9489bae0fac27a859062b18",
+    "revision": "239bb85ad5e990dd21e2844c7ed8c2a41082c5a1"
+  },
+  {
+    "path": "artifacts/CNT-03/source-pins.json",
+    "sha256": "8de143235fe1537309d6df2bad9a55993561ac9cee6340f3db2aee3b06f98a47",
+    "revision": "ee039df77c0712366ae5eaec99d133e9b91813bd"
+  },
+  {
+    "path": "artifacts/CNT-04/source-pins.json",
+    "sha256": "a6bea58536fff28b4175568b2a38087d20e6eeda1b428e58a05d7ffe0bf0332c",
+    "revision": "5cd6360ea9bb89d10ca2bb56f873cbe32eb7c640"
+  },
+  {
+    "path": "artifacts/CNT-05/word-count.mjs",
+    "sha256": "a9fff46a5389ed16aab0e92274092c837a2b4c8fae5796567ddfd49e5d35f638",
+    "revision": "239bb85ad5e990dd21e2844c7ed8c2a41082c5a1"
+  },
+  {
+    "path": "content/schema/content.schema.v1.2.0.json",
+    "sha256": "559b3a031ff2a80edd860faa1d672ec91e11bf8dafb79511ced72a1485f4a8c8",
+    "revision": "e4bb163e9d55449a264e2cd32fb939dee8593602"
+  },
+  {
+    "path": "content/templates/puzzle-template-contracts.v1.0.0.json",
+    "sha256": "a41d302bc3ec921339bb69df0b150912fea354888d6a60915ee568b218559cab",
+    "revision": "d347e20cfdf3d53803bf9c190b1d0baea0be5e14"
+  },
+  {
+    "path": "skills/bm-boleh-content-author/SKILL.md",
+    "sha256": "76146556c651727b04780774620691bed79c7261b4e08c056346216e8fde522f",
+    "revision": "4f7ee8f99e849da7dc67d79e5b1a8bdf7837cde4"
+  },
+  {
+    "path": "skills/bm-boleh-content-review/SKILL.md",
+    "sha256": "e61d92f9bed3578ca7c10027de9720046eb18d3c8a6e7c2e1fa3ce7b104b27a2",
+    "revision": "de45ff8b85d3578a89bc408ada390c6ea6553b95"
+  },
+  {
+    "path": "skills/bm-boleh-content-operations/SKILL.md",
+    "sha256": "2da20060801145f77da0eef2649095bff4d98265dc3b6aefd2f38ff99150eb8d",
+    "revision": "e7b2737d90ea52d40caacfeac09c19a8f86a8ee2"
+  },
+  {
+    "path": "artifacts/CNT-01/author-manifest.json",
+    "sha256": "c07871ae2dd4a444be437acd4ddc9a60b5b287148abc7c1cb3e593daeb59cc48",
+    "revision": "fbec1b1db40eed8c1f85525e28650343d9fadc90"
+  },
+  {
+    "path": "artifacts/CNT-02/author-manifest.json",
+    "sha256": "507c056202ddc41c6137da202486e06ad540c51b8a3da553710799880307da75",
+    "revision": "4049166a1075b1bc0c48d06bf5e01393e0aa4a63"
+  },
+  {
+    "path": "artifacts/CNT-03/author-manifest.json",
+    "sha256": "0e4dfe699a570c7c847227af0fd276e4fdb2945dfbd2489aecc4e445dd7704dc",
+    "revision": "5b199d637aea5fd4900b95f3cdedb8e5a6ada5bf"
+  },
+  {
+    "path": "artifacts/CNT-04/author-manifest.json",
+    "sha256": "c183770c2321699d662d7d93d66212e6a53cf354f0d4ac05340de56efdbd7e27",
+    "revision": "5cd6360ea9bb89d10ca2bb56f873cbe32eb7c640"
+  },
+  {
+    "path": "artifacts/CNT-05/author-manifest.json",
+    "sha256": "afff71f61243148e0713f3d04ffa9c08e60deb36191f7abcd3de6bce841ded8b",
+    "revision": "09be57d4545e0bf9c6be529642596b171aadfb40"
+  },
+  {
+    "path": "content/overrides/cnt-25-transport-transfer.json",
+    "sha256": "4c9f7329de747c869e541e1fe2349a07187bc59b719de771aabed3c9a1f45eac",
+    "revision": "951ac7441d997fa2819d435cf07278a578e2b288"
+  },
+  {
+    "path": "artifacts/CNT-25/apply.mjs",
+    "sha256": "5713905d94744ead36dc0f1319bdc36f65efa19a10369334aa0d723d959d30f0",
+    "revision": "951ac7441d997fa2819d435cf07278a578e2b288"
+  },
+  {
+    "path": "artifacts/CNT-25/review.json",
+    "sha256": "949ebc9292cc2bce7bdb8e4969d7f5aa5c6274c1f430347e99251d305fda49ff",
+    "revision": "bbcc2f3b8d9966797ccf0285ad6772ced728f210"
+  },
+  {
+    "path": "artifacts/CNT-25/verification.json",
+    "sha256": "0f587b5dd0bafdcf416256969510220212529fe33fdcbda119d5302e436b093b",
+    "revision": "951ac7441d997fa2819d435cf07278a578e2b288"
+  }
+]

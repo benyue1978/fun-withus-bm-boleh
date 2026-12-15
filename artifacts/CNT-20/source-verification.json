@@ -1,0 +1,295 @@
+{
+  "format": "bm-boleh-source-check-v1",
+  "result": "pass",
+  "sources": [
+    {
+      "id": "cnt03-source-l476788",
+      "permission": "structured-lexical-facts",
+      "sense": "L476788-S1",
+      "revision": 2347547496,
+      "sha256": "36a039a82f02d052ebbbb76621d41c4907a2d9defdf8547e09caf45f8ebfb7f0",
+      "lemma": "pagi"
+    },
+    {
+      "id": "cnt03-source-l1149432",
+      "permission": "structured-lexical-facts",
+      "sense": "L1149432-S1",
+      "revision": 2296730137,
+      "sha256": "3d5fdc552663a77197c042866dd16435526f948cad0ab52bc09a4a0b07ef24af",
+      "lemma": "terima kasih"
+    },
+    {
+      "id": "cnt03-source-l664911",
+      "permission": "structured-lexical-facts",
+      "sense": "L664911-S1",
+      "revision": 2452883959,
+      "sha256": "aab92a564352ee4a69d2a66ac4c2a356a91ff93f2cb7f47db3dbd619ff246fda",
+      "lemma": "maaf"
+    },
+    {
+      "id": "cnt03-source-l1413123",
+      "permission": "structured-lexical-facts",
+      "sense": "L1413123-S1",
+      "revision": 2347448460,
+      "sha256": "db2cb06193a88b3058e88dc7a22f2e99023d67a5682f371fe16600f9ecfa24e7",
+      "lemma": "sila"
+    },
+    {
+      "id": "cnt03-source-l691973",
+      "permission": "structured-lexical-facts",
+      "sense": "L691973-S1",
+      "revision": 2448092869,
+      "sha256": "38d017cba8f99ff76450199957fde2f5ed589b9295704a86b2bf2c27e58cd012",
+      "lemma": "tolong"
+    },
+    {
+      "id": "cnt03-source-l692",
+      "permission": "structured-lexical-facts",
+      "sense": "L692-S1",
+      "revision": 2484136176,
+      "sha256": "ecdbb8db1d38adb5e8bd9c23dcfe3327effe803005136b79629e53e64ad003c8",
+      "lemma": "makan"
+    },
+    {
+      "id": "cnt03-source-l121404",
+      "permission": "structured-lexical-facts",
+      "sense": "L121404-S1",
+      "revision": 2354652359,
+      "sha256": "2d98738e4d0a5cef227b885457878c7d1432b6fa940936ef0f9aff26f6c1df40",
+      "lemma": "minum"
+    },
+    {
+      "id": "cnt03-source-l1037",
+      "permission": "structured-lexical-facts",
+      "sense": "L1037-S1",
+      "revision": 2383969204,
+      "sha256": "f5b69002e2d32d06d3a72f65dfaf56de46a028bde21a401109dd0fea23900b38",
+      "lemma": "air"
+    },
+    {
+      "id": "cnt03-source-l785",
+      "permission": "structured-lexical-facts",
+      "sense": "L785-S1",
+      "revision": 2306022654,
+      "sha256": "165c17300e64aa23807faa9e2f6d5ef9bbcce206019328409ed6f00b7d2334b4",
+      "lemma": "nasi"
+    },
+    {
+      "id": "cnt03-source-l311430",
+      "permission": "structured-lexical-facts",
+      "sense": "L311430-S1",
+      "revision": 2467983229,
+      "sha256": "ae9ef34b63a690f9a3aff0edbc3466b686fefe0823e10df7f18c723ed31b3f00",
+      "lemma": "kedai"
+    },
+    {
+      "id": "cnt03-source-l643280",
+      "permission": "structured-lexical-facts",
+      "sense": "L643280-S1",
+      "revision": 2456275582,
+      "sha256": "b3cdcb590ec4e670c37d334475b829391a28952d2304f53b19e7c245d2d1bda9",
+      "lemma": "kiri"
+    },
+    {
+      "id": "cnt03-source-l643277",
+      "permission": "structured-lexical-facts",
+      "sense": "L643277-S1",
+      "revision": 2299269955,
+      "sha256": "b6f9981658d8076a3da8e3240221528ac216035ef23e5abbc47a2e5984c7dc08",
+      "lemma": "kanan"
+    },
+    {
+      "id": "cnt03-source-talpco",
+      "permission": "attributed-spatial-reference",
+      "revision": "eb4746249830e2c0a8b192a464a74616da3e0453",
+      "sentenceId": 1249,
+      "files": [
+        {
+          "path": "zsm/data_zsm.txt",
+          "sha256": "1a9a73a6d5c4f50b3e8487685d4853f9ba896bc11cff2c67331b16731f8b63b2"
+        },
+        {
+          "path": "eng/data_eng.txt",
+          "sha256": "11b6d7820b7a1fa36c19578a0f4bc3ab3baa46392c6c2d5b2e0488e81a1cd5cc"
+        }
+      ]
+    },
+    {
+      "id": "cnt03-source-l483783",
+      "permission": "structured-lexical-facts",
+      "sense": "L483783-S1",
+      "revision": 2297078580,
+      "sha256": "1333a91e55706fd6b919813bfbc4537b3e8408efffd319920a497f8db4a45818",
+      "lemma": "belakang"
+    },
+    {
+      "id": "cnt03-source-l474862",
+      "permission": "structured-lexical-facts",
+      "sense": "L474862-S1",
+      "revision": 2424397552,
+      "sha256": "6b15d26fbf0bf80dc305ae1481a922d186440c51536df02e4a23fb5e1495e230",
+      "lemma": "dekat"
+    },
+    {
+      "id": "cnt04-source-l409049",
+      "permission": "structured-lexical-facts",
+      "sense": "L409049-S1",
+      "revision": 2306411040,
+      "sha256": "d7f0073e379f96de92e1af182ede1acdac50455ec4b74dfb94d2b68ada1fb468",
+      "lemma": "rumah"
+    },
+    {
+      "id": "cnt04-source-l408863",
+      "permission": "structured-lexical-facts",
+      "sense": "L408863-S1",
+      "revision": 2300425985,
+      "sha256": "4e2368b1ab298f9ff82c8ce522b0d1c3c784c490cf47a456f4b25685da9c07f9",
+      "lemma": "bilik"
+    },
+    {
+      "id": "cnt04-source-l409432",
+      "permission": "structured-lexical-facts",
+      "sense": "L409432-S1",
+      "revision": 2354661343,
+      "sha256": "7dbfa696546faf39eabaa96abfbd214f1de1a0fda37a0f4cb948adf4c727ad08",
+      "lemma": "pintu"
+    },
+    {
+      "id": "cnt04-source-l310659",
+      "permission": "structured-lexical-facts",
+      "sense": "L310659-S1",
+      "revision": 2296846165,
+      "sha256": "6a16e20adc81538d9388522aedc5f69529f2ea5076f13bc7e9ea4cd1391d5a42",
+      "lemma": "tingkap"
+    },
+    {
+      "id": "cnt04-source-l297628",
+      "permission": "structured-lexical-facts",
+      "sense": "L297628-S1",
+      "revision": 2528895882,
+      "sha256": "ed335a31fc85630266090e1887cc606901bdb724f0c63dc7c84d8576c2a66832",
+      "lemma": "meja"
+    },
+    {
+      "id": "cnt04-source-l480590",
+      "permission": "structured-lexical-facts",
+      "sense": "L480590-S1",
+      "revision": 2296722864,
+      "sha256": "f5aaafd687614c3c5a762ade06c3fb6d73483445d4b4be32474a0d205eaf5db6",
+      "lemma": "kerusi"
+    },
+    {
+      "id": "cnt04-source-l202837",
+      "permission": "structured-lexical-facts",
+      "sense": "L202837-S1",
+      "revision": 2379056375,
+      "sha256": "6f99a45023238e548fa2ca36be4a2fad20c532baae3bda20ea3d0318fae26f61",
+      "lemma": "buku"
+    },
+    {
+      "id": "cnt04-source-l480620",
+      "permission": "structured-lexical-facts",
+      "sense": "L480620-S1",
+      "revision": 2313912070,
+      "sha256": "6c08d83f8b8aca487f449b73923ce8c9148995bd4a685eb225286f8ca1f69608",
+      "lemma": "pen"
+    },
+    {
+      "id": "cnt04-source-l1135573",
+      "permission": "structured-lexical-facts",
+      "sense": "L1135573-S1",
+      "revision": 2296723852,
+      "sha256": "8c556e797b81a4045e4b2ca0b4e91b4854ba7d6517cff87190baf4e9db519def",
+      "lemma": "beg"
+    },
+    {
+      "id": "cnt04-source-l184552",
+      "permission": "structured-lexical-facts",
+      "sense": "L184552-S1",
+      "revision": 2388923514,
+      "sha256": "3a173421bb828c0b8effc7afa0b7f7097ecc5d1f773c6ca854dd045016994e9d",
+      "lemma": "kertas"
+    },
+    {
+      "id": "cnt04-source-l121377",
+      "permission": "structured-lexical-facts",
+      "sense": "L121377-S1",
+      "revision": 2424396424,
+      "sha256": "b8465665c9a0af1f2011693bcdf80b2591e68973b5a39c3b894a7e072b605784",
+      "lemma": "jalan"
+    },
+    {
+      "id": "cnt04-source-l184904",
+      "permission": "structured-lexical-facts",
+      "sense": "L184904-S1",
+      "revision": 2347004138,
+      "sha256": "4ceb70d8bea6decc3693b9813f2290119c5b0ef1ffaaf287887964086c51828f",
+      "lemma": "bas"
+    },
+    {
+      "id": "cnt04-source-l71370",
+      "permission": "structured-lexical-facts",
+      "sense": "L71370-S1",
+      "revision": 2297125308,
+      "sha256": "5cef8cf56b7a91c4d909e330e33b93ea48c03afff809a5de685bd00c3795f774",
+      "lemma": "kereta"
+    },
+    {
+      "id": "cnt04-source-l71349",
+      "permission": "structured-lexical-facts",
+      "sense": "L71349-S1",
+      "revision": 2436407654,
+      "sha256": "0a9961ca00f06d5b06465a5c1d5785ead2b16956f0290ddceef210755445d08f",
+      "lemma": "kereta api"
+    },
+    {
+      "id": "cnt04-source-l409048",
+      "permission": "structured-lexical-facts",
+      "sense": "L409048-S1",
+      "revision": 2297126508,
+      "sha256": "4e0337eddad7c395c315b44af9fc686f5f0796fb9b32a4e4851b2bc541c6521d",
+      "lemma": "stesen"
+    },
+    {
+      "id": "cnt04-source-l577686",
+      "permission": "structured-lexical-facts",
+      "sense": "L577686-S1",
+      "revision": 2306414013,
+      "sha256": "a1e4072f0d2abbe033550a584c298f2625eb56a940daeb8609fd0262b0ea1235",
+      "lemma": "wang"
+    },
+    {
+      "id": "cnt04-source-l409435",
+      "permission": "structured-lexical-facts",
+      "sense": "L409435-S1",
+      "revision": 2315120397,
+      "sha256": "4c72c3d6f7ebf017d22a93679cb1df2c10c84cbfaba2c515b400b9613d3c1fc2",
+      "lemma": "harga"
+    },
+    {
+      "id": "cnt04-source-l465086",
+      "permission": "structured-lexical-facts",
+      "sense": "L465086-S1",
+      "revision": 2521696426,
+      "sha256": "78b6bdd6d32abd60a13a176766717dbca74c8842ed9088d3fa9a31bca0770583",
+      "lemma": "murah"
+    },
+    {
+      "id": "cnt04-source-l465087",
+      "permission": "structured-lexical-facts",
+      "sense": "L465087-S1",
+      "revision": 2391388982,
+      "sha256": "c9759d9d5ea37eaef28c8436423dfde40ac21c7b2fe3bfef0f16cdea21ea2100",
+      "lemma": "mahal"
+    },
+    {
+      "id": "cnt04-source-l480586",
+      "permission": "structured-lexical-facts",
+      "sense": "L480586-S1",
+      "revision": 2315060293,
+      "sha256": "eba61af1d90244d954e51ac3322a703d437ce1d69fb565735ff67d7a5308b4f6",
+      "lemma": "beli"
+    }
+  ],
+  "scope": "Pinned public bytes, Malay lemma and sense, or aligned spatial reference. License scope is recorded separately; this is not legal or language approval."
+}
