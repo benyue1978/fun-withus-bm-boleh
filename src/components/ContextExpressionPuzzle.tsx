@@ -92,7 +92,13 @@ function Session(props: Props) {
     if (rightItemId) nextPairs.push({ leftItemId, rightItemId });
     setDraft(nextPairs);
     const next = transitionAttempt(context, state, { kind: "edit", draft: { kind: "context-expression-matching", pairs: nextPairs } }).state;
-    void run(() => checkpoint(next));
+    const position = view.left.findIndex(item => item.id === leftItemId) + 1;
+    const remaining = view.left.length - nextPairs.length;
+    void run(async () => {
+      await checkpoint(next);
+      setNotice(`Pair ${position} ${rightItemId ? "selected" : "removed"}. ${remaining === 0
+        ? "All matches selected." : `${remaining} ${remaining === 1 ? "match" : "matches"} remaining.`}`);
+    });
   };
   const hint = () => {
     const next = transitionAttempt(context, state, { kind: "hint" }).state;
@@ -167,7 +173,7 @@ function Session(props: Props) {
       <button type="button" className="context-puzzle__primary" disabled={busy || failed} onClick={presentation.outcome === "accepted" ? next : retry}>
         {presentation.outcome === "accepted" ? "Continue" : "Retry"}</button>
     </div>}
-    <p role="status" aria-live="polite">{busy ? "Saving progress." : notice}</p>
+    <p role="status" aria-live="polite" aria-atomic="true">{busy ? "Saving progress." : notice}</p>
     {failed && <button type="button" onClick={() => { if (operation.current) void run(operation.current); }}>Retry saving progress</button>}
     <button type="button" disabled={busy || failed} onClick={exit}>Return to route</button>
   </section>;

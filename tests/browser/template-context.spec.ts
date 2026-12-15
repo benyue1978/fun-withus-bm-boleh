@@ -24,8 +24,10 @@ for (const scenario of ["kopitiam", "office"] as const) {
     await page.keyboard.press("Tab");
     await expect(choices.first()).toBeFocused();
     await choices.nth(0).selectOption(prefix + "2");
+    await expect(page.getByRole("status")).toContainText("Pair 1 selected. 1 match remaining.");
     await expect(choices.nth(1).locator(`option[value="${prefix}2"]`)).toBeDisabled();
     await choices.nth(1).selectOption(prefix + "1");
+    await expect(page.getByRole("status")).toContainText("Pair 2 selected. All matches selected.");
     await page.getByRole("button", { name: "Show hint" }).click();
     await expect(page.getByRole("status")).toContainText("Hint 1 of 2 shown.");
     await page.getByRole("button", { name: "Reveal a little more" }).click();
@@ -40,6 +42,7 @@ for (const scenario of ["kopitiam", "office"] as const) {
     await page.getByRole("button", { name: "Resume puzzle" }).click();
     await expect(choices.nth(0)).toHaveValue(prefix + "2");
     await choices.nth(0).selectOption("");
+    await expect(page.getByRole("status")).toContainText("Pair 1 removed. 1 match remaining.");
     await choices.nth(1).selectOption("");
     await choices.nth(0).selectOption(prefix + "1");
     await choices.nth(1).selectOption(prefix + "2");
