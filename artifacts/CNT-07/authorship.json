@@ -1,0 +1,606 @@
+{
+  "actorId": "/root/content_ops02",
+  "roleId": "content-author",
+  "runId": "not-exposed-by-runtime",
+  "origin": "Original provisional agent-authored text; lexical evidence pinned to CNT-06.",
+  "rightsStatus": "pending",
+  "permittedUses": [
+    "internal draft evaluation"
+  ],
+  "editorialDecision": "not-reviewed",
+  "limits": "No qualified Malay approval, legal clearance or public release is asserted.",
+  "items": [
+    {
+      "id": "edition-08-puzzle-01-step-01",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-08-puzzle-01-step-01-answer-accept",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-08-puzzle-01-step-01-answer-reject",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-08-puzzle-01-step-01-answer-extra",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-08-puzzle-01-step-02",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-08-puzzle-01-step-02-answer-accept",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-08-puzzle-01-step-02-answer-reject",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-08-puzzle-01-step-03",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-08-puzzle-01-step-03-answer-accept",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-08-puzzle-01-step-03-answer-reject",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-08-puzzle-01-step-04",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-08-puzzle-01-step-04-answer-accept",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-08-puzzle-01-step-04-answer-reject",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-08-puzzle-01-step-05",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-08-puzzle-01-step-05-answer-accept",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-08-puzzle-01-step-05-answer-reject",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-09-puzzle-01-step-01",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-09-puzzle-01-step-01-answer-accept",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-09-puzzle-01-step-01-answer-reject",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-09-puzzle-01-step-02",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-09-puzzle-01-step-02-answer-accept",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-09-puzzle-01-step-02-answer-reject",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-09-puzzle-01-step-03",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-09-puzzle-01-step-03-answer-accept",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-09-puzzle-01-step-03-answer-reject",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-09-puzzle-01-step-04",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-09-puzzle-01-step-04-answer-accept",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-09-puzzle-01-step-04-answer-reject",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-09-puzzle-01-step-05",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-09-puzzle-01-step-05-answer-accept",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-09-puzzle-01-step-05-answer-reject",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-10-puzzle-01-step-01",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-10-puzzle-01-step-01-answer-accept",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-10-puzzle-01-step-01-answer-reject",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-10-puzzle-01-step-02",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-10-puzzle-01-step-02-answer-accept",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-10-puzzle-01-step-02-answer-reject",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-10-puzzle-01-step-03",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-10-puzzle-01-step-03-answer-accept",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-10-puzzle-01-step-03-answer-reject",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-10-puzzle-01-step-04",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-10-puzzle-01-step-04-answer-accept",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-10-puzzle-01-step-04-answer-reject",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-10-puzzle-01-step-05",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-10-puzzle-01-step-05-answer-accept",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-10-puzzle-01-step-05-answer-reject",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-11-puzzle-01-step-01",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-11-puzzle-01-step-01-answer-accept",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-11-puzzle-01-step-01-answer-reject",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-11-puzzle-01-step-02",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-11-puzzle-01-step-02-answer-accept",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-11-puzzle-01-step-02-answer-reject",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-11-puzzle-01-step-03",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-11-puzzle-01-step-03-answer-accept",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-11-puzzle-01-step-03-answer-reject",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-11-puzzle-01-step-04",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-11-puzzle-01-step-04-answer-accept",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-11-puzzle-01-step-04-answer-reject",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-11-puzzle-01-step-05",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-11-puzzle-01-step-05-answer-accept",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-11-puzzle-01-step-05-answer-reject",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-12-puzzle-01-step-01",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-12-puzzle-01-step-01-answer-accept",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-12-puzzle-01-step-01-answer-reject",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-12-puzzle-01-step-02",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-12-puzzle-01-step-02-answer-accept",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-12-puzzle-01-step-02-answer-reject",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-12-puzzle-01-step-03",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-12-puzzle-01-step-03-answer-accept",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-12-puzzle-01-step-03-answer-reject",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-12-puzzle-01-step-04",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-12-puzzle-01-step-04-answer-accept",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-12-puzzle-01-step-04-answer-reject",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-12-puzzle-01-step-05",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-12-puzzle-01-step-05-answer-accept",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-12-puzzle-01-step-05-answer-reject",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-13-puzzle-01-step-01",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-13-puzzle-01-step-01-answer-accept",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-13-puzzle-01-step-01-answer-reject",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-13-puzzle-01-step-02",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-13-puzzle-01-step-02-answer-accept",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-13-puzzle-01-step-02-answer-reject",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-13-puzzle-01-step-03",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-13-puzzle-01-step-03-answer-accept",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-13-puzzle-01-step-03-answer-reject",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-13-puzzle-01-step-04",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-13-puzzle-01-step-04-answer-accept",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-13-puzzle-01-step-04-answer-reject",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-13-puzzle-01-step-05",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-13-puzzle-01-step-05-answer-accept",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-13-puzzle-01-step-05-answer-reject",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-14-puzzle-01-step-01",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-14-puzzle-01-step-01-answer-accept",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-14-puzzle-01-step-01-answer-reject",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-14-puzzle-01-step-02",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-14-puzzle-01-step-02-answer-accept",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-14-puzzle-01-step-02-answer-reject",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-14-puzzle-01-step-03",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-14-puzzle-01-step-03-answer-accept",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-14-puzzle-01-step-03-answer-reject",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-14-puzzle-01-step-04",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-14-puzzle-01-step-04-answer-accept",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-14-puzzle-01-step-04-answer-reject",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-14-puzzle-01-step-05",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-14-puzzle-01-step-05-answer-accept",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-14-puzzle-01-step-05-answer-reject",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "review-08-01",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "review-08-02",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "review-08-03",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "review-08-04",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "review-08-05",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "review-09-01",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "review-09-02",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "review-09-03",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "review-09-04",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "review-09-05",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "review-10-01",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "review-10-02",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "review-10-03",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "review-10-04",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "review-10-05",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "review-11-01",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "review-11-02",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "review-11-03",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "review-11-04",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "review-11-05",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "review-12-01",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "review-12-02",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "review-12-03",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "review-12-04",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "review-12-05",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "review-13-01",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "review-13-02",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "review-13-03",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "review-13-04",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "review-13-05",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "review-14-01",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "review-14-02",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "review-14-03",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "review-14-04",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "review-14-05",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "spark-08",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "spark-09",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "spark-10",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "spark-11",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "spark-12",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "spark-13",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "spark-14",
+      "rightsStatus": "pending"
+    }
+  ]
+}
