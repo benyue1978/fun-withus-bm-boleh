@@ -1,0 +1,253 @@
+{
+  "reportVersion": "1.0.0",
+  "sourceIssue": "https://github.com/benyue1978/fun-withus-bm-boleh/issues/148",
+  "reviewIssue": "https://github.com/benyue1978/fun-withus-bm-boleh/pull/173",
+  "scope": "Independent five-lens review of CNT-13 at 68485046216dad77166b2bd2468c40c12a5a3054; original Sparks and highlight provenance for editions 22–24.",
+  "content": {
+    "path": "content/drafts/cnt-13-sparks.json",
+    "sha256": "a2a0f8dbed9c91905ce67c5521f7d76a8e940429183b46b8723e68f3214bf4fa",
+    "schemaVersion": "1.2.0",
+    "contentVersion": "cnt-13-sparks-1.0.0"
+  },
+  "author": {
+    "actorId": "/root/design_merge",
+    "roleId": "content-author",
+    "runId": "not-exposed-by-runtime"
+  },
+  "reviewer": {
+    "actorId": "/root/eng04_finish",
+    "roleId": "content-review",
+    "runId": "not-exposed-by-runtime"
+  },
+  "schema": {
+    "path": "content/schema/content.schema.v1.2.0.json",
+    "sha256": "559b3a031ff2a80edd860faa1d672ec91e11bf8dafb79511ced72a1485f4a8c8",
+    "revision": "e4bb163e9d55449a264e2cd32fb939dee8593602"
+  },
+  "authorSkill": {
+    "path": "skills/bm-boleh-content-author/SKILL.md",
+    "sha256": "76146556c651727b04780774620691bed79c7261b4e08c056346216e8fde522f",
+    "version": "1.0.0"
+  },
+  "reviewerSkill": {
+    "path": "skills/bm-boleh-content-review/SKILL.md",
+    "sha256": "e61d92f9bed3578ca7c10027de9720046eb18d3c8a6e7c2e1fa3ce7b104b27a2",
+    "version": "1.0.0"
+  },
+  "dependencies": [
+    {
+      "path": "content/schema/content.schema.v1.2.0.json",
+      "sha256": "559b3a031ff2a80edd860faa1d672ec91e11bf8dafb79511ced72a1485f4a8c8",
+      "revision": "e4bb163e9d55449a264e2cd32fb939dee8593602"
+    },
+    {
+      "path": "content/schema/learner-projection.v1.2.0.schema.json",
+      "sha256": "bb11dacca301dc5cd91dd24c592463a3e795bf4e6a6807c0c83f346ab6f732ca",
+      "revision": "e4bb163e9d55449a264e2cd32fb939dee8593602"
+    },
+    {
+      "path": "content/schema/evaluation-manifest.v1.2.0.schema.json",
+      "sha256": "3e3fd34dd8d3d7f86e98ff9a05e0fb2ebd961cceba0cc245ec6ae3072a889aea",
+      "revision": "e4bb163e9d55449a264e2cd32fb939dee8593602"
+    },
+    {
+      "path": "content/schema/fixtures/v1.2.0/valid-complete-pack.json",
+      "sha256": "69eff23c308a56525e4fd12974f0988148a58f80002ff6e299f6fc5179763165",
+      "revision": "e4bb163e9d55449a264e2cd32fb939dee8593602"
+    },
+    {
+      "path": "content/templates/puzzle-template-contracts.v1.0.0.json",
+      "sha256": "a41d302bc3ec921339bb69df0b150912fea354888d6a60915ee568b218559cab",
+      "revision": "d347e20cfdf3d53803bf9c190b1d0baea0be5e14"
+    },
+    {
+      "path": "src/domain/response-evaluator.ts",
+      "sha256": "7f8de4498aee6532ecdfd565c12a2146e4e63f1ca14fa58baed22329b2c78091",
+      "revision": "0546409a4afa62989c6961a71f2480a9ca60bb34"
+    },
+    {
+      "path": "scripts/evaluation-manifest.mjs",
+      "sha256": "7ad44952f71819833aa26846aedf4d257d759e31f3da5924badc169448db9563",
+      "revision": "0546409a4afa62989c6961a71f2480a9ca60bb34"
+    },
+    {
+      "path": "scripts/learner-projection.mjs",
+      "sha256": "2de3c643de9fa80c25f4aa4eb263fa9784e0b01872e66f161d88a68d6cf8b809",
+      "revision": "e4bb163e9d55449a264e2cd32fb939dee8593602"
+    },
+    {
+      "path": "scripts/canonical-content.mjs",
+      "sha256": "90fc28e4850f60dd018907056874ee60e82c2e5fc695c97c0097a5ecf812d434",
+      "revision": "ac7d7c913cad2a41ece45e5e4a3156a99f41261f"
+    },
+    {
+      "path": "tools/content-audit/audit.mjs",
+      "sha256": "78edb36a59f729221a3c9f85146ddc0aabd55102145f0aafe03742ac2bdce94d",
+      "revision": "0546409a4afa62989c6961a71f2480a9ca60bb34"
+    },
+    {
+      "path": "skills/bm-boleh-content-author/SKILL.md",
+      "sha256": "76146556c651727b04780774620691bed79c7261b4e08c056346216e8fde522f",
+      "revision": "4f7ee8f99e849da7dc67d79e5b1a8bdf7837cde4"
+    },
+    {
+      "path": "skills/bm-boleh-content-review/SKILL.md",
+      "sha256": "e61d92f9bed3578ca7c10027de9720046eb18d3c8a6e7c2e1fa3ce7b104b27a2",
+      "revision": "de45ff8b85d3578a89bc408ada390c6ea6553b95"
+    },
+    {
+      "path": "skills/bm-boleh-content-operations/SKILL.md",
+      "sha256": "2da20060801145f77da0eef2649095bff4d98265dc3b6aefd2f38ff99150eb8d",
+      "revision": "e7b2737d90ea52d40caacfeac09c19a8f86a8ee2"
+    },
+    {
+      "path": "docs/content/workflow-runbook.md",
+      "sha256": "09c2041772561c0bc93b1e5b1ecca421fcfafe67f99a76d3cb389312b0fa5ae1",
+      "revision": "e7b2737d90ea52d40caacfeac09c19a8f86a8ee2"
+    },
+    {
+      "path": "artifacts/CONTENT-OPS-04/runner-contract.json",
+      "sha256": "8dfe83be5a4a85193ccdac7dea61bde444ee48e5552adf7cd72fc41de8fd9657",
+      "revision": "e7b2737d90ea52d40caacfeac09c19a8f86a8ee2"
+    },
+    {
+      "path": "content/drafts/cnt-12-arc4.json",
+      "sha256": "2f896a5828563604360b840203ab7db79656a9be7272bf38bd2dc4a19963d145",
+      "revision": "010f92882129008c8cbc4eb4d29f11997061f13d"
+    },
+    {
+      "path": "artifacts/CNT-12/allocation.json",
+      "sha256": "7e1fd38aec17f501ad7864666cf6988c630cec7e706fc82ba093f536f030c690",
+      "revision": "dba9baa4c7b89bdb7fe6a3ca4d82fbe57b84cb4c"
+    },
+    {
+      "path": "artifacts/CNT-12/author-manifest.json",
+      "sha256": "c83699492ac4490ddc6a75f040653a981fbf09dbe41b6c4e9e58545f28e1796b",
+      "revision": "ddbde8cc2ab17f00a56bb6da3962c25e00697455"
+    },
+    {
+      "path": "artifacts/CNT-12/review.json",
+      "sha256": "27c6c6d2835886c1d7d93463812eafc78c7f524d53acd49d328b9d00d5172361",
+      "revision": "ddbde8cc2ab17f00a56bb6da3962c25e00697455"
+    },
+    {
+      "path": "artifacts/CNT-12/source-pins.json",
+      "sha256": "2505d684fa82acd875adcd5872e789977cf086e3685a7fc2048e89ba8f0b9e3a",
+      "revision": "dba9baa4c7b89bdb7fe6a3ca4d82fbe57b84cb4c"
+    },
+    {
+      "path": "artifacts/CNT-12/source-verification.json",
+      "sha256": "2e6f5924a7211981c550560f5c0485d7ac894358206a53909b2371332bfbc9e2",
+      "revision": "dba9baa4c7b89bdb7fe6a3ca4d82fbe57b84cb4c"
+    },
+    {
+      "path": "artifacts/CNT-12/verify-sources.py",
+      "sha256": "e0e8e0fa54c51e483aefc000fdbc6c8db6ba5df90effbd7b6dd2f0b80debcf75",
+      "revision": "dba9baa4c7b89bdb7fe6a3ca4d82fbe57b84cb4c"
+    },
+    {
+      "path": "artifacts/CNT-12/verify.mjs",
+      "sha256": "7d89febbfaca0f2be63c4baac0915b99089d8f88640f794ffe74e4bbd58a4045",
+      "revision": "dba9baa4c7b89bdb7fe6a3ca4d82fbe57b84cb4c"
+    }
+  ],
+  "artifactPaths": [
+    "content/drafts/cnt-13-sparks.json",
+    "artifacts/CNT-13/author-manifest.json",
+    "artifacts/CNT-13/copy.json",
+    "artifacts/CNT-13/source-pins.json",
+    "artifacts/CNT-13/source-verification.json",
+    "artifacts/CNT-13/provenance-overlay.json",
+    "artifacts/CNT-13/authorship.json",
+    "artifacts/CNT-13/graph-report.json",
+    "artifacts/CNT-13/verification.json"
+  ],
+  "lenses": [
+    {
+      "lensId": "language-source-evidence",
+      "result": "pass",
+      "evidence": [
+        "Read all three original narratives and matched the 15 highlighted forms to CNT-12 target senses and the provenance overlay. Independently ran verify-sources.py: 15 pinned Malay Lexeme revisions, hashes, senses and inherited CC0 rights records matched.",
+        "The market, clothing stall and clinic stories use the bounded lexical senses. These sources do not establish narrative naturalness or Malaysian register. Original narrative rights remain pending."
+      ],
+      "findingIds": [
+        "CNT13-R2"
+      ]
+    },
+    {
+      "lensId": "static-graph-answer-integrity",
+      "result": "pass",
+      "evidence": [
+        "Rebuilt three Sparks and checked all 15 target references, NFC scalar spans and UTF-8 body checksums. Word counts are 190, 190 and 192 under unicode-word-token-v1. Overlay links resolve to accepted CNT-12 sources.",
+        "verify.mjs exercised 30 typed routes and the actual CNT-12 graph plus these Sparks in a synthetic complete-pack audit. Structural status passed; synthetic surrounding content and pending rights/editorial states prevent release. Projection allowlists exclude internal metadata."
+      ],
+      "findingIds": []
+    },
+    {
+      "lensId": "temporal-release-review-state",
+      "result": "pass",
+      "evidence": [
+        "Spark IDs and edition links correspond to editions 22–24 in the accepted graph. The market visit, preparation before the next day’s sale and clinic visit have coherent event order. Fictional weekdays do not set release dates.",
+        "The manifest pins CNT-12 merge 611742b8 and schema and skill revisions. No release or qualified review is claimed. Runtime scheduling, version continuity and withdrawal remain separate contracts."
+      ],
+      "findingIds": []
+    },
+    {
+      "lensId": "learner-journey-transfer-recovery",
+      "result": "pass",
+      "evidence": [
+        "Read the three stories and all 15 highlights against the accepted CNT-12 targets, puzzles and first-transfer records. The stories supply additional reading contexts. The synthetic audit does not establish comprehension or real save/revisit and offline recovery."
+      ],
+      "findingIds": []
+    },
+    {
+      "lensId": "process-portable-handoff",
+      "result": "pass",
+      "evidence": [
+        "At 12e3f58 the draft was generated locally but absent from Git. At 6848504 the draft is tracked. A separate clean shared clone checked out at the corrected revision rebuilt the draft, passed verify.mjs, manifest --check, SHA256SUMS and diff checks without relying on the original untracked file.",
+        "Author /root/design_merge and reviewer /root/eng04_finish are distinct. Source, skill and schema revisions are pinned. Original rights and editorial decisions remain pending. No model run ID was exposed."
+      ],
+      "findingIds": [
+        "CNT13-R1"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "CNT13-R1",
+      "severity": "S2",
+      "lensId": "process-portable-handoff",
+      "evidence": "At 12e3f58 content/drafts/cnt-13-sparks.json was absent from the Git tree despite being present as an untracked generated file in the author checkout. The committed handoff could not reproduce the required draft.",
+      "disposition": "fixed",
+      "fixReference": "68485046216dad77166b2bd2468c40c12a5a3054 commits the missing draft.",
+      "recheck": {
+        "actorId": "/root/eng04_finish",
+        "roleId": "content-review",
+        "result": "verified",
+        "evidence": "Verified git ls-tree contains the draft at the corrected revision. Independently cloned the repository into a clean temporary directory, checked out the exact revision, rebuilt and ran verify.mjs, manifest --check, SHA256SUMS and diff checks.",
+        "contentSha256": "a2a0f8dbed9c91905ce67c5521f7d76a8e940429183b46b8723e68f3214bf4fa"
+      }
+    },
+    {
+      "id": "CNT13-R2",
+      "severity": "S3",
+      "lensId": "language-source-evidence",
+      "evidence": "Original Malay narrative phrasing and regional register remain unverified by a qualified Malay editor. Lexeme senses do not establish contextual naturalness.",
+      "disposition": "deferred",
+      "fixReference": "Qualified Malay editor to assess contextual phrasing and register before public release; release evaluator to reconcile original rights.",
+      "recheck": {
+        "actorId": "unassigned",
+        "roleId": "qualified-malay-editor",
+        "result": "pending",
+        "evidence": "No qualified editorial review or learner validation is available.",
+        "contentSha256": "a2a0f8dbed9c91905ce67c5521f7d76a8e940429183b46b8723e68f3214bf4fa"
+      }
+    }
+  ],
+  "verdict": "pass",
+  "nextOwner": "Release evaluator for full-pack rights reconciliation; qualified Malay editor and learner validation before public beta.",
+  "limits": [
+    "Scoped internal content review only. Agent review does not establish Malay fluency, legal clearance or learner outcomes.",
+    "No complete releasable pack or learner projection is produced. Synthetic audit blockers remain open."
+  ]
+}
