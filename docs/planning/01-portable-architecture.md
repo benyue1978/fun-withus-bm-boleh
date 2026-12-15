@@ -213,7 +213,7 @@ No browser, IndexedDB, Cache API, service-worker, Figma, hosting-provider, or fu
 | Locale | UI strings separate from Malay content; BCP 47 locale tags | Add UI locale packs without changing target IDs or learning content. |
 | Media | Asset ID, MIME type, checksum, rights, transcript, attribution | Replace CDN/storage path without changing story/puzzle references. |
 | Research events | Allowlisted event schema; local-only until a participant explicitly exports after consent | Replace the sink only after a privacy and scope review; do not leak raw answers, notes, identifiers, or learning text. |
-| Visual source | Figma tokens/components documented alongside plain token values | Export token JSON and implement the same behavior outside Figma. |
+| Visual source | Repository token values, editable source and state/interaction specifications | Rebuild from versioned files and reproduce browser captures without a Figma account. |
 | Deployment | Static web artifact, manifest/service worker, versioned content assets; Vercel is the selected host | Host the same artifact on another static/PWA-capable provider; no proprietary server functions or database in core. |
 
 ## 8. Accessibility and rendering boundaries
