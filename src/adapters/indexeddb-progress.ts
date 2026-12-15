@@ -118,7 +118,7 @@ export class IndexedDBProgressRepository implements ProgressRepository, Progress
       return this.stageAction(prepared.action);
     }
     const record = prepared.action.kind === "record-attempt" ? prepared.action.attempt : prepared.action.savedTarget;
-    const entry: Entry = { ...prepared, recordKey: JSON.stringify([prepared.action.kind, record.id]) };
+    const entry: Entry = { ...prepared, recordKey: JSON.stringify([prepared.action.kind === "unsave-target" ? "save-target" : prepared.action.kind, record.id]) };
     // Reserve the ID synchronously, before any asynchronous journal operation.
     const active = this.staging.get(entry.id);
     const known = this.memory.get(entry.id) ?? this.confirmed.get(entry.id) ?? active?.entry;
@@ -216,8 +216,10 @@ export class IndexedDBProgressRepository implements ProgressRepository, Progress
           const saved = tx.objectStore("savedTargets");
           const item = action.savedTarget;
           const prior = await request<SavedTarget | undefined>(saved.get(item.id));
-          if (prior) same(item.id, canonicalProgressValue(item), canonicalProgressValue(prior));
-          else {
+          if (prior) {
+            same(item.id, canonicalProgressValue(item), canonicalProgressValue(prior));
+            if (action.kind === "unsave-target") await request(saved.delete(item.id));
+          } else if (action.kind !== "unsave-target") {
             // Saving an already-saved target preserves the original context and creates a receipt only.
             const existing = await request<SavedTarget | undefined>(saved.index("profileTarget").get([item.profileId, item.targetId]));
             if (!existing) await request(saved.add(item));
@@ -299,6 +301,7 @@ export class IndexedDBProgressRepository implements ProgressRepository, Progress
   }
   recordAttempt(action: Extract<LocalAction, { kind: "record-attempt" }>) { return this.write(action); }
   saveTarget(action: Extract<LocalAction, { kind: "save-target" }>) { return this.write(action); }
+  unsaveTarget(action: Extract<LocalAction, { kind: "unsave-target" }>) { return this.write(action); }
 
   async readAttempts(profileId: string): Promise<Attempt[]> {
     return this.transaction(["attemptEvents"], "readonly", async tx =>

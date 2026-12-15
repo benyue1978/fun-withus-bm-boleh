@@ -1,0 +1,179 @@
+import { useEffect, useRef, useState } from "react";
+import type { LocalAction, ProgressRepository, SavedTarget, WriteOutcome } from "../domain/progress";
+import "./SparkReading.css";
+
+type SaveAction = Extract<LocalAction, { kind: "save-target" | "unsave-target" }>;
+type SavePort = Pick<ProgressRepository, "saveTarget" | "unsaveTarget" | "retryAction" | "readSavedTargets" | "recoverPendingActions">;
+
+export interface SparkReadingProps {
+  /** Validated learner projection with a matching immutable content version. */
+  projection: unknown;
+  editionId: string;
+  targetId: string;
+  profileId: string;
+  repository: SavePort;
+  createId: () => string;
+  nowUtc: () => string;
+  onPendingChange?: (pending: boolean) => void;
+  onFinish: () => void;
+  onExit: () => void;
+}
+
+const record = (v: unknown): v is Record<string, unknown> => typeof v === "object" && v !== null && !Array.isArray(v);
+const text = (v: unknown): v is string => typeof v === "string" && v.trim().length > 0;
+type SparkView = { title: string; body: string[]; start: number; end: number; gloss: string; versionId: string; sparkId: string; highlightId: string; locale: string };
+
+async function sparkView(projection: unknown, editionId: string, targetId: string): Promise<SparkView | null> {
+  if (!record(projection) || !record(projection.contentVersionRef) || !text(projection.contentVersionRef.id)
+    || !Array.isArray(projection.editions) || !Array.isArray(projection.sparks)
+    || !Array.isArray(projection.highlightRefs) || !Array.isArray(projection.targets) || !Array.isArray(projection.puzzles)) return null;
+  const editions = projection.editions.filter(e => record(e) && e.id === editionId);
+  if (editions.length !== 1 || !record(editions[0])) return null;
+  const puzzles = projection.puzzles.filter(p => record(p) && p.id === editions[0].puzzleInstanceId && p.editionId === editionId);
+  if (puzzles.length !== 1 || !record(puzzles[0]) || !Array.isArray(puzzles[0].steps)
+    || !puzzles[0].steps.some(step => record(step) && step.targetId === targetId)) return null;
+  const sparks = projection.sparks.filter(s => record(s) && s.id === editions[0].sparkId && s.editionId === editionId);
+  const targets = projection.targets.filter(t => record(t) && t.id === targetId);
+  if (sparks.length !== 1 || targets.length !== 1 || !record(sparks[0]) || !record(targets[0])) return null;
+  const spark = sparks[0], target = targets[0];
+  if (!text(spark.id) || !text(spark.title) || !text(spark.body) || !Array.isArray(spark.highlightRefIds)
+    || !Array.isArray(target.glosses)) return null;
+  const highlightRefIds = spark.highlightRefIds;
+  const refs = projection.highlightRefs.filter(r => record(r) && r.sparkId === spark.id
+    && r.targetId === targetId && highlightRefIds.includes(r.id));
+  if (refs.length !== 1 || !record(refs[0])) return null;
+  const ref = refs[0];
+  if (!text(ref.id) || !text(ref.locale) || !text(ref.bodyChecksum) || !Number.isSafeInteger(ref.startOffset)
+    || !Number.isSafeInteger(ref.endOffset) || spark.body.normalize("NFC") !== spark.body) return null;
+  const start = ref.startOffset as number, end = ref.endOffset as number, body = [...spark.body];
+  if (start < 0 || end <= start || end > body.length) return null;
+  const glosses = target.glosses.filter(g => record(g) && g.locale === ref.locale && text(g.text));
+  // A gloss can use the authoring locale while the highlighted expression uses the learning locale.
+  const gloss = (glosses[0] ?? target.glosses.find(g => record(g) && text(g.text))) as unknown;
+  if (!record(gloss) || !text(gloss.text)) return null;
+  const digest = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(spark.body));
+  const checksum = Array.from(new Uint8Array(digest), n => n.toString(16).padStart(2, "0")).join("");
+  if (checksum !== ref.bodyChecksum) return null;
+  return { title: spark.title, body, start, end, gloss: gloss.text, versionId: projection.contentVersionRef.id,
+    sparkId: spark.id, highlightId: ref.id, locale: ref.locale };
+}
+
+/** The caller owns the validated projection and the local repository lifetime. */
+export function SparkReading(props: SparkReadingProps) {
+  const version = record(props.projection) && record(props.projection.contentVersionRef) ? props.projection.contentVersionRef.id : null;
+  return <SparkSession key={JSON.stringify([props.profileId, version, props.editionId, props.targetId])} {...props} />;
+}
+
+function SparkSession({ projection, editionId, targetId, profileId, repository, createId, nowUtc, onPendingChange, onFinish, onExit }: SparkReadingProps) {
+  const [view, setView] = useState<SparkView | null | undefined>(undefined);
+  const [saved, setSaved] = useState<SavedTarget | null>(null);
+  const [pending, setPending] = useState<{ action: SaveAction; outcome: WriteOutcome | null } | null>(null);
+  const [ready, setReady] = useState(false);
+  const [error, setError] = useState("");
+  const [busy, setBusy] = useState(false);
+  const [gloss, setGloss] = useState(false);
+  const inFlight = useRef(false);
+  const mounted = useRef(true);
+  const heading = useRef<HTMLHeadingElement>(null);
+  useEffect(() => {
+    mounted.current = true;
+    let cancelled = false;
+    const load = async () => {
+      try {
+        const resolved = await sparkView(projection, editionId, targetId);
+        if (cancelled) return;
+        setView(resolved);
+        if (!resolved) return;
+        const [items, actions] = await Promise.all([
+          repository.readSavedTargets(profileId), repository.recoverPendingActions(),
+        ]);
+        if (cancelled) return;
+        setSaved(items.find(item => item.targetId === targetId) ?? null);
+        const recovered = actions.filter((a): a is SaveAction => (a.kind === "save-target" || a.kind === "unsave-target")
+          && a.profileId === profileId && a.savedTarget.targetId === targetId);
+        if (recovered.length > 1) throw new Error("Conflicting pending actions");
+        if (recovered[0]) setPending({ action: recovered[0], outcome: { kind: "journaled-pending",
+          actionId: recovered[0].id, reason: "Recovered local journal" } });
+        setReady(true);
+      } catch {
+        if (!cancelled) {
+          setView(current => current === undefined ? null : current);
+          setError("Local save status could not be read. Return to the route and try again.");
+        }
+      }
+    };
+    void load();
+    return () => { cancelled = true; mounted.current = false; };
+  }, [projection, editionId, targetId, profileId, repository]);
+  useEffect(() => { if (view) heading.current?.focus(); }, [view]);
+  useEffect(() => {
+    onPendingChange?.(!!pending || busy);
+    return () => onPendingChange?.(false);
+  }, [pending, busy, onPendingChange]);
+  useEffect(() => {
+    if (!pending || pending.outcome?.kind === "journaled-pending") return;
+    const warn = (event: BeforeUnloadEvent) => { event.preventDefault(); event.returnValue = ""; };
+    window.addEventListener("beforeunload", warn);
+    return () => window.removeEventListener("beforeunload", warn);
+  }, [pending]);
+  const perform = async (action: SaveAction, retry: boolean) => {
+    if (inFlight.current) return;
+    inFlight.current = true;
+    setBusy(true);
+    setError("");
+    try {
+      const outcome = retry ? await repository.retryAction(action.id)
+        : action.kind === "save-target" ? await repository.saveTarget(action) : await repository.unsaveTarget(action);
+      if (!mounted.current) return;
+      if (outcome.kind !== "persisted") { setPending({ action, outcome }); return; }
+      // Read back the actual record, since an existing save may retain a different ID.
+      const items = await repository.readSavedTargets(profileId);
+      if (!mounted.current) return;
+      const current = items.find(item => item.targetId === targetId) ?? null;
+      setSaved(current);
+      setPending(null);
+    } catch {
+      if (mounted.current) {
+        setPending({ action, outcome: null });
+        setError("The change could not be confirmed. Retry to check it again.");
+      }
+    } finally {
+      inFlight.current = false;
+      if (mounted.current) setBusy(false);
+    }
+  };
+  const toggleSave = () => {
+    if (!view || !ready || inFlight.current || pending) return;
+    const instant = nowUtc();
+    const item: SavedTarget = saved ?? { id: createId(), profileId, targetId,
+      contextRef: view.highlightId, contentVersionId: view.versionId, createdAt: instant };
+    const action: SaveAction = { id: createId(), profileId, occurredAt: instant,
+      kind: saved ? "unsave-target" : "save-target", savedTarget: item };
+    void perform(action, false);
+  };
+  if (view === undefined) return <p role="status">Loading Spark…</p>;
+  if (!view) return <section className="spark-reading"><h1 tabIndex={-1}>Spark unavailable</h1>
+    <p role="alert">The linked story could not be verified.</p><button onClick={onExit}>Back to today</button></section>;
+  return <section className="spark-reading" aria-label="Spark reading">
+    <p className="spark-reading__eyebrow">Spark · Reading</p>
+    <h1 ref={heading} tabIndex={-1}>{view.title}</h1>
+    <article className="spark-reading__story">
+      <p lang={view.locale}>{view.body.slice(0, view.start).join("")}<button type="button" className="spark-reading__highlight"
+        aria-expanded={gloss} aria-controls="spark-gloss" lang={view.locale}
+        onClick={() => setGloss(!gloss)}>{view.body.slice(view.start, view.end).join("")}</button>{view.body.slice(view.end).join("")}</p>
+      <div id="spark-gloss" hidden={!gloss}><p><strong>In this story</strong></p><p>{view.gloss}</p></div>
+    </article>
+    <div className="spark-reading__actions">
+      {pending ? <button type="button" disabled={busy} onClick={() => void perform(pending.action, pending.outcome !== null)}>Retry {pending.action.kind === "save-target" ? "save" : "undo"}</button>
+        : <button className="spark-reading__save" type="button" disabled={!ready || busy} onClick={toggleSave}>{saved ? "Undo save" : "Save to Pocket"}</button>}
+      <p role="status">{busy ? "Confirming local change…" : pending
+        ? pending.outcome?.kind === "journaled-pending" ? "Change pending in the local journal. Retry to confirm."
+          : pending.outcome?.kind === "memory-only-pending" ? "Change is only in this session. Reloading or closing may lose it."
+            : "Change not confirmed."
+        : saved ? "Saved to Pocket." : ready ? "Not saved to Pocket." : ""}</p>
+      {error && <p role="alert">{error}</p>}
+      <button type="button" disabled={busy || !!pending} onClick={onFinish}>Finish edition</button>
+      <button type="button" disabled={busy || !!pending} onClick={onExit}>Back to today</button>
+    </div>
+  </section>;
+}

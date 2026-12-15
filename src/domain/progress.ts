@@ -26,6 +26,7 @@ export type LocalAction = {
 } & (
   | { kind: "record-attempt"; attempt: Attempt }
   | { kind: "save-target"; savedTarget: SavedTarget }
+  | { kind: "unsave-target"; savedTarget: SavedTarget }
 );
 
 export type WriteOutcome =
@@ -48,6 +49,7 @@ export interface ProgressRepository {
   recoveryConflicts(): string[];
   recordAttempt(action: Extract<LocalAction, { kind: "record-attempt" }>): Promise<WriteOutcome>;
   saveTarget(action: Extract<LocalAction, { kind: "save-target" }>): Promise<WriteOutcome>;
+  unsaveTarget(action: Extract<LocalAction, { kind: "unsave-target" }>): Promise<WriteOutcome>;
   readAttempts(profileId: string): Promise<Attempt[]>;
   readSavedTargets(profileId: string): Promise<SavedTarget[]>;
 }
