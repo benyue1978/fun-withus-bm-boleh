@@ -1,0 +1,267 @@
+{
+  "format": "bm-boleh-transfer-models-override",
+  "formatVersion": 1,
+  "sourceIssue": "https://github.com/benyue1978/fun-withus-bm-boleh/issues/190",
+  "inputs": [
+    {
+      "path": "content/drafts/cnt-01-target-graph.json",
+      "sha256": "45146b48e0d468d2f825b6c4b5f850ca34f844bdfa54bfa257b7bd308e1acac7",
+      "revision": "247f41fccc7f051bcd70a19defa93fc3559b635c"
+    },
+    {
+      "path": "content/drafts/cnt-03-puzzles-transfer.json",
+      "sha256": "7531650f529d00aacd5962b81867fb1fd30a8a1a80cf5d94762cb8058e66ea49",
+      "revision": "5b199d637aea5fd4900b95f3cdedb8e5a6ada5bf"
+    },
+    {
+      "path": "content/drafts/cnt-14-arc4.json",
+      "sha256": "f7fbb21d90520c7af378c9f3daae48b9fd217350b281d1e5d98809fdfb068e2e",
+      "revision": "f9d3e2382bd1f1722d1f750d1392f918e80697f7"
+    },
+    {
+      "path": "artifacts/CNT-03/provenance-overlay.json",
+      "sha256": "8dcd231d46f63ee0aca294d6ffb899006e0a3f81c11adde584bd9322788faefd",
+      "revision": "ee039df77c0712366ae5eaec99d133e9b91813bd"
+    },
+    {
+      "path": "content/schema/content.schema.v1.2.0.json",
+      "sha256": "559b3a031ff2a80edd860faa1d672ec91e11bf8dafb79511ced72a1485f4a8c8",
+      "revision": "e4bb163e9d55449a264e2cd32fb939dee8593602"
+    },
+    {
+      "path": "skills/bm-boleh-content-author/SKILL.md",
+      "sha256": "76146556c651727b04780774620691bed79c7261b4e08c056346216e8fde522f",
+      "revision": "4f7ee8f99e849da7dc67d79e5b1a8bdf7837cde4"
+    },
+    {
+      "path": "skills/bm-boleh-content-review/SKILL.md",
+      "sha256": "e61d92f9bed3578ca7c10027de9720046eb18d3c8a6e7c2e1fa3ce7b104b27a2",
+      "revision": "de45ff8b85d3578a89bc408ada390c6ea6553b95"
+    }
+  ],
+  "pins": [
+    {
+      "kind": "reviewPrompts",
+      "id": "edition-02-review-1",
+      "checksum": "f77fc2ad26bb3ba0e31ac1c34025fa2f5920dc82550c3b6172ab101b9b9d2d08"
+    },
+    {
+      "kind": "targets",
+      "id": "lex-bm-makan-001",
+      "checksum": "70942f70edc4849484fa086d41c8c30b08971e30c8daddc891744172d2357380"
+    },
+    {
+      "kind": "evidenceLinks",
+      "id": "cnt03-evidence-edition-02-review-1",
+      "checksum": "5a9f597e559a9f273c894508099c775c8e118b4c74266262e6e58a1ca7a72671"
+    },
+    {
+      "kind": "sources",
+      "id": "cnt03-source-l692",
+      "checksum": "61b902bb224919b1ab95e05d3392ba8b354885624c080a4cc687eabfbe1ea20c"
+    },
+    {
+      "kind": "rightsRecords",
+      "id": "cnt03-rights-l692",
+      "checksum": "a1cf4d9b029243d279dd5184b562fd519198c86c7e73c52df1f4dfcd5548a292"
+    },
+    {
+      "kind": "editorialReviews",
+      "id": "edition-02-review-1-editorial",
+      "checksum": "96430849a028765a1255a83b263f5aa1183aa77bd3354429d33a5cc07a5608c6"
+    },
+    {
+      "kind": "reviewPrompts",
+      "id": "edition-02-review-2",
+      "checksum": "570309c8401e0007dccba89eafcf552159fff0f6de7dc7b6295a0de5113c7a17"
+    },
+    {
+      "kind": "targets",
+      "id": "lex-bm-minum-001",
+      "checksum": "48f97f063661849f755b4fe42672460d3ec338bb484a38bd214bcd07bd011cd8"
+    },
+    {
+      "kind": "evidenceLinks",
+      "id": "cnt03-evidence-edition-02-review-2",
+      "checksum": "3e8b8ff2d88cff2fbdb1d87c2bee982662c80574a2dbb71a79f725055bf301da"
+    },
+    {
+      "kind": "sources",
+      "id": "cnt03-source-l121404",
+      "checksum": "98755ad7a4bb13af5c0718421a36b495dac754b6d9741fda7e40508b91e7e6ca"
+    },
+    {
+      "kind": "rightsRecords",
+      "id": "cnt03-rights-l121404",
+      "checksum": "0f266739bda32f53dc5e04363e1b50f6cc435cbc254466689735ba878f96f081"
+    },
+    {
+      "kind": "editorialReviews",
+      "id": "edition-02-review-2-editorial",
+      "checksum": "1de0fe1d2c645a30f44b32545ac682b3121c4e272b3acbfc664ff3c4529c138c"
+    },
+    {
+      "kind": "reviewPrompts",
+      "id": "edition-02-review-5",
+      "checksum": "a871c296cebd92adf41fa4f8a132a58920d5dd67ee31c90890682f20e2c80d4f"
+    },
+    {
+      "kind": "targets",
+      "id": "lex-bm-kedai-001",
+      "checksum": "9426c7d15c13c49dfaf732eb289f6b72d437327917cdca6e734d2fad470c9f7d"
+    },
+    {
+      "kind": "evidenceLinks",
+      "id": "cnt03-evidence-edition-02-review-5",
+      "checksum": "cf05ff75a53bc6aff1ff9c0d28516890885d0530ab29594c416b46f742b62a37"
+    },
+    {
+      "kind": "sources",
+      "id": "cnt03-source-l311430",
+      "checksum": "8df9a7bee0a22cdb02bf407e596857cb58c987b636bdecd6fd296792ad430cf4"
+    },
+    {
+      "kind": "rightsRecords",
+      "id": "cnt03-rights-l311430",
+      "checksum": "8f07437a01166623fed8ab1149bc3c6b09b4176dbf7934bf02640f993e6b4dac"
+    },
+    {
+      "kind": "editorialReviews",
+      "id": "edition-02-review-5-editorial",
+      "checksum": "026412e460827b55005ecc80fc427ce6be00c4b1c95186b8fbf7219c649ae93b"
+    },
+    {
+      "kind": "reviewPrompts",
+      "id": "edition-28-review-3",
+      "checksum": "ea739be35b8cf9ebaf0fa3b68051e13b6275e098eb83ed0afa9895f33a5020ba"
+    },
+    {
+      "kind": "targets",
+      "id": "lex-bm-jururawat-001",
+      "checksum": "5d0333cc9e55f7ed74916920731bf688387422e64c09ae326e3080e4becf9d4f"
+    },
+    {
+      "kind": "evidenceLinks",
+      "id": "cnt14-evidence-edition-28-review-3",
+      "checksum": "c40b33045410fe49646039e00bfb239301db8ef662b7663be76ab98d51102de5"
+    },
+    {
+      "kind": "sources",
+      "id": "cnt14-source-l675897",
+      "checksum": "7b23c292ef2ed8481cbfd4aa115cf38c192f2650c9b3c771fbdeba8837e6ebb3"
+    },
+    {
+      "kind": "rightsRecords",
+      "id": "cnt14-source-l675897-rights",
+      "checksum": "00dbc5ba9e09ce27a78294ce5632809b97dd428b66bedc4368243f57095d0f9a"
+    },
+    {
+      "kind": "editorialReviews",
+      "id": "edition-28-review-3-editorial",
+      "checksum": "18c488f0f8369b37a08803aa22f8a80b07ddf7f2a274fc88695cbbfdf65c5a8e"
+    }
+  ],
+  "replacements": [
+    {
+      "id": "edition-02-review-1",
+      "value": {
+        "id": "edition-02-review-1",
+        "targetId": "lex-bm-makan-001",
+        "transferContext": "Selepas kelas, kami makan di kantin. Apakah yang kami lakukan?",
+        "answerModel": "Kami makan di kantin selepas kelas.",
+        "introducedByEditionId": "edition-02",
+        "editorialReviewIds": [
+          "edition-02-review-1-editorial-cnt27"
+        ]
+      }
+    },
+    {
+      "id": "edition-02-review-2",
+      "value": {
+        "id": "edition-02-review-2",
+        "targetId": "lex-bm-minum-001",
+        "transferContext": "Selepas berjalan jauh, Ali minum. Apakah yang dilakukan oleh Ali?",
+        "answerModel": "Ali minum selepas berjalan jauh.",
+        "introducedByEditionId": "edition-02",
+        "editorialReviewIds": [
+          "edition-02-review-2-editorial-cnt27"
+        ]
+      }
+    },
+    {
+      "id": "edition-02-review-5",
+      "value": {
+        "id": "edition-02-review-5",
+        "targetId": "lex-bm-kedai-001",
+        "transferContext": "Anda membeli sabun di kedai. Apakah jenis tempat yang dikunjungi?",
+        "answerModel": "Kedai ialah tempat orang menjual barang.",
+        "introducedByEditionId": "edition-02",
+        "editorialReviewIds": [
+          "edition-02-review-5-editorial-cnt27"
+        ]
+      }
+    },
+    {
+      "id": "edition-28-review-3",
+      "value": {
+        "id": "edition-28-review-3",
+        "targetId": "lex-bm-jururawat-001",
+        "transferContext": "Anda mahu meminta bantuan daripada petugas kejururawatan. Bina permintaan.",
+        "answerModel": "Boleh jururawat bantu saya?",
+        "introducedByEditionId": "edition-28",
+        "editorialReviewIds": [
+          "edition-28-review-3-editorial-cnt27"
+        ]
+      }
+    }
+  ],
+  "removedReviewIds": [
+    "edition-02-review-1-editorial",
+    "edition-02-review-2-editorial",
+    "edition-02-review-5-editorial",
+    "edition-28-review-3-editorial"
+  ],
+  "editorialReviews": [
+    {
+      "id": "edition-02-review-1-editorial-cnt27",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-02-review-1",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Corrected provisional transfer model. Qualified review remains pending."
+    },
+    {
+      "id": "edition-02-review-2-editorial-cnt27",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-02-review-2",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Corrected provisional transfer model. Qualified review remains pending."
+    },
+    {
+      "id": "edition-02-review-5-editorial-cnt27",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-02-review-5",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Corrected provisional transfer model. Qualified review remains pending."
+    },
+    {
+      "id": "edition-28-review-3-editorial-cnt27",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-28-review-3",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Corrected provisional transfer model. Qualified review remains pending."
+    }
+  ],
+  "limits": "Lexical source evidence supports bounded senses only. Original corrected wording remains provisional."
+}
