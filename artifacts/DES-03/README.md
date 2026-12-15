@@ -1,17 +1,17 @@
 # DES-03 evidence — Jalan Kata
 
-Inspected 2026-12-15 (Asia/Shanghai). Source [page 35:119](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=35-119). Issue #48 requests an editable source and dated exports. The MCP returned the page and its native frame/component inventory. The source was left unchanged.
+Inspected 2026-12-15 (Asia/Shanghai). Source [page 35:119](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=35-119). Issue #48 requests an editable source and dated exports. The MCP returned the page and its native frame/component inventory. The coordinator also inspected the existing authenticated editor and exported selected layers at 1x PNG. Opening export settings may have added PNG export settings to the selected layers; no text or shape edits were made.
 
 ## Pins
 
-- DES-01 journey contract `3976f99900d21cd07233506676351062b98feea5e06e22c140a3df220f5ffaa5`
+- DES-01 accepted `docs/design/LEARNER_JOURNEY_MAP.md` SHA-256 `7e51734ca6ca09b9cc60fe68c17f22ea220ac7495be6fd39fc0adf0b84a4e213` (the earlier UX proposal is a historical input)
 - DES-02 fixture `f851a39f71e5ed9abd579b6d439c59e69b7c2f30940f59367a4159c81cb8c673`
-- Base handoff `da8832fac3d356127c76772c1fdb2fff158b36b03cdee209406e244d869e7737`
+- Base handoff before this update `da8832fac3d356127c76772c1fdb2fff158b36b03cdee209406e244d869e7737`
 - Source file `cwUY3KdHl2cvPVztpe6Vu7` · page `35:119` · comparison `38:119`
 
 ## Source export inventory
 
-PNG files are source renders. SHA-256 identifies the local export bytes. The source remains editable in Figma. Missing exports require a fresh quota window or authorized plan capacity.
+PNG files are source renders. SHA-256 identifies the local export bytes. The source remains editable in Figma. Frames 00–12 were exported through MCP; 13–42 were exported from the authenticated Figma editor. The [editor manifest](editor-export-manifest.json) records dimensions, source mapping and hashes. The archive also contained an extra disabled-button component, excluded here. Reimport with `python3 artifacts/DES-03/import-figma-export.py /path/to/export.zip`.
 
 | State | Source | Export / SHA-256 |
 |---|---|---|
@@ -28,55 +28,55 @@ PNG files are source renders. SHA-256 identifies the local export bytes. The sou
 | 10 · Feedback / incorrect choice B | [`42:302`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=42-302) | [PNG](2026-12-15/42-302.png) · `8cab2536a441ff2e8fb7436b55f9f3ca7d3f53d1ef09e5fb1c895513cafec577` |
 | 11 · Puzzle / retry with A selected | [`42:330`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=42-330) | [PNG](2026-12-15/42-330.png) · `69fb2cd4c685bbe234e8cc2245c5053ba62be1eef9e751487ae52de86c2a2988` |
 | 12 · Feedback / correct step 1 | [`42:360`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=42-360) | [PNG](2026-12-15/42-360.png) · `4e213061a571f2009362965c00de68956ad875f7a3b0d7349aedd494dcbcaff0` |
-| 13 · Template / word meaning / sample copy | [`43:269`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=43-269) | Unavailable — MCP Starter call limit |
-| 14 · Feedback / word meaning / draft | [`43:299`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=43-299) | Unavailable — MCP Starter call limit |
-| 15 · Template / sentence order / sample | [`43:322`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=43-322) | Unavailable — MCP Starter call limit |
-| 16 · Feedback / sentence order / draft | [`43:350`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=43-350) | Unavailable — MCP Starter call limit |
-| 17 · Template / context match / sample | [`43:373`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=43-373) | Unavailable — MCP Starter call limit |
-| 18 · Feedback / context match / draft | [`43:403`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=43-403) | Unavailable — MCP Starter call limit |
-| 19 · Template / situation choice / sample | [`43:426`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=43-426) | Unavailable — MCP Starter call limit |
-| 20 · Feedback / final step / draft copy | [`43:456`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=43-456) | Unavailable — MCP Starter call limit |
-| 21 · Spark / unsaved | [`43:479`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=43-479) | Unavailable — MCP Starter call limit |
-| 22 · Spark / saved after acknowledgement | [`43:507`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=43-507) | Unavailable — MCP Starter call limit |
-| 23 · Offline / pending save / recovery | [`43:534`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=43-534) | Unavailable — MCP Starter call limit |
-| 24 · Edition complete / saved target / next review | [`43:558`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=43-558) | Unavailable — MCP Starter call limit |
-| 25 · Review due / Day 09 / five-item queue | [`44:397`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=44-397) | Unavailable — MCP Starter call limit |
-| 26 · Review answered / four remain | [`44:430`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=44-430) | Unavailable — MCP Starter call limit |
-| 27 · Review due / single-item test branch | [`44:455`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=44-455) | Unavailable — MCP Starter call limit |
-| 28 · Review empty / after single item | [`44:488`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=44-488) | Unavailable — MCP Starter call limit |
-| 29 · Today / desktop | [`44:516`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=44-516) | Unavailable — MCP Starter call limit |
-| 30 · Review due / desktop | [`44:541`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=44-541) | Unavailable — MCP Starter call limit |
-| 31 · Puzzle / tablet | [`44:567`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=44-567) | Unavailable — MCP Starter call limit |
-| 32 · Puzzle / step 1 default | [`49:457`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=49-457) | Unavailable — MCP Starter call limit |
-| 33 · Puzzle / Hint 2 / selected A | [`49:488`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=49-488) | Unavailable — MCP Starter call limit |
-| 34 · Feedback / correct with hint | [`49:521`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=49-521) | Unavailable — MCP Starter call limit |
-| 35 · Feedback / incorrect choice C | [`49:546`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=49-546) | Unavailable — MCP Starter call limit |
-| 36 · Pre-release / route explanation | [`49:570`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=49-570) | Unavailable — MCP Starter call limit |
-| 37 · Catch-up / Day 07 generic template shell | [`49:596`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=49-596) | Unavailable — MCP Starter call limit |
-| 38 · Review deferred / return at 20:00 | [`49:626`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=49-626) | Unavailable — MCP Starter call limit |
-| 39 · Review / position 2 of 5 / four remain | [`49:650`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=49-650) | Unavailable — MCP Starter call limit |
-| 40 · Puzzle / step 1 / selected C | [`51:547`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=51-547) | Unavailable — MCP Starter call limit |
-| 41 · Today / after Day 08 completion / review due tomorrow | [`51:577`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=51-577) | Unavailable — MCP Starter call limit |
-| 42 · Content and validation status annotation | [`51:603`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=51-603) | Unavailable — MCP Starter call limit |
+| 13 · Template / word meaning / sample copy | [`43:269`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=43-269) | [PNG](2026-12-15/43-269.png) · `6cedc70880c3a122d670df938eeb4d6468245b08df4125f1f30eae97c70a25b0` |
+| 14 · Feedback / word meaning / draft | [`43:299`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=43-299) | [PNG](2026-12-15/43-299.png) · `306fe85a0ab6d41ead8ced524315608429d17c40d3befa831eb245dea5ae7858` |
+| 15 · Template / sentence order / sample | [`43:322`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=43-322) | [PNG](2026-12-15/43-322.png) · `b9e4d8d5dcea68148338a0fa564a9f92175270b7d56016f6ed390a899c6ee3b3` |
+| 16 · Feedback / sentence order / draft | [`43:350`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=43-350) | [PNG](2026-12-15/43-350.png) · `8c941acdee0b2b5b465bba348a2ca437a97b15e7a8787548964c58d3aaa5bb12` |
+| 17 · Template / context match / sample | [`43:373`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=43-373) | [PNG](2026-12-15/43-373.png) · `d0095a05e30b045c8eb1901b10ff34a5e49ccfd955d458c40e3b9915f82442dd` |
+| 18 · Feedback / context match / draft | [`43:403`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=43-403) | [PNG](2026-12-15/43-403.png) · `ee3a5089cf35a1ff9332e48d3420d62fee1a305e4eabe85fa6198d394276b6e5` |
+| 19 · Template / situation choice / sample | [`43:426`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=43-426) | [PNG](2026-12-15/43-426.png) · `3bb3db042e700b602455af69370b81250865378131bc0ccd896d8cba0f12c247` |
+| 20 · Feedback / final step / draft copy | [`43:456`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=43-456) | [PNG](2026-12-15/43-456.png) · `ffbe7cefe9f2460854a52fe3eb6d5315c14ab39c14c29d504abc251122816edb` |
+| 21 · Spark / unsaved | [`43:479`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=43-479) | [PNG](2026-12-15/43-479.png) · `c57048f2408d86a826725256e176bfa69534d1b928d1751196167c24507ae525` |
+| 22 · Spark / saved after acknowledgement | [`43:507`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=43-507) | [PNG](2026-12-15/43-507.png) · `d15929f44afbdac99a86336ac1d57c52e4464cfc8d2fe5ed1246bb6a1d4ec852` |
+| 23 · Offline / pending save / recovery | [`43:534`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=43-534) | [PNG](2026-12-15/43-534.png) · `c2bab786349cb04b2fa83e73713e840616cc8cef046e1f5cf983b6b0b066e6ce` |
+| 24 · Edition complete / saved target / next review | [`43:558`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=43-558) | [PNG](2026-12-15/43-558.png) · `a90688f82c8b83512525c04dc8ee95e6a52d6dbe8734982434424f5faaf12731` |
+| 25 · Review due / Day 09 / five-item queue | [`44:397`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=44-397) | [PNG](2026-12-15/44-397.png) · `b5cfc2de807ec66bdb99322217c4695446df77ccba7262935bc9367755af1c71` |
+| 26 · Review answered / four remain | [`44:430`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=44-430) | [PNG](2026-12-15/44-430.png) · `c2aa96256c68cc1d2554856cc5ca303186c2725e94ef44a44f9473bc5db0c967` |
+| 27 · Review due / single-item test branch | [`44:455`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=44-455) | [PNG](2026-12-15/44-455.png) · `b495467a4776e7298258470d8717a1bcf6b65301018a30cfbf04e4d169077c41` |
+| 28 · Review empty / after single item | [`44:488`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=44-488) | [PNG](2026-12-15/44-488.png) · `0462a2b3e32b0abf9d3b41bf3b7646f5dde6b255a32fccd77649f2493c7dcd16` |
+| 29 · Today / desktop | [`44:516`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=44-516) | [PNG](2026-12-15/44-516.png) · `c7fff29c1a0f0843c653deb029660572f964ab2a7e63c2bd14390e57aa8f1703` |
+| 30 · Review due / desktop | [`44:541`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=44-541) | [PNG](2026-12-15/44-541.png) · `23029b8b3892b7652a173bdf2ec7f09387cf3f2a6281ce1117b8294cb817ff55` |
+| 31 · Puzzle / tablet | [`44:567`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=44-567) | [PNG](2026-12-15/44-567.png) · `b3a6c84c8682e80f5ab6659991a6221ed0259d0cd68252aea554e45cefa0925a` |
+| 32 · Puzzle / step 1 default | [`49:457`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=49-457) | [PNG](2026-12-15/49-457.png) · `0c8848353d4ce553414c7a9d979284937631ea1abac27ed6c3de26f9c87328c9` |
+| 33 · Puzzle / Hint 2 / selected A | [`49:488`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=49-488) | [PNG](2026-12-15/49-488.png) · `0e24c5bc1640b0bab7728461f62b8b8098ce1b58ee3e7867cdf6cf6b040b4865` |
+| 34 · Feedback / correct with hint | [`49:521`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=49-521) | [PNG](2026-12-15/49-521.png) · `e99c83b5fe1d57b8a1d64ad86d1ea712d18f19db809649a3d8236f078820f30d` |
+| 35 · Feedback / incorrect choice C | [`49:546`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=49-546) | [PNG](2026-12-15/49-546.png) · `8c3a801eb9d5dbb5a0971588bab81b500627c5fe4e7ca1d224eb740f08bf7955` |
+| 36 · Pre-release / route explanation | [`49:570`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=49-570) | [PNG](2026-12-15/49-570.png) · `9f22e16699aa7b68b60bb053bdb313549301ec42ddc366e80262d957eecbebad` |
+| 37 · Catch-up / Day 07 generic template shell | [`49:596`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=49-596) | [PNG](2026-12-15/49-596.png) · `bfd5cc96881a2e5d84aaa11ad3075f99727a87b74d94b1ec2517c0b50ef26639` |
+| 38 · Review deferred / return at 20:00 | [`49:626`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=49-626) | [PNG](2026-12-15/49-626.png) · `e9d840c107ffc1fada414108bb351c9bb841ecea86e1a40014fab4a207adfe9c` |
+| 39 · Review / position 2 of 5 / four remain | [`49:650`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=49-650) | [PNG](2026-12-15/49-650.png) · `d454e99fb1034f77cef52f5718f0bc2cd4159ebb822d1b7ea3c9b96e085c186f` |
+| 40 · Puzzle / step 1 / selected C | [`51:547`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=51-547) | [PNG](2026-12-15/51-547.png) · `08d8668ff6b2eac79ca7ac25642ddd8e649fa7b35d3b0b8c5136ea3e3e7edf1c` |
+| 41 · Today / after Day 08 completion / review due tomorrow | [`51:577`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=51-577) | [PNG](2026-12-15/51-577.png) · `b0022ef90c605bfbf07b822dced70564400b4c91875ac5e88200fd439ccbb695` |
+| 42 · Content and validation status annotation | [`51:603`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=51-603) | [PNG](2026-12-15/51-603.png) · `0df7dda2269be5307d657602f59059c5449b529427caa59c04202d1d48637707` |
 
 ## Evidence and limits
 
 The comparison uses the same Day 08 kopitiam task and A/B/C options. Jalan Kata connects the route to real editions; City Signal emphasizes short arcade turns, and Pocket Quest Log emphasizes reading and saved phrases. The recommendation is an agent judgment. Learner research remains open.
 
-The source inventory contains 42 numbered frames/annotations, one comparison board and ten components. Representative native text and component instances were inspected through the Plugin API. The exports cover the comparison and frames 01–12. The next export returned “You've reached the Figma MCP tool call limit on the Starter plan.” Subsequent screenshot access returned the same error. Remaining exports and source changes were blocked.
+The source inventory contains 42 numbered frames/annotations, one comparison board and ten components. Representative native text and component instances were inspected through the Plugin API. The exports cover the comparison and frames 01–42. MCP stopped after frame 12 with the Starter limit. The authenticated editor then exported frames 13–42. The browser layer list showed the same 42 named frames and the same page as the server inventory; the editor exposed native frame controls and color variables. The fresh browser tab attempt timed out, so fresh-session sync remains unconfirmed. No source text or shapes were changed.
 
 Frame 01 and 36 launch-date/overlap, 08/09 unselected submit, 24 non-due action, and 29/30 desktop headers need correction. Non-MYT due and Day 30 backlog variants remain unrepresented. Frame map and behavior contracts are in [the handoff](../../docs/design/FIGMA_HANDOFF.md).
 
 ## Independent review
 
-`/root/des03_review` reviewed `90a03af6b492f1b82e6c6af3186f24a1428a2a9f`. The reviewer checked all 13 PNG hashes and visually inspected the comparison and available mobile/narrow screens. The verdict is **changes requested**:
+`/root/des03_review` reviewed `90a03af6b492f1b82e6c6af3186f24a1428a2a9f`. The reviewer checked the original 13 PNG hashes and visually inspected the comparison and available mobile/narrow screens. The verdict is **changes requested**:
 
 | Finding | Severity | Evidence and disposition |
 | --- | --- | --- |
-| DES03-R1 | S2 | Frames 13–42 lack dated exports. The four template families, save/recovery, review and desktop/tablet journey are not fully visually verified. Keep open until source-linked exports and review exist. |
-| DES03-R2 | S2 | Fresh synced browser source and independent native-layer verification remain unconfirmed. A separate coordinator MCP session read the server inventory in [source-inspection.json](source-inspection.json); that does not establish browser sync. Keep open. |
+| DES03-R1 | S2 | Originally frames 13–42 lacked dated exports. Editor exports and source mapping are now recorded in the manifest; independent recheck is pending. |
+| DES03-R2 | S2 | Originally browser source and native-layer verification were unconfirmed. The authenticated editor now shows the same page and named frames as the server inventory, with native controls. A fresh tab timed out; independent recheck must decide whether the remaining fresh-session evidence blocks acceptance. See [source-inspection.json](source-inspection.json). |
 | DES03-R3 | S3 | `41:119` overlaps heading/date and shows the wrong first-stop date; `42:236` and `42:269` enable submit without selection. Route corrections to DES-08 and recheck the affected frames. |
 
-The reviewer confirmed the shared fixture and base handoff hashes and the comparison direction. DES-08–11 retain their separate correction, accessibility, prototype and final handoff gates. This evidence does not establish full export coverage, fresh browser sync, runnable prototypes, editorial approval, or learner preference. **Do not merge as accepted while R1/R2 remain open.**
+The reviewer confirmed the shared fixture and base handoff hashes and the comparison direction. DES-08–11 retain their separate correction, accessibility, prototype and final handoff gates. This evidence does not establish full export coverage, fresh browser sync, runnable prototypes, editorial approval, or learner preference. **R1/R2 require independent recheck of this revision before acceptance.**
 
-Figma documents the [Starter MCP limits](https://developers.figma.com/docs/figma-mcp-server/rate-limits-access/) and [bulk static export in the editor](https://help.figma.com/hc/en-us/articles/360040028114-Export-static-designs-from-Figma). The coordinator's browser connection attempt timed out; no successful browser export or sync was observed. A later author can use the normal editor export path if available, then map each file to its source node and hash before independent recheck.
+Figma documents the [Starter MCP limits](https://developers.figma.com/docs/figma-mcp-server/rate-limits-access/) and [bulk static export in the editor](https://help.figma.com/hc/en-us/articles/360040028114-Export-static-designs-from-Figma). The authenticated editor bulk export succeeded. A new browser tab timed out; fresh-session sync is not established. Frame 01/36, 08/09, 24 and 29/30 still need DES-08 corrections. No prototype, learner validation, or accessibility conformance is claimed.

@@ -11,15 +11,47 @@
   "localComponents": 10,
   "comparisonBoard": "38:119",
   "observedResponsiveFrames": [
-    { "id": "42:176", "width": 320, "height": 720 },
-    { "id": "49:457", "width": 390, "height": 844 },
-    { "id": "44:567", "width": 768, "height": 1024 },
-    { "id": "44:516", "width": 1440, "height": 900 },
-    { "id": "44:541", "width": 1440, "height": 900 }
+    {
+      "id": "42:176",
+      "width": 320,
+      "height": 720
+    },
+    {
+      "id": "49:457",
+      "width": 390,
+      "height": 844
+    },
+    {
+      "id": "44:567",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "44:516",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "id": "44:541",
+      "width": 1440,
+      "height": 900
+    }
   ],
   "limits": [
-    "This is a server-side node inventory, not a screenshot or proof of browser sync.",
-    "No source edits were made by the coordinator.",
-    "The browser connection attempt timed out; fresh desktop/browser sync remains unconfirmed."
-  ]
+    "Server inventory and existing editor agree at inspection time; fresh browser session sync was not verified.",
+    "No runtime, accessibility, prototype or learner validation is established."
+  ],
+  "browserInspection": {
+    "date": "2026-12-15",
+    "surface": "existing authenticated Chrome Figma editor",
+    "pageId": "35:119",
+    "observedNumberedFramesAndAnnotations": 42,
+    "observations": [
+      "Page and named layers match the MCP inventory",
+      "Native frame controls and color variables visible",
+      "Bulk export selected frames 13–42 at 1x PNG"
+    ],
+    "freshTab": "Navigation timed out; fresh-session sync unverified",
+    "sourceChanges": "Export settings may have been added; no text or shape changes made"
+  }
 }
