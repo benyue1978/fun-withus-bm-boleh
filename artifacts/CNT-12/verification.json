@@ -1,0 +1,108 @@
+{
+  "result": "pass",
+  "draftSha256": "76a858334fef688958c8b66ee8eee5f6688e0e5e97725e0b591d385b714218f4",
+  "targets": 15,
+  "examples": 30,
+  "steps": 15,
+  "transferPrompts": 15,
+  "typedRoutes": 30,
+  "hintTransferSeparation": 15,
+  "sourceRecords": 15,
+  "wordCounts": [
+    {
+      "stepId": "edition-22-puzzle-01-step-01",
+      "prompt": 13,
+      "transfer": 13
+    },
+    {
+      "stepId": "edition-22-puzzle-01-step-02",
+      "prompt": 12,
+      "transfer": 12
+    },
+    {
+      "stepId": "edition-22-puzzle-01-step-03",
+      "prompt": 14,
+      "transfer": 10
+    },
+    {
+      "stepId": "edition-22-puzzle-01-step-04",
+      "prompt": 13,
+      "transfer": 11
+    },
+    {
+      "stepId": "edition-22-puzzle-01-step-05",
+      "prompt": 13,
+      "transfer": 11
+    },
+    {
+      "stepId": "edition-23-puzzle-01-step-01",
+      "prompt": 7,
+      "transfer": 11
+    },
+    {
+      "stepId": "edition-23-puzzle-01-step-02",
+      "prompt": 7,
+      "transfer": 12
+    },
+    {
+      "stepId": "edition-23-puzzle-01-step-03",
+      "prompt": 7,
+      "transfer": 8
+    },
+    {
+      "stepId": "edition-23-puzzle-01-step-04",
+      "prompt": 7,
+      "transfer": 12
+    },
+    {
+      "stepId": "edition-23-puzzle-01-step-05",
+      "prompt": 7,
+      "transfer": 10
+    },
+    {
+      "stepId": "edition-24-puzzle-01-step-01",
+      "prompt": 7,
+      "transfer": 11
+    },
+    {
+      "stepId": "edition-24-puzzle-01-step-02",
+      "prompt": 7,
+      "transfer": 10
+    },
+    {
+      "stepId": "edition-24-puzzle-01-step-03",
+      "prompt": 7,
+      "transfer": 10
+    },
+    {
+      "stepId": "edition-24-puzzle-01-step-04",
+      "prompt": 7,
+      "transfer": 9
+    },
+    {
+      "stepId": "edition-24-puzzle-01-step-05",
+      "prompt": 7,
+      "transfer": 9
+    }
+  ],
+  "packAudit": {
+    "structuralStatus": "pass",
+    "candidateStatus": "blocked",
+    "errorIds": [
+      "PROV-USAGE-001",
+      "WORDCOUNT-SPARK-001"
+    ],
+    "blockerIds": [
+      "REVIEW-STATUS-001",
+      "RIGHTS-STATUS-001"
+    ],
+    "templateAssignments": {
+      "situation-register.v1": 9,
+      "word-form-meaning.v1": 8,
+      "sentence-ordering.v1": 7,
+      "context-expression-matching.v1": 6
+    },
+    "scope": "Actual authored graph and puzzles/transfers in an otherwise synthetic complete-pack harness. Surrounding content and Sparks are synthetic. Not a release evaluation."
+  },
+  "limits": "Actual draft fragments and links checked separately. No Spark authored here; word counts informational. Language and rights review remain separate."
+}
