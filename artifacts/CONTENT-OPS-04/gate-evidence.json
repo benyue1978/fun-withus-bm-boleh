@@ -1,0 +1,170 @@
+{
+  "format": "bm-boleh-coordinator-gate-evidence",
+  "fixtureOnly": true,
+  "vectorStatus": "release-eligible",
+  "projectionSha256": "03c5c454502bc30c574ed307a88ec4df1bef91a22c2a8ff864bf0f651700bbe2",
+  "selfTest": {
+    "format": "bm-boleh-release-gate-self-test",
+    "version": "1.0.0",
+    "status": "pass",
+    "projection": "allowlist checked",
+    "cases": [
+      {
+        "name": "recorded-candidate",
+        "status": "release-eligible",
+        "codes": []
+      },
+      {
+        "name": "stale-content",
+        "status": "blocked",
+        "codes": [
+          "STALE-CONTENT"
+        ]
+      },
+      {
+        "name": "stale-revision",
+        "status": "blocked",
+        "codes": [
+          "STALE-DEPENDENCY"
+        ]
+      },
+      {
+        "name": "stale-schema",
+        "status": "blocked",
+        "codes": [
+          "STALE-SCHEMA"
+        ]
+      },
+      {
+        "name": "stale-author-skill",
+        "status": "blocked",
+        "codes": [
+          "STALE-AUTHOR-SKILL"
+        ]
+      },
+      {
+        "name": "stale-reviewer-skill",
+        "status": "blocked",
+        "codes": [
+          "STALE-REVIEWER-SKILL"
+        ]
+      },
+      {
+        "name": "self-review",
+        "status": "blocked",
+        "codes": [
+          "SELF-REVIEW"
+        ]
+      },
+      {
+        "name": "missing-language-source-evidence",
+        "status": "blocked",
+        "codes": [
+          "LENS-MISSING:language-source-evidence",
+          "REPORT-MALFORMED"
+        ]
+      },
+      {
+        "name": "missing-static-graph-answer-integrity",
+        "status": "blocked",
+        "codes": [
+          "LENS-MISSING:static-graph-answer-integrity",
+          "REPORT-MALFORMED"
+        ]
+      },
+      {
+        "name": "missing-temporal-release-review-state",
+        "status": "blocked",
+        "codes": [
+          "LENS-MISSING:temporal-release-review-state",
+          "REPORT-MALFORMED"
+        ]
+      },
+      {
+        "name": "missing-learner-journey-transfer-recovery",
+        "status": "blocked",
+        "codes": [
+          "LENS-MISSING:learner-journey-transfer-recovery",
+          "REPORT-MALFORMED"
+        ]
+      },
+      {
+        "name": "missing-process-portable-handoff",
+        "status": "blocked",
+        "codes": [
+          "LENS-MISSING:process-portable-handoff",
+          "REPORT-MALFORMED"
+        ]
+      },
+      {
+        "name": "missing-source",
+        "status": "blocked",
+        "codes": [
+          "REPORT-MALFORMED",
+          "SOURCE-ISSUE-MISSING"
+        ]
+      },
+      {
+        "name": "missing-dependency",
+        "status": "blocked",
+        "codes": [
+          "HANDOFF-MISSING",
+          "REPORT-MALFORMED"
+        ]
+      },
+      {
+        "name": "missing-artifact",
+        "status": "blocked",
+        "codes": [
+          "ARTIFACT-MISSING"
+        ]
+      },
+      {
+        "name": "malformed",
+        "status": "blocked",
+        "codes": [
+          "REPORT-MALFORMED"
+        ]
+      },
+      {
+        "name": "open-S1",
+        "status": "blocked",
+        "codes": [
+          "FINDING-BLOCKING"
+        ]
+      },
+      {
+        "name": "open-S2",
+        "status": "blocked",
+        "codes": [
+          "FINDING-BLOCKING"
+        ]
+      },
+      {
+        "name": "rights-unknown",
+        "status": "blocked",
+        "codes": [
+          "GRAPH-AUDIT-FAILED",
+          "RIGHTS-UNKNOWN"
+        ]
+      },
+      {
+        "name": "rights-revoked",
+        "status": "blocked",
+        "codes": [
+          "GRAPH-AUDIT-FAILED",
+          "RIGHTS-REVOKED"
+        ]
+      },
+      {
+        "name": "invalid-graph",
+        "status": "blocked",
+        "codes": [
+          "GRAPH-AUDIT-FAILED"
+        ]
+      }
+    ],
+    "limits": "Synthetic recorded conditions only; no real review, rights clearance or release is established."
+  },
+  "limits": "Synthetic gate vector only; the replayed source packet remains blocked."
+}
