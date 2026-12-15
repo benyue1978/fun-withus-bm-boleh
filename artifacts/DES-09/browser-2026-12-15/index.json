@@ -1,0 +1,812 @@
+{
+  "date": "2026-12-15",
+  "browser": "Chromium 159.0.8154.6",
+  "deviceScaleFactor": 1,
+  "sources": {
+    "index.html": "1f2484a5abd5036391fac288dac92c0c245b58ed7aa6ab203143d032873e2217",
+    "study.css": "643c1cc0e78ce0ec8740bed47eb7f1c893ef385d54568f825342b6897a386462",
+    "study.js": "1af3386511c96606b3c85e121333b1fdd0f7244a455ca6a44ff6b709892739a5"
+  },
+  "keyboard": {
+    "tag": "BUTTON",
+    "outline": "solid",
+    "outlineWidth": "3px",
+    "status": "Choose an answer to continue.",
+    "reducedMotion": true,
+    "horizontalOverflow": false
+  },
+  "entries": [
+    {
+      "state": "pre-release",
+      "viewport": [
+        320,
+        844
+      ],
+      "capture": "pre-release-320.png",
+      "sha256": "577350b1a0e5e24990c6ea2352e250b50d3a3fa6557be948059200c9ba1c18a6",
+      "metrics": {
+        "scrollWidth": 320,
+        "out": [],
+        "pageHeight": 961,
+        "colors": [
+          "rgb(17, 47, 55)",
+          "rgb(239, 247, 244)",
+          "rgb(255, 253, 243)",
+          "rgb(36, 108, 121)",
+          "rgb(17, 47, 55)",
+          "rgb(255, 253, 243)"
+        ]
+      }
+    },
+    {
+      "state": "pre-release-detail",
+      "viewport": [
+        320,
+        844
+      ],
+      "capture": "pre-release-detail-320.png",
+      "sha256": "c205c95fd9e54f0b59316e4b8cbde4a40d42345fb569f7bb101ea035ceca9eea",
+      "metrics": {
+        "scrollWidth": 320,
+        "out": [],
+        "pageHeight": 961,
+        "colors": [
+          "rgb(17, 47, 55)",
+          "rgb(239, 247, 244)",
+          "rgb(255, 253, 243)",
+          "rgb(36, 108, 121)",
+          "rgb(17, 47, 55)",
+          "rgb(255, 253, 243)"
+        ]
+      }
+    },
+    {
+      "state": "hint-1",
+      "viewport": [
+        320,
+        844
+      ],
+      "capture": "hint-1-320.png",
+      "sha256": "67a3af5e769ac3548e8c4b1099933f40b700447d1092803be867182864afafb4",
+      "metrics": {
+        "scrollWidth": 320,
+        "out": [],
+        "pageHeight": 844,
+        "colors": [
+          "rgb(17, 47, 55)",
+          "rgb(239, 247, 244)",
+          "rgb(255, 253, 243)",
+          "rgb(36, 108, 121)",
+          "rgb(17, 47, 55)",
+          "rgb(255, 253, 243)"
+        ]
+      }
+    },
+    {
+      "state": "hint-2",
+      "viewport": [
+        320,
+        844
+      ],
+      "capture": "hint-2-320.png",
+      "sha256": "e8bece55494e35261e41b2af2617d58f989e1c53c63334c78bfa71d7a041a9ca",
+      "metrics": {
+        "scrollWidth": 320,
+        "out": [],
+        "pageHeight": 844,
+        "colors": [
+          "rgb(17, 47, 55)",
+          "rgb(239, 247, 244)",
+          "rgb(255, 253, 243)",
+          "rgb(36, 108, 121)",
+          "rgb(17, 47, 55)",
+          "rgb(255, 253, 243)"
+        ]
+      }
+    },
+    {
+      "state": "complete",
+      "viewport": [
+        320,
+        844
+      ],
+      "capture": "complete-320.png",
+      "sha256": "760d1c5cb47499b89764a9394a76258441be87fe73757eefcb885bdabc980455",
+      "metrics": {
+        "scrollWidth": 320,
+        "out": [],
+        "pageHeight": 844,
+        "colors": [
+          "rgb(17, 47, 55)",
+          "rgb(239, 247, 244)",
+          "rgb(255, 253, 243)",
+          "rgb(36, 108, 121)",
+          "rgb(17, 47, 55)",
+          "rgb(243, 201, 77)"
+        ]
+      }
+    },
+    {
+      "state": "today",
+      "viewport": [
+        320,
+        844
+      ],
+      "capture": "today-320.png",
+      "sha256": "8cef3f73351a49033fd432c768fdabddb0a742f25d9a5a730326712a76f2f99a",
+      "metrics": {
+        "scrollWidth": 320,
+        "out": [],
+        "pageHeight": 989,
+        "colors": [
+          "rgb(17, 47, 55)",
+          "rgb(239, 247, 244)",
+          "rgb(255, 253, 243)",
+          "rgb(36, 108, 121)",
+          "rgb(17, 47, 55)",
+          "rgb(243, 201, 77)"
+        ]
+      }
+    },
+    {
+      "state": "review",
+      "viewport": [
+        320,
+        844
+      ],
+      "capture": "review-320.png",
+      "sha256": "f8f9e9120468650596402da05fd8f3cfc731e0bb8264cdbb9b078579a7646b29",
+      "metrics": {
+        "scrollWidth": 320,
+        "out": [],
+        "pageHeight": 1110,
+        "colors": [
+          "rgb(17, 47, 55)",
+          "rgb(239, 247, 244)",
+          "rgb(255, 253, 243)",
+          "rgb(36, 108, 121)",
+          "rgb(17, 47, 55)",
+          "rgb(255, 253, 243)"
+        ]
+      }
+    },
+    {
+      "state": "zone-due",
+      "viewport": [
+        320,
+        844
+      ],
+      "capture": "zone-due-320.png",
+      "sha256": "3adcf73da8502a889791c52c10f0077f49d805b7e7e0f31be2b41e56c0c5d947",
+      "metrics": {
+        "scrollWidth": 320,
+        "out": [],
+        "pageHeight": 1134,
+        "colors": [
+          "rgb(17, 47, 55)",
+          "rgb(239, 247, 244)",
+          "rgb(255, 253, 243)",
+          "rgb(36, 108, 121)",
+          "rgb(17, 47, 55)",
+          "rgb(255, 253, 243)"
+        ]
+      }
+    },
+    {
+      "state": "day-30",
+      "viewport": [
+        320,
+        844
+      ],
+      "capture": "day-30-320.png",
+      "sha256": "61cae92c39a7ce57f8e1f61c73961552a84a262adecb3d657dc300ca955bf099",
+      "metrics": {
+        "scrollWidth": 320,
+        "out": [],
+        "pageHeight": 977,
+        "colors": [
+          "rgb(17, 47, 55)",
+          "rgb(239, 247, 244)",
+          "rgb(255, 253, 243)",
+          "rgb(36, 108, 121)",
+          "rgb(17, 47, 55)",
+          "rgb(255, 253, 243)"
+        ]
+      }
+    },
+    {
+      "state": "pre-release",
+      "viewport": [
+        390,
+        844
+      ],
+      "capture": "pre-release-390.png",
+      "sha256": "239b45b16f0a661cec4629487166d95818075f7ba3802bb10e50c625de1c76ad",
+      "metrics": {
+        "scrollWidth": 390,
+        "out": [],
+        "pageHeight": 844,
+        "colors": [
+          "rgb(17, 47, 55)",
+          "rgb(239, 247, 244)",
+          "rgb(255, 253, 243)",
+          "rgb(36, 108, 121)",
+          "rgb(17, 47, 55)",
+          "rgb(255, 253, 243)"
+        ]
+      }
+    },
+    {
+      "state": "pre-release-detail",
+      "viewport": [
+        390,
+        844
+      ],
+      "capture": "pre-release-detail-390.png",
+      "sha256": "18b6035223b98e7c2797a170272024d52d37e36ad4f20a8023d7d2dd2dcf252d",
+      "metrics": {
+        "scrollWidth": 390,
+        "out": [],
+        "pageHeight": 852,
+        "colors": [
+          "rgb(17, 47, 55)",
+          "rgb(239, 247, 244)",
+          "rgb(255, 253, 243)",
+          "rgb(36, 108, 121)",
+          "rgb(17, 47, 55)",
+          "rgb(255, 253, 243)"
+        ]
+      }
+    },
+    {
+      "state": "hint-1",
+      "viewport": [
+        390,
+        844
+      ],
+      "capture": "hint-1-390.png",
+      "sha256": "7d0c881804920b469ab3b8dd46b83003816b76ad73a65470ea43bf234a398a1a",
+      "metrics": {
+        "scrollWidth": 390,
+        "out": [],
+        "pageHeight": 844,
+        "colors": [
+          "rgb(17, 47, 55)",
+          "rgb(239, 247, 244)",
+          "rgb(255, 253, 243)",
+          "rgb(36, 108, 121)",
+          "rgb(17, 47, 55)",
+          "rgb(255, 253, 243)"
+        ]
+      }
+    },
+    {
+      "state": "hint-2",
+      "viewport": [
+        390,
+        844
+      ],
+      "capture": "hint-2-390.png",
+      "sha256": "3cc5cecb9ee08522eb291de5a9504c2905c09b158349cbf4dd1ed6eb5267e7a4",
+      "metrics": {
+        "scrollWidth": 390,
+        "out": [],
+        "pageHeight": 844,
+        "colors": [
+          "rgb(17, 47, 55)",
+          "rgb(239, 247, 244)",
+          "rgb(255, 253, 243)",
+          "rgb(36, 108, 121)",
+          "rgb(17, 47, 55)",
+          "rgb(255, 253, 243)"
+        ]
+      }
+    },
+    {
+      "state": "complete",
+      "viewport": [
+        390,
+        844
+      ],
+      "capture": "complete-390.png",
+      "sha256": "d0a67885dd5f72bb64086e6e1f7f5e9eea135b59c18f104730a763fd4af3f564",
+      "metrics": {
+        "scrollWidth": 390,
+        "out": [],
+        "pageHeight": 844,
+        "colors": [
+          "rgb(17, 47, 55)",
+          "rgb(239, 247, 244)",
+          "rgb(255, 253, 243)",
+          "rgb(36, 108, 121)",
+          "rgb(17, 47, 55)",
+          "rgb(243, 201, 77)"
+        ]
+      }
+    },
+    {
+      "state": "today",
+      "viewport": [
+        390,
+        844
+      ],
+      "capture": "today-390.png",
+      "sha256": "7aedebd06548c0ed0e8c81b9c681f86ccf2f6e027e05d96447f4f381f2c62151",
+      "metrics": {
+        "scrollWidth": 390,
+        "out": [],
+        "pageHeight": 844,
+        "colors": [
+          "rgb(17, 47, 55)",
+          "rgb(239, 247, 244)",
+          "rgb(255, 253, 243)",
+          "rgb(36, 108, 121)",
+          "rgb(17, 47, 55)",
+          "rgb(243, 201, 77)"
+        ]
+      }
+    },
+    {
+      "state": "review",
+      "viewport": [
+        390,
+        844
+      ],
+      "capture": "review-390.png",
+      "sha256": "56016386a8b7026496c76538bd15075c0c5ae85c6b5a3977d2cc7b18203fe953",
+      "metrics": {
+        "scrollWidth": 390,
+        "out": [],
+        "pageHeight": 971,
+        "colors": [
+          "rgb(17, 47, 55)",
+          "rgb(239, 247, 244)",
+          "rgb(255, 253, 243)",
+          "rgb(36, 108, 121)",
+          "rgb(17, 47, 55)",
+          "rgb(255, 253, 243)"
+        ]
+      }
+    },
+    {
+      "state": "zone-due",
+      "viewport": [
+        390,
+        844
+      ],
+      "capture": "zone-due-390.png",
+      "sha256": "63baa0a55ee72d99c70b39f1ee549f277c2b9d975f895851af4c4a75a33f9319",
+      "metrics": {
+        "scrollWidth": 390,
+        "out": [],
+        "pageHeight": 971,
+        "colors": [
+          "rgb(17, 47, 55)",
+          "rgb(239, 247, 244)",
+          "rgb(255, 253, 243)",
+          "rgb(36, 108, 121)",
+          "rgb(17, 47, 55)",
+          "rgb(255, 253, 243)"
+        ]
+      }
+    },
+    {
+      "state": "day-30",
+      "viewport": [
+        390,
+        844
+      ],
+      "capture": "day-30-390.png",
+      "sha256": "7f025fcf41c94a2b0c7e65ec7d73f51648c42c5a182d106e1c91fe4f8b95b9c7",
+      "metrics": {
+        "scrollWidth": 390,
+        "out": [],
+        "pageHeight": 859,
+        "colors": [
+          "rgb(17, 47, 55)",
+          "rgb(239, 247, 244)",
+          "rgb(255, 253, 243)",
+          "rgb(36, 108, 121)",
+          "rgb(17, 47, 55)",
+          "rgb(255, 253, 243)"
+        ]
+      }
+    },
+    {
+      "state": "pre-release",
+      "viewport": [
+        768,
+        900
+      ],
+      "capture": "pre-release-768.png",
+      "sha256": "a63a78bbc9a784347539c13a707560a08e69e0fad7e12770504cf10f9e96c91f",
+      "metrics": {
+        "scrollWidth": 768,
+        "out": [],
+        "pageHeight": 900,
+        "colors": [
+          "rgb(17, 47, 55)",
+          "rgb(239, 247, 244)",
+          "rgb(255, 253, 243)",
+          "rgb(36, 108, 121)",
+          "rgb(17, 47, 55)",
+          "rgb(255, 253, 243)"
+        ]
+      }
+    },
+    {
+      "state": "pre-release-detail",
+      "viewport": [
+        768,
+        900
+      ],
+      "capture": "pre-release-detail-768.png",
+      "sha256": "088ea885ee3037b92b4061b6f0db647e0cf4bf23b0bfedc2a61cdddf230f8f8e",
+      "metrics": {
+        "scrollWidth": 768,
+        "out": [],
+        "pageHeight": 900,
+        "colors": [
+          "rgb(17, 47, 55)",
+          "rgb(239, 247, 244)",
+          "rgb(255, 253, 243)",
+          "rgb(36, 108, 121)",
+          "rgb(17, 47, 55)",
+          "rgb(255, 253, 243)"
+        ]
+      }
+    },
+    {
+      "state": "hint-1",
+      "viewport": [
+        768,
+        900
+      ],
+      "capture": "hint-1-768.png",
+      "sha256": "c7683a899871f8100aa3572ac2c9de9437ebc363dc9c231a72c2baeb4dcd3376",
+      "metrics": {
+        "scrollWidth": 768,
+        "out": [],
+        "pageHeight": 900,
+        "colors": [
+          "rgb(17, 47, 55)",
+          "rgb(239, 247, 244)",
+          "rgb(255, 253, 243)",
+          "rgb(36, 108, 121)",
+          "rgb(17, 47, 55)",
+          "rgb(255, 253, 243)"
+        ]
+      }
+    },
+    {
+      "state": "hint-2",
+      "viewport": [
+        768,
+        900
+      ],
+      "capture": "hint-2-768.png",
+      "sha256": "4987d905d1257cb6f25754597418e7f979c6f0fc82b9e27d30ece95a4a5bbd1b",
+      "metrics": {
+        "scrollWidth": 768,
+        "out": [],
+        "pageHeight": 900,
+        "colors": [
+          "rgb(17, 47, 55)",
+          "rgb(239, 247, 244)",
+          "rgb(255, 253, 243)",
+          "rgb(36, 108, 121)",
+          "rgb(17, 47, 55)",
+          "rgb(255, 253, 243)"
+        ]
+      }
+    },
+    {
+      "state": "complete",
+      "viewport": [
+        768,
+        900
+      ],
+      "capture": "complete-768.png",
+      "sha256": "0946a8e3b44c2ae9e80097472c823aebdb388ea250089bb1e11b5f26ce27fd54",
+      "metrics": {
+        "scrollWidth": 768,
+        "out": [],
+        "pageHeight": 900,
+        "colors": [
+          "rgb(17, 47, 55)",
+          "rgb(239, 247, 244)",
+          "rgb(255, 253, 243)",
+          "rgb(36, 108, 121)",
+          "rgb(17, 47, 55)",
+          "rgb(243, 201, 77)"
+        ]
+      }
+    },
+    {
+      "state": "today",
+      "viewport": [
+        768,
+        900
+      ],
+      "capture": "today-768.png",
+      "sha256": "3b20008fff73c4937f6a05f967d7c348fd3e2cf8f64aeffffdac7f81853d38cb",
+      "metrics": {
+        "scrollWidth": 768,
+        "out": [],
+        "pageHeight": 900,
+        "colors": [
+          "rgb(17, 47, 55)",
+          "rgb(239, 247, 244)",
+          "rgb(255, 253, 243)",
+          "rgb(36, 108, 121)",
+          "rgb(17, 47, 55)",
+          "rgb(243, 201, 77)"
+        ]
+      }
+    },
+    {
+      "state": "review",
+      "viewport": [
+        768,
+        900
+      ],
+      "capture": "review-768.png",
+      "sha256": "cb8372d0acf4ba4d1ed3ff3470fdcafeb53e272d1a92faf5ee1f89d242fed8d3",
+      "metrics": {
+        "scrollWidth": 768,
+        "out": [],
+        "pageHeight": 900,
+        "colors": [
+          "rgb(17, 47, 55)",
+          "rgb(239, 247, 244)",
+          "rgb(255, 253, 243)",
+          "rgb(36, 108, 121)",
+          "rgb(17, 47, 55)",
+          "rgb(255, 253, 243)"
+        ]
+      }
+    },
+    {
+      "state": "zone-due",
+      "viewport": [
+        768,
+        900
+      ],
+      "capture": "zone-due-768.png",
+      "sha256": "b8f8585ea19fcbb890eec531515522aa29cc14cd181f428d15b6734e41152841",
+      "metrics": {
+        "scrollWidth": 768,
+        "out": [],
+        "pageHeight": 900,
+        "colors": [
+          "rgb(17, 47, 55)",
+          "rgb(239, 247, 244)",
+          "rgb(255, 253, 243)",
+          "rgb(36, 108, 121)",
+          "rgb(17, 47, 55)",
+          "rgb(255, 253, 243)"
+        ]
+      }
+    },
+    {
+      "state": "day-30",
+      "viewport": [
+        768,
+        900
+      ],
+      "capture": "day-30-768.png",
+      "sha256": "dec0f34444e365401a1996d024f5fbfc2d45d26bcc80cac118318f819651446b",
+      "metrics": {
+        "scrollWidth": 768,
+        "out": [],
+        "pageHeight": 900,
+        "colors": [
+          "rgb(17, 47, 55)",
+          "rgb(239, 247, 244)",
+          "rgb(255, 253, 243)",
+          "rgb(36, 108, 121)",
+          "rgb(17, 47, 55)",
+          "rgb(255, 253, 243)"
+        ]
+      }
+    },
+    {
+      "state": "pre-release",
+      "viewport": [
+        1440,
+        900
+      ],
+      "capture": "pre-release-1440.png",
+      "sha256": "a8139d89f618579c3a6e3e6d2a954fb66debcea20a4ca100619510356e306b75",
+      "metrics": {
+        "scrollWidth": 1440,
+        "out": [],
+        "pageHeight": 900,
+        "colors": [
+          "rgb(17, 47, 55)",
+          "rgb(239, 247, 244)",
+          "rgb(255, 253, 243)",
+          "rgb(36, 108, 121)",
+          "rgb(17, 47, 55)",
+          "rgb(255, 253, 243)"
+        ]
+      }
+    },
+    {
+      "state": "pre-release-detail",
+      "viewport": [
+        1440,
+        900
+      ],
+      "capture": "pre-release-detail-1440.png",
+      "sha256": "0c7f37da764e85b70a87b74983b8bd1e8f2b3fb053169ed16ef298372df0dd7b",
+      "metrics": {
+        "scrollWidth": 1440,
+        "out": [],
+        "pageHeight": 900,
+        "colors": [
+          "rgb(17, 47, 55)",
+          "rgb(239, 247, 244)",
+          "rgb(255, 253, 243)",
+          "rgb(36, 108, 121)",
+          "rgb(17, 47, 55)",
+          "rgb(255, 253, 243)"
+        ]
+      }
+    },
+    {
+      "state": "hint-1",
+      "viewport": [
+        1440,
+        900
+      ],
+      "capture": "hint-1-1440.png",
+      "sha256": "d2cb97ec9f27472158858d681732dd24afe7a56c42e6b068cd782937c8516695",
+      "metrics": {
+        "scrollWidth": 1440,
+        "out": [],
+        "pageHeight": 900,
+        "colors": [
+          "rgb(17, 47, 55)",
+          "rgb(239, 247, 244)",
+          "rgb(255, 253, 243)",
+          "rgb(36, 108, 121)",
+          "rgb(17, 47, 55)",
+          "rgb(255, 253, 243)"
+        ]
+      }
+    },
+    {
+      "state": "hint-2",
+      "viewport": [
+        1440,
+        900
+      ],
+      "capture": "hint-2-1440.png",
+      "sha256": "423df64e58c2f4eea925bfcd1228c595b4919426d6f4043f68e68d1634aa8b42",
+      "metrics": {
+        "scrollWidth": 1440,
+        "out": [],
+        "pageHeight": 900,
+        "colors": [
+          "rgb(17, 47, 55)",
+          "rgb(239, 247, 244)",
+          "rgb(255, 253, 243)",
+          "rgb(36, 108, 121)",
+          "rgb(17, 47, 55)",
+          "rgb(255, 253, 243)"
+        ]
+      }
+    },
+    {
+      "state": "complete",
+      "viewport": [
+        1440,
+        900
+      ],
+      "capture": "complete-1440.png",
+      "sha256": "b1d148a93ceb888730bd6b2f0701795d15dfcf3a256269032b360749e099dae1",
+      "metrics": {
+        "scrollWidth": 1440,
+        "out": [],
+        "pageHeight": 900,
+        "colors": [
+          "rgb(17, 47, 55)",
+          "rgb(239, 247, 244)",
+          "rgb(255, 253, 243)",
+          "rgb(36, 108, 121)",
+          "rgb(17, 47, 55)",
+          "rgb(243, 201, 77)"
+        ]
+      }
+    },
+    {
+      "state": "today",
+      "viewport": [
+        1440,
+        900
+      ],
+      "capture": "today-1440.png",
+      "sha256": "fed62403af1717a0af3d3eb4040717c7845e50ad4a4a2ed6262b85f73c32f176",
+      "metrics": {
+        "scrollWidth": 1440,
+        "out": [],
+        "pageHeight": 900,
+        "colors": [
+          "rgb(17, 47, 55)",
+          "rgb(239, 247, 244)",
+          "rgb(255, 253, 243)",
+          "rgb(36, 108, 121)",
+          "rgb(17, 47, 55)",
+          "rgb(243, 201, 77)"
+        ]
+      }
+    },
+    {
+      "state": "review",
+      "viewport": [
+        1440,
+        900
+      ],
+      "capture": "review-1440.png",
+      "sha256": "4f16953a571a417aa19795c14368226e887d25ed429cf0999b14a96c7dcbdcb9",
+      "metrics": {
+        "scrollWidth": 1440,
+        "out": [],
+        "pageHeight": 900,
+        "colors": [
+          "rgb(17, 47, 55)",
+          "rgb(239, 247, 244)",
+          "rgb(255, 253, 243)",
+          "rgb(36, 108, 121)",
+          "rgb(17, 47, 55)",
+          "rgb(255, 253, 243)"
+        ]
+      }
+    },
+    {
+      "state": "zone-due",
+      "viewport": [
+        1440,
+        900
+      ],
+      "capture": "zone-due-1440.png",
+      "sha256": "7fde995327ec108dc72dd88a52faba907804ff67500114a72c67b8aba62cc967",
+      "metrics": {
+        "scrollWidth": 1440,
+        "out": [],
+        "pageHeight": 900,
+        "colors": [
+          "rgb(17, 47, 55)",
+          "rgb(239, 247, 244)",
+          "rgb(255, 253, 243)",
+          "rgb(36, 108, 121)",
+          "rgb(17, 47, 55)",
+          "rgb(255, 253, 243)"
+        ]
+      }
+    },
+    {
+      "state": "day-30",
+      "viewport": [
+        1440,
+        900
+      ],
+      "capture": "day-30-1440.png",
+      "sha256": "ba93ff1b8a315f2f3177f2733006ab906fec189861e07c1a9c8428f06abcc773",
+      "metrics": {
+        "scrollWidth": 1440,
+        "out": [],
+        "pageHeight": 900,
+        "colors": [
+          "rgb(17, 47, 55)",
+          "rgb(239, 247, 244)",
+          "rgb(255, 253, 243)",
+          "rgb(36, 108, 121)",
+          "rgb(17, 47, 55)",
+          "rgb(255, 253, 243)"
+        ]
+      }
+    }
+  ]
+}
