@@ -1,0 +1,60 @@
+import { Buffer } from 'node:buffer';
+import { createHash } from 'node:crypto';
+import { readFileSync, realpathSync } from 'node:fs';
+import path from 'node:path';
+import { evaluateRelease, repositoryResolver, assertCleanProjection } from '../tools/content-release/gate.mjs';
+import { buildEvaluationManifest } from './evaluation-manifest.mjs';
+
+const hash = bytes => createHash('sha256').update(bytes).digest('hex');
+const jsonBytes = value => Buffer.from(JSON.stringify(value) + '\n');
+
+function readWithin(root, relative) {
+  if (typeof relative !== 'string' || path.isAbsolute(relative) || relative.split(/[\\/]/).includes('..'))
+    throw new Error('Unsafe candidate path');
+  const full = realpathSync(path.join(root, relative));
+  if (!full.startsWith(realpathSync(root) + path.sep)) throw new Error('Unsafe candidate path');
+  return readFileSync(full);
+}
+
+/** Build only from a successful gate. The synthetic mode is an explicit test
+ * fixture and is never selected by the default build configuration. */
+export async function prepareProductionPack(root, mode = 'configured') {
+  let request;
+  if (mode === 'synthetic-test') {
+    const { makeReleaseFixture } = await import('../tools/content-release/fixtures.mjs');
+    const fixture = makeReleaseFixture();
+    request = { report: fixture.report, sourceIssue: fixture.sourceIssue,
+      resolveArtifact: fixture.resolveArtifact };
+  } else if (mode === 'configured') {
+    const config = JSON.parse(readWithin(root, 'content/runtime-candidate.json'));
+    if (config.formatVersion !== 1) throw new Error('Unsupported runtime candidate configuration');
+    if (config.releaseReport === null && config.releaseBindings === null) return null;
+    const report = JSON.parse(readWithin(root, config.releaseReport));
+    const bindings = JSON.parse(readWithin(root, config.releaseBindings));
+    request = { report, sourceIssue: bindings.sourceIssue, editorEvidence: bindings.editorEvidence ?? null,
+      resolveArtifact: repositoryResolver(bindings.revisions, root) };
+  } else throw new Error('Unsupported runtime candidate mode');
+
+  const result = evaluateRelease(request);
+  if (result.status !== 'release-eligible' || !result.projection)
+    throw new Error('Runtime candidate blocked: ' + result.codes.join(', '));
+  assertCleanProjection(result.projection);
+  const source = request.resolveArtifact(request.report.content.path);
+  if (!source || hash(source.bytes) !== request.report.content.sha256) throw new Error('Candidate content changed');
+  const pack = JSON.parse(source.bytes);
+  if (pack.schemaVersion !== '1.2.0') throw new Error('Unsupported runtime content schema');
+  const manifest = buildEvaluationManifest(pack);
+  const projectionBytes = jsonBytes(result.projection), manifestBytes = jsonBytes(manifest);
+  const asset = (kind, bytes) => {
+    const sha256 = hash(bytes);
+    return { path: 'content/learner/' + kind + '-' + sha256 + '.json', sha256, bytes };
+  };
+  const projection = asset('projection', projectionBytes), evaluator = asset('evaluator', manifestBytes);
+  const metadata = {
+    formatVersion: 1, packId: pack.packId, packVersion: pack.packVersion,
+    contentVersionId: result.projection.contentVersionRef.id, contentChecksum: result.projection.contentVersionRef.checksum,
+    projection: { path: projection.path, sha256: projection.sha256 },
+    evaluator: { path: evaluator.path, sha256: evaluator.sha256 },
+  };
+  return { metadata, assets: [projection, evaluator] };
+}

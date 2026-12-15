@@ -1,7 +1,8 @@
 import { execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
-import { copyFileSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
+import { copyFileSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { join, relative, resolve, sep } from "node:path";
+import { prepareProductionPack } from "./scripts/production-pack.mjs";
 import react from "@vitejs/plugin-react";
 import { defineConfig, type Plugin } from "vite";
 
@@ -18,7 +19,9 @@ function currentBuildId() {
   }
 }
 
+const buildDir = process.env.BM_BUILD_DIR ?? "dist";
 const buildId = currentBuildId();
+const candidate = await prepareProductionPack(process.cwd(), process.env.BM_PACK_MODE ?? "configured");
 if (![runtimePack.id, runtimePack.version].every(value => /^[A-Za-z0-9._-]+$/.test(value)))
   throw new Error("Pack IDs and versions must be safe path segments");
 const packAssetPath = `content/${runtimePack.id}/${runtimePack.version}.json`;
@@ -36,33 +39,49 @@ function prepareOfflineBundle(): Plugin {
     name: "prepare-versioned-offline-bundle",
     configureServer(server) {
       server.middlewares.use((req, res, next) => {
-        if (new URL(req.url ?? "/", "http://localhost").pathname.endsWith("/" + packAssetPath)) {
+        const pathname = new URL(req.url ?? "/", "http://localhost").pathname;
+        const asset = candidate?.assets.find(item => pathname.endsWith("/" + item.path));
+        if (asset) {
+          res.setHeader("Content-Type", "application/json");
+          res.end(asset.bytes);
+        } else if (pathname.endsWith("/" + packAssetPath)) {
           res.setHeader("Content-Type", "application/json");
           res.end(readFileSync(packPath));
         } else next();
       });
     },
     closeBundle() {
-      const dist = resolve("dist");
+      const dist = resolve(buildDir);
       const destination = resolve(dist, "content");
       mkdirSync(destination, { recursive: true });
-      copyFileSync(packPath, resolve(destination, "smoke-pack.v1.json"));
-      mkdirSync(resolve(dist, "content", runtimePack.id), { recursive: true });
-      copyFileSync(packPath, resolve(dist, packAssetPath));
+      if (!candidate) {
+        copyFileSync(packPath, resolve(destination, "smoke-pack.v1.json"));
+        mkdirSync(resolve(dist, "content", runtimePack.id), { recursive: true });
+        copyFileSync(packPath, resolve(dist, packAssetPath));
+      }
+      // The development conformance projection is never shipped with a learner candidate.
+      if (candidate) rmSync(resolve(dist, "content/offline-example-v1.json"), { force: true });
+      for (const asset of candidate?.assets ?? []) {
+        const target = resolve(dist, asset.path);
+        mkdirSync(resolve(target, ".."), { recursive: true });
+        writeFileSync(target, asset.bytes);
+      }
       const files = offlineAssets(dist)
         .map(path => relative(dist, path).split(sep).join("/"))
         .filter(path => path !== "sw.js" && path !== "offline-manifest.json")
         .sort()
         .map(path => ({ path, sha256: sha256(readFileSync(resolve(dist, path))) }));
       const manifest = JSON.stringify({
-        formatVersion: 1, buildId, packId: runtimePack.id, packVersion: runtimePack.version,
-        packPath: packAssetPath, files,
+        formatVersion: 1, buildId, packId: candidate?.metadata.packId ?? runtimePack.id,
+        packVersion: candidate?.metadata.packVersion ?? runtimePack.version,
+        packFormat: candidate ? "learner-projection" : "smoke",
+        packPath: candidate?.metadata.projection.path ?? packAssetPath, files,
       }) + "\n";
       writeFileSync(resolve(dist, "offline-manifest.json"), manifest);
       const workerPath = resolve(dist, "sw.js");
       const worker = readFileSync(workerPath, "utf8")
         .replace("__BUILD_ID__", JSON.stringify(buildId))
-        .replace("__PACK_VERSION__", JSON.stringify(runtimePack.version))
+        .replace("__PACK_VERSION__", JSON.stringify(candidate?.metadata.packVersion ?? runtimePack.version))
         .replace("__MANIFEST_SHA256__", JSON.stringify(sha256(manifest)));
       writeFileSync(workerPath, worker);
     },
@@ -71,10 +90,12 @@ function prepareOfflineBundle(): Plugin {
 
 export default defineConfig({
   base: process.env.VITE_BASE_PATH ?? "/",
+  build: { outDir: buildDir },
   plugins: [react(), prepareOfflineBundle()],
   // Prebundle the calendar dependency before browser conformance imports it.
   optimizeDeps: { include: ["moment-timezone"] },
   define: {
+    "import.meta.env.VITE_JOURNEY_BUNDLE": JSON.stringify(candidate?.metadata ?? null),
     "import.meta.env.VITE_BUILD_ID": JSON.stringify(buildId),
     "import.meta.env.VITE_CONTENT_PACK_VERSION": JSON.stringify(runtimePack.version),
   },

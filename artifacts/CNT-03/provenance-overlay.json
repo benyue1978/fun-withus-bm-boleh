@@ -1,0 +1,728 @@
+{
+  "sources": [
+    {
+      "id": "cnt03-source-talpco",
+      "title": "TUFS Asian Language Parallel Corpus (TALPCo)",
+      "creatorAttribution": "Nomoto, Okano, Moeljadi and Sawada",
+      "publisher": "TUFS",
+      "canonicalUrl": "https://github.com/matbahasa/TALPCo/blob/eb4746249830e2c0a8b192a464a74616da3e0453/zsm/data_zsm.txt",
+      "accessDate": "2026-12-16",
+      "attributionText": "Nomoto, Okano, Moeljadi & Sawada (2018), TALPCo, CC BY 4.0. Original task contexts; no corpus sentence reproduced.",
+      "usageMode": "CC BY 4.0 aligned sentence 1249, zsm/data_zsm.txt and eng/data_eng.txt",
+      "rightsRecordIds": [
+        "cnt03-rights-talpco"
+      ]
+    },
+    {
+      "id": "cnt03-source-l476788",
+      "title": "Wikidata Lexeme L476788",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/w/index.php?title=Lexeme:L476788&oldid=2347547496",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L476788-S1, revision 2347547496",
+      "usageMode": "CC0 structured lexeme sense only",
+      "rightsRecordIds": [
+        "cnt03-rights-l476788"
+      ]
+    },
+    {
+      "id": "cnt03-source-l1149432",
+      "title": "Wikidata Lexeme L1149432",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/w/index.php?title=Lexeme:L1149432&oldid=2296730137",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L1149432-S1, revision 2296730137",
+      "usageMode": "CC0 structured lexeme sense only",
+      "rightsRecordIds": [
+        "cnt03-rights-l1149432"
+      ]
+    },
+    {
+      "id": "cnt03-source-l664911",
+      "title": "Wikidata Lexeme L664911",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/w/index.php?title=Lexeme:L664911&oldid=2452883959",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L664911-S1, revision 2452883959",
+      "usageMode": "CC0 structured lexeme sense only",
+      "rightsRecordIds": [
+        "cnt03-rights-l664911"
+      ]
+    },
+    {
+      "id": "cnt03-source-l1413123",
+      "title": "Wikidata Lexeme L1413123",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/w/index.php?title=Lexeme:L1413123&oldid=2347448460",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L1413123-S1, revision 2347448460",
+      "usageMode": "CC0 structured lexeme sense only",
+      "rightsRecordIds": [
+        "cnt03-rights-l1413123"
+      ]
+    },
+    {
+      "id": "cnt03-source-l691973",
+      "title": "Wikidata Lexeme L691973",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/w/index.php?title=Lexeme:L691973&oldid=2448092869",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L691973-S1, revision 2448092869",
+      "usageMode": "CC0 structured lexeme sense only",
+      "rightsRecordIds": [
+        "cnt03-rights-l691973"
+      ]
+    },
+    {
+      "id": "cnt03-source-l692",
+      "title": "Wikidata Lexeme L692",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/w/index.php?title=Lexeme:L692&oldid=2484136176",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L692-S1, revision 2484136176",
+      "usageMode": "CC0 structured lexeme sense only",
+      "rightsRecordIds": [
+        "cnt03-rights-l692"
+      ]
+    },
+    {
+      "id": "cnt03-source-l121404",
+      "title": "Wikidata Lexeme L121404",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/w/index.php?title=Lexeme:L121404&oldid=2354652359",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L121404-S1, revision 2354652359",
+      "usageMode": "CC0 structured lexeme sense only",
+      "rightsRecordIds": [
+        "cnt03-rights-l121404"
+      ]
+    },
+    {
+      "id": "cnt03-source-l1037",
+      "title": "Wikidata Lexeme L1037",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/w/index.php?title=Lexeme:L1037&oldid=2383969204",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L1037-S1, revision 2383969204",
+      "usageMode": "CC0 structured lexeme sense only",
+      "rightsRecordIds": [
+        "cnt03-rights-l1037"
+      ]
+    },
+    {
+      "id": "cnt03-source-l785",
+      "title": "Wikidata Lexeme L785",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/w/index.php?title=Lexeme:L785&oldid=2306022654",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L785-S1, revision 2306022654",
+      "usageMode": "CC0 structured lexeme sense only",
+      "rightsRecordIds": [
+        "cnt03-rights-l785"
+      ]
+    },
+    {
+      "id": "cnt03-source-l311430",
+      "title": "Wikidata Lexeme L311430",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/w/index.php?title=Lexeme:L311430&oldid=2467983229",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L311430-S1, revision 2467983229",
+      "usageMode": "CC0 structured lexeme sense only",
+      "rightsRecordIds": [
+        "cnt03-rights-l311430"
+      ]
+    },
+    {
+      "id": "cnt03-source-l643280",
+      "title": "Wikidata Lexeme L643280",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/w/index.php?title=Lexeme:L643280&oldid=2456275582",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L643280-S1, revision 2456275582",
+      "usageMode": "CC0 structured lexeme sense only",
+      "rightsRecordIds": [
+        "cnt03-rights-l643280"
+      ]
+    },
+    {
+      "id": "cnt03-source-l643277",
+      "title": "Wikidata Lexeme L643277",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/w/index.php?title=Lexeme:L643277&oldid=2299269955",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L643277-S1, revision 2299269955",
+      "usageMode": "CC0 structured lexeme sense only",
+      "rightsRecordIds": [
+        "cnt03-rights-l643277"
+      ]
+    },
+    {
+      "id": "cnt03-source-l483783",
+      "title": "Wikidata Lexeme L483783",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/w/index.php?title=Lexeme:L483783&oldid=2297078580",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L483783-S1, revision 2297078580",
+      "usageMode": "CC0 structured lexeme sense only",
+      "rightsRecordIds": [
+        "cnt03-rights-l483783"
+      ]
+    },
+    {
+      "id": "cnt03-source-l474862",
+      "title": "Wikidata Lexeme L474862",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/w/index.php?title=Lexeme:L474862&oldid=2424397552",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L474862-S1, revision 2424397552",
+      "usageMode": "CC0 structured lexeme sense only",
+      "rightsRecordIds": [
+        "cnt03-rights-l474862"
+      ]
+    }
+  ],
+  "rightsRecords": [
+    {
+      "id": "cnt03-rights-talpco",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt03-source-talpco",
+      "licenseOrConsent": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Nomoto, Okano, Moeljadi & Sawada (2018), TUFS Asian Language Parallel Corpus",
+      "permittedUses": [
+        "attributed reference and adaptation"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "cnt03-rights-l476788",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt03-source-l476788",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "cnt03-rights-l1149432",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt03-source-l1149432",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "cnt03-rights-l664911",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt03-source-l664911",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "cnt03-rights-l1413123",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt03-source-l1413123",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "cnt03-rights-l691973",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt03-source-l691973",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "cnt03-rights-l692",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt03-source-l692",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "cnt03-rights-l121404",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt03-source-l121404",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "cnt03-rights-l1037",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt03-source-l1037",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "cnt03-rights-l785",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt03-source-l785",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "cnt03-rights-l311430",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt03-source-l311430",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "cnt03-rights-l643280",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt03-source-l643280",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "cnt03-rights-l643277",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt03-source-l643277",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "cnt03-rights-l483783",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt03-source-l483783",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "cnt03-rights-l474862",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt03-source-l474862",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts"
+      ],
+      "status": "eligible"
+    }
+  ],
+  "evidenceLinks": [
+    {
+      "id": "cnt03-evidence-lex-bm-pagi-001",
+      "subjectType": "target",
+      "subjectId": "lex-bm-pagi-001",
+      "sourceId": "cnt03-source-l476788",
+      "claim": "Lexical sense: morning. Original contexts and answers remain unreviewed.",
+      "locator": "L476788-S1, revision 2347547496"
+    },
+    {
+      "id": "cnt03-evidence-edition-01-step-1",
+      "subjectType": "step",
+      "subjectId": "edition-01-step-1",
+      "sourceId": "cnt03-source-l476788",
+      "claim": "Lexical sense: morning. Original contexts and answers remain unreviewed.",
+      "locator": "L476788-S1, revision 2347547496"
+    },
+    {
+      "id": "cnt03-evidence-edition-01-review-1",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-01-review-1",
+      "sourceId": "cnt03-source-l476788",
+      "claim": "Lexical sense: morning. Original contexts and answers remain unreviewed.",
+      "locator": "L476788-S1, revision 2347547496"
+    },
+    {
+      "id": "cnt03-evidence-lex-bm-terima-kasih-001",
+      "subjectType": "target",
+      "subjectId": "lex-bm-terima-kasih-001",
+      "sourceId": "cnt03-source-l1149432",
+      "claim": "Lexical sense: thank you. Original contexts and answers remain unreviewed.",
+      "locator": "L1149432-S1, revision 2296730137"
+    },
+    {
+      "id": "cnt03-evidence-edition-01-step-2",
+      "subjectType": "step",
+      "subjectId": "edition-01-step-2",
+      "sourceId": "cnt03-source-l1149432",
+      "claim": "Lexical sense: thank you. Original contexts and answers remain unreviewed.",
+      "locator": "L1149432-S1, revision 2296730137"
+    },
+    {
+      "id": "cnt03-evidence-edition-01-review-2",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-01-review-2",
+      "sourceId": "cnt03-source-l1149432",
+      "claim": "Lexical sense: thank you. Original contexts and answers remain unreviewed.",
+      "locator": "L1149432-S1, revision 2296730137"
+    },
+    {
+      "id": "cnt03-evidence-lex-bm-maaf-001",
+      "subjectType": "target",
+      "subjectId": "lex-bm-maaf-001",
+      "sourceId": "cnt03-source-l664911",
+      "claim": "Lexical sense: apology. Original contexts and answers remain unreviewed.",
+      "locator": "L664911-S1, revision 2452883959"
+    },
+    {
+      "id": "cnt03-evidence-edition-01-step-3",
+      "subjectType": "step",
+      "subjectId": "edition-01-step-3",
+      "sourceId": "cnt03-source-l664911",
+      "claim": "Lexical sense: apology. Original contexts and answers remain unreviewed.",
+      "locator": "L664911-S1, revision 2452883959"
+    },
+    {
+      "id": "cnt03-evidence-edition-01-review-3",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-01-review-3",
+      "sourceId": "cnt03-source-l664911",
+      "claim": "Lexical sense: apology. Original contexts and answers remain unreviewed.",
+      "locator": "L664911-S1, revision 2452883959"
+    },
+    {
+      "id": "cnt03-evidence-lex-bm-sila-001",
+      "subjectType": "target",
+      "subjectId": "lex-bm-sila-001",
+      "sourceId": "cnt03-source-l1413123",
+      "claim": "Lexical sense: please. Original contexts and answers remain unreviewed.",
+      "locator": "L1413123-S1, revision 2347448460"
+    },
+    {
+      "id": "cnt03-evidence-edition-01-step-4",
+      "subjectType": "step",
+      "subjectId": "edition-01-step-4",
+      "sourceId": "cnt03-source-l1413123",
+      "claim": "Lexical sense: please. Original contexts and answers remain unreviewed.",
+      "locator": "L1413123-S1, revision 2347448460"
+    },
+    {
+      "id": "cnt03-evidence-edition-01-review-4",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-01-review-4",
+      "sourceId": "cnt03-source-l1413123",
+      "claim": "Lexical sense: please. Original contexts and answers remain unreviewed.",
+      "locator": "L1413123-S1, revision 2347448460"
+    },
+    {
+      "id": "cnt03-evidence-lex-bm-tolong-001",
+      "subjectType": "target",
+      "subjectId": "lex-bm-tolong-001",
+      "sourceId": "cnt03-source-l691973",
+      "claim": "Lexical sense: to help. Original contexts and answers remain unreviewed.",
+      "locator": "L691973-S1, revision 2448092869"
+    },
+    {
+      "id": "cnt03-evidence-edition-01-step-5",
+      "subjectType": "step",
+      "subjectId": "edition-01-step-5",
+      "sourceId": "cnt03-source-l691973",
+      "claim": "Lexical sense: to help. Original contexts and answers remain unreviewed.",
+      "locator": "L691973-S1, revision 2448092869"
+    },
+    {
+      "id": "cnt03-evidence-edition-01-review-5",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-01-review-5",
+      "sourceId": "cnt03-source-l691973",
+      "claim": "Lexical sense: to help. Original contexts and answers remain unreviewed.",
+      "locator": "L691973-S1, revision 2448092869"
+    },
+    {
+      "id": "cnt03-evidence-lex-bm-makan-001",
+      "subjectType": "target",
+      "subjectId": "lex-bm-makan-001",
+      "sourceId": "cnt03-source-l692",
+      "claim": "Lexical sense: to eat. Original contexts and answers remain unreviewed.",
+      "locator": "L692-S1, revision 2484136176"
+    },
+    {
+      "id": "cnt03-evidence-edition-02-step-1",
+      "subjectType": "step",
+      "subjectId": "edition-02-step-1",
+      "sourceId": "cnt03-source-l692",
+      "claim": "Lexical sense: to eat. Original contexts and answers remain unreviewed.",
+      "locator": "L692-S1, revision 2484136176"
+    },
+    {
+      "id": "cnt03-evidence-edition-02-review-1",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-02-review-1",
+      "sourceId": "cnt03-source-l692",
+      "claim": "Lexical sense: to eat. Original contexts and answers remain unreviewed.",
+      "locator": "L692-S1, revision 2484136176"
+    },
+    {
+      "id": "cnt03-evidence-lex-bm-minum-001",
+      "subjectType": "target",
+      "subjectId": "lex-bm-minum-001",
+      "sourceId": "cnt03-source-l121404",
+      "claim": "Lexical sense: to drink. Original contexts and answers remain unreviewed.",
+      "locator": "L121404-S1, revision 2354652359"
+    },
+    {
+      "id": "cnt03-evidence-edition-02-step-2",
+      "subjectType": "step",
+      "subjectId": "edition-02-step-2",
+      "sourceId": "cnt03-source-l121404",
+      "claim": "Lexical sense: to drink. Original contexts and answers remain unreviewed.",
+      "locator": "L121404-S1, revision 2354652359"
+    },
+    {
+      "id": "cnt03-evidence-edition-02-review-2",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-02-review-2",
+      "sourceId": "cnt03-source-l121404",
+      "claim": "Lexical sense: to drink. Original contexts and answers remain unreviewed.",
+      "locator": "L121404-S1, revision 2354652359"
+    },
+    {
+      "id": "cnt03-evidence-lex-bm-air-001",
+      "subjectType": "target",
+      "subjectId": "lex-bm-air-001",
+      "sourceId": "cnt03-source-l1037",
+      "claim": "Lexical sense: water. Original contexts and answers remain unreviewed.",
+      "locator": "L1037-S1, revision 2383969204"
+    },
+    {
+      "id": "cnt03-evidence-edition-02-step-3",
+      "subjectType": "step",
+      "subjectId": "edition-02-step-3",
+      "sourceId": "cnt03-source-l1037",
+      "claim": "Lexical sense: water. Original contexts and answers remain unreviewed.",
+      "locator": "L1037-S1, revision 2383969204"
+    },
+    {
+      "id": "cnt03-evidence-edition-02-review-3",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-02-review-3",
+      "sourceId": "cnt03-source-l1037",
+      "claim": "Lexical sense: water. Original contexts and answers remain unreviewed.",
+      "locator": "L1037-S1, revision 2383969204"
+    },
+    {
+      "id": "cnt03-evidence-lex-bm-nasi-001",
+      "subjectType": "target",
+      "subjectId": "lex-bm-nasi-001",
+      "sourceId": "cnt03-source-l785",
+      "claim": "Lexical sense: cooked rice. Original contexts and answers remain unreviewed.",
+      "locator": "L785-S1, revision 2306022654"
+    },
+    {
+      "id": "cnt03-evidence-edition-02-step-4",
+      "subjectType": "step",
+      "subjectId": "edition-02-step-4",
+      "sourceId": "cnt03-source-l785",
+      "claim": "Lexical sense: cooked rice. Original contexts and answers remain unreviewed.",
+      "locator": "L785-S1, revision 2306022654"
+    },
+    {
+      "id": "cnt03-evidence-edition-02-review-4",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-02-review-4",
+      "sourceId": "cnt03-source-l785",
+      "claim": "Lexical sense: cooked rice. Original contexts and answers remain unreviewed.",
+      "locator": "L785-S1, revision 2306022654"
+    },
+    {
+      "id": "cnt03-evidence-lex-bm-kedai-001",
+      "subjectType": "target",
+      "subjectId": "lex-bm-kedai-001",
+      "sourceId": "cnt03-source-l311430",
+      "claim": "Lexical sense: shop. Original contexts and answers remain unreviewed.",
+      "locator": "L311430-S1, revision 2467983229"
+    },
+    {
+      "id": "cnt03-evidence-edition-02-step-5",
+      "subjectType": "step",
+      "subjectId": "edition-02-step-5",
+      "sourceId": "cnt03-source-l311430",
+      "claim": "Lexical sense: shop. Original contexts and answers remain unreviewed.",
+      "locator": "L311430-S1, revision 2467983229"
+    },
+    {
+      "id": "cnt03-evidence-edition-02-review-5",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-02-review-5",
+      "sourceId": "cnt03-source-l311430",
+      "claim": "Lexical sense: shop. Original contexts and answers remain unreviewed.",
+      "locator": "L311430-S1, revision 2467983229"
+    },
+    {
+      "id": "cnt03-evidence-lex-bm-kiri-001",
+      "subjectType": "target",
+      "subjectId": "lex-bm-kiri-001",
+      "sourceId": "cnt03-source-l643280",
+      "claim": "Lexical sense: left. Original contexts and answers remain unreviewed.",
+      "locator": "L643280-S1, revision 2456275582"
+    },
+    {
+      "id": "cnt03-evidence-edition-03-step-1",
+      "subjectType": "step",
+      "subjectId": "edition-03-step-1",
+      "sourceId": "cnt03-source-l643280",
+      "claim": "Lexical sense: left. Original contexts and answers remain unreviewed.",
+      "locator": "L643280-S1, revision 2456275582"
+    },
+    {
+      "id": "cnt03-evidence-edition-03-review-1",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-03-review-1",
+      "sourceId": "cnt03-source-l643280",
+      "claim": "Lexical sense: left. Original contexts and answers remain unreviewed.",
+      "locator": "L643280-S1, revision 2456275582"
+    },
+    {
+      "id": "cnt03-evidence-lex-bm-kanan-001",
+      "subjectType": "target",
+      "subjectId": "lex-bm-kanan-001",
+      "sourceId": "cnt03-source-l643277",
+      "claim": "Lexical sense: right. Original contexts and answers remain unreviewed.",
+      "locator": "L643277-S1, revision 2299269955"
+    },
+    {
+      "id": "cnt03-evidence-edition-03-step-2",
+      "subjectType": "step",
+      "subjectId": "edition-03-step-2",
+      "sourceId": "cnt03-source-l643277",
+      "claim": "Lexical sense: right. Original contexts and answers remain unreviewed.",
+      "locator": "L643277-S1, revision 2299269955"
+    },
+    {
+      "id": "cnt03-evidence-edition-03-review-2",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-03-review-2",
+      "sourceId": "cnt03-source-l643277",
+      "claim": "Lexical sense: right. Original contexts and answers remain unreviewed.",
+      "locator": "L643277-S1, revision 2299269955"
+    },
+    {
+      "id": "cnt03-evidence-lex-bm-depan-001",
+      "subjectType": "target",
+      "subjectId": "lex-bm-depan-001",
+      "sourceId": "cnt03-source-talpco",
+      "claim": "Aligned sentence documents spatial di depan. Original task contexts; no sentence copied.",
+      "locator": "TALPCo eb4746249830e2c0a8b192a464a74616da3e0453 zsm/data_zsm.txt and eng/data_eng.txt, sentence 1249"
+    },
+    {
+      "id": "cnt03-evidence-edition-03-step-3",
+      "subjectType": "step",
+      "subjectId": "edition-03-step-3",
+      "sourceId": "cnt03-source-talpco",
+      "claim": "Aligned sentence documents spatial di depan. Original task contexts; no sentence copied.",
+      "locator": "TALPCo eb4746249830e2c0a8b192a464a74616da3e0453 zsm/data_zsm.txt and eng/data_eng.txt, sentence 1249"
+    },
+    {
+      "id": "cnt03-evidence-edition-03-review-3",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-03-review-3",
+      "sourceId": "cnt03-source-talpco",
+      "claim": "Aligned sentence documents spatial di depan. Original task contexts; no sentence copied.",
+      "locator": "TALPCo eb4746249830e2c0a8b192a464a74616da3e0453 zsm/data_zsm.txt and eng/data_eng.txt, sentence 1249"
+    },
+    {
+      "id": "cnt03-evidence-lex-bm-belakang-001",
+      "subjectType": "target",
+      "subjectId": "lex-bm-belakang-001",
+      "sourceId": "cnt03-source-l483783",
+      "claim": "Lexical sense: behind. Original contexts and answers remain unreviewed.",
+      "locator": "L483783-S1, revision 2297078580"
+    },
+    {
+      "id": "cnt03-evidence-edition-03-step-4",
+      "subjectType": "step",
+      "subjectId": "edition-03-step-4",
+      "sourceId": "cnt03-source-l483783",
+      "claim": "Lexical sense: behind. Original contexts and answers remain unreviewed.",
+      "locator": "L483783-S1, revision 2297078580"
+    },
+    {
+      "id": "cnt03-evidence-edition-03-review-4",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-03-review-4",
+      "sourceId": "cnt03-source-l483783",
+      "claim": "Lexical sense: behind. Original contexts and answers remain unreviewed.",
+      "locator": "L483783-S1, revision 2297078580"
+    },
+    {
+      "id": "cnt03-evidence-lex-bm-dekat-001",
+      "subjectType": "target",
+      "subjectId": "lex-bm-dekat-001",
+      "sourceId": "cnt03-source-l474862",
+      "claim": "Lexical sense: near. Original contexts and answers remain unreviewed.",
+      "locator": "L474862-S1, revision 2424397552"
+    },
+    {
+      "id": "cnt03-evidence-edition-03-step-5",
+      "subjectType": "step",
+      "subjectId": "edition-03-step-5",
+      "sourceId": "cnt03-source-l474862",
+      "claim": "Lexical sense: near. Original contexts and answers remain unreviewed.",
+      "locator": "L474862-S1, revision 2424397552"
+    },
+    {
+      "id": "cnt03-evidence-edition-03-review-5",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-03-review-5",
+      "sourceId": "cnt03-source-l474862",
+      "claim": "Lexical sense: near. Original contexts and answers remain unreviewed.",
+      "locator": "L474862-S1, revision 2424397552"
+    }
+  ]
+}

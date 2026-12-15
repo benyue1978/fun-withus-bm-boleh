@@ -299,8 +299,8 @@ body { margin: 0; }
 .archive-status { display: block; }
 .journey-archive button, .journey-app .route-note button { min-height: 44px; }
 
-@media (max-width: 380px) {
-  .learner-header { padding-left: 8px; padding-right: 8px; gap: 4px; }
+@media (max-width: 480px) {
+  .learner-header { padding-left: 8px; padding-right: 8px; gap: 4px; flex-wrap: wrap; }
   .learner-header nav { gap: 2px; }
   .learner-header nav button, .learner-header .nav-context { padding-left: 6px; padding-right: 6px; }
   .wordmark { gap: 5px; font-size: 1.5rem; }
@@ -314,6 +314,17 @@ body { margin: 0; }
   background: var(--surface);
   color: var(--ink);
   padding: 8px 14px;
+  font-weight: 700;
+}
+.learner-main .mission > button:not(.primary-action) {
+  min-height: 44px;
+  min-width: 44px;
+  margin-top: 12px;
+  padding: 8px 14px;
+  border: 2px solid var(--route);
+  border-radius: 10px;
+  background: var(--surface);
+  color: var(--ink);
   font-weight: 700;
 }
 .learner-main .archive-list button:disabled { opacity: .7; }
