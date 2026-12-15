@@ -6,12 +6,12 @@ Issue [#65](https://github.com/benyue1978/fun-withus-bm-boleh/issues/65) deliver
 
 - ARC-02B merge `e4bb163e9d55449a264e2cd32fb939dee8593602` provides v1.2 schemas, source fixture and separate learner projection and evaluator manifest.
 - ARC-03 merge `d347e20cfdf3d53803bf9c190b1d0baea0be5e14` provides the four template contracts and 25 independently specified expected cases.
-- The [ARC-03 runner](../../scripts/arc03-conformance.mjs) validates source, projection and manifest against their schemas before binding the [domain evaluator](../../src/domain/response-evaluator.ts). The historical ARC-02B manifest builder remains byte-identical to its accepted hash. Its older exported helpers remain for historical tooling and tests. The active ARC-03 response conformance path uses the TypeScript identity and evaluator directly.
+- The [ARC-03 runner](../../scripts/arc03-conformance.mjs) validates source, projection and manifest against their schemas before binding the [domain evaluator](../../src/domain/response-evaluator.ts). The live [manifest builder](../../scripts/evaluation-manifest.mjs) re-exports the same TypeScript identity used by evaluation, schema validation and content audit. The original ARC-02B tool is preserved byte-for-byte as a [historical text snapshot](historical/evaluation-manifest.v1.2.mjs.txt). ARC-03 verifies its accepted historical pin against that snapshot, while the current builder and evaluator are pinned by QA-01. The old unbound evaluator export was removed and its tests now use the bound domain API.
 
 ## Boundary and use
 
 1. Validate source pack, generated projection and evaluator manifest against the pinned v1.2 schemas and source integrity checks before use. Verify the pack checksum in the build pipeline. The evaluator does not calculate a cryptographic checksum or authenticate a source.
-2. Call `bindEvaluationManifest(manifest, projection)` once for the matching verified pack. It checks version, pack identity/checksum agreement, unique puzzle and step IDs, supported template versions, interaction kind, complete offered-ID membership, feedback references and unique response identities. A malformed or ambiguous binding returns `null`. Retained data is copied and frozen.
+2. Call `bindEvaluationManifest(manifest, projection)` once for the matching verified pack. It checks version, pack identity/checksum agreement, unique puzzle and step IDs, supported template versions, interaction kind, complete offered-ID membership, feedback references and unique response identities. A malformed or ambiguous binding returns `null`. Partial rejected ordering/matching routes permitted by the source contract are retained in the source artifact but omitted from the executable index. Incomplete requests therefore return unmatched without invalidating the rest of the pack. Retained data is copied and frozen.
 3. Pass the binding and a request containing `contentRef`, `puzzleId`, `stepId`, `templateRef` and `response` to `evaluateResponse`. The content reference includes schema version, pack ID/version and checksum. The request must match the bound template ID/version and exact puzzle and step.
 4. A routed response returns only `{outcome: "accepted" | "rejected", feedbackRefId}`. All other requests return `{outcome: "unmatched"}`. Resolve feedback only in the matching learner projection step. A caller should preserve incomplete input as a draft and offer generic retry/exit on unmatched.
 
@@ -26,7 +26,7 @@ The static evaluator and its routes are inspectable in a client. The projection 
 | `pnpm template:conformance:arc03` | Passed, 4 templates / 25 cases, accepted 5 / rejected 5 / unmatched 15. |
 | `pnpm lint` | Passed. |
 | `pnpm typecheck` | Passed. |
-| `pnpm unit` | Passed, Vitest 13/13 and Node 46/46 including 7 evaluator tests. |
+| `pnpm unit` | Passed, Vitest 13/13 and Node 48/48 including 9 evaluator tests. |
 | `pnpm content-audit` | Passed, 3/3 schema versions structurally valid, 3 synthetic candidates blocked, 90 Spark word-count findings. |
 | `pnpm build` | Passed, production smoke shell build. |
 | `pnpm browser-smoke` | Passed, 22/22 existing browser tests. |
@@ -34,7 +34,16 @@ The static evaluator and its routes are inspectable in a client. The projection 
 
 [Evaluator tests](../../tests/domain/response-evaluator.test.mjs) reuse the independently specified ARC-03 expectations and cover malformed keys, sparse/duplicate IDs, wrong content/puzzle/step/template versions, incomplete routes, ambiguous routes, feedback leakage, sequence and pair ordering, and snapshot isolation. A Vite library build verifies the module bundles for the browser with zero imports and executes the resulting module against a fixture. The browser-smoke suite covers existing shell and persistence behavior, not a player UI.
 
-The QA-01 expected report and checksum list were refreshed for the changed package scripts and ARC-03 runner. The report's structural outcomes are unchanged. [SHA256SUMS](SHA256SUMS) pins the changed source and test inputs.
+The QA-01 expected report and checksum list were refreshed for changed package scripts, ARC-03 runner, shared identity, audit and source snapshot pins. The report's structural outcomes are unchanged. The audit now reports invalid typed identities, including repeated matching endpoints. [SHA256SUMS](SHA256SUMS) pins the changed source and test inputs.
+
+## Independent findings and fixes
+
+The independent game-system / portability review of `d232daa75c1e4ca2bd34e939ad44accb77f89d94` raised two S2 findings. Fix implementation is `5c7524b20a22f592a22f09f40beacc4ea18c2482`. Independent recheck by `arc04_review` remains pending.
+
+| Finding | Evidence | Fix and recheck status |
+|---|---|---|
+| ENG-R1 / S2 | Live schema validation and audit used a separate identity implementation, allowing divergent handling of duplicate ordering IDs, whitespace and repeated matching endpoints. | Fixed in `5c7524b`. All live identity consumers share the TypeScript function. Removed the old live unbound evaluator, added invalid-identity audit reporting and cross-consumer tests. Historical source bytes remain available in the pinned text snapshot. Independent recheck pending. |
+| ENG-R2 / S2 | Full-coverage checks on rejected ordering and matching routes rejected packs allowed by the source contract. | Fixed in `5c7524b`. Bind partial rejected routes without indexing them; partial submissions return unmatched and complete accepted routes remain usable. Regression constructs a checksummed pack and verifies audit structural pass and evaluation. Independent recheck pending. |
 
 ## Independent review handoff
 
