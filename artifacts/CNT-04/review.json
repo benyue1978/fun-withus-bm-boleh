@@ -1,0 +1,196 @@
+{
+  "reportVersion": "1.0.0",
+  "sourceIssue": "https://github.com/benyue1978/fun-withus-bm-boleh/issues/135",
+  "reviewIssue": "https://github.com/benyue1978/fun-withus-bm-boleh/pull/141",
+  "scope": "Independent review of CNT-04 graph at 5cd6360ea9bb89d10ca2bb56f873cbe32eb7c640, limited to editions 04–07 target graph and cumulative allocation.",
+  "content": {
+    "path": "content/drafts/cnt-04-target-graph.json",
+    "sha256": "36ebc5d29bac9f4d97e62e84a12f3894cdb0fb7155304d56160f7891f23fa6ae",
+    "schemaVersion": "1.2.0",
+    "contentVersion": "cnt-04-graph-1.0.0"
+  },
+  "author": {
+    "actorId": "/root/eng04_finish",
+    "roleId": "content-author",
+    "runId": "not-exposed-by-runtime"
+  },
+  "reviewer": {
+    "actorId": "/root/design_merge",
+    "roleId": "content-review",
+    "runId": "not-exposed-by-runtime"
+  },
+  "schema": {
+    "path": "content/schema/content.schema.v1.2.0.json",
+    "sha256": "559b3a031ff2a80edd860faa1d672ec91e11bf8dafb79511ced72a1485f4a8c8",
+    "revision": "e4bb163e9d55449a264e2cd32fb939dee8593602"
+  },
+  "authorSkill": {
+    "path": "skills/bm-boleh-content-author/SKILL.md",
+    "sha256": "76146556c651727b04780774620691bed79c7261b4e08c056346216e8fde522f",
+    "version": "1.0.0"
+  },
+  "reviewerSkill": {
+    "path": "skills/bm-boleh-content-review/SKILL.md",
+    "sha256": "e61d92f9bed3578ca7c10027de9720046eb18d3c8a6e7c2e1fa3ce7b104b27a2",
+    "version": "1.0.0"
+  },
+  "dependencies": [
+    {
+      "path": "content/schema/content.schema.v1.2.0.json",
+      "sha256": "559b3a031ff2a80edd860faa1d672ec91e11bf8dafb79511ced72a1485f4a8c8",
+      "revision": "e4bb163e9d55449a264e2cd32fb939dee8593602"
+    },
+    {
+      "path": "content/schema/learner-projection.v1.2.0.schema.json",
+      "sha256": "bb11dacca301dc5cd91dd24c592463a3e795bf4e6a6807c0c83f346ab6f732ca",
+      "revision": "e4bb163e9d55449a264e2cd32fb939dee8593602"
+    },
+    {
+      "path": "content/schema/evaluation-manifest.v1.2.0.schema.json",
+      "sha256": "3e3fd34dd8d3d7f86e98ff9a05e0fb2ebd961cceba0cc245ec6ae3072a889aea",
+      "revision": "e4bb163e9d55449a264e2cd32fb939dee8593602"
+    },
+    {
+      "path": "content/templates/puzzle-template-contracts.v1.0.0.json",
+      "sha256": "a41d302bc3ec921339bb69df0b150912fea354888d6a60915ee568b218559cab",
+      "revision": "d347e20cfdf3d53803bf9c190b1d0baea0be5e14"
+    },
+    {
+      "path": "skills/bm-boleh-content-author/SKILL.md",
+      "sha256": "76146556c651727b04780774620691bed79c7261b4e08c056346216e8fde522f",
+      "revision": "4f7ee8f99e849da7dc67d79e5b1a8bdf7837cde4"
+    },
+    {
+      "path": "skills/bm-boleh-content-review/SKILL.md",
+      "sha256": "e61d92f9bed3578ca7c10027de9720046eb18d3c8a6e7c2e1fa3ce7b104b27a2",
+      "revision": "de45ff8b85d3578a89bc408ada390c6ea6553b95"
+    },
+    {
+      "path": "skills/bm-boleh-content-operations/SKILL.md",
+      "sha256": "2da20060801145f77da0eef2649095bff4d98265dc3b6aefd2f38ff99150eb8d",
+      "revision": "e7b2737d90ea52d40caacfeac09c19a8f86a8ee2"
+    },
+    {
+      "path": "docs/content/workflow-runbook.md",
+      "sha256": "09c2041772561c0bc93b1e5b1ecca421fcfafe67f99a76d3cb389312b0fa5ae1",
+      "revision": "e7b2737d90ea52d40caacfeac09c19a8f86a8ee2"
+    },
+    {
+      "path": "artifacts/CONTENT-OPS-04/runner-contract.json",
+      "sha256": "8dfe83be5a4a85193ccdac7dea61bde444ee48e5552adf7cd72fc41de8fd9657",
+      "revision": "e7b2737d90ea52d40caacfeac09c19a8f86a8ee2"
+    },
+    {
+      "path": "content/drafts/cnt-01-target-graph.json",
+      "sha256": "45146b48e0d468d2f825b6c4b5f850ca34f844bdfa54bfa257b7bd308e1acac7",
+      "revision": "247f41fccc7f051bcd70a19defa93fc3559b635c"
+    },
+    {
+      "path": "artifacts/CNT-01/allocation.json",
+      "sha256": "5e5ca32aae13d94627738b17959f166e392ab3bf9091ccb13cd54966cd7b8c9d",
+      "revision": "a89457875bab7dc9979b37599391d6c5f3160e58"
+    },
+    {
+      "path": "content/drafts/cnt-02-sparks.json",
+      "sha256": "11c7990815ab4cc36eadc050f0382ea8f4aae0c721d7804f136ca7c6f512230b",
+      "revision": "4049166a1075b1bc0c48d06bf5e01393e0aa4a63"
+    },
+    {
+      "path": "artifacts/CNT-02/author-manifest.json",
+      "sha256": "507c056202ddc41c6137da202486e06ad540c51b8a3da553710799880307da75",
+      "revision": "4049166a1075b1bc0c48d06bf5e01393e0aa4a63"
+    },
+    {
+      "path": "content/drafts/cnt-03-puzzles-transfer.json",
+      "sha256": "7531650f529d00aacd5962b81867fb1fd30a8a1a80cf5d94762cb8058e66ea49",
+      "revision": "5b199d637aea5fd4900b95f3cdedb8e5a6ada5bf"
+    },
+    {
+      "path": "artifacts/CNT-03/author-manifest.json",
+      "sha256": "0e4dfe699a570c7c847227af0fd276e4fdb2945dfbd2489aecc4e445dd7704dc",
+      "revision": "5b199d637aea5fd4900b95f3cdedb8e5a6ada5bf"
+    },
+    {
+      "path": "artifacts/CNT-03/source-pins.json",
+      "sha256": "8de143235fe1537309d6df2bad9a55993561ac9cee6340f3db2aee3b06f98a47",
+      "revision": "ee039df77c0712366ae5eaec99d133e9b91813bd"
+    }
+  ],
+  "artifactPaths": [
+    "content/drafts/cnt-04-target-graph.json",
+    "artifacts/CNT-04/allocation.json",
+    "artifacts/CNT-04/author-manifest.json",
+    "artifacts/CNT-04/source-pins.json",
+    "artifacts/CNT-04/source-verification.json"
+  ],
+  "lenses": [
+    {
+      "lensId": "language-source-evidence",
+      "result": "pass",
+      "evidence": [
+        "source-pins.json and copy.json: all 20 Malay lemmas, English glosses and named senses checked against the examples. Independently ran verify-sources.py, verifying 20 revision-pinned byte hashes, Malay language, lemma and sense. Wikidata licensing covers structured Lexeme CC0 only.",
+        "All 40 examples are original provisional drafts; contextual naturalness, register and region are unverified. Target register is unreviewed and region unspecified. Historical CNT-01 PRPM rights remain unknown."
+      ],
+      "findingIds": [
+        "CNT04-R1"
+      ]
+    },
+    {
+      "lensId": "static-graph-answer-integrity",
+      "result": "pass",
+      "evidence": [
+        "build.mjs validated the v1.2 record schemas, unique IDs and NFC case-folded forms, 20 target links, 40 linguistic records, 60 evidence links, 20 sources and rights records. allocation.json reconciles seven editions of five targets, 35 cumulative.",
+        "This graph has no puzzle answer routes, Sparks or learner projection. CNT-05 and complete-pack validation must verify those relationships; lexical source evidence is separate from learner content."
+      ],
+      "findingIds": []
+    },
+    {
+      "lensId": "temporal-release-review-state",
+      "result": "pass",
+      "evidence": [
+        "allocation.json assigns edition-04 through edition-07 to their corresponding first-step IDs in order, five per edition. author-manifest.json pins the accepted intake and preserves candidateStatus blocked and qualifiedMalayEditor false. Actual release dates and version-bound reviews await complete-pack assembly."
+      ],
+      "findingIds": []
+    },
+    {
+      "lensId": "learner-journey-transfer-recovery",
+      "result": "pass",
+      "evidence": [
+        "Each target has two original examples and a first-step allocation for CNT-05. The intended new-context transfer, typed answer routes, hints, feedback and Spark links are outside this graph and require CNT-05 review. No learner suitability or recovery validation is claimed."
+      ],
+      "findingIds": []
+    },
+    {
+      "lensId": "process-portable-handoff",
+      "result": "pass",
+      "evidence": [
+        "Verified all 16 dependency hashes both in the candidate and at their recorded Git revisions, and verified CNT-01/02/03 merge revisions are ancestors of intake d34b49f602178400be08dfca00a0fd5bb335fcc9.",
+        "Rebuilt graph and allocation from a clean archive; all 8 output hashes and SHA256SUMS matched. Author /root/eng04_finish and reviewer /root/design_merge are distinct. Both skills and source issue are pinned."
+      ],
+      "findingIds": []
+    }
+  ],
+  "findings": [
+    {
+      "id": "CNT04-R1",
+      "severity": "S3",
+      "lensId": "language-source-evidence",
+      "evidence": "copy.json, beli second example, “Di mana kamu beli beg itu?” uses a conversational construction. Its register and suitability remain unreviewed; the lexical sense does not establish naturalness.",
+      "disposition": "deferred",
+      "fixReference": "CNT-05 handoff and qualified Malay-editor review should assess register before any learner release; retain unreviewed status.",
+      "recheck": {
+        "actorId": "unassigned",
+        "roleId": "qualified-malay-editor",
+        "result": "pending",
+        "evidence": "No qualified editor review has occurred. This is a nonblocking draft-language follow-up.",
+        "contentSha256": "36ebc5d29bac9f4d97e62e84a12f3894cdb0fb7155304d56160f7891f23fa6ae"
+      }
+    }
+  ],
+  "verdict": "pass",
+  "nextOwner": "Release evaluator for bounded graph handoff; CNT-05 author for typed puzzle, transfer and Spark assembly. Qualified Malay editor and rights reviewer for later release gates.",
+  "limits": [
+    "Pass applies to the bounded graph as a provisional draft only. It does not establish Malay fluency, register, semantic truth, legal rights or learner validation.",
+    "No candidate or public release authorization. Historical PRPM rights and all future complete-pack gates remain unresolved."
+  ]
+}

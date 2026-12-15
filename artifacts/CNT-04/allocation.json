@@ -1,0 +1,787 @@
+{
+  "priorAllocation": "artifacts/CNT-01/allocation.json",
+  "counts": {
+    "edition-01": 5,
+    "edition-02": 5,
+    "edition-03": 5,
+    "edition-04": 5,
+    "edition-05": 5,
+    "edition-06": 5,
+    "edition-07": 5
+  },
+  "cumulativeTargets": 35,
+  "current": [
+    {
+      "editionId": "edition-04",
+      "targetId": "lex-bm-rumah-001",
+      "firstStepId": "edition-04-step-1",
+      "linguisticRecordIds": [
+        "lex-bm-rumah-001-ling-1",
+        "lex-bm-rumah-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt04-evidence-rumah",
+        "cnt04-evidence-rumah-ling-1",
+        "cnt04-evidence-rumah-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-04",
+      "targetId": "lex-bm-bilik-001",
+      "firstStepId": "edition-04-step-2",
+      "linguisticRecordIds": [
+        "lex-bm-bilik-001-ling-1",
+        "lex-bm-bilik-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt04-evidence-bilik",
+        "cnt04-evidence-bilik-ling-1",
+        "cnt04-evidence-bilik-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-04",
+      "targetId": "lex-bm-pintu-001",
+      "firstStepId": "edition-04-step-3",
+      "linguisticRecordIds": [
+        "lex-bm-pintu-001-ling-1",
+        "lex-bm-pintu-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt04-evidence-pintu",
+        "cnt04-evidence-pintu-ling-1",
+        "cnt04-evidence-pintu-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-04",
+      "targetId": "lex-bm-tingkap-001",
+      "firstStepId": "edition-04-step-4",
+      "linguisticRecordIds": [
+        "lex-bm-tingkap-001-ling-1",
+        "lex-bm-tingkap-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt04-evidence-tingkap",
+        "cnt04-evidence-tingkap-ling-1",
+        "cnt04-evidence-tingkap-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-04",
+      "targetId": "lex-bm-meja-001",
+      "firstStepId": "edition-04-step-5",
+      "linguisticRecordIds": [
+        "lex-bm-meja-001-ling-1",
+        "lex-bm-meja-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt04-evidence-meja",
+        "cnt04-evidence-meja-ling-1",
+        "cnt04-evidence-meja-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-05",
+      "targetId": "lex-bm-kerusi-001",
+      "firstStepId": "edition-05-step-1",
+      "linguisticRecordIds": [
+        "lex-bm-kerusi-001-ling-1",
+        "lex-bm-kerusi-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt04-evidence-kerusi",
+        "cnt04-evidence-kerusi-ling-1",
+        "cnt04-evidence-kerusi-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-05",
+      "targetId": "lex-bm-buku-001",
+      "firstStepId": "edition-05-step-2",
+      "linguisticRecordIds": [
+        "lex-bm-buku-001-ling-1",
+        "lex-bm-buku-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt04-evidence-buku",
+        "cnt04-evidence-buku-ling-1",
+        "cnt04-evidence-buku-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-05",
+      "targetId": "lex-bm-pen-001",
+      "firstStepId": "edition-05-step-3",
+      "linguisticRecordIds": [
+        "lex-bm-pen-001-ling-1",
+        "lex-bm-pen-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt04-evidence-pen",
+        "cnt04-evidence-pen-ling-1",
+        "cnt04-evidence-pen-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-05",
+      "targetId": "lex-bm-beg-001",
+      "firstStepId": "edition-05-step-4",
+      "linguisticRecordIds": [
+        "lex-bm-beg-001-ling-1",
+        "lex-bm-beg-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt04-evidence-beg",
+        "cnt04-evidence-beg-ling-1",
+        "cnt04-evidence-beg-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-05",
+      "targetId": "lex-bm-kertas-001",
+      "firstStepId": "edition-05-step-5",
+      "linguisticRecordIds": [
+        "lex-bm-kertas-001-ling-1",
+        "lex-bm-kertas-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt04-evidence-kertas",
+        "cnt04-evidence-kertas-ling-1",
+        "cnt04-evidence-kertas-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-06",
+      "targetId": "lex-bm-jalan-001",
+      "firstStepId": "edition-06-step-1",
+      "linguisticRecordIds": [
+        "lex-bm-jalan-001-ling-1",
+        "lex-bm-jalan-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt04-evidence-jalan",
+        "cnt04-evidence-jalan-ling-1",
+        "cnt04-evidence-jalan-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-06",
+      "targetId": "lex-bm-bas-001",
+      "firstStepId": "edition-06-step-2",
+      "linguisticRecordIds": [
+        "lex-bm-bas-001-ling-1",
+        "lex-bm-bas-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt04-evidence-bas",
+        "cnt04-evidence-bas-ling-1",
+        "cnt04-evidence-bas-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-06",
+      "targetId": "lex-bm-kereta-001",
+      "firstStepId": "edition-06-step-3",
+      "linguisticRecordIds": [
+        "lex-bm-kereta-001-ling-1",
+        "lex-bm-kereta-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt04-evidence-kereta",
+        "cnt04-evidence-kereta-ling-1",
+        "cnt04-evidence-kereta-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-06",
+      "targetId": "lex-bm-kereta-api-001",
+      "firstStepId": "edition-06-step-4",
+      "linguisticRecordIds": [
+        "lex-bm-kereta-api-001-ling-1",
+        "lex-bm-kereta-api-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt04-evidence-kereta-api",
+        "cnt04-evidence-kereta-api-ling-1",
+        "cnt04-evidence-kereta-api-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-06",
+      "targetId": "lex-bm-stesen-001",
+      "firstStepId": "edition-06-step-5",
+      "linguisticRecordIds": [
+        "lex-bm-stesen-001-ling-1",
+        "lex-bm-stesen-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt04-evidence-stesen",
+        "cnt04-evidence-stesen-ling-1",
+        "cnt04-evidence-stesen-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-07",
+      "targetId": "lex-bm-wang-001",
+      "firstStepId": "edition-07-step-1",
+      "linguisticRecordIds": [
+        "lex-bm-wang-001-ling-1",
+        "lex-bm-wang-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt04-evidence-wang",
+        "cnt04-evidence-wang-ling-1",
+        "cnt04-evidence-wang-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-07",
+      "targetId": "lex-bm-harga-001",
+      "firstStepId": "edition-07-step-2",
+      "linguisticRecordIds": [
+        "lex-bm-harga-001-ling-1",
+        "lex-bm-harga-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt04-evidence-harga",
+        "cnt04-evidence-harga-ling-1",
+        "cnt04-evidence-harga-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-07",
+      "targetId": "lex-bm-murah-001",
+      "firstStepId": "edition-07-step-3",
+      "linguisticRecordIds": [
+        "lex-bm-murah-001-ling-1",
+        "lex-bm-murah-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt04-evidence-murah",
+        "cnt04-evidence-murah-ling-1",
+        "cnt04-evidence-murah-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-07",
+      "targetId": "lex-bm-mahal-001",
+      "firstStepId": "edition-07-step-4",
+      "linguisticRecordIds": [
+        "lex-bm-mahal-001-ling-1",
+        "lex-bm-mahal-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt04-evidence-mahal",
+        "cnt04-evidence-mahal-ling-1",
+        "cnt04-evidence-mahal-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-07",
+      "targetId": "lex-bm-beli-001",
+      "firstStepId": "edition-07-step-5",
+      "linguisticRecordIds": [
+        "lex-bm-beli-001-ling-1",
+        "lex-bm-beli-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt04-evidence-beli",
+        "cnt04-evidence-beli-ling-1",
+        "cnt04-evidence-beli-ling-2"
+      ]
+    }
+  ],
+  "all": [
+    {
+      "editionId": "edition-01",
+      "targetId": "lex-bm-pagi-001",
+      "firstStepId": "edition-01-step-1",
+      "linguisticRecordIds": [
+        "lex-bm-pagi-001-ling-1",
+        "lex-bm-pagi-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "evidence-pagi",
+        "evidence-pagi-ling-1",
+        "evidence-pagi-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-01",
+      "targetId": "lex-bm-terima-kasih-001",
+      "firstStepId": "edition-01-step-2",
+      "linguisticRecordIds": [
+        "lex-bm-terima-kasih-001-ling-1",
+        "lex-bm-terima-kasih-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "evidence-terima-kasih",
+        "evidence-terima-kasih-ling-1",
+        "evidence-terima-kasih-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-01",
+      "targetId": "lex-bm-maaf-001",
+      "firstStepId": "edition-01-step-3",
+      "linguisticRecordIds": [
+        "lex-bm-maaf-001-ling-1",
+        "lex-bm-maaf-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "evidence-maaf",
+        "evidence-maaf-ling-1",
+        "evidence-maaf-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-01",
+      "targetId": "lex-bm-sila-001",
+      "firstStepId": "edition-01-step-4",
+      "linguisticRecordIds": [
+        "lex-bm-sila-001-ling-1",
+        "lex-bm-sila-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "evidence-sila",
+        "evidence-sila-ling-1",
+        "evidence-sila-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-01",
+      "targetId": "lex-bm-tolong-001",
+      "firstStepId": "edition-01-step-5",
+      "linguisticRecordIds": [
+        "lex-bm-tolong-001-ling-1",
+        "lex-bm-tolong-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "evidence-tolong",
+        "evidence-tolong-ling-1",
+        "evidence-tolong-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-02",
+      "targetId": "lex-bm-makan-001",
+      "firstStepId": "edition-02-step-1",
+      "linguisticRecordIds": [
+        "lex-bm-makan-001-ling-1",
+        "lex-bm-makan-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "evidence-makan",
+        "evidence-makan-ling-1",
+        "evidence-makan-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-02",
+      "targetId": "lex-bm-minum-001",
+      "firstStepId": "edition-02-step-2",
+      "linguisticRecordIds": [
+        "lex-bm-minum-001-ling-1",
+        "lex-bm-minum-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "evidence-minum",
+        "evidence-minum-ling-1",
+        "evidence-minum-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-02",
+      "targetId": "lex-bm-air-001",
+      "firstStepId": "edition-02-step-3",
+      "linguisticRecordIds": [
+        "lex-bm-air-001-ling-1",
+        "lex-bm-air-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "evidence-air",
+        "evidence-air-ling-1",
+        "evidence-air-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-02",
+      "targetId": "lex-bm-nasi-001",
+      "firstStepId": "edition-02-step-4",
+      "linguisticRecordIds": [
+        "lex-bm-nasi-001-ling-1",
+        "lex-bm-nasi-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "evidence-nasi",
+        "evidence-nasi-ling-1",
+        "evidence-nasi-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-02",
+      "targetId": "lex-bm-kedai-001",
+      "firstStepId": "edition-02-step-5",
+      "linguisticRecordIds": [
+        "lex-bm-kedai-001-ling-1",
+        "lex-bm-kedai-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "evidence-kedai",
+        "evidence-kedai-ling-1",
+        "evidence-kedai-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-03",
+      "targetId": "lex-bm-kiri-001",
+      "firstStepId": "edition-03-step-1",
+      "linguisticRecordIds": [
+        "lex-bm-kiri-001-ling-1",
+        "lex-bm-kiri-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "evidence-kiri",
+        "evidence-kiri-ling-1",
+        "evidence-kiri-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-03",
+      "targetId": "lex-bm-kanan-001",
+      "firstStepId": "edition-03-step-2",
+      "linguisticRecordIds": [
+        "lex-bm-kanan-001-ling-1",
+        "lex-bm-kanan-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "evidence-kanan",
+        "evidence-kanan-ling-1",
+        "evidence-kanan-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-03",
+      "targetId": "lex-bm-depan-001",
+      "firstStepId": "edition-03-step-3",
+      "linguisticRecordIds": [
+        "lex-bm-depan-001-ling-1",
+        "lex-bm-depan-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "evidence-depan",
+        "evidence-depan-ling-1",
+        "evidence-depan-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-03",
+      "targetId": "lex-bm-belakang-001",
+      "firstStepId": "edition-03-step-4",
+      "linguisticRecordIds": [
+        "lex-bm-belakang-001-ling-1",
+        "lex-bm-belakang-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "evidence-belakang",
+        "evidence-belakang-ling-1",
+        "evidence-belakang-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-03",
+      "targetId": "lex-bm-dekat-001",
+      "firstStepId": "edition-03-step-5",
+      "linguisticRecordIds": [
+        "lex-bm-dekat-001-ling-1",
+        "lex-bm-dekat-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "evidence-dekat",
+        "evidence-dekat-ling-1",
+        "evidence-dekat-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-04",
+      "targetId": "lex-bm-rumah-001",
+      "firstStepId": "edition-04-step-1",
+      "linguisticRecordIds": [
+        "lex-bm-rumah-001-ling-1",
+        "lex-bm-rumah-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt04-evidence-rumah",
+        "cnt04-evidence-rumah-ling-1",
+        "cnt04-evidence-rumah-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-04",
+      "targetId": "lex-bm-bilik-001",
+      "firstStepId": "edition-04-step-2",
+      "linguisticRecordIds": [
+        "lex-bm-bilik-001-ling-1",
+        "lex-bm-bilik-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt04-evidence-bilik",
+        "cnt04-evidence-bilik-ling-1",
+        "cnt04-evidence-bilik-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-04",
+      "targetId": "lex-bm-pintu-001",
+      "firstStepId": "edition-04-step-3",
+      "linguisticRecordIds": [
+        "lex-bm-pintu-001-ling-1",
+        "lex-bm-pintu-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt04-evidence-pintu",
+        "cnt04-evidence-pintu-ling-1",
+        "cnt04-evidence-pintu-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-04",
+      "targetId": "lex-bm-tingkap-001",
+      "firstStepId": "edition-04-step-4",
+      "linguisticRecordIds": [
+        "lex-bm-tingkap-001-ling-1",
+        "lex-bm-tingkap-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt04-evidence-tingkap",
+        "cnt04-evidence-tingkap-ling-1",
+        "cnt04-evidence-tingkap-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-04",
+      "targetId": "lex-bm-meja-001",
+      "firstStepId": "edition-04-step-5",
+      "linguisticRecordIds": [
+        "lex-bm-meja-001-ling-1",
+        "lex-bm-meja-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt04-evidence-meja",
+        "cnt04-evidence-meja-ling-1",
+        "cnt04-evidence-meja-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-05",
+      "targetId": "lex-bm-kerusi-001",
+      "firstStepId": "edition-05-step-1",
+      "linguisticRecordIds": [
+        "lex-bm-kerusi-001-ling-1",
+        "lex-bm-kerusi-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt04-evidence-kerusi",
+        "cnt04-evidence-kerusi-ling-1",
+        "cnt04-evidence-kerusi-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-05",
+      "targetId": "lex-bm-buku-001",
+      "firstStepId": "edition-05-step-2",
+      "linguisticRecordIds": [
+        "lex-bm-buku-001-ling-1",
+        "lex-bm-buku-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt04-evidence-buku",
+        "cnt04-evidence-buku-ling-1",
+        "cnt04-evidence-buku-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-05",
+      "targetId": "lex-bm-pen-001",
+      "firstStepId": "edition-05-step-3",
+      "linguisticRecordIds": [
+        "lex-bm-pen-001-ling-1",
+        "lex-bm-pen-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt04-evidence-pen",
+        "cnt04-evidence-pen-ling-1",
+        "cnt04-evidence-pen-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-05",
+      "targetId": "lex-bm-beg-001",
+      "firstStepId": "edition-05-step-4",
+      "linguisticRecordIds": [
+        "lex-bm-beg-001-ling-1",
+        "lex-bm-beg-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt04-evidence-beg",
+        "cnt04-evidence-beg-ling-1",
+        "cnt04-evidence-beg-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-05",
+      "targetId": "lex-bm-kertas-001",
+      "firstStepId": "edition-05-step-5",
+      "linguisticRecordIds": [
+        "lex-bm-kertas-001-ling-1",
+        "lex-bm-kertas-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt04-evidence-kertas",
+        "cnt04-evidence-kertas-ling-1",
+        "cnt04-evidence-kertas-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-06",
+      "targetId": "lex-bm-jalan-001",
+      "firstStepId": "edition-06-step-1",
+      "linguisticRecordIds": [
+        "lex-bm-jalan-001-ling-1",
+        "lex-bm-jalan-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt04-evidence-jalan",
+        "cnt04-evidence-jalan-ling-1",
+        "cnt04-evidence-jalan-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-06",
+      "targetId": "lex-bm-bas-001",
+      "firstStepId": "edition-06-step-2",
+      "linguisticRecordIds": [
+        "lex-bm-bas-001-ling-1",
+        "lex-bm-bas-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt04-evidence-bas",
+        "cnt04-evidence-bas-ling-1",
+        "cnt04-evidence-bas-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-06",
+      "targetId": "lex-bm-kereta-001",
+      "firstStepId": "edition-06-step-3",
+      "linguisticRecordIds": [
+        "lex-bm-kereta-001-ling-1",
+        "lex-bm-kereta-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt04-evidence-kereta",
+        "cnt04-evidence-kereta-ling-1",
+        "cnt04-evidence-kereta-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-06",
+      "targetId": "lex-bm-kereta-api-001",
+      "firstStepId": "edition-06-step-4",
+      "linguisticRecordIds": [
+        "lex-bm-kereta-api-001-ling-1",
+        "lex-bm-kereta-api-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt04-evidence-kereta-api",
+        "cnt04-evidence-kereta-api-ling-1",
+        "cnt04-evidence-kereta-api-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-06",
+      "targetId": "lex-bm-stesen-001",
+      "firstStepId": "edition-06-step-5",
+      "linguisticRecordIds": [
+        "lex-bm-stesen-001-ling-1",
+        "lex-bm-stesen-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt04-evidence-stesen",
+        "cnt04-evidence-stesen-ling-1",
+        "cnt04-evidence-stesen-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-07",
+      "targetId": "lex-bm-wang-001",
+      "firstStepId": "edition-07-step-1",
+      "linguisticRecordIds": [
+        "lex-bm-wang-001-ling-1",
+        "lex-bm-wang-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt04-evidence-wang",
+        "cnt04-evidence-wang-ling-1",
+        "cnt04-evidence-wang-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-07",
+      "targetId": "lex-bm-harga-001",
+      "firstStepId": "edition-07-step-2",
+      "linguisticRecordIds": [
+        "lex-bm-harga-001-ling-1",
+        "lex-bm-harga-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt04-evidence-harga",
+        "cnt04-evidence-harga-ling-1",
+        "cnt04-evidence-harga-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-07",
+      "targetId": "lex-bm-murah-001",
+      "firstStepId": "edition-07-step-3",
+      "linguisticRecordIds": [
+        "lex-bm-murah-001-ling-1",
+        "lex-bm-murah-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt04-evidence-murah",
+        "cnt04-evidence-murah-ling-1",
+        "cnt04-evidence-murah-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-07",
+      "targetId": "lex-bm-mahal-001",
+      "firstStepId": "edition-07-step-4",
+      "linguisticRecordIds": [
+        "lex-bm-mahal-001-ling-1",
+        "lex-bm-mahal-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt04-evidence-mahal",
+        "cnt04-evidence-mahal-ling-1",
+        "cnt04-evidence-mahal-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-07",
+      "targetId": "lex-bm-beli-001",
+      "firstStepId": "edition-07-step-5",
+      "linguisticRecordIds": [
+        "lex-bm-beli-001-ling-1",
+        "lex-bm-beli-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt04-evidence-beli",
+        "cnt04-evidence-beli-ling-1",
+        "cnt04-evidence-beli-ling-2"
+      ]
+    }
+  ]
+}
