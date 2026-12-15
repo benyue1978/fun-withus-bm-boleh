@@ -20,6 +20,11 @@ function readWithin(root, relative) {
 /** Build only from a successful gate. The synthetic mode is an explicit test
  * fixture and is never selected by the default build configuration. */
 export async function prepareProductionPack(root, mode = 'configured') {
+  if (mode !== 'configured' && process.env.VERCEL_ENV === 'production')
+    throw new Error('Test candidates are not authorized for Vercel Production');
+  // The legacy development and smoke conformance suites explicitly select
+  // the unconfigured shell. The default always resolves the checked-in candidate.
+  if (mode === 'unconfigured-test') return null;
   let request;
   if (mode === 'synthetic-test') {
     const { makeReleaseFixture } = await import('../tools/content-release/fixtures.mjs');

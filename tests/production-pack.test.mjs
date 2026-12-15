@@ -15,6 +15,7 @@ test('default config has no implicit release and rejects unsafe or incomplete re
     const config = path.join(root, 'content/runtime-candidate.json');
     writeFileSync(config, JSON.stringify({ formatVersion: 1, releaseReport: null, releaseBindings: null }));
     assert.equal(await prepareProductionPack(root), null);
+    assert.equal(await prepareProductionPack(root, 'unconfigured-test'), null);
     writeFileSync(config, JSON.stringify({ formatVersion: 1, purpose: 'local-internal-draft-evaluation', releaseReport: '../private.json', releaseBindings: null }));
     await assert.rejects(prepareProductionPack(root), /Unsafe candidate path/);
     writeFileSync(config, JSON.stringify({ formatVersion: 1, purpose: 'public-release', releaseReport: 'content/report.json', releaseBindings: 'content/bindings.json' }));
