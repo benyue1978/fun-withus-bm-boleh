@@ -1,6 +1,6 @@
 # DES-05 — Pocket Quest Log
 
-**Draft.** [Issue #56](https://github.com/benyue1978/fun-withus-bm-boleh/issues/56) requests direction C on the shared Day 08 task. The [editable SVG](pocket-quest-log.svg) and [2026-12-15 render](2026-12-15/pocket-quest-log.png) are the portable design handoff. The native draft is on [page 03](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh?node-id=78-454). Browser inspection corroborated visual source identity at inspection time. Native export and cloud version history remain unverified. The design remains a draft.
+**Draft.** [Issue #56](https://github.com/benyue1978/fun-withus-bm-boleh/issues/56) requests direction C on the shared Day 08 task. The [editable SVG](pocket-quest-log.svg) and [2026-12-15 render](2026-12-15/pocket-quest-log.png) are the portable design handoff. The native draft is on [page 03](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh?node-id=78-454). The selected frame needs a corrected import and a matching export before acceptance.
 
 ## Reference and comparison
 
@@ -47,6 +47,17 @@ Selected source and render are [SVG](pocket-quest-log-selected.svg) and [PNG](20
 - [Default, 79:2](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh?node-id=79-2) on page 03, imported from the [explicit attribute SVG](pocket-quest-log-figma.svg).
 - [Selected A, 78:570](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh?node-id=78-570) on [page 78:454](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh?node-id=78-454).
 
-The coordinator reopened the page in fresh Chrome and saw the default disabled check and selected A states. The imported default heading was a Text layer using Barlow Condensed. SVG imports appear as grouped editable layers. This establishes visual identity at inspection time. The native PNG export attempt produced no download, so the dated PNGs remain local renders.
+The coordinator reopened the page in fresh Chrome and saw the default disabled check and selected A states. The imported default heading was a Text layer using Barlow Condensed. SVG imports appear as grouped editable layers. The native File → Export dialog produced the [default PNG](2026-12-15/figma-pocket-quest-log.png), SHA-256 `af79a9d616825ba1928cae8ef78c6c728c63f292ed4facf0104f3deed5183462`, and [selected PNG](2026-12-15/figma-pocket-quest-log-selected.png), SHA-256 `fdc3d931154861ffbd7e6ecf4e228957e68f8335fad8d9b840486dc730d52e66`. Both are 390 × 844. These are native exports, separate from the local renders.
+
+The selected export at `78:570` uses a broad sans heading instead of the intended condensed face. The default export at `79:2` retains the condensed heading. The explicit-attribute [selected import](pocket-quest-log-selected-figma.svg), SHA-256 `2fbe3d9258cdf94125f346bc833675b7d7f96fa2d000614eec85d80f64f22533`, renders byte-identically to the original under rsvg-convert. Replace the selected native frame from this source, confirm its text and shape layers, export it, and record the new node and version before independent recheck. The named version saved before this replacement does not establish the corrected frame's history.
 
 The compatibility derivative at `96420a7` uses explicit SVG attributes in place of CSS classes. Its SHA-256 is `255ae02f1078ee0dae65c86f2625fd2f93d4f687b60e55fd54874e2d7c9c578d`. Local rsvg renders of the default source and derivative had zero differing pixels.
+
+## Independent review record
+
+| ID | Severity | Reviewed revision | Evidence | Disposition |
+| --- | --- | --- | --- | --- |
+| DES05-R1 | S2 | `027069f` | Native selected export `78:570` has a broad heading; default `79:2` retains the condensed heading and disabled action. | Open. Replace selected from the explicit-attribute source, export, and independently recheck. |
+| DES05-R2 | S3 | `027069f` | Native PNGs and import provenance were absent from the README inventory. | Documentation updated here; independent recheck pending. |
+
+Reviewer: independent visual and journey agent. Static fixture relationships, timing, learner path, process and portability were inspected. Runtime behavior and learner preference remain unverified. The original reviewer or a documented independent substitute must recheck each finding against the final revision.
