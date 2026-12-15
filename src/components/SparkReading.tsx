@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import type { LocalAction, ProgressRepository, SavedTarget, WriteOutcome } from "../domain/progress";
+import { EditionOpenPending, type EditionOpen } from "../domain/edition-progress";
 import "./SparkReading.css";
 
 type SaveAction = Extract<LocalAction, { kind: "save-target" | "unsave-target" }>;
@@ -15,6 +16,7 @@ export interface SparkReadingProps {
   createId: () => string;
   nowUtc: () => string;
   onPendingChange?: (pending: boolean) => void;
+  onOpened?: (reference: Pick<EditionOpen, "editionId" | "sparkId" | "contentVersionId" | "packChecksum">) => Promise<void>;
   onFinish: () => void;
   onExit: () => void;
 }
@@ -64,7 +66,7 @@ export function SparkReading(props: SparkReadingProps) {
   return <SparkSession key={JSON.stringify([props.profileId, version, props.editionId, props.targetId])} {...props} />;
 }
 
-function SparkSession({ projection, editionId, targetId, profileId, repository, createId, nowUtc, onPendingChange, onFinish, onExit }: SparkReadingProps) {
+function SparkSession({ projection, editionId, targetId, profileId, repository, createId, nowUtc, onPendingChange, onOpened, onFinish, onExit }: SparkReadingProps) {
   const [view, setView] = useState<SparkView | null | undefined>(undefined);
   const [saved, setSaved] = useState<SavedTarget | null>(null);
   const [pending, setPending] = useState<{ action: SaveAction; outcome: WriteOutcome | null } | null>(null);
@@ -72,6 +74,9 @@ function SparkSession({ projection, editionId, targetId, profileId, repository, 
   const [error, setError] = useState("");
   const [busy, setBusy] = useState(false);
   const [gloss, setGloss] = useState(false);
+  const [openStatus, setOpenStatus] = useState<"idle" | "pending" | "saved" | "failed">("idle");
+  const [openAttempt, setOpenAttempt] = useState(0);
+  const [openWarning, setOpenWarning] = useState("");
   const inFlight = useRef(false);
   const mounted = useRef(true);
   const heading = useRef<HTMLHeadingElement>(null);
@@ -107,15 +112,36 @@ function SparkSession({ projection, editionId, targetId, profileId, repository, 
   }, [projection, editionId, targetId, profileId, repository]);
   useEffect(() => { if (view) heading.current?.focus(); }, [view]);
   useEffect(() => {
-    onPendingChange?.(!!pending || busy);
-    return () => onPendingChange?.(false);
-  }, [pending, busy, onPendingChange]);
+    if (!view || !onOpened) return;
+    let cancelled = false;
+    setOpenStatus("pending");
+    setOpenWarning("");
+    const open = async () => {
+      if (!record(projection) || !record(projection.contentVersionRef) || typeof projection.contentVersionRef.checksum !== "string")
+        throw new Error("Story version unavailable");
+      await onOpened({ editionId, sparkId: view.sparkId, contentVersionId: view.versionId,
+        packChecksum: projection.contentVersionRef.checksum });
+      if (!cancelled) setOpenStatus("saved");
+    };
+    void open().catch((error: unknown) => {
+      if (cancelled) return;
+      setOpenStatus("failed");
+      if (error instanceof EditionOpenPending) setOpenWarning(error.persistence === "memory-only"
+        ? "This opening is only in this session and may be lost if you reload or close it."
+        : "This opening is in the local journal and is awaiting confirmation.");
+    });
+    return () => { cancelled = true; };
+  }, [view, onOpened, projection, editionId, openAttempt]);
   useEffect(() => {
-    if (!pending || pending.outcome?.kind === "journaled-pending") return;
+    onPendingChange?.(!!pending || busy || openStatus === "pending" || openStatus === "failed");
+    return () => onPendingChange?.(false);
+  }, [pending, busy, openStatus, onPendingChange]);
+  useEffect(() => {
+    if ((!pending || pending.outcome?.kind === "journaled-pending") && openStatus !== "pending" && openStatus !== "failed") return;
     const warn = (event: BeforeUnloadEvent) => { event.preventDefault(); event.returnValue = ""; };
     window.addEventListener("beforeunload", warn);
     return () => window.removeEventListener("beforeunload", warn);
-  }, [pending]);
+  }, [pending, openStatus]);
   const perform = async (action: SaveAction, retry: boolean) => {
     if (inFlight.current) return;
     inFlight.current = true;
@@ -164,6 +190,9 @@ function SparkSession({ projection, editionId, targetId, profileId, repository, 
       <div id="spark-gloss" hidden={!gloss}><p><strong>In this story</strong></p><p>{view.gloss}</p></div>
     </article>
     <div className="spark-reading__actions">
+      {openStatus === "failed" && <div><p role="alert">Story progress could not be confirmed. Retry to keep this opening. {openWarning}</p>
+        <button type="button" onClick={() => setOpenAttempt(n => n + 1)}>Retry story progress</button></div>}
+      {openStatus === "pending" && <p role="status">Saving story progress…</p>}
       {pending ? <button type="button" disabled={busy} onClick={() => void perform(pending.action, pending.outcome !== null)}>Retry {pending.action.kind === "save-target" ? "save" : "undo"}</button>
         : <button className="spark-reading__save" type="button" disabled={!ready || busy} onClick={toggleSave}>{saved ? "Undo save" : "Save to Pocket"}</button>}
       <p role="status">{busy ? "Confirming local change…" : pending
@@ -172,8 +201,8 @@ function SparkSession({ projection, editionId, targetId, profileId, repository, 
             : "Change not confirmed."
         : saved ? "Saved to Pocket." : ready ? "Not saved to Pocket." : ""}</p>
       {error && <p role="alert">{error}</p>}
-      <button type="button" disabled={busy || !!pending} onClick={onFinish}>Finish edition</button>
-      <button type="button" disabled={busy || !!pending} onClick={onExit}>Back to today</button>
+      <button type="button" disabled={busy || !!pending || (!!onOpened && openStatus !== "saved")} onClick={onFinish}>Finish edition</button>
+      <button type="button" disabled={busy || !!pending || openStatus === "pending" || openStatus === "failed"} onClick={onExit}>Back to today</button>
     </div>
   </section>;
 }

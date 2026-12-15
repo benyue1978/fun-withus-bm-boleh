@@ -1,0 +1,32 @@
+{
+  "fixture": "synthetic conformance pack",
+  "clockUtc": "2027-01-31T16:00:00Z",
+  "reducedMotion": true,
+  "injection": "First EditionOpenStore.open rejects with EditionOpenPending(memory-only); retry uses the real store.",
+  "captures": [
+    {
+      "width": 390,
+      "height": 900,
+      "state": "open-failed",
+      "file": "captures/390-open-failed.png"
+    },
+    {
+      "width": 390,
+      "height": 900,
+      "state": "open-recovered",
+      "file": "captures/390-open-recovered.png"
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "state": "open-failed",
+      "file": "captures/1440-open-failed.png"
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "state": "open-recovered",
+      "file": "captures/1440-open-recovered.png"
+    }
+  ]
+}
