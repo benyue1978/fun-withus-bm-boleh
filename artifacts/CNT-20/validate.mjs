@@ -3,6 +3,7 @@ import process from 'node:process';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { execFileSync } from 'node:child_process';
+import { createHash } from 'node:crypto';
 import Ajv2020 from 'ajv/dist/2020.js';
 
 const dir = 'artifacts/CNT-20';
@@ -36,6 +37,7 @@ function validate(sidecar, verification) {
   const ids = new Set();
   const findings = new Map(sidecar.findings.map(f => [f.id, f]));
   assert.equal(findings.size, sidecar.findings.length);
+  assert.equal(findings.size, 4);
   const counts = {};
   for (const r of sidecar.records) {
     const key = r.subjectType + ':' + r.subjectId;
@@ -64,7 +66,22 @@ function validate(sidecar, verification) {
     assert.equal(r.effective?.decision, 'provisional-internal');
     assert.equal(r.effective?.contentSha256, f.recheck.effectiveContentSha256);
     assert.equal(r.effective?.sourcePath, f.recheck.overridePath);
-    assert.equal(r.effective?.observed.model, 'Saya akan menaiki bas ekspres.');
+    const hash = p => createHash('sha256').update(fs.readFileSync(p)).digest('hex');
+    assert.equal(hash(f.recheck.overridePath), f.recheck.overrideSha256);
+    assert.equal(hash(f.recheck.priorReviewPath), f.recheck.priorReviewSha256);
+    const priorReview = read(f.recheck.priorReviewPath);
+    if (f.recheck.overridePath.includes("cnt-27")) assert.equal(priorReview.reviewer.actorId, f.recheck.actorId);
+    assert.notEqual(priorReview.author.actorId, f.recheck.actorId);
+    assert.equal(priorReview.author.actorId, r.effective.authorId);
+    assert.equal(priorReview.content.sha256, f.recheck.overrideSha256);
+    assert.equal(priorReview.verdict, 'pass');
+    const models = {
+      'edition-06-review-2':'Saya akan menaiki bas ekspres.',
+      'edition-02-review-1':'Kami makan di kantin selepas kelas.',
+      'edition-02-review-2':'Ali minum selepas berjalan jauh.',
+      'edition-02-review-5':'Saya pergi ke kedai untuk membeli sabun.'
+    };
+    assert.equal(r.effective?.observed.model, models[f.subjectId]);
   }
   return true;
 }
@@ -81,7 +98,8 @@ if (process.argv.includes('--self-test')) {
     x => { x.history.sources[0].rights[0].status = 'eligible'; },
     x => { x.records.find(r => r.decision === 'blocked').findingIds = []; },
     x => { x.records.find(r => r.effective).effective.observed.model = 'Saya ada tiket bas.'; },
-    x => { x.findings[0].recheck.actorId = x.records.find(r => r.effective).effective.authorId; }
+    x => { x.findings[0].recheck.actorId = x.records.find(r => r.effective).effective.authorId; },
+    x => { x.findings[2].recheck.overrideSha256 = '0'.repeat(64); }
   ];
   for (const mutate of mutations) {
     const copy = globalThis.structuredClone(report);

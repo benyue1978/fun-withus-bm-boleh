@@ -2,6 +2,8 @@ import process from 'node:process';
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import { applyTransportTransfer } from '../CNT-25/apply.mjs';
+import { applyTransferModels } from '../CNT-27/apply.mjs';
+import { originalGraph as transferGraph } from '../CNT-27/graph.mjs';
 import { createHash } from 'node:crypto';
 import { canonicalChecksum } from '../../scripts/canonical-content.mjs';
 import { countWords } from '../CNT-05/word-count.mjs';
@@ -80,14 +82,15 @@ function add(type, obj, path, targetIds, observed, assessment, extra = {}) {
   }))];
   const originalEvidenceIds = evidence.filter(e => e.subjectType === (type === 'transfer' ? 'reviewPrompt' : type) && e.subjectId === obj.id).map(e => e.id);
   const editorialReviewIds = editorial.filter(e => e.subjectType === (type === 'transfer' ? 'reviewPrompt' : type) && e.subjectId === obj.id).map(e => e.id);
-  const blocked = type === 'transfer' && obj.id === 'edition-06-review-2';
+  const correctionIds = ['edition-06-review-2', 'edition-02-review-1', 'edition-02-review-2', 'edition-02-review-5'];
+  const blocked = type === 'transfer' && correctionIds.includes(obj.id);
   records.push({
     subjectType: type, subjectId: obj.id, contentSha256: canonicalChecksum(obj),
     sourcePath: path, authorId: authorByFile.get(path), actorId: '/root/content_ops02',
     roleId: 'content-review', runId: 'not-exposed-by-runtime',
     decision: blocked ? 'blocked' : 'provisional-internal',
     sourceIds, history: { evidenceIds: originalEvidenceIds, editorialReviewIds },
-    observed, assessment, findingIds: blocked ? ['CNT20-R1'] : [], ...extra
+    observed, assessment, findingIds: blocked ? ['CNT20-R' + (correctionIds.indexOf(obj.id) + 1)] : [], ...extra
   });
 }
 for (const t of targets) {
@@ -160,6 +163,34 @@ const recheck = {
   priorReviewPath:'artifacts/CNT-25/review.json', priorReviewSha256:hashFile('artifacts/CNT-25/review.json'),
   evidence:'Compared original ticket-type request and possession-only model with the merged model naming bas ekspres. Guarded application preserves prompt, target and edition; the new editorial record remains not-reviewed.'
 };
+// CNT-27 fixes three Day 02 models. Its separate reviewer checked the exact overlay.
+const modelPath = 'content/overrides/cnt-27-transfer-models.json';
+const modelOverlay = read(modelPath), modelReport = read('artifacts/CNT-27/review.json');
+assert.equal(modelReport.content.sha256, hashFile(modelPath));
+assert.equal(modelReport.verdict, 'pass');
+assert.notEqual(modelReport.author.actorId, modelReport.reviewer.actorId);
+const modelGraph = applyTransferModels(transferGraph(), modelOverlay);
+const modelFindings = [
+  ['edition-02-review-1', 'CNT20-R2', 'The model described chewing and swallowing without stating makan in the requested context.', 'The corrected model states that we ate in the canteen after class.'],
+  ['edition-02-review-2', 'CNT20-R3', 'The model described swallowing liquid without stating minum in the requested context.', 'The corrected model states that Ali drank after walking a long way.'],
+  ['edition-02-review-5', 'CNT20-R4', 'The model defined a shop without answering which place was visited to buy soap.', 'The corrected model names the shop and the purpose of the visit.']
+];
+const additionalFindings = modelFindings.map(([id, findingId, evidenceText, assessment]) => {
+  const record = records.find(r => r.subjectType === 'transfer' && r.subjectId === id);
+  const next = modelGraph.reviewPrompts.find(p => p.id === id);
+  assert(record && next && record.decision === 'blocked');
+  record.assessment = evidenceText + ' Original decision remains blocked pending the independently reviewed correction.';
+  record.effective = { sourcePath:modelPath, contentSha256:canonicalChecksum(next), decision:'provisional-internal',
+    authorId:modelReport.author.actorId, observed:{context:next.transferContext, model:next.answerModel},
+    editorialReviewIds:next.editorialReviewIds, assessment };
+  return { id:findingId, severity:'S2', subjectId:id, disposition:'fixed-verified', evidence:evidenceText,
+    fixIssue:'https://github.com/benyue1978/fun-withus-bm-boleh/issues/190',
+    recheck:{ actorId:modelReport.reviewer.actorId, roleId:'content-review', runId:modelReport.reviewer.runId,
+      result:'verified', mergeRevision:'12bc37bf68bfb57fa8c5fb0179c54d785f976242',
+      overridePath:modelPath, overrideSha256:hashFile(modelPath), effectiveContentSha256:canonicalChecksum(next),
+      priorReviewPath:'artifacts/CNT-27/review.json', priorReviewSha256:hashFile('artifacts/CNT-27/review.json'),
+      evidence:assessment + ' The independently reviewed overlay retains the original prompt and target.' } };
+});
 const inputPins = read(dir + '/inputs.json');
 for (const p of inputPins) if (hashFile(p.path) !== p.sha256) throw Error('Input changed: ' + p.path);
 const history = {
@@ -178,14 +209,14 @@ const result = {
   lenses: {
     'language-source-evidence':'Inspected each target, paired example, task and transfer against the bounded lexical sense. Checked 35 pinned sources separately. Context, register and regional suitability remain unassessed by a qualified editor.',
     'static-graph-answer-integrity':'Matched 35 targets to two examples, one step, two answer variants, one first transfer and one NFC highlight each. Checked typed answer references, five highlights per Spark and body hashes.',
-    'temporal-release-review-state':'Checked edition introduction and transfer identities and preserved historical draft/editorial states. Only the accepted CNT-25 correction changes the effective model. Internal provisional evidence confers no release status.',
-    'learner-journey-transfer-recovery':'Compared each prompt, hint pair, feedback and answer route, then each transfer context and model. CNT20-R1 records the original mismatch and the independent recheck of its accepted correction. Runtime behavior is unchanged.',
+    'temporal-release-review-state':'Checked edition introduction and transfer identities and preserved historical draft/editorial states. Accepted CNT-25 and CNT-27 corrections change only the effective models. Internal provisional evidence confers no release status.',
+    'learner-journey-transfer-recovery':'Compared each prompt, hint pair, feedback and answer route, then each transfer context and model. CNT20-R1–R4 record the original mismatches and independent rechecks of their accepted corrections. Runtime behavior is unchanged.',
     'process-portable-handoff':'Pinned source files, schema, skills and author manifests by revision and SHA-256. Preserved original rights and editorial records, explicit author/reviewer IDs and unavailable run IDs. Rebuild and validation work from a clean archive; external source checks require network.'
   },
   inputPins, sources:sourceRecords, history,
   findings:[{id:'CNT20-R1',severity:'S2',subjectId:'edition-06-review-2',disposition:'fixed-verified',
     evidence:'Ticket says Bas Ekspres and asks for transport type; Saya ada tiket bas only states ticket possession.',
-    fixIssue:'https://github.com/benyue1978/fun-withus-bm-boleh/issues/184', recheck}],
+    fixIssue:'https://github.com/benyue1978/fun-withus-bm-boleh/issues/184', recheck}, ...additionalFindings],
   records
 };
 const output = JSON.stringify(result, null, 2) + '\n';

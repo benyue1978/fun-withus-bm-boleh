@@ -16,8 +16,8 @@
   "lenses": {
     "language-source-evidence": "Inspected each target, paired example, task and transfer against the bounded lexical sense. Checked 35 pinned sources separately. Context, register and regional suitability remain unassessed by a qualified editor.",
     "static-graph-answer-integrity": "Matched 35 targets to two examples, one step, two answer variants, one first transfer and one NFC highlight each. Checked typed answer references, five highlights per Spark and body hashes.",
-    "temporal-release-review-state": "Checked edition introduction and transfer identities and preserved historical draft/editorial states. Only the accepted CNT-25 correction changes the effective model. Internal provisional evidence confers no release status.",
-    "learner-journey-transfer-recovery": "Compared each prompt, hint pair, feedback and answer route, then each transfer context and model. CNT20-R1 records the original mismatch and the independent recheck of its accepted correction. Runtime behavior is unchanged.",
+    "temporal-release-review-state": "Checked edition introduction and transfer identities and preserved historical draft/editorial states. Accepted CNT-25 and CNT-27 corrections change only the effective models. Internal provisional evidence confers no release status.",
+    "learner-journey-transfer-recovery": "Compared each prompt, hint pair, feedback and answer route, then each transfer context and model. CNT20-R1–R4 record the original mismatches and independent rechecks of their accepted corrections. Runtime behavior is unchanged.",
     "process-portable-handoff": "Pinned source files, schema, skills and author manifests by revision and SHA-256. Preserved original rights and editorial records, explicit author/reviewer IDs and unavailable run IDs. Rebuild and validation work from a clean archive; external source checks require network."
   },
   "inputPins": [
@@ -140,6 +140,31 @@
       "path": "artifacts/CNT-25/verification.json",
       "sha256": "0f587b5dd0bafdcf416256969510220212529fe33fdcbda119d5302e436b093b",
       "revision": "951ac7441d997fa2819d435cf07278a578e2b288"
+    },
+    {
+      "path": "content/overrides/cnt-27-transfer-models.json",
+      "revision": "226d549765d57ec937ed42c2bc8c79a131f3242a",
+      "sha256": "d45357aadf14f471759955625705f8be2e2339de438ad6efe869e71f53d35013"
+    },
+    {
+      "path": "artifacts/CNT-27/apply.mjs",
+      "revision": "417ee5c980c8ed10839a28d1ed9c32428ecdb702",
+      "sha256": "9481de8d463a59745a29c5733262eddf148078f7390b57bbe1b73d73dcd486b9"
+    },
+    {
+      "path": "artifacts/CNT-27/graph.mjs",
+      "revision": "417ee5c980c8ed10839a28d1ed9c32428ecdb702",
+      "sha256": "8f5227b0fea35fe1c51fbca41b275dc8c3f4e687bb49cd571a64b4635f01cd8b"
+    },
+    {
+      "path": "artifacts/CNT-27/review.json",
+      "revision": "8ad190b232a6790a8019e90868ee4c505231396c",
+      "sha256": "dcfd65cf6057a0f47b8030619f4f9cc55bf3ae6ddb9df11dad345d5c479d66d3"
+    },
+    {
+      "path": "artifacts/CNT-27/verification.json",
+      "revision": "226d549765d57ec937ed42c2bc8c79a131f3242a",
+      "sha256": "de20c336276bdcb1bc1091466e29251d5a7dabd51fafcadb0d41a53325bd6c2a"
     }
   ],
   "sources": [
@@ -3152,6 +3177,69 @@
         "priorReviewSha256": "949ebc9292cc2bce7bdb8e4969d7f5aa5c6274c1f430347e99251d305fda49ff",
         "evidence": "Compared original ticket-type request and possession-only model with the merged model naming bas ekspres. Guarded application preserves prompt, target and edition; the new editorial record remains not-reviewed."
       }
+    },
+    {
+      "id": "CNT20-R2",
+      "severity": "S2",
+      "subjectId": "edition-02-review-1",
+      "disposition": "fixed-verified",
+      "evidence": "The model described chewing and swallowing without stating makan in the requested context.",
+      "fixIssue": "https://github.com/benyue1978/fun-withus-bm-boleh/issues/190",
+      "recheck": {
+        "actorId": "/root/content_ops02",
+        "roleId": "content-review",
+        "runId": "not-exposed-by-runtime",
+        "result": "verified",
+        "mergeRevision": "12bc37bf68bfb57fa8c5fb0179c54d785f976242",
+        "overridePath": "content/overrides/cnt-27-transfer-models.json",
+        "overrideSha256": "d45357aadf14f471759955625705f8be2e2339de438ad6efe869e71f53d35013",
+        "effectiveContentSha256": "52e172ddad4038d32c52e61bbc83b1ba673b96dc62aec52b06a9e8e439db2630",
+        "priorReviewPath": "artifacts/CNT-27/review.json",
+        "priorReviewSha256": "dcfd65cf6057a0f47b8030619f4f9cc55bf3ae6ddb9df11dad345d5c479d66d3",
+        "evidence": "The corrected model states that we ate in the canteen after class. The independently reviewed overlay retains the original prompt and target."
+      }
+    },
+    {
+      "id": "CNT20-R3",
+      "severity": "S2",
+      "subjectId": "edition-02-review-2",
+      "disposition": "fixed-verified",
+      "evidence": "The model described swallowing liquid without stating minum in the requested context.",
+      "fixIssue": "https://github.com/benyue1978/fun-withus-bm-boleh/issues/190",
+      "recheck": {
+        "actorId": "/root/content_ops02",
+        "roleId": "content-review",
+        "runId": "not-exposed-by-runtime",
+        "result": "verified",
+        "mergeRevision": "12bc37bf68bfb57fa8c5fb0179c54d785f976242",
+        "overridePath": "content/overrides/cnt-27-transfer-models.json",
+        "overrideSha256": "d45357aadf14f471759955625705f8be2e2339de438ad6efe869e71f53d35013",
+        "effectiveContentSha256": "7737e7da72af298e6b3b86938438c2bf6cd4072ddcf7883956dbf4d8165a1c69",
+        "priorReviewPath": "artifacts/CNT-27/review.json",
+        "priorReviewSha256": "dcfd65cf6057a0f47b8030619f4f9cc55bf3ae6ddb9df11dad345d5c479d66d3",
+        "evidence": "The corrected model states that Ali drank after walking a long way. The independently reviewed overlay retains the original prompt and target."
+      }
+    },
+    {
+      "id": "CNT20-R4",
+      "severity": "S2",
+      "subjectId": "edition-02-review-5",
+      "disposition": "fixed-verified",
+      "evidence": "The model defined a shop without answering which place was visited to buy soap.",
+      "fixIssue": "https://github.com/benyue1978/fun-withus-bm-boleh/issues/190",
+      "recheck": {
+        "actorId": "/root/content_ops02",
+        "roleId": "content-review",
+        "runId": "not-exposed-by-runtime",
+        "result": "verified",
+        "mergeRevision": "12bc37bf68bfb57fa8c5fb0179c54d785f976242",
+        "overridePath": "content/overrides/cnt-27-transfer-models.json",
+        "overrideSha256": "d45357aadf14f471759955625705f8be2e2339de438ad6efe869e71f53d35013",
+        "effectiveContentSha256": "4ba22527e4fe5b85f2a27c9b9eb5ae6c541ea976719eb0b52d14af8bbf77be69",
+        "priorReviewPath": "artifacts/CNT-27/review.json",
+        "priorReviewSha256": "dcfd65cf6057a0f47b8030619f4f9cc55bf3ae6ddb9df11dad345d5c479d66d3",
+        "evidence": "The corrected model names the shop and the purpose of the visit. The independently reviewed overlay retains the original prompt and target."
+      }
     }
   ],
   "records": [
@@ -4653,7 +4741,7 @@
       "actorId": "/root/content_ops02",
       "roleId": "content-review",
       "runId": "not-exposed-by-runtime",
-      "decision": "provisional-internal",
+      "decision": "blocked",
       "sourceIds": [
         "cnt03-source-l692"
       ],
@@ -4669,8 +4757,24 @@
         "context": "Selepas kelas, kami makan di kantin. Apakah yang kami lakukan?",
         "model": "Kami mengunyah dan menelan makanan di kantin selepas kelas."
       },
-      "assessment": "The canteen model describes eating after class, matching the requested action.",
-      "findingIds": []
+      "assessment": "The model described chewing and swallowing without stating makan in the requested context. Original decision remains blocked pending the independently reviewed correction.",
+      "findingIds": [
+        "CNT20-R2"
+      ],
+      "effective": {
+        "sourcePath": "content/overrides/cnt-27-transfer-models.json",
+        "contentSha256": "52e172ddad4038d32c52e61bbc83b1ba673b96dc62aec52b06a9e8e439db2630",
+        "decision": "provisional-internal",
+        "authorId": "/root",
+        "observed": {
+          "context": "Selepas kelas, kami makan di kantin. Apakah yang kami lakukan?",
+          "model": "Kami makan di kantin selepas kelas."
+        },
+        "editorialReviewIds": [
+          "edition-02-review-1-editorial-cnt27"
+        ],
+        "assessment": "The corrected model states that we ate in the canteen after class."
+      }
     },
     {
       "subjectType": "highlight",
@@ -4912,7 +5016,7 @@
       "actorId": "/root/content_ops02",
       "roleId": "content-review",
       "runId": "not-exposed-by-runtime",
-      "decision": "provisional-internal",
+      "decision": "blocked",
       "sourceIds": [
         "cnt03-source-l121404"
       ],
@@ -4928,8 +5032,24 @@
         "context": "Selepas berjalan jauh, Ali minum. Apakah yang dilakukan oleh Ali?",
         "model": "Ali menelan cecair selepas berjalan jauh."
       },
-      "assessment": "Ali's post-walk action is described as swallowing liquid.",
-      "findingIds": []
+      "assessment": "The model described swallowing liquid without stating minum in the requested context. Original decision remains blocked pending the independently reviewed correction.",
+      "findingIds": [
+        "CNT20-R3"
+      ],
+      "effective": {
+        "sourcePath": "content/overrides/cnt-27-transfer-models.json",
+        "contentSha256": "7737e7da72af298e6b3b86938438c2bf6cd4072ddcf7883956dbf4d8165a1c69",
+        "decision": "provisional-internal",
+        "authorId": "/root",
+        "observed": {
+          "context": "Selepas berjalan jauh, Ali minum. Apakah yang dilakukan oleh Ali?",
+          "model": "Ali minum selepas berjalan jauh."
+        },
+        "editorialReviewIds": [
+          "edition-02-review-2-editorial-cnt27"
+        ],
+        "assessment": "The corrected model states that Ali drank after walking a long way."
+      }
     },
     {
       "subjectType": "highlight",
@@ -5689,7 +5809,7 @@
       "actorId": "/root/content_ops02",
       "roleId": "content-review",
       "runId": "not-exposed-by-runtime",
-      "decision": "provisional-internal",
+      "decision": "blocked",
       "sourceIds": [
         "cnt03-source-l311430"
       ],
@@ -5705,8 +5825,24 @@
         "context": "Anda membeli sabun di kedai. Apakah jenis tempat yang dikunjungi?",
         "model": "Tempat orang menjual barang."
       },
-      "assessment": "Buying soap supplies the shop context; the model identifies a place selling goods.",
-      "findingIds": []
+      "assessment": "The model defined a shop without answering which place was visited to buy soap. Original decision remains blocked pending the independently reviewed correction.",
+      "findingIds": [
+        "CNT20-R4"
+      ],
+      "effective": {
+        "sourcePath": "content/overrides/cnt-27-transfer-models.json",
+        "contentSha256": "4ba22527e4fe5b85f2a27c9b9eb5ae6c541ea976719eb0b52d14af8bbf77be69",
+        "decision": "provisional-internal",
+        "authorId": "/root",
+        "observed": {
+          "context": "Anda membeli sabun di kedai. Apakah jenis tempat yang dikunjungi?",
+          "model": "Saya pergi ke kedai untuk membeli sabun."
+        },
+        "editorialReviewIds": [
+          "edition-02-review-5-editorial-cnt27"
+        ],
+        "assessment": "The corrected model names the shop and the purpose of the visit."
+      }
     },
     {
       "subjectType": "highlight",

@@ -15,16 +15,8 @@
     "networkVerification": "source-verification.json",
     "historicalPrpmUnknown": 15
   },
-  "finding": {
-    "id": "CNT20-R1",
-    "severity": "S2",
-    "originalSubject": "edition-06-review-2",
-    "disposition": "fixed-verified",
-    "acceptedMergeRevision": "55146e3887d6c5346a8de6d34018babbf5c35e24",
-    "recheckRecord": "sidecar.json#/findings/0/recheck"
-  },
   "checks": [
-    "node artifacts/CNT-20/validate.mjs --self-test: pass, 8 negative fixtures",
+    "node artifacts/CNT-20/validate.mjs --self-test: pass, 9 negative fixtures",
     "sh artifacts/CNT-20/verify-archive.sh: pass, staged Git archive without Git environment or history",
     "python3 artifacts/CNT-20/verify-sources.py: pass, 35 pinned public sources",
     "pnpm exec eslint artifacts/CNT-20/build.mjs artifacts/CNT-20/validate.mjs: pass",
@@ -39,5 +31,27 @@
     "Browser smoke was not run locally because the shared browser ports are reserved. The required hosted CI runs it.",
     "No qualified Malay-editor approval, legal clearance or learner validation is established.",
     "The sidecar requires independent PR review before acceptance."
+  ],
+  "findings": [
+    {
+      "id": "CNT20-R1",
+      "originalSubject": "edition-06-review-2",
+      "acceptedMergeRevision": "55146e3887d6c5346a8de6d34018babbf5c35e24"
+    },
+    {
+      "id": "CNT20-R2",
+      "originalSubject": "edition-02-review-1",
+      "acceptedMergeRevision": "12bc37bf68bfb57fa8c5fb0179c54d785f976242"
+    },
+    {
+      "id": "CNT20-R3",
+      "originalSubject": "edition-02-review-2",
+      "acceptedMergeRevision": "12bc37bf68bfb57fa8c5fb0179c54d785f976242"
+    },
+    {
+      "id": "CNT20-R4",
+      "originalSubject": "edition-02-review-5",
+      "acceptedMergeRevision": "12bc37bf68bfb57fa8c5fb0179c54d785f976242"
+    }
   ]
 }
