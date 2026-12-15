@@ -25,7 +25,7 @@
 6. [12 周路线图](planning/02-12-week-roadmap.md)、[逐项验收 Backlog](planning/03-task-backlog.md)与[逐项 MVP 实施计划](planning/07-mvp-implementation-plan.md)：按代理能力角色分工，不假设真人团队人数；内容生成 skill、独立 agent 评审和内部候选发布闸门都是开发任务，每个任务都有产出、依赖和可核验证据。
 7. [质量、发布与风险](planning/04-quality-release-and-risks.md)：内容/语言、静态关系、时间行为、用户旅程、可访问性、隐私和发布闸门。
 8. [评审流程与记录](planning/05-review-protocol-and-log.md)：静态关系、动态时间、学习者旅程、制作交接、可移植性/无障碍五项视角，独立 reviewer 规则、首轮意见和复审状态。
-9. [游戏界面备选稿](design/MVP_GAME_UI_CONCEPTS.md)：同一题目在三个视觉方向中的确切文案、关系图、七屏流程和评审标准；[Figma 可编辑稿](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-MVP-Game-UI-Concepts)是视觉源文件。
+9. [游戏界面备选稿](design/MVP_GAME_UI_CONCEPTS.md)：同一题目在三个视觉方向中的确切文案、关系图、七屏流程和评审标准；[Figma 可编辑稿](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-MVP-Game-UI-Concepts)是历史视觉源文件。当前验收见[设计交接](design/DESIGN_HANDOFF.md)。
 10. [BM Boleh 设计策略](design/DESIGN_STRATEGY.md)：设计原则与长期设计流程的背景材料。
 11. [BM Boleh 产品与引擎架构深化](design/PRODUCT_AND_ENGINE_ARCHITECTURE.md)：更广泛的平台和架构演进选项。
 12. [BM Boleh 谜题系统设计](design/PUZZLE_SYSTEM_DESIGN.md)：题型、单题流程、判题/提示和内容审核的详细探索。
@@ -40,7 +40,7 @@
 - **MVP 交付范围与完成门槛：**以 `planning/00-mvp-charter.md` 为准。
 - **可移植数据/运行契约与 12 周任务：**分别以 `planning/01-portable-architecture.md`、`planning/02-12-week-roadmap.md` 和 `planning/03-task-backlog.md` 为准。
 - **运行/部署架构与 agent 工作流：**以仓库根目录 [ARCHITECTURE.md](../ARCHITECTURE.md) 和 [AGENTS.md](../AGENTS.md) 为准；MVP 是可移植的纯前端 PWA，不依赖 Railway 或数据库。GitHub Actions 与 `main` 分支保护已启用；Vercel 部署目标尚未授权上线。
-- **界面视觉提案：**以根目录 `DESIGN.md`、`design/UX_REDESIGN_AND_LEARNER_JOURNEY.md` 和[Figma 新页 `02 — Jalan Kata / Product Journey`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=35-119)为准；确切 frame ID 和当前验证边界见[handoff 清单](design/FIGMA_HANDOFF.md)。Jalan Kata 是待真实学习者比较的建议视觉，不是已确认品牌。`design/MVP_GAME_UI_CONCEPTS.md` 保留旧 A/B/C 视觉探索和 Day 08 fixture/历史截图；旧画板不再是当前视觉规格。数值 token 以 `design/ui-design-tokens.json` 为唯一机器权威。数据、时间、MVP 范围仍以章程和可移植架构为准。
+- **界面视觉提案：**以根目录 `DESIGN.md`、`design/UX_REDESIGN_AND_LEARNER_JOURNEY.md` 和历史 [Figma 新页 `02 — Jalan Kata / Product Journey`](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=35-119)为历史参考；当前验收以[设计交接](design/DESIGN_HANDOFF.md)为准。确切 frame ID 和历史验证边界见[handoff 清单](design/FIGMA_HANDOFF.md)。Jalan Kata 是待真实学习者比较的建议视觉，不是已确认品牌。`design/MVP_GAME_UI_CONCEPTS.md` 保留旧 A/B/C 视觉探索和 Day 08 fixture/历史截图；旧画板不再是当前视觉规格。数值 token 以 `design/ui-design-tokens.json` 为唯一机器权威。数据、时间、MVP 范围仍以章程和可移植架构为准。
 - **其他设计/研究文件：**提供设计依据和更远期选项；如果旧提案与 MVP 章程不一致，以章程为首发范围，并在评审日志记下被收敛或推后的事项。
 - **公开语言/文化发布：**agent 交叉审查与引用来源不能替代合格马来语编辑的批准；没有该批准时，只能标记内部 MVP/外部验证待完成。
 
@@ -49,5 +49,5 @@
 - 仓库内部用相对 Markdown 链接；外部研究链接靠近其支持的结论。
 - 新增或调整设计/计划后同步更新本索引和评审日志。
 - 评审分别记录静态内容关系、动态时间、学习者旅程、制作/交接过程、可移植性/可访问性；写明被检查的 artifact revision 和证据。
-- Figma 用于可编辑视觉方案；内容、行为规则、token 数值、依赖与验收条件也必须有仓库内文本记录。
+- 设计以仓库内可编辑源码、浏览器截图和交互验证为准。Figma 可选，无须订阅。内容、行为规则、token 数值、依赖与验收条件均须在仓库内记录。
 - 新视觉提案与旧探索有冲突时，保留旧稿作为历史证据；以当前 UI journey 与设计 token manifest 作为新提案规格，不把未经学习者测试的 agent 推荐写成用户决策。
