@@ -1,0 +1,2474 @@
+{
+  "format": "bm-boleh-rights-scope-v1",
+  "intendedUse": "local-internal-draft-evaluation",
+  "publicRelease": "blocked",
+  "originalCopyPublicClearance": "not-established",
+  "limits": [
+    "Source licenses cover only the scoped lexical facts or attributed references.",
+    "Original examples, tasks and narratives remain subject to public rights clearance and qualified review.",
+    "The internal projection is for local evaluation. No deployment is authorized."
+  ],
+  "originalMaterials": [
+    {
+      "path": "content/drafts/cnt-01-target-graph.json",
+      "revision": "247f41fccc7f051bcd70a19defa93fc3559b635c",
+      "sha256": "45146b48e0d468d2f825b6c4b5f850ca34f844bdfa54bfa257b7bd308e1acac7",
+      "authorId": "/root/eng04_finish",
+      "manifestPath": "artifacts/CNT-01/author-manifest.json",
+      "manifestSha256": "c07871ae2dd4a444be437acd4ddc9a60b5b287148abc7c1cb3e593daeb59cc48",
+      "originalCopyPermission": "internal-draft-evaluation-only",
+      "publicClearance": "not-established"
+    },
+    {
+      "path": "content/drafts/cnt-02-sparks.json",
+      "revision": "4049166a1075b1bc0c48d06bf5e01393e0aa4a63",
+      "sha256": "11c7990815ab4cc36eadc050f0382ea8f4aae0c721d7804f136ca7c6f512230b",
+      "authorId": "/root/eng04_finish",
+      "manifestPath": "artifacts/CNT-02/author-manifest.json",
+      "manifestSha256": "507c056202ddc41c6137da202486e06ad540c51b8a3da553710799880307da75",
+      "originalCopyPermission": "internal-draft-evaluation-only",
+      "publicClearance": "not-established"
+    },
+    {
+      "path": "content/drafts/cnt-03-puzzles-transfer.json",
+      "revision": "5b199d637aea5fd4900b95f3cdedb8e5a6ada5bf",
+      "sha256": "7531650f529d00aacd5962b81867fb1fd30a8a1a80cf5d94762cb8058e66ea49",
+      "authorId": "/root/design_merge",
+      "manifestPath": "artifacts/CNT-03/author-manifest.json",
+      "manifestSha256": "0e4dfe699a570c7c847227af0fd276e4fdb2945dfbd2489aecc4e445dd7704dc",
+      "originalCopyPermission": "internal-draft-evaluation-only",
+      "publicClearance": "not-established"
+    },
+    {
+      "path": "content/drafts/cnt-04-target-graph.json",
+      "revision": "5cd6360ea9bb89d10ca2bb56f873cbe32eb7c640",
+      "sha256": "36ebc5d29bac9f4d97e62e84a12f3894cdb0fb7155304d56160f7891f23fa6ae",
+      "authorId": "/root/eng04_finish",
+      "manifestPath": "artifacts/CNT-04/author-manifest.json",
+      "manifestSha256": "c183770c2321699d662d7d93d66212e6a53cf354f0d4ac05340de56efdbd7e27",
+      "originalCopyPermission": "internal-draft-evaluation-only",
+      "publicClearance": "not-established"
+    },
+    {
+      "path": "content/drafts/cnt-05-puzzles-sparks.json",
+      "revision": "09be57d4545e0bf9c6be529642596b171aadfb40",
+      "sha256": "bcd7a763cea40dfc3c725d16389e75fb18596e7143133af40f29ddd274dbc70d",
+      "authorId": "/root/design_merge",
+      "manifestPath": "artifacts/CNT-05/author-manifest.json",
+      "manifestSha256": "afff71f61243148e0713f3d04ffa9c08e60deb36191f7abcd3de6bce841ded8b",
+      "originalCopyPermission": "internal-draft-evaluation-only",
+      "publicClearance": "not-established"
+    },
+    {
+      "path": "content/drafts/cnt-06-target-graph.json",
+      "revision": "f959a51d3aae641ab55c9a0a64d296e78b9cebbd",
+      "sha256": "20fe349f6dd4e4cd0bb3c006dec51311dd6fd8a47e3b5c1a52df610f6582c8c8",
+      "authorId": "/root/eng04_finish",
+      "manifestPath": "artifacts/CNT-06/author-manifest.json",
+      "manifestSha256": "4c008e935bc48d95f785b1d04efd39151aad7c8a0d90a608dd8790a3087cedcb",
+      "originalCopyPermission": "internal-draft-evaluation-only",
+      "publicClearance": "not-established"
+    },
+    {
+      "path": "content/drafts/cnt-07-puzzles-sparks.json",
+      "revision": "e3770423158ff748aacab8b1a077f6db2c60b4b0",
+      "sha256": "d7a75f112cfd9a9ad6ef4f9c7283fe3e55f10a79c054faee518bb9c0ff950b58",
+      "authorId": "/root/content_ops02",
+      "manifestPath": "artifacts/CNT-07/author-manifest.json",
+      "manifestSha256": "2035007b284903e440d96879b17878d44a7a027416629525d71689faf547d3c4",
+      "originalCopyPermission": "internal-draft-evaluation-only",
+      "publicClearance": "not-established"
+    },
+    {
+      "path": "content/drafts/cnt-08-arc3.json",
+      "revision": "f49f7e440d151e5ac28a5378dd6f1f9bf90f4ed0",
+      "sha256": "c1264086d99e60ef76c672460a9913c6a96f09a90bbe7bb22cbe96e48f83f082",
+      "authorId": "/root/eng04_finish",
+      "manifestPath": "artifacts/CNT-08/author-manifest.json",
+      "manifestSha256": "33e5d720559730089792a41ea25480144a90c32ccda51025fcbb49559acccd12",
+      "originalCopyPermission": "internal-draft-evaluation-only",
+      "publicClearance": "not-established"
+    },
+    {
+      "path": "content/drafts/cnt-09-sparks.json",
+      "revision": "8da8c1fa376159ce4f5f76c87d8636a2f86a2610",
+      "sha256": "7691086ea925ea33a4177cdef149472ee1cbcb6fdffbed5c32d78436c538a380",
+      "authorId": "/root/design_merge",
+      "manifestPath": "artifacts/CNT-09/author-manifest.json",
+      "manifestSha256": "c18f3a4ab19a76d584a40b3e2de058d9f870ebe6d5eba27a0f020a8d664350d6",
+      "originalCopyPermission": "internal-draft-evaluation-only",
+      "publicClearance": "not-established"
+    },
+    {
+      "path": "content/drafts/cnt-10-arc3.json",
+      "revision": "cb44ceecc983ce133f8fe314a5db5743c21cc7b7",
+      "sha256": "1a52a37d0efca8075d21cd66ffb428cf5412c1d7063229cbeef480c062f25f6c",
+      "authorId": "/root",
+      "manifestPath": "artifacts/CNT-10/author-manifest.json",
+      "manifestSha256": "1a4889085df6dbb90f32253e4bd532cc1d6410d4eeb29d22386d89f3ab896f04",
+      "originalCopyPermission": "internal-draft-evaluation-only",
+      "publicClearance": "not-established"
+    },
+    {
+      "path": "content/drafts/cnt-11-sparks.json",
+      "revision": "e60d29b51a1c6679e497517e20e75b593386675e",
+      "sha256": "02b6ceaadd0a03539cab57f2d226d9b58f9f8d5a10fabc8c4fe9eb097c91e0ca",
+      "authorId": "/root/design_merge",
+      "manifestPath": "artifacts/CNT-11/author-manifest.json",
+      "manifestSha256": "fac5239be39a3eb6810e1f6fe85e85cf1f81b41b668a4fdd6c8d8e16c2da03b5",
+      "originalCopyPermission": "internal-draft-evaluation-only",
+      "publicClearance": "not-established"
+    },
+    {
+      "path": "content/drafts/cnt-12-arc4.json",
+      "revision": "010f92882129008c8cbc4eb4d29f11997061f13d",
+      "sha256": "2f896a5828563604360b840203ab7db79656a9be7272bf38bd2dc4a19963d145",
+      "authorId": "/root/content_ops02",
+      "manifestPath": "artifacts/CNT-12/author-manifest.json",
+      "manifestSha256": "c83699492ac4490ddc6a75f040653a981fbf09dbe41b6c4e9e58545f28e1796b",
+      "originalCopyPermission": "internal-draft-evaluation-only",
+      "publicClearance": "not-established"
+    },
+    {
+      "path": "content/drafts/cnt-13-sparks.json",
+      "revision": "68485046216dad77166b2bd2468c40c12a5a3054",
+      "sha256": "a2a0f8dbed9c91905ce67c5521f7d76a8e940429183b46b8723e68f3214bf4fa",
+      "authorId": "/root/design_merge",
+      "manifestPath": "artifacts/CNT-13/author-manifest.json",
+      "manifestSha256": "fbd72e95eed7095de76e79268b1cc3e6213caaa7a2857ad8504d0c4f120d5fe5",
+      "originalCopyPermission": "internal-draft-evaluation-only",
+      "publicClearance": "not-established"
+    },
+    {
+      "path": "content/drafts/cnt-14-arc4.json",
+      "revision": "f9d3e2382bd1f1722d1f750d1392f918e80697f7",
+      "sha256": "f7fbb21d90520c7af378c9f3daae48b9fd217350b281d1e5d98809fdfb068e2e",
+      "authorId": "/root",
+      "manifestPath": "artifacts/CNT-14/author-manifest.json",
+      "manifestSha256": "bb675e70268f7eaf87c30137e9f04c24bd89787085f95515994401b65d153dc1",
+      "originalCopyPermission": "internal-draft-evaluation-only",
+      "publicClearance": "not-established"
+    },
+    {
+      "path": "content/drafts/cnt-15-sparks.json",
+      "revision": "c8d4526c610c14b0dbedaf138ba27ee9b54bcd43",
+      "sha256": "5fb8a713e89fff55c8d70343d93ffd776e9029f095f365f0071b62bc160b2900",
+      "authorId": "/root/design_merge",
+      "manifestPath": "artifacts/CNT-15/author-manifest.json",
+      "manifestSha256": "9648d72703dc980c162a201aa00ea49a316b6b41cea2f7c8c8d45b38e0c8f3db",
+      "originalCopyPermission": "internal-draft-evaluation-only",
+      "publicClearance": "not-established"
+    },
+    {
+      "path": "content/drafts/cnt-16-capstones.json",
+      "revision": "b6c66e0a9f09c853a9125c4853c4733c4aaf3eec",
+      "sha256": "3db2e617e27bf5d799b52eb03a596518edf6c4285f3b6a2089da25459887d804",
+      "authorId": "/root/content_ops02",
+      "manifestPath": "artifacts/CNT-16/author-manifest.json",
+      "manifestSha256": "a61634f1de5696be8853fbde15fb83a58cc9c46e5d258655e5c0a1629630ee1b",
+      "originalCopyPermission": "internal-draft-evaluation-only",
+      "publicClearance": "not-established"
+    },
+    {
+      "path": "content/drafts/cnt-17-sparks.json",
+      "revision": "7195f805780a0e38ce84cd5f96f30eb33cf26fbb",
+      "sha256": "00655f19eab103cffe5e8ab1394ebb7b1c8d0ee726b19c0cb5b9664005034bdf",
+      "authorId": "/root/design_merge",
+      "manifestPath": "artifacts/CNT-17/author-manifest.json",
+      "manifestSha256": "74a8dc4ed1cc3516926a5a2df266c8bdefe389d82f5bb26716fa800dae0f324c",
+      "originalCopyPermission": "internal-draft-evaluation-only",
+      "publicClearance": "not-established"
+    },
+    {
+      "path": "content/overrides/cnt-19-template-balance.json",
+      "revision": "de98ad34d922019fec1e3eee92be5d3013d5567d",
+      "sha256": "0904c73d58ee6d71aa3479aa73ab97b2ae8a350b85060ba2af94d3a88141d115",
+      "authorId": "/root",
+      "manifestPath": "artifacts/CNT-19/review.json",
+      "manifestSha256": "0695a0e3c30247fe6d3ca1c4e243df477f039b104a87a0acd628922317cca5ad",
+      "originalCopyPermission": "internal-draft-evaluation-only",
+      "publicClearance": "not-established"
+    },
+    {
+      "path": "content/overrides/cnt-25-transport-transfer.json",
+      "revision": "951ac7441d997fa2819d435cf07278a578e2b288",
+      "sha256": "4c9f7329de747c869e541e1fe2349a07187bc59b719de771aabed3c9a1f45eac",
+      "authorId": "/root",
+      "manifestPath": "artifacts/CNT-25/review.json",
+      "manifestSha256": "949ebc9292cc2bce7bdb8e4969d7f5aa5c6274c1f430347e99251d305fda49ff",
+      "originalCopyPermission": "internal-draft-evaluation-only",
+      "publicClearance": "not-established"
+    },
+    {
+      "path": "content/overrides/cnt-26-answer-integrity.json",
+      "revision": "0dd0d66f9de81eee914e2432f3528df3d982c66c",
+      "sha256": "7ea42b5778161d52f3b3417f30991eb837fcff293f69f040de725dcf7d65ed6f",
+      "authorId": "/root",
+      "manifestPath": "artifacts/CNT-26/review.json",
+      "manifestSha256": "1ce9cab5121c76d982161824f431e6ec672687c3fdb0d47f3e2033bdaa3ea155",
+      "originalCopyPermission": "internal-draft-evaluation-only",
+      "publicClearance": "not-established"
+    },
+    {
+      "path": "content/overrides/cnt-27-transfer-models.json",
+      "revision": "226d549765d57ec937ed42c2bc8c79a131f3242a",
+      "sha256": "d45357aadf14f471759955625705f8be2e2339de438ad6efe869e71f53d35013",
+      "authorId": "/root",
+      "manifestPath": "artifacts/CNT-27/review.json",
+      "manifestSha256": "dcfd65cf6057a0f47b8030619f4f9cc55bf3ae6ddb9df11dad345d5c479d66d3",
+      "originalCopyPermission": "internal-draft-evaluation-only",
+      "publicClearance": "not-established"
+    },
+    {
+      "path": "content/overrides/cnt-28-answer-routes.json",
+      "revision": "5e47e4603234c56a42f42820e87929eddcb37f5f",
+      "sha256": "c7e1507d730524917fc5bb646205f914696e91f9a716a7caf91d3dc9d9124c46",
+      "authorId": "/root",
+      "manifestPath": "artifacts/CNT-28/review.json",
+      "manifestSha256": "ce5f73a26a0f2ae7e3d73c8342cc53a3adbb742a4330789b0dcfd26524ed4178",
+      "originalCopyPermission": "internal-draft-evaluation-only",
+      "publicClearance": "not-established"
+    }
+  ],
+  "sourceScopes": [
+    {
+      "sourceId": "cnt03-source-l476788",
+      "attribution": "Wikidata contributors, L476788-S1, revision 2347547496",
+      "rights": [
+        {
+          "id": "cnt03-rights-l476788",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured lexeme sense only"
+    },
+    {
+      "sourceId": "cnt03-source-l1149432",
+      "attribution": "Wikidata contributors, L1149432-S1, revision 2296730137",
+      "rights": [
+        {
+          "id": "cnt03-rights-l1149432",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured lexeme sense only"
+    },
+    {
+      "sourceId": "cnt03-source-l664911",
+      "attribution": "Wikidata contributors, L664911-S1, revision 2452883959",
+      "rights": [
+        {
+          "id": "cnt03-rights-l664911",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured lexeme sense only"
+    },
+    {
+      "sourceId": "cnt03-source-l1413123",
+      "attribution": "Wikidata contributors, L1413123-S1, revision 2347448460",
+      "rights": [
+        {
+          "id": "cnt03-rights-l1413123",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured lexeme sense only"
+    },
+    {
+      "sourceId": "cnt03-source-l691973",
+      "attribution": "Wikidata contributors, L691973-S1, revision 2448092869",
+      "rights": [
+        {
+          "id": "cnt03-rights-l691973",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured lexeme sense only"
+    },
+    {
+      "sourceId": "cnt03-source-l692",
+      "attribution": "Wikidata contributors, L692-S1, revision 2484136176",
+      "rights": [
+        {
+          "id": "cnt03-rights-l692",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured lexeme sense only"
+    },
+    {
+      "sourceId": "cnt03-source-l121404",
+      "attribution": "Wikidata contributors, L121404-S1, revision 2354652359",
+      "rights": [
+        {
+          "id": "cnt03-rights-l121404",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured lexeme sense only"
+    },
+    {
+      "sourceId": "cnt03-source-l1037",
+      "attribution": "Wikidata contributors, L1037-S1, revision 2383969204",
+      "rights": [
+        {
+          "id": "cnt03-rights-l1037",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured lexeme sense only"
+    },
+    {
+      "sourceId": "cnt03-source-l785",
+      "attribution": "Wikidata contributors, L785-S1, revision 2306022654",
+      "rights": [
+        {
+          "id": "cnt03-rights-l785",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured lexeme sense only"
+    },
+    {
+      "sourceId": "cnt03-source-l311430",
+      "attribution": "Wikidata contributors, L311430-S1, revision 2467983229",
+      "rights": [
+        {
+          "id": "cnt03-rights-l311430",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured lexeme sense only"
+    },
+    {
+      "sourceId": "cnt03-source-l643280",
+      "attribution": "Wikidata contributors, L643280-S1, revision 2456275582",
+      "rights": [
+        {
+          "id": "cnt03-rights-l643280",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured lexeme sense only"
+    },
+    {
+      "sourceId": "cnt03-source-l643277",
+      "attribution": "Wikidata contributors, L643277-S1, revision 2299269955",
+      "rights": [
+        {
+          "id": "cnt03-rights-l643277",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured lexeme sense only"
+    },
+    {
+      "sourceId": "cnt03-source-talpco",
+      "attribution": "Nomoto, Okano, Moeljadi & Sawada (2018), TALPCo, CC BY 4.0. Original task contexts; no corpus sentence reproduced.",
+      "rights": [
+        {
+          "id": "cnt03-rights-talpco",
+          "licenseOrConsent": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+          "permittedUses": [
+            "attributed reference and adaptation",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC BY 4.0 aligned sentence 1249, zsm/data_zsm.txt and eng/data_eng.txt"
+    },
+    {
+      "sourceId": "cnt03-source-l483783",
+      "attribution": "Wikidata contributors, L483783-S1, revision 2297078580",
+      "rights": [
+        {
+          "id": "cnt03-rights-l483783",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured lexeme sense only"
+    },
+    {
+      "sourceId": "cnt03-source-l474862",
+      "attribution": "Wikidata contributors, L474862-S1, revision 2424397552",
+      "rights": [
+        {
+          "id": "cnt03-rights-l474862",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured lexeme sense only"
+    },
+    {
+      "sourceId": "cnt04-source-l409049",
+      "attribution": "Wikidata contributors, L409049-S1, revision 2306411040",
+      "rights": [
+        {
+          "id": "cnt04-rights-l409049",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt04-source-l408863",
+      "attribution": "Wikidata contributors, L408863-S1, revision 2300425985",
+      "rights": [
+        {
+          "id": "cnt04-rights-l408863",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt04-source-l409432",
+      "attribution": "Wikidata contributors, L409432-S1, revision 2354661343",
+      "rights": [
+        {
+          "id": "cnt04-rights-l409432",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt04-source-l310659",
+      "attribution": "Wikidata contributors, L310659-S1, revision 2296846165",
+      "rights": [
+        {
+          "id": "cnt04-rights-l310659",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt04-source-l297628",
+      "attribution": "Wikidata contributors, L297628-S1, revision 2528895882",
+      "rights": [
+        {
+          "id": "cnt04-rights-l297628",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt04-source-l480590",
+      "attribution": "Wikidata contributors, L480590-S1, revision 2296722864",
+      "rights": [
+        {
+          "id": "cnt04-rights-l480590",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt04-source-l202837",
+      "attribution": "Wikidata contributors, L202837-S1, revision 2379056375",
+      "rights": [
+        {
+          "id": "cnt04-rights-l202837",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt04-source-l480620",
+      "attribution": "Wikidata contributors, L480620-S1, revision 2313912070",
+      "rights": [
+        {
+          "id": "cnt04-rights-l480620",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt04-source-l1135573",
+      "attribution": "Wikidata contributors, L1135573-S1, revision 2296723852",
+      "rights": [
+        {
+          "id": "cnt04-rights-l1135573",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt04-source-l184552",
+      "attribution": "Wikidata contributors, L184552-S1, revision 2388923514",
+      "rights": [
+        {
+          "id": "cnt04-rights-l184552",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt04-source-l121377",
+      "attribution": "Wikidata contributors, L121377-S1, revision 2424396424",
+      "rights": [
+        {
+          "id": "cnt04-rights-l121377",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt04-source-l184904",
+      "attribution": "Wikidata contributors, L184904-S1, revision 2347004138",
+      "rights": [
+        {
+          "id": "cnt04-rights-l184904",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt04-source-l71370",
+      "attribution": "Wikidata contributors, L71370-S1, revision 2297125308",
+      "rights": [
+        {
+          "id": "cnt04-rights-l71370",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt04-source-l71349",
+      "attribution": "Wikidata contributors, L71349-S1, revision 2436407654",
+      "rights": [
+        {
+          "id": "cnt04-rights-l71349",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt04-source-l409048",
+      "attribution": "Wikidata contributors, L409048-S1, revision 2297126508",
+      "rights": [
+        {
+          "id": "cnt04-rights-l409048",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt04-source-l577686",
+      "attribution": "Wikidata contributors, L577686-S1, revision 2306414013",
+      "rights": [
+        {
+          "id": "cnt04-rights-l577686",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt04-source-l409435",
+      "attribution": "Wikidata contributors, L409435-S1, revision 2315120397",
+      "rights": [
+        {
+          "id": "cnt04-rights-l409435",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt04-source-l465086",
+      "attribution": "Wikidata contributors, L465086-S1, revision 2521696426",
+      "rights": [
+        {
+          "id": "cnt04-rights-l465086",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt04-source-l465087",
+      "attribution": "Wikidata contributors, L465087-S1, revision 2391388982",
+      "rights": [
+        {
+          "id": "cnt04-rights-l465087",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt04-source-l480586",
+      "attribution": "Wikidata contributors, L480586-S1, revision 2315060293",
+      "rights": [
+        {
+          "id": "cnt04-rights-l480586",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt06-source-crawfurd-1852-p200",
+      "attribution": "John Crawfurd, A Grammar and Dictionary of the Malay Language (1852), vol. II, p. 200; Internet Archive scan via Wikimedia Commons",
+      "rights": [
+        {
+          "id": "cnt06-source-crawfurd-1852-p200-rights",
+          "licenseOrConsent": "Original 1852 work: author died 1868; Malaysia Copyright Act 1987 s17(1) life + 50 expired. Commons identifies public-domain status in life + 100 or shorter jurisdictions. Internal learner-projection only for independently authored lexical gloss and examples; scan, transcription and source wording excluded.",
+          "permittedUses": [
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "Historical public-domain work, internal lexical reference only; no scan, transcription or source wording distributed"
+    },
+    {
+      "sourceId": "cnt06-source-l585278",
+      "attribution": "Wikidata contributors, L585278-S1, revision 2306004550",
+      "rights": [
+        {
+          "id": "cnt06-source-l585278-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt06-source-l617912",
+      "attribution": "Wikidata contributors, L617912-S1, revision 2306102831",
+      "rights": [
+        {
+          "id": "cnt06-source-l617912-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt06-source-l474846",
+      "attribution": "Wikidata contributors, L474846-S1, revision 2389915099",
+      "rights": [
+        {
+          "id": "cnt06-source-l474846-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt06-source-l21697",
+      "attribution": "Wikidata contributors, L21697-S1, revision 2350892226",
+      "rights": [
+        {
+          "id": "cnt06-source-l21697-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt06-source-l121576",
+      "attribution": "Wikidata contributors, L121576-S1, revision 2297075509",
+      "rights": [
+        {
+          "id": "cnt06-source-l121576-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt06-source-l310595",
+      "attribution": "Wikidata contributors, L310595-S1, revision 2351038788",
+      "rights": [
+        {
+          "id": "cnt06-source-l310595-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt06-source-l310590",
+      "attribution": "Wikidata contributors, L310590-S1, revision 2297075794",
+      "rights": [
+        {
+          "id": "cnt06-source-l310590-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt06-source-l261607",
+      "attribution": "Wikidata contributors, L261607-S1, revision 2306423389",
+      "rights": [
+        {
+          "id": "cnt06-source-l261607-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt06-source-l686395",
+      "attribution": "Wikidata contributors, L686395-S1, revision 2313994947",
+      "rights": [
+        {
+          "id": "cnt06-source-l686395-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt06-source-l59607",
+      "attribution": "Wikidata contributors, L59607-S1, revision 2424244458",
+      "rights": [
+        {
+          "id": "cnt06-source-l59607-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt06-source-l525383",
+      "attribution": "Wikidata contributors, L525383-S1, revision 2313990473",
+      "rights": [
+        {
+          "id": "cnt06-source-l525383-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt06-source-l450411",
+      "attribution": "Wikidata contributors, L450411-S1, revision 2447375398",
+      "rights": [
+        {
+          "id": "cnt06-source-l450411-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt06-source-l473469",
+      "attribution": "Wikidata contributors, L473469-S1, revision 2297475122",
+      "rights": [
+        {
+          "id": "cnt06-source-l473469-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt06-source-l261621",
+      "attribution": "Wikidata contributors, L261621-S1, revision 2300479455",
+      "rights": [
+        {
+          "id": "cnt06-source-l261621-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt06-source-l625680",
+      "attribution": "Wikidata contributors, L625680-S1, revision 2313992294",
+      "rights": [
+        {
+          "id": "cnt06-source-l625680-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt06-source-l1083771",
+      "attribution": "Wikidata contributors, L1083771-S1, revision 2330019888",
+      "rights": [
+        {
+          "id": "cnt06-source-l1083771-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt06-source-l772",
+      "attribution": "Wikidata contributors, L772-S1, revision 2306039653",
+      "rights": [
+        {
+          "id": "cnt06-source-l772-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt06-source-l450409",
+      "attribution": "Wikidata contributors, L450409-S1, revision 2355644724",
+      "rights": [
+        {
+          "id": "cnt06-source-l450409-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt06-source-l1085618",
+      "attribution": "Wikidata contributors, L1085618-S1, revision 2313898747",
+      "rights": [
+        {
+          "id": "cnt06-source-l1085618-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt06-source-l310789",
+      "attribution": "Wikidata contributors, L310789-S1, revision 2296815605",
+      "rights": [
+        {
+          "id": "cnt06-source-l310789-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt06-source-l310536",
+      "attribution": "Wikidata contributors, L310536-S1, revision 2298055758",
+      "rights": [
+        {
+          "id": "cnt06-source-l310536-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt06-source-l578947",
+      "attribution": "Wikidata contributors, L578947-S1, revision 2315033926",
+      "rights": [
+        {
+          "id": "cnt06-source-l578947-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt06-source-l626626",
+      "attribution": "Wikidata contributors, L626626-S1, revision 2296860060",
+      "rights": [
+        {
+          "id": "cnt06-source-l626626-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt06-source-l1563532",
+      "attribution": "Wikidata contributors, L1563532-S1, revision 2520264870",
+      "rights": [
+        {
+          "id": "cnt06-source-l1563532-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt06-source-l617896",
+      "attribution": "Wikidata contributors, L617896-S1, revision 2297081803",
+      "rights": [
+        {
+          "id": "cnt06-source-l617896-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt06-source-l315623",
+      "attribution": "Wikidata contributors, L315623-S1, revision 2334528854",
+      "rights": [
+        {
+          "id": "cnt06-source-l315623-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt06-source-l735797",
+      "attribution": "Wikidata contributors, L735797-S1, revision 2450364952",
+      "rights": [
+        {
+          "id": "cnt06-source-l735797-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt06-source-l475842",
+      "attribution": "Wikidata contributors, L475842-S1, revision 2483376785",
+      "rights": [
+        {
+          "id": "cnt06-source-l475842-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt06-source-l617913",
+      "attribution": "Wikidata contributors, L617913-S1, revision 2297487840",
+      "rights": [
+        {
+          "id": "cnt06-source-l617913-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt06-source-l476790",
+      "attribution": "Wikidata contributors, L476790-S1, revision 2297133004",
+      "rights": [
+        {
+          "id": "cnt06-source-l476790-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt06-source-l476796",
+      "attribution": "Wikidata contributors, L476796-S1, revision 2313994260",
+      "rights": [
+        {
+          "id": "cnt06-source-l476796-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt06-source-l202836",
+      "attribution": "Wikidata contributors, L202836-S1, revision 2540492189",
+      "rights": [
+        {
+          "id": "cnt06-source-l202836-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt06-source-l1547478",
+      "attribution": "Wikidata contributors, L1547478-S1, revision 2452892310",
+      "rights": [
+        {
+          "id": "cnt06-source-l1547478-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt06-source-l1036605",
+      "attribution": "Wikidata contributors, L1036605-S1, revision 2297553601",
+      "rights": [
+        {
+          "id": "cnt06-source-l1036605-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt08-source-l269860",
+      "attribution": "Wikidata contributors, L269860-S1, revision 2305398366",
+      "rights": [
+        {
+          "id": "cnt08-source-l269860-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt08-source-l1453914",
+      "attribution": "Wikidata contributors, L1453914-S1, revision 2345810187",
+      "rights": [
+        {
+          "id": "cnt08-source-l1453914-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt08-source-l673725",
+      "attribution": "Wikidata contributors, L673725-S1, revision 2347551752",
+      "rights": [
+        {
+          "id": "cnt08-source-l673725-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt08-source-l310784",
+      "attribution": "Wikidata contributors, L310784-S1, revision 2334350069",
+      "rights": [
+        {
+          "id": "cnt08-source-l310784-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt08-source-l655218",
+      "attribution": "Wikidata contributors, L655218-S1, revision 2306034015",
+      "rights": [
+        {
+          "id": "cnt08-source-l655218-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt08-source-l1320762",
+      "attribution": "Wikidata contributors, L1320762-S1, revision 2286134583",
+      "rights": [
+        {
+          "id": "cnt08-source-l1320762-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt08-source-l1321304",
+      "attribution": "Wikidata contributors, L1321304-S1, revision 2297136622",
+      "rights": [
+        {
+          "id": "cnt08-source-l1321304-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt08-source-l1398275",
+      "attribution": "Wikidata contributors, L1398275-S1, revision 2357403331",
+      "rights": [
+        {
+          "id": "cnt08-source-l1398275-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt08-source-l1711838",
+      "attribution": "Wikidata contributors, L1711838-S1, revision 2574757474",
+      "rights": [
+        {
+          "id": "cnt08-source-l1711838-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt08-source-l202840",
+      "attribution": "Wikidata contributors, L202840-S1, revision 2313991798",
+      "rights": [
+        {
+          "id": "cnt08-source-l202840-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt08-source-l258531",
+      "attribution": "Wikidata contributors, L258531-S1, revision 2447370083",
+      "rights": [
+        {
+          "id": "cnt08-source-l258531-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt08-source-l408889",
+      "attribution": "Wikidata contributors, L408889-S1, revision 2315030065",
+      "rights": [
+        {
+          "id": "cnt08-source-l408889-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt08-source-l475094",
+      "attribution": "Wikidata contributors, L475094-S1, revision 2315119391",
+      "rights": [
+        {
+          "id": "cnt08-source-l475094-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt08-source-l618695",
+      "attribution": "Wikidata contributors, L618695-S1, revision 2296845757",
+      "rights": [
+        {
+          "id": "cnt08-source-l618695-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt08-source-l676001",
+      "attribution": "Wikidata contributors, L676001-S1, revision 2355441690",
+      "rights": [
+        {
+          "id": "cnt08-source-l676001-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt10-source-l1196218",
+      "attribution": "Wikidata contributors, L1196218-S1, revision 2297467569",
+      "rights": [
+        {
+          "id": "cnt10-source-l1196218-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt10-source-l1420650",
+      "attribution": "Wikidata contributors, L1420650-S1, revision 2329381050",
+      "rights": [
+        {
+          "id": "cnt10-source-l1420650-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt10-source-l1556639",
+      "attribution": "Wikidata contributors, L1556639-S1, revision 2466016037",
+      "rights": [
+        {
+          "id": "cnt10-source-l1556639-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt10-source-l1562777",
+      "attribution": "Wikidata contributors, L1562777-S1, revision 2515047711",
+      "rights": [
+        {
+          "id": "cnt10-source-l1562777-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt10-source-l313311",
+      "attribution": "Wikidata contributors, L313311-S1, revision 2311408912",
+      "rights": [
+        {
+          "id": "cnt10-source-l313311-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt10-source-l31549",
+      "attribution": "Wikidata contributors, L31549-S1, revision 2296814930",
+      "rights": [
+        {
+          "id": "cnt10-source-l31549-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt10-source-l457406",
+      "attribution": "Wikidata contributors, L457406-S1, revision 2290553115",
+      "rights": [
+        {
+          "id": "cnt10-source-l457406-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt10-source-l473493",
+      "attribution": "Wikidata contributors, L473493-S1, revision 2306979253",
+      "rights": [
+        {
+          "id": "cnt10-source-l473493-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt10-source-l479832",
+      "attribution": "Wikidata contributors, L479832-S1, revision 2483288099",
+      "rights": [
+        {
+          "id": "cnt10-source-l479832-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt10-source-l481499",
+      "attribution": "Wikidata contributors, L481499-S1, revision 2351016447",
+      "rights": [
+        {
+          "id": "cnt10-source-l481499-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt10-source-l482192",
+      "attribution": "Wikidata contributors, L482192-S1, revision 2336342805",
+      "rights": [
+        {
+          "id": "cnt10-source-l482192-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt10-source-l652931",
+      "attribution": "Wikidata contributors, L652931-S1, revision 2296802983",
+      "rights": [
+        {
+          "id": "cnt10-source-l652931-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt10-source-l664899",
+      "attribution": "Wikidata contributors, L664899-S1, revision 2424320941",
+      "rights": [
+        {
+          "id": "cnt10-source-l664899-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt10-source-l676847",
+      "attribution": "Wikidata contributors, L676847-S1, revision 2315270307",
+      "rights": [
+        {
+          "id": "cnt10-source-l676847-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt10-source-l686522",
+      "attribution": "Wikidata contributors, L686522-S1, revision 2323376381",
+      "rights": [
+        {
+          "id": "cnt10-source-l686522-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt10-source-l689608",
+      "attribution": "Wikidata contributors, L689608-S1, revision 2297326323",
+      "rights": [
+        {
+          "id": "cnt10-source-l689608-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt10-source-l690614",
+      "attribution": "Wikidata contributors, L690614-S1, revision 2303209548",
+      "rights": [
+        {
+          "id": "cnt10-source-l690614-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt10-source-l691922",
+      "attribution": "Wikidata contributors, L691922-S1, revision 2287730240",
+      "rights": [
+        {
+          "id": "cnt10-source-l691922-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt10-source-l750376",
+      "attribution": "Wikidata contributors, L750376-S1, revision 2306023213",
+      "rights": [
+        {
+          "id": "cnt10-source-l750376-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt10-source-l940940",
+      "attribution": "Wikidata contributors, L940940-S1, revision 2306021808",
+      "rights": [
+        {
+          "id": "cnt10-source-l940940-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt12-source-l1374869",
+      "attribution": "Wikidata contributors, L1374869-S1, revision 2311845460",
+      "rights": [
+        {
+          "id": "cnt12-source-l1374869-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt12-source-l1398778",
+      "attribution": "Wikidata contributors, L1398778-S1, revision 2296724201",
+      "rights": [
+        {
+          "id": "cnt12-source-l1398778-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt12-source-l1418413",
+      "attribution": "Wikidata contributors, L1418413-S1, revision 2323213280",
+      "rights": [
+        {
+          "id": "cnt12-source-l1418413-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt12-source-l184620",
+      "attribution": "Wikidata contributors, L184620-S1, revision 2424392069",
+      "rights": [
+        {
+          "id": "cnt12-source-l184620-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt12-source-l310532",
+      "attribution": "Wikidata contributors, L310532-S1, revision 2300812453",
+      "rights": [
+        {
+          "id": "cnt12-source-l310532-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt12-source-l310572",
+      "attribution": "Wikidata contributors, L310572-S1, revision 2388922302",
+      "rights": [
+        {
+          "id": "cnt12-source-l310572-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt12-source-l310673",
+      "attribution": "Wikidata contributors, L310673-S1, revision 2298055952",
+      "rights": [
+        {
+          "id": "cnt12-source-l310673-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt12-source-l310891",
+      "attribution": "Wikidata contributors, L310891-S1, revision 2296782981",
+      "rights": [
+        {
+          "id": "cnt12-source-l310891-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt12-source-l480582",
+      "attribution": "Wikidata contributors, L480582-S1, revision 2306007374",
+      "rights": [
+        {
+          "id": "cnt12-source-l480582-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt12-source-l480583",
+      "attribution": "Wikidata contributors, L480583-S1, revision 2351041672",
+      "rights": [
+        {
+          "id": "cnt12-source-l480583-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt12-source-l481484",
+      "attribution": "Wikidata contributors, L481484-S1, revision 2447367834",
+      "rights": [
+        {
+          "id": "cnt12-source-l481484-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt12-source-l483510",
+      "attribution": "Wikidata contributors, L483510-S1, revision 2330767321",
+      "rights": [
+        {
+          "id": "cnt12-source-l483510-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt12-source-l618711",
+      "attribution": "Wikidata contributors, L618711-S1, revision 2383007170",
+      "rights": [
+        {
+          "id": "cnt12-source-l618711-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt12-source-l664903",
+      "attribution": "Wikidata contributors, L664903-S1, revision 2347550595",
+      "rights": [
+        {
+          "id": "cnt12-source-l664903-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt12-source-l700384",
+      "attribution": "Wikidata contributors, L700384-S1, revision 2313996385",
+      "rights": [
+        {
+          "id": "cnt12-source-l700384-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt14-source-l733295",
+      "attribution": "Wikidata contributors, L733295-S1, revision 2496328734",
+      "rights": [
+        {
+          "id": "cnt14-source-l733295-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt14-source-l691978",
+      "attribution": "Wikidata contributors, L691978-S1, revision 2388922723",
+      "rights": [
+        {
+          "id": "cnt14-source-l691978-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt14-source-l691981",
+      "attribution": "Wikidata contributors, L691981-S1, revision 2389915233",
+      "rights": [
+        {
+          "id": "cnt14-source-l691981-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt14-source-l617878",
+      "attribution": "Wikidata contributors, L617878-S1, revision 2297325014",
+      "rights": [
+        {
+          "id": "cnt14-source-l617878-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt14-source-l457403",
+      "attribution": "Wikidata contributors, L457403-S1, revision 2447365817",
+      "rights": [
+        {
+          "id": "cnt14-source-l457403-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt14-source-l481482",
+      "attribution": "Wikidata contributors, L481482-S1, revision 2424398855",
+      "rights": [
+        {
+          "id": "cnt14-source-l481482-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt14-source-l481501",
+      "attribution": "Wikidata contributors, L481501-S1, revision 2351918244",
+      "rights": [
+        {
+          "id": "cnt14-source-l481501-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt14-source-l410412",
+      "attribution": "Wikidata contributors, L410412-S1, revision 2424398314",
+      "rights": [
+        {
+          "id": "cnt14-source-l410412-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt14-source-l410413",
+      "attribution": "Wikidata contributors, L410413-S1, revision 2306031210",
+      "rights": [
+        {
+          "id": "cnt14-source-l410413-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt14-source-l481510",
+      "attribution": "Wikidata contributors, L481510-S1, revision 2315059929",
+      "rights": [
+        {
+          "id": "cnt14-source-l481510-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt14-source-l685962",
+      "attribution": "Wikidata contributors, L685962-S1, revision 2424321819",
+      "rights": [
+        {
+          "id": "cnt14-source-l685962-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt14-source-l617956",
+      "attribution": "Wikidata contributors, L617956-S1, revision 2447376024",
+      "rights": [
+        {
+          "id": "cnt14-source-l617956-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt14-source-l1159119",
+      "attribution": "Wikidata contributors, L1159119-S1, revision 2297482337",
+      "rights": [
+        {
+          "id": "cnt14-source-l1159119-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt14-source-l675898",
+      "attribution": "Wikidata contributors, L675898-S1, revision 2296733659",
+      "rights": [
+        {
+          "id": "cnt14-source-l675898-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt14-source-l486518",
+      "attribution": "Wikidata contributors, L486518-S1, revision 2438311579",
+      "rights": [
+        {
+          "id": "cnt14-source-l486518-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt14-source-l1014116",
+      "attribution": "Wikidata contributors, L1014116-S1, revision 2327414575",
+      "rights": [
+        {
+          "id": "cnt14-source-l1014116-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt14-source-l577684",
+      "attribution": "Wikidata contributors, L577684-S1, revision 2297131248",
+      "rights": [
+        {
+          "id": "cnt14-source-l577684-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt14-source-l675897",
+      "attribution": "Wikidata contributors, L675897-S1, revision 2296811955",
+      "rights": [
+        {
+          "id": "cnt14-source-l675897-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt14-source-l1319291",
+      "attribution": "Wikidata contributors, L1319291-S1, revision 2296732983",
+      "rights": [
+        {
+          "id": "cnt14-source-l1319291-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    },
+    {
+      "sourceId": "cnt14-source-l625055",
+      "attribution": "Wikidata contributors, L625055-S1, revision 2296855135",
+      "rights": [
+        {
+          "id": "cnt14-source-l625055-rights",
+          "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+          "permittedUses": [
+            "structured lexical facts",
+            "learner-projection"
+          ],
+          "status": "eligible"
+        }
+      ],
+      "scope": "CC0 structured Lexeme sense only"
+    }
+  ]
+}

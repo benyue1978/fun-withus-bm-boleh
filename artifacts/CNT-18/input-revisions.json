@@ -208,5 +208,115 @@
     "path": "artifacts/CNT-05/provenance-overlay.json",
     "revision": "239bb85ad5e990dd21e2844c7ed8c2a41082c5a1",
     "sha256": "401a3f86f8f6280490ca1ab3716b8a74ab33b1b6f9489bae0fac27a859062b18"
+  },
+  {
+    "path": "artifacts/CNT-01/author-manifest.json",
+    "revision": "fbec1b1db40eed8c1f85525e28650343d9fadc90",
+    "sha256": "c07871ae2dd4a444be437acd4ddc9a60b5b287148abc7c1cb3e593daeb59cc48"
+  },
+  {
+    "path": "artifacts/CNT-02/author-manifest.json",
+    "revision": "4049166a1075b1bc0c48d06bf5e01393e0aa4a63",
+    "sha256": "507c056202ddc41c6137da202486e06ad540c51b8a3da553710799880307da75"
+  },
+  {
+    "path": "artifacts/CNT-03/author-manifest.json",
+    "revision": "5b199d637aea5fd4900b95f3cdedb8e5a6ada5bf",
+    "sha256": "0e4dfe699a570c7c847227af0fd276e4fdb2945dfbd2489aecc4e445dd7704dc"
+  },
+  {
+    "path": "artifacts/CNT-04/author-manifest.json",
+    "revision": "5cd6360ea9bb89d10ca2bb56f873cbe32eb7c640",
+    "sha256": "c183770c2321699d662d7d93d66212e6a53cf354f0d4ac05340de56efdbd7e27"
+  },
+  {
+    "path": "artifacts/CNT-05/author-manifest.json",
+    "revision": "09be57d4545e0bf9c6be529642596b171aadfb40",
+    "sha256": "afff71f61243148e0713f3d04ffa9c08e60deb36191f7abcd3de6bce841ded8b"
+  },
+  {
+    "path": "artifacts/CNT-06/author-manifest.json",
+    "revision": "41fb52613426743a4d7689f5fe49e59cf7b8793e",
+    "sha256": "4c008e935bc48d95f785b1d04efd39151aad7c8a0d90a608dd8790a3087cedcb"
+  },
+  {
+    "path": "artifacts/CNT-07/author-manifest.json",
+    "revision": "a8736920f5868a8d28e65afff09c2ad330f72acd",
+    "sha256": "2035007b284903e440d96879b17878d44a7a027416629525d71689faf547d3c4"
+  },
+  {
+    "path": "artifacts/CNT-08/author-manifest.json",
+    "revision": "755a046b71a8f85ce08a3c42bfc2ba1225ad9d35",
+    "sha256": "33e5d720559730089792a41ea25480144a90c32ccda51025fcbb49559acccd12"
+  },
+  {
+    "path": "artifacts/CNT-09/author-manifest.json",
+    "revision": "8fd0b46c1d84d5b505ce4e0766c2afeb1a354568",
+    "sha256": "c18f3a4ab19a76d584a40b3e2de058d9f870ebe6d5eba27a0f020a8d664350d6"
+  },
+  {
+    "path": "artifacts/CNT-10/author-manifest.json",
+    "revision": "ec3f4d77030df81e9b32e1ce7cfd886a8b5ef8e3",
+    "sha256": "1a4889085df6dbb90f32253e4bd532cc1d6410d4eeb29d22386d89f3ab896f04"
+  },
+  {
+    "path": "artifacts/CNT-11/author-manifest.json",
+    "revision": "22d0b1d319f8d96a794aa1b01e6007237475f25c",
+    "sha256": "fac5239be39a3eb6810e1f6fe85e85cf1f81b41b668a4fdd6c8d8e16c2da03b5"
+  },
+  {
+    "path": "artifacts/CNT-12/author-manifest.json",
+    "revision": "ddbde8cc2ab17f00a56bb6da3962c25e00697455",
+    "sha256": "c83699492ac4490ddc6a75f040653a981fbf09dbe41b6c4e9e58545f28e1796b"
+  },
+  {
+    "path": "artifacts/CNT-13/author-manifest.json",
+    "revision": "589a779494f779fa6cf1d57f7919f65ea9d5e5d0",
+    "sha256": "fbd72e95eed7095de76e79268b1cc3e6213caaa7a2857ad8504d0c4f120d5fe5"
+  },
+  {
+    "path": "artifacts/CNT-14/author-manifest.json",
+    "revision": "d8ea44f703a96a021a6e961903f2ccf9cadd8724",
+    "sha256": "bb675e70268f7eaf87c30137e9f04c24bd89787085f95515994401b65d153dc1"
+  },
+  {
+    "path": "artifacts/CNT-15/author-manifest.json",
+    "revision": "b8e73c58324a7be75ac0ea79b27402ba3f7c0b23",
+    "sha256": "9648d72703dc980c162a201aa00ea49a316b6b41cea2f7c8c8d45b38e0c8f3db"
+  },
+  {
+    "path": "artifacts/CNT-16/author-manifest.json",
+    "revision": "1d4b5814d6ac8fd4a5fc970d4c455f960ceabd8e",
+    "sha256": "a61634f1de5696be8853fbde15fb83a58cc9c46e5d258655e5c0a1629630ee1b"
+  },
+  {
+    "path": "artifacts/CNT-17/author-manifest.json",
+    "revision": "28ffbc79ec5cb95a59408922259b8f1ccf8ecd4c",
+    "sha256": "74a8dc4ed1cc3516926a5a2df266c8bdefe389d82f5bb26716fa800dae0f324c"
+  },
+  {
+    "path": "artifacts/CNT-19/review.json",
+    "revision": "6b485a9556fac3e781ebc4b36973bc83ff8378ab",
+    "sha256": "0695a0e3c30247fe6d3ca1c4e243df477f039b104a87a0acd628922317cca5ad"
+  },
+  {
+    "path": "artifacts/CNT-25/review.json",
+    "revision": "bbcc2f3b8d9966797ccf0285ad6772ced728f210",
+    "sha256": "949ebc9292cc2bce7bdb8e4969d7f5aa5c6274c1f430347e99251d305fda49ff"
+  },
+  {
+    "path": "artifacts/CNT-26/review.json",
+    "revision": "b6d77a93b0cff1f1d98c533fdf4fdbe2122d9384",
+    "sha256": "1ce9cab5121c76d982161824f431e6ec672687c3fdb0d47f3e2033bdaa3ea155"
+  },
+  {
+    "path": "artifacts/CNT-27/review.json",
+    "revision": "8ad190b232a6790a8019e90868ee4c505231396c",
+    "sha256": "dcfd65cf6057a0f47b8030619f4f9cc55bf3ae6ddb9df11dad345d5c479d66d3"
+  },
+  {
+    "path": "artifacts/CNT-28/review.json",
+    "revision": "5e47e4603234c56a42f42820e87929eddcb37f5f",
+    "sha256": "ce5f73a26a0f2ae7e3d73c8342cc53a3adbb742a4330789b0dcfd26524ed4178"
   }
 ]

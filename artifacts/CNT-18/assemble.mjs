@@ -93,6 +93,7 @@ function bind(type, item) {
   bindings.push({ subjectType: type, subjectId: item.id, reviewedSha256: digest,
     evidencePath: match.path, evidenceSha256: sha(match.path), recordSha256: match.recordSha256,
     reviewer: match.reviewer, scope: 'internal-provisional' });
+  if (type === 'highlightRef') return;
   const id = 'internal-review-' + item.id;
   editorialReviews.push({ id, subjectType: type, subjectId: item.id, locale: 'ms-MY',
     reviewerQualification: 'agent-content-review', decision: 'approve', date: null,
@@ -113,6 +114,7 @@ function link(type, item, targetId, suffix = '') {
   return id;
 }
 // Bind reviewed bytes before adding derived provenance and editorial metadata.
+for (const h of graph.highlightRefs) bind('highlightRef', h);
 for (const t of graph.targets) { bind('target', t); t.evidenceLinkIds = [link('target', t, t.id)]; }
 for (const l of graph.linguisticRecords) { bind('linguisticRecord', l); l.evidenceLinkIds = [link('linguisticRecord', l, l.targetId)]; }
 for (const p of graph.puzzleInstances) for (const s of p.steps) {
@@ -176,6 +178,30 @@ assert(editions.slice(0, 28).every(e => e.newTargetIds.length === 5 && e.reviewP
 assert(editions.slice(28).every(e => !e.newTargetIds.length && !e.reviewPromptIds.length));
 const counts = Object.values(allocation.editions.reduce((o, e) => ((o[e.template] = (o[e.template] ?? 0) + 1), o), {}));
 assert.equal(counts.length, 4); assert(counts.every(n => n >= 7 && n <= 8));
+const originalMaterials = pins.filter(p => p.path.startsWith('content/drafts/') || p.path.startsWith('content/overrides/')).map(pin => {
+  const number = /cnt-(\d+)-/.exec(pin.path)?.[1];
+  assert(number, pin.path);
+  const manifestPath = pin.path.startsWith('content/drafts/')
+    ? 'artifacts/CNT-' + number + '/author-manifest.json'
+    : 'artifacts/CNT-' + Number(number) + '/review.json';
+  const manifest = read(manifestPath), authorId = manifest.actorId ?? manifest.author?.actorId;
+  assert(authorId, manifestPath);
+  return { ...pin, authorId, manifestPath, manifestSha256: sha(manifestPath),
+    originalCopyPermission: 'internal-draft-evaluation-only', publicClearance: 'not-established' };
+});
+const rightsScope = { format: 'bm-boleh-rights-scope-v1', intendedUse: 'local-internal-draft-evaluation',
+  publicRelease: 'blocked', originalCopyPublicClearance: 'not-established',
+  limits: ['Source licenses cover only the scoped lexical facts or attributed references.',
+    'Original examples, tasks and narratives remain subject to public rights clearance and qualified review.',
+    'The internal projection is for local evaluation. No deployment is authorized.'],
+  originalMaterials, sourceScopes: pack.sources.map(source => ({
+    sourceId: source.id, attribution: source.attributionText,
+    rights: source.rightsRecordIds.map(id => {
+      const r = rightsRecords.get(id); assert(r);
+      return { id, licenseOrConsent: r.licenseOrConsent, permittedUses: r.permittedUses, status: r.status };
+    }), scope: source.usageMode,
+  })) };
+emit(dir + '/rights-scope.json', rightsScope);
 emit(packPath, pack);
 emit(dir + '/subject-bindings.json', { format: 'bm-boleh-subject-bindings-v1', scope: 'internal-provisional', bindings });
 emit(dir + '/allocation.json', allocation);

@@ -4,8 +4,9 @@
   "packPath": "content/packs/bm-boleh-internal-v1.json",
   "packSha256": "889c214df6ada9f9e7e9b136515d682f036bb4cbd0b2171f34d97aa720d70e22",
   "contentChecksum": "6b74f41a1faacd11653f0b2594d447f41b79b3dc9378620db25ef68c8dcdd732",
-  "allocationSha256": "679fb2695c2bc0ea319b7e6641d961ed936698b8ddc7ffa0e83996f9504a3fed",
-  "subjectBindingsSha256": "ec25ab53a1a2e3abe128fee72ddcc226cf435e689c8ffb1765f6ec887596ef08",
+  "allocationSha256": "a324b12896f29fca8d6711328296933fed879774a6aea5c50a0ad190941bfcdd",
+  "subjectBindingsSha256": "fc81c9f14ad5410c89a95f74192c707ed8973fa39fc72c8b896a0c8f98c469ea",
+  "rightsScopeSha256": "1bd6135d04d98bc7c643ace65a724cf8332501f4735010e1ff5d9a568887d904",
   "totals": {
     "editions": 30,
     "puzzles": 30,
@@ -16,7 +17,7 @@
     "sparks": 30,
     "highlights": 150,
     "sourceRecords": 140,
-    "reviewedSubjects": 1053
+    "reviewedSubjects": 1203
   },
   "templateAssignments": {
     "situation-register.v1": 7,

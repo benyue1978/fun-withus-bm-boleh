@@ -43,7 +43,23 @@ for (const puzzle of pack.puzzleInstances) for (const step of puzzle.steps) for 
 }
 assert.equal(new Set(bindings.bindings.map(b => b.subjectType + ':' + b.subjectId)).size, bindings.bindings.length);
 for (const binding of bindings.bindings) assert.equal(sha(binding.evidencePath), binding.evidenceSha256);
+for (const highlight of pack.highlightRefs) {
+  const binding = bindings.bindings.find(b => b.subjectType === 'highlightRef' && b.subjectId === highlight.id);
+  assert(binding, 'Missing reviewed highlight ' + highlight.id);
+  assert.equal(binding.reviewedSha256, canonicalChecksum(highlight), 'Changed reviewed highlight ' + highlight.id);
+}
+
 assert.equal(allocation.totals.reviewedSubjects, bindings.bindings.length);
+const rightsScope = read(dir + '/rights-scope.json');
+assert.equal(rightsScope.intendedUse, 'local-internal-draft-evaluation');
+assert.equal(rightsScope.publicRelease, 'blocked');
+assert.equal(rightsScope.originalCopyPublicClearance, 'not-established');
+assert.equal(rightsScope.sourceScopes.length, pack.sources.length);
+for (const material of rightsScope.originalMaterials) {
+  assert.equal(sha(material.path), material.sha256);
+  assert.equal(sha(material.manifestPath), material.manifestSha256);
+  assert.equal(material.publicClearance, 'not-established');
+}
 assert.equal(pack.targets.length, 140); assert.equal(pack.reviewPrompts.length, 140);
 assert.equal(pack.puzzleInstances.length, 30); assert.equal(pack.sparks.length, 30);
 assert.equal(pack.highlightRefs.length, 150);
@@ -70,7 +86,7 @@ assert.deepEqual(evaluateResponse(bound, { contentRef: manifest.contentRef, puzz
   stepId: firstStep.id, templateRef: firstPuzzle.templateRef, response: { kind: 'invalid' } }), { outcome: 'unmatched' });
 const result = { format: 'bm-boleh-full-audit-v1', result: 'pass', packPath: path, packSha256: sha(path),
   contentChecksum: manifest.contentRef.checksum, allocationSha256: sha(dir + '/allocation.json'),
-  subjectBindingsSha256: sha(dir + '/subject-bindings.json'), totals: allocation.totals,
+  subjectBindingsSha256: sha(dir + '/subject-bindings.json'), rightsScopeSha256: sha(dir + '/rights-scope.json'), totals: allocation.totals,
   templateAssignments: audit.templateAssignments, typedRoutes: routes, negativeCases: negatives.length + 2,
   wordCounts: audit.wordCounts, structuralStatus: audit.structuralStatus, candidateStatus: audit.candidateStatus,
   errors: audit.errorIds, blockers: audit.blockerIds,
