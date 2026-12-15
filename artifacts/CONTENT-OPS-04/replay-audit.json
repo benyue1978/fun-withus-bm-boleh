@@ -1,0 +1,35 @@
+{
+  "format": "bm-boleh-replayed-source-audit",
+  "fixtureOnly": true,
+  "packetPath": "artifacts/CONTENT-OPS-04/fixture/fixed-packet.json",
+  "packetSha256": "03ed6889a4a4dbe350deb95af9be6823c66b9a81c954d02386f4c2c411017378",
+  "originalPath": "artifacts/CONTENT-OPS-01/sample-author-packet.v1.2.0.json",
+  "originalSha256": "191032508930fa4d9d17e292c9968bc7d067bfca643eb12641a5e35504b5e16f",
+  "sourceIssue": "https://github.com/benyue1978/fun-withus-bm-boleh/issues/117",
+  "originalSourceIssue": "https://github.com/benyue1978/fun-withus-bm-boleh/issues/5",
+  "structuralStatus": "pass",
+  "candidateStatus": "blocked",
+  "errorIds": [
+    "PROV-USAGE-001",
+    "WORDCOUNT-SPARK-001"
+  ],
+  "blockerIds": [
+    "REVIEW-STATUS-001",
+    "RIGHTS-STATUS-001"
+  ],
+  "eligibility": {
+    "status": "blocked",
+    "codes": [
+      "HANDOFF-MISSING",
+      "LENS-MISSING:language-source-evidence",
+      "LENS-MISSING:learner-journey-transfer-recovery",
+      "LENS-MISSING:process-portable-handoff",
+      "LENS-MISSING:static-graph-answer-integrity",
+      "LENS-MISSING:temporal-release-review-state",
+      "REPORT-MALFORMED",
+      "SOURCE-ISSUE-MISSING"
+    ],
+    "reason": "No pack-bound review or cleared rights."
+  },
+  "limits": "Existing synthetic author packet replay; no new source, language, rights or learner approval."
+}

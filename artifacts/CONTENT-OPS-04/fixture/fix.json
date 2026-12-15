@@ -1,0 +1,30 @@
+{
+  "stage": "fix",
+  "actorId": "/root/vs06_audit",
+  "roleId": "content-author",
+  "runId": "not-exposed-by-runtime",
+  "dispatchId": "/root/vs06_audit",
+  "findingIds": [
+    "OPS04-SOURCE-01"
+  ],
+  "inputs": [
+    {
+      "path": "artifacts/CONTENT-OPS-04/fixture/packet.json",
+      "sha256": "80575844febedfd63571bb1ab70357789c03cdbb54fe9e627af211118cedced3"
+    },
+    {
+      "path": "artifacts/CONTENT-OPS-04/fixture/trigger-issue.json",
+      "sha256": "cacfe28504cdedb03a16973ee58a12830c110cef21b243c419cf16fa361abbf3"
+    },
+    {
+      "path": "artifacts/CONTENT-OPS-04/fixture/review.json",
+      "sha256": "03fe845149f71ddc190bb6ad91d21c0b6b3a68cb498fe38d96294ce079bc26f6"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "artifacts/CONTENT-OPS-04/fixture/fixed-packet.json",
+      "sha256": "03ed6889a4a4dbe350deb95af9be6823c66b9a81c954d02386f4c2c411017378"
+    }
+  ]
+}
