@@ -21,7 +21,7 @@ This file defines how coding agents work in this repository. Product scope and r
 
 - The reviewer did not author the changed artifact and records the exact revision reviewed.
 - UI and journey changes include responsive evidence at the specified widths and review the full path, including errors, time-dependent states, offline recovery, keyboard, and screen-reader status where applicable.
-- Keep the neutral REPO-02 smoke shell distinct from learner UI. Do not implement player-facing screens until DES-11 and FONT-01 are independently accepted.
+- Keep the neutral REPO-02 smoke shell distinct from learner UI. Do not implement player-facing screens until DES-11 and FONT-01 are independently accepted. Design acceptance uses versioned, editable repository sources and reproducible browser evidence as described in [Design handoff](docs/design/DESIGN_HANDOFF.md). Figma is optional and is never a sign-off dependency.
 - Content changes include schema/reference/provenance evidence and preserve editorial/rights status. Agent review is not qualified Malay-editor approval or learner validation.
 - Findings include an ID, severity, evidence, disposition, fix reference, and independent recheck. Authors do not close their own review findings.
 
