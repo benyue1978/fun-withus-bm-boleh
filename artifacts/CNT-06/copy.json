@@ -1,0 +1,492 @@
+[
+  {
+    "form": "bungkus",
+    "gloss": "wrap; pack",
+    "examples": [
+      [
+        "Sila bungkus nasi ini.",
+        "Requesting food to be wrapped"
+      ],
+      [
+        "Bungkus makanan itu sebelum pulang.",
+        "Preparing food to take home"
+      ]
+    ]
+  },
+  {
+    "form": "manis",
+    "gloss": "sweet",
+    "examples": [
+      [
+        "Teh ini manis.",
+        "Describing a drink"
+      ],
+      [
+        "Buah itu sangat manis.",
+        "Describing fruit"
+      ]
+    ]
+  },
+  {
+    "form": "panas",
+    "gloss": "hot",
+    "examples": [
+      [
+        "Sup itu masih panas.",
+        "Describing soup"
+      ],
+      [
+        "Saya mahu minuman panas.",
+        "Choosing a hot drink"
+      ]
+    ]
+  },
+  {
+    "form": "cawan",
+    "gloss": "cup",
+    "examples": [
+      [
+        "Saya minta secawan teh.",
+        "Ordering a cup of tea"
+      ],
+      [
+        "Cawan itu di atas meja.",
+        "Locating a cup"
+      ]
+    ]
+  },
+  {
+    "form": "teh",
+    "gloss": "tea",
+    "examples": [
+      [
+        "Dia minum teh pada waktu petang.",
+        "Describing a drink"
+      ],
+      [
+        "Saya pesan teh tanpa gula.",
+        "Ordering tea"
+      ]
+    ]
+  },
+  {
+    "form": "kopi",
+    "gloss": "coffee",
+    "examples": [
+      [
+        "Saya mahu kopi panas.",
+        "Choosing a drink"
+      ],
+      [
+        "Kopi itu masih di atas meja.",
+        "Locating coffee"
+      ]
+    ]
+  },
+  {
+    "form": "gula",
+    "gloss": "sugar",
+    "examples": [
+      [
+        "Jangan tambah gula lagi.",
+        "Asking to stop adding sugar"
+      ],
+      [
+        "Gula itu di dalam bekas.",
+        "Locating sugar"
+      ]
+    ]
+  },
+  {
+    "form": "susu",
+    "gloss": "milk",
+    "examples": [
+      [
+        "Dia mahu susu sejuk.",
+        "Choosing milk"
+      ],
+      [
+        "Saya tambah susu ke dalam kopi.",
+        "Preparing coffee"
+      ]
+    ]
+  },
+  {
+    "form": "garam",
+    "gloss": "salt",
+    "examples": [
+      [
+        "Sup ini perlukan sedikit garam.",
+        "Describing soup seasoning"
+      ],
+      [
+        "Garam itu di sebelah pinggan.",
+        "Locating salt"
+      ]
+    ]
+  },
+  {
+    "form": "roti",
+    "gloss": "bread",
+    "examples": [
+      [
+        "Kami makan roti untuk sarapan.",
+        "Describing breakfast"
+      ],
+      [
+        "Saya beli roti di kedai.",
+        "Buying bread"
+      ]
+    ]
+  },
+  {
+    "form": "ayam",
+    "gloss": "chicken",
+    "examples": [
+      [
+        "Saya pesan nasi dengan ayam.",
+        "Ordering a meal"
+      ],
+      [
+        "Ayam itu sudah masak.",
+        "Describing prepared chicken"
+      ]
+    ]
+  },
+  {
+    "form": "ikan",
+    "gloss": "fish",
+    "examples": [
+      [
+        "Ikan itu segar.",
+        "Describing fish"
+      ],
+      [
+        "Dia memilih ikan di pasar.",
+        "Choosing fish"
+      ]
+    ]
+  },
+  {
+    "form": "sayur",
+    "gloss": "vegetable",
+    "examples": [
+      [
+        "Saya mahu sedikit sayur.",
+        "Choosing a side dish"
+      ],
+      [
+        "Sayur itu sudah dicuci.",
+        "Describing prepared vegetables"
+      ]
+    ]
+  },
+  {
+    "form": "telur",
+    "gloss": "egg",
+    "examples": [
+      [
+        "Dia membeli telur di pasar.",
+        "Buying eggs"
+      ],
+      [
+        "Telur itu sudah masak.",
+        "Describing cooked eggs"
+      ]
+    ]
+  },
+  {
+    "form": "sup",
+    "gloss": "soup",
+    "examples": [
+      [
+        "Saya pesan sup untuk makan tengah hari.",
+        "Ordering soup"
+      ],
+      [
+        "Sup itu ada di atas meja.",
+        "Locating soup"
+      ]
+    ]
+  },
+  {
+    "form": "pisang",
+    "gloss": "banana",
+    "examples": [
+      [
+        "Pisang itu sudah masak.",
+        "Describing a banana"
+      ],
+      [
+        "Saya beli pisang di pasar.",
+        "Buying bananas"
+      ]
+    ]
+  },
+  {
+    "form": "mangga",
+    "gloss": "mango",
+    "examples": [
+      [
+        "Mangga ini masih muda.",
+        "Describing a mango"
+      ],
+      [
+        "Dia memilih dua biji mangga.",
+        "Choosing mangoes"
+      ]
+    ]
+  },
+  {
+    "form": "durian",
+    "gloss": "durian",
+    "examples": [
+      [
+        "Durian itu dijual di gerai.",
+        "Locating durian for sale"
+      ],
+      [
+        "Kami membeli durian di pasar.",
+        "Buying durian"
+      ]
+    ]
+  },
+  {
+    "form": "buah",
+    "gloss": "fruit",
+    "examples": [
+      [
+        "Buah itu manis.",
+        "Describing fruit"
+      ],
+      [
+        "Saya mahu membeli buah.",
+        "Choosing fruit"
+      ]
+    ]
+  },
+  {
+    "form": "jagung",
+    "gloss": "corn",
+    "examples": [
+      [
+        "Jagung itu dijual di pasar.",
+        "Locating corn for sale"
+      ],
+      [
+        "Dia membeli jagung untuk makan malam.",
+        "Buying corn"
+      ]
+    ]
+  },
+  {
+    "form": "kentang",
+    "gloss": "potato",
+    "examples": [
+      [
+        "Saya membeli kentang dan telur.",
+        "Buying ingredients"
+      ],
+      [
+        "Kentang itu sudah direbus.",
+        "Describing cooked potatoes"
+      ]
+    ]
+  },
+  {
+    "form": "kari",
+    "gloss": "curry",
+    "examples": [
+      [
+        "Dia pesan kari ayam.",
+        "Ordering curry"
+      ],
+      [
+        "Kari itu agak pedas.",
+        "Describing a curry"
+      ]
+    ]
+  },
+  {
+    "form": "bawang",
+    "gloss": "onion",
+    "examples": [
+      [
+        "Saya mahu dua biji bawang.",
+        "Buying onions"
+      ],
+      [
+        "Bawang itu ada di dalam bakul.",
+        "Locating onions"
+      ]
+    ]
+  },
+  {
+    "form": "pedas",
+    "gloss": "spicy",
+    "examples": [
+      [
+        "Kari ini pedas.",
+        "Describing curry"
+      ],
+      [
+        "Saya kurang suka makanan pedas.",
+        "Describing food preferences"
+      ]
+    ]
+  },
+  {
+    "form": "masin",
+    "gloss": "salty",
+    "examples": [
+      [
+        "Sup itu terlalu masin.",
+        "Describing soup"
+      ],
+      [
+        "Ikan ini masin.",
+        "Describing fish"
+      ]
+    ]
+  },
+  {
+    "form": "bayar",
+    "gloss": "pay",
+    "examples": [
+      [
+        "Saya mahu bayar sekarang.",
+        "Asking to pay"
+      ],
+      [
+        "Dia bayar harga makanan itu.",
+        "Describing a payment"
+      ]
+    ]
+  },
+  {
+    "form": "kad",
+    "gloss": "card",
+    "examples": [
+      [
+        "Boleh saya bayar dengan kad?",
+        "Asking about card payment"
+      ],
+      [
+        "Kad saya ada di dalam beg.",
+        "Locating a card"
+      ]
+    ]
+  },
+  {
+    "form": "baki",
+    "gloss": "remainder",
+    "examples": [
+      [
+        "Saya kira baki wang itu.",
+        "Counting the remaining money"
+      ],
+      [
+        "Baki wang itu cukup untuk tambang.",
+        "Describing a remaining amount"
+      ]
+    ]
+  },
+  {
+    "form": "pilih",
+    "gloss": "choose",
+    "examples": [
+      [
+        "Pilih buah yang kamu mahu.",
+        "Choosing fruit"
+      ],
+      [
+        "Dia pilih ikan di pasar.",
+        "Describing a choice"
+      ]
+    ]
+  },
+  {
+    "form": "tambah",
+    "gloss": "add",
+    "examples": [
+      [
+        "Tolong tambah sedikit gula.",
+        "Requesting an addition"
+      ],
+      [
+        "Saya mahu tambah satu lagi.",
+        "Adding an order"
+      ]
+    ]
+  },
+  {
+    "form": "petang",
+    "gloss": "evening",
+    "examples": [
+      [
+        "Kami pergi ke pasar pada waktu petang.",
+        "Describing a market visit"
+      ],
+      [
+        "Dia pulang pada petang itu.",
+        "Describing a return time"
+      ]
+    ]
+  },
+  {
+    "form": "malam",
+    "gloss": "night",
+    "examples": [
+      [
+        "Kami makan pada waktu malam.",
+        "Describing an evening meal"
+      ],
+      [
+        "Gerai itu tutup pada waktu malam.",
+        "Describing market hours"
+      ]
+    ]
+  },
+  {
+    "form": "lapar",
+    "gloss": "hungry",
+    "examples": [
+      [
+        "Saya lapar selepas berjalan.",
+        "Describing hunger"
+      ],
+      [
+        "Dia belum makan dan masih lapar.",
+        "Describing someone hungry"
+      ]
+    ]
+  },
+  {
+    "form": "kenyang",
+    "gloss": "satiated",
+    "examples": [
+      [
+        "Saya sudah kenyang.",
+        "Describing fullness"
+      ],
+      [
+        "Dia kenyang selepas makan.",
+        "Describing fullness after a meal"
+      ]
+    ]
+  },
+  {
+    "form": "cukup",
+    "gloss": "enough",
+    "examples": [
+      [
+        "Wang saya cukup untuk membeli nasi.",
+        "Checking an amount"
+      ],
+      [
+        "Sup itu sudah cukup untuk dua orang.",
+        "Describing a serving"
+      ]
+    ]
+  }
+]

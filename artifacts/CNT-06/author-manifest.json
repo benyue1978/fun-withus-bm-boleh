@@ -1,0 +1,167 @@
+{
+  "sourceIssue": "https://github.com/benyue1978/fun-withus-bm-boleh/issues/140",
+  "intakeRevision": "b2247033673a8022a6c985692e1c34f0f82736b3",
+  "acceptedMergeRevisions": {
+    "CNT-04": "b2247033673a8022a6c985692e1c34f0f82736b3"
+  },
+  "actorId": "/root/eng04_finish",
+  "roleId": "content-author",
+  "runId": "not-exposed-by-runtime",
+  "scope": "Arc 2 editions 08–14 target graph only",
+  "schemaVersion": "1.2.0",
+  "status": "agent-review-pending",
+  "candidateStatus": "blocked",
+  "qualifiedMalayEditor": false,
+  "learnerValidation": false,
+  "counts": {
+    "newTargets": 35,
+    "originalExamples": 70,
+    "evidenceLinks": 105,
+    "sourceRecords": 35,
+    "wikidataSenses": 34,
+    "wiktionaryEntries": 1,
+    "arc1TargetsChecked": 35,
+    "editions": 7,
+    "targetsPerEdition": 5
+  },
+  "rights": {
+    "wikidata": "CC0 structured Lexeme facts only",
+    "wiktionary": "English Wiktionary contributors, bungkus, oldid 93474215. CC BY-SA 4.0. Gloss paraphrased. Attribute, link source and license, indicate modifications, and apply share-alike to adaptations. Check downstream compatibility before inclusion.",
+    "designFixture": "DES-02 PRPM rights unknown and pragmatic claims unverified. No PRPM text copied."
+  },
+  "blockers": [
+    "Independent five-lens review pending",
+    "Context, register and region unverified",
+    "CC BY-SA downstream handling and compatibility require review",
+    "Historical PRPM rights remain unknown",
+    "CNT-07 puzzle, transfer and Spark content and full-pack validation remain outstanding",
+    "Qualified Malay-editor review, rights clearance and real learner validation remain separate gates"
+  ],
+  "dependencies": [
+    {
+      "path": "content/schema/content.schema.v1.2.0.json",
+      "sha256": "559b3a031ff2a80edd860faa1d672ec91e11bf8dafb79511ced72a1485f4a8c8",
+      "revision": "e4bb163e9d55449a264e2cd32fb939dee8593602"
+    },
+    {
+      "path": "content/schema/learner-projection.v1.2.0.schema.json",
+      "sha256": "bb11dacca301dc5cd91dd24c592463a3e795bf4e6a6807c0c83f346ab6f732ca",
+      "revision": "e4bb163e9d55449a264e2cd32fb939dee8593602"
+    },
+    {
+      "path": "content/schema/evaluation-manifest.v1.2.0.schema.json",
+      "sha256": "3e3fd34dd8d3d7f86e98ff9a05e0fb2ebd961cceba0cc245ec6ae3072a889aea",
+      "revision": "e4bb163e9d55449a264e2cd32fb939dee8593602"
+    },
+    {
+      "path": "content/templates/puzzle-template-contracts.v1.0.0.json",
+      "sha256": "a41d302bc3ec921339bb69df0b150912fea354888d6a60915ee568b218559cab",
+      "revision": "d347e20cfdf3d53803bf9c190b1d0baea0be5e14"
+    },
+    {
+      "path": "skills/bm-boleh-content-author/SKILL.md",
+      "sha256": "76146556c651727b04780774620691bed79c7261b4e08c056346216e8fde522f",
+      "revision": "4f7ee8f99e849da7dc67d79e5b1a8bdf7837cde4"
+    },
+    {
+      "path": "skills/bm-boleh-content-review/SKILL.md",
+      "sha256": "e61d92f9bed3578ca7c10027de9720046eb18d3c8a6e7c2e1fa3ce7b104b27a2",
+      "revision": "de45ff8b85d3578a89bc408ada390c6ea6553b95"
+    },
+    {
+      "path": "skills/bm-boleh-content-operations/SKILL.md",
+      "sha256": "2da20060801145f77da0eef2649095bff4d98265dc3b6aefd2f38ff99150eb8d",
+      "revision": "e7b2737d90ea52d40caacfeac09c19a8f86a8ee2"
+    },
+    {
+      "path": "docs/content/workflow-runbook.md",
+      "sha256": "09c2041772561c0bc93b1e5b1ecca421fcfafe67f99a76d3cb389312b0fa5ae1",
+      "revision": "e7b2737d90ea52d40caacfeac09c19a8f86a8ee2"
+    },
+    {
+      "path": "artifacts/CONTENT-OPS-04/runner-contract.json",
+      "sha256": "8dfe83be5a4a85193ccdac7dea61bde444ee48e5552adf7cd72fc41de8fd9657",
+      "revision": "e7b2737d90ea52d40caacfeac09c19a8f86a8ee2"
+    },
+    {
+      "path": "artifacts/DES-02/day-08-fixture.v1.0.0.json",
+      "sha256": "f851a39f71e5ed9abd579b6d439c59e69b7c2f30940f59367a4159c81cb8c673",
+      "revision": "16f998fa00e176ea6b8b6268cb1548985fdb0161"
+    },
+    {
+      "path": "artifacts/DES-02/README.md",
+      "sha256": "f2d0436d51496b9fe31c22c1397a33754051565e0f2b859c1a62a78b8fdc4e9c",
+      "revision": "16f998fa00e176ea6b8b6268cb1548985fdb0161"
+    },
+    {
+      "path": "content/drafts/cnt-01-target-graph.json",
+      "sha256": "45146b48e0d468d2f825b6c4b5f850ca34f844bdfa54bfa257b7bd308e1acac7",
+      "revision": "247f41fccc7f051bcd70a19defa93fc3559b635c"
+    },
+    {
+      "path": "artifacts/CNT-01/allocation.json",
+      "sha256": "5e5ca32aae13d94627738b17959f166e392ab3bf9091ccb13cd54966cd7b8c9d",
+      "revision": "a89457875bab7dc9979b37599391d6c5f3160e58"
+    },
+    {
+      "path": "content/drafts/cnt-04-target-graph.json",
+      "sha256": "36ebc5d29bac9f4d97e62e84a12f3894cdb0fb7155304d56160f7891f23fa6ae",
+      "revision": "5cd6360ea9bb89d10ca2bb56f873cbe32eb7c640"
+    },
+    {
+      "path": "artifacts/CNT-04/allocation.json",
+      "sha256": "14b9b45309c067eeb4afd908c989ea278d2dbfbb76059fe2d7289c1e2a031750",
+      "revision": "5cd6360ea9bb89d10ca2bb56f873cbe32eb7c640"
+    },
+    {
+      "path": "artifacts/CNT-04/review.json",
+      "sha256": "e7dbc880531f96d6196665d036556c412a624d5daf4ed590a4e97c608f222590",
+      "revision": "e617588ff11d16c9a2a59c66090688d4028852ec"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "content/drafts/cnt-06-target-graph.json",
+      "sha256": "05d44ec230fd06ea464aa028b6579805c61851eb754319de32c57f3f303428cd"
+    },
+    {
+      "path": "artifacts/CNT-06/allocation.json",
+      "sha256": "d1d4e1fb7e041da48477032521b18c1d47324951d59d1b7d141ac08dd49fbaf0"
+    },
+    {
+      "path": "artifacts/CNT-06/graph-report.json",
+      "sha256": "a8b782ace8435a443f0d513fee1aef43fbf3d6b92114af5e0c4f823f227e8ec1"
+    },
+    {
+      "path": "artifacts/CNT-06/copy.json",
+      "sha256": "24ab134e79dc3a724a7ff92e6307ccafb94f1fa4c46d2cdb3872072031bd2332"
+    },
+    {
+      "path": "artifacts/CNT-06/source-pins.json",
+      "sha256": "f599254eb6149c98246f1e639893e6bda095620bdd809d157f5e6d2474a45505"
+    },
+    {
+      "path": "artifacts/CNT-06/source-verification.json",
+      "sha256": "97f49498c62954c4c1757457a0f968fb894d2c52f237a05e2487116de42d0184"
+    },
+    {
+      "path": "artifacts/CNT-06/build.mjs",
+      "sha256": "4c1abd904c5118de0185d6c991f18203b2d20c1eeec31b87f476c70235ea9650"
+    },
+    {
+      "path": "artifacts/CNT-06/verify-sources.py",
+      "sha256": "ce810d4164b4a1850b292018902f1482d8f0c3ee8b927bcc8007c11fcb410d76"
+    },
+    {
+      "path": "artifacts/CNT-06/make-manifest.mjs",
+      "sha256": "e9b7fafa6742281ea6038c6851deae8fa623b1c1d6c56c2a23bb24f41fa3dff3"
+    }
+  ],
+  "verification": [
+    "node artifacts/CNT-06/build.mjs",
+    "python3 artifacts/CNT-06/verify-sources.py",
+    "node artifacts/CNT-06/make-manifest.mjs",
+    "shasum -a 256 -c artifacts/CNT-06/SHA256SUMS"
+  ],
+  "limits": "Fragment schema and lexical-source checks do not establish naturalness, legal clearance for other assets, or release eligibility."
+}
