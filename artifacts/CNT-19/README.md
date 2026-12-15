@@ -20,6 +20,8 @@ shasum -a 256 -c artifacts/CNT-19/SHA256SUMS
 
 The verification checks 20 typed routes and the actual matching component with synthetic surrounding content. It also counts the 28 accepted puzzles after applying the override. Two matching capstones would produce 7/7/8/8. The final count remains subject to CNT-18. The source archive can reproduce the output without Git; verify input revisions against repository history separately.
 
+The [independent five-lens review](review.json) records two S2 fixes and one deferred S3 language observation. Run `node artifacts/CNT-19/verify-review-record.mjs` to check the recorded evidence.
+
 ## Limits
 
 The new text is original provisional agent-authored copy. Lexical source links retain their original limited scope. No qualified Malay-editor decision, public rights clearance or learner validation is implied. Candidate eligibility remains blocked pending full evidence reconciliation.
