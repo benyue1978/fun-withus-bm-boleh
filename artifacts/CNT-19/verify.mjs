@@ -23,6 +23,9 @@ assert.throws(() => applyPuzzleBalance(changedReview, overlay), /Stale original 
 const missingAnswer = globalThis.structuredClone(overlay);
 missingAnswer.supersedes.answerVariantIds.pop();
 assert.throws(() => applyPuzzleBalance(base, missingAnswer), /superseded answer IDs/);
+const changedStep = globalThis.structuredClone(overlay);
+changedStep.puzzleInstances[0].steps[0].targetId = 'different-target';
+assert.throws(() => applyPuzzleBalance(base, changedStep), /Changed step identity/);
 const ajv = new Ajv2020({ strict: false, validateFormats: false });
 ajv.addSchema(read('content/schema/content.schema.v1.2.0.json'), 'pack');
 for (const [def, items] of [['puzzle', overlay.puzzleInstances], ['editorialReview', overlay.editorialReviews]]) {

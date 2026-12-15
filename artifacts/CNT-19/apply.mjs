@@ -36,6 +36,8 @@ export function applyPuzzleBalance(graph, overlay) {
     const replacement = overlay.puzzleInstances.find(p => p.id === original.id);
     assert.deepEqual(replacement.stepIds, result.puzzleInstances[index].stepIds);
     assert.deepEqual(replacement.targetIds, result.puzzleInstances[index].targetIds);
+    const identity = steps => steps.map(({ id, sequence, targetId }) => ({ id, sequence, targetId }));
+    assert.deepEqual(identity(replacement.steps), identity(result.puzzleInstances[index].steps), 'Changed step identity');
     result.puzzleInstances[index] = globalThis.structuredClone(replacement);
   }
   const removed = new Set(overlay.supersedes.editorialReviewIds);
