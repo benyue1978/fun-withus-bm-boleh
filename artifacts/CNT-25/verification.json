@@ -1,0 +1,11 @@
+{
+  "result": "pass",
+  "overlaySha256": "4c9f7329de747c869e541e1fe2349a07187bc59b719de771aabed3c9a1f45eac",
+  "promptId": "edition-06-review-2",
+  "targetId": "lex-bm-bas-001",
+  "originalModel": "Saya ada tiket bas.",
+  "replacementModel": "Saya akan menaiki bas ekspres.",
+  "unchangedPromptCount": 20,
+  "staleInputsRejected": true,
+  "scope": "Provisional agent correction. Qualified language and rights review remain separate."
+}
