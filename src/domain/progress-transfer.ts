@@ -1,6 +1,7 @@
 import schema from "./progress-export.v1.schema.json";
 import { canonicalProgressValue } from "./progress";
 import type { Attempt, LocalAction, SavedTarget } from "./progress";
+import { replayReviewRecords, type ReviewRecord } from "./review-progress";
 
 export interface ProgressProfile {
   id: string;
@@ -10,14 +11,15 @@ export interface ProgressProfile {
 }
 export interface PortableProgressFile {
   format: "bm-boleh-progress-export";
-  formatVersion: "1.0.0";
+  formatVersion: "1.0.0" | "1.1.0";
   exportedAt: string;
   profile: ProgressProfile;
   attempts: Attempt[];
   savedTargets: SavedTarget[];
+  reviewRecords?: ReviewRecord[];
 }
 export interface TransferEntry {
-  collection: "profile" | "attempts" | "savedTargets";
+  collection: "profile" | "attempts" | "savedTargets" | "reviewRecords";
   id: string;
   disposition: "addition" | "duplicate" | "update" | "conflict";
   reason?: string;
@@ -82,7 +84,16 @@ export function validateProgressFile(input: unknown): PortableProgressFile {
     try { value = JSON.parse(value) as unknown; } catch { throw new ProgressFileError(["/ JSON"]); }
   }
   const issues: string[] = [];
-  check(schema as Rule, value, "", issues);
+  const candidate = value as Partial<PortableProgressFile> | null;
+  if (candidate && candidate.formatVersion === "1.1.0") {
+    const { reviewRecords, ...base } = candidate;
+    if (!Array.isArray(reviewRecords)) issues.push("/reviewRecords");
+    else {
+      try { replayReviewRecords(reviewRecords, candidate.profile?.id ?? ""); }
+      catch { issues.push("/reviewRecords"); }
+    }
+    check(schema as Rule, { ...base, formatVersion: "1.0.0" }, "", issues);
+  } else check(schema as Rule, value, "", issues);
   if (issues.length) throw new ProgressFileError(issues);
   const file = value as PortableProgressFile;
   try { new Intl.DateTimeFormat("en", { timeZone: file.profile.reviewTimezone }); }
@@ -97,6 +108,10 @@ export function validateProgressFile(input: unknown): PortableProgressFile {
   }
   if (new Set(file.savedTargets.map(x => x.targetId)).size !== file.savedTargets.length)
     issues.push("/savedTargets/duplicate-target");
+  if (file.reviewRecords?.some(record => Date.parse(record.event.effectiveNowUtc) > Date.parse(file.profile.lastObservedNowUtc)))
+    issues.push("/profile/lastObservedNowUtc");
+  if (file.reviewRecords?.some(record => record.clock.profileTimezone !== file.profile.reviewTimezone))
+    issues.push("/profile/reviewTimezone");
   if (issues.length) throw new ProgressFileError(issues);
   return JSON.parse(canonicalProgressValue(file)) as PortableProgressFile;
 }
@@ -107,7 +122,7 @@ export function serializeProgressFile(file: PortableProgressFile): string {
 
 export function planProgressImport(
   file: PortableProgressFile, profile: ProgressProfile | undefined, attempts: Attempt[], saved: SavedTarget[],
-  pendingActions: LocalAction[],
+  pendingActions: LocalAction[], existingReviews: ReviewRecord[] = [],
 ): TransferEntry[] {
   const equal = (a: unknown, b: unknown) => canonicalProgressValue(a) === canonicalProgressValue(b);
   const profileConflict = profile && (profile.id !== file.profile.id || profile.createdAt !== file.profile.createdAt
@@ -127,7 +142,7 @@ export function planProgressImport(
       const prior = existing.find(x => x.id === item.id);
       const target = collection === "savedTargets" ? saved.find(x => x.profileId === item.profileId && x.targetId === (item as SavedTarget).targetId) : undefined;
       const reserved = pendingActions.some(action => action.kind === kind &&
-        (action.kind === "record-attempt" ? action.attempt.id : action.savedTarget.id) === item.id);
+        (action.kind === "record-attempt" ? action.attempt.id : action.kind === "save-target" ? action.savedTarget.id : "") === item.id);
       const pendingTarget = collection === "savedTargets" && pendingActions.some(action =>
         action.kind === "save-target" && action.savedTarget.profileId === item.profileId
         && action.savedTarget.targetId === (item as SavedTarget).targetId);
@@ -138,6 +153,34 @@ export function planProgressImport(
       entries.push({ collection, id: item.id, disposition: reason ? "conflict" : prior ? "duplicate" : "addition",
         ...(reason ? { reason } : {}) });
     }
+  }
+  const incomingReviews = file.reviewRecords ?? [];
+  if (incomingReviews.length) {
+    const combined = new Map(existingReviews.map(record => [record.id, record]));
+    let conflict = false;
+    const reviewEntries: TransferEntry[] = [];
+    for (const record of incomingReviews) {
+      const prior = combined.get(record.id);
+      const pending = pendingActions.some(action => action.kind === "record-review" &&
+        (action.review.id === record.id || action.review.schedule.scheduleId === record.schedule.scheduleId ||
+          (action.profileId === record.profileId && action.review.schedule.targetId === record.schedule.targetId)));
+      const reason = pending ? "Pending local action owns this review"
+        : prior && !equal(prior, record) ? "Review ID has different content" : undefined;
+      if (reason) conflict = true;
+      else combined.set(record.id, record);
+      reviewEntries.push({ collection: "reviewRecords", id: record.id,
+        disposition: reason ? "conflict" : prior ? "duplicate" : "addition", ...(reason ? { reason } : {}) });
+    }
+    try {
+      const all = [...combined.values()];
+      const own = all.filter(record => record.profileId === file.profile.id);
+      const otherSchedules = new Set(all.filter(record => record.profileId !== file.profile.id).map(record => record.schedule.scheduleId));
+      if (own.some(record => otherSchedules.has(record.schedule.scheduleId))) conflict = true;
+      replayReviewRecords(own, file.profile.id);
+    } catch { conflict = true; }
+    // A review chain is applied as a unit. A fork must never partially import.
+    entries.push(...reviewEntries.map(entry => conflict && entry.disposition !== "duplicate"
+      ? { ...entry, disposition: "conflict" as const, reason: entry.reason ?? "Review history conflicts" } : entry));
   }
   if (entries[0].disposition === "conflict") {
     return entries.map(entry => ({ ...entry, disposition: "conflict", reason: "Profile metadata differs" }));
