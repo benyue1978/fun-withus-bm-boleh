@@ -1,0 +1,377 @@
+{
+  "format": "bm-boleh-answer-integrity-override",
+  "formatVersion": 1,
+  "sourceIssue": "https://github.com/benyue1978/fun-withus-bm-boleh/issues/188",
+  "inputs": [
+    {
+      "path": "content/drafts/cnt-06-target-graph.json",
+      "sha256": "20fe349f6dd4e4cd0bb3c006dec51311dd6fd8a47e3b5c1a52df610f6582c8c8",
+      "revision": "f959a51d3aae641ab55c9a0a64d296e78b9cebbd"
+    },
+    {
+      "path": "content/drafts/cnt-07-puzzles-sparks.json",
+      "sha256": "d7a75f112cfd9a9ad6ef4f9c7283fe3e55f10a79c054faee518bb9c0ff950b58",
+      "revision": "e3770423158ff748aacab8b1a077f6db2c60b4b0"
+    },
+    {
+      "path": "content/drafts/cnt-08-arc3.json",
+      "sha256": "c1264086d99e60ef76c672460a9913c6a96f09a90bbe7bb22cbe96e48f83f082",
+      "revision": "f49f7e440d151e5ac28a5378dd6f1f9bf90f4ed0"
+    },
+    {
+      "path": "content/schema/content.schema.v1.2.0.json",
+      "sha256": "559b3a031ff2a80edd860faa1d672ec91e11bf8dafb79511ced72a1485f4a8c8",
+      "revision": "e4bb163e9d55449a264e2cd32fb939dee8593602"
+    },
+    {
+      "path": "content/templates/puzzle-template-contracts.v1.0.0.json",
+      "sha256": "a41d302bc3ec921339bb69df0b150912fea354888d6a60915ee568b218559cab",
+      "revision": "d347e20cfdf3d53803bf9c190b1d0baea0be5e14"
+    },
+    {
+      "path": "skills/bm-boleh-content-author/SKILL.md",
+      "sha256": "76146556c651727b04780774620691bed79c7261b4e08c056346216e8fde522f",
+      "revision": "4f7ee8f99e849da7dc67d79e5b1a8bdf7837cde4"
+    },
+    {
+      "path": "skills/bm-boleh-content-review/SKILL.md",
+      "sha256": "e61d92f9bed3578ca7c10027de9720046eb18d3c8a6e7c2e1fa3ce7b104b27a2",
+      "revision": "de45ff8b85d3578a89bc408ada390c6ea6553b95"
+    }
+  ],
+  "pins": [
+    {
+      "kind": "reviewPrompts",
+      "id": "review-11-04",
+      "checksum": "eedef383ea1905bb28983a9cee4d8530ae1940a0a204336b3f40b8ad09764a05"
+    },
+    {
+      "kind": "targets",
+      "id": "lex-bm-buah-001",
+      "checksum": "a3a447993bd1d9238ef8958d49866a31d0be83136ab3adeb5cf2d82ba5f3a505"
+    },
+    {
+      "kind": "evidenceLinks",
+      "id": "cnt06-evidence-buah",
+      "checksum": "3b63806cbf88538ed17da96b6daab9c6a842b0f2809ad0398302fa0d049f3457"
+    },
+    {
+      "kind": "sources",
+      "id": "cnt06-source-l450409",
+      "checksum": "5780bd5735fdbb8528af9315720b170efcd13fc062d0dc235f6a37a426c59cb9"
+    },
+    {
+      "kind": "rightsRecords",
+      "id": "cnt06-source-l450409-rights",
+      "checksum": "ff272d89141cbda147675496c9eaf233f31097fe08135505f566b4bf26f71bbb"
+    },
+    {
+      "kind": "editorialReviews",
+      "id": "review-11-04-editorial",
+      "checksum": "cc480ee21d85547428c51ff24ec0c64ece6a77645274df1572d5a4b5d96f9196"
+    },
+    {
+      "kind": "reviewPrompts",
+      "id": "edition-15-review-3",
+      "checksum": "9799b1140dba94cfe2bc742dab0756e86e69d89e8b8a3167febc9450d22c7270"
+    },
+    {
+      "kind": "targets",
+      "id": "lex-bm-pemandu-001",
+      "checksum": "0bc19db9b3d0b992932a5c81e2c356c19deab2d10ac846c7fb9bb247c2690d59"
+    },
+    {
+      "kind": "evidenceLinks",
+      "id": "cnt08-evidence-pemandu",
+      "checksum": "4b3dc054dd79d6d4a9ce97ba921f9771dc3e18c125c0a2f4c8fd651f7bff4976"
+    },
+    {
+      "kind": "sources",
+      "id": "cnt08-source-l673725",
+      "checksum": "2f6ebac960671544e88e160348333101119a4ad433af30dacd16dd2b51d60da8"
+    },
+    {
+      "kind": "rightsRecords",
+      "id": "cnt08-source-l673725-rights",
+      "checksum": "27ab0ff56ae77004e705e919de8623e8ca8f8453a459c80201372d6f51142cc1"
+    },
+    {
+      "kind": "editorialReviews",
+      "id": "edition-15-review-3-editorial",
+      "checksum": "bfc34a0d4f01d09d3f92e9eb0ec4a6741dce5589934682cd697b2fceac6d964d"
+    },
+    {
+      "kind": "step",
+      "id": "edition-14-puzzle-01-step-01",
+      "checksum": "d942d5fb029b762440cdc5866dc0ffecd3fe17c3aeb8b2663bd13b1c63b9bf43"
+    },
+    {
+      "kind": "targets",
+      "id": "lex-bm-petang-001",
+      "checksum": "2dc627abfbb40be7357f0a4dae91d8e004743e47aee3919f8f578dd91eac39ea"
+    },
+    {
+      "kind": "evidenceLinks",
+      "id": "cnt06-evidence-petang",
+      "checksum": "ad6ea77b0984e429d72df328b371ecb011941363c7ab10ce6dd3888d4e604d8b"
+    },
+    {
+      "kind": "sources",
+      "id": "cnt06-source-l476790",
+      "checksum": "fbf9cd546a9c6d02d8b03d81dba1e6fc1c1d47b9875529b6070dc1628fab1c1f"
+    },
+    {
+      "kind": "rightsRecords",
+      "id": "cnt06-source-l476790-rights",
+      "checksum": "cdfd7d7e5df2a2b778d28c10a25939cb23c8b375d9d0ff4f3600aa9178e1ce42"
+    },
+    {
+      "kind": "editorialReviews",
+      "id": "edition-14-puzzle-01-step-01-editorial",
+      "checksum": "9b68e83e0483f1bf3dc46047720b91bdfb298b8b9f5ee1ca600c441b927acc1f"
+    },
+    {
+      "kind": "editorialReviews",
+      "id": "edition-14-puzzle-01-step-01-answer-accept-editorial",
+      "checksum": "bbbc68b5fdfc97458f143abe3e8afccf14ca0f9aaf351ce5872e9eafac8cbd54"
+    },
+    {
+      "kind": "editorialReviews",
+      "id": "edition-14-puzzle-01-step-01-answer-reject-editorial",
+      "checksum": "64e235bca02873f5aac1c1b35d27473e2b7e06f1be41a9926df52154acb46b22"
+    }
+  ],
+  "replacements": [
+    {
+      "kind": "reviewPrompts",
+      "id": "review-11-04",
+      "value": {
+        "id": "review-11-04",
+        "targetId": "lex-bm-buah-001",
+        "transferContext": "Di pasar, anda mahu bertanya harga semua buah yang dipamerkan.",
+        "answerModel": "Berapakah harga semua buah yang dipamerkan?",
+        "introducedByEditionId": "edition-11",
+        "editorialReviewIds": [
+          "review-11-04-editorial-cnt26-transfer"
+        ]
+      }
+    },
+    {
+      "kind": "reviewPrompts",
+      "id": "edition-15-review-3",
+      "value": {
+        "id": "edition-15-review-3",
+        "targetId": "lex-bm-pemandu-001",
+        "transferContext": "Anda mahu bertanya kepada orang yang memandu teksi. Tuliskan ayat untuk menyapa pemandu.",
+        "answerModel": "Selamat pagi, encik. Adakah encik pemandu teksi ini?",
+        "introducedByEditionId": "edition-15",
+        "editorialReviewIds": [
+          "edition-15-review-3-editorial-cnt26-transfer"
+        ]
+      }
+    },
+    {
+      "kind": "step",
+      "id": "edition-14-puzzle-01-step-01",
+      "value": {
+        "id": "edition-14-puzzle-01-step-01",
+        "sequence": 1,
+        "targetId": "lex-bm-petang-001",
+        "prompt": "Susun perkataan untuk menyatakan mereka pergi ke pasar pada waktu petang.",
+        "interaction": {
+          "kind": "sentence-ordering",
+          "items": [
+            {
+              "id": "edition-14-puzzle-01-step-01-item-2",
+              "text": "pergi ke pasar"
+            },
+            {
+              "id": "edition-14-puzzle-01-step-01-item-1",
+              "text": "Kami"
+            },
+            {
+              "id": "edition-14-puzzle-01-step-01-item-3",
+              "text": "pada waktu petang"
+            }
+          ]
+        },
+        "answerVariants": [
+          {
+            "id": "edition-14-puzzle-01-step-01-answer-accept",
+            "response": {
+              "kind": "sentence-ordering",
+              "orderedItemIds": [
+                "edition-14-puzzle-01-step-01-item-1",
+                "edition-14-puzzle-01-step-01-item-2",
+                "edition-14-puzzle-01-step-01-item-3"
+              ]
+            },
+            "decision": "accept",
+            "rationale": "Kami pergi ke pasar pada waktu petang menyatakan masa perjalanan. Pertimbangan sementara; penggunaan bahasa belum disemak.",
+            "feedbackRefId": "edition-14-puzzle-01-step-01-feedback-accept",
+            "editorialReviewIds": [
+              "edition-14-puzzle-01-step-01-answer-accept-editorial-cnt26-variant"
+            ]
+          },
+          {
+            "id": "edition-14-puzzle-01-step-01-answer-reject",
+            "response": {
+              "kind": "sentence-ordering",
+              "orderedItemIds": [
+                "edition-14-puzzle-01-step-01-item-2",
+                "edition-14-puzzle-01-step-01-item-3",
+                "edition-14-puzzle-01-step-01-item-1"
+              ]
+            },
+            "decision": "reject",
+            "rationale": "Letakkan subjek Kami sebelum tindakan pergi dalam ayat ini.",
+            "feedbackRefId": "edition-14-puzzle-01-step-01-feedback-reject",
+            "editorialReviewIds": [
+              "edition-14-puzzle-01-step-01-answer-reject-editorial-cnt26-variant"
+            ]
+          },
+          {
+            "id": "edition-14-puzzle-01-step-01-cnt26-time-middle",
+            "response": {
+              "kind": "sentence-ordering",
+              "orderedItemIds": [
+                "edition-14-puzzle-01-step-01-item-1",
+                "edition-14-puzzle-01-step-01-item-3",
+                "edition-14-puzzle-01-step-01-item-2"
+              ]
+            },
+            "decision": "accept",
+            "rationale": "Susunan ini menyatakan orang, tindakan dan waktu perjalanan.",
+            "feedbackRefId": "edition-14-puzzle-01-step-01-feedback-accept",
+            "editorialReviewIds": [
+              "edition-14-puzzle-01-step-01-cnt26-time-middle-editorial"
+            ]
+          },
+          {
+            "id": "edition-14-puzzle-01-step-01-cnt26-time-first",
+            "response": {
+              "kind": "sentence-ordering",
+              "orderedItemIds": [
+                "edition-14-puzzle-01-step-01-item-3",
+                "edition-14-puzzle-01-step-01-item-1",
+                "edition-14-puzzle-01-step-01-item-2"
+              ]
+            },
+            "decision": "accept",
+            "rationale": "Susunan ini menyatakan orang, tindakan dan waktu perjalanan.",
+            "feedbackRefId": "edition-14-puzzle-01-step-01-feedback-accept",
+            "editorialReviewIds": [
+              "edition-14-puzzle-01-step-01-cnt26-time-first-editorial"
+            ]
+          }
+        ],
+        "hints": [
+          {
+            "id": "edition-14-puzzle-01-step-01-hint-1",
+            "level": 1,
+            "locale": "ms-MY",
+            "text": "Mulakan dengan orang yang pergi."
+          },
+          {
+            "id": "edition-14-puzzle-01-step-01-hint-2",
+            "level": 2,
+            "locale": "ms-MY",
+            "text": "Frasa masa boleh berada sebelum subjek atau selepas subjek."
+          }
+        ],
+        "feedbackMessages": [
+          {
+            "id": "edition-14-puzzle-01-step-01-feedback-accept",
+            "locale": "ms-MY",
+            "text": "Kami pergi ke pasar pada waktu petang menyatakan masa perjalanan."
+          },
+          {
+            "id": "edition-14-puzzle-01-step-01-feedback-reject",
+            "locale": "ms-MY",
+            "text": "Letakkan subjek Kami sebelum tindakan pergi dalam ayat ini."
+          }
+        ]
+      }
+    }
+  ],
+  "removedReviewIds": [
+    "review-11-04-editorial",
+    "edition-15-review-3-editorial",
+    "edition-14-puzzle-01-step-01-editorial",
+    "edition-14-puzzle-01-step-01-answer-accept-editorial",
+    "edition-14-puzzle-01-step-01-answer-reject-editorial"
+  ],
+  "editorialReviews": [
+    {
+      "id": "review-11-04-editorial-cnt26-transfer",
+      "subjectType": "reviewPrompt",
+      "subjectId": "review-11-04",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Corrected provisional task. Qualified language and rights review remain pending."
+    },
+    {
+      "id": "edition-15-review-3-editorial-cnt26-transfer",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-15-review-3",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Corrected provisional task. Qualified language and rights review remain pending."
+    },
+    {
+      "id": "edition-14-puzzle-01-step-01-editorial-cnt26-step",
+      "subjectType": "step",
+      "subjectId": "edition-14-puzzle-01-step-01",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Corrected provisional task. Qualified language and rights review remain pending."
+    },
+    {
+      "id": "edition-14-puzzle-01-step-01-answer-accept-editorial-cnt26-variant",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-14-puzzle-01-step-01-answer-accept",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Corrected provisional task. Qualified language and rights review remain pending."
+    },
+    {
+      "id": "edition-14-puzzle-01-step-01-answer-reject-editorial-cnt26-variant",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-14-puzzle-01-step-01-answer-reject",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Corrected provisional task. Qualified language and rights review remain pending."
+    },
+    {
+      "id": "edition-14-puzzle-01-step-01-cnt26-time-middle-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-14-puzzle-01-step-01-cnt26-time-middle",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Equivalent provisional ordering. Qualified language review remains pending."
+    },
+    {
+      "id": "edition-14-puzzle-01-step-01-cnt26-time-first-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-14-puzzle-01-step-01-cnt26-time-first",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Equivalent provisional ordering. Qualified language review remains pending."
+    }
+  ],
+  "limits": "Original wording remains provisional. Lexical source evidence does not establish qualified language approval or public rights."
+}
