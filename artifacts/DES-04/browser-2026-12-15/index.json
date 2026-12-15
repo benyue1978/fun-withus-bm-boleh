@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-15",
+  "browser": "Chromium 159.0.8154.6",
+  "deviceScaleFactor": 1,
+  "entries": [
+    {
+      "source": "city-signal.svg",
+      "sourceSha256": "3deebfde0b176a3e7e5c48d66c3626f4a668be87f43376913db65bf831eec4da",
+      "capture": "browser-2026-12-15/city-signal.png",
+      "captureSha256": "391fda644ec87ee72418fc9c4af1524dbe6742f3ccd0e5d3db88b7b0af526e48",
+      "viewport": [
+        740,
+        850
+      ]
+    }
+  ]
+}
