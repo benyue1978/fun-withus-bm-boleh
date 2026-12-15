@@ -231,9 +231,10 @@ export function LearnerJourney({ journeySource }: { journeySource?: JourneySourc
   const showFeedback = () => { setHasFeedback(true); navigate("feedback", true); };
   const resumePuzzle = () => { setHasFeedback(false); navigate("puzzle", true); };
 
-  if (journeySource && !journey) return <div className="learner-app"><main className="learner-main">
+  if (journeySource && !journey && requested !== "pocket") return <div className="learner-app"><main className="learner-main">
     {journeyFailed ? <><h1>Route unavailable</h1><p role="alert">The route could not be loaded. Your local progress is preserved.</p>
-      <button onClick={() => { setJourneyFailed(false); setJourneyRetry(n => n + 1); }}>Try again</button></>
+      <button onClick={() => { setJourneyFailed(false); setJourneyRetry(n => n + 1); }}>Try again</button>
+      <button onClick={() => navigate("pocket")}>Pocket</button></>
       : <p role="status">Loading route…</p>}
   </main></div>;
 

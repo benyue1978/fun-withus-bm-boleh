@@ -3,10 +3,46 @@ import { readFileSync } from "node:fs";
 import Ajv2020 from "ajv/dist/2020";
 import { describe, expect, it } from "vitest";
 import schema from "../src/domain/progress-export.v1.schema.json";
+import schema14 from "../src/domain/progress-export.v1.4.schema.json";
 import { planProgressImport, ProgressFileError, serializeProgressFile, validateProgressFile } from "../src/domain/progress-transfer";
+import { compatibilityCases } from "./fixtures/fix02-compatibility";
 
 const fixture = () => JSON.parse(readFileSync("artifacts/EXP-01/synthetic-progress.v1.json", "utf8"));
 describe("portable progress validation", () => {
+  it("round trips pinned and legacy saved records in v1.4 without accepting pins in older formats", () => {
+    const file = fixture();
+    file.formatVersion = "1.4.0";
+    file.reviewRecords = []; file.puzzleSessions = []; file.editionOpens = [];
+    file.savedTargets[0].packChecksum = "a".repeat(64);
+    const legacy = { ...file.savedTargets[0], id: "legacy", targetId: "other" };
+    delete legacy.packChecksum;
+    file.savedTargets.push(legacy);
+    const validate14 = new Ajv2020({ validateFormats: false }).compile(schema14);
+    expect(validate14(file)).toBe(true);
+    expect(validateProgressFile(serializeProgressFile(validateProgressFile(file)))).toEqual(file);
+    const old = structuredClone(file); old.formatVersion = "1.3.0";
+    expect(() => validateProgressFile(old)).toThrow(ProgressFileError);
+    file.savedTargets[0].packChecksum = "wrong";
+    expect(validate14(file)).toBe(false);
+    expect(() => validateProgressFile(file)).toThrow(ProgressFileError);
+    const missing = fixture(); missing.formatVersion = "1.4.0";
+    expect(validate14(missing)).toBe(false);
+    expect(() => validateProgressFile(missing)).toThrow(ProgressFileError);
+    const extra = structuredClone(old); extra.formatVersion = "1.4.0";
+    extra.savedTargets[0].unexpected = true;
+    expect(validate14(extra)).toBe(false);
+    expect(() => validateProgressFile(extra)).toThrow(ProgressFileError);
+  });
+  it("validates nonempty v1.4 review, puzzle and story collections against the published schema", () => {
+    const file = { ...structuredClone(compatibilityCases().at(-1)!.file), formatVersion: "1.4.0" as const };
+    file.savedTargets[0].packChecksum = "a".repeat(64);
+    const validate14 = new Ajv2020({ validateFormats: false }).compile(schema14);
+    expect(validate14(file)).toBe(true);
+    expect(validateProgressFile(file)).toEqual(file);
+    file.editionOpens![0].packChecksum = "bad";
+    expect(validate14(file)).toBe(false);
+    expect(() => validateProgressFile(file)).toThrow(ProgressFileError);
+  });
   it("matches the published JSON schema and round trips through JSON", () => {
     const validate = new Ajv2020({ validateFormats: false }).compile(schema);
     const file = fixture();

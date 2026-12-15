@@ -147,6 +147,8 @@ Once all 30 editions have all five puzzle steps completed and their Sparks opene
 
 ## 6. Progress and offline contract
 
+The [portable progress format](../architecture/progress-export.md) links each published schema and records compatibility and checksum rules.
+
 ### Persistence port
 
 ```text

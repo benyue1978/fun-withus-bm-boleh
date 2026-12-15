@@ -6,7 +6,7 @@ import type { SavedTarget } from "../src/domain/progress";
 const body = "Ini buku saya. Buku itu di meja.";
 const checksum = createHash("sha256").update(body).digest("hex");
 const projection = {
-  contentVersionRef: { id: "version-1" },
+  contentVersionRef: { id: "version-1", checksum: "a".repeat(64) },
   targets: [{ id: "target-1", forms: ["buku"], glosses: [{ text: "book" }] }],
   highlightRefs: [{ id: "highlight-1", targetId: "target-1", sparkId: "spark-1",
     startOffset: 4, endOffset: 8, bodyChecksum: checksum }],
@@ -15,7 +15,7 @@ const projection = {
   puzzles: [{ id: "puzzle-1", editionId: "edition-1", steps: [{ targetId: "target-1" }] }],
 };
 const saved: SavedTarget = { id: "save-1", profileId: "local-profile", targetId: "target-1",
-  contextRef: "highlight-1", contentVersionId: "version-1", createdAt: "2026-12-01T00:00:00.000Z" };
+  contextRef: "highlight-1", contentVersionId: "version-1", packChecksum: "a".repeat(64), createdAt: "2026-12-01T00:00:00.000Z" };
 
 afterEach(() => vi.unstubAllGlobals());
 
@@ -30,8 +30,12 @@ describe("Pocket pinned context", () => {
     vi.stubGlobal("crypto", webcrypto);
     const stale = { ...saved, contentVersionId: "version-0" };
     const missing = { ...saved, contextRef: "missing" };
+    const differentChecksum = { ...saved, packChecksum: "b".repeat(64) };
+    const legacy = { ...saved }; delete legacy.packChecksum;
     expect(await resolvePocketEntry(stale, projection)).toEqual({ saved: stale });
     expect(await resolvePocketEntry(missing, projection)).toEqual({ saved: missing });
+    expect(await resolvePocketEntry(differentChecksum, projection)).toEqual({ saved: differentChecksum });
+    expect(await resolvePocketEntry(legacy, projection)).toEqual({ saved: legacy });
     const badHash = { ...projection, highlightRefs: [{ ...projection.highlightRefs[0], bodyChecksum: "wrong" }] };
     expect(await resolvePocketEntry(saved, badHash)).toEqual({ saved });
     const badGraph = { ...projection, puzzles: [{ ...projection.puzzles[0], steps: [] }] };

@@ -1,7 +1,9 @@
-903c0314c0e0ecf55d7376a220e6ff8296f5b8fe05dc40e77cc4714931b33e18  artifacts/LIB-01/README.md
+e32594675a4e7336b39675a965b1baab4b1e69f5925be89d4aa6d3ac6fa82d18  artifacts/LIB-01/README.md
 83147f670472c8b8e4658865b2581c2949e7c28b3feffbb77016fb835a120e8d  artifacts/LIB-01/captures/empty-1440.png
 96169184579dce2d88f05ff0201a574dec3a5470ebca600e5624f7f8aa7860d0  artifacts/LIB-01/captures/empty-320.png
 8dfe65f63a18b90a101e0094571a73eaa77f4e3955cf9137812713650745b050  artifacts/LIB-01/captures/empty-390.png
 45a3165be5d73ed1b61368962d98fbf8e9362f556e1f5d02ab99d5bdd6ae921b  artifacts/LIB-01/captures/empty-768.png
 e78bd15db5cc22a98abe2dd71ccb0b532bfd015cc6e791f8bc6a6f9c9dda8e06  artifacts/LIB-01/captures/saved-1440.png
 a669ff9a49a10333c9a2768b216321d5d1435f35f6d8d66eb4adf2d8894b3863  artifacts/LIB-01/captures/saved-390.png
+d711bff2329d7f6a7c73bc7b6ea130942dc305fbe3461fcbd0dd6c6e28b53733  src/domain/progress-export.v1.4.schema.json
+18c58fcec44a96e325f2d611a19d9f77b59976897b50dedef9dd9118cdcf0260  docs/architecture/progress-export.md

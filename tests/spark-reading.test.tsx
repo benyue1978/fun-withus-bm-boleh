@@ -24,6 +24,17 @@ function setup() {
   return props;
 }
 describe("Spark reading", () => {
+  it("does not present a legacy or differently pinned save as this story", async () => {
+    const props = setup();
+    vi.mocked(props.repository.readSavedTargets).mockResolvedValue([{
+      id: "old", profileId: "profile", targetId: "target-01", contextRef: "highlight-01",
+      contentVersionId: "pack-test", packChecksum: "b".repeat(64), createdAt: "2027-02-01T00:00:00Z",
+    }]);
+    render(<SparkReading {...props} />);
+    await screen.findByText(/saved record belongs to another version/);
+    expect(screen.getByRole("button", { name: "Save to Pocket" })).toBeDisabled();
+    expect(screen.queryByRole("button", { name: "Undo save" })).toBeNull();
+  });
   it("records only a verified opening and retries an unconfirmed opening before finishing", async () => {
     const props = setup();
     const projection = { ...sparkFixture, contentVersionRef: { ...sparkFixture.contentVersionRef, checksum: "a".repeat(64) } };

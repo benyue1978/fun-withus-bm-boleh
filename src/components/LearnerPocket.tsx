@@ -6,7 +6,7 @@ import type { JourneyBundleLoader } from "../learner/journey-overview";
 type SaveAction = Extract<LocalAction, { kind: "save-target" | "unsave-target" }>;
 type Entry = { saved: SavedTarget; form: string; gloss: string; editionId: string; title: string; context: string } | { saved: SavedTarget };
 type Projection = {
-  contentVersionRef: { id: string };
+  contentVersionRef: { id: string; checksum: string };
   targets: { id: string; forms: string[]; glosses: { text: string }[] }[];
   highlightRefs: { id: string; targetId: string; sparkId: string; startOffset: number; endOffset: number; bodyChecksum: string }[];
   sparks: { id: string; editionId: string; title: string; body: string; highlightRefIds: string[] }[];
@@ -18,7 +18,8 @@ const profileId = "local-profile";
 /** Resolve only the saved version and exact linked highlight. Never substitute current content. */
 export async function resolvePocketEntry(saved: SavedTarget, p: Projection): Promise<Entry> {
   const unavailable = { saved };
-  if (saved.contentVersionId !== p.contentVersionRef?.id) return unavailable;
+  if (saved.contentVersionId !== p.contentVersionRef?.id || !saved.packChecksum
+    || saved.packChecksum !== p.contentVersionRef?.checksum) return unavailable;
   const targets = p.targets.filter(t => t.id === saved.targetId);
   const refs = p.highlightRefs.filter(r => r.id === saved.contextRef && r.targetId === saved.targetId);
   if (targets.length !== 1 || refs.length !== 1) return unavailable;
@@ -49,6 +50,7 @@ export function LearnerPocket({ loadBundle, onRevisit, onExit, onPendingChange }
   const [repository] = useState(() => new IndexedDBProgressRepository());
   const [entries, setEntries] = useState<Entry[] | null>(null);
   const [error, setError] = useState(false);
+  const [contentUnavailable, setContentUnavailable] = useState(false);
   const [retry, setRetry] = useState(0);
   const [pending, setPending] = useState<{ action: SaveAction; outcome: WriteOutcome | null } | null>(null);
   const [busy, setBusy] = useState(false);
@@ -64,10 +66,12 @@ export function LearnerPocket({ loadBundle, onRevisit, onExit, onPendingChange }
   }, [repository]);
   useEffect(() => {
     let cancelled = false;
-    void Promise.all([loadBundle(), repository.readSavedTargets(profileId), repository.recoverPendingActions()])
+    void Promise.all([loadBundle().catch(() => null), repository.readSavedTargets(profileId), repository.recoverPendingActions()])
       .then(async ([bundle, saved, actions]) => {
-        const resolved = await Promise.all(saved.map(s => resolvePocketEntry(s, bundle.projection as Projection)));
+        const resolved = bundle ? await Promise.all(saved.map(s => resolvePocketEntry(s, bundle.projection as Projection)))
+          : saved.map(s => ({ saved: s }));
         if (cancelled) return;
+        setContentUnavailable(!bundle);
         setEntries(resolved.sort((a, b) => b.saved.createdAt.localeCompare(a.saved.createdAt) || a.saved.id.localeCompare(b.saved.id)));
         const action = actions.find((a): a is SaveAction =>
           (a.kind === "save-target" || a.kind === "unsave-target") && a.profileId === profileId);
@@ -112,6 +116,8 @@ export function LearnerPocket({ loadBundle, onRevisit, onExit, onPendingChange }
     <p className="eyebrow">Saved phrases</p>
     <h1 ref={heading} tabIndex={-1}>Pocket</h1>
     <p>Revisit the phrases you saved from a story.</p>
+    {contentUnavailable && <><p role="status">Story content could not be loaded. Saved records are preserved.</p>
+      <button disabled={busy || !!pending} onClick={() => setRetry(n => n + 1)}>Retry story content</button></>}
     {error ? <><p role="alert">Pocket could not be loaded. Your saved records are preserved.</p>
       <button onClick={() => { setError(false); setEntries(null); setRetry(n => n + 1); }}>Try again</button></>
       : !entries ? <p role="status">Loading Pocket…</p>

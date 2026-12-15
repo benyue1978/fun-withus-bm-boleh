@@ -1,6 +1,7 @@
 export const sparkFixture = {
   "contentVersionRef": {
-    "id": "pack-test"
+    "id": "pack-test",
+    "checksum": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
   },
   "editions": [
     {

@@ -19,6 +19,8 @@ export interface SavedTarget {
   targetId: string;
   contextRef: string;
   contentVersionId: string;
+  /** Immutable pack content checksum from the verified projection. Absent on legacy records. */
+  packChecksum?: string;
   createdAt: string;
 }
 

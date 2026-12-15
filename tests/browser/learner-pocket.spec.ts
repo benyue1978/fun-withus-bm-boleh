@@ -1,5 +1,6 @@
 import { mkdir, readFile } from "node:fs/promises";
 import { expect, test, type Page } from "@playwright/test";
+import type {} from "./progress-harness";
 
 test.use({ baseURL: "http://127.0.0.1:4188" });
 const pack = JSON.parse(await readFile("content/packs/bm-boleh-internal-v1.json", "utf8")) as {
@@ -9,6 +10,20 @@ const pack = JSON.parse(await readFile("content/packs/bm-boleh-internal-v1.json"
   sparks: { id: string; title: string }[];
 };
 const forbidden = /agent-review-pending|agent-reviewed|release-eligible|not-reviewed|reviewerQualification|editorialReviewIds|answerVariants|responseRoutes|actorId|reviewReport|\/root\//i;
+async function insertSaved(page: Page, records: object[]) {
+  await page.evaluate(async rows => {
+    const db = await new Promise<IDBDatabase>((resolve, reject) => {
+      const r = indexedDB.open("bm-boleh-progress", 5);
+      r.onsuccess = () => resolve(r.result); r.onerror = () => reject(r.error);
+    });
+    await new Promise<void>((resolve, reject) => {
+      const tx = db.transaction("savedTargets", "readwrite");
+      for (const row of rows) tx.objectStore("savedTargets").put(row);
+      tx.oncomplete = () => resolve(); tx.onabort = () => reject(tx.error);
+    });
+    db.close();
+  }, records);
+}
 async function inspect(page: Page) {
   const body = page.locator("body");
   expect(await body.innerText()).not.toMatch(forbidden);
@@ -75,26 +90,43 @@ test("historical saved record stays unavailable and can be removed", async ({ pa
   await page.clock.setFixedTime(new Date("2026-12-01T01:00:00Z"));
   await page.goto("/");
   await expect(page.getByRole("button", { name: "Open current stop" })).toBeVisible();
-  await page.evaluate(async () => {
-    const db = await new Promise<IDBDatabase>((resolve, reject) => {
-      const r = indexedDB.open("bm-boleh-progress", 5);
-      r.onsuccess = () => resolve(r.result); r.onerror = () => reject(r.error);
-    });
-    await new Promise<void>((resolve, reject) => {
-      const tx = db.transaction("savedTargets", "readwrite");
-      tx.objectStore("savedTargets").put({ id: "historical-save", profileId: "local-profile",
-        targetId: "lex-bm-pagi-001", contextRef: "spark-01-highlight-1",
-        contentVersionId: "previous-pack-version", createdAt: "2026-11-01T00:00:00.000Z" });
-      tx.oncomplete = () => resolve(); tx.onabort = () => reject(tx.error);
-    });
-    db.close();
-  });
+  await insertSaved(page, [
+    { id: "legacy-save", profileId: "local-profile", targetId: "lex-bm-pagi-001", contextRef: "spark-01-highlight-1",
+      contentVersionId: "pack-version-1", createdAt: "2026-11-01T00:00:00.000Z" },
+    { id: "changed-save", profileId: "local-profile", targetId: "lex-bm-terima-kasih-001", contextRef: "spark-01-highlight-2",
+      contentVersionId: "pack-version-1", packChecksum: "b".repeat(64), createdAt: "2026-11-01T00:00:00.000Z" },
+  ]);
   await openPocket(page);
-  await expect(page.getByRole("heading", { name: "Saved phrase unavailable" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Saved phrase unavailable" })).toHaveCount(2);
   await expect(page.getByRole("button", { name: "Revisit story" })).toHaveCount(0);
   await inspect(page);
+  await page.getByRole("button", { name: "Undo save" }).first().click();
+  await expect(page.getByRole("button", { name: "Undo save" })).toHaveCount(1);
   await page.getByRole("button", { name: "Undo save" }).click();
   await expect(page.getByRole("status").filter({ hasText: "Your Pocket is empty" })).toBeVisible();
+});
+
+test("unavailable bundle does not block Pocket or undo", async ({ browser }) => {
+  const context = await browser.newContext({ baseURL: "http://127.0.0.1:4188", serviceWorkers: "block" });
+  const page = await context.newPage();
+  await page.clock.setFixedTime(new Date("2026-12-01T01:00:00Z"));
+  await page.goto("/");
+  await expect(page.getByRole("button", { name: "Open current stop" })).toBeVisible();
+  await insertSaved(page, [{ id: "saved-offline", profileId: "local-profile", targetId: "lex-bm-pagi-001",
+    contextRef: "spark-01-highlight-1", contentVersionId: "pack-version-1", packChecksum: "a".repeat(64),
+    createdAt: "2026-12-01T01:00:00.000Z" }]);
+  await page.route("**/content/learner/projection-*.json", route => route.abort("failed"));
+  await page.goto("/");
+  await expect(page.getByRole("alert")).toContainText("route could not be loaded");
+  await page.getByRole("button", { name: "Pocket", exact: true }).click();
+  await expect(page.getByRole("heading", { name: "Saved phrase unavailable" })).toBeVisible();
+  await expect(page.getByRole("status").filter({ hasText: "Story content could not be loaded" })).toBeVisible();
+  await expect(page.getByRole("button", { name: "Revisit story" })).toHaveCount(0);
+  await page.reload();
+  await expect(page.getByRole("button", { name: "Undo save" })).toBeVisible();
+  await page.getByRole("button", { name: "Undo save" }).click();
+  await expect(page.getByRole("status").filter({ hasText: "Your Pocket is empty" })).toBeVisible();
+  await context.close();
 });
 
 test("storage failure offers an accessible retry", async ({ page }) => {
@@ -113,6 +145,32 @@ test("storage failure offers an accessible retry", async ({ page }) => {
   await page.evaluate(() => document.dispatchEvent(new Event("restore-test-storage")));
   await page.getByRole("button", { name: "Try again" }).click();
   await expect(page.getByRole("status").filter({ hasText: "Your Pocket is empty" })).toBeVisible();
+});
+
+test("pinned saves round trip through the native v1.4 export and clean import", async ({ page }) => {
+  await page.goto("http://127.0.0.1:4174/tests/browser/progress-harness.html");
+  const result = await page.evaluate(async () => {
+    const h = window.progressHarness;
+    const profile = { id: "profile-1", reviewTimezone: "Asia/Kuala_Lumpur", createdAt: "2027-02-08T06:00:00Z",
+      lastObservedNowUtc: "2027-02-08T06:00:00Z" };
+    await h.open("pocket-export-source");
+    await h.repo.initializeProfile(profile);
+    const pinned = h.saveAction("pinned");
+    pinned.savedTarget.packChecksum = "a".repeat(64);
+    const legacy = h.saveAction("legacy"); legacy.savedTarget.targetId = "target-2";
+    await h.repo.saveTarget(pinned); await h.repo.saveTarget(legacy);
+    const exported = (await h.repo.exportProgress(profile.id, profile.createdAt)).file;
+    await h.open("pocket-export-clean");
+    await h.repo.applyImport(await h.repo.previewImport(exported));
+    const imported = (await h.repo.exportProgress(profile.id, profile.createdAt)).file;
+    const repeated = await h.repo.applyImport(await h.repo.previewImport(exported));
+    return { exported, imported, dispositions: repeated.entries.map(x => x.disposition) };
+  });
+  expect(result.exported.formatVersion).toBe("1.4.0");
+  expect(result.exported.savedTargets).toHaveLength(2);
+  expect(result.exported.savedTargets.some(s => s.packChecksum === "a".repeat(64))).toBe(true);
+  expect(result.imported).toEqual(result.exported);
+  expect(result.dispositions.every(x => x === "duplicate")).toBe(true);
 });
 
 for (const width of [320, 390, 768, 1440]) {
