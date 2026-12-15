@@ -1,6 +1,6 @@
 import schema from "./progress-export.v1.schema.json";
 import { canonicalProgressValue } from "./progress";
-import type { Attempt, SavedTarget } from "./progress";
+import type { Attempt, LocalAction, SavedTarget } from "./progress";
 
 export interface ProgressProfile {
   id: string;
@@ -107,7 +107,7 @@ export function serializeProgressFile(file: PortableProgressFile): string {
 
 export function planProgressImport(
   file: PortableProgressFile, profile: ProgressProfile | undefined, attempts: Attempt[], saved: SavedTarget[],
-  pendingRecordKeys: string[],
+  pendingActions: LocalAction[],
 ): TransferEntry[] {
   const equal = (a: unknown, b: unknown) => canonicalProgressValue(a) === canonicalProgressValue(b);
   const profileConflict = profile && (profile.id !== file.profile.id || profile.createdAt !== file.profile.createdAt
@@ -126,8 +126,13 @@ export function planProgressImport(
     for (const item of incoming) {
       const prior = existing.find(x => x.id === item.id);
       const target = collection === "savedTargets" ? saved.find(x => x.profileId === item.profileId && x.targetId === (item as SavedTarget).targetId) : undefined;
-      const reserved = pendingRecordKeys.includes(JSON.stringify([kind, item.id]));
+      const reserved = pendingActions.some(action => action.kind === kind &&
+        (action.kind === "record-attempt" ? action.attempt.id : action.savedTarget.id) === item.id);
+      const pendingTarget = collection === "savedTargets" && pendingActions.some(action =>
+        action.kind === "save-target" && action.savedTarget.profileId === item.profileId
+        && action.savedTarget.targetId === (item as SavedTarget).targetId);
       const reason = reserved ? "Pending local action owns this record ID"
+        : pendingTarget ? "Pending local action owns this target"
         : prior && !equal(prior, item) ? "Record ID has different content"
         : target && target.id !== item.id ? "Target already saved under another record ID" : undefined;
       entries.push({ collection, id: item.id, disposition: reason ? "conflict" : prior ? "duplicate" : "addition",

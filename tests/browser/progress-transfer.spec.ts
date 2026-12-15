@@ -143,3 +143,64 @@ test("profile clock high water advances and never moves backwards on import", as
   }, fixture);
   expect(result).toEqual({ newer: "update", older: "duplicate", clock: "2027-02-09T06:05:00Z" });
 });
+
+test("memory-only and in-flight actions reserve record IDs during import", async ({ page }) => {
+  await page.goto(url);
+  await page.waitForFunction(() => !!window.progressHarness);
+  const result = await page.evaluate(async file => {
+    const h = window.progressHarness;
+    await h.open("transfer-memory-reservation", ["before-journal"]);
+    const action = h.attemptAction("memory");
+    action.profileId = file.profile.id;
+    action.attempt.profileId = file.profile.id;
+    action.attempt.id = file.attempts[0].id;
+    await h.repo.stageAction(action);
+    const preview = await h.repo.previewImport(file);
+    const applied = await h.repo.applyImport(preview);
+    const retried = await h.repo.retryAction(action.id);
+    const inFlight = h.attemptAction("in-flight");
+    inFlight.profileId = file.profile.id;
+    inFlight.attempt.profileId = file.profile.id;
+    inFlight.attempt.id = "in-flight-record";
+    const other = structuredClone(file);
+    other.attempts[0].id = inFlight.attempt.id;
+    const staging = h.repo.stageAction(inFlight);
+    const concurrent = await h.repo.previewImport(other);
+    await staging;
+    return { conflict: applied.entries.find(x => x.collection === "attempts")?.disposition,
+      retry: retried.kind, inFlight: concurrent.entries.find(x => x.collection === "attempts")?.disposition };
+  }, fixture);
+  expect(result).toEqual({ conflict: "conflict", retry: "persisted", inFlight: "conflict" });
+});
+
+test("a pending save reserves the target even with a different record ID", async ({ page, context }) => {
+  const second = await context.newPage();
+  await Promise.all([page.goto(url), second.goto(url)]);
+  await Promise.all([page.waitForFunction(() => !!window.progressHarness), second.waitForFunction(() => !!window.progressHarness)]);
+  await second.evaluate(async file => {
+    const h = window.progressHarness;
+    await h.open("transfer-pending-target");
+    const action = h.saveAction("pending-save");
+    action.profileId = file.profile.id;
+    action.savedTarget.profileId = file.profile.id;
+    action.savedTarget.targetId = file.savedTargets[0].targetId;
+    action.savedTarget.contextRef = "original-context";
+    await h.repo.stageAction(action);
+  }, fixture);
+  const result = await page.evaluate(async file => {
+    const h = window.progressHarness;
+    await h.open("transfer-pending-target");
+    const preview = await h.repo.previewImport(file);
+    const report = await h.repo.applyImport(preview);
+    return report.entries.find(x => x.collection === "savedTargets")?.disposition;
+  }, fixture);
+  const recovered = await second.evaluate(async file => {
+    const h = window.progressHarness;
+    const retry = await h.repo.retryAction("pending-save");
+    const saved = await h.repo.readSavedTargets(file.profile.id);
+    return { retry: retry.kind, context: saved[0]?.contextRef, id: saved[0]?.id };
+  }, fixture);
+  expect(result).toBe("conflict");
+  expect(recovered).toEqual({ retry: "persisted", context: "original-context", id: "target-record-pending-save" });
+  await second.close();
+});
