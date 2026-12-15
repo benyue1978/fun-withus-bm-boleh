@@ -1,6 +1,6 @@
 # DES-11 — Five-lens design handoff review
 
-**Status: candidate assembled; independent final five-lens review pending.** This packet checks the accepted repository design set after DES-12. It does not authorize player-facing implementation until the independent reviewer records a final verdict and FONT-01's separate gate is accepted.
+**Status: independent five-lens PASS at the reviewed revision below.** This packet checks the accepted repository design set after DES-12. FONT-01 is a separately accepted gate. The verdict covers the design handoff.
 
 ## Accepted design set and exact revisions
 
@@ -33,12 +33,12 @@ The machine-readable concepts path named by Issue #11 as docs/design/UI_CONCEPTS
 | DES09-R1 — Today and Day 30 lacked route and mission composition | S2 | DES-09 restored active route, mission, primary action and separate Day 30 catch-up across widths. | /root passed at 7bf9e2c28551b070fa3db38e5797eb7f1fb3f947; final record at 147520d99d2d8af2a0fda051859e3fa1597c15ec. |
 | DES09-R2 — pre-release and due-review states were generic | S2 | DES-09 added unavailable route stops, due prompt, queue position, reason, disabled check and defer controls. | /root passed both S2 fixes and verified R18 time/zone at 7bf9e2c28551b070fa3db38e5797eb7f1fb3f947; final record at 147520d99d2d8af2a0fda051859e3fa1597c15ec. |
 | DES10 — no S1/S2 findings | — | No fix required. | /root and /root/eng04_finish passed exact revisions 7b8717141846c94a198785eb194df64590fc038d and 0c15f9e5f468e8bd723fc9c03e300613ea0bacf5. Reviewer records are at 52d37ea367dfde0d597380d2135337ce021cc52a. |
-| DES11-R1 — issue names two source paths absent from checkout | S3 | Owner /root/design_merge documented the missing paths and current root DESIGN.md, MVP_GAME_UI_CONCEPTS.md and journey contract. Coordinator owns any Issue reference follow-up. | Independent reviewer should confirm path status and substitution. Open pending DES-11 recheck. |
-| DES11-R2 — source manifest omitted prototype entry, styles and reproduction tools | S2 | Owner /root/design_merge added direct hashes for DES-10 index, CSS and browser check, DES-08 generator/check/capture and DES-09 capture/contrast tools. The checker now detects changes to these files. | /root adjudicated S2 for handoff integrity. Focused independent recheck pending. |
+| DES11-R1 — issue names two source paths absent from checkout | S3 | Owner /root/design_merge documented the missing paths and current root DESIGN.md, MVP_GAME_UI_CONCEPTS.md and journey contract. Coordinator owns the Issue reference follow-up. | /root/eng03_fix and /root/eng04_finish accepted the documented substitution at 5ae88366f8c488af2181a3003a0fc45bd86726c8. Deferred as nonblocking. |
+| DES11-R2 — source manifest omitted prototype entry, styles and reproduction tools | S2 | Owner /root/design_merge added direct hashes for DES-10 index, CSS and browser check, DES-08 generator/check/capture and DES-09 capture/contrast tools. | /root/eng03_fix and /root/eng04_finish independently passed the fix at 5ae88366f8c488af2181a3003a0fc45bd86726c8. Closed. |
 
 DES04-R2 and DES05-R2 inventory findings were recorded as verified in their task packets. Their comparison studies do not choose the product direction. No learner participants were available in this evidence set. Jalan Kata remains an agent recommendation, not learner preference.
 
-No open S1/S2 finding is recorded across DES-08–10. DES11-R2 (S2) has a proposed fix in the expanded source manifest and awaits focused independent recheck. DES11-R1 (S3) records the stale paths in the Issue #11 source list and remains open for independent confirmation. The coordinator can correct the Issue references in follow-up. The independent DES-11 reviewer must confirm this register against the exact candidate revision and append any new findings, their owners, evidence, fixes and rechecks. The author has not issued the final five-lens verdict.
+The independent DES-11 reviewers found no open S1/S2 findings at the corrected candidate. DES11-R1 remains deferred as an S3 issue-reference follow-up owned by the coordinator.
 
 ## Evidence limits
 
@@ -63,4 +63,6 @@ DES-08 and DES-09 browser captures and DES-10 prototype paths can each be regene
 
 ## Final independent review
 
-**Pending.** The reviewer must be independent of the design author, inspect all five lenses at the exact DES-11 candidate revision, verify the source manifest and finding dispositions, and record a scoped verdict here and in the review log. Player-facing implementation remains gated on that review and FONT-01.
+**PASS** at 5ae88366f8c488af2181a3003a0fc45bd86726c8. Independent reviewers /root/eng03_fix and /root/eng04_finish reviewed the five lenses and the corrected source inventory. Both verified 41 source files and 50 captures and confirmed simulated mismatches were detected. Both closed DES11-R2 (S2). They accepted DES11-R1 as a deferred S3 with the documented source substitutions and coordinator follow-up. FONT-01 was accepted separately.
+
+The subsequent record-only change adds these verdicts and refreshes the hashes of the changed handoff documents. The design verdict remains limited to the evidence described above.

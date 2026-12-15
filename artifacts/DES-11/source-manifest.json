@@ -42,9 +42,9 @@
     },
     {
       "path": "docs/design/DESIGN_HANDOFF.md",
-      "gitBlob": "213954d540882b4e6dcf98320906b1f1c13384f9",
-      "sha256": "40a9f09fcbf5efbd87e8640c848040219716a6207299ed15a80082ccad9ff73b",
-      "bytes": 4384
+      "gitBlob": "505dc4129ee89b2b9422ede9ff8a397a5ed935d5",
+      "sha256": "c8ecddee70814bb271139295880464aceb43e434d4e19ca92efd1a5ce80af1c6",
+      "bytes": 4579
     },
     {
       "path": "docs/design/ui-design-tokens.json",
@@ -204,9 +204,9 @@
     },
     {
       "path": "docs/planning/06-ui-redesign-and-validation-plan.md",
-      "gitBlob": "987cd7c37d3a9087cfbd1aad56a1a51bd62083d3",
-      "sha256": "4f66410f9a1a9699b3e409f617847a5eafbf01c465c2b71a6a5feb4c12b75f1b",
-      "bytes": 9764
+      "gitBlob": "2a2a0bca6571ef022d4460069aed04fcec6c7d35",
+      "sha256": "ee7e042fe8c953eb94b6316c228529f1593d78d4f50f7599e7da4e3e05bc5e5d",
+      "bytes": 9881
     },
     {
       "path": "docs/planning/07-mvp-implementation-plan.md",
@@ -216,9 +216,9 @@
     },
     {
       "path": "docs/planning/05-review-protocol-and-log.md",
-      "gitBlob": "9377d7ca79a33bbc693fe29b4975763d6746b119",
-      "sha256": "6d07af2579f35ed7fd8846235eab3f70ab2e20b2872baa895e145919ea63f9c8",
-      "bytes": 83066
+      "gitBlob": "99f4cf16ca6a775c222645d793e1e0423ad1021b",
+      "sha256": "4f85a6158a32534b2d321f45baa07a26a498e118a4f4c184f4caee34c5d1905e",
+      "bytes": 83349
     },
     {
       "path": "artifacts/DES-08/generate.py",
