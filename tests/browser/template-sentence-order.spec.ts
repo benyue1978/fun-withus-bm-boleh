@@ -1,5 +1,13 @@
-import { expect, test } from "@playwright/test";
-const base = `http://127.0.0.1:${process.env.TPL03_PORT ?? 4283}`;
+import { expect, test, type BrowserContext } from "@playwright/test";
+import { sentenceOrderData } from "./fixtures/sentence-order-data.mjs";
+const base = `http://127.0.0.1:${process.env.TPL03_PORT ?? 4174}`;
+async function installSentenceFixture(context: BrowserContext) {
+  await context.route("**/sentence-order-data*", async route => {
+    const scenario = new URL(route.request().url()).searchParams.get("scenario") ?? "office";
+    await route.fulfill({ json: sentenceOrderData(scenario) });
+  });
+}
+test.beforeEach(async ({ context }) => { await installSentenceFixture(context); });
 
 test("sentence order supports keyboard, hints, retry, exit and offline resume", async ({ page, context }) => {
   await page.setViewportSize({ width: 390, height: 900 });
@@ -46,6 +54,7 @@ test("accepts a documented alternate ordering", async ({ page }) => {
 test("responsive sentence states", async ({ browser }) => {
   for (const width of [320, 390, 768, 1440]) {
     const context = await browser.newContext({ viewport: { width, height: 900 }, reducedMotion: "reduce" });
+    await installSentenceFixture(context);
     const page = await context.newPage();
     await page.goto(base + "/tests/browser/fixtures/sentence-order.html");
     await expect(page.getByRole("heading", { name: "Arrange the sentence" })).toBeVisible();

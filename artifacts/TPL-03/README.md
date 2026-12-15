@@ -20,7 +20,7 @@ shasum -a 256 -c artifacts/TPL-03/SHA256SUMS
 git diff --check
 ```
 
-Local lint, typecheck, unit, content audit, build and four isolated Chromium tests passed. The test server uses port 4283. The captures are synthetic and do not establish qualified language approval or real assistive-technology behavior. Production persistence and offline integration remain caller responsibilities.
+Local lint, typecheck, unit, content audit, build and four isolated Chromium tests passed. The standard browser smoke uses the development server on port 4174. Browser tests supply their synthetic fixture through a Playwright route. The standalone configuration also defaults to 4174. Set `TPL03_PORT=4283` for an isolated local run when that port is busy. The captures are synthetic and do not establish qualified language approval or real assistive-technology behavior. Production persistence and offline integration remain caller responsibilities.
 
 ## Independent review
 
