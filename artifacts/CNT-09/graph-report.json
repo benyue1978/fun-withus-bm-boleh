@@ -1,0 +1,26 @@
+{
+  "result": "pass",
+  "schemaVersion": "1.2.0",
+  "sparks": 3,
+  "highlights": 15,
+  "evidenceLinks": 15,
+  "wordCountPolicy": "unicode-word-token-v1",
+  "counts": [
+    {
+      "id": "spark-15",
+      "words": 200,
+      "bodyChecksum": "4c5798f0a475c5060c9fe324a2a46c4eeae3ff2d63992de6401734a612db7bf2"
+    },
+    {
+      "id": "spark-16",
+      "words": 190,
+      "bodyChecksum": "8a599339c75e4ea326ab173cadcbe85c655ec3bd6bba80fd814e5816c115bd86"
+    },
+    {
+      "id": "spark-17",
+      "words": 191,
+      "bodyChecksum": "5a71670c46fe46b94c542d74d23e34d264b827cad278185e6852e0049c02d903"
+    }
+  ],
+  "limits": "Lexical references support target senses only. Narrative usage and rights remain unreviewed."
+}

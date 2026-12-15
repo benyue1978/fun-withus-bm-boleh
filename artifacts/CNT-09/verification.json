@@ -1,0 +1,37 @@
+{
+  "result": "pass",
+  "draftSha256": "7691086ea925ea33a4177cdef149472ee1cbcb6fdffbed5c32d78436c538a380",
+  "counts": [
+    {
+      "id": "spark-15",
+      "words": 200,
+      "bodyChecksum": "4c5798f0a475c5060c9fe324a2a46c4eeae3ff2d63992de6401734a612db7bf2"
+    },
+    {
+      "id": "spark-16",
+      "words": 190,
+      "bodyChecksum": "8a599339c75e4ea326ab173cadcbe85c655ec3bd6bba80fd814e5816c115bd86"
+    },
+    {
+      "id": "spark-17",
+      "words": 191,
+      "bodyChecksum": "5a71670c46fe46b94c542d74d23e34d264b827cad278185e6852e0049c02d903"
+    }
+  ],
+  "sparks": 3,
+  "highlights": 15,
+  "typedRoutes": 30,
+  "packAudit": {
+    "structuralStatus": "pass",
+    "candidateStatus": "blocked",
+    "errorIds": [
+      "PROV-USAGE-001",
+      "WORDCOUNT-SPARK-001"
+    ],
+    "blockerIds": [
+      "REVIEW-STATUS-001",
+      "RIGHTS-STATUS-001"
+    ],
+    "scope": "Actual CNT-08 graph and CNT-09 Sparks in an otherwise synthetic complete pack. Not a release evaluation."
+  }
+}
