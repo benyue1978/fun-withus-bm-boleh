@@ -26,8 +26,8 @@ Source verification requires network access. Set `CNT10_WRITE_SOURCE_REPORT=1` o
 
 ## Limits
 
-The author is `/root` in the content-author role. The runtime did not expose a model run ID. A distinct agent must review language/source, static relationships, time, journey and portable handoff against the exact draft. Candidate inclusion remains blocked. Agent review cannot establish qualified Malay-editor approval, legal rights clearance or learner validation. No learner projection or public release is authorized here.
+The author is `/root` in the content-author role. The runtime did not expose a model run ID. A distinct agent reviewed language/source, static relationships, time, journey and portable handoff against the exact draft. The [review report](review.json) records the bounded conclusions and remaining limits. Candidate inclusion remains blocked. Agent review cannot establish qualified Malay-editor approval, legal rights clearance or learner validation. No learner projection or public release is authorized here.
 
 ## Review fixes
 
-The independent review of `22d2946e` found generic feedback and rationale across all steps, two transfers too close to their original tasks, and an address response that omitted the address. The revised copy supplies specific feedback, distinct transfers and a fictional address. Independent recheck remains required.
+The independent review of `22d2946e` found generic feedback and rationale across all steps, two transfers too close to their original tasks, and an address response that omitted the address. The revised copy supplies specific feedback, distinct transfers and a fictional address. The independent [recheck](review.json) verifies the fixes.

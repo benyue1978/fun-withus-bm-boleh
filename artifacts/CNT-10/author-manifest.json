@@ -9,7 +9,7 @@
   "runId": "not-exposed-by-runtime",
   "scope": "Arc 3 editions 18–21 targets, examples, puzzles and first-transfer prompts",
   "schemaVersion": "1.2.0",
-  "status": "agent-review-pending",
+  "status": "agent-reviewed",
   "candidateStatus": "blocked",
   "qualifiedMalayEditor": false,
   "learnerValidation": false,
@@ -251,35 +251,43 @@
     },
     {
       "path": "artifacts/CNT-10/make-manifest.mjs",
-      "sha256": "229968a725e503ef3021da92181bb691b90086f710769e9b1548f2144651d2f2"
+      "sha256": "846bd849721a741eb4ecb7066697a003eb24dc0256de07e6c3dcd16275204bdd"
+    },
+    {
+      "path": "artifacts/CNT-10/review.json",
+      "sha256": "204d1461bdcac048c47b7c523857ab9a24fc2047025e39a13ddb821b34afb44c"
+    },
+    {
+      "path": "artifacts/CNT-10/verify-review-record.mjs",
+      "sha256": "4cc03cdd846eda48499211bec6f9d213bcdc6e7d1d0e362f8b08709203e357e0"
     }
   ],
   "reviewFindings": [
     {
       "id": "CNT10-R1",
       "severity": "S2",
-      "disposition": "fixed-awaiting-independent-recheck",
+      "disposition": "fixed-verified",
       "priorRevision": "22d2946e16e0e8b8ec51a2a09128ca53519c54e5",
       "evidence": "Replaced generic rationale and feedback with specific response contrasts for all 20 steps."
     },
     {
       "id": "CNT10-R2",
       "severity": "S2",
-      "disposition": "fixed-awaiting-independent-recheck",
+      "disposition": "fixed-verified",
       "priorRevision": "22d2946e16e0e8b8ec51a2a09128ca53519c54e5",
       "evidence": "Reauthored junction, exit and waiting transfers as different communicative tasks."
     },
     {
       "id": "CNT10-R3",
       "severity": "S2",
-      "disposition": "fixed-awaiting-independent-recheck",
+      "disposition": "fixed-verified",
       "priorRevision": "22d2946e16e0e8b8ec51a2a09128ca53519c54e5",
       "evidence": "The address model now supplies a fictional address."
     },
     {
       "id": "CNT10-R4",
       "severity": "S3",
-      "disposition": "fixed-awaiting-independent-recheck",
+      "disposition": "fixed-verified",
       "priorRevision": "5b1ed2119fd39f3456750d6a03ef1008b1c8436d",
       "evidence": "Ordering feedback now also identifies the position of itu after bas."
     }
