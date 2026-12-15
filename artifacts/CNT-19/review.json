@@ -1,0 +1,196 @@
+{
+  "reportVersion": "1.0.0",
+  "sourceIssue": "https://github.com/benyue1978/fun-withus-bm-boleh/issues/176",
+  "reviewIssue": "https://github.com/benyue1978/fun-withus-bm-boleh/pull/177",
+  "scope": "Independent five-lens review of CNT-19 override at 67900bd170e050accdc90375ae5e75b3f5f82624. This is a provisional override, not a full pack release.",
+  "content": {
+    "path": "content/overrides/cnt-19-template-balance.json",
+    "sha256": "0904c73d58ee6d71aa3479aa73ab97b2ae8a350b85060ba2af94d3a88141d115",
+    "schemaVersion": "override-1",
+    "contentVersion": "cnt-19-template-balance-v1"
+  },
+  "author": {
+    "actorId": "/root",
+    "roleId": "content-author",
+    "runId": "not-exposed-by-runtime"
+  },
+  "reviewer": {
+    "actorId": "/root/eng04_finish",
+    "roleId": "content-review",
+    "runId": "not-exposed-by-runtime"
+  },
+  "schema": {
+    "path": "content/schema/content.schema.v1.2.0.json",
+    "sha256": "559b3a031ff2a80edd860faa1d672ec91e11bf8dafb79511ced72a1485f4a8c8",
+    "revision": "e4bb163e9d55449a264e2cd32fb939dee8593602"
+  },
+  "authorSkill": {
+    "path": "skills/bm-boleh-content-author/SKILL.md",
+    "sha256": "76146556c651727b04780774620691bed79c7261b4e08c056346216e8fde522f",
+    "version": "1.0.0"
+  },
+  "reviewerSkill": {
+    "path": "skills/bm-boleh-content-review/SKILL.md",
+    "sha256": "e61d92f9bed3578ca7c10027de9720046eb18d3c8a6e7c2e1fa3ce7b104b27a2",
+    "version": "1.0.0"
+  },
+  "dependencies": [
+    {
+      "path": "content/drafts/cnt-14-arc4.json",
+      "sha256": "f7fbb21d90520c7af378c9f3daae48b9fd217350b281d1e5d98809fdfb068e2e",
+      "revision": "f9d3e2382bd1f1722d1f750d1392f918e80697f7"
+    },
+    {
+      "path": "content/templates/puzzle-template-contracts.v1.0.0.json",
+      "sha256": "a41d302bc3ec921339bb69df0b150912fea354888d6a60915ee568b218559cab",
+      "revision": "d347e20cfdf3d53803bf9c190b1d0baea0be5e14"
+    },
+    {
+      "path": "content/schema/content.schema.v1.2.0.json",
+      "sha256": "559b3a031ff2a80edd860faa1d672ec91e11bf8dafb79511ced72a1485f4a8c8",
+      "revision": "e4bb163e9d55449a264e2cd32fb939dee8593602"
+    },
+    {
+      "path": "skills/bm-boleh-content-author/SKILL.md",
+      "sha256": "76146556c651727b04780774620691bed79c7261b4e08c056346216e8fde522f",
+      "revision": "4f7ee8f99e849da7dc67d79e5b1a8bdf7837cde4"
+    },
+    {
+      "path": "skills/bm-boleh-content-review/SKILL.md",
+      "sha256": "e61d92f9bed3578ca7c10027de9720046eb18d3c8a6e7c2e1fa3ce7b104b27a2",
+      "revision": "de45ff8b85d3578a89bc408ada390c6ea6553b95"
+    },
+    {
+      "path": "artifacts/CNT-14/author-manifest.json",
+      "sha256": "bb675e70268f7eaf87c30137e9f04c24bd89787085f95515994401b65d153dc1",
+      "revision": "d8ea44f703a96a021a6e961903f2ccf9cadd8724"
+    },
+    {
+      "path": "artifacts/CNT-15/author-manifest.json",
+      "sha256": "9648d72703dc980c162a201aa00ea49a316b6b41cea2f7c8c8d45b38e0c8f3db",
+      "revision": "b8e73c58324a7be75ac0ea79b27402ba3f7c0b23"
+    }
+  ],
+  "artifactPaths": [
+    "content/overrides/cnt-19-template-balance.json",
+    "content/drafts/cnt-14-arc4.json",
+    "content/templates/puzzle-template-contracts.v1.0.0.json",
+    "content/schema/content.schema.v1.2.0.json",
+    "skills/bm-boleh-content-author/SKILL.md",
+    "skills/bm-boleh-content-review/SKILL.md",
+    "artifacts/CNT-14/author-manifest.json",
+    "artifacts/CNT-15/author-manifest.json",
+    "artifacts/CNT-19/README.md",
+    "artifacts/CNT-19/apply.mjs",
+    "artifacts/CNT-19/build.mjs",
+    "artifacts/CNT-19/copy.json",
+    "artifacts/CNT-19/harness.mjs",
+    "artifacts/CNT-19/input-revisions.json",
+    "artifacts/CNT-19/verification.json",
+    "artifacts/CNT-19/render-verification.json",
+    "artifacts/CNT-19/verify.mjs",
+    "artifacts/CNT-19/verify-render.mjs",
+    "artifacts/CNT-19/SHA256SUMS"
+  ],
+  "lenses": [
+    {
+      "lensId": "language-source-evidence",
+      "result": "pass",
+      "evidence": [
+        "Read all ten matching pairs, hints and feedback. Target forms promosi, tawaran, tukar, belanja, barang, berat, ringan, besar, kecil and pakaian retain bounded lexical references to CNT-14. CC0 structured facts do not validate new contextual phrasing or grant original-text rights."
+      ],
+      "findingIds": [
+        "CNT19-R3"
+      ]
+    },
+    {
+      "lensId": "static-graph-answer-integrity",
+      "result": "pass",
+      "evidence": [
+        "Two replacement puzzles retain original step/target identities. Ten matching interactions use two contexts and two expressions each. The accepted and reversed pairs were checked against the actual evaluator for all 20 routes; schema and synthetic structural audit pass."
+      ],
+      "findingIds": []
+    },
+    {
+      "lensId": "temporal-release-review-state",
+      "result": "pass",
+      "evidence": [
+        "Original edition and locale identity checks now reject a changed edition. First-transfer IDs and records remain unchanged. Recounted 28 original puzzles with overlay: 7 situation, 7 word meaning, 8 ordering, 6 matching. Two matching capstones would yield 7/7/8/8; CNT-18 must verify the final full pack. No schedule or historical runtime migration is implemented."
+      ],
+      "findingIds": [
+        "CNT19-R2"
+      ]
+    },
+    {
+      "lensId": "learner-journey-transfer-recovery",
+      "result": "pass",
+      "evidence": [
+        "Compared all ten new pairs with their original target-specific transfer prompts and models. Matching tasks use distinct contexts and do not replace the first-transfer prompts. Actual matching component rendered all ten steps with ms-MY labels in synthetic bindings. No real learner or screen-reader session was tested."
+      ],
+      "findingIds": []
+    },
+    {
+      "lensId": "process-portable-handoff",
+      "result": "pass",
+      "evidence": [
+        "Verified six input revision/hash pins against Git and current bytes, 20 routes, SHA256SUMS, focused ESLint and diff checks. Clean archive without .git rebuilt the override and passed verification/render/SHA with installed dependencies linked. Original files remain unchanged. Changed original reviews, incomplete supersession, changed step identities and repeated application are rejected."
+      ],
+      "findingIds": [
+        "CNT19-R1"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "CNT19-R1",
+      "severity": "S2",
+      "lensId": "process-portable-handoff",
+      "evidence": "At e379c657 apply.mjs removed superseded editorial records by ID without checking their bytes. In-memory change to an original review decision was silently discarded.",
+      "disposition": "fixed",
+      "fixReference": "de98ad34d922019fec1e3eee92be5d3013d5567d",
+      "recheck": {
+        "actorId": "/root/eng04_finish",
+        "roleId": "content-review",
+        "result": "verified",
+        "evidence": "At final 67900bd, changed original review is rejected as stale. Original puzzle, answer and editorial ID sets and original review checksums are verified; repeat application and changed step identity are rejected.",
+        "contentSha256": "0904c73d58ee6d71aa3479aa73ab97b2ae8a350b85060ba2af94d3a88141d115"
+      }
+    },
+    {
+      "id": "CNT19-R2",
+      "severity": "S2",
+      "lensId": "temporal-release-review-state",
+      "evidence": "At 378196a replacement editionId could be changed in memory without rejection, misassigning Day 25 to Day 26.",
+      "disposition": "fixed",
+      "fixReference": "67900bd170e050accdc90375ae5e75b3f5f82624",
+      "recheck": {
+        "actorId": "/root/eng04_finish",
+        "roleId": "content-review",
+        "result": "verified",
+        "evidence": "At final 67900bd replacement editionId and both locales must match the original; changed edition regression passes.",
+        "contentSha256": "0904c73d58ee6d71aa3479aa73ab97b2ae8a350b85060ba2af94d3a88141d115"
+      }
+    },
+    {
+      "id": "CNT19-R3",
+      "severity": "S3",
+      "lensId": "language-source-evidence",
+      "evidence": "Original matching copy and pragmatic usage remain unverified by a qualified Malay editor. In the tawaran pair, wanting to accept an offer is close to the scenario of agreeing to accept it.",
+      "disposition": "deferred",
+      "fixReference": "Qualified Malay editor to assess contextual naturalness and register.",
+      "recheck": {
+        "actorId": "unassigned",
+        "roleId": "qualified-malay-editor",
+        "result": "pending",
+        "evidence": "No qualified editorial approval or learner validation is available.",
+        "contentSha256": "0904c73d58ee6d71aa3479aa73ab97b2ae8a350b85060ba2af94d3a88141d115"
+      }
+    }
+  ],
+  "verdict": "pass",
+  "nextOwner": "CNT-18 / PACK-02 release evaluator and qualified Malay editor",
+  "limits": [
+    "Agent review does not establish qualified Malay approval, legal rights clearance or learner validation.",
+    "Full-pack version, rights and release gates remain blocked; only the provisional override was reviewed."
+  ]
+}
