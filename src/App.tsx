@@ -1,4 +1,7 @@
+import { useCallback, useEffect, useRef, useState } from "react";
 import type { RuntimePack } from "./types";
+import { FirstStopPuzzle } from "./learner/FirstStopPuzzle";
+import { firstStop, firstStopAvailable, type FirstStopFeedback } from "./learner/first-stop";
 import "./app.css";
 
 type AppProps = {
@@ -7,23 +10,139 @@ type AppProps = {
   offlineStatus?: string;
 };
 
-export function App({ buildId, pack, offlineStatus }: AppProps) {
-  return (
-    <main className="smoke-shell">
-      <h1>BM Boleh PWA scaffold</h1>
-      <p>This neutral page verifies the static app shell and versioned content fixture.</p>
-      <dl aria-label="Build information">
-        <div>
-          <dt>Build ID</dt>
-          <dd>{buildId}</dd>
+type Screen = "today" | "puzzle" | "feedback";
+
+const basePath = new URL(import.meta.env.BASE_URL, window.location.origin).pathname;
+const learnPath = basePath + "learn";
+
+function screenAtPath(): Screen {
+  if (window.location.pathname === learnPath + "/puzzle") return "puzzle";
+  if (window.location.pathname === learnPath + "/feedback") return "feedback";
+  return "today";
+}
+
+function screenPath(screen: Screen) {
+  return screen === "today" ? learnPath : learnPath + "/" + screen;
+}
+
+function RouteTrack({ available }: { available: boolean }) {
+  return <section className="route-track" aria-label="Route stops">
+    <div className="route-line">
+      {[1, 2, 3].map(day => <div className={day === 1 ? "route-stop current-stop" : "route-stop"} key={day}>
+        <span className="stop-dot" aria-hidden="true" />
+        <span>Day {String(day).padStart(2, "0")}{day === 1 ? available ? " · Active" : " · Unavailable" : ""}</span>
+      </div>)}
+    </div>
+  </section>;
+}
+
+function Today({ available, onStart }: { available: boolean; onStart: () => void }) {
+  return <>
+    <p className="eyebrow">Today · Day 01 / 30</p>
+    <h1 tabIndex={-1}>{available ? "Your first stop" : "The route opens 1 Feb 2027"}</h1>
+    <p className="page-intro">{available ? "Your daily language route starts here." : "The first stop opens at 00:00 MYT. You can view the route now."}</p>
+    <div className="today-grid">
+      <div>
+        <RouteTrack available={available} />
+        <div className="route-note">
+          <h2>{available ? "Day 01 is available" : "First stop · 1 Feb"}</h2>
+          <p>{available ? "Start the first language task when you are ready." : "Available from 00:00 MYT."}</p>
         </div>
-        <div>
-          <dt>Content pack</dt>
-          <dd>{pack.version}</dd>
-        </div>
-      </dl>
-      <p role="status">Neutral smoke route ready.</p>
-      {offlineStatus && <p role="status">{offlineStatus}</p>}
+      </div>
+      <section className="mission">
+        <p className="eyebrow">{available ? "Today’s mission" : "Route guide"}</p>
+        <h2>{available ? firstStop.title : "What happens at each stop"}</h2>
+        <p>{available ? firstStop.scenario : "Make a language choice, read the explanation, then open the linked story."}</p>
+        {available && <button className="primary-action" onClick={onStart}>Start today’s route</button>}
+      </section>
+    </div>
+  </>;
+}
+
+export function LearnerJourney() {
+  const [now, setNow] = useState(() => Date.now());
+  const [requested, setRequested] = useState<Screen>(screenAtPath);
+  const [feedback, setFeedback] = useState<FirstStopFeedback | null>(null);
+  const headingContainer = useRef<HTMLElement>(null);
+  const previousScreen = useRef<Screen | null>(null);
+  const available = firstStopAvailable(now);
+  const screen = !available ? "today" : requested === "feedback" && !feedback ? "puzzle" : requested;
+
+  const navigate = useCallback((next: Screen, replace = false) => {
+    window.history[replace ? "replaceState" : "pushState"]({}, "", screenPath(next));
+    setRequested(next);
+  }, []);
+
+  useEffect(() => {
+    const onPop = () => { setNow(Date.now()); setRequested(screenAtPath()); };
+    window.addEventListener("popstate", onPop);
+    return () => window.removeEventListener("popstate", onPop);
+  }, []);
+
+  useEffect(() => {
+    const refresh = () => setNow(Date.now());
+    const untilRelease = Date.parse(firstStop.releaseAtUtc) - Date.now();
+    const timer = untilRelease > 0 ? window.setTimeout(refresh, Math.min(untilRelease, 2_147_483_647)) : undefined;
+    window.addEventListener("focus", refresh);
+    document.addEventListener("visibilitychange", refresh);
+    return () => {
+      if (timer !== undefined) window.clearTimeout(timer);
+      window.removeEventListener("focus", refresh);
+      document.removeEventListener("visibilitychange", refresh);
+    };
+  }, [now]);
+
+  useEffect(() => {
+    if (requested !== screen) navigate(screen, true);
+    if (previousScreen.current !== null && previousScreen.current !== screen)
+      headingContainer.current?.querySelector<HTMLElement>("h1")?.focus();
+    previousScreen.current = screen;
+  }, [requested, screen, navigate]);
+
+  const goToday = () => { setFeedback(null); navigate("today"); };
+  const showFeedback = (result: FirstStopFeedback) => { setFeedback(result); navigate("feedback"); };
+
+  return <div className="learner-app">
+    <header className="learner-header">
+      <a className="wordmark" href={learnPath} onClick={event => { event.preventDefault(); goToday(); }}>
+        <span className="brand-mark" aria-hidden="true"><i /><i /><i /></span>BM Boleh
+      </a>
+      <nav aria-label="Learning navigation">
+        <button className={screen === "today" ? "current-nav" : ""} aria-current={screen === "today" ? "page" : undefined} onClick={goToday}>Today</button>
+        {screen !== "today" && <span className="nav-context">{screen === "puzzle" ? "Puzzle" : "Feedback"}</span>}
+      </nav>
+    </header>
+    <main className="learner-main" ref={headingContainer}>
+      {screen === "today" && <Today available={available} onStart={() => { setFeedback(null); navigate("puzzle"); }} />}
+      {screen === "puzzle" && <FirstStopPuzzle onFeedback={showFeedback} onExit={goToday} />}
+      {screen === "feedback" && feedback && <>
+        <p className="eyebrow">Day 01 · Step 1 of 5</p>
+        <h1 tabIndex={-1} aria-describedby="feedback-message">{feedback.outcome === "accepted" ? "That fits the situation" : "Try again"}</h1>
+        <section className={"feedback-panel " + feedback.outcome} aria-label="Answer feedback">
+          <p className="eyebrow">{feedback.outcome === "accepted" ? "Answer accepted" : "Answer to revisit"}</p>
+          <p id="feedback-message">{feedback.message}</p>
+        </section>
+        {feedback.outcome === "rejected"
+          ? <button className="primary-action" onClick={() => { setFeedback(null); navigate("puzzle"); }}>Retry question</button>
+          : <button className="primary-action" onClick={goToday}>Back to Today</button>}
+      </>}
     </main>
-  );
+  </div>;
+}
+
+export function App({ buildId, pack, offlineStatus }: AppProps) {
+  if (window.location.pathname === learnPath || window.location.pathname.startsWith(learnPath + "/"))
+    return <LearnerJourney />;
+
+  return <main className="smoke-shell">
+    <h1>BM Boleh PWA scaffold</h1>
+    <p>This neutral page verifies the static app shell and versioned content fixture.</p>
+    <dl aria-label="Build information">
+      <div><dt>Build ID</dt><dd>{buildId}</dd></div>
+      <div><dt>Content pack</dt><dd>{pack.version}</dd></div>
+    </dl>
+    <p role="status">Neutral smoke route ready.</p>
+    {offlineStatus && <p role="status">{offlineStatus}</p>}
+    <a href={learnPath}>Open the learning journey</a>
+  </main>;
 }
