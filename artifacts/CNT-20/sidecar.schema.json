@@ -1,0 +1,461 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:bm-boleh:internal-candidate-evidence:v1",
+  "type": "object",
+  "properties": {
+    "format": {
+      "const": "bm-boleh-internal-candidate-evidence-v1"
+    },
+    "sourceIssue": {
+      "type": "string",
+      "minLength": 1
+    },
+    "reviewer": {
+      "type": "object",
+      "properties": {
+        "actorId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "roleId": {
+          "const": "content-review"
+        },
+        "runId": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "actorId",
+        "roleId",
+        "runId"
+      ],
+      "additionalProperties": false
+    },
+    "scope": {
+      "type": "object",
+      "properties": {
+        "days": {
+          "type": "string",
+          "minLength": 1
+        },
+        "qualifiedMalayEditor": {
+          "const": false
+        },
+        "learnerValidation": {
+          "const": false
+        },
+        "publicRightsClearance": {
+          "const": false
+        },
+        "internalProjection": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "days",
+        "qualifiedMalayEditor",
+        "learnerValidation",
+        "publicRightsClearance",
+        "internalProjection"
+      ],
+      "additionalProperties": false
+    },
+    "inputPins": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "path": {
+            "type": "string",
+            "minLength": 1
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "revision": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{40}$"
+          }
+        },
+        "required": [
+          "path",
+          "sha256",
+          "revision"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source": {
+            "type": "object"
+          },
+          "rights": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            },
+            "minItems": 1
+          },
+          "pin": {
+            "type": "object"
+          },
+          "permission": {
+            "enum": [
+              "structured-lexical-facts",
+              "attributed-spatial-reference"
+            ]
+          },
+          "licenseUrl": {
+            "type": "string",
+            "minLength": 1
+          },
+          "attribution": {
+            "type": "string",
+            "minLength": 1
+          },
+          "changes": {
+            "type": "string",
+            "minLength": 1
+          },
+          "scope": {
+            "type": "string",
+            "minLength": 1
+          },
+          "publicClearance": {
+            "const": "not-established"
+          }
+        },
+        "required": [
+          "id",
+          "source",
+          "rights",
+          "pin",
+          "permission",
+          "licenseUrl",
+          "attribution",
+          "changes",
+          "scope",
+          "publicClearance"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1
+    },
+    "history": {
+      "type": "object",
+      "properties": {
+        "sources": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        },
+        "editorialStatus": {
+          "type": "string",
+          "minLength": 1
+        },
+        "retainedIn": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        }
+      },
+      "required": [
+        "sources",
+        "editorialStatus",
+        "retainedIn"
+      ],
+      "additionalProperties": false
+    },
+    "findings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "severity": {
+            "enum": [
+              "S1",
+              "S2",
+              "S3",
+              "S4"
+            ]
+          },
+          "subjectId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "disposition": {
+            "type": "string",
+            "minLength": 1
+          },
+          "evidence": {
+            "type": "string",
+            "minLength": 1
+          },
+          "fixIssue": {
+            "type": "string",
+            "minLength": 1
+          },
+          "recheck": {
+            "type": [
+              "object",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "severity",
+          "subjectId",
+          "disposition",
+          "evidence",
+          "fixIssue",
+          "recheck"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "subjectType": {
+            "enum": [
+              "target",
+              "linguistic",
+              "step",
+              "answerVariant",
+              "transfer",
+              "highlight",
+              "spark"
+            ]
+          },
+          "subjectId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "contentSha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "sourcePath": {
+            "type": "string",
+            "minLength": 1
+          },
+          "authorId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "actorId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "roleId": {
+            "const": "content-review"
+          },
+          "runId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "decision": {
+            "enum": [
+              "provisional-internal",
+              "blocked"
+            ]
+          },
+          "sourceIds": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "history": {
+            "type": "object",
+            "properties": {
+              "evidenceIds": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "editorialReviewIds": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            },
+            "required": [
+              "evidenceIds",
+              "editorialReviewIds"
+            ],
+            "additionalProperties": false
+          },
+          "observed": {
+            "type": "object",
+            "minProperties": 1
+          },
+          "assessment": {
+            "type": "string",
+            "minLength": 1
+          },
+          "findingIds": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "effective": {
+            "type": "object",
+            "properties": {
+              "sourcePath": {
+                "type": "string",
+                "minLength": 1
+              },
+              "contentSha256": {
+                "type": "string",
+                "pattern": "^[a-f0-9]{64}$"
+              },
+              "decision": {
+                "const": "provisional-internal"
+              },
+              "authorId": {
+                "type": "string",
+                "minLength": 1
+              },
+              "observed": {
+                "type": "object",
+                "required": [
+                  "context",
+                  "model"
+                ],
+                "properties": {
+                  "context": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "model": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "additionalProperties": false
+              },
+              "editorialReviewIds": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "assessment": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "sourcePath",
+              "contentSha256",
+              "decision",
+              "authorId",
+              "observed",
+              "editorialReviewIds",
+              "assessment"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "subjectType",
+          "subjectId",
+          "contentSha256",
+          "sourcePath",
+          "authorId",
+          "actorId",
+          "roleId",
+          "runId",
+          "decision",
+          "sourceIds",
+          "history",
+          "observed",
+          "assessment",
+          "findingIds"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1
+    },
+    "lenses": {
+      "type": "object",
+      "properties": {
+        "language-source-evidence": {
+          "type": "string",
+          "minLength": 1
+        },
+        "static-graph-answer-integrity": {
+          "type": "string",
+          "minLength": 1
+        },
+        "temporal-release-review-state": {
+          "type": "string",
+          "minLength": 1
+        },
+        "learner-journey-transfer-recovery": {
+          "type": "string",
+          "minLength": 1
+        },
+        "process-portable-handoff": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "language-source-evidence",
+        "static-graph-answer-integrity",
+        "temporal-release-review-state",
+        "learner-journey-transfer-recovery",
+        "process-portable-handoff"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "format",
+    "sourceIssue",
+    "reviewer",
+    "scope",
+    "inputPins",
+    "sources",
+    "history",
+    "findings",
+    "records",
+    "lenses"
+  ],
+  "additionalProperties": false
+}
