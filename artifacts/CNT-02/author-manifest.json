@@ -1,0 +1,73 @@
+{
+  "issue": "https://github.com/benyue1978/fun-withus-bm-boleh/issues/129",
+  "actorId": "/root/eng04_finish",
+  "roleId": "content-author",
+  "runId": "not-exposed-by-runtime",
+  "status": "agent-review-pending",
+  "candidateStatus": "blocked",
+  "qualifiedMalayEditor": false,
+  "learnerValidation": false,
+  "output": {
+    "path": "content/drafts/cnt-02-sparks.json",
+    "sha256": "11c7990815ab4cc36eadc050f0382ea8f4aae0c721d7804f136ca7c6f512230b"
+  },
+  "pins": [
+    {
+      "path": "content/drafts/cnt-01-target-graph.json",
+      "sha256": "45146b48e0d468d2f825b6c4b5f850ca34f844bdfa54bfa257b7bd308e1acac7",
+      "revision": "b8ed880ae24581c0324f94ffbbf796337896f6e7"
+    },
+    {
+      "path": "artifacts/CNT-01/allocation.json",
+      "sha256": "5e5ca32aae13d94627738b17959f166e392ab3bf9091ccb13cd54966cd7b8c9d",
+      "revision": "b8ed880ae24581c0324f94ffbbf796337896f6e7"
+    },
+    {
+      "path": "content/schema/content.schema.v1.2.0.json",
+      "sha256": "559b3a031ff2a80edd860faa1d672ec91e11bf8dafb79511ced72a1485f4a8c8",
+      "revision": "b8ed880ae24581c0324f94ffbbf796337896f6e7"
+    },
+    {
+      "path": "content/templates/puzzle-template-contracts.v1.0.0.json",
+      "sha256": "a41d302bc3ec921339bb69df0b150912fea354888d6a60915ee568b218559cab",
+      "revision": "b8ed880ae24581c0324f94ffbbf796337896f6e7"
+    },
+    {
+      "path": "skills/bm-boleh-content-author/SKILL.md",
+      "sha256": "76146556c651727b04780774620691bed79c7261b4e08c056346216e8fde522f",
+      "revision": "b8ed880ae24581c0324f94ffbbf796337896f6e7"
+    },
+    {
+      "path": "skills/bm-boleh-content-review/SKILL.md",
+      "sha256": "e61d92f9bed3578ca7c10027de9720046eb18d3c8a6e7c2e1fa3ce7b104b27a2",
+      "revision": "b8ed880ae24581c0324f94ffbbf796337896f6e7"
+    },
+    {
+      "path": "skills/bm-boleh-content-operations/SKILL.md",
+      "sha256": "2da20060801145f77da0eef2649095bff4d98265dc3b6aefd2f38ff99150eb8d",
+      "revision": "b8ed880ae24581c0324f94ffbbf796337896f6e7"
+    }
+  ],
+  "wordCounts": [
+    {
+      "id": "spark-01",
+      "count": 186
+    },
+    {
+      "id": "spark-02",
+      "count": 183
+    },
+    {
+      "id": "spark-03",
+      "count": 196
+    }
+  ],
+  "blockers": [
+    "Independent review pending",
+    "Malay naturalness and register unverified",
+    "Historical CNT-01 PRPM rights unknown",
+    "Full pack and puzzle/transfer incomplete"
+  ],
+  "verification": "node artifacts/CNT-02/build.mjs",
+  "limits": "Fragment validation only. CC0 lexical senses and attributed CC BY corpus reference do not establish naturalness or qualified approval."
+}
