@@ -1,0 +1,124 @@
+{
+  "evidenceLinks": [
+    {
+      "id": "cnt09-evidence-spark-15-tiket",
+      "subjectType": "spark",
+      "subjectId": "spark-15",
+      "sourceId": "cnt08-source-l269860",
+      "locator": "L269860-S1, revision 2305398366",
+      "claim": "Lexical reference for tiket only. Original narrative and usage remain unreviewed."
+    },
+    {
+      "id": "cnt09-evidence-spark-15-penumpang",
+      "subjectType": "spark",
+      "subjectId": "spark-15",
+      "sourceId": "cnt08-source-l1453914",
+      "locator": "L1453914-S1, revision 2345810187",
+      "claim": "Lexical reference for penumpang only. Original narrative and usage remain unreviewed."
+    },
+    {
+      "id": "cnt09-evidence-spark-15-pemandu",
+      "subjectType": "spark",
+      "subjectId": "spark-15",
+      "sourceId": "cnt08-source-l673725",
+      "locator": "L673725-S1, revision 2347551752",
+      "claim": "Lexical reference for pemandu only. Original narrative and usage remain unreviewed."
+    },
+    {
+      "id": "cnt09-evidence-spark-15-feri",
+      "subjectType": "spark",
+      "subjectId": "spark-15",
+      "sourceId": "cnt08-source-l310784",
+      "locator": "L310784-S1, revision 2334350069",
+      "claim": "Lexical reference for feri only. Original narrative and usage remain unreviewed."
+    },
+    {
+      "id": "cnt09-evidence-spark-15-teksi",
+      "subjectType": "spark",
+      "subjectId": "spark-15",
+      "sourceId": "cnt08-source-l655218",
+      "locator": "L655218-S1, revision 2306034015",
+      "claim": "Lexical reference for teksi only. Original narrative and usage remain unreviewed."
+    },
+    {
+      "id": "cnt09-evidence-spark-16-laut",
+      "subjectType": "spark",
+      "subjectId": "spark-16",
+      "sourceId": "cnt08-source-l475094",
+      "locator": "L475094-S1, revision 2315119391",
+      "claim": "Lexical reference for laut only. Original narrative and usage remain unreviewed."
+    },
+    {
+      "id": "cnt09-evidence-spark-16-sungai",
+      "subjectType": "spark",
+      "subjectId": "spark-16",
+      "sourceId": "cnt08-source-l202840",
+      "locator": "L202840-S1, revision 2313991798",
+      "claim": "Lexical reference for sungai only. Original narrative and usage remain unreviewed."
+    },
+    {
+      "id": "cnt09-evidence-spark-16-jambatan",
+      "subjectType": "spark",
+      "subjectId": "spark-16",
+      "sourceId": "cnt08-source-l1398275",
+      "locator": "L1398275-S1, revision 2357403331",
+      "claim": "Lexical reference for jambatan only. Original narrative and usage remain unreviewed."
+    },
+    {
+      "id": "cnt09-evidence-spark-16-pulau",
+      "subjectType": "spark",
+      "subjectId": "spark-16",
+      "sourceId": "cnt08-source-l258531",
+      "locator": "L258531-S1, revision 2447370083",
+      "claim": "Lexical reference for pulau only. Original narrative and usage remain unreviewed."
+    },
+    {
+      "id": "cnt09-evidence-spark-16-pantai",
+      "subjectType": "spark",
+      "subjectId": "spark-16",
+      "sourceId": "cnt08-source-l408889",
+      "locator": "L408889-S1, revision 2315030065",
+      "claim": "Lexical reference for pantai only. Original narrative and usage remain unreviewed."
+    },
+    {
+      "id": "cnt09-evidence-spark-17-tiba",
+      "subjectType": "spark",
+      "subjectId": "spark-17",
+      "sourceId": "cnt08-source-l618695",
+      "locator": "L618695-S1, revision 2296845757",
+      "claim": "Lexical reference for tiba only. Original narrative and usage remain unreviewed."
+    },
+    {
+      "id": "cnt09-evidence-spark-17-pulang",
+      "subjectType": "spark",
+      "subjectId": "spark-17",
+      "sourceId": "cnt08-source-l676001",
+      "locator": "L676001-S1, revision 2355441690",
+      "claim": "Lexical reference for pulang only. Original narrative and usage remain unreviewed."
+    },
+    {
+      "id": "cnt09-evidence-spark-17-singgah",
+      "subjectType": "spark",
+      "subjectId": "spark-17",
+      "sourceId": "cnt08-source-l1711838",
+      "locator": "L1711838-S1, revision 2574757474",
+      "claim": "Lexical reference for singgah only. Original narrative and usage remain unreviewed."
+    },
+    {
+      "id": "cnt09-evidence-spark-17-naik",
+      "subjectType": "spark",
+      "subjectId": "spark-17",
+      "sourceId": "cnt08-source-l1321304",
+      "locator": "L1321304-S1, revision 2297136622",
+      "claim": "Lexical reference for naik only. Original narrative and usage remain unreviewed."
+    },
+    {
+      "id": "cnt09-evidence-spark-17-turun",
+      "subjectType": "spark",
+      "subjectId": "spark-17",
+      "sourceId": "cnt08-source-l1320762",
+      "locator": "L1320762-S1, revision 2286134583",
+      "claim": "Lexical reference for turun only. Original narrative and usage remain unreviewed."
+    }
+  ]
+}
