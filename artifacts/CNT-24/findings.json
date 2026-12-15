@@ -1,0 +1,26 @@
+[
+  {
+    "id": "CNT24-R1",
+    "severity": "S2",
+    "evidence": "edition-30-puzzle-01-step-05 asks whether the particular shirt is blue. The accepted expression 'Ada baju warna biru?' asks whether a blue shirt is available. The answer and context differ in intent.",
+    "disposition": "fixed",
+    "fixReference": "18e5847e1bfb3b8f0e78129d34716e921ad94464",
+    "owner": "CNT-16 author via CNT-28 correction",
+    "recheck": {
+      "actorId": "/root/eng04_finish",
+      "roleId": "content-review",
+      "runId": "not-exposed-by-runtime",
+      "result": "verified",
+      "evidence": "The replacement for edition-30-puzzle-01-step-05 asks \u201cAdakah baju itu berwarna biru?\u201d about the specific shirt. The other expression asks for a larger size; swapped pairs still reject. Verified the original checksum and CNT-28 independent review."
+    }
+  },
+  {
+    "id": "CNT24-R2",
+    "severity": "S3",
+    "evidence": "Narrative register and regional naturalness remain unassessed. Spark 30's 'namanya' on the medicine label can be read ambiguously.",
+    "disposition": "deferred",
+    "fixReference": null,
+    "owner": "qualified Malay editor before public beta",
+    "recheck": "Bounded agent review covers the linked lexical senses and narrative sequence only."
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "179": {
+    "path": "artifacts/CNT-20/sidecar.json",
+    "acceptedMainRevision": "5f777ce3d01bac2473f35069e2da9fb96f69c76c",
+    "sha256": "c21138d5ea0a26f1ede2f53b7c172e764e0d737b052d05d6890a36d4e83facd1"
+  },
+  "180": {
+    "path": "artifacts/CNT-21/evidence.json",
+    "acceptedMainRevision": "d8162f5414b61e19d3e318c0d68e4b687805ac08",
+    "sha256": "7faf21cc5e0d49be4872178dcf2403dce1aded09f7ba392cb8c344a35131830a"
+  },
+  "182": {
+    "path": "artifacts/CNT-23/sidecar.json",
+    "acceptedMainRevision": "e50d05a02d2de92328ac1be72b96811afff96af0",
+    "sha256": "a193bc3657eff76eaa117ba343cbf56aee24c45618b10997c304facfc840a219"
+  },
+  "192": {
+    "path": "artifacts/CNT-22/evidence.json",
+    "acceptedMainRevision": "18e5847e1bfb3b8f0e78129d34716e921ad94464",
+    "sha256": "115ddbe9ebe0552e8cdfc6e9e5a82047e031a554d3836a86a24dc5c6070cf57b"
+  }
+}

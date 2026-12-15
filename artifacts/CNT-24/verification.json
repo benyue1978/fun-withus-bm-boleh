@@ -1,0 +1,72 @@
+{
+  "baseline": "e50d05a02d2de92328ac1be72b96811afff96af0",
+  "scope": "Internal provisional evidence only",
+  "counts": {
+    "newObjects": 44,
+    "puzzles": 2,
+    "steps": 10,
+    "answerVariants": 20,
+    "sparks": 2,
+    "highlights": 10,
+    "reuseLinks": 10,
+    "existingObjects": 40,
+    "sourceRecords": 10,
+    "effectiveObjects": 4
+  },
+  "checks": [
+    {
+      "command": "node artifacts/CNT-24/build.mjs --check",
+      "result": "pass"
+    },
+    {
+      "command": "node artifacts/CNT-24/verify.mjs --ready",
+      "result": "pass",
+      "negativeCases": 7
+    },
+    {
+      "command": "pnpm exec eslint artifacts/CNT-24/*.mjs",
+      "result": "pass"
+    },
+    {
+      "command": "python3 artifacts/CNT-16/verify-sources.py",
+      "result": "pass"
+    },
+    {
+      "command": "python3 artifacts/CNT-17/verify-sources.py",
+      "result": "pass"
+    },
+    {
+      "command": "node artifacts/CNT-16/verify.mjs",
+      "result": "pass"
+    },
+    {
+      "command": "node artifacts/CNT-17/verify.mjs",
+      "result": "pass"
+    },
+    {
+      "command": "node artifacts/CNT-28/verify.mjs",
+      "result": "pass"
+    },
+    {
+      "command": "pnpm lint",
+      "result": "pass"
+    },
+    {
+      "command": "pnpm typecheck",
+      "result": "pass"
+    },
+    {
+      "command": "pnpm unit",
+      "result": "pass"
+    },
+    {
+      "command": "pnpm content-audit",
+      "result": "pass"
+    },
+    {
+      "command": "pnpm build",
+      "result": "pass"
+    }
+  ],
+  "limits": "No qualified Malay approval, public rights clearance or learner validation is established. Browser smoke is covered by required hosted CI."
+}

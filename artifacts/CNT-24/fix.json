@@ -1,0 +1,16 @@
+{
+  "issue": 193,
+  "backlogId": "CNT-28",
+  "acceptedMainRevision": "18e5847e1bfb3b8f0e78129d34716e921ad94464",
+  "overlayPath": "content/overrides/cnt-28-answer-routes.json",
+  "overlaySha256": "c7e1507d730524917fc5bb646205f914696e91f9a716a7caf91d3dc9d9124c46",
+  "reviewPath": "artifacts/CNT-28/review.json",
+  "reviewSha256": "ce5f73a26a0f2ae7e3d73c8342cc53a3adbb742a4330789b0dcfd26524ed4178",
+  "recheck": {
+    "actorId": "/root/eng04_finish",
+    "roleId": "content-review",
+    "runId": "not-exposed-by-runtime",
+    "result": "verified",
+    "evidence": "The replacement for edition-30-puzzle-01-step-05 asks \u201cAdakah baju itu berwarna biru?\u201d about the specific shirt. The other expression asks for a larger size; swapped pairs still reject. Verified the original checksum and CNT-28 independent review."
+  }
+}
