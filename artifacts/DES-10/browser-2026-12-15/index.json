@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-15",
+  "browser": "Chromium 159.0.8154.6",
+  "viewport": [
+    390,
+    844
+  ],
+  "entries": [
+    {
+      "name": "pre-release",
+      "sha256": "2f6f5f43593f4620ca60a16e91e69c8907bf953b3e1007067d69b2762d0ad3a4"
+    },
+    {
+      "name": "hint",
+      "sha256": "99783f6e23b16287565a0c83d3b9c828aaa04f09625585232360a93819b2f2f2"
+    },
+    {
+      "name": "returning",
+      "sha256": "d5af74978b04e2770ecf059772d8239c2f3e3ad959c3a43a883f44f4eefba60f"
+    },
+    {
+      "name": "five-due",
+      "sha256": "f54a6433bf5e24bf4cf27f89103b1c46dfb9e57f617fb03a8ea23ccf5b448bc5"
+    },
+    {
+      "name": "single-due",
+      "sha256": "fb5618bc66d65ea8b66eb2d2b90aabfc2d340b0578c627ac82513835a2cd3f1c"
+    },
+    {
+      "name": "pending-journal",
+      "sha256": "0dc8045eb25181e7eaf7009068bedb485e5158d94ade79f9153e5e91092cc553"
+    },
+    {
+      "name": "pending-memory",
+      "sha256": "f508bea5a6fddb01ccd88a8e6674f98483ac506808db4b700c206321f395f1ba"
+    }
+  ]
+}

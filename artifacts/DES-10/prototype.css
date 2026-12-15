@@ -1,0 +1,8 @@
+.study-tools{padding:12px 16px;background:#fffdf3;border-bottom:2px solid #246c79}
+#starts{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}
+#starts button{font-size:14px;min-height:44px;padding:6px 10px}
+article{max-width:960px}
+article section{margin:16px 0}
+article button[aria-pressed=true]{background:#f3c94d;border-color:#112f37}
+.status{border-left:4px solid #246c79;padding-left:12px}
+article .choices button{width:100%}
