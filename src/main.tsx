@@ -9,7 +9,7 @@ if (!rootElement) {
 }
 
 const root = createRoot(rootElement);
-const contentUrl = new URL("content/smoke-pack.v1.json", new URL(import.meta.env.BASE_URL, window.location.origin));
+const contentUrl = new URL(`content/smoke-pack/${import.meta.env.VITE_CONTENT_PACK_VERSION}.json`, new URL(import.meta.env.BASE_URL, window.location.origin));
 
 async function start() {
   let pack: RuntimePack;
@@ -21,20 +21,63 @@ async function start() {
 
     pack = (await response.json()) as RuntimePack;
   } catch {
-    root.render(<p role="alert">The local app shell could not load its versioned fixture.</p>);
+    root.render(<p role="alert">The content cache is unavailable or incomplete. Reconnect to load the content. Your local progress remains on this device.</p>);
     return;
   }
 
-  root.render(<App buildId={import.meta.env.VITE_BUILD_ID} pack={pack} />);
+  let cacheStatus = "";
+  const render = () => root.render(<App buildId={import.meta.env.VITE_BUILD_ID} pack={pack} offlineStatus={cacheStatus} />);
+  const report = (status: string) => { cacheStatus = status; render(); };
+  render();
 
   if (import.meta.env.PROD && "serviceWorker" in navigator) {
+    const staleKey = "bm-boleh-offline-stale-build";
+    const staleBuild = () => { try { return localStorage.getItem(staleKey); } catch { return null; } };
+    const updateFailed = () => {
+      try { localStorage.setItem(staleKey, import.meta.env.VITE_BUILD_ID); } catch { /* Storage may be disabled. */ }
+      report("The content update could not be saved. The previous cached version remains available if complete.");
+    };
+    const statusFor = (type: string, build?: string) => {
+      if (type === "OFFLINE_CACHE_READY") {
+        const stale = staleBuild();
+        if (stale && build && stale !== build) {
+          try { localStorage.removeItem(staleKey); } catch { /* Storage may be disabled. */ }
+        }
+        if (stale && stale === build)
+          report("The content update could not be saved. The previous cached version remains available if complete.");
+        else report(navigator.onLine ? "Offline content is ready." : "Offline. Cached content is available.");
+      }
+      if (type === "OFFLINE_CACHE_UPDATE_FAILED") updateFailed();
+      if (type === "OFFLINE_CACHE_INCOMPLETE")
+        report("Some offline content is unavailable. Reconnect to repair the cache.");
+    };
+    navigator.serviceWorker.addEventListener("message", event => {
+      if (event.data && typeof event.data.type === "string") statusFor(event.data.type, event.data.buildId);
+    });
+    const requestStatus = () => navigator.serviceWorker.controller?.postMessage({ type: "OFFLINE_CACHE_STATUS" });
+    navigator.serviceWorker.addEventListener("controllerchange", requestStatus);
+    window.addEventListener("offline", () => report("Offline. Checking cached content."));
+    window.addEventListener("online", requestStatus);
+    requestStatus();
+    if (!navigator.onLine && navigator.serviceWorker.controller) return;
     const workerUrl = new URL("sw.js", new URL(import.meta.env.BASE_URL, window.location.origin));
-    workerUrl.searchParams.set("build", import.meta.env.VITE_BUILD_ID);
-    workerUrl.searchParams.set("pack", pack.version);
     try {
-      await navigator.serviceWorker.register(workerUrl, { scope: import.meta.env.BASE_URL });
-    } catch (error) {
-      console.warn("Offline shell caching is unavailable in this browser session.", error);
+      const registration = await navigator.serviceWorker.register(workerUrl, { scope: import.meta.env.BASE_URL });
+      const watch = () => {
+        const installing = registration.installing;
+        installing?.addEventListener("statechange", () => {
+          if (installing.state === "redundant") {
+            if (registration.active) updateFailed();
+            else report("Offline caching is unavailable. Reconnect to try again.");
+          }
+          if (installing.state === "activated") requestStatus();
+        });
+      };
+      watch();
+      registration.addEventListener("updatefound", watch);
+      requestStatus();
+    } catch {
+      report("Offline caching is unavailable. Reconnect to try again.");
     }
   }
 }
