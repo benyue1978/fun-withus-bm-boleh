@@ -1,0 +1,100 @@
+{
+  "format": "bm-boleh-qa-04-v1",
+  "issue": "https://github.com/benyue1978/fun-withus-bm-boleh/issues/156",
+  "sourceRevision": "785acae5f021d127a136401ac0e66f9f2bd01211",
+  "result": "pass",
+  "pins": [
+    {
+      "path": "content/packs/bm-boleh-internal-v1.json",
+      "sha256": "889c214df6ada9f9e7e9b136515d682f036bb4cbd0b2171f34d97aa720d70e22"
+    },
+    {
+      "path": "content/runtime-candidate.json",
+      "sha256": "d973107acce3d766f29357a829fbd0ea329c7625d02716581dad17c020dc8c37"
+    },
+    {
+      "path": "content/schema/content.schema.v1.2.0.json",
+      "sha256": "559b3a031ff2a80edd860faa1d672ec91e11bf8dafb79511ced72a1485f4a8c8"
+    },
+    {
+      "path": "artifacts/CNT-18/audit.json",
+      "sha256": "7af6f47893042d3ab9fcfae6ed163a0055605d24566a5bec78801185b4258de8"
+    },
+    {
+      "path": "artifacts/CNT-18/allocation.json",
+      "sha256": "a324b12896f29fca8d6711328296933fed879774a6aea5c50a0ad190941bfcdd"
+    },
+    {
+      "path": "artifacts/CNT-18/subject-bindings.json",
+      "sha256": "fc81c9f14ad5410c89a95f74192c707ed8973fa39fc72c8b896a0c8f98c469ea"
+    },
+    {
+      "path": "artifacts/CNT-18/rights-scope.json",
+      "sha256": "1bd6135d04d98bc7c643ace65a724cf8332501f4735010e1ff5d9a568887d904"
+    },
+    {
+      "path": "artifacts/PACK-02/review.json",
+      "sha256": "e1174bdd2e38b1d6df68f7f77dcb9bd3199ade2f07a1a9d903bd487f6986c388"
+    },
+    {
+      "path": "artifacts/PACK-02/release-bindings.json",
+      "sha256": "72bcba3bd6c68a5e00ce9b3e5a08a8f5eeffcbb38774f58f4b646f5fb2363268"
+    },
+    {
+      "path": "tools/content-audit/audit.mjs",
+      "sha256": "78edb36a59f729221a3c9f85146ddc0aabd55102145f0aafe03742ac2bdce94d"
+    },
+    {
+      "path": "tools/content-release/gate.mjs",
+      "sha256": "c96991ad48598f964b10e7f4c0b8db9efa76eb0640031a6b3804e09d0ccd7ce0"
+    },
+    {
+      "path": "scripts/learner-projection.mjs",
+      "sha256": "2de3c643de9fa80c25f4aa4eb263fa9784e0b01872e66f161d88a68d6cf8b809"
+    },
+    {
+      "path": "scripts/evaluation-manifest.mjs",
+      "sha256": "7ad44952f71819833aa26846aedf4d257d759e31f3da5924badc169448db9563"
+    },
+    {
+      "path": "src/domain/response-evaluator.ts",
+      "sha256": "7f8de4498aee6532ecdfd565c12a2146e4e63f1ca14fa58baed22329b2c78091"
+    }
+  ],
+  "packSha256": "889c214df6ada9f9e7e9b136515d682f036bb4cbd0b2171f34d97aa720d70e22",
+  "contentChecksum": "6b74f41a1faacd11653f0b2594d447f41b79b3dc9378620db25ef68c8dcdd732",
+  "totals": {
+    "editions": 30,
+    "puzzles": 30,
+    "steps": 150,
+    "targets": 140,
+    "linguisticRecords": 280,
+    "transfers": 140,
+    "sparks": 30,
+    "highlights": 150,
+    "sourceRecords": 140,
+    "reviewedSubjects": 1203
+  },
+  "templateAssignments": {
+    "situation-register.v1": 7,
+    "word-form-meaning.v1": 7,
+    "sentence-ordering.v1": 8,
+    "context-expression-matching.v1": 8
+  },
+  "typedRoutes": 313,
+  "wordCountRange": [
+    183,
+    214
+  ],
+  "structuralStatus": "pass",
+  "candidateStatus": "recorded-fields-clear",
+  "errors": [],
+  "blockers": [],
+  "publicRelease": "blocked",
+  "qualifiedEditor": "not-assessed",
+  "learnerValidation": "pending",
+  "limits": [
+    "This checks recorded schema, references, provenance, counts, word counts and typed routes for the exact internal candidate.",
+    "Recorded decisions do not establish language quality, reviewer identity, public rights clearance or real learner outcomes."
+  ]
+}
