@@ -10,8 +10,8 @@ type Projection = { editions: { id: string; puzzleInstanceId: string; sparkId: s
   sparks: { id: string; highlightRefIds: string[] }[]; highlightRefs: { id: string; targetId: string; sparkId: string }[] };
 
 /** Connect the selected edition's linked story to the verified opening store. */
-export function JourneyEditionSpark({ editionId, loadBundle, onExit, onPendingChange }: {
-  editionId: string; loadBundle: JourneyBundleLoader; onExit: () => void; onPendingChange: (pending: boolean) => void;
+export function JourneyEditionSpark({ editionId, targetId, loadBundle, onExit, onPendingChange }: {
+  editionId: string; targetId?: string; loadBundle: JourneyBundleLoader; onExit: () => void; onPendingChange: (pending: boolean) => void;
 }) {
   const [repo] = useState(() => new IndexedDBProgressRepository());
   const [store] = useState(() => new EditionOpenStore(repo));
@@ -24,13 +24,13 @@ export function JourneyEditionSpark({ editionId, loadBundle, onExit, onPendingCh
       const edition = p.editions.find(e => e.id === editionId);
       const puzzle = p.puzzles.find(x => x.id === edition?.puzzleInstanceId);
       const spark = p.sparks.find(x => x.id === edition?.sparkId);
-      const ref = p.highlightRefs.find(r => r.sparkId === spark?.id && spark?.highlightRefIds.includes(r.id)
+    const ref = p.highlightRefs.find(r => (!targetId || r.targetId === targetId) && r.sparkId === spark?.id && spark?.highlightRefIds.includes(r.id)
         && puzzle?.steps.some(s => s.targetId === r.targetId));
       if (!ref) throw new Error("Missing story");
       if (!cancelled) setData({ projection, targetId: ref.targetId });
     }).catch(() => { if (!cancelled) setFailed(true); });
     return () => { cancelled = true; void repo.close(); };
-  }, [editionId, loadBundle, repo]);
+  }, [editionId, targetId, loadBundle, repo]);
   const opened = useCallback((ref: Pick<EditionOpen, "editionId" | "sparkId" | "contentVersionId" | "packChecksum">) =>
     store.open(ref), [store]);
   if (failed) return <section><h1>Story unavailable</h1><p role="alert">The linked story could not be loaded.</p>

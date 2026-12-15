@@ -23,10 +23,11 @@ export interface SparkReadingProps {
 
 const record = (v: unknown): v is Record<string, unknown> => typeof v === "object" && v !== null && !Array.isArray(v);
 const text = (v: unknown): v is string => typeof v === "string" && v.trim().length > 0;
-type SparkView = { title: string; body: string[]; start: number; end: number; gloss: string; versionId: string; sparkId: string; highlightId: string; locale: string };
+type SparkView = { title: string; body: string[]; start: number; end: number; gloss: string; versionId: string; packChecksum: string; sparkId: string; highlightId: string; locale: string };
 
 async function sparkView(projection: unknown, editionId: string, targetId: string): Promise<SparkView | null> {
   if (!record(projection) || !record(projection.contentVersionRef) || !text(projection.contentVersionRef.id)
+    || typeof projection.contentVersionRef.checksum !== "string" || !/^[a-f0-9]{64}$/.test(projection.contentVersionRef.checksum)
     || !Array.isArray(projection.editions) || !Array.isArray(projection.sparks)
     || !Array.isArray(projection.highlightRefs) || !Array.isArray(projection.targets) || !Array.isArray(projection.puzzles)) return null;
   const editions = projection.editions.filter(e => record(e) && e.id === editionId);
@@ -57,18 +58,21 @@ async function sparkView(projection: unknown, editionId: string, targetId: strin
   const checksum = Array.from(new Uint8Array(digest), n => n.toString(16).padStart(2, "0")).join("");
   if (checksum !== ref.bodyChecksum) return null;
   return { title: spark.title, body, start, end, gloss: gloss.text, versionId: projection.contentVersionRef.id,
+    packChecksum: projection.contentVersionRef.checksum,
     sparkId: spark.id, highlightId: ref.id, locale: ref.locale };
 }
 
 /** The caller owns the validated projection and the local repository lifetime. */
 export function SparkReading(props: SparkReadingProps) {
   const version = record(props.projection) && record(props.projection.contentVersionRef) ? props.projection.contentVersionRef.id : null;
-  return <SparkSession key={JSON.stringify([props.profileId, version, props.editionId, props.targetId])} {...props} />;
+  const checksum = record(props.projection) && record(props.projection.contentVersionRef) ? props.projection.contentVersionRef.checksum : null;
+  return <SparkSession key={JSON.stringify([props.profileId, version, checksum, props.editionId, props.targetId])} {...props} />;
 }
 
 function SparkSession({ projection, editionId, targetId, profileId, repository, createId, nowUtc, onPendingChange, onOpened, onFinish, onExit }: SparkReadingProps) {
   const [view, setView] = useState<SparkView | null | undefined>(undefined);
   const [saved, setSaved] = useState<SavedTarget | null>(null);
+  const [otherSaved, setOtherSaved] = useState(false);
   const [pending, setPending] = useState<{ action: SaveAction; outcome: WriteOutcome | null } | null>(null);
   const [ready, setReady] = useState(false);
   const [error, setError] = useState("");
@@ -93,7 +97,10 @@ function SparkSession({ projection, editionId, targetId, profileId, repository, 
           repository.readSavedTargets(profileId), repository.recoverPendingActions(),
         ]);
         if (cancelled) return;
-        setSaved(items.find(item => item.targetId === targetId) ?? null);
+        const prior = items.find(item => item.targetId === targetId);
+        const matches = prior && prior.contentVersionId === resolved.versionId && prior.packChecksum === resolved.packChecksum
+          && prior.contextRef === resolved.highlightId;
+        setSaved(matches ? prior : null); setOtherSaved(!!prior && !matches);
         const recovered = actions.filter((a): a is SaveAction => (a.kind === "save-target" || a.kind === "unsave-target")
           && a.profileId === profileId && a.savedTarget.targetId === targetId);
         if (recovered.length > 1) throw new Error("Conflicting pending actions");
@@ -155,8 +162,10 @@ function SparkSession({ projection, editionId, targetId, profileId, repository, 
       // Read back the actual record, since an existing save may retain a different ID.
       const items = await repository.readSavedTargets(profileId);
       if (!mounted.current) return;
-      const current = items.find(item => item.targetId === targetId) ?? null;
-      setSaved(current);
+      const current = items.find(item => item.targetId === targetId);
+      const matches = current && view && current.contentVersionId === view.versionId && current.packChecksum === view.packChecksum
+        && current.contextRef === view.highlightId;
+      setSaved(matches ? current : null); setOtherSaved(!!current && !matches);
       setPending(null);
     } catch {
       if (mounted.current) {
@@ -169,10 +178,10 @@ function SparkSession({ projection, editionId, targetId, profileId, repository, 
     }
   };
   const toggleSave = () => {
-    if (!view || !ready || inFlight.current || pending) return;
+    if (!view || !ready || otherSaved || inFlight.current || pending) return;
     const instant = nowUtc();
     const item: SavedTarget = saved ?? { id: createId(), profileId, targetId,
-      contextRef: view.highlightId, contentVersionId: view.versionId, createdAt: instant };
+      contextRef: view.highlightId, contentVersionId: view.versionId, packChecksum: view.packChecksum, createdAt: instant };
     const action: SaveAction = { id: createId(), profileId, occurredAt: instant,
       kind: saved ? "unsave-target" : "save-target", savedTarget: item };
     void perform(action, false);
@@ -194,12 +203,13 @@ function SparkSession({ projection, editionId, targetId, profileId, repository, 
         <button type="button" onClick={() => setOpenAttempt(n => n + 1)}>Retry story progress</button></div>}
       {openStatus === "pending" && <p role="status">Saving story progress…</p>}
       {pending ? <button type="button" disabled={busy} onClick={() => void perform(pending.action, pending.outcome !== null)}>Retry {pending.action.kind === "save-target" ? "save" : "undo"}</button>
-        : <button className="spark-reading__save" type="button" disabled={!ready || busy} onClick={toggleSave}>{saved ? "Undo save" : "Save to Pocket"}</button>}
+        : <button className="spark-reading__save" type="button" disabled={!ready || busy || otherSaved} onClick={toggleSave}>{saved ? "Undo save" : "Save to Pocket"}</button>}
       <p role="status">{busy ? "Confirming local change…" : pending
         ? pending.outcome?.kind === "journaled-pending" ? "Change pending in the local journal. Retry to confirm."
           : pending.outcome?.kind === "memory-only-pending" ? "Change is only in this session. Reloading or closing may lose it."
             : "Change not confirmed."
-        : saved ? "Saved to Pocket." : ready ? "Not saved to Pocket." : ""}</p>
+        : otherSaved ? "A saved record belongs to another version. Manage it in Pocket."
+          : saved ? "Saved to Pocket." : ready ? "Not saved to Pocket." : ""}</p>
       {error && <p role="alert">{error}</p>}
       <button type="button" disabled={busy || !!pending || (!!onOpened && openStatus !== "saved")} onClick={onFinish}>Finish edition</button>
       <button type="button" disabled={busy || !!pending || openStatus === "pending" || openStatus === "failed"} onClick={onExit}>Back to today</button>

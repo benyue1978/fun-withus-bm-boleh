@@ -180,7 +180,8 @@ test("a pending Spark change restores on an offline reload of the learner route"
     const instant = new Date().toISOString();
     const result = await repo.saveTarget({ id: "pending-spark", kind: "save-target", profileId: "local-profile",
       occurredAt: instant, savedTarget: { id: "pending-record", profileId: "local-profile", targetId: "target-001",
-        contextRef: "edition-01-highlight-1", contentVersionId: projection.contentVersionRef.id, createdAt: instant } });
+        contextRef: "edition-01-highlight-1", contentVersionId: projection.contentVersionRef.id,
+        packChecksum: projection.contentVersionRef.checksum, createdAt: instant } });
     await repo.close();
     return result.kind;
   })).toBe("journaled-pending");
