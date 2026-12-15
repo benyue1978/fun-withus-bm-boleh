@@ -1,6 +1,6 @@
 {
   "result": "pass",
-  "draftSha256": "1b64658daec4cbd6c027d39b63e623583436b4e693887e3d9557b9973c35f43d",
+  "draftSha256": "1a52a37d0efca8075d21cd66ffb428cf5412c1d7063229cbeef480c062f25f6c",
   "targets": 20,
   "examples": 40,
   "steps": 20,
@@ -67,7 +67,7 @@
     {
       "stepId": "edition-20-puzzle-01-step-02",
       "prompt": 7,
-      "transfer": 9
+      "transfer": 14
     },
     {
       "stepId": "edition-20-puzzle-01-step-03",

@@ -278,8 +278,8 @@
     ],
     "hint1": "Mulakan dengan orang yang bergerak.",
     "hint2": "Letakkan dari rumah selepas keluar.",
-    "transfer": "Anda mahu memberitahu rakan bahawa anda akan meninggalkan pejabat.",
-    "model": "Saya keluar dari pejabat sekarang.",
+    "transfer": "Anda mahu mengarahkan tetamu menggunakan pintu di sebelah kanan untuk keluar. Bina satu arahan.",
+    "model": "Sila keluar melalui pintu di sebelah kanan.",
     "acceptReason": "Ayat menyebut dia, keluar, kemudian dari rumah.",
     "rejectReason": "Frasa dari rumah mengikuti kata kerja keluar."
   },
@@ -364,7 +364,7 @@
     "transfer": "Anda mahu memberitahu rakan bahawa anda akan tiba lewat di hotel.",
     "model": "Saya akan tiba lewat di hotel.",
     "acceptReason": "Frasa bas itu diikuti lewat hari ini.",
-    "rejectReason": "Kata lewat hadir sebelum hari ini."
+    "rejectReason": "Dalam frasa bas itu, itu mengikuti bas. Letakkan lewat sebelum hari ini."
   },
   {
     "form": "kunci",

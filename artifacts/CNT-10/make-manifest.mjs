@@ -55,8 +55,9 @@ const manifest = {
   dependencies, outputs: outputPaths.map((path) => ({ path, sha256: sha(path) })),
   reviewFindings: [
     { id: 'CNT10-R1', severity: 'S2', disposition: reviewed ? 'fixed-verified' : 'fixed-awaiting-independent-recheck', priorRevision: '22d2946e16e0e8b8ec51a2a09128ca53519c54e5', evidence: 'Replaced generic rationale and feedback with specific response contrasts for all 20 steps.' },
-    { id: 'CNT10-R2', severity: 'S2', disposition: reviewed ? 'fixed-verified' : 'fixed-awaiting-independent-recheck', priorRevision: '22d2946e16e0e8b8ec51a2a09128ca53519c54e5', evidence: 'Reauthored junction and waiting transfers as different communicative tasks.' },
+    { id: 'CNT10-R2', severity: 'S2', disposition: reviewed ? 'fixed-verified' : 'fixed-awaiting-independent-recheck', priorRevision: '22d2946e16e0e8b8ec51a2a09128ca53519c54e5', evidence: 'Reauthored junction, exit and waiting transfers as different communicative tasks.' },
     { id: 'CNT10-R3', severity: 'S2', disposition: reviewed ? 'fixed-verified' : 'fixed-awaiting-independent-recheck', priorRevision: '22d2946e16e0e8b8ec51a2a09128ca53519c54e5', evidence: 'The address model now supplies a fictional address.' },
+    { id: 'CNT10-R4', severity: 'S3', disposition: 'fixed-awaiting-independent-recheck', priorRevision: '5b1ed2119fd39f3456750d6a03ef1008b1c8436d', evidence: 'Ordering feedback now also identifies the position of itu after bas.' },
   ],
   blockers: ['Original copy, context and register unreviewed by a qualified editor',
     'Qualified Malay-editor review, rights clearance and real learner validation remain separate gates',

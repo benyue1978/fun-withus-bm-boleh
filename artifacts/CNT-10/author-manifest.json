@@ -187,11 +187,11 @@
   "outputs": [
     {
       "path": "content/drafts/cnt-10-arc3.json",
-      "sha256": "1b64658daec4cbd6c027d39b63e623583436b4e693887e3d9557b9973c35f43d"
+      "sha256": "1a52a37d0efca8075d21cd66ffb428cf5412c1d7063229cbeef480c062f25f6c"
     },
     {
       "path": "artifacts/CNT-10/copy.json",
-      "sha256": "ced4f44ac35f3b0a11d80a645a14656aacaa2046f7fff5942942b2e1c435502a"
+      "sha256": "1be667ea5d9882ba288cb3adb061489f6613e13c68f00e79310d0d6af1d10fc0"
     },
     {
       "path": "artifacts/CNT-10/source-pins.json",
@@ -219,7 +219,7 @@
     },
     {
       "path": "artifacts/CNT-10/verification.json",
-      "sha256": "70d0dab102d1e26ac31d87a794b326035b4b2ee79c04ce0a659359c3f88db0ca"
+      "sha256": "1351912635ae7dc8e3621d626fc12fcbf6e02e119067c6be018d6e73cb56979d"
     },
     {
       "path": "artifacts/CNT-10/build.mjs",
@@ -239,7 +239,7 @@
     },
     {
       "path": "artifacts/CNT-10/render-verification.json",
-      "sha256": "73bfafb5e424d2d2429ffa01fbaeb707b494823a92b5046b5c91109255ebeff7"
+      "sha256": "fe7b7bc8bb8b510019ba20c1ef78cfd9575814e63f7278485f64dc0bc265090f"
     },
     {
       "path": "artifacts/CNT-10/word-count.mjs",
@@ -251,7 +251,7 @@
     },
     {
       "path": "artifacts/CNT-10/make-manifest.mjs",
-      "sha256": "02b7909d95e733a39d626c7b278368202ab89ee6cbd0ddf57d49648afabeb8e4"
+      "sha256": "229968a725e503ef3021da92181bb691b90086f710769e9b1548f2144651d2f2"
     }
   ],
   "reviewFindings": [
@@ -267,7 +267,7 @@
       "severity": "S2",
       "disposition": "fixed-awaiting-independent-recheck",
       "priorRevision": "22d2946e16e0e8b8ec51a2a09128ca53519c54e5",
-      "evidence": "Reauthored junction and waiting transfers as different communicative tasks."
+      "evidence": "Reauthored junction, exit and waiting transfers as different communicative tasks."
     },
     {
       "id": "CNT10-R3",
@@ -275,6 +275,13 @@
       "disposition": "fixed-awaiting-independent-recheck",
       "priorRevision": "22d2946e16e0e8b8ec51a2a09128ca53519c54e5",
       "evidence": "The address model now supplies a fictional address."
+    },
+    {
+      "id": "CNT10-R4",
+      "severity": "S3",
+      "disposition": "fixed-awaiting-independent-recheck",
+      "priorRevision": "5b1ed2119fd39f3456750d6a03ef1008b1c8436d",
+      "evidence": "Ordering feedback now also identifies the position of itu after bas."
     }
   ],
   "blockers": [

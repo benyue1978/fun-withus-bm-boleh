@@ -3502,7 +3502,7 @@
                 ]
               },
               "decision": "reject",
-              "rationale": "Kata lewat hadir sebelum hari ini.",
+              "rationale": "Dalam frasa bas itu, itu mengikuti bas. Letakkan lewat sebelum hari ini.",
               "feedbackRefId": "edition-20-puzzle-01-step-05-feedback-reject",
               "editorialReviewIds": [
                 "edition-20-puzzle-01-step-05-answer-reject-editorial"
@@ -3532,7 +3532,7 @@
             {
               "id": "edition-20-puzzle-01-step-05-feedback-reject",
               "locale": "ms-MY",
-              "text": "Kata lewat hadir sebelum hari ini."
+              "text": "Dalam frasa bas itu, itu mengikuti bas. Letakkan lewat sebelum hari ini."
             }
           ]
         }
@@ -4185,8 +4185,8 @@
     {
       "id": "edition-20-review-2",
       "targetId": "lex-bm-keluar-001",
-      "transferContext": "Anda mahu memberitahu rakan bahawa anda akan meninggalkan pejabat.",
-      "answerModel": "Saya keluar dari pejabat sekarang.",
+      "transferContext": "Anda mahu mengarahkan tetamu menggunakan pintu di sebelah kanan untuk keluar. Bina satu arahan.",
+      "answerModel": "Sila keluar melalui pintu di sebelah kanan.",
       "introducedByEditionId": "edition-20",
       "editorialReviewIds": [
         "edition-20-review-2-editorial"
