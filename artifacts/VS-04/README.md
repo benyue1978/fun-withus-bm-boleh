@@ -1,0 +1,26 @@
+# VS-04 local progress persistence
+
+Issue [#53](https://github.com/benyue1978/fun-withus-bm-boleh/issues/53) implements the attempt/save subset of [ARC-04](../../docs/architecture/progress-and-event-ports.md). Dependency main revision `11898c2c1f4f4f9f688a66a3890d85bc2e0f0a35` provides the contract. Independent persistence review remains pending.
+
+## Behavior and boundaries
+
+- [Domain contract](../../src/domain/progress.ts) exposes typed actions, immutable snapshots, outcomes and conflict errors. [IndexedDB adapter](../../src/adapters/indexeddb-progress.ts) owns browser types and local transactions.
+- A journal write waits for transaction completion. Commit atomically writes the record and exact canonical JSON fingerprint receipt and removes the journal entry. A retry reconciles by ID. Conflicting payloads fail explicitly. A unique profile/target index prevents duplicate saves.
+- On a failed or uncertain acknowledgement, the adapter reconciles the journal and receipt when possible. A confirmed journal remains recoverable; unconfirmed work stays in session memory with a loss warning. Startup callers use `recoverPendingActions` and retry each action. Failed retries retain pending work.
+- This task adds no learner UI, remote storage, scheduling or import/export. The neutral shell does not import the adapter. No schema migration from a previously deployed progress store is required for this initial database version.
+
+## Verification
+
+| Command | Result |
+| --- | --- |
+| `pnpm typecheck` | Pass |
+| `pnpm lint` | Pass |
+| `pnpm unit` | Pass, including domain snapshot/fingerprint tests and 39 Node tests |
+| `pnpm content-audit` | Pass, deterministic audit |
+| `pnpm build` | Pass |
+| `pnpm browser-smoke` | Pass, 7 Chromium tests |
+| `git diff --check` | Pass |
+
+[Browser tests](../../tests/browser/progress.spec.ts) use synthetic records and a test-only Vite harness. They cover journal reload, offline writes and later reload, transaction abort and retry, lost acknowledgements, explicit conflict, memory-only loss on reload, two-tab matching writes and duplicate target saves. Fault injection is adapter-only. The offline write test loads the harness before taking the browser offline and reconnects before reloading it; the separate shell smoke tests exercise offline shell reload. These checks do not establish durability after browser storage eviction, device failure, or every browser engine. Browser storage can be cleared by the user or platform.
+
+The initial attempt to use a new IndexedDB emulation dependency invalidated QA-01's package/lockfile pins. It was removed. The final change retains the existing toolchain, uses native Chromium for adapter integration and Vitest for pure domain tests.
