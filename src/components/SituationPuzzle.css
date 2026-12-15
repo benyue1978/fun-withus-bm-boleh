@@ -76,7 +76,7 @@
   border-color: #a9b9b6;
   cursor: default;
 }
-.situation-puzzle :is(button, input, h2):focus-visible {
+.situation-puzzle :is(button, input, h1, h2):focus-visible {
   outline: 3px solid #246c79;
   outline-offset: 3px;
 }
@@ -87,6 +87,7 @@
   margin: 1rem 0;
 }
 .situation-puzzle__hints > div + div { margin-top: .75rem; }
+.situation-puzzle__hints:empty { border: 0; padding: 0; }
 .situation-puzzle__hints strong { color: #246c79; }
 .situation-puzzle__notice:empty { margin: 0; }
 @media (max-width: 30rem) {

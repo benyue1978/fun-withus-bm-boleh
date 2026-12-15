@@ -1,8 +1,8 @@
 import { readFileSync } from "node:fs";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { cleanup, fireEvent, render, screen, waitFor } from "@testing-library/react";
-import { SituationPuzzle, situationView, type SituationPuzzleProps } from "../src/components/SituationPuzzle";
-import { openAttemptContext } from "../src/domain/puzzle-attempt";
+import { SituationPuzzle, situationPresentation, situationView, type SituationPuzzleProps } from "../src/components/SituationPuzzle";
+import { initialAttempt, openAttemptContext, transitionAttempt } from "../src/domain/puzzle-attempt";
 
 const manifest = JSON.parse(readFileSync("content/schema/fixtures/v1.2.0/evaluator-manifest.v1.2.0.json", "utf8"));
 const projection = JSON.parse(readFileSync("public/content/offline-example-v1.json", "utf8"));
@@ -16,6 +16,16 @@ const props = (): SituationPuzzleProps => ({
 afterEach(cleanup);
 
 describe("situation puzzle", () => {
+  it("exposes the shared attempt phases as reusable presentation states", () => {
+    const ready = initialAttempt(context);
+    expect(situationPresentation(ready)).toMatchObject({ editable: true, feedback: false, canRevealHint: true, hintsShown: 0 });
+    const first = transitionAttempt(context, ready, { kind: "hint" }).state;
+    const second = transitionAttempt(context, first, { kind: "hint" }).state;
+    expect(situationPresentation(second)).toMatchObject({ editable: true, canRevealHint: false, hintsShown: 2 });
+    const exited = transitionAttempt(context, second, { kind: "exit" }).state;
+    expect(situationPresentation(exited)).toMatchObject({ editable: false, feedback: false, canRevealHint: false });
+  });
+
   it("reveals both hints in order, routes feedback, retries and continues", async () => {
     const input = props();
     let submission = 0;
