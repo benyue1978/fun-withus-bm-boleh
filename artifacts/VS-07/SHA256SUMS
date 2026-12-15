@@ -7,4 +7,4 @@
 6deb5bd7edf082929e6664d149d07715bbd6dabaf62216f611749e6b9e44281d  tests/review-progress.test.ts
 bbfcaded91cd70b08892a75198886f28ca250339bbd01974605c73e41e8914a5  tests/browser/review-progress.spec.ts
 692548dbc0053e5608f4045ddc26d98b621ce9c4f5c28db573775749a3c36f84  tests/browser/offline-recovery.spec.ts
-5d718f3558b68e9cc0811d9076527829211da6efeec93b3889818bb7bab4fd57  docs/planning/03-task-backlog.md
+616c46250bbc69ca2f1859cdd1be9bd75dd30beb1d5b26bea9d95f68ec1db4e4  docs/planning/03-task-backlog.md

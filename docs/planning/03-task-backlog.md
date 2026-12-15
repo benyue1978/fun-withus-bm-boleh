@@ -78,7 +78,8 @@
 | VS-04 | Client | ARC-04 | M | IndexedDB adapter persists attempt/save across reload and has a `pendingActions` write journal; acknowledged pending actions recover/retry after reload, memory-only fallback warns reload may lose it, and commit/retry is idempotent. Evidence includes offline/reload walkthrough for both outcomes. | Persistence reviewer |
 | VS-05 | Client + game | ARC-05, VS-04, DES-11, FONT-01 | S | Due review screen supports one new-context item and displays why it is due in learner-friendly language; the reviewed non-MYT/time variants and locally pinned fonts are used. | Time/journey reviewer |
 | VS-07 | Client + persistence | VS-04, ENG-03, ARC-04, EXP-01 | M | Journaled, idempotent review transitions persist immutable events, current schedules and the profile clock high-water mark. Versioned export/import preserves review history and reads v1.0 files. Native IndexedDB tests cover retries, concurrent writers, rollback, conflicts and replay. | Independent persistence reviewer |
-| VS-06 | Quality | VS-01–VS-05, VS-07 | S | End-to-end vertical slice review log covering static relationships, time, learner journey, production/handoff and portability/access as applicable; severity, fixes and recheck result attached. | Independent reviewer |
+| VS-08 | Client + game | VS-05, VS-07 | S | Integrate due review with persisted review transitions and clock high-water, schedule accepted primary targets, and verify reload, rollback and offline recovery in the learner route. | Independent journey/persistence reviewer |
+| VS-06 | Quality | VS-01–VS-05, VS-07, VS-08 | S | End-to-end vertical slice review log covering static relationships, time, learner journey, production/handoff and portability/access as applicable; severity, fixes and recheck result attached. | Independent reviewer |
 
 ## W5 — Author the first arc, build template 1
 

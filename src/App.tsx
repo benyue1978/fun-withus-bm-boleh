@@ -5,6 +5,9 @@ import { firstStopAvailable, firstStopReleaseAtUtc } from "./learner/route-relea
 const DevSituationPuzzle = import.meta.env.DEV
   ? lazy(() => import("./components/DevSituationPuzzle").then(module => ({ default: module.DevSituationPuzzle })))
   : null;
+const DevDueReview = import.meta.env.DEV
+  ? lazy(() => import("./components/DevDueReview").then(module => ({ default: module.DevDueReview })))
+  : null;
 import "./app.css";
 
 type AppProps = {
@@ -13,7 +16,7 @@ type AppProps = {
   offlineStatus?: string;
 };
 
-type Screen = "today" | "puzzle" | "feedback";
+type Screen = "today" | "puzzle" | "feedback" | "review";
 
 const basePath = new URL(import.meta.env.BASE_URL, window.location.origin).pathname;
 const learnPath = basePath + "learn";
@@ -21,6 +24,7 @@ const learnPath = basePath + "learn";
 function screenAtPath(): Screen {
   if (window.location.pathname === learnPath + "/puzzle") return "puzzle";
   if (window.location.pathname === learnPath + "/feedback") return "feedback";
+  if (window.location.pathname === learnPath + "/review") return "review";
   return "today";
 }
 
@@ -39,7 +43,7 @@ function RouteTrack({ available }: { available: boolean }) {
   </section>;
 }
 
-function Today({ available, onStart }: { available: boolean; onStart: () => void }) {
+function Today({ available, onStart, onReview }: { available: boolean; onStart: () => void; onReview: () => void }) {
   return <>
     <p className="eyebrow">Today · Day 01 / 30</p>
     <h1 tabIndex={-1}>{available ? "Your first stop" : "The route opens 1 Feb 2027"}</h1>
@@ -57,6 +61,7 @@ function Today({ available, onStart }: { available: boolean; onStart: () => void
         <h2>{available ? "Your first situation" : "What happens at each stop"}</h2>
         <p>{available ? "Choose the response that fits the situation." : "Make a language choice, read the explanation, then open the linked story."}</p>
         {available && DevSituationPuzzle && <button className="primary-action" onClick={onStart}>Start today’s route</button>}
+        {available && DevDueReview && <button type="button" onClick={onReview}>Review due words</button>}
         {available && !DevSituationPuzzle && <p>This route is unavailable until an accepted content pack is connected.</p>}
       </section>
     </div>
@@ -67,6 +72,11 @@ export function LearnerJourney() {
   const [now, setNow] = useState(() => Date.now());
   const [requested, setRequested] = useState<Screen>(screenAtPath);
   const [hasFeedback, setHasFeedback] = useState(false);
+  const [pending, setPendingState] = useState(false);
+  const pendingRef = useRef(false);
+  const requestedRef = useRef(requested);
+  requestedRef.current = requested;
+  const setPending = useCallback((value: boolean) => { pendingRef.current = value; setPendingState(value); }, []);
   const headingContainer = useRef<HTMLElement>(null);
   const previousScreen = useRef<Screen | null>(null);
   const available = firstStopAvailable(now);
@@ -78,7 +88,14 @@ export function LearnerJourney() {
   }, []);
 
   useEffect(() => {
-    const onPop = () => { setNow(Date.now()); setRequested(screenAtPath()); };
+    const onPop = () => {
+      if (pendingRef.current) {
+        window.history.pushState({}, "", screenPath(requestedRef.current));
+        setRequested(requestedRef.current);
+        return;
+      }
+      setNow(Date.now()); setRequested(screenAtPath());
+    };
     window.addEventListener("popstate", onPop);
     return () => window.removeEventListener("popstate", onPop);
   }, []);
@@ -103,7 +120,7 @@ export function LearnerJourney() {
     previousScreen.current = screen;
   }, [requested, screen, navigate]);
 
-  const goToday = () => { setHasFeedback(false); navigate("today"); };
+  const goToday = () => { if (pendingRef.current) return; setHasFeedback(false); navigate("today"); };
   const showFeedback = () => { setHasFeedback(true); navigate("feedback", true); };
   const resumePuzzle = () => { setHasFeedback(false); navigate("puzzle", true); };
 
@@ -113,22 +130,25 @@ export function LearnerJourney() {
         <span className="brand-mark" aria-hidden="true"><i /><i /><i /></span>BM Boleh
       </a>
       <nav aria-label="Learning navigation">
-        <button className={screen === "today" ? "current-nav" : ""} aria-current={screen === "today" ? "page" : undefined} onClick={goToday}>Today</button>
-        {screen !== "today" && <span className="nav-context">{screen === "puzzle" ? "Puzzle" : "Feedback"}</span>}
+        <button disabled={pending} className={screen === "today" ? "current-nav" : ""} aria-current={screen === "today" ? "page" : undefined} onClick={goToday}>Today</button>
+        {screen !== "today" && <span className="nav-context">{screen === "puzzle" ? "Puzzle" : screen === "review" ? "Review" : "Feedback"}</span>}
       </nav>
     </header>
     <main className="learner-main" ref={headingContainer}>
-      {screen === "today" && <Today available={available} onStart={() => { setHasFeedback(false); navigate("puzzle"); }} />}
+      {screen === "today" && <Today available={available} onStart={() => { setHasFeedback(false); navigate("puzzle"); }} onReview={() => navigate("review")} />}
       {(screen === "puzzle" || screen === "feedback") && (
         DevSituationPuzzle ? <Suspense fallback={<p role="status">Loading puzzle…</p>}>
           <DevSituationPuzzle onFeedback={showFeedback} onResume={resumePuzzle}
-            onContinue={() => { setHasFeedback(false); navigate("today", true); }} onExit={goToday} />
+            onContinue={() => { setHasFeedback(false); navigate("today", true); }} onExit={goToday} onPendingChange={setPending} />
         </Suspense> : <section aria-label="Puzzle">
           <h1 tabIndex={-1}>Puzzle unavailable</h1>
           <p role="alert">This puzzle is unavailable. Return to the route to continue.</p>
           <button onClick={goToday}>Return to route</button>
         </section>
       )}
+      {screen === "review" && (DevDueReview ? <Suspense fallback={<p role="status">Loading review…</p>}>
+        <DevDueReview onExit={goToday} onPendingChange={setPending} />
+      </Suspense> : <p role="alert">Review is unavailable until an accepted content pack is connected.</p>)}
     </main>
   </div>;
 }
