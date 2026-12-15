@@ -26,3 +26,7 @@ Source verification requires network access and an explicit User-Agent. Set `CNT
 ## Limits and review
 
 Candidate inclusion remains blocked. A distinct reviewer must check language/source, static relationships, time, journey and portable handoff against the exact draft. Agent review cannot establish qualified Malay approval, legal clearance or learner validation. No learner projection or public release is produced here. CNT-09 owns Sparks and their highlight spans.
+
+## Review finding
+
+CNT08-R1 (S2) identified edition 17 steps 01–03 using the transfer prompts as second-level hints at `dae906ceab323eea010a5bdcba8ad31fd852e7a7`. The hints now address the current sentence order. The verification checks all hints against the transfer text and the three corrected hints against their expected wording. Independent recheck remains pending.

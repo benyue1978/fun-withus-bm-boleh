@@ -162,11 +162,11 @@
   "outputs": [
     {
       "path": "content/drafts/cnt-08-arc3.json",
-      "sha256": "4aafed7038e382e98f1e7a8415baa96fec873afff2dd1432997b718f9b90c4d7"
+      "sha256": "c1264086d99e60ef76c672460a9913c6a96f09a90bbe7bb22cbe96e48f83f082"
     },
     {
       "path": "artifacts/CNT-08/copy.json",
-      "sha256": "b20908d3179bf22604ed1c62208a4389ccb79a7a136342145ce51322fe08ccd4"
+      "sha256": "119afd38c57bbf965bba3016480412ada51506a48c8ebee0ac50f6c921a3f412"
     },
     {
       "path": "artifacts/CNT-08/source-pins.json",
@@ -190,7 +190,7 @@
     },
     {
       "path": "artifacts/CNT-08/verification.json",
-      "sha256": "6f597b4bdc0eb7f3815cd93825baa3bb3d52fea38a326185af3c4968efbcf3d3"
+      "sha256": "020c93aff5c16576b31df207021c1119ae03167d52dd54a22a9e91167d7cdf00"
     },
     {
       "path": "artifacts/CNT-08/build.mjs",
@@ -198,7 +198,7 @@
     },
     {
       "path": "artifacts/CNT-08/verify.mjs",
-      "sha256": "9d302959bf57da91afcd1761d00c1f2bb47274df8f6a8d75bb0cc31253ab2585"
+      "sha256": "4f4da8f11e0118537eab7e840cbaaa9c8cbdd9f8e241aa455ba6e4a29e23630b"
     },
     {
       "path": "artifacts/CNT-08/verify-sources.py",
@@ -210,7 +210,7 @@
     },
     {
       "path": "artifacts/CNT-08/render-verification.json",
-      "sha256": "74832bb38d3161ced80bf71200c5fd07b107611db3eca59b50d7744bae5f07b7"
+      "sha256": "00a780f27ae57960d941328fd99ce602539f90d5d4cd9aec42434e4d1920fe7c"
     },
     {
       "path": "artifacts/CNT-08/word-count.mjs",
@@ -218,7 +218,16 @@
     },
     {
       "path": "artifacts/CNT-08/make-manifest.mjs",
-      "sha256": "add2e1f640005dfb56d5d4b0379d7ef8a607679d34a5c061e15c69cd871f8ffc"
+      "sha256": "73c979a08eb292a9513c1ed244b29acef20b601dd3218514ae7da0e5ed4da0d1"
+    }
+  ],
+  "reviewFindings": [
+    {
+      "id": "CNT08-R1",
+      "severity": "S2",
+      "disposition": "fixed-awaiting-independent-recheck",
+      "priorRevision": "dae906ceab323eea010a5bdcba8ad31fd852e7a7",
+      "evidence": "Edition 17 steps 01–03 reused transfer prompts as level-two hints. Revised hints address the current word order and keep the transfer separate."
     }
   ],
   "blockers": [

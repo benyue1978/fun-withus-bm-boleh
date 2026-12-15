@@ -2594,7 +2594,7 @@
               "id": "edition-17-puzzle-01-step-01-hint-2",
               "level": 2,
               "locale": "ms-MY",
-              "text": "Anda tiba di hotel pada waktu malam. Tuliskan satu ayat tentang ketibaan anda."
+              "text": "Letakkan di stesen selepas tiba."
             }
           ],
           "feedbackMessages": [
@@ -2685,7 +2685,7 @@
               "id": "edition-17-puzzle-01-step-02-hint-2",
               "level": 2,
               "locale": "ms-MY",
-              "text": "Selepas melawat pulau, anda kembali ke rumah. Tuliskan satu ayat."
+              "text": "Letakkan selepas kerja pada akhir ayat."
             }
           ],
           "feedbackMessages": [
@@ -2776,7 +2776,7 @@
               "id": "edition-17-puzzle-01-step-03-hint-2",
               "level": 2,
               "locale": "ms-MY",
-              "text": "Dalam perjalanan ke rumah, anda berhenti sebentar di stesen. Tuliskan ayat menggunakan singgah."
+              "text": "Letakkan di kedai selepas singgah."
             }
           ],
           "feedbackMessages": [

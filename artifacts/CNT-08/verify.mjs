@@ -23,6 +23,9 @@ for(const [i,a] of allocation.entries()){
  const source=draft.sources.find(s=>s.canonicalUrl===pins[i].url);assert(source);
  for(const id of a.evidenceLinkIds)assert.equal(draft.evidenceLinks.find(e=>e.id===id).sourceId,source.id);
  assert.equal(draft.rightsRecords.find(r=>r.subjectId===source.id).status,"eligible");
+ assert(step.hints.every(h=>h.text!==review.transferContext),"Hint reveals transfer");
+ assert.equal(step.hints[0].level,1);assert.equal(step.hints[1].level,2);
+ if(i>=10&&i<=12)assert.equal(step.hints[1].text,["Letakkan di stesen selepas tiba.","Letakkan selepas kerja pada akhir ayat.","Letakkan di kedai selepas singgah."][i-10]);
  const routes=step.answerVariants.map(v=>typedResponseIdentity(v.response));assert(routes.every(Boolean));assert.equal(new Set(routes).size,2);
  if(step.interaction.kind==="sentence-ordering"){
   const byId=new Map(step.interaction.items.map(x=>[x.id,x.text]));
@@ -79,7 +82,7 @@ for(const p of draft.puzzleInstances)for(const s of p.steps)for(const v of s.ans
 const audit=auditContentPack({pack,learnerProjection:projection,evaluationManifest:manifest});
 assert.equal(audit.structuralStatus,"pass",JSON.stringify(audit.errorIds));
 const result={result:"pass",draftSha256:sha(readFileSync("content/drafts/cnt-08-arc3.json")),targets:15,examples:30,steps:15,
- transferPrompts:15,typedRoutes:routes,sourceRecords:15,wordCounts:draft.puzzleInstances.flatMap(p=>p.steps.map(s=>({
+ transferPrompts:15,typedRoutes:routes,hintTransferRegression:["edition-17-puzzle-01-step-01","edition-17-puzzle-01-step-02","edition-17-puzzle-01-step-03"],sourceRecords:15,wordCounts:draft.puzzleInstances.flatMap(p=>p.steps.map(s=>({
   stepId:s.id,prompt:countWords(s.prompt),transfer:countWords(draft.reviewPrompts.find(r=>r.targetId===s.targetId).transferContext)}))),
  packAudit:{structuralStatus:audit.structuralStatus,candidateStatus:audit.candidateStatus,errorIds:audit.errorIds,
   blockerIds:audit.blockerIds,templateAssignments:audit.templateAssignments,

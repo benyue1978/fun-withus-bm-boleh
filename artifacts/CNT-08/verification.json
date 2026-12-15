@@ -1,11 +1,16 @@
 {
   "result": "pass",
-  "draftSha256": "4aafed7038e382e98f1e7a8415baa96fec873afff2dd1432997b718f9b90c4d7",
+  "draftSha256": "c1264086d99e60ef76c672460a9913c6a96f09a90bbe7bb22cbe96e48f83f082",
   "targets": 15,
   "examples": 30,
   "steps": 15,
   "transferPrompts": 15,
   "typedRoutes": 30,
+  "hintTransferRegression": [
+    "edition-17-puzzle-01-step-01",
+    "edition-17-puzzle-01-step-02",
+    "edition-17-puzzle-01-step-03"
+  ],
   "sourceRecords": 15,
   "wordCounts": [
     {

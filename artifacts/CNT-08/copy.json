@@ -276,7 +276,7 @@
       3
     ],
     "hint1": "Letakkan tiba selepas bas dan sebelum di stesen.",
-    "hint2": "Anda tiba di hotel pada waktu malam. Tuliskan satu ayat tentang ketibaan anda.",
+    "hint2": "Letakkan di stesen selepas tiba.",
     "acceptReason": "Susunan ini menyatakan tempat bas tiba.",
     "rejectReason": "Semak kedudukan kata kerja dan frasa tempat atau masa.",
     "transfer": "Anda tiba di hotel pada waktu malam. Tuliskan satu ayat tentang ketibaan anda.",
@@ -309,7 +309,7 @@
       3
     ],
     "hint1": "Mulakan dengan kami, kemudian pulang.",
-    "hint2": "Selepas melawat pulau, anda kembali ke rumah. Tuliskan satu ayat.",
+    "hint2": "Letakkan selepas kerja pada akhir ayat.",
     "acceptReason": "Susunan ini menyatakan bila kami pulang.",
     "rejectReason": "Semak kedudukan kata kerja dan frasa tempat atau masa.",
     "transfer": "Selepas melawat pulau, anda kembali ke rumah. Tuliskan satu ayat.",
@@ -342,7 +342,7 @@
       3
     ],
     "hint1": "Mulakan dengan kami dan singgah.",
-    "hint2": "Dalam perjalanan ke rumah, anda berhenti sebentar di stesen. Tuliskan ayat menggunakan singgah.",
+    "hint2": "Letakkan di kedai selepas singgah.",
     "acceptReason": "Susunan ini menyatakan tempat kami singgah.",
     "rejectReason": "Semak kedudukan kata kerja dan frasa tempat atau masa.",
     "transfer": "Dalam perjalanan ke rumah, anda berhenti sebentar di stesen. Tuliskan ayat menggunakan singgah.",
