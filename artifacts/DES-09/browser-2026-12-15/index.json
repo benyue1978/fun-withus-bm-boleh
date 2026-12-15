@@ -1,0 +1,812 @@
+{
+  "date": "2026-12-15",
+  "browser": "Chromium 159.0.8154.6",
+  "deviceScaleFactor": 1,
+  "sources": {
+    "index.html": "1f2484a5abd5036391fac288dac92c0c245b58ed7aa6ab203143d032873e2217",
+    "study.css": "95b624f16b507b58771de7268638edea0313189bae2ad5392aa9d3b33ab67196",
+    "study.js": "e442d7d8dad4a8a3b89b8ab8cc4c1cef06ece78d21522b0ab418935ff801b15c"
+  },
+  "keyboard": {
+    "tag": "BUTTON",
+    "outline": "solid",
+    "outlineWidth": "3px",
+    "status": "Choose an answer to continue.",
+    "reducedMotion": true,
+    "horizontalOverflow": false
+  },
+  "entries": [
+    {
+      "state": "pre-release",
+      "viewport": [
+        320,
+        844
+      ],
+      "capture": "pre-release-320.png",
+      "sha256": "a7792cfe4cf62fdadced01ffe5c6ef531791a5bc6b42705c3d577a0a1d569422",
+      "metrics": {
+        "scrollWidth": 320,
+        "out": [],
+        "pageHeight": 844,
+        "colors": [
+          "rgb(17, 47, 55)",
+          "rgb(239, 247, 244)",
+          "rgb(255, 253, 243)",
+          "rgb(36, 108, 121)",
+          "rgb(17, 47, 55)",
+          "rgb(243, 201, 77)"
+        ]
+      }
+    },
+    {
+      "state": "pre-release-detail",
+      "viewport": [
+        320,
+        844
+      ],
+      "capture": "pre-release-detail-320.png",
+      "sha256": "ee1c7b6d23e3c9d07a891095bb0d9bcad534b02d412b1e9a5e15775aa524ff44",
+      "metrics": {
+        "scrollWidth": 320,
+        "out": [],
+        "pageHeight": 844,
+        "colors": [
+          "rgb(17, 47, 55)",
+          "rgb(239, 247, 244)",
+          "rgb(255, 253, 243)",
+          "rgb(36, 108, 121)",
+          "rgb(17, 47, 55)",
+          "rgb(243, 201, 77)"
+        ]
+      }
+    },
+    {
+      "state": "hint-1",
+      "viewport": [
+        320,
+        844
+      ],
+      "capture": "hint-1-320.png",
+      "sha256": "67a3af5e769ac3548e8c4b1099933f40b700447d1092803be867182864afafb4",
+      "metrics": {
+        "scrollWidth": 320,
+        "out": [],
+        "pageHeight": 844,
+        "colors": [
+          "rgb(17, 47, 55)",
+          "rgb(239, 247, 244)",
+          "rgb(255, 253, 243)",
+          "rgb(36, 108, 121)",
+          "rgb(17, 47, 55)",
+          "rgb(255, 253, 243)"
+        ]
+      }
+    },
+    {
+      "state": "hint-2",
+      "viewport": [
+        320,
+        844
+      ],
+      "capture": "hint-2-320.png",
+      "sha256": "e8bece55494e35261e41b2af2617d58f989e1c53c63334c78bfa71d7a041a9ca",
+      "metrics": {
+        "scrollWidth": 320,
+        "out": [],
+        "pageHeight": 844,
+        "colors": [
+          "rgb(17, 47, 55)",
+          "rgb(239, 247, 244)",
+          "rgb(255, 253, 243)",
+          "rgb(36, 108, 121)",
+          "rgb(17, 47, 55)",
+          "rgb(255, 253, 243)"
+        ]
+      }
+    },
+    {
+      "state": "complete",
+      "viewport": [
+        320,
+        844
+      ],
+      "capture": "complete-320.png",
+      "sha256": "760d1c5cb47499b89764a9394a76258441be87fe73757eefcb885bdabc980455",
+      "metrics": {
+        "scrollWidth": 320,
+        "out": [],
+        "pageHeight": 844,
+        "colors": [
+          "rgb(17, 47, 55)",
+          "rgb(239, 247, 244)",
+          "rgb(255, 253, 243)",
+          "rgb(36, 108, 121)",
+          "rgb(17, 47, 55)",
+          "rgb(243, 201, 77)"
+        ]
+      }
+    },
+    {
+      "state": "today",
+      "viewport": [
+        320,
+        844
+      ],
+      "capture": "today-320.png",
+      "sha256": "2a028491564936107e3f7355c64d3b47be99089700537f0d39a5aaccd6466942",
+      "metrics": {
+        "scrollWidth": 320,
+        "out": [],
+        "pageHeight": 844,
+        "colors": [
+          "rgb(17, 47, 55)",
+          "rgb(239, 247, 244)",
+          "rgb(255, 253, 243)",
+          "rgb(36, 108, 121)",
+          "rgb(17, 47, 55)",
+          "rgb(243, 201, 77)"
+        ]
+      }
+    },
+    {
+      "state": "review",
+      "viewport": [
+        320,
+        844
+      ],
+      "capture": "review-320.png",
+      "sha256": "13b9944b8d20b527c8b5a2fff1d80bacc41fed5d678502beb4a3fbd1caa4c9fb",
+      "metrics": {
+        "scrollWidth": 320,
+        "out": [],
+        "pageHeight": 844,
+        "colors": [
+          "rgb(17, 47, 55)",
+          "rgb(239, 247, 244)",
+          "rgb(255, 253, 243)",
+          "rgb(36, 108, 121)",
+          "rgb(17, 47, 55)",
+          "rgb(243, 201, 77)"
+        ]
+      }
+    },
+    {
+      "state": "zone-due",
+      "viewport": [
+        320,
+        844
+      ],
+      "capture": "zone-due-320.png",
+      "sha256": "a408cbceac8021db5861134c832bf44e6f3458eceb94e5c28a0b410c04667abe",
+      "metrics": {
+        "scrollWidth": 320,
+        "out": [],
+        "pageHeight": 844,
+        "colors": [
+          "rgb(17, 47, 55)",
+          "rgb(239, 247, 244)",
+          "rgb(255, 253, 243)",
+          "rgb(36, 108, 121)",
+          "rgb(17, 47, 55)",
+          "rgb(243, 201, 77)"
+        ]
+      }
+    },
+    {
+      "state": "day-30",
+      "viewport": [
+        320,
+        844
+      ],
+      "capture": "day-30-320.png",
+      "sha256": "e4db9e8abd8585a2e8b71d57c3124b8a4d42a3fdde1b52bbf1d82d8948689bb3",
+      "metrics": {
+        "scrollWidth": 320,
+        "out": [],
+        "pageHeight": 844,
+        "colors": [
+          "rgb(17, 47, 55)",
+          "rgb(239, 247, 244)",
+          "rgb(255, 253, 243)",
+          "rgb(36, 108, 121)",
+          "rgb(17, 47, 55)",
+          "rgb(243, 201, 77)"
+        ]
+      }
+    },
+    {
+      "state": "pre-release",
+      "viewport": [
+        390,
+        844
+      ],
+      "capture": "pre-release-390.png",
+      "sha256": "35eeb638522d5ea392ac23d5f962f35d2e81db2055720f6897fa4aa9eef902ad",
+      "metrics": {
+        "scrollWidth": 390,
+        "out": [],
+        "pageHeight": 844,
+        "colors": [
+          "rgb(17, 47, 55)",
+          "rgb(239, 247, 244)",
+          "rgb(255, 253, 243)",
+          "rgb(36, 108, 121)",
+          "rgb(17, 47, 55)",
+          "rgb(243, 201, 77)"
+        ]
+      }
+    },
+    {
+      "state": "pre-release-detail",
+      "viewport": [
+        390,
+        844
+      ],
+      "capture": "pre-release-detail-390.png",
+      "sha256": "197077e90bd2a4cb1ae41f2dbc08a4d5018899770b2a4b8922aae48833397888",
+      "metrics": {
+        "scrollWidth": 390,
+        "out": [],
+        "pageHeight": 844,
+        "colors": [
+          "rgb(17, 47, 55)",
+          "rgb(239, 247, 244)",
+          "rgb(255, 253, 243)",
+          "rgb(36, 108, 121)",
+          "rgb(17, 47, 55)",
+          "rgb(243, 201, 77)"
+        ]
+      }
+    },
+    {
+      "state": "hint-1",
+      "viewport": [
+        390,
+        844
+      ],
+      "capture": "hint-1-390.png",
+      "sha256": "7d0c881804920b469ab3b8dd46b83003816b76ad73a65470ea43bf234a398a1a",
+      "metrics": {
+        "scrollWidth": 390,
+        "out": [],
+        "pageHeight": 844,
+        "colors": [
+          "rgb(17, 47, 55)",
+          "rgb(239, 247, 244)",
+          "rgb(255, 253, 243)",
+          "rgb(36, 108, 121)",
+          "rgb(17, 47, 55)",
+          "rgb(255, 253, 243)"
+        ]
+      }
+    },
+    {
+      "state": "hint-2",
+      "viewport": [
+        390,
+        844
+      ],
+      "capture": "hint-2-390.png",
+      "sha256": "3cc5cecb9ee08522eb291de5a9504c2905c09b158349cbf4dd1ed6eb5267e7a4",
+      "metrics": {
+        "scrollWidth": 390,
+        "out": [],
+        "pageHeight": 844,
+        "colors": [
+          "rgb(17, 47, 55)",
+          "rgb(239, 247, 244)",
+          "rgb(255, 253, 243)",
+          "rgb(36, 108, 121)",
+          "rgb(17, 47, 55)",
+          "rgb(255, 253, 243)"
+        ]
+      }
+    },
+    {
+      "state": "complete",
+      "viewport": [
+        390,
+        844
+      ],
+      "capture": "complete-390.png",
+      "sha256": "d0a67885dd5f72bb64086e6e1f7f5e9eea135b59c18f104730a763fd4af3f564",
+      "metrics": {
+        "scrollWidth": 390,
+        "out": [],
+        "pageHeight": 844,
+        "colors": [
+          "rgb(17, 47, 55)",
+          "rgb(239, 247, 244)",
+          "rgb(255, 253, 243)",
+          "rgb(36, 108, 121)",
+          "rgb(17, 47, 55)",
+          "rgb(243, 201, 77)"
+        ]
+      }
+    },
+    {
+      "state": "today",
+      "viewport": [
+        390,
+        844
+      ],
+      "capture": "today-390.png",
+      "sha256": "0f1c67237b502e501bdce000e9ced82b333e4b271471dc3f7f7b3ec8f803f1b1",
+      "metrics": {
+        "scrollWidth": 390,
+        "out": [],
+        "pageHeight": 844,
+        "colors": [
+          "rgb(17, 47, 55)",
+          "rgb(239, 247, 244)",
+          "rgb(255, 253, 243)",
+          "rgb(36, 108, 121)",
+          "rgb(17, 47, 55)",
+          "rgb(243, 201, 77)"
+        ]
+      }
+    },
+    {
+      "state": "review",
+      "viewport": [
+        390,
+        844
+      ],
+      "capture": "review-390.png",
+      "sha256": "a3d9db4be23d69fdd81f3c207667e67bbf3736e24548030128ce431ff48481ac",
+      "metrics": {
+        "scrollWidth": 390,
+        "out": [],
+        "pageHeight": 844,
+        "colors": [
+          "rgb(17, 47, 55)",
+          "rgb(239, 247, 244)",
+          "rgb(255, 253, 243)",
+          "rgb(36, 108, 121)",
+          "rgb(17, 47, 55)",
+          "rgb(243, 201, 77)"
+        ]
+      }
+    },
+    {
+      "state": "zone-due",
+      "viewport": [
+        390,
+        844
+      ],
+      "capture": "zone-due-390.png",
+      "sha256": "c806d8a036728cf20502d70879ca55bc2dc9c482d30a9f57a66568e985026901",
+      "metrics": {
+        "scrollWidth": 390,
+        "out": [],
+        "pageHeight": 844,
+        "colors": [
+          "rgb(17, 47, 55)",
+          "rgb(239, 247, 244)",
+          "rgb(255, 253, 243)",
+          "rgb(36, 108, 121)",
+          "rgb(17, 47, 55)",
+          "rgb(243, 201, 77)"
+        ]
+      }
+    },
+    {
+      "state": "day-30",
+      "viewport": [
+        390,
+        844
+      ],
+      "capture": "day-30-390.png",
+      "sha256": "587f400e49b75fed9b34c87bc962c01d6cbda4053a548b2dacca2a642b305ad9",
+      "metrics": {
+        "scrollWidth": 390,
+        "out": [],
+        "pageHeight": 844,
+        "colors": [
+          "rgb(17, 47, 55)",
+          "rgb(239, 247, 244)",
+          "rgb(255, 253, 243)",
+          "rgb(36, 108, 121)",
+          "rgb(17, 47, 55)",
+          "rgb(243, 201, 77)"
+        ]
+      }
+    },
+    {
+      "state": "pre-release",
+      "viewport": [
+        768,
+        900
+      ],
+      "capture": "pre-release-768.png",
+      "sha256": "cd8877aff90286837664df8da424dcf6da3b4f45a07aefecbfc6abba6ad1f204",
+      "metrics": {
+        "scrollWidth": 768,
+        "out": [],
+        "pageHeight": 900,
+        "colors": [
+          "rgb(17, 47, 55)",
+          "rgb(239, 247, 244)",
+          "rgb(255, 253, 243)",
+          "rgb(36, 108, 121)",
+          "rgb(17, 47, 55)",
+          "rgb(243, 201, 77)"
+        ]
+      }
+    },
+    {
+      "state": "pre-release-detail",
+      "viewport": [
+        768,
+        900
+      ],
+      "capture": "pre-release-detail-768.png",
+      "sha256": "07328e93968a3193c1b532a3bd5675108bdb8638319c7aa948fc9bf188fae63c",
+      "metrics": {
+        "scrollWidth": 768,
+        "out": [],
+        "pageHeight": 900,
+        "colors": [
+          "rgb(17, 47, 55)",
+          "rgb(239, 247, 244)",
+          "rgb(255, 253, 243)",
+          "rgb(36, 108, 121)",
+          "rgb(17, 47, 55)",
+          "rgb(243, 201, 77)"
+        ]
+      }
+    },
+    {
+      "state": "hint-1",
+      "viewport": [
+        768,
+        900
+      ],
+      "capture": "hint-1-768.png",
+      "sha256": "c7683a899871f8100aa3572ac2c9de9437ebc363dc9c231a72c2baeb4dcd3376",
+      "metrics": {
+        "scrollWidth": 768,
+        "out": [],
+        "pageHeight": 900,
+        "colors": [
+          "rgb(17, 47, 55)",
+          "rgb(239, 247, 244)",
+          "rgb(255, 253, 243)",
+          "rgb(36, 108, 121)",
+          "rgb(17, 47, 55)",
+          "rgb(255, 253, 243)"
+        ]
+      }
+    },
+    {
+      "state": "hint-2",
+      "viewport": [
+        768,
+        900
+      ],
+      "capture": "hint-2-768.png",
+      "sha256": "4987d905d1257cb6f25754597418e7f979c6f0fc82b9e27d30ece95a4a5bbd1b",
+      "metrics": {
+        "scrollWidth": 768,
+        "out": [],
+        "pageHeight": 900,
+        "colors": [
+          "rgb(17, 47, 55)",
+          "rgb(239, 247, 244)",
+          "rgb(255, 253, 243)",
+          "rgb(36, 108, 121)",
+          "rgb(17, 47, 55)",
+          "rgb(255, 253, 243)"
+        ]
+      }
+    },
+    {
+      "state": "complete",
+      "viewport": [
+        768,
+        900
+      ],
+      "capture": "complete-768.png",
+      "sha256": "0946a8e3b44c2ae9e80097472c823aebdb388ea250089bb1e11b5f26ce27fd54",
+      "metrics": {
+        "scrollWidth": 768,
+        "out": [],
+        "pageHeight": 900,
+        "colors": [
+          "rgb(17, 47, 55)",
+          "rgb(239, 247, 244)",
+          "rgb(255, 253, 243)",
+          "rgb(36, 108, 121)",
+          "rgb(17, 47, 55)",
+          "rgb(243, 201, 77)"
+        ]
+      }
+    },
+    {
+      "state": "today",
+      "viewport": [
+        768,
+        900
+      ],
+      "capture": "today-768.png",
+      "sha256": "d6a95e00de1f95fa74998038194d99d14eb4144aa039d5438ada029a2bd82c5e",
+      "metrics": {
+        "scrollWidth": 768,
+        "out": [],
+        "pageHeight": 900,
+        "colors": [
+          "rgb(17, 47, 55)",
+          "rgb(239, 247, 244)",
+          "rgb(255, 253, 243)",
+          "rgb(36, 108, 121)",
+          "rgb(17, 47, 55)",
+          "rgb(243, 201, 77)"
+        ]
+      }
+    },
+    {
+      "state": "review",
+      "viewport": [
+        768,
+        900
+      ],
+      "capture": "review-768.png",
+      "sha256": "6f2c7bf0ab7275258191b7fb9ebb715b6c77483ba2046cf7f5ea76dc81e75878",
+      "metrics": {
+        "scrollWidth": 768,
+        "out": [],
+        "pageHeight": 900,
+        "colors": [
+          "rgb(17, 47, 55)",
+          "rgb(239, 247, 244)",
+          "rgb(255, 253, 243)",
+          "rgb(36, 108, 121)",
+          "rgb(17, 47, 55)",
+          "rgb(243, 201, 77)"
+        ]
+      }
+    },
+    {
+      "state": "zone-due",
+      "viewport": [
+        768,
+        900
+      ],
+      "capture": "zone-due-768.png",
+      "sha256": "bbc34d959b3305fe8095f03fd8f2a652684779b94c2de281de502b8e9686637c",
+      "metrics": {
+        "scrollWidth": 768,
+        "out": [],
+        "pageHeight": 900,
+        "colors": [
+          "rgb(17, 47, 55)",
+          "rgb(239, 247, 244)",
+          "rgb(255, 253, 243)",
+          "rgb(36, 108, 121)",
+          "rgb(17, 47, 55)",
+          "rgb(243, 201, 77)"
+        ]
+      }
+    },
+    {
+      "state": "day-30",
+      "viewport": [
+        768,
+        900
+      ],
+      "capture": "day-30-768.png",
+      "sha256": "c8a171a60b454c88f966bf38711c0a5025ac3f0fff05cfcad37ad243c8754680",
+      "metrics": {
+        "scrollWidth": 768,
+        "out": [],
+        "pageHeight": 900,
+        "colors": [
+          "rgb(17, 47, 55)",
+          "rgb(239, 247, 244)",
+          "rgb(255, 253, 243)",
+          "rgb(36, 108, 121)",
+          "rgb(17, 47, 55)",
+          "rgb(243, 201, 77)"
+        ]
+      }
+    },
+    {
+      "state": "pre-release",
+      "viewport": [
+        1440,
+        900
+      ],
+      "capture": "pre-release-1440.png",
+      "sha256": "7d0b758cf28d14f9c2c4a9d45753a54fa2c9bebd2396fe0fbbcb661730bc46a2",
+      "metrics": {
+        "scrollWidth": 1440,
+        "out": [],
+        "pageHeight": 900,
+        "colors": [
+          "rgb(17, 47, 55)",
+          "rgb(239, 247, 244)",
+          "rgb(255, 253, 243)",
+          "rgb(36, 108, 121)",
+          "rgb(17, 47, 55)",
+          "rgb(243, 201, 77)"
+        ]
+      }
+    },
+    {
+      "state": "pre-release-detail",
+      "viewport": [
+        1440,
+        900
+      ],
+      "capture": "pre-release-detail-1440.png",
+      "sha256": "e13fd7baf5c3867f9f16875d0e3d148baa730aad1d8e41f94b2379950474f81e",
+      "metrics": {
+        "scrollWidth": 1440,
+        "out": [],
+        "pageHeight": 900,
+        "colors": [
+          "rgb(17, 47, 55)",
+          "rgb(239, 247, 244)",
+          "rgb(255, 253, 243)",
+          "rgb(36, 108, 121)",
+          "rgb(17, 47, 55)",
+          "rgb(243, 201, 77)"
+        ]
+      }
+    },
+    {
+      "state": "hint-1",
+      "viewport": [
+        1440,
+        900
+      ],
+      "capture": "hint-1-1440.png",
+      "sha256": "d2cb97ec9f27472158858d681732dd24afe7a56c42e6b068cd782937c8516695",
+      "metrics": {
+        "scrollWidth": 1440,
+        "out": [],
+        "pageHeight": 900,
+        "colors": [
+          "rgb(17, 47, 55)",
+          "rgb(239, 247, 244)",
+          "rgb(255, 253, 243)",
+          "rgb(36, 108, 121)",
+          "rgb(17, 47, 55)",
+          "rgb(255, 253, 243)"
+        ]
+      }
+    },
+    {
+      "state": "hint-2",
+      "viewport": [
+        1440,
+        900
+      ],
+      "capture": "hint-2-1440.png",
+      "sha256": "423df64e58c2f4eea925bfcd1228c595b4919426d6f4043f68e68d1634aa8b42",
+      "metrics": {
+        "scrollWidth": 1440,
+        "out": [],
+        "pageHeight": 900,
+        "colors": [
+          "rgb(17, 47, 55)",
+          "rgb(239, 247, 244)",
+          "rgb(255, 253, 243)",
+          "rgb(36, 108, 121)",
+          "rgb(17, 47, 55)",
+          "rgb(255, 253, 243)"
+        ]
+      }
+    },
+    {
+      "state": "complete",
+      "viewport": [
+        1440,
+        900
+      ],
+      "capture": "complete-1440.png",
+      "sha256": "b1d148a93ceb888730bd6b2f0701795d15dfcf3a256269032b360749e099dae1",
+      "metrics": {
+        "scrollWidth": 1440,
+        "out": [],
+        "pageHeight": 900,
+        "colors": [
+          "rgb(17, 47, 55)",
+          "rgb(239, 247, 244)",
+          "rgb(255, 253, 243)",
+          "rgb(36, 108, 121)",
+          "rgb(17, 47, 55)",
+          "rgb(243, 201, 77)"
+        ]
+      }
+    },
+    {
+      "state": "today",
+      "viewport": [
+        1440,
+        900
+      ],
+      "capture": "today-1440.png",
+      "sha256": "9c3ab450c4c1dda68ebc3d44e33f3506f774740acefe706284299a659ddfea18",
+      "metrics": {
+        "scrollWidth": 1440,
+        "out": [],
+        "pageHeight": 900,
+        "colors": [
+          "rgb(17, 47, 55)",
+          "rgb(239, 247, 244)",
+          "rgb(255, 253, 243)",
+          "rgb(36, 108, 121)",
+          "rgb(17, 47, 55)",
+          "rgb(243, 201, 77)"
+        ]
+      }
+    },
+    {
+      "state": "review",
+      "viewport": [
+        1440,
+        900
+      ],
+      "capture": "review-1440.png",
+      "sha256": "fbaccd255872b120c25385af06412ce5d1a6d9118b924aa3ff580967af0627a8",
+      "metrics": {
+        "scrollWidth": 1440,
+        "out": [],
+        "pageHeight": 900,
+        "colors": [
+          "rgb(17, 47, 55)",
+          "rgb(239, 247, 244)",
+          "rgb(255, 253, 243)",
+          "rgb(36, 108, 121)",
+          "rgb(17, 47, 55)",
+          "rgb(243, 201, 77)"
+        ]
+      }
+    },
+    {
+      "state": "zone-due",
+      "viewport": [
+        1440,
+        900
+      ],
+      "capture": "zone-due-1440.png",
+      "sha256": "01b1f744319884efc9722e10903119a6c78bb2b53a5830b59bb6172c91c35a90",
+      "metrics": {
+        "scrollWidth": 1440,
+        "out": [],
+        "pageHeight": 900,
+        "colors": [
+          "rgb(17, 47, 55)",
+          "rgb(239, 247, 244)",
+          "rgb(255, 253, 243)",
+          "rgb(36, 108, 121)",
+          "rgb(17, 47, 55)",
+          "rgb(243, 201, 77)"
+        ]
+      }
+    },
+    {
+      "state": "day-30",
+      "viewport": [
+        1440,
+        900
+      ],
+      "capture": "day-30-1440.png",
+      "sha256": "5547b8fa0eb2561a5b4239634bf26d31307742888722e3d80c9aa73b9d111002",
+      "metrics": {
+        "scrollWidth": 1440,
+        "out": [],
+        "pageHeight": 900,
+        "colors": [
+          "rgb(17, 47, 55)",
+          "rgb(239, 247, 244)",
+          "rgb(255, 253, 243)",
+          "rgb(36, 108, 121)",
+          "rgb(17, 47, 55)",
+          "rgb(243, 201, 77)"
+        ]
+      }
+    }
+  ]
+}
