@@ -23,3 +23,5 @@ Independent reviewer `/root` passed `c54eaacc7d9a252889f9df084cbe024af84d7a19`. 
 Local verification passed on 2026-12-15. Unit tests passed 42 Vitest and 48 Node cases. Browser smoke passed 35 Chromium cases, including the focused offline suite. Content audit retained its synthetic candidate blockers. The first non-CI browser run reused another worktree's server and failed with missing local build output and a refused connection. A clean CI-mode run started its own servers and passed.
 
 [SHA256SUMS](SHA256SUMS) pins the changed implementation, browser test and backlog.
+
+After integrating main through `070b6e0`, the full checks passed again. Integration retained the historical ARC-02B checksum file because ARC-03 pins its exact bytes. Live ENG-01/03 backlog pins were refreshed for the merged backlog. The reviewed OFF-02 implementation and browser test are unchanged.
