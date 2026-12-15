@@ -14,7 +14,11 @@ The client numbers verification requests. A cache invalidation immediately shows
 
 Run `pnpm lint`, `pnpm typecheck`, `pnpm unit`, `pnpm content-audit`, `pnpm build`, `pnpm browser-smoke` and `git diff --check`. Use `CI=1` for browser tests to start the worktree's own servers. The focused run is `CI=1 pnpm exec playwright test tests/browser/offline-recovery.spec.ts --workers=2`.
 
-Independent offline review is pending. Review the exact revision, including invalidation, stale replies, online/offline ordering, actual repair and legacy messages. Record findings and independent rechecks before acceptance.
+Independent reviewer `/root` passed `c54eaacc7d9a252889f9df084cbe024af84d7a19`. The reviewer checked generation invalidation, stale and legacy replies, online/offline ordering, real repair, tests and hashes. No S1 or S2 findings remain. The packet-only commit records the review.
+
+| Finding | Severity | Evidence | Disposition and recheck |
+| --- | --- | --- | --- |
+| OFF02-R1 | S2 | Prior code allowed offline or stale READY to overwrite the incomplete warning. | Fixed in `c54eaac`; independently rechecked and passed by `/root`. |
 
 Local verification passed on 2026-12-15. Unit tests passed 42 Vitest and 48 Node cases. Browser smoke passed 35 Chromium cases, including the focused offline suite. Content audit retained its synthetic candidate blockers. The first non-CI browser run reused another worktree's server and failed with missing local build output and a refused connection. A clean CI-mode run started its own servers and passed.
 
