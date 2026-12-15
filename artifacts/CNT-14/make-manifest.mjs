@@ -1,18 +1,28 @@
 import process from 'node:process';
 import console from 'node:console';
-import { readFileSync, writeFileSync, existsSync } from 'node:fs';
+import { readFileSync, writeFileSync, existsSync, realpathSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { execFileSync } from 'node:child_process';
 const sha = (p) => createHash('sha256').update(readFileSync(p)).digest('hex');
 const read = (p) => JSON.parse(readFileSync(p, 'utf8'));
+const manifestPath = 'artifacts/CNT-14/author-manifest.json';
+let hasHistory = false;
+try {
+  const root = execFileSync('git', ['rev-parse', '--show-toplevel'], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }).trim();
+  hasHistory = realpathSync(root) === realpathSync(process.cwd());
+} catch {
+  // A source archive has no Git history.
+}
 if (process.argv.includes('--check')) {
   const m = read('artifacts/CNT-14/author-manifest.json');
   for (const item of [...m.dependencies, ...m.outputs]) if (sha(item.path) !== item.sha256) throw Error('Hash mismatch ' + item.path);
-  for (const item of m.dependencies) {
+  for (const item of hasHistory ? m.dependencies : []) {
     const bytes = execFileSync('git', ['show', item.revision + ':' + item.path], { maxBuffer: 32 * 1024 * 1024 });
     if (createHash('sha256').update(bytes).digest('hex') !== item.sha256) throw Error('Revision mismatch ' + item.path);
   }
-  console.log('Verified manifest dependencies, revisions and outputs');
+  console.log(hasHistory
+    ? 'Verified manifest dependencies, Git revisions and outputs'
+    : 'Verified manifest dependency and output hashes; Git revision verification requires repository history');
   process.exit(0);
 }
 const paths = [
@@ -32,8 +42,13 @@ const paths = [
     ...['allocation.json', 'source-pins.json', 'source-verification.json', 'review.json'].map((p) => 'artifacts/CNT-' + n + '/' + p),
   ]),
 ];
+const previous = !hasHistory && existsSync(manifestPath) ? read(manifestPath) : null;
 const dependencies = paths.map((path) => {
-  const revision = execFileSync('git', ['log', '-1', '--format=%H', '--', path], { encoding: 'utf8' }).trim();
+  const pin = previous?.dependencies.find((item) => item.path === path);
+  if (!hasHistory && (!pin || pin.sha256 !== sha(path))) throw Error('Archive cannot establish a new revision for ' + path);
+  const revision = hasHistory
+    ? execFileSync('git', ['log', '-1', '--format=%H', '--', path], { encoding: 'utf8' }).trim()
+    : pin.revision;
   if (!revision) throw Error('Missing revision ' + path);
   return { path, sha256: sha(path), revision };
 });

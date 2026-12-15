@@ -22,7 +22,7 @@ node artifacts/CNT-14/make-manifest.mjs --check
 shasum -a 256 -c artifacts/CNT-14/SHA256SUMS
 ```
 
-Source verification requires network access. Set `CNT14_WRITE_SOURCE_REPORT=1` only when deliberately refreshing the recorded source report. Regenerate the manifest and checksums after any output changes. The [verification report](verification.json) checks 40 typed routes against the real evaluator and the authored fragments in an otherwise synthetic complete-pack audit. Surrounding content and Sparks are synthetic. The [render report](render-verification.json) checks real component language tags with synthetic bindings.
+Source archives can verify hashes and regenerate the manifest using unchanged pinned dependencies. Git revision verification requires repository history. A changed dependency needs a Git revision before it can be pinned. Source verification requires network access. Set `CNT14_WRITE_SOURCE_REPORT=1` only when deliberately refreshing the recorded source report. Regenerate the manifest and checksums after any output changes. The [verification report](verification.json) checks 40 typed routes against the real evaluator and the authored fragments in an otherwise synthetic complete-pack audit. Surrounding content and Sparks are synthetic. The [render report](render-verification.json) checks real component language tags with synthetic bindings.
 
 ## Limits
 
