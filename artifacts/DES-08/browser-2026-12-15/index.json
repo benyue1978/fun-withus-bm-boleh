@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-15",
+  "browser": "Chromium 159.0.8154.6",
+  "deviceScaleFactor": 1,
+  "entries": [
+    {
+      "state": "Pre-release / route only",
+      "source": "2026-12-15/41-119.svg",
+      "sourceSha256": "b851e415f075c6ed086b19efa0c9ab30a48fb9ebf475d356ed810c1bfbcc4bed",
+      "capture": "browser-2026-12-15/41-119.png",
+      "captureSha256": "0a24003245a69dd317a59f0a1ec6355411bf958c57a4e2906dd6ffc89668c0f1",
+      "viewport": [
+        390,
+        844
+      ]
+    },
+    {
+      "state": "Pre-release / route explanation",
+      "source": "2026-12-15/49-570.svg",
+      "sourceSha256": "ca3ca3ee42baea5e1437bf45168aae3926a9e8b575a9dd180acab0f82fbe2a65",
+      "capture": "browser-2026-12-15/49-570.png",
+      "captureSha256": "da105a0b3da90af0bfe57e4bc2f82225fa8b9c5de20924c7ab66eda18b200279",
+      "viewport": [
+        390,
+        844
+      ]
+    },
+    {
+      "state": "Puzzle / Hint 1 open",
+      "source": "2026-12-15/42-236.svg",
+      "sourceSha256": "83b912f8e0b477a3faa9c89bdb3acde6deb0e35ed046c097be149909ee9bf529",
+      "capture": "browser-2026-12-15/42-236.png",
+      "captureSha256": "1cea0b687c25f885e84a53c57ea94bb28ae3e29986ee548971e60350dfb8175a",
+      "viewport": [
+        390,
+        844
+      ]
+    },
+    {
+      "state": "Puzzle / Hint 2 open",
+      "source": "2026-12-15/42-269.svg",
+      "sourceSha256": "2fa32d2e9fb9ba0673641253694c4a2dd6b0a3cacc52d0bf0de351b2a319fb09",
+      "capture": "browser-2026-12-15/42-269.png",
+      "captureSha256": "c79937b5c15ae95a5ea2ae29f27a15917f8fb7978ddda2054302a8e67f9b0d33",
+      "viewport": [
+        390,
+        844
+      ]
+    },
+    {
+      "state": "Edition complete / saved target / next review",
+      "source": "2026-12-15/43-558.svg",
+      "sourceSha256": "10f8b689d357f11ab2d32109f2304e52558f178e4dce85160c7b8ae248ef65ae",
+      "capture": "browser-2026-12-15/43-558.png",
+      "captureSha256": "b945a785e36691d99c80925656b9b85c5bed0cda5b37e14b2be3310fb42b3bb7",
+      "viewport": [
+        390,
+        844
+      ]
+    },
+    {
+      "state": "Today / desktop",
+      "source": "2026-12-15/44-516.svg",
+      "sourceSha256": "9c5dda6102e2e29d1b0a45e7592637ff4a5ea554e0486c8efc7b7a52fae2bbff",
+      "capture": "browser-2026-12-15/44-516.png",
+      "captureSha256": "1f8bf34ac8f125f8902ab340ac52725515ebf084babc1b5aa3c0c30206885ac0",
+      "viewport": [
+        1440,
+        900
+      ]
+    },
+    {
+      "state": "Review due / desktop",
+      "source": "2026-12-15/44-541.svg",
+      "sourceSha256": "1e21cfbe55f46ea0d5928f84689c31834b7dec9f9124e6e8e23caad3965e29d3",
+      "capture": "browser-2026-12-15/44-541.png",
+      "captureSha256": "db31a642a594684b33e7c4d1f18a4bed154cf77f4ad2ddb394acd5a6e5b549ac",
+      "viewport": [
+        1440,
+        900
+      ]
+    }
+  ]
+}

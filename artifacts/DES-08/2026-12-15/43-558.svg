@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844">
+<rect x="0" y="0" width="390" height="844" rx="0" fill="#EFF7F4" stroke="none"/>
+<text x="20" y="35" font-family="Barlow Condensed" font-size="18" font-weight="700" fill="#112F37">BM Boleh</text>
+<text x="24" y="69" font-family="Karla" font-size="13" font-weight="700" fill="#246C79">DAY 08 · EDITION COMPLETE</text>
+<text x="24" y="126" font-family="Barlow Condensed" font-size="36" font-weight="700" fill="#112F37">Five stops. One story.</text>
+<rect x="24" y="154" width="342" height="180" rx="16" fill="#FFFDF3" stroke="none"/>
+<text x="42" y="187" font-family="Karla" font-size="12" font-weight="700" fill="#246C79">5 OF 5 PRACTICE STOPS</text>
+<path d="M42 211 L342 211" stroke="#246C79" stroke-width="2" fill="none"/>
+<text x="42" y="252" font-family="Karla" font-size="17" font-weight="700" fill="#112F37">Spark opened · bungkus saved</text>
+<text x="42" y="280" font-family="Karla" font-size="15" font-weight="400" fill="#112F37">You met the word in a counter scene and a</text>
+<text x="42" y="299" font-family="Karla" font-size="15" font-weight="400" fill="#112F37">short story. It returns tomorrow in a new</text>
+<text x="42" y="318" font-family="Karla" font-size="15" font-weight="400" fill="#112F37">situation.</text>
+<rect x="24" y="360" width="342" height="67" rx="12" fill="#EFF7F4" stroke="#246C79"/>
+<text x="40" y="383" font-family="Karla" font-size="12" font-weight="700" fill="#246C79">NEXT REVIEW</text>
+<text x="40" y="409" font-family="Karla" font-size="17" font-weight="700" fill="#112F37">9 Feb 2027 · 05:00 MYT</text>
+<rect x="24" y="626" width="342" height="52" rx="12" fill="#F3C94D" stroke="none"/>
+<text x="195.0" y="659" text-anchor="middle" font-family="Karla" font-size="17" font-weight="700" fill="#112F37">Back to today</text>
+<rect x="24" y="692" width="342" height="52" rx="12" fill="#FFFDF3" stroke="#246C79"/>
+<text x="195.0" y="725" text-anchor="middle" font-family="Karla" font-size="17" font-weight="700" fill="#246C79">View route</text>
+<path d="M20 770 L370 770" stroke="#FFFDF3" stroke-width="2" fill="none"/>
+<text x="36" y="800" font-family="Karla" font-size="14" font-weight="700" fill="#246C79">Today</text>
+<circle cx="53" cy="811" r="4" fill="#246C79" stroke="#246C79" stroke-width="2"/>
+<text x="130" y="800" font-family="Karla" font-size="14" font-weight="400" fill="#112F37">Route</text>
+<text x="221" y="800" font-family="Karla" font-size="14" font-weight="400" fill="#112F37">Review</text>
+<text x="317" y="800" font-family="Karla" font-size="14" font-weight="400" fill="#112F37">Pocket</text>
+</svg>
