@@ -1,6 +1,6 @@
 # DES-04 · City Signal
 
-**Draft — native Figma verification blocked.** This is a portable comparison study for [Issue #57](https://github.com/benyue1978/fun-withus-bm-boleh/issues/57). It is not an accepted Figma frame or a product implementation.
+**Draft — native frame visually inspected; acceptance pending independent review.** This is a comparison study for [Issue #57](https://github.com/benyue1978/fun-withus-bm-boleh/issues/57). It is not a product implementation.
 
 ## Source and export
 
@@ -10,7 +10,8 @@
 | Supporting UX proposal (historical reference) | `docs/design/UX_REDESIGN_AND_LEARNER_JOURNEY.md` · blob `a7e6067a66a03f8cef98dae086055dfe6e4d62e4` · SHA-256 `3976f99900d21cd07233506676351062b98feea5e06e22c140a3df220f5ffaa5` |
 | DES-02 fixture | [Day 08](../DES-02/day-08-fixture.v1.0.0.json) · blob `152df7eb73ca261a1e8aa8178993cac655ef52e5` · SHA-256 `f851a39f71e5ed9abd579b6d439c59e69b7c2f30940f59367a4159c81cb8c673` |
 | Comparison reference | [Figma board 38:119](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=38-119), file `cwUY3KdHl2cvPVztpe6Vu7`, page `35:119`; dated board export in [draft PR #55](https://github.com/benyue1978/fun-withus-bm-boleh/pull/55). The board is a reference, not the source of this SVG. |
-| Editable source | [city-signal.svg](city-signal.svg) · SHA-256 `3deebfde0b176a3e7e5c48d66c3626f4a668be87f43376913db65bf831eec4da` |
+| Native frame | [City Signal · selected A](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh-%E2%80%94-MVP-Game-UI-Concepts?node-id=78-455) · page 03, node `78:454` · frame `78:455` |
+| Portable vector source | [city-signal.svg](city-signal.svg) · SHA-256 `3deebfde0b176a3e7e5c48d66c3626f4a668be87f43376913db65bf831eec4da` |
 | Render · 2026-12-15 | [PNG, 740 × 850](2026-12-15/city-signal.png) · SHA-256 `accdc8c60f58a45b4141f6efd78f5ed3b661b0401664e51de615ef6cc316d521` |
 
 The SVG keeps text as text and uses separately named groups for navigation, round banner, progress, question, choices and actions. The render used `rsvg-convert` 2.63.4. Reproduce from the repository root with `rsvg-convert artifacts/DES-04/city-signal.svg -o artifacts/DES-04/2026-12-15/city-signal.png`. Font availability can affect rendering. The display stack requests Barlow Condensed with local fallbacks; the text is editable and no font binaries are included.
@@ -42,6 +43,10 @@ Use native grouped choices with visible focus, accessible selection state and ke
 
 ## Native handoff and review
 
-Figma MCP capacity is exhausted. No new native node, synced browser source, native layer inspection or Figma export was verified for this study. The SVG is editable as a vector source; import may change text or grouping. A later authorized Figma session must create or import a native frame, inspect text and shapes, compare the rendered result to the SVG, verify browser sync, and record the file/node/version and a dated native export. Route visual differences back for correction and independent recheck. DES-04 remains draft until that evidence exists. No player-facing code, runtime accessibility test, qualified Malay approval or learner validation is claimed.
+The coordinator imported the [SVG](city-signal.svg) into the native frame on page 03 and visually inspected the full City Signal selected-A render in the editor. A fresh Chrome tab showed the page and layer names. The frame position was aligned to X 0 / Y 0. This establishes visual presence and the observed layer names. Full text editability, exact native object structure and version history remain unverified.
+
+The native PNG export attempt yielded no downloaded file. The dated [PNG](2026-12-15/city-signal.png) is the local `rsvg-convert` render of the portable SVG, with the hash recorded above. It is not a native Figma export. The SVG keeps text and shapes separate in its own source, but import can change text or grouping.
+
+DES-04 remains draft pending independent visual review and the remaining native verification. Inspect native text and shapes, compare a native export with the SVG render, and record the file/node/version and dated export when available. Route differences back for correction and independent recheck. No player-facing code, runtime accessibility test, qualified Malay approval or learner validation is claimed.
 
 The independent visual reviewer should check fixture copy/order, hierarchy and selected-state meaning, static links, time boundaries, journey and recovery, and the native-source limitation. Record the exact reviewed revision, findings, dispositions and recheck.
