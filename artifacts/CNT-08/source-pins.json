@@ -1,0 +1,157 @@
+{
+  "accessDate": "2026-12-16",
+  "license": "CC0 1.0 structured Lexeme data",
+  "licenseUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+  "wikidata": [
+    {
+      "lemma": "tiket",
+      "language": "Q9237",
+      "lexeme": "L269860",
+      "revision": 2305398366,
+      "sense": "L269860-S1",
+      "sourceGloss": "ticket",
+      "entityJsonSha256": "598119aae38bf4068cfedfbc2a4e038c3a3544ee1af91a2ab9063e6cdd394fe3",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/L269860.json?revision=2305398366"
+    },
+    {
+      "lemma": "penumpang",
+      "language": "Q9237",
+      "lexeme": "L1453914",
+      "revision": 2345810187,
+      "sense": "L1453914-S1",
+      "sourceGloss": "passenger",
+      "entityJsonSha256": "914c3619239065c28e72139502f132b99f6e3bf7dbe08e787bceeed05db4cf2e",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/L1453914.json?revision=2345810187"
+    },
+    {
+      "lemma": "pemandu",
+      "language": "Q9237",
+      "lexeme": "L673725",
+      "revision": 2347551752,
+      "sense": "L673725-S1",
+      "sourceGloss": "driver",
+      "entityJsonSha256": "c7d8b0cd1707026250728609ac13c352837ba5704517cae1f9f429113c079b32",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/L673725.json?revision=2347551752"
+    },
+    {
+      "lemma": "feri",
+      "language": "Q9237",
+      "lexeme": "L310784",
+      "revision": 2334350069,
+      "sense": "L310784-S1",
+      "sourceGloss": "ferry",
+      "entityJsonSha256": "6ddb8d501fbced75d4840eadb21f990c8f9d4d703ac653f49e400019dd018bd1",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/L310784.json?revision=2334350069"
+    },
+    {
+      "lemma": "teksi",
+      "language": "Q9237",
+      "lexeme": "L655218",
+      "revision": 2306034015,
+      "sense": "L655218-S1",
+      "sourceGloss": "taxi",
+      "entityJsonSha256": "5228224c421c454bf1e46ade3d1afd0ac0150a786411d6547a4122f93eed0cd4",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/L655218.json?revision=2306034015"
+    },
+    {
+      "lemma": "laut",
+      "language": "Q9237",
+      "lexeme": "L475094",
+      "revision": 2315119391,
+      "sense": "L475094-S1",
+      "sourceGloss": "sea",
+      "entityJsonSha256": "6ac9c1b29c76c96023ea62b83c6344a2771a982773e4d3f77d1ef600522af5eb",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/L475094.json?revision=2315119391"
+    },
+    {
+      "lemma": "sungai",
+      "language": "Q9237",
+      "lexeme": "L202840",
+      "revision": 2313991798,
+      "sense": "L202840-S1",
+      "sourceGloss": "river",
+      "entityJsonSha256": "addcef298ee9cf54352eb42704c47f8395f0f310410c286a769b121b4dba7ab1",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/L202840.json?revision=2313991798"
+    },
+    {
+      "lemma": "jambatan",
+      "language": "Q9237",
+      "lexeme": "L1398275",
+      "revision": 2357403331,
+      "sense": "L1398275-S1",
+      "sourceGloss": "bridge",
+      "entityJsonSha256": "114b291d914a8cbb8f2c9a852fb3199caab22bf7aaceccb31850bca7b871a9b8",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/L1398275.json?revision=2357403331"
+    },
+    {
+      "lemma": "pulau",
+      "language": "Q9237",
+      "lexeme": "L258531",
+      "revision": 2447370083,
+      "sense": "L258531-S1",
+      "sourceGloss": "island",
+      "entityJsonSha256": "af7c0b32af27162ad9c418a5cea8af096f8b2e8c0cec8d9c869b5b48661ff320",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/L258531.json?revision=2447370083"
+    },
+    {
+      "lemma": "pantai",
+      "language": "Q9237",
+      "lexeme": "L408889",
+      "revision": 2315030065,
+      "sense": "L408889-S1",
+      "sourceGloss": "beach",
+      "entityJsonSha256": "e86f26878c03d30a9d0c657c17ca32c1d01e0878d5eb65c01e659825230fbb2a",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/L408889.json?revision=2315030065"
+    },
+    {
+      "lemma": "tiba",
+      "language": "Q9237",
+      "lexeme": "L618695",
+      "revision": 2296845757,
+      "sense": "L618695-S1",
+      "sourceGloss": "to arrive",
+      "entityJsonSha256": "6c0fe7998651e3abe448b98ed96c4e402fda80ab8f418333a58c60fad78ff495",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/L618695.json?revision=2296845757"
+    },
+    {
+      "lemma": "pulang",
+      "language": "Q9237",
+      "lexeme": "L676001",
+      "revision": 2355441690,
+      "sense": "L676001-S1",
+      "sourceGloss": "to return",
+      "entityJsonSha256": "88656744d1cd21f5b6a7ddc08629654e4f9a3d8bd48cf92bbdd1a6456dd95952",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/L676001.json?revision=2355441690"
+    },
+    {
+      "lemma": "singgah",
+      "language": "Q9237",
+      "lexeme": "L1711838",
+      "revision": 2574757474,
+      "sense": "L1711838-S1",
+      "sourceGloss": "stopover",
+      "entityJsonSha256": "1ed0f59b9049e1e1b2d222529ec24a08fe942515d8b1c35ddee91764e867562b",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/L1711838.json?revision=2574757474"
+    },
+    {
+      "lemma": "naik",
+      "language": "Q9237",
+      "lexeme": "L1321304",
+      "revision": 2297136622,
+      "sense": "L1321304-S1",
+      "sourceGloss": "to ascend",
+      "entityJsonSha256": "b2cce542001bce0bbea80c2c6b7b8ed167ce458daa12367ad8f1dea515d84b1b",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/L1321304.json?revision=2297136622"
+    },
+    {
+      "lemma": "turun",
+      "language": "Q9237",
+      "lexeme": "L1320762",
+      "revision": 2286134583,
+      "sense": "L1320762-S1",
+      "sourceGloss": "to descend; to go down",
+      "entityJsonSha256": "14c38f24068b2501254e84f3d61332ce71d979572b2a22b574f80c7784b587e3",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/L1320762.json?revision=2286134583"
+    }
+  ]
+}
