@@ -1,0 +1,419 @@
+[
+  {
+    "form": "tiket",
+    "gloss": "ticket",
+    "examples": [
+      [
+        "Tiket itu di dalam beg.",
+        "Original provisional example 1"
+      ],
+      [
+        "Saya simpan tiket di poket.",
+        "Original provisional example 2"
+      ]
+    ],
+    "prompt": "Mahu memberitahu bahawa anda mempunyai tiket.",
+    "accept": "Saya ada tiket.",
+    "reject": "Saya ada beg.",
+    "meaning": "Saya ada tiket.",
+    "distractor": "Saya ada beg.",
+    "hint1": "Cari benda yang diperlukan untuk perjalanan.",
+    "hint2": "Bandingkan tiket dengan beg.",
+    "acceptReason": "Pilihan ini sepadan dengan maksud yang diminta.",
+    "rejectReason": "Pilihan ini menyatakan perkara yang berbeza. Semak maksud dalam situasi.",
+    "transfer": "Anda tiba di kaunter dan mahu membeli tiket. Apakah yang boleh anda katakan?",
+    "model": "Saya mahu beli tiket."
+  },
+  {
+    "form": "penumpang",
+    "gloss": "passenger",
+    "examples": [
+      [
+        "Penumpang itu menunggu di pintu.",
+        "Original provisional example 1"
+      ],
+      [
+        "Semua penumpang sudah duduk.",
+        "Original provisional example 2"
+      ]
+    ],
+    "prompt": "Mahu menyebut orang yang menaiki bas sebagai penumpang.",
+    "accept": "Penumpang itu sudah duduk.",
+    "reject": "Pemandu itu sudah duduk.",
+    "meaning": "Penumpang itu sudah duduk.",
+    "distractor": "Pemandu itu sudah duduk.",
+    "hint1": "Cari ayat tentang orang yang menaiki kenderaan.",
+    "hint2": "Bezakan penumpang daripada orang yang memandu.",
+    "acceptReason": "Pilihan ini sepadan dengan maksud yang diminta.",
+    "rejectReason": "Pilihan ini menyatakan perkara yang berbeza. Semak maksud dalam situasi.",
+    "transfer": "Di dalam feri, anda melihat seorang penumpang sedang menunggu. Tuliskan satu ayat tentangnya.",
+    "model": "Penumpang itu sedang menunggu."
+  },
+  {
+    "form": "pemandu",
+    "gloss": "driver",
+    "examples": [
+      [
+        "Pemandu itu membuka pintu kereta.",
+        "Original provisional example 1"
+      ],
+      [
+        "Kami bertanya kepada pemandu.",
+        "Original provisional example 2"
+      ]
+    ],
+    "prompt": "Mahu menyebut orang yang memandu kereta.",
+    "accept": "Pemandu itu memandu kereta.",
+    "reject": "Penumpang itu duduk di belakang.",
+    "meaning": "Pemandu itu memandu kereta.",
+    "distractor": "Penumpang itu duduk di belakang.",
+    "hint1": "Cari orang yang mengendalikan kereta.",
+    "hint2": "Perhatikan siapa yang memandu dalam setiap ayat.",
+    "acceptReason": "Pilihan ini sepadan dengan maksud yang diminta.",
+    "rejectReason": "Pilihan ini menyatakan perkara yang berbeza. Semak maksud dalam situasi.",
+    "transfer": "Anda mahu bertanya kepada orang yang memandu teksi. Tuliskan ayat untuk menyapa pemandu.",
+    "model": "Pemandu, boleh saya tanya?"
+  },
+  {
+    "form": "feri",
+    "gloss": "ferry",
+    "examples": [
+      [
+        "Feri itu tiba di pulau.",
+        "Original provisional example 1"
+      ],
+      [
+        "Kami menaiki feri pada waktu pagi.",
+        "Original provisional example 2"
+      ]
+    ],
+    "prompt": "Mahu memberitahu bahawa anda menaiki feri.",
+    "accept": "Kami naik feri.",
+    "reject": "Kami naik teksi.",
+    "meaning": "Kami naik feri.",
+    "distractor": "Kami naik teksi.",
+    "hint1": "Cari kenderaan yang membawa orang merentasi air.",
+    "hint2": "Bezakan perjalanan di air dengan perjalanan menggunakan teksi.",
+    "acceptReason": "Pilihan ini sepadan dengan maksud yang diminta.",
+    "rejectReason": "Pilihan ini menyatakan perkara yang berbeza. Semak maksud dalam situasi.",
+    "transfer": "Anda melihat feri dari pantai. Tuliskan ayat tentang feri itu.",
+    "model": "Feri itu dekat dengan pantai."
+  },
+  {
+    "form": "teksi",
+    "gloss": "taxi",
+    "examples": [
+      [
+        "Teksi itu berhenti di depan hotel.",
+        "Original provisional example 1"
+      ],
+      [
+        "Dia menunggu teksi di sini.",
+        "Original provisional example 2"
+      ]
+    ],
+    "prompt": "Mahu menyebut teksi yang berhenti di hotel.",
+    "accept": "Teksi itu berhenti di hotel.",
+    "reject": "Feri itu berhenti di pulau.",
+    "meaning": "Teksi itu berhenti di hotel.",
+    "distractor": "Feri itu berhenti di pulau.",
+    "hint1": "Cari kenderaan yang berhenti di hotel.",
+    "hint2": "Bandingkan nama kenderaan dalam kedua-dua ayat.",
+    "acceptReason": "Pilihan ini sepadan dengan maksud yang diminta.",
+    "rejectReason": "Pilihan ini menyatakan perkara yang berbeza. Semak maksud dalam situasi.",
+    "transfer": "Anda berada di stesen dan mahu naik teksi. Tuliskan ayat tentang rancangan anda.",
+    "model": "Saya mahu naik teksi."
+  },
+  {
+    "form": "laut",
+    "gloss": "sea",
+    "examples": [
+      [
+        "Laut itu luas.",
+        "Original provisional example 1"
+      ],
+      [
+        "Kami melihat laut dari pantai.",
+        "Original provisional example 2"
+      ]
+    ],
+    "prompt": "Pilih maksud laut.",
+    "accept": "Kawasan air masin yang luas",
+    "reject": "Aliran air tawar yang mengalir",
+    "meaning": "Kawasan air masin yang luas",
+    "distractor": "Aliran air tawar yang mengalir",
+    "hint1": "Perhatikan sama ada air itu masin atau tawar.",
+    "hint2": "Cari kawasan air yang luas.",
+    "acceptReason": "Pilihan ini sepadan dengan maksud yang diminta.",
+    "rejectReason": "Pilihan ini menyatakan perkara yang berbeza. Semak maksud dalam situasi.",
+    "transfer": "Anda melihat laut dari tingkap feri. Tuliskan satu ayat baharu tentang laut.",
+    "model": "Laut kelihatan tenang."
+  },
+  {
+    "form": "sungai",
+    "gloss": "river",
+    "examples": [
+      [
+        "Sungai itu mengalir di belakang kampung.",
+        "Original provisional example 1"
+      ],
+      [
+        "Kami berjalan di tepi sungai.",
+        "Original provisional example 2"
+      ]
+    ],
+    "prompt": "Pilih maksud sungai.",
+    "accept": "Aliran air yang mengalir melalui daratan",
+    "reject": "Kawasan air masin yang luas",
+    "meaning": "Aliran air yang mengalir melalui daratan",
+    "distractor": "Kawasan air masin yang luas",
+    "hint1": "Perhatikan bentuk aliran air itu.",
+    "hint2": "Bezakan aliran di daratan dengan kawasan laut.",
+    "acceptReason": "Pilihan ini sepadan dengan maksud yang diminta.",
+    "rejectReason": "Pilihan ini menyatakan perkara yang berbeza. Semak maksud dalam situasi.",
+    "transfer": "Anda melintasi sungai dalam perjalanan. Tuliskan satu ayat tentang sungai itu.",
+    "model": "Sungai itu mengalir di bawah jambatan."
+  },
+  {
+    "form": "jambatan",
+    "gloss": "bridge",
+    "examples": [
+      [
+        "Jambatan itu merentasi sungai.",
+        "Original provisional example 1"
+      ],
+      [
+        "Kami berjalan di atas jambatan.",
+        "Original provisional example 2"
+      ]
+    ],
+    "prompt": "Pilih maksud jambatan.",
+    "accept": "Binaan untuk menyeberangi sungai atau laluan",
+    "reject": "Kawasan darat yang dikelilingi air",
+    "meaning": "Binaan untuk menyeberangi sungai atau laluan",
+    "distractor": "Kawasan darat yang dikelilingi air",
+    "hint1": "Cari binaan yang membolehkan orang menyeberang.",
+    "hint2": "Bezakan binaan daripada kawasan darat.",
+    "acceptReason": "Pilihan ini sepadan dengan maksud yang diminta.",
+    "rejectReason": "Pilihan ini menyatakan perkara yang berbeza. Semak maksud dalam situasi.",
+    "transfer": "Anda hendak menyeberangi sungai. Tuliskan ayat yang menyebut jambatan.",
+    "model": "Kami menyeberangi jambatan itu."
+  },
+  {
+    "form": "pulau",
+    "gloss": "island",
+    "examples": [
+      [
+        "Pulau itu kecil.",
+        "Original provisional example 1"
+      ],
+      [
+        "Feri membawa kami ke pulau itu.",
+        "Original provisional example 2"
+      ]
+    ],
+    "prompt": "Pilih maksud pulau.",
+    "accept": "Daratan yang dikelilingi air",
+    "reject": "Binaan untuk menyeberangi sungai",
+    "meaning": "Daratan yang dikelilingi air",
+    "distractor": "Binaan untuk menyeberangi sungai",
+    "hint1": "Perhatikan hubungan antara daratan dengan air.",
+    "hint2": "Cari daratan yang dikelilingi air.",
+    "acceptReason": "Pilihan ini sepadan dengan maksud yang diminta.",
+    "rejectReason": "Pilihan ini menyatakan perkara yang berbeza. Semak maksud dalam situasi.",
+    "transfer": "Anda melihat sebuah pulau dari feri. Tuliskan satu ayat tentang pulau itu.",
+    "model": "Pulau itu kelihatan jauh."
+  },
+  {
+    "form": "pantai",
+    "gloss": "beach",
+    "examples": [
+      [
+        "Pantai itu bersih.",
+        "Original provisional example 1"
+      ],
+      [
+        "Kanak-kanak bermain di pantai.",
+        "Original provisional example 2"
+      ]
+    ],
+    "prompt": "Pilih maksud pantai.",
+    "accept": "Kawasan darat di tepi laut",
+    "reject": "Aliran air yang melalui daratan",
+    "meaning": "Kawasan darat di tepi laut",
+    "distractor": "Aliran air yang melalui daratan",
+    "hint1": "Cari tempat di tepi laut.",
+    "hint2": "Bezakan tempat itu daripada aliran sungai.",
+    "acceptReason": "Pilihan ini sepadan dengan maksud yang diminta.",
+    "rejectReason": "Pilihan ini menyatakan perkara yang berbeza. Semak maksud dalam situasi.",
+    "transfer": "Anda mahu pergi ke tepi laut esok. Tuliskan ayat menggunakan pantai.",
+    "model": "Esok kami pergi ke pantai."
+  },
+  {
+    "form": "tiba",
+    "gloss": "arrive",
+    "examples": [
+      [
+        "Bas tiba di stesen.",
+        "Original provisional example 1"
+      ],
+      [
+        "Mereka tiba pada waktu petang.",
+        "Original provisional example 2"
+      ]
+    ],
+    "prompt": "Susun perkataan untuk menyatakan ketibaan bas.",
+    "segments": [
+      "Bas",
+      "tiba",
+      "di",
+      "stesen"
+    ],
+    "rejectOrder": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "hint1": "Letakkan tiba selepas bas dan sebelum di stesen.",
+    "hint2": "Anda tiba di hotel pada waktu malam. Tuliskan satu ayat tentang ketibaan anda.",
+    "acceptReason": "Susunan ini menyatakan tempat bas tiba.",
+    "rejectReason": "Semak kedudukan kata kerja dan frasa tempat atau masa.",
+    "transfer": "Anda tiba di hotel pada waktu malam. Tuliskan satu ayat tentang ketibaan anda.",
+    "model": "Saya tiba di hotel pada waktu malam."
+  },
+  {
+    "form": "pulang",
+    "gloss": "return home",
+    "examples": [
+      [
+        "Kami pulang selepas kerja.",
+        "Original provisional example 1"
+      ],
+      [
+        "Dia pulang ke rumah.",
+        "Original provisional example 2"
+      ]
+    ],
+    "prompt": "Susun perkataan untuk menyatakan waktu kami pulang.",
+    "segments": [
+      "Kami",
+      "pulang",
+      "selepas",
+      "kerja"
+    ],
+    "rejectOrder": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "hint1": "Mulakan dengan kami, kemudian pulang.",
+    "hint2": "Selepas melawat pulau, anda kembali ke rumah. Tuliskan satu ayat.",
+    "acceptReason": "Susunan ini menyatakan bila kami pulang.",
+    "rejectReason": "Semak kedudukan kata kerja dan frasa tempat atau masa.",
+    "transfer": "Selepas melawat pulau, anda kembali ke rumah. Tuliskan satu ayat.",
+    "model": "Saya pulang ke rumah selepas melawat pulau."
+  },
+  {
+    "form": "singgah",
+    "gloss": "stop over",
+    "examples": [
+      [
+        "Kami singgah di kedai.",
+        "Original provisional example 1"
+      ],
+      [
+        "Dia singgah sebelum pulang.",
+        "Original provisional example 2"
+      ]
+    ],
+    "prompt": "Susun perkataan untuk menyatakan tempat kami singgah.",
+    "segments": [
+      "Kami",
+      "singgah",
+      "di",
+      "kedai"
+    ],
+    "rejectOrder": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "hint1": "Mulakan dengan kami dan singgah.",
+    "hint2": "Dalam perjalanan ke rumah, anda berhenti sebentar di stesen. Tuliskan ayat menggunakan singgah.",
+    "acceptReason": "Susunan ini menyatakan tempat kami singgah.",
+    "rejectReason": "Semak kedudukan kata kerja dan frasa tempat atau masa.",
+    "transfer": "Dalam perjalanan ke rumah, anda berhenti sebentar di stesen. Tuliskan ayat menggunakan singgah.",
+    "model": "Saya singgah di stesen sebelum pulang."
+  },
+  {
+    "form": "naik",
+    "gloss": "ascend",
+    "examples": [
+      [
+        "Kami naik tangga pagi ini.",
+        "Going up stairs"
+      ],
+      [
+        "Dia naik tangga ke tingkat dua.",
+        "Going up to a floor"
+      ]
+    ],
+    "prompt": "Susun perkataan untuk menyatakan bahawa kami naik tangga.",
+    "segments": [
+      "Kami",
+      "naik",
+      "tangga",
+      "pagi",
+      "ini"
+    ],
+    "rejectOrder": [
+      0,
+      2,
+      1,
+      3,
+      4
+    ],
+    "hint1": "Mulakan dengan kami, kemudian naik dan tangga.",
+    "hint2": "Letakkan pagi ini pada akhir ayat.",
+    "acceptReason": "Susunan ini menyatakan siapa yang naik tangga dan bila.",
+    "rejectReason": "Semak kedudukan kata kerja dan frasa tempat atau masa.",
+    "transfer": "Anda hendak ke tingkat dua melalui tangga. Tuliskan satu ayat menggunakan naik.",
+    "model": "Saya naik tangga ke tingkat dua."
+  },
+  {
+    "form": "turun",
+    "gloss": "descend",
+    "examples": [
+      [
+        "Dia turun dari bukit.",
+        "Coming down a hill"
+      ],
+      [
+        "Kami turun melalui tangga.",
+        "Going down stairs"
+      ]
+    ],
+    "prompt": "Susun perkataan untuk menyatakan bahawa dia turun dari bukit.",
+    "segments": [
+      "Dia",
+      "turun",
+      "dari",
+      "bukit"
+    ],
+    "rejectOrder": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "hint1": "Mulakan dengan dia, kemudian turun.",
+    "hint2": "Letakkan dari bukit selepas turun.",
+    "acceptReason": "Susunan ini menyatakan siapa yang turun dan dari mana.",
+    "rejectReason": "Semak kedudukan kata kerja dan frasa tempat atau masa.",
+    "transfer": "Anda turun melalui tangga di bangunan. Tuliskan satu ayat menggunakan turun.",
+    "model": "Saya turun melalui tangga di bangunan itu."
+  }
+]
