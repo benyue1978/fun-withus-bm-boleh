@@ -1,3 +1,4 @@
+import type { PuzzleSession } from "./puzzle-progress";
 import type { ReviewRecord } from "./review-progress";
 /** Local progress contracts. Instants are UTC ISO strings and IDs are opaque strings. */
 export interface Attempt {
@@ -28,6 +29,7 @@ export type LocalAction = {
   | { kind: "record-attempt"; attempt: Attempt }
   | { kind: "save-target"; savedTarget: SavedTarget }
   | { kind: "record-review"; review: ReviewRecord }
+  | { kind: "save-puzzle-session"; session: PuzzleSession; attempt: Attempt | null }
 );
 
 export type WriteOutcome =
@@ -69,7 +71,7 @@ export function canonicalProgressValue(value: unknown): string {
 
 export function prepareAction(action: LocalAction) {
   if (!action.id || !action.profileId ||
-      (action.kind === "record-attempt" ? action.attempt.profileId : action.kind === "save-target" ? action.savedTarget.profileId : action.review.profileId) !== action.profileId)
+      (action.kind === "record-attempt" ? action.attempt.profileId : action.kind === "save-target" ? action.savedTarget.profileId : action.kind === "record-review" ? action.review.profileId : action.session.profileId) !== action.profileId)
     throw new TypeError("Action and record must have matching profile IDs");
   const fingerprint = canonicalProgressValue(action);
   // Snapshot caller-owned data before the first asynchronous operation.
