@@ -66,6 +66,20 @@ Reviewer: independent visual and journey agent. Static fixture relationships, ti
 
 Independent visual and journey reviewer: DRAFT ONLY. Source hashes, default and selected local renders, action ordering and recovery are consistent. DES05-R1 (S2) remains open: native selected frame 78:570 has a broad heading; the explicit attribute derivative needs a native replacement and dated export. DES05-R2 (S3) inventory correction is verified; native recheck was the historical closure condition. No runtime or learner validation is claimed.
 
+## Repository evidence inputs
+
+The comparison uses fixture `artifacts/DES-02/day-08-fixture.v1.0.0.json` (v1.0.0) and token manifest `docs/design/ui-design-tokens.json` (schema 1.0.0). The source and capture hashes are in the browser index. The capture script embeds the checked-in Karla variable and Barlow Condensed Bold font files. The inputs below identify the exact files used for this study.
+
+| Input | Git blob | SHA-256 |
+| --- | --- | --- |
+| [artifacts/DES-02/day-08-fixture.v1.0.0.json](../../artifacts/DES-02/day-08-fixture.v1.0.0.json) | `152df7eb73ca261a1e8aa8178993cac655ef52e5` | `f851a39f71e5ed9abd579b6d439c59e69b7c2f30940f59367a4159c81cb8c673` |
+| [docs/design/ui-design-tokens.json](../../docs/design/ui-design-tokens.json) | `2a2f94349786ddc94b969cd1630855895daef4bf` | `5bacdb8e1f0dcdcc32c10c6f0c58b9619e815d22f76e6f9f726613912a614190` |
+| [public/fonts/karla/Karla[wght].ttf](../../public/fonts/karla/Karla[wght].ttf) | `939d29ef1f5aaa6c481dc8a1944d89d389c78ae5` | `ed3ca4cd9bdd899c543927c30bf5ff50706b24b3f2b7328e64b25f7d2a9d23dc` |
+| [public/fonts/barlowcondensed/BarlowCondensed-Bold.ttf](../../public/fonts/barlowcondensed/BarlowCondensed-Bold.ttf) | `9e480f467d703009e3abfce290b2ec2b7d24e188` | `e476562ec9c1e16cf16475895b511f08c804f438cc9a9f80a44ea50a0eeb5b65` |
+| [artifacts/DES-05/capture.mjs](../../artifacts/DES-05/capture.mjs) | `a0d51e687063a4626263a81acc632b3219eb9244` | `ffde55ba4865e8bf4f967456cb089b85f3388eee843ed3dd3de4d8abf590be98` |
+
+The captures are deterministic static states at Day 08, step 1, with no selection or A selected. The SVGs document the selection and check path visually. They do not execute interaction, keyboard, persistence or screen-reader behavior. DES-09 covers the responsive and accessibility matrix, and DES-10 covers executable journey paths. This packet provides the direction comparison.
+
 ## Current repository evidence
 
 The editable [default](pocket-quest-log.svg) and [selected](pocket-quest-log-selected.svg) SVGs are the acceptance sources. The [browser index](browser-2026-12-15/index.json) maps both to dated Chromium captures and hashes. Reproduce from the root after `pnpm install --frozen-lockfile` and installing Playwright Chromium:
