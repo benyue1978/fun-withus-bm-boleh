@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844">
+<rect x="0" y="0" width="390" height="844" rx="0" fill="#EFF7F4" stroke="none"/>
+<text x="20" y="35" font-family="Barlow Condensed" font-size="18" font-weight="700" fill="#112F37">BM Boleh</text>
+<text x="24" y="55" font-family="Karla" font-size="13" font-weight="700" fill="#246C79">Day 08 · Step 1 of 5</text>
+<text x="24" y="93" font-family="Barlow Condensed" font-size="22" font-weight="700" fill="#112F37">Kopitiam counter</text>
+<text x="24" y="130" font-family="Karla" font-size="28" font-weight="700" fill="#112F37">Which reply tells the server</text>
+<text x="24" y="161" font-family="Karla" font-size="28" font-weight="700" fill="#112F37">you want the drink packed</text>
+<text x="24" y="192" font-family="Karla" font-size="28" font-weight="700" fill="#112F37">to go?</text>
+<rect x="24" y="202" width="342" height="66" rx="12" fill="#FFFDF3" stroke="none"/>
+<text x="40" y="221" font-family="Karla" font-size="12" font-weight="700" fill="#246C79">HINT 1 OF 2</text>
+<text x="40" y="242" font-family="Karla" font-size="15" font-weight="400" fill="#112F37">Think about whether you will have it here or take</text>
+<text x="40" y="260" font-family="Karla" font-size="15" font-weight="400" fill="#112F37">it away.</text>
+<rect x="24" y="282" width="342" height="60" rx="12" fill="#FFFDF3" stroke="#246C79"/>
+<text x="40" y="318" font-family="Karla" font-size="15" font-weight="700" fill="#246C79">A</text>
+<text x="64" y="318" font-family="Karla" font-size="17" font-weight="400" fill="#112F37">Bungkus, ya.</text>
+<rect x="24" y="350" width="342" height="60" rx="12" fill="#FFFDF3" stroke="#246C79"/>
+<text x="40" y="386" font-family="Karla" font-size="15" font-weight="700" fill="#246C79">B</text>
+<text x="64" y="386" font-family="Karla" font-size="17" font-weight="400" fill="#112F37">Makan sini.</text>
+<rect x="24" y="418" width="342" height="60" rx="12" fill="#FFFDF3" stroke="#246C79"/>
+<text x="40" y="454" font-family="Karla" font-size="15" font-weight="700" fill="#246C79">C</text>
+<text x="64" y="454" font-family="Karla" font-size="17" font-weight="400" fill="#112F37">Kurang manis.</text>
+<text x="24" y="506" font-family="Karla" font-size="15" font-weight="700" fill="#246C79">Reveal a little more</text>
+<text x="24" y="637" font-family="Karla" font-size="15" font-weight="400" fill="#112F37">Choose an answer to continue.</text>
+<rect x="24" y="650" width="342" height="52" rx="12" fill="#D8E1DE" stroke="#A9B9B6"/>
+<text x="195.0" y="683" text-anchor="middle" font-family="Karla" font-size="17" font-weight="700" fill="#465B60">Check answer</text>
+<path d="M20 770 L370 770" stroke="#FFFDF3" stroke-width="2" fill="none"/>
+<text x="36" y="800" font-family="Karla" font-size="14" font-weight="700" fill="#246C79">Today</text>
+<circle cx="53" cy="811" r="4" fill="#246C79" stroke="#246C79" stroke-width="2"/>
+<text x="130" y="800" font-family="Karla" font-size="14" font-weight="400" fill="#112F37">Route</text>
+<text x="221" y="800" font-family="Karla" font-size="14" font-weight="400" fill="#112F37">Review</text>
+<text x="317" y="800" font-family="Karla" font-size="14" font-weight="400" fill="#112F37">Pocket</text>
+</svg>

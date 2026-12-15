@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+<rect x="0" y="0" width="1440" height="900" rx="0" fill="#EFF7F4" stroke="none"/>
+<text x="40" y="55" font-family="Barlow Condensed" font-size="22" font-weight="700" fill="#112F37">BM Boleh</text>
+<text x="1080" y="53" font-family="Karla" font-size="16" font-weight="700" fill="#246C79">Today</text>
+<text x="1160" y="53" font-family="Karla" font-size="16" font-weight="700" fill="#112F37">Route</text>
+<text x="1240" y="53" font-family="Karla" font-size="16" font-weight="700" fill="#112F37">Review</text>
+<text x="1330" y="53" font-family="Karla" font-size="16" font-weight="700" fill="#112F37">Pocket</text>
+<text x="40" y="134" font-family="Karla" font-size="15" font-weight="700" fill="#246C79">Monday · 8 Feb 2027</text>
+<text x="40" y="194" font-family="Barlow Condensed" font-size="44" font-weight="700" fill="#112F37">A drink for the road</text>
+<text x="40" y="222" font-family="Karla" font-size="17" font-weight="400" fill="#112F37">Day 08 / 30 · Food &amp; Markets · Kopitiam</text>
+<rect x="40" y="258" width="700" height="156" rx="16" fill="#FFFDF3" stroke="none"/>
+<path d="M121 323 L659 323" stroke="#246C79" stroke-width="2" fill="none"/>
+<circle cx="121" cy="323" r="10" fill="#EFF7F4" stroke="#246C79" stroke-width="2"/>
+<circle cx="396" cy="323" r="22" fill="#F3C94D" stroke="#246C79" stroke-width="2"/>
+<circle cx="659" cy="323" r="10" fill="#EFF7F4" stroke="#246C79" stroke-width="2"/>
+<text x="86" y="362" font-family="Karla" font-size="13" font-weight="700" fill="#246C79">DAY 07</text>
+<text x="300" y="362" font-family="Karla" font-size="13" font-weight="700" fill="#112F37">DAY 08 · FOOD &amp; MARKETS</text>
+<text x="629" y="362" font-family="Karla" font-size="13" font-weight="700" fill="#246C79">DAY 09</text>
+<rect x="40" y="464" width="700" height="116" rx="12" fill="#EFF7F4" stroke="#246C79"/>
+<text x="70" y="506" font-family="Karla" font-size="19" font-weight="700" fill="#112F37">No reviews due</text>
+<text x="70" y="534" font-family="Karla" font-size="15" font-weight="400" fill="#246C79">Day 08 transfer practice · next due 9 Feb 2027 at 05:00 MYT</text>
+<rect x="780" y="258" width="510" height="330" rx="16" fill="#FFFDF3" stroke="none"/>
+<text x="820" y="298" font-family="Karla" font-size="12" font-weight="700" fill="#246C79">TODAY’S MISSION</text>
+<text x="820" y="349" font-family="Barlow Condensed" font-size="32" font-weight="700" fill="#112F37">At the kopitiam counter</text>
+<text x="820" y="382" font-family="Karla" font-size="17" font-weight="400" fill="#112F37">Order a drink to take away. Choose the reply that gets</text>
+<text x="820" y="404" font-family="Karla" font-size="17" font-weight="400" fill="#112F37">it packed for the journey.</text>
+<text x="820" y="452" font-family="Karla" font-size="15" font-weight="400" fill="#246C79">5 quick language choices · then a linked story</text>
+<rect x="820" y="497" width="430" height="52" rx="12" fill="#F3C94D" stroke="none"/>
+<text x="1035.0" y="530" text-anchor="middle" font-family="Karla" font-size="17" font-weight="700" fill="#112F37">Start today’s route</text>
+<text x="40" y="696" font-family="Karla" font-size="17" font-weight="400" fill="#112F37">One route. One useful next move. No dashboard metrics.</text>
+</svg>
