@@ -1,6 +1,6 @@
 # DES-04 · City Signal
 
-**Draft — native frame visually inspected; acceptance pending independent review.** This is a comparison study for [Issue #57](https://github.com/benyue1978/fun-withus-bm-boleh/issues/57). It is not a product implementation.
+**Draft — repository evidence ready for independent review.** This is a comparison study for [Issue #57](https://github.com/benyue1978/fun-withus-bm-boleh/issues/57). It is not a product implementation.
 
 ## Source and export
 
@@ -43,11 +43,11 @@ The edition's fixture date is 2027-02-08 in Asia/Kuala_Lumpur. Before release, s
 
 Use native grouped choices with visible focus, accessible selection state and keyboard navigation. Announce feedback and persistence changes once. Keep the progress label visible with the bars. At 320/390 CSS px, wrap the scenario, question and choices; at 768/1440 constrain reading width and preserve focus order. At 200% zoom keep actions reachable. Reduced motion removes signal transitions while preserving state. Check actual adjacent colors, text sizes, hit areas and focus indicators in DES-09/ACC-01.
 
-## Native handoff and review
+## Historical native handoff and review
 
 The old frame `78:455` was exported through Figma's File → Export dialog. Its display typography differed from the portable render because the import did not preserve the CSS class. The explicit-attribute source renders identically to the original under `rsvg-convert`. The coordinator replaced the old frame with `84:62`, named it and aligned it to X 0 / Y 0. The title was inspected as an editable Text layer using Barlow Condensed Bold. A fresh tab showed the replacement frame and its PNG export setting.
 
-The historical native PNG above does **not** represent the replacement frame. A dated native export of `84:62` and a named version after that replacement remain outstanding. The local PNG is a separate portable render. Record the new export hash, inspect its text and shapes, and route the final revision for independent recheck before acceptance. No player-facing code, runtime accessibility test, qualified Malay approval or learner validation is claimed.
+The historical native PNG above does **not** represent the replacement frame. A dated native export of `84:62` and a named version after that replacement were outstanding at the time. The local PNG is a separate portable render. DES-12 supersedes native export and sync as acceptance requirements. No player-facing code, runtime accessibility test, qualified Malay approval or learner validation is claimed.
 
 The independent visual reviewer should check fixture copy/order, hierarchy and selected-state meaning, static links, time boundaries, journey and recovery, and the native-source limitation. Record the exact reviewed revision, findings, dispositions and recheck.
 
@@ -55,11 +55,24 @@ The independent visual reviewer should check fixture copy/order, hierarchy and s
 
 | ID | Severity | Reviewed revision | Evidence | Disposition |
 | --- | --- | --- | --- | --- |
-| DES04-R1 | S2 | `89b5dda` | Native export of `78:455` has a broad display face; portable source requests Barlow Condensed. | Open. Replacement `84:62` has a verified Barlow title; matching native export and shape inspection remain required. |
+| DES04-R1 | S2 | `89b5dda` | Native export of `78:455` has a broad display face; portable source requests Barlow Condensed. | Historical native-only blocker superseded by DES-12. Independent recheck of repository source typography and capture remains required. |
 | DES04-R2 | S3 | `89b5dda` | Native PNG and import source were missing from the README inventory. | Documentation updated here; independent recheck pending. |
 
 Reviewer: independent visual and journey agent. The review covered fixture relationships, timing, the learner path, handoff and portable sources. The reviewer found no runtime or learner validation evidence; neither is asserted here. The original reviewer or a documented independent substitute must recheck each finding against the final revision.
 
 ### Independent disposition at e4c350af5113043be14fd6aabde67f792a0a9f1f
 
-Independent visual and journey reviewer: DRAFT ONLY. Source hashes, fixture order, selection before checking, time and recovery are consistent. DES04-R1 (S2) remains open: the archived native PNG is frame 78:455, not replacement 84:62. DES04-R2 (S3) inventory correction is verified; final closure requires inspection of the matching native export. Native sync and version evidence remain required. No runtime or learner validation is claimed.
+Independent visual and journey reviewer: DRAFT ONLY. Source hashes, fixture order, selection before checking, time and recovery are consistent. DES04-R1 (S2) remains open: the archived native PNG is frame 78:455, not replacement 84:62. DES04-R2 (S3) inventory correction is verified; final closure requires inspection of the matching native export. Native sync and version evidence were required by the historical review and are superseded by DES-12. No runtime or learner validation is claimed.
+
+## Current repository evidence
+
+The editable [city-signal.svg](city-signal.svg) is the acceptance source. Its [Chromium capture](browser-2026-12-15/city-signal.png) and [index](browser-2026-12-15/index.json) record source and capture hashes, viewport and browser version. Reproduce from the root after `pnpm install --frozen-lockfile` and installing Playwright Chromium:
+
+```sh
+node artifacts/DES-04/capture.mjs city-signal
+git diff --check
+```
+
+The capture uses the pinned Barlow font for display text. The source has separate text and shape groups, an intact three-choice order, a selected A state and a separate Check answer action. The browser capture shows the condensed heading, readable scenario, and distinct selected/unselected rows. The 740 × 850 study is a comparison composition; responsive variants belong to DES-09.
+
+DES04-R1 (S2) concerned typography in the historical native export. Its native-only closure condition is superseded. The repository source and new capture provide the evidence for independent recheck of typography and shapes. DES04-R2 (S3) inventory was previously verified. Neither finding is closed by the author. The independent reviewer must verify fixture order, selection and action meaning, time and journey notes, source/capture consistency and record the exact revision and disposition. Runtime accessibility and learner preference remain unverified.
