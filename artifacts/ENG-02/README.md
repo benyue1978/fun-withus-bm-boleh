@@ -17,7 +17,7 @@ The data dependency is large; it is not imported by the neutral shell. A later i
 | src/domain/calendar.ts | 48b8e107bde62f3ba7bb4a65838e09e002619fe560ad43d682c3932cfbbe2d33 |
 | tests/calendar.test.ts | b77c51367cf06c419027c9f4b8b1d257cc5b1a2d11894cceb7d4914c1bad1e82 |
 | tests/browser/calendar-primitives.spec.ts | f7aaceb62c688dd4d9a51e694495e0da398df32c37611592f277b740b43b2f8f |
-| vite.config.ts | e89c2a7ac5c2a5a6d9dd6d1146b0b2412e594a2bfe17b1da4d6a2225dce20565 |
+| vite.config.ts | 410481168b820415be94891dff0160823bea2ac923504c6b4b948abdec8fc9ac |
 | package.json | 497003f70adec93d9145a27f1cac13f02a19fa90cb883749818e697838327ca7 |
 | pnpm-lock.yaml | 210ac0960cd97d0c4de5515c50534228587d519adc18fe8d453bc80c816397b7 |
 | docs/architecture/review-v1.md | 8a67d88b7246a189aef33f2fffc4419ed25ff12f591cfc8ae3108d9da59154c2 |
@@ -42,3 +42,7 @@ bc2151a400db303447e16ac9f8e0b3528e68a0fd after five focused tests,
 hash verification and diff check. The review covers static contracts, time
 boundaries, journey implications, process and portable handoff. The subsequent
 packet-only commit records this verdict and requires a consistency recheck.
+
+## Integration with OFF-01
+
+Merge commit 4494295c85653e7f81e9f5f27f4b6fd22d659b97 preserves the offline bundle plugin from main and calendar dependency prebundling. All local checks were rerun on the merged tree, including 32 browser tests. The Vite hash above reflects the merged configuration. Independent integration review is required before merging the PR.
