@@ -120,6 +120,17 @@ export function validateProgressFile(input: unknown): PortableProgressFile {
     issues.push("/profile/reviewTimezone");
   if (file.puzzleSessions && (new Set(file.puzzleSessions.map(x => x.id)).size !== file.puzzleSessions.length
     || file.puzzleSessions.some(x => x.profileId !== file.profile.id))) issues.push("/puzzleSessions/identity");
+  for (const session of file.puzzleSessions ?? []) {
+    const last = session.state.lastSubmission;
+    if (!last) continue;
+    const attempt = file.attempts.find(x => x.id === last.id);
+    const phase = session.state.phase === "exited" ? session.state.exitedFrom : session.state.phase;
+    const response = last.response as { kind?: string; optionId?: string };
+    if (!attempt || attempt.stepId !== session.state.ref.stepId || attempt.contentVersionId !== session.state.ref.pack.contentVersionId
+      || attempt.answeredAt !== last.submittedAtUtc || (response.kind === "situation-register-choice" && attempt.answerVariantId !== response.optionId)
+      || ((phase === "accepted" || phase === "debrief-or-exit") && attempt.outcome !== "correct")
+      || (phase === "rejected" && attempt.outcome !== "incorrect")) issues.push("/puzzleSessions/submission");
+  }
   if (issues.length) throw new ProgressFileError(issues);
   return JSON.parse(canonicalProgressValue(file)) as PortableProgressFile;
 }
@@ -167,7 +178,14 @@ export function planProgressImport(
   for (const session of file.puzzleSessions ?? []) {
     const prior = existingSessions.find(x => x.id === session.id);
     const pending = pendingActions.some(action => action.kind === "save-puzzle-session" && action.session.id === session.id);
+    const submissionId = session.state.lastSubmission?.id;
+    const incomingAttempt = file.attempts.find(x => x.id === submissionId);
+    const existingAttempt = attempts.find(x => x.id === submissionId);
+    const reservedAttempt = pendingActions.some(action => (action.kind === "record-attempt" && action.attempt.id === submissionId)
+      || (action.kind === "save-puzzle-session" && action.attempt?.id === submissionId));
     const reason = pending ? "Pending local action owns this session"
+      : reservedAttempt ? "Pending local action owns the session submission"
+      : incomingAttempt && existingAttempt && !equal(incomingAttempt, existingAttempt) ? "Session submission conflicts with local history"
       : prior && !equal(prior, session) ? "Session differs from the local checkpoint" : undefined;
     entries.push({ collection: "puzzleSessions", id: session.id,
       disposition: reason ? "conflict" : prior ? "duplicate" : "addition", ...(reason ? { reason } : {}) });

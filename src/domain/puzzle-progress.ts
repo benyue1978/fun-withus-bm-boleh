@@ -60,12 +60,19 @@ export function validatePuzzleSession(input: unknown): PuzzleSession {
     return false;
   };
   if (!draft(s.draft)) return fail();
+  const phase = s.phase === "exited" ? s.exitedFrom : s.phase;
+  if ((s.phase === "exited") !== (s.exitedFrom !== null) || phase === null
+    || (phase === "step-ready" && s.hintLevel !== 0)
+    || (phase === "hint-1-shown" && s.hintLevel !== 1)
+    || (phase === "hint-2-shown" && s.hintLevel !== 2)
+    || (["accepted", "rejected", "debrief-or-exit"].includes(String(phase))
+      ? !id(s.feedbackRefId) || s.lastSubmission === null : s.feedbackRefId !== null)) return fail();
   if (s.lastSubmission !== null) {
     const last = s.lastSubmission;
     if (!object(last) || !keys(last, ["id", "ref", "response", "submittedAtUtc", "hintLevel"]) || !id(last.id)
       || !ref(last.ref) || canonicalProgressValue(last.ref) !== canonicalProgressValue(s.ref)
       || !typedResponseIdentity(last.response) || !instant(last.submittedAtUtc)
-      || ![0, 1, 2].includes(last.hintLevel as number)) return fail();
+      || ![0, 1, 2].includes(last.hintLevel as number) || (last.hintLevel as number) > (s.hintLevel as number)) return fail();
   }
   if ((s.submissionCount === 0) !== (s.lastSubmission === null)
     || input.id !== puzzleSessionId(input.profileId, s.ref as AttemptRef)) return fail();

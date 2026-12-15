@@ -385,13 +385,19 @@ export class IndexedDBProgressRepository implements ProgressRepository, Progress
       if (!profile) throw new Error();
       const priorSubmission = prior?.state.lastSubmission?.id ?? null;
       const nextSubmission = session.state.lastSubmission?.id ?? null;
+      const sameStep = prior?.state.ref.stepId === session.state.ref.stepId;
+      if (sameStep && prior && (session.state.submissionCount < prior.state.submissionCount
+        || (nextSubmission === priorSubmission && canonicalProgressValue(session.state.lastSubmission) !== canonicalProgressValue(prior.state.lastSubmission))
+        || (nextSubmission !== priorSubmission && session.state.submissionCount !== prior.state.submissionCount + 1))) throw new Error();
       if (nextSubmission !== null && nextSubmission !== priorSubmission && !action.attempt) throw new Error();
       if (action.attempt) {
         const last = session.state.lastSubmission;
+        const response = last?.response as { kind?: string; optionId?: string } | undefined;
         if (!last || last.id !== action.attempt.id || action.attempt.profileId !== action.profileId
           || action.attempt.stepId !== session.state.ref.stepId
           || action.attempt.contentVersionId !== session.state.ref.pack.contentVersionId
           || action.attempt.answeredAt !== last.submittedAtUtc
+          || (response?.kind === "situation-register-choice" && action.attempt.answerVariantId !== response.optionId)
           || !["accepted", "rejected"].includes(session.state.phase)
           || action.attempt.outcome !== (session.state.phase === "accepted" ? "correct" : "incorrect")) throw new Error();
         const existing = await request<Attempt | undefined>(tx.objectStore("attemptEvents").get(action.attempt.id));

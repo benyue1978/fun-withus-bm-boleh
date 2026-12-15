@@ -1,5 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { openAttemptContext, type AttemptContext, type AttemptEffect, type AttemptState } from "../domain/puzzle-attempt";
+import { PuzzleSessionStore, puzzleProfileId } from "../learner/puzzle-session";
+import type { PuzzleSession } from "../domain/puzzle-progress";
 import { SituationPuzzle } from "./SituationPuzzle";
 
 type Props = {
@@ -7,6 +9,7 @@ type Props = {
   onResume: () => void;
   onContinue: (state: AttemptState) => void;
   onExit: (state: AttemptState | null) => void;
+  onPendingChange?: (pending: boolean) => void;
 };
 type BoundData = { context: AttemptContext; projection: unknown };
 type RecordEffect = Extract<AttemptEffect, { kind: "record-attempt" }>;
@@ -16,11 +19,15 @@ type RecordEffect = Extract<AttemptEffect, { kind: "record-attempt" }>;
  * The evaluator file is served by Vite from the repository in development.
  * Production callers must supply an accepted pack and matching evaluator.
  */
-export function DevSituationPuzzle({ onFeedback, onResume, onContinue, onExit }: Props) {
+export function DevSituationPuzzle({ onFeedback, onResume, onContinue, onExit, onPendingChange }: Props) {
   const [data, setData] = useState<BoundData | null>(null);
   const [failed, setFailed] = useState(false);
   const [step, setStep] = useState(1);
   const [manifest, setManifest] = useState<unknown>(null);
+  const [store] = useState(() => new PuzzleSessionStore());
+  const [saved, setSaved] = useState<PuzzleSession | null>(null);
+  const [newVersion, setNewVersion] = useState(false);
+  const [reload, setReload] = useState(0);
   const records = useRef(new Map<string, RecordEffect>());
   const container = useRef<HTMLDivElement>(null);
   useEffect(() => {
@@ -40,14 +47,28 @@ export function DevSituationPuzzle({ onFeedback, onResume, onContinue, onExit }:
       const [projection, manifest] = await Promise.all(responses.map(response => response.json() as Promise<unknown>));
       const context = openAttemptContext(manifest, projection, "edition-01-puzzle", "edition-01-step-1");
       if (!context) throw new Error("fixture-mismatch");
+      const progress = await store.load(context.ref);
+      const savedStep = progress.session?.state.ref.stepId;
+      const match = savedStep && /^edition-01-step-([1-5])$/.exec(savedStep);
+      if (progress.session && !match) throw new Error("saved-step-unavailable");
       if (!controller.signal.aborted) {
+        setSaved(progress.session);
+        setNewVersion(progress.previousVersion);
+        if (match) setStep(Number(match[1]));
         setManifest(manifest);
         setData({ context, projection });
       }
     };
     void load().catch(() => { if (!controller.signal.aborted) setFailed(true); });
     return () => controller.abort();
-  }, []);
+  }, [store, reload]);
+  useEffect(() => {
+    const warn = (event: BeforeUnloadEvent) => {
+      if (store.hasPending()) { event.preventDefault(); event.returnValue = ""; }
+    };
+    window.addEventListener("beforeunload", warn);
+    return () => window.removeEventListener("beforeunload", warn);
+  }, [store]);
   if (!import.meta.env.DEV || failed) return (
     <section aria-label="Puzzle">
       <p role="alert">This puzzle is unavailable. Return to the route to continue.</p>
@@ -55,9 +76,23 @@ export function DevSituationPuzzle({ onFeedback, onResume, onContinue, onExit }:
     </section>
   );
   if (!data) return <p role="status">Loading puzzle…</p>;
+  if (newVersion) return <section><h1>Earlier progress is unavailable</h1>
+    <p role="status">Your saved puzzle uses a different content version. It has been kept on this device.</p>
+    <button type="button" onClick={() => setNewVersion(false)}>Start the new version</button>
+    <button type="button" onClick={() => onExit(null)}>Back to today</button></section>;
   const context = step === 1 ? data.context
     : openAttemptContext(manifest, data.projection, "edition-01-puzzle", "edition-01-step-" + step);
   return <div ref={container}><SituationPuzzle context={context} projection={data.projection}
+    profileId={puzzleProfileId}
+    savedAttempt={saved && saved.state.ref.stepId === context?.ref.stepId ? saved.state : undefined}
+    onReload={() => { setData(null); setFailed(false); setSaved(null); setStep(1); setReload(n => n + 1); }}
+    onCheckpoint={async (state, attempt) => {
+      onPendingChange?.(true);
+      try { await store.save(state, attempt); }
+      finally { onPendingChange?.(store.hasPending()); }
+      // The mounted component owns its current state. Refresh the saved snapshot
+      // only when the step changes or the bridge is remounted.
+    }}
     createSubmission={() => ({
       id: "attempt-" + Array.from(crypto.getRandomValues(new Uint8Array(16)), n => n.toString(16).padStart(2, "0")).join(""),
       submittedAtUtc: new Date().toISOString(),

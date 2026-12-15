@@ -1,3 +1,4 @@
+import type { Attempt } from "../domain/progress";
 import { useEffect, useId, useRef, useState } from "react";
 import {
   initialAttempt, resumeAttempt, transitionAttempt,
@@ -15,6 +16,10 @@ export type SituationPuzzleProps = {
   createSubmission: () => { id: string; submittedAtUtc: string };
   /** Resolve after the caller accepts the attempt. Reject to keep the input available. */
   onRecordAttempt: (effect: RecordEffect) => void | Promise<void>;
+  /** Persist a pinned checkpoint and any submission before displaying the transition. */
+  profileId?: string;
+  onCheckpoint?: (state: AttemptState, attempt: Attempt | null) => void | Promise<void>;
+  onReload?: () => void;
   onFeedback?: () => void;
   onRetry?: () => void;
   onContinue: (state: AttemptState) => void;
@@ -83,6 +88,10 @@ function SituationPuzzleSession(props: SituationPuzzleProps) {
   });
   const [notice, setNotice] = useState("");
   const [pending, setPending] = useState(false);
+  const [retryingSubmission, setRetryingSubmission] = useState(false);
+  const [failedCheckpoint, setFailedCheckpoint] = useState(false);
+  const [optimisticOption, setOptimisticOption] = useState<string | null>(null);
+  const checkpointRetry = useRef<{ state: AttemptState; done?: () => void } | null>(null);
   const submitting = useRef(false);
   const mounted = useRef(true);
   useEffect(() => {
@@ -104,17 +113,44 @@ function SituationPuzzleSession(props: SituationPuzzleProps) {
   );
   const feedback = view.feedback.find(m => m.id === state.feedbackRefId);
   const showingFeedback = state.phase === "accepted" || state.phase === "rejected" || state.phase === "unmatched" || state.phase === "debrief-or-exit";
-  const selected = record(state.draft) && state.draft.kind === "situation-register-choice" ? state.draft.optionId : null;
+  const selected = optimisticOption ?? (record(state.draft) && state.draft.kind === "situation-register-choice" ? state.draft.optionId : null);
   const editable = !showingFeedback && state.phase !== "debrief-or-exit" && state.phase !== "unavailable" && state.phase !== "exited";
+  const checkpoint = async (next: AttemptState, done?: () => void): Promise<boolean> => {
+    if (submitting.current) return false;
+    if (!props.onCheckpoint) { setState(next); done?.(); return true; }
+    submitting.current = true;
+    setPending(true);
+    setNotice("");
+    try {
+      await props.onCheckpoint(next, null);
+      if (!mounted.current) return false;
+      setState(next);
+      setOptimisticOption(null);
+      checkpointRetry.current = null;
+      setFailedCheckpoint(false);
+      done?.();
+      return true;
+    } catch (error) {
+      if (mounted.current) {
+        checkpointRetry.current = { state: next, done };
+        setFailedCheckpoint(true);
+        setNotice(error instanceof Error ? error.message : "Progress could not be saved. Try again.");
+      }
+      return false;
+    } finally {
+      submitting.current = false;
+      if (mounted.current) setPending(false);
+    }
+  };
   const choose = (optionId: string) => {
     submission.current = null;
-    setNotice("");
-    setState(transitionAttempt(context, state, { kind: "edit", draft: { kind: "situation-register-choice", optionId } }).state);
+    setOptimisticOption(optionId);
+    const next = transitionAttempt(context, state, { kind: "edit", draft: { kind: "situation-register-choice", optionId } }).state;
+    void checkpoint(next);
   };
   const hint = () => {
-    const next = transitionAttempt(context, state, { kind: "hint" });
-    setState(next.state);
-    setNotice("Hint " + next.state.hintLevel + " of 2 shown.");
+    const next = transitionAttempt(context, state, { kind: "hint" }).state;
+    void checkpoint(next, () => setNotice("Hint " + next.hintLevel + " of 2 shown."));
   };
   const submit = async () => {
     if (submitting.current || !selected) return;
@@ -130,34 +166,49 @@ function SituationPuzzleSession(props: SituationPuzzleProps) {
           setNotice("This puzzle is unavailable. Return to the route to continue.");
           return;
         }
+        const message = view.feedback.find(m => m.id === effect.result.feedbackRefId)!;
+        const response = effect.snapshot.response as { optionId: string };
+        const attempt: Attempt = { id: effect.snapshot.id, profileId: props.profileId ?? "",
+          stepId: context.ref.stepId, contentVersionId: context.ref.pack.contentVersionId,
+          answerVariantId: response.optionId, outcome: effect.result.outcome === "accepted" ? "correct" : "incorrect",
+          answeredAt: effect.snapshot.submittedAtUtc,
+          snapshot: { prompt: view.situation + "\n" + view.question, options: view.options.map(o => o.label), feedback: message.text } };
+        if (props.onCheckpoint) await props.onCheckpoint(next.state, attempt);
         await props.onRecordAttempt(effect);
         if (!mounted.current) return;
       }
       setState(next.state);
       submission.current = null;
+      setRetryingSubmission(false);
       if (next.state.phase === "accepted" || next.state.phase === "rejected" || next.state.phase === "unmatched") {
         props.onFeedback?.();
         focusFeedback();
       }
       else setNotice("Choose an answer to continue.");
-    } catch {
-      if (mounted.current) setNotice("Your answer could not be saved. Try checking it again.");
+    } catch (error) {
+      if (mounted.current) {
+        setRetryingSubmission(Boolean(props.onCheckpoint));
+        setNotice(error instanceof Error && error.message.includes("another tab") ? error.message
+          : props.onCheckpoint ? "Your answer could not be confirmed. Check it again to retry saving."
+            : "Your answer could not be saved. Try checking it again.");
+      }
     } finally {
       submitting.current = false;
       if (mounted.current) setPending(false);
     }
   };
   const retry = () => {
-    setState(transitionAttempt(context, state, { kind: "retry" }).state);
-    setNotice("");
-    props.onRetry?.();
-    focusInput();
+    const next = transitionAttempt(context, state, { kind: "retry" }).state;
+    void checkpoint(next, () => { props.onRetry?.(); focusInput(); });
   };
   const next = () => {
     const result = transitionAttempt(context, state, { kind: "continue" });
-    props.onContinue(result.state);
+    void checkpoint(result.state, () => props.onContinue(result.state));
   };
-  const exit = () => props.onExit(transitionAttempt(context, state, { kind: "exit" }).state);
+  const exit = () => {
+    const next = transitionAttempt(context, state, { kind: "exit" }).state;
+    void checkpoint(next, () => props.onExit(next));
+  };
 
   return (
     <section className="situation-puzzle" aria-label="Situation puzzle">
@@ -170,7 +221,7 @@ function SituationPuzzleSession(props: SituationPuzzleProps) {
       <h2 id={id + "-question"} lang={view.authoringLocale}>{view.question}</h2>
       {editable && (
         <>
-          <fieldset className="situation-puzzle__choices" aria-labelledby={id + "-question"} disabled={pending}>
+          <fieldset className="situation-puzzle__choices" aria-labelledby={id + "-question"} disabled={pending || retryingSubmission || failedCheckpoint}>
             {view.options.map((option, index) => (
               <label className="situation-puzzle__choice" key={option.id}>
                 <input ref={index === 0 ? firstChoice : undefined} type="radio" name={id}
@@ -187,8 +238,8 @@ function SituationPuzzleSession(props: SituationPuzzleProps) {
             </div>
           )}
           <div className="situation-puzzle__actions">
-            <button type="button" className="situation-puzzle__primary" disabled={!selected || pending} onClick={() => void submit()}>{pending ? "Checking answer…" : "Check answer"}</button>
-            {state.hintLevel < 2 && <button type="button" disabled={pending} onClick={hint}>{state.hintLevel ? "Reveal a little more" : "Show hint"}</button>}
+            <button type="button" className="situation-puzzle__primary" disabled={!selected || pending || failedCheckpoint} onClick={() => void submit()}>{pending ? "Checking answer…" : "Check answer"}</button>
+            {state.hintLevel < 2 && <button type="button" disabled={pending || retryingSubmission || failedCheckpoint} onClick={hint}>{state.hintLevel ? "Reveal a little more" : "Show hint"}</button>}
           </div>
           {!selected && <p>Choose an answer to continue.</p>}
         </>
@@ -201,14 +252,19 @@ function SituationPuzzleSession(props: SituationPuzzleProps) {
             : <p>We couldn’t check this answer. Try again or return to the route.</p>}
           {state.hintLevel > 0 && <p>Hint used.</p>}
           {(state.phase === "accepted" || state.phase === "debrief-or-exit")
-            ? <button type="button" className="situation-puzzle__primary" onClick={next}>Continue</button>
-            : <button type="button" className="situation-puzzle__primary" onClick={retry}>Retry</button>}
+            ? <button type="button" disabled={pending || failedCheckpoint} className="situation-puzzle__primary" onClick={next}>Continue</button>
+            : <button type="button" disabled={pending || failedCheckpoint} className="situation-puzzle__primary" onClick={retry}>Retry</button>}
         </div>
       )}
       {(state.phase === "unavailable" || state.phase === "exited") &&
         <p>This puzzle is unavailable. Return to the route to continue.</p>}
-      <p className="situation-puzzle__notice" role="status" aria-live="polite">{pending ? "Checking answer." : notice}</p>
-      <button type="button" disabled={pending} onClick={exit}>Return to route</button>
+      <p className="situation-puzzle__notice" role="status" aria-live="polite">{pending ? "Saving progress." : notice}</p>
+      {failedCheckpoint && <button type="button" disabled={pending} onClick={() => {
+        const retry = checkpointRetry.current;
+        if (retry) void checkpoint(retry.state, retry.done);
+      }}>Retry saving progress</button>}
+      {notice.includes("another tab") && props.onReload && <button type="button" onClick={props.onReload}>Reload saved progress</button>}
+      <button type="button" disabled={pending || retryingSubmission || failedCheckpoint} onClick={exit}>Return to route</button>
     </section>
   );
 }
