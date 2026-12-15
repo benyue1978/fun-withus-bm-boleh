@@ -6,7 +6,8 @@ import path from 'node:path';
 import process from 'node:process';
 import { fileURLToPath } from 'node:url';
 import { buildArc03Fixture } from './build-arc03-fixtures.mjs';
-import { buildEvaluationManifest, evaluateResponse } from './evaluation-manifest.mjs';
+import { buildEvaluationManifest } from './evaluation-manifest.mjs';
+import { bindEvaluationManifest, evaluateResponse } from '../src/domain/response-evaluator.ts';
 import { projectLearnerPack } from './learner-projection.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -90,6 +91,8 @@ export function runArc03Conformance() {
   assert.equal(validateProjection(learnerProjection), true, ajv.errorsText(validateProjection.errors));
   assert.equal(validateEvaluator(evaluationManifest), true, ajv.errorsText(validateEvaluator.errors));
   assertProjectionWorkflowSafe(learnerProjection, contract);
+  const bound = bindEvaluationManifest(evaluationManifest, learnerProjection);
+  assert.ok(bound, 'Validated v1.2 manifest and projection must bind without ambiguity.');
   assert.equal(evaluationManifest.contentRef.schemaVersion, contract.schemaVersion);
   assert.equal(evaluationManifest.contentRef.checksum, fixture.sourceRef.contentChecksum);
   assert.equal(fixture.sourceRef.acceptedMergeCommit, contract.sourceContract.acceptedMergeCommit);
@@ -154,7 +157,7 @@ export function runArc03Conformance() {
       caseCount += 1;
       const responseIsValid = validateResponse(example.response);
       assert.equal(responseIsValid, example.responseSchemaValid, `${template.templateRef.id}/${example.caseId}: typed response schema result differs.`);
-      const actual = evaluateResponse(evaluationManifest, sourcePuzzle.id, sourceStep.id, example.response);
+      const actual = evaluateResponse(bound, { contentRef: evaluationManifest.contentRef, puzzleId: sourcePuzzle.id, stepId: sourceStep.id, templateRef: sourcePuzzle.templateRef, response: example.response });
       assert.deepEqual(actual, example.expected, `${template.templateRef.id}/${example.caseId}: evaluator output differs.`);
       assert.equal(validateResult(actual), true, ajv.errorsText(validateResult.errors));
       outcomes[actual.outcome] += 1;

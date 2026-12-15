@@ -261,7 +261,7 @@
   "dependencies": [
     {
       "path": "package.json",
-      "sha256": "105b4d06c0fb831b468d6ccc6ab6ae9e15444fdce28b7699e2a37d3cbd8b5046"
+      "sha256": "06aac3deba841bd64f67633b017884010d11367488424ed7e586c420dcfd8f9a"
     },
     {
       "path": "pnpm-lock.yaml",
@@ -345,7 +345,7 @@
     },
     {
       "path": "scripts/arc03-conformance.mjs",
-      "sha256": "ba52bf5059e5075e69fd3fbccd031efb218455b6ea98af0da4b5fde0ddcc53c8"
+      "sha256": "5d3a18e075c48375876a705ef0f4dedf7dcdefceb967f5d756857303b88f5f3d"
     },
     {
       "path": "artifacts/ARC-02/README.md",
