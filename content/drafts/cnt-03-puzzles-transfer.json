@@ -1,0 +1,2062 @@
+{
+  "puzzleInstances": [
+    {
+      "id": "edition-01-puzzle",
+      "editionId": "edition-01",
+      "templateRef": {
+        "id": "situation-register.v1",
+        "version": 1
+      },
+      "authoringLocale": "en-MY",
+      "learningLocale": "ms-MY",
+      "prompt": "Pilih ucapan yang sesuai dengan situasi.",
+      "stepIds": [
+        "edition-01-step-1",
+        "edition-01-step-2",
+        "edition-01-step-3",
+        "edition-01-step-4",
+        "edition-01-step-5"
+      ],
+      "targetIds": [
+        "lex-bm-pagi-001",
+        "lex-bm-terima-kasih-001",
+        "lex-bm-maaf-001",
+        "lex-bm-sila-001",
+        "lex-bm-tolong-001"
+      ],
+      "steps": [
+        {
+          "id": "edition-01-step-1",
+          "sequence": 1,
+          "targetId": "lex-bm-pagi-001",
+          "prompt": "Jam menunjukkan pukul 8.00 pagi. Anda bertemu jiran di pintu. Ucapan manakah sesuai?",
+          "interaction": {
+            "kind": "situation-register-choice",
+            "options": [
+              {
+                "id": "edition-01-step-1-option-a",
+                "label": "Selamat pagi, jiran!",
+                "register": "neutral"
+              },
+              {
+                "id": "edition-01-step-1-option-b",
+                "label": "Selamat malam, jiran!",
+                "register": "neutral"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "edition-01-step-1-answer-accept",
+              "response": {
+                "kind": "situation-register-choice",
+                "optionId": "edition-01-step-1-option-a"
+              },
+              "decision": "accept",
+              "rationale": "Pagi sesuai dengan waktu yang dinyatakan.",
+              "feedbackRefId": "edition-01-step-1-feedback-accept",
+              "editorialReviewIds": [
+                "edition-01-step-1-answer-accept-editorial"
+              ]
+            },
+            {
+              "id": "edition-01-step-1-answer-reject",
+              "response": {
+                "kind": "situation-register-choice",
+                "optionId": "edition-01-step-1-option-b"
+              },
+              "decision": "reject",
+              "rationale": "Malam bercanggah dengan waktu pagi dalam situasi ini.",
+              "feedbackRefId": "edition-01-step-1-feedback-reject",
+              "editorialReviewIds": [
+                "edition-01-step-1-answer-reject-editorial"
+              ]
+            }
+          ],
+          "hints": [
+            {
+              "id": "edition-01-step-1-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Perhatikan waktu pertemuan itu."
+            },
+            {
+              "id": "edition-01-step-1-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Pilih ucapan untuk awal hari."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "edition-01-step-1-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Pagi sesuai dengan waktu yang dinyatakan."
+            },
+            {
+              "id": "edition-01-step-1-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Malam bercanggah dengan waktu pagi dalam situasi ini."
+            }
+          ]
+        },
+        {
+          "id": "edition-01-step-2",
+          "sequence": 2,
+          "targetId": "lex-bm-terima-kasih-001",
+          "prompt": "Rakan meminjamkan payung kepada anda. Anda mahu mengucapkan penghargaan. Apa yang anda katakan?",
+          "interaction": {
+            "kind": "situation-register-choice",
+            "options": [
+              {
+                "id": "edition-01-step-2-option-a",
+                "label": "Maaf kerana terlupa membawa payung.",
+                "register": "neutral"
+              },
+              {
+                "id": "edition-01-step-2-option-b",
+                "label": "Terima kasih kerana meminjamkan payung.",
+                "register": "neutral"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "edition-01-step-2-answer-accept",
+              "response": {
+                "kind": "situation-register-choice",
+                "optionId": "edition-01-step-2-option-b"
+              },
+              "decision": "accept",
+              "rationale": "Terima kasih menyatakan penghargaan atas bantuan.",
+              "feedbackRefId": "edition-01-step-2-feedback-accept",
+              "editorialReviewIds": [
+                "edition-01-step-2-answer-accept-editorial"
+              ]
+            },
+            {
+              "id": "edition-01-step-2-answer-reject",
+              "response": {
+                "kind": "situation-register-choice",
+                "optionId": "edition-01-step-2-option-a"
+              },
+              "decision": "reject",
+              "rationale": "Maaf menyatakan permohonan maaf, sedangkan tujuan yang dinyatakan ialah menghargai bantuan.",
+              "feedbackRefId": "edition-01-step-2-feedback-reject",
+              "editorialReviewIds": [
+                "edition-01-step-2-answer-reject-editorial"
+              ]
+            }
+          ],
+          "hints": [
+            {
+              "id": "edition-01-step-2-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Fikirkan tujuan anda selepas menerima bantuan."
+            },
+            {
+              "id": "edition-01-step-2-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Cari ucapan penghargaan kepada rakan."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "edition-01-step-2-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Terima kasih menyatakan penghargaan atas bantuan."
+            },
+            {
+              "id": "edition-01-step-2-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Maaf menyatakan permohonan maaf, sedangkan tujuan yang dinyatakan ialah menghargai bantuan."
+            }
+          ]
+        },
+        {
+          "id": "edition-01-step-3",
+          "sequence": 3,
+          "targetId": "lex-bm-maaf-001",
+          "prompt": "Anda terlanggar seseorang di koridor. Anda mahu meminta maaf. Pilih ucapan yang sesuai.",
+          "interaction": {
+            "kind": "situation-register-choice",
+            "options": [
+              {
+                "id": "edition-01-step-3-option-a",
+                "label": "Maaf, saya terlanggar awak.",
+                "register": "neutral"
+              },
+              {
+                "id": "edition-01-step-3-option-b",
+                "label": "Terima kasih kerana menunggu saya.",
+                "register": "neutral"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "edition-01-step-3-answer-accept",
+              "response": {
+                "kind": "situation-register-choice",
+                "optionId": "edition-01-step-3-option-a"
+              },
+              "decision": "accept",
+              "rationale": "Maaf menyatakan permohonan maaf atas kejadian itu.",
+              "feedbackRefId": "edition-01-step-3-feedback-accept",
+              "editorialReviewIds": [
+                "edition-01-step-3-answer-accept-editorial"
+              ]
+            },
+            {
+              "id": "edition-01-step-3-answer-reject",
+              "response": {
+                "kind": "situation-register-choice",
+                "optionId": "edition-01-step-3-option-b"
+              },
+              "decision": "reject",
+              "rationale": "Ucapan terima kasih tidak meminta maaf atas perlanggaran.",
+              "feedbackRefId": "edition-01-step-3-feedback-reject",
+              "editorialReviewIds": [
+                "edition-01-step-3-answer-reject-editorial"
+              ]
+            }
+          ],
+          "hints": [
+            {
+              "id": "edition-01-step-3-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Apakah yang berlaku kepada orang itu?"
+            },
+            {
+              "id": "edition-01-step-3-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Cari ucapan yang meminta maaf atas perlanggaran."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "edition-01-step-3-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Maaf menyatakan permohonan maaf atas kejadian itu."
+            },
+            {
+              "id": "edition-01-step-3-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Ucapan terima kasih tidak meminta maaf atas perlanggaran."
+            }
+          ]
+        },
+        {
+          "id": "edition-01-step-4",
+          "sequence": 4,
+          "targetId": "lex-bm-sila-001",
+          "prompt": "Di ruang menunggu, anda menjemput tetamu duduk. Pilih ayat yang menjemputnya duduk.",
+          "interaction": {
+            "kind": "situation-register-choice",
+            "options": [
+              {
+                "id": "edition-01-step-4-option-a",
+                "label": "Tolong angkat beg ini.",
+                "register": "neutral"
+              },
+              {
+                "id": "edition-01-step-4-option-b",
+                "label": "Sila duduk di sini.",
+                "register": "neutral"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "edition-01-step-4-answer-accept",
+              "response": {
+                "kind": "situation-register-choice",
+                "optionId": "edition-01-step-4-option-b"
+              },
+              "decision": "accept",
+              "rationale": "Sila duduk mengundang tetamu untuk duduk.",
+              "feedbackRefId": "edition-01-step-4-feedback-accept",
+              "editorialReviewIds": [
+                "edition-01-step-4-answer-accept-editorial"
+              ]
+            },
+            {
+              "id": "edition-01-step-4-answer-reject",
+              "response": {
+                "kind": "situation-register-choice",
+                "optionId": "edition-01-step-4-option-a"
+              },
+              "decision": "reject",
+              "rationale": "Tolong angkat beg meminta bantuan mengangkat beg.",
+              "feedbackRefId": "edition-01-step-4-feedback-reject",
+              "editorialReviewIds": [
+                "edition-01-step-4-answer-reject-editorial"
+              ]
+            }
+          ],
+          "hints": [
+            {
+              "id": "edition-01-step-4-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Tujuannya ialah menjemput tetamu melakukan sesuatu."
+            },
+            {
+              "id": "edition-01-step-4-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Cari ayat yang menjemput tetamu duduk."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "edition-01-step-4-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Sila duduk mengundang tetamu untuk duduk."
+            },
+            {
+              "id": "edition-01-step-4-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Tolong angkat beg meminta bantuan mengangkat beg."
+            }
+          ]
+        },
+        {
+          "id": "edition-01-step-5",
+          "sequence": 5,
+          "targetId": "lex-bm-tolong-001",
+          "prompt": "Kotak ini berat. Anda meminta rakan membantu mengangkatnya. Pilih permintaan yang sesuai.",
+          "interaction": {
+            "kind": "situation-register-choice",
+            "options": [
+              {
+                "id": "edition-01-step-5-option-a",
+                "label": "Tolong angkat kotak ini bersama saya.",
+                "register": "neutral"
+              },
+              {
+                "id": "edition-01-step-5-option-b",
+                "label": "Sila duduk di sebelah saya.",
+                "register": "neutral"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "edition-01-step-5-answer-accept",
+              "response": {
+                "kind": "situation-register-choice",
+                "optionId": "edition-01-step-5-option-a"
+              },
+              "decision": "accept",
+              "rationale": "Tolong digunakan untuk meminta bantuan mengangkat kotak.",
+              "feedbackRefId": "edition-01-step-5-feedback-accept",
+              "editorialReviewIds": [
+                "edition-01-step-5-answer-accept-editorial"
+              ]
+            },
+            {
+              "id": "edition-01-step-5-answer-reject",
+              "response": {
+                "kind": "situation-register-choice",
+                "optionId": "edition-01-step-5-option-b"
+              },
+              "decision": "reject",
+              "rationale": "Sila duduk mengundang seseorang duduk dan tidak meminta bantuan mengangkat.",
+              "feedbackRefId": "edition-01-step-5-feedback-reject",
+              "editorialReviewIds": [
+                "edition-01-step-5-answer-reject-editorial"
+              ]
+            }
+          ],
+          "hints": [
+            {
+              "id": "edition-01-step-5-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Anda memerlukan bantuan untuk mengangkat sesuatu."
+            },
+            {
+              "id": "edition-01-step-5-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Cari permintaan yang menyebut kotak itu."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "edition-01-step-5-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Tolong digunakan untuk meminta bantuan mengangkat kotak."
+            },
+            {
+              "id": "edition-01-step-5-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Sila duduk mengundang seseorang duduk dan tidak meminta bantuan mengangkat."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "edition-02-puzzle",
+      "editionId": "edition-02",
+      "templateRef": {
+        "id": "word-form-meaning.v1",
+        "version": 1
+      },
+      "authoringLocale": "en-MY",
+      "learningLocale": "ms-MY",
+      "prompt": "Padankan perkataan dengan maksudnya dalam konteks.",
+      "stepIds": [
+        "edition-02-step-1",
+        "edition-02-step-2",
+        "edition-02-step-3",
+        "edition-02-step-4",
+        "edition-02-step-5"
+      ],
+      "targetIds": [
+        "lex-bm-makan-001",
+        "lex-bm-minum-001",
+        "lex-bm-air-001",
+        "lex-bm-nasi-001",
+        "lex-bm-kedai-001"
+      ],
+      "steps": [
+        {
+          "id": "edition-02-step-1",
+          "sequence": 1,
+          "targetId": "lex-bm-makan-001",
+          "prompt": "Dalam ayat ‘Saya makan nasi’, apakah maksud makan?",
+          "interaction": {
+            "kind": "word-form-meaning",
+            "forms": [
+              {
+                "id": "edition-02-step-1-form",
+                "text": "makan"
+              }
+            ],
+            "meanings": [
+              {
+                "id": "edition-02-step-1-meaning-1",
+                "text": "Mengambil minuman"
+              },
+              {
+                "id": "edition-02-step-1-meaning-2",
+                "text": "Mengambil makanan"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "edition-02-step-1-answer-accept",
+              "response": {
+                "kind": "word-form-meaning",
+                "formId": "edition-02-step-1-form",
+                "meaningId": "edition-02-step-1-meaning-2"
+              },
+              "decision": "accept",
+              "rationale": "Makan merujuk kepada mengambil makanan.",
+              "feedbackRefId": "edition-02-step-1-feedback-accept",
+              "editorialReviewIds": [
+                "edition-02-step-1-answer-accept-editorial"
+              ]
+            },
+            {
+              "id": "edition-02-step-1-answer-reject",
+              "response": {
+                "kind": "word-form-meaning",
+                "formId": "edition-02-step-1-form",
+                "meaningId": "edition-02-step-1-meaning-1"
+              },
+              "decision": "reject",
+              "rationale": "Mengambil minuman lebih sesuai dengan minum dalam contoh ini.",
+              "feedbackRefId": "edition-02-step-1-feedback-reject",
+              "editorialReviewIds": [
+                "edition-02-step-1-answer-reject-editorial"
+              ]
+            }
+          ],
+          "hints": [
+            {
+              "id": "edition-02-step-1-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Perhatikan perkara yang dilakukan dengan nasi."
+            },
+            {
+              "id": "edition-02-step-1-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Bezakan mengambil makanan dengan mengambil minuman."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "edition-02-step-1-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Makan merujuk kepada mengambil makanan."
+            },
+            {
+              "id": "edition-02-step-1-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Mengambil minuman lebih sesuai dengan minum dalam contoh ini."
+            }
+          ]
+        },
+        {
+          "id": "edition-02-step-2",
+          "sequence": 2,
+          "targetId": "lex-bm-minum-001",
+          "prompt": "Dalam ayat ‘Dia minum air’, apakah maksud minum?",
+          "interaction": {
+            "kind": "word-form-meaning",
+            "forms": [
+              {
+                "id": "edition-02-step-2-form",
+                "text": "minum"
+              }
+            ],
+            "meanings": [
+              {
+                "id": "edition-02-step-2-meaning-1",
+                "text": "Mengambil minuman"
+              },
+              {
+                "id": "edition-02-step-2-meaning-2",
+                "text": "Menyediakan makanan"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "edition-02-step-2-answer-accept",
+              "response": {
+                "kind": "word-form-meaning",
+                "formId": "edition-02-step-2-form",
+                "meaningId": "edition-02-step-2-meaning-1"
+              },
+              "decision": "accept",
+              "rationale": "Minum menerangkan perbuatan mengambil minuman.",
+              "feedbackRefId": "edition-02-step-2-feedback-accept",
+              "editorialReviewIds": [
+                "edition-02-step-2-answer-accept-editorial"
+              ]
+            },
+            {
+              "id": "edition-02-step-2-answer-reject",
+              "response": {
+                "kind": "word-form-meaning",
+                "formId": "edition-02-step-2-form",
+                "meaningId": "edition-02-step-2-meaning-2"
+              },
+              "decision": "reject",
+              "rationale": "Menyediakan makanan ialah perbuatan yang berlainan.",
+              "feedbackRefId": "edition-02-step-2-feedback-reject",
+              "editorialReviewIds": [
+                "edition-02-step-2-answer-reject-editorial"
+              ]
+            }
+          ],
+          "hints": [
+            {
+              "id": "edition-02-step-2-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Perhatikan perbuatan yang berkaitan dengan air."
+            },
+            {
+              "id": "edition-02-step-2-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Pilih perbuatan mengambil minuman."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "edition-02-step-2-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Minum menerangkan perbuatan mengambil minuman."
+            },
+            {
+              "id": "edition-02-step-2-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Menyediakan makanan ialah perbuatan yang berlainan."
+            }
+          ]
+        },
+        {
+          "id": "edition-02-step-3",
+          "sequence": 3,
+          "targetId": "lex-bm-air-001",
+          "prompt": "Dalam ayat ‘Saya mahu air kosong’, apakah yang dimaksudkan dengan air?",
+          "interaction": {
+            "kind": "word-form-meaning",
+            "forms": [
+              {
+                "id": "edition-02-step-3-form",
+                "text": "air"
+              }
+            ],
+            "meanings": [
+              {
+                "id": "edition-02-step-3-meaning-1",
+                "text": "Nasi yang sudah dimasak"
+              },
+              {
+                "id": "edition-02-step-3-meaning-2",
+                "text": "Cecair untuk diminum"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "edition-02-step-3-answer-accept",
+              "response": {
+                "kind": "word-form-meaning",
+                "formId": "edition-02-step-3-form",
+                "meaningId": "edition-02-step-3-meaning-2"
+              },
+              "decision": "accept",
+              "rationale": "Air dalam konteks ini ialah air untuk diminum.",
+              "feedbackRefId": "edition-02-step-3-feedback-accept",
+              "editorialReviewIds": [
+                "edition-02-step-3-answer-accept-editorial"
+              ]
+            },
+            {
+              "id": "edition-02-step-3-answer-reject",
+              "response": {
+                "kind": "word-form-meaning",
+                "formId": "edition-02-step-3-form",
+                "meaningId": "edition-02-step-3-meaning-1"
+              },
+              "decision": "reject",
+              "rationale": "Nasi ialah makanan dan tidak membawa maksud air dalam ayat ini.",
+              "feedbackRefId": "edition-02-step-3-feedback-reject",
+              "editorialReviewIds": [
+                "edition-02-step-3-answer-reject-editorial"
+              ]
+            }
+          ],
+          "hints": [
+            {
+              "id": "edition-02-step-3-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Perhatikan sesuatu yang diminta untuk diminum."
+            },
+            {
+              "id": "edition-02-step-3-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Pilih benda yang boleh diminum dalam ayat ini."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "edition-02-step-3-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Air dalam konteks ini ialah air untuk diminum."
+            },
+            {
+              "id": "edition-02-step-3-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Nasi ialah makanan dan tidak membawa maksud air dalam ayat ini."
+            }
+          ]
+        },
+        {
+          "id": "edition-02-step-4",
+          "sequence": 4,
+          "targetId": "lex-bm-nasi-001",
+          "prompt": "Dalam ayat ‘Nasi itu masih panas’, apakah maksud nasi?",
+          "interaction": {
+            "kind": "word-form-meaning",
+            "forms": [
+              {
+                "id": "edition-02-step-4-form",
+                "text": "nasi"
+              }
+            ],
+            "meanings": [
+              {
+                "id": "edition-02-step-4-meaning-1",
+                "text": "Beras yang sudah dimasak"
+              },
+              {
+                "id": "edition-02-step-4-meaning-2",
+                "text": "Minuman yang sejuk"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "edition-02-step-4-answer-accept",
+              "response": {
+                "kind": "word-form-meaning",
+                "formId": "edition-02-step-4-form",
+                "meaningId": "edition-02-step-4-meaning-1"
+              },
+              "decision": "accept",
+              "rationale": "Nasi merujuk kepada beras yang sudah dimasak.",
+              "feedbackRefId": "edition-02-step-4-feedback-accept",
+              "editorialReviewIds": [
+                "edition-02-step-4-answer-accept-editorial"
+              ]
+            },
+            {
+              "id": "edition-02-step-4-answer-reject",
+              "response": {
+                "kind": "word-form-meaning",
+                "formId": "edition-02-step-4-form",
+                "meaningId": "edition-02-step-4-meaning-2"
+              },
+              "decision": "reject",
+              "rationale": "Minuman tidak menerangkan nasi.",
+              "feedbackRefId": "edition-02-step-4-feedback-reject",
+              "editorialReviewIds": [
+                "edition-02-step-4-answer-reject-editorial"
+              ]
+            }
+          ],
+          "hints": [
+            {
+              "id": "edition-02-step-4-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Nasi ialah sejenis makanan dalam ayat ini."
+            },
+            {
+              "id": "edition-02-step-4-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Bezakan beras yang sudah dimasak dengan minuman."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "edition-02-step-4-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Nasi merujuk kepada beras yang sudah dimasak."
+            },
+            {
+              "id": "edition-02-step-4-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Minuman tidak menerangkan nasi."
+            }
+          ]
+        },
+        {
+          "id": "edition-02-step-5",
+          "sequence": 5,
+          "targetId": "lex-bm-kedai-001",
+          "prompt": "Dalam ayat ‘Kedai itu sudah tutup’, apakah maksud kedai?",
+          "interaction": {
+            "kind": "word-form-meaning",
+            "forms": [
+              {
+                "id": "edition-02-step-5-form",
+                "text": "kedai"
+              }
+            ],
+            "meanings": [
+              {
+                "id": "edition-02-step-5-meaning-1",
+                "text": "Arah di sebelah kiri"
+              },
+              {
+                "id": "edition-02-step-5-meaning-2",
+                "text": "Tempat orang menjual barang"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "edition-02-step-5-answer-accept",
+              "response": {
+                "kind": "word-form-meaning",
+                "formId": "edition-02-step-5-form",
+                "meaningId": "edition-02-step-5-meaning-2"
+              },
+              "decision": "accept",
+              "rationale": "Kedai ialah tempat orang menjual barang dalam konteks ini.",
+              "feedbackRefId": "edition-02-step-5-feedback-accept",
+              "editorialReviewIds": [
+                "edition-02-step-5-answer-accept-editorial"
+              ]
+            },
+            {
+              "id": "edition-02-step-5-answer-reject",
+              "response": {
+                "kind": "word-form-meaning",
+                "formId": "edition-02-step-5-form",
+                "meaningId": "edition-02-step-5-meaning-1"
+              },
+              "decision": "reject",
+              "rationale": "Sebelah kiri ialah arah, bukan tempat menjual barang.",
+              "feedbackRefId": "edition-02-step-5-feedback-reject",
+              "editorialReviewIds": [
+                "edition-02-step-5-answer-reject-editorial"
+              ]
+            }
+          ],
+          "hints": [
+            {
+              "id": "edition-02-step-5-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Perhatikan tempat yang boleh dibuka atau ditutup untuk perniagaan."
+            },
+            {
+              "id": "edition-02-step-5-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Cari maksud yang berkaitan dengan tempat membeli barang."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "edition-02-step-5-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Kedai ialah tempat orang menjual barang dalam konteks ini."
+            },
+            {
+              "id": "edition-02-step-5-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Sebelah kiri ialah arah, bukan tempat menjual barang."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "edition-03-puzzle",
+      "editionId": "edition-03",
+      "templateRef": {
+        "id": "sentence-ordering.v1",
+        "version": 1
+      },
+      "authoringLocale": "en-MY",
+      "learningLocale": "ms-MY",
+      "prompt": "Susun bahagian ayat untuk menerangkan arah atau lokasi.",
+      "stepIds": [
+        "edition-03-step-1",
+        "edition-03-step-2",
+        "edition-03-step-3",
+        "edition-03-step-4",
+        "edition-03-step-5"
+      ],
+      "targetIds": [
+        "lex-bm-kiri-001",
+        "lex-bm-kanan-001",
+        "lex-bm-depan-001",
+        "lex-bm-belakang-001",
+        "lex-bm-dekat-001"
+      ],
+      "steps": [
+        {
+          "id": "edition-03-step-1",
+          "sequence": 1,
+          "targetId": "lex-bm-kiri-001",
+          "prompt": "Susun perkataan untuk arahan membelok ke arah kiri.",
+          "interaction": {
+            "kind": "sentence-ordering",
+            "items": [
+              {
+                "id": "edition-03-step-1-item-2",
+                "text": "ke"
+              },
+              {
+                "id": "edition-03-step-1-item-1",
+                "text": "Belok"
+              },
+              {
+                "id": "edition-03-step-1-item-3",
+                "text": "kiri"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "edition-03-step-1-answer-accept",
+              "response": {
+                "kind": "sentence-ordering",
+                "orderedItemIds": [
+                  "edition-03-step-1-item-1",
+                  "edition-03-step-1-item-2",
+                  "edition-03-step-1-item-3"
+                ]
+              },
+              "decision": "accept",
+              "rationale": "Belok ke kiri menyatakan arah belokan dengan susunan yang sesuai.",
+              "feedbackRefId": "edition-03-step-1-feedback-accept",
+              "editorialReviewIds": [
+                "edition-03-step-1-answer-accept-editorial"
+              ]
+            },
+            {
+              "id": "edition-03-step-1-answer-reject",
+              "response": {
+                "kind": "sentence-ordering",
+                "orderedItemIds": [
+                  "edition-03-step-1-item-2",
+                  "edition-03-step-1-item-1",
+                  "edition-03-step-1-item-3"
+                ]
+              },
+              "decision": "reject",
+              "rationale": "Kata sendi ke tidak mendahului belok dalam arahan ini.",
+              "feedbackRefId": "edition-03-step-1-feedback-reject",
+              "editorialReviewIds": [
+                "edition-03-step-1-answer-reject-editorial"
+              ]
+            }
+          ],
+          "hints": [
+            {
+              "id": "edition-03-step-1-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Mulakan dengan kata kerja arahan."
+            },
+            {
+              "id": "edition-03-step-1-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Selepas kata kerja, letakkan kata sendi sebelum arah."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "edition-03-step-1-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Belok ke kiri menyatakan arah belokan dengan susunan yang sesuai."
+            },
+            {
+              "id": "edition-03-step-1-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Kata sendi ke tidak mendahului belok dalam arahan ini."
+            }
+          ]
+        },
+        {
+          "id": "edition-03-step-2",
+          "sequence": 2,
+          "targetId": "lex-bm-kanan-001",
+          "prompt": "Susun perkataan untuk menyatakan arah belokan di sebelah kanan.",
+          "interaction": {
+            "kind": "sentence-ordering",
+            "items": [
+              {
+                "id": "edition-03-step-2-item-2",
+                "text": "ke"
+              },
+              {
+                "id": "edition-03-step-2-item-1",
+                "text": "Belok"
+              },
+              {
+                "id": "edition-03-step-2-item-3",
+                "text": "kanan"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "edition-03-step-2-answer-accept",
+              "response": {
+                "kind": "sentence-ordering",
+                "orderedItemIds": [
+                  "edition-03-step-2-item-1",
+                  "edition-03-step-2-item-2",
+                  "edition-03-step-2-item-3"
+                ]
+              },
+              "decision": "accept",
+              "rationale": "Belok ke kanan menyatakan arahan ke arah kanan.",
+              "feedbackRefId": "edition-03-step-2-feedback-accept",
+              "editorialReviewIds": [
+                "edition-03-step-2-answer-accept-editorial"
+              ]
+            },
+            {
+              "id": "edition-03-step-2-answer-reject",
+              "response": {
+                "kind": "sentence-ordering",
+                "orderedItemIds": [
+                  "edition-03-step-2-item-2",
+                  "edition-03-step-2-item-1",
+                  "edition-03-step-2-item-3"
+                ]
+              },
+              "decision": "reject",
+              "rationale": "Susunan ke belok tidak membentuk arahan yang dimaksudkan.",
+              "feedbackRefId": "edition-03-step-2-feedback-reject",
+              "editorialReviewIds": [
+                "edition-03-step-2-answer-reject-editorial"
+              ]
+            }
+          ],
+          "hints": [
+            {
+              "id": "edition-03-step-2-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Arahan bermula dengan perbuatan membelok."
+            },
+            {
+              "id": "edition-03-step-2-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Letakkan ke di antara belok dengan arah."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "edition-03-step-2-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Belok ke kanan menyatakan arahan ke arah kanan."
+            },
+            {
+              "id": "edition-03-step-2-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Susunan ke belok tidak membentuk arahan yang dimaksudkan."
+            }
+          ]
+        },
+        {
+          "id": "edition-03-step-3",
+          "sequence": 3,
+          "targetId": "lex-bm-depan-001",
+          "prompt": "Susun perkataan untuk menyatakan bas berhenti di bahagian hadapan hotel.",
+          "interaction": {
+            "kind": "sentence-ordering",
+            "items": [
+              {
+                "id": "edition-03-step-3-item-2",
+                "text": "berhenti"
+              },
+              {
+                "id": "edition-03-step-3-item-1",
+                "text": "Bas"
+              },
+              {
+                "id": "edition-03-step-3-item-3",
+                "text": "di depan"
+              },
+              {
+                "id": "edition-03-step-3-item-4",
+                "text": "hotel"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "edition-03-step-3-answer-accept",
+              "response": {
+                "kind": "sentence-ordering",
+                "orderedItemIds": [
+                  "edition-03-step-3-item-1",
+                  "edition-03-step-3-item-2",
+                  "edition-03-step-3-item-3",
+                  "edition-03-step-3-item-4"
+                ]
+              },
+              "decision": "accept",
+              "rationale": "Bas berhenti di depan hotel menyatakan lokasi berhenti di bahagian hadapan hotel.",
+              "feedbackRefId": "edition-03-step-3-feedback-accept",
+              "editorialReviewIds": [
+                "edition-03-step-3-answer-accept-editorial"
+              ]
+            },
+            {
+              "id": "edition-03-step-3-answer-reject",
+              "response": {
+                "kind": "sentence-ordering",
+                "orderedItemIds": [
+                  "edition-03-step-3-item-1",
+                  "edition-03-step-3-item-3",
+                  "edition-03-step-3-item-2",
+                  "edition-03-step-3-item-4"
+                ]
+              },
+              "decision": "reject",
+              "rationale": "Susunan bas di depan berhenti hotel memisahkan di depan daripada tempat rujukannya.",
+              "feedbackRefId": "edition-03-step-3-feedback-reject",
+              "editorialReviewIds": [
+                "edition-03-step-3-answer-reject-editorial"
+              ]
+            }
+          ],
+          "hints": [
+            {
+              "id": "edition-03-step-3-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Mulakan dengan benda yang berhenti."
+            },
+            {
+              "id": "edition-03-step-3-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Letakkan di depan bersama-sama sebelum nama tempat."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "edition-03-step-3-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Bas berhenti di depan hotel menyatakan lokasi berhenti di bahagian hadapan hotel."
+            },
+            {
+              "id": "edition-03-step-3-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Susunan bas di depan berhenti hotel memisahkan di depan daripada tempat rujukannya."
+            }
+          ]
+        },
+        {
+          "id": "edition-03-step-4",
+          "sequence": 4,
+          "targetId": "lex-bm-belakang-001",
+          "prompt": "Susun perkataan untuk menyatakan pintu terletak di bahagian belakang rumah.",
+          "interaction": {
+            "kind": "sentence-ordering",
+            "items": [
+              {
+                "id": "edition-03-step-4-item-2",
+                "text": "itu"
+              },
+              {
+                "id": "edition-03-step-4-item-1",
+                "text": "Pintu"
+              },
+              {
+                "id": "edition-03-step-4-item-3",
+                "text": "di belakang"
+              },
+              {
+                "id": "edition-03-step-4-item-4",
+                "text": "rumah"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "edition-03-step-4-answer-accept",
+              "response": {
+                "kind": "sentence-ordering",
+                "orderedItemIds": [
+                  "edition-03-step-4-item-1",
+                  "edition-03-step-4-item-2",
+                  "edition-03-step-4-item-3",
+                  "edition-03-step-4-item-4"
+                ]
+              },
+              "decision": "accept",
+              "rationale": "Pintu itu di belakang rumah menghubungkan pintu dengan lokasi di belakang rumah.",
+              "feedbackRefId": "edition-03-step-4-feedback-accept",
+              "editorialReviewIds": [
+                "edition-03-step-4-answer-accept-editorial"
+              ]
+            },
+            {
+              "id": "edition-03-step-4-answer-reject",
+              "response": {
+                "kind": "sentence-ordering",
+                "orderedItemIds": [
+                  "edition-03-step-4-item-1",
+                  "edition-03-step-4-item-3",
+                  "edition-03-step-4-item-2",
+                  "edition-03-step-4-item-4"
+                ]
+              },
+              "decision": "reject",
+              "rationale": "Susunan di belakang itu rumah memisahkan frasa lokasi daripada rumah yang menjadi rujukan.",
+              "feedbackRefId": "edition-03-step-4-feedback-reject",
+              "editorialReviewIds": [
+                "edition-03-step-4-answer-reject-editorial"
+              ]
+            }
+          ],
+          "hints": [
+            {
+              "id": "edition-03-step-4-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Mulakan dengan pintu yang dimaksudkan."
+            },
+            {
+              "id": "edition-03-step-4-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Letakkan itu selepas pintu dan di belakang sebelum rumah."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "edition-03-step-4-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Pintu itu di belakang rumah menghubungkan pintu dengan lokasi di belakang rumah."
+            },
+            {
+              "id": "edition-03-step-4-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Susunan di belakang itu rumah memisahkan frasa lokasi daripada rumah yang menjadi rujukan."
+            }
+          ]
+        },
+        {
+          "id": "edition-03-step-5",
+          "sequence": 5,
+          "targetId": "lex-bm-dekat-001",
+          "prompt": "Susun perkataan untuk menyatakan kedai tidak jauh dari rumah.",
+          "interaction": {
+            "kind": "sentence-ordering",
+            "items": [
+              {
+                "id": "edition-03-step-5-item-2",
+                "text": "itu"
+              },
+              {
+                "id": "edition-03-step-5-item-1",
+                "text": "Kedai"
+              },
+              {
+                "id": "edition-03-step-5-item-3",
+                "text": "dekat"
+              },
+              {
+                "id": "edition-03-step-5-item-4",
+                "text": "dengan rumah"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "edition-03-step-5-answer-accept",
+              "response": {
+                "kind": "sentence-ordering",
+                "orderedItemIds": [
+                  "edition-03-step-5-item-1",
+                  "edition-03-step-5-item-2",
+                  "edition-03-step-5-item-3",
+                  "edition-03-step-5-item-4"
+                ]
+              },
+              "decision": "accept",
+              "rationale": "Kedai itu dekat dengan rumah menyatakan jarak yang dekat.",
+              "feedbackRefId": "edition-03-step-5-feedback-accept",
+              "editorialReviewIds": [
+                "edition-03-step-5-answer-accept-editorial"
+              ]
+            },
+            {
+              "id": "edition-03-step-5-answer-reject",
+              "response": {
+                "kind": "sentence-ordering",
+                "orderedItemIds": [
+                  "edition-03-step-5-item-1",
+                  "edition-03-step-5-item-3",
+                  "edition-03-step-5-item-2",
+                  "edition-03-step-5-item-4"
+                ]
+              },
+              "decision": "reject",
+              "rationale": "Dalam susunan ini, itu terpisah daripada kedai yang ditunjukkannya.",
+              "feedbackRefId": "edition-03-step-5-feedback-reject",
+              "editorialReviewIds": [
+                "edition-03-step-5-answer-reject-editorial"
+              ]
+            }
+          ],
+          "hints": [
+            {
+              "id": "edition-03-step-5-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Mulakan dengan kedai yang dimaksudkan."
+            },
+            {
+              "id": "edition-03-step-5-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Letakkan itu selepas kedai, kemudian nyatakan jaraknya dengan rumah."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "edition-03-step-5-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Kedai itu dekat dengan rumah menyatakan jarak yang dekat."
+            },
+            {
+              "id": "edition-03-step-5-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Dalam susunan ini, itu terpisah daripada kedai yang ditunjukkannya."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewPrompts": [
+    {
+      "id": "edition-01-review-1",
+      "targetId": "lex-bm-pagi-001",
+      "transferContext": "Anda tiba di perpustakaan pada pukul 9.00 sebelum tengah hari. Ucapkan salam kepada petugas.",
+      "answerModel": "Selamat pagi.",
+      "introducedByEditionId": "edition-01",
+      "editorialReviewIds": [
+        "edition-01-review-1-editorial"
+      ]
+    },
+    {
+      "id": "edition-01-review-2",
+      "targetId": "lex-bm-terima-kasih-001",
+      "transferContext": "Seorang petugas membantu anda mencari buku. Ucapkan penghargaan kepadanya.",
+      "answerModel": "Terima kasih kerana membantu saya.",
+      "introducedByEditionId": "edition-01",
+      "editorialReviewIds": [
+        "edition-01-review-2-editorial"
+      ]
+    },
+    {
+      "id": "edition-01-review-3",
+      "targetId": "lex-bm-maaf-001",
+      "transferContext": "Anda tersalah mengambil pen rakan. Apakah yang boleh anda katakan untuk meminta maaf?",
+      "answerModel": "Maaf, saya tersalah ambil pen awak.",
+      "introducedByEditionId": "edition-01",
+      "editorialReviewIds": [
+        "edition-01-review-3-editorial"
+      ]
+    },
+    {
+      "id": "edition-01-review-4",
+      "targetId": "lex-bm-sila-001",
+      "transferContext": "Seorang tetamu mahu masuk ke bilik. Jemput tetamu masuk.",
+      "answerModel": "Sila masuk.",
+      "introducedByEditionId": "edition-01",
+      "editorialReviewIds": [
+        "edition-01-review-4-editorial"
+      ]
+    },
+    {
+      "id": "edition-01-review-5",
+      "targetId": "lex-bm-tolong-001",
+      "transferContext": "Pintu sukar dibuka. Minta rakan membantu membuka pintu.",
+      "answerModel": "Tolong buka pintu itu.",
+      "introducedByEditionId": "edition-01",
+      "editorialReviewIds": [
+        "edition-01-review-5-editorial"
+      ]
+    },
+    {
+      "id": "edition-02-review-1",
+      "targetId": "lex-bm-makan-001",
+      "transferContext": "Lengkapkan maksud ‘Kami makan selepas kelas’ dengan menerangkan perbuatan itu.",
+      "answerModel": "Kami mengambil makanan selepas kelas.",
+      "introducedByEditionId": "edition-02",
+      "editorialReviewIds": [
+        "edition-02-review-1-editorial"
+      ]
+    },
+    {
+      "id": "edition-02-review-2",
+      "targetId": "lex-bm-minum-001",
+      "transferContext": "Selepas berjalan jauh, Ali minum. Apakah yang dilakukan oleh Ali?",
+      "answerModel": "Ali mengambil minuman.",
+      "introducedByEditionId": "edition-02",
+      "editorialReviewIds": [
+        "edition-02-review-2-editorial"
+      ]
+    },
+    {
+      "id": "edition-02-review-3",
+      "targetId": "lex-bm-air-001",
+      "transferContext": "Di kaunter, Mei meminta air kosong. Apakah yang dimintanya?",
+      "answerModel": "Dia meminta air untuk diminum.",
+      "introducedByEditionId": "edition-02",
+      "editorialReviewIds": [
+        "edition-02-review-3-editorial"
+      ]
+    },
+    {
+      "id": "edition-02-review-4",
+      "targetId": "lex-bm-nasi-001",
+      "transferContext": "Seorang pelanggan memesan nasi di kantin. Apakah makanan yang dipesannya?",
+      "answerModel": "Dia memesan nasi.",
+      "introducedByEditionId": "edition-02",
+      "editorialReviewIds": [
+        "edition-02-review-4-editorial"
+      ]
+    },
+    {
+      "id": "edition-02-review-5",
+      "targetId": "lex-bm-kedai-001",
+      "transferContext": "Anda membeli sabun di kedai. Apakah jenis tempat yang dikunjungi?",
+      "answerModel": "Tempat orang menjual barang.",
+      "introducedByEditionId": "edition-02",
+      "editorialReviewIds": [
+        "edition-02-review-5-editorial"
+      ]
+    },
+    {
+      "id": "edition-03-review-1",
+      "targetId": "lex-bm-kiri-001",
+      "transferContext": "Di simpang, jalan ke perpustakaan berada di sebelah kiri. Berikan arahan membelok.",
+      "answerModel": "Belok ke kiri.",
+      "introducedByEditionId": "edition-03",
+      "editorialReviewIds": [
+        "edition-03-review-1-editorial"
+      ]
+    },
+    {
+      "id": "edition-03-review-2",
+      "targetId": "lex-bm-kanan-001",
+      "transferContext": "Di hujung jalan, pejabat pos terletak di sebelah kanan. Berikan arahan membelok.",
+      "answerModel": "Belok ke kanan.",
+      "introducedByEditionId": "edition-03",
+      "editorialReviewIds": [
+        "edition-03-review-2-editorial"
+      ]
+    },
+    {
+      "id": "edition-03-review-3",
+      "targetId": "lex-bm-depan-001",
+      "transferContext": "Anda menunggu di bahagian hadapan klinik. Nyatakan tempat anda menunggu.",
+      "answerModel": "Saya menunggu di depan klinik.",
+      "introducedByEditionId": "edition-03",
+      "editorialReviewIds": [
+        "edition-03-review-3-editorial"
+      ]
+    },
+    {
+      "id": "edition-03-review-4",
+      "targetId": "lex-bm-belakang-001",
+      "transferContext": "Tempat letak basikal berada di bahagian belakang sekolah. Nyatakan lokasinya.",
+      "answerModel": "Tempat letak basikal itu di belakang sekolah.",
+      "introducedByEditionId": "edition-03",
+      "editorialReviewIds": [
+        "edition-03-review-4-editorial"
+      ]
+    },
+    {
+      "id": "edition-03-review-5",
+      "targetId": "lex-bm-dekat-001",
+      "transferContext": "Dari sekolah, anda hanya perlu berjalan kaki sebentar untuk sampai ke perpustakaan. Nyatakan jaraknya daripada sekolah.",
+      "answerModel": "Perpustakaan itu dekat dengan sekolah.",
+      "introducedByEditionId": "edition-03",
+      "editorialReviewIds": [
+        "edition-03-review-5-editorial"
+      ]
+    }
+  ],
+  "editorialReviews": [
+    {
+      "id": "edition-01-step-1-answer-accept-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-01-step-1-answer-accept",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft; language, context and register require independent review."
+    },
+    {
+      "id": "edition-01-step-1-answer-reject-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-01-step-1-answer-reject",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft; language, context and register require independent review."
+    },
+    {
+      "id": "edition-01-step-1-editorial",
+      "subjectType": "step",
+      "subjectId": "edition-01-step-1",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft; language, context and register require independent review."
+    },
+    {
+      "id": "edition-01-review-1-editorial",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-01-review-1",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft; language, context and register require independent review."
+    },
+    {
+      "id": "edition-01-step-2-answer-accept-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-01-step-2-answer-accept",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft; language, context and register require independent review."
+    },
+    {
+      "id": "edition-01-step-2-answer-reject-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-01-step-2-answer-reject",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft; language, context and register require independent review."
+    },
+    {
+      "id": "edition-01-step-2-editorial",
+      "subjectType": "step",
+      "subjectId": "edition-01-step-2",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft; language, context and register require independent review."
+    },
+    {
+      "id": "edition-01-review-2-editorial",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-01-review-2",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft; language, context and register require independent review."
+    },
+    {
+      "id": "edition-01-step-3-answer-accept-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-01-step-3-answer-accept",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft; language, context and register require independent review."
+    },
+    {
+      "id": "edition-01-step-3-answer-reject-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-01-step-3-answer-reject",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft; language, context and register require independent review."
+    },
+    {
+      "id": "edition-01-step-3-editorial",
+      "subjectType": "step",
+      "subjectId": "edition-01-step-3",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft; language, context and register require independent review."
+    },
+    {
+      "id": "edition-01-review-3-editorial",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-01-review-3",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft; language, context and register require independent review."
+    },
+    {
+      "id": "edition-01-step-4-answer-accept-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-01-step-4-answer-accept",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft; language, context and register require independent review."
+    },
+    {
+      "id": "edition-01-step-4-answer-reject-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-01-step-4-answer-reject",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft; language, context and register require independent review."
+    },
+    {
+      "id": "edition-01-step-4-editorial",
+      "subjectType": "step",
+      "subjectId": "edition-01-step-4",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft; language, context and register require independent review."
+    },
+    {
+      "id": "edition-01-review-4-editorial",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-01-review-4",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft; language, context and register require independent review."
+    },
+    {
+      "id": "edition-01-step-5-answer-accept-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-01-step-5-answer-accept",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft; language, context and register require independent review."
+    },
+    {
+      "id": "edition-01-step-5-answer-reject-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-01-step-5-answer-reject",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft; language, context and register require independent review."
+    },
+    {
+      "id": "edition-01-step-5-editorial",
+      "subjectType": "step",
+      "subjectId": "edition-01-step-5",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft; language, context and register require independent review."
+    },
+    {
+      "id": "edition-01-review-5-editorial",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-01-review-5",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft; language, context and register require independent review."
+    },
+    {
+      "id": "edition-02-step-1-answer-accept-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-02-step-1-answer-accept",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft; language, context and register require independent review."
+    },
+    {
+      "id": "edition-02-step-1-answer-reject-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-02-step-1-answer-reject",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft; language, context and register require independent review."
+    },
+    {
+      "id": "edition-02-step-1-editorial",
+      "subjectType": "step",
+      "subjectId": "edition-02-step-1",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft; language, context and register require independent review."
+    },
+    {
+      "id": "edition-02-review-1-editorial",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-02-review-1",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft; language, context and register require independent review."
+    },
+    {
+      "id": "edition-02-step-2-answer-accept-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-02-step-2-answer-accept",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft; language, context and register require independent review."
+    },
+    {
+      "id": "edition-02-step-2-answer-reject-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-02-step-2-answer-reject",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft; language, context and register require independent review."
+    },
+    {
+      "id": "edition-02-step-2-editorial",
+      "subjectType": "step",
+      "subjectId": "edition-02-step-2",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft; language, context and register require independent review."
+    },
+    {
+      "id": "edition-02-review-2-editorial",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-02-review-2",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft; language, context and register require independent review."
+    },
+    {
+      "id": "edition-02-step-3-answer-accept-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-02-step-3-answer-accept",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft; language, context and register require independent review."
+    },
+    {
+      "id": "edition-02-step-3-answer-reject-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-02-step-3-answer-reject",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft; language, context and register require independent review."
+    },
+    {
+      "id": "edition-02-step-3-editorial",
+      "subjectType": "step",
+      "subjectId": "edition-02-step-3",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft; language, context and register require independent review."
+    },
+    {
+      "id": "edition-02-review-3-editorial",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-02-review-3",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft; language, context and register require independent review."
+    },
+    {
+      "id": "edition-02-step-4-answer-accept-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-02-step-4-answer-accept",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft; language, context and register require independent review."
+    },
+    {
+      "id": "edition-02-step-4-answer-reject-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-02-step-4-answer-reject",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft; language, context and register require independent review."
+    },
+    {
+      "id": "edition-02-step-4-editorial",
+      "subjectType": "step",
+      "subjectId": "edition-02-step-4",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft; language, context and register require independent review."
+    },
+    {
+      "id": "edition-02-review-4-editorial",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-02-review-4",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft; language, context and register require independent review."
+    },
+    {
+      "id": "edition-02-step-5-answer-accept-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-02-step-5-answer-accept",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft; language, context and register require independent review."
+    },
+    {
+      "id": "edition-02-step-5-answer-reject-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-02-step-5-answer-reject",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft; language, context and register require independent review."
+    },
+    {
+      "id": "edition-02-step-5-editorial",
+      "subjectType": "step",
+      "subjectId": "edition-02-step-5",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft; language, context and register require independent review."
+    },
+    {
+      "id": "edition-02-review-5-editorial",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-02-review-5",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft; language, context and register require independent review."
+    },
+    {
+      "id": "edition-03-step-1-answer-accept-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-03-step-1-answer-accept",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft; language, context and register require independent review."
+    },
+    {
+      "id": "edition-03-step-1-answer-reject-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-03-step-1-answer-reject",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft; language, context and register require independent review."
+    },
+    {
+      "id": "edition-03-step-1-editorial",
+      "subjectType": "step",
+      "subjectId": "edition-03-step-1",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft; language, context and register require independent review."
+    },
+    {
+      "id": "edition-03-review-1-editorial",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-03-review-1",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft; language, context and register require independent review."
+    },
+    {
+      "id": "edition-03-step-2-answer-accept-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-03-step-2-answer-accept",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft; language, context and register require independent review."
+    },
+    {
+      "id": "edition-03-step-2-answer-reject-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-03-step-2-answer-reject",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft; language, context and register require independent review."
+    },
+    {
+      "id": "edition-03-step-2-editorial",
+      "subjectType": "step",
+      "subjectId": "edition-03-step-2",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft; language, context and register require independent review."
+    },
+    {
+      "id": "edition-03-review-2-editorial",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-03-review-2",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft; language, context and register require independent review."
+    },
+    {
+      "id": "edition-03-step-3-answer-accept-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-03-step-3-answer-accept",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft; language, context and register require independent review."
+    },
+    {
+      "id": "edition-03-step-3-answer-reject-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-03-step-3-answer-reject",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft; language, context and register require independent review."
+    },
+    {
+      "id": "edition-03-step-3-editorial",
+      "subjectType": "step",
+      "subjectId": "edition-03-step-3",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft; language, context and register require independent review."
+    },
+    {
+      "id": "edition-03-review-3-editorial",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-03-review-3",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft; language, context and register require independent review."
+    },
+    {
+      "id": "edition-03-step-4-answer-accept-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-03-step-4-answer-accept",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft; language, context and register require independent review."
+    },
+    {
+      "id": "edition-03-step-4-answer-reject-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-03-step-4-answer-reject",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft; language, context and register require independent review."
+    },
+    {
+      "id": "edition-03-step-4-editorial",
+      "subjectType": "step",
+      "subjectId": "edition-03-step-4",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft; language, context and register require independent review."
+    },
+    {
+      "id": "edition-03-review-4-editorial",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-03-review-4",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft; language, context and register require independent review."
+    },
+    {
+      "id": "edition-03-step-5-answer-accept-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-03-step-5-answer-accept",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft; language, context and register require independent review."
+    },
+    {
+      "id": "edition-03-step-5-answer-reject-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-03-step-5-answer-reject",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft; language, context and register require independent review."
+    },
+    {
+      "id": "edition-03-step-5-editorial",
+      "subjectType": "step",
+      "subjectId": "edition-03-step-5",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft; language, context and register require independent review."
+    },
+    {
+      "id": "edition-03-review-5-editorial",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-03-review-5",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft; language, context and register require independent review."
+    }
+  ]
+}
