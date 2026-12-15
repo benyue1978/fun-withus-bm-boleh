@@ -1,0 +1,37 @@
+[
+  {
+    "path": "content/drafts/cnt-06-target-graph.json",
+    "sha256": "20fe349f6dd4e4cd0bb3c006dec51311dd6fd8a47e3b5c1a52df610f6582c8c8",
+    "revision": "f959a51d3aae641ab55c9a0a64d296e78b9cebbd"
+  },
+  {
+    "path": "content/drafts/cnt-07-puzzles-sparks.json",
+    "sha256": "d7a75f112cfd9a9ad6ef4f9c7283fe3e55f10a79c054faee518bb9c0ff950b58",
+    "revision": "e3770423158ff748aacab8b1a077f6db2c60b4b0"
+  },
+  {
+    "path": "content/drafts/cnt-08-arc3.json",
+    "sha256": "c1264086d99e60ef76c672460a9913c6a96f09a90bbe7bb22cbe96e48f83f082",
+    "revision": "f49f7e440d151e5ac28a5378dd6f1f9bf90f4ed0"
+  },
+  {
+    "path": "content/schema/content.schema.v1.2.0.json",
+    "sha256": "559b3a031ff2a80edd860faa1d672ec91e11bf8dafb79511ced72a1485f4a8c8",
+    "revision": "e4bb163e9d55449a264e2cd32fb939dee8593602"
+  },
+  {
+    "path": "content/templates/puzzle-template-contracts.v1.0.0.json",
+    "sha256": "a41d302bc3ec921339bb69df0b150912fea354888d6a60915ee568b218559cab",
+    "revision": "d347e20cfdf3d53803bf9c190b1d0baea0be5e14"
+  },
+  {
+    "path": "skills/bm-boleh-content-author/SKILL.md",
+    "sha256": "76146556c651727b04780774620691bed79c7261b4e08c056346216e8fde522f",
+    "revision": "4f7ee8f99e849da7dc67d79e5b1a8bdf7837cde4"
+  },
+  {
+    "path": "skills/bm-boleh-content-review/SKILL.md",
+    "sha256": "e61d92f9bed3578ca7c10027de9720046eb18d3c8a6e7c2e1fa3ce7b104b27a2",
+    "revision": "de45ff8b85d3578a89bc408ada390c6ea6553b95"
+  }
+]
