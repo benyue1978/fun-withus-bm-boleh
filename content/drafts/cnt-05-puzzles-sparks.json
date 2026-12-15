@@ -1,0 +1,3148 @@
+{
+  "puzzleInstances": [
+    {
+      "id": "edition-04-puzzle",
+      "editionId": "edition-04",
+      "templateRef": {
+        "id": "situation-register.v1",
+        "version": 1
+      },
+      "authoringLocale": "ms-MY",
+      "learningLocale": "ms-MY",
+      "prompt": "Pilih ayat yang sesuai dengan situasi.",
+      "stepIds": [
+        "edition-04-step-1",
+        "edition-04-step-2",
+        "edition-04-step-3",
+        "edition-04-step-4",
+        "edition-04-step-5"
+      ],
+      "targetIds": [
+        "lex-bm-rumah-001",
+        "lex-bm-bilik-001",
+        "lex-bm-pintu-001",
+        "lex-bm-tingkap-001",
+        "lex-bm-meja-001"
+      ],
+      "steps": [
+        {
+          "id": "edition-04-step-1",
+          "sequence": 1,
+          "targetId": "lex-bm-rumah-001",
+          "prompt": "Anda pulang ke tempat tinggal keluarga. Pilih ayat yang menyebut tempat tinggal itu.",
+          "interaction": {
+            "kind": "situation-register-choice",
+            "options": [
+              {
+                "id": "edition-04-step-1-option-a",
+                "label": "Saya pulang ke rumah.",
+                "register": "neutral"
+              },
+              {
+                "id": "edition-04-step-1-option-b",
+                "label": "Saya pulang ke stesen.",
+                "register": "neutral"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "edition-04-step-1-answer-accept",
+              "response": {
+                "kind": "situation-register-choice",
+                "optionId": "edition-04-step-1-option-a"
+              },
+              "decision": "accept",
+              "rationale": "Rumah ialah tempat tinggal dalam situasi ini.",
+              "feedbackRefId": "edition-04-step-1-feedback-accept",
+              "editorialReviewIds": [
+                "edition-04-step-1-answer-accept-editorial"
+              ]
+            },
+            {
+              "id": "edition-04-step-1-answer-reject",
+              "response": {
+                "kind": "situation-register-choice",
+                "optionId": "edition-04-step-1-option-b"
+              },
+              "decision": "reject",
+              "rationale": "Stesen ialah tempat menunggu pengangkutan, bukan tempat tinggal yang dimaksudkan.",
+              "feedbackRefId": "edition-04-step-1-feedback-reject",
+              "editorialReviewIds": [
+                "edition-04-step-1-answer-reject-editorial"
+              ]
+            }
+          ],
+          "hints": [
+            {
+              "id": "edition-04-step-1-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Fikirkan tempat keluarga anda tinggal."
+            },
+            {
+              "id": "edition-04-step-1-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Cari ayat yang menyebut rumah."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "edition-04-step-1-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Rumah ialah tempat tinggal dalam situasi ini."
+            },
+            {
+              "id": "edition-04-step-1-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Stesen ialah tempat menunggu pengangkutan, bukan tempat tinggal yang dimaksudkan."
+            }
+          ]
+        },
+        {
+          "id": "edition-04-step-2",
+          "sequence": 2,
+          "targetId": "lex-bm-bilik-001",
+          "prompt": "Anda mencari ruang tertutup untuk tidur. Pilih ayat yang menamakan ruang itu.",
+          "interaction": {
+            "kind": "situation-register-choice",
+            "options": [
+              {
+                "id": "edition-04-step-2-option-a",
+                "label": "Saya tidur di pintu itu.",
+                "register": "neutral"
+              },
+              {
+                "id": "edition-04-step-2-option-b",
+                "label": "Saya tidur di bilik itu.",
+                "register": "neutral"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "edition-04-step-2-answer-accept",
+              "response": {
+                "kind": "situation-register-choice",
+                "optionId": "edition-04-step-2-option-b"
+              },
+              "decision": "accept",
+              "rationale": "Bilik menamakan ruang yang digunakan untuk tidur di sini.",
+              "feedbackRefId": "edition-04-step-2-feedback-accept",
+              "editorialReviewIds": [
+                "edition-04-step-2-answer-accept-editorial"
+              ]
+            },
+            {
+              "id": "edition-04-step-2-answer-reject",
+              "response": {
+                "kind": "situation-register-choice",
+                "optionId": "edition-04-step-2-option-a"
+              },
+              "decision": "reject",
+              "rationale": "Pintu ialah laluan masuk, bukan ruang tidur yang dimaksudkan.",
+              "feedbackRefId": "edition-04-step-2-feedback-reject",
+              "editorialReviewIds": [
+                "edition-04-step-2-answer-reject-editorial"
+              ]
+            }
+          ],
+          "hints": [
+            {
+              "id": "edition-04-step-2-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Pilih tempat yang mempunyai ruang untuk tidur."
+            },
+            {
+              "id": "edition-04-step-2-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Cari perkataan bilik."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "edition-04-step-2-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Bilik menamakan ruang yang digunakan untuk tidur di sini."
+            },
+            {
+              "id": "edition-04-step-2-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Pintu ialah laluan masuk, bukan ruang tidur yang dimaksudkan."
+            }
+          ]
+        },
+        {
+          "id": "edition-04-step-3",
+          "sequence": 3,
+          "targetId": "lex-bm-pintu-001",
+          "prompt": "Anda mahu seseorang menutup bahagian tempat orang masuk ke bilik. Pilih permintaan yang sesuai.",
+          "interaction": {
+            "kind": "situation-register-choice",
+            "options": [
+              {
+                "id": "edition-04-step-3-option-a",
+                "label": "Tutup pintu itu.",
+                "register": "neutral"
+              },
+              {
+                "id": "edition-04-step-3-option-b",
+                "label": "Tutup tingkap itu.",
+                "register": "neutral"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "edition-04-step-3-answer-accept",
+              "response": {
+                "kind": "situation-register-choice",
+                "optionId": "edition-04-step-3-option-a"
+              },
+              "decision": "accept",
+              "rationale": "Pintu ialah bahagian yang ditutup untuk menutup laluan masuk.",
+              "feedbackRefId": "edition-04-step-3-feedback-accept",
+              "editorialReviewIds": [
+                "edition-04-step-3-answer-accept-editorial"
+              ]
+            },
+            {
+              "id": "edition-04-step-3-answer-reject",
+              "response": {
+                "kind": "situation-register-choice",
+                "optionId": "edition-04-step-3-option-b"
+              },
+              "decision": "reject",
+              "rationale": "Tingkap ialah bahagian lain yang boleh ditutup, tetapi permintaan ini tentang laluan masuk.",
+              "feedbackRefId": "edition-04-step-3-feedback-reject",
+              "editorialReviewIds": [
+                "edition-04-step-3-answer-reject-editorial"
+              ]
+            }
+          ],
+          "hints": [
+            {
+              "id": "edition-04-step-3-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Orang masuk ke bilik melalui bahagian ini."
+            },
+            {
+              "id": "edition-04-step-3-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Cari perkataan pintu dalam permintaan itu."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "edition-04-step-3-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Pintu ialah bahagian yang ditutup untuk menutup laluan masuk."
+            },
+            {
+              "id": "edition-04-step-3-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Tingkap ialah bahagian lain yang boleh ditutup, tetapi permintaan ini tentang laluan masuk."
+            }
+          ]
+        },
+        {
+          "id": "edition-04-step-4",
+          "sequence": 4,
+          "targetId": "lex-bm-tingkap-001",
+          "prompt": "Anda mahu membuka bahagian dinding untuk membiarkan udara masuk. Pilih ayat yang menyebut bahagian itu.",
+          "interaction": {
+            "kind": "situation-register-choice",
+            "options": [
+              {
+                "id": "edition-04-step-4-option-a",
+                "label": "Buka pintu itu.",
+                "register": "neutral"
+              },
+              {
+                "id": "edition-04-step-4-option-b",
+                "label": "Buka tingkap itu.",
+                "register": "neutral"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "edition-04-step-4-answer-accept",
+              "response": {
+                "kind": "situation-register-choice",
+                "optionId": "edition-04-step-4-option-b"
+              },
+              "decision": "accept",
+              "rationale": "Tingkap ialah bukaan pada dinding yang membolehkan udara masuk.",
+              "feedbackRefId": "edition-04-step-4-feedback-accept",
+              "editorialReviewIds": [
+                "edition-04-step-4-answer-accept-editorial"
+              ]
+            },
+            {
+              "id": "edition-04-step-4-answer-reject",
+              "response": {
+                "kind": "situation-register-choice",
+                "optionId": "edition-04-step-4-option-a"
+              },
+              "decision": "reject",
+              "rationale": "Pintu digunakan untuk laluan masuk; situasi ini menyebut bukaan pada dinding.",
+              "feedbackRefId": "edition-04-step-4-feedback-reject",
+              "editorialReviewIds": [
+                "edition-04-step-4-answer-reject-editorial"
+              ]
+            }
+          ],
+          "hints": [
+            {
+              "id": "edition-04-step-4-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Bahagian ini biasanya membolehkan cahaya masuk melalui dinding."
+            },
+            {
+              "id": "edition-04-step-4-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Cari ayat yang menyebut tingkap."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "edition-04-step-4-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Tingkap ialah bukaan pada dinding yang membolehkan udara masuk."
+            },
+            {
+              "id": "edition-04-step-4-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Pintu digunakan untuk laluan masuk; situasi ini menyebut bukaan pada dinding."
+            }
+          ]
+        },
+        {
+          "id": "edition-04-step-5",
+          "sequence": 5,
+          "targetId": "lex-bm-meja-001",
+          "prompt": "Anda mahu meletakkan buku pada perabot yang mempunyai permukaan rata untuk menulis. Pilih ayat yang sesuai.",
+          "interaction": {
+            "kind": "situation-register-choice",
+            "options": [
+              {
+                "id": "edition-04-step-5-option-a",
+                "label": "Letakkan buku di atas meja.",
+                "register": "neutral"
+              },
+              {
+                "id": "edition-04-step-5-option-b",
+                "label": "Letakkan buku di atas kerusi.",
+                "register": "neutral"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "edition-04-step-5-answer-accept",
+              "response": {
+                "kind": "situation-register-choice",
+                "optionId": "edition-04-step-5-option-a"
+              },
+              "decision": "accept",
+              "rationale": "Meja mempunyai permukaan yang sesuai untuk meletakkan buku dan menulis.",
+              "feedbackRefId": "edition-04-step-5-feedback-accept",
+              "editorialReviewIds": [
+                "edition-04-step-5-answer-accept-editorial"
+              ]
+            },
+            {
+              "id": "edition-04-step-5-answer-reject",
+              "response": {
+                "kind": "situation-register-choice",
+                "optionId": "edition-04-step-5-option-b"
+              },
+              "decision": "reject",
+              "rationale": "Kerusi digunakan untuk duduk; situasi ini meminta permukaan untuk menulis.",
+              "feedbackRefId": "edition-04-step-5-feedback-reject",
+              "editorialReviewIds": [
+                "edition-04-step-5-answer-reject-editorial"
+              ]
+            }
+          ],
+          "hints": [
+            {
+              "id": "edition-04-step-5-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Perabot itu mempunyai permukaan untuk menulis."
+            },
+            {
+              "id": "edition-04-step-5-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Cari ayat yang menyebut meja."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "edition-04-step-5-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Meja mempunyai permukaan yang sesuai untuk meletakkan buku dan menulis."
+            },
+            {
+              "id": "edition-04-step-5-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Kerusi digunakan untuk duduk; situasi ini meminta permukaan untuk menulis."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "edition-05-puzzle",
+      "editionId": "edition-05",
+      "templateRef": {
+        "id": "word-form-meaning.v1",
+        "version": 1
+      },
+      "authoringLocale": "ms-MY",
+      "learningLocale": "ms-MY",
+      "prompt": "Padankan perkataan dengan maksudnya dalam konteks.",
+      "stepIds": [
+        "edition-05-step-1",
+        "edition-05-step-2",
+        "edition-05-step-3",
+        "edition-05-step-4",
+        "edition-05-step-5"
+      ],
+      "targetIds": [
+        "lex-bm-kerusi-001",
+        "lex-bm-buku-001",
+        "lex-bm-pen-001",
+        "lex-bm-beg-001",
+        "lex-bm-kertas-001"
+      ],
+      "steps": [
+        {
+          "id": "edition-05-step-1",
+          "sequence": 1,
+          "targetId": "lex-bm-kerusi-001",
+          "prompt": "Dalam ayat ‘Kerusi itu kosong’, apakah maksud kerusi?",
+          "interaction": {
+            "kind": "word-form-meaning",
+            "forms": [
+              {
+                "id": "edition-05-step-1-form",
+                "text": "kerusi"
+              }
+            ],
+            "meanings": [
+              {
+                "id": "edition-05-step-1-meaning-1",
+                "text": "Perabot dengan permukaan untuk menulis"
+              },
+              {
+                "id": "edition-05-step-1-meaning-2",
+                "text": "Perabot untuk seorang duduk"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "edition-05-step-1-answer-accept",
+              "response": {
+                "kind": "word-form-meaning",
+                "formId": "edition-05-step-1-form",
+                "meaningId": "edition-05-step-1-meaning-2"
+              },
+              "decision": "accept",
+              "rationale": "Kerusi ialah perabot untuk duduk.",
+              "feedbackRefId": "edition-05-step-1-feedback-accept",
+              "editorialReviewIds": [
+                "edition-05-step-1-answer-accept-editorial"
+              ]
+            },
+            {
+              "id": "edition-05-step-1-answer-reject",
+              "response": {
+                "kind": "word-form-meaning",
+                "formId": "edition-05-step-1-form",
+                "meaningId": "edition-05-step-1-meaning-1"
+              },
+              "decision": "reject",
+              "rationale": "Permukaan untuk menulis lebih sesuai menerangkan meja dalam konteks ini.",
+              "feedbackRefId": "edition-05-step-1-feedback-reject",
+              "editorialReviewIds": [
+                "edition-05-step-1-answer-reject-editorial"
+              ]
+            }
+          ],
+          "hints": [
+            {
+              "id": "edition-05-step-1-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Fikirkan cara orang menggunakan perabot ini."
+            },
+            {
+              "id": "edition-05-step-1-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Pilih perabot yang digunakan untuk duduk."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "edition-05-step-1-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Kerusi ialah perabot untuk duduk."
+            },
+            {
+              "id": "edition-05-step-1-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Permukaan untuk menulis lebih sesuai menerangkan meja dalam konteks ini."
+            }
+          ]
+        },
+        {
+          "id": "edition-05-step-2",
+          "sequence": 2,
+          "targetId": "lex-bm-buku-001",
+          "prompt": "Dalam ayat ‘Saya membaca buku’, apakah maksud buku?",
+          "interaction": {
+            "kind": "word-form-meaning",
+            "forms": [
+              {
+                "id": "edition-05-step-2-form",
+                "text": "buku"
+              }
+            ],
+            "meanings": [
+              {
+                "id": "edition-05-step-2-meaning-1",
+                "text": "Himpunan halaman yang dijilid untuk dibaca"
+              },
+              {
+                "id": "edition-05-step-2-meaning-2",
+                "text": "Alat untuk menulis dengan dakwat"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "edition-05-step-2-answer-accept",
+              "response": {
+                "kind": "word-form-meaning",
+                "formId": "edition-05-step-2-form",
+                "meaningId": "edition-05-step-2-meaning-1"
+              },
+              "decision": "accept",
+              "rationale": "Buku mempunyai halaman yang boleh dibaca.",
+              "feedbackRefId": "edition-05-step-2-feedback-accept",
+              "editorialReviewIds": [
+                "edition-05-step-2-answer-accept-editorial"
+              ]
+            },
+            {
+              "id": "edition-05-step-2-answer-reject",
+              "response": {
+                "kind": "word-form-meaning",
+                "formId": "edition-05-step-2-form",
+                "meaningId": "edition-05-step-2-meaning-2"
+              },
+              "decision": "reject",
+              "rationale": "Alat menulis dengan dakwat ialah pen.",
+              "feedbackRefId": "edition-05-step-2-feedback-reject",
+              "editorialReviewIds": [
+                "edition-05-step-2-answer-reject-editorial"
+              ]
+            }
+          ],
+          "hints": [
+            {
+              "id": "edition-05-step-2-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Benda ini mempunyai halaman untuk dibaca."
+            },
+            {
+              "id": "edition-05-step-2-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Pilih benda yang mempunyai halaman, bukan alat menulis."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "edition-05-step-2-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Buku mempunyai halaman yang boleh dibaca."
+            },
+            {
+              "id": "edition-05-step-2-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Alat menulis dengan dakwat ialah pen."
+            }
+          ]
+        },
+        {
+          "id": "edition-05-step-3",
+          "sequence": 3,
+          "targetId": "lex-bm-pen-001",
+          "prompt": "Dalam ayat ‘Dia menulis dengan pen’, apakah maksud pen?",
+          "interaction": {
+            "kind": "word-form-meaning",
+            "forms": [
+              {
+                "id": "edition-05-step-3-form",
+                "text": "pen"
+              }
+            ],
+            "meanings": [
+              {
+                "id": "edition-05-step-3-meaning-1",
+                "text": "Bekas untuk membawa barang"
+              },
+              {
+                "id": "edition-05-step-3-meaning-2",
+                "text": "Alat tulis yang menggunakan dakwat"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "edition-05-step-3-answer-accept",
+              "response": {
+                "kind": "word-form-meaning",
+                "formId": "edition-05-step-3-form",
+                "meaningId": "edition-05-step-3-meaning-2"
+              },
+              "decision": "accept",
+              "rationale": "Pen ialah alat tulis yang menggunakan dakwat.",
+              "feedbackRefId": "edition-05-step-3-feedback-accept",
+              "editorialReviewIds": [
+                "edition-05-step-3-answer-accept-editorial"
+              ]
+            },
+            {
+              "id": "edition-05-step-3-answer-reject",
+              "response": {
+                "kind": "word-form-meaning",
+                "formId": "edition-05-step-3-form",
+                "meaningId": "edition-05-step-3-meaning-1"
+              },
+              "decision": "reject",
+              "rationale": "Bekas membawa barang tidak menerangkan alat tulis dalam ayat ini.",
+              "feedbackRefId": "edition-05-step-3-feedback-reject",
+              "editorialReviewIds": [
+                "edition-05-step-3-answer-reject-editorial"
+              ]
+            }
+          ],
+          "hints": [
+            {
+              "id": "edition-05-step-3-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Perhatikan perbuatan menulis dalam ayat itu."
+            },
+            {
+              "id": "edition-05-step-3-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Pilih alat yang menggunakan dakwat."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "edition-05-step-3-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Pen ialah alat tulis yang menggunakan dakwat."
+            },
+            {
+              "id": "edition-05-step-3-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Bekas membawa barang tidak menerangkan alat tulis dalam ayat ini."
+            }
+          ]
+        },
+        {
+          "id": "edition-05-step-4",
+          "sequence": 4,
+          "targetId": "lex-bm-beg-001",
+          "prompt": "Dalam ayat ‘Beg itu di bawah meja’, apakah maksud beg?",
+          "interaction": {
+            "kind": "word-form-meaning",
+            "forms": [
+              {
+                "id": "edition-05-step-4-form",
+                "text": "beg"
+              }
+            ],
+            "meanings": [
+              {
+                "id": "edition-05-step-4-meaning-1",
+                "text": "Bekas untuk membawa barang"
+              },
+              {
+                "id": "edition-05-step-4-meaning-2",
+                "text": "Himpunan halaman untuk dibaca"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "edition-05-step-4-answer-accept",
+              "response": {
+                "kind": "word-form-meaning",
+                "formId": "edition-05-step-4-form",
+                "meaningId": "edition-05-step-4-meaning-1"
+              },
+              "decision": "accept",
+              "rationale": "Beg ialah bekas untuk membawa barang.",
+              "feedbackRefId": "edition-05-step-4-feedback-accept",
+              "editorialReviewIds": [
+                "edition-05-step-4-answer-accept-editorial"
+              ]
+            },
+            {
+              "id": "edition-05-step-4-answer-reject",
+              "response": {
+                "kind": "word-form-meaning",
+                "formId": "edition-05-step-4-form",
+                "meaningId": "edition-05-step-4-meaning-2"
+              },
+              "decision": "reject",
+              "rationale": "Himpunan halaman untuk dibaca menerangkan buku.",
+              "feedbackRefId": "edition-05-step-4-feedback-reject",
+              "editorialReviewIds": [
+                "edition-05-step-4-answer-reject-editorial"
+              ]
+            }
+          ],
+          "hints": [
+            {
+              "id": "edition-05-step-4-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Benda ini boleh digunakan untuk membawa barang."
+            },
+            {
+              "id": "edition-05-step-4-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Pilih bekas yang boleh dibawa ke mana-mana."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "edition-05-step-4-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Beg ialah bekas untuk membawa barang."
+            },
+            {
+              "id": "edition-05-step-4-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Himpunan halaman untuk dibaca menerangkan buku."
+            }
+          ]
+        },
+        {
+          "id": "edition-05-step-5",
+          "sequence": 5,
+          "targetId": "lex-bm-kertas-001",
+          "prompt": "Dalam ayat ‘Tulis nama pada kertas ini’, apakah maksud kertas?",
+          "interaction": {
+            "kind": "word-form-meaning",
+            "forms": [
+              {
+                "id": "edition-05-step-5-form",
+                "text": "kertas"
+              }
+            ],
+            "meanings": [
+              {
+                "id": "edition-05-step-5-meaning-1",
+                "text": "Perabot untuk duduk"
+              },
+              {
+                "id": "edition-05-step-5-meaning-2",
+                "text": "Bahan nipis yang boleh ditulis"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "edition-05-step-5-answer-accept",
+              "response": {
+                "kind": "word-form-meaning",
+                "formId": "edition-05-step-5-form",
+                "meaningId": "edition-05-step-5-meaning-2"
+              },
+              "decision": "accept",
+              "rationale": "Kertas ialah bahan nipis yang boleh digunakan untuk menulis.",
+              "feedbackRefId": "edition-05-step-5-feedback-accept",
+              "editorialReviewIds": [
+                "edition-05-step-5-answer-accept-editorial"
+              ]
+            },
+            {
+              "id": "edition-05-step-5-answer-reject",
+              "response": {
+                "kind": "word-form-meaning",
+                "formId": "edition-05-step-5-form",
+                "meaningId": "edition-05-step-5-meaning-1"
+              },
+              "decision": "reject",
+              "rationale": "Perabot untuk duduk tidak menerangkan bahan yang ditulis dalam ayat ini.",
+              "feedbackRefId": "edition-05-step-5-feedback-reject",
+              "editorialReviewIds": [
+                "edition-05-step-5-answer-reject-editorial"
+              ]
+            }
+          ],
+          "hints": [
+            {
+              "id": "edition-05-step-5-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Nama ditulis pada bahan yang disebut itu."
+            },
+            {
+              "id": "edition-05-step-5-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Pilih bahan nipis untuk menulis."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "edition-05-step-5-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Kertas ialah bahan nipis yang boleh digunakan untuk menulis."
+            },
+            {
+              "id": "edition-05-step-5-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Perabot untuk duduk tidak menerangkan bahan yang ditulis dalam ayat ini."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "edition-06-puzzle",
+      "editionId": "edition-06",
+      "templateRef": {
+        "id": "sentence-ordering.v1",
+        "version": 1
+      },
+      "authoringLocale": "ms-MY",
+      "learningLocale": "ms-MY",
+      "prompt": "Susun bahagian ayat untuk menyatakan peristiwa perjalanan.",
+      "stepIds": [
+        "edition-06-step-1",
+        "edition-06-step-2",
+        "edition-06-step-3",
+        "edition-06-step-4",
+        "edition-06-step-5"
+      ],
+      "targetIds": [
+        "lex-bm-jalan-001",
+        "lex-bm-bas-001",
+        "lex-bm-kereta-001",
+        "lex-bm-kereta-api-001",
+        "lex-bm-stesen-001"
+      ],
+      "steps": [
+        {
+          "id": "edition-06-step-1",
+          "sequence": 1,
+          "targetId": "lex-bm-jalan-001",
+          "prompt": "Susun bahagian ayat untuk menyatakan bahawa jalan itu sibuk.",
+          "interaction": {
+            "kind": "sentence-ordering",
+            "items": [
+              {
+                "id": "edition-06-step-1-item-2",
+                "text": "itu"
+              },
+              {
+                "id": "edition-06-step-1-item-1",
+                "text": "Jalan"
+              },
+              {
+                "id": "edition-06-step-1-item-3",
+                "text": "sibuk"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "edition-06-step-1-answer-accept",
+              "response": {
+                "kind": "sentence-ordering",
+                "orderedItemIds": [
+                  "edition-06-step-1-item-1",
+                  "edition-06-step-1-item-2",
+                  "edition-06-step-1-item-3"
+                ]
+              },
+              "decision": "accept",
+              "rationale": "Jalan itu sibuk menerangkan keadaan jalan tersebut.",
+              "feedbackRefId": "edition-06-step-1-feedback-accept",
+              "editorialReviewIds": [
+                "edition-06-step-1-answer-accept-editorial"
+              ]
+            },
+            {
+              "id": "edition-06-step-1-answer-reject",
+              "response": {
+                "kind": "sentence-ordering",
+                "orderedItemIds": [
+                  "edition-06-step-1-item-1",
+                  "edition-06-step-1-item-3",
+                  "edition-06-step-1-item-2"
+                ]
+              },
+              "decision": "reject",
+              "rationale": "Itu perlu mengikuti jalan dalam susunan yang dimaksudkan.",
+              "feedbackRefId": "edition-06-step-1-feedback-reject",
+              "editorialReviewIds": [
+                "edition-06-step-1-answer-reject-editorial"
+              ]
+            }
+          ],
+          "hints": [
+            {
+              "id": "edition-06-step-1-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Mulakan dengan benda yang diterangkan."
+            },
+            {
+              "id": "edition-06-step-1-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Letakkan itu selepas jalan."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "edition-06-step-1-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Jalan itu sibuk menerangkan keadaan jalan tersebut."
+            },
+            {
+              "id": "edition-06-step-1-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Itu perlu mengikuti jalan dalam susunan yang dimaksudkan."
+            }
+          ]
+        },
+        {
+          "id": "edition-06-step-2",
+          "sequence": 2,
+          "targetId": "lex-bm-bas-001",
+          "prompt": "Susun bahagian ayat untuk menyatakan bas sudah tiba.",
+          "interaction": {
+            "kind": "sentence-ordering",
+            "items": [
+              {
+                "id": "edition-06-step-2-item-2",
+                "text": "itu"
+              },
+              {
+                "id": "edition-06-step-2-item-1",
+                "text": "Bas"
+              },
+              {
+                "id": "edition-06-step-2-item-3",
+                "text": "sudah tiba"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "edition-06-step-2-answer-accept",
+              "response": {
+                "kind": "sentence-ordering",
+                "orderedItemIds": [
+                  "edition-06-step-2-item-1",
+                  "edition-06-step-2-item-2",
+                  "edition-06-step-2-item-3"
+                ]
+              },
+              "decision": "accept",
+              "rationale": "Bas itu sudah tiba menyatakan ketibaan bas tersebut.",
+              "feedbackRefId": "edition-06-step-2-feedback-accept",
+              "editorialReviewIds": [
+                "edition-06-step-2-answer-accept-editorial"
+              ]
+            },
+            {
+              "id": "edition-06-step-2-answer-reject",
+              "response": {
+                "kind": "sentence-ordering",
+                "orderedItemIds": [
+                  "edition-06-step-2-item-1",
+                  "edition-06-step-2-item-3",
+                  "edition-06-step-2-item-2"
+                ]
+              },
+              "decision": "reject",
+              "rationale": "Itu mengikuti bas dalam ayat yang dimaksudkan.",
+              "feedbackRefId": "edition-06-step-2-feedback-reject",
+              "editorialReviewIds": [
+                "edition-06-step-2-answer-reject-editorial"
+              ]
+            }
+          ],
+          "hints": [
+            {
+              "id": "edition-06-step-2-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Mulakan dengan kenderaan yang tiba."
+            },
+            {
+              "id": "edition-06-step-2-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Letakkan itu selepas bas."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "edition-06-step-2-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Bas itu sudah tiba menyatakan ketibaan bas tersebut."
+            },
+            {
+              "id": "edition-06-step-2-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Itu mengikuti bas dalam ayat yang dimaksudkan."
+            }
+          ]
+        },
+        {
+          "id": "edition-06-step-3",
+          "sequence": 3,
+          "targetId": "lex-bm-kereta-001",
+          "prompt": "Susun bahagian ayat untuk menyatakan kereta itu berhenti.",
+          "interaction": {
+            "kind": "sentence-ordering",
+            "items": [
+              {
+                "id": "edition-06-step-3-item-2",
+                "text": "itu"
+              },
+              {
+                "id": "edition-06-step-3-item-1",
+                "text": "Kereta"
+              },
+              {
+                "id": "edition-06-step-3-item-3",
+                "text": "berhenti"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "edition-06-step-3-answer-accept",
+              "response": {
+                "kind": "sentence-ordering",
+                "orderedItemIds": [
+                  "edition-06-step-3-item-1",
+                  "edition-06-step-3-item-2",
+                  "edition-06-step-3-item-3"
+                ]
+              },
+              "decision": "accept",
+              "rationale": "Kereta itu berhenti menerangkan tindakan kereta tersebut.",
+              "feedbackRefId": "edition-06-step-3-feedback-accept",
+              "editorialReviewIds": [
+                "edition-06-step-3-answer-accept-editorial"
+              ]
+            },
+            {
+              "id": "edition-06-step-3-answer-reject",
+              "response": {
+                "kind": "sentence-ordering",
+                "orderedItemIds": [
+                  "edition-06-step-3-item-1",
+                  "edition-06-step-3-item-3",
+                  "edition-06-step-3-item-2"
+                ]
+              },
+              "decision": "reject",
+              "rationale": "Itu merujuk kepada kereta dan diletakkan selepasnya dalam ayat ini.",
+              "feedbackRefId": "edition-06-step-3-feedback-reject",
+              "editorialReviewIds": [
+                "edition-06-step-3-answer-reject-editorial"
+              ]
+            }
+          ],
+          "hints": [
+            {
+              "id": "edition-06-step-3-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Mulakan dengan kenderaan yang berhenti."
+            },
+            {
+              "id": "edition-06-step-3-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Letakkan itu selepas kereta."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "edition-06-step-3-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Kereta itu berhenti menerangkan tindakan kereta tersebut."
+            },
+            {
+              "id": "edition-06-step-3-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Itu merujuk kepada kereta dan diletakkan selepasnya dalam ayat ini."
+            }
+          ]
+        },
+        {
+          "id": "edition-06-step-4",
+          "sequence": 4,
+          "targetId": "lex-bm-kereta-api-001",
+          "prompt": "Susun bahagian ayat untuk menyatakan kereta api tiba di stesen.",
+          "interaction": {
+            "kind": "sentence-ordering",
+            "items": [
+              {
+                "id": "edition-06-step-4-item-2",
+                "text": "itu"
+              },
+              {
+                "id": "edition-06-step-4-item-1",
+                "text": "Kereta api"
+              },
+              {
+                "id": "edition-06-step-4-item-3",
+                "text": "tiba"
+              },
+              {
+                "id": "edition-06-step-4-item-4",
+                "text": "di stesen"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "edition-06-step-4-answer-accept",
+              "response": {
+                "kind": "sentence-ordering",
+                "orderedItemIds": [
+                  "edition-06-step-4-item-1",
+                  "edition-06-step-4-item-2",
+                  "edition-06-step-4-item-3",
+                  "edition-06-step-4-item-4"
+                ]
+              },
+              "decision": "accept",
+              "rationale": "Kereta api itu tiba di stesen menyatakan tempat ketibaannya.",
+              "feedbackRefId": "edition-06-step-4-feedback-accept",
+              "editorialReviewIds": [
+                "edition-06-step-4-answer-accept-editorial"
+              ]
+            },
+            {
+              "id": "edition-06-step-4-answer-reject",
+              "response": {
+                "kind": "sentence-ordering",
+                "orderedItemIds": [
+                  "edition-06-step-4-item-1",
+                  "edition-06-step-4-item-3",
+                  "edition-06-step-4-item-2",
+                  "edition-06-step-4-item-4"
+                ]
+              },
+              "decision": "reject",
+              "rationale": "Itu merujuk kepada kereta api dan mengikuti nama kenderaan itu.",
+              "feedbackRefId": "edition-06-step-4-feedback-reject",
+              "editorialReviewIds": [
+                "edition-06-step-4-answer-reject-editorial"
+              ]
+            }
+          ],
+          "hints": [
+            {
+              "id": "edition-06-step-4-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Nama kenderaan berada pada awal ayat."
+            },
+            {
+              "id": "edition-06-step-4-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Letakkan itu selepas kereta api dan di stesen selepas tiba."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "edition-06-step-4-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Kereta api itu tiba di stesen menyatakan tempat ketibaannya."
+            },
+            {
+              "id": "edition-06-step-4-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Itu merujuk kepada kereta api dan mengikuti nama kenderaan itu."
+            }
+          ]
+        },
+        {
+          "id": "edition-06-step-5",
+          "sequence": 5,
+          "targetId": "lex-bm-stesen-001",
+          "prompt": "Susun bahagian ayat untuk menyatakan anda menunggu di stesen.",
+          "interaction": {
+            "kind": "sentence-ordering",
+            "items": [
+              {
+                "id": "edition-06-step-5-item-2",
+                "text": "menunggu"
+              },
+              {
+                "id": "edition-06-step-5-item-1",
+                "text": "Saya"
+              },
+              {
+                "id": "edition-06-step-5-item-3",
+                "text": "di stesen"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "edition-06-step-5-answer-accept",
+              "response": {
+                "kind": "sentence-ordering",
+                "orderedItemIds": [
+                  "edition-06-step-5-item-1",
+                  "edition-06-step-5-item-2",
+                  "edition-06-step-5-item-3"
+                ]
+              },
+              "decision": "accept",
+              "rationale": "Saya menunggu di stesen menyatakan tempat anda menunggu.",
+              "feedbackRefId": "edition-06-step-5-feedback-accept",
+              "editorialReviewIds": [
+                "edition-06-step-5-answer-accept-editorial"
+              ]
+            },
+            {
+              "id": "edition-06-step-5-answer-reject",
+              "response": {
+                "kind": "sentence-ordering",
+                "orderedItemIds": [
+                  "edition-06-step-5-item-2",
+                  "edition-06-step-5-item-3",
+                  "edition-06-step-5-item-1"
+                ]
+              },
+              "decision": "reject",
+              "rationale": "Susunan ini meletakkan saya di akhir dan tidak membentuk ayat yang dimaksudkan.",
+              "feedbackRefId": "edition-06-step-5-feedback-reject",
+              "editorialReviewIds": [
+                "edition-06-step-5-answer-reject-editorial"
+              ]
+            }
+          ],
+          "hints": [
+            {
+              "id": "edition-06-step-5-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Mulakan dengan orang yang menunggu."
+            },
+            {
+              "id": "edition-06-step-5-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Letakkan tempat selepas perbuatan menunggu."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "edition-06-step-5-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Saya menunggu di stesen menyatakan tempat anda menunggu."
+            },
+            {
+              "id": "edition-06-step-5-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Susunan ini meletakkan saya di akhir dan tidak membentuk ayat yang dimaksudkan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "edition-07-puzzle",
+      "editionId": "edition-07",
+      "templateRef": {
+        "id": "context-expression-matching.v1",
+        "version": 1
+      },
+      "authoringLocale": "ms-MY",
+      "learningLocale": "ms-MY",
+      "prompt": "Padankan setiap situasi dengan ungkapan yang sesuai.",
+      "stepIds": [
+        "edition-07-step-1",
+        "edition-07-step-2",
+        "edition-07-step-3",
+        "edition-07-step-4",
+        "edition-07-step-5"
+      ],
+      "targetIds": [
+        "lex-bm-wang-001",
+        "lex-bm-harga-001",
+        "lex-bm-murah-001",
+        "lex-bm-mahal-001",
+        "lex-bm-beli-001"
+      ],
+      "steps": [
+        {
+          "id": "edition-07-step-1",
+          "sequence": 1,
+          "targetId": "lex-bm-wang-001",
+          "prompt": "Padankan dua situasi dengan ungkapan yang sesuai untuk perkara yang disebut.",
+          "interaction": {
+            "kind": "context-expression-matching",
+            "leftItems": [
+              {
+                "id": "edition-07-step-1-context-1",
+                "text": "Anda menyimpan wang dalam beg."
+              },
+              {
+                "id": "edition-07-step-1-context-2",
+                "text": "Anda bertanya jumlah bayaran untuk buku."
+              }
+            ],
+            "rightItems": [
+              {
+                "id": "edition-07-step-1-expression-1",
+                "text": "Harga buku"
+              },
+              {
+                "id": "edition-07-step-1-expression-2",
+                "text": "Wang dalam beg"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "edition-07-step-1-answer-accept",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "edition-07-step-1-context-1",
+                    "rightItemId": "edition-07-step-1-expression-2"
+                  },
+                  {
+                    "leftItemId": "edition-07-step-1-context-2",
+                    "rightItemId": "edition-07-step-1-expression-1"
+                  }
+                ]
+              },
+              "decision": "accept",
+              "rationale": "Wang disimpan dalam beg, manakala harga menyatakan jumlah bayaran.",
+              "feedbackRefId": "edition-07-step-1-feedback-accept",
+              "editorialReviewIds": [
+                "edition-07-step-1-answer-accept-editorial"
+              ]
+            },
+            {
+              "id": "edition-07-step-1-answer-reject",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "edition-07-step-1-context-1",
+                    "rightItemId": "edition-07-step-1-expression-1"
+                  },
+                  {
+                    "leftItemId": "edition-07-step-1-context-2",
+                    "rightItemId": "edition-07-step-1-expression-2"
+                  }
+                ]
+              },
+              "decision": "reject",
+              "rationale": "Harga ialah jumlah bayaran; wang ialah benda yang disimpan dalam beg.",
+              "feedbackRefId": "edition-07-step-1-feedback-reject",
+              "editorialReviewIds": [
+                "edition-07-step-1-answer-reject-editorial"
+              ]
+            }
+          ],
+          "hints": [
+            {
+              "id": "edition-07-step-1-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Bezakan benda yang disimpan dengan jumlah yang perlu dibayar."
+            },
+            {
+              "id": "edition-07-step-1-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Padankan wang dengan benda yang disimpan dan harga dengan jumlah bayaran."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "edition-07-step-1-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Wang disimpan dalam beg, manakala harga menyatakan jumlah bayaran."
+            },
+            {
+              "id": "edition-07-step-1-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Harga ialah jumlah bayaran; wang ialah benda yang disimpan dalam beg."
+            }
+          ]
+        },
+        {
+          "id": "edition-07-step-2",
+          "sequence": 2,
+          "targetId": "lex-bm-harga-001",
+          "prompt": "Padankan situasi dengan ungkapan tentang kos atau tempat menunggu.",
+          "interaction": {
+            "kind": "context-expression-matching",
+            "leftItems": [
+              {
+                "id": "edition-07-step-2-context-1",
+                "text": "Anda mahu tahu kos sebuah beg."
+              },
+              {
+                "id": "edition-07-step-2-context-2",
+                "text": "Anda mahu menunggu kereta api di tempatnya tiba."
+              }
+            ],
+            "rightItems": [
+              {
+                "id": "edition-07-step-2-expression-1",
+                "text": "Di stesen"
+              },
+              {
+                "id": "edition-07-step-2-expression-2",
+                "text": "Harga beg"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "edition-07-step-2-answer-accept",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "edition-07-step-2-context-1",
+                    "rightItemId": "edition-07-step-2-expression-2"
+                  },
+                  {
+                    "leftItemId": "edition-07-step-2-context-2",
+                    "rightItemId": "edition-07-step-2-expression-1"
+                  }
+                ]
+              },
+              "decision": "accept",
+              "rationale": "Harga beg merujuk kepada kos; stesen ialah tempat menunggu kereta api.",
+              "feedbackRefId": "edition-07-step-2-feedback-accept",
+              "editorialReviewIds": [
+                "edition-07-step-2-answer-accept-editorial"
+              ]
+            },
+            {
+              "id": "edition-07-step-2-answer-reject",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "edition-07-step-2-context-1",
+                    "rightItemId": "edition-07-step-2-expression-1"
+                  },
+                  {
+                    "leftItemId": "edition-07-step-2-context-2",
+                    "rightItemId": "edition-07-step-2-expression-2"
+                  }
+                ]
+              },
+              "decision": "reject",
+              "rationale": "Stesen ialah tempat, manakala harga merujuk kepada kos.",
+              "feedbackRefId": "edition-07-step-2-feedback-reject",
+              "editorialReviewIds": [
+                "edition-07-step-2-answer-reject-editorial"
+              ]
+            }
+          ],
+          "hints": [
+            {
+              "id": "edition-07-step-2-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Satu situasi bertanya kos dan satu lagi menyebut tempat."
+            },
+            {
+              "id": "edition-07-step-2-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Harga beg sesuai dengan soalan tentang kos."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "edition-07-step-2-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Harga beg merujuk kepada kos; stesen ialah tempat menunggu kereta api."
+            },
+            {
+              "id": "edition-07-step-2-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Stesen ialah tempat, manakala harga merujuk kepada kos."
+            }
+          ]
+        },
+        {
+          "id": "edition-07-step-3",
+          "sequence": 3,
+          "targetId": "lex-bm-murah-001",
+          "prompt": "Padankan situasi dengan ungkapan tentang harga yang rendah atau tinggi.",
+          "interaction": {
+            "kind": "context-expression-matching",
+            "leftItems": [
+              {
+                "id": "edition-07-step-3-context-1",
+                "text": "Pen ini berharga sangat rendah."
+              },
+              {
+                "id": "edition-07-step-3-context-2",
+                "text": "Kereta itu berharga sangat tinggi."
+              }
+            ],
+            "rightItems": [
+              {
+                "id": "edition-07-step-3-expression-1",
+                "text": "Kereta mahal"
+              },
+              {
+                "id": "edition-07-step-3-expression-2",
+                "text": "Pen murah"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "edition-07-step-3-answer-accept",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "edition-07-step-3-context-1",
+                    "rightItemId": "edition-07-step-3-expression-2"
+                  },
+                  {
+                    "leftItemId": "edition-07-step-3-context-2",
+                    "rightItemId": "edition-07-step-3-expression-1"
+                  }
+                ]
+              },
+              "decision": "accept",
+              "rationale": "Murah menerangkan harga rendah dan mahal menerangkan harga tinggi.",
+              "feedbackRefId": "edition-07-step-3-feedback-accept",
+              "editorialReviewIds": [
+                "edition-07-step-3-answer-accept-editorial"
+              ]
+            },
+            {
+              "id": "edition-07-step-3-answer-reject",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "edition-07-step-3-context-1",
+                    "rightItemId": "edition-07-step-3-expression-1"
+                  },
+                  {
+                    "leftItemId": "edition-07-step-3-context-2",
+                    "rightItemId": "edition-07-step-3-expression-2"
+                  }
+                ]
+              },
+              "decision": "reject",
+              "rationale": "Menukar pasangan akan memberikan sifat harga yang bertentangan.",
+              "feedbackRefId": "edition-07-step-3-feedback-reject",
+              "editorialReviewIds": [
+                "edition-07-step-3-answer-reject-editorial"
+              ]
+            }
+          ],
+          "hints": [
+            {
+              "id": "edition-07-step-3-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Perhatikan sama ada harga rendah atau tinggi."
+            },
+            {
+              "id": "edition-07-step-3-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Murah sesuai dengan harga rendah."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "edition-07-step-3-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Murah menerangkan harga rendah dan mahal menerangkan harga tinggi."
+            },
+            {
+              "id": "edition-07-step-3-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Menukar pasangan akan memberikan sifat harga yang bertentangan."
+            }
+          ]
+        },
+        {
+          "id": "edition-07-step-4",
+          "sequence": 4,
+          "targetId": "lex-bm-mahal-001",
+          "prompt": "Padankan situasi dengan ungkapan tentang harga dan pembayaran.",
+          "interaction": {
+            "kind": "context-expression-matching",
+            "leftItems": [
+              {
+                "id": "edition-07-step-4-context-1",
+                "text": "Harga beg itu melebihi kemampuan anda."
+              },
+              {
+                "id": "edition-07-step-4-context-2",
+                "text": "Anda mengira wang sebelum membayar."
+              }
+            ],
+            "rightItems": [
+              {
+                "id": "edition-07-step-4-expression-1",
+                "text": "Mengira wang"
+              },
+              {
+                "id": "edition-07-step-4-expression-2",
+                "text": "Beg mahal"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "edition-07-step-4-answer-accept",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "edition-07-step-4-context-1",
+                    "rightItemId": "edition-07-step-4-expression-2"
+                  },
+                  {
+                    "leftItemId": "edition-07-step-4-context-2",
+                    "rightItemId": "edition-07-step-4-expression-1"
+                  }
+                ]
+              },
+              "decision": "accept",
+              "rationale": "Mahal menerangkan harga tinggi, manakala mengira wang ialah perbuatan mengira.",
+              "feedbackRefId": "edition-07-step-4-feedback-accept",
+              "editorialReviewIds": [
+                "edition-07-step-4-answer-accept-editorial"
+              ]
+            },
+            {
+              "id": "edition-07-step-4-answer-reject",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "edition-07-step-4-context-1",
+                    "rightItemId": "edition-07-step-4-expression-1"
+                  },
+                  {
+                    "leftItemId": "edition-07-step-4-context-2",
+                    "rightItemId": "edition-07-step-4-expression-2"
+                  }
+                ]
+              },
+              "decision": "reject",
+              "rationale": "Mengira wang ialah perbuatan dan tidak menerangkan harga beg.",
+              "feedbackRefId": "edition-07-step-4-feedback-reject",
+              "editorialReviewIds": [
+                "edition-07-step-4-answer-reject-editorial"
+              ]
+            }
+          ],
+          "hints": [
+            {
+              "id": "edition-07-step-4-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Bezakan keadaan harga daripada perbuatan mengira."
+            },
+            {
+              "id": "edition-07-step-4-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Beg mahal sesuai apabila harganya tinggi bagi anda."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "edition-07-step-4-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Mahal menerangkan harga tinggi, manakala mengira wang ialah perbuatan mengira."
+            },
+            {
+              "id": "edition-07-step-4-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Mengira wang ialah perbuatan dan tidak menerangkan harga beg."
+            }
+          ]
+        },
+        {
+          "id": "edition-07-step-5",
+          "sequence": 5,
+          "targetId": "lex-bm-beli-001",
+          "prompt": "Padankan situasi dengan tindakan mendapatkan barang atau menyimpannya.",
+          "interaction": {
+            "kind": "context-expression-matching",
+            "leftItems": [
+              {
+                "id": "edition-07-step-5-context-1",
+                "text": "Anda membayar untuk mendapatkan buku."
+              },
+              {
+                "id": "edition-07-step-5-context-2",
+                "text": "Anda memasukkan buku ke dalam beg untuk disimpan."
+              }
+            ],
+            "rightItems": [
+              {
+                "id": "edition-07-step-5-expression-1",
+                "text": "Simpan buku"
+              },
+              {
+                "id": "edition-07-step-5-expression-2",
+                "text": "Beli buku"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "edition-07-step-5-answer-accept",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "edition-07-step-5-context-1",
+                    "rightItemId": "edition-07-step-5-expression-2"
+                  },
+                  {
+                    "leftItemId": "edition-07-step-5-context-2",
+                    "rightItemId": "edition-07-step-5-expression-1"
+                  }
+                ]
+              },
+              "decision": "accept",
+              "rationale": "Beli menyatakan tindakan mendapatkan barang dengan bayaran; simpan menerangkan penyimpanan.",
+              "feedbackRefId": "edition-07-step-5-feedback-accept",
+              "editorialReviewIds": [
+                "edition-07-step-5-answer-accept-editorial"
+              ]
+            },
+            {
+              "id": "edition-07-step-5-answer-reject",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "edition-07-step-5-context-1",
+                    "rightItemId": "edition-07-step-5-expression-1"
+                  },
+                  {
+                    "leftItemId": "edition-07-step-5-context-2",
+                    "rightItemId": "edition-07-step-5-expression-2"
+                  }
+                ]
+              },
+              "decision": "reject",
+              "rationale": "Menyimpan buku tidak menyatakan tindakan membayarnya.",
+              "feedbackRefId": "edition-07-step-5-feedback-reject",
+              "editorialReviewIds": [
+                "edition-07-step-5-answer-reject-editorial"
+              ]
+            }
+          ],
+          "hints": [
+            {
+              "id": "edition-07-step-5-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Bezakan membayar untuk barang dengan menyimpan barang."
+            },
+            {
+              "id": "edition-07-step-5-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Beli buku sesuai dengan tindakan membayar untuk mendapatkan buku."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "edition-07-step-5-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Beli menyatakan tindakan mendapatkan barang dengan bayaran; simpan menerangkan penyimpanan."
+            },
+            {
+              "id": "edition-07-step-5-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Menyimpan buku tidak menyatakan tindakan membayarnya."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewPrompts": [
+    {
+      "id": "edition-04-review-1",
+      "targetId": "lex-bm-rumah-001",
+      "transferContext": "Anda mahu memberitahu rakan bahawa anda sudah sampai di tempat tinggal anda. Apakah yang anda katakan?",
+      "answerModel": "Saya sudah sampai di rumah.",
+      "introducedByEditionId": "edition-04",
+      "editorialReviewIds": [
+        "edition-04-review-1-editorial"
+      ]
+    },
+    {
+      "id": "edition-04-review-2",
+      "targetId": "lex-bm-bilik-001",
+      "transferContext": "Di hotel, anda mahu bertanya tentang ruang untuk tidur. Sebut ruang itu dalam satu soalan.",
+      "answerModel": "Di manakah bilik saya?",
+      "introducedByEditionId": "edition-04",
+      "editorialReviewIds": [
+        "edition-04-review-2-editorial"
+      ]
+    },
+    {
+      "id": "edition-04-review-3",
+      "targetId": "lex-bm-pintu-001",
+      "transferContext": "Di rumah, anda mahu meminta adik menutup pintu hadapan. Apakah permintaan anda?",
+      "answerModel": "Tolong tutup pintu hadapan.",
+      "introducedByEditionId": "edition-04",
+      "editorialReviewIds": [
+        "edition-04-review-3-editorial"
+      ]
+    },
+    {
+      "id": "edition-04-review-4",
+      "targetId": "lex-bm-tingkap-001",
+      "transferContext": "Di dalam bas, anda mahu bertanya sama ada tingkap boleh dibuka. Bina satu soalan.",
+      "answerModel": "Bolehkah tingkap ini dibuka?",
+      "introducedByEditionId": "edition-04",
+      "editorialReviewIds": [
+        "edition-04-review-4-editorial"
+      ]
+    },
+    {
+      "id": "edition-04-review-5",
+      "targetId": "lex-bm-meja-001",
+      "transferContext": "Di perpustakaan, anda mahu meminta tempat untuk meletakkan buku ketika membaca. Sebut perabot itu.",
+      "answerModel": "Ada meja untuk saya membaca?",
+      "introducedByEditionId": "edition-04",
+      "editorialReviewIds": [
+        "edition-04-review-5-editorial"
+      ]
+    },
+    {
+      "id": "edition-05-review-1",
+      "targetId": "lex-bm-kerusi-001",
+      "transferContext": "Di ruang menunggu klinik, anda mencari tempat duduk. Apakah benda yang anda cari?",
+      "answerModel": "Saya mencari kerusi.",
+      "introducedByEditionId": "edition-05",
+      "editorialReviewIds": [
+        "edition-05-review-1-editorial"
+      ]
+    },
+    {
+      "id": "edition-05-review-2",
+      "targetId": "lex-bm-buku-001",
+      "transferContext": "Di kedai, anda mahu membeli sesuatu yang mempunyai banyak halaman untuk dibaca. Namakan benda itu.",
+      "answerModel": "Saya mahu membeli buku.",
+      "introducedByEditionId": "edition-05",
+      "editorialReviewIds": [
+        "edition-05-review-2-editorial"
+      ]
+    },
+    {
+      "id": "edition-05-review-3",
+      "targetId": "lex-bm-pen-001",
+      "transferContext": "Di pejabat, anda perlu menandatangani borang dengan dakwat. Apakah yang anda perlukan?",
+      "answerModel": "Saya perlukan pen.",
+      "introducedByEditionId": "edition-05",
+      "editorialReviewIds": [
+        "edition-05-review-3-editorial"
+      ]
+    },
+    {
+      "id": "edition-05-review-4",
+      "targetId": "lex-bm-beg-001",
+      "transferContext": "Anda mahu membawa barang ke pasar dalam satu bekas yang boleh dijinjing. Namakan bekas itu.",
+      "answerModel": "Saya membawa beg.",
+      "introducedByEditionId": "edition-05",
+      "editorialReviewIds": [
+        "edition-05-review-4-editorial"
+      ]
+    },
+    {
+      "id": "edition-05-review-5",
+      "targetId": "lex-bm-kertas-001",
+      "transferContext": "Di kelas, guru memberikan bahan nipis untuk melukis. Apakah bahan itu?",
+      "answerModel": "Guru memberikan kertas.",
+      "introducedByEditionId": "edition-05",
+      "editorialReviewIds": [
+        "edition-05-review-5-editorial"
+      ]
+    },
+    {
+      "id": "edition-06-review-1",
+      "targetId": "lex-bm-jalan-001",
+      "transferContext": "Pada sampul surat tertera alamat Jalan Melur. Anda perlu mengisi ruang nama jalan dalam borang. Apakah yang anda tulis?",
+      "answerModel": "Nama jalan itu Jalan Melur.",
+      "introducedByEditionId": "edition-06",
+      "editorialReviewIds": [
+        "edition-06-review-1-editorial"
+      ]
+    },
+    {
+      "id": "edition-06-review-2",
+      "targetId": "lex-bm-bas-001",
+      "transferContext": "Pada tiket perjalanan tertera “Bas Ekspres”. Beritahu rakan jenis pengangkutan yang tercatat pada tiket anda.",
+      "answerModel": "Saya ada tiket bas.",
+      "introducedByEditionId": "edition-06",
+      "editorialReviewIds": [
+        "edition-06-review-2-editorial"
+      ]
+    },
+    {
+      "id": "edition-06-review-3",
+      "targetId": "lex-bm-kereta-001",
+      "transferContext": "Anda melihat sebuah kereta berhenti di hadapan rumah. Nyatakan apa yang berlaku.",
+      "answerModel": "Kereta itu berhenti di hadapan rumah.",
+      "introducedByEditionId": "edition-06",
+      "editorialReviewIds": [
+        "edition-06-review-3-editorial"
+      ]
+    },
+    {
+      "id": "edition-06-review-4",
+      "targetId": "lex-bm-kereta-api-001",
+      "transferContext": "Di bandar, kereta api tiba pada waktu petang. Bina ayat tentang ketibaannya.",
+      "answerModel": "Kereta api itu tiba pada waktu petang.",
+      "introducedByEditionId": "edition-06",
+      "editorialReviewIds": [
+        "edition-06-review-4-editorial"
+      ]
+    },
+    {
+      "id": "edition-06-review-5",
+      "targetId": "lex-bm-stesen-001",
+      "transferContext": "Seorang pelawat mencari pejabat yang terletak di sebelah stesen. Berikan petunjuk menggunakan stesen sebagai tanda tempat.",
+      "answerModel": "Pejabat itu di sebelah stesen.",
+      "introducedByEditionId": "edition-06",
+      "editorialReviewIds": [
+        "edition-06-review-5-editorial"
+      ]
+    },
+    {
+      "id": "edition-07-review-1",
+      "targetId": "lex-bm-wang-001",
+      "transferContext": "Di kedai, anda mahu menyatakan bahawa wang anda ada dalam beg. Bina satu ayat.",
+      "answerModel": "Wang saya ada di dalam beg.",
+      "introducedByEditionId": "edition-07",
+      "editorialReviewIds": [
+        "edition-07-review-1-editorial"
+      ]
+    },
+    {
+      "id": "edition-07-review-2",
+      "targetId": "lex-bm-harga-001",
+      "transferContext": "Di pasar, anda mahu bertanya kos sehelai baju. Bina satu soalan.",
+      "answerModel": "Berapakah harga baju ini?",
+      "introducedByEditionId": "edition-07",
+      "editorialReviewIds": [
+        "edition-07-review-2-editorial"
+      ]
+    },
+    {
+      "id": "edition-07-review-3",
+      "targetId": "lex-bm-murah-001",
+      "transferContext": "Anda melihat buku dengan harga rendah di kedai. Terangkan harga buku itu.",
+      "answerModel": "Buku itu murah.",
+      "introducedByEditionId": "edition-07",
+      "editorialReviewIds": [
+        "edition-07-review-3-editorial"
+      ]
+    },
+    {
+      "id": "edition-07-review-4",
+      "targetId": "lex-bm-mahal-001",
+      "transferContext": "Di kedai, kereta itu mempunyai harga yang terlalu tinggi bagi anda. Nyatakan pendapat anda tentang harganya.",
+      "answerModel": "Kereta itu mahal bagi saya.",
+      "introducedByEditionId": "edition-07",
+      "editorialReviewIds": [
+        "edition-07-review-4-editorial"
+      ]
+    },
+    {
+      "id": "edition-07-review-5",
+      "targetId": "lex-bm-beli-001",
+      "transferContext": "Di pasar, anda mahu mendapatkan sayur dengan membayarnya. Nyatakan niat anda.",
+      "answerModel": "Saya mahu membeli sayur.",
+      "introducedByEditionId": "edition-07",
+      "editorialReviewIds": [
+        "edition-07-review-5-editorial"
+      ]
+    }
+  ],
+  "sparks": [
+    {
+      "id": "spark-04",
+      "editionId": "edition-04",
+      "title": "Ruang baca yang baharu",
+      "body": "Pada hari Sabtu, Aina mengikut kakaknya melawat sebuah rumah yang baru dijadikan ruang baca untuk penduduk. Dari luar, rumah itu kelihatan biasa sahaja. Di hadapan pintu ada sepasang kasut yang disusun dengan kemas. Mereka masuk selepas memberi salam kepada penjaga. Penjaga itu menunjukkan sebuah bilik yang penuh dengan buku cerita. Di dalam bilik itu ada tingkap besar yang menghadap ke kebun kecil. Cahaya pagi masuk melalui tingkap dan jatuh pada sebuah meja panjang. Aina memilih tempat duduk di hujung meja supaya dia boleh melihat pokok di luar. Kakaknya pula mahu mencari buku tentang haiwan. Mereka berjalan ke rak di sebelah pintu dan membaca tajuk buku satu demi satu. Seorang budak sedang menyusun buku yang baru dipulangkan. Dia meminta Aina membantu meletakkan beberapa buku di atas meja dahulu. Selepas semua buku disusun, mereka memilih bacaan masing-masing. Aina membuka buku tentang burung. Dia membaca beberapa halaman lalu menunjukkan gambar burung kepada kakaknya. Sebelum pulang, mereka mengucapkan terima kasih kepada penjaga. Aina berjanji akan datang lagi apabila ada masa pada hujung minggu. Penjaga membawa sebuah buku nota untuk mencatat cadangan pengunjung. Aina mencadangkan supaya sebuah lampu diletakkan di sudut yang agak gelap. Penjaga menulis cadangan itu dan menunjukkan tempat untuk meletakkan beg supaya laluan di tengah bilik tidak terhalang.",
+      "highlightRefIds": [
+        "spark-04-highlight-1",
+        "spark-04-highlight-2",
+        "spark-04-highlight-3",
+        "spark-04-highlight-4",
+        "spark-04-highlight-5"
+      ],
+      "evidenceLinkIds": [
+        "cnt05-evidence-spark-04-1",
+        "cnt05-evidence-spark-04-2",
+        "cnt05-evidence-spark-04-3",
+        "cnt05-evidence-spark-04-4",
+        "cnt05-evidence-spark-04-5"
+      ],
+      "editorialReviewIds": [
+        "spark-04-editorial"
+      ]
+    },
+    {
+      "id": "spark-05",
+      "editionId": "edition-05",
+      "title": "Persediaan untuk kelas",
+      "body": "Pada awal pagi, Farid tiba di kelas sebelum guru masuk. Dia meletakkan beg di sebelah kerusi dan membuka buku yang dibawanya dari rumah. Hari itu kelas mereka akan membuat peta kecil kawasan sekolah. Guru meminta setiap murid membawa pen dan beberapa helai kertas. Farid memeriksa begnya sekali lagi. Buku dan pen sudah ada, tetapi dia terlupa membawa kertas. Dia bertanya kepada rakannya sama ada dia boleh meminta sehelai kertas. Rakannya memberikan dua helai dan menyuruhnya menyimpan satu untuk kegunaan kemudian. Apabila guru masuk, semua murid duduk di kerusi masing-masing. Guru melukis satu contoh peta pada papan. Farid menulis nama tempat pada kertas pertama. Dia menggunakan pen untuk menandakan kawasan perpustakaan dan tempat letak basikal. Rakannya membaca arahan dalam buku sambil membantu menyemak nama tempat. Mereka mendapati satu nama telah ditulis pada tempat yang salah. Farid membetulkannya sebelum menyerahkan hasil kerja kepada guru. Semasa menyemak peta, Farid mendapati kedudukan pintu masuk kurang jelas. Dia melukis anak panah pada kertas kedua untuk mencuba susunan yang lain. Rakannya menunjukkan arah jalan dari pagar sekolah. Selepas berbincang, mereka memilih anak panah yang paling mudah diikuti. Pada akhir kelas, dia memasukkan buku dan pen ke dalam beg. Dia menyimpan kertas kedua untuk menunjukkan arah pada hari esok.",
+      "highlightRefIds": [
+        "spark-05-highlight-1",
+        "spark-05-highlight-2",
+        "spark-05-highlight-3",
+        "spark-05-highlight-4",
+        "spark-05-highlight-5"
+      ],
+      "evidenceLinkIds": [
+        "cnt05-evidence-spark-05-1",
+        "cnt05-evidence-spark-05-2",
+        "cnt05-evidence-spark-05-3",
+        "cnt05-evidence-spark-05-4",
+        "cnt05-evidence-spark-05-5"
+      ],
+      "editorialReviewIds": [
+        "spark-05-editorial"
+      ]
+    },
+    {
+      "id": "spark-06",
+      "editionId": "edition-06",
+      "title": "Perjalanan ke stesen",
+      "body": "Mira perlu pergi ke stesen untuk menyambut sepupunya pada petang itu. Dia berjalan keluar dari rumah dan melihat jalan di hadapan agak sibuk. Di perhentian, beberapa orang sedang menunggu bas. Mira menyemak masa pada telefon sambil berdiri di tempat berteduh. Tidak lama kemudian, bas tiba dan dia naik bersama penumpang lain. Dari tingkap bas, dia melihat sebuah kereta berhenti di hadapan kedai. Pemandunya sedang membantu seorang penumpang mengeluarkan beg dari tempat simpanan barang. Mira meneruskan perjalanan sehingga bas berhenti dekat stesen. Dia turun dan berjalan melalui laluan yang disediakan untuk orang ramai. Di papan jadual, dia membaca waktu ketibaan kereta api dari bandar. Masih ada sedikit masa sebelum kereta api itu tiba. Mira mencari tempat untuk duduk dan menghantar mesej kepada sepupunya. Dia memberitahu bahawa dia sedang menunggu berhampiran pintu masuk. Apabila pengumuman kedengaran, orang ramai mula bergerak ke arah platform. Mira berdiri di tepi laluan dan melihat sepupunya melambai dari jauh. Mereka bertemu di pintu masuk sebelum berjalan bersama ke tempat bas menunggu. Seorang penumpang bertanya kepada Mira sama ada tempat duduk di sebelahnya masih kosong. Mira mengalihkan beg supaya penumpang itu boleh duduk. Mereka melihat nama hentian pada papan di hadapan. Mira menyimpan tiketnya di tempat yang mudah dicapai apabila diminta oleh petugas.",
+      "highlightRefIds": [
+        "spark-06-highlight-1",
+        "spark-06-highlight-2",
+        "spark-06-highlight-3",
+        "spark-06-highlight-4",
+        "spark-06-highlight-5"
+      ],
+      "evidenceLinkIds": [
+        "cnt05-evidence-spark-06-1",
+        "cnt05-evidence-spark-06-2",
+        "cnt05-evidence-spark-06-3",
+        "cnt05-evidence-spark-06-4",
+        "cnt05-evidence-spark-06-5"
+      ],
+      "editorialReviewIds": [
+        "spark-06-editorial"
+      ]
+    },
+    {
+      "id": "spark-07",
+      "editionId": "edition-07",
+      "title": "Memilih hadiah di pasar",
+      "body": "Hani mahu membeli hadiah untuk adiknya. Pada pagi Ahad dia pergi ke pasar bersama ibu. Sebelum keluar, dia memastikan wang untuk membeli hadiah sudah ada di dalam beg. Di pasar, mereka melihat beberapa gerai yang menjual buku dan alat tulis. Hani mengambil sebuah buku bergambar lalu bertanya tentang harga buku itu. Penjual memberitahu jumlah yang perlu dibayar. Hani berfikir seketika kerana dia juga mahu membeli pen untuk adiknya. Di gerai sebelah, ada beberapa beg kecil yang berwarna terang. Ada beg yang murah dan ada juga beg yang mahal kerana bahannya berbeza. Ibu mengingatkan Hani supaya memilih barang yang sesuai dengan wang yang dibawa. Hani membandingkan harga dua buah buku. Buku pertama mempunyai gambar haiwan, manakala buku kedua mengandungi cerita tentang perjalanan. Dia tahu adiknya suka membaca tentang haiwan. Oleh itu, dia memilih buku pertama dan menambah sebatang pen yang harganya masih dalam bajet. Selepas membayar, Hani menyimpan resit di dalam beg. Dia gembira kerana dapat membeli hadiah yang sesuai tanpa menghabiskan semua wangnya. Penjual menunjukkan beberapa beg lain apabila Hani bertanya tentang pilihan yang lebih kecil. Hani memeriksa zip dan tali setiap beg. Dia bertanya kepada ibu sama ada beg itu cukup besar untuk buku. Ibu mencadangkan supaya dia mencuba memasukkan buku ke dalam beg dahulu. Hani berkata, “Saya mahu beli buku ini dahulu.”",
+      "highlightRefIds": [
+        "spark-07-highlight-1",
+        "spark-07-highlight-2",
+        "spark-07-highlight-3",
+        "spark-07-highlight-4",
+        "spark-07-highlight-5"
+      ],
+      "evidenceLinkIds": [
+        "cnt05-evidence-spark-07-1",
+        "cnt05-evidence-spark-07-2",
+        "cnt05-evidence-spark-07-3",
+        "cnt05-evidence-spark-07-4",
+        "cnt05-evidence-spark-07-5"
+      ],
+      "editorialReviewIds": [
+        "spark-07-editorial"
+      ]
+    }
+  ],
+  "highlightRefs": [
+    {
+      "id": "spark-04-highlight-1",
+      "sparkId": "spark-04",
+      "targetId": "lex-bm-rumah-001",
+      "locale": "ms-MY",
+      "startOffset": 55,
+      "endOffset": 60,
+      "bodyChecksum": "b72da0b74ed78d9d92be2c323c9f56b02e8a5885525041829e14d3639e8f2d55"
+    },
+    {
+      "id": "spark-04-highlight-2",
+      "sparkId": "spark-04",
+      "targetId": "lex-bm-bilik-001",
+      "locale": "ms-MY",
+      "startOffset": 298,
+      "endOffset": 303,
+      "bodyChecksum": "b72da0b74ed78d9d92be2c323c9f56b02e8a5885525041829e14d3639e8f2d55"
+    },
+    {
+      "id": "spark-04-highlight-3",
+      "sparkId": "spark-04",
+      "targetId": "lex-bm-pintu-001",
+      "locale": "ms-MY",
+      "startOffset": 164,
+      "endOffset": 169,
+      "bodyChecksum": "b72da0b74ed78d9d92be2c323c9f56b02e8a5885525041829e14d3639e8f2d55"
+    },
+    {
+      "id": "spark-04-highlight-4",
+      "sparkId": "spark-04",
+      "targetId": "lex-bm-tingkap-001",
+      "locale": "ms-MY",
+      "startOffset": 358,
+      "endOffset": 365,
+      "bodyChecksum": "b72da0b74ed78d9d92be2c323c9f56b02e8a5885525041829e14d3639e8f2d55"
+    },
+    {
+      "id": "spark-04-highlight-5",
+      "sparkId": "spark-04",
+      "targetId": "lex-bm-meja-001",
+      "locale": "ms-MY",
+      "startOffset": 459,
+      "endOffset": 463,
+      "bodyChecksum": "b72da0b74ed78d9d92be2c323c9f56b02e8a5885525041829e14d3639e8f2d55"
+    },
+    {
+      "id": "spark-05-highlight-1",
+      "sparkId": "spark-05",
+      "targetId": "lex-bm-kerusi-001",
+      "locale": "ms-MY",
+      "startOffset": 86,
+      "endOffset": 92,
+      "bodyChecksum": "d914ed3f2ac26fd0e8a5d8050553b559ccb73b9da5c8c4f648cff7564d6638b1"
+    },
+    {
+      "id": "spark-05-highlight-2",
+      "sparkId": "spark-05",
+      "targetId": "lex-bm-buku-001",
+      "locale": "ms-MY",
+      "startOffset": 105,
+      "endOffset": 109,
+      "bodyChecksum": "d914ed3f2ac26fd0e8a5d8050553b559ccb73b9da5c8c4f648cff7564d6638b1"
+    },
+    {
+      "id": "spark-05-highlight-3",
+      "sparkId": "spark-05",
+      "targetId": "lex-bm-pen-001",
+      "locale": "ms-MY",
+      "startOffset": 234,
+      "endOffset": 237,
+      "bodyChecksum": "d914ed3f2ac26fd0e8a5d8050553b559ccb73b9da5c8c4f648cff7564d6638b1"
+    },
+    {
+      "id": "spark-05-highlight-4",
+      "sparkId": "spark-05",
+      "targetId": "lex-bm-beg-001",
+      "locale": "ms-MY",
+      "startOffset": 71,
+      "endOffset": 74,
+      "bodyChecksum": "d914ed3f2ac26fd0e8a5d8050553b559ccb73b9da5c8c4f648cff7564d6638b1"
+    },
+    {
+      "id": "spark-05-highlight-5",
+      "sparkId": "spark-05",
+      "targetId": "lex-bm-kertas-001",
+      "locale": "ms-MY",
+      "startOffset": 257,
+      "endOffset": 263,
+      "bodyChecksum": "d914ed3f2ac26fd0e8a5d8050553b559ccb73b9da5c8c4f648cff7564d6638b1"
+    },
+    {
+      "id": "spark-06-highlight-1",
+      "sparkId": "spark-06",
+      "targetId": "lex-bm-jalan-001",
+      "locale": "ms-MY",
+      "startOffset": 113,
+      "endOffset": 118,
+      "bodyChecksum": "94dd438c6cfe8f2bf17cc28823bb3f914a2b61552f062e57de226897dce686fe"
+    },
+    {
+      "id": "spark-06-highlight-2",
+      "sparkId": "spark-06",
+      "targetId": "lex-bm-bas-001",
+      "locale": "ms-MY",
+      "startOffset": 188,
+      "endOffset": 191,
+      "bodyChecksum": "94dd438c6cfe8f2bf17cc28823bb3f914a2b61552f062e57de226897dce686fe"
+    },
+    {
+      "id": "spark-06-highlight-3",
+      "sparkId": "spark-06",
+      "targetId": "lex-bm-kereta-001",
+      "locale": "ms-MY",
+      "startOffset": 364,
+      "endOffset": 370,
+      "bodyChecksum": "94dd438c6cfe8f2bf17cc28823bb3f914a2b61552f062e57de226897dce686fe"
+    },
+    {
+      "id": "spark-06-highlight-4",
+      "sparkId": "spark-06",
+      "targetId": "lex-bm-kereta-api-001",
+      "locale": "ms-MY",
+      "startOffset": 669,
+      "endOffset": 679,
+      "bodyChecksum": "94dd438c6cfe8f2bf17cc28823bb3f914a2b61552f062e57de226897dce686fe"
+    },
+    {
+      "id": "spark-06-highlight-5",
+      "sparkId": "spark-06",
+      "targetId": "lex-bm-stesen-001",
+      "locale": "ms-MY",
+      "startOffset": 20,
+      "endOffset": 26,
+      "bodyChecksum": "94dd438c6cfe8f2bf17cc28823bb3f914a2b61552f062e57de226897dce686fe"
+    },
+    {
+      "id": "spark-07-highlight-1",
+      "sparkId": "spark-07",
+      "targetId": "lex-bm-wang-001",
+      "locale": "ms-MY",
+      "startOffset": 118,
+      "endOffset": 122,
+      "bodyChecksum": "83b68c7f292d9d3beca9677b77fa821bdabbd3ee229015d1022e810079c5388c"
+    },
+    {
+      "id": "spark-07-highlight-2",
+      "sparkId": "spark-07",
+      "targetId": "lex-bm-harga-001",
+      "locale": "ms-MY",
+      "startOffset": 301,
+      "endOffset": 306,
+      "bodyChecksum": "83b68c7f292d9d3beca9677b77fa821bdabbd3ee229015d1022e810079c5388c"
+    },
+    {
+      "id": "spark-07-highlight-3",
+      "sparkId": "spark-07",
+      "targetId": "lex-bm-murah-001",
+      "locale": "ms-MY",
+      "startOffset": 511,
+      "endOffset": 516,
+      "bodyChecksum": "83b68c7f292d9d3beca9677b77fa821bdabbd3ee229015d1022e810079c5388c"
+    },
+    {
+      "id": "spark-07-highlight-4",
+      "sparkId": "spark-07",
+      "targetId": "lex-bm-mahal-001",
+      "locale": "ms-MY",
+      "startOffset": 539,
+      "endOffset": 544,
+      "bodyChecksum": "83b68c7f292d9d3beca9677b77fa821bdabbd3ee229015d1022e810079c5388c"
+    },
+    {
+      "id": "spark-07-highlight-5",
+      "sparkId": "spark-07",
+      "targetId": "lex-bm-beli-001",
+      "locale": "ms-MY",
+      "startOffset": 1364,
+      "endOffset": 1368,
+      "bodyChecksum": "83b68c7f292d9d3beca9677b77fa821bdabbd3ee229015d1022e810079c5388c"
+    }
+  ],
+  "editorialReviews": [
+    {
+      "id": "edition-04-step-1-answer-accept-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-04-step-1-answer-accept",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-04-step-1-answer-reject-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-04-step-1-answer-reject",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-04-step-1-editorial",
+      "subjectType": "step",
+      "subjectId": "edition-04-step-1",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-04-review-1-editorial",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-04-review-1",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-04-step-2-answer-accept-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-04-step-2-answer-accept",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-04-step-2-answer-reject-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-04-step-2-answer-reject",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-04-step-2-editorial",
+      "subjectType": "step",
+      "subjectId": "edition-04-step-2",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-04-review-2-editorial",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-04-review-2",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-04-step-3-answer-accept-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-04-step-3-answer-accept",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-04-step-3-answer-reject-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-04-step-3-answer-reject",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-04-step-3-editorial",
+      "subjectType": "step",
+      "subjectId": "edition-04-step-3",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-04-review-3-editorial",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-04-review-3",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-04-step-4-answer-accept-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-04-step-4-answer-accept",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-04-step-4-answer-reject-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-04-step-4-answer-reject",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-04-step-4-editorial",
+      "subjectType": "step",
+      "subjectId": "edition-04-step-4",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-04-review-4-editorial",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-04-review-4",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-04-step-5-answer-accept-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-04-step-5-answer-accept",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-04-step-5-answer-reject-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-04-step-5-answer-reject",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-04-step-5-editorial",
+      "subjectType": "step",
+      "subjectId": "edition-04-step-5",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-04-review-5-editorial",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-04-review-5",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-05-step-1-answer-accept-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-05-step-1-answer-accept",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-05-step-1-answer-reject-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-05-step-1-answer-reject",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-05-step-1-editorial",
+      "subjectType": "step",
+      "subjectId": "edition-05-step-1",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-05-review-1-editorial",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-05-review-1",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-05-step-2-answer-accept-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-05-step-2-answer-accept",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-05-step-2-answer-reject-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-05-step-2-answer-reject",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-05-step-2-editorial",
+      "subjectType": "step",
+      "subjectId": "edition-05-step-2",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-05-review-2-editorial",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-05-review-2",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-05-step-3-answer-accept-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-05-step-3-answer-accept",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-05-step-3-answer-reject-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-05-step-3-answer-reject",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-05-step-3-editorial",
+      "subjectType": "step",
+      "subjectId": "edition-05-step-3",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-05-review-3-editorial",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-05-review-3",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-05-step-4-answer-accept-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-05-step-4-answer-accept",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-05-step-4-answer-reject-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-05-step-4-answer-reject",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-05-step-4-editorial",
+      "subjectType": "step",
+      "subjectId": "edition-05-step-4",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-05-review-4-editorial",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-05-review-4",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-05-step-5-answer-accept-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-05-step-5-answer-accept",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-05-step-5-answer-reject-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-05-step-5-answer-reject",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-05-step-5-editorial",
+      "subjectType": "step",
+      "subjectId": "edition-05-step-5",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-05-review-5-editorial",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-05-review-5",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-06-step-1-answer-accept-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-06-step-1-answer-accept",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-06-step-1-answer-reject-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-06-step-1-answer-reject",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-06-step-1-editorial",
+      "subjectType": "step",
+      "subjectId": "edition-06-step-1",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-06-review-1-editorial",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-06-review-1",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-06-step-2-answer-accept-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-06-step-2-answer-accept",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-06-step-2-answer-reject-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-06-step-2-answer-reject",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-06-step-2-editorial",
+      "subjectType": "step",
+      "subjectId": "edition-06-step-2",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-06-review-2-editorial",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-06-review-2",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-06-step-3-answer-accept-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-06-step-3-answer-accept",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-06-step-3-answer-reject-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-06-step-3-answer-reject",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-06-step-3-editorial",
+      "subjectType": "step",
+      "subjectId": "edition-06-step-3",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-06-review-3-editorial",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-06-review-3",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-06-step-4-answer-accept-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-06-step-4-answer-accept",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-06-step-4-answer-reject-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-06-step-4-answer-reject",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-06-step-4-editorial",
+      "subjectType": "step",
+      "subjectId": "edition-06-step-4",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-06-review-4-editorial",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-06-review-4",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-06-step-5-answer-accept-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-06-step-5-answer-accept",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-06-step-5-answer-reject-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-06-step-5-answer-reject",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-06-step-5-editorial",
+      "subjectType": "step",
+      "subjectId": "edition-06-step-5",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-06-review-5-editorial",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-06-review-5",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-07-step-1-answer-accept-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-07-step-1-answer-accept",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-07-step-1-answer-reject-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-07-step-1-answer-reject",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-07-step-1-editorial",
+      "subjectType": "step",
+      "subjectId": "edition-07-step-1",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-07-review-1-editorial",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-07-review-1",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-07-step-2-answer-accept-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-07-step-2-answer-accept",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-07-step-2-answer-reject-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-07-step-2-answer-reject",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-07-step-2-editorial",
+      "subjectType": "step",
+      "subjectId": "edition-07-step-2",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-07-review-2-editorial",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-07-review-2",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-07-step-3-answer-accept-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-07-step-3-answer-accept",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-07-step-3-answer-reject-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-07-step-3-answer-reject",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-07-step-3-editorial",
+      "subjectType": "step",
+      "subjectId": "edition-07-step-3",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-07-review-3-editorial",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-07-review-3",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-07-step-4-answer-accept-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-07-step-4-answer-accept",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-07-step-4-answer-reject-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-07-step-4-answer-reject",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-07-step-4-editorial",
+      "subjectType": "step",
+      "subjectId": "edition-07-step-4",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-07-review-4-editorial",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-07-review-4",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-07-step-5-answer-accept-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-07-step-5-answer-accept",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-07-step-5-answer-reject-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-07-step-5-answer-reject",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-07-step-5-editorial",
+      "subjectType": "step",
+      "subjectId": "edition-07-step-5",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "edition-07-review-5-editorial",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-07-review-5",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "spark-04-editorial",
+      "subjectType": "spark",
+      "subjectId": "spark-04",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "spark-05-editorial",
+      "subjectType": "spark",
+      "subjectId": "spark-05",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "spark-06-editorial",
+      "subjectType": "spark",
+      "subjectId": "spark-06",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    },
+    {
+      "id": "spark-07-editorial",
+      "subjectType": "spark",
+      "subjectId": "spark-07",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional agent draft. Context and register remain unverified."
+    }
+  ]
+}

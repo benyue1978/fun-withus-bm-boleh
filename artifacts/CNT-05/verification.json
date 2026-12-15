@@ -1,0 +1,35 @@
+{
+  "result": "pass",
+  "puzzles": 4,
+  "steps": 20,
+  "transfers": 20,
+  "sparks": [
+    {
+      "id": "spark-04",
+      "count": 206
+    },
+    {
+      "id": "spark-05",
+      "count": 202
+    },
+    {
+      "id": "spark-06",
+      "count": 205
+    },
+    {
+      "id": "spark-07",
+      "count": 214
+    }
+  ],
+  "highlights": 20,
+  "typedRoutes": 40,
+  "evidenceLinks": 65,
+  "authoredItems": 84,
+  "transferRegression": [
+    "edition-06-review-1",
+    "edition-06-review-2",
+    "edition-06-review-5"
+  ],
+  "draftSha256": "bcd7a763cea40dfc3c725d16389e75fb18596e7143133af40f29ddd274dbc70d",
+  "scope": "Schema fragments, graph links, NFC scalar highlights, word counts and actual evaluator in a synthetic fixture. Full-pack release and language quality remain unverified."
+}

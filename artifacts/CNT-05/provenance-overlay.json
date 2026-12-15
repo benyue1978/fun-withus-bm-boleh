@@ -1,0 +1,524 @@
+{
+  "evidenceLinks": [
+    {
+      "id": "cnt05-evidence-edition-04-step-1",
+      "subjectType": "step",
+      "subjectId": "edition-04-step-1",
+      "sourceId": "cnt04-source-l409049",
+      "locator": "L409049-S1, revision 2306411040",
+      "claim": "Lexical sense for rumah: house. Original wording and context remain unreviewed."
+    },
+    {
+      "id": "cnt05-evidence-edition-04-review-1",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-04-review-1",
+      "sourceId": "cnt04-source-l409049",
+      "locator": "L409049-S1, revision 2306411040",
+      "claim": "Lexical sense for rumah: house. Original wording and context remain unreviewed."
+    },
+    {
+      "id": "cnt05-evidence-edition-04-step-2",
+      "subjectType": "step",
+      "subjectId": "edition-04-step-2",
+      "sourceId": "cnt04-source-l408863",
+      "locator": "L408863-S1, revision 2300425985",
+      "claim": "Lexical sense for bilik: room. Original wording and context remain unreviewed."
+    },
+    {
+      "id": "cnt05-evidence-edition-04-review-2",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-04-review-2",
+      "sourceId": "cnt04-source-l408863",
+      "locator": "L408863-S1, revision 2300425985",
+      "claim": "Lexical sense for bilik: room. Original wording and context remain unreviewed."
+    },
+    {
+      "id": "cnt05-evidence-edition-04-step-3",
+      "subjectType": "step",
+      "subjectId": "edition-04-step-3",
+      "sourceId": "cnt04-source-l409432",
+      "locator": "L409432-S1, revision 2354661343",
+      "claim": "Lexical sense for pintu: door. Original wording and context remain unreviewed."
+    },
+    {
+      "id": "cnt05-evidence-edition-04-review-3",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-04-review-3",
+      "sourceId": "cnt04-source-l409432",
+      "locator": "L409432-S1, revision 2354661343",
+      "claim": "Lexical sense for pintu: door. Original wording and context remain unreviewed."
+    },
+    {
+      "id": "cnt05-evidence-edition-04-step-4",
+      "subjectType": "step",
+      "subjectId": "edition-04-step-4",
+      "sourceId": "cnt04-source-l310659",
+      "locator": "L310659-S1, revision 2296846165",
+      "claim": "Lexical sense for tingkap: window. Original wording and context remain unreviewed."
+    },
+    {
+      "id": "cnt05-evidence-edition-04-review-4",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-04-review-4",
+      "sourceId": "cnt04-source-l310659",
+      "locator": "L310659-S1, revision 2296846165",
+      "claim": "Lexical sense for tingkap: window. Original wording and context remain unreviewed."
+    },
+    {
+      "id": "cnt05-evidence-edition-04-step-5",
+      "subjectType": "step",
+      "subjectId": "edition-04-step-5",
+      "sourceId": "cnt04-source-l297628",
+      "locator": "L297628-S1, revision 2528895882",
+      "claim": "Lexical sense for meja: table. Original wording and context remain unreviewed."
+    },
+    {
+      "id": "cnt05-evidence-edition-04-review-5",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-04-review-5",
+      "sourceId": "cnt04-source-l297628",
+      "locator": "L297628-S1, revision 2528895882",
+      "claim": "Lexical sense for meja: table. Original wording and context remain unreviewed."
+    },
+    {
+      "id": "cnt05-evidence-edition-05-step-1",
+      "subjectType": "step",
+      "subjectId": "edition-05-step-1",
+      "sourceId": "cnt04-source-l480590",
+      "locator": "L480590-S1, revision 2296722864",
+      "claim": "Lexical sense for kerusi: chair. Original wording and context remain unreviewed."
+    },
+    {
+      "id": "cnt05-evidence-edition-05-review-1",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-05-review-1",
+      "sourceId": "cnt04-source-l480590",
+      "locator": "L480590-S1, revision 2296722864",
+      "claim": "Lexical sense for kerusi: chair. Original wording and context remain unreviewed."
+    },
+    {
+      "id": "cnt05-evidence-edition-05-step-2",
+      "subjectType": "step",
+      "subjectId": "edition-05-step-2",
+      "sourceId": "cnt04-source-l202837",
+      "locator": "L202837-S1, revision 2379056375",
+      "claim": "Lexical sense for buku: book. Original wording and context remain unreviewed."
+    },
+    {
+      "id": "cnt05-evidence-edition-05-review-2",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-05-review-2",
+      "sourceId": "cnt04-source-l202837",
+      "locator": "L202837-S1, revision 2379056375",
+      "claim": "Lexical sense for buku: book. Original wording and context remain unreviewed."
+    },
+    {
+      "id": "cnt05-evidence-edition-05-step-3",
+      "subjectType": "step",
+      "subjectId": "edition-05-step-3",
+      "sourceId": "cnt04-source-l480620",
+      "locator": "L480620-S1, revision 2313912070",
+      "claim": "Lexical sense for pen: pen. Original wording and context remain unreviewed."
+    },
+    {
+      "id": "cnt05-evidence-edition-05-review-3",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-05-review-3",
+      "sourceId": "cnt04-source-l480620",
+      "locator": "L480620-S1, revision 2313912070",
+      "claim": "Lexical sense for pen: pen. Original wording and context remain unreviewed."
+    },
+    {
+      "id": "cnt05-evidence-edition-05-step-4",
+      "subjectType": "step",
+      "subjectId": "edition-05-step-4",
+      "sourceId": "cnt04-source-l1135573",
+      "locator": "L1135573-S1, revision 2296723852",
+      "claim": "Lexical sense for beg: bag. Original wording and context remain unreviewed."
+    },
+    {
+      "id": "cnt05-evidence-edition-05-review-4",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-05-review-4",
+      "sourceId": "cnt04-source-l1135573",
+      "locator": "L1135573-S1, revision 2296723852",
+      "claim": "Lexical sense for beg: bag. Original wording and context remain unreviewed."
+    },
+    {
+      "id": "cnt05-evidence-edition-05-step-5",
+      "subjectType": "step",
+      "subjectId": "edition-05-step-5",
+      "sourceId": "cnt04-source-l184552",
+      "locator": "L184552-S1, revision 2388923514",
+      "claim": "Lexical sense for kertas: paper. Original wording and context remain unreviewed."
+    },
+    {
+      "id": "cnt05-evidence-edition-05-review-5",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-05-review-5",
+      "sourceId": "cnt04-source-l184552",
+      "locator": "L184552-S1, revision 2388923514",
+      "claim": "Lexical sense for kertas: paper. Original wording and context remain unreviewed."
+    },
+    {
+      "id": "cnt05-evidence-edition-06-step-1",
+      "subjectType": "step",
+      "subjectId": "edition-06-step-1",
+      "sourceId": "cnt04-source-l121377",
+      "locator": "L121377-S1, revision 2424396424",
+      "claim": "Lexical sense for jalan: road. Original wording and context remain unreviewed."
+    },
+    {
+      "id": "cnt05-evidence-edition-06-review-1",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-06-review-1",
+      "sourceId": "cnt04-source-l121377",
+      "locator": "L121377-S1, revision 2424396424",
+      "claim": "Lexical sense for jalan: road. Original wording and context remain unreviewed."
+    },
+    {
+      "id": "cnt05-evidence-edition-06-step-2",
+      "subjectType": "step",
+      "subjectId": "edition-06-step-2",
+      "sourceId": "cnt04-source-l184904",
+      "locator": "L184904-S1, revision 2347004138",
+      "claim": "Lexical sense for bas: bus. Original wording and context remain unreviewed."
+    },
+    {
+      "id": "cnt05-evidence-edition-06-review-2",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-06-review-2",
+      "sourceId": "cnt04-source-l184904",
+      "locator": "L184904-S1, revision 2347004138",
+      "claim": "Lexical sense for bas: bus. Original wording and context remain unreviewed."
+    },
+    {
+      "id": "cnt05-evidence-edition-06-step-3",
+      "subjectType": "step",
+      "subjectId": "edition-06-step-3",
+      "sourceId": "cnt04-source-l71370",
+      "locator": "L71370-S1, revision 2297125308",
+      "claim": "Lexical sense for kereta: car. Original wording and context remain unreviewed."
+    },
+    {
+      "id": "cnt05-evidence-edition-06-review-3",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-06-review-3",
+      "sourceId": "cnt04-source-l71370",
+      "locator": "L71370-S1, revision 2297125308",
+      "claim": "Lexical sense for kereta: car. Original wording and context remain unreviewed."
+    },
+    {
+      "id": "cnt05-evidence-edition-06-step-4",
+      "subjectType": "step",
+      "subjectId": "edition-06-step-4",
+      "sourceId": "cnt04-source-l71349",
+      "locator": "L71349-S1, revision 2436407654",
+      "claim": "Lexical sense for kereta api: train. Original wording and context remain unreviewed."
+    },
+    {
+      "id": "cnt05-evidence-edition-06-review-4",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-06-review-4",
+      "sourceId": "cnt04-source-l71349",
+      "locator": "L71349-S1, revision 2436407654",
+      "claim": "Lexical sense for kereta api: train. Original wording and context remain unreviewed."
+    },
+    {
+      "id": "cnt05-evidence-edition-06-step-5",
+      "subjectType": "step",
+      "subjectId": "edition-06-step-5",
+      "sourceId": "cnt04-source-l409048",
+      "locator": "L409048-S1, revision 2297126508",
+      "claim": "Lexical sense for stesen: station. Original wording and context remain unreviewed."
+    },
+    {
+      "id": "cnt05-evidence-edition-06-review-5",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-06-review-5",
+      "sourceId": "cnt04-source-l409048",
+      "locator": "L409048-S1, revision 2297126508",
+      "claim": "Lexical sense for stesen: station. Original wording and context remain unreviewed."
+    },
+    {
+      "id": "cnt05-evidence-edition-07-step-1",
+      "subjectType": "step",
+      "subjectId": "edition-07-step-1",
+      "sourceId": "cnt04-source-l577686",
+      "locator": "L577686-S1, revision 2306414013",
+      "claim": "Lexical sense for wang: money. Original wording and context remain unreviewed."
+    },
+    {
+      "id": "cnt05-evidence-edition-07-review-1",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-07-review-1",
+      "sourceId": "cnt04-source-l577686",
+      "locator": "L577686-S1, revision 2306414013",
+      "claim": "Lexical sense for wang: money. Original wording and context remain unreviewed."
+    },
+    {
+      "id": "cnt05-evidence-edition-07-step-1-contrast",
+      "subjectType": "step",
+      "subjectId": "edition-07-step-1",
+      "sourceId": "cnt04-source-l409435",
+      "locator": "L409435-S1, revision 2315120397",
+      "claim": "Contrast form harga: price. Context remains unreviewed."
+    },
+    {
+      "id": "cnt05-evidence-edition-07-step-2",
+      "subjectType": "step",
+      "subjectId": "edition-07-step-2",
+      "sourceId": "cnt04-source-l409435",
+      "locator": "L409435-S1, revision 2315120397",
+      "claim": "Lexical sense for harga: price. Original wording and context remain unreviewed."
+    },
+    {
+      "id": "cnt05-evidence-edition-07-review-2",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-07-review-2",
+      "sourceId": "cnt04-source-l409435",
+      "locator": "L409435-S1, revision 2315120397",
+      "claim": "Lexical sense for harga: price. Original wording and context remain unreviewed."
+    },
+    {
+      "id": "cnt05-evidence-edition-07-step-2-contrast",
+      "subjectType": "step",
+      "subjectId": "edition-07-step-2",
+      "sourceId": "cnt04-source-l409048",
+      "locator": "L409048-S1, revision 2297126508",
+      "claim": "Contrast form stesen: station. Context remains unreviewed."
+    },
+    {
+      "id": "cnt05-evidence-edition-07-step-3",
+      "subjectType": "step",
+      "subjectId": "edition-07-step-3",
+      "sourceId": "cnt04-source-l465086",
+      "locator": "L465086-S1, revision 2521696426",
+      "claim": "Lexical sense for murah: cheap. Original wording and context remain unreviewed."
+    },
+    {
+      "id": "cnt05-evidence-edition-07-review-3",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-07-review-3",
+      "sourceId": "cnt04-source-l465086",
+      "locator": "L465086-S1, revision 2521696426",
+      "claim": "Lexical sense for murah: cheap. Original wording and context remain unreviewed."
+    },
+    {
+      "id": "cnt05-evidence-edition-07-step-3-contrast",
+      "subjectType": "step",
+      "subjectId": "edition-07-step-3",
+      "sourceId": "cnt04-source-l465087",
+      "locator": "L465087-S1, revision 2391388982",
+      "claim": "Contrast form mahal: expensive. Context remains unreviewed."
+    },
+    {
+      "id": "cnt05-evidence-edition-07-step-4",
+      "subjectType": "step",
+      "subjectId": "edition-07-step-4",
+      "sourceId": "cnt04-source-l465087",
+      "locator": "L465087-S1, revision 2391388982",
+      "claim": "Lexical sense for mahal: expensive. Original wording and context remain unreviewed."
+    },
+    {
+      "id": "cnt05-evidence-edition-07-review-4",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-07-review-4",
+      "sourceId": "cnt04-source-l465087",
+      "locator": "L465087-S1, revision 2391388982",
+      "claim": "Lexical sense for mahal: expensive. Original wording and context remain unreviewed."
+    },
+    {
+      "id": "cnt05-evidence-edition-07-step-4-contrast",
+      "subjectType": "step",
+      "subjectId": "edition-07-step-4",
+      "sourceId": "cnt04-source-l577686",
+      "locator": "L577686-S1, revision 2306414013",
+      "claim": "Contrast form wang: money. Context remains unreviewed."
+    },
+    {
+      "id": "cnt05-evidence-edition-07-step-5",
+      "subjectType": "step",
+      "subjectId": "edition-07-step-5",
+      "sourceId": "cnt04-source-l480586",
+      "locator": "L480586-S1, revision 2315060293",
+      "claim": "Lexical sense for beli: to buy; to purchase. Original wording and context remain unreviewed."
+    },
+    {
+      "id": "cnt05-evidence-edition-07-review-5",
+      "subjectType": "reviewPrompt",
+      "subjectId": "edition-07-review-5",
+      "sourceId": "cnt04-source-l480586",
+      "locator": "L480586-S1, revision 2315060293",
+      "claim": "Lexical sense for beli: to buy; to purchase. Original wording and context remain unreviewed."
+    },
+    {
+      "id": "cnt05-evidence-edition-07-step-5-contrast",
+      "subjectType": "step",
+      "subjectId": "edition-07-step-5",
+      "sourceId": "cnt04-source-l202837",
+      "locator": "L202837-S1, revision 2379056375",
+      "claim": "Contrast form buku: book. Context remains unreviewed."
+    },
+    {
+      "id": "cnt05-evidence-spark-04-1",
+      "subjectType": "spark",
+      "subjectId": "spark-04",
+      "sourceId": "cnt04-source-l409049",
+      "locator": "L409049-S1, revision 2306411040",
+      "claim": "Highlighted form rumah has the linked lexical sense. The original narrative is unreviewed."
+    },
+    {
+      "id": "cnt05-evidence-spark-04-2",
+      "subjectType": "spark",
+      "subjectId": "spark-04",
+      "sourceId": "cnt04-source-l408863",
+      "locator": "L408863-S1, revision 2300425985",
+      "claim": "Highlighted form bilik has the linked lexical sense. The original narrative is unreviewed."
+    },
+    {
+      "id": "cnt05-evidence-spark-04-3",
+      "subjectType": "spark",
+      "subjectId": "spark-04",
+      "sourceId": "cnt04-source-l409432",
+      "locator": "L409432-S1, revision 2354661343",
+      "claim": "Highlighted form pintu has the linked lexical sense. The original narrative is unreviewed."
+    },
+    {
+      "id": "cnt05-evidence-spark-04-4",
+      "subjectType": "spark",
+      "subjectId": "spark-04",
+      "sourceId": "cnt04-source-l310659",
+      "locator": "L310659-S1, revision 2296846165",
+      "claim": "Highlighted form tingkap has the linked lexical sense. The original narrative is unreviewed."
+    },
+    {
+      "id": "cnt05-evidence-spark-04-5",
+      "subjectType": "spark",
+      "subjectId": "spark-04",
+      "sourceId": "cnt04-source-l297628",
+      "locator": "L297628-S1, revision 2528895882",
+      "claim": "Highlighted form meja has the linked lexical sense. The original narrative is unreviewed."
+    },
+    {
+      "id": "cnt05-evidence-spark-05-1",
+      "subjectType": "spark",
+      "subjectId": "spark-05",
+      "sourceId": "cnt04-source-l480590",
+      "locator": "L480590-S1, revision 2296722864",
+      "claim": "Highlighted form kerusi has the linked lexical sense. The original narrative is unreviewed."
+    },
+    {
+      "id": "cnt05-evidence-spark-05-2",
+      "subjectType": "spark",
+      "subjectId": "spark-05",
+      "sourceId": "cnt04-source-l202837",
+      "locator": "L202837-S1, revision 2379056375",
+      "claim": "Highlighted form buku has the linked lexical sense. The original narrative is unreviewed."
+    },
+    {
+      "id": "cnt05-evidence-spark-05-3",
+      "subjectType": "spark",
+      "subjectId": "spark-05",
+      "sourceId": "cnt04-source-l480620",
+      "locator": "L480620-S1, revision 2313912070",
+      "claim": "Highlighted form pen has the linked lexical sense. The original narrative is unreviewed."
+    },
+    {
+      "id": "cnt05-evidence-spark-05-4",
+      "subjectType": "spark",
+      "subjectId": "spark-05",
+      "sourceId": "cnt04-source-l1135573",
+      "locator": "L1135573-S1, revision 2296723852",
+      "claim": "Highlighted form beg has the linked lexical sense. The original narrative is unreviewed."
+    },
+    {
+      "id": "cnt05-evidence-spark-05-5",
+      "subjectType": "spark",
+      "subjectId": "spark-05",
+      "sourceId": "cnt04-source-l184552",
+      "locator": "L184552-S1, revision 2388923514",
+      "claim": "Highlighted form kertas has the linked lexical sense. The original narrative is unreviewed."
+    },
+    {
+      "id": "cnt05-evidence-spark-06-1",
+      "subjectType": "spark",
+      "subjectId": "spark-06",
+      "sourceId": "cnt04-source-l121377",
+      "locator": "L121377-S1, revision 2424396424",
+      "claim": "Highlighted form jalan has the linked lexical sense. The original narrative is unreviewed."
+    },
+    {
+      "id": "cnt05-evidence-spark-06-2",
+      "subjectType": "spark",
+      "subjectId": "spark-06",
+      "sourceId": "cnt04-source-l184904",
+      "locator": "L184904-S1, revision 2347004138",
+      "claim": "Highlighted form bas has the linked lexical sense. The original narrative is unreviewed."
+    },
+    {
+      "id": "cnt05-evidence-spark-06-3",
+      "subjectType": "spark",
+      "subjectId": "spark-06",
+      "sourceId": "cnt04-source-l71370",
+      "locator": "L71370-S1, revision 2297125308",
+      "claim": "Highlighted form kereta has the linked lexical sense. The original narrative is unreviewed."
+    },
+    {
+      "id": "cnt05-evidence-spark-06-4",
+      "subjectType": "spark",
+      "subjectId": "spark-06",
+      "sourceId": "cnt04-source-l71349",
+      "locator": "L71349-S1, revision 2436407654",
+      "claim": "Highlighted form kereta api has the linked lexical sense. The original narrative is unreviewed."
+    },
+    {
+      "id": "cnt05-evidence-spark-06-5",
+      "subjectType": "spark",
+      "subjectId": "spark-06",
+      "sourceId": "cnt04-source-l409048",
+      "locator": "L409048-S1, revision 2297126508",
+      "claim": "Highlighted form stesen has the linked lexical sense. The original narrative is unreviewed."
+    },
+    {
+      "id": "cnt05-evidence-spark-07-1",
+      "subjectType": "spark",
+      "subjectId": "spark-07",
+      "sourceId": "cnt04-source-l577686",
+      "locator": "L577686-S1, revision 2306414013",
+      "claim": "Highlighted form wang has the linked lexical sense. The original narrative is unreviewed."
+    },
+    {
+      "id": "cnt05-evidence-spark-07-2",
+      "subjectType": "spark",
+      "subjectId": "spark-07",
+      "sourceId": "cnt04-source-l409435",
+      "locator": "L409435-S1, revision 2315120397",
+      "claim": "Highlighted form harga has the linked lexical sense. The original narrative is unreviewed."
+    },
+    {
+      "id": "cnt05-evidence-spark-07-3",
+      "subjectType": "spark",
+      "subjectId": "spark-07",
+      "sourceId": "cnt04-source-l465086",
+      "locator": "L465086-S1, revision 2521696426",
+      "claim": "Highlighted form murah has the linked lexical sense. The original narrative is unreviewed."
+    },
+    {
+      "id": "cnt05-evidence-spark-07-4",
+      "subjectType": "spark",
+      "subjectId": "spark-07",
+      "sourceId": "cnt04-source-l465087",
+      "locator": "L465087-S1, revision 2391388982",
+      "claim": "Highlighted form mahal has the linked lexical sense. The original narrative is unreviewed."
+    },
+    {
+      "id": "cnt05-evidence-spark-07-5",
+      "subjectType": "spark",
+      "subjectId": "spark-07",
+      "sourceId": "cnt04-source-l480586",
+      "locator": "L480586-S1, revision 2315060293",
+      "claim": "Highlighted form beli has the linked lexical sense. The original narrative is unreviewed."
+    }
+  ]
+}

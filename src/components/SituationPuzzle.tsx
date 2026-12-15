@@ -160,6 +160,7 @@ function SituationPuzzleSession(props: SituationPuzzleProps) {
     }
   };
   const choose = (optionId: string) => {
+    if (submitting.current || retryingSubmission || failedCheckpoint) return;
     submission.current = null;
     setOptimisticOption(optionId);
     const next = transitionAttempt(context, state, { kind: "edit", draft: { kind: "situation-register-choice", optionId } }).state;
@@ -257,11 +258,13 @@ function SituationPuzzleSession(props: SituationPuzzleProps) {
       <h2 id={id + "-question"} lang={view.authoringLocale}>{view.question}</h2>
       {editable && (
         <>
-          <fieldset className="situation-puzzle__choices" aria-labelledby={id + "-question"} disabled={pending || retryingSubmission || failedCheckpoint}>
+          <fieldset className="situation-puzzle__choices" aria-labelledby={id + "-question"}
+            aria-busy={pending} disabled={retryingSubmission || failedCheckpoint}>
             {view.options.map((option, index) => (
               <label className="situation-puzzle__choice" key={option.id}>
                 <input ref={index === 0 ? firstChoice : undefined} type="radio" name={id}
-                  value={option.id} checked={selected === option.id} onChange={() => choose(option.id)} />
+                  value={option.id} checked={selected === option.id}
+                  onClick={event => { if (submitting.current) event.preventDefault(); }} onChange={() => choose(option.id)} />
                 <span lang={view.locale}>{String.fromCharCode(65 + index)}. {option.label}</span>
               </label>
             ))}

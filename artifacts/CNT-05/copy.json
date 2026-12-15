@@ -1,0 +1,339 @@
+{
+  "steps": [
+    {
+      "form": "rumah",
+      "prompt": "Anda pulang ke tempat tinggal keluarga. Pilih ayat yang menyebut tempat tinggal itu.",
+      "accept": "Saya pulang ke rumah.",
+      "reject": "Saya pulang ke stesen.",
+      "hint1": "Fikirkan tempat keluarga anda tinggal.",
+      "hint2": "Cari ayat yang menyebut rumah.",
+      "acceptReason": "Rumah ialah tempat tinggal dalam situasi ini.",
+      "rejectReason": "Stesen ialah tempat menunggu pengangkutan, bukan tempat tinggal yang dimaksudkan.",
+      "transfer": "Anda mahu memberitahu rakan bahawa anda sudah sampai di tempat tinggal anda. Apakah yang anda katakan?",
+      "model": "Saya sudah sampai di rumah."
+    },
+    {
+      "form": "bilik",
+      "prompt": "Anda mencari ruang tertutup untuk tidur. Pilih ayat yang menamakan ruang itu.",
+      "accept": "Saya tidur di bilik itu.",
+      "reject": "Saya tidur di pintu itu.",
+      "hint1": "Pilih tempat yang mempunyai ruang untuk tidur.",
+      "hint2": "Cari perkataan bilik.",
+      "acceptReason": "Bilik menamakan ruang yang digunakan untuk tidur di sini.",
+      "rejectReason": "Pintu ialah laluan masuk, bukan ruang tidur yang dimaksudkan.",
+      "transfer": "Di hotel, anda mahu bertanya tentang ruang untuk tidur. Sebut ruang itu dalam satu soalan.",
+      "model": "Di manakah bilik saya?"
+    },
+    {
+      "form": "pintu",
+      "prompt": "Anda mahu seseorang menutup bahagian tempat orang masuk ke bilik. Pilih permintaan yang sesuai.",
+      "accept": "Tutup pintu itu.",
+      "reject": "Tutup tingkap itu.",
+      "hint1": "Orang masuk ke bilik melalui bahagian ini.",
+      "hint2": "Cari perkataan pintu dalam permintaan itu.",
+      "acceptReason": "Pintu ialah bahagian yang ditutup untuk menutup laluan masuk.",
+      "rejectReason": "Tingkap ialah bahagian lain yang boleh ditutup, tetapi permintaan ini tentang laluan masuk.",
+      "transfer": "Di rumah, anda mahu meminta adik menutup pintu hadapan. Apakah permintaan anda?",
+      "model": "Tolong tutup pintu hadapan."
+    },
+    {
+      "form": "tingkap",
+      "prompt": "Anda mahu membuka bahagian dinding untuk membiarkan udara masuk. Pilih ayat yang menyebut bahagian itu.",
+      "accept": "Buka tingkap itu.",
+      "reject": "Buka pintu itu.",
+      "hint1": "Bahagian ini biasanya membolehkan cahaya masuk melalui dinding.",
+      "hint2": "Cari ayat yang menyebut tingkap.",
+      "acceptReason": "Tingkap ialah bukaan pada dinding yang membolehkan udara masuk.",
+      "rejectReason": "Pintu digunakan untuk laluan masuk; situasi ini menyebut bukaan pada dinding.",
+      "transfer": "Di dalam bas, anda mahu bertanya sama ada tingkap boleh dibuka. Bina satu soalan.",
+      "model": "Bolehkah tingkap ini dibuka?"
+    },
+    {
+      "form": "meja",
+      "prompt": "Anda mahu meletakkan buku pada perabot yang mempunyai permukaan rata untuk menulis. Pilih ayat yang sesuai.",
+      "accept": "Letakkan buku di atas meja.",
+      "reject": "Letakkan buku di atas kerusi.",
+      "hint1": "Perabot itu mempunyai permukaan untuk menulis.",
+      "hint2": "Cari ayat yang menyebut meja.",
+      "acceptReason": "Meja mempunyai permukaan yang sesuai untuk meletakkan buku dan menulis.",
+      "rejectReason": "Kerusi digunakan untuk duduk; situasi ini meminta permukaan untuk menulis.",
+      "transfer": "Di perpustakaan, anda mahu meminta tempat untuk meletakkan buku ketika membaca. Sebut perabot itu.",
+      "model": "Ada meja untuk saya membaca?"
+    },
+    {
+      "form": "kerusi",
+      "prompt": "Dalam ayat ‘Kerusi itu kosong’, apakah maksud kerusi?",
+      "formText": "kerusi",
+      "meaning": "Perabot untuk seorang duduk",
+      "distractor": "Perabot dengan permukaan untuk menulis",
+      "hint1": "Fikirkan cara orang menggunakan perabot ini.",
+      "hint2": "Pilih perabot yang digunakan untuk duduk.",
+      "acceptReason": "Kerusi ialah perabot untuk duduk.",
+      "rejectReason": "Permukaan untuk menulis lebih sesuai menerangkan meja dalam konteks ini.",
+      "transfer": "Di ruang menunggu klinik, anda mencari tempat duduk. Apakah benda yang anda cari?",
+      "model": "Saya mencari kerusi."
+    },
+    {
+      "form": "buku",
+      "prompt": "Dalam ayat ‘Saya membaca buku’, apakah maksud buku?",
+      "formText": "buku",
+      "meaning": "Himpunan halaman yang dijilid untuk dibaca",
+      "distractor": "Alat untuk menulis dengan dakwat",
+      "hint1": "Benda ini mempunyai halaman untuk dibaca.",
+      "hint2": "Pilih benda yang mempunyai halaman, bukan alat menulis.",
+      "acceptReason": "Buku mempunyai halaman yang boleh dibaca.",
+      "rejectReason": "Alat menulis dengan dakwat ialah pen.",
+      "transfer": "Di kedai, anda mahu membeli sesuatu yang mempunyai banyak halaman untuk dibaca. Namakan benda itu.",
+      "model": "Saya mahu membeli buku."
+    },
+    {
+      "form": "pen",
+      "prompt": "Dalam ayat ‘Dia menulis dengan pen’, apakah maksud pen?",
+      "formText": "pen",
+      "meaning": "Alat tulis yang menggunakan dakwat",
+      "distractor": "Bekas untuk membawa barang",
+      "hint1": "Perhatikan perbuatan menulis dalam ayat itu.",
+      "hint2": "Pilih alat yang menggunakan dakwat.",
+      "acceptReason": "Pen ialah alat tulis yang menggunakan dakwat.",
+      "rejectReason": "Bekas membawa barang tidak menerangkan alat tulis dalam ayat ini.",
+      "transfer": "Di pejabat, anda perlu menandatangani borang dengan dakwat. Apakah yang anda perlukan?",
+      "model": "Saya perlukan pen."
+    },
+    {
+      "form": "beg",
+      "prompt": "Dalam ayat ‘Beg itu di bawah meja’, apakah maksud beg?",
+      "formText": "beg",
+      "meaning": "Bekas untuk membawa barang",
+      "distractor": "Himpunan halaman untuk dibaca",
+      "hint1": "Benda ini boleh digunakan untuk membawa barang.",
+      "hint2": "Pilih bekas yang boleh dibawa ke mana-mana.",
+      "acceptReason": "Beg ialah bekas untuk membawa barang.",
+      "rejectReason": "Himpunan halaman untuk dibaca menerangkan buku.",
+      "transfer": "Anda mahu membawa barang ke pasar dalam satu bekas yang boleh dijinjing. Namakan bekas itu.",
+      "model": "Saya membawa beg."
+    },
+    {
+      "form": "kertas",
+      "prompt": "Dalam ayat ‘Tulis nama pada kertas ini’, apakah maksud kertas?",
+      "formText": "kertas",
+      "meaning": "Bahan nipis yang boleh ditulis",
+      "distractor": "Perabot untuk duduk",
+      "hint1": "Nama ditulis pada bahan yang disebut itu.",
+      "hint2": "Pilih bahan nipis untuk menulis.",
+      "acceptReason": "Kertas ialah bahan nipis yang boleh digunakan untuk menulis.",
+      "rejectReason": "Perabot untuk duduk tidak menerangkan bahan yang ditulis dalam ayat ini.",
+      "transfer": "Di kelas, guru memberikan bahan nipis untuk melukis. Apakah bahan itu?",
+      "model": "Guru memberikan kertas."
+    },
+    {
+      "form": "jalan",
+      "prompt": "Susun bahagian ayat untuk menyatakan bahawa jalan itu sibuk.",
+      "segments": [
+        "Jalan",
+        "itu",
+        "sibuk"
+      ],
+      "rejectOrder": [
+        0,
+        2,
+        1
+      ],
+      "hint1": "Mulakan dengan benda yang diterangkan.",
+      "hint2": "Letakkan itu selepas jalan.",
+      "acceptReason": "Jalan itu sibuk menerangkan keadaan jalan tersebut.",
+      "rejectReason": "Itu perlu mengikuti jalan dalam susunan yang dimaksudkan.",
+      "transfer": "Pada sampul surat tertera alamat Jalan Melur. Anda perlu mengisi ruang nama jalan dalam borang. Apakah yang anda tulis?",
+      "model": "Nama jalan itu Jalan Melur."
+    },
+    {
+      "form": "bas",
+      "prompt": "Susun bahagian ayat untuk menyatakan bas sudah tiba.",
+      "segments": [
+        "Bas",
+        "itu",
+        "sudah tiba"
+      ],
+      "rejectOrder": [
+        0,
+        2,
+        1
+      ],
+      "hint1": "Mulakan dengan kenderaan yang tiba.",
+      "hint2": "Letakkan itu selepas bas.",
+      "acceptReason": "Bas itu sudah tiba menyatakan ketibaan bas tersebut.",
+      "rejectReason": "Itu mengikuti bas dalam ayat yang dimaksudkan.",
+      "transfer": "Pada tiket perjalanan tertera “Bas Ekspres”. Beritahu rakan jenis pengangkutan yang tercatat pada tiket anda.",
+      "model": "Saya ada tiket bas."
+    },
+    {
+      "form": "kereta",
+      "prompt": "Susun bahagian ayat untuk menyatakan kereta itu berhenti.",
+      "segments": [
+        "Kereta",
+        "itu",
+        "berhenti"
+      ],
+      "rejectOrder": [
+        0,
+        2,
+        1
+      ],
+      "hint1": "Mulakan dengan kenderaan yang berhenti.",
+      "hint2": "Letakkan itu selepas kereta.",
+      "acceptReason": "Kereta itu berhenti menerangkan tindakan kereta tersebut.",
+      "rejectReason": "Itu merujuk kepada kereta dan diletakkan selepasnya dalam ayat ini.",
+      "transfer": "Anda melihat sebuah kereta berhenti di hadapan rumah. Nyatakan apa yang berlaku.",
+      "model": "Kereta itu berhenti di hadapan rumah."
+    },
+    {
+      "form": "kereta api",
+      "prompt": "Susun bahagian ayat untuk menyatakan kereta api tiba di stesen.",
+      "segments": [
+        "Kereta api",
+        "itu",
+        "tiba",
+        "di stesen"
+      ],
+      "rejectOrder": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "hint1": "Nama kenderaan berada pada awal ayat.",
+      "hint2": "Letakkan itu selepas kereta api dan di stesen selepas tiba.",
+      "acceptReason": "Kereta api itu tiba di stesen menyatakan tempat ketibaannya.",
+      "rejectReason": "Itu merujuk kepada kereta api dan mengikuti nama kenderaan itu.",
+      "transfer": "Di bandar, kereta api tiba pada waktu petang. Bina ayat tentang ketibaannya.",
+      "model": "Kereta api itu tiba pada waktu petang."
+    },
+    {
+      "form": "stesen",
+      "prompt": "Susun bahagian ayat untuk menyatakan anda menunggu di stesen.",
+      "segments": [
+        "Saya",
+        "menunggu",
+        "di stesen"
+      ],
+      "rejectOrder": [
+        1,
+        2,
+        0
+      ],
+      "hint1": "Mulakan dengan orang yang menunggu.",
+      "hint2": "Letakkan tempat selepas perbuatan menunggu.",
+      "acceptReason": "Saya menunggu di stesen menyatakan tempat anda menunggu.",
+      "rejectReason": "Susunan ini meletakkan saya di akhir dan tidak membentuk ayat yang dimaksudkan.",
+      "transfer": "Seorang pelawat mencari pejabat yang terletak di sebelah stesen. Berikan petunjuk menggunakan stesen sebagai tanda tempat.",
+      "model": "Pejabat itu di sebelah stesen."
+    },
+    {
+      "form": "wang",
+      "prompt": "Padankan dua situasi dengan ungkapan yang sesuai untuk perkara yang disebut.",
+      "left": [
+        "Anda menyimpan wang dalam beg.",
+        "Anda bertanya jumlah bayaran untuk buku."
+      ],
+      "right": [
+        "Harga buku",
+        "Wang dalam beg"
+      ],
+      "hint1": "Bezakan benda yang disimpan dengan jumlah yang perlu dibayar.",
+      "hint2": "Padankan wang dengan benda yang disimpan dan harga dengan jumlah bayaran.",
+      "acceptReason": "Wang disimpan dalam beg, manakala harga menyatakan jumlah bayaran.",
+      "rejectReason": "Harga ialah jumlah bayaran; wang ialah benda yang disimpan dalam beg.",
+      "transfer": "Di kedai, anda mahu menyatakan bahawa wang anda ada dalam beg. Bina satu ayat.",
+      "model": "Wang saya ada di dalam beg."
+    },
+    {
+      "form": "harga",
+      "prompt": "Padankan situasi dengan ungkapan tentang kos atau tempat menunggu.",
+      "left": [
+        "Anda mahu tahu kos sebuah beg.",
+        "Anda mahu menunggu kereta api di tempatnya tiba."
+      ],
+      "right": [
+        "Di stesen",
+        "Harga beg"
+      ],
+      "hint1": "Satu situasi bertanya kos dan satu lagi menyebut tempat.",
+      "hint2": "Harga beg sesuai dengan soalan tentang kos.",
+      "acceptReason": "Harga beg merujuk kepada kos; stesen ialah tempat menunggu kereta api.",
+      "rejectReason": "Stesen ialah tempat, manakala harga merujuk kepada kos.",
+      "transfer": "Di pasar, anda mahu bertanya kos sehelai baju. Bina satu soalan.",
+      "model": "Berapakah harga baju ini?"
+    },
+    {
+      "form": "murah",
+      "prompt": "Padankan situasi dengan ungkapan tentang harga yang rendah atau tinggi.",
+      "left": [
+        "Pen ini berharga sangat rendah.",
+        "Kereta itu berharga sangat tinggi."
+      ],
+      "right": [
+        "Kereta mahal",
+        "Pen murah"
+      ],
+      "hint1": "Perhatikan sama ada harga rendah atau tinggi.",
+      "hint2": "Murah sesuai dengan harga rendah.",
+      "acceptReason": "Murah menerangkan harga rendah dan mahal menerangkan harga tinggi.",
+      "rejectReason": "Menukar pasangan akan memberikan sifat harga yang bertentangan.",
+      "transfer": "Anda melihat buku dengan harga rendah di kedai. Terangkan harga buku itu.",
+      "model": "Buku itu murah."
+    },
+    {
+      "form": "mahal",
+      "prompt": "Padankan situasi dengan ungkapan tentang harga dan pembayaran.",
+      "left": [
+        "Harga beg itu melebihi kemampuan anda.",
+        "Anda mengira wang sebelum membayar."
+      ],
+      "right": [
+        "Mengira wang",
+        "Beg mahal"
+      ],
+      "hint1": "Bezakan keadaan harga daripada perbuatan mengira.",
+      "hint2": "Beg mahal sesuai apabila harganya tinggi bagi anda.",
+      "acceptReason": "Mahal menerangkan harga tinggi, manakala mengira wang ialah perbuatan mengira.",
+      "rejectReason": "Mengira wang ialah perbuatan dan tidak menerangkan harga beg.",
+      "transfer": "Di kedai, kereta itu mempunyai harga yang terlalu tinggi bagi anda. Nyatakan pendapat anda tentang harganya.",
+      "model": "Kereta itu mahal bagi saya."
+    },
+    {
+      "form": "beli",
+      "prompt": "Padankan situasi dengan tindakan mendapatkan barang atau menyimpannya.",
+      "left": [
+        "Anda membayar untuk mendapatkan buku.",
+        "Anda memasukkan buku ke dalam beg untuk disimpan."
+      ],
+      "right": [
+        "Simpan buku",
+        "Beli buku"
+      ],
+      "hint1": "Bezakan membayar untuk barang dengan menyimpan barang.",
+      "hint2": "Beli buku sesuai dengan tindakan membayar untuk mendapatkan buku.",
+      "acceptReason": "Beli menyatakan tindakan mendapatkan barang dengan bayaran; simpan menerangkan penyimpanan.",
+      "rejectReason": "Menyimpan buku tidak menyatakan tindakan membayarnya.",
+      "transfer": "Di pasar, anda mahu mendapatkan sayur dengan membayarnya. Nyatakan niat anda.",
+      "model": "Saya mahu membeli sayur."
+    }
+  ],
+  "sparks": [
+    {
+      "title": "Ruang baca yang baharu",
+      "body": "Pada hari Sabtu, Aina mengikut kakaknya melawat sebuah rumah yang baru dijadikan ruang baca untuk penduduk. Dari luar, rumah itu kelihatan biasa sahaja. Di hadapan pintu ada sepasang kasut yang disusun dengan kemas. Mereka masuk selepas memberi salam kepada penjaga. Penjaga itu menunjukkan sebuah bilik yang penuh dengan buku cerita. Di dalam bilik itu ada tingkap besar yang menghadap ke kebun kecil. Cahaya pagi masuk melalui tingkap dan jatuh pada sebuah meja panjang. Aina memilih tempat duduk di hujung meja supaya dia boleh melihat pokok di luar. Kakaknya pula mahu mencari buku tentang haiwan. Mereka berjalan ke rak di sebelah pintu dan membaca tajuk buku satu demi satu. Seorang budak sedang menyusun buku yang baru dipulangkan. Dia meminta Aina membantu meletakkan beberapa buku di atas meja dahulu. Selepas semua buku disusun, mereka memilih bacaan masing-masing. Aina membuka buku tentang burung. Dia membaca beberapa halaman lalu menunjukkan gambar burung kepada kakaknya. Sebelum pulang, mereka mengucapkan terima kasih kepada penjaga. Aina berjanji akan datang lagi apabila ada masa pada hujung minggu. Penjaga membawa sebuah buku nota untuk mencatat cadangan pengunjung. Aina mencadangkan supaya sebuah lampu diletakkan di sudut yang agak gelap. Penjaga menulis cadangan itu dan menunjukkan tempat untuk meletakkan beg supaya laluan di tengah bilik tidak terhalang."
+    },
+    {
+      "title": "Persediaan untuk kelas",
+      "body": "Pada awal pagi, Farid tiba di kelas sebelum guru masuk. Dia meletakkan beg di sebelah kerusi dan membuka buku yang dibawanya dari rumah. Hari itu kelas mereka akan membuat peta kecil kawasan sekolah. Guru meminta setiap murid membawa pen dan beberapa helai kertas. Farid memeriksa begnya sekali lagi. Buku dan pen sudah ada, tetapi dia terlupa membawa kertas. Dia bertanya kepada rakannya sama ada dia boleh meminta sehelai kertas. Rakannya memberikan dua helai dan menyuruhnya menyimpan satu untuk kegunaan kemudian. Apabila guru masuk, semua murid duduk di kerusi masing-masing. Guru melukis satu contoh peta pada papan. Farid menulis nama tempat pada kertas pertama. Dia menggunakan pen untuk menandakan kawasan perpustakaan dan tempat letak basikal. Rakannya membaca arahan dalam buku sambil membantu menyemak nama tempat. Mereka mendapati satu nama telah ditulis pada tempat yang salah. Farid membetulkannya sebelum menyerahkan hasil kerja kepada guru. Semasa menyemak peta, Farid mendapati kedudukan pintu masuk kurang jelas. Dia melukis anak panah pada kertas kedua untuk mencuba susunan yang lain. Rakannya menunjukkan arah jalan dari pagar sekolah. Selepas berbincang, mereka memilih anak panah yang paling mudah diikuti. Pada akhir kelas, dia memasukkan buku dan pen ke dalam beg. Dia menyimpan kertas kedua untuk menunjukkan arah pada hari esok."
+    },
+    {
+      "title": "Perjalanan ke stesen",
+      "body": "Mira perlu pergi ke stesen untuk menyambut sepupunya pada petang itu. Dia berjalan keluar dari rumah dan melihat jalan di hadapan agak sibuk. Di perhentian, beberapa orang sedang menunggu bas. Mira menyemak masa pada telefon sambil berdiri di tempat berteduh. Tidak lama kemudian, bas tiba dan dia naik bersama penumpang lain. Dari tingkap bas, dia melihat sebuah kereta berhenti di hadapan kedai. Pemandunya sedang membantu seorang penumpang mengeluarkan beg dari tempat simpanan barang. Mira meneruskan perjalanan sehingga bas berhenti dekat stesen. Dia turun dan berjalan melalui laluan yang disediakan untuk orang ramai. Di papan jadual, dia membaca waktu ketibaan kereta api dari bandar. Masih ada sedikit masa sebelum kereta api itu tiba. Mira mencari tempat untuk duduk dan menghantar mesej kepada sepupunya. Dia memberitahu bahawa dia sedang menunggu berhampiran pintu masuk. Apabila pengumuman kedengaran, orang ramai mula bergerak ke arah platform. Mira berdiri di tepi laluan dan melihat sepupunya melambai dari jauh. Mereka bertemu di pintu masuk sebelum berjalan bersama ke tempat bas menunggu. Seorang penumpang bertanya kepada Mira sama ada tempat duduk di sebelahnya masih kosong. Mira mengalihkan beg supaya penumpang itu boleh duduk. Mereka melihat nama hentian pada papan di hadapan. Mira menyimpan tiketnya di tempat yang mudah dicapai apabila diminta oleh petugas."
+    },
+    {
+      "title": "Memilih hadiah di pasar",
+      "body": "Hani mahu membeli hadiah untuk adiknya. Pada pagi Ahad dia pergi ke pasar bersama ibu. Sebelum keluar, dia memastikan wang untuk membeli hadiah sudah ada di dalam beg. Di pasar, mereka melihat beberapa gerai yang menjual buku dan alat tulis. Hani mengambil sebuah buku bergambar lalu bertanya tentang harga buku itu. Penjual memberitahu jumlah yang perlu dibayar. Hani berfikir seketika kerana dia juga mahu membeli pen untuk adiknya. Di gerai sebelah, ada beberapa beg kecil yang berwarna terang. Ada beg yang murah dan ada juga beg yang mahal kerana bahannya berbeza. Ibu mengingatkan Hani supaya memilih barang yang sesuai dengan wang yang dibawa. Hani membandingkan harga dua buah buku. Buku pertama mempunyai gambar haiwan, manakala buku kedua mengandungi cerita tentang perjalanan. Dia tahu adiknya suka membaca tentang haiwan. Oleh itu, dia memilih buku pertama dan menambah sebatang pen yang harganya masih dalam bajet. Selepas membayar, Hani menyimpan resit di dalam beg. Dia gembira kerana dapat membeli hadiah yang sesuai tanpa menghabiskan semua wangnya. Penjual menunjukkan beberapa beg lain apabila Hani bertanya tentang pilihan yang lebih kecil. Hani memeriksa zip dan tali setiap beg. Dia bertanya kepada ibu sama ada beg itu cukup besar untuk buku. Ibu mencadangkan supaya dia mencuba memasukkan buku ke dalam beg dahulu. Hani berkata, “Saya mahu beli buku ini dahulu.”"
+    }
+  ]
+}

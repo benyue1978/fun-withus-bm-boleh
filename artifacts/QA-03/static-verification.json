@@ -1,0 +1,28 @@
+{
+  "result": "pass",
+  "sourceRevision": "6a1e07626cd7caae6c2bac6f71c784acd63fa3ed",
+  "inputs": [
+    {
+      "path": "public/content/offline-example-v1.json",
+      "sha256": "ddff58a4faec0fe52e2513106f766e2f720c6229a5a29c1bebb833d8612970b6"
+    },
+    {
+      "path": "content/schema/fixtures/v1.2.0/evaluator-manifest.v1.2.0.json",
+      "sha256": "45505ae33e67179370e30a0783fc64e38b79d0a85d1d3d4465f438d68065f59c"
+    }
+  ],
+  "editions": 30,
+  "steps": 150,
+  "routes": 300,
+  "templates": {
+    "situation-register.v1": 8,
+    "word-form-meaning.v1": 8,
+    "sentence-ordering.v1": 7,
+    "context-expression-matching.v1": 7
+  },
+  "firstRelease": "2027-02-01",
+  "lastRelease": "2027-03-02",
+  "timeZone": "Asia/Kuala_Lumpur",
+  "releaseLocalTime": "00:00",
+  "limits": "Synthetic graph and evaluator references only; semantic accuracy and real learner outcomes remain unverified."
+}

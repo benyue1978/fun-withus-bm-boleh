@@ -22,7 +22,9 @@ function Harness() {
     {destination ? <><h1>{destination}</h1>
       {destination === "Returned to route" && <button onClick={() => setDestination("")}>Resume puzzle</button>}</> : <SituationPuzzle context={context} projection={data.projection}
       savedAttempt={saved}
-      onCheckpoint={state => {
+      onCheckpoint={async state => {
+        if (new URLSearchParams(window.location.search).get("hold") === "1")
+          await new Promise<void>(resolve => window.addEventListener("release-checkpoint", () => resolve(), { once: true }));
         sessionStorage.setItem("template-test-checkpoint", JSON.stringify(state));
         setSaved(state);
       }}
