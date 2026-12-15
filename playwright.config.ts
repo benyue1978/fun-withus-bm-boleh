@@ -10,18 +10,23 @@ export default defineConfig({
     headless: true,
   },
   webServer: [{
-    command: "pnpm build && pnpm preview --host 127.0.0.1 --port 4173 --strictPort",
+    command: "BM_PACK_MODE=unconfigured-test pnpm build && BM_PACK_MODE=unconfigured-test pnpm preview --host 127.0.0.1 --port 4173 --strictPort",
     url: "http://127.0.0.1:4173",
     reuseExistingServer: !process.env.CI,
     timeout: 120_000,
   }, {
-    command: "pnpm dev --host 127.0.0.1 --port 4174 --strictPort",
+    command: "BM_PACK_MODE=unconfigured-test pnpm dev --host 127.0.0.1 --port 4174 --strictPort",
     url: "http://127.0.0.1:4174",
     reuseExistingServer: !process.env.CI,
     timeout: 120_000,
   }, {
     command: "BM_PACK_MODE=synthetic-test BM_BUILD_DIR=node_modules/.cache/bm-pack01-dist pnpm exec vite build && BM_BUILD_DIR=node_modules/.cache/bm-pack01-dist pnpm exec vite preview --bypass-lock --host 127.0.0.1 --port 4187 --strictPort",
     url: "http://127.0.0.1:4187",
+    reuseExistingServer: !process.env.CI,
+    timeout: 120_000,
+  }, {
+    command: "BM_PACK_MODE=configured BM_BUILD_DIR=node_modules/.cache/bm-pack02-dist pnpm exec vite build && BM_PACK_MODE=configured BM_BUILD_DIR=node_modules/.cache/bm-pack02-dist pnpm exec vite preview --bypass-lock --host 127.0.0.1 --port 4188 --strictPort",
+    url: "http://127.0.0.1:4188",
     reuseExistingServer: !process.env.CI,
     timeout: 120_000,
   }],

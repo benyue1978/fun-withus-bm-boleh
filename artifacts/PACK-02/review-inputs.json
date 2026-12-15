@@ -1,0 +1,377 @@
+[
+  {
+    "path": "content/drafts/cnt-01-target-graph.json",
+    "revision": "247f41fccc7f051bcd70a19defa93fc3559b635c",
+    "sha256": "45146b48e0d468d2f825b6c4b5f850ca34f844bdfa54bfa257b7bd308e1acac7"
+  },
+  {
+    "path": "content/drafts/cnt-02-sparks.json",
+    "revision": "4049166a1075b1bc0c48d06bf5e01393e0aa4a63",
+    "sha256": "11c7990815ab4cc36eadc050f0382ea8f4aae0c721d7804f136ca7c6f512230b"
+  },
+  {
+    "path": "content/drafts/cnt-03-puzzles-transfer.json",
+    "revision": "5b199d637aea5fd4900b95f3cdedb8e5a6ada5bf",
+    "sha256": "7531650f529d00aacd5962b81867fb1fd30a8a1a80cf5d94762cb8058e66ea49"
+  },
+  {
+    "path": "content/drafts/cnt-04-target-graph.json",
+    "revision": "5cd6360ea9bb89d10ca2bb56f873cbe32eb7c640",
+    "sha256": "36ebc5d29bac9f4d97e62e84a12f3894cdb0fb7155304d56160f7891f23fa6ae"
+  },
+  {
+    "path": "content/drafts/cnt-05-puzzles-sparks.json",
+    "revision": "09be57d4545e0bf9c6be529642596b171aadfb40",
+    "sha256": "bcd7a763cea40dfc3c725d16389e75fb18596e7143133af40f29ddd274dbc70d"
+  },
+  {
+    "path": "content/drafts/cnt-06-target-graph.json",
+    "revision": "f959a51d3aae641ab55c9a0a64d296e78b9cebbd",
+    "sha256": "20fe349f6dd4e4cd0bb3c006dec51311dd6fd8a47e3b5c1a52df610f6582c8c8"
+  },
+  {
+    "path": "content/drafts/cnt-07-puzzles-sparks.json",
+    "revision": "e3770423158ff748aacab8b1a077f6db2c60b4b0",
+    "sha256": "d7a75f112cfd9a9ad6ef4f9c7283fe3e55f10a79c054faee518bb9c0ff950b58"
+  },
+  {
+    "path": "content/drafts/cnt-08-arc3.json",
+    "revision": "f49f7e440d151e5ac28a5378dd6f1f9bf90f4ed0",
+    "sha256": "c1264086d99e60ef76c672460a9913c6a96f09a90bbe7bb22cbe96e48f83f082"
+  },
+  {
+    "path": "content/drafts/cnt-09-sparks.json",
+    "revision": "8da8c1fa376159ce4f5f76c87d8636a2f86a2610",
+    "sha256": "7691086ea925ea33a4177cdef149472ee1cbcb6fdffbed5c32d78436c538a380"
+  },
+  {
+    "path": "content/drafts/cnt-10-arc3.json",
+    "revision": "cb44ceecc983ce133f8fe314a5db5743c21cc7b7",
+    "sha256": "1a52a37d0efca8075d21cd66ffb428cf5412c1d7063229cbeef480c062f25f6c"
+  },
+  {
+    "path": "content/drafts/cnt-11-sparks.json",
+    "revision": "e60d29b51a1c6679e497517e20e75b593386675e",
+    "sha256": "02b6ceaadd0a03539cab57f2d226d9b58f9f8d5a10fabc8c4fe9eb097c91e0ca"
+  },
+  {
+    "path": "content/drafts/cnt-12-arc4.json",
+    "revision": "010f92882129008c8cbc4eb4d29f11997061f13d",
+    "sha256": "2f896a5828563604360b840203ab7db79656a9be7272bf38bd2dc4a19963d145"
+  },
+  {
+    "path": "content/drafts/cnt-13-sparks.json",
+    "revision": "68485046216dad77166b2bd2468c40c12a5a3054",
+    "sha256": "a2a0f8dbed9c91905ce67c5521f7d76a8e940429183b46b8723e68f3214bf4fa"
+  },
+  {
+    "path": "content/drafts/cnt-14-arc4.json",
+    "revision": "f9d3e2382bd1f1722d1f750d1392f918e80697f7",
+    "sha256": "f7fbb21d90520c7af378c9f3daae48b9fd217350b281d1e5d98809fdfb068e2e"
+  },
+  {
+    "path": "content/drafts/cnt-15-sparks.json",
+    "revision": "c8d4526c610c14b0dbedaf138ba27ee9b54bcd43",
+    "sha256": "5fb8a713e89fff55c8d70343d93ffd776e9029f095f365f0071b62bc160b2900"
+  },
+  {
+    "path": "content/drafts/cnt-16-capstones.json",
+    "revision": "b6c66e0a9f09c853a9125c4853c4733c4aaf3eec",
+    "sha256": "3db2e617e27bf5d799b52eb03a596518edf6c4285f3b6a2089da25459887d804"
+  },
+  {
+    "path": "content/drafts/cnt-17-sparks.json",
+    "revision": "7195f805780a0e38ce84cd5f96f30eb33cf26fbb",
+    "sha256": "00655f19eab103cffe5e8ab1394ebb7b1c8d0ee726b19c0cb5b9664005034bdf"
+  },
+  {
+    "path": "artifacts/CNT-20/sidecar.json",
+    "revision": "36e8301a67f3e4c29fdefdd1777931a95ed24770",
+    "sha256": "c21138d5ea0a26f1ede2f53b7c172e764e0d737b052d05d6890a36d4e83facd1"
+  },
+  {
+    "path": "artifacts/CNT-21/evidence.json",
+    "revision": "dcbb087c7de391ab24d4b08555bac72e58f6a63d",
+    "sha256": "7faf21cc5e0d49be4872178dcf2403dce1aded09f7ba392cb8c344a35131830a"
+  },
+  {
+    "path": "artifacts/CNT-22/evidence.json",
+    "revision": "88770d83160e82e79e6294da35ec2d96ddbe51a2",
+    "sha256": "115ddbe9ebe0552e8cdfc6e9e5a82047e031a554d3836a86a24dc5c6070cf57b"
+  },
+  {
+    "path": "artifacts/CNT-23/sidecar.json",
+    "revision": "1c546391421399bb2b7ebedbb6a5637357b6401f",
+    "sha256": "a193bc3657eff76eaa117ba343cbf56aee24c45618b10997c304facfc840a219"
+  },
+  {
+    "path": "artifacts/CNT-24/evidence.json",
+    "revision": "03834ff8a9849643752872f6a175dd6aad270360",
+    "sha256": "d4f5f3ceb20611ee4a15e03817500b805c6b1aa72a715cd5cd71af2adefde397"
+  },
+  {
+    "path": "content/overrides/cnt-19-template-balance.json",
+    "revision": "de98ad34d922019fec1e3eee92be5d3013d5567d",
+    "sha256": "0904c73d58ee6d71aa3479aa73ab97b2ae8a350b85060ba2af94d3a88141d115"
+  },
+  {
+    "path": "content/overrides/cnt-25-transport-transfer.json",
+    "revision": "951ac7441d997fa2819d435cf07278a578e2b288",
+    "sha256": "4c9f7329de747c869e541e1fe2349a07187bc59b719de771aabed3c9a1f45eac"
+  },
+  {
+    "path": "content/overrides/cnt-26-answer-integrity.json",
+    "revision": "0dd0d66f9de81eee914e2432f3528df3d982c66c",
+    "sha256": "7ea42b5778161d52f3b3417f30991eb837fcff293f69f040de725dcf7d65ed6f"
+  },
+  {
+    "path": "content/overrides/cnt-27-transfer-models.json",
+    "revision": "226d549765d57ec937ed42c2bc8c79a131f3242a",
+    "sha256": "d45357aadf14f471759955625705f8be2e2339de438ad6efe869e71f53d35013"
+  },
+  {
+    "path": "content/overrides/cnt-28-answer-routes.json",
+    "revision": "5e47e4603234c56a42f42820e87929eddcb37f5f",
+    "sha256": "c7e1507d730524917fc5bb646205f914696e91f9a716a7caf91d3dc9d9124c46"
+  },
+  {
+    "path": "artifacts/CNT-19/apply.mjs",
+    "revision": "67900bd170e050accdc90375ae5e75b3f5f82624",
+    "sha256": "01263b4399474e50f5ff41a45971a6e1b01a0bd6abfb303b8c40179db3cd343f"
+  },
+  {
+    "path": "artifacts/CNT-25/apply.mjs",
+    "revision": "951ac7441d997fa2819d435cf07278a578e2b288",
+    "sha256": "5713905d94744ead36dc0f1319bdc36f65efa19a10369334aa0d723d959d30f0"
+  },
+  {
+    "path": "artifacts/CNT-26/apply.mjs",
+    "revision": "0dd0d66f9de81eee914e2432f3528df3d982c66c",
+    "sha256": "ccd300f1c082292b7a74fea9d7e94907e4c859289cf87f8e36411164ced37295"
+  },
+  {
+    "path": "artifacts/CNT-27/apply.mjs",
+    "revision": "417ee5c980c8ed10839a28d1ed9c32428ecdb702",
+    "sha256": "9481de8d463a59745a29c5733262eddf148078f7390b57bbe1b73d73dcd486b9"
+  },
+  {
+    "path": "artifacts/CNT-28/apply.mjs",
+    "revision": "5e47e4603234c56a42f42820e87929eddcb37f5f",
+    "sha256": "7e28356bbc4502e049932cddf52583e076d87b1d384708b5e34a2093620afca3"
+  },
+  {
+    "path": "content/templates/puzzle-template-contracts.v1.0.0.json",
+    "revision": "d347e20cfdf3d53803bf9c190b1d0baea0be5e14",
+    "sha256": "a41d302bc3ec921339bb69df0b150912fea354888d6a60915ee568b218559cab"
+  },
+  {
+    "path": "content/schema/content.schema.v1.2.0.json",
+    "revision": "e4bb163e9d55449a264e2cd32fb939dee8593602",
+    "sha256": "559b3a031ff2a80edd860faa1d672ec91e11bf8dafb79511ced72a1485f4a8c8"
+  },
+  {
+    "path": "scripts/canonical-content.mjs",
+    "revision": "ac7d7c913cad2a41ece45e5e4a3156a99f41261f",
+    "sha256": "90fc28e4850f60dd018907056874ee60e82c2e5fc695c97c0097a5ecf812d434"
+  },
+  {
+    "path": "scripts/learner-projection.mjs",
+    "revision": "e4bb163e9d55449a264e2cd32fb939dee8593602",
+    "sha256": "2de3c643de9fa80c25f4aa4eb263fa9784e0b01872e66f161d88a68d6cf8b809"
+  },
+  {
+    "path": "scripts/evaluation-manifest.mjs",
+    "revision": "0546409a4afa62989c6961a71f2480a9ca60bb34",
+    "sha256": "7ad44952f71819833aa26846aedf4d257d759e31f3da5924badc169448db9563"
+  },
+  {
+    "path": "skills/bm-boleh-content-author/SKILL.md",
+    "revision": "4f7ee8f99e849da7dc67d79e5b1a8bdf7837cde4",
+    "sha256": "76146556c651727b04780774620691bed79c7261b4e08c056346216e8fde522f"
+  },
+  {
+    "path": "skills/bm-boleh-content-review/SKILL.md",
+    "revision": "de45ff8b85d3578a89bc408ada390c6ea6553b95",
+    "sha256": "e61d92f9bed3578ca7c10027de9720046eb18d3c8a6e7c2e1fa3ce7b104b27a2"
+  },
+  {
+    "path": "skills/bm-boleh-content-operations/SKILL.md",
+    "revision": "e7b2737d90ea52d40caacfeac09c19a8f86a8ee2",
+    "sha256": "2da20060801145f77da0eef2649095bff4d98265dc3b6aefd2f38ff99150eb8d"
+  },
+  {
+    "path": "artifacts/CNT-03/provenance-overlay.json",
+    "revision": "ee039df77c0712366ae5eaec99d133e9b91813bd",
+    "sha256": "8dcd231d46f63ee0aca294d6ffb899006e0a3f81c11adde584bd9322788faefd"
+  },
+  {
+    "path": "artifacts/CNT-05/provenance-overlay.json",
+    "revision": "239bb85ad5e990dd21e2844c7ed8c2a41082c5a1",
+    "sha256": "401a3f86f8f6280490ca1ab3716b8a74ab33b1b6f9489bae0fac27a859062b18"
+  },
+  {
+    "path": "artifacts/CNT-01/author-manifest.json",
+    "revision": "fbec1b1db40eed8c1f85525e28650343d9fadc90",
+    "sha256": "c07871ae2dd4a444be437acd4ddc9a60b5b287148abc7c1cb3e593daeb59cc48"
+  },
+  {
+    "path": "artifacts/CNT-02/author-manifest.json",
+    "revision": "4049166a1075b1bc0c48d06bf5e01393e0aa4a63",
+    "sha256": "507c056202ddc41c6137da202486e06ad540c51b8a3da553710799880307da75"
+  },
+  {
+    "path": "artifacts/CNT-03/author-manifest.json",
+    "revision": "5b199d637aea5fd4900b95f3cdedb8e5a6ada5bf",
+    "sha256": "0e4dfe699a570c7c847227af0fd276e4fdb2945dfbd2489aecc4e445dd7704dc"
+  },
+  {
+    "path": "artifacts/CNT-04/author-manifest.json",
+    "revision": "5cd6360ea9bb89d10ca2bb56f873cbe32eb7c640",
+    "sha256": "c183770c2321699d662d7d93d66212e6a53cf354f0d4ac05340de56efdbd7e27"
+  },
+  {
+    "path": "artifacts/CNT-05/author-manifest.json",
+    "revision": "09be57d4545e0bf9c6be529642596b171aadfb40",
+    "sha256": "afff71f61243148e0713f3d04ffa9c08e60deb36191f7abcd3de6bce841ded8b"
+  },
+  {
+    "path": "artifacts/CNT-06/author-manifest.json",
+    "revision": "41fb52613426743a4d7689f5fe49e59cf7b8793e",
+    "sha256": "4c008e935bc48d95f785b1d04efd39151aad7c8a0d90a608dd8790a3087cedcb"
+  },
+  {
+    "path": "artifacts/CNT-07/author-manifest.json",
+    "revision": "a8736920f5868a8d28e65afff09c2ad330f72acd",
+    "sha256": "2035007b284903e440d96879b17878d44a7a027416629525d71689faf547d3c4"
+  },
+  {
+    "path": "artifacts/CNT-08/author-manifest.json",
+    "revision": "755a046b71a8f85ce08a3c42bfc2ba1225ad9d35",
+    "sha256": "33e5d720559730089792a41ea25480144a90c32ccda51025fcbb49559acccd12"
+  },
+  {
+    "path": "artifacts/CNT-09/author-manifest.json",
+    "revision": "8fd0b46c1d84d5b505ce4e0766c2afeb1a354568",
+    "sha256": "c18f3a4ab19a76d584a40b3e2de058d9f870ebe6d5eba27a0f020a8d664350d6"
+  },
+  {
+    "path": "artifacts/CNT-10/author-manifest.json",
+    "revision": "ec3f4d77030df81e9b32e1ce7cfd886a8b5ef8e3",
+    "sha256": "1a4889085df6dbb90f32253e4bd532cc1d6410d4eeb29d22386d89f3ab896f04"
+  },
+  {
+    "path": "artifacts/CNT-11/author-manifest.json",
+    "revision": "22d0b1d319f8d96a794aa1b01e6007237475f25c",
+    "sha256": "fac5239be39a3eb6810e1f6fe85e85cf1f81b41b668a4fdd6c8d8e16c2da03b5"
+  },
+  {
+    "path": "artifacts/CNT-12/author-manifest.json",
+    "revision": "ddbde8cc2ab17f00a56bb6da3962c25e00697455",
+    "sha256": "c83699492ac4490ddc6a75f040653a981fbf09dbe41b6c4e9e58545f28e1796b"
+  },
+  {
+    "path": "artifacts/CNT-13/author-manifest.json",
+    "revision": "589a779494f779fa6cf1d57f7919f65ea9d5e5d0",
+    "sha256": "fbd72e95eed7095de76e79268b1cc3e6213caaa7a2857ad8504d0c4f120d5fe5"
+  },
+  {
+    "path": "artifacts/CNT-14/author-manifest.json",
+    "revision": "d8ea44f703a96a021a6e961903f2ccf9cadd8724",
+    "sha256": "bb675e70268f7eaf87c30137e9f04c24bd89787085f95515994401b65d153dc1"
+  },
+  {
+    "path": "artifacts/CNT-15/author-manifest.json",
+    "revision": "b8e73c58324a7be75ac0ea79b27402ba3f7c0b23",
+    "sha256": "9648d72703dc980c162a201aa00ea49a316b6b41cea2f7c8c8d45b38e0c8f3db"
+  },
+  {
+    "path": "artifacts/CNT-16/author-manifest.json",
+    "revision": "1d4b5814d6ac8fd4a5fc970d4c455f960ceabd8e",
+    "sha256": "a61634f1de5696be8853fbde15fb83a58cc9c46e5d258655e5c0a1629630ee1b"
+  },
+  {
+    "path": "artifacts/CNT-17/author-manifest.json",
+    "revision": "28ffbc79ec5cb95a59408922259b8f1ccf8ecd4c",
+    "sha256": "74a8dc4ed1cc3516926a5a2df266c8bdefe389d82f5bb26716fa800dae0f324c"
+  },
+  {
+    "path": "artifacts/CNT-19/review.json",
+    "revision": "6b485a9556fac3e781ebc4b36973bc83ff8378ab",
+    "sha256": "0695a0e3c30247fe6d3ca1c4e243df477f039b104a87a0acd628922317cca5ad"
+  },
+  {
+    "path": "artifacts/CNT-25/review.json",
+    "revision": "bbcc2f3b8d9966797ccf0285ad6772ced728f210",
+    "sha256": "949ebc9292cc2bce7bdb8e4969d7f5aa5c6274c1f430347e99251d305fda49ff"
+  },
+  {
+    "path": "artifacts/CNT-26/review.json",
+    "revision": "b6d77a93b0cff1f1d98c533fdf4fdbe2122d9384",
+    "sha256": "1ce9cab5121c76d982161824f431e6ec672687c3fdb0d47f3e2033bdaa3ea155"
+  },
+  {
+    "path": "artifacts/CNT-27/review.json",
+    "revision": "8ad190b232a6790a8019e90868ee4c505231396c",
+    "sha256": "dcfd65cf6057a0f47b8030619f4f9cc55bf3ae6ddb9df11dad345d5c479d66d3"
+  },
+  {
+    "path": "artifacts/CNT-28/review.json",
+    "revision": "5e47e4603234c56a42f42820e87929eddcb37f5f",
+    "sha256": "ce5f73a26a0f2ae7e3d73c8342cc53a3adbb742a4330789b0dcfd26524ed4178"
+  },
+  {
+    "path": "content/packs/bm-boleh-internal-v1.json",
+    "revision": "de643a594dd8d7b637ba2e154cc3fea34b368983",
+    "sha256": "889c214df6ada9f9e7e9b136515d682f036bb4cbd0b2171f34d97aa720d70e22"
+  },
+  {
+    "path": "artifacts/CNT-18/allocation.json",
+    "revision": "29f027a13a7a0f38bc54fd038da4177cd66a1abe",
+    "sha256": "a324b12896f29fca8d6711328296933fed879774a6aea5c50a0ad190941bfcdd"
+  },
+  {
+    "path": "artifacts/CNT-18/audit.json",
+    "revision": "29f027a13a7a0f38bc54fd038da4177cd66a1abe",
+    "sha256": "7af6f47893042d3ab9fcfae6ed163a0055605d24566a5bec78801185b4258de8"
+  },
+  {
+    "path": "artifacts/CNT-18/input-revisions.json",
+    "revision": "29f027a13a7a0f38bc54fd038da4177cd66a1abe",
+    "sha256": "dd96599251e2dab38012b2d14a4c9128b07c8258a303046a0754eca35326c60a"
+  },
+  {
+    "path": "artifacts/CNT-18/subject-bindings.json",
+    "revision": "29f027a13a7a0f38bc54fd038da4177cd66a1abe",
+    "sha256": "fc81c9f14ad5410c89a95f74192c707ed8973fa39fc72c8b896a0c8f98c469ea"
+  },
+  {
+    "path": "artifacts/CNT-18/rights-scope.json",
+    "revision": "29f027a13a7a0f38bc54fd038da4177cd66a1abe",
+    "sha256": "1bd6135d04d98bc7c643ace65a724cf8332501f4735010e1ff5d9a568887d904"
+  },
+  {
+    "path": "artifacts/CNT-18/assemble.mjs",
+    "revision": "29f027a13a7a0f38bc54fd038da4177cd66a1abe",
+    "sha256": "41062863fae5922fb111c3a1f45b7d5aa3bfaef0786a6716ddebbcafc8eec56f"
+  },
+  {
+    "path": "artifacts/CNT-18/verify.mjs",
+    "revision": "29f027a13a7a0f38bc54fd038da4177cd66a1abe",
+    "sha256": "d7f52439b17c3980f03b6b6b232fae8a9cd06fc6d966ff258c5d3cf24947c5c5"
+  },
+  {
+    "path": "artifacts/CNT-18/README.md",
+    "revision": "29f027a13a7a0f38bc54fd038da4177cd66a1abe",
+    "sha256": "48693d748be330311004dc13a4a41c9ca5f938b3ebcf5960cde378223f96ed36"
+  },
+  {
+    "path": "content/reviews/review-report.schema.json",
+    "revision": "de45ff8b85d3578a89bc408ada390c6ea6553b95",
+    "sha256": "1951ccde748fa6ae5ca79ad2216ab81fa1b136639d60b454caf0d94f100d1e5c"
+  },
+  {
+    "path": "tools/content-release/gate.mjs",
+    "revision": "f897b1e1d4377efffd471ef21a46518f7f557929",
+    "sha256": "c96991ad48598f964b10e7f4c0b8db9efa76eb0640031a6b3804e09d0ccd7ce0"
+  }
+]
