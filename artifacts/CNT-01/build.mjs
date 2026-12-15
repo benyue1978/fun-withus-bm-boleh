@@ -29,15 +29,15 @@ for (const [i,row] of rows.entries()) {
  const [slug,gloss,kind,a,b,ca,cb,query=slug]=row;
  const id='lex-bm-'+slug+'-001', edition='edition-0'+(Math.floor(i/5)+1), step=edition+'-step-'+(i%5+1);
  const source='source-prpm-'+slug, right='rights-prpm-'+slug, ev='evidence-'+slug;
- const url='https://prpm.dbp.gov.my/Cari1?keyword='+encodeURIComponent(query).replaceAll('%20','+');
+ const url=slug==='air' ? 'https://prpm.dbp.gov.my/Cari1?d=73980&keyword=air+nya' : 'https://prpm.dbp.gov.my/Cari1?keyword='+encodeURIComponent(query).replaceAll('%20','+');
  sources.push({id:source,title:'PRPM dictionary search: '+query,creatorAttribution:'Dewan Bahasa dan Pustaka',publisher:'Dewan Bahasa dan Pustaka',canonicalUrl:url,accessDate:'2026-12-16',attributionText:'DBP/PRPM lexical reference for '+query+'; no dictionary text reproduced.',usageMode:'internal lexical reference; reuse permission unknown',rightsRecordIds:[right]});
  rightsRecords.push({id:right,subjectType:'sourceRecord',subjectId:source,licenseOrConsent:'Reuse permission not established',attribution:'Dewan Bahasa dan Pustaka, PRPM',permittedUses:[],status:'unknown'});
- evidenceLinks.push({id:ev,subjectType:'target',subjectId:id,sourceId:source,claim:'Lexical reference for '+query+' in the sense: '+gloss+'. Context and register require review.',locator:'PRPM search for '+query});
+ evidenceLinks.push({id:ev,subjectType:'target',subjectId:id,sourceId:source,claim:'Lexical reference for '+query+' in the sense: '+gloss+'. Context and register require review.',locator:slug==='air' ? 'Kamus Dewan Edisi Keempat, air I, sense 1 (d=73980)' : 'PRPM search for '+query});
  targets.push({id,kind,forms:[query],glosses:[{locale:'en',text:gloss}],register:['unreviewed'],region:['unspecified'],introducedByStepId:step,evidenceLinkIds:[ev]});
  for (const [j,example,context] of [[1,a,ca],[2,b,cb]]) {
   const lid=id+'-ling-'+j, eid=ev+'-ling-'+j;
   linguisticRecords.push({id:lid,targetId:id,kind:'example',locale:'ms-MY',text:example,context,evidenceLinkIds:[eid]});
-  evidenceLinks.push({id:eid,subjectType:'linguisticRecord',subjectId:lid,sourceId:source,claim:'Lexical sense reference only; example is original and conversational suitability is unverified.',locator:'PRPM search for '+query});
+  evidenceLinks.push({id:eid,subjectType:'linguisticRecord',subjectId:lid,sourceId:source,claim:'Lexical sense reference only; example is original and conversational suitability is unverified.',locator:slug==='air' ? 'Kamus Dewan Edisi Keempat, air I, sense 1 (d=73980)' : 'PRPM search for '+query});
  }
  allocations.push({editionId:edition,targetId:id,firstStepId:step,linguisticRecordIds:[id+'-ling-1',id+'-ling-2'],evidenceLinkIds:[ev,ev+'-ling-1',ev+'-ling-2']});
 }

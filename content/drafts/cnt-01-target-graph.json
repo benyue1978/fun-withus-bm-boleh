@@ -853,7 +853,7 @@
       "subjectId": "lex-bm-air-001",
       "sourceId": "source-prpm-air",
       "claim": "Lexical reference for air in the sense: water. Context and register require review.",
-      "locator": "PRPM search for air"
+      "locator": "Kamus Dewan Edisi Keempat, air I, sense 1 (d=73980)"
     },
     {
       "id": "evidence-air-ling-1",
@@ -861,7 +861,7 @@
       "subjectId": "lex-bm-air-001-ling-1",
       "sourceId": "source-prpm-air",
       "claim": "Lexical sense reference only; example is original and conversational suitability is unverified.",
-      "locator": "PRPM search for air"
+      "locator": "Kamus Dewan Edisi Keempat, air I, sense 1 (d=73980)"
     },
     {
       "id": "evidence-air-ling-2",
@@ -869,7 +869,7 @@
       "subjectId": "lex-bm-air-001-ling-2",
       "sourceId": "source-prpm-air",
       "claim": "Lexical sense reference only; example is original and conversational suitability is unverified.",
-      "locator": "PRPM search for air"
+      "locator": "Kamus Dewan Edisi Keempat, air I, sense 1 (d=73980)"
     },
     {
       "id": "evidence-nasi",
@@ -1137,7 +1137,7 @@
       "title": "PRPM dictionary search: air",
       "creatorAttribution": "Dewan Bahasa dan Pustaka",
       "publisher": "Dewan Bahasa dan Pustaka",
-      "canonicalUrl": "https://prpm.dbp.gov.my/Cari1?keyword=air",
+      "canonicalUrl": "https://prpm.dbp.gov.my/Cari1?d=73980&keyword=air+nya",
       "accessDate": "2026-12-16",
       "attributionText": "DBP/PRPM lexical reference for air; no dictionary text reproduced.",
       "usageMode": "internal lexical reference; reuse permission unknown",
