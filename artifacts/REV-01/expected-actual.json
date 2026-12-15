@@ -1,0 +1,1293 @@
+{
+  "format": "bm-boleh-review-vectors",
+  "version": "1.0.0",
+  "rules": "iana-2026f",
+  "rows": [
+    {
+      "id": "R04",
+      "input": {
+        "now": "2026-01-03T20:59:00Z",
+        "schedule": {
+          "version": "1.0.0",
+          "algorithm": "review-v1",
+          "scheduleId": "s1",
+          "profileId": "p",
+          "targetId": "target-001",
+          "reviewPromptId": "prompt-17",
+          "promptContentVersionId": "v1",
+          "editionOrdinal": 2,
+          "scheduledAtUtc": "2026-01-03T02:17:00Z",
+          "stage": 1,
+          "dueAtUtc": "2026-01-03T21:00:00Z",
+          "deferUntilUtc": null
+        }
+      },
+      "expected": [],
+      "actual": [],
+      "pass": true
+    },
+    {
+      "id": "R04-second",
+      "input": {
+        "now": "2026-01-03T20:59:59Z",
+        "schedule": {
+          "version": "1.0.0",
+          "algorithm": "review-v1",
+          "scheduleId": "s1",
+          "profileId": "p",
+          "targetId": "target-001",
+          "reviewPromptId": "prompt-17",
+          "promptContentVersionId": "v1",
+          "editionOrdinal": 2,
+          "scheduledAtUtc": "2026-01-03T02:17:00Z",
+          "stage": 1,
+          "dueAtUtc": "2026-01-03T21:00:00Z",
+          "deferUntilUtc": null
+        }
+      },
+      "expected": [],
+      "actual": [],
+      "pass": true
+    },
+    {
+      "id": "R05",
+      "input": {
+        "now": "2026-01-03T21:00:00Z",
+        "schedule": {
+          "version": "1.0.0",
+          "algorithm": "review-v1",
+          "scheduleId": "s1",
+          "profileId": "p",
+          "targetId": "target-001",
+          "reviewPromptId": "prompt-17",
+          "promptContentVersionId": "v1",
+          "editionOrdinal": 2,
+          "scheduledAtUtc": "2026-01-03T02:17:00Z",
+          "stage": 1,
+          "dueAtUtc": "2026-01-03T21:00:00Z",
+          "deferUntilUtc": null
+        }
+      },
+      "expected": [
+        "target-001"
+      ],
+      "actual": [
+        "target-001"
+      ],
+      "pass": true
+    },
+    {
+      "id": "R06",
+      "input": {
+        "now": "2026-01-03T21:00:01Z",
+        "schedule": {
+          "version": "1.0.0",
+          "algorithm": "review-v1",
+          "scheduleId": "s1",
+          "profileId": "p",
+          "targetId": "target-001",
+          "reviewPromptId": "prompt-17",
+          "promptContentVersionId": "v1",
+          "editionOrdinal": 2,
+          "scheduledAtUtc": "2026-01-03T02:17:00Z",
+          "stage": 1,
+          "dueAtUtc": "2026-01-03T21:00:00Z",
+          "deferUntilUtc": null
+        }
+      },
+      "expected": [
+        "target-001"
+      ],
+      "actual": [
+        "target-001"
+      ],
+      "pass": true
+    },
+    {
+      "id": "R07",
+      "input": {
+        "clock": {
+          "version": "1.0.0",
+          "algorithm": "review-v1",
+          "nowUtc": "2026-01-03T02:17:00Z",
+          "lastObservedNowUtc": "2026-01-03T02:17:00Z",
+          "profileTimezone": "Asia/Kuala_Lumpur",
+          "timezoneRulesVersion": "iana-2026f"
+        },
+        "eventId": "e",
+        "scheduleId": "s",
+        "profileId": "p",
+        "targetId": "target-001",
+        "reviewPromptId": "prompt-17",
+        "promptContentVersionId": "v1",
+        "editionOrdinal": 2
+      },
+      "expected": [
+        1,
+        "2026-01-03T21:00:00.000Z",
+        "2026-01-04"
+      ],
+      "actual": [
+        1,
+        "2026-01-03T21:00:00.000Z",
+        "2026-01-04"
+      ],
+      "pass": true
+    },
+    {
+      "id": "R08",
+      "input": {
+        "clock": {
+          "version": "1.0.0",
+          "algorithm": "review-v1",
+          "nowUtc": "2026-01-03T21:10:00Z",
+          "lastObservedNowUtc": "2026-01-03T21:10:00Z",
+          "profileTimezone": "Asia/Kuala_Lumpur",
+          "timezoneRulesVersion": "iana-2026f"
+        },
+        "eventId": "e",
+        "schedule": {
+          "version": "1.0.0",
+          "algorithm": "review-v1",
+          "scheduleId": "s1",
+          "profileId": "p",
+          "targetId": "target-001",
+          "reviewPromptId": "prompt-17",
+          "promptContentVersionId": "v1",
+          "editionOrdinal": 2,
+          "scheduledAtUtc": "2026-01-03T02:17:00Z",
+          "stage": 1,
+          "dueAtUtc": "2026-01-03T21:00:00Z",
+          "deferUntilUtc": null
+        },
+        "answer": "correct",
+        "hintUsed": false
+      },
+      "expected": [
+        2,
+        "2026-01-06T21:00:00.000Z",
+        null,
+        "v1"
+      ],
+      "actual": [
+        2,
+        "2026-01-06T21:00:00.000Z",
+        null,
+        "v1"
+      ],
+      "pass": true
+    },
+    {
+      "id": "R09",
+      "input": {
+        "clock": {
+          "version": "1.0.0",
+          "algorithm": "review-v1",
+          "nowUtc": "2026-01-06T21:10:00Z",
+          "lastObservedNowUtc": "2026-01-06T21:10:00Z",
+          "profileTimezone": "Asia/Kuala_Lumpur",
+          "timezoneRulesVersion": "iana-2026f"
+        },
+        "eventId": "e",
+        "schedule": {
+          "version": "1.0.0",
+          "algorithm": "review-v1",
+          "scheduleId": "s1",
+          "profileId": "p",
+          "targetId": "target-001",
+          "reviewPromptId": "prompt-17",
+          "promptContentVersionId": "v1",
+          "editionOrdinal": 2,
+          "scheduledAtUtc": "2026-01-03T02:17:00Z",
+          "stage": 2,
+          "dueAtUtc": "2026-01-03T21:00:00Z",
+          "deferUntilUtc": null
+        },
+        "answer": "correct",
+        "hintUsed": false
+      },
+      "expected": [
+        3,
+        "2026-01-13T21:00:00.000Z",
+        null,
+        "v1"
+      ],
+      "actual": [
+        3,
+        "2026-01-13T21:00:00.000Z",
+        null,
+        "v1"
+      ],
+      "pass": true
+    },
+    {
+      "id": "R10",
+      "input": {
+        "clock": {
+          "version": "1.0.0",
+          "algorithm": "review-v1",
+          "nowUtc": "2026-01-13T21:10:00Z",
+          "lastObservedNowUtc": "2026-01-13T21:10:00Z",
+          "profileTimezone": "Asia/Kuala_Lumpur",
+          "timezoneRulesVersion": "iana-2026f"
+        },
+        "eventId": "e",
+        "schedule": {
+          "version": "1.0.0",
+          "algorithm": "review-v1",
+          "scheduleId": "s1",
+          "profileId": "p",
+          "targetId": "target-001",
+          "reviewPromptId": "prompt-17",
+          "promptContentVersionId": "v1",
+          "editionOrdinal": 2,
+          "scheduledAtUtc": "2026-01-03T02:17:00Z",
+          "stage": 3,
+          "dueAtUtc": "2026-01-03T21:00:00Z",
+          "deferUntilUtc": null
+        },
+        "answer": "correct",
+        "hintUsed": false
+      },
+      "expected": [
+        3,
+        "2026-01-20T21:00:00.000Z",
+        null,
+        "v1"
+      ],
+      "actual": [
+        3,
+        "2026-01-20T21:00:00.000Z",
+        null,
+        "v1"
+      ],
+      "pass": true
+    },
+    {
+      "id": "R11-wrong",
+      "input": {
+        "clock": {
+          "version": "1.0.0",
+          "algorithm": "review-v1",
+          "nowUtc": "2026-01-06T21:10:00Z",
+          "lastObservedNowUtc": "2026-01-06T21:10:00Z",
+          "profileTimezone": "Asia/Kuala_Lumpur",
+          "timezoneRulesVersion": "iana-2026f"
+        },
+        "eventId": "e",
+        "schedule": {
+          "version": "1.0.0",
+          "algorithm": "review-v1",
+          "scheduleId": "s1",
+          "profileId": "p",
+          "targetId": "target-001",
+          "reviewPromptId": "prompt-17",
+          "promptContentVersionId": "v1",
+          "editionOrdinal": 2,
+          "scheduledAtUtc": "2026-01-03T02:17:00Z",
+          "stage": 3,
+          "dueAtUtc": "2026-01-03T21:00:00Z",
+          "deferUntilUtc": null
+        },
+        "answer": "wrong",
+        "hintUsed": false
+      },
+      "expected": [
+        1,
+        "2026-01-07T21:00:00.000Z",
+        null,
+        "v1"
+      ],
+      "actual": [
+        1,
+        "2026-01-07T21:00:00.000Z",
+        null,
+        "v1"
+      ],
+      "pass": true
+    },
+    {
+      "id": "R11-hint",
+      "input": {
+        "clock": {
+          "version": "1.0.0",
+          "algorithm": "review-v1",
+          "nowUtc": "2026-01-06T21:10:00Z",
+          "lastObservedNowUtc": "2026-01-06T21:10:00Z",
+          "profileTimezone": "Asia/Kuala_Lumpur",
+          "timezoneRulesVersion": "iana-2026f"
+        },
+        "eventId": "e",
+        "schedule": {
+          "version": "1.0.0",
+          "algorithm": "review-v1",
+          "scheduleId": "s1",
+          "profileId": "p",
+          "targetId": "target-001",
+          "reviewPromptId": "prompt-17",
+          "promptContentVersionId": "v1",
+          "editionOrdinal": 2,
+          "scheduledAtUtc": "2026-01-03T02:17:00Z",
+          "stage": 3,
+          "dueAtUtc": "2026-01-03T21:00:00Z",
+          "deferUntilUtc": null
+        },
+        "answer": "correct",
+        "hintUsed": true
+      },
+      "expected": [
+        1,
+        "2026-01-07T21:00:00.000Z",
+        null,
+        "v1"
+      ],
+      "actual": [
+        1,
+        "2026-01-07T21:00:00.000Z",
+        null,
+        "v1"
+      ],
+      "pass": true
+    },
+    {
+      "id": "R12",
+      "input": {
+        "clock": {
+          "version": "1.0.0",
+          "algorithm": "review-v1",
+          "nowUtc": "2026-01-05T01:00:00Z",
+          "lastObservedNowUtc": "2026-01-05T01:00:00Z",
+          "profileTimezone": "Asia/Kuala_Lumpur",
+          "timezoneRulesVersion": "iana-2026f"
+        },
+        "eventId": "e",
+        "schedule": {
+          "version": "1.0.0",
+          "algorithm": "review-v1",
+          "scheduleId": "s1",
+          "profileId": "p",
+          "targetId": "target-001",
+          "reviewPromptId": "prompt-17",
+          "promptContentVersionId": "v1",
+          "editionOrdinal": 2,
+          "scheduledAtUtc": "2026-01-03T02:17:00Z",
+          "stage": 1,
+          "dueAtUtc": "2026-01-03T21:00:00Z",
+          "deferUntilUtc": null
+        },
+        "answer": "correct",
+        "hintUsed": false
+      },
+      "expected": [
+        2,
+        "2026-01-07T21:00:00.000Z",
+        null,
+        "v1"
+      ],
+      "actual": [
+        2,
+        "2026-01-07T21:00:00.000Z",
+        null,
+        "v1"
+      ],
+      "pass": true
+    },
+    {
+      "id": "R13",
+      "input": {
+        "clock": {
+          "version": "1.0.0",
+          "algorithm": "review-v1",
+          "nowUtc": "2026-01-04T11:59:59Z",
+          "lastObservedNowUtc": "2026-01-04T11:59:59Z",
+          "profileTimezone": "Asia/Kuala_Lumpur",
+          "timezoneRulesVersion": "iana-2026f"
+        },
+        "eventId": "e",
+        "schedule": {
+          "version": "1.0.0",
+          "algorithm": "review-v1",
+          "scheduleId": "s1",
+          "profileId": "p",
+          "targetId": "target-001",
+          "reviewPromptId": "prompt-17",
+          "promptContentVersionId": "v1",
+          "editionOrdinal": 2,
+          "scheduledAtUtc": "2026-01-03T02:17:00Z",
+          "stage": 3,
+          "dueAtUtc": "2026-01-03T21:00:00Z",
+          "deferUntilUtc": null
+        }
+      },
+      "expected": [
+        3,
+        "2026-01-03T21:00:00Z",
+        "2026-01-04T12:00:00.000Z",
+        [],
+        [
+          "target-001"
+        ]
+      ],
+      "actual": [
+        3,
+        "2026-01-03T21:00:00Z",
+        "2026-01-04T12:00:00.000Z",
+        [],
+        [
+          "target-001"
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "id": "R14",
+      "input": {
+        "clock": {
+          "version": "1.0.0",
+          "algorithm": "review-v1",
+          "nowUtc": "2026-01-04T12:00:00Z",
+          "lastObservedNowUtc": "2026-01-04T12:00:00Z",
+          "profileTimezone": "Asia/Kuala_Lumpur",
+          "timezoneRulesVersion": "iana-2026f"
+        },
+        "eventId": "e",
+        "schedule": {
+          "version": "1.0.0",
+          "algorithm": "review-v1",
+          "scheduleId": "s1",
+          "profileId": "p",
+          "targetId": "target-001",
+          "reviewPromptId": "prompt-17",
+          "promptContentVersionId": "v1",
+          "editionOrdinal": 2,
+          "scheduledAtUtc": "2026-01-03T02:17:00Z",
+          "stage": 3,
+          "dueAtUtc": "2026-01-03T21:00:00Z",
+          "deferUntilUtc": null
+        }
+      },
+      "expected": [
+        3,
+        "2026-01-03T21:00:00Z",
+        "2026-01-04T21:00:00.000Z",
+        [],
+        [
+          "target-001"
+        ]
+      ],
+      "actual": [
+        3,
+        "2026-01-03T21:00:00Z",
+        "2026-01-04T21:00:00.000Z",
+        [],
+        [
+          "target-001"
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "id": "R15",
+      "input": {
+        "clock": {
+          "version": "1.0.0",
+          "algorithm": "review-v1",
+          "nowUtc": "2026-01-04T12:00:01Z",
+          "lastObservedNowUtc": "2026-01-04T12:00:01Z",
+          "profileTimezone": "Asia/Kuala_Lumpur",
+          "timezoneRulesVersion": "iana-2026f"
+        },
+        "eventId": "e",
+        "schedule": {
+          "version": "1.0.0",
+          "algorithm": "review-v1",
+          "scheduleId": "s1",
+          "profileId": "p",
+          "targetId": "target-001",
+          "reviewPromptId": "prompt-17",
+          "promptContentVersionId": "v1",
+          "editionOrdinal": 2,
+          "scheduledAtUtc": "2026-01-03T02:17:00Z",
+          "stage": 3,
+          "dueAtUtc": "2026-01-03T21:00:00Z",
+          "deferUntilUtc": null
+        }
+      },
+      "expected": [
+        3,
+        "2026-01-03T21:00:00Z",
+        "2026-01-04T21:00:00.000Z",
+        [],
+        [
+          "target-001"
+        ]
+      ],
+      "actual": [
+        3,
+        "2026-01-03T21:00:00Z",
+        "2026-01-04T21:00:00.000Z",
+        [],
+        [
+          "target-001"
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "id": "R16",
+      "input": {
+        "clock": {
+          "version": "1.0.0",
+          "algorithm": "review-v1",
+          "nowUtc": "2026-01-03T12:00:00Z",
+          "lastObservedNowUtc": "2026-01-03T21:00:00Z",
+          "profileTimezone": "Asia/Kuala_Lumpur",
+          "timezoneRulesVersion": "iana-2026f"
+        },
+        "schedule": {
+          "version": "1.0.0",
+          "algorithm": "review-v1",
+          "scheduleId": "s1",
+          "profileId": "p",
+          "targetId": "target-001",
+          "reviewPromptId": "prompt-17",
+          "promptContentVersionId": "v1",
+          "editionOrdinal": 2,
+          "scheduledAtUtc": "2026-01-03T02:17:00Z",
+          "stage": 1,
+          "dueAtUtc": "2026-01-03T21:00:00Z",
+          "deferUntilUtc": null
+        }
+      },
+      "expected": [
+        "2026-01-03T21:00:00.000Z",
+        true,
+        [
+          "target-001"
+        ],
+        "2026-01-03T21:00:00Z"
+      ],
+      "actual": [
+        "2026-01-03T21:00:00.000Z",
+        true,
+        [
+          "target-001"
+        ],
+        "2026-01-03T21:00:00Z"
+      ],
+      "pass": true
+    },
+    {
+      "id": "R17",
+      "input": {
+        "clock": {
+          "version": "1.0.0",
+          "algorithm": "review-v1",
+          "nowUtc": "2026-01-10T10:00:00Z",
+          "lastObservedNowUtc": "2026-01-03T10:00:00Z",
+          "profileTimezone": "Asia/Kuala_Lumpur",
+          "timezoneRulesVersion": "iana-2026f"
+        },
+        "schedule": {
+          "version": "1.0.0",
+          "algorithm": "review-v1",
+          "scheduleId": "s1",
+          "profileId": "p",
+          "targetId": "target-001",
+          "reviewPromptId": "prompt-17",
+          "promptContentVersionId": "v1",
+          "editionOrdinal": 2,
+          "scheduledAtUtc": "2026-01-03T02:17:00Z",
+          "stage": 1,
+          "dueAtUtc": "2026-01-03T21:00:00Z",
+          "deferUntilUtc": null
+        }
+      },
+      "expected": [
+        "2026-01-10T10:00:00.000Z",
+        false,
+        [
+          "target-001"
+        ],
+        "2026-01-03T21:00:00Z"
+      ],
+      "actual": [
+        "2026-01-10T10:00:00.000Z",
+        false,
+        [
+          "target-001"
+        ],
+        "2026-01-03T21:00:00Z"
+      ],
+      "pass": true
+    },
+    {
+      "id": "R18",
+      "input": {
+        "schedule": {
+          "version": "1.0.0",
+          "algorithm": "review-v1",
+          "scheduleId": "s1",
+          "profileId": "p",
+          "targetId": "target-001",
+          "reviewPromptId": "prompt-17",
+          "promptContentVersionId": "v1",
+          "editionOrdinal": 2,
+          "scheduledAtUtc": "2026-01-03T02:17:00Z",
+          "stage": 1,
+          "dueAtUtc": "2026-01-04T21:00:00Z",
+          "deferUntilUtc": null
+        },
+        "clock": {
+          "version": "1.0.0",
+          "algorithm": "review-v1",
+          "nowUtc": "2026-01-04T21:00:00Z",
+          "lastObservedNowUtc": "2026-01-04T21:00:00Z",
+          "profileTimezone": "America/New_York",
+          "timezoneRulesVersion": "iana-2026f"
+        }
+      },
+      "expected": [
+        "2026-01-04",
+        "16:00:00.000",
+        -300,
+        "2026-01-07T10:00:00.000Z",
+        "v1"
+      ],
+      "actual": [
+        "2026-01-04",
+        "16:00:00.000",
+        -300,
+        "2026-01-07T10:00:00.000Z",
+        "v1"
+      ],
+      "pass": true
+    },
+    {
+      "id": "R19",
+      "input": {
+        "now": "2025-03-09T07:00:00Z",
+        "zone": "America/New_York",
+        "requestedDate": "2025-03-09"
+      },
+      "expected": [
+        "2025-03-09",
+        "03:00:00.000",
+        -240,
+        "2025-03-09T09:00:00.000Z"
+      ],
+      "actual": [
+        "2025-03-09",
+        "03:00:00.000",
+        -240,
+        "2025-03-09T09:00:00.000Z"
+      ],
+      "pass": true
+    },
+    {
+      "id": "R20",
+      "input": {
+        "now": "2025-11-02T06:30:00Z",
+        "zone": "America/New_York",
+        "requestedDate": "2025-11-02"
+      },
+      "expected": [
+        "2025-11-02",
+        "01:30:00.000",
+        -300,
+        "2025-11-02T10:00:00.000Z"
+      ],
+      "actual": [
+        "2025-11-02",
+        "01:30:00.000",
+        -300,
+        "2025-11-02T10:00:00.000Z"
+      ],
+      "pass": true
+    },
+    {
+      "id": "R21",
+      "input": {
+        "date": "2025-03-09",
+        "time": "02:30",
+        "zone": "America/New_York"
+      },
+      "expected": [
+        "2025-03-09T07:00:00.000Z",
+        "gap-forward"
+      ],
+      "actual": [
+        "2025-03-09T07:00:00.000Z",
+        "gap-forward"
+      ],
+      "pass": true
+    },
+    {
+      "id": "R22",
+      "input": {
+        "date": "2025-11-02",
+        "time": "01:30",
+        "zone": "America/New_York"
+      },
+      "expected": [
+        "2025-11-02T05:30:00.000Z",
+        "fold-earlier"
+      ],
+      "actual": [
+        "2025-11-02T05:30:00.000Z",
+        "fold-earlier"
+      ],
+      "pass": true
+    },
+    {
+      "id": "R23",
+      "input": {
+        "rulesVersion": "future",
+        "storedDueAt": "2026-01-03T21:00:00Z"
+      },
+      "expected": [
+        "unsupported-time-zone-rules-version",
+        "2026-01-03T21:00:00Z"
+      ],
+      "actual": [
+        "unsupported-time-zone-rules-version",
+        "2026-01-03T21:00:00Z"
+      ],
+      "pass": true
+    },
+    {
+      "id": "R24",
+      "input": {
+        "schedules": [
+          {
+            "version": "1.0.0",
+            "algorithm": "review-v1",
+            "scheduleId": "s20",
+            "profileId": "p",
+            "targetId": "target-020",
+            "reviewPromptId": "prompt-17",
+            "promptContentVersionId": "v1",
+            "editionOrdinal": 4,
+            "scheduledAtUtc": "2026-01-03T02:17:00Z",
+            "stage": 1,
+            "dueAtUtc": "2026-01-03T21:00:00Z",
+            "deferUntilUtc": null
+          },
+          {
+            "version": "1.0.0",
+            "algorithm": "review-v1",
+            "scheduleId": "s18",
+            "profileId": "p",
+            "targetId": "target-018",
+            "reviewPromptId": "prompt-17",
+            "promptContentVersionId": "v1",
+            "editionOrdinal": 2,
+            "scheduledAtUtc": "2026-01-03T02:17:00Z",
+            "stage": 1,
+            "dueAtUtc": "2026-01-03T21:00:00Z",
+            "deferUntilUtc": null
+          },
+          {
+            "version": "1.0.0",
+            "algorithm": "review-v1",
+            "scheduleId": "s03",
+            "profileId": "p",
+            "targetId": "target-003",
+            "reviewPromptId": "prompt-17",
+            "promptContentVersionId": "v1",
+            "editionOrdinal": 2,
+            "scheduledAtUtc": "2026-01-03T02:17:00Z",
+            "stage": 1,
+            "dueAtUtc": "2026-01-03T21:00:00Z",
+            "deferUntilUtc": null
+          }
+        ],
+        "now": "2026-01-03T21:00:00Z"
+      },
+      "expected": [
+        "target-003",
+        "target-018",
+        "target-020"
+      ],
+      "actual": [
+        "target-003",
+        "target-018",
+        "target-020"
+      ],
+      "pass": true
+    },
+    {
+      "id": "R01",
+      "input": {
+        "now": "2026-01-02T15:59:59Z",
+        "packTimezone": "Asia/Kuala_Lumpur",
+        "releaseLocalDate": "2026-01-03"
+      },
+      "expected": 2,
+      "actual": 2,
+      "pass": true
+    },
+    {
+      "id": "R02",
+      "input": {
+        "now": "2026-01-02T16:00:00Z",
+        "packTimezone": "Asia/Kuala_Lumpur",
+        "releaseLocalDate": "2026-01-03"
+      },
+      "expected": 3,
+      "actual": 3,
+      "pass": true
+    },
+    {
+      "id": "R03",
+      "input": {
+        "now": "2026-01-02T16:00:01Z",
+        "packTimezone": "Asia/Kuala_Lumpur",
+        "releaseLocalDate": "2026-01-03"
+      },
+      "expected": 3,
+      "actual": 3,
+      "pass": true
+    },
+    {
+      "id": "R25",
+      "input": {
+        "packNow": "2026-01-29T16:00:00Z",
+        "completedOrdinals": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30
+        ],
+        "editionTimezone": "Asia/Kuala_Lumpur"
+      },
+      "expected": [
+        30,
+        17,
+        false
+      ],
+      "actual": [
+        30,
+        17,
+        false
+      ],
+      "pass": true
+    },
+    {
+      "id": "R26",
+      "input": {
+        "packNow": "2026-01-29T16:00:00Z",
+        "completedOrdinals": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30
+        ],
+        "editionTimezone": "Asia/Kuala_Lumpur"
+      },
+      "expected": [
+        30,
+        null,
+        true
+      ],
+      "actual": [
+        30,
+        null,
+        true
+      ],
+      "pass": true
+    },
+    {
+      "id": "R27",
+      "input": {
+        "pending": {
+          "version": "1.0.0",
+          "algorithm": "review-v1",
+          "scheduleId": "s1",
+          "profileId": "p",
+          "targetId": "target-001",
+          "reviewPromptId": "prompt-17",
+          "promptContentVersionId": "v1",
+          "editionOrdinal": 2,
+          "scheduledAtUtc": "2026-01-03T02:17:00Z",
+          "stage": 1,
+          "dueAtUtc": "2026-01-18T21:00:00Z",
+          "deferUntilUtc": null
+        },
+        "availableVersion": "v2",
+        "migration": null
+      },
+      "expected": [
+        "v1",
+        "prompt-17"
+      ],
+      "actual": [
+        "v1",
+        "prompt-17"
+      ],
+      "pass": true
+    },
+    {
+      "id": "R27-no-substitution",
+      "input": {
+        "schedule": {
+          "version": "1.0.0",
+          "algorithm": "review-v1",
+          "scheduleId": "s1",
+          "profileId": "p",
+          "targetId": "target-001",
+          "reviewPromptId": "prompt-17",
+          "promptContentVersionId": "v1",
+          "editionOrdinal": 2,
+          "scheduledAtUtc": "2026-01-03T02:17:00Z",
+          "stage": 1,
+          "dueAtUtc": "2026-01-18T21:00:00Z",
+          "deferUntilUtc": null
+        },
+        "change": {
+          "kind": "revised",
+          "targetId": "target-001",
+          "promptId": "prompt-17",
+          "contentVersionId": "v2"
+        }
+      },
+      "expected": [
+        "unavailable",
+        "v1",
+        null
+      ],
+      "actual": [
+        "unavailable",
+        "v1",
+        null
+      ],
+      "pass": true
+    },
+    {
+      "id": "R28",
+      "input": {
+        "schedule": {
+          "version": "1.0.0",
+          "algorithm": "review-v1",
+          "scheduleId": "s1",
+          "profileId": "p",
+          "targetId": "target-001",
+          "reviewPromptId": "prompt-17",
+          "promptContentVersionId": "v1",
+          "editionOrdinal": 2,
+          "scheduledAtUtc": "2026-01-03T02:17:00Z",
+          "stage": 1,
+          "dueAtUtc": "2026-01-18T21:00:00Z",
+          "deferUntilUtc": null
+        },
+        "change": {
+          "kind": "revised",
+          "targetId": "target-001",
+          "promptId": "prompt-17",
+          "contentVersionId": "v2",
+          "migration": {
+            "fromVersionId": "v1",
+            "fromPromptId": "prompt-17",
+            "meaningPreserved": true,
+            "reviewed": true
+          }
+        }
+      },
+      "expected": [
+        "migrated",
+        "v2",
+        "2026-01-18T21:00:00Z",
+        1,
+        "2026-01-03T02:17:00Z",
+        {
+          "kind": "prompt-migrated",
+          "eventId": "change-2",
+          "scheduleId": "s1",
+          "targetId": "target-001",
+          "migratedFrom": {
+            "promptId": "prompt-17",
+            "contentVersionId": "v1"
+          },
+          "migratedTo": {
+            "promptId": "prompt-17",
+            "contentVersionId": "v2"
+          }
+        }
+      ],
+      "actual": [
+        "migrated",
+        "v2",
+        "2026-01-18T21:00:00Z",
+        1,
+        "2026-01-03T02:17:00Z",
+        {
+          "kind": "prompt-migrated",
+          "eventId": "change-2",
+          "scheduleId": "s1",
+          "targetId": "target-001",
+          "migratedFrom": {
+            "promptId": "prompt-17",
+            "contentVersionId": "v1"
+          },
+          "migratedTo": {
+            "promptId": "prompt-17",
+            "contentVersionId": "v2"
+          }
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "R28-unreviewed",
+      "input": {
+        "kind": "revised",
+        "targetId": "target-001",
+        "promptId": "prompt-17",
+        "contentVersionId": "v2",
+        "migration": {
+          "fromVersionId": "v1",
+          "fromPromptId": "prompt-17",
+          "meaningPreserved": true,
+          "reviewed": false
+        }
+      },
+      "expected": [
+        "unavailable",
+        "v1",
+        null
+      ],
+      "actual": [
+        "unavailable",
+        "v1",
+        null
+      ],
+      "pass": true
+    },
+    {
+      "id": "R28-changed-meaning",
+      "input": {
+        "kind": "revised",
+        "targetId": "target-001",
+        "promptId": "prompt-17",
+        "contentVersionId": "v2",
+        "migration": {
+          "fromVersionId": "v1",
+          "fromPromptId": "prompt-17",
+          "meaningPreserved": false,
+          "reviewed": true
+        }
+      },
+      "expected": [
+        "unavailable",
+        "v1",
+        null
+      ],
+      "actual": [
+        "unavailable",
+        "v1",
+        null
+      ],
+      "pass": true
+    },
+    {
+      "id": "R28-wrong-target",
+      "input": {
+        "kind": "revised",
+        "targetId": "target-002",
+        "promptId": "prompt-17",
+        "contentVersionId": "v2",
+        "migration": {
+          "fromVersionId": "v1",
+          "fromPromptId": "prompt-17",
+          "meaningPreserved": true,
+          "reviewed": true
+        }
+      },
+      "expected": [
+        "unavailable",
+        "v1",
+        null
+      ],
+      "actual": [
+        "unavailable",
+        "v1",
+        null
+      ],
+      "pass": true
+    },
+    {
+      "id": "R28-wrong-source",
+      "input": {
+        "kind": "revised",
+        "targetId": "target-001",
+        "promptId": "prompt-17",
+        "contentVersionId": "v2",
+        "migration": {
+          "fromVersionId": "other",
+          "fromPromptId": "prompt-17",
+          "meaningPreserved": true,
+          "reviewed": true
+        }
+      },
+      "expected": [
+        "unavailable",
+        "v1",
+        null
+      ],
+      "actual": [
+        "unavailable",
+        "v1",
+        null
+      ],
+      "pass": true
+    },
+    {
+      "id": "R29",
+      "input": {
+        "schedule": {
+          "version": "1.0.0",
+          "algorithm": "review-v1",
+          "scheduleId": "s1",
+          "profileId": "p",
+          "targetId": "target-001",
+          "reviewPromptId": "prompt-17",
+          "promptContentVersionId": "v1",
+          "editionOrdinal": 2,
+          "scheduledAtUtc": "2026-01-03T02:17:00Z",
+          "stage": 1,
+          "dueAtUtc": "2026-01-18T21:00:00Z",
+          "deferUntilUtc": null
+        },
+        "change": {
+          "kind": "withdrawn"
+        }
+      },
+      "expected": [
+        "withdrawn",
+        true,
+        {
+          "version": "1.0.0",
+          "algorithm": "review-v1",
+          "scheduleId": "s1",
+          "profileId": "p",
+          "targetId": "target-001",
+          "reviewPromptId": "prompt-17",
+          "promptContentVersionId": "v1",
+          "editionOrdinal": 2,
+          "scheduledAtUtc": "2026-01-03T02:17:00Z",
+          "stage": 1,
+          "dueAtUtc": "2026-01-18T21:00:00Z",
+          "deferUntilUtc": null
+        },
+        {
+          "kind": "prompt-withdrawn",
+          "eventId": "change-3",
+          "scheduleId": "s1",
+          "targetId": "target-001",
+          "promptId": "prompt-17",
+          "contentVersionId": "v1"
+        }
+      ],
+      "actual": [
+        "withdrawn",
+        true,
+        {
+          "version": "1.0.0",
+          "algorithm": "review-v1",
+          "scheduleId": "s1",
+          "profileId": "p",
+          "targetId": "target-001",
+          "reviewPromptId": "prompt-17",
+          "promptContentVersionId": "v1",
+          "editionOrdinal": 2,
+          "scheduledAtUtc": "2026-01-03T02:17:00Z",
+          "stage": 1,
+          "dueAtUtc": "2026-01-18T21:00:00Z",
+          "deferUntilUtc": null
+        },
+        {
+          "kind": "prompt-withdrawn",
+          "eventId": "change-3",
+          "scheduleId": "s1",
+          "targetId": "target-001",
+          "promptId": "prompt-17",
+          "contentVersionId": "v1"
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "snapshot-replacement",
+      "input": {
+        "prior": "v1",
+        "replacement": "v2"
+      },
+      "expected": "unavailable",
+      "actual": "unavailable",
+      "pass": true
+    },
+    {
+      "id": "snapshot-withdrawn",
+      "input": {
+        "availableSnapshot": null
+      },
+      "expected": "unavailable",
+      "actual": "unavailable",
+      "pass": true
+    }
+  ],
+  "limits": [
+    "Prompt changes produce portable plans only. Persistence, redaction and application of migration events require an adapter and release process."
+  ]
+}

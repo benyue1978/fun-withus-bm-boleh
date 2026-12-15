@@ -1,0 +1,40 @@
+{
+  "attempts": [
+    {
+      "answerVariantId": "edition-02-step-1-answer-1",
+      "answeredAt": "2027-02-08T06:01:00Z",
+      "contentVersionId": "pack-version-1",
+      "id": "synthetic-attempt-1",
+      "outcome": "correct",
+      "profileId": "synthetic-profile-1",
+      "snapshot": {
+        "feedback": "Synthetic feedback",
+        "options": [
+          "Synthetic A",
+          "Synthetic B"
+        ],
+        "prompt": "Synthetic question"
+      },
+      "stepId": "edition-02-step-1"
+    }
+  ],
+  "exportedAt": "2027-02-08T06:05:00Z",
+  "format": "bm-boleh-progress-export",
+  "formatVersion": "1.0.0",
+  "profile": {
+    "createdAt": "2027-02-08T06:00:00Z",
+    "id": "synthetic-profile-1",
+    "lastObservedNowUtc": "2027-02-08T06:05:00Z",
+    "reviewTimezone": "Asia/Kuala_Lumpur"
+  },
+  "savedTargets": [
+    {
+      "contentVersionId": "pack-version-1",
+      "contextRef": "edition-02-spark",
+      "createdAt": "2027-02-08T06:02:00Z",
+      "id": "synthetic-save-1",
+      "profileId": "synthetic-profile-1",
+      "targetId": "target-006"
+    }
+  ]
+}

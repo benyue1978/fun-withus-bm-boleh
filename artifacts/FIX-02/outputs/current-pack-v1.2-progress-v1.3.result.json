@@ -1,0 +1,21 @@
+{
+  "name": "current-pack-v1.2-progress-v1.3",
+  "inputVersion": "1.3.0",
+  "outputVersion": "1.3.0",
+  "inputSha256": "290f383464ab827cacc78f2bc50e8a909e0691a360709df7741ed6f13f5d7ba0",
+  "outputSha256": "f78f5f2edacf21824821a38f065b6f9a6adff5c3b736b41f07315654cf6d9f01",
+  "records": {
+    "attempts": 2,
+    "savedTargets": 1,
+    "reviewRecords": 1,
+    "puzzleSessions": 1,
+    "editionOpens": 1
+  },
+  "first": [
+    "addition"
+  ],
+  "repeated": [
+    "duplicate"
+  ],
+  "conflict": "conflict"
+}

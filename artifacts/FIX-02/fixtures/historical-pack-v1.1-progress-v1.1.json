@@ -1,0 +1,102 @@
+{
+  "attempts": [
+    {
+      "answerVariantId": "edition-02-step-1-answer-1",
+      "answeredAt": "2027-02-08T06:01:00Z",
+      "contentVersionId": "pack-version-1",
+      "id": "synthetic-attempt-1",
+      "outcome": "correct",
+      "profileId": "synthetic-profile-1",
+      "snapshot": {
+        "feedback": "Synthetic feedback",
+        "options": [
+          "Synthetic A",
+          "Synthetic B"
+        ],
+        "prompt": "Synthetic question"
+      },
+      "stepId": "edition-02-step-1"
+    }
+  ],
+  "exportedAt": "2027-02-08T06:05:00Z",
+  "format": "bm-boleh-progress-export",
+  "formatVersion": "1.1.0",
+  "profile": {
+    "createdAt": "2027-02-08T06:00:00Z",
+    "id": "synthetic-profile-1",
+    "lastObservedNowUtc": "2027-02-08T06:05:00Z",
+    "reviewTimezone": "Asia/Kuala_Lumpur"
+  },
+  "reviewRecords": [
+    {
+      "clock": {
+        "algorithm": "review-v1",
+        "lastObservedNowUtc": "2027-02-08T06:01:00.000Z",
+        "nowUtc": "2027-02-08T06:01:00.000Z",
+        "profileTimezone": "Asia/Kuala_Lumpur",
+        "timezoneRulesVersion": "iana-2026f",
+        "version": "1.0.0"
+      },
+      "event": {
+        "algorithm": "review-v1",
+        "answer": null,
+        "deferUntilUtc": null,
+        "dueAtUtc": "2027-02-08T21:00:00.000Z",
+        "effectiveNowUtc": "2027-02-08T06:01:00.000Z",
+        "eventId": "historic-review-event",
+        "hintUsed": null,
+        "inputStage": null,
+        "kind": "scheduled",
+        "localDate": "2027-02-08",
+        "occurredAtUtc": "2027-02-08T06:01:00.000Z",
+        "profileId": "synthetic-profile-1",
+        "profileTimezone": "Asia/Kuala_Lumpur",
+        "promptContentVersionId": "pack-version-1",
+        "resultingStage": 1,
+        "reviewPromptId": "edition-02-review-1",
+        "scheduleId": "historic-schedule",
+        "targetId": "target-006",
+        "timezoneRulesVersion": "iana-2026f",
+        "version": "1.0.0",
+        "wallTime": {
+          "instantUtc": "2027-02-08T21:00:00.000Z",
+          "localDate": "2027-02-09",
+          "localTime": "05:00:00.000",
+          "offsetMinutesEast": 480,
+          "requestedLocalDate": "2027-02-09",
+          "requestedLocalTime": "05:00:00.000",
+          "resolution": "exact",
+          "rulesVersion": "iana-2026f",
+          "timeZone": "Asia/Kuala_Lumpur"
+        }
+      },
+      "id": "historic-review-event",
+      "previousEventId": null,
+      "profileId": "synthetic-profile-1",
+      "schedule": {
+        "algorithm": "review-v1",
+        "deferUntilUtc": null,
+        "dueAtUtc": "2027-02-08T21:00:00.000Z",
+        "editionOrdinal": 2,
+        "profileId": "synthetic-profile-1",
+        "promptContentVersionId": "pack-version-1",
+        "reviewPromptId": "edition-02-review-1",
+        "scheduleId": "historic-schedule",
+        "scheduledAtUtc": "2027-02-08T06:01:00.000Z",
+        "stage": 1,
+        "targetId": "target-006",
+        "version": "1.0.0"
+      }
+    }
+  ],
+  "savedTargets": [
+    {
+      "contentVersionId": "pack-version-1",
+      "contextRef": "edition-02-spark",
+      "createdAt": "2027-02-08T06:02:00Z",
+      "id": "synthetic-save-1",
+      "profileId": "synthetic-profile-1",
+      "targetId": "target-006"
+    }
+  ]
+}
