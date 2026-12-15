@@ -288,3 +288,35 @@ body { margin: 0; }
     scroll-behavior: auto !important;
   }
 }
+
+.journey-archive, .archive-list { display: grid; gap: 1rem; }
+.archive-list { list-style: none; padding: 0; margin: 1rem 0; }
+.archive-list li {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: .75rem; padding: 1rem; border: 1px solid #b7ccc8; border-radius: .75rem;
+  background: var(--surface);
+}
+.archive-status { display: block; }
+.journey-archive button, .journey-app .route-note button { min-height: 44px; }
+
+@media (max-width: 380px) {
+  .learner-header { padding-left: 8px; padding-right: 8px; gap: 4px; }
+  .learner-header nav { gap: 2px; }
+  .learner-header nav button, .learner-header .nav-context { padding-left: 6px; padding-right: 6px; }
+  .wordmark { gap: 5px; font-size: 1.5rem; }
+  .brand-mark { width: 26px; }
+}
+
+.learner-main .archive-list button, .journey-archive > button, .learner-main .route-note button {
+  min-height: 44px;
+  border: 2px solid var(--route);
+  border-radius: 10px;
+  background: var(--surface);
+  color: var(--ink);
+  padding: 8px 14px;
+  font-weight: 700;
+}
+.learner-main .archive-list button:disabled { opacity: .7; }
+@media (min-width: 768px) {
+  .today-grid .route-track { align-self: start; }
+}

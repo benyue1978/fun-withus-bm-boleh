@@ -115,5 +115,7 @@ test("review recovers unavailable pinned content without exposing workflow metad
   await page.goto(dev + "/learn/review");
   await expect(page.getByRole("heading", { name: "Review unavailable" })).toBeVisible();
   await page.getByRole("button", { name: "Back to today" }).click();
-  await expect(page.getByRole("heading", { name: "Your first stop" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Your daily route" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Day 02" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Catch up · Day 01" })).toBeVisible();
 });
