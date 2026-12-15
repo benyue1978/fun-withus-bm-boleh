@@ -1,0 +1,12 @@
+{
+  "edition-29-puzzle-01-step-01": "Showing a bus ticket matches proof of travel. Asking the hotel room number serves the second context. Swapping the expressions fails both purposes.",
+  "edition-29-puzzle-01-step-02": "The driver operates the bus and the passenger waits inside it. The accepted pairing distinguishes roles, and the swap reverses them.",
+  "edition-29-puzzle-01-step-03": "The book-price question asks for a sum. The other expression announces intent to pay. The rejected pairing substitutes intent for the price question.",
+  "edition-29-puzzle-01-step-04": "Paying at the counter precedes checking change. The accepted expressions match the two intentions and the swapped pair reverses them.",
+  "edition-29-puzzle-01-step-05": "Requesting a room to sleep in matches the hotel context. The office expression reports the meeting location. The swap fails the requested room.",
+  "edition-30-puzzle-01-step-01": "The clinic visit is for seeing a doctor. The pharmacy visit is for obtaining medicine. The swap reverses the purposes.",
+  "edition-30-puzzle-01-step-02": "The label request names medicine, while the second question asks the treatment time. Swapping loses the requested label.",
+  "edition-30-puzzle-01-step-03": "The temperature question asks for body temperature and the number question asks for a queue number. The swap does not answer the respective questions.",
+  "edition-30-puzzle-01-step-04": "The examination question concerns assessment and the treatment question concerns treatment time. The swap changes the requested event.",
+  "edition-30-puzzle-01-step-05": "The first context requests a larger size and matches the size question. The second asks whether that shirt is blue, but the offered expression asks whether a blue shirt is available. This is a different speech act and blocks approval."
+}
