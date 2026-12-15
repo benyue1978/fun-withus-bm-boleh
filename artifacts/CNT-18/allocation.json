@@ -1,0 +1,257 @@
+{
+  "format": "bm-boleh-allocation-v1",
+  "editions": [
+    {
+      "id": "edition-01",
+      "type": "daily",
+      "newTargets": 5,
+      "firstTransfers": 5,
+      "steps": 5,
+      "template": "situation-register.v1"
+    },
+    {
+      "id": "edition-02",
+      "type": "daily",
+      "newTargets": 5,
+      "firstTransfers": 5,
+      "steps": 5,
+      "template": "word-form-meaning.v1"
+    },
+    {
+      "id": "edition-03",
+      "type": "daily",
+      "newTargets": 5,
+      "firstTransfers": 5,
+      "steps": 5,
+      "template": "sentence-ordering.v1"
+    },
+    {
+      "id": "edition-04",
+      "type": "daily",
+      "newTargets": 5,
+      "firstTransfers": 5,
+      "steps": 5,
+      "template": "situation-register.v1"
+    },
+    {
+      "id": "edition-05",
+      "type": "daily",
+      "newTargets": 5,
+      "firstTransfers": 5,
+      "steps": 5,
+      "template": "word-form-meaning.v1"
+    },
+    {
+      "id": "edition-06",
+      "type": "daily",
+      "newTargets": 5,
+      "firstTransfers": 5,
+      "steps": 5,
+      "template": "sentence-ordering.v1"
+    },
+    {
+      "id": "edition-07",
+      "type": "daily",
+      "newTargets": 5,
+      "firstTransfers": 5,
+      "steps": 5,
+      "template": "context-expression-matching.v1"
+    },
+    {
+      "id": "edition-08",
+      "type": "daily",
+      "newTargets": 5,
+      "firstTransfers": 5,
+      "steps": 5,
+      "template": "situation-register.v1"
+    },
+    {
+      "id": "edition-09",
+      "type": "daily",
+      "newTargets": 5,
+      "firstTransfers": 5,
+      "steps": 5,
+      "template": "word-form-meaning.v1"
+    },
+    {
+      "id": "edition-10",
+      "type": "daily",
+      "newTargets": 5,
+      "firstTransfers": 5,
+      "steps": 5,
+      "template": "sentence-ordering.v1"
+    },
+    {
+      "id": "edition-11",
+      "type": "daily",
+      "newTargets": 5,
+      "firstTransfers": 5,
+      "steps": 5,
+      "template": "context-expression-matching.v1"
+    },
+    {
+      "id": "edition-12",
+      "type": "daily",
+      "newTargets": 5,
+      "firstTransfers": 5,
+      "steps": 5,
+      "template": "situation-register.v1"
+    },
+    {
+      "id": "edition-13",
+      "type": "daily",
+      "newTargets": 5,
+      "firstTransfers": 5,
+      "steps": 5,
+      "template": "word-form-meaning.v1"
+    },
+    {
+      "id": "edition-14",
+      "type": "daily",
+      "newTargets": 5,
+      "firstTransfers": 5,
+      "steps": 5,
+      "template": "sentence-ordering.v1"
+    },
+    {
+      "id": "edition-15",
+      "type": "daily",
+      "newTargets": 5,
+      "firstTransfers": 5,
+      "steps": 5,
+      "template": "situation-register.v1"
+    },
+    {
+      "id": "edition-16",
+      "type": "daily",
+      "newTargets": 5,
+      "firstTransfers": 5,
+      "steps": 5,
+      "template": "word-form-meaning.v1"
+    },
+    {
+      "id": "edition-17",
+      "type": "daily",
+      "newTargets": 5,
+      "firstTransfers": 5,
+      "steps": 5,
+      "template": "sentence-ordering.v1"
+    },
+    {
+      "id": "edition-18",
+      "type": "daily",
+      "newTargets": 5,
+      "firstTransfers": 5,
+      "steps": 5,
+      "template": "situation-register.v1"
+    },
+    {
+      "id": "edition-19",
+      "type": "daily",
+      "newTargets": 5,
+      "firstTransfers": 5,
+      "steps": 5,
+      "template": "word-form-meaning.v1"
+    },
+    {
+      "id": "edition-20",
+      "type": "daily",
+      "newTargets": 5,
+      "firstTransfers": 5,
+      "steps": 5,
+      "template": "sentence-ordering.v1"
+    },
+    {
+      "id": "edition-21",
+      "type": "daily",
+      "newTargets": 5,
+      "firstTransfers": 5,
+      "steps": 5,
+      "template": "context-expression-matching.v1"
+    },
+    {
+      "id": "edition-22",
+      "type": "daily",
+      "newTargets": 5,
+      "firstTransfers": 5,
+      "steps": 5,
+      "template": "situation-register.v1"
+    },
+    {
+      "id": "edition-23",
+      "type": "daily",
+      "newTargets": 5,
+      "firstTransfers": 5,
+      "steps": 5,
+      "template": "word-form-meaning.v1"
+    },
+    {
+      "id": "edition-24",
+      "type": "daily",
+      "newTargets": 5,
+      "firstTransfers": 5,
+      "steps": 5,
+      "template": "sentence-ordering.v1"
+    },
+    {
+      "id": "edition-25",
+      "type": "daily",
+      "newTargets": 5,
+      "firstTransfers": 5,
+      "steps": 5,
+      "template": "context-expression-matching.v1"
+    },
+    {
+      "id": "edition-26",
+      "type": "daily",
+      "newTargets": 5,
+      "firstTransfers": 5,
+      "steps": 5,
+      "template": "context-expression-matching.v1"
+    },
+    {
+      "id": "edition-27",
+      "type": "daily",
+      "newTargets": 5,
+      "firstTransfers": 5,
+      "steps": 5,
+      "template": "sentence-ordering.v1"
+    },
+    {
+      "id": "edition-28",
+      "type": "daily",
+      "newTargets": 5,
+      "firstTransfers": 5,
+      "steps": 5,
+      "template": "context-expression-matching.v1"
+    },
+    {
+      "id": "edition-29",
+      "type": "synthesis",
+      "newTargets": 0,
+      "firstTransfers": 0,
+      "steps": 5,
+      "template": "context-expression-matching.v1"
+    },
+    {
+      "id": "edition-30",
+      "type": "synthesis",
+      "newTargets": 0,
+      "firstTransfers": 0,
+      "steps": 5,
+      "template": "context-expression-matching.v1"
+    }
+  ],
+  "totals": {
+    "editions": 30,
+    "puzzles": 30,
+    "steps": 150,
+    "targets": 140,
+    "linguisticRecords": 280,
+    "transfers": 140,
+    "sparks": 30,
+    "highlights": 150,
+    "sourceRecords": 140,
+    "reviewedSubjects": 1203
+  }
+}
