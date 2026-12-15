@@ -70,6 +70,7 @@ jobs:
       - run: corepack prepare pnpm@12.9.1 --activate
       - run: pnpm install --frozen-lockfile
       - run: pnpm content-audit
+      - run: node --test tests/content-release/gate.test.mjs
 
   build:
     name: build
