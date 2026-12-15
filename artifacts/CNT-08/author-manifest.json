@@ -9,7 +9,7 @@
   "runId": "not-exposed-by-runtime",
   "scope": "Arc 3 editions 15–17 targets, examples, puzzles and first-transfer prompts",
   "schemaVersion": "1.2.0",
-  "status": "agent-review-pending",
+  "status": "agent-reviewed",
   "candidateStatus": "blocked",
   "qualifiedMalayEditor": false,
   "learnerValidation": false,
@@ -218,20 +218,28 @@
     },
     {
       "path": "artifacts/CNT-08/make-manifest.mjs",
-      "sha256": "73c979a08eb292a9513c1ed244b29acef20b601dd3218514ae7da0e5ed4da0d1"
+      "sha256": "102c97ce6b8456747026bd44aee68f6feb5ca8cd7af32bfd3793805fe8aeecbf"
+    },
+    {
+      "path": "artifacts/CNT-08/review.json",
+      "sha256": "2abb99d66b923bd1fc992b52ab648531a7ce1b098bbea703aea9956489c4d6af"
+    },
+    {
+      "path": "artifacts/CNT-08/verify-review-record.mjs",
+      "sha256": "f0f31fafbe5de3640d70dcff93b7b45220afc1df4fcefb0e775920431cd423b1"
     }
   ],
   "reviewFindings": [
     {
       "id": "CNT08-R1",
       "severity": "S2",
-      "disposition": "fixed-awaiting-independent-recheck",
+      "disposition": "fixed-verified",
       "priorRevision": "dae906ceab323eea010a5bdcba8ad31fd852e7a7",
       "evidence": "Edition 17 steps 01–03 reused transfer prompts as level-two hints. Revised hints address the current word order and keep the transfer separate."
     }
   ],
   "blockers": [
-    "Independent five-lens review pending",
+    "CNT08-R3 contextual usage remains unverified",
     "Original copy, context and register unreviewed",
     "Qualified Malay-editor review, rights reconciliation and real learner validation remain separate gates",
     "Complete-pack assembly and CNT-09 Sparks remain outstanding"
@@ -243,6 +251,7 @@
     "node --experimental-strip-types artifacts/CNT-08/verify-render.mjs --write",
     "node artifacts/CNT-08/make-manifest.mjs",
     "node artifacts/CNT-08/make-manifest.mjs --check",
+    "node artifacts/CNT-08/verify-review-record.mjs",
     "shasum -a 256 -c artifacts/CNT-08/SHA256SUMS"
   ],
   "limits": "Lexeme evidence supports bounded lexical senses under CC0. Original text and pragmatic usage remain unverified. The synthetic audit harness does not establish release eligibility."

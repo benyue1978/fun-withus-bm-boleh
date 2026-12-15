@@ -18,6 +18,7 @@ node --experimental-strip-types artifacts/CNT-08/verify.mjs --write
 node --experimental-strip-types artifacts/CNT-08/verify-render.mjs --write
 node artifacts/CNT-08/make-manifest.mjs
 node artifacts/CNT-08/make-manifest.mjs --check
+node artifacts/CNT-08/verify-review-record.mjs
 shasum -a 256 -c artifacts/CNT-08/SHA256SUMS
 ```
 
@@ -25,8 +26,8 @@ Source verification requires network access and an explicit User-Agent. Set `CNT
 
 ## Limits and review
 
-Candidate inclusion remains blocked. A distinct reviewer must check language/source, static relationships, time, journey and portable handoff against the exact draft. Agent review cannot establish qualified Malay approval, legal clearance or learner validation. No learner projection or public release is produced here. CNT-09 owns Sparks and their highlight spans.
+Candidate inclusion remains blocked. The [independent five-lens report](review.json) by `/root/design_merge` passes the scoped draft at `f49f7e440d151e5ac28a5378dd6f1f9bf90f4ed0`. CNT08-R1 is verified fixed. CNT08-R3 remains deferred for qualified review of contextual phrasing and register. Agent review cannot establish qualified Malay approval, legal clearance or learner validation. No learner projection or public release is produced here. CNT-09 owns Sparks and their highlight spans.
 
 ## Review finding
 
-CNT08-R1 (S2) identified edition 17 steps 01–03 using the transfer prompts as second-level hints at `dae906ceab323eea010a5bdcba8ad31fd852e7a7`. The hints now address the current sentence order. The verification checks all hints against the transfer text and the three corrected hints against their expected wording. Independent recheck remains pending.
+CNT08-R1 (S2) identified edition 17 steps 01–03 using the transfer prompts as second-level hints at `dae906ceab323eea010a5bdcba8ad31fd852e7a7`. The hints now address the current sentence order. The verification checks all hints against the transfer text and the three corrected hints against their expected wording. The independent report verifies the corrected hints at f49f7e4.
