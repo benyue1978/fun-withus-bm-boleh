@@ -817,20 +817,134 @@
       "pass": true
     },
     {
-      "id": "R25-R26-calendar",
+      "id": "R01",
+      "input": {
+        "now": "2026-01-02T15:59:59Z",
+        "packTimezone": "Asia/Kuala_Lumpur",
+        "releaseLocalDate": "2026-01-03"
+      },
+      "expected": 2,
+      "actual": 2,
+      "pass": true
+    },
+    {
+      "id": "R02",
+      "input": {
+        "now": "2026-01-02T16:00:00Z",
+        "packTimezone": "Asia/Kuala_Lumpur",
+        "releaseLocalDate": "2026-01-03"
+      },
+      "expected": 3,
+      "actual": 3,
+      "pass": true
+    },
+    {
+      "id": "R03",
+      "input": {
+        "now": "2026-01-02T16:00:01Z",
+        "packTimezone": "Asia/Kuala_Lumpur",
+        "releaseLocalDate": "2026-01-03"
+      },
+      "expected": 3,
+      "actual": 3,
+      "pass": true
+    },
+    {
+      "id": "R25",
       "input": {
         "packNow": "2026-01-29T16:00:00Z",
-        "editionOrdinal": 30
+        "completedOrdinals": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30
+        ],
+        "editionTimezone": "Asia/Kuala_Lumpur"
       },
       "expected": [
-        "2026-01-30",
         30,
-        "2026-01-03T21:00:00.000Z"
+        17,
+        false
       ],
       "actual": [
-        "2026-01-30",
         30,
-        "2026-01-03T21:00:00.000Z"
+        17,
+        false
+      ],
+      "pass": true
+    },
+    {
+      "id": "R26",
+      "input": {
+        "packNow": "2026-01-29T16:00:00Z",
+        "completedOrdinals": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30
+        ],
+        "editionTimezone": "Asia/Kuala_Lumpur"
+      },
+      "expected": [
+        30,
+        null,
+        true
+      ],
+      "actual": [
+        30,
+        null,
+        true
       ],
       "pass": true
     },
@@ -1174,7 +1288,6 @@
     }
   ],
   "limits": [
-    "R25-R26 full journey selection is covered by JOUR-01.",
     "Prompt changes produce portable plans only. Persistence, redaction and application of migration events require an adapter and release process."
   ]
 }

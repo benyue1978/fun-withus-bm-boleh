@@ -41,6 +41,8 @@ export async function runReviewVectors() {
     const calendar = await server.ssrLoadModule('/src/domain/calendar.ts');
     const attempts = await server.ssrLoadModule('/src/domain/puzzle-attempt.ts');
     const policy = await server.ssrLoadModule('/src/domain/review-prompt-policy.ts');
+    const journey = await server.ssrLoadModule('/src/domain/daily-journey.ts');
+    const projection = JSON.parse(readFileSync(path.join(root, 'public/content/offline-example-v1.json')));
     const rows = [];
     const record = (id, input, expected, actual) => rows.push({ id, input, expected, actual,
       pass: JSON.stringify(expected) === JSON.stringify(actual) });
@@ -113,11 +115,40 @@ export async function runReviewVectors() {
     ];
     record('R24', { schedules: items, now: '2026-01-03T21:00:00Z' },
       ['target-003', 'target-018', 'target-020'], queue(items, clock('2026-01-03T21:00:00Z')));
-    const day30 = calendar.localDateTimeAt('2026-01-29T16:00:00Z', my, 'iana-2026f');
-    const day30Schedule = engine.firstReviewSchedule({ ...firstInput, editionOrdinal: 30 });
-    record('R25-R26-calendar', { packNow: '2026-01-29T16:00:00Z', editionOrdinal: 30 },
-      ['2026-01-30', 30, '2026-01-03T21:00:00.000Z'],
-      [day30.localDate, day30Schedule.schedule.editionOrdinal, day30Schedule.schedule.dueAtUtc]);
+    // Re-date the synthetic 30-edition projection to the ARC-05 R01/R25 calendar.
+    const dated = { ...projection, editions: projection.editions.map((e, i) => ({ ...e,
+      releaseLocalDate: '2026-01-' + String(i + 1).padStart(2, '0') })) };
+    const empty = { profileId: 'p', attempts: [], sessions: [], opens: [], dueCount: 0 };
+    for (const [id, now, ordinal] of [
+      ['R01', '2026-01-02T15:59:59Z', 2], ['R02', '2026-01-02T16:00:00Z', 3],
+      ['R03', '2026-01-02T16:00:01Z', 3],
+    ]) {
+      const actual = journey.deriveDailyJourney(dated, empty, now, now);
+      record(id, { now, packTimezone: my, releaseLocalDate: '2026-01-03' }, ordinal, actual.current?.ordinal);
+    }
+    const complete = ordinals => {
+      const progress = { ...empty, attempts: [], sessions: [], opens: [] };
+      for (const ordinal of ordinals) {
+        const edition = dated.editions[ordinal - 1];
+        const puzzle = dated.puzzles.find(p => p.id === edition.puzzleInstanceId);
+        progress.sessions.push({ profileId: 'p', state: { ref: { puzzle: { id: puzzle.id },
+          pack: { contentVersionId: dated.contentVersionRef.id, checksum: dated.contentVersionRef.checksum } } } });
+        for (const step of puzzle.steps) progress.attempts.push({ profileId: 'p', stepId: step.id,
+          contentVersionId: dated.contentVersionRef.id, outcome: 'correct' });
+        progress.opens.push({ profileId: 'p', editionId: edition.id, sparkId: edition.sparkId,
+          contentVersionId: dated.contentVersionRef.id, packChecksum: dated.contentVersionRef.checksum });
+      }
+      return progress;
+    };
+    const all = Array.from({ length: 30 }, (_, i) => i + 1), end = '2026-01-29T16:00:00Z';
+    for (const [id, ordinals, expected] of [
+      ['R25', all.filter(n => n !== 17), [30, 17, false]],
+      ['R26', all, [30, null, true]],
+    ]) {
+      const result = journey.deriveDailyJourney(dated, complete(ordinals), end, end);
+      record(id, { packNow: end, completedOrdinals: ordinals, editionTimezone: my }, expected,
+        [result.current?.ordinal, result.catchUp?.ordinal ?? null, result.packComplete]);
+    }
     const old = schedule({ dueAtUtc: '2026-01-18T21:00:00Z' });
     const pinned = engine.answerReview({ clock: clock('2026-01-18T21:00:00Z'), eventId: 'e', schedule: old, answer: 'correct', hintUsed: false });
     record('R27', { pending: old, availableVersion: 'v2', migration: null }, ['v1', 'prompt-17'],
@@ -149,7 +180,6 @@ export async function runReviewVectors() {
       [withdrawn.kind, withdrawn.redactVisibleSnapshot, withdrawn.schedule, withdrawn.event]);
     // A missing or mismatched snapshot cannot be resumed by the attempt engine.
     const manifest = JSON.parse(readFileSync(path.join(root, 'content/schema/fixtures/v1.2.0/evaluator-manifest.v1.2.0.json')));
-    const projection = JSON.parse(readFileSync(path.join(root, 'public/content/offline-example-v1.json')));
     const context = attempts.openAttemptContext(manifest, projection, 'edition-01-puzzle', 'edition-01-step-1');
     assert.ok(context);
     const state = attempts.initialAttempt(context);
@@ -158,7 +188,7 @@ export async function runReviewVectors() {
     record('snapshot-replacement', { prior: 'v1', replacement: 'v2' }, 'unavailable', attempts.resumeAttempt(replacement, state).kind);
     record('snapshot-withdrawn', { availableSnapshot: null }, 'unavailable', attempts.resumeAttempt(null, state).kind);
     return { format: 'bm-boleh-review-vectors', version: '1.0.0', rules: 'iana-2026f', rows,
-      limits: ['R25-R26 full journey selection is covered by JOUR-01.', 'Prompt changes produce portable plans only. Persistence, redaction and application of migration events require an adapter and release process.'] };
+      limits: ['Prompt changes produce portable plans only. Persistence, redaction and application of migration events require an adapter and release process.'] };
   } finally { await server.close(); }
 }
 
