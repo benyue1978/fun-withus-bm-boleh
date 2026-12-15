@@ -1,4 +1,5 @@
 import { expect, test } from "@playwright/test";
+import { readFileSync } from "node:fs";
 
 const dev = process.env.VS08_DEV_URL ?? "http://127.0.0.1:4174";
 
@@ -106,12 +107,9 @@ test("review recovers unavailable pinned content without exposing workflow metad
   await page.getByRole("button", { name: "Check answer" }).click();
   await expect(page.getByRole("heading", { name: "That fits the situation" })).toBeVisible();
   await page.clock.setFixedTime(new Date("2027-02-01T21:00:00.000Z"));
-  await page.route("**/content/offline-example-v1.json", async route => {
-    const response = await route.fetch();
-    const projection = await response.json();
-    projection.contentVersionRef.id = "different-version";
-    await route.fulfill({ response, json: projection });
-  });
+  const projection = JSON.parse(readFileSync("public/content/offline-example-v1.json", "utf8"));
+  projection.contentVersionRef.id = "different-version";
+  await page.route("**/content/offline-example-v1.json", route => route.fulfill({ json: projection }));
   await page.goto(dev + "/learn/review");
   await expect(page.getByRole("heading", { name: "Review unavailable" })).toBeVisible();
   await page.getByRole("button", { name: "Back to today" }).click();
