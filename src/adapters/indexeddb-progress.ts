@@ -127,8 +127,9 @@ export class IndexedDBProgressRepository implements ProgressRepository, Progress
       return this.stageAction(prepared.action);
     }
     const record = prepared.action.kind === "record-attempt" ? prepared.action.attempt
-      : prepared.action.kind === "save-target" ? prepared.action.savedTarget : prepared.action.review;
-    const entry: Entry = { ...prepared, recordKey: JSON.stringify([prepared.action.kind, record.id]),
+      : prepared.action.kind === "record-review" ? prepared.action.review : prepared.action.savedTarget;
+    const entry: Entry = { ...prepared,
+      recordKey: JSON.stringify([prepared.action.kind === "unsave-target" ? "save-target" : prepared.action.kind, record.id]),
       ...(prepared.action.kind === "record-review" ? {
         reviewTargetKey: JSON.stringify([prepared.action.profileId, prepared.action.review.schedule.targetId]),
         reviewScheduleKey: prepared.action.review.schedule.scheduleId,
@@ -148,7 +149,7 @@ export class IndexedDBProgressRepository implements ProgressRepository, Progress
 
   private async stagePrepared(entry: Entry): Promise<WriteOutcome> {
     const action = entry.action;
-    const record = action.kind === "record-attempt" ? action.attempt : action.kind === "save-target" ? action.savedTarget : action.review;
+    const record = action.kind === "record-attempt" ? action.attempt : action.kind === "record-review" ? action.review : action.savedTarget;
     const previouslyDurable = this.confirmed.has(entry.id);
     let acknowledged: boolean | undefined;
     try {
@@ -165,11 +166,23 @@ export class IndexedDBProgressRepository implements ProgressRepository, Progress
           // this transaction scope, so conflicting records cannot poison the journal.
           const reserved = await request<Entry | undefined>(journal.index("recordKey").get(entry.recordKey));
           if (reserved) throw new ActionConflict(entry.id);
+          if (action.kind === "save-target" || action.kind === "unsave-target") {
+            // Serialize opposing changes for the same profile/target across tabs.
+            // The transaction also covers the journal, so a pending undo cannot
+            // race a second save even when their saved-record IDs differ.
+            const pending = await request<Entry[]>(journal.getAll());
+            const item = action.savedTarget;
+            if (pending.some(({ action: other }) =>
+              (other.kind === "save-target" || other.kind === "unsave-target")
+              && (action.kind === "unsave-target" || other.kind === "unsave-target")
+              && other.savedTarget.profileId === item.profileId && other.savedTarget.targetId === item.targetId))
+              throw new ActionConflict(entry.id);
+          }
           if ((entry.reviewTargetKey && await request(journal.index("reviewTargetKey").get(entry.reviewTargetKey))) ||
             (entry.reviewScheduleKey && await request(journal.index("reviewScheduleKey").get(entry.reviewScheduleKey))))
             throw new ActionConflict(entry.id);
           const domainStore = tx.objectStore(action.kind === "record-attempt" ? "attemptEvents"
-            : action.kind === "save-target" ? "savedTargets" : "reviewEvents");
+            : action.kind === "record-review" ? "reviewEvents" : "savedTargets");
           const existing = await request<Attempt | SavedTarget | ReviewRecord | undefined>(domainStore.get(record.id));
           if (existing) same(entry.id, canonicalProgressValue(record), canonicalProgressValue(existing));
           else if (action.kind === "record-review") await this.checkReviewHead(tx, action.review, true);
@@ -232,12 +245,14 @@ export class IndexedDBProgressRepository implements ProgressRepository, Progress
           const prior = await request<Attempt | undefined>(attempts.get(action.attempt.id));
           if (prior) same(action.attempt.id, canonicalProgressValue(action.attempt), canonicalProgressValue(prior));
           else await request(attempts.add(action.attempt));
-        } else if (action.kind === "save-target") {
+        } else if (action.kind !== "record-review") {
           const saved = tx.objectStore("savedTargets");
           const item = action.savedTarget;
           const prior = await request<SavedTarget | undefined>(saved.get(item.id));
-          if (prior) same(item.id, canonicalProgressValue(item), canonicalProgressValue(prior));
-          else {
+          if (prior) {
+            same(item.id, canonicalProgressValue(item), canonicalProgressValue(prior));
+            if (action.kind === "unsave-target") await request(saved.delete(item.id));
+          } else if (action.kind !== "unsave-target") {
             // Saving an already-saved target preserves the original context and creates a receipt only.
             const existing = await request<SavedTarget | undefined>(saved.index("profileTarget").get([item.profileId, item.targetId]));
             if (!existing) await request(saved.add(item));
@@ -335,6 +350,7 @@ export class IndexedDBProgressRepository implements ProgressRepository, Progress
   recordAttempt(action: Extract<LocalAction, { kind: "record-attempt" }>) { return this.write(action); }
   recordReview(action: Extract<LocalAction, { kind: "record-review" }>) { return this.write(action); }
   saveTarget(action: Extract<LocalAction, { kind: "save-target" }>) { return this.write(action); }
+  unsaveTarget(action: Extract<LocalAction, { kind: "unsave-target" }>) { return this.write(action); }
 
   private async checkReviewHead(tx: IDBTransaction, record: ReviewRecord, staging = false): Promise<ReviewHead> {
     const profiles = tx.objectStore("profiles");
