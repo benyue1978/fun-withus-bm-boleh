@@ -48,3 +48,14 @@ article:has(.choices) h1{font-family:Karla,Arial,sans-serif;font-size:26px;line-
 .mission h2{font-family:Barlow,Arial,sans-serif;font-size:32px;line-height:1.15}
 .mission button{width:100%;text-align:center}
 @media(min-width:768px){.today-layout{padding:48px 40px}.today-grid{grid-template-columns:1.15fr .85fr;gap:32px;align-items:start}.route-track{padding:32px}.mission{padding:28px}}
+.review-prompt,.review-reason{padding:20px}
+.review-prompt h2{margin-top:16px}
+.review-prompt button,.review-reason button{width:100%}
+.review-rule{height:2px;background:#246c79;margin:12px 0 20px}
+.review-reason{background:transparent;border:0}
+.review-reason button{margin-top:24px;text-align:center}
+article:has(.review-prompt) h1{font-family:Barlow,Arial,sans-serif;font-size:36px;line-height:40px}
+@media(min-width:768px){
+  header:has(+ .today-layout){padding-left:max(40px,calc((100% - 1360px)/2));padding-right:max(40px,calc((100% - 1360px)/2))}
+  article:has(.review-prompt) h1{font-size:44px;line-height:48px}
+}

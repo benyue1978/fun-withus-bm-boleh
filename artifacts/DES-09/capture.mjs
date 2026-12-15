@@ -48,6 +48,16 @@ try {
         if (!await page.getByRole('button',{name:action}).isVisible()) throw new Error('Mission action missing');
         if (state === 'day-30' && !await page.getByRole('button',{name:'Catch up on edition 17'}).isVisible()) throw new Error('Catch-up missing');
       }
+      if (state.startsWith('pre-release')) {
+        if (!await page.getByRole('region',{name:'Route stops'}).isVisible()) throw new Error('Pre-release route missing');
+        if (await page.getByRole('button',{name:/start|play|open edition/i}).count()) throw new Error('Pre-release play action');
+      }
+      if (state === 'review' || state === 'zone-due') {
+        for (const name of ['A · Bungkus, ya.','B · Makan sini.','Defer today'])
+          if (!await page.getByRole('button',{name,exact:true}).isVisible()) throw new Error('Review control missing: '+name);
+        if (!await page.getByRole('button',{name:'Check answer'}).isDisabled()) throw new Error('Review check must be disabled');
+        if (!await page.getByText(/Position 1 of/).isVisible() || !await page.getByText('WHY THIS IS DUE').isVisible()) throw new Error('Review context missing');
+      }
       const name = `${state}-${width}.png`;
       const png = await page.screenshot({fullPage:true});
       await writeFile(new URL(name,output),png);

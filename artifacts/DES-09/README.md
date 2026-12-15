@@ -59,3 +59,15 @@ and primary action at all four widths. Day 30 remains open alongside the
 separate Edition 17 catch-up action. The capture script now checks the route,
 mission and catch-up controls in addition to bounds. The refreshed captures
 are ready for independent recheck. DES09-R1 remains open until that recheck.
+
+## DES09-R2 correction for recheck
+
+The independent recheck confirmed DES09-R1's route and mission correction.
+DES09-R2 (S2) identified generic pre-release and review compositions. The
+pre-release states now show unavailable route stops and the opening time
+without a playable action. Both due-review states show the transfer prompt,
+queue position, answer options, disabled check, reason and defer action.
+The non-MYT example uses R18's unchanged UTC due instant and New York label;
+its single-item queue is an independent design fixture. Capture assertions
+cover these controls at every width. DES09-R2 remains open for independent
+recheck of the refreshed source and captures.
