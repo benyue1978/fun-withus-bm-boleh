@@ -77,3 +77,11 @@ reproduced all seven node tests and Chromium path captures byte-identically,
 and verified a clean diff. No S1 or S2 findings were recorded. Persistence,
 assistive-technology behavior and learner validation remain outside this
 design prototype's evidence.
+
+Independent subagent reviewer `/root/eng04_finish` also passed exact revision
+`0c15f9e5f468e8bd723fc9c03e300613ea0bacf5`. The reviewer independently ran
+the seven node tests, browser paths, capture hashes and diff check. They verified
+all five UTC/zone starts, guards, release lock, answer and hint branches,
+catch-up, both queue boundaries, defer and offline journal/memory recovery.
+No S1/S2 findings. The simulated storage and assistive-technology limits above
+remain in effect.
