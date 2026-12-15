@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-15",
+  "timezone": "Asia/Shanghai",
+  "fileKey": "cwUY3KdHl2cvPVztpe6Vu7",
+  "sourcePage": "35:119",
+  "nativeStatus": "blocked-unverified",
+  "exportKind": "portable local render of editable SVG correction study",
+  "frames": [
+    {
+      "node": "41:119",
+      "title": "Pre-release / route only",
+      "size": [
+        390,
+        844
+      ],
+      "beforeSha256": "5f26e4238cd9250b3667db1c1a737bd765f6b7937b29e20c85fe5c204faf566c",
+      "svgSha256": "b851e415f075c6ed086b19efa0c9ab30a48fb9ebf475d356ed810c1bfbcc4bed",
+      "pngSha256": "0563ac7500e5ef34a71c5be89171cbb8b5cd276d194b844284826fefc34af39d"
+    },
+    {
+      "node": "49:570",
+      "title": "Pre-release / route explanation",
+      "size": [
+        390,
+        844
+      ],
+      "beforeSha256": "9f22e16699aa7b68b60bb053bdb313549301ec42ddc366e80262d957eecbebad",
+      "svgSha256": "ca3ca3ee42baea5e1437bf45168aae3926a9e8b575a9dd180acab0f82fbe2a65",
+      "pngSha256": "f626eb34103d2e608440edf92affd661029fee4b43f2935daa41b3351f87432e"
+    },
+    {
+      "node": "42:236",
+      "title": "Puzzle / Hint 1 open",
+      "size": [
+        390,
+        844
+      ],
+      "beforeSha256": "98bb446a8c441a1b1a08adfdde9395b9f3c9189eb9c6f511d1692ca03d88468b",
+      "svgSha256": "83b912f8e0b477a3faa9c89bdb3acde6deb0e35ed046c097be149909ee9bf529",
+      "pngSha256": "de9f60fc77b1253c45f1072286a6cc19be591f6dd06836700bb150ada0bc9206"
+    },
+    {
+      "node": "42:269",
+      "title": "Puzzle / Hint 2 open",
+      "size": [
+        390,
+        844
+      ],
+      "beforeSha256": "676ac6461654444908e87b7c578e90207f5dafb8fb4f48d691997be7464a4160",
+      "svgSha256": "2fa32d2e9fb9ba0673641253694c4a2dd6b0a3cacc52d0bf0de351b2a319fb09",
+      "pngSha256": "3c154237bec9a870b56136616d70cff0f62ea23278825b5682f23813d7f49f24"
+    },
+    {
+      "node": "43:558",
+      "title": "Edition complete / saved target / next review",
+      "size": [
+        390,
+        844
+      ],
+      "beforeSha256": "a90688f82c8b83512525c04dc8ee95e6a52d6dbe8734982434424f5faaf12731",
+      "svgSha256": "10f8b689d357f11ab2d32109f2304e52558f178e4dce85160c7b8ae248ef65ae",
+      "pngSha256": "ea585eb4ddc9313bde8cc5b0e0c2891e1a0e8ecd3120496583571d6be2c06a70"
+    },
+    {
+      "node": "44:516",
+      "title": "Today / desktop",
+      "size": [
+        1440,
+        900
+      ],
+      "beforeSha256": "c7fff29c1a0f0843c653deb029660572f964ab2a7e63c2bd14390e57aa8f1703",
+      "svgSha256": "9c5dda6102e2e29d1b0a45e7592637ff4a5ea554e0486c8efc7b7a52fae2bbff",
+      "pngSha256": "b45753875fdf35ffa50c84a298e1077b3be922798d4e229ddf5fa00e601dc0f6"
+    },
+    {
+      "node": "44:541",
+      "title": "Review due / desktop",
+      "size": [
+        1440,
+        900
+      ],
+      "beforeSha256": "23029b8b3892b7652a173bdf2ec7f09387cf3f2a6281ce1117b8294cb817ff55",
+      "svgSha256": "1e21cfbe55f46ea0d5928f84689c31834b7dec9f9124e6e8e23caad3965e29d3",
+      "pngSha256": "17b6b59875c5770d2670085071fffaa4d7579024961fed5778662af844dceb73"
+    }
+  ]
+}

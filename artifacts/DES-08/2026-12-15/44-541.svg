@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+<rect x="0" y="0" width="1440" height="900" rx="0" fill="#EFF7F4" stroke="none"/>
+<text x="40" y="55" font-family="Barlow Condensed" font-size="22" font-weight="700" fill="#112F37">BM Boleh</text>
+<text x="1080" y="53" font-family="Karla" font-size="16" font-weight="700" fill="#112F37">Today</text>
+<text x="1160" y="53" font-family="Karla" font-size="16" font-weight="700" fill="#112F37">Route</text>
+<text x="1240" y="53" font-family="Karla" font-size="16" font-weight="700" fill="#246C79">Review</text>
+<text x="1330" y="53" font-family="Karla" font-size="16" font-weight="700" fill="#112F37">Pocket</text>
+<text x="40" y="134" font-family="Karla" font-size="15" font-weight="700" fill="#246C79">Review due</text>
+<text x="40" y="194" font-family="Barlow Condensed" font-size="44" font-weight="700" fill="#112F37">A word in a new setting</text>
+<text x="40" y="222" font-family="Karla" font-size="17" font-weight="400" fill="#112F37">Tuesday · 9 Feb 2027 · 05:00 MYT · Day 09 / 30</text>
+<rect x="40" y="260" width="690" height="430" rx="16" fill="#FFFDF3" stroke="none"/>
+<text x="72" y="300" font-family="Karla" font-size="15" font-weight="700" fill="#246C79">Position 1 of 5 · 5 due</text>
+<path d="M72 318 L692 318" stroke="#246C79" stroke-width="2" fill="none"/>
+<text x="72" y="357" font-family="Karla" font-size="15" font-weight="700" fill="#246C79">Day 08 · 8 Feb 2027 · transfer practice</text>
+<text x="72" y="400" font-family="Karla" font-size="24" font-weight="700" fill="#112F37">At a snack stall, you want to take a kuih with you for the</text>
+<text x="72" y="427" font-family="Karla" font-size="24" font-weight="700" fill="#112F37">bus. What would you say?</text>
+<text x="72" y="462" font-family="Karla" font-size="15" font-weight="400" fill="#112F37">Choose one reply.</text>
+<rect x="72" y="482" width="620" height="60" rx="12" fill="#FFFDF3" stroke="#246C79"/>
+<text x="88" y="518" font-family="Karla" font-size="17" font-weight="400" fill="#112F37">A     Bungkus, ya.</text>
+<rect x="72" y="550" width="620" height="60" rx="12" fill="#FFFDF3" stroke="#246C79"/>
+<text x="88" y="586" font-family="Karla" font-size="17" font-weight="400" fill="#112F37">B     Makan sini.</text>
+<rect x="72" y="626" width="620" height="52" rx="12" fill="#D8E1DE" stroke="#A9B9B6"/>
+<text x="326" y="659" font-family="Karla" font-size="17" font-weight="700" fill="#465B60">Check answer</text>
+<text x="812" y="300" font-family="Karla" font-size="12" font-weight="700" fill="#246C79">WHY THIS IS DUE</text>
+<text x="812" y="337" font-family="Karla" font-size="17" font-weight="400" fill="#112F37">You saved this target after Day 08. Today’s transfer</text>
+<text x="812" y="359" font-family="Karla" font-size="17" font-weight="400" fill="#112F37">prompt uses a different place and purpose.</text>
+<text x="812" y="420" font-family="Karla" font-size="17" font-weight="700" fill="#112F37">Four prompts follow this one.</text>
+<rect x="780" y="548" width="510" height="52" rx="12" fill="#FFFDF3" stroke="#246C79"/>
+<text x="1035.0" y="581" text-anchor="middle" font-family="Karla" font-size="17" font-weight="700" fill="#246C79">Defer today</text>
+</svg>

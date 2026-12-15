@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-15",
+  "browser": "Chromium 159.0.8154.6",
+  "deviceScaleFactor": 1,
+  "entries": [
+    {
+      "source": "pocket-quest-log.svg",
+      "sourceSha256": "2608f59c4faebd18f886c505f709289727da60ca15daa9a5f7805fb570ea1f8b",
+      "capture": "browser-2026-12-15/pocket-quest-log.png",
+      "captureSha256": "722ffa57daf1366e1bc3653f31532c3f47df82c48f3fc167155223323b630d67",
+      "viewport": [
+        390,
+        844
+      ]
+    },
+    {
+      "source": "pocket-quest-log-selected.svg",
+      "sourceSha256": "b452ab78b348675785ff7062407bdc538d1c84522649620888b769c813956b81",
+      "capture": "browser-2026-12-15/pocket-quest-log-selected.png",
+      "captureSha256": "76ffe063e16ba8c3419a2a62579a29abeb722cd343e157f82a33ed77330f87a0",
+      "viewport": [
+        390,
+        844
+      ]
+    }
+  ]
+}
