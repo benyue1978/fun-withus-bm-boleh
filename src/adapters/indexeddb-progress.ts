@@ -1,4 +1,4 @@
-import { validatePuzzleSession, type PuzzleSession } from "../domain/puzzle-progress";
+import { attemptVariantId, validatePuzzleSession, type PuzzleSession } from "../domain/puzzle-progress";
 import { validateEditionOpen, type EditionOpen } from "../domain/edition-progress";
 import { TIME_ZONE_RULES_VERSION } from "../domain/calendar";
 import { effectiveReviewClock, type ReviewClockV1 } from "../domain/review-scheduling";
@@ -426,11 +426,11 @@ export class IndexedDBProgressRepository implements ProgressRepository, Progress
         const existing = await request<Attempt | undefined>(tx.objectStore("attemptEvents").get(last.id));
         if (existing && action.attempt) same(action.id, canonicalProgressValue(action.attempt), canonicalProgressValue(existing));
         const attempt = action.attempt ?? existing;
-        const response = last.response as { kind?: string; optionId?: string };
+        const variant = attemptVariantId(last.response);
         const phase = session.state.phase === "exited" ? session.state.exitedFrom : session.state.phase;
         if (!attempt || attempt.profileId !== action.profileId || attempt.stepId !== session.state.ref.stepId
           || attempt.contentVersionId !== session.state.ref.pack.contentVersionId || attempt.answeredAt !== last.submittedAtUtc
-          || (response.kind === "situation-register-choice" && attempt.answerVariantId !== response.optionId)
+          || !variant || attempt.answerVariantId !== variant
           || ((phase === "accepted" || phase === "debrief-or-exit") && attempt.outcome !== "correct")
           || (phase === "rejected" && attempt.outcome !== "incorrect")) throw new Error();
       }
