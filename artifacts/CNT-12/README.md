@@ -27,4 +27,4 @@ Source verification requires network access. Set `CNT12_WRITE_SOURCE_REPORT=1` o
 
 ## Limits
 
-The author is `/root/content_ops02` in the content-author role. The runtime did not expose a model run ID. A distinct agent must review language/source, static relationships, time, journey and portable handoff against the exact draft. Candidate inclusion remains blocked. Agent review cannot establish qualified Malay-editor approval, legal rights clearance or learner validation. No learner projection or public release is authorized here.
+The author is `/root/content_ops02` in the content-author role. The runtime did not expose a model run ID. The [independent review](review.json) covers language/source, static relationships, time, journey and portable handoff against the exact draft. CNT12-R1 identified a transfer too close to its original task. The revised transfer requests help lifting a box, and the reviewer verified the fix. Candidate inclusion remains blocked. Agent review cannot establish qualified Malay-editor approval, legal rights clearance or learner validation. No learner projection or public release is authorized here.

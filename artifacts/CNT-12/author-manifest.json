@@ -9,7 +9,7 @@
   "runId": "not-exposed-by-runtime",
   "scope": "Arc 4 editions 22–24 targets, examples, puzzles and first-transfer prompts",
   "schemaVersion": "1.2.0",
-  "status": "agent-review-pending",
+  "status": "agent-reviewed",
   "candidateStatus": "blocked",
   "qualifiedMalayEditor": false,
   "learnerValidation": false,
@@ -286,6 +286,14 @@
     {
       "path": "artifacts/CNT-12/reconcile.mjs",
       "sha256": "518ea9d5ff43a2e7b01bc5abff91750fd3cd592223b09ee84ef0004a23057f57"
+    },
+    {
+      "path": "artifacts/CNT-12/review.json",
+      "sha256": "27c6c6d2835886c1d7d93463812eafc78c7f524d53acd49d328b9d00d5172361"
+    },
+    {
+      "path": "artifacts/CNT-12/verify-review-record.mjs",
+      "sha256": "99220670402fac27ef4145873b456ab102163cd234bdf5c8b6ceab48344a0298"
     }
   ],
   "reviewFindings": [
@@ -293,7 +301,7 @@
       "id": "CNT12-R1",
       "severity": "S2",
       "priorRevision": "dba9baa4c7b89bdb7fe6a3ca4d82fbe57b84cb4c",
-      "disposition": "fixed-awaiting-independent-recheck",
+      "disposition": "fixed-verified",
       "evidence": "Transfer now asks for help lifting a box when the learner has hand pain."
     }
   ],
