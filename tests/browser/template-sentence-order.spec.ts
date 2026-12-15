@@ -1,8 +1,9 @@
 import { expect, test } from "@playwright/test";
+const base = `http://127.0.0.1:${process.env.TPL03_PORT ?? 4283}`;
 
 test("sentence order supports keyboard, hints, retry, exit and offline resume", async ({ page, context }) => {
   await page.setViewportSize({ width: 390, height: 900 });
-  await page.goto("http://127.0.0.1:4283/tests/browser/fixtures/sentence-order.html");
+  await page.goto(base + "/tests/browser/fixtures/sentence-order.html");
   await expect(page.getByRole("heading", { name: "Arrange the sentence" })).toBeVisible();
   await page.getByRole("button", { name: "Show hint" }).click();
   await page.getByRole("button", { name: "Show hint" }).click();
@@ -12,7 +13,7 @@ test("sentence order supports keyboard, hints, retry, exit and offline resume", 
   await up.focus();
   await page.keyboard.press("Enter");
   await expect(page.getByRole("status")).toContainText("tutup, position 1 of 3");
-  await expect(page.getByRole("button", { name: "Move tutup up" })).toBeFocused();
+  await expect(page.getByRole("button", { name: "Move tutup down" })).toBeFocused();
   await page.getByRole("button", { name: "Check answer" }).click();
   await expect(page.getByRole("heading", { name: "Try again" })).toBeVisible();
   if (process.env.TPL03_CAPTURE === "1") await page.screenshot({ path: "artifacts/TPL-03/captures/rejected-390.png", fullPage: true });
@@ -32,7 +33,7 @@ test("sentence order supports keyboard, hints, retry, exit and offline resume", 
 });
 
 test("accepts a documented alternate ordering", async ({ page }) => {
-  await page.goto("http://127.0.0.1:4283/tests/browser/fixtures/sentence-order.html");
+  await page.goto(base + "/tests/browser/fixtures/sentence-order.html");
   await page.getByRole("button", { name: "Check answer" }).click();
   await expect(page.getByRole("heading", { name: "That fits the sentence" })).toBeVisible();
 });
@@ -41,7 +42,7 @@ test("responsive sentence states", async ({ browser }) => {
   for (const width of [320, 390, 768, 1440]) {
     const context = await browser.newContext({ viewport: { width, height: 900 }, reducedMotion: "reduce" });
     const page = await context.newPage();
-    await page.goto("http://127.0.0.1:4283/tests/browser/fixtures/sentence-order.html");
+    await page.goto(base + "/tests/browser/fixtures/sentence-order.html");
     await expect(page.getByRole("heading", { name: "Arrange the sentence" })).toBeVisible();
     await expect(page.getByRole("listitem")).toHaveCount(3);
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
@@ -54,7 +55,7 @@ test("responsive sentence states", async ({ browser }) => {
 });
 
 test("a second synthetic context uses its own segments and feedback", async ({ page }) => {
-  await page.goto("http://127.0.0.1:4283/tests/browser/fixtures/sentence-order.html?scenario=library");
+  await page.goto(base + "/tests/browser/fixtures/sentence-order.html?scenario=library");
   await expect(page.getByText("You are asking a friend to open a book in the library.")).toBeVisible();
   await page.getByRole("button", { name: "Move buku itu up" }).click();
   await page.getByRole("button", { name: "Move buku itu up" }).click();

@@ -1,8 +1,9 @@
 import { useId, useRef, useState } from "react";
 import { initialAttempt, resumeAttempt, transitionAttempt, type AttemptContext, type AttemptEffect, type AttemptState } from "../domain/puzzle-attempt";
+import { typedResponseIdentity } from "../domain/response-evaluator";
 import "./SentenceOrderingPuzzle.css";
 
-type RecordEffect = Extract<AttemptEffect, { kind: "record-attempt" }>;
+type RecordEffect = Extract<AttemptEffect, { kind: "record-attempt" }> & { answerVariantId: string };
 type Props = {
   context: AttemptContext | null;
   projection: unknown;
@@ -108,7 +109,10 @@ function OrderingSession({ context, projection, savedAttempt, createSubmission, 
     submission.current ??= createSubmission();
     const current = transitionAttempt(context, state, { kind: "edit", draft: { kind: "sentence-ordering", orderedItemIds: order } }).state;
     const result = transitionAttempt(context, current, { kind: "submit", ...submission.current });
-    const effect = result.effects.find((e): e is RecordEffect => e.kind === "record-attempt");
+    const recorded = result.effects.find((e): e is Extract<AttemptEffect, { kind: "record-attempt" }> => e.kind === "record-attempt");
+    const identity = recorded ? typedResponseIdentity(recorded.snapshot.response) : null;
+    if (recorded && !identity) { setNotice("We could not identify this order. Try again."); return; }
+    const effect = recorded && identity ? { ...recorded, answerVariantId: identity } : undefined;
     void persist(result.state, effect, () => {
       submission.current = null;
       requestAnimationFrame(() => feedbackHeading.current?.focus());
