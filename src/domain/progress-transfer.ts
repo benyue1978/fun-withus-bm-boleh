@@ -1,6 +1,7 @@
 import schema from "./progress-export.v1.schema.json";
 import { canonicalProgressValue } from "./progress";
 import type { Attempt, LocalAction, SavedTarget } from "./progress";
+import { validatePuzzleSession, type PuzzleSession } from "./puzzle-progress";
 import { replayReviewRecords, type ReviewRecord } from "./review-progress";
 
 export interface ProgressProfile {
@@ -11,15 +12,16 @@ export interface ProgressProfile {
 }
 export interface PortableProgressFile {
   format: "bm-boleh-progress-export";
-  formatVersion: "1.0.0" | "1.1.0";
+  formatVersion: "1.0.0" | "1.1.0" | "1.2.0";
   exportedAt: string;
   profile: ProgressProfile;
   attempts: Attempt[];
   savedTargets: SavedTarget[];
   reviewRecords?: ReviewRecord[];
+  puzzleSessions?: PuzzleSession[];
 }
 export interface TransferEntry {
-  collection: "profile" | "attempts" | "savedTargets" | "reviewRecords";
+  collection: "profile" | "attempts" | "savedTargets" | "reviewRecords" | "puzzleSessions";
   id: string;
   disposition: "addition" | "duplicate" | "update" | "conflict";
   reason?: string;
@@ -78,6 +80,14 @@ function check(rule: Rule, value: unknown, path: string, issues: string[]): void
     }
   }
 }
+
+/** Apply the portable allowlist before any attempt is written to local storage. */
+export function validatePortableAttempt(value: unknown): Attempt {
+  const issues: string[] = [];
+  check((schema as Rule).properties!.attempts.items!, value, "/attempt", issues);
+  if (issues.length) throw new ProgressFileError(issues);
+  return JSON.parse(canonicalProgressValue(value)) as Attempt;
+}
 export function validateProgressFile(input: unknown): PortableProgressFile {
   let value = input;
   if (typeof value === "string") {
@@ -85,8 +95,12 @@ export function validateProgressFile(input: unknown): PortableProgressFile {
   }
   const issues: string[] = [];
   const candidate = value as Partial<PortableProgressFile> | null;
-  if (candidate && candidate.formatVersion === "1.1.0") {
-    const { reviewRecords, ...base } = candidate;
+  if (candidate && (candidate.formatVersion === "1.1.0" || candidate.formatVersion === "1.2.0")) {
+    const { reviewRecords, puzzleSessions, ...base } = candidate;
+    if (candidate.formatVersion === "1.2.0") {
+      if (!Array.isArray(puzzleSessions)) issues.push("/puzzleSessions");
+      else try { puzzleSessions.forEach(validatePuzzleSession); } catch { issues.push("/puzzleSessions"); }
+    } else if (puzzleSessions !== undefined) issues.push("/puzzleSessions");
     if (!Array.isArray(reviewRecords)) issues.push("/reviewRecords");
     else {
       try { replayReviewRecords(reviewRecords, candidate.profile?.id ?? ""); }
@@ -112,6 +126,21 @@ export function validateProgressFile(input: unknown): PortableProgressFile {
     issues.push("/profile/lastObservedNowUtc");
   if (file.reviewRecords?.some(record => record.clock.profileTimezone !== file.profile.reviewTimezone))
     issues.push("/profile/reviewTimezone");
+  if (file.puzzleSessions && (new Set(file.puzzleSessions.map(x => x.id)).size !== file.puzzleSessions.length
+    || file.puzzleSessions.some(x => x.profileId !== file.profile.id))) issues.push("/puzzleSessions/identity");
+  for (const session of file.puzzleSessions ?? []) {
+    if (session.scheduleAnchorUtc && Date.parse(session.scheduleAnchorUtc) > Date.parse(file.profile.lastObservedNowUtc))
+      issues.push("/profile/lastObservedNowUtc");
+    const last = session.state.lastSubmission;
+    if (!last) continue;
+    const attempt = file.attempts.find(x => x.id === last.id);
+    const phase = session.state.phase === "exited" ? session.state.exitedFrom : session.state.phase;
+    const response = last.response as { kind?: string; optionId?: string };
+    if (!attempt || attempt.stepId !== session.state.ref.stepId || attempt.contentVersionId !== session.state.ref.pack.contentVersionId
+      || attempt.answeredAt !== last.submittedAtUtc || (response.kind === "situation-register-choice" && attempt.answerVariantId !== response.optionId)
+      || ((phase === "accepted" || phase === "debrief-or-exit") && attempt.outcome !== "correct")
+      || (phase === "rejected" && attempt.outcome !== "incorrect")) issues.push("/puzzleSessions/submission");
+  }
   if (issues.length) throw new ProgressFileError(issues);
   return JSON.parse(canonicalProgressValue(file)) as PortableProgressFile;
 }
@@ -122,7 +151,7 @@ export function serializeProgressFile(file: PortableProgressFile): string {
 
 export function planProgressImport(
   file: PortableProgressFile, profile: ProgressProfile | undefined, attempts: Attempt[], saved: SavedTarget[],
-  pendingActions: LocalAction[], existingReviews: ReviewRecord[] = [],
+  pendingActions: LocalAction[], existingReviews: ReviewRecord[] = [], existingSessions: PuzzleSession[] = [],
 ): TransferEntry[] {
   const equal = (a: unknown, b: unknown) => canonicalProgressValue(a) === canonicalProgressValue(b);
   const profileConflict = profile && (profile.id !== file.profile.id || profile.createdAt !== file.profile.createdAt
@@ -141,8 +170,10 @@ export function planProgressImport(
     for (const item of incoming) {
       const prior = existing.find(x => x.id === item.id);
       const target = collection === "savedTargets" ? saved.find(x => x.profileId === item.profileId && x.targetId === (item as SavedTarget).targetId) : undefined;
-      const reserved = pendingActions.some(action => (action.kind === kind || (kind === "save-target" && action.kind === "unsave-target")) &&
-        (action.kind === "record-attempt" ? action.attempt.id : action.savedTarget.id) === item.id);
+      const reserved = pendingActions.some(action =>
+        ((action.kind === kind || (kind === "save-target" && action.kind === "unsave-target")) &&
+          (action.kind === "record-attempt" ? action.attempt.id : action.kind === "save-target" || action.kind === "unsave-target" ? action.savedTarget.id : "") === item.id)
+        || (collection === "attempts" && action.kind === "save-puzzle-session" && action.attempt?.id === item.id));
       const pendingTarget = collection === "savedTargets" && pendingActions.some(action =>
         (action.kind === "save-target" || action.kind === "unsave-target") && action.savedTarget.profileId === item.profileId
         && action.savedTarget.targetId === (item as SavedTarget).targetId);
@@ -153,6 +184,21 @@ export function planProgressImport(
       entries.push({ collection, id: item.id, disposition: reason ? "conflict" : prior ? "duplicate" : "addition",
         ...(reason ? { reason } : {}) });
     }
+  }
+  for (const session of file.puzzleSessions ?? []) {
+    const prior = existingSessions.find(x => x.id === session.id);
+    const pending = pendingActions.some(action => action.kind === "save-puzzle-session" && action.session.id === session.id);
+    const submissionId = session.state.lastSubmission?.id;
+    const incomingAttempt = file.attempts.find(x => x.id === submissionId);
+    const existingAttempt = attempts.find(x => x.id === submissionId);
+    const reservedAttempt = pendingActions.some(action => (action.kind === "record-attempt" && action.attempt.id === submissionId)
+      || (action.kind === "save-puzzle-session" && action.attempt?.id === submissionId));
+    const reason = pending ? "Pending local action owns this session"
+      : reservedAttempt ? "Pending local action owns the session submission"
+      : incomingAttempt && existingAttempt && !equal(incomingAttempt, existingAttempt) ? "Session submission conflicts with local history"
+      : prior && !equal(prior, session) ? "Session differs from the local checkpoint" : undefined;
+    entries.push({ collection: "puzzleSessions", id: session.id,
+      disposition: reason ? "conflict" : prior ? "duplicate" : "addition", ...(reason ? { reason } : {}) });
   }
   const incomingReviews = file.reviewRecords ?? [];
   if (incomingReviews.length) {

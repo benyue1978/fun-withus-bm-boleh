@@ -42,7 +42,7 @@ describe("situation puzzle", () => {
     fireEvent.click(screen.getByRole("button", { name: "Check answer" }));
     await screen.findByText("Synthetic accepted feedback for structural testing.");
     fireEvent.click(screen.getByRole("button", { name: "Continue" }));
-    expect(input.onContinue).toHaveBeenCalledWith(expect.objectContaining({ phase: "debrief-or-exit", submissionCount: 2 }));
+    await waitFor(() => expect(input.onContinue).toHaveBeenCalledWith(expect.objectContaining({ phase: "debrief-or-exit", submissionCount: 2 })));
   });
 
   it("rejects mismatched projections and malformed hints before rendering", () => {

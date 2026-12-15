@@ -1,8 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { DueReview, type ReviewProjection } from "./DueReview";
 import { localReviewProfile, reviewSessionStore } from "../learner/review-session";
-import { cachedDevProjection, rememberDevProjection } from "../learner/dev-projection-cache";
-import { openAttemptContext } from "../domain/puzzle-attempt";
+import { loadDevPuzzleBundle, rememberDevProjection } from "../learner/dev-projection-cache";
 import type { ReviewClockV1, ReviewScheduleV1 } from "../domain/review-scheduling";
 
 type Projection = Omit<ReviewProjection, "reviewPrompts"> & {
@@ -32,22 +31,7 @@ export function DevDueReview({ onExit, onPendingChange }: { onExit: () => void; 
   const refresh = useCallback(async (signal?: AbortSignal) => {
     const current = ++generation.current;
     try {
-      let projection: unknown;
-      try {
-        const base = import.meta.env.BASE_URL;
-        const [response, manifestResponse] = await Promise.all([
-          fetch(base + "content/offline-example-v1.json", { signal }),
-          fetch(base + "content/schema/fixtures/v1.2.0/evaluator-manifest.v1.2.0.json", { signal }),
-        ]);
-        if (!response.ok || !manifestResponse.ok) throw new Error("Projection unavailable");
-        const [source, manifest] = await Promise.all([response.json(), manifestResponse.json()]);
-        if (!openAttemptContext(manifest, source, "edition-01-puzzle", "edition-01-step-1"))
-          throw new Error("Projection binding failed");
-        projection = source;
-      } catch (error) {
-        if (signal?.aborted || navigator.onLine || !cachedDevProjection()) throw error;
-        projection = cachedDevProjection();
-      }
+      const { projection } = await loadDevPuzzleBundle(signal);
       if (!isProjection(projection)) throw new Error("Invalid projection");
       rememberDevProjection(projection);
       const { clock, heads } = await reviewSessionStore.load();

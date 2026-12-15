@@ -4,6 +4,9 @@ import { effectiveReviewClock } from "../src/domain/review-scheduling";
 import { validateReviewRecord, type ReviewHead, type ReviewRecord } from "../src/domain/review-progress";
 import type { ProgressProfile } from "../src/domain/progress-transfer";
 import type { LocalAction } from "../src/domain/progress";
+import { readFileSync } from "node:fs";
+import { initialAttempt, openAttemptContext, transitionAttempt } from "../src/domain/puzzle-attempt";
+import { puzzleSessionId, type PuzzleSession } from "../src/domain/puzzle-progress";
 
 const projection: ReviewSourceProjection = {
   contentVersionRef: { id: "version-1" },
@@ -19,6 +22,7 @@ function fixture() {
   let fail = false;
   let sequence = 0;
   const writes: ReviewRecord[] = [];
+  const references: (string | undefined)[] = [];
   const repository = {
     readProfile: async () => profile,
     initializeProfile: async (p: ProgressProfile) => { profile = p; },
@@ -33,8 +37,9 @@ function fixture() {
       return { ...clock, lastObservedNowUtc: profile.lastObservedNowUtc };
     },
     readReviewHeads: async () => head ? [head] : [],
-    recordReview: vi.fn(async (action: { id: string; review: ReviewRecord }) => {
+    recordReview: vi.fn(async (action: { id: string; review: ReviewRecord; puzzleSessionId?: string }) => {
       writes.push(action.review);
+      references.push(action.puzzleSessionId);
       if (fail) { fail = false; return { kind: "memory-only-pending", actionId: action.id }; }
       if (head?.lastEventId !== action.id) head = validateReviewRecord(action.review, head);
       return { kind: "persisted", actionId: action.id };
@@ -42,7 +47,7 @@ function fixture() {
   };
   const store = new ReviewSessionStore(repository as unknown as ConstructorParameters<typeof ReviewSessionStore>[0],
     () => time, () => "id-" + ++sequence);
-  return { store, writes, setTime: (t: string) => { time = t; }, failNext: () => { fail = true; } };
+  return { store, writes, references, setTime: (t: string) => { time = t; }, failNext: () => { fail = true; } };
 }
 
 describe("persisted review session", () => {
@@ -83,5 +88,28 @@ describe("persisted review session", () => {
     });
     expect(f.writes.every(r => r.profileId === localReviewProfile)).toBe(true);
     expect(JSON.stringify(f.writes)).not.toContain("Selamat pagi");
+  });
+
+  it("recovers the first schedule using the accepted checkpoint's original effective day", async () => {
+    const read = (path: string) => JSON.parse(readFileSync(path, "utf8"));
+    const projection = read("public/content/offline-example-v1.json") as ReviewSourceProjection;
+    const manifest = read("content/schema/fixtures/v1.2.0/evaluator-manifest.v1.2.0.json");
+    const context = openAttemptContext(manifest, projection, "edition-01-puzzle", "edition-01-step-1")!;
+    const draft = transitionAttempt(context, initialAttempt(context), { kind: "edit",
+      draft: { kind: "situation-register-choice", optionId: "edition-01-step-1-option-a" } }).state;
+    const accepted = transitionAttempt(context, draft, { kind: "submit", id: "attempt-right",
+      submittedAtUtc: "2027-02-01T15:59:00.000Z" }).state;
+    const source: PuzzleSession = { id: puzzleSessionId(localReviewProfile, accepted.ref), profileId: localReviewProfile,
+      revision: 1, scheduleAnchorUtc: "2027-02-01T16:01:00.000Z", state: accepted };
+    const f = fixture();
+    f.setTime("2027-02-05T00:00:00.000Z");
+    f.failNext();
+    await expect(f.store.schedulePrimary(projection, "edition-01-puzzle", "edition-01-step-1", source)).rejects.toThrow();
+    await f.store.schedulePrimary(projection, "edition-01-puzzle", "edition-01-step-1", source);
+    expect(f.references).toEqual([source.id, source.id]);
+    expect(f.writes[0]).toEqual(f.writes[1]);
+    expect(f.writes[1].event.occurredAtUtc).toBe("2027-02-01T15:59:00.000Z");
+    expect(f.writes[1].event.effectiveNowUtc).toBe("2027-02-01T16:01:00.000Z");
+    expect(f.writes[1].schedule.dueAtUtc).toBe("2027-02-02T21:00:00.000Z");
   });
 });

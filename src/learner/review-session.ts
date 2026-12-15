@@ -2,6 +2,7 @@ import { IndexedDBProgressRepository } from "../adapters/indexeddb-progress";
 import { answerReview, deferReview, firstReviewSchedule, type ReviewClockV1, type ReviewScheduleV1 } from "../domain/review-scheduling";
 import { reviewRecord, type ReviewHead, type ReviewRecord } from "../domain/review-progress";
 import { ActionConflict, canonicalProgressValue, type LocalAction } from "../domain/progress";
+import type { PuzzleSession } from "../domain/puzzle-progress";
 import { matchesReviewModel } from "../domain/review-response";
 export { matchesReviewModel } from "../domain/review-response";
 
@@ -57,10 +58,11 @@ export class ReviewSessionStore {
     return { clock, heads: await this.repository.readReviewHeads(localReviewProfile) };
   }
 
-  private async commit(record: ReviewRecord): Promise<void> {
+  private async commit(record: ReviewRecord, puzzleSessionId?: string): Promise<void> {
     const key = record.schedule.targetId;
     const action = this.pending.get(key) ?? { id: record.id, profileId: localReviewProfile,
-      occurredAt: record.event.occurredAtUtc, kind: "record-review" as const, review: record };
+      occurredAt: record.event.occurredAtUtc, kind: "record-review" as const, review: record,
+      ...(puzzleSessionId ? { puzzleSessionId } : {}) };
     this.pending.set(key, action);
     try {
       const outcome = await this.repository.recordReview(action);
@@ -84,13 +86,15 @@ export class ReviewSessionStore {
   }
 
   /** Schedule the primary target only after the puzzle accepts the step. */
-  async schedulePrimary(projection: Projection, puzzleId: string, stepId: string): Promise<void> {
+  async schedulePrimary(projection: Projection, puzzleId: string, stepId: string, source?: PuzzleSession): Promise<void> {
     const puzzle = projection.puzzles.find(p => p.id === puzzleId);
     const step = puzzle?.steps.find(s => s.id === stepId);
     const edition = projection.editions.find(e => e.puzzleInstanceId === puzzleId);
     if (!step || !edition) throw new Error("Review content unavailable");
     if (await this.retryPending(step.targetId, "scheduled")) return;
-    const { clock, heads } = await this.load();
+    const loaded = await this.load();
+    let clock = loaded.clock;
+    const { heads } = loaded;
     if (heads.some(head => head.targetId === step.targetId)) return;
     const ordinal = projection.editions.findIndex(e => e.id === edition.id) + 1;
     const prompts = projection.reviewPrompts.filter(p => p.targetId === step.targetId
@@ -98,10 +102,21 @@ export class ReviewSessionStore {
     const current = prompts.filter(p => p.introducedByEditionId === edition.id);
     const matches = current.length ? current : prompts;
     if (matches.length !== 1) throw new Error("Review content unavailable");
+    if (source) {
+      const state = source.state;
+      const phase = state.phase === "exited" ? state.exitedFrom : state.phase;
+      if (source.profileId !== localReviewProfile || state.ref.puzzle.id !== puzzleId || state.ref.stepId !== stepId
+        || state.ref.pack.contentVersionId !== projection.contentVersionRef.id
+        || (phase !== "accepted" && phase !== "debrief-or-exit") || !state.lastSubmission || !source.scheduleAnchorUtc)
+        throw new Error("Accepted puzzle checkpoint unavailable");
+      // Recover the effective submission clock even when the schedule is
+      // created on a later day. The adapter validates the referenced checkpoint.
+      clock = { ...clock, nowUtc: state.lastSubmission.submittedAtUtc, lastObservedNowUtc: source.scheduleAnchorUtc };
+    }
     const transition = firstReviewSchedule({ clock, eventId: this.createId(), scheduleId: this.createId(),
       profileId: localReviewProfile, targetId: step.targetId, reviewPromptId: matches[0].id,
       promptContentVersionId: projection.contentVersionRef.id, editionOrdinal: ordinal });
-    await this.commit(reviewRecord(clock, transition, null));
+    await this.commit(reviewRecord(clock, transition, null), source?.id);
   }
 
   async answer(schedule: ReviewScheduleV1, response: string, model: string, assessment?: "correct" | "wrong"): Promise<{ feedback: string }> {

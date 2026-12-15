@@ -1,4 +1,4 @@
 fcaeea7a1c513e4e32dc2111ce67c93ad4c701f0b65e49b9a4c77fd0fa061eaf  src/main.tsx
 4087cfba5bf13cdd6de1ad87b4a903f54ce11a28452cb738110b73cfe5866f33  public/sw.js
 692548dbc0053e5608f4045ddc26d98b621ce9c4f5c28db573775749a3c36f84  tests/browser/offline-recovery.spec.ts
-ee137a03cd0063218f2541ac159d781587e661cd3815318e56d3143a1ad64c28  docs/planning/03-task-backlog.md
+4e91f7aa09aea33b8dec36073a87cb9da0b46a492e858a6069dbd9205c1d9c57  docs/planning/03-task-backlog.md
