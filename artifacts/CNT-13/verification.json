@@ -1,0 +1,37 @@
+{
+  "result": "pass",
+  "draftSha256": "a2a0f8dbed9c91905ce67c5521f7d76a8e940429183b46b8723e68f3214bf4fa",
+  "counts": [
+    {
+      "id": "spark-22",
+      "words": 190,
+      "bodyChecksum": "088a37afa3847636d1565c6cf3034485ad0fd427049087f9e675cdd3a950f6e5"
+    },
+    {
+      "id": "spark-23",
+      "words": 190,
+      "bodyChecksum": "dbc1d4b1bf214c884ea24e8b20dc6be3aac09d3cb3ee6d609c2f617857303594"
+    },
+    {
+      "id": "spark-24",
+      "words": 192,
+      "bodyChecksum": "55217791d920f18e45b3ed03dab2400f3ce1018ca58198117616054cf2cb72d3"
+    }
+  ],
+  "sparks": 3,
+  "highlights": 15,
+  "typedRoutes": 30,
+  "packAudit": {
+    "structuralStatus": "pass",
+    "candidateStatus": "blocked",
+    "errorIds": [
+      "PROV-USAGE-001",
+      "WORDCOUNT-SPARK-001"
+    ],
+    "blockerIds": [
+      "REVIEW-STATUS-001",
+      "RIGHTS-STATUS-001"
+    ],
+    "scope": "Actual CNT-12 graph and CNT-13 Sparks in an otherwise synthetic complete pack. Not a release evaluation."
+  }
+}

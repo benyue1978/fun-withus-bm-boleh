@@ -1,0 +1,124 @@
+{
+  "evidenceLinks": [
+    {
+      "id": "cnt13-evidence-spark-22-pasar",
+      "subjectType": "spark",
+      "subjectId": "spark-22",
+      "sourceId": "cnt12-source-l664903",
+      "locator": "L664903-S1, revision 2347550595",
+      "claim": "Lexical reference for pasar only. Original narrative and usage remain unreviewed."
+    },
+    {
+      "id": "cnt13-evidence-spark-22-baju",
+      "subjectType": "spark",
+      "subjectId": "spark-22",
+      "sourceId": "cnt12-source-l700384",
+      "locator": "L700384-S1, revision 2313996385",
+      "claim": "Lexical reference for baju only. Original narrative and usage remain unreviewed."
+    },
+    {
+      "id": "cnt13-evidence-spark-22-kasut",
+      "subjectType": "spark",
+      "subjectId": "spark-22",
+      "sourceId": "cnt12-source-l310673",
+      "locator": "L310673-S1, revision 2298055952",
+      "claim": "Lexical reference for kasut only. Original narrative and usage remain unreviewed."
+    },
+    {
+      "id": "cnt13-evidence-spark-22-warna",
+      "subjectType": "spark",
+      "subjectId": "spark-22",
+      "sourceId": "cnt12-source-l310572",
+      "locator": "L310572-S1, revision 2388922302",
+      "claim": "Lexical reference for warna only. Original narrative and usage remain unreviewed."
+    },
+    {
+      "id": "cnt13-evidence-spark-22-saiz",
+      "subjectType": "spark",
+      "subjectId": "spark-22",
+      "sourceId": "cnt12-source-l480582",
+      "locator": "L480582-S1, revision 2306007374",
+      "claim": "Lexical reference for saiz only. Original narrative and usage remain unreviewed."
+    },
+    {
+      "id": "cnt13-evidence-spark-23-seluar",
+      "subjectType": "spark",
+      "subjectId": "spark-23",
+      "sourceId": "cnt12-source-l1418413",
+      "locator": "L1418413-S1, revision 2323213280",
+      "claim": "Lexical reference for seluar only. Original narrative and usage remain unreviewed."
+    },
+    {
+      "id": "cnt13-evidence-spark-23-topi",
+      "subjectType": "spark",
+      "subjectId": "spark-23",
+      "sourceId": "cnt12-source-l310532",
+      "locator": "L310532-S1, revision 2300812453",
+      "claim": "Lexical reference for topi only. Original narrative and usage remain unreviewed."
+    },
+    {
+      "id": "cnt13-evidence-spark-23-duit",
+      "subjectType": "spark",
+      "subjectId": "spark-23",
+      "sourceId": "cnt12-source-l1374869",
+      "locator": "L1374869-S1, revision 2311845460",
+      "claim": "Lexical reference for duit only. Original narrative and usage remain unreviewed."
+    },
+    {
+      "id": "cnt13-evidence-spark-23-dompet",
+      "subjectType": "spark",
+      "subjectId": "spark-23",
+      "sourceId": "cnt12-source-l1398778",
+      "locator": "L1398778-S1, revision 2296724201",
+      "claim": "Lexical reference for dompet only. Original narrative and usage remain unreviewed."
+    },
+    {
+      "id": "cnt13-evidence-spark-23-jual",
+      "subjectType": "spark",
+      "subjectId": "spark-23",
+      "sourceId": "cnt12-source-l480583",
+      "locator": "L480583-S1, revision 2351041672",
+      "claim": "Lexical reference for jual only. Original narrative and usage remain unreviewed."
+    },
+    {
+      "id": "cnt13-evidence-spark-24-klinik",
+      "subjectType": "spark",
+      "subjectId": "spark-24",
+      "sourceId": "cnt12-source-l483510",
+      "locator": "L483510-S1, revision 2330767321",
+      "claim": "Lexical reference for klinik only. Original narrative and usage remain unreviewed."
+    },
+    {
+      "id": "cnt13-evidence-spark-24-doktor",
+      "subjectType": "spark",
+      "subjectId": "spark-24",
+      "sourceId": "cnt12-source-l618711",
+      "locator": "L618711-S1, revision 2383007170",
+      "claim": "Lexical reference for doktor only. Original narrative and usage remain unreviewed."
+    },
+    {
+      "id": "cnt13-evidence-spark-24-ubat",
+      "subjectType": "spark",
+      "subjectId": "spark-24",
+      "sourceId": "cnt12-source-l310891",
+      "locator": "L310891-S1, revision 2296782981",
+      "claim": "Lexical reference for ubat only. Original narrative and usage remain unreviewed."
+    },
+    {
+      "id": "cnt13-evidence-spark-24-sakit",
+      "subjectType": "spark",
+      "subjectId": "spark-24",
+      "sourceId": "cnt12-source-l184620",
+      "locator": "L184620-S1, revision 2424392069",
+      "claim": "Lexical reference for sakit only. Original narrative and usage remain unreviewed."
+    },
+    {
+      "id": "cnt13-evidence-spark-24-hospital",
+      "subjectType": "spark",
+      "subjectId": "spark-24",
+      "sourceId": "cnt12-source-l481484",
+      "locator": "L481484-S1, revision 2447367834",
+      "claim": "Lexical reference for hospital only. Original narrative and usage remain unreviewed."
+    }
+  ]
+}
