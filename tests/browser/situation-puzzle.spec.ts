@@ -60,6 +60,29 @@ test("situation puzzle reflows at narrow and desktop widths", async ({ page }) =
   }
 });
 
+test("radio focus survives an in-flight checkpoint and supports arrow navigation", async ({ page }) => {
+  await page.goto("http://127.0.0.1:4174/tests/browser/fixtures/situation-puzzle.html?hold=1");
+  const radios = page.getByRole("radio");
+  await radios.first().focus();
+  await page.keyboard.press("Space");
+  await expect(page.getByRole("status")).toHaveText("Saving progress.");
+  await expect(radios.first()).toBeFocused();
+  if (process.env.FIX01_CAPTURE === "1") {
+    await mkdir("artifacts/FIX-01/captures", { recursive: true });
+    for (const width of [320, 390, 768, 1440]) {
+      await page.setViewportSize({ width, height: 900 });
+      await page.evaluate(() => document.fonts.ready);
+      await page.screenshot({ path: `artifacts/FIX-01/captures/focus-${width}.png`, fullPage: true });
+    }
+  }
+  await page.evaluate(() => window.dispatchEvent(new Event("release-checkpoint")));
+  await expect(page.getByRole("button", { name: "Check answer" })).toBeEnabled();
+  await page.keyboard.press("ArrowRight");
+  await expect(radios.nth(1)).toBeChecked();
+  await expect(radios.nth(1)).toBeFocused();
+  await page.evaluate(() => window.dispatchEvent(new Event("release-checkpoint")));
+});
+
 test("alternate accepted reply uses its routed feedback", async ({ page }) => {
   await page.goto("http://127.0.0.1:4174/tests/browser/fixtures/situation-puzzle.html");
   await page.getByRole("radio", { name: /C. Bungkus/ }).check();
