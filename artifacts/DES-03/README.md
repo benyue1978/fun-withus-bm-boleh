@@ -98,3 +98,5 @@ Figma documents the [Starter MCP limits](https://developers.figma.com/docs/figma
 ## Review comment disposition
 
 The importer now specifies UTF-8 for text reads and writes. The Figma handoff links to the accepted learner journey map. The earlier scoped review and the later browser observation remain recorded separately; the updated evidence awaits independent recheck.
+
+The importer also accepts numbered PNG members at the ZIP root and in nested folders. The review finding about skipped root members was fixed by matching each member basename. Run `python3 artifacts/DES-03/test-import-figma-export.py` to check both layouts.

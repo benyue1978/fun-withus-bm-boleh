@@ -29,7 +29,7 @@ def main():
     records = {}
     with zipfile.ZipFile(sys.argv[1]) as archive:
         for item in archive.infolist():
-            match = re.search(r'/(\d{2}) ', item.filename)
+            match = re.match(r'(\d{2}) ', item.filename.rsplit('/', 1)[-1])
             if not match or not item.filename.lower().endswith('.png'):
                 continue
             number = int(match.group(1))
