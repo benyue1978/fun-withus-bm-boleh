@@ -1,0 +1,122 @@
+{
+  "result": "pass",
+  "sourceRevision": "2b31e4868f26f852caa08d35bef59ccc7f570060",
+  "fixture": {
+    "path": "content/schema/fixtures/v1.2.0/valid-complete-pack.json",
+    "sha256": "69eff23c308a56525e4fd12974f0988148a58f80002ff6e299f6fc5179763165"
+  },
+  "projectionSha256": "6d7054aac0ea49936f2bcc964a8d18434f60cdaa5990071b2416d5d0fef5d9e7",
+  "positive": "Source and generated projection pass v1.2 schemas; structural audit passes with candidate blocked.",
+  "negative": "Unknown source and projection actor fields rejected; top-level source metadata omitted by projection.",
+  "bundle": {
+    "label": "main-default",
+    "projection": null,
+    "assets": [
+      {
+        "path": "assets/index-CHxVDa9y.js",
+        "sha256": "97eb0deaeca208e6813c0653346b59b61d1d1ce5d9dfce2f23299d3c0a5fbad5"
+      },
+      {
+        "path": "assets/index-D5y_43pq.css",
+        "sha256": "5333a68e7fadb35b85e16ce48237b03d43b27221637a38a45d416b6a84283009"
+      },
+      {
+        "path": "assets/JourneyDueReview-3AmvtD4K.js",
+        "sha256": "86fb5948e3d0d194ee2a51d4d47657978f3943c79581170de578f3ce36cff32f"
+      },
+      {
+        "path": "assets/JourneyDueReview-CqZNLp1P.css",
+        "sha256": "e9771f10645b8f31c59caa0116e78275034eac0549353d6efd77569fba079cd6"
+      },
+      {
+        "path": "assets/JourneyEditionPlayer-Bt5-a0WK.css",
+        "sha256": "f8055ffa97c27d60637d7e22d1c55a5fcf72c3c538bfda0e6d02970f9be83e37"
+      },
+      {
+        "path": "assets/JourneyEditionPlayer-D8pIw9ar.js",
+        "sha256": "1f61f86a81e18ac15a14a28b2de81c60f978a04699703dde519d1c5f1ed6062d"
+      },
+      {
+        "path": "assets/JourneyEditionSpark-CRKbDak2.css",
+        "sha256": "a21f4e0307bc3b9f37353d4419d11f56b03f10e7d868ed9b4fa0858d8982d94c"
+      },
+      {
+        "path": "assets/JourneyEditionSpark-D_DHoaxd.js",
+        "sha256": "c781323831b03550ce7c2e2010793c08986d632fd1d842c9f4b01b5d840e48ac"
+      },
+      {
+        "path": "content/offline-example-v1.json",
+        "sha256": "ddff58a4faec0fe52e2513106f766e2f720c6229a5a29c1bebb833d8612970b6"
+      },
+      {
+        "path": "content/smoke-pack/smoke-pack-1.json",
+        "sha256": "bc91ff0d8d17fcb820be79cea5d2c94e9ade75b432cdbeb25cb9d219f937c319"
+      },
+      {
+        "path": "content/smoke-pack.v1.json",
+        "sha256": "bc91ff0d8d17fcb820be79cea5d2c94e9ade75b432cdbeb25cb9d219f937c319"
+      },
+      {
+        "path": "fonts/barlowcondensed/BarlowCondensed-Bold.ttf",
+        "sha256": "e476562ec9c1e16cf16475895b511f08c804f438cc9a9f80a44ea50a0eeb5b65"
+      },
+      {
+        "path": "fonts/barlowcondensed/BarlowCondensed-SemiBold.ttf",
+        "sha256": "7b619d14bc2327509a9ef32b0890f709626f7ecc9ff61191c2a4314c5499d2d9"
+      },
+      {
+        "path": "fonts/barlowcondensed/METADATA.pb",
+        "sha256": "98a3536f4249221471a88fa1c8459aaf6ed9981f2c6c410137687c765e53859e"
+      },
+      {
+        "path": "fonts/barlowcondensed/OFL.txt",
+        "sha256": "186d750eb496a4c17a76385f82be6aea2ac1cf2de074a811d63786cf374ea73f"
+      },
+      {
+        "path": "fonts/barlowcondensed/upstream_info.md",
+        "sha256": "e6bcea06bdd3499cc37368c8647adbedb070af4ac79a1adf95ce1bc653dd3c08"
+      },
+      {
+        "path": "fonts/fonts.css",
+        "sha256": "1d397f217c6c2460a832d6b153c80aacf81117dcb5eed473ae5ff2784af47e87"
+      },
+      {
+        "path": "fonts/karla/Karla[wght].ttf",
+        "sha256": "ed3ca4cd9bdd899c543927c30bf5ff50706b24b3f2b7328e64b25f7d2a9d23dc"
+      },
+      {
+        "path": "fonts/karla/METADATA.pb",
+        "sha256": "6bf0bf977bd80e6d6655a302450bd4fc566857b577f056db4d8d054bbc7c67dd"
+      },
+      {
+        "path": "fonts/karla/OFL.txt",
+        "sha256": "edf2c840acb9570fe02f40721126aa0da4e4011a0030cc6dce30780569f609b6"
+      },
+      {
+        "path": "fonts/karla/upstream_info.md",
+        "sha256": "efdf6f9407c52a5c425117ee5d19dfe2400f072e516f9bfc047442b7bf453c57"
+      },
+      {
+        "path": "icons/app-icon.svg",
+        "sha256": "8960045b36a8317e515fce17ac8d1d163c0986cb3724e852459cfd11c2cfab21"
+      },
+      {
+        "path": "index.html",
+        "sha256": "82272d2e59806d88b5c66b9daf0e067cca884d9e74ff7dff8da5088c0d9871c1"
+      },
+      {
+        "path": "manifest.webmanifest",
+        "sha256": "d8dc48c2d44f072620cee99a67428951f8cfce1a5c4f7c071f96ab3489bc7c96"
+      },
+      {
+        "path": "offline-manifest.json",
+        "sha256": "ecca050bc3ff54937b2acc8fb3b586773aba22038964c846434b4914cbd6f20f"
+      },
+      {
+        "path": "sw.js",
+        "sha256": "ab51e47387455021c9cf72abba7aeb436eda0a4c608c2e1cf096ce308d6f90e9"
+      }
+    ]
+  },
+  "limits": "Static marker and schema checks do not prove arbitrary data is safe. Evaluator routes are shipped as designed; they must stay out of learner DOM."
+}

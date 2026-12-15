@@ -1,0 +1,140 @@
+{
+  "result": "pass",
+  "sourceRevision": "2b31e4868f26f852caa08d35bef59ccc7f570060",
+  "mode": "synthetic-development",
+  "templates": 4,
+  "completedSteps": 20,
+  "observations": [
+    {
+      "state": "today-day10",
+      "domTextSha256": "e3c65bd4dcab37e7ce33ae688eefe6c4eefb5adb64c1eee6925f6add71dba00e",
+      "accessibilitySha256": "1b38f0dfd08714fed83af66cdcec60d7203db1156806d24af47b618e9ff15279"
+    },
+    {
+      "state": "edition-01-start",
+      "domTextSha256": "e7bf9e34078b7376c4ecd2facd6b34d5432c8fa7a96dbaa6e2d7547baf594fd4",
+      "accessibilitySha256": "3c76a9db879a5bb3e37a19fe3dc284a86ad05e994fe27e57730fcfad893c025c"
+    },
+    {
+      "state": "edition-01-hints",
+      "domTextSha256": "04ca55fd147e998ae115f9e617730e07440f9ff9f83cdee87a801b573250e8db",
+      "accessibilitySha256": "4d320683c3ca34e1ad8f14028199b5874faf7c34b7f24dac3e6c98e5ac98e293"
+    },
+    {
+      "state": "edition-01-rejected",
+      "domTextSha256": "c1ee1e2043d7d60f1b8befc61a2aa7303d82ed1543cccd18ddedb44cf50abdc7",
+      "accessibilitySha256": "3b97d178c9001f6ade03a96284dffe66fc60fda70f1cf54932ac701202b64c10"
+    },
+    {
+      "state": "edition-01-archive",
+      "domTextSha256": "4679cfb9c6965c67ac4a5a9553ad6ee49ce10172a115b73d66d31c2f394b268d",
+      "accessibilitySha256": "17e5cac366a9413489ace9e25a3e4656e7a4b306cab70cc9b2df7e151a623b3c"
+    },
+    {
+      "state": "edition-01-accepted",
+      "domTextSha256": "2416d67a6b9b65fc6d0cbf8012fe8898522f3ace828c798ac0a50c13dd9d0c49",
+      "accessibilitySha256": "02f28613214e2c66b303578e9728d22e222c9b3719a63cb05bef6700f78e9bd0"
+    },
+    {
+      "state": "edition-01-finished",
+      "domTextSha256": "87317445ed7359498331a09d3207c38f4d9e86a2efb559806411caf8c3623557",
+      "accessibilitySha256": "28a723740961c444f637caa22d7f817cab5722977d4cac3b6d1666cc5d2d8a34"
+    },
+    {
+      "state": "edition-02-start",
+      "domTextSha256": "31e61889cf2cb68bc125a61f0ecf278eabbde30b3e19cee3053c7a5baf44062f",
+      "accessibilitySha256": "9bed1f1910e7f22d9af94447a50bc76dec7356887d9fafdecf5ae5230c30407e"
+    },
+    {
+      "state": "edition-02-hints",
+      "domTextSha256": "524fe63bf4d3b1af5f2c82a0d97c8c0fffd036b4adfa33504408e5bfecabc06b",
+      "accessibilitySha256": "0019790a4cc0f2871a3125b19f97bf33991a6512b1d7f6ba281c60396221f01c"
+    },
+    {
+      "state": "edition-02-rejected",
+      "domTextSha256": "44a9c912ec0b8c3304be4000ade3ba1d890d21e5771436bf1becc07edb193985",
+      "accessibilitySha256": "ef2144df2e1120134c7d82373062762cdfe662c2b337aade016c246535b1f83b"
+    },
+    {
+      "state": "edition-02-archive",
+      "domTextSha256": "44f3cde2e4282154a572937d7dbe85cf012279a08b4e5955b654410b3fe5b305",
+      "accessibilitySha256": "0af850165b45abfb6f5f304869a8eb0b9af708d942c993741a7520690e9c0489"
+    },
+    {
+      "state": "edition-02-accepted",
+      "domTextSha256": "7093198511a6c219265383093b3587114f5a564557e92df80cb37574043b2000",
+      "accessibilitySha256": "e346387ec547a7f4ddf1fe0ef2de12a82a051225b5ff856e3323422a2f121c3b"
+    },
+    {
+      "state": "edition-02-finished",
+      "domTextSha256": "3c483b6102ee7b99ba5df8912979716d80421881829a4400dd56e12a3adc9dc3",
+      "accessibilitySha256": "3c6be8ff63c703b269829050e2dc83d5712232228db96d92744d8736e17dd121"
+    },
+    {
+      "state": "edition-03-start",
+      "domTextSha256": "d524088fd252dce4ad9340b1249b43c82fc6126a9147ebad058d595ac58870a0",
+      "accessibilitySha256": "ee5dc0c089769f51fc972aabda725ee71016368ee6e5bee8bed6eec7f924821a"
+    },
+    {
+      "state": "edition-03-hints",
+      "domTextSha256": "1331c6124fd2b39085bb192a813b44a4d5d18c2a3780438db56fc1e42afb6f47",
+      "accessibilitySha256": "bf89f14d8f90efce307907ac06d39f55ce774aa18908f0250e7f877f87ad8fea"
+    },
+    {
+      "state": "edition-03-rejected",
+      "domTextSha256": "b6a0ce83e0d1e5a530826d3f11a8e3bba3a63fd56dbf2bd57c1b1ba22000800a",
+      "accessibilitySha256": "5204108c6cd913233a8da205676eaa796dfe69b97e218ce9635c3ccddcf1b59f"
+    },
+    {
+      "state": "edition-03-archive",
+      "domTextSha256": "ff5327052ce759bc8801d950abf2745fed8a0a61766dc1a4662a2f2557d701a0",
+      "accessibilitySha256": "27638757e50dd2c6da857ed0051def572e56703ea076332c8040251dc8956c95"
+    },
+    {
+      "state": "edition-03-accepted",
+      "domTextSha256": "58e2523a7f4853ae26888bba3bf310e90691ce77e4a718bc74e3547a7d184cea",
+      "accessibilitySha256": "0613505fbdb1d1df5eaeb9665e828e12fcb65aae08a75aac322b35b1140b2dcf"
+    },
+    {
+      "state": "edition-03-finished",
+      "domTextSha256": "fe1a2e398bf2e5a571998407ba08ae6d45df6e84e745bce2c2e3f818ee9cc8af",
+      "accessibilitySha256": "626552cb86190df28b779be4ffaeb46812742588475ca2dd016e60dc3c4debda"
+    },
+    {
+      "state": "edition-04-start",
+      "domTextSha256": "974c57b0d7290e8631d73f057292a56f96fff25a23397d52ed7ca45540d14cae",
+      "accessibilitySha256": "e12a690df3c1749209d1568232fced7e2e88656c3bddf620bf34ef9f1e8f2be8"
+    },
+    {
+      "state": "edition-04-hints",
+      "domTextSha256": "4d928d8ef3c2f61ce582622dd116f38c6f3a739bedfce0cfba503a0a12d7d3a3",
+      "accessibilitySha256": "8cabce9ccd837687d3f3ffdace6abc45ccbceeca00fc5a23bbb5afd8bf949977"
+    },
+    {
+      "state": "edition-04-rejected",
+      "domTextSha256": "6ffae959f5267818d08e095ea6698d3167b14b3cae9fbb1f8554ecf54255ed48",
+      "accessibilitySha256": "a6f6334420bbf3a552d041470bf3819120bb4a3608d1b967bf7fc375b64f0906"
+    },
+    {
+      "state": "edition-04-archive",
+      "domTextSha256": "0bab4f4f3fdeff55b3ba43a47d8dcb8de583d9314bd406769adfd86398ca0b24",
+      "accessibilitySha256": "4e4b45af93c3b419b318da94110985d76253f40ef018741208814faacb2cae9a"
+    },
+    {
+      "state": "edition-04-accepted",
+      "domTextSha256": "4e9790d578ffbf67a681991a6b1c383b80b57b8282b252c86554527948dcb5c3",
+      "accessibilitySha256": "48d51c4015b07619521d45ce703dfede3e07c6c4ae818b7f48a82e63e61ac99c"
+    },
+    {
+      "state": "edition-04-finished",
+      "domTextSha256": "071d991e78ac685e861d87c5ab26eb10c5b484a3e45b7dd7f2b24b0bcb2e6ec0",
+      "accessibilitySha256": "830e21f081fbe9e25faa1d8b1ef8ffc5319ae7b0dfd4127f593129eed5c2d549"
+    },
+    {
+      "state": "archive-story",
+      "domTextSha256": "91a3c2affe95c04d1bd192c2cb6cdfd8362386ae35d6a7471d3206d74845db83",
+      "accessibilitySha256": "2ed7cc7e5c49e05e4bb31516692df082c2b490d960820099c3fcc70eb7c0f62f"
+    }
+  ],
+  "scope": "Chromium DOM and Playwright accessibility snapshots, synthetic journey; no real assistive technology session."
+}
