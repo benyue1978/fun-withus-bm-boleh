@@ -399,3 +399,21 @@ The flow uses portable agent skills and GitHub Issue/artifact handoffs. Pull-req
 ## Design acceptance without Figma — DES-12
 
 Issue #75 changes future design acceptance to the versioned repository sources and reproducible browser evidence described in [Design handoff](../design/DESIGN_HANDOFF.md). Existing Figma records remain historical evidence. DES-11 and FONT-01 still require independent acceptance before player-facing implementation. This decision does not certify the existing prototype or establish learner preference. The DES-12 review and verification are recorded in [its acceptance packet](../../artifacts/DES-12/README.md).
+
+## 23. DES-11 final five-lens handoff — 2026-12-15
+
+**Candidate packet:** [artifacts/DES-11/README.md](../../artifacts/DES-11/README.md) and [source-manifest.json](../../artifacts/DES-11/source-manifest.json). It binds the accepted DES-08, DES-09 and DES-10 source revisions, review-record revisions, merge commits, repo-owned design sources and all 50 indexed browser captures.
+
+| Lens | Evidence and finding status |
+|---|---|
+| Static content and relationships | DES-02 fixture IDs/order, DES-08–10 SVG/HTML states and projection boundary reviewed. DES08-N1's former native-sync condition was superseded by DES-12 and independently closed. |
+| Time, release and review | Pre-release boundary, profile-local R18 New York due label, Day 30/R25 backlog, and five-to-four/single-to-empty queues are in the accepted design evidence. DES09-R1/R2 passed independent fixes. |
+| Learner journey and recovery | DES-10 deterministic starts, transitions, tests, capture paths, catch-up and pending-save branches passed independent review. |
+| Production/process handoff | Versioned sources, exact revision and hash index, reproduction commands, independent task reviews and content/learner evidence boundaries are recorded. |
+| Portability/accessibility | Local pinned fonts and glyph/rights records, 320/390/768/1440 captures, contrast pairs, focus and reduced-motion checks are recorded. Real assistive-technology testing is unavailable. |
+
+**Task-level reviews:** DES-08 scoped PASS at 143e745760b3cb5d2258891f147f12ff4aee6fb9, record at 449b0f1b624be0e627e212fdabe9155dc0c42142; DES-09 PASS at 7bf9e2c28551b070fa3db38e5797eb7f1fb3f947, record at 147520d99d2d8af2a0fda051859e3fa1597c15ec; DES-10 PASS at 7b8717141846c94a198785eb194df64590fc038d, with independent subagent PASS on the record-only candidate 0c15f9e5f468e8bd723fc9c03e300613ea0bacf5, records at 52d37ea367dfde0d597380d2135337ce021cc52a. No open S1/S2 finding is recorded across these scopes. DES08-R3 (S3) was addressed in DES-09 responsive typography and margins.
+
+**Nonblocking handoff finding:** DES11-R1 (S3) records that Issue #11 names docs/design/UI_CONCEPTS.md and docs/design/SUBTITLE_STAGE_EXPERIENCE.md, which are absent from this checkout. DES-11 records the current root DESIGN.md, MVP_GAME_UI_CONCEPTS.md and journey contract as the sources used. Independent confirmation is pending.
+
+**Final review status:** pending. An independent five-lens reviewer must inspect this DES-11 candidate and append the exact revision, findings, dispositions, fixes and rechecks. This entry does not claim final acceptance, qualified Malay/editor review, rights clearance for learner content, learner preference, runtime behavior or launch readiness. FONT-01 remains a separate gate.

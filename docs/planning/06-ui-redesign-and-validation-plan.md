@@ -34,6 +34,10 @@
 
 ## 实施门槛和分阶段并行
 
+### 当前任务证据快照（2026-12-15）
+
+DES-08 PR #72、DES-09 PR #86 和 DES-10 PR #89 已合并。三个 task packet 分别记录了独立 source review 和复查 finding。DES-11 当前候选五视角 handoff 在 [`artifacts/DES-11/`](../../artifacts/DES-11/README.md)；最终独立审查待完成。该包不替代 FONT-01 独立 gate，也不授权玩家界面实现或 launch。
+
 1. REPO-02 可以先交付中性构建/浏览器 smoke shell；它不是已批准的游戏 UI，不得以此宣称设计完成。
 2. ARC-04、VS-04 等不依赖视觉定稿的存储/领域工作可并行推进；所有玩家可见的 VS-01/02/05、模板 UI 和 journey 页面必须依赖 DES-11 与 FONT-01。
 3. DES-08→DES-09→DES-10→DES-11 是 UI 签收链。任何阻断性 S1/S2 问题未关闭，或仓库源码与浏览器证据无法复现，都会阻断最终设计 handoff 和游戏界面实现。

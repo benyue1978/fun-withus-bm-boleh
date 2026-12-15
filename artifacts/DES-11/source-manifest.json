@@ -1,0 +1,224 @@
+{
+  "reviewedOn": "2026-12-15",
+  "authority": "Repository sources and reproducible browser captures under DES-12",
+  "tasks": [
+    {
+      "id": "DES-08",
+      "sourceRevision": "143e745760b3cb5d2258891f147f12ff4aee6fb9",
+      "reviewRecordRevision": "449b0f1b624be0e627e212fdabe9155dc0c42142",
+      "mergeCommit": "0be9bf5bad96924623b5f6a9997cf64947120f1e"
+    },
+    {
+      "id": "DES-09",
+      "sourceRevision": "7bf9e2c28551b070fa3db38e5797eb7f1fb3f947",
+      "reviewRecordRevision": "147520d99d2d8af2a0fda051859e3fa1597c15ec",
+      "mergeCommit": "ce7ca17126d6eb65bc3190b3d785be606b69af0e"
+    },
+    {
+      "id": "DES-10",
+      "sourceRevision": "7b8717141846c94a198785eb194df64590fc038d",
+      "reviewRecordRevision": "52d37ea367dfde0d597380d2135337ce021cc52a",
+      "mergeCommit": "69890578493dfcafa58224132180dd5fe9f69025"
+    }
+  ],
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "gitBlob": "c851009d28be21abc5208d02697b79cb6c629f08",
+      "sha256": "212f2561e5064a2298254e698a332cff60f5bb834e68943597e0d88f3b1d1e9a",
+      "bytes": 12817
+    },
+    {
+      "path": "docs/design/MVP_GAME_UI_CONCEPTS.md",
+      "gitBlob": "2493913e11a03ad9ba58a167b01aeda0c4ca014e",
+      "sha256": "47394613c0db55c41f00e80862ae82646e4d6b51682054bb76c8c96be3948e48",
+      "bytes": 36477
+    },
+    {
+      "path": "docs/design/UX_REDESIGN_AND_LEARNER_JOURNEY.md",
+      "gitBlob": "7cbcc39f920a083b3d08aff12692a7bc879b6063",
+      "sha256": "02e5ee1e51bde319cfb7386df0e22e45b33c3cf45db61a0a0bdecb42952dd758",
+      "bytes": 19950
+    },
+    {
+      "path": "docs/design/DESIGN_HANDOFF.md",
+      "gitBlob": "213954d540882b4e6dcf98320906b1f1c13384f9",
+      "sha256": "40a9f09fcbf5efbd87e8640c848040219716a6207299ed15a80082ccad9ff73b",
+      "bytes": 4384
+    },
+    {
+      "path": "docs/design/ui-design-tokens.json",
+      "gitBlob": "2a2f94349786ddc94b969cd1630855895daef4bf",
+      "sha256": "5bacdb8e1f0dcdcc32c10c6f0c58b9619e815d22f76e6f9f726613912a614190",
+      "bytes": 5473
+    },
+    {
+      "path": "docs/architecture/review-v1.md",
+      "gitBlob": "5e725c412b4c154f6739ba535dd1fa2ebc44823b",
+      "sha256": "8a67d88b7246a189aef33f2fffc4419ed25ff12f591cfc8ae3108d9da59154c2",
+      "bytes": 15942
+    },
+    {
+      "path": "docs/architecture/accessibility-state-contract.md",
+      "gitBlob": "c7d2c896e460c1584bef096f46ca48d4f5d4421e",
+      "sha256": "35ba477ee0d3f8f959784d79f4cb0c4c9932273251af55f1a41aed60c46a7c95",
+      "bytes": 12031
+    },
+    {
+      "path": "artifacts/DES-02/day-08-fixture.v1.0.0.json",
+      "gitBlob": "152df7eb73ca261a1e8aa8178993cac655ef52e5",
+      "sha256": "f851a39f71e5ed9abd579b6d439c59e69b7c2f30940f59367a4159c81cb8c673",
+      "bytes": 15038
+    },
+    {
+      "path": "artifacts/FONT-01/manifest.json",
+      "gitBlob": "cb01f51d3add4decf9414c387ffe9d03fe9d3fa1",
+      "sha256": "94da0cc2f34ef233776c7fab6650a730dd737242c1a9e2d98d066fce41640bf4",
+      "bytes": 6034
+    },
+    {
+      "path": "artifacts/FONT-01/glyph-report.json",
+      "gitBlob": "aac8cade5d9b7012c778ffdb5f76bb652ce1e412",
+      "sha256": "9f4a09b947332a8754f2bc0ffeec6fa230c0cc5fc72826564bd341acad39d060",
+      "bytes": 1430
+    },
+    {
+      "path": "public/fonts/fonts.css",
+      "gitBlob": "9a496c8cbee9803e0431cead0cd77211b90f1661",
+      "sha256": "1d397f217c6c2460a832d6b153c80aacf81117dcb5eed473ae5ff2784af47e87",
+      "bytes": 674
+    },
+    {
+      "path": "public/fonts/barlowcondensed/BarlowCondensed-Bold.ttf",
+      "gitBlob": "9e480f467d703009e3abfce290b2ec2b7d24e188",
+      "sha256": "e476562ec9c1e16cf16475895b511f08c804f438cc9a9f80a44ea50a0eeb5b65",
+      "bytes": 109912
+    },
+    {
+      "path": "public/fonts/barlowcondensed/BarlowCondensed-SemiBold.ttf",
+      "gitBlob": "9df66576492bee4bd0559066825472808fa98adc",
+      "sha256": "7b619d14bc2327509a9ef32b0890f709626f7ecc9ff61191c2a4314c5499d2d9",
+      "bytes": 109428
+    },
+    {
+      "path": "public/fonts/barlowcondensed/OFL.txt",
+      "gitBlob": "2f22ba6ca4dbc12145ae40b14c3368f387cba0e2",
+      "sha256": "186d750eb496a4c17a76385f82be6aea2ac1cf2de074a811d63786cf374ea73f",
+      "bytes": 4377
+    },
+    {
+      "path": "public/fonts/karla/Karla[wght].ttf",
+      "gitBlob": "939d29ef1f5aaa6c481dc8a1944d89d389c78ae5",
+      "sha256": "ed3ca4cd9bdd899c543927c30bf5ff50706b24b3f2b7328e64b25f7d2a9d23dc",
+      "bytes": 94016
+    },
+    {
+      "path": "public/fonts/karla/OFL.txt",
+      "gitBlob": "d76ce0e18e7e5aeb52e5c3b5d2ac88c2b5b9d3db",
+      "sha256": "edf2c840acb9570fe02f40721126aa0da4e4011a0030cc6dce30780569f609b6",
+      "bytes": 4384
+    },
+    {
+      "path": "artifacts/DES-08/manifest.json",
+      "gitBlob": "0f88fe8c441f30abc54f4e4a15586abf954e80a6",
+      "sha256": "83a1bafba1982f6858ec8477c03bf894c01665b07280794c745b446a2c1607b1",
+      "bytes": 3015
+    },
+    {
+      "path": "artifacts/DES-08/README.md",
+      "gitBlob": "d88d5a9334c7531d9c5bc236cdca8558dfb454fc",
+      "sha256": "847cdbc5cb2966a66eef3662e2392e84540cb59191caa9ae9bec85020f008d3b",
+      "bytes": 8368
+    },
+    {
+      "path": "artifacts/DES-08/browser-2026-12-15/index.json",
+      "gitBlob": "6d05b2c4d5e49dca5df8498f02d3b35202fb2a9b",
+      "sha256": "db31a6a0614617e67cda5af677d900ce48b9801c271e75310d68a8c41c46599c",
+      "bytes": 2786
+    },
+    {
+      "path": "artifacts/DES-09/README.md",
+      "gitBlob": "f1183d15db340b1e2c4cd1b3823e45ac02311aba",
+      "sha256": "cdb4f7de00c5bb4c3c518d4171f7b8e11515c6b68cc30d14e1b0fddf16f09790",
+      "bytes": 6570
+    },
+    {
+      "path": "artifacts/DES-09/browser-2026-12-15/index.json",
+      "gitBlob": "351d2b5def9861a9c03445c6794644303e487fd9",
+      "sha256": "2b47d2baf9c346811e8884d984575e2d60baf905f51dc7fe718753cac26d4d7c",
+      "bytes": 19700
+    },
+    {
+      "path": "artifacts/DES-09/contrast.json",
+      "gitBlob": "c75fbbb3825f66830ad5ade7656eb49672dfc7fc",
+      "sha256": "f18018f45b8f1c6bacbcad3176caad68f253bf85b96c0cf21822d6999f3e7277",
+      "bytes": 1437
+    },
+    {
+      "path": "artifacts/DES-09/index.html",
+      "gitBlob": "dde840d21aec13bcba35aa4716b9b1a3a29e856b",
+      "sha256": "1f2484a5abd5036391fac288dac92c0c245b58ed7aa6ab203143d032873e2217",
+      "bytes": 311
+    },
+    {
+      "path": "artifacts/DES-09/study.css",
+      "gitBlob": "d3f8cf0a1047ae677d979ab23948fc42044e9e22",
+      "sha256": "643c1cc0e78ce0ec8740bed47eb7f1c893ef385d54568f825342b6897a386462",
+      "bytes": 4609
+    },
+    {
+      "path": "artifacts/DES-09/study.js",
+      "gitBlob": "42cb6af4903b4a74c69c0640be722bd8e0d2d3fb",
+      "sha256": "1af3386511c96606b3c85e121333b1fdd0f7244a455ca6a44ff6b709892739a5",
+      "bytes": 7235
+    },
+    {
+      "path": "artifacts/DES-10/README.md",
+      "gitBlob": "fb39d57a3abb0f80a0348a07e39dffa11333a966",
+      "sha256": "ea36bae60763e56e293e5acaf94bf0687b272f03b0bd2dcdb0be66e345b8dbdc",
+      "bytes": 6158
+    },
+    {
+      "path": "artifacts/DES-10/browser-2026-12-15/index.json",
+      "gitBlob": "7e279f2d38f1457e9a08b530daabd4d6de866eb8",
+      "sha256": "c76d49a0845a7dd5f62f609de6d620d00d3527ebef8ca3e068121ad382359b73",
+      "bytes": 991
+    },
+    {
+      "path": "artifacts/DES-10/machine.js",
+      "gitBlob": "73b3c5b93377a694becb7dfc3b3af4155fd3d82d",
+      "sha256": "4928001c61b3d651c4e0d7caa1559fa9e1f0b3fb82f23de7af9f375b7623b509",
+      "bytes": 3143
+    },
+    {
+      "path": "artifacts/DES-10/prototype.js",
+      "gitBlob": "7f5272bce3e9a4991619ce18ffef7b66e8655eb6",
+      "sha256": "aa99c4183332b54c49c9b21779cf8082316f7c1102c626085892a12b41e67ac8",
+      "bytes": 7519
+    },
+    {
+      "path": "artifacts/DES-10/machine.test.js",
+      "gitBlob": "e3e3901e5136131536c49f8cea311b84778b18b8",
+      "sha256": "5a8684c17e9f68b16f95d6e6c4dbc409a50e74f3775f142b7d2a3ffb132f145a",
+      "bytes": 2463
+    },
+    {
+      "path": "docs/planning/06-ui-redesign-and-validation-plan.md",
+      "gitBlob": "987cd7c37d3a9087cfbd1aad56a1a51bd62083d3",
+      "sha256": "4f66410f9a1a9699b3e409f617847a5eafbf01c465c2b71a6a5feb4c12b75f1b",
+      "bytes": 9764
+    },
+    {
+      "path": "docs/planning/07-mvp-implementation-plan.md",
+      "gitBlob": "6d00f3dfd911d4ed12dbab1deb3765059ac8f7a2",
+      "sha256": "c668c5ff77fca8830b2b28a1d57a697a3d79f11ab0b55d7731df312d38ffb17a",
+      "bytes": 21345
+    },
+    {
+      "path": "docs/planning/05-review-protocol-and-log.md",
+      "gitBlob": "2866af2a25fcd34e7d413a1a7155ad2f7106a7ea",
+      "sha256": "320a74dcc62a37ff155f2d6859755722eac3d755bfa84c040ceca81f421e1dc0",
+      "bytes": 82665
+    }
+  ]
+}
