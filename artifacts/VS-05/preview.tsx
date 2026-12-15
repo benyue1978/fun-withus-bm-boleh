@@ -5,14 +5,25 @@ import { TIME_ZONE_RULES_VERSION } from "../../src/domain/calendar";
 import { answerReview, deferReview, type ReviewClockV1, type ReviewScheduleV1 } from "../../src/domain/review-scheduling";
 
 const params = new URLSearchParams(location.search);
-const projection = await (await fetch("/content/offline-example-v1.json")).json() as ReviewProjection;
+const source = await (await fetch("/content/offline-example-v1.json")).json() as ReviewProjection;
+const scenarios = [
+  "At a snack stall, you want a kuih packed for the bus. What would you say?",
+  "At a station kiosk, you want your drink to take onto the train. What would you say?",
+  "At a market, you need a snack packed for the journey. What would you say?",
+  "At a café, you want to take your order home. What would you say?",
+  "At a food counter, you need your order wrapped for later. What would you say?",
+];
+// Synthetic learner-safe scenarios for the visual study.
+const projection: ReviewProjection = { ...source, contentVersionRef: { id: "vs05-preview-v1" }, reviewPrompts: source.reviewPrompts.map((prompt, index) => ({
+  ...prompt, transferContext: scenarios[index] ?? prompt.transferContext,
+})) };
 const now = params.has("before") ? "2026-01-04T20:59:59Z" : "2026-01-04T21:00:00Z";
 const clock: ReviewClockV1 = { version: "1.0.0", algorithm: "review-v1", nowUtc: now, lastObservedNowUtc: now,
   profileTimezone: "America/New_York", timezoneRulesVersion: TIME_ZONE_RULES_VERSION };
 const initial: ReviewScheduleV1[] = projection.reviewPrompts.slice(0, params.has("single") ? 1 : 5).map((prompt, index) => ({
   version: "1.0.0", algorithm: "review-v1", scheduleId: "schedule-" + index, profileId: "preview",
   targetId: prompt.targetId, reviewPromptId: prompt.id, promptContentVersionId: projection.contentVersionRef.id,
-  editionOrdinal: index + 1, scheduledAtUtc: "2026-01-03T02:00:00Z", stage: 1,
+  editionOrdinal: 1, scheduledAtUtc: "2026-01-03T02:00:00Z", stage: 1,
   dueAtUtc: "2026-01-04T21:00:00Z", deferUntilUtc: null,
 }));
 function Preview() {

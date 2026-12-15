@@ -6,6 +6,7 @@ import "./DueReview.css";
 /** The subset of the validated learner projection used by the review view. */
 export interface ReviewProjection {
   contentVersionRef: { id: string };
+  editions: readonly { id: string }[];
   reviewPrompts: readonly {
     id: string;
     targetId: string;
@@ -66,6 +67,9 @@ function ReviewSession({ schedules, clock, profileId, projection, onAnswer, onDe
   const prompt = matches && matches.length === 1 && item.promptContentVersionId === projection.contentVersionRef.id
     ? matches[0] : undefined;
   const response = draft.scheduleId === item?.scheduleId ? draft.text : "";
+  const introductions = prompt ? projection.editions.flatMap((edition, index) =>
+    edition.id === prompt.introducedByEditionId ? [index + 1] : []) : [];
+  const introduction = introductions.length === 1 ? introductions[0] : null;
   const position = completed.length + 1;
   const total = completed.length + due.length;
   const focusHeading = () => { requestAnimationFrame(() => heading.current?.focus()); };
@@ -112,13 +116,14 @@ function ReviewSession({ schedules, clock, profileId, projection, onAnswer, onDe
       <h1 ref={heading} tabIndex={-1}>No reviews due</h1>
       <p role="status">There are no reviews due right now.</p>
       <button type="button" onClick={onExit}>Back to today</button>
-    </> : !prompt ? <>
+    </> : !prompt || !introduction ? <>
       <h1 ref={heading} tabIndex={-1}>Review unavailable</h1>
       <p role="status">This review’s original content is unavailable. Return to today and try again.</p>
       <button type="button" onClick={onExit}>Back to today</button>
     </> : <>
       <h1 ref={heading} tabIndex={-1}>A word in a new setting</h1>
       <p className="due-review__position">Position {position} of {total} · {due.length} due</p>
+      <div className="due-review__layout">
       <div className="due-review__card">
         <form onSubmit={event => { event.preventDefault(); void act("answered"); }}>
           <p>{prompt.transferContext}</p>
@@ -129,10 +134,11 @@ function ReviewSession({ schedules, clock, profileId, projection, onAnswer, onDe
       </div>
       <aside className="due-review__reason">
         <h2>Why this is due</h2>
-        <p>You practiced this target before. This new situation is ready for another try.</p>
+        <p>You first practiced this word in Day {String(introduction).padStart(2, "0")}. Try it in this new situation.</p>
         <p>Due {localLabel(item.deferUntilUtc ?? item.dueAtUtc, clock)}</p>
         <button type="button" disabled={busy} onClick={() => void act("deferred")}>Defer today</button>
       </aside>
+      </div>
       {error && <p role="alert">{error}</p>}
       {busy && <p role="status">Saving your review…</p>}
       <button type="button" disabled={busy} onClick={onExit}>Back to today</button>

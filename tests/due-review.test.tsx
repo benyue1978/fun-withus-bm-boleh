@@ -17,6 +17,7 @@ const schedules: ReviewScheduleV1[] = [1, 2, 3, 4, 5].map(n => ({
 }));
 const projection: DueReviewProps["projection"] = {
   contentVersionRef: { id: "pack-1" },
+  editions: [{ id: "edition-01" }],
   reviewPrompts: schedules.map(s => ({ id: s.reviewPromptId, targetId: s.targetId,
     transferContext: "New situation " + s.editionOrdinal, introducedByEditionId: "edition-01" })),
 };
@@ -41,6 +42,7 @@ describe("due review", () => {
     const p = props();
     render(<DueReview {...p} />);
     expect(screen.getByText("Position 1 of 5 · 5 due")).toBeVisible();
+    expect(screen.getByText(/first practiced this word in Day 01/)).toBeVisible();
     expect(screen.queryByText("New situation 2")).toBeNull();
     expect(screen.getByRole("button", { name: "Check answer" })).toBeDisabled();
     for (let n = 1; n <= 5; n++) {

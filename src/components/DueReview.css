@@ -63,8 +63,12 @@
 .due-review button:disabled { background: #d8e1de; color: #465b60; border-color: #a9b9b6; cursor: default; }
 .due-review :focus-visible { outline: 3px solid #246c79; outline-offset: 3px; }
 @media (min-width: 56rem) {
-  .due-review__card { max-width: 42rem; }
-  .due-review__reason { max-width: 42rem; }
+  .due-review__layout {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+    gap: 1rem;
+    align-items: start;
+  }
 }
 @media (prefers-reduced-motion: reduce) {
   .due-review *, .due-review *::before, .due-review *::after { scroll-behavior: auto; animation: none; transition: none; }

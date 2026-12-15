@@ -13,13 +13,13 @@ Issue [#85](https://github.com/benyue1978/fun-withus-bm-boleh/issues/85) adds a 
 
 ## Integration
 
-[DueReview](../../src/components/DueReview.tsx) accepts the validated learner projection, versioned schedules, profile ID and an injected review clock. It uses `listDueReviews` for inclusive due boundaries and stable order, and `deferReview` to show the next local availability after confirmation. It displays one transfer context at a time. A missing or mismatched prompt version shows a recovery path.
+[DueReview](../../src/components/DueReview.tsx) accepts the validated learner projection, versioned schedules, profile ID and an injected review clock. It uses `listDueReviews` for inclusive due boundaries and stable order, and `deferReview` to show the next local availability after confirmation. It displays one transfer context at a time and identifies the edition where the word was first practiced. A missing or mismatched prompt version shows a recovery path.
 
 The caller maps the projection's content version ID to `promptContentVersionId`, supplies the observed clock and high-water value, evaluates the reply, and commits the corresponding transition. The answer callback returns learner-facing feedback only after confirmation. The defer callback resolves after confirmation. Both callbacks must reject on an unconfirmed write so the view retains the reply and offers retry. The caller owns event IDs, persistence, deduplication, and updating the schedule list. The view retains the session position through feedback and deferral. The exit callback returns to the caller's Today view.
 
 ## Evidence
 
-The [preview](preview.html) uses the synthetic learner projection and a fixed New York clock at R18's UTC instant. Add `?before` for the second before the boundary or `?single` for the isolated empty transition. The preview simulates answer evaluation and storage. It does not establish language accuracy, real persistence, or production assistive technology behavior.
+The [preview](preview.html) uses a synthetic review projection with representative situations and a fixed New York clock at R18's UTC instant. The preview assigns its own content version to the adapted projection. The learner projection supplies a transfer context and an answer model, with no choice options. The view therefore accepts a free response and passes it to the caller for evaluation. Add `?before` for the second before the boundary or `?single` for the isolated empty transition. The preview simulates answer evaluation and storage. It does not establish language accuracy, real persistence, or production assistive technology behavior.
 
 The [browser index](browser-2026-12-15/index.json) maps captures at 320, 390, 768 and 1440 CSS px to the same first due item. The view uses local pinned fonts, native labeled input and buttons, visible focus, status and error announcements, and reduced motion styles. Browser tests cover keyboard focus, narrow reflow, the boundary, five-to-four, defer and single-to-empty. Real screen reader and device testing remain for ACC-01.
 
@@ -41,4 +41,4 @@ Local checks passed. Unit: 47 Vitest cases plus the Node suite. Browser smoke: 3
 
 ## Independent review
 
-Pending independent journey and accessibility review. The reviewer should check the exact candidate revision, source and capture evidence, boundary and recovery paths, and record findings and dispositions before acceptance.
+VS05-R1 (S2) raised the generic explanation and placeholder situation in the initial captures. The view now resolves the introduction edition from the learner projection and names it in the explanation. The preview uses representative situations and the captures were refreshed. Owner is the VS-05 author. Independent recheck is pending. The reviewer should check the exact candidate revision, source and capture evidence, boundary and recovery paths, and record findings and dispositions before acceptance.
