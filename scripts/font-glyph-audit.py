@@ -9,7 +9,7 @@ from fontTools.ttLib import TTFont
 
 ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = ROOT / "artifacts/FONT-01/manifest.json"
-REPORT = ROOT / "artifacts/FONT-01/glyph-report.json"
+REPORT = ROOT / "artifacts/FONT-102/glyph-report.json"
 FIXTURE = "artifacts/DES-02/day-08-fixture.v1.0.0.json"
 COPY_KEYS = {"text", "label", "scenario", "form", "surfaceText"}
 
