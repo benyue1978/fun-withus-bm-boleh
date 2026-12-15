@@ -1,0 +1,11 @@
+{
+  "status": "pass",
+  "configSha256": "53cc01e100e049fc6342fe4fe59222fbccba125a91fb460316fa5c3ad432ec89",
+  "explicitRoutes": 9,
+  "automaticGitDeployments": false,
+  "scope": "Local configuration model and static build; hosted behavior remains unverified.",
+  "offlineFiles": 23,
+  "manifestSha256": "7bd80a8a41da2a037b02b0e659b34af2dffa155963f8f56cf6d27d9e8eac4a41",
+  "projectionSha256": "476bc70130f83e3b7e87edcbf673737c4b52f457233021d3f8be7cde06f81c70",
+  "evaluatorSha256": "329bc3dab7499676191062b6a509f7191cd0a775c4cbf874f9510e1f2ea67bba"
+}
