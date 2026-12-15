@@ -33,16 +33,9 @@ const transferUrl = browserModule("src/domain/progress-transfer.ts", {
 const adapterUrl = browserModule("src/adapters/indexeddb-progress.ts", {
   "../domain/progress": domainUrl, "../domain/progress-transfer": transferUrl,
 });
-// The evaluator's checksum builder is Node-only. Its response evaluation path is
-// portable and runs unmodified in the browser harness.
-const checksumStubUrl = "data:text/javascript;base64," + Buffer.from(
-  'export function packContentChecksum() { throw new Error("Build-time only"); }'
-).toString("base64");
-const evaluatorUrl = browserModule("scripts/evaluation-manifest.mjs", {
-  "./canonical-content.mjs": checksumStubUrl,
-});
+const responseEvaluatorUrl = browserModule("src/domain/response-evaluator.ts");
 const harnessUrl = browserModule("tests/browser/offline-harness.ts", {
-  "../../scripts/evaluation-manifest.mjs": evaluatorUrl,
+  "../../src/domain/response-evaluator.ts": responseEvaluatorUrl,
 });
 
 async function serveBundle() {

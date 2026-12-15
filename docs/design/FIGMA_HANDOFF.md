@@ -1,5 +1,7 @@
 # Jalan Kata Figma handoff
 
+> Historical evidence only. The current acceptance authority is [Design handoff](DESIGN_HANDOFF.md). Figma is optional and cloud sync is no longer a sign-off gate. Existing frame references remain available for historical comparison.
+
 > **Source inspection — 2026-12-15 (Asia/Shanghai).** The Figma MCP session returned page 35:119, 42 numbered frames/annotations and 10 local components. This confirms the server could read the source at inspection time. The authenticated Chrome editor displayed the same page and 42 named layers and exported frames 13–42. A fresh browser tab initially timed out, then loaded the same named frames and native controls. This corroborates visual source identity at inspection time. DES-08 requires a fresh reopen after corrections. MCP exported the comparison and frames 01–12. See [DES-03 evidence](../../artifacts/DES-03/README.md).
 
 ## Source and decision

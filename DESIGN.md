@@ -1,6 +1,6 @@
 # BM Boleh — Jalan Kata Design System
 
-> **Status:** Proposed visual and interaction baseline for the Figma redesign, not an approved production implementation. The product is an adult-friendly, story-rich Malay learning game for English-reading learners. The UI copy shown in Figma is provisional until a qualified Malay editor reviews it.
+> **Status:** Proposed visual and interaction baseline for the repository design handoff. Production implementation requires the independent DES-11 and FONT-01 gates. The product is an adult-friendly, story-rich Malay learning game for English-reading learners. The proposed UI copy is provisional until a qualified Malay editor reviews it.
 
 ## 1. Visual mood
 
@@ -82,8 +82,8 @@ Keep task surfaces grounded and tactile: clean paper-like surface against a cool
 
 ## 9. Agent prompt and handoff guide
 
-Before implementation, use the exact flow and copy contract in docs/design/UX_REDESIGN_AND_LEARNER_JOURNEY.md and the content IDs/answer model in docs/design/MVP_GAME_UI_CONCEPTS.md. Treat Figma as a visual source; canonical strings, stable IDs, time rules, and behavior live in versioned repository documents and JSON content packs. The MVP is a static client-side PWA; keep sign-in, account, server-sync, and database UI out of the design unless a later product decision adds them. Runtime and deployment boundaries live in [ARCHITECTURE.md](ARCHITECTURE.md).
+Before implementation, use the exact flow and copy contract in docs/design/UX_REDESIGN_AND_LEARNER_JOURNEY.md and the content IDs/answer model in docs/design/MVP_GAME_UI_CONCEPTS.md. Use the editable repository sources and [design handoff](docs/design/DESIGN_HANDOFF.md) for visual acceptance. Canonical strings, stable IDs, time rules, and behavior live in versioned repository documents and JSON content packs. Figma is optional. The MVP is a static client-side PWA; keep sign-in, account, server-sync, and database UI out of the design unless a later product decision adds them. Runtime and deployment boundaries live in [ARCHITECTURE.md](ARCHITECTURE.md).
 
 Build design tokens as semantic CSS custom properties or the chosen platform's equivalent; do not require Tailwind, React, a proprietary component registry, or a Figma-only runtime. If Tailwind v4 is selected later, map only these semantic tokens and explicitly reset unused defaults. Reuse one implementation of route stop, answer choice, button, progress, feedback, and save state. Keep content and scheduling separate from view components.
 
-Use a two-pass workflow: first review information hierarchy, content IDs, layout, and states; then implement. After implementation, capture 320, 390, 768, and 1440 px views, compare them to the approved Figma frames, inspect contrast and focus, and record exact defects/fixes. Recheck the full Today → Puzzle → Feedback → Spark/Save → Review and recovery journey. A screenshot or agent review is not evidence of real learner comprehension or qualified Malay editing.
+Use a two-pass workflow: first review information hierarchy, content IDs, layout, and states; then implement. After implementation, capture 320, 390, 768, and 1440 px views, compare them to the independently accepted repository design sources and reference captures, inspect contrast and focus, and record exact defects/fixes. Recheck the full Today → Puzzle → Feedback → Spark/Save → Review and recovery journey. A screenshot or agent review is not evidence of real learner comprehension or qualified Malay editing.
