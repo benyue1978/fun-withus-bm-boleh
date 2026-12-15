@@ -1,6 +1,6 @@
 # DES-05 — Pocket Quest Log
 
-**Draft.** [Issue #56](https://github.com/benyue1978/fun-withus-bm-boleh/issues/56) requests direction C on the shared Day 08 task. The [editable SVG](pocket-quest-log.svg) and [2026-12-15 render](2026-12-15/pocket-quest-log.png) are the portable design handoff. The native draft is on [page 03](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh?node-id=78-454). The selected frame needs a corrected import and a matching export before acceptance.
+**Draft — repository evidence ready for independent review.** [Issue #56](https://github.com/benyue1978/fun-withus-bm-boleh/issues/56) requests direction C on the shared Day 08 task. The [editable SVG](pocket-quest-log.svg) and [2026-12-15 render](2026-12-15/pocket-quest-log.png) are the portable design handoff. The native draft is on [page 03](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh?node-id=78-454). Historical native findings are retained below. DES-12 makes repository source and browser captures the acceptance authority.
 
 ## Reference and comparison
 
@@ -20,7 +20,7 @@ C gives the situation and later phrase notes a natural place in the same visual 
 
 The stable target is `lex-bm-bungkus-001` within `edition-08-puzzle-01-step-01`. Selecting a choice precedes checking it. Hints open in order and preserve the selection. Feedback follows submission and supports retry or continuation. The Spark is a sibling destination after the puzzle. Saving a target references the same ID and is shown as saved only after acknowledgement. A pending or failed write needs a truthful retry or resume state. The later snack-stall transfer prompt has no verified answer model. These are design handoff requirements, with runtime behavior still to be verified.
 
-The step line represents position in the puzzle, not elapsed time or a release countdown. The fixture date is 2027-02-08 in Asia/Kuala_Lumpur. A changed fixture or content version requires a fresh comparison and review. The SVG uses live text and separately grouped vector shapes. Font fallback may alter line breaks. The native draft uses grouped editable layers. The default heading was inspected as a Text layer using Barlow Condensed. Other text layers and native export still need verification before acceptance.
+The step line represents position in the puzzle, not elapsed time or a release countdown. The fixture date is 2027-02-08 in Asia/Kuala_Lumpur. A changed fixture or content version requires a fresh comparison and review. The SVG uses live text and separately grouped vector shapes. Font fallback may alter line breaks. The native draft uses grouped editable layers. The default heading was inspected as a Text layer using Barlow Condensed. Other text layers and native export were unverified at that time. Native verification is optional under DES-12.
 
 ## Reproduce
 
@@ -42,14 +42,14 @@ The dated PNGs were rendered locally from the SVGs with rsvg-convert. Review the
 
 Selected source and render are [SVG](pocket-quest-log-selected.svg) and [PNG](2026-12-15/pocket-quest-log-selected.png). Both variants were visually inspected at the specified viewport.
 
-## Native draft inspection
+## Historical native draft inspection
 
 - [Default, 79:2](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh?node-id=79-2) on page 03, imported from the [explicit attribute SVG](pocket-quest-log-figma.svg).
 - [Selected A, 78:570](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh?node-id=78-570) on [page 78:454](https://www.figma.com/design/cwUY3KdHl2cvPVztpe6Vu7/BM-Boleh?node-id=78-454).
 
 The coordinator reopened the page in fresh Chrome and saw the default disabled check and selected A states. The imported default heading was a Text layer using Barlow Condensed. SVG imports appear as grouped editable layers. The native File → Export dialog produced the [default PNG](2026-12-15/figma-pocket-quest-log.png), SHA-256 `af79a9d616825ba1928cae8ef78c6c728c63f292ed4facf0104f3deed5183462`, and [selected PNG](2026-12-15/figma-pocket-quest-log-selected.png), SHA-256 `fdc3d931154861ffbd7e6ecf4e228957e68f8335fad8d9b840486dc730d52e66`. Both are 390 × 844. These are native exports, separate from the local renders.
 
-The selected export at `78:570` uses a broad sans heading instead of the intended condensed face. The default export at `79:2` retains the condensed heading. The explicit-attribute [selected import](pocket-quest-log-selected-figma.svg), SHA-256 `2fbe3d9258cdf94125f346bc833675b7d7f96fa2d000614eec85d80f64f22533`, renders byte-identically to the original under rsvg-convert. Replace the selected native frame from this source, confirm its text and shape layers, export it, and record the new node and version before independent recheck. The named version saved before this replacement does not establish the corrected frame's history.
+The selected export at `78:570` uses a broad sans heading instead of the intended condensed face. The default export at `79:2` retains the condensed heading. The explicit-attribute [selected import](pocket-quest-log-selected-figma.svg), SHA-256 `2fbe3d9258cdf94125f346bc833675b7d7f96fa2d000614eec85d80f64f22533`, renders byte-identically to the original under rsvg-convert. The historical recommendation was to replace and export the selected native frame. DES-12 supersedes this native-only requirement. The named version saved before this replacement does not establish the corrected frame's history.
 
 The compatibility derivative at `96420a7` uses explicit SVG attributes in place of CSS classes. Its SHA-256 is `255ae02f1078ee0dae65c86f2625fd2f93d4f687b60e55fd54874e2d7c9c578d`. Local rsvg renders of the default source and derivative had zero differing pixels.
 
@@ -57,11 +57,24 @@ The compatibility derivative at `96420a7` uses explicit SVG attributes in place 
 
 | ID | Severity | Reviewed revision | Evidence | Disposition |
 | --- | --- | --- | --- | --- |
-| DES05-R1 | S2 | `027069f` | Native selected export `78:570` has a broad heading; default `79:2` retains the condensed heading and disabled action. | Open. Replace selected from the explicit-attribute source, export, and independently recheck. |
+| DES05-R1 | S2 | `027069f` | Native selected export `78:570` has a broad heading; default `79:2` retains the condensed heading and disabled action. | Historical native-only blocker superseded by DES-12. Repository typography and capture require independent recheck. |
 | DES05-R2 | S3 | `027069f` | Native PNGs and import provenance were absent from the README inventory. | Documentation updated here; independent recheck pending. |
 
 Reviewer: independent visual and journey agent. Static fixture relationships, timing, learner path, process and portability were inspected. Runtime behavior and learner preference remain unverified. The original reviewer or a documented independent substitute must recheck each finding against the final revision.
 
 ### Independent disposition at 58affa464675f83cdbe70e835818c4dc39cafffe
 
-Independent visual and journey reviewer: DRAFT ONLY. Source hashes, default and selected local renders, action ordering and recovery are consistent. DES05-R1 (S2) remains open: native selected frame 78:570 has a broad heading; the explicit attribute derivative needs a native replacement and dated export. DES05-R2 (S3) inventory correction is verified; final closure requires the native recheck. No runtime or learner validation is claimed.
+Independent visual and journey reviewer: DRAFT ONLY. Source hashes, default and selected local renders, action ordering and recovery are consistent. DES05-R1 (S2) remains open: native selected frame 78:570 has a broad heading; the explicit attribute derivative needs a native replacement and dated export. DES05-R2 (S3) inventory correction is verified; native recheck was the historical closure condition. No runtime or learner validation is claimed.
+
+## Current repository evidence
+
+The editable [default](pocket-quest-log.svg) and [selected](pocket-quest-log-selected.svg) SVGs are the acceptance sources. The [browser index](browser-2026-12-15/index.json) maps both to dated Chromium captures and hashes. Reproduce from the root after `pnpm install --frozen-lockfile` and installing Playwright Chromium:
+
+```sh
+node artifacts/DES-05/capture.mjs pocket-quest-log pocket-quest-log-selected
+git diff --check
+```
+
+The capture uses pinned Karla and Barlow fonts. Both 390 × 844 states retain the situation, question and A/B/C order. The default has no selection and a disabled check; the selected state shows A and enables checking without correctness feedback. The situation slip and step markers support the journal direction. Vertical space remains the principal readability cost. Responsive variants belong to DES-09.
+
+DES05-R1 (S2) concerned the broad heading in historical native selected frame 78:570. Its native-only closure condition is superseded. The repository selected source and browser capture provide the typography evidence for independent recheck. DES05-R2 (S3) inventory was previously verified. Neither finding is closed by the author. The reviewer must verify both source/capture pairs, fixture order, selected and disabled states, time and journey notes, and record the exact revision and disposition. Runtime accessibility and learner preference remain unverified.
