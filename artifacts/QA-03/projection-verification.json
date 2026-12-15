@@ -1,0 +1,13 @@
+{
+  "result": "pass",
+  "sourceRevision": "6a1e07626cd7caae6c2bac6f71c784acd63fa3ed",
+  "fixture": {
+    "path": "content/schema/fixtures/v1.2.0/valid-complete-pack.json",
+    "sha256": "69eff23c308a56525e4fd12974f0988148a58f80002ff6e299f6fc5179763165"
+  },
+  "projectionSha256": "6d7054aac0ea49936f2bcc964a8d18434f60cdaa5990071b2416d5d0fef5d9e7",
+  "positive": "Source and generated projection pass v1.2 schemas; structural audit passes with candidate blocked.",
+  "negative": "Unknown source and projection actor fields rejected; top-level source metadata omitted by projection.",
+  "bundle": null,
+  "limits": "Static marker and schema checks do not prove arbitrary data is safe. Evaluator routes are shipped as designed; they must stay out of learner DOM."
+}
