@@ -33,7 +33,7 @@ sources.push({id:corpus,title:'TUFS Asian Language Parallel Corpus (TALPCo)',
  creatorAttribution:'Nomoto, Okano, Moeljadi and Sawada',publisher:'TUFS',
  canonicalUrl:'https://github.com/matbahasa/TALPCo/blob/'+rev+'/zsm/data_zsm.txt',accessDate:'2026-12-16',
  attributionText:'Nomoto, Okano, Moeljadi & Sawada (2018), TUFS Asian Language Parallel Corpus, CC BY 4.0. Original scene; no corpus sentence copied.',
- usageMode:'CC BY 4.0; sentence 1249 aligned with eng/data_eng.txt; original narrative',rightsRecordIds:['rights-talpco']});
+ usageMode:'CC BY 4.0; aligned sentences 1720, 1818, 1249 in eng/data_eng.txt; original narratives',rightsRecordIds:['rights-talpco']});
 rightsRecords.push({id:'rights-talpco',subjectType:'sourceRecord',subjectId:corpus,
  licenseOrConsent:'CC BY 4.0 https://creativecommons.org/licenses/by/4.0/',attribution:'Nomoto, Okano, Moeljadi & Sawada (2018), TALPCo',
  permittedUses:['attributed reference and adaptation'],status:'eligible'});
@@ -75,6 +75,15 @@ for(const [key,def] of Object.entries({sparks:'spark',highlightRefs:'highlightRe
 }
 const words=body=>[...body.matchAll(/[\p{L}\p{M}\p{N}]+(?:['’‐‑‒–—-][\p{L}\p{M}\p{N}]+)*/gu)].length;
 for(const spark of sparks) if(words(spark.body)<180||words(spark.body)>250) throw Error('Word count '+spark.id+' '+words(spark.body));
+const ids = new Set([...graph.targets,...sources,...rightsRecords,...sparks,...highlightRefs,...evidenceLinks,...editorialReviews].map(x=>x.id));
+for (const e of evidenceLinks) if (!ids.has(e.subjectId) || !ids.has(e.sourceId)) throw Error('Unresolved evidence '+e.id);
+for (const r of rightsRecords) if (!ids.has(r.subjectId)) throw Error('Unresolved rights '+r.id);
+for (const h of highlightRefs) {
+ const spark=sparks.find(s=>s.id===h.sparkId), target=graph.targets.find(t=>t.id===h.targetId);
+ if (!spark || !target || hash(spark.body)!==h.bodyChecksum || !spark.highlightRefIds.includes(h.id)
+   || [...spark.body].slice(h.startOffset,h.endOffset).join('').toLowerCase()!==target.forms[0].toLowerCase())
+  throw Error('Invalid highlight '+h.id);
+}
 write('content/drafts/cnt-02-sparks.json',output);
 const paths=['content/drafts/cnt-01-target-graph.json','artifacts/CNT-01/allocation.json','content/schema/content.schema.v1.2.0.json',
  'content/templates/puzzle-template-contracts.v1.0.0.json','skills/bm-boleh-content-author/SKILL.md',

@@ -547,7 +547,7 @@
       "canonicalUrl": "https://github.com/matbahasa/TALPCo/blob/eb4746249830e2c0a8b192a464a74616da3e0453/zsm/data_zsm.txt",
       "accessDate": "2026-12-16",
       "attributionText": "Nomoto, Okano, Moeljadi & Sawada (2018), TUFS Asian Language Parallel Corpus, CC BY 4.0. Original scene; no corpus sentence copied.",
-      "usageMode": "CC BY 4.0; sentence 1249 aligned with eng/data_eng.txt; original narrative",
+      "usageMode": "CC BY 4.0; aligned sentences 1720, 1818, 1249 in eng/data_eng.txt; original narratives",
       "rightsRecordIds": [
         "rights-talpco"
       ]
