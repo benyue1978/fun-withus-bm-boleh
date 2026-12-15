@@ -1,0 +1,42 @@
+{
+  "format": "bm-boleh-cnt21-verification-v1",
+  "result": "pass",
+  "baseline": "18e5847e1bfb3b8f0e78129d34716e921ad94464",
+  "counts": {
+    "targets": 40,
+    "linguisticRecords": 80,
+    "steps": 40,
+    "answerVariants": 80,
+    "transfers": 40,
+    "sparks": 8,
+    "highlights": 40,
+    "totalRecords": 341,
+    "sources": 40,
+    "originalRecords": 329,
+    "effectiveRecords": 12
+  },
+  "findings": {
+    "fixedS2": 4,
+    "deferredS3": 2,
+    "openS1S2": 0
+  },
+  "checks": [
+    "node artifacts/CNT-21/build.mjs --check: pass",
+    "node artifacts/CNT-21/validate.mjs --self-test: pass, seven negative fixtures",
+    "pnpm exec eslint artifacts/CNT-21/{build,validate}.mjs: pass",
+    "python3 artifacts/CNT-06/verify-sources.py: pass, 35 pinned sources",
+    "python3 artifacts/CNT-08/verify-sources.py: pass, 15 pinned senses",
+    "pnpm lint: pass",
+    "pnpm typecheck: pass",
+    "pnpm unit: pass, 95 Vitest and 48 Node tests",
+    "pnpm content-audit: pass",
+    "pnpm build: pass, existing large-chunk warning",
+    "CI=1 pnpm browser-smoke: pass, 126 tests",
+    "Integration: source, tests, scripts, tools, content and package files unchanged from tested baseline"
+  ],
+  "limits": [
+    "Agent review is provisional. Qualified Malay approval, public rights clearance and learner validation remain pending.",
+    "The standalone validator checks evidence and provenance bindings. It cannot establish linguistic truth or legal clearance."
+  ],
+  "integrationRevision": "5f777ce3d01bac2473f35069e2da9fb96f69c76c"
+}

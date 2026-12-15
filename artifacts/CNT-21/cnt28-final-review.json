@@ -1,0 +1,211 @@
+{
+  "reportVersion": "1.0.0",
+  "sourceIssue": "https://github.com/benyue1978/fun-withus-bm-boleh/issues/193",
+  "reviewIssue": "https://github.com/benyue1978/fun-withus-bm-boleh/issues/193",
+  "scope": "Independent five-lens review of the exact CNT-28 candidate bytes, overlay SHA256 c7e1507d730524917fc5bb646205f914696e91f9a716a7caf91d3dc9d9124c46.",
+  "content": {
+    "path": "content/overrides/cnt-28-answer-routes.json",
+    "sha256": "c7e1507d730524917fc5bb646205f914696e91f9a716a7caf91d3dc9d9124c46",
+    "schemaVersion": "override-1",
+    "contentVersion": "cnt-28-answer-routes-v1"
+  },
+  "author": {
+    "actorId": "/root",
+    "roleId": "content-author",
+    "runId": "not-exposed-by-runtime"
+  },
+  "reviewer": {
+    "actorId": "/root/design_merge",
+    "roleId": "content-review",
+    "runId": "not-exposed-by-runtime"
+  },
+  "schema": {
+    "path": "content/schema/content.schema.v1.2.0.json",
+    "revision": "e4bb163e9d55449a264e2cd32fb939dee8593602",
+    "sha256": "559b3a031ff2a80edd860faa1d672ec91e11bf8dafb79511ced72a1485f4a8c8"
+  },
+  "authorSkill": {
+    "path": "skills/bm-boleh-content-author/SKILL.md",
+    "sha256": "76146556c651727b04780774620691bed79c7261b4e08c056346216e8fde522f",
+    "version": "1.0.0"
+  },
+  "reviewerSkill": {
+    "path": "skills/bm-boleh-content-review/SKILL.md",
+    "sha256": "e61d92f9bed3578ca7c10027de9720046eb18d3c8a6e7c2e1fa3ce7b104b27a2",
+    "version": "1.0.0"
+  },
+  "dependencies": [
+    {
+      "path": "content/drafts/cnt-06-target-graph.json",
+      "revision": "f959a51d3aae641ab55c9a0a64d296e78b9cebbd",
+      "sha256": "20fe349f6dd4e4cd0bb3c006dec51311dd6fd8a47e3b5c1a52df610f6582c8c8"
+    },
+    {
+      "path": "content/drafts/cnt-07-puzzles-sparks.json",
+      "revision": "e3770423158ff748aacab8b1a077f6db2c60b4b0",
+      "sha256": "d7a75f112cfd9a9ad6ef4f9c7283fe3e55f10a79c054faee518bb9c0ff950b58"
+    },
+    {
+      "path": "content/drafts/cnt-14-arc4.json",
+      "revision": "f9d3e2382bd1f1722d1f750d1392f918e80697f7",
+      "sha256": "f7fbb21d90520c7af378c9f3daae48b9fd217350b281d1e5d98809fdfb068e2e"
+    },
+    {
+      "path": "content/drafts/cnt-16-capstones.json",
+      "revision": "b6c66e0a9f09c853a9125c4853c4733c4aaf3eec",
+      "sha256": "3db2e617e27bf5d799b52eb03a596518edf6c4285f3b6a2089da25459887d804"
+    },
+    {
+      "path": "content/schema/content.schema.v1.2.0.json",
+      "revision": "e4bb163e9d55449a264e2cd32fb939dee8593602",
+      "sha256": "559b3a031ff2a80edd860faa1d672ec91e11bf8dafb79511ced72a1485f4a8c8"
+    },
+    {
+      "path": "scripts/canonical-content.mjs",
+      "revision": "ac7d7c913cad2a41ece45e5e4a3156a99f41261f",
+      "sha256": "90fc28e4850f60dd018907056874ee60e82c2e5fc695c97c0097a5ecf812d434"
+    },
+    {
+      "path": "skills/bm-boleh-content-author/SKILL.md",
+      "revision": "4f7ee8f99e849da7dc67d79e5b1a8bdf7837cde4",
+      "sha256": "76146556c651727b04780774620691bed79c7261b4e08c056346216e8fde522f"
+    },
+    {
+      "path": "skills/bm-boleh-content-review/SKILL.md",
+      "revision": "de45ff8b85d3578a89bc408ada390c6ea6553b95",
+      "sha256": "e61d92f9bed3578ca7c10027de9720046eb18d3c8a6e7c2e1fa3ce7b104b27a2"
+    },
+    {
+      "path": "content/drafts/cnt-12-arc4.json",
+      "revision": "010f92882129008c8cbc4eb4d29f11997061f13d",
+      "sha256": "2f896a5828563604360b840203ab7db79656a9be7272bf38bd2dc4a19963d145"
+    }
+  ],
+  "artifactPaths": [
+    "content/overrides/cnt-28-answer-routes.json",
+    "content/drafts/cnt-06-target-graph.json",
+    "content/drafts/cnt-07-puzzles-sparks.json",
+    "content/drafts/cnt-14-arc4.json",
+    "content/drafts/cnt-16-capstones.json",
+    "content/schema/content.schema.v1.2.0.json",
+    "scripts/canonical-content.mjs",
+    "skills/bm-boleh-content-author/SKILL.md",
+    "skills/bm-boleh-content-review/SKILL.md",
+    "content/drafts/cnt-12-arc4.json",
+    "artifacts/CNT-28/apply.mjs",
+    "artifacts/CNT-28/build.mjs",
+    "artifacts/CNT-28/graph.mjs",
+    "artifacts/CNT-28/input-revisions.json",
+    "artifacts/CNT-28/verification.json",
+    "artifacts/CNT-28/verify.mjs"
+  ],
+  "lenses": [
+    {
+      "lensId": "language-source-evidence",
+      "result": "pass",
+      "evidence": [
+        "Day 30 step 05 asks whether the specific shirt is blue. The replacement Adakah baju itu berwarna biru? refers to that shirt; the size question remains paired with the larger-size request.",
+        "The original lexical source, rights and editorial evidence are pinned. New copy and editorial records remain provisional and not-reviewed."
+      ],
+      "findingIds": [
+        "CNT28-R3"
+      ]
+    },
+    {
+      "lensId": "static-graph-answer-integrity",
+      "result": "pass",
+      "evidence": [
+        "Day 14 malam asks for the meaning of eating at night. Original rejection omitted plausible subject–time–verb and time–subject–verb. The three routes now preserve the same meaning, while makan Mereka pada waktu malam remains rejected.",
+        "Day 27 steps 01–04 ask for time or place with no position restriction. The corrected routes accept Dia sejak pagi batuk, Dia sekarang sudah sihat, Dia semalam mula sembuh and Dia di klinik menerima rawatan alongside canonical and fronted routes. The rejected routes disrupt the predicate or split the phrase.",
+        "Stable step, target and edition IDs remain unchanged. Schema validation and all 22 typed evaluator routes passed, including five invalid orderings and both matching routes."
+      ],
+      "findingIds": [
+        "CNT28-R1",
+        "CNT28-R2"
+      ]
+    },
+    {
+      "lensId": "temporal-release-review-state",
+      "result": "pass",
+      "evidence": [
+        "Day 14, 27 and 30 introduction editions remain unchanged. No release schedule or progress history is rewritten. Replacement editorial records remain not-reviewed."
+      ],
+      "findingIds": []
+    },
+    {
+      "lensId": "learner-journey-transfer-recovery",
+      "result": "pass",
+      "evidence": [
+        "Day 14 malam asks for the meaning of eating at night. Original rejection omitted plausible subject–time–verb and time–subject–verb. The three routes now preserve the same meaning, while makan Mereka pada waktu malam remains rejected.",
+        "Day 27 steps 01–04 ask for time or place with no position restriction. The corrected routes accept Dia sejak pagi batuk, Dia sekarang sudah sihat, Dia semalam mula sembuh and Dia di klinik menerima rawatan alongside canonical and fronted routes. The rejected routes disrupt the predicate or split the phrase.",
+        "Day 30 step 05 asks whether the specific shirt is blue. The replacement Adakah baju itu berwarna biru? refers to that shirt; the size question remains paired with the larger-size request.",
+        "Hints describe movable time/place phrases. Invalid responses retain feedback; no runtime recovery behavior changes."
+      ],
+      "findingIds": [
+        "CNT28-R1",
+        "CNT28-R2",
+        "CNT28-R3"
+      ]
+    },
+    {
+      "lensId": "process-portable-handoff",
+      "result": "pass",
+      "evidence": [
+        "Pinned original bytes, source links, rights and editorial objects were verified. Repeated application and changed input were rejected. An archive without .git, with the exact candidate files overlaid, passed the actual evaluator and focused ESLint."
+      ],
+      "findingIds": []
+    }
+  ],
+  "findings": [
+    {
+      "id": "CNT28-R1",
+      "severity": "S2",
+      "lensId": "learner-journey-transfer-recovery",
+      "evidence": "Day 14 malam asks for the meaning of eating at night. Original rejection omitted plausible subject–time–verb and time–subject–verb. The three routes now preserve the same meaning, while makan Mereka pada waktu malam remains rejected.",
+      "disposition": "fixed",
+      "fixReference": "Issue #193; content/overrides/cnt-28-answer-routes.json SHA256 c7e1507d730524917fc5bb646205f914696e91f9a716a7caf91d3dc9d9124c46",
+      "recheck": {
+        "actorId": "/root/design_merge",
+        "roleId": "content-review",
+        "result": "verified",
+        "evidence": "Day 14 malam asks for the meaning of eating at night. Original rejection omitted plausible subject–time–verb and time–subject–verb. The three routes now preserve the same meaning, while makan Mereka pada waktu malam remains rejected. Independently compared original and corrected routes.",
+        "contentSha256": "c7e1507d730524917fc5bb646205f914696e91f9a716a7caf91d3dc9d9124c46"
+      }
+    },
+    {
+      "id": "CNT28-R2",
+      "severity": "S2",
+      "lensId": "static-graph-answer-integrity",
+      "evidence": "Day 27 steps 01–04 ask for time or place with no position restriction. The corrected routes accept Dia sejak pagi batuk, Dia sekarang sudah sihat, Dia semalam mula sembuh and Dia di klinik menerima rawatan alongside canonical and fronted routes. The rejected routes disrupt the predicate or split the phrase.",
+      "disposition": "fixed",
+      "fixReference": "Issue #193; content/overrides/cnt-28-answer-routes.json SHA256 c7e1507d730524917fc5bb646205f914696e91f9a716a7caf91d3dc9d9124c46",
+      "recheck": {
+        "actorId": "/root/design_merge",
+        "roleId": "content-review",
+        "result": "verified",
+        "evidence": "Day 27 steps 01–04 ask for time or place with no position restriction. The corrected routes accept Dia sejak pagi batuk, Dia sekarang sudah sihat, Dia semalam mula sembuh and Dia di klinik menerima rawatan alongside canonical and fronted routes. The rejected routes disrupt the predicate or split the phrase. Independently compared original and corrected routes.",
+        "contentSha256": "c7e1507d730524917fc5bb646205f914696e91f9a716a7caf91d3dc9d9124c46"
+      }
+    },
+    {
+      "id": "CNT28-R3",
+      "severity": "S2",
+      "lensId": "language-source-evidence",
+      "evidence": "Day 30 step 05 asks whether the specific shirt is blue. The replacement Adakah baju itu berwarna biru? refers to that shirt; the size question remains paired with the larger-size request.",
+      "disposition": "fixed",
+      "fixReference": "Issue #193; content/overrides/cnt-28-answer-routes.json SHA256 c7e1507d730524917fc5bb646205f914696e91f9a716a7caf91d3dc9d9124c46",
+      "recheck": {
+        "actorId": "/root/design_merge",
+        "roleId": "content-review",
+        "result": "verified",
+        "evidence": "Day 30 step 05 asks whether the specific shirt is blue. The replacement Adakah baju itu berwarna biru? refers to that shirt; the size question remains paired with the larger-size request. Independently compared original and corrected routes.",
+        "contentSha256": "c7e1507d730524917fc5bb646205f914696e91f9a716a7caf91d3dc9d9124c46"
+      }
+    }
+  ],
+  "verdict": "pass",
+  "nextOwner": "CNT-21 and CNT-24 evidence coordinators; qualified Malay editor for contextual review.",
+  "limits": [
+    "Internal provisional agent review only. Qualified Malay approval, public rights clearance and learner validation remain pending."
+  ]
+}
