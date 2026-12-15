@@ -1,0 +1,152 @@
+[
+  {
+    "path": "content/drafts/cnt-14-arc4.json",
+    "sha256": "f7fbb21d90520c7af378c9f3daae48b9fd217350b281d1e5d98809fdfb068e2e",
+    "revision": "f9d3e2382bd1f1722d1f750d1392f918e80697f7"
+  },
+  {
+    "path": "content/drafts/cnt-15-sparks.json",
+    "sha256": "5fb8a713e89fff55c8d70343d93ffd776e9029f095f365f0071b62bc160b2900",
+    "revision": "c8d4526c610c14b0dbedaf138ba27ee9b54bcd43"
+  },
+  {
+    "path": "content/overrides/cnt-19-template-balance.json",
+    "sha256": "0904c73d58ee6d71aa3479aa73ab97b2ae8a350b85060ba2af94d3a88141d115",
+    "revision": "de98ad34d922019fec1e3eee92be5d3013d5567d"
+  },
+  {
+    "path": "artifacts/CNT-19/apply.mjs",
+    "sha256": "01263b4399474e50f5ff41a45971a6e1b01a0bd6abfb303b8c40179db3cd343f",
+    "revision": "67900bd170e050accdc90375ae5e75b3f5f82624"
+  },
+  {
+    "path": "artifacts/CNT-14/source-pins.json",
+    "sha256": "8547790b667fc471375f0b10a2ca4c0ed6381e7e83f7c8704efb9b62152dee62",
+    "revision": "6e7e37b928cc4002c9ad1a3d5739ccbbfffa0856"
+  },
+  {
+    "path": "artifacts/CNT-15/source-pins.json",
+    "sha256": "d3d288ddae77cb913787d1bffcc31834797fc8bfeded62b40a379f44910e6fa1",
+    "revision": "c8d4526c610c14b0dbedaf138ba27ee9b54bcd43"
+  },
+  {
+    "path": "artifacts/CNT-15/provenance-overlay.json",
+    "sha256": "2fe1cd833d38f550c100b7549d8f60d14ffd90a6be025605c20bbdb3fb7d530d",
+    "revision": "c8d4526c610c14b0dbedaf138ba27ee9b54bcd43"
+  },
+  {
+    "path": "artifacts/CNT-14/author-manifest.json",
+    "sha256": "bb675e70268f7eaf87c30137e9f04c24bd89787085f95515994401b65d153dc1",
+    "revision": "d8ea44f703a96a021a6e961903f2ccf9cadd8724"
+  },
+  {
+    "path": "artifacts/CNT-15/author-manifest.json",
+    "sha256": "9648d72703dc980c162a201aa00ea49a316b6b41cea2f7c8c8d45b38e0c8f3db",
+    "revision": "b8e73c58324a7be75ac0ea79b27402ba3f7c0b23"
+  },
+  {
+    "path": "artifacts/CNT-19/review.json",
+    "sha256": "0695a0e3c30247fe6d3ca1c4e243df477f039b104a87a0acd628922317cca5ad",
+    "revision": "6b485a9556fac3e781ebc4b36973bc83ff8378ab"
+  },
+  {
+    "path": "artifacts/CNT-14/review.json",
+    "sha256": "c83f97bdc26b281eaa83cb9267ccc04c8b32055f1068c88898f6565477768fbc",
+    "revision": "d8ea44f703a96a021a6e961903f2ccf9cadd8724"
+  },
+  {
+    "path": "artifacts/CNT-15/review.json",
+    "sha256": "943c96fea4c33dd05479bfc861aa60a19fa7176a4d818556db3e0a3df875162a",
+    "revision": "b8e73c58324a7be75ac0ea79b27402ba3f7c0b23"
+  },
+  {
+    "path": "artifacts/CNT-05/word-count.mjs",
+    "sha256": "a9fff46a5389ed16aab0e92274092c837a2b4c8fae5796567ddfd49e5d35f638",
+    "revision": "239bb85ad5e990dd21e2844c7ed8c2a41082c5a1"
+  },
+  {
+    "path": "scripts/canonical-content.mjs",
+    "sha256": "90fc28e4850f60dd018907056874ee60e82c2e5fc695c97c0097a5ecf812d434",
+    "revision": "ac7d7c913cad2a41ece45e5e4a3156a99f41261f"
+  },
+  {
+    "path": "content/schema/content.schema.v1.2.0.json",
+    "sha256": "559b3a031ff2a80edd860faa1d672ec91e11bf8dafb79511ced72a1485f4a8c8",
+    "revision": "e4bb163e9d55449a264e2cd32fb939dee8593602"
+  },
+  {
+    "path": "content/templates/puzzle-template-contracts.v1.0.0.json",
+    "sha256": "a41d302bc3ec921339bb69df0b150912fea354888d6a60915ee568b218559cab",
+    "revision": "d347e20cfdf3d53803bf9c190b1d0baea0be5e14"
+  },
+  {
+    "path": "skills/bm-boleh-content-author/SKILL.md",
+    "sha256": "76146556c651727b04780774620691bed79c7261b4e08c056346216e8fde522f",
+    "revision": "4f7ee8f99e849da7dc67d79e5b1a8bdf7837cde4"
+  },
+  {
+    "path": "skills/bm-boleh-content-review/SKILL.md",
+    "sha256": "e61d92f9bed3578ca7c10027de9720046eb18d3c8a6e7c2e1fa3ce7b104b27a2",
+    "revision": "de45ff8b85d3578a89bc408ada390c6ea6553b95"
+  },
+  {
+    "path": "skills/bm-boleh-content-operations/SKILL.md",
+    "sha256": "2da20060801145f77da0eef2649095bff4d98265dc3b6aefd2f38ff99150eb8d",
+    "revision": "e7b2737d90ea52d40caacfeac09c19a8f86a8ee2"
+  },
+  {
+    "path": "content/overrides/cnt-27-transfer-models.json",
+    "sha256": "d45357aadf14f471759955625705f8be2e2339de438ad6efe869e71f53d35013",
+    "revision": "226d549765d57ec937ed42c2bc8c79a131f3242a"
+  },
+  {
+    "path": "artifacts/CNT-27/apply.mjs",
+    "sha256": "9481de8d463a59745a29c5733262eddf148078f7390b57bbe1b73d73dcd486b9",
+    "revision": "417ee5c980c8ed10839a28d1ed9c32428ecdb702"
+  },
+  {
+    "path": "artifacts/CNT-27/graph.mjs",
+    "sha256": "8f5227b0fea35fe1c51fbca41b275dc8c3f4e687bb49cd571a64b4635f01cd8b",
+    "revision": "417ee5c980c8ed10839a28d1ed9c32428ecdb702"
+  },
+  {
+    "path": "artifacts/CNT-27/review.json",
+    "sha256": "dcfd65cf6057a0f47b8030619f4f9cc55bf3ae6ddb9df11dad345d5c479d66d3",
+    "revision": "8ad190b232a6790a8019e90868ee4c505231396c"
+  },
+  {
+    "path": "artifacts/CNT-19/review.json",
+    "sha256": "0695a0e3c30247fe6d3ca1c4e243df477f039b104a87a0acd628922317cca5ad",
+    "revision": "6b485a9556fac3e781ebc4b36973bc83ff8378ab"
+  },
+  {
+    "path": "artifacts/CNT-14/source-verification.json",
+    "sha256": "7bbc90ff0e8749b7c484d7cd79934e02529ece42aac69bbdc7704781ae59795c",
+    "revision": "6e7e37b928cc4002c9ad1a3d5739ccbbfffa0856"
+  },
+  {
+    "path": "artifacts/CNT-15/source-verification.json",
+    "sha256": "2061d4c1c93c18ed1e0d4c223a8270eacf8dbae36996c18ad2c613fbc631feb2",
+    "revision": "c8d4526c610c14b0dbedaf138ba27ee9b54bcd43"
+  },
+  {
+    "path": "content/overrides/cnt-28-answer-routes.json",
+    "sha256": "c7e1507d730524917fc5bb646205f914696e91f9a716a7caf91d3dc9d9124c46",
+    "revision": "5e47e4603234c56a42f42820e87929eddcb37f5f"
+  },
+  {
+    "path": "artifacts/CNT-28/apply.mjs",
+    "sha256": "7e28356bbc4502e049932cddf52583e076d87b1d384708b5e34a2093620afca3",
+    "revision": "5e47e4603234c56a42f42820e87929eddcb37f5f"
+  },
+  {
+    "path": "artifacts/CNT-28/graph.mjs",
+    "sha256": "fdcdd6ff3c3f9b1a66f90ad63aed573a3697f0f680fe77294ced900eb752cf08",
+    "revision": "5e47e4603234c56a42f42820e87929eddcb37f5f"
+  },
+  {
+    "path": "artifacts/CNT-28/review.json",
+    "sha256": "ce5f73a26a0f2ae7e3d73c8342cc53a3adbb742a4330789b0dcfd26524ed4178",
+    "revision": "5e47e4603234c56a42f42820e87929eddcb37f5f"
+  }
+]
