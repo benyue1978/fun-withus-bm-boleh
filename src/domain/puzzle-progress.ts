@@ -2,6 +2,14 @@ import { canonicalProgressValue } from "./progress";
 import { ATTEMPT_MODEL_VERSION, type AttemptRef, type AttemptState } from "./puzzle-attempt";
 import { typedResponseIdentity } from "./response-evaluator";
 
+/** Keep the original choice ID for v1 situation attempts and canonical IDs for other templates. */
+export function attemptVariantId(response: unknown): string | null {
+  const identity = typedResponseIdentity(response);
+  if (!identity) return null;
+  return object(response) && response.kind === "situation-register-choice" && typeof response.optionId === "string"
+    ? response.optionId : identity;
+}
+
 /** The latest local checkpoint for one pinned puzzle. No free-text notes are stored. */
 export interface PuzzleSession {
   id: string;

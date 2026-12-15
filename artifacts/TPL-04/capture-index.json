@@ -1,0 +1,82 @@
+{
+  "fixture": "presentation-only synthetic scenarios bound to ARC-03 evaluator routes",
+  "widthsCssPx": [
+    320,
+    390,
+    768,
+    1440
+  ],
+  "captureCommand": "CONTEXT_BASE_URL=http://127.0.0.1:4199 CONTEXT_CAPTURE=1 pnpm exec playwright test --config playwright.context.config.ts",
+  "captures": [
+    {
+      "scenario": "kopitiam",
+      "state": "1440",
+      "file": "captures/kopitiam-1440.png"
+    },
+    {
+      "scenario": "kopitiam",
+      "state": "320",
+      "file": "captures/kopitiam-320.png"
+    },
+    {
+      "scenario": "kopitiam",
+      "state": "390",
+      "file": "captures/kopitiam-390.png"
+    },
+    {
+      "scenario": "kopitiam",
+      "state": "768",
+      "file": "captures/kopitiam-768.png"
+    },
+    {
+      "scenario": "kopitiam",
+      "state": "accepted",
+      "file": "captures/kopitiam-accepted.png"
+    },
+    {
+      "scenario": "kopitiam",
+      "state": "hints",
+      "file": "captures/kopitiam-hints.png"
+    },
+    {
+      "scenario": "kopitiam",
+      "state": "rejected",
+      "file": "captures/kopitiam-rejected.png"
+    },
+    {
+      "scenario": "office",
+      "state": "1440",
+      "file": "captures/office-1440.png"
+    },
+    {
+      "scenario": "office",
+      "state": "320",
+      "file": "captures/office-320.png"
+    },
+    {
+      "scenario": "office",
+      "state": "390",
+      "file": "captures/office-390.png"
+    },
+    {
+      "scenario": "office",
+      "state": "768",
+      "file": "captures/office-768.png"
+    },
+    {
+      "scenario": "office",
+      "state": "accepted",
+      "file": "captures/office-accepted.png"
+    },
+    {
+      "scenario": "office",
+      "state": "hints",
+      "file": "captures/office-hints.png"
+    },
+    {
+      "scenario": "office",
+      "state": "rejected",
+      "file": "captures/office-rejected.png"
+    }
+  ]
+}
