@@ -86,13 +86,13 @@ Use [the journey contract](./UX_REDESIGN_AND_LEARNER_JOURNEY.md) and [architectu
 
 ## Verification and limitations
 
-The source inventory was read through Figma MCP on 2026-12-15. It returned 42 numbered frames including the annotation, a comparison board and 10 components. The export directory contains the comparison and frames 01–12. The Starter plan call limit prevented remaining exports and subsequent source inspection or edits. The existing source was preserved. No independent visual review or recheck has been performed for this revision.
+The source inventory was read through Figma MCP on 2026-12-15. It returned 42 numbered frames including the annotation, a comparison board and 10 components. The export directory contains the comparison and frames 01–12. The Starter plan call limit prevented remaining exports and subsequent source edits. The existing source was preserved. The independent reviewer requested changes for missing exports and fresh browser sync evidence; see the [findings](../../artifacts/DES-03/README.md). These findings remain open.
 
 Known corrections remain open for DES-08. Frame 01 shows 8 Feb for the first stop and has heading/date overlap. Frame 36 repeats the date and overlap. Frames 08/09 show enabled submit without selection. Frame 24 offers “Review now” before the next due time. Desktop frames 29/30 have overlapping header text. The frame inventory describes intended state and does not establish runtime behavior.
 
 Prototype connections and five starting points remain unverified. The source does not establish screen-reader output, focus order, 200% zoom, reduced motion, safe areas or complete contrast/target-size results. Day 07/09 are content shells; Day 08 copy and conversational usage remain provisional. The full Malay Spark and transfer answer are not approved.
 
-The evidence package records the source IDs and export gaps for independent review. DES-09 owns responsive/time/accessibility variants, DES-10 owns prototype paths and DES-11 owns independent handoff review. These gates remain open.
+The evidence package records the source IDs, export gaps and independent review findings. DES-09 owns responsive/time/accessibility variants, DES-10 owns prototype paths and DES-11 owns independent handoff review. These gates remain open.
 
 ## Next small tasks
 

@@ -69,4 +69,14 @@ Frame 01 and 36 launch-date/overlap, 08/09 unselected submit, 24 non-due action,
 
 ## Independent review
 
-Pending independent visual reviewer at the committed revision. Review the source and available exports, record findings with severity and evidence, and route fixes and rechecks to the same reviewer. DES-08–11 retain their separate correction, accessibility, prototype and final handoff gates. This evidence does not establish full export coverage, fresh browser sync, runnable prototypes, editorial approval, or learner preference.
+`/root/des03_review` reviewed `90a03af6b492f1b82e6c6af3186f24a1428a2a9f`. The reviewer checked all 13 PNG hashes and visually inspected the comparison and available mobile/narrow screens. The verdict is **changes requested**:
+
+| Finding | Severity | Evidence and disposition |
+| --- | --- | --- |
+| DES03-R1 | S2 | Frames 13–42 lack dated exports. The four template families, save/recovery, review and desktop/tablet journey are not fully visually verified. Keep open until source-linked exports and review exist. |
+| DES03-R2 | S2 | Fresh synced browser source and independent native-layer verification remain unconfirmed. A separate coordinator MCP session read the server inventory in [source-inspection.json](source-inspection.json); that does not establish browser sync. Keep open. |
+| DES03-R3 | S3 | `41:119` overlaps heading/date and shows the wrong first-stop date; `42:236` and `42:269` enable submit without selection. Route corrections to DES-08 and recheck the affected frames. |
+
+The reviewer confirmed the shared fixture and base handoff hashes and the comparison direction. DES-08–11 retain their separate correction, accessibility, prototype and final handoff gates. This evidence does not establish full export coverage, fresh browser sync, runnable prototypes, editorial approval, or learner preference. **Do not merge as accepted while R1/R2 remain open.**
+
+Figma documents the [Starter MCP limits](https://developers.figma.com/docs/figma-mcp-server/rate-limits-access/) and [bulk static export in the editor](https://help.figma.com/hc/en-us/articles/360040028114-Export-static-designs-from-Figma). The coordinator's browser connection attempt timed out; no successful browser export or sync was observed. A later author can use the normal editor export path if available, then map each file to its source node and hash before independent recheck.

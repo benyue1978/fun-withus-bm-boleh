@@ -1,0 +1,25 @@
+{
+  "inspectionDate": "2026-12-15",
+  "timezone": "Asia/Shanghai",
+  "observer": "coordinator",
+  "method": "Figma MCP create_session followed by read-only use_figma page inventory",
+  "fileKey": "cwUY3KdHl2cvPVztpe6Vu7",
+  "pageId": "35:119",
+  "pageName": "02 — Jalan Kata / Product Journey",
+  "topLevelCount": 53,
+  "numberedFramesAndAnnotations": 42,
+  "localComponents": 10,
+  "comparisonBoard": "38:119",
+  "observedResponsiveFrames": [
+    { "id": "42:176", "width": 320, "height": 720 },
+    { "id": "49:457", "width": 390, "height": 844 },
+    { "id": "44:567", "width": 768, "height": 1024 },
+    { "id": "44:516", "width": 1440, "height": 900 },
+    { "id": "44:541", "width": 1440, "height": 900 }
+  ],
+  "limits": [
+    "This is a server-side node inventory, not a screenshot or proof of browser sync.",
+    "No source edits were made by the coordinator.",
+    "The browser connection attempt timed out; fresh desktop/browser sync remains unconfirmed."
+  ]
+}
