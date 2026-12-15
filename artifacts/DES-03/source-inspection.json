@@ -1,0 +1,58 @@
+{
+  "inspectionDate": "2026-12-15",
+  "timezone": "Asia/Shanghai",
+  "observer": "coordinator",
+  "method": "Figma MCP create_session followed by read-only use_figma page inventory",
+  "fileKey": "cwUY3KdHl2cvPVztpe6Vu7",
+  "pageId": "35:119",
+  "pageName": "02 — Jalan Kata / Product Journey",
+  "topLevelCount": 53,
+  "numberedFramesAndAnnotations": 42,
+  "localComponents": 10,
+  "comparisonBoard": "38:119",
+  "observedResponsiveFrames": [
+    {
+      "id": "42:176",
+      "width": 320,
+      "height": 720
+    },
+    {
+      "id": "49:457",
+      "width": 390,
+      "height": 844
+    },
+    {
+      "id": "44:567",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "44:516",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "id": "44:541",
+      "width": 1440,
+      "height": 900
+    }
+  ],
+  "limits": [
+    "Server inventory and both editor views agree on visual source identity at inspection time. Version history and cloud sync guarantees remain unverified.",
+    "No runtime, accessibility, prototype or learner validation is established."
+  ],
+  "browserInspection": {
+    "date": "2026-12-15",
+    "surface": "existing authenticated Chrome Figma editor",
+    "pageId": "35:119",
+    "observedNumberedFramesAndAnnotations": 42,
+    "observations": [
+      "Page and named layers match the MCP inventory",
+      "Native frame controls and color variables visible",
+      "Bulk export selected frames 13–42 at 1x PNG"
+    ],
+    "freshTab": "After an initial navigation timeout, a fresh Chrome tab fully loaded page 35:119 and displayed the same 42 named frames and native controls as the MCP inventory.",
+    "sourceChanges": "Export settings may have been added; no text or shape changes made",
+    "freshTabScope": "Visual source identity at inspection time only. DES-08 requires a fresh reopen after corrections and dated exports of changed frames."
+  }
+}
