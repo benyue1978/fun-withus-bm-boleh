@@ -110,6 +110,8 @@ export function validateProgressFile(input: unknown): PortableProgressFile {
     issues.push("/savedTargets/duplicate-target");
   if (file.reviewRecords?.some(record => Date.parse(record.event.effectiveNowUtc) > Date.parse(file.profile.lastObservedNowUtc)))
     issues.push("/profile/lastObservedNowUtc");
+  if (file.reviewRecords?.some(record => record.clock.profileTimezone !== file.profile.reviewTimezone))
+    issues.push("/profile/reviewTimezone");
   if (issues.length) throw new ProgressFileError(issues);
   return JSON.parse(canonicalProgressValue(file)) as PortableProgressFile;
 }
@@ -160,7 +162,8 @@ export function planProgressImport(
     for (const record of incomingReviews) {
       const prior = combined.get(record.id);
       const pending = pendingActions.some(action => action.kind === "record-review" &&
-        (action.review.id === record.id || action.review.schedule.targetId === record.schedule.targetId));
+        (action.review.id === record.id || action.review.schedule.scheduleId === record.schedule.scheduleId ||
+          (action.profileId === record.profileId && action.review.schedule.targetId === record.schedule.targetId)));
       const reason = pending ? "Pending local action owns this review"
         : prior && !equal(prior, record) ? "Review ID has different content" : undefined;
       if (reason) conflict = true;

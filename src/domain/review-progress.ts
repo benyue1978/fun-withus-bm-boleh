@@ -19,6 +19,7 @@ export interface ReviewHead {
   profileId: string;
   targetId: string;
   lastEventId: string;
+  lastEffectiveNowUtc: string;
   schedule: ReviewScheduleV1;
 }
 
@@ -33,6 +34,7 @@ export function validateReviewRecord(value: ReviewRecord, prior: ReviewHead | nu
     if (!value || typeof value.id !== "string" || !value.id ||
       value.previousEventId !== (prior?.lastEventId ?? null)) throw new Error();
     const { clock, schedule, event } = value;
+    if (prior && Date.parse(event.effectiveNowUtc) < Date.parse(prior.lastEffectiveNowUtc)) throw new Error();
     const input = { clock, eventId: value.id };
     let expected: ReviewTransitionV1;
     if (!prior) {
@@ -53,7 +55,7 @@ export function validateReviewRecord(value: ReviewRecord, prior: ReviewHead | nu
       ["algorithm", "lastObservedNowUtc", "nowUtc", "profileTimezone", "timezoneRulesVersion", "version"].sort().join(","))
       throw new Error();
     return { id: schedule.scheduleId, profileId: value.profileId, targetId: schedule.targetId,
-      lastEventId: value.id, schedule };
+      lastEventId: value.id, lastEffectiveNowUtc: event.effectiveNowUtc, schedule };
   } catch {
     throw new RangeError("invalid-review-record");
   }

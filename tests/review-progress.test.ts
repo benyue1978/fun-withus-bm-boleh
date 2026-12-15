@@ -2,9 +2,10 @@
 import { describe, expect, it } from "vitest";
 import Ajv2020 from "ajv/dist/2020";
 import schema from "../src/domain/progress-export.v1.1.schema.json";
-import { replayReviewRecords, validateReviewRecord } from "../src/domain/review-progress";
+import { replayReviewRecords, reviewRecord, validateReviewRecord } from "../src/domain/review-progress";
+import { firstReviewSchedule } from "../src/domain/review-scheduling";
 import { ProgressFileError, validateProgressFile } from "../src/domain/progress-transfer";
-import { reviewFixture, reviewProfile } from "./review-progress-fixtures";
+import { reviewClock, reviewFixture, reviewProfile } from "./review-progress-fixtures";
 
 describe("portable review history", () => {
   it("replays the engine independent of input order and validates its JSON schema", () => {
@@ -35,4 +36,14 @@ describe("portable review history", () => {
       exportedAt: "2026-01-05T00:00:00Z", profile: reviewProfile, attempts: [], savedTargets: [],
       reviewRecords: [tampered] })).toThrow(ProgressFileError);
   });
+  it("rejects a valid history from a different profile timezone", () => {
+    const clock = { ...reviewClock("2026-01-03T02:17:00Z"), profileTimezone: "America/New_York" };
+    const transition = firstReviewSchedule({ clock, eventId: "ny-event", scheduleId: "ny-schedule",
+      profileId: reviewProfile.id, targetId: "target-ny", reviewPromptId: "prompt-ny",
+      promptContentVersionId: "version-ny", editionOrdinal: 1 });
+    const file = { format: "bm-boleh-progress-export", formatVersion: "1.1.0", exportedAt: clock.nowUtc,
+      profile: reviewProfile, attempts: [], savedTargets: [], reviewRecords: [reviewRecord(clock, transition, null)] };
+    expect(() => validateProgressFile(file)).toThrow(ProgressFileError);
+  });
+
 });

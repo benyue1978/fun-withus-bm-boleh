@@ -14,7 +14,7 @@ interface Options {
   /** Adapter-only fault injection for synthetic conformance tests. */
   fault?: (point: FaultPoint) => void;
 }
-interface Entry { id: string; fingerprint: string; action: LocalAction; recordKey: string; reviewTargetKey?: string }
+interface Entry { id: string; fingerprint: string; action: LocalAction; recordKey: string; reviewTargetKey?: string; reviewScheduleKey?: string }
 interface Receipt { id: string; fingerprint: string }
 const stores = ["pendingActions", "receipts", "attemptEvents", "savedTargets", "profiles", "reviewEvents", "reviewSchedules"] as const;
 const warning = "Progress is only in this session and may be lost if you reload or close it.";
@@ -57,6 +57,8 @@ export class IndexedDBProgressRepository implements ProgressRepository, Progress
           const journal = req.transaction!.objectStore("pendingActions");
           if (!journal.indexNames.contains("reviewTargetKey"))
             journal.createIndex("reviewTargetKey", "reviewTargetKey", { unique: true });
+          if (!journal.indexNames.contains("reviewScheduleKey"))
+            journal.createIndex("reviewScheduleKey", "reviewScheduleKey", { unique: true });
         };
         req.onblocked = () => { blocked = true; reject(new Error("Database open blocked")); };
         req.onerror = () => reject(req.error ?? new Error("Database open failed"));
@@ -129,6 +131,7 @@ export class IndexedDBProgressRepository implements ProgressRepository, Progress
     const entry: Entry = { ...prepared, recordKey: JSON.stringify([prepared.action.kind, record.id]),
       ...(prepared.action.kind === "record-review" ? {
         reviewTargetKey: JSON.stringify([prepared.action.profileId, prepared.action.review.schedule.targetId]),
+        reviewScheduleKey: prepared.action.review.schedule.scheduleId,
       } : {}) };
     // Reserve the ID synchronously, before any asynchronous journal operation.
     const active = this.staging.get(entry.id);
@@ -162,13 +165,14 @@ export class IndexedDBProgressRepository implements ProgressRepository, Progress
           // this transaction scope, so conflicting records cannot poison the journal.
           const reserved = await request<Entry | undefined>(journal.index("recordKey").get(entry.recordKey));
           if (reserved) throw new ActionConflict(entry.id);
-          if (entry.reviewTargetKey && await request(journal.index("reviewTargetKey").get(entry.reviewTargetKey)))
+          if ((entry.reviewTargetKey && await request(journal.index("reviewTargetKey").get(entry.reviewTargetKey))) ||
+            (entry.reviewScheduleKey && await request(journal.index("reviewScheduleKey").get(entry.reviewScheduleKey))))
             throw new ActionConflict(entry.id);
           const domainStore = tx.objectStore(action.kind === "record-attempt" ? "attemptEvents"
             : action.kind === "save-target" ? "savedTargets" : "reviewEvents");
           const existing = await request<Attempt | SavedTarget | ReviewRecord | undefined>(domainStore.get(record.id));
           if (existing) same(entry.id, canonicalProgressValue(record), canonicalProgressValue(existing));
-          else if (action.kind === "record-review") await this.checkReviewHead(tx, action.review);
+          else if (action.kind === "record-review") await this.checkReviewHead(tx, action.review, true);
           await request(journal.add(entry));
         }
         return false;
@@ -332,10 +336,14 @@ export class IndexedDBProgressRepository implements ProgressRepository, Progress
   recordReview(action: Extract<LocalAction, { kind: "record-review" }>) { return this.write(action); }
   saveTarget(action: Extract<LocalAction, { kind: "save-target" }>) { return this.write(action); }
 
-  private async checkReviewHead(tx: IDBTransaction, record: ReviewRecord): Promise<ReviewHead> {
+  private async checkReviewHead(tx: IDBTransaction, record: ReviewRecord, staging = false): Promise<ReviewHead> {
     const profiles = tx.objectStore("profiles");
     const profile = await request<ProgressProfile | undefined>(profiles.get(record.profileId));
     if (!profile || !record.clock || !record.schedule || profile.reviewTimezone !== record.clock.profileTimezone)
+      throw new ActionConflict(record.id);
+    // A newly staged action must use the latest observed clock. A journal
+    // already acknowledged before a later clock advance remains recoverable.
+    if (staging && (!record.event || Date.parse(record.event.effectiveNowUtc) < Date.parse(profile.lastObservedNowUtc)))
       throw new ActionConflict(record.id);
     const schedules = tx.objectStore("reviewSchedules");
     const prior = await request<ReviewHead | undefined>(schedules.index("profileTarget").get([record.profileId, record.schedule.targetId]));

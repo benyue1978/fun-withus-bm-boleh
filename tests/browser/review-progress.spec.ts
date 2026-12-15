@@ -90,3 +90,58 @@ test("a stale review transition is rejected before journaling and pending review
   }, { records: reviewFixture(), profile: reviewProfile });
   expect(result).toEqual({ stale: "ActionConflict", reviews: ["conflict", "conflict", "conflict"], pending: 1, heads: 0 });
 });
+
+test("stale clocks cannot create new work but acknowledged journals remain recoverable", async ({ page }) => {
+  await page.goto(url);
+  await page.waitForFunction(() => !!window.progressHarness);
+  const result = await page.evaluate(async ({ records, profile }) => {
+    const h = window.progressHarness;
+    const action = (i: number) => ({ id: "clock-action-" + i, profileId: profile.id,
+      occurredAt: records[i].clock.nowUtc, kind: "record-review" as const, review: records[i] });
+    await h.open("review-stale-clock");
+    await h.repo.initializeProfile(profile);
+    await h.repo.recordReview(action(0));
+    await h.repo.stageAction(action(1));
+    await h.repo.observeReviewClock(profile.id, "2026-01-10T00:00:00Z");
+    await h.open("review-stale-clock");
+    const recovered = await h.repo.recoverPendingActions();
+    const committed = await h.repo.retryAction(recovered[0].id);
+    let stale = "";
+    try { await h.repo.recordReview(action(2)); } catch (e) { stale = (e as Error).name; }
+    return { committed: committed.kind, stale, pending: (await h.repo.recoverPendingActions()).length,
+      head: (await h.repo.readReviewHeads(profile.id))[0].lastEventId };
+  }, { records: reviewFixture(), profile: reviewProfile });
+  expect(result).toEqual({ committed: "persisted", stale: "ActionConflict", pending: 0, head: "review-event-2" });
+});
+
+test("pending schedule identities block conflicting stages and imports across targets", async ({ page }) => {
+  await page.goto(url);
+  await page.waitForFunction(() => !!window.progressHarness);
+  const [first] = reviewFixture();
+  // A second valid first schedule uses the same ID for a different target.
+  const { firstReviewSchedule } = await import("../../src/domain/review-scheduling");
+  const { reviewRecord } = await import("../../src/domain/review-progress");
+  const clock = first.clock;
+  const other = reviewRecord(clock, firstReviewSchedule({ clock, eventId: "other-event",
+    scheduleId: first.schedule.scheduleId, profileId: first.profileId, targetId: "target-other",
+    reviewPromptId: "other-prompt", promptContentVersionId: "other-version", editionOrdinal: 3 }), null);
+  const result = await page.evaluate(async ({ first, other, profile }) => {
+    const h = window.progressHarness;
+    await h.open("review-schedule-reservation");
+    await h.repo.initializeProfile(profile);
+    const action = (review: typeof first, id: string) => ({ id, profileId: profile.id,
+      occurredAt: review.clock.nowUtc, kind: "record-review" as const, review });
+    await h.repo.stageAction(action(first, "first-action"));
+    let conflict = "";
+    try { await h.repo.stageAction(action(other, "other-action")); } catch (e) { conflict = (e as Error).name; }
+    const file = { format: "bm-boleh-progress-export", formatVersion: "1.1.0", exportedAt: profile.createdAt,
+      profile, attempts: [], savedTargets: [], reviewRecords: [other] };
+    const preview = await h.repo.previewImport(file);
+    const report = await h.repo.applyImport(preview);
+    const recovered = await h.repo.recoverPendingActions();
+    const committed = await h.repo.retryAction(recovered[0].id);
+    return { conflict, review: report.entries.find(x => x.collection === "reviewRecords")?.disposition,
+      committed: committed.kind, head: (await h.repo.readReviewHeads(profile.id))[0].targetId };
+  }, { first, other, profile: reviewProfile });
+  expect(result).toEqual({ conflict: "ActionConflict", review: "conflict", committed: "persisted", head: "target-001" });
+});
