@@ -1,0 +1,852 @@
+{
+  "actorId": "/root",
+  "roleId": "content-author",
+  "runId": "not-exposed-by-runtime",
+  "origin": "Original provisional agent-authored glosses, examples and learning copy. Lexical sense references are pinned separately.",
+  "permittedUses": [
+    "internal draft evaluation"
+  ],
+  "limits": "Original copy remains pending rights reconciliation and qualified editorial review. No source sentences copied or public release authorized.",
+  "items": [
+    {
+      "id": "lex-bm-promosi-001",
+      "kind": "target",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "lex-bm-tawaran-001",
+      "kind": "target",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "lex-bm-tukar-001",
+      "kind": "target",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "lex-bm-belanja-001",
+      "kind": "target",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "lex-bm-barang-001",
+      "kind": "target",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "lex-bm-berat-001",
+      "kind": "target",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "lex-bm-ringan-001",
+      "kind": "target",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "lex-bm-besar-001",
+      "kind": "target",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "lex-bm-kecil-001",
+      "kind": "target",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "lex-bm-pakaian-001",
+      "kind": "target",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "lex-bm-batuk-001",
+      "kind": "target",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "lex-bm-sihat-001",
+      "kind": "target",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "lex-bm-sembuh-001",
+      "kind": "target",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "lex-bm-rawatan-001",
+      "kind": "target",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "lex-bm-pesakit-001",
+      "kind": "target",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "lex-bm-farmasi-001",
+      "kind": "target",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "lex-bm-suhu-001",
+      "kind": "target",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "lex-bm-jururawat-001",
+      "kind": "target",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "lex-bm-kecemasan-001",
+      "kind": "target",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "lex-bm-pemeriksaan-001",
+      "kind": "target",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "lex-bm-promosi-001-ling-1",
+      "kind": "linguisticRecord",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "lex-bm-promosi-001-ling-2",
+      "kind": "linguisticRecord",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "lex-bm-tawaran-001-ling-1",
+      "kind": "linguisticRecord",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "lex-bm-tawaran-001-ling-2",
+      "kind": "linguisticRecord",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "lex-bm-tukar-001-ling-1",
+      "kind": "linguisticRecord",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "lex-bm-tukar-001-ling-2",
+      "kind": "linguisticRecord",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "lex-bm-belanja-001-ling-1",
+      "kind": "linguisticRecord",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "lex-bm-belanja-001-ling-2",
+      "kind": "linguisticRecord",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "lex-bm-barang-001-ling-1",
+      "kind": "linguisticRecord",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "lex-bm-barang-001-ling-2",
+      "kind": "linguisticRecord",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "lex-bm-berat-001-ling-1",
+      "kind": "linguisticRecord",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "lex-bm-berat-001-ling-2",
+      "kind": "linguisticRecord",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "lex-bm-ringan-001-ling-1",
+      "kind": "linguisticRecord",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "lex-bm-ringan-001-ling-2",
+      "kind": "linguisticRecord",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "lex-bm-besar-001-ling-1",
+      "kind": "linguisticRecord",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "lex-bm-besar-001-ling-2",
+      "kind": "linguisticRecord",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "lex-bm-kecil-001-ling-1",
+      "kind": "linguisticRecord",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "lex-bm-kecil-001-ling-2",
+      "kind": "linguisticRecord",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "lex-bm-pakaian-001-ling-1",
+      "kind": "linguisticRecord",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "lex-bm-pakaian-001-ling-2",
+      "kind": "linguisticRecord",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "lex-bm-batuk-001-ling-1",
+      "kind": "linguisticRecord",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "lex-bm-batuk-001-ling-2",
+      "kind": "linguisticRecord",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "lex-bm-sihat-001-ling-1",
+      "kind": "linguisticRecord",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "lex-bm-sihat-001-ling-2",
+      "kind": "linguisticRecord",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "lex-bm-sembuh-001-ling-1",
+      "kind": "linguisticRecord",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "lex-bm-sembuh-001-ling-2",
+      "kind": "linguisticRecord",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "lex-bm-rawatan-001-ling-1",
+      "kind": "linguisticRecord",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "lex-bm-rawatan-001-ling-2",
+      "kind": "linguisticRecord",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "lex-bm-pesakit-001-ling-1",
+      "kind": "linguisticRecord",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "lex-bm-pesakit-001-ling-2",
+      "kind": "linguisticRecord",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "lex-bm-farmasi-001-ling-1",
+      "kind": "linguisticRecord",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "lex-bm-farmasi-001-ling-2",
+      "kind": "linguisticRecord",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "lex-bm-suhu-001-ling-1",
+      "kind": "linguisticRecord",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "lex-bm-suhu-001-ling-2",
+      "kind": "linguisticRecord",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "lex-bm-jururawat-001-ling-1",
+      "kind": "linguisticRecord",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "lex-bm-jururawat-001-ling-2",
+      "kind": "linguisticRecord",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "lex-bm-kecemasan-001-ling-1",
+      "kind": "linguisticRecord",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "lex-bm-kecemasan-001-ling-2",
+      "kind": "linguisticRecord",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "lex-bm-pemeriksaan-001-ling-1",
+      "kind": "linguisticRecord",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "lex-bm-pemeriksaan-001-ling-2",
+      "kind": "linguisticRecord",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "edition-25-puzzle-01-step-01",
+      "kind": "step",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "edition-25-puzzle-01-step-02",
+      "kind": "step",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "edition-25-puzzle-01-step-03",
+      "kind": "step",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "edition-25-puzzle-01-step-04",
+      "kind": "step",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "edition-25-puzzle-01-step-05",
+      "kind": "step",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "edition-26-puzzle-01-step-01",
+      "kind": "step",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "edition-26-puzzle-01-step-02",
+      "kind": "step",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "edition-26-puzzle-01-step-03",
+      "kind": "step",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "edition-26-puzzle-01-step-04",
+      "kind": "step",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "edition-26-puzzle-01-step-05",
+      "kind": "step",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "edition-27-puzzle-01-step-01",
+      "kind": "step",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "edition-27-puzzle-01-step-02",
+      "kind": "step",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "edition-27-puzzle-01-step-03",
+      "kind": "step",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "edition-27-puzzle-01-step-04",
+      "kind": "step",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "edition-27-puzzle-01-step-05",
+      "kind": "step",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "edition-28-puzzle-01-step-01",
+      "kind": "step",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "edition-28-puzzle-01-step-02",
+      "kind": "step",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "edition-28-puzzle-01-step-03",
+      "kind": "step",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "edition-28-puzzle-01-step-04",
+      "kind": "step",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "edition-28-puzzle-01-step-05",
+      "kind": "step",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "edition-25-puzzle-01-step-01-answer-accept",
+      "kind": "answerVariant",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "edition-25-puzzle-01-step-01-answer-reject",
+      "kind": "answerVariant",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "edition-25-puzzle-01-step-02-answer-accept",
+      "kind": "answerVariant",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "edition-25-puzzle-01-step-02-answer-reject",
+      "kind": "answerVariant",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "edition-25-puzzle-01-step-03-answer-accept",
+      "kind": "answerVariant",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "edition-25-puzzle-01-step-03-answer-reject",
+      "kind": "answerVariant",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "edition-25-puzzle-01-step-04-answer-accept",
+      "kind": "answerVariant",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "edition-25-puzzle-01-step-04-answer-reject",
+      "kind": "answerVariant",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "edition-25-puzzle-01-step-05-answer-accept",
+      "kind": "answerVariant",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "edition-25-puzzle-01-step-05-answer-reject",
+      "kind": "answerVariant",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "edition-26-puzzle-01-step-01-answer-accept",
+      "kind": "answerVariant",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "edition-26-puzzle-01-step-01-answer-reject",
+      "kind": "answerVariant",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "edition-26-puzzle-01-step-02-answer-accept",
+      "kind": "answerVariant",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "edition-26-puzzle-01-step-02-answer-reject",
+      "kind": "answerVariant",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "edition-26-puzzle-01-step-03-answer-accept",
+      "kind": "answerVariant",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "edition-26-puzzle-01-step-03-answer-reject",
+      "kind": "answerVariant",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "edition-26-puzzle-01-step-04-answer-accept",
+      "kind": "answerVariant",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "edition-26-puzzle-01-step-04-answer-reject",
+      "kind": "answerVariant",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "edition-26-puzzle-01-step-05-answer-accept",
+      "kind": "answerVariant",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "edition-26-puzzle-01-step-05-answer-reject",
+      "kind": "answerVariant",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "edition-27-puzzle-01-step-01-answer-accept",
+      "kind": "answerVariant",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "edition-27-puzzle-01-step-01-answer-reject",
+      "kind": "answerVariant",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "edition-27-puzzle-01-step-02-answer-accept",
+      "kind": "answerVariant",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "edition-27-puzzle-01-step-02-answer-reject",
+      "kind": "answerVariant",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "edition-27-puzzle-01-step-03-answer-accept",
+      "kind": "answerVariant",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "edition-27-puzzle-01-step-03-answer-reject",
+      "kind": "answerVariant",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "edition-27-puzzle-01-step-04-answer-accept",
+      "kind": "answerVariant",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "edition-27-puzzle-01-step-04-answer-reject",
+      "kind": "answerVariant",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "edition-27-puzzle-01-step-05-answer-accept",
+      "kind": "answerVariant",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "edition-27-puzzle-01-step-05-answer-reject",
+      "kind": "answerVariant",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "edition-28-puzzle-01-step-01-answer-accept",
+      "kind": "answerVariant",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "edition-28-puzzle-01-step-01-answer-reject",
+      "kind": "answerVariant",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "edition-28-puzzle-01-step-02-answer-accept",
+      "kind": "answerVariant",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "edition-28-puzzle-01-step-02-answer-reject",
+      "kind": "answerVariant",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "edition-28-puzzle-01-step-03-answer-accept",
+      "kind": "answerVariant",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "edition-28-puzzle-01-step-03-answer-reject",
+      "kind": "answerVariant",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "edition-28-puzzle-01-step-04-answer-accept",
+      "kind": "answerVariant",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "edition-28-puzzle-01-step-04-answer-reject",
+      "kind": "answerVariant",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "edition-28-puzzle-01-step-05-answer-accept",
+      "kind": "answerVariant",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "edition-28-puzzle-01-step-05-answer-reject",
+      "kind": "answerVariant",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "edition-25-review-1",
+      "kind": "reviewPrompt",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "edition-25-review-2",
+      "kind": "reviewPrompt",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "edition-25-review-3",
+      "kind": "reviewPrompt",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "edition-25-review-4",
+      "kind": "reviewPrompt",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "edition-25-review-5",
+      "kind": "reviewPrompt",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "edition-26-review-1",
+      "kind": "reviewPrompt",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "edition-26-review-2",
+      "kind": "reviewPrompt",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "edition-26-review-3",
+      "kind": "reviewPrompt",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "edition-26-review-4",
+      "kind": "reviewPrompt",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "edition-26-review-5",
+      "kind": "reviewPrompt",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "edition-27-review-1",
+      "kind": "reviewPrompt",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "edition-27-review-2",
+      "kind": "reviewPrompt",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "edition-27-review-3",
+      "kind": "reviewPrompt",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "edition-27-review-4",
+      "kind": "reviewPrompt",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "edition-27-review-5",
+      "kind": "reviewPrompt",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "edition-28-review-1",
+      "kind": "reviewPrompt",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "edition-28-review-2",
+      "kind": "reviewPrompt",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "edition-28-review-3",
+      "kind": "reviewPrompt",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "edition-28-review-4",
+      "kind": "reviewPrompt",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    },
+    {
+      "id": "edition-28-review-5",
+      "kind": "reviewPrompt",
+      "rightsStatus": "pending",
+      "editorialDecision": "not-reviewed"
+    }
+  ]
+}

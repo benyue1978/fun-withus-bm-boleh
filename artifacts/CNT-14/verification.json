@@ -1,0 +1,133 @@
+{
+  "result": "pass",
+  "draftSha256": "921e65df8cc79c675291e936f6e4ad7fa0bd6132f23e99ccc8f2e2dbb0ee5088",
+  "targets": 20,
+  "examples": 40,
+  "steps": 20,
+  "transferPrompts": 20,
+  "typedRoutes": 40,
+  "hintTransferSeparation": 20,
+  "sourceRecords": 20,
+  "wordCounts": [
+    {
+      "stepId": "edition-25-puzzle-01-step-01",
+      "prompt": 12,
+      "transfer": 12
+    },
+    {
+      "stepId": "edition-25-puzzle-01-step-02",
+      "prompt": 10,
+      "transfer": 10
+    },
+    {
+      "stepId": "edition-25-puzzle-01-step-03",
+      "prompt": 9,
+      "transfer": 12
+    },
+    {
+      "stepId": "edition-25-puzzle-01-step-04",
+      "prompt": 11,
+      "transfer": 12
+    },
+    {
+      "stepId": "edition-25-puzzle-01-step-05",
+      "prompt": 10,
+      "transfer": 12
+    },
+    {
+      "stepId": "edition-26-puzzle-01-step-01",
+      "prompt": 3,
+      "transfer": 8
+    },
+    {
+      "stepId": "edition-26-puzzle-01-step-02",
+      "prompt": 3,
+      "transfer": 10
+    },
+    {
+      "stepId": "edition-26-puzzle-01-step-03",
+      "prompt": 3,
+      "transfer": 9
+    },
+    {
+      "stepId": "edition-26-puzzle-01-step-04",
+      "prompt": 3,
+      "transfer": 11
+    },
+    {
+      "stepId": "edition-26-puzzle-01-step-05",
+      "prompt": 3,
+      "transfer": 9
+    },
+    {
+      "stepId": "edition-27-puzzle-01-step-01",
+      "prompt": 7,
+      "transfer": 9
+    },
+    {
+      "stepId": "edition-27-puzzle-01-step-02",
+      "prompt": 6,
+      "transfer": 12
+    },
+    {
+      "stepId": "edition-27-puzzle-01-step-03",
+      "prompt": 5,
+      "transfer": 11
+    },
+    {
+      "stepId": "edition-27-puzzle-01-step-04",
+      "prompt": 8,
+      "transfer": 9
+    },
+    {
+      "stepId": "edition-27-puzzle-01-step-05",
+      "prompt": 8,
+      "transfer": 11
+    },
+    {
+      "stepId": "edition-28-puzzle-01-step-01",
+      "prompt": 7,
+      "transfer": 8
+    },
+    {
+      "stepId": "edition-28-puzzle-01-step-02",
+      "prompt": 7,
+      "transfer": 17
+    },
+    {
+      "stepId": "edition-28-puzzle-01-step-03",
+      "prompt": 7,
+      "transfer": 9
+    },
+    {
+      "stepId": "edition-28-puzzle-01-step-04",
+      "prompt": 7,
+      "transfer": 11
+    },
+    {
+      "stepId": "edition-28-puzzle-01-step-05",
+      "prompt": 7,
+      "transfer": 8
+    }
+  ],
+  "packAudit": {
+    "structuralStatus": "pass",
+    "candidateStatus": "blocked",
+    "errorIds": [
+      "PROV-USAGE-001",
+      "WORDCOUNT-SPARK-001"
+    ],
+    "blockerIds": [
+      "REVIEW-STATUS-001",
+      "RIGHTS-STATUS-001"
+    ],
+    "templateAssignments": {
+      "situation-register.v1": 8,
+      "word-form-meaning.v1": 8,
+      "sentence-ordering.v1": 7,
+      "context-expression-matching.v1": 7
+    },
+    "scope": "Actual authored graph and puzzles/transfers in an otherwise synthetic complete-pack harness. Surrounding content and Sparks are synthetic. Not a release evaluation."
+  },
+  "limits": "Actual draft fragments and links checked separately. No Spark authored here; word counts informational. Language and rights review remain separate."
+}
