@@ -147,9 +147,16 @@ function validate(e,ready=false) {
   }
 }
 validate(evidence,process.argv.includes('--ready'));
-for(const mutate of [e=>e.records.pop(),e=>e.records[0].objectSha256='0'.repeat(64),
+const mutations=[
+  e=>e.records.pop(),
+  e=>e.records[0].objectSha256='0'.repeat(64),
   e=>e.records[0].reviewer.actorId=objects.get(e.records[0].subjectType+':'+e.records[0].subjectId).author,
-  e=>e.sources[0].originalRights.status='unknown']) {
+  e=>e.sources[0].originalRights.status='unknown',
+  e=>e.findings.find(f=>f.id==='CNT24-R1').disposition='open',
+  e=>e.dependencies['179'].acceptedMainRevision=null,
+  e=>e.records.find(r=>r.superseding).superseding.sha256='0'.repeat(64)
+];
+for(const mutate of mutations) {
   const copy=globalThis.structuredClone(evidence); mutate(copy); assert.throws(()=>validate(copy,true));
 }
-console.log('CNT-24 verified 44 new objects, 10 reuse links and 7 negative cases; status',evidence.status);
+console.log('CNT-24 verified 44 new objects, 10 reuse links and',mutations.length,'negative cases; status',evidence.status);
