@@ -1,0 +1,47 @@
+[
+  {
+    "path": "content/drafts/cnt-06-target-graph.json",
+    "revision": "f959a51d3aae641ab55c9a0a64d296e78b9cebbd",
+    "sha256": "20fe349f6dd4e4cd0bb3c006dec51311dd6fd8a47e3b5c1a52df610f6582c8c8"
+  },
+  {
+    "path": "content/drafts/cnt-07-puzzles-sparks.json",
+    "revision": "e3770423158ff748aacab8b1a077f6db2c60b4b0",
+    "sha256": "d7a75f112cfd9a9ad6ef4f9c7283fe3e55f10a79c054faee518bb9c0ff950b58"
+  },
+  {
+    "path": "content/drafts/cnt-14-arc4.json",
+    "revision": "f9d3e2382bd1f1722d1f750d1392f918e80697f7",
+    "sha256": "f7fbb21d90520c7af378c9f3daae48b9fd217350b281d1e5d98809fdfb068e2e"
+  },
+  {
+    "path": "content/drafts/cnt-16-capstones.json",
+    "revision": "b6c66e0a9f09c853a9125c4853c4733c4aaf3eec",
+    "sha256": "3db2e617e27bf5d799b52eb03a596518edf6c4285f3b6a2089da25459887d804"
+  },
+  {
+    "path": "content/schema/content.schema.v1.2.0.json",
+    "revision": "e4bb163e9d55449a264e2cd32fb939dee8593602",
+    "sha256": "559b3a031ff2a80edd860faa1d672ec91e11bf8dafb79511ced72a1485f4a8c8"
+  },
+  {
+    "path": "scripts/canonical-content.mjs",
+    "revision": "ac7d7c913cad2a41ece45e5e4a3156a99f41261f",
+    "sha256": "90fc28e4850f60dd018907056874ee60e82c2e5fc695c97c0097a5ecf812d434"
+  },
+  {
+    "path": "skills/bm-boleh-content-author/SKILL.md",
+    "revision": "4f7ee8f99e849da7dc67d79e5b1a8bdf7837cde4",
+    "sha256": "76146556c651727b04780774620691bed79c7261b4e08c056346216e8fde522f"
+  },
+  {
+    "path": "skills/bm-boleh-content-review/SKILL.md",
+    "revision": "de45ff8b85d3578a89bc408ada390c6ea6553b95",
+    "sha256": "e61d92f9bed3578ca7c10027de9720046eb18d3c8a6e7c2e1fa3ce7b104b27a2"
+  },
+  {
+    "path": "content/drafts/cnt-12-arc4.json",
+    "revision": "010f92882129008c8cbc4eb4d29f11997061f13d",
+    "sha256": "2f896a5828563604360b840203ab7db79656a9be7272bf38bd2dc4a19963d145"
+  }
+]

@@ -1,0 +1,1359 @@
+{
+  "format": "bm-boleh-answer-routes-override",
+  "formatVersion": 1,
+  "sourceIssue": "https://github.com/benyue1978/fun-withus-bm-boleh/issues/193",
+  "inputs": [
+    {
+      "path": "content/drafts/cnt-06-target-graph.json",
+      "revision": "f959a51d3aae641ab55c9a0a64d296e78b9cebbd",
+      "sha256": "20fe349f6dd4e4cd0bb3c006dec51311dd6fd8a47e3b5c1a52df610f6582c8c8"
+    },
+    {
+      "path": "content/drafts/cnt-07-puzzles-sparks.json",
+      "revision": "e3770423158ff748aacab8b1a077f6db2c60b4b0",
+      "sha256": "d7a75f112cfd9a9ad6ef4f9c7283fe3e55f10a79c054faee518bb9c0ff950b58"
+    },
+    {
+      "path": "content/drafts/cnt-14-arc4.json",
+      "revision": "f9d3e2382bd1f1722d1f750d1392f918e80697f7",
+      "sha256": "f7fbb21d90520c7af378c9f3daae48b9fd217350b281d1e5d98809fdfb068e2e"
+    },
+    {
+      "path": "content/drafts/cnt-16-capstones.json",
+      "revision": "b6c66e0a9f09c853a9125c4853c4733c4aaf3eec",
+      "sha256": "3db2e617e27bf5d799b52eb03a596518edf6c4285f3b6a2089da25459887d804"
+    },
+    {
+      "path": "content/schema/content.schema.v1.2.0.json",
+      "revision": "e4bb163e9d55449a264e2cd32fb939dee8593602",
+      "sha256": "559b3a031ff2a80edd860faa1d672ec91e11bf8dafb79511ced72a1485f4a8c8"
+    },
+    {
+      "path": "scripts/canonical-content.mjs",
+      "revision": "ac7d7c913cad2a41ece45e5e4a3156a99f41261f",
+      "sha256": "90fc28e4850f60dd018907056874ee60e82c2e5fc695c97c0097a5ecf812d434"
+    },
+    {
+      "path": "skills/bm-boleh-content-author/SKILL.md",
+      "revision": "4f7ee8f99e849da7dc67d79e5b1a8bdf7837cde4",
+      "sha256": "76146556c651727b04780774620691bed79c7261b4e08c056346216e8fde522f"
+    },
+    {
+      "path": "skills/bm-boleh-content-review/SKILL.md",
+      "revision": "de45ff8b85d3578a89bc408ada390c6ea6553b95",
+      "sha256": "e61d92f9bed3578ca7c10027de9720046eb18d3c8a6e7c2e1fa3ce7b104b27a2"
+    },
+    {
+      "path": "content/drafts/cnt-12-arc4.json",
+      "revision": "010f92882129008c8cbc4eb4d29f11997061f13d",
+      "sha256": "2f896a5828563604360b840203ab7db79656a9be7272bf38bd2dc4a19963d145"
+    }
+  ],
+  "pins": [
+    {
+      "kind": "step",
+      "id": "edition-14-puzzle-01-step-02",
+      "checksum": "a27e2935340dd632483e04c4461cfa7fe94043b8fb69df78b81326bbc336d744"
+    },
+    {
+      "kind": "targets",
+      "id": "lex-bm-malam-001",
+      "checksum": "a976e47f25350d0826be4cd734bcae25da4eacc9ee4165eff3ab8afe7c3a98c4"
+    },
+    {
+      "kind": "evidenceLinks",
+      "id": "cnt06-evidence-malam",
+      "checksum": "a2379ab152025fd619c1770794545bd49fcb6ece2fd30779c895b11880af636b"
+    },
+    {
+      "kind": "sources",
+      "id": "cnt06-source-l476796",
+      "checksum": "8285602f2552585410fcad71423daa206cc5c666551cfe5b21e37dc3dd835114"
+    },
+    {
+      "kind": "rightsRecords",
+      "id": "cnt06-source-l476796-rights",
+      "checksum": "64563f0988c44bbd9947c7dcbb2ab47cca139f273b861d51ee8fc6b405807913"
+    },
+    {
+      "kind": "editorialReviews",
+      "id": "edition-14-puzzle-01-step-02-editorial",
+      "checksum": "df30ac99504370a7a3cb1bf968d3695b46772bb170c8aecf9e12dbb9370c5524"
+    },
+    {
+      "kind": "editorialReviews",
+      "id": "edition-14-puzzle-01-step-02-answer-accept-editorial",
+      "checksum": "2601dce6ff2c63f0491bd3b482bb5379cb3ad249fd688dbbc0cd8d763681af43"
+    },
+    {
+      "kind": "editorialReviews",
+      "id": "edition-14-puzzle-01-step-02-answer-reject-editorial",
+      "checksum": "c9255890b1ce4387f183267a9f2812b5e4cd7ac914136883b610a1c222eb6991"
+    },
+    {
+      "kind": "step",
+      "id": "edition-27-puzzle-01-step-01",
+      "checksum": "d85c13fb9655aa2d4f9d133293d02356b4a72fd7e1d9443d117171fb373a7d26"
+    },
+    {
+      "kind": "targets",
+      "id": "lex-bm-batuk-001",
+      "checksum": "0eb17dab286bb5020bd5dc5da318baabd35562d006196b53bd5582d10e69a52c"
+    },
+    {
+      "kind": "evidenceLinks",
+      "id": "cnt14-evidence-batuk",
+      "checksum": "ce32ff0f95aa79b98932ee3efd2ca269edb935a8668476bbd05906bf63d99e1e"
+    },
+    {
+      "kind": "sources",
+      "id": "cnt14-source-l685962",
+      "checksum": "475619fda206feb33fa8db0c2e37ae2a0aec4553c2bad65fa71e22e0abd18985"
+    },
+    {
+      "kind": "rightsRecords",
+      "id": "cnt14-source-l685962-rights",
+      "checksum": "3d9e95d91965de78a5a702c886c25554d4cc2cbe8c243a35a92edb92ff661bb8"
+    },
+    {
+      "kind": "editorialReviews",
+      "id": "edition-27-puzzle-01-step-01-editorial",
+      "checksum": "dc991e3a0c272d117d441ff525f5cb6b1febf45fad17033556c01e9dc52adbf9"
+    },
+    {
+      "kind": "editorialReviews",
+      "id": "edition-27-puzzle-01-step-01-answer-accept-editorial",
+      "checksum": "d5e6053571bccce2cdc7a331024f9ce7c29bd71b92a0155ace172f55b12f2e72"
+    },
+    {
+      "kind": "editorialReviews",
+      "id": "edition-27-puzzle-01-step-01-answer-reject-editorial",
+      "checksum": "4fc3b361605d894d7f84966ebbe31fb113c170597041bfb86cc3980e26ef37bf"
+    },
+    {
+      "kind": "step",
+      "id": "edition-27-puzzle-01-step-02",
+      "checksum": "d986afe211b55f534bee675880fcbd514132db913f91d1ba38a467eeacb946cc"
+    },
+    {
+      "kind": "targets",
+      "id": "lex-bm-sihat-001",
+      "checksum": "c9d6aeb157148763ec690bbd6bc1b84d2120efe58487ea529e68eda7ffdc8a6a"
+    },
+    {
+      "kind": "evidenceLinks",
+      "id": "cnt14-evidence-sihat",
+      "checksum": "50668c89b1e6b45a13258789be4feba876bfd66282d8f0d2887b1dc11b929c33"
+    },
+    {
+      "kind": "sources",
+      "id": "cnt14-source-l617956",
+      "checksum": "30210dd08c75b8d2bab67578e778959b8ca17a6c88ad9a7c1dd49570962ded67"
+    },
+    {
+      "kind": "rightsRecords",
+      "id": "cnt14-source-l617956-rights",
+      "checksum": "0be7a28ec1c507b7647635fb84cfd9c8dc87101f894cb26432464e045391e3f8"
+    },
+    {
+      "kind": "editorialReviews",
+      "id": "edition-27-puzzle-01-step-02-editorial",
+      "checksum": "e9461a6ab7b79143b578067231f19251020f6fd6f4b1082290f3f8be2fdb5e86"
+    },
+    {
+      "kind": "editorialReviews",
+      "id": "edition-27-puzzle-01-step-02-answer-accept-editorial",
+      "checksum": "4396328a5f4da58dfbf50c75409e021788ba6518ca137b53e7efca7e72cc83f5"
+    },
+    {
+      "kind": "editorialReviews",
+      "id": "edition-27-puzzle-01-step-02-answer-reject-editorial",
+      "checksum": "13443c7e9a5ffb7e7639931c11b476f07a8c585975e84f78790667d812d8ac96"
+    },
+    {
+      "kind": "step",
+      "id": "edition-27-puzzle-01-step-03",
+      "checksum": "795b3ddee95a1fc855f8fec005d32645d9d8f38a9ae9927ec3ef2e8143947589"
+    },
+    {
+      "kind": "targets",
+      "id": "lex-bm-sembuh-001",
+      "checksum": "a0dcd5fc374d5b438945c1b89feffd7ed00f5a583df4b71b36a13a278f0ee047"
+    },
+    {
+      "kind": "evidenceLinks",
+      "id": "cnt14-evidence-sembuh",
+      "checksum": "286bb8f75e4e9aedc5fb7f359e0102ea9767262b26da4734b9fe762847c8dd6d"
+    },
+    {
+      "kind": "sources",
+      "id": "cnt14-source-l1159119",
+      "checksum": "5374f4681fde1ed0a0cb112f0ee132bdb569d5eac91724c7358a6d464db5d0a6"
+    },
+    {
+      "kind": "rightsRecords",
+      "id": "cnt14-source-l1159119-rights",
+      "checksum": "db39f7a821c91d5c80b206d63d7b4613ddeacf669a292cb5b5425b4ae0c5fe51"
+    },
+    {
+      "kind": "editorialReviews",
+      "id": "edition-27-puzzle-01-step-03-editorial",
+      "checksum": "44f94b5fc7521c396c9c9ddddabe4b4abc975c866c44eedea21cf4e6c6118088"
+    },
+    {
+      "kind": "editorialReviews",
+      "id": "edition-27-puzzle-01-step-03-answer-accept-editorial",
+      "checksum": "9b7eaecf26041ea8f9813cf565dadc2bad74958bc78ee7a5351069e2ceaf6e63"
+    },
+    {
+      "kind": "editorialReviews",
+      "id": "edition-27-puzzle-01-step-03-answer-reject-editorial",
+      "checksum": "577356bdcf0e3b890750043f2bfe6fcf23fa56a81971687838f65b30b60092b8"
+    },
+    {
+      "kind": "step",
+      "id": "edition-27-puzzle-01-step-04",
+      "checksum": "d8be9c092742f1a729ccf16681dae7674323f108cdb0b20aa632660407800577"
+    },
+    {
+      "kind": "targets",
+      "id": "lex-bm-rawatan-001",
+      "checksum": "93eb360e4fb60681113bc7278335c3fe407072647a23fae776b6b3da29bdb574"
+    },
+    {
+      "kind": "evidenceLinks",
+      "id": "cnt14-evidence-rawatan",
+      "checksum": "86067059d7c6fd300c717481737c1fd1ff7714464f388fa78526f0d5161bf3eb"
+    },
+    {
+      "kind": "sources",
+      "id": "cnt14-source-l675898",
+      "checksum": "436419f2ead42992a8e4e907af180823141950bfc6415930180e9714b5c6b3fe"
+    },
+    {
+      "kind": "rightsRecords",
+      "id": "cnt14-source-l675898-rights",
+      "checksum": "702b1cf1532f4360f8c330b29d35d92ebfe6dd0fc44647f3a5bd370ba96c8ae0"
+    },
+    {
+      "kind": "editorialReviews",
+      "id": "edition-27-puzzle-01-step-04-editorial",
+      "checksum": "7f864900062a8ad2cb7ce2b5b62d103e8be3f3994a6f0a0ce635e6c52ef42a19"
+    },
+    {
+      "kind": "editorialReviews",
+      "id": "edition-27-puzzle-01-step-04-answer-accept-editorial",
+      "checksum": "9998b46c812d52d9b397c62b34082c3e3a08799fb89dff6ee553b35350d8e236"
+    },
+    {
+      "kind": "editorialReviews",
+      "id": "edition-27-puzzle-01-step-04-answer-reject-editorial",
+      "checksum": "ef6f5a3c3c6383154623d9056899a2b7d40673abed0e3aa5f52b8f7456e58497"
+    },
+    {
+      "kind": "step",
+      "id": "edition-30-puzzle-01-step-05",
+      "checksum": "a7e0d464d4f8cc7b2df39fe7c736f71f30a7509c87a913dce717e4dbe5539a23"
+    },
+    {
+      "kind": "targets",
+      "id": "lex-bm-saiz-001",
+      "checksum": "7a8b034489469b6e6fdd1882d22ddbc19d56ae4a9a5cbc4ba1f0045c78acdddf"
+    },
+    {
+      "kind": "evidenceLinks",
+      "id": "cnt12-evidence-saiz",
+      "checksum": "f4e192fcc38d31098028d23062c0e347272937f07cb9eb57b7085da1885e957e"
+    },
+    {
+      "kind": "sources",
+      "id": "cnt12-source-l480582",
+      "checksum": "ba29210762464cd8ef6e3d10164c7cfb714ae8b15e47b64fa885736f59987107"
+    },
+    {
+      "kind": "rightsRecords",
+      "id": "cnt12-source-l480582-rights",
+      "checksum": "d0950685107e6300776757ae074d5a115251f59645548ef2996d44cbaef844c5"
+    },
+    {
+      "kind": "editorialReviews",
+      "id": "edition-30-puzzle-01-step-05-editorial",
+      "checksum": "6333a18160a7392ccf2bb0e75920e4c5fe428df76c1fa67e96e668df4871b531"
+    },
+    {
+      "kind": "editorialReviews",
+      "id": "edition-30-puzzle-01-step-05-answer-accept-editorial",
+      "checksum": "c076c5388f03cc36c680e61602307c3b1a30db19dd8a499b78d0017a48b66dbd"
+    },
+    {
+      "kind": "editorialReviews",
+      "id": "edition-30-puzzle-01-step-05-answer-reject-editorial",
+      "checksum": "94d8bd6344c8dfe41af6e66f6a3fe455a41e3c3ab66d5027ce42db6f94bad716"
+    }
+  ],
+  "replacements": [
+    {
+      "kind": "step",
+      "id": "edition-14-puzzle-01-step-02",
+      "value": {
+        "id": "edition-14-puzzle-01-step-02",
+        "sequence": 2,
+        "targetId": "lex-bm-malam-001",
+        "prompt": "Susun perkataan untuk menyatakan mereka makan pada waktu malam.",
+        "interaction": {
+          "kind": "sentence-ordering",
+          "items": [
+            {
+              "id": "edition-14-puzzle-01-step-02-item-2",
+              "text": "makan"
+            },
+            {
+              "id": "edition-14-puzzle-01-step-02-item-1",
+              "text": "Mereka"
+            },
+            {
+              "id": "edition-14-puzzle-01-step-02-item-3",
+              "text": "pada waktu malam"
+            }
+          ]
+        },
+        "answerVariants": [
+          {
+            "id": "edition-14-puzzle-01-step-02-answer-accept",
+            "response": {
+              "kind": "sentence-ordering",
+              "orderedItemIds": [
+                "edition-14-puzzle-01-step-02-item-1",
+                "edition-14-puzzle-01-step-02-item-2",
+                "edition-14-puzzle-01-step-02-item-3"
+              ]
+            },
+            "decision": "accept",
+            "rationale": "Mereka makan pada waktu malam menyatakan masa makan. Pertimbangan sementara; penggunaan bahasa belum disemak.",
+            "feedbackRefId": "edition-14-puzzle-01-step-02-feedback-accept",
+            "editorialReviewIds": [
+              "edition-14-puzzle-01-step-02-answer-accept-editorial-cnt28"
+            ]
+          },
+          {
+            "id": "edition-14-puzzle-01-step-02-answer-reject",
+            "response": {
+              "kind": "sentence-ordering",
+              "orderedItemIds": [
+                "edition-14-puzzle-01-step-02-item-2",
+                "edition-14-puzzle-01-step-02-item-1",
+                "edition-14-puzzle-01-step-02-item-3"
+              ]
+            },
+            "decision": "reject",
+            "rationale": "Semak kedudukan perkataan dan frasa supaya ayat menyatakan maksud yang diminta.",
+            "feedbackRefId": "edition-14-puzzle-01-step-02-feedback-reject",
+            "editorialReviewIds": [
+              "edition-14-puzzle-01-step-02-answer-reject-editorial-cnt28"
+            ]
+          },
+          {
+            "id": "edition-14-puzzle-01-step-02-cnt28-front-132",
+            "response": {
+              "kind": "sentence-ordering",
+              "orderedItemIds": [
+                "edition-14-puzzle-01-step-02-item-1",
+                "edition-14-puzzle-01-step-02-item-3",
+                "edition-14-puzzle-01-step-02-item-2"
+              ]
+            },
+            "decision": "accept",
+            "rationale": "Susunan ini menyatakan maksud yang sama dengan kedudukan frasa yang berbeza.",
+            "feedbackRefId": "edition-14-puzzle-01-step-02-feedback-accept",
+            "editorialReviewIds": [
+              "edition-14-puzzle-01-step-02-cnt28-front-132-editorial"
+            ]
+          },
+          {
+            "id": "edition-14-puzzle-01-step-02-cnt28-front-312",
+            "response": {
+              "kind": "sentence-ordering",
+              "orderedItemIds": [
+                "edition-14-puzzle-01-step-02-item-3",
+                "edition-14-puzzle-01-step-02-item-1",
+                "edition-14-puzzle-01-step-02-item-2"
+              ]
+            },
+            "decision": "accept",
+            "rationale": "Susunan ini menyatakan maksud yang sama dengan kedudukan frasa yang berbeza.",
+            "feedbackRefId": "edition-14-puzzle-01-step-02-feedback-accept",
+            "editorialReviewIds": [
+              "edition-14-puzzle-01-step-02-cnt28-front-312-editorial"
+            ]
+          }
+        ],
+        "hints": [
+          {
+            "id": "edition-14-puzzle-01-step-02-hint-1",
+            "level": 1,
+            "locale": "ms-MY",
+            "text": "Frasa masa boleh hadir sebelum subjek atau selepas subjek."
+          },
+          {
+            "id": "edition-14-puzzle-01-step-02-hint-2",
+            "level": 2,
+            "locale": "ms-MY",
+            "text": "Susun frasa yang berkaitan bersama untuk menyatakan maksud ayat."
+          }
+        ],
+        "feedbackMessages": [
+          {
+            "id": "edition-14-puzzle-01-step-02-feedback-accept",
+            "locale": "ms-MY",
+            "text": "Mereka makan pada waktu malam menyatakan masa makan."
+          },
+          {
+            "id": "edition-14-puzzle-01-step-02-feedback-reject",
+            "locale": "ms-MY",
+            "text": "Semak kedudukan perkataan dan frasa supaya ayat menyatakan maksud yang diminta."
+          }
+        ]
+      }
+    },
+    {
+      "kind": "step",
+      "id": "edition-27-puzzle-01-step-01",
+      "value": {
+        "id": "edition-27-puzzle-01-step-01",
+        "sequence": 1,
+        "targetId": "lex-bm-batuk-001",
+        "prompt": "Susun perkataan untuk menyatakan bila dia batuk.",
+        "interaction": {
+          "kind": "sentence-ordering",
+          "items": [
+            {
+              "id": "edition-27-puzzle-01-step-01-item-2",
+              "text": "batuk"
+            },
+            {
+              "id": "edition-27-puzzle-01-step-01-item-1",
+              "text": "Dia"
+            },
+            {
+              "id": "edition-27-puzzle-01-step-01-item-3",
+              "text": "sejak"
+            },
+            {
+              "id": "edition-27-puzzle-01-step-01-item-4",
+              "text": "pagi"
+            }
+          ]
+        },
+        "answerVariants": [
+          {
+            "id": "edition-27-puzzle-01-step-01-answer-accept",
+            "response": {
+              "kind": "sentence-ordering",
+              "orderedItemIds": [
+                "edition-27-puzzle-01-step-01-item-1",
+                "edition-27-puzzle-01-step-01-item-2",
+                "edition-27-puzzle-01-step-01-item-3",
+                "edition-27-puzzle-01-step-01-item-4"
+              ]
+            },
+            "decision": "accept",
+            "rationale": "Dia diikuti batuk dan frasa sejak pagi.",
+            "feedbackRefId": "edition-27-puzzle-01-step-01-feedback-accept",
+            "editorialReviewIds": [
+              "edition-27-puzzle-01-step-01-answer-accept-editorial-cnt28"
+            ]
+          },
+          {
+            "id": "edition-27-puzzle-01-step-01-answer-reject",
+            "response": {
+              "kind": "sentence-ordering",
+              "orderedItemIds": [
+                "edition-27-puzzle-01-step-01-item-1",
+                "edition-27-puzzle-01-step-01-item-3",
+                "edition-27-puzzle-01-step-01-item-2",
+                "edition-27-puzzle-01-step-01-item-4"
+              ]
+            },
+            "decision": "reject",
+            "rationale": "Semak kedudukan perkataan dan frasa supaya ayat menyatakan maksud yang diminta.",
+            "feedbackRefId": "edition-27-puzzle-01-step-01-feedback-reject",
+            "editorialReviewIds": [
+              "edition-27-puzzle-01-step-01-answer-reject-editorial-cnt28"
+            ]
+          },
+          {
+            "id": "edition-27-puzzle-01-step-01-cnt28-front-3412",
+            "response": {
+              "kind": "sentence-ordering",
+              "orderedItemIds": [
+                "edition-27-puzzle-01-step-01-item-3",
+                "edition-27-puzzle-01-step-01-item-4",
+                "edition-27-puzzle-01-step-01-item-1",
+                "edition-27-puzzle-01-step-01-item-2"
+              ]
+            },
+            "decision": "accept",
+            "rationale": "Susunan ini menyatakan maksud yang sama dengan kedudukan frasa yang berbeza.",
+            "feedbackRefId": "edition-27-puzzle-01-step-01-feedback-accept",
+            "editorialReviewIds": [
+              "edition-27-puzzle-01-step-01-cnt28-front-3412-editorial"
+            ]
+          },
+          {
+            "id": "edition-27-puzzle-01-step-01-cnt28-front-1342",
+            "response": {
+              "kind": "sentence-ordering",
+              "orderedItemIds": [
+                "edition-27-puzzle-01-step-01-item-1",
+                "edition-27-puzzle-01-step-01-item-3",
+                "edition-27-puzzle-01-step-01-item-4",
+                "edition-27-puzzle-01-step-01-item-2"
+              ]
+            },
+            "decision": "accept",
+            "rationale": "Susunan ini menyatakan maksud yang sama dengan kedudukan frasa yang berbeza.",
+            "feedbackRefId": "edition-27-puzzle-01-step-01-feedback-accept",
+            "editorialReviewIds": [
+              "edition-27-puzzle-01-step-01-cnt28-front-1342-editorial"
+            ]
+          }
+        ],
+        "hints": [
+          {
+            "id": "edition-27-puzzle-01-step-01-hint-1",
+            "level": 1,
+            "locale": "ms-MY",
+            "text": "Frasa sejak pagi boleh hadir sebelum atau selepas subjek."
+          },
+          {
+            "id": "edition-27-puzzle-01-step-01-hint-2",
+            "level": 2,
+            "locale": "ms-MY",
+            "text": "Susun frasa yang berkaitan bersama untuk menyatakan maksud ayat."
+          }
+        ],
+        "feedbackMessages": [
+          {
+            "id": "edition-27-puzzle-01-step-01-feedback-accept",
+            "locale": "ms-MY",
+            "text": "Dia diikuti batuk dan frasa sejak pagi."
+          },
+          {
+            "id": "edition-27-puzzle-01-step-01-feedback-reject",
+            "locale": "ms-MY",
+            "text": "Semak kedudukan perkataan dan frasa supaya ayat menyatakan maksud yang diminta."
+          }
+        ]
+      }
+    },
+    {
+      "kind": "step",
+      "id": "edition-27-puzzle-01-step-02",
+      "value": {
+        "id": "edition-27-puzzle-01-step-02",
+        "sequence": 2,
+        "targetId": "lex-bm-sihat-001",
+        "prompt": "Susun perkataan untuk menyatakan keadaannya sekarang.",
+        "interaction": {
+          "kind": "sentence-ordering",
+          "items": [
+            {
+              "id": "edition-27-puzzle-01-step-02-item-2",
+              "text": "sudah"
+            },
+            {
+              "id": "edition-27-puzzle-01-step-02-item-1",
+              "text": "Dia"
+            },
+            {
+              "id": "edition-27-puzzle-01-step-02-item-3",
+              "text": "sihat"
+            },
+            {
+              "id": "edition-27-puzzle-01-step-02-item-4",
+              "text": "sekarang"
+            }
+          ]
+        },
+        "answerVariants": [
+          {
+            "id": "edition-27-puzzle-01-step-02-answer-accept",
+            "response": {
+              "kind": "sentence-ordering",
+              "orderedItemIds": [
+                "edition-27-puzzle-01-step-02-item-1",
+                "edition-27-puzzle-01-step-02-item-2",
+                "edition-27-puzzle-01-step-02-item-3",
+                "edition-27-puzzle-01-step-02-item-4"
+              ]
+            },
+            "decision": "accept",
+            "rationale": "Dia diikuti sudah sihat dan keterangan sekarang.",
+            "feedbackRefId": "edition-27-puzzle-01-step-02-feedback-accept",
+            "editorialReviewIds": [
+              "edition-27-puzzle-01-step-02-answer-accept-editorial-cnt28"
+            ]
+          },
+          {
+            "id": "edition-27-puzzle-01-step-02-answer-reject",
+            "response": {
+              "kind": "sentence-ordering",
+              "orderedItemIds": [
+                "edition-27-puzzle-01-step-02-item-1",
+                "edition-27-puzzle-01-step-02-item-3",
+                "edition-27-puzzle-01-step-02-item-2",
+                "edition-27-puzzle-01-step-02-item-4"
+              ]
+            },
+            "decision": "reject",
+            "rationale": "Semak kedudukan perkataan dan frasa supaya ayat menyatakan maksud yang diminta.",
+            "feedbackRefId": "edition-27-puzzle-01-step-02-feedback-reject",
+            "editorialReviewIds": [
+              "edition-27-puzzle-01-step-02-answer-reject-editorial-cnt28"
+            ]
+          },
+          {
+            "id": "edition-27-puzzle-01-step-02-cnt28-front-4123",
+            "response": {
+              "kind": "sentence-ordering",
+              "orderedItemIds": [
+                "edition-27-puzzle-01-step-02-item-4",
+                "edition-27-puzzle-01-step-02-item-1",
+                "edition-27-puzzle-01-step-02-item-2",
+                "edition-27-puzzle-01-step-02-item-3"
+              ]
+            },
+            "decision": "accept",
+            "rationale": "Susunan ini menyatakan maksud yang sama dengan kedudukan frasa yang berbeza.",
+            "feedbackRefId": "edition-27-puzzle-01-step-02-feedback-accept",
+            "editorialReviewIds": [
+              "edition-27-puzzle-01-step-02-cnt28-front-4123-editorial"
+            ]
+          },
+          {
+            "id": "edition-27-puzzle-01-step-02-cnt28-front-1423",
+            "response": {
+              "kind": "sentence-ordering",
+              "orderedItemIds": [
+                "edition-27-puzzle-01-step-02-item-1",
+                "edition-27-puzzle-01-step-02-item-4",
+                "edition-27-puzzle-01-step-02-item-2",
+                "edition-27-puzzle-01-step-02-item-3"
+              ]
+            },
+            "decision": "accept",
+            "rationale": "Susunan ini menyatakan maksud yang sama dengan kedudukan frasa yang berbeza.",
+            "feedbackRefId": "edition-27-puzzle-01-step-02-feedback-accept",
+            "editorialReviewIds": [
+              "edition-27-puzzle-01-step-02-cnt28-front-1423-editorial"
+            ]
+          }
+        ],
+        "hints": [
+          {
+            "id": "edition-27-puzzle-01-step-02-hint-1",
+            "level": 1,
+            "locale": "ms-MY",
+            "text": "Frasa masa boleh hadir sebelum atau selepas subjek."
+          },
+          {
+            "id": "edition-27-puzzle-01-step-02-hint-2",
+            "level": 2,
+            "locale": "ms-MY",
+            "text": "Susun frasa yang berkaitan bersama untuk menyatakan maksud ayat."
+          }
+        ],
+        "feedbackMessages": [
+          {
+            "id": "edition-27-puzzle-01-step-02-feedback-accept",
+            "locale": "ms-MY",
+            "text": "Dia diikuti sudah sihat dan keterangan sekarang."
+          },
+          {
+            "id": "edition-27-puzzle-01-step-02-feedback-reject",
+            "locale": "ms-MY",
+            "text": "Semak kedudukan perkataan dan frasa supaya ayat menyatakan maksud yang diminta."
+          }
+        ]
+      }
+    },
+    {
+      "kind": "step",
+      "id": "edition-27-puzzle-01-step-03",
+      "value": {
+        "id": "edition-27-puzzle-01-step-03",
+        "sequence": 3,
+        "targetId": "lex-bm-sembuh-001",
+        "prompt": "Susun perkataan untuk menyatakan pemulihan.",
+        "interaction": {
+          "kind": "sentence-ordering",
+          "items": [
+            {
+              "id": "edition-27-puzzle-01-step-03-item-2",
+              "text": "mula"
+            },
+            {
+              "id": "edition-27-puzzle-01-step-03-item-1",
+              "text": "Dia"
+            },
+            {
+              "id": "edition-27-puzzle-01-step-03-item-3",
+              "text": "sembuh"
+            },
+            {
+              "id": "edition-27-puzzle-01-step-03-item-4",
+              "text": "semalam"
+            }
+          ]
+        },
+        "answerVariants": [
+          {
+            "id": "edition-27-puzzle-01-step-03-answer-accept",
+            "response": {
+              "kind": "sentence-ordering",
+              "orderedItemIds": [
+                "edition-27-puzzle-01-step-03-item-1",
+                "edition-27-puzzle-01-step-03-item-2",
+                "edition-27-puzzle-01-step-03-item-3",
+                "edition-27-puzzle-01-step-03-item-4"
+              ]
+            },
+            "decision": "accept",
+            "rationale": "Dia diikuti mula sembuh dan waktu semalam.",
+            "feedbackRefId": "edition-27-puzzle-01-step-03-feedback-accept",
+            "editorialReviewIds": [
+              "edition-27-puzzle-01-step-03-answer-accept-editorial-cnt28"
+            ]
+          },
+          {
+            "id": "edition-27-puzzle-01-step-03-answer-reject",
+            "response": {
+              "kind": "sentence-ordering",
+              "orderedItemIds": [
+                "edition-27-puzzle-01-step-03-item-1",
+                "edition-27-puzzle-01-step-03-item-3",
+                "edition-27-puzzle-01-step-03-item-2",
+                "edition-27-puzzle-01-step-03-item-4"
+              ]
+            },
+            "decision": "reject",
+            "rationale": "Semak kedudukan perkataan dan frasa supaya ayat menyatakan maksud yang diminta.",
+            "feedbackRefId": "edition-27-puzzle-01-step-03-feedback-reject",
+            "editorialReviewIds": [
+              "edition-27-puzzle-01-step-03-answer-reject-editorial-cnt28"
+            ]
+          },
+          {
+            "id": "edition-27-puzzle-01-step-03-cnt28-front-4123",
+            "response": {
+              "kind": "sentence-ordering",
+              "orderedItemIds": [
+                "edition-27-puzzle-01-step-03-item-4",
+                "edition-27-puzzle-01-step-03-item-1",
+                "edition-27-puzzle-01-step-03-item-2",
+                "edition-27-puzzle-01-step-03-item-3"
+              ]
+            },
+            "decision": "accept",
+            "rationale": "Susunan ini menyatakan maksud yang sama dengan kedudukan frasa yang berbeza.",
+            "feedbackRefId": "edition-27-puzzle-01-step-03-feedback-accept",
+            "editorialReviewIds": [
+              "edition-27-puzzle-01-step-03-cnt28-front-4123-editorial"
+            ]
+          },
+          {
+            "id": "edition-27-puzzle-01-step-03-cnt28-front-1423",
+            "response": {
+              "kind": "sentence-ordering",
+              "orderedItemIds": [
+                "edition-27-puzzle-01-step-03-item-1",
+                "edition-27-puzzle-01-step-03-item-4",
+                "edition-27-puzzle-01-step-03-item-2",
+                "edition-27-puzzle-01-step-03-item-3"
+              ]
+            },
+            "decision": "accept",
+            "rationale": "Susunan ini menyatakan maksud yang sama dengan kedudukan frasa yang berbeza.",
+            "feedbackRefId": "edition-27-puzzle-01-step-03-feedback-accept",
+            "editorialReviewIds": [
+              "edition-27-puzzle-01-step-03-cnt28-front-1423-editorial"
+            ]
+          }
+        ],
+        "hints": [
+          {
+            "id": "edition-27-puzzle-01-step-03-hint-1",
+            "level": 1,
+            "locale": "ms-MY",
+            "text": "Frasa masa boleh hadir sebelum atau selepas subjek."
+          },
+          {
+            "id": "edition-27-puzzle-01-step-03-hint-2",
+            "level": 2,
+            "locale": "ms-MY",
+            "text": "Susun frasa yang berkaitan bersama untuk menyatakan maksud ayat."
+          }
+        ],
+        "feedbackMessages": [
+          {
+            "id": "edition-27-puzzle-01-step-03-feedback-accept",
+            "locale": "ms-MY",
+            "text": "Dia diikuti mula sembuh dan waktu semalam."
+          },
+          {
+            "id": "edition-27-puzzle-01-step-03-feedback-reject",
+            "locale": "ms-MY",
+            "text": "Semak kedudukan perkataan dan frasa supaya ayat menyatakan maksud yang diminta."
+          }
+        ]
+      }
+    },
+    {
+      "kind": "step",
+      "id": "edition-27-puzzle-01-step-04",
+      "value": {
+        "id": "edition-27-puzzle-01-step-04",
+        "sequence": 4,
+        "targetId": "lex-bm-rawatan-001",
+        "prompt": "Susun perkataan untuk menyatakan tempat dia menerima rawatan.",
+        "interaction": {
+          "kind": "sentence-ordering",
+          "items": [
+            {
+              "id": "edition-27-puzzle-01-step-04-item-2",
+              "text": "menerima"
+            },
+            {
+              "id": "edition-27-puzzle-01-step-04-item-1",
+              "text": "Dia"
+            },
+            {
+              "id": "edition-27-puzzle-01-step-04-item-3",
+              "text": "rawatan"
+            },
+            {
+              "id": "edition-27-puzzle-01-step-04-item-4",
+              "text": "di"
+            },
+            {
+              "id": "edition-27-puzzle-01-step-04-item-5",
+              "text": "klinik"
+            }
+          ]
+        },
+        "answerVariants": [
+          {
+            "id": "edition-27-puzzle-01-step-04-answer-accept",
+            "response": {
+              "kind": "sentence-ordering",
+              "orderedItemIds": [
+                "edition-27-puzzle-01-step-04-item-1",
+                "edition-27-puzzle-01-step-04-item-2",
+                "edition-27-puzzle-01-step-04-item-3",
+                "edition-27-puzzle-01-step-04-item-4",
+                "edition-27-puzzle-01-step-04-item-5"
+              ]
+            },
+            "decision": "accept",
+            "rationale": "Dia menerima rawatan diikuti frasa tempat di klinik.",
+            "feedbackRefId": "edition-27-puzzle-01-step-04-feedback-accept",
+            "editorialReviewIds": [
+              "edition-27-puzzle-01-step-04-answer-accept-editorial-cnt28"
+            ]
+          },
+          {
+            "id": "edition-27-puzzle-01-step-04-answer-reject",
+            "response": {
+              "kind": "sentence-ordering",
+              "orderedItemIds": [
+                "edition-27-puzzle-01-step-04-item-1",
+                "edition-27-puzzle-01-step-04-item-3",
+                "edition-27-puzzle-01-step-04-item-2",
+                "edition-27-puzzle-01-step-04-item-4",
+                "edition-27-puzzle-01-step-04-item-5"
+              ]
+            },
+            "decision": "reject",
+            "rationale": "Semak kedudukan perkataan dan frasa supaya ayat menyatakan maksud yang diminta.",
+            "feedbackRefId": "edition-27-puzzle-01-step-04-feedback-reject",
+            "editorialReviewIds": [
+              "edition-27-puzzle-01-step-04-answer-reject-editorial-cnt28"
+            ]
+          },
+          {
+            "id": "edition-27-puzzle-01-step-04-cnt28-front-45123",
+            "response": {
+              "kind": "sentence-ordering",
+              "orderedItemIds": [
+                "edition-27-puzzle-01-step-04-item-4",
+                "edition-27-puzzle-01-step-04-item-5",
+                "edition-27-puzzle-01-step-04-item-1",
+                "edition-27-puzzle-01-step-04-item-2",
+                "edition-27-puzzle-01-step-04-item-3"
+              ]
+            },
+            "decision": "accept",
+            "rationale": "Susunan ini menyatakan maksud yang sama dengan kedudukan frasa yang berbeza.",
+            "feedbackRefId": "edition-27-puzzle-01-step-04-feedback-accept",
+            "editorialReviewIds": [
+              "edition-27-puzzle-01-step-04-cnt28-front-45123-editorial"
+            ]
+          },
+          {
+            "id": "edition-27-puzzle-01-step-04-cnt28-front-14523",
+            "response": {
+              "kind": "sentence-ordering",
+              "orderedItemIds": [
+                "edition-27-puzzle-01-step-04-item-1",
+                "edition-27-puzzle-01-step-04-item-4",
+                "edition-27-puzzle-01-step-04-item-5",
+                "edition-27-puzzle-01-step-04-item-2",
+                "edition-27-puzzle-01-step-04-item-3"
+              ]
+            },
+            "decision": "accept",
+            "rationale": "Susunan ini menyatakan maksud yang sama dengan kedudukan frasa yang berbeza.",
+            "feedbackRefId": "edition-27-puzzle-01-step-04-feedback-accept",
+            "editorialReviewIds": [
+              "edition-27-puzzle-01-step-04-cnt28-front-14523-editorial"
+            ]
+          }
+        ],
+        "hints": [
+          {
+            "id": "edition-27-puzzle-01-step-04-hint-1",
+            "level": 1,
+            "locale": "ms-MY",
+            "text": "Frasa tempat di klinik boleh hadir pada awal ayat."
+          },
+          {
+            "id": "edition-27-puzzle-01-step-04-hint-2",
+            "level": 2,
+            "locale": "ms-MY",
+            "text": "Susun frasa yang berkaitan bersama untuk menyatakan maksud ayat."
+          }
+        ],
+        "feedbackMessages": [
+          {
+            "id": "edition-27-puzzle-01-step-04-feedback-accept",
+            "locale": "ms-MY",
+            "text": "Dia menerima rawatan diikuti frasa tempat di klinik."
+          },
+          {
+            "id": "edition-27-puzzle-01-step-04-feedback-reject",
+            "locale": "ms-MY",
+            "text": "Semak kedudukan perkataan dan frasa supaya ayat menyatakan maksud yang diminta."
+          }
+        ]
+      }
+    },
+    {
+      "kind": "step",
+      "id": "edition-30-puzzle-01-step-05",
+      "value": {
+        "id": "edition-30-puzzle-01-step-05",
+        "sequence": 5,
+        "targetId": "lex-bm-saiz-001",
+        "prompt": "Padankan setiap situasi dengan ayat yang sesuai.",
+        "interaction": {
+          "kind": "context-expression-matching",
+          "leftItems": [
+            {
+              "id": "edition-30-puzzle-01-step-05-context-1",
+              "text": "Baju yang dicuba terlalu kecil. Minta ukuran yang lebih besar."
+            },
+            {
+              "id": "edition-30-puzzle-01-step-05-context-2",
+              "text": "Anda mahu bertanya sama ada baju itu berwarna biru."
+            }
+          ],
+          "rightItems": [
+            {
+              "id": "edition-30-puzzle-01-step-05-expression-2",
+              "text": "Adakah baju itu berwarna biru?"
+            },
+            {
+              "id": "edition-30-puzzle-01-step-05-expression-1",
+              "text": "Ada saiz yang lebih besar?"
+            }
+          ]
+        },
+        "answerVariants": [
+          {
+            "id": "edition-30-puzzle-01-step-05-answer-accept",
+            "decision": "accept",
+            "response": {
+              "kind": "context-expression-matching",
+              "pairs": [
+                {
+                  "leftItemId": "edition-30-puzzle-01-step-05-context-1",
+                  "rightItemId": "edition-30-puzzle-01-step-05-expression-1"
+                },
+                {
+                  "leftItemId": "edition-30-puzzle-01-step-05-context-2",
+                  "rightItemId": "edition-30-puzzle-01-step-05-expression-2"
+                }
+              ]
+            },
+            "rationale": "Soalan saiz meminta ukuran lebih besar, manakala soalan warna bertanya tentang baju itu.",
+            "feedbackRefId": "edition-30-puzzle-01-step-05-feedback-accept",
+            "editorialReviewIds": [
+              "edition-30-puzzle-01-step-05-answer-accept-editorial-cnt28"
+            ]
+          },
+          {
+            "id": "edition-30-puzzle-01-step-05-answer-reject",
+            "decision": "reject",
+            "response": {
+              "kind": "context-expression-matching",
+              "pairs": [
+                {
+                  "leftItemId": "edition-30-puzzle-01-step-05-context-1",
+                  "rightItemId": "edition-30-puzzle-01-step-05-expression-2"
+                },
+                {
+                  "leftItemId": "edition-30-puzzle-01-step-05-context-2",
+                  "rightItemId": "edition-30-puzzle-01-step-05-expression-1"
+                }
+              ]
+            },
+            "rationale": "Soalan warna tidak meminta ukuran baju yang lebih besar.",
+            "feedbackRefId": "edition-30-puzzle-01-step-05-feedback-reject",
+            "editorialReviewIds": [
+              "edition-30-puzzle-01-step-05-answer-reject-editorial-cnt28"
+            ]
+          }
+        ],
+        "hints": [
+          {
+            "id": "edition-30-puzzle-01-step-05-hint-1",
+            "level": 1,
+            "locale": "ms-MY",
+            "text": "Cari permintaan tentang ukuran pakaian."
+          },
+          {
+            "id": "edition-30-puzzle-01-step-05-hint-2",
+            "level": 2,
+            "locale": "ms-MY",
+            "text": "Saiz menerangkan ukuran, warna menerangkan rupa seperti biru."
+          }
+        ],
+        "feedbackMessages": [
+          {
+            "id": "edition-30-puzzle-01-step-05-feedback-accept",
+            "locale": "ms-MY",
+            "text": "Soalan saiz meminta ukuran lebih besar, manakala soalan warna bertanya tentang baju itu."
+          },
+          {
+            "id": "edition-30-puzzle-01-step-05-feedback-reject",
+            "locale": "ms-MY",
+            "text": "Soalan warna tidak meminta ukuran baju yang lebih besar."
+          }
+        ]
+      }
+    }
+  ],
+  "removedReviewIds": [
+    "edition-14-puzzle-01-step-02-editorial",
+    "edition-14-puzzle-01-step-02-answer-accept-editorial",
+    "edition-14-puzzle-01-step-02-answer-reject-editorial",
+    "edition-27-puzzle-01-step-01-editorial",
+    "edition-27-puzzle-01-step-01-answer-accept-editorial",
+    "edition-27-puzzle-01-step-01-answer-reject-editorial",
+    "edition-27-puzzle-01-step-02-editorial",
+    "edition-27-puzzle-01-step-02-answer-accept-editorial",
+    "edition-27-puzzle-01-step-02-answer-reject-editorial",
+    "edition-27-puzzle-01-step-03-editorial",
+    "edition-27-puzzle-01-step-03-answer-accept-editorial",
+    "edition-27-puzzle-01-step-03-answer-reject-editorial",
+    "edition-27-puzzle-01-step-04-editorial",
+    "edition-27-puzzle-01-step-04-answer-accept-editorial",
+    "edition-27-puzzle-01-step-04-answer-reject-editorial",
+    "edition-30-puzzle-01-step-05-editorial",
+    "edition-30-puzzle-01-step-05-answer-accept-editorial",
+    "edition-30-puzzle-01-step-05-answer-reject-editorial"
+  ],
+  "editorialReviews": [
+    {
+      "id": "edition-14-puzzle-01-step-02-editorial-cnt28",
+      "subjectType": "step",
+      "subjectId": "edition-14-puzzle-01-step-02",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Corrected provisional task. Qualified language and rights review remain pending."
+    },
+    {
+      "id": "edition-14-puzzle-01-step-02-answer-accept-editorial-cnt28",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-14-puzzle-01-step-02-answer-accept",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Corrected provisional task. Qualified language and rights review remain pending."
+    },
+    {
+      "id": "edition-14-puzzle-01-step-02-answer-reject-editorial-cnt28",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-14-puzzle-01-step-02-answer-reject",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Corrected provisional task. Qualified language and rights review remain pending."
+    },
+    {
+      "id": "edition-14-puzzle-01-step-02-cnt28-front-132-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-14-puzzle-01-step-02-cnt28-front-132",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Equivalent provisional ordering. Qualified language review remains pending."
+    },
+    {
+      "id": "edition-14-puzzle-01-step-02-cnt28-front-312-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-14-puzzle-01-step-02-cnt28-front-312",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Equivalent provisional ordering. Qualified language review remains pending."
+    },
+    {
+      "id": "edition-27-puzzle-01-step-01-editorial-cnt28",
+      "subjectType": "step",
+      "subjectId": "edition-27-puzzle-01-step-01",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Corrected provisional task. Qualified language and rights review remain pending."
+    },
+    {
+      "id": "edition-27-puzzle-01-step-01-answer-accept-editorial-cnt28",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-27-puzzle-01-step-01-answer-accept",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Corrected provisional task. Qualified language and rights review remain pending."
+    },
+    {
+      "id": "edition-27-puzzle-01-step-01-answer-reject-editorial-cnt28",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-27-puzzle-01-step-01-answer-reject",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Corrected provisional task. Qualified language and rights review remain pending."
+    },
+    {
+      "id": "edition-27-puzzle-01-step-01-cnt28-front-3412-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-27-puzzle-01-step-01-cnt28-front-3412",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Equivalent provisional ordering. Qualified language review remains pending."
+    },
+    {
+      "id": "edition-27-puzzle-01-step-01-cnt28-front-1342-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-27-puzzle-01-step-01-cnt28-front-1342",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Equivalent provisional ordering. Qualified language review remains pending."
+    },
+    {
+      "id": "edition-27-puzzle-01-step-02-editorial-cnt28",
+      "subjectType": "step",
+      "subjectId": "edition-27-puzzle-01-step-02",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Corrected provisional task. Qualified language and rights review remain pending."
+    },
+    {
+      "id": "edition-27-puzzle-01-step-02-answer-accept-editorial-cnt28",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-27-puzzle-01-step-02-answer-accept",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Corrected provisional task. Qualified language and rights review remain pending."
+    },
+    {
+      "id": "edition-27-puzzle-01-step-02-answer-reject-editorial-cnt28",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-27-puzzle-01-step-02-answer-reject",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Corrected provisional task. Qualified language and rights review remain pending."
+    },
+    {
+      "id": "edition-27-puzzle-01-step-02-cnt28-front-4123-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-27-puzzle-01-step-02-cnt28-front-4123",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Equivalent provisional ordering. Qualified language review remains pending."
+    },
+    {
+      "id": "edition-27-puzzle-01-step-02-cnt28-front-1423-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-27-puzzle-01-step-02-cnt28-front-1423",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Equivalent provisional ordering. Qualified language review remains pending."
+    },
+    {
+      "id": "edition-27-puzzle-01-step-03-editorial-cnt28",
+      "subjectType": "step",
+      "subjectId": "edition-27-puzzle-01-step-03",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Corrected provisional task. Qualified language and rights review remain pending."
+    },
+    {
+      "id": "edition-27-puzzle-01-step-03-answer-accept-editorial-cnt28",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-27-puzzle-01-step-03-answer-accept",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Corrected provisional task. Qualified language and rights review remain pending."
+    },
+    {
+      "id": "edition-27-puzzle-01-step-03-answer-reject-editorial-cnt28",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-27-puzzle-01-step-03-answer-reject",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Corrected provisional task. Qualified language and rights review remain pending."
+    },
+    {
+      "id": "edition-27-puzzle-01-step-03-cnt28-front-4123-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-27-puzzle-01-step-03-cnt28-front-4123",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Equivalent provisional ordering. Qualified language review remains pending."
+    },
+    {
+      "id": "edition-27-puzzle-01-step-03-cnt28-front-1423-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-27-puzzle-01-step-03-cnt28-front-1423",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Equivalent provisional ordering. Qualified language review remains pending."
+    },
+    {
+      "id": "edition-27-puzzle-01-step-04-editorial-cnt28",
+      "subjectType": "step",
+      "subjectId": "edition-27-puzzle-01-step-04",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Corrected provisional task. Qualified language and rights review remain pending."
+    },
+    {
+      "id": "edition-27-puzzle-01-step-04-answer-accept-editorial-cnt28",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-27-puzzle-01-step-04-answer-accept",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Corrected provisional task. Qualified language and rights review remain pending."
+    },
+    {
+      "id": "edition-27-puzzle-01-step-04-answer-reject-editorial-cnt28",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-27-puzzle-01-step-04-answer-reject",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Corrected provisional task. Qualified language and rights review remain pending."
+    },
+    {
+      "id": "edition-27-puzzle-01-step-04-cnt28-front-45123-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-27-puzzle-01-step-04-cnt28-front-45123",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Equivalent provisional ordering. Qualified language review remains pending."
+    },
+    {
+      "id": "edition-27-puzzle-01-step-04-cnt28-front-14523-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-27-puzzle-01-step-04-cnt28-front-14523",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Equivalent provisional ordering. Qualified language review remains pending."
+    },
+    {
+      "id": "edition-30-puzzle-01-step-05-editorial-cnt28",
+      "subjectType": "step",
+      "subjectId": "edition-30-puzzle-01-step-05",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Corrected provisional task. Qualified language and rights review remain pending."
+    },
+    {
+      "id": "edition-30-puzzle-01-step-05-answer-accept-editorial-cnt28",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-30-puzzle-01-step-05-answer-accept",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Corrected provisional task. Qualified language and rights review remain pending."
+    },
+    {
+      "id": "edition-30-puzzle-01-step-05-answer-reject-editorial-cnt28",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-30-puzzle-01-step-05-answer-reject",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Corrected provisional task. Qualified language and rights review remain pending."
+    }
+  ],
+  "limits": "Original wording remains provisional. Lexical evidence does not establish qualified language approval or public rights."
+}
