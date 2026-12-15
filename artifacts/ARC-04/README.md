@@ -20,4 +20,6 @@ The issue has no backlog dependency. The pinned seed and portability map are sou
 | ARC04-R03 (S3) | Corrected the seed Git blob above to the issue-pinned value. |
 | ARC04-R04 (S3) | Pinned review-v1 revision and blob; specified stage 2 (+3 local dates) and conditional outcome validation. See D7 and transfer rules. |
 
+| ARC04-R05 (S2) | Revised cold-start quarantine to offer informed reauthorization or discard, with atomic epoch/version/marker checks and no reuse of revoked data. Disclosed selection bias and unavailable metrics. Corrected the full review-v1 blob pin for R04. |
+
 The author has proposed fixes. The independent reviewer records the recheck and closure.
