@@ -9,7 +9,7 @@ interface Options {
   /** Adapter-only fault injection for synthetic conformance tests. */
   fault?: (point: FaultPoint) => void;
 }
-interface Entry { id: string; fingerprint: string; action: LocalAction }
+interface Entry { id: string; fingerprint: string; action: LocalAction; recordKey: string }
 interface Receipt { id: string; fingerprint: string }
 const stores = ["pendingActions", "receipts", "attemptEvents", "savedTargets"] as const;
 const warning = "Progress is only in this session and may be lost if you reload or close it.";
@@ -30,6 +30,7 @@ export class IndexedDBProgressRepository implements ProgressRepository {
   private connection?: Promise<IDBDatabase>;
   private memory = new Map<string, Entry>();
   private confirmed = new Map<string, Entry>();
+  private staging = new Map<string, { entry: Entry; count: number }>();
   constructor(private readonly options: Options = {}) {}
 
   private open(): Promise<IDBDatabase> {
@@ -41,6 +42,7 @@ export class IndexedDBProgressRepository implements ProgressRepository {
           for (const store of stores) {
             if (!req.result.objectStoreNames.contains(store)) {
               const objectStore = req.result.createObjectStore(store, { keyPath: "id" });
+              if (store === "pendingActions") objectStore.createIndex("recordKey", "recordKey", { unique: true });
               if (store === "savedTargets") objectStore.createIndex("profileTarget", ["profileId", "targetId"], { unique: true });
             }
           }
@@ -91,6 +93,10 @@ export class IndexedDBProgressRepository implements ProgressRepository {
   }
 
   private remember(entry: Entry, durable: boolean): WriteOutcome {
+    // Recheck after asynchronous storage operations, before mutating either map.
+    const known = this.memory.get(entry.id) ?? this.confirmed.get(entry.id);
+    if (known) same(entry.id, entry.fingerprint, known.fingerprint);
+    durable = durable || this.confirmed.has(entry.id);
     if (durable) {
       this.memory.delete(entry.id);
       this.confirmed.set(entry.id, entry);
@@ -101,19 +107,43 @@ export class IndexedDBProgressRepository implements ProgressRepository {
   }
 
   async stageAction(action: LocalAction): Promise<WriteOutcome> {
-    const entry = prepareAction(action);
-    const known = this.memory.get(entry.id) ?? this.confirmed.get(entry.id);
+    const prepared = prepareAction(action);
+    const record = prepared.action.kind === "record-attempt" ? prepared.action.attempt : prepared.action.savedTarget;
+    const entry: Entry = { ...prepared, recordKey: JSON.stringify([prepared.action.kind, record.id]) };
+    // Reserve the ID synchronously, before any asynchronous journal operation.
+    const active = this.staging.get(entry.id);
+    const known = this.memory.get(entry.id) ?? this.confirmed.get(entry.id) ?? active?.entry;
     if (known) same(entry.id, entry.fingerprint, known.fingerprint);
+    if (active) active.count++;
+    else this.staging.set(entry.id, { entry, count: 1 });
+    try { return await this.stagePrepared(entry); }
+    finally {
+      const reservation = this.staging.get(entry.id);
+      if (reservation && --reservation.count === 0) this.staging.delete(entry.id);
+    }
+  }
+
+  private async stagePrepared(entry: Entry): Promise<WriteOutcome> {
+    const record = entry.action.kind === "record-attempt" ? entry.action.attempt : entry.action.savedTarget;
     try {
       this.options.fault?.("before-journal");
-      const committed = await this.transaction(["receipts", "pendingActions"], "readwrite", async tx => {
+      const committed = await this.transaction([...stores], "readwrite", async tx => {
         const receipts = tx.objectStore("receipts");
         const journal = tx.objectStore("pendingActions");
         const receipt = await request<Receipt | undefined>(receipts.get(entry.id));
         if (receipt) { same(entry.id, entry.fingerprint, receipt.fingerprint); return true; }
         const prior = await request<Entry | undefined>(journal.get(entry.id));
         if (prior) same(entry.id, entry.fingerprint, prior.fingerprint);
-        else await request(journal.add(entry));
+        else {
+          // Reserve the domain ID while staging. Other tabs and action IDs share
+          // this transaction scope, so conflicting records cannot poison the journal.
+          const reserved = await request<Entry | undefined>(journal.index("recordKey").get(entry.recordKey));
+          if (reserved) throw new ActionConflict(entry.id);
+          const domainStore = tx.objectStore(entry.action.kind === "record-attempt" ? "attemptEvents" : "savedTargets");
+          const existing = await request<Attempt | SavedTarget | undefined>(domainStore.get(record.id));
+          if (existing) same(entry.id, canonicalProgressValue(record), canonicalProgressValue(existing));
+          await request(journal.add(entry));
+        }
         return false;
       });
       this.options.fault?.("after-journal");
@@ -227,7 +257,7 @@ export class IndexedDBProgressRepository implements ProgressRepository {
 
   private async write(action: LocalAction): Promise<WriteOutcome> {
     const staged = await this.stageAction(action);
-    return staged.kind === "journaled-pending" ? this.commitAction(action.id) : staged;
+    return staged.kind === "journaled-pending" ? this.commitAction(staged.actionId) : staged;
   }
   recordAttempt(action: Extract<LocalAction, { kind: "record-attempt" }>) { return this.write(action); }
   saveTarget(action: Extract<LocalAction, { kind: "save-target" }>) { return this.write(action); }

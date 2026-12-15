@@ -109,3 +109,67 @@ test("saving the same target twice retains one saved record", async ({ page }) =
   });
   expect(result).toEqual({ outcomes: ["persisted", "persisted"], targets: 1 });
 });
+
+test("caller mutation during a write cannot redirect the commit", async ({ page }) => {
+  await page.goto(url);
+  await page.waitForFunction(() => !!window.progressHarness);
+  const result = await page.evaluate(async () => {
+    const h = window.progressHarness;
+    await h.open("browser-mutable-action");
+    const action = h.attemptAction("original");
+    const writing = h.repo.recordAttempt(action);
+    action.id = "changed";
+    action.attempt.id = "changed-attempt";
+    const outcome = await writing;
+    const attempts = await h.repo.readAttempts("profile-1");
+    return { outcome, ids: attempts.map(x => x.id), pending: await h.repo.recoverPendingActions() };
+  });
+  expect(result).toEqual({ outcome: { kind: "persisted", actionId: "original" }, ids: ["attempt-original"], pending: [] });
+});
+
+test("concurrent failed journal stages cannot overwrite a different memory payload", async ({ page }) => {
+  await page.goto(url);
+  await page.waitForFunction(() => !!window.progressHarness);
+  const result = await page.evaluate(async () => {
+    const h = window.progressHarness;
+    await h.open("browser-memory-conflict", ["before-journal"]);
+    const first = h.attemptAction();
+    const second = h.attemptAction();
+    second.attempt.outcome = "incorrect";
+    const staged = await Promise.allSettled([h.repo.stageAction(first), h.repo.stageAction(second)]);
+    const retry = await h.repo.retryAction("action-1");
+    const attempts = await h.repo.readAttempts("profile-1");
+    return { statuses: staged.map(x => x.status === "fulfilled" ? x.value.kind : (x.reason as Error).name),
+      retry: retry.kind, outcome: attempts[0]?.outcome };
+  });
+  expect(result).toEqual({ statuses: ["memory-only-pending", "ActionConflict"], retry: "persisted", outcome: "correct" });
+});
+
+test("conflicting domain IDs are rejected before they enter the journal", async ({ page, context }) => {
+  const second = await context.newPage();
+  await Promise.all([page.goto(url), second.goto(url)]);
+  await Promise.all([page.waitForFunction(() => !!window.progressHarness), second.waitForFunction(() => !!window.progressHarness)]);
+  const results = await Promise.all([page, second].map((tab, index) => tab.evaluate(async i => {
+    const h = window.progressHarness;
+    await h.open("browser-record-conflict");
+    const action = h.attemptAction(`action-${i}`);
+    action.attempt.id = "shared-record";
+    action.attempt.outcome = i === 0 ? "correct" : "incorrect";
+    try { return (await h.repo.stageAction(action)).kind; }
+    catch (error) { return (error as Error).name; }
+  }, index)));
+  expect(results.sort()).toEqual(["ActionConflict", "journaled-pending"]);
+  const recovery = await page.evaluate(async () => {
+    const h = window.progressHarness;
+    const pending = await h.repo.recoverPendingActions();
+    const outcome = await h.repo.retryAction(pending[0].id);
+    const other = h.attemptAction("third");
+    other.attempt.id = "shared-record";
+    other.attempt.outcome = pending[0].kind === "record-attempt" && pending[0].attempt.outcome === "correct" ? "incorrect" : "correct";
+    let conflict = "";
+    try { await h.repo.stageAction(other); } catch (error) { conflict = (error as Error).name; }
+    return { count: pending.length, outcome: outcome.kind, conflict, remaining: (await h.repo.recoverPendingActions()).length };
+  });
+  expect(recovery).toEqual({ count: 1, outcome: "persisted", conflict: "ActionConflict", remaining: 0 });
+  await second.close();
+});

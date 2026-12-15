@@ -18,9 +18,17 @@ Issue [#53](https://github.com/benyue1978/fun-withus-bm-boleh/issues/53) impleme
 | `pnpm unit` | Pass, including domain snapshot/fingerprint tests and 39 Node tests |
 | `pnpm content-audit` | Pass, deterministic audit |
 | `pnpm build` | Pass |
-| `pnpm browser-smoke` | Pass, 7 Chromium tests |
+| `pnpm browser-smoke` | Pass, 10 Chromium tests |
 | `git diff --check` | Pass |
 
 [Browser tests](../../tests/browser/progress.spec.ts) use synthetic records and a test-only Vite harness. They cover journal reload, offline writes and later reload, transaction abort and retry, lost acknowledgements, explicit conflict, memory-only loss on reload, two-tab matching writes and duplicate target saves. Fault injection is adapter-only. The offline write test loads the harness before taking the browser offline and reconnects before reloading it; the separate shell smoke tests exercise offline shell reload. These checks do not establish durability after browser storage eviction, device failure, or every browser engine. Browser storage can be cleared by the user or platform.
 
 The initial attempt to use a new IndexedDB emulation dependency invalidated QA-01's package/lockfile pins. It was removed. The final change retains the existing toolchain, uses native Chromium for adapter integration and Vitest for pure domain tests.
+
+## Review disposition
+
+VS04-R01 — the write path now commits the acknowledged staged action ID rather than rereading the caller-owned object after an asynchronous boundary. The browser regression mutates both the caller's ID and payload during the write and verifies the original snapshot is committed. Independent recheck remains pending.
+
+VS04-R02 — concurrent staging reserves the action ID before awaiting storage, and memory/confirmed maps recheck fingerprints before updates. A conflicting caller fails without replacing the original pending action. The browser regression exercises concurrent failure and retry.
+
+VS04-R03 — staging checks the existing domain record and reserves its typed record ID in a unique journal index within the same transaction. Concurrent tabs with distinct action IDs cannot stage conflicting records under the same domain ID. The browser regression checks both pending and committed collisions and recovery of the valid action. This prevents collisions through the adapter; externally corrupted storage is outside this initial schema contract. Independent recheck remains pending.
