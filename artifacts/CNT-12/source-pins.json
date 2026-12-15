@@ -1,0 +1,157 @@
+{
+  "accessDate": "2026-12-16",
+  "license": "CC0 1.0 structured Lexeme data",
+  "licenseUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+  "wikidata": [
+    {
+      "lemma": "pasar",
+      "language": "Q9237",
+      "lexeme": "L664903",
+      "revision": 2347550595,
+      "sense": "L664903-S1",
+      "sourceGloss": "market",
+      "entityJsonSha256": "e1634bdd05fe416b0004ed5398baf4e0f327880c660a16b7788e6e4264dcad8e",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/L664903.json?revision=2347550595"
+    },
+    {
+      "lemma": "baju",
+      "language": "Q9237",
+      "lexeme": "L700384",
+      "revision": 2313996385,
+      "sense": "L700384-S1",
+      "sourceGloss": "clothes that cover the body; shirt",
+      "entityJsonSha256": "c2a3b45b996e2300313d1858db4c86827c881ca312e68e07a6d9610980bc2bd4",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/L700384.json?revision=2313996385"
+    },
+    {
+      "lemma": "kasut",
+      "language": "Q9237",
+      "lexeme": "L310673",
+      "revision": 2298055952,
+      "sense": "L310673-S1",
+      "sourceGloss": "shoes",
+      "entityJsonSha256": "85d710809ee467f3ae3c571310d1fb8e9bf4697ff11edbf043e292b37a5da578",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/L310673.json?revision=2298055952"
+    },
+    {
+      "lemma": "warna",
+      "language": "Q9237",
+      "lexeme": "L310572",
+      "revision": 2388922302,
+      "sense": "L310572-S1",
+      "sourceGloss": "colour",
+      "entityJsonSha256": "e29c43821c17cc47067f31cec52a1f835a81b712ccdd794674c5a45f1ef4d988",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/L310572.json?revision=2388922302"
+    },
+    {
+      "lemma": "saiz",
+      "language": "Q9237",
+      "lexeme": "L480582",
+      "revision": 2306007374,
+      "sense": "L480582-S1",
+      "sourceGloss": "size",
+      "entityJsonSha256": "82cd9606064c99773f316168f35172f8c1c794eeba30be43e23475a6b90753ba",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/L480582.json?revision=2306007374"
+    },
+    {
+      "lemma": "seluar",
+      "language": "Q9237",
+      "lexeme": "L1418413",
+      "revision": 2323213280,
+      "sense": "L1418413-S1",
+      "sourceGloss": "trousers; pants",
+      "entityJsonSha256": "7724d40119ac5efeb64d4bf4ebbb472fff728ced13bd40aab92c71a4f2b2e601",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/L1418413.json?revision=2323213280"
+    },
+    {
+      "lemma": "topi",
+      "language": "Q9237",
+      "lexeme": "L310532",
+      "revision": 2300812453,
+      "sense": "L310532-S1",
+      "sourceGloss": "hat",
+      "entityJsonSha256": "4c76eacdc2640d2de40b94fe925e8d7d4947c4d4a5304acceefe6e9da2a151e1",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/L310532.json?revision=2300812453"
+    },
+    {
+      "lemma": "duit",
+      "language": "Q9237",
+      "lexeme": "L1374869",
+      "revision": 2311845460,
+      "sense": "L1374869-S1",
+      "sourceGloss": "money",
+      "entityJsonSha256": "45b14f280d7aa2cecf347a825f9a30ece1c1a661feb007b2e130c4e602f42d8c",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/L1374869.json?revision=2311845460"
+    },
+    {
+      "lemma": "dompet",
+      "language": "Q9237",
+      "lexeme": "L1398778",
+      "revision": 2296724201,
+      "sense": "L1398778-S1",
+      "sourceGloss": "wallet",
+      "entityJsonSha256": "7fba0371ec0e3d4aa13435c6d5d1699609f3a378841abc94fe7b4cc0336257ba",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/L1398778.json?revision=2296724201"
+    },
+    {
+      "lemma": "jual",
+      "language": "Q9237",
+      "lexeme": "L480583",
+      "revision": 2351041672,
+      "sense": "L480583-S1",
+      "sourceGloss": "to sell",
+      "entityJsonSha256": "50ced48cacc3a3a98a3d29fca4ed2c800608c3c485697b698427c413e1e1c395",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/L480583.json?revision=2351041672"
+    },
+    {
+      "lemma": "klinik",
+      "language": "Q9237",
+      "lexeme": "L483510",
+      "revision": 2330767321,
+      "sense": "L483510-S1",
+      "sourceGloss": "clinic (medical treatment facility)",
+      "entityJsonSha256": "060f60bc66541c134efb2d966216ceb9968d4233a3879136e68eab4a685e964b",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/L483510.json?revision=2330767321"
+    },
+    {
+      "lemma": "doktor",
+      "language": "Q9237",
+      "lexeme": "L618711",
+      "revision": 2383007170,
+      "sense": "L618711-S1",
+      "sourceGloss": "doctor",
+      "entityJsonSha256": "f98a9a93e697e8892312015d81725c5cd7306d0e0b377e7fe652eecacb00d88d",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/L618711.json?revision=2383007170"
+    },
+    {
+      "lemma": "ubat",
+      "language": "Q9237",
+      "lexeme": "L310891",
+      "revision": 2296782981,
+      "sense": "L310891-S1",
+      "sourceGloss": "medicine",
+      "entityJsonSha256": "012d1f55654ed61ce0ef017a4f3e60b824616e266c3c569a17be6dd2f770b65b",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/L310891.json?revision=2296782981"
+    },
+    {
+      "lemma": "sakit",
+      "language": "Q9237",
+      "lexeme": "L184620",
+      "revision": 2424392069,
+      "sense": "L184620-S1",
+      "sourceGloss": "sick",
+      "entityJsonSha256": "8acc6b3b4814c2b1b15288b282a44c059316882f873fd8b3307a1a8f1bb81d7f",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/L184620.json?revision=2424392069"
+    },
+    {
+      "lemma": "hospital",
+      "language": "Q9237",
+      "lexeme": "L481484",
+      "revision": 2447367834,
+      "sense": "L481484-S1",
+      "sourceGloss": "hospital",
+      "entityJsonSha256": "13c975ba934e102bfc60527225256b7e9d56981125d26f84be86c7f04b259b8a",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/L481484.json?revision=2447367834"
+    }
+  ]
+}

@@ -1,0 +1,367 @@
+[
+  {
+    "form": "pasar",
+    "gloss": "market",
+    "examples": [
+      [
+        "Ibu membeli sayur di pasar.",
+        "Original provisional example"
+      ],
+      [
+        "Pasar itu dibuka pada waktu pagi.",
+        "Original provisional example"
+      ]
+    ],
+    "prompt": "Anda mahu memberitahu tempat membeli sayur daripada ramai penjual. Pilih ayat yang sesuai.",
+    "accept": "Saya membeli sayur di pasar.",
+    "reject": "Saya membeli sayur di stesen.",
+    "hint1": "Fikirkan tempat penjual sayur berniaga.",
+    "hint2": "Bezakan tempat berniaga dengan tempat menunggu kenderaan.",
+    "transfer": "Anda mahu mengajak jiran pergi membeli barang segar esok. Bina satu ayat ajakan.",
+    "model": "Mari kita ke pasar esok.",
+    "acceptReason": "Pasar ialah tempat para penjual menjual barang seperti sayur.",
+    "rejectReason": "Stesen merujuk tempat kenderaan berhenti, bukan tempat jualan sayur."
+  },
+  {
+    "form": "baju",
+    "gloss": "shirt; clothing",
+    "examples": [
+      [
+        "Baju itu tergantung di kedai.",
+        "Original provisional example"
+      ],
+      [
+        "Dia memakai baju biru.",
+        "Original provisional example"
+      ]
+    ],
+    "prompt": "Anda mahu membeli pakaian untuk bahagian atas badan. Pilih ayat yang sesuai.",
+    "accept": "Saya mahu membeli baju.",
+    "reject": "Saya mahu membeli kasut.",
+    "hint1": "Cari nama pakaian yang dipakai pada badan.",
+    "hint2": "Bezakan pakaian badan dengan barang untuk kaki.",
+    "transfer": "Anda mahu meminta penjual menunjukkan pakaian untuk dipakai esok. Bina satu permintaan.",
+    "model": "Boleh tunjukkan baju itu?",
+    "acceptReason": "Baju merujuk pakaian yang dipakai pada badan.",
+    "rejectReason": "Kasut dipakai pada kaki dan tidak menjawab keperluan pakaian badan."
+  },
+  {
+    "form": "kasut",
+    "gloss": "shoes",
+    "examples": [
+      [
+        "Kasut saya masih basah.",
+        "Original provisional example"
+      ],
+      [
+        "Dia menyimpan kasut di luar.",
+        "Original provisional example"
+      ]
+    ],
+    "prompt": "Anda mahu memberitahu penjual bahawa anda mencari sesuatu untuk dipakai pada kaki. Pilih ayat.",
+    "accept": "Saya mencari kasut.",
+    "reject": "Saya mencari topi.",
+    "hint1": "Fikirkan barang yang melindungi kaki.",
+    "hint2": "Bezakan barang untuk kaki dengan barang untuk kepala.",
+    "transfer": "Kasut anda basah selepas hujan. Beritahu rakan sebab anda menukarnya.",
+    "model": "Saya tukar kasut kerana kasut ini basah.",
+    "acceptReason": "Kasut ialah barang yang dipakai pada kaki.",
+    "rejectReason": "Topi dipakai pada kepala, jadi tidak sesuai dengan situasi ini."
+  },
+  {
+    "form": "warna",
+    "gloss": "colour",
+    "examples": [
+      [
+        "Warna baju itu merah.",
+        "Original provisional example"
+      ],
+      [
+        "Saya suka warna hijau.",
+        "Original provisional example"
+      ]
+    ],
+    "prompt": "Anda mahu tahu warna baju itu, sama ada merah atau biru. Pilih ayat.",
+    "accept": "Apakah warna baju ini?",
+    "reject": "Berapakah harga baju ini?",
+    "hint1": "Fokus pada merah dan biru.",
+    "hint2": "Bezakan rupa warna daripada jumlah wang.",
+    "transfer": "Anda menerima baju yang berbeza daripada pesanan. Jelaskan perbezaannya kepada penjual.",
+    "model": "Warna baju ini biru, tetapi saya pesan merah.",
+    "acceptReason": "Warna menerangkan ciri seperti merah atau biru.",
+    "rejectReason": "Harga menerangkan jumlah wang yang perlu dibayar."
+  },
+  {
+    "form": "saiz",
+    "gloss": "size",
+    "examples": [
+      [
+        "Saiz kasut ini kecil untuk saya.",
+        "Original provisional example"
+      ],
+      [
+        "Ada baju dalam saiz lain?",
+        "Original provisional example"
+      ]
+    ],
+    "prompt": "Anda mahu tahu sama ada baju itu sesuai dengan ukuran badan. Pilih soalan.",
+    "accept": "Apakah saiz baju ini?",
+    "reject": "Apakah warna baju ini?",
+    "hint1": "Fikirkan ukuran pakaian.",
+    "hint2": "Bezakan ukuran daripada rupa merah atau biru.",
+    "transfer": "Baju yang anda cuba terlalu kecil. Minta pilihan lain daripada penjual.",
+    "model": "Ada saiz yang lebih besar?",
+    "acceptReason": "Saiz menyatakan ukuran baju yang diperlukan.",
+    "rejectReason": "Warna menyatakan rupa baju dan tidak menerangkan ukurannya."
+  },
+  {
+    "form": "seluar",
+    "gloss": "trousers",
+    "examples": [
+      [
+        "Seluar itu panjang.",
+        "Original provisional example"
+      ],
+      [
+        "Dia membeli seluar hitam.",
+        "Original provisional example"
+      ]
+    ],
+    "prompt": "Apakah maksud seluar? Pilih maksud yang sesuai.",
+    "meaning": "Pakaian yang dipakai pada bahagian pinggang dan kaki.",
+    "distractor": "Pakaian yang dipakai pada kepala.",
+    "hint1": "Fikirkan bahagian badan yang ditutup.",
+    "hint2": "Seluar dipakai dari pinggang ke bahagian kaki.",
+    "transfer": "Anda perlu meminjam pakaian untuk kaki daripada abang. Bina satu permintaan.",
+    "model": "Boleh saya pinjam seluar abang?",
+    "acceptReason": "Seluar ialah pakaian pada bahagian pinggang dan kaki.",
+    "rejectReason": "Pakaian pada kepala ialah topi, bukan seluar."
+  },
+  {
+    "form": "topi",
+    "gloss": "hat",
+    "examples": [
+      [
+        "Topi itu berwarna putih.",
+        "Original provisional example"
+      ],
+      [
+        "Dia memakai topi ketika berjalan.",
+        "Original provisional example"
+      ]
+    ],
+    "prompt": "Apakah maksud topi? Pilih maksud yang sesuai.",
+    "meaning": "Penutup yang dipakai pada kepala.",
+    "distractor": "Pakaian yang dipakai pada kaki.",
+    "hint1": "Fikirkan tempat topi dipakai.",
+    "hint2": "Topi dipakai di kepala, bukan pada kaki.",
+    "transfer": "Seorang rakan hendak keluar ketika panas. Nasihati dia supaya membawa penutup kepala.",
+    "model": "Bawa topi kerana cuaca panas.",
+    "acceptReason": "Topi ialah penutup kepala.",
+    "rejectReason": "Pakaian pada kaki tidak menerangkan topi."
+  },
+  {
+    "form": "duit",
+    "gloss": "money",
+    "examples": [
+      [
+        "Saya menyimpan duit di dalam dompet.",
+        "Original provisional example"
+      ],
+      [
+        "Dia membawa duit untuk membeli roti.",
+        "Original provisional example"
+      ]
+    ],
+    "prompt": "Apakah maksud duit? Pilih maksud yang sesuai.",
+    "meaning": "Wang yang digunakan untuk membayar.",
+    "distractor": "Bekas untuk menyimpan wang.",
+    "hint1": "Bezakan benda yang digunakan untuk membayar daripada bekasnya.",
+    "hint2": "Duit ialah wang itu sendiri.",
+    "transfer": "Anda kekurangan wang untuk membeli barang. Beritahu rakan.",
+    "model": "Duit saya tidak cukup untuk membeli barang ini.",
+    "acceptReason": "Duit ialah wang untuk membuat bayaran.",
+    "rejectReason": "Bekas menyimpan wang ialah dompet, bukan duit."
+  },
+  {
+    "form": "dompet",
+    "gloss": "wallet",
+    "examples": [
+      [
+        "Dompet saya ada di dalam beg.",
+        "Original provisional example"
+      ],
+      [
+        "Dia membuka dompet untuk membayar.",
+        "Original provisional example"
+      ]
+    ],
+    "prompt": "Apakah maksud dompet? Pilih maksud yang sesuai.",
+    "meaning": "Bekas kecil untuk menyimpan wang dan kad.",
+    "distractor": "Wang yang digunakan untuk membayar.",
+    "hint1": "Fikirkan tempat wang disimpan.",
+    "hint2": "Dompet menyimpan duit dan kad.",
+    "transfer": "Anda tidak menemui tempat menyimpan wang. Beritahu ahli keluarga apa yang hilang.",
+    "model": "Dompet saya hilang.",
+    "acceptReason": "Dompet ialah bekas untuk menyimpan wang dan kad.",
+    "rejectReason": "Wang ialah duit, yang boleh disimpan di dalam dompet."
+  },
+  {
+    "form": "jual",
+    "gloss": "sell",
+    "examples": [
+      [
+        "Mereka jual buah di pasar.",
+        "Original provisional example"
+      ],
+      [
+        "Dia mahu jual buku lama.",
+        "Original provisional example"
+      ]
+    ],
+    "prompt": "Apakah maksud jual? Pilih maksud yang sesuai.",
+    "meaning": "Memberikan barang kepada pembeli dengan bayaran.",
+    "distractor": "Mendapatkan barang dengan membuat bayaran.",
+    "hint1": "Fikirkan peranan penjual dalam urusan itu.",
+    "hint2": "Jual dilakukan oleh penjual, beli oleh pembeli.",
+    "transfer": "Anda mahu menawarkan buku lama kepada jiran. Bina satu ayat.",
+    "model": "Saya mahu jual buku lama ini.",
+    "acceptReason": "Jual menerangkan tindakan penjual menerima bayaran bagi barang.",
+    "rejectReason": "Mendapatkan barang dengan bayaran ialah beli."
+  },
+  {
+    "form": "klinik",
+    "gloss": "clinic",
+    "examples": [
+      [
+        "Kami menunggu di klinik.",
+        "Original provisional example"
+      ],
+      [
+        "Klinik itu dekat dengan rumah.",
+        "Original provisional example"
+      ]
+    ],
+    "prompt": "Susun perkataan untuk menyatakan tempat kami menunggu.",
+    "segments": [
+      "Kami",
+      "menunggu",
+      "di",
+      "klinik"
+    ],
+    "hint1": "Mulakan dengan siapa yang menunggu.",
+    "hint2": "Letakkan di sebelum nama tempat.",
+    "transfer": "Anda mahu bertanya lokasi tempat rawatan kecil kepada jiran. Bina soalan.",
+    "model": "Di manakah klinik yang paling dekat?",
+    "acceptReason": "Kami diikuti menunggu dan frasa tempat di klinik.",
+    "rejectReason": "Kami perlu diikuti menunggu, kemudian frasa di klinik."
+  },
+  {
+    "form": "doktor",
+    "gloss": "doctor",
+    "examples": [
+      [
+        "Doktor itu sedang bertugas.",
+        "Original provisional example"
+      ],
+      [
+        "Saya berjumpa doktor di klinik.",
+        "Original provisional example"
+      ]
+    ],
+    "prompt": "Susun perkataan untuk menyatakan doktor sedang bekerja.",
+    "segments": [
+      "Doktor",
+      "itu",
+      "sedang",
+      "bertugas"
+    ],
+    "hint1": "Mulakan dengan orang yang bertugas.",
+    "hint2": "Letakkan itu selepas doktor dan sedang sebelum bertugas.",
+    "transfer": "Anda mahu meminta pekerja menunjukkan tempat doktor berada. Bina soalan.",
+    "model": "Di manakah doktor sekarang?",
+    "acceptReason": "Doktor itu diikuti sedang bertugas untuk menerangkan kegiatan semasa.",
+    "rejectReason": "Itu mengikuti doktor, manakala sedang mendahului bertugas."
+  },
+  {
+    "form": "ubat",
+    "gloss": "medicine",
+    "examples": [
+      [
+        "Ubat itu disimpan di dalam kotak.",
+        "Original provisional example"
+      ],
+      [
+        "Saya mengambil ubat selepas makan.",
+        "Original provisional example"
+      ]
+    ],
+    "prompt": "Susun perkataan untuk menyatakan keperluan mengambil ubat.",
+    "segments": [
+      "Saya",
+      "perlu",
+      "makan",
+      "ubat"
+    ],
+    "hint1": "Mulakan dengan orang yang menyatakan keperluan.",
+    "hint2": "Perlu hadir sebelum makan dan ubat selepas makan.",
+    "transfer": "Anda mahu meminta pekerja menunjukkan label ubat. Bina satu permintaan.",
+    "model": "Boleh tunjukkan label ubat ini?",
+    "acceptReason": "Saya perlu diikuti makan ubat untuk menyatakan keperluan.",
+    "rejectReason": "Perlu mendahului makan, dan ubat mengikuti makan."
+  },
+  {
+    "form": "sakit",
+    "gloss": "sick; painful",
+    "examples": [
+      [
+        "Kaki saya masih sakit.",
+        "Original provisional example"
+      ],
+      [
+        "Dia sakit dan berehat di rumah.",
+        "Original provisional example"
+      ]
+    ],
+    "prompt": "Susun perkataan untuk menyatakan keadaan kaki anda.",
+    "segments": [
+      "Kaki",
+      "saya",
+      "masih",
+      "sakit"
+    ],
+    "hint1": "Mulakan dengan bahagian badan yang sakit.",
+    "hint2": "Letakkan saya selepas kaki dan masih sebelum sakit.",
+    "transfer": "Tangan anda sakit ketika mengangkat kotak. Minta rakan membantu anda mengangkatnya.",
+    "model": "Tangan saya sakit. Boleh tolong angkat kotak ini?",
+    "acceptReason": "Kaki saya diikuti masih sakit untuk menerangkan keadaan kaki.",
+    "rejectReason": "Saya mengikuti kaki, bukan masih. Masih hadir sebelum sakit."
+  },
+  {
+    "form": "hospital",
+    "gloss": "hospital",
+    "examples": [
+      [
+        "Dia pergi ke hospital.",
+        "Original provisional example"
+      ],
+      [
+        "Hospital itu mempunyai banyak wad.",
+        "Original provisional example"
+      ]
+    ],
+    "prompt": "Susun perkataan untuk menyatakan tempat dia pergi.",
+    "segments": [
+      "Dia",
+      "pergi",
+      "ke",
+      "hospital"
+    ],
+    "hint1": "Mulakan dengan orang yang pergi.",
+    "hint2": "Letakkan ke sebelum hospital.",
+    "transfer": "Anda mahu memberitahu rakan lokasi anda sekarang. Bina ayat.",
+    "model": "Saya berada di hospital sekarang.",
+    "acceptReason": "Dia diikuti pergi dan frasa tempat ke hospital.",
+    "rejectReason": "Pergi hadir selepas dia, kemudian frasa ke hospital."
+  }
+]

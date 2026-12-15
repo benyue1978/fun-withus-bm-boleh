@@ -1,0 +1,22 @@
+{
+  "result": "pass",
+  "inputs": [
+    "content/drafts/cnt-01-target-graph.json",
+    "content/drafts/cnt-04-target-graph.json",
+    "content/drafts/cnt-06-target-graph.json",
+    "content/drafts/cnt-08-arc3.json",
+    "content/drafts/cnt-10-arc3.json",
+    "content/drafts/cnt-12-arc4.json"
+  ],
+  "editions": [
+    "edition-22",
+    "edition-23",
+    "edition-24"
+  ],
+  "targetCount": 15,
+  "puzzleCount": 3,
+  "stepCount": 15,
+  "transferCount": 15,
+  "cumulativeDistinctForms": 120,
+  "scope": "Arc 4 first three editions and earlier unique target forms. Editions 25–28 and Sparks remain separate tasks."
+}

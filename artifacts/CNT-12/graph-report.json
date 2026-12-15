@@ -1,0 +1,80 @@
+{
+  "result": "pass",
+  "schemaVersion": "1.2.0",
+  "targets": 15,
+  "linguisticRecords": 30,
+  "evidenceLinks": 75,
+  "puzzles": 3,
+  "steps": 15,
+  "transferPrompts": 15,
+  "priorDistinctFormsChecked": 105,
+  "cumulativeDistinctForms": 120,
+  "editionCounts": {
+    "edition-22": 5,
+    "edition-23": 5,
+    "edition-24": 5
+  },
+  "promptWordCounts": [
+    {
+      "id": "edition-22-puzzle-01-step-01",
+      "words": 13
+    },
+    {
+      "id": "edition-22-puzzle-01-step-02",
+      "words": 12
+    },
+    {
+      "id": "edition-22-puzzle-01-step-03",
+      "words": 14
+    },
+    {
+      "id": "edition-22-puzzle-01-step-04",
+      "words": 13
+    },
+    {
+      "id": "edition-22-puzzle-01-step-05",
+      "words": 13
+    },
+    {
+      "id": "edition-23-puzzle-01-step-01",
+      "words": 7
+    },
+    {
+      "id": "edition-23-puzzle-01-step-02",
+      "words": 7
+    },
+    {
+      "id": "edition-23-puzzle-01-step-03",
+      "words": 7
+    },
+    {
+      "id": "edition-23-puzzle-01-step-04",
+      "words": 7
+    },
+    {
+      "id": "edition-23-puzzle-01-step-05",
+      "words": 7
+    },
+    {
+      "id": "edition-24-puzzle-01-step-01",
+      "words": 7
+    },
+    {
+      "id": "edition-24-puzzle-01-step-02",
+      "words": 7
+    },
+    {
+      "id": "edition-24-puzzle-01-step-03",
+      "words": 7
+    },
+    {
+      "id": "edition-24-puzzle-01-step-04",
+      "words": 7
+    },
+    {
+      "id": "edition-24-puzzle-01-step-05",
+      "words": 7
+    }
+  ],
+  "limits": "No Spark is authored here. Word counts for step prompts are informational; Spark bounds apply to CNT-13."
+}

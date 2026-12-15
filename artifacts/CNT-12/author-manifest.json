@@ -1,0 +1,325 @@
+{
+  "sourceIssue": "https://github.com/benyue1978/fun-withus-bm-boleh/issues/147",
+  "intakeRevision": "9906dde0e31459a348e27d3c1d7bd59a34a650d9",
+  "acceptedMergeRevisions": {
+    "CNT-10": "9906dde0e31459a348e27d3c1d7bd59a34a650d9"
+  },
+  "actorId": "/root/content_ops02",
+  "roleId": "content-author",
+  "runId": "not-exposed-by-runtime",
+  "scope": "Arc 4 editions 22–24 targets, examples, puzzles and first-transfer prompts",
+  "schemaVersion": "1.2.0",
+  "status": "agent-reviewed",
+  "candidateStatus": "blocked",
+  "qualifiedMalayEditor": false,
+  "learnerValidation": false,
+  "counts": {
+    "targets": 15,
+    "examples": 30,
+    "puzzles": 3,
+    "steps": 15,
+    "transferPrompts": 15,
+    "typedRoutes": 30,
+    "sourceRecords": 15
+  },
+  "dependencies": [
+    {
+      "path": "content/schema/content.schema.v1.2.0.json",
+      "sha256": "559b3a031ff2a80edd860faa1d672ec91e11bf8dafb79511ced72a1485f4a8c8",
+      "revision": "e4bb163e9d55449a264e2cd32fb939dee8593602"
+    },
+    {
+      "path": "content/schema/learner-projection.v1.2.0.schema.json",
+      "sha256": "bb11dacca301dc5cd91dd24c592463a3e795bf4e6a6807c0c83f346ab6f732ca",
+      "revision": "e4bb163e9d55449a264e2cd32fb939dee8593602"
+    },
+    {
+      "path": "content/schema/evaluation-manifest.v1.2.0.schema.json",
+      "sha256": "3e3fd34dd8d3d7f86e98ff9a05e0fb2ebd961cceba0cc245ec6ae3072a889aea",
+      "revision": "e4bb163e9d55449a264e2cd32fb939dee8593602"
+    },
+    {
+      "path": "content/schema/fixtures/v1.2.0/valid-complete-pack.json",
+      "sha256": "69eff23c308a56525e4fd12974f0988148a58f80002ff6e299f6fc5179763165",
+      "revision": "e4bb163e9d55449a264e2cd32fb939dee8593602"
+    },
+    {
+      "path": "content/templates/puzzle-template-contracts.v1.0.0.json",
+      "sha256": "a41d302bc3ec921339bb69df0b150912fea354888d6a60915ee568b218559cab",
+      "revision": "d347e20cfdf3d53803bf9c190b1d0baea0be5e14"
+    },
+    {
+      "path": "src/domain/response-evaluator.ts",
+      "sha256": "7f8de4498aee6532ecdfd565c12a2146e4e63f1ca14fa58baed22329b2c78091",
+      "revision": "0546409a4afa62989c6961a71f2480a9ca60bb34"
+    },
+    {
+      "path": "src/domain/puzzle-attempt.ts",
+      "sha256": "2c9e767a3af754458efa703fd42885928d85766d352f743c56674ec3ee73cf92",
+      "revision": "78633aa8c9ffbfe0f741692974257fb82e0586f9"
+    },
+    {
+      "path": "scripts/evaluation-manifest.mjs",
+      "sha256": "7ad44952f71819833aa26846aedf4d257d759e31f3da5924badc169448db9563",
+      "revision": "0546409a4afa62989c6961a71f2480a9ca60bb34"
+    },
+    {
+      "path": "scripts/learner-projection.mjs",
+      "sha256": "2de3c643de9fa80c25f4aa4eb263fa9784e0b01872e66f161d88a68d6cf8b809",
+      "revision": "e4bb163e9d55449a264e2cd32fb939dee8593602"
+    },
+    {
+      "path": "tools/content-audit/audit.mjs",
+      "sha256": "78edb36a59f729221a3c9f85146ddc0aabd55102145f0aafe03742ac2bdce94d",
+      "revision": "0546409a4afa62989c6961a71f2480a9ca60bb34"
+    },
+    {
+      "path": "skills/bm-boleh-content-author/SKILL.md",
+      "sha256": "76146556c651727b04780774620691bed79c7261b4e08c056346216e8fde522f",
+      "revision": "4f7ee8f99e849da7dc67d79e5b1a8bdf7837cde4"
+    },
+    {
+      "path": "skills/bm-boleh-content-review/SKILL.md",
+      "sha256": "e61d92f9bed3578ca7c10027de9720046eb18d3c8a6e7c2e1fa3ce7b104b27a2",
+      "revision": "de45ff8b85d3578a89bc408ada390c6ea6553b95"
+    },
+    {
+      "path": "skills/bm-boleh-content-operations/SKILL.md",
+      "sha256": "2da20060801145f77da0eef2649095bff4d98265dc3b6aefd2f38ff99150eb8d",
+      "revision": "e7b2737d90ea52d40caacfeac09c19a8f86a8ee2"
+    },
+    {
+      "path": "docs/content/workflow-runbook.md",
+      "sha256": "09c2041772561c0bc93b1e5b1ecca421fcfafe67f99a76d3cb389312b0fa5ae1",
+      "revision": "e7b2737d90ea52d40caacfeac09c19a8f86a8ee2"
+    },
+    {
+      "path": "artifacts/CONTENT-OPS-04/runner-contract.json",
+      "sha256": "8dfe83be5a4a85193ccdac7dea61bde444ee48e5552adf7cd72fc41de8fd9657",
+      "revision": "e7b2737d90ea52d40caacfeac09c19a8f86a8ee2"
+    },
+    {
+      "path": "artifacts/CNT-01/author-manifest.json",
+      "sha256": "c07871ae2dd4a444be437acd4ddc9a60b5b287148abc7c1cb3e593daeb59cc48",
+      "revision": "fbec1b1db40eed8c1f85525e28650343d9fadc90"
+    },
+    {
+      "path": "content/drafts/cnt-01-target-graph.json",
+      "sha256": "45146b48e0d468d2f825b6c4b5f850ca34f844bdfa54bfa257b7bd308e1acac7",
+      "revision": "247f41fccc7f051bcd70a19defa93fc3559b635c"
+    },
+    {
+      "path": "artifacts/CNT-01/allocation.json",
+      "sha256": "5e5ca32aae13d94627738b17959f166e392ab3bf9091ccb13cd54966cd7b8c9d",
+      "revision": "a89457875bab7dc9979b37599391d6c5f3160e58"
+    },
+    {
+      "path": "content/drafts/cnt-04-target-graph.json",
+      "sha256": "36ebc5d29bac9f4d97e62e84a12f3894cdb0fb7155304d56160f7891f23fa6ae",
+      "revision": "5cd6360ea9bb89d10ca2bb56f873cbe32eb7c640"
+    },
+    {
+      "path": "artifacts/CNT-04/allocation.json",
+      "sha256": "14b9b45309c067eeb4afd908c989ea278d2dbfbb76059fe2d7289c1e2a031750",
+      "revision": "5cd6360ea9bb89d10ca2bb56f873cbe32eb7c640"
+    },
+    {
+      "path": "artifacts/CNT-04/source-pins.json",
+      "sha256": "a6bea58536fff28b4175568b2a38087d20e6eeda1b428e58a05d7ffe0bf0332c",
+      "revision": "5cd6360ea9bb89d10ca2bb56f873cbe32eb7c640"
+    },
+    {
+      "path": "artifacts/CNT-04/source-verification.json",
+      "sha256": "f0206fab662d8eb3a172c9aa161b14381ba126b6154b83f6569b92f32ce487ea",
+      "revision": "5cd6360ea9bb89d10ca2bb56f873cbe32eb7c640"
+    },
+    {
+      "path": "artifacts/CNT-04/review.json",
+      "sha256": "e7dbc880531f96d6196665d036556c412a624d5daf4ed590a4e97c608f222590",
+      "revision": "e617588ff11d16c9a2a59c66090688d4028852ec"
+    },
+    {
+      "path": "content/drafts/cnt-06-target-graph.json",
+      "sha256": "20fe349f6dd4e4cd0bb3c006dec51311dd6fd8a47e3b5c1a52df610f6582c8c8",
+      "revision": "f959a51d3aae641ab55c9a0a64d296e78b9cebbd"
+    },
+    {
+      "path": "artifacts/CNT-06/allocation.json",
+      "sha256": "d1d4e1fb7e041da48477032521b18c1d47324951d59d1b7d141ac08dd49fbaf0",
+      "revision": "5aa7e3253a8085dcb178cc51af9521f6db89066e"
+    },
+    {
+      "path": "artifacts/CNT-06/source-pins.json",
+      "sha256": "995a838a58aabda93a4c93f790557d8b1d6a68edeb74ce57b7ef3352a093186d",
+      "revision": "f959a51d3aae641ab55c9a0a64d296e78b9cebbd"
+    },
+    {
+      "path": "artifacts/CNT-06/source-verification.json",
+      "sha256": "18e1876568f1adfd7aa370e276fb9613cb8a49ade79fd6bdd1cf6af73edb4a9f",
+      "revision": "f959a51d3aae641ab55c9a0a64d296e78b9cebbd"
+    },
+    {
+      "path": "artifacts/CNT-06/review.json",
+      "sha256": "ca87e9d623168aecf02e72183ba102cfde03a3317dd692258c3e8428e9a00f4b",
+      "revision": "41fb52613426743a4d7689f5fe49e59cf7b8793e"
+    },
+    {
+      "path": "content/drafts/cnt-08-arc3.json",
+      "sha256": "c1264086d99e60ef76c672460a9913c6a96f09a90bbe7bb22cbe96e48f83f082",
+      "revision": "f49f7e440d151e5ac28a5378dd6f1f9bf90f4ed0"
+    },
+    {
+      "path": "artifacts/CNT-08/allocation.json",
+      "sha256": "869cf304be3b6669664fd23df2952a68200dd9781736918ae349f1e41e006825",
+      "revision": "dae906ceab323eea010a5bdcba8ad31fd852e7a7"
+    },
+    {
+      "path": "artifacts/CNT-08/source-pins.json",
+      "sha256": "64a3355d1fea0a42756c9c70657dd880b24c34514c4db4899347f17318adacaa",
+      "revision": "dae906ceab323eea010a5bdcba8ad31fd852e7a7"
+    },
+    {
+      "path": "artifacts/CNT-08/source-verification.json",
+      "sha256": "c43d03600b930323ec155009c56a4c543673a51edeac2487a43c70eccb8b9ada",
+      "revision": "dae906ceab323eea010a5bdcba8ad31fd852e7a7"
+    },
+    {
+      "path": "artifacts/CNT-08/review.json",
+      "sha256": "2abb99d66b923bd1fc992b52ab648531a7ce1b098bbea703aea9956489c4d6af",
+      "revision": "755a046b71a8f85ce08a3c42bfc2ba1225ad9d35"
+    },
+    {
+      "path": "content/drafts/cnt-10-arc3.json",
+      "sha256": "1a52a37d0efca8075d21cd66ffb428cf5412c1d7063229cbeef480c062f25f6c",
+      "revision": "cb44ceecc983ce133f8fe314a5db5743c21cc7b7"
+    },
+    {
+      "path": "artifacts/CNT-10/allocation.json",
+      "sha256": "047681d117fae5b1867b2222e6283cd6758132654951b9e374d15e87aa99a817",
+      "revision": "22d2946e16e0e8b8ec51a2a09128ca53519c54e5"
+    },
+    {
+      "path": "artifacts/CNT-10/source-pins.json",
+      "sha256": "21ed8650763ab0781107e7c1407b809e00763045f07ec243f03d498452d872fe",
+      "revision": "22d2946e16e0e8b8ec51a2a09128ca53519c54e5"
+    },
+    {
+      "path": "artifacts/CNT-10/source-verification.json",
+      "sha256": "1588aa2ac18c3e88626b9e72b6428cc6bd29f602f9715bd6ab48571e92635d2b",
+      "revision": "22d2946e16e0e8b8ec51a2a09128ca53519c54e5"
+    },
+    {
+      "path": "artifacts/CNT-10/review.json",
+      "sha256": "204d1461bdcac048c47b7c523857ab9a24fc2047025e39a13ddb821b34afb44c",
+      "revision": "ec3f4d77030df81e9b32e1ce7cfd886a8b5ef8e3"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "content/drafts/cnt-12-arc4.json",
+      "sha256": "2f896a5828563604360b840203ab7db79656a9be7272bf38bd2dc4a19963d145"
+    },
+    {
+      "path": "artifacts/CNT-12/copy.json",
+      "sha256": "e7e0ba668060e91c07b666e4f1000a4fc2e5ad5514a69b08783a2545bde3286c"
+    },
+    {
+      "path": "artifacts/CNT-12/source-pins.json",
+      "sha256": "2505d684fa82acd875adcd5872e789977cf086e3685a7fc2048e89ba8f0b9e3a"
+    },
+    {
+      "path": "artifacts/CNT-12/source-verification.json",
+      "sha256": "2e6f5924a7211981c550560f5c0485d7ac894358206a53909b2371332bfbc9e2"
+    },
+    {
+      "path": "artifacts/CNT-12/allocation.json",
+      "sha256": "7e1fd38aec17f501ad7864666cf6988c630cec7e706fc82ba093f536f030c690"
+    },
+    {
+      "path": "artifacts/CNT-12/arc4-reconciliation.json",
+      "sha256": "0c220131b4cfd80e2a9aae391cc0e03dade4c48d68e69c09b7f8e5a00efe346a"
+    },
+    {
+      "path": "artifacts/CNT-12/graph-report.json",
+      "sha256": "bddd3b59205a5da74d7e6b68f6923e23e0acb5ad7a7d3471d87b362ee1930fbd"
+    },
+    {
+      "path": "artifacts/CNT-12/authorship.json",
+      "sha256": "0776dd32b412123da4e5edf2a9e5076f5bffa6246349cf355d102b08e11e7636"
+    },
+    {
+      "path": "artifacts/CNT-12/verification.json",
+      "sha256": "a780482fc7a8ef33ec0005783fcb67765ae4e202d918ad1141d16078882808d8"
+    },
+    {
+      "path": "artifacts/CNT-12/build.mjs",
+      "sha256": "d1092266fd19a4630bf31bde347de77e389861b265572c8c399a7ecd2f758e37"
+    },
+    {
+      "path": "artifacts/CNT-12/verify.mjs",
+      "sha256": "7d89febbfaca0f2be63c4baac0915b99089d8f88640f794ffe74e4bbd58a4045"
+    },
+    {
+      "path": "artifacts/CNT-12/verify-sources.py",
+      "sha256": "e0e8e0fa54c51e483aefc000fdbc6c8db6ba5df90effbd7b6dd2f0b80debcf75"
+    },
+    {
+      "path": "artifacts/CNT-12/verify-render.mjs",
+      "sha256": "6f9e882e2ee9d5e81fcb5fe97f85478c82c2cfda32136713f0d4149b404d7f43"
+    },
+    {
+      "path": "artifacts/CNT-12/render-verification.json",
+      "sha256": "26760ce2d04f6492f50584e83f6b4072136b5e3efe45f557e7446d82241f9b84"
+    },
+    {
+      "path": "artifacts/CNT-12/word-count.mjs",
+      "sha256": "a9fff46a5389ed16aab0e92274092c837a2b4c8fae5796567ddfd49e5d35f638"
+    },
+    {
+      "path": "artifacts/CNT-12/make-authorship.mjs",
+      "sha256": "2007fc18400c6e11eb1d3cd94fd5338a5414b2587ca1f7fc302098f3b0b02bc7"
+    },
+    {
+      "path": "artifacts/CNT-12/make-manifest.mjs",
+      "sha256": "676e9253862c706a461fb81e6878fb83eea0168ce853fe3c031a195d603ca44e"
+    },
+    {
+      "path": "artifacts/CNT-12/reconcile.mjs",
+      "sha256": "518ea9d5ff43a2e7b01bc5abff91750fd3cd592223b09ee84ef0004a23057f57"
+    },
+    {
+      "path": "artifacts/CNT-12/review.json",
+      "sha256": "27c6c6d2835886c1d7d93463812eafc78c7f524d53acd49d328b9d00d5172361"
+    },
+    {
+      "path": "artifacts/CNT-12/verify-review-record.mjs",
+      "sha256": "99220670402fac27ef4145873b456ab102163cd234bdf5c8b6ceab48344a0298"
+    }
+  ],
+  "reviewFindings": [
+    {
+      "id": "CNT12-R1",
+      "severity": "S2",
+      "priorRevision": "dba9baa4c7b89bdb7fe6a3ca4d82fbe57b84cb4c",
+      "disposition": "fixed-verified",
+      "evidence": "Transfer now asks for help lifting a box when the learner has hand pain."
+    }
+  ],
+  "blockers": [
+    "Original copy, context and register unreviewed by a qualified editor",
+    "Qualified Malay-editor review, rights clearance and real learner validation remain separate gates",
+    "Complete-pack assembly and remaining Arc 4 content remain outstanding"
+  ],
+  "verification": [
+    "node --experimental-strip-types artifacts/CNT-12/build.mjs",
+    "python3 artifacts/CNT-12/verify-sources.py",
+    "node artifacts/CNT-12/make-authorship.mjs",
+    "node artifacts/CNT-12/reconcile.mjs",
+    "node --experimental-strip-types artifacts/CNT-12/verify.mjs --write",
+    "node --experimental-strip-types artifacts/CNT-12/verify-render.mjs --write",
+    "node artifacts/CNT-12/make-manifest.mjs",
+    "node artifacts/CNT-12/make-manifest.mjs --check",
+    "shasum -a 256 -c artifacts/CNT-12/SHA256SUMS"
+  ],
+  "limits": "Lexeme evidence supports bounded lexical senses under CC0. Original text and pragmatic use remain unverified. The synthetic audit harness does not establish release eligibility."
+}
