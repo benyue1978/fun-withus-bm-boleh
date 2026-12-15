@@ -141,10 +141,10 @@ export function planProgressImport(
     for (const item of incoming) {
       const prior = existing.find(x => x.id === item.id);
       const target = collection === "savedTargets" ? saved.find(x => x.profileId === item.profileId && x.targetId === (item as SavedTarget).targetId) : undefined;
-      const reserved = pendingActions.some(action => action.kind === kind &&
-        (action.kind === "record-attempt" ? action.attempt.id : action.kind === "save-target" ? action.savedTarget.id : "") === item.id);
+      const reserved = pendingActions.some(action => (action.kind === kind || (kind === "save-target" && action.kind === "unsave-target")) &&
+        (action.kind === "record-attempt" ? action.attempt.id : action.savedTarget.id) === item.id);
       const pendingTarget = collection === "savedTargets" && pendingActions.some(action =>
-        action.kind === "save-target" && action.savedTarget.profileId === item.profileId
+        (action.kind === "save-target" || action.kind === "unsave-target") && action.savedTarget.profileId === item.profileId
         && action.savedTarget.targetId === (item as SavedTarget).targetId);
       const reason = reserved ? "Pending local action owns this record ID"
         : pendingTarget ? "Pending local action owns this target"
