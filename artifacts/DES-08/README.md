@@ -55,3 +55,20 @@ The SVGs are editable visual states. The following paths describe the expected b
 DES08-N1 (S2) originally required native sync and corrected exports. DES-12 supersedes that requirement. The historical review at `f1e2a9c2171cdb1e811fac8a39d981b185f374bf` verified portable hashes, geometry, labels and release boundary and left acceptance blocked. The new repository capture index and source inventory provide evidence for independent recheck. The author has not closed this finding. The reviewer must record the exact new revision, disposition and any further findings before issue acceptance.
 
 The original Figma access attempt exhausted the Starter call allowance and native UI control timed out. No native sync, edits or exports are claimed. DES-09–11 and runtime, accessibility, editorial and learner validation remain separate work.
+
+## Independent recheck
+
+Reviewer `/root/eng04_finish` recorded a scoped PASS at
+`143e745760b3cb5d2258891f147f12ff4aee6fb9`. The reviewer ran
+`python3 artifacts/DES-08/check.py` and `git diff --check`, verified all seven
+source/capture hashes and dimensions against the index and manifest, inspected
+the browser captures and source, and measured Chromium text bounds. The static,
+time, journey, process and portability lenses support the corrected 1 February
+launch, 9 February 05:00 next review, View route, disabled hint actions,
+separated desktop headers, and no-due versus five-due states.
+
+The reviewer closed DES08-N1 (S2) under repository authority. Native sync remains
+unverified and is optional. The reviewer recorded nonblocking DES08-R3 (S3)
+for the hint heading reaching 385.3px in a 390px viewport. Improve its wrap
+in DES-09 and independently recheck there. Runtime behavior, assistive-technology
+validation and learner preference remain outside this scoped verdict.
