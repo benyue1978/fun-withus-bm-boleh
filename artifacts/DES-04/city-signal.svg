@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="850" viewBox="0 0 740 850" role="img" aria-labelledby="title desc">
+  <title id="title">City Signal — Day 08, puzzle step 1</title>
+  <desc id="desc">Editable design study. A selected answer is awaiting submission. All labels and shapes remain separate SVG objects.</desc>
+  <defs>
+    <clipPath id="frame"><rect width="740" height="850" rx="24"/></clipPath>
+    <style>
+      .body {font-family: "Arial", sans-serif; fill:#FFFDF3}
+      .display {font-family: "Barlow Condensed", "Arial Narrow", "Helvetica Neue", sans-serif; font-weight:800; fill:#FFFDF3}
+      .small {font-size:15px; font-weight:700; letter-spacing:1.1px}
+      .muted {fill:#AFCDD0}
+      .ink {fill:#112F37}
+    </style>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="740" height="850" fill="#112F37"/>
+    <g id="navigation">
+      <path d="M0 66H740" stroke="#34616A"/>
+      <path d="M44 34H27m0 0 7-7m-7 7 7 7" fill="none" stroke="#FFFDF3" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="55" y="40" class="body" font-size="17">Back to Today</text>
+      <text x="696" y="40" text-anchor="end" class="body" font-size="17" font-weight="700">City Signal</text>
+    </g>
+    <g id="round-banner">
+      <rect x="24" y="86" width="692" height="188" rx="14" fill="#B74635"/>
+      <g opacity=".36" fill="none" stroke="#FFFDF3" stroke-width="2">
+        <path d="M565 270v-61h30v-42h31v103m12 0v-84h35v-47h43"/>
+        <path d="M556 235h160M576 218h30m-30 12h30m42-28h15m-15 12h15"/>
+      </g>
+      <text x="46" y="117" class="body small">ROUND 08</text>
+      <text x="46" y="177" class="display" font-size="49">Kopitiam counter</text>
+      <text x="46" y="213" class="body" font-size="19">You are ordering a drink at a Malaysian kopitiam</text>
+      <text x="46" y="239" class="body" font-size="19">counter and want to take it away.</text>
+    </g>
+    <g id="step-progress">
+      <text x="24" y="310" class="body small muted">STEP 1 OF 5</text>
+      <g transform="translate(526 298)">
+        <rect width="28" height="9" rx="4.5" fill="#F3C94D"/>
+        <g fill="#42656C">
+          <rect x="35" width="28" height="9" rx="4.5"/>
+          <rect x="70" width="28" height="9" rx="4.5"/>
+          <rect x="105" width="28" height="9" rx="4.5"/>
+          <rect x="140" width="28" height="9" rx="4.5"/>
+        </g>
+      </g>
+    </g>
+    <g id="question">
+      <text x="24" y="358" class="display" font-size="37">Which reply tells the server you</text>
+      <text x="24" y="401" class="display" font-size="37">want the drink packed to go?</text>
+    </g>
+    <g id="choices" class="body">
+      <g id="option-a-selected">
+        <rect x="24" y="424" width="692" height="78" rx="12" fill="#F3C94D"/>
+        <rect x="39" y="440" width="44" height="44" rx="9" fill="#112F37"/>
+        <text x="61" y="468" text-anchor="middle" font-size="20" font-weight="700">A</text>
+        <text x="101" y="472" class="ink" font-size="24" font-weight="700">Bungkus, ya.</text>
+        <circle cx="681" cy="463" r="12" fill="#112F37"/>
+        <path d="m675 463 4 4 8-9" stroke="#FFFDF3" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      </g>
+      <g id="option-b">
+        <rect x="24" y="514" width="692" height="78" rx="12" fill="#246C79"/>
+        <rect x="39" y="531" width="44" height="44" rx="9" fill="none" stroke="#AFCDD0" stroke-width="1.5"/>
+        <text x="61" y="558" text-anchor="middle" font-size="20" font-weight="700">B</text>
+        <text x="101" y="562" font-size="24">Makan sini.</text>
+        <circle cx="681" cy="553" r="12" fill="none" stroke="#AFCDD0" stroke-width="2"/>
+      </g>
+      <g id="option-c">
+        <rect x="24" y="604" width="692" height="78" rx="12" fill="#246C79"/>
+        <rect x="39" y="621" width="44" height="44" rx="9" fill="none" stroke="#AFCDD0" stroke-width="1.5"/>
+        <text x="61" y="648" text-anchor="middle" font-size="20" font-weight="700">C</text>
+        <text x="101" y="652" font-size="24">Kurang manis.</text>
+        <circle cx="681" cy="643" r="12" fill="none" stroke="#AFCDD0" stroke-width="2"/>
+      </g>
+    </g>
+    <g id="actions">
+      <path d="M24 708H716" stroke="#34616A"/>
+      <rect x="24" y="724" width="190" height="58" rx="12" fill="none" stroke="#AFCDD0" stroke-width="2"/>
+      <text x="119" y="760" text-anchor="middle" class="body" font-size="19" font-weight="700">Show hint</text>
+      <rect x="230" y="724" width="486" height="58" rx="12" fill="#F3C94D"/>
+      <text x="473" y="760" text-anchor="middle" class="body ink" font-size="20" font-weight="700">Check answer</text>
+      <text x="24" y="819" class="body muted" font-size="15">Selected answer can be changed before checking.</text>
+    </g>
+  </g>
+</svg>
