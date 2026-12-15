@@ -1,0 +1,555 @@
+{
+  "priorGraphs": [
+    "content/drafts/cnt-01-target-graph.json",
+    "content/drafts/cnt-04-target-graph.json"
+  ],
+  "arc1TargetsChecked": 35,
+  "counts": {
+    "edition-08": 5,
+    "edition-09": 5,
+    "edition-10": 5,
+    "edition-11": 5,
+    "edition-12": 5,
+    "edition-13": 5,
+    "edition-14": 5
+  },
+  "current": [
+    {
+      "editionId": "edition-08",
+      "puzzleId": "edition-08-puzzle-01",
+      "targetId": "lex-bm-bungkus-001",
+      "firstStepId": "edition-08-puzzle-01-step-01",
+      "linguisticRecordIds": [
+        "lex-bm-bungkus-001-ling-1",
+        "lex-bm-bungkus-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt06-evidence-bungkus",
+        "cnt06-evidence-bungkus-ling-1",
+        "cnt06-evidence-bungkus-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-08",
+      "puzzleId": "edition-08-puzzle-01",
+      "targetId": "lex-bm-manis-001",
+      "firstStepId": "edition-08-puzzle-01-step-02",
+      "linguisticRecordIds": [
+        "lex-bm-manis-001-ling-1",
+        "lex-bm-manis-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt06-evidence-manis",
+        "cnt06-evidence-manis-ling-1",
+        "cnt06-evidence-manis-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-08",
+      "puzzleId": "edition-08-puzzle-01",
+      "targetId": "lex-bm-panas-001",
+      "firstStepId": "edition-08-puzzle-01-step-03",
+      "linguisticRecordIds": [
+        "lex-bm-panas-001-ling-1",
+        "lex-bm-panas-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt06-evidence-panas",
+        "cnt06-evidence-panas-ling-1",
+        "cnt06-evidence-panas-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-08",
+      "puzzleId": "edition-08-puzzle-01",
+      "targetId": "lex-bm-cawan-001",
+      "firstStepId": "edition-08-puzzle-01-step-04",
+      "linguisticRecordIds": [
+        "lex-bm-cawan-001-ling-1",
+        "lex-bm-cawan-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt06-evidence-cawan",
+        "cnt06-evidence-cawan-ling-1",
+        "cnt06-evidence-cawan-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-08",
+      "puzzleId": "edition-08-puzzle-01",
+      "targetId": "lex-bm-teh-001",
+      "firstStepId": "edition-08-puzzle-01-step-05",
+      "linguisticRecordIds": [
+        "lex-bm-teh-001-ling-1",
+        "lex-bm-teh-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt06-evidence-teh",
+        "cnt06-evidence-teh-ling-1",
+        "cnt06-evidence-teh-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-09",
+      "puzzleId": "edition-09-puzzle-01",
+      "targetId": "lex-bm-kopi-001",
+      "firstStepId": "edition-09-puzzle-01-step-01",
+      "linguisticRecordIds": [
+        "lex-bm-kopi-001-ling-1",
+        "lex-bm-kopi-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt06-evidence-kopi",
+        "cnt06-evidence-kopi-ling-1",
+        "cnt06-evidence-kopi-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-09",
+      "puzzleId": "edition-09-puzzle-01",
+      "targetId": "lex-bm-gula-001",
+      "firstStepId": "edition-09-puzzle-01-step-02",
+      "linguisticRecordIds": [
+        "lex-bm-gula-001-ling-1",
+        "lex-bm-gula-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt06-evidence-gula",
+        "cnt06-evidence-gula-ling-1",
+        "cnt06-evidence-gula-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-09",
+      "puzzleId": "edition-09-puzzle-01",
+      "targetId": "lex-bm-susu-001",
+      "firstStepId": "edition-09-puzzle-01-step-03",
+      "linguisticRecordIds": [
+        "lex-bm-susu-001-ling-1",
+        "lex-bm-susu-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt06-evidence-susu",
+        "cnt06-evidence-susu-ling-1",
+        "cnt06-evidence-susu-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-09",
+      "puzzleId": "edition-09-puzzle-01",
+      "targetId": "lex-bm-garam-001",
+      "firstStepId": "edition-09-puzzle-01-step-04",
+      "linguisticRecordIds": [
+        "lex-bm-garam-001-ling-1",
+        "lex-bm-garam-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt06-evidence-garam",
+        "cnt06-evidence-garam-ling-1",
+        "cnt06-evidence-garam-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-09",
+      "puzzleId": "edition-09-puzzle-01",
+      "targetId": "lex-bm-roti-001",
+      "firstStepId": "edition-09-puzzle-01-step-05",
+      "linguisticRecordIds": [
+        "lex-bm-roti-001-ling-1",
+        "lex-bm-roti-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt06-evidence-roti",
+        "cnt06-evidence-roti-ling-1",
+        "cnt06-evidence-roti-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-10",
+      "puzzleId": "edition-10-puzzle-01",
+      "targetId": "lex-bm-ayam-001",
+      "firstStepId": "edition-10-puzzle-01-step-01",
+      "linguisticRecordIds": [
+        "lex-bm-ayam-001-ling-1",
+        "lex-bm-ayam-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt06-evidence-ayam",
+        "cnt06-evidence-ayam-ling-1",
+        "cnt06-evidence-ayam-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-10",
+      "puzzleId": "edition-10-puzzle-01",
+      "targetId": "lex-bm-ikan-001",
+      "firstStepId": "edition-10-puzzle-01-step-02",
+      "linguisticRecordIds": [
+        "lex-bm-ikan-001-ling-1",
+        "lex-bm-ikan-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt06-evidence-ikan",
+        "cnt06-evidence-ikan-ling-1",
+        "cnt06-evidence-ikan-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-10",
+      "puzzleId": "edition-10-puzzle-01",
+      "targetId": "lex-bm-sayur-001",
+      "firstStepId": "edition-10-puzzle-01-step-03",
+      "linguisticRecordIds": [
+        "lex-bm-sayur-001-ling-1",
+        "lex-bm-sayur-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt06-evidence-sayur",
+        "cnt06-evidence-sayur-ling-1",
+        "cnt06-evidence-sayur-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-10",
+      "puzzleId": "edition-10-puzzle-01",
+      "targetId": "lex-bm-telur-001",
+      "firstStepId": "edition-10-puzzle-01-step-04",
+      "linguisticRecordIds": [
+        "lex-bm-telur-001-ling-1",
+        "lex-bm-telur-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt06-evidence-telur",
+        "cnt06-evidence-telur-ling-1",
+        "cnt06-evidence-telur-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-10",
+      "puzzleId": "edition-10-puzzle-01",
+      "targetId": "lex-bm-sup-001",
+      "firstStepId": "edition-10-puzzle-01-step-05",
+      "linguisticRecordIds": [
+        "lex-bm-sup-001-ling-1",
+        "lex-bm-sup-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt06-evidence-sup",
+        "cnt06-evidence-sup-ling-1",
+        "cnt06-evidence-sup-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-11",
+      "puzzleId": "edition-11-puzzle-01",
+      "targetId": "lex-bm-pisang-001",
+      "firstStepId": "edition-11-puzzle-01-step-01",
+      "linguisticRecordIds": [
+        "lex-bm-pisang-001-ling-1",
+        "lex-bm-pisang-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt06-evidence-pisang",
+        "cnt06-evidence-pisang-ling-1",
+        "cnt06-evidence-pisang-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-11",
+      "puzzleId": "edition-11-puzzle-01",
+      "targetId": "lex-bm-mangga-001",
+      "firstStepId": "edition-11-puzzle-01-step-02",
+      "linguisticRecordIds": [
+        "lex-bm-mangga-001-ling-1",
+        "lex-bm-mangga-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt06-evidence-mangga",
+        "cnt06-evidence-mangga-ling-1",
+        "cnt06-evidence-mangga-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-11",
+      "puzzleId": "edition-11-puzzle-01",
+      "targetId": "lex-bm-durian-001",
+      "firstStepId": "edition-11-puzzle-01-step-03",
+      "linguisticRecordIds": [
+        "lex-bm-durian-001-ling-1",
+        "lex-bm-durian-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt06-evidence-durian",
+        "cnt06-evidence-durian-ling-1",
+        "cnt06-evidence-durian-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-11",
+      "puzzleId": "edition-11-puzzle-01",
+      "targetId": "lex-bm-buah-001",
+      "firstStepId": "edition-11-puzzle-01-step-04",
+      "linguisticRecordIds": [
+        "lex-bm-buah-001-ling-1",
+        "lex-bm-buah-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt06-evidence-buah",
+        "cnt06-evidence-buah-ling-1",
+        "cnt06-evidence-buah-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-11",
+      "puzzleId": "edition-11-puzzle-01",
+      "targetId": "lex-bm-jagung-001",
+      "firstStepId": "edition-11-puzzle-01-step-05",
+      "linguisticRecordIds": [
+        "lex-bm-jagung-001-ling-1",
+        "lex-bm-jagung-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt06-evidence-jagung",
+        "cnt06-evidence-jagung-ling-1",
+        "cnt06-evidence-jagung-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-12",
+      "puzzleId": "edition-12-puzzle-01",
+      "targetId": "lex-bm-kentang-001",
+      "firstStepId": "edition-12-puzzle-01-step-01",
+      "linguisticRecordIds": [
+        "lex-bm-kentang-001-ling-1",
+        "lex-bm-kentang-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt06-evidence-kentang",
+        "cnt06-evidence-kentang-ling-1",
+        "cnt06-evidence-kentang-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-12",
+      "puzzleId": "edition-12-puzzle-01",
+      "targetId": "lex-bm-kari-001",
+      "firstStepId": "edition-12-puzzle-01-step-02",
+      "linguisticRecordIds": [
+        "lex-bm-kari-001-ling-1",
+        "lex-bm-kari-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt06-evidence-kari",
+        "cnt06-evidence-kari-ling-1",
+        "cnt06-evidence-kari-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-12",
+      "puzzleId": "edition-12-puzzle-01",
+      "targetId": "lex-bm-bawang-001",
+      "firstStepId": "edition-12-puzzle-01-step-03",
+      "linguisticRecordIds": [
+        "lex-bm-bawang-001-ling-1",
+        "lex-bm-bawang-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt06-evidence-bawang",
+        "cnt06-evidence-bawang-ling-1",
+        "cnt06-evidence-bawang-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-12",
+      "puzzleId": "edition-12-puzzle-01",
+      "targetId": "lex-bm-pedas-001",
+      "firstStepId": "edition-12-puzzle-01-step-04",
+      "linguisticRecordIds": [
+        "lex-bm-pedas-001-ling-1",
+        "lex-bm-pedas-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt06-evidence-pedas",
+        "cnt06-evidence-pedas-ling-1",
+        "cnt06-evidence-pedas-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-12",
+      "puzzleId": "edition-12-puzzle-01",
+      "targetId": "lex-bm-masin-001",
+      "firstStepId": "edition-12-puzzle-01-step-05",
+      "linguisticRecordIds": [
+        "lex-bm-masin-001-ling-1",
+        "lex-bm-masin-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt06-evidence-masin",
+        "cnt06-evidence-masin-ling-1",
+        "cnt06-evidence-masin-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-13",
+      "puzzleId": "edition-13-puzzle-01",
+      "targetId": "lex-bm-bayar-001",
+      "firstStepId": "edition-13-puzzle-01-step-01",
+      "linguisticRecordIds": [
+        "lex-bm-bayar-001-ling-1",
+        "lex-bm-bayar-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt06-evidence-bayar",
+        "cnt06-evidence-bayar-ling-1",
+        "cnt06-evidence-bayar-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-13",
+      "puzzleId": "edition-13-puzzle-01",
+      "targetId": "lex-bm-kad-001",
+      "firstStepId": "edition-13-puzzle-01-step-02",
+      "linguisticRecordIds": [
+        "lex-bm-kad-001-ling-1",
+        "lex-bm-kad-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt06-evidence-kad",
+        "cnt06-evidence-kad-ling-1",
+        "cnt06-evidence-kad-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-13",
+      "puzzleId": "edition-13-puzzle-01",
+      "targetId": "lex-bm-baki-001",
+      "firstStepId": "edition-13-puzzle-01-step-03",
+      "linguisticRecordIds": [
+        "lex-bm-baki-001-ling-1",
+        "lex-bm-baki-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt06-evidence-baki",
+        "cnt06-evidence-baki-ling-1",
+        "cnt06-evidence-baki-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-13",
+      "puzzleId": "edition-13-puzzle-01",
+      "targetId": "lex-bm-pilih-001",
+      "firstStepId": "edition-13-puzzle-01-step-04",
+      "linguisticRecordIds": [
+        "lex-bm-pilih-001-ling-1",
+        "lex-bm-pilih-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt06-evidence-pilih",
+        "cnt06-evidence-pilih-ling-1",
+        "cnt06-evidence-pilih-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-13",
+      "puzzleId": "edition-13-puzzle-01",
+      "targetId": "lex-bm-tambah-001",
+      "firstStepId": "edition-13-puzzle-01-step-05",
+      "linguisticRecordIds": [
+        "lex-bm-tambah-001-ling-1",
+        "lex-bm-tambah-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt06-evidence-tambah",
+        "cnt06-evidence-tambah-ling-1",
+        "cnt06-evidence-tambah-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-14",
+      "puzzleId": "edition-14-puzzle-01",
+      "targetId": "lex-bm-petang-001",
+      "firstStepId": "edition-14-puzzle-01-step-01",
+      "linguisticRecordIds": [
+        "lex-bm-petang-001-ling-1",
+        "lex-bm-petang-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt06-evidence-petang",
+        "cnt06-evidence-petang-ling-1",
+        "cnt06-evidence-petang-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-14",
+      "puzzleId": "edition-14-puzzle-01",
+      "targetId": "lex-bm-malam-001",
+      "firstStepId": "edition-14-puzzle-01-step-02",
+      "linguisticRecordIds": [
+        "lex-bm-malam-001-ling-1",
+        "lex-bm-malam-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt06-evidence-malam",
+        "cnt06-evidence-malam-ling-1",
+        "cnt06-evidence-malam-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-14",
+      "puzzleId": "edition-14-puzzle-01",
+      "targetId": "lex-bm-lapar-001",
+      "firstStepId": "edition-14-puzzle-01-step-03",
+      "linguisticRecordIds": [
+        "lex-bm-lapar-001-ling-1",
+        "lex-bm-lapar-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt06-evidence-lapar",
+        "cnt06-evidence-lapar-ling-1",
+        "cnt06-evidence-lapar-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-14",
+      "puzzleId": "edition-14-puzzle-01",
+      "targetId": "lex-bm-kenyang-001",
+      "firstStepId": "edition-14-puzzle-01-step-04",
+      "linguisticRecordIds": [
+        "lex-bm-kenyang-001-ling-1",
+        "lex-bm-kenyang-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt06-evidence-kenyang",
+        "cnt06-evidence-kenyang-ling-1",
+        "cnt06-evidence-kenyang-ling-2"
+      ]
+    },
+    {
+      "editionId": "edition-14",
+      "puzzleId": "edition-14-puzzle-01",
+      "targetId": "lex-bm-cukup-001",
+      "firstStepId": "edition-14-puzzle-01-step-05",
+      "linguisticRecordIds": [
+        "lex-bm-cukup-001-ling-1",
+        "lex-bm-cukup-001-ling-2"
+      ],
+      "evidenceLinkIds": [
+        "cnt06-evidence-cukup",
+        "cnt06-evidence-cukup-ling-1",
+        "cnt06-evidence-cukup-ling-2"
+      ]
+    }
+  ],
+  "day08": {
+    "fixturePath": "artifacts/DES-02/day-08-fixture.v1.0.0.json",
+    "editionId": "edition-08",
+    "puzzleId": "edition-08-puzzle-01",
+    "stepId": "edition-08-puzzle-01-step-01",
+    "targetId": "lex-bm-bungkus-001",
+    "sparkId": "spark-08",
+    "highlightId": "spark-08-highlight-bungkus-001",
+    "reviewPromptId": "review-08-01",
+    "saveActionId": "save-target-lex-bm-bungkus-001",
+    "note": "Identity only. The design fixture's PRPM rights and conversational claims remain unresolved."
+  }
+}

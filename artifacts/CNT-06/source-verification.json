@@ -1,0 +1,184 @@
+{
+  "result": "pass",
+  "accessDate": "2026-12-16",
+  "verified": [
+    {
+      "type": "historical-scan",
+      "editionYear": 1852,
+      "printedPage": 200,
+      "pdfPage": 416,
+      "sha256": "77b7283acffaf7530495adb5eff6d566674e1b16fc5beddb325f5aa1d580c664"
+    },
+    {
+      "type": "wikidata",
+      "sense": "L585278-S1",
+      "revision": 2306004550
+    },
+    {
+      "type": "wikidata",
+      "sense": "L617912-S1",
+      "revision": 2306102831
+    },
+    {
+      "type": "wikidata",
+      "sense": "L474846-S1",
+      "revision": 2389915099
+    },
+    {
+      "type": "wikidata",
+      "sense": "L21697-S1",
+      "revision": 2350892226
+    },
+    {
+      "type": "wikidata",
+      "sense": "L121576-S1",
+      "revision": 2297075509
+    },
+    {
+      "type": "wikidata",
+      "sense": "L310595-S1",
+      "revision": 2351038788
+    },
+    {
+      "type": "wikidata",
+      "sense": "L310590-S1",
+      "revision": 2297075794
+    },
+    {
+      "type": "wikidata",
+      "sense": "L261607-S1",
+      "revision": 2306423389
+    },
+    {
+      "type": "wikidata",
+      "sense": "L686395-S1",
+      "revision": 2313994947
+    },
+    {
+      "type": "wikidata",
+      "sense": "L59607-S1",
+      "revision": 2424244458
+    },
+    {
+      "type": "wikidata",
+      "sense": "L525383-S1",
+      "revision": 2313990473
+    },
+    {
+      "type": "wikidata",
+      "sense": "L450411-S1",
+      "revision": 2447375398
+    },
+    {
+      "type": "wikidata",
+      "sense": "L473469-S1",
+      "revision": 2297475122
+    },
+    {
+      "type": "wikidata",
+      "sense": "L261621-S1",
+      "revision": 2300479455
+    },
+    {
+      "type": "wikidata",
+      "sense": "L625680-S1",
+      "revision": 2313992294
+    },
+    {
+      "type": "wikidata",
+      "sense": "L1083771-S1",
+      "revision": 2330019888
+    },
+    {
+      "type": "wikidata",
+      "sense": "L772-S1",
+      "revision": 2306039653
+    },
+    {
+      "type": "wikidata",
+      "sense": "L450409-S1",
+      "revision": 2355644724
+    },
+    {
+      "type": "wikidata",
+      "sense": "L1085618-S1",
+      "revision": 2313898747
+    },
+    {
+      "type": "wikidata",
+      "sense": "L310789-S1",
+      "revision": 2296815605
+    },
+    {
+      "type": "wikidata",
+      "sense": "L310536-S1",
+      "revision": 2298055758
+    },
+    {
+      "type": "wikidata",
+      "sense": "L578947-S1",
+      "revision": 2315033926
+    },
+    {
+      "type": "wikidata",
+      "sense": "L626626-S1",
+      "revision": 2296860060
+    },
+    {
+      "type": "wikidata",
+      "sense": "L1563532-S1",
+      "revision": 2520264870
+    },
+    {
+      "type": "wikidata",
+      "sense": "L617896-S1",
+      "revision": 2297081803
+    },
+    {
+      "type": "wikidata",
+      "sense": "L315623-S1",
+      "revision": 2334528854
+    },
+    {
+      "type": "wikidata",
+      "sense": "L735797-S1",
+      "revision": 2450364952
+    },
+    {
+      "type": "wikidata",
+      "sense": "L475842-S1",
+      "revision": 2483376785
+    },
+    {
+      "type": "wikidata",
+      "sense": "L617913-S1",
+      "revision": 2297487840
+    },
+    {
+      "type": "wikidata",
+      "sense": "L476790-S1",
+      "revision": 2297133004
+    },
+    {
+      "type": "wikidata",
+      "sense": "L476796-S1",
+      "revision": 2313994260
+    },
+    {
+      "type": "wikidata",
+      "sense": "L202836-S1",
+      "revision": 2540492189
+    },
+    {
+      "type": "wikidata",
+      "sense": "L1547478-S1",
+      "revision": 2452892310
+    },
+    {
+      "type": "wikidata",
+      "sense": "L1036605-S1",
+      "revision": 2297553601
+    }
+  ],
+  "scope": "Pinned bytes, Malay language/section, lexical senses only. Contextual naturalness and rights for other assets remain unverified."
+}

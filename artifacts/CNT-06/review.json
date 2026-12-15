@@ -1,0 +1,235 @@
+{
+  "reportVersion": "1.0.0",
+  "sourceIssue": "https://github.com/benyue1978/fun-withus-bm-boleh/issues/140",
+  "reviewIssue": "https://github.com/benyue1978/fun-withus-bm-boleh/pull/166",
+  "scope": "Independent five-lens review of CNT-06 at 1fc15fb78249c09478477f803c5a612ef70a89c7; editions 08–14 target graph and design identity reconciliation only.",
+  "content": {
+    "path": "content/drafts/cnt-06-target-graph.json",
+    "sha256": "20fe349f6dd4e4cd0bb3c006dec51311dd6fd8a47e3b5c1a52df610f6582c8c8",
+    "schemaVersion": "1.2.0",
+    "contentVersion": "cnt-06-graph-1.0.0"
+  },
+  "author": {
+    "actorId": "/root/eng04_finish",
+    "roleId": "content-author",
+    "runId": "not-exposed-by-runtime"
+  },
+  "reviewer": {
+    "actorId": "/root/design_merge",
+    "roleId": "content-review",
+    "runId": "not-exposed-by-runtime"
+  },
+  "schema": {
+    "path": "content/schema/content.schema.v1.2.0.json",
+    "sha256": "559b3a031ff2a80edd860faa1d672ec91e11bf8dafb79511ced72a1485f4a8c8",
+    "revision": "e4bb163e9d55449a264e2cd32fb939dee8593602"
+  },
+  "authorSkill": {
+    "path": "skills/bm-boleh-content-author/SKILL.md",
+    "sha256": "76146556c651727b04780774620691bed79c7261b4e08c056346216e8fde522f",
+    "version": "1.0.0"
+  },
+  "reviewerSkill": {
+    "path": "skills/bm-boleh-content-review/SKILL.md",
+    "sha256": "e61d92f9bed3578ca7c10027de9720046eb18d3c8a6e7c2e1fa3ce7b104b27a2",
+    "version": "1.0.0"
+  },
+  "dependencies": [
+    {
+      "path": "content/schema/content.schema.v1.2.0.json",
+      "sha256": "559b3a031ff2a80edd860faa1d672ec91e11bf8dafb79511ced72a1485f4a8c8",
+      "revision": "e4bb163e9d55449a264e2cd32fb939dee8593602"
+    },
+    {
+      "path": "content/schema/learner-projection.v1.2.0.schema.json",
+      "sha256": "bb11dacca301dc5cd91dd24c592463a3e795bf4e6a6807c0c83f346ab6f732ca",
+      "revision": "e4bb163e9d55449a264e2cd32fb939dee8593602"
+    },
+    {
+      "path": "content/schema/evaluation-manifest.v1.2.0.schema.json",
+      "sha256": "3e3fd34dd8d3d7f86e98ff9a05e0fb2ebd961cceba0cc245ec6ae3072a889aea",
+      "revision": "e4bb163e9d55449a264e2cd32fb939dee8593602"
+    },
+    {
+      "path": "content/templates/puzzle-template-contracts.v1.0.0.json",
+      "sha256": "a41d302bc3ec921339bb69df0b150912fea354888d6a60915ee568b218559cab",
+      "revision": "d347e20cfdf3d53803bf9c190b1d0baea0be5e14"
+    },
+    {
+      "path": "skills/bm-boleh-content-author/SKILL.md",
+      "sha256": "76146556c651727b04780774620691bed79c7261b4e08c056346216e8fde522f",
+      "revision": "4f7ee8f99e849da7dc67d79e5b1a8bdf7837cde4"
+    },
+    {
+      "path": "skills/bm-boleh-content-review/SKILL.md",
+      "sha256": "e61d92f9bed3578ca7c10027de9720046eb18d3c8a6e7c2e1fa3ce7b104b27a2",
+      "revision": "de45ff8b85d3578a89bc408ada390c6ea6553b95"
+    },
+    {
+      "path": "skills/bm-boleh-content-operations/SKILL.md",
+      "sha256": "2da20060801145f77da0eef2649095bff4d98265dc3b6aefd2f38ff99150eb8d",
+      "revision": "e7b2737d90ea52d40caacfeac09c19a8f86a8ee2"
+    },
+    {
+      "path": "docs/content/workflow-runbook.md",
+      "sha256": "09c2041772561c0bc93b1e5b1ecca421fcfafe67f99a76d3cb389312b0fa5ae1",
+      "revision": "e7b2737d90ea52d40caacfeac09c19a8f86a8ee2"
+    },
+    {
+      "path": "artifacts/CONTENT-OPS-04/runner-contract.json",
+      "sha256": "8dfe83be5a4a85193ccdac7dea61bde444ee48e5552adf7cd72fc41de8fd9657",
+      "revision": "e7b2737d90ea52d40caacfeac09c19a8f86a8ee2"
+    },
+    {
+      "path": "artifacts/DES-02/day-08-fixture.v1.0.0.json",
+      "sha256": "f851a39f71e5ed9abd579b6d439c59e69b7c2f30940f59367a4159c81cb8c673",
+      "revision": "16f998fa00e176ea6b8b6268cb1548985fdb0161"
+    },
+    {
+      "path": "artifacts/DES-02/README.md",
+      "sha256": "f2d0436d51496b9fe31c22c1397a33754051565e0f2b859c1a62a78b8fdc4e9c",
+      "revision": "16f998fa00e176ea6b8b6268cb1548985fdb0161"
+    },
+    {
+      "path": "content/drafts/cnt-01-target-graph.json",
+      "sha256": "45146b48e0d468d2f825b6c4b5f850ca34f844bdfa54bfa257b7bd308e1acac7",
+      "revision": "247f41fccc7f051bcd70a19defa93fc3559b635c"
+    },
+    {
+      "path": "artifacts/CNT-01/allocation.json",
+      "sha256": "5e5ca32aae13d94627738b17959f166e392ab3bf9091ccb13cd54966cd7b8c9d",
+      "revision": "a89457875bab7dc9979b37599391d6c5f3160e58"
+    },
+    {
+      "path": "content/drafts/cnt-04-target-graph.json",
+      "sha256": "36ebc5d29bac9f4d97e62e84a12f3894cdb0fb7155304d56160f7891f23fa6ae",
+      "revision": "5cd6360ea9bb89d10ca2bb56f873cbe32eb7c640"
+    },
+    {
+      "path": "artifacts/CNT-04/allocation.json",
+      "sha256": "14b9b45309c067eeb4afd908c989ea278d2dbfbb76059fe2d7289c1e2a031750",
+      "revision": "5cd6360ea9bb89d10ca2bb56f873cbe32eb7c640"
+    },
+    {
+      "path": "artifacts/CNT-04/review.json",
+      "sha256": "e7dbc880531f96d6196665d036556c412a624d5daf4ed590a4e97c608f222590",
+      "revision": "e617588ff11d16c9a2a59c66090688d4028852ec"
+    }
+  ],
+  "artifactPaths": [
+    "content/drafts/cnt-06-target-graph.json",
+    "artifacts/CNT-06/allocation.json",
+    "artifacts/CNT-06/author-manifest.json",
+    "artifacts/CNT-06/source-pins.json",
+    "artifacts/CNT-06/source-verification.json",
+    "artifacts/CNT-06/graph-report.json"
+  ],
+  "lenses": [
+    {
+      "lensId": "language-source-evidence",
+      "result": "pass",
+      "evidence": [
+        "Independently ran verify-sources.py successfully for all 35 pins. The 34 Wikidata Malay lexeme revisions, language, lemmas, sense IDs and byte hashes matched. Downloaded the Crawfurd 1852 vol. II PDF, verified SHA-256 77b7283acffaf7530495adb5eff6d566674e1b16fc5beddb325f5aa1d580c664 and visually inspected PDF 416 / printed 200. The English wrap/envelope entry lists bungkus.",
+        "The earlier Shellabear pin supported a noun and derived verb only. The replacement directly supports the historical lexical sense. The attribution now identifies Crawfurd and the matching page. Modern Malaysian register and takeaway pragmatics remain unverified; all examples are independently authored and provisional.",
+        "Oxford DNB dates Crawfurd to 1783–1868. Commons marks the work public domain in its origin and life-plus-100-or-shorter jurisdictions. Malaysia Copyright Act 1987 s17(1) states the general life-plus-50 term. The record limits use to independently authored lexical gloss/examples for internal learner projection, excluding scan, transcription and source wording. This is a bounded assessment, not public-release or universal clearance. DES-02 PRPM rights remain unknown."
+      ],
+      "findingIds": [
+        "CNT06-R1",
+        "CNT06-R3"
+      ]
+    },
+    {
+      "lensId": "static-graph-answer-integrity",
+      "result": "pass",
+      "evidence": [
+        "Rebuilt graph and allocation from clean archive. Builder validates v1.2 fragments, 35 new targets, 70 examples, 105 typed links, 35 sources and rights records; checks IDs and NFC case-folded forms against both Arc 1 graphs, yielding 70 distinct forms.",
+        "allocation.json reconciles edition-08-puzzle-01-step-01, lex-bm-bungkus-001, spark-08-highlight-bungkus-001, review-08-01 and save-target-lex-bm-bungkus-001 with DES-02. This is identity reconciliation only. No authored answer routes or Spark text in this graph."
+      ],
+      "findingIds": []
+    },
+    {
+      "lensId": "temporal-release-review-state",
+      "result": "pass",
+      "evidence": [
+        "Allocation covers editions 08–14 in order, five targets each. DES-02 retains its deterministic 2027-02-08 Asia/Kuala_Lumpur fixture date without a launch commitment. No new release schedule or review-state claims.",
+        "Author manifest retains candidateStatus blocked, qualifiedMalayEditor false and learnerValidation false. Version-bound prompts and final Spark timing await CNT-07 and assembly."
+      ],
+      "findingIds": []
+    },
+    {
+      "lensId": "learner-journey-transfer-recovery",
+      "result": "pass",
+      "evidence": [
+        "Each target has two linked examples and an allocated first step. Day 08 save, review and highlight identities match the design fixture. The fixture remains provisional and its exact conversational answer is not approved.",
+        "CNT-07 must author and independently review actual typed routes, new-context transfers, hints, feedback and Spark spans; this graph does not establish runtime recovery or learner validation."
+      ],
+      "findingIds": [
+        "CNT06-R3"
+      ]
+    },
+    {
+      "lensId": "process-portable-handoff",
+      "result": "pass",
+      "evidence": [
+        "Verified all 16 dependencies against their recorded Git revisions and working bytes, plus 9 output hashes. Independently rebuilt from a clean Git archive, ran SHA256SUMS and ran make-manifest.mjs --check. The earlier f959a51 manifest pinned a stale source-verification report. The 1fc15fb correction refreshes the pin and adds an explicit manifest check. Author /root/eng04_finish and reviewer /root/design_merge are distinct.",
+        "CNT-04 b224703 is an ancestor of the intake. The handoff pins schema, skills, prior graphs and fixture; rights and release limits remain explicit. No learner projection or public release is generated."
+      ],
+      "findingIds": [
+        "CNT06-R2"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "CNT06-R1",
+      "severity": "S2",
+      "lensId": "language-source-evidence",
+      "evidence": "At e32ddf4 the Shellabear source substantiated a noun and derived verb, while the graph gloss and examples use the bare verb. The source did not establish that required sense.",
+      "disposition": "fixed",
+      "fixReference": "f959a51 replaced the source with Crawfurd 1852 vol. II p. 200, pinned the scan and scoped the rights record and attribution.",
+      "recheck": {
+        "actorId": "/root/design_merge",
+        "roleId": "content-review",
+        "result": "verified",
+        "evidence": "Independently downloaded and hashed the scan and visually inspected PDF p. 416. The wrap/envelope entry lists bungkus. Confirmed matching attribution and scoped original-work rights basis; modern pragmatics remain unverified.",
+        "contentSha256": "20fe349f6dd4e4cd0bb3c006dec51311dd6fd8a47e3b5c1a52df610f6582c8c8"
+      }
+    },
+    {
+      "id": "CNT06-R2",
+      "severity": "S2",
+      "lensId": "process-portable-handoff",
+      "evidence": "At f959a51 author-manifest.json pinned a stale source-verification.json hash although SHA256SUMS passed.",
+      "disposition": "fixed",
+      "fixReference": "1fc15fb refreshes the output hash and adds make-manifest.mjs --check.",
+      "recheck": {
+        "actorId": "/root/design_merge",
+        "roleId": "content-review",
+        "result": "verified",
+        "evidence": "Ran manifest --check, clean archive rebuild and SHA256SUMS. All 16 dependency revision hashes and 9 output hashes match.",
+        "contentSha256": "20fe349f6dd4e4cd0bb3c006dec51311dd6fd8a47e3b5c1a52df610f6582c8c8"
+      }
+    },
+    {
+      "id": "CNT06-R3",
+      "severity": "S3",
+      "lensId": "language-source-evidence",
+      "evidence": "Historical lexical evidence does not establish the exact modern Malaysian takeaway utterance or regional register in DES-02.",
+      "disposition": "deferred",
+      "fixReference": "CNT-07 author to keep contextual claims provisional; qualified Malay editor and learner validation remain separate gates.",
+      "recheck": {
+        "actorId": "unassigned",
+        "roleId": "qualified-malay-editor",
+        "result": "pending",
+        "evidence": "No qualified editor or learner validation has occurred.",
+        "contentSha256": "20fe349f6dd4e4cd0bb3c006dec51311dd6fd8a47e3b5c1a52df610f6582c8c8"
+      }
+    }
+  ],
+  "verdict": "pass",
+  "nextOwner": "CNT-07 author for separate puzzle, transfer and Spark copy; release evaluator for full-pack and rights reconciliation. Qualified Malay editor and learner validation remain separate gates.",
+  "limits": [
+    "Pass applies to the provisional target graph and bounded internal source use only. Agent review does not establish Malay fluency, learner outcomes, universal legal clearance or public release.",
+    "No scan, transcription or source wording is authorized for projection. The DES-02 PRPM source remains unknown and is not cleared by this independent reference."
+  ]
+}

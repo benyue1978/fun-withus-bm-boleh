@@ -1,0 +1,3301 @@
+{
+  "targets": [
+    {
+      "id": "lex-bm-bungkus-001",
+      "kind": "expression",
+      "forms": [
+        "bungkus"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "wrap"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-08-puzzle-01-step-01",
+      "evidenceLinkIds": [
+        "cnt06-evidence-bungkus"
+      ]
+    },
+    {
+      "id": "lex-bm-manis-001",
+      "kind": "word",
+      "forms": [
+        "manis"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "sweet"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-08-puzzle-01-step-02",
+      "evidenceLinkIds": [
+        "cnt06-evidence-manis"
+      ]
+    },
+    {
+      "id": "lex-bm-panas-001",
+      "kind": "word",
+      "forms": [
+        "panas"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "hot"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-08-puzzle-01-step-03",
+      "evidenceLinkIds": [
+        "cnt06-evidence-panas"
+      ]
+    },
+    {
+      "id": "lex-bm-cawan-001",
+      "kind": "word",
+      "forms": [
+        "cawan"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "cup"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-08-puzzle-01-step-04",
+      "evidenceLinkIds": [
+        "cnt06-evidence-cawan"
+      ]
+    },
+    {
+      "id": "lex-bm-teh-001",
+      "kind": "word",
+      "forms": [
+        "teh"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "tea"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-08-puzzle-01-step-05",
+      "evidenceLinkIds": [
+        "cnt06-evidence-teh"
+      ]
+    },
+    {
+      "id": "lex-bm-kopi-001",
+      "kind": "word",
+      "forms": [
+        "kopi"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "coffee"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-09-puzzle-01-step-01",
+      "evidenceLinkIds": [
+        "cnt06-evidence-kopi"
+      ]
+    },
+    {
+      "id": "lex-bm-gula-001",
+      "kind": "word",
+      "forms": [
+        "gula"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "sugar"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-09-puzzle-01-step-02",
+      "evidenceLinkIds": [
+        "cnt06-evidence-gula"
+      ]
+    },
+    {
+      "id": "lex-bm-susu-001",
+      "kind": "word",
+      "forms": [
+        "susu"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "milk"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-09-puzzle-01-step-03",
+      "evidenceLinkIds": [
+        "cnt06-evidence-susu"
+      ]
+    },
+    {
+      "id": "lex-bm-garam-001",
+      "kind": "word",
+      "forms": [
+        "garam"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "salt"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-09-puzzle-01-step-04",
+      "evidenceLinkIds": [
+        "cnt06-evidence-garam"
+      ]
+    },
+    {
+      "id": "lex-bm-roti-001",
+      "kind": "word",
+      "forms": [
+        "roti"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "bread"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-09-puzzle-01-step-05",
+      "evidenceLinkIds": [
+        "cnt06-evidence-roti"
+      ]
+    },
+    {
+      "id": "lex-bm-ayam-001",
+      "kind": "word",
+      "forms": [
+        "ayam"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "chicken"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-10-puzzle-01-step-01",
+      "evidenceLinkIds": [
+        "cnt06-evidence-ayam"
+      ]
+    },
+    {
+      "id": "lex-bm-ikan-001",
+      "kind": "word",
+      "forms": [
+        "ikan"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "fish"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-10-puzzle-01-step-02",
+      "evidenceLinkIds": [
+        "cnt06-evidence-ikan"
+      ]
+    },
+    {
+      "id": "lex-bm-sayur-001",
+      "kind": "word",
+      "forms": [
+        "sayur"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "vegetable"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-10-puzzle-01-step-03",
+      "evidenceLinkIds": [
+        "cnt06-evidence-sayur"
+      ]
+    },
+    {
+      "id": "lex-bm-telur-001",
+      "kind": "word",
+      "forms": [
+        "telur"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "egg"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-10-puzzle-01-step-04",
+      "evidenceLinkIds": [
+        "cnt06-evidence-telur"
+      ]
+    },
+    {
+      "id": "lex-bm-sup-001",
+      "kind": "word",
+      "forms": [
+        "sup"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "soup"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-10-puzzle-01-step-05",
+      "evidenceLinkIds": [
+        "cnt06-evidence-sup"
+      ]
+    },
+    {
+      "id": "lex-bm-pisang-001",
+      "kind": "word",
+      "forms": [
+        "pisang"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "banana"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-11-puzzle-01-step-01",
+      "evidenceLinkIds": [
+        "cnt06-evidence-pisang"
+      ]
+    },
+    {
+      "id": "lex-bm-mangga-001",
+      "kind": "word",
+      "forms": [
+        "mangga"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "mango"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-11-puzzle-01-step-02",
+      "evidenceLinkIds": [
+        "cnt06-evidence-mangga"
+      ]
+    },
+    {
+      "id": "lex-bm-durian-001",
+      "kind": "word",
+      "forms": [
+        "durian"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "durian"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-11-puzzle-01-step-03",
+      "evidenceLinkIds": [
+        "cnt06-evidence-durian"
+      ]
+    },
+    {
+      "id": "lex-bm-buah-001",
+      "kind": "word",
+      "forms": [
+        "buah"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "fruit"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-11-puzzle-01-step-04",
+      "evidenceLinkIds": [
+        "cnt06-evidence-buah"
+      ]
+    },
+    {
+      "id": "lex-bm-jagung-001",
+      "kind": "word",
+      "forms": [
+        "jagung"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "corn"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-11-puzzle-01-step-05",
+      "evidenceLinkIds": [
+        "cnt06-evidence-jagung"
+      ]
+    },
+    {
+      "id": "lex-bm-kentang-001",
+      "kind": "word",
+      "forms": [
+        "kentang"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "potato"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-12-puzzle-01-step-01",
+      "evidenceLinkIds": [
+        "cnt06-evidence-kentang"
+      ]
+    },
+    {
+      "id": "lex-bm-kari-001",
+      "kind": "word",
+      "forms": [
+        "kari"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "curry"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-12-puzzle-01-step-02",
+      "evidenceLinkIds": [
+        "cnt06-evidence-kari"
+      ]
+    },
+    {
+      "id": "lex-bm-bawang-001",
+      "kind": "word",
+      "forms": [
+        "bawang"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "onion"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-12-puzzle-01-step-03",
+      "evidenceLinkIds": [
+        "cnt06-evidence-bawang"
+      ]
+    },
+    {
+      "id": "lex-bm-pedas-001",
+      "kind": "word",
+      "forms": [
+        "pedas"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "spicy"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-12-puzzle-01-step-04",
+      "evidenceLinkIds": [
+        "cnt06-evidence-pedas"
+      ]
+    },
+    {
+      "id": "lex-bm-masin-001",
+      "kind": "word",
+      "forms": [
+        "masin"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "salty"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-12-puzzle-01-step-05",
+      "evidenceLinkIds": [
+        "cnt06-evidence-masin"
+      ]
+    },
+    {
+      "id": "lex-bm-bayar-001",
+      "kind": "word",
+      "forms": [
+        "bayar"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "pay"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-13-puzzle-01-step-01",
+      "evidenceLinkIds": [
+        "cnt06-evidence-bayar"
+      ]
+    },
+    {
+      "id": "lex-bm-kad-001",
+      "kind": "word",
+      "forms": [
+        "kad"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "card"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-13-puzzle-01-step-02",
+      "evidenceLinkIds": [
+        "cnt06-evidence-kad"
+      ]
+    },
+    {
+      "id": "lex-bm-baki-001",
+      "kind": "word",
+      "forms": [
+        "baki"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "remainder"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-13-puzzle-01-step-03",
+      "evidenceLinkIds": [
+        "cnt06-evidence-baki"
+      ]
+    },
+    {
+      "id": "lex-bm-pilih-001",
+      "kind": "word",
+      "forms": [
+        "pilih"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "choose"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-13-puzzle-01-step-04",
+      "evidenceLinkIds": [
+        "cnt06-evidence-pilih"
+      ]
+    },
+    {
+      "id": "lex-bm-tambah-001",
+      "kind": "word",
+      "forms": [
+        "tambah"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "add"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-13-puzzle-01-step-05",
+      "evidenceLinkIds": [
+        "cnt06-evidence-tambah"
+      ]
+    },
+    {
+      "id": "lex-bm-petang-001",
+      "kind": "word",
+      "forms": [
+        "petang"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "evening"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-14-puzzle-01-step-01",
+      "evidenceLinkIds": [
+        "cnt06-evidence-petang"
+      ]
+    },
+    {
+      "id": "lex-bm-malam-001",
+      "kind": "word",
+      "forms": [
+        "malam"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "night"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-14-puzzle-01-step-02",
+      "evidenceLinkIds": [
+        "cnt06-evidence-malam"
+      ]
+    },
+    {
+      "id": "lex-bm-lapar-001",
+      "kind": "word",
+      "forms": [
+        "lapar"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "hungry"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-14-puzzle-01-step-03",
+      "evidenceLinkIds": [
+        "cnt06-evidence-lapar"
+      ]
+    },
+    {
+      "id": "lex-bm-kenyang-001",
+      "kind": "word",
+      "forms": [
+        "kenyang"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "satiated"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-14-puzzle-01-step-04",
+      "evidenceLinkIds": [
+        "cnt06-evidence-kenyang"
+      ]
+    },
+    {
+      "id": "lex-bm-cukup-001",
+      "kind": "word",
+      "forms": [
+        "cukup"
+      ],
+      "glosses": [
+        {
+          "locale": "en",
+          "text": "enough"
+        }
+      ],
+      "register": [
+        "unreviewed"
+      ],
+      "region": [
+        "unspecified"
+      ],
+      "introducedByStepId": "edition-14-puzzle-01-step-05",
+      "evidenceLinkIds": [
+        "cnt06-evidence-cukup"
+      ]
+    }
+  ],
+  "linguisticRecords": [
+    {
+      "id": "lex-bm-bungkus-001-ling-1",
+      "targetId": "lex-bm-bungkus-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Sila bungkus nasi ini.",
+      "context": "Requesting food to be wrapped",
+      "evidenceLinkIds": [
+        "cnt06-evidence-bungkus-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-bungkus-001-ling-2",
+      "targetId": "lex-bm-bungkus-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Bungkus makanan itu sebelum pulang.",
+      "context": "Preparing food to take home",
+      "evidenceLinkIds": [
+        "cnt06-evidence-bungkus-ling-2"
+      ]
+    },
+    {
+      "id": "lex-bm-manis-001-ling-1",
+      "targetId": "lex-bm-manis-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Teh ini manis.",
+      "context": "Describing a drink",
+      "evidenceLinkIds": [
+        "cnt06-evidence-manis-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-manis-001-ling-2",
+      "targetId": "lex-bm-manis-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Buah itu sangat manis.",
+      "context": "Describing fruit",
+      "evidenceLinkIds": [
+        "cnt06-evidence-manis-ling-2"
+      ]
+    },
+    {
+      "id": "lex-bm-panas-001-ling-1",
+      "targetId": "lex-bm-panas-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Sup itu masih panas.",
+      "context": "Describing soup",
+      "evidenceLinkIds": [
+        "cnt06-evidence-panas-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-panas-001-ling-2",
+      "targetId": "lex-bm-panas-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Saya mahu minuman panas.",
+      "context": "Choosing a hot drink",
+      "evidenceLinkIds": [
+        "cnt06-evidence-panas-ling-2"
+      ]
+    },
+    {
+      "id": "lex-bm-cawan-001-ling-1",
+      "targetId": "lex-bm-cawan-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Saya minta secawan teh.",
+      "context": "Ordering a cup of tea",
+      "evidenceLinkIds": [
+        "cnt06-evidence-cawan-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-cawan-001-ling-2",
+      "targetId": "lex-bm-cawan-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Cawan itu di atas meja.",
+      "context": "Locating a cup",
+      "evidenceLinkIds": [
+        "cnt06-evidence-cawan-ling-2"
+      ]
+    },
+    {
+      "id": "lex-bm-teh-001-ling-1",
+      "targetId": "lex-bm-teh-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Dia minum teh pada waktu petang.",
+      "context": "Describing a drink",
+      "evidenceLinkIds": [
+        "cnt06-evidence-teh-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-teh-001-ling-2",
+      "targetId": "lex-bm-teh-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Saya pesan teh tanpa gula.",
+      "context": "Ordering tea",
+      "evidenceLinkIds": [
+        "cnt06-evidence-teh-ling-2"
+      ]
+    },
+    {
+      "id": "lex-bm-kopi-001-ling-1",
+      "targetId": "lex-bm-kopi-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Saya mahu kopi panas.",
+      "context": "Choosing a drink",
+      "evidenceLinkIds": [
+        "cnt06-evidence-kopi-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-kopi-001-ling-2",
+      "targetId": "lex-bm-kopi-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Kopi itu masih di atas meja.",
+      "context": "Locating coffee",
+      "evidenceLinkIds": [
+        "cnt06-evidence-kopi-ling-2"
+      ]
+    },
+    {
+      "id": "lex-bm-gula-001-ling-1",
+      "targetId": "lex-bm-gula-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Jangan tambah gula lagi.",
+      "context": "Asking to stop adding sugar",
+      "evidenceLinkIds": [
+        "cnt06-evidence-gula-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-gula-001-ling-2",
+      "targetId": "lex-bm-gula-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Gula itu di dalam bekas.",
+      "context": "Locating sugar",
+      "evidenceLinkIds": [
+        "cnt06-evidence-gula-ling-2"
+      ]
+    },
+    {
+      "id": "lex-bm-susu-001-ling-1",
+      "targetId": "lex-bm-susu-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Dia mahu susu sejuk.",
+      "context": "Choosing milk",
+      "evidenceLinkIds": [
+        "cnt06-evidence-susu-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-susu-001-ling-2",
+      "targetId": "lex-bm-susu-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Saya tambah susu ke dalam kopi.",
+      "context": "Preparing coffee",
+      "evidenceLinkIds": [
+        "cnt06-evidence-susu-ling-2"
+      ]
+    },
+    {
+      "id": "lex-bm-garam-001-ling-1",
+      "targetId": "lex-bm-garam-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Sup ini perlukan sedikit garam.",
+      "context": "Describing soup seasoning",
+      "evidenceLinkIds": [
+        "cnt06-evidence-garam-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-garam-001-ling-2",
+      "targetId": "lex-bm-garam-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Garam itu di sebelah pinggan.",
+      "context": "Locating salt",
+      "evidenceLinkIds": [
+        "cnt06-evidence-garam-ling-2"
+      ]
+    },
+    {
+      "id": "lex-bm-roti-001-ling-1",
+      "targetId": "lex-bm-roti-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Kami makan roti untuk sarapan.",
+      "context": "Describing breakfast",
+      "evidenceLinkIds": [
+        "cnt06-evidence-roti-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-roti-001-ling-2",
+      "targetId": "lex-bm-roti-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Saya beli roti di kedai.",
+      "context": "Buying bread",
+      "evidenceLinkIds": [
+        "cnt06-evidence-roti-ling-2"
+      ]
+    },
+    {
+      "id": "lex-bm-ayam-001-ling-1",
+      "targetId": "lex-bm-ayam-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Saya pesan nasi dengan ayam.",
+      "context": "Ordering a meal",
+      "evidenceLinkIds": [
+        "cnt06-evidence-ayam-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-ayam-001-ling-2",
+      "targetId": "lex-bm-ayam-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Ayam itu sudah masak.",
+      "context": "Describing prepared chicken",
+      "evidenceLinkIds": [
+        "cnt06-evidence-ayam-ling-2"
+      ]
+    },
+    {
+      "id": "lex-bm-ikan-001-ling-1",
+      "targetId": "lex-bm-ikan-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Ikan itu segar.",
+      "context": "Describing fish",
+      "evidenceLinkIds": [
+        "cnt06-evidence-ikan-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-ikan-001-ling-2",
+      "targetId": "lex-bm-ikan-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Dia memilih ikan di pasar.",
+      "context": "Choosing fish",
+      "evidenceLinkIds": [
+        "cnt06-evidence-ikan-ling-2"
+      ]
+    },
+    {
+      "id": "lex-bm-sayur-001-ling-1",
+      "targetId": "lex-bm-sayur-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Saya mahu sedikit sayur.",
+      "context": "Choosing a side dish",
+      "evidenceLinkIds": [
+        "cnt06-evidence-sayur-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-sayur-001-ling-2",
+      "targetId": "lex-bm-sayur-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Sayur itu sudah dicuci.",
+      "context": "Describing prepared vegetables",
+      "evidenceLinkIds": [
+        "cnt06-evidence-sayur-ling-2"
+      ]
+    },
+    {
+      "id": "lex-bm-telur-001-ling-1",
+      "targetId": "lex-bm-telur-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Dia membeli telur di pasar.",
+      "context": "Buying eggs",
+      "evidenceLinkIds": [
+        "cnt06-evidence-telur-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-telur-001-ling-2",
+      "targetId": "lex-bm-telur-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Telur itu sudah masak.",
+      "context": "Describing cooked eggs",
+      "evidenceLinkIds": [
+        "cnt06-evidence-telur-ling-2"
+      ]
+    },
+    {
+      "id": "lex-bm-sup-001-ling-1",
+      "targetId": "lex-bm-sup-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Saya pesan sup untuk makan tengah hari.",
+      "context": "Ordering soup",
+      "evidenceLinkIds": [
+        "cnt06-evidence-sup-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-sup-001-ling-2",
+      "targetId": "lex-bm-sup-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Sup itu ada di atas meja.",
+      "context": "Locating soup",
+      "evidenceLinkIds": [
+        "cnt06-evidence-sup-ling-2"
+      ]
+    },
+    {
+      "id": "lex-bm-pisang-001-ling-1",
+      "targetId": "lex-bm-pisang-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Pisang itu sudah masak.",
+      "context": "Describing a banana",
+      "evidenceLinkIds": [
+        "cnt06-evidence-pisang-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-pisang-001-ling-2",
+      "targetId": "lex-bm-pisang-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Saya beli pisang di pasar.",
+      "context": "Buying bananas",
+      "evidenceLinkIds": [
+        "cnt06-evidence-pisang-ling-2"
+      ]
+    },
+    {
+      "id": "lex-bm-mangga-001-ling-1",
+      "targetId": "lex-bm-mangga-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Mangga ini masih muda.",
+      "context": "Describing a mango",
+      "evidenceLinkIds": [
+        "cnt06-evidence-mangga-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-mangga-001-ling-2",
+      "targetId": "lex-bm-mangga-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Dia memilih dua biji mangga.",
+      "context": "Choosing mangoes",
+      "evidenceLinkIds": [
+        "cnt06-evidence-mangga-ling-2"
+      ]
+    },
+    {
+      "id": "lex-bm-durian-001-ling-1",
+      "targetId": "lex-bm-durian-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Durian itu dijual di gerai.",
+      "context": "Locating durian for sale",
+      "evidenceLinkIds": [
+        "cnt06-evidence-durian-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-durian-001-ling-2",
+      "targetId": "lex-bm-durian-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Kami membeli durian di pasar.",
+      "context": "Buying durian",
+      "evidenceLinkIds": [
+        "cnt06-evidence-durian-ling-2"
+      ]
+    },
+    {
+      "id": "lex-bm-buah-001-ling-1",
+      "targetId": "lex-bm-buah-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Buah itu manis.",
+      "context": "Describing fruit",
+      "evidenceLinkIds": [
+        "cnt06-evidence-buah-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-buah-001-ling-2",
+      "targetId": "lex-bm-buah-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Saya mahu membeli buah.",
+      "context": "Choosing fruit",
+      "evidenceLinkIds": [
+        "cnt06-evidence-buah-ling-2"
+      ]
+    },
+    {
+      "id": "lex-bm-jagung-001-ling-1",
+      "targetId": "lex-bm-jagung-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Jagung itu dijual di pasar.",
+      "context": "Locating corn for sale",
+      "evidenceLinkIds": [
+        "cnt06-evidence-jagung-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-jagung-001-ling-2",
+      "targetId": "lex-bm-jagung-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Dia membeli jagung untuk makan malam.",
+      "context": "Buying corn",
+      "evidenceLinkIds": [
+        "cnt06-evidence-jagung-ling-2"
+      ]
+    },
+    {
+      "id": "lex-bm-kentang-001-ling-1",
+      "targetId": "lex-bm-kentang-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Saya membeli kentang dan telur.",
+      "context": "Buying ingredients",
+      "evidenceLinkIds": [
+        "cnt06-evidence-kentang-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-kentang-001-ling-2",
+      "targetId": "lex-bm-kentang-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Kentang itu sudah direbus.",
+      "context": "Describing cooked potatoes",
+      "evidenceLinkIds": [
+        "cnt06-evidence-kentang-ling-2"
+      ]
+    },
+    {
+      "id": "lex-bm-kari-001-ling-1",
+      "targetId": "lex-bm-kari-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Dia pesan kari ayam.",
+      "context": "Ordering curry",
+      "evidenceLinkIds": [
+        "cnt06-evidence-kari-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-kari-001-ling-2",
+      "targetId": "lex-bm-kari-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Kari itu agak pedas.",
+      "context": "Describing a curry",
+      "evidenceLinkIds": [
+        "cnt06-evidence-kari-ling-2"
+      ]
+    },
+    {
+      "id": "lex-bm-bawang-001-ling-1",
+      "targetId": "lex-bm-bawang-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Saya mahu dua biji bawang.",
+      "context": "Buying onions",
+      "evidenceLinkIds": [
+        "cnt06-evidence-bawang-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-bawang-001-ling-2",
+      "targetId": "lex-bm-bawang-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Bawang itu ada di dalam bakul.",
+      "context": "Locating onions",
+      "evidenceLinkIds": [
+        "cnt06-evidence-bawang-ling-2"
+      ]
+    },
+    {
+      "id": "lex-bm-pedas-001-ling-1",
+      "targetId": "lex-bm-pedas-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Kari ini pedas.",
+      "context": "Describing curry",
+      "evidenceLinkIds": [
+        "cnt06-evidence-pedas-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-pedas-001-ling-2",
+      "targetId": "lex-bm-pedas-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Saya kurang suka makanan pedas.",
+      "context": "Describing food preferences",
+      "evidenceLinkIds": [
+        "cnt06-evidence-pedas-ling-2"
+      ]
+    },
+    {
+      "id": "lex-bm-masin-001-ling-1",
+      "targetId": "lex-bm-masin-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Sup itu terlalu masin.",
+      "context": "Describing soup",
+      "evidenceLinkIds": [
+        "cnt06-evidence-masin-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-masin-001-ling-2",
+      "targetId": "lex-bm-masin-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Ikan ini masin.",
+      "context": "Describing fish",
+      "evidenceLinkIds": [
+        "cnt06-evidence-masin-ling-2"
+      ]
+    },
+    {
+      "id": "lex-bm-bayar-001-ling-1",
+      "targetId": "lex-bm-bayar-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Saya mahu bayar sekarang.",
+      "context": "Asking to pay",
+      "evidenceLinkIds": [
+        "cnt06-evidence-bayar-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-bayar-001-ling-2",
+      "targetId": "lex-bm-bayar-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Dia bayar harga makanan itu.",
+      "context": "Describing a payment",
+      "evidenceLinkIds": [
+        "cnt06-evidence-bayar-ling-2"
+      ]
+    },
+    {
+      "id": "lex-bm-kad-001-ling-1",
+      "targetId": "lex-bm-kad-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Boleh saya bayar dengan kad?",
+      "context": "Asking about card payment",
+      "evidenceLinkIds": [
+        "cnt06-evidence-kad-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-kad-001-ling-2",
+      "targetId": "lex-bm-kad-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Kad saya ada di dalam beg.",
+      "context": "Locating a card",
+      "evidenceLinkIds": [
+        "cnt06-evidence-kad-ling-2"
+      ]
+    },
+    {
+      "id": "lex-bm-baki-001-ling-1",
+      "targetId": "lex-bm-baki-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Saya kira baki wang itu.",
+      "context": "Counting the remaining money",
+      "evidenceLinkIds": [
+        "cnt06-evidence-baki-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-baki-001-ling-2",
+      "targetId": "lex-bm-baki-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Baki wang itu cukup untuk tambang.",
+      "context": "Describing a remaining amount",
+      "evidenceLinkIds": [
+        "cnt06-evidence-baki-ling-2"
+      ]
+    },
+    {
+      "id": "lex-bm-pilih-001-ling-1",
+      "targetId": "lex-bm-pilih-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Pilih buah yang kamu mahu.",
+      "context": "Choosing fruit",
+      "evidenceLinkIds": [
+        "cnt06-evidence-pilih-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-pilih-001-ling-2",
+      "targetId": "lex-bm-pilih-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Dia pilih ikan di pasar.",
+      "context": "Describing a choice",
+      "evidenceLinkIds": [
+        "cnt06-evidence-pilih-ling-2"
+      ]
+    },
+    {
+      "id": "lex-bm-tambah-001-ling-1",
+      "targetId": "lex-bm-tambah-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Tolong tambah sedikit gula.",
+      "context": "Requesting an addition",
+      "evidenceLinkIds": [
+        "cnt06-evidence-tambah-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-tambah-001-ling-2",
+      "targetId": "lex-bm-tambah-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Saya mahu tambah satu lagi.",
+      "context": "Adding an order",
+      "evidenceLinkIds": [
+        "cnt06-evidence-tambah-ling-2"
+      ]
+    },
+    {
+      "id": "lex-bm-petang-001-ling-1",
+      "targetId": "lex-bm-petang-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Kami pergi ke pasar pada waktu petang.",
+      "context": "Describing a market visit",
+      "evidenceLinkIds": [
+        "cnt06-evidence-petang-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-petang-001-ling-2",
+      "targetId": "lex-bm-petang-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Dia pulang pada petang itu.",
+      "context": "Describing a return time",
+      "evidenceLinkIds": [
+        "cnt06-evidence-petang-ling-2"
+      ]
+    },
+    {
+      "id": "lex-bm-malam-001-ling-1",
+      "targetId": "lex-bm-malam-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Kami makan pada waktu malam.",
+      "context": "Describing an evening meal",
+      "evidenceLinkIds": [
+        "cnt06-evidence-malam-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-malam-001-ling-2",
+      "targetId": "lex-bm-malam-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Gerai itu tutup pada waktu malam.",
+      "context": "Describing market hours",
+      "evidenceLinkIds": [
+        "cnt06-evidence-malam-ling-2"
+      ]
+    },
+    {
+      "id": "lex-bm-lapar-001-ling-1",
+      "targetId": "lex-bm-lapar-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Saya lapar selepas berjalan.",
+      "context": "Describing hunger",
+      "evidenceLinkIds": [
+        "cnt06-evidence-lapar-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-lapar-001-ling-2",
+      "targetId": "lex-bm-lapar-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Dia belum makan dan masih lapar.",
+      "context": "Describing someone hungry",
+      "evidenceLinkIds": [
+        "cnt06-evidence-lapar-ling-2"
+      ]
+    },
+    {
+      "id": "lex-bm-kenyang-001-ling-1",
+      "targetId": "lex-bm-kenyang-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Saya sudah kenyang.",
+      "context": "Describing fullness",
+      "evidenceLinkIds": [
+        "cnt06-evidence-kenyang-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-kenyang-001-ling-2",
+      "targetId": "lex-bm-kenyang-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Dia kenyang selepas makan.",
+      "context": "Describing fullness after a meal",
+      "evidenceLinkIds": [
+        "cnt06-evidence-kenyang-ling-2"
+      ]
+    },
+    {
+      "id": "lex-bm-cukup-001-ling-1",
+      "targetId": "lex-bm-cukup-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Wang saya cukup untuk membeli nasi.",
+      "context": "Checking an amount",
+      "evidenceLinkIds": [
+        "cnt06-evidence-cukup-ling-1"
+      ]
+    },
+    {
+      "id": "lex-bm-cukup-001-ling-2",
+      "targetId": "lex-bm-cukup-001",
+      "kind": "example",
+      "locale": "ms-MY",
+      "text": "Sup itu sudah cukup untuk dua orang.",
+      "context": "Describing a serving",
+      "evidenceLinkIds": [
+        "cnt06-evidence-cukup-ling-2"
+      ]
+    }
+  ],
+  "evidenceLinks": [
+    {
+      "id": "cnt06-evidence-bungkus",
+      "subjectType": "target",
+      "subjectId": "lex-bm-bungkus-001",
+      "sourceId": "cnt06-source-crawfurd-1852-p200",
+      "locator": "1852 vol. II, printed p. 200, PDF p. 416",
+      "claim": "The 1852 English–Malay entry lists bungkus for wrapping or enveloping. Modern takeaway usage and register remain unverified."
+    },
+    {
+      "id": "cnt06-evidence-bungkus-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-bungkus-001-ling-1",
+      "sourceId": "cnt06-source-crawfurd-1852-p200",
+      "locator": "1852 vol. II, printed p. 200, PDF p. 416",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt06-evidence-bungkus-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-bungkus-001-ling-2",
+      "sourceId": "cnt06-source-crawfurd-1852-p200",
+      "locator": "1852 vol. II, printed p. 200, PDF p. 416",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt06-evidence-manis",
+      "subjectType": "target",
+      "subjectId": "lex-bm-manis-001",
+      "sourceId": "cnt06-source-l585278",
+      "locator": "L585278-S1, revision 2306004550",
+      "claim": "Lexical sense reference for manis: sweet. Context and register remain unverified."
+    },
+    {
+      "id": "cnt06-evidence-manis-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-manis-001-ling-1",
+      "sourceId": "cnt06-source-l585278",
+      "locator": "L585278-S1, revision 2306004550",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt06-evidence-manis-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-manis-001-ling-2",
+      "sourceId": "cnt06-source-l585278",
+      "locator": "L585278-S1, revision 2306004550",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt06-evidence-panas",
+      "subjectType": "target",
+      "subjectId": "lex-bm-panas-001",
+      "sourceId": "cnt06-source-l617912",
+      "locator": "L617912-S1, revision 2306102831",
+      "claim": "Lexical sense reference for panas: hot. Context and register remain unverified."
+    },
+    {
+      "id": "cnt06-evidence-panas-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-panas-001-ling-1",
+      "sourceId": "cnt06-source-l617912",
+      "locator": "L617912-S1, revision 2306102831",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt06-evidence-panas-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-panas-001-ling-2",
+      "sourceId": "cnt06-source-l617912",
+      "locator": "L617912-S1, revision 2306102831",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt06-evidence-cawan",
+      "subjectType": "target",
+      "subjectId": "lex-bm-cawan-001",
+      "sourceId": "cnt06-source-l474846",
+      "locator": "L474846-S1, revision 2389915099",
+      "claim": "Lexical sense reference for cawan: cup. Context and register remain unverified."
+    },
+    {
+      "id": "cnt06-evidence-cawan-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-cawan-001-ling-1",
+      "sourceId": "cnt06-source-l474846",
+      "locator": "L474846-S1, revision 2389915099",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt06-evidence-cawan-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-cawan-001-ling-2",
+      "sourceId": "cnt06-source-l474846",
+      "locator": "L474846-S1, revision 2389915099",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt06-evidence-teh",
+      "subjectType": "target",
+      "subjectId": "lex-bm-teh-001",
+      "sourceId": "cnt06-source-l21697",
+      "locator": "L21697-S1, revision 2350892226",
+      "claim": "Lexical sense reference for teh: tea. Context and register remain unverified."
+    },
+    {
+      "id": "cnt06-evidence-teh-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-teh-001-ling-1",
+      "sourceId": "cnt06-source-l21697",
+      "locator": "L21697-S1, revision 2350892226",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt06-evidence-teh-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-teh-001-ling-2",
+      "sourceId": "cnt06-source-l21697",
+      "locator": "L21697-S1, revision 2350892226",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt06-evidence-kopi",
+      "subjectType": "target",
+      "subjectId": "lex-bm-kopi-001",
+      "sourceId": "cnt06-source-l121576",
+      "locator": "L121576-S1, revision 2297075509",
+      "claim": "Lexical sense reference for kopi: coffee. Context and register remain unverified."
+    },
+    {
+      "id": "cnt06-evidence-kopi-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-kopi-001-ling-1",
+      "sourceId": "cnt06-source-l121576",
+      "locator": "L121576-S1, revision 2297075509",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt06-evidence-kopi-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-kopi-001-ling-2",
+      "sourceId": "cnt06-source-l121576",
+      "locator": "L121576-S1, revision 2297075509",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt06-evidence-gula",
+      "subjectType": "target",
+      "subjectId": "lex-bm-gula-001",
+      "sourceId": "cnt06-source-l310595",
+      "locator": "L310595-S1, revision 2351038788",
+      "claim": "Lexical sense reference for gula: sugar. Context and register remain unverified."
+    },
+    {
+      "id": "cnt06-evidence-gula-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-gula-001-ling-1",
+      "sourceId": "cnt06-source-l310595",
+      "locator": "L310595-S1, revision 2351038788",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt06-evidence-gula-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-gula-001-ling-2",
+      "sourceId": "cnt06-source-l310595",
+      "locator": "L310595-S1, revision 2351038788",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt06-evidence-susu",
+      "subjectType": "target",
+      "subjectId": "lex-bm-susu-001",
+      "sourceId": "cnt06-source-l310590",
+      "locator": "L310590-S1, revision 2297075794",
+      "claim": "Lexical sense reference for susu: milk. Context and register remain unverified."
+    },
+    {
+      "id": "cnt06-evidence-susu-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-susu-001-ling-1",
+      "sourceId": "cnt06-source-l310590",
+      "locator": "L310590-S1, revision 2297075794",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt06-evidence-susu-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-susu-001-ling-2",
+      "sourceId": "cnt06-source-l310590",
+      "locator": "L310590-S1, revision 2297075794",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt06-evidence-garam",
+      "subjectType": "target",
+      "subjectId": "lex-bm-garam-001",
+      "sourceId": "cnt06-source-l261607",
+      "locator": "L261607-S1, revision 2306423389",
+      "claim": "Lexical sense reference for garam: salt. Context and register remain unverified."
+    },
+    {
+      "id": "cnt06-evidence-garam-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-garam-001-ling-1",
+      "sourceId": "cnt06-source-l261607",
+      "locator": "L261607-S1, revision 2306423389",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt06-evidence-garam-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-garam-001-ling-2",
+      "sourceId": "cnt06-source-l261607",
+      "locator": "L261607-S1, revision 2306423389",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt06-evidence-roti",
+      "subjectType": "target",
+      "subjectId": "lex-bm-roti-001",
+      "sourceId": "cnt06-source-l686395",
+      "locator": "L686395-S1, revision 2313994947",
+      "claim": "Lexical sense reference for roti: bread. Context and register remain unverified."
+    },
+    {
+      "id": "cnt06-evidence-roti-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-roti-001-ling-1",
+      "sourceId": "cnt06-source-l686395",
+      "locator": "L686395-S1, revision 2313994947",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt06-evidence-roti-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-roti-001-ling-2",
+      "sourceId": "cnt06-source-l686395",
+      "locator": "L686395-S1, revision 2313994947",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt06-evidence-ayam",
+      "subjectType": "target",
+      "subjectId": "lex-bm-ayam-001",
+      "sourceId": "cnt06-source-l59607",
+      "locator": "L59607-S1, revision 2424244458",
+      "claim": "Lexical sense reference for ayam: chicken. Context and register remain unverified."
+    },
+    {
+      "id": "cnt06-evidence-ayam-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-ayam-001-ling-1",
+      "sourceId": "cnt06-source-l59607",
+      "locator": "L59607-S1, revision 2424244458",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt06-evidence-ayam-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-ayam-001-ling-2",
+      "sourceId": "cnt06-source-l59607",
+      "locator": "L59607-S1, revision 2424244458",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt06-evidence-ikan",
+      "subjectType": "target",
+      "subjectId": "lex-bm-ikan-001",
+      "sourceId": "cnt06-source-l525383",
+      "locator": "L525383-S1, revision 2313990473",
+      "claim": "Lexical sense reference for ikan: fish. Context and register remain unverified."
+    },
+    {
+      "id": "cnt06-evidence-ikan-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-ikan-001-ling-1",
+      "sourceId": "cnt06-source-l525383",
+      "locator": "L525383-S1, revision 2313990473",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt06-evidence-ikan-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-ikan-001-ling-2",
+      "sourceId": "cnt06-source-l525383",
+      "locator": "L525383-S1, revision 2313990473",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt06-evidence-sayur",
+      "subjectType": "target",
+      "subjectId": "lex-bm-sayur-001",
+      "sourceId": "cnt06-source-l450411",
+      "locator": "L450411-S1, revision 2447375398",
+      "claim": "Lexical sense reference for sayur: vegetable. Context and register remain unverified."
+    },
+    {
+      "id": "cnt06-evidence-sayur-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-sayur-001-ling-1",
+      "sourceId": "cnt06-source-l450411",
+      "locator": "L450411-S1, revision 2447375398",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt06-evidence-sayur-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-sayur-001-ling-2",
+      "sourceId": "cnt06-source-l450411",
+      "locator": "L450411-S1, revision 2447375398",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt06-evidence-telur",
+      "subjectType": "target",
+      "subjectId": "lex-bm-telur-001",
+      "sourceId": "cnt06-source-l473469",
+      "locator": "L473469-S1, revision 2297475122",
+      "claim": "Lexical sense reference for telur: egg. Context and register remain unverified."
+    },
+    {
+      "id": "cnt06-evidence-telur-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-telur-001-ling-1",
+      "sourceId": "cnt06-source-l473469",
+      "locator": "L473469-S1, revision 2297475122",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt06-evidence-telur-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-telur-001-ling-2",
+      "sourceId": "cnt06-source-l473469",
+      "locator": "L473469-S1, revision 2297475122",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt06-evidence-sup",
+      "subjectType": "target",
+      "subjectId": "lex-bm-sup-001",
+      "sourceId": "cnt06-source-l261621",
+      "locator": "L261621-S1, revision 2300479455",
+      "claim": "Lexical sense reference for sup: soup. Context and register remain unverified."
+    },
+    {
+      "id": "cnt06-evidence-sup-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-sup-001-ling-1",
+      "sourceId": "cnt06-source-l261621",
+      "locator": "L261621-S1, revision 2300479455",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt06-evidence-sup-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-sup-001-ling-2",
+      "sourceId": "cnt06-source-l261621",
+      "locator": "L261621-S1, revision 2300479455",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt06-evidence-pisang",
+      "subjectType": "target",
+      "subjectId": "lex-bm-pisang-001",
+      "sourceId": "cnt06-source-l625680",
+      "locator": "L625680-S1, revision 2313992294",
+      "claim": "Lexical sense reference for pisang: banana. Context and register remain unverified."
+    },
+    {
+      "id": "cnt06-evidence-pisang-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-pisang-001-ling-1",
+      "sourceId": "cnt06-source-l625680",
+      "locator": "L625680-S1, revision 2313992294",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt06-evidence-pisang-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-pisang-001-ling-2",
+      "sourceId": "cnt06-source-l625680",
+      "locator": "L625680-S1, revision 2313992294",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt06-evidence-mangga",
+      "subjectType": "target",
+      "subjectId": "lex-bm-mangga-001",
+      "sourceId": "cnt06-source-l1083771",
+      "locator": "L1083771-S1, revision 2330019888",
+      "claim": "Lexical sense reference for mangga: mango. Context and register remain unverified."
+    },
+    {
+      "id": "cnt06-evidence-mangga-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-mangga-001-ling-1",
+      "sourceId": "cnt06-source-l1083771",
+      "locator": "L1083771-S1, revision 2330019888",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt06-evidence-mangga-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-mangga-001-ling-2",
+      "sourceId": "cnt06-source-l1083771",
+      "locator": "L1083771-S1, revision 2330019888",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt06-evidence-durian",
+      "subjectType": "target",
+      "subjectId": "lex-bm-durian-001",
+      "sourceId": "cnt06-source-l772",
+      "locator": "L772-S1, revision 2306039653",
+      "claim": "Lexical sense reference for durian: durian. Context and register remain unverified."
+    },
+    {
+      "id": "cnt06-evidence-durian-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-durian-001-ling-1",
+      "sourceId": "cnt06-source-l772",
+      "locator": "L772-S1, revision 2306039653",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt06-evidence-durian-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-durian-001-ling-2",
+      "sourceId": "cnt06-source-l772",
+      "locator": "L772-S1, revision 2306039653",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt06-evidence-buah",
+      "subjectType": "target",
+      "subjectId": "lex-bm-buah-001",
+      "sourceId": "cnt06-source-l450409",
+      "locator": "L450409-S1, revision 2355644724",
+      "claim": "Lexical sense reference for buah: fruit. Context and register remain unverified."
+    },
+    {
+      "id": "cnt06-evidence-buah-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-buah-001-ling-1",
+      "sourceId": "cnt06-source-l450409",
+      "locator": "L450409-S1, revision 2355644724",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt06-evidence-buah-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-buah-001-ling-2",
+      "sourceId": "cnt06-source-l450409",
+      "locator": "L450409-S1, revision 2355644724",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt06-evidence-jagung",
+      "subjectType": "target",
+      "subjectId": "lex-bm-jagung-001",
+      "sourceId": "cnt06-source-l1085618",
+      "locator": "L1085618-S1, revision 2313898747",
+      "claim": "Lexical sense reference for jagung: corn. Context and register remain unverified."
+    },
+    {
+      "id": "cnt06-evidence-jagung-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-jagung-001-ling-1",
+      "sourceId": "cnt06-source-l1085618",
+      "locator": "L1085618-S1, revision 2313898747",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt06-evidence-jagung-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-jagung-001-ling-2",
+      "sourceId": "cnt06-source-l1085618",
+      "locator": "L1085618-S1, revision 2313898747",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt06-evidence-kentang",
+      "subjectType": "target",
+      "subjectId": "lex-bm-kentang-001",
+      "sourceId": "cnt06-source-l310789",
+      "locator": "L310789-S1, revision 2296815605",
+      "claim": "Lexical sense reference for kentang: potato. Context and register remain unverified."
+    },
+    {
+      "id": "cnt06-evidence-kentang-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-kentang-001-ling-1",
+      "sourceId": "cnt06-source-l310789",
+      "locator": "L310789-S1, revision 2296815605",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt06-evidence-kentang-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-kentang-001-ling-2",
+      "sourceId": "cnt06-source-l310789",
+      "locator": "L310789-S1, revision 2296815605",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt06-evidence-kari",
+      "subjectType": "target",
+      "subjectId": "lex-bm-kari-001",
+      "sourceId": "cnt06-source-l310536",
+      "locator": "L310536-S1, revision 2298055758",
+      "claim": "Lexical sense reference for kari: curry. Context and register remain unverified."
+    },
+    {
+      "id": "cnt06-evidence-kari-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-kari-001-ling-1",
+      "sourceId": "cnt06-source-l310536",
+      "locator": "L310536-S1, revision 2298055758",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt06-evidence-kari-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-kari-001-ling-2",
+      "sourceId": "cnt06-source-l310536",
+      "locator": "L310536-S1, revision 2298055758",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt06-evidence-bawang",
+      "subjectType": "target",
+      "subjectId": "lex-bm-bawang-001",
+      "sourceId": "cnt06-source-l578947",
+      "locator": "L578947-S1, revision 2315033926",
+      "claim": "Lexical sense reference for bawang: onion. Context and register remain unverified."
+    },
+    {
+      "id": "cnt06-evidence-bawang-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-bawang-001-ling-1",
+      "sourceId": "cnt06-source-l578947",
+      "locator": "L578947-S1, revision 2315033926",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt06-evidence-bawang-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-bawang-001-ling-2",
+      "sourceId": "cnt06-source-l578947",
+      "locator": "L578947-S1, revision 2315033926",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt06-evidence-pedas",
+      "subjectType": "target",
+      "subjectId": "lex-bm-pedas-001",
+      "sourceId": "cnt06-source-l626626",
+      "locator": "L626626-S1, revision 2296860060",
+      "claim": "Lexical sense reference for pedas: spicy. Context and register remain unverified."
+    },
+    {
+      "id": "cnt06-evidence-pedas-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-pedas-001-ling-1",
+      "sourceId": "cnt06-source-l626626",
+      "locator": "L626626-S1, revision 2296860060",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt06-evidence-pedas-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-pedas-001-ling-2",
+      "sourceId": "cnt06-source-l626626",
+      "locator": "L626626-S1, revision 2296860060",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt06-evidence-masin",
+      "subjectType": "target",
+      "subjectId": "lex-bm-masin-001",
+      "sourceId": "cnt06-source-l1563532",
+      "locator": "L1563532-S1, revision 2520264870",
+      "claim": "Lexical sense reference for masin: salty. Context and register remain unverified."
+    },
+    {
+      "id": "cnt06-evidence-masin-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-masin-001-ling-1",
+      "sourceId": "cnt06-source-l1563532",
+      "locator": "L1563532-S1, revision 2520264870",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt06-evidence-masin-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-masin-001-ling-2",
+      "sourceId": "cnt06-source-l1563532",
+      "locator": "L1563532-S1, revision 2520264870",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt06-evidence-bayar",
+      "subjectType": "target",
+      "subjectId": "lex-bm-bayar-001",
+      "sourceId": "cnt06-source-l617896",
+      "locator": "L617896-S1, revision 2297081803",
+      "claim": "Lexical sense reference for bayar: pay. Context and register remain unverified."
+    },
+    {
+      "id": "cnt06-evidence-bayar-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-bayar-001-ling-1",
+      "sourceId": "cnt06-source-l617896",
+      "locator": "L617896-S1, revision 2297081803",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt06-evidence-bayar-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-bayar-001-ling-2",
+      "sourceId": "cnt06-source-l617896",
+      "locator": "L617896-S1, revision 2297081803",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt06-evidence-kad",
+      "subjectType": "target",
+      "subjectId": "lex-bm-kad-001",
+      "sourceId": "cnt06-source-l315623",
+      "locator": "L315623-S1, revision 2334528854",
+      "claim": "Lexical sense reference for kad: card. Context and register remain unverified."
+    },
+    {
+      "id": "cnt06-evidence-kad-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-kad-001-ling-1",
+      "sourceId": "cnt06-source-l315623",
+      "locator": "L315623-S1, revision 2334528854",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt06-evidence-kad-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-kad-001-ling-2",
+      "sourceId": "cnt06-source-l315623",
+      "locator": "L315623-S1, revision 2334528854",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt06-evidence-baki",
+      "subjectType": "target",
+      "subjectId": "lex-bm-baki-001",
+      "sourceId": "cnt06-source-l735797",
+      "locator": "L735797-S1, revision 2450364952",
+      "claim": "Lexical sense reference for baki: remainder. Context and register remain unverified."
+    },
+    {
+      "id": "cnt06-evidence-baki-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-baki-001-ling-1",
+      "sourceId": "cnt06-source-l735797",
+      "locator": "L735797-S1, revision 2450364952",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt06-evidence-baki-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-baki-001-ling-2",
+      "sourceId": "cnt06-source-l735797",
+      "locator": "L735797-S1, revision 2450364952",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt06-evidence-pilih",
+      "subjectType": "target",
+      "subjectId": "lex-bm-pilih-001",
+      "sourceId": "cnt06-source-l475842",
+      "locator": "L475842-S1, revision 2483376785",
+      "claim": "Lexical sense reference for pilih: choose. Context and register remain unverified."
+    },
+    {
+      "id": "cnt06-evidence-pilih-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-pilih-001-ling-1",
+      "sourceId": "cnt06-source-l475842",
+      "locator": "L475842-S1, revision 2483376785",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt06-evidence-pilih-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-pilih-001-ling-2",
+      "sourceId": "cnt06-source-l475842",
+      "locator": "L475842-S1, revision 2483376785",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt06-evidence-tambah",
+      "subjectType": "target",
+      "subjectId": "lex-bm-tambah-001",
+      "sourceId": "cnt06-source-l617913",
+      "locator": "L617913-S1, revision 2297487840",
+      "claim": "Lexical sense reference for tambah: add. Context and register remain unverified."
+    },
+    {
+      "id": "cnt06-evidence-tambah-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-tambah-001-ling-1",
+      "sourceId": "cnt06-source-l617913",
+      "locator": "L617913-S1, revision 2297487840",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt06-evidence-tambah-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-tambah-001-ling-2",
+      "sourceId": "cnt06-source-l617913",
+      "locator": "L617913-S1, revision 2297487840",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt06-evidence-petang",
+      "subjectType": "target",
+      "subjectId": "lex-bm-petang-001",
+      "sourceId": "cnt06-source-l476790",
+      "locator": "L476790-S1, revision 2297133004",
+      "claim": "Lexical sense reference for petang: evening. Context and register remain unverified."
+    },
+    {
+      "id": "cnt06-evidence-petang-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-petang-001-ling-1",
+      "sourceId": "cnt06-source-l476790",
+      "locator": "L476790-S1, revision 2297133004",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt06-evidence-petang-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-petang-001-ling-2",
+      "sourceId": "cnt06-source-l476790",
+      "locator": "L476790-S1, revision 2297133004",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt06-evidence-malam",
+      "subjectType": "target",
+      "subjectId": "lex-bm-malam-001",
+      "sourceId": "cnt06-source-l476796",
+      "locator": "L476796-S1, revision 2313994260",
+      "claim": "Lexical sense reference for malam: night. Context and register remain unverified."
+    },
+    {
+      "id": "cnt06-evidence-malam-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-malam-001-ling-1",
+      "sourceId": "cnt06-source-l476796",
+      "locator": "L476796-S1, revision 2313994260",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt06-evidence-malam-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-malam-001-ling-2",
+      "sourceId": "cnt06-source-l476796",
+      "locator": "L476796-S1, revision 2313994260",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt06-evidence-lapar",
+      "subjectType": "target",
+      "subjectId": "lex-bm-lapar-001",
+      "sourceId": "cnt06-source-l202836",
+      "locator": "L202836-S1, revision 2540492189",
+      "claim": "Lexical sense reference for lapar: hungry. Context and register remain unverified."
+    },
+    {
+      "id": "cnt06-evidence-lapar-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-lapar-001-ling-1",
+      "sourceId": "cnt06-source-l202836",
+      "locator": "L202836-S1, revision 2540492189",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt06-evidence-lapar-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-lapar-001-ling-2",
+      "sourceId": "cnt06-source-l202836",
+      "locator": "L202836-S1, revision 2540492189",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt06-evidence-kenyang",
+      "subjectType": "target",
+      "subjectId": "lex-bm-kenyang-001",
+      "sourceId": "cnt06-source-l1547478",
+      "locator": "L1547478-S1, revision 2452892310",
+      "claim": "Lexical sense reference for kenyang: satiated. Context and register remain unverified."
+    },
+    {
+      "id": "cnt06-evidence-kenyang-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-kenyang-001-ling-1",
+      "sourceId": "cnt06-source-l1547478",
+      "locator": "L1547478-S1, revision 2452892310",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt06-evidence-kenyang-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-kenyang-001-ling-2",
+      "sourceId": "cnt06-source-l1547478",
+      "locator": "L1547478-S1, revision 2452892310",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt06-evidence-cukup",
+      "subjectType": "target",
+      "subjectId": "lex-bm-cukup-001",
+      "sourceId": "cnt06-source-l1036605",
+      "locator": "L1036605-S1, revision 2297553601",
+      "claim": "Lexical sense reference for cukup: enough. Context and register remain unverified."
+    },
+    {
+      "id": "cnt06-evidence-cukup-ling-1",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-cukup-001-ling-1",
+      "sourceId": "cnt06-source-l1036605",
+      "locator": "L1036605-S1, revision 2297553601",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    },
+    {
+      "id": "cnt06-evidence-cukup-ling-2",
+      "subjectType": "linguisticRecord",
+      "subjectId": "lex-bm-cukup-001-ling-2",
+      "sourceId": "cnt06-source-l1036605",
+      "locator": "L1036605-S1, revision 2297553601",
+      "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
+    }
+  ],
+  "sources": [
+    {
+      "id": "cnt06-source-crawfurd-1852-p200",
+      "title": "John Crawfurd, A Grammar and Dictionary of the Malay Language, vol. II (1852)",
+      "creatorAttribution": "John Crawfurd",
+      "publisher": "Smith, Elder and Co., London",
+      "canonicalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/78/A_Grammar_and_Dictionary_of_the_Malay_Language_with_a_Preliminary_Disssertation-_Malay_and_English_and_English_and_Malay_Dictionaries%2C_in_Two_Volumes%2C_Vol._II_%28IA_dli.granth.52857%29.pdf#page=416",
+      "accessDate": "2026-12-16",
+      "attributionText": "John Crawfurd, A Grammar and Dictionary of the Malay Language (1852), vol. II, p. 200; Internet Archive scan via Wikimedia Commons",
+      "usageMode": "Historical public-domain work, internal lexical reference only; no scan, transcription or source wording distributed",
+      "rightsRecordIds": [
+        "cnt06-source-crawfurd-1852-p200-rights"
+      ]
+    },
+    {
+      "id": "cnt06-source-l585278",
+      "title": "Wikidata Lexeme L585278",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/wiki/Special:EntityData/L585278.json?revision=2306004550",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L585278-S1, revision 2306004550",
+      "usageMode": "CC0 structured Lexeme sense only",
+      "rightsRecordIds": [
+        "cnt06-source-l585278-rights"
+      ]
+    },
+    {
+      "id": "cnt06-source-l617912",
+      "title": "Wikidata Lexeme L617912",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/wiki/Special:EntityData/L617912.json?revision=2306102831",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L617912-S1, revision 2306102831",
+      "usageMode": "CC0 structured Lexeme sense only",
+      "rightsRecordIds": [
+        "cnt06-source-l617912-rights"
+      ]
+    },
+    {
+      "id": "cnt06-source-l474846",
+      "title": "Wikidata Lexeme L474846",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/wiki/Special:EntityData/L474846.json?revision=2389915099",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L474846-S1, revision 2389915099",
+      "usageMode": "CC0 structured Lexeme sense only",
+      "rightsRecordIds": [
+        "cnt06-source-l474846-rights"
+      ]
+    },
+    {
+      "id": "cnt06-source-l21697",
+      "title": "Wikidata Lexeme L21697",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/wiki/Special:EntityData/L21697.json?revision=2350892226",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L21697-S1, revision 2350892226",
+      "usageMode": "CC0 structured Lexeme sense only",
+      "rightsRecordIds": [
+        "cnt06-source-l21697-rights"
+      ]
+    },
+    {
+      "id": "cnt06-source-l121576",
+      "title": "Wikidata Lexeme L121576",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/wiki/Special:EntityData/L121576.json?revision=2297075509",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L121576-S1, revision 2297075509",
+      "usageMode": "CC0 structured Lexeme sense only",
+      "rightsRecordIds": [
+        "cnt06-source-l121576-rights"
+      ]
+    },
+    {
+      "id": "cnt06-source-l310595",
+      "title": "Wikidata Lexeme L310595",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/wiki/Special:EntityData/L310595.json?revision=2351038788",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L310595-S1, revision 2351038788",
+      "usageMode": "CC0 structured Lexeme sense only",
+      "rightsRecordIds": [
+        "cnt06-source-l310595-rights"
+      ]
+    },
+    {
+      "id": "cnt06-source-l310590",
+      "title": "Wikidata Lexeme L310590",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/wiki/Special:EntityData/L310590.json?revision=2297075794",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L310590-S1, revision 2297075794",
+      "usageMode": "CC0 structured Lexeme sense only",
+      "rightsRecordIds": [
+        "cnt06-source-l310590-rights"
+      ]
+    },
+    {
+      "id": "cnt06-source-l261607",
+      "title": "Wikidata Lexeme L261607",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/wiki/Special:EntityData/L261607.json?revision=2306423389",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L261607-S1, revision 2306423389",
+      "usageMode": "CC0 structured Lexeme sense only",
+      "rightsRecordIds": [
+        "cnt06-source-l261607-rights"
+      ]
+    },
+    {
+      "id": "cnt06-source-l686395",
+      "title": "Wikidata Lexeme L686395",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/wiki/Special:EntityData/L686395.json?revision=2313994947",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L686395-S1, revision 2313994947",
+      "usageMode": "CC0 structured Lexeme sense only",
+      "rightsRecordIds": [
+        "cnt06-source-l686395-rights"
+      ]
+    },
+    {
+      "id": "cnt06-source-l59607",
+      "title": "Wikidata Lexeme L59607",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/wiki/Special:EntityData/L59607.json?revision=2424244458",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L59607-S1, revision 2424244458",
+      "usageMode": "CC0 structured Lexeme sense only",
+      "rightsRecordIds": [
+        "cnt06-source-l59607-rights"
+      ]
+    },
+    {
+      "id": "cnt06-source-l525383",
+      "title": "Wikidata Lexeme L525383",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/wiki/Special:EntityData/L525383.json?revision=2313990473",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L525383-S1, revision 2313990473",
+      "usageMode": "CC0 structured Lexeme sense only",
+      "rightsRecordIds": [
+        "cnt06-source-l525383-rights"
+      ]
+    },
+    {
+      "id": "cnt06-source-l450411",
+      "title": "Wikidata Lexeme L450411",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/wiki/Special:EntityData/L450411.json?revision=2447375398",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L450411-S1, revision 2447375398",
+      "usageMode": "CC0 structured Lexeme sense only",
+      "rightsRecordIds": [
+        "cnt06-source-l450411-rights"
+      ]
+    },
+    {
+      "id": "cnt06-source-l473469",
+      "title": "Wikidata Lexeme L473469",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/wiki/Special:EntityData/L473469.json?revision=2297475122",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L473469-S1, revision 2297475122",
+      "usageMode": "CC0 structured Lexeme sense only",
+      "rightsRecordIds": [
+        "cnt06-source-l473469-rights"
+      ]
+    },
+    {
+      "id": "cnt06-source-l261621",
+      "title": "Wikidata Lexeme L261621",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/wiki/Special:EntityData/L261621.json?revision=2300479455",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L261621-S1, revision 2300479455",
+      "usageMode": "CC0 structured Lexeme sense only",
+      "rightsRecordIds": [
+        "cnt06-source-l261621-rights"
+      ]
+    },
+    {
+      "id": "cnt06-source-l625680",
+      "title": "Wikidata Lexeme L625680",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/wiki/Special:EntityData/L625680.json?revision=2313992294",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L625680-S1, revision 2313992294",
+      "usageMode": "CC0 structured Lexeme sense only",
+      "rightsRecordIds": [
+        "cnt06-source-l625680-rights"
+      ]
+    },
+    {
+      "id": "cnt06-source-l1083771",
+      "title": "Wikidata Lexeme L1083771",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/wiki/Special:EntityData/L1083771.json?revision=2330019888",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L1083771-S1, revision 2330019888",
+      "usageMode": "CC0 structured Lexeme sense only",
+      "rightsRecordIds": [
+        "cnt06-source-l1083771-rights"
+      ]
+    },
+    {
+      "id": "cnt06-source-l772",
+      "title": "Wikidata Lexeme L772",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/wiki/Special:EntityData/L772.json?revision=2306039653",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L772-S1, revision 2306039653",
+      "usageMode": "CC0 structured Lexeme sense only",
+      "rightsRecordIds": [
+        "cnt06-source-l772-rights"
+      ]
+    },
+    {
+      "id": "cnt06-source-l450409",
+      "title": "Wikidata Lexeme L450409",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/wiki/Special:EntityData/L450409.json?revision=2355644724",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L450409-S1, revision 2355644724",
+      "usageMode": "CC0 structured Lexeme sense only",
+      "rightsRecordIds": [
+        "cnt06-source-l450409-rights"
+      ]
+    },
+    {
+      "id": "cnt06-source-l1085618",
+      "title": "Wikidata Lexeme L1085618",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/wiki/Special:EntityData/L1085618.json?revision=2313898747",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L1085618-S1, revision 2313898747",
+      "usageMode": "CC0 structured Lexeme sense only",
+      "rightsRecordIds": [
+        "cnt06-source-l1085618-rights"
+      ]
+    },
+    {
+      "id": "cnt06-source-l310789",
+      "title": "Wikidata Lexeme L310789",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/wiki/Special:EntityData/L310789.json?revision=2296815605",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L310789-S1, revision 2296815605",
+      "usageMode": "CC0 structured Lexeme sense only",
+      "rightsRecordIds": [
+        "cnt06-source-l310789-rights"
+      ]
+    },
+    {
+      "id": "cnt06-source-l310536",
+      "title": "Wikidata Lexeme L310536",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/wiki/Special:EntityData/L310536.json?revision=2298055758",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L310536-S1, revision 2298055758",
+      "usageMode": "CC0 structured Lexeme sense only",
+      "rightsRecordIds": [
+        "cnt06-source-l310536-rights"
+      ]
+    },
+    {
+      "id": "cnt06-source-l578947",
+      "title": "Wikidata Lexeme L578947",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/wiki/Special:EntityData/L578947.json?revision=2315033926",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L578947-S1, revision 2315033926",
+      "usageMode": "CC0 structured Lexeme sense only",
+      "rightsRecordIds": [
+        "cnt06-source-l578947-rights"
+      ]
+    },
+    {
+      "id": "cnt06-source-l626626",
+      "title": "Wikidata Lexeme L626626",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/wiki/Special:EntityData/L626626.json?revision=2296860060",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L626626-S1, revision 2296860060",
+      "usageMode": "CC0 structured Lexeme sense only",
+      "rightsRecordIds": [
+        "cnt06-source-l626626-rights"
+      ]
+    },
+    {
+      "id": "cnt06-source-l1563532",
+      "title": "Wikidata Lexeme L1563532",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/wiki/Special:EntityData/L1563532.json?revision=2520264870",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L1563532-S1, revision 2520264870",
+      "usageMode": "CC0 structured Lexeme sense only",
+      "rightsRecordIds": [
+        "cnt06-source-l1563532-rights"
+      ]
+    },
+    {
+      "id": "cnt06-source-l617896",
+      "title": "Wikidata Lexeme L617896",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/wiki/Special:EntityData/L617896.json?revision=2297081803",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L617896-S1, revision 2297081803",
+      "usageMode": "CC0 structured Lexeme sense only",
+      "rightsRecordIds": [
+        "cnt06-source-l617896-rights"
+      ]
+    },
+    {
+      "id": "cnt06-source-l315623",
+      "title": "Wikidata Lexeme L315623",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/wiki/Special:EntityData/L315623.json?revision=2334528854",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L315623-S1, revision 2334528854",
+      "usageMode": "CC0 structured Lexeme sense only",
+      "rightsRecordIds": [
+        "cnt06-source-l315623-rights"
+      ]
+    },
+    {
+      "id": "cnt06-source-l735797",
+      "title": "Wikidata Lexeme L735797",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/wiki/Special:EntityData/L735797.json?revision=2450364952",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L735797-S1, revision 2450364952",
+      "usageMode": "CC0 structured Lexeme sense only",
+      "rightsRecordIds": [
+        "cnt06-source-l735797-rights"
+      ]
+    },
+    {
+      "id": "cnt06-source-l475842",
+      "title": "Wikidata Lexeme L475842",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/wiki/Special:EntityData/L475842.json?revision=2483376785",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L475842-S1, revision 2483376785",
+      "usageMode": "CC0 structured Lexeme sense only",
+      "rightsRecordIds": [
+        "cnt06-source-l475842-rights"
+      ]
+    },
+    {
+      "id": "cnt06-source-l617913",
+      "title": "Wikidata Lexeme L617913",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/wiki/Special:EntityData/L617913.json?revision=2297487840",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L617913-S1, revision 2297487840",
+      "usageMode": "CC0 structured Lexeme sense only",
+      "rightsRecordIds": [
+        "cnt06-source-l617913-rights"
+      ]
+    },
+    {
+      "id": "cnt06-source-l476790",
+      "title": "Wikidata Lexeme L476790",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/wiki/Special:EntityData/L476790.json?revision=2297133004",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L476790-S1, revision 2297133004",
+      "usageMode": "CC0 structured Lexeme sense only",
+      "rightsRecordIds": [
+        "cnt06-source-l476790-rights"
+      ]
+    },
+    {
+      "id": "cnt06-source-l476796",
+      "title": "Wikidata Lexeme L476796",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/wiki/Special:EntityData/L476796.json?revision=2313994260",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L476796-S1, revision 2313994260",
+      "usageMode": "CC0 structured Lexeme sense only",
+      "rightsRecordIds": [
+        "cnt06-source-l476796-rights"
+      ]
+    },
+    {
+      "id": "cnt06-source-l202836",
+      "title": "Wikidata Lexeme L202836",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/wiki/Special:EntityData/L202836.json?revision=2540492189",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L202836-S1, revision 2540492189",
+      "usageMode": "CC0 structured Lexeme sense only",
+      "rightsRecordIds": [
+        "cnt06-source-l202836-rights"
+      ]
+    },
+    {
+      "id": "cnt06-source-l1547478",
+      "title": "Wikidata Lexeme L1547478",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/wiki/Special:EntityData/L1547478.json?revision=2452892310",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L1547478-S1, revision 2452892310",
+      "usageMode": "CC0 structured Lexeme sense only",
+      "rightsRecordIds": [
+        "cnt06-source-l1547478-rights"
+      ]
+    },
+    {
+      "id": "cnt06-source-l1036605",
+      "title": "Wikidata Lexeme L1036605",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/wiki/Special:EntityData/L1036605.json?revision=2297553601",
+      "accessDate": "2026-12-16",
+      "attributionText": "Wikidata contributors, L1036605-S1, revision 2297553601",
+      "usageMode": "CC0 structured Lexeme sense only",
+      "rightsRecordIds": [
+        "cnt06-source-l1036605-rights"
+      ]
+    }
+  ],
+  "rightsRecords": [
+    {
+      "id": "cnt06-source-crawfurd-1852-p200-rights",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt06-source-crawfurd-1852-p200",
+      "licenseOrConsent": "Original 1852 work: author died 1868; Malaysia Copyright Act 1987 s17(1) life + 50 expired. Commons identifies public-domain status in life + 100 or shorter jurisdictions. Internal learner-projection only for independently authored lexical gloss and examples; scan, transcription and source wording excluded.",
+      "attribution": "John Crawfurd, A Grammar and Dictionary of the Malay Language (1852), vol. II, p. 200; https://upload.wikimedia.org/wikipedia/commons/7/78/A_Grammar_and_Dictionary_of_the_Malay_Language_with_a_Preliminary_Disssertation-_Malay_and_English_and_English_and_Malay_Dictionaries%2C_in_Two_Volumes%2C_Vol._II_%28IA_dli.granth.52857%29.pdf#page=416",
+      "permittedUses": [
+        "learner-projection"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "cnt06-source-l585278-rights",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt06-source-l585278",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts",
+        "learner-projection"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "cnt06-source-l617912-rights",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt06-source-l617912",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts",
+        "learner-projection"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "cnt06-source-l474846-rights",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt06-source-l474846",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts",
+        "learner-projection"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "cnt06-source-l21697-rights",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt06-source-l21697",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts",
+        "learner-projection"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "cnt06-source-l121576-rights",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt06-source-l121576",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts",
+        "learner-projection"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "cnt06-source-l310595-rights",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt06-source-l310595",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts",
+        "learner-projection"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "cnt06-source-l310590-rights",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt06-source-l310590",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts",
+        "learner-projection"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "cnt06-source-l261607-rights",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt06-source-l261607",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts",
+        "learner-projection"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "cnt06-source-l686395-rights",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt06-source-l686395",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts",
+        "learner-projection"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "cnt06-source-l59607-rights",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt06-source-l59607",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts",
+        "learner-projection"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "cnt06-source-l525383-rights",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt06-source-l525383",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts",
+        "learner-projection"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "cnt06-source-l450411-rights",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt06-source-l450411",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts",
+        "learner-projection"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "cnt06-source-l473469-rights",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt06-source-l473469",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts",
+        "learner-projection"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "cnt06-source-l261621-rights",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt06-source-l261621",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts",
+        "learner-projection"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "cnt06-source-l625680-rights",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt06-source-l625680",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts",
+        "learner-projection"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "cnt06-source-l1083771-rights",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt06-source-l1083771",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts",
+        "learner-projection"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "cnt06-source-l772-rights",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt06-source-l772",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts",
+        "learner-projection"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "cnt06-source-l450409-rights",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt06-source-l450409",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts",
+        "learner-projection"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "cnt06-source-l1085618-rights",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt06-source-l1085618",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts",
+        "learner-projection"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "cnt06-source-l310789-rights",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt06-source-l310789",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts",
+        "learner-projection"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "cnt06-source-l310536-rights",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt06-source-l310536",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts",
+        "learner-projection"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "cnt06-source-l578947-rights",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt06-source-l578947",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts",
+        "learner-projection"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "cnt06-source-l626626-rights",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt06-source-l626626",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts",
+        "learner-projection"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "cnt06-source-l1563532-rights",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt06-source-l1563532",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts",
+        "learner-projection"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "cnt06-source-l617896-rights",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt06-source-l617896",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts",
+        "learner-projection"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "cnt06-source-l315623-rights",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt06-source-l315623",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts",
+        "learner-projection"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "cnt06-source-l735797-rights",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt06-source-l735797",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts",
+        "learner-projection"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "cnt06-source-l475842-rights",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt06-source-l475842",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts",
+        "learner-projection"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "cnt06-source-l617913-rights",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt06-source-l617913",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts",
+        "learner-projection"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "cnt06-source-l476790-rights",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt06-source-l476790",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts",
+        "learner-projection"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "cnt06-source-l476796-rights",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt06-source-l476796",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts",
+        "learner-projection"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "cnt06-source-l202836-rights",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt06-source-l202836",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts",
+        "learner-projection"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "cnt06-source-l1547478-rights",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt06-source-l1547478",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts",
+        "learner-projection"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "cnt06-source-l1036605-rights",
+      "subjectType": "sourceRecord",
+      "subjectId": "cnt06-source-l1036605",
+      "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
+      "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "permittedUses": [
+        "structured lexical facts",
+        "learner-projection"
+      ],
+      "status": "eligible"
+    }
+  ]
+}
