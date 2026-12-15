@@ -45,17 +45,17 @@
     {
       "path": "content/drafts/cnt-01-target-graph.json",
       "sha256": "4e0168bbe98e9d4826827d68512e3017a13ba413a00cce4a4c91e51d8d87b934",
-      "revision": null
+      "revision": "a89457875bab7dc9979b37599391d6c5f3160e58"
     },
     {
       "path": "artifacts/CNT-01/allocation.json",
       "sha256": "5e5ca32aae13d94627738b17959f166e392ab3bf9091ccb13cd54966cd7b8c9d",
-      "revision": null
+      "revision": "a89457875bab7dc9979b37599391d6c5f3160e58"
     },
     {
       "path": "artifacts/CNT-01/build.mjs",
       "sha256": "89a944d9a95fe8b464b5b255f8b5ca2eb3242fd36ce2c5c2a2169054364e23c6",
-      "revision": null
+      "revision": "a89457875bab7dc9979b37599391d6c5f3160e58"
     }
   ],
   "verification": "node artifacts/CNT-01/build.mjs",
