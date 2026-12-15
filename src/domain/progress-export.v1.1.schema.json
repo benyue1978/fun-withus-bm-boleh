@@ -1,0 +1,539 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:bm-boleh:progress-export:1.1.0",
+  "type": "object",
+  "properties": {
+    "format": {
+      "type": "string",
+      "const": "bm-boleh-progress-export"
+    },
+    "formatVersion": {
+      "type": "string",
+      "const": "1.1.0"
+    },
+    "exportedAt": {
+      "type": "string",
+      "minLength": 1,
+      "format": "date-time"
+    },
+    "profile": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "reviewTimezone": {
+          "type": "string",
+          "minLength": 1
+        },
+        "createdAt": {
+          "type": "string",
+          "minLength": 1,
+          "format": "date-time"
+        },
+        "lastObservedNowUtc": {
+          "type": "string",
+          "minLength": 1,
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "id",
+        "reviewTimezone",
+        "createdAt",
+        "lastObservedNowUtc"
+      ],
+      "additionalProperties": false
+    },
+    "attempts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "profileId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "stepId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "contentVersionId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "answerVariantId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "outcome": {
+            "type": "string",
+            "enum": [
+              "correct",
+              "incorrect"
+            ]
+          },
+          "answeredAt": {
+            "type": "string",
+            "minLength": 1,
+            "format": "date-time"
+          },
+          "snapshot": {
+            "type": "object",
+            "properties": {
+              "prompt": {
+                "type": "string",
+                "minLength": 1
+              },
+              "options": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "feedback": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "prompt",
+              "options",
+              "feedback"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "id",
+          "profileId",
+          "stepId",
+          "contentVersionId",
+          "answerVariantId",
+          "outcome",
+          "answeredAt",
+          "snapshot"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "savedTargets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "profileId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "targetId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "contextRef": {
+            "type": "string",
+            "minLength": 1
+          },
+          "contentVersionId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "createdAt": {
+            "type": "string",
+            "minLength": 1,
+            "format": "date-time"
+          }
+        },
+        "required": [
+          "id",
+          "profileId",
+          "targetId",
+          "contextRef",
+          "contentVersionId",
+          "createdAt"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "reviewRecords": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "profileId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "previousEventId": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "clock": {
+            "type": "object",
+            "properties": {
+              "version": {
+                "type": "string",
+                "const": "1.0.0"
+              },
+              "algorithm": {
+                "type": "string",
+                "const": "review-v1"
+              },
+              "nowUtc": {
+                "type": "string",
+                "format": "date-time"
+              },
+              "lastObservedNowUtc": {
+                "type": "string",
+                "format": "date-time"
+              },
+              "profileTimezone": {
+                "type": "string",
+                "minLength": 1
+              },
+              "timezoneRulesVersion": {
+                "type": "string",
+                "const": "iana-2026f"
+              }
+            },
+            "required": [
+              "version",
+              "algorithm",
+              "nowUtc",
+              "lastObservedNowUtc",
+              "profileTimezone",
+              "timezoneRulesVersion"
+            ],
+            "additionalProperties": false
+          },
+          "schedule": {
+            "type": "object",
+            "properties": {
+              "version": {
+                "type": "string",
+                "const": "1.0.0"
+              },
+              "algorithm": {
+                "type": "string",
+                "const": "review-v1"
+              },
+              "scheduleId": {
+                "type": "string",
+                "minLength": 1
+              },
+              "profileId": {
+                "type": "string",
+                "minLength": 1
+              },
+              "targetId": {
+                "type": "string",
+                "minLength": 1
+              },
+              "reviewPromptId": {
+                "type": "string",
+                "minLength": 1
+              },
+              "promptContentVersionId": {
+                "type": "string",
+                "minLength": 1
+              },
+              "editionOrdinal": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "scheduledAtUtc": {
+                "type": "string",
+                "format": "date-time"
+              },
+              "stage": {
+                "type": "integer",
+                "enum": [
+                  1,
+                  2,
+                  3
+                ]
+              },
+              "dueAtUtc": {
+                "type": "string",
+                "format": "date-time"
+              },
+              "deferUntilUtc": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            },
+            "required": [
+              "version",
+              "algorithm",
+              "scheduleId",
+              "profileId",
+              "targetId",
+              "reviewPromptId",
+              "promptContentVersionId",
+              "editionOrdinal",
+              "scheduledAtUtc",
+              "stage",
+              "dueAtUtc",
+              "deferUntilUtc"
+            ],
+            "additionalProperties": false
+          },
+          "event": {
+            "type": "object",
+            "properties": {
+              "version": {
+                "type": "string",
+                "const": "1.0.0"
+              },
+              "algorithm": {
+                "type": "string",
+                "const": "review-v1"
+              },
+              "eventId": {
+                "type": "string",
+                "minLength": 1
+              },
+              "kind": {
+                "type": "string",
+                "enum": [
+                  "scheduled",
+                  "answered",
+                  "deferred"
+                ]
+              },
+              "scheduleId": {
+                "type": "string",
+                "minLength": 1
+              },
+              "profileId": {
+                "type": "string",
+                "minLength": 1
+              },
+              "targetId": {
+                "type": "string",
+                "minLength": 1
+              },
+              "reviewPromptId": {
+                "type": "string",
+                "minLength": 1
+              },
+              "promptContentVersionId": {
+                "type": "string",
+                "minLength": 1
+              },
+              "occurredAtUtc": {
+                "type": "string",
+                "format": "date-time"
+              },
+              "effectiveNowUtc": {
+                "type": "string",
+                "format": "date-time"
+              },
+              "profileTimezone": {
+                "type": "string",
+                "minLength": 1
+              },
+              "localDate": {
+                "type": "string",
+                "minLength": 1
+              },
+              "timezoneRulesVersion": {
+                "type": "string",
+                "const": "iana-2026f"
+              },
+              "inputStage": {
+                "anyOf": [
+                  {
+                    "type": "integer",
+                    "enum": [
+                      1,
+                      2,
+                      3
+                    ]
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "answer": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "enum": [
+                      "correct",
+                      "wrong"
+                    ]
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "hintUsed": {
+                "anyOf": [
+                  {
+                    "type": "boolean"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "resultingStage": {
+                "type": "integer",
+                "enum": [
+                  1,
+                  2,
+                  3
+                ]
+              },
+              "dueAtUtc": {
+                "type": "string",
+                "format": "date-time"
+              },
+              "deferUntilUtc": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "wallTime": {
+                "type": "object",
+                "properties": {
+                  "localDate": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "localTime": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "offsetMinutesEast": {
+                    "type": "number"
+                  },
+                  "timeZone": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "rulesVersion": {
+                    "type": "string",
+                    "const": "iana-2026f"
+                  },
+                  "requestedLocalDate": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "requestedLocalTime": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "instantUtc": {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  "resolution": {
+                    "type": "string",
+                    "enum": [
+                      "exact",
+                      "gap-forward",
+                      "fold-earlier"
+                    ]
+                  }
+                },
+                "required": [
+                  "localDate",
+                  "localTime",
+                  "offsetMinutesEast",
+                  "timeZone",
+                  "rulesVersion",
+                  "requestedLocalDate",
+                  "requestedLocalTime",
+                  "instantUtc",
+                  "resolution"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "required": [
+              "version",
+              "algorithm",
+              "eventId",
+              "kind",
+              "scheduleId",
+              "profileId",
+              "targetId",
+              "reviewPromptId",
+              "promptContentVersionId",
+              "occurredAtUtc",
+              "effectiveNowUtc",
+              "profileTimezone",
+              "localDate",
+              "timezoneRulesVersion",
+              "inputStage",
+              "answer",
+              "hintUsed",
+              "resultingStage",
+              "dueAtUtc",
+              "deferUntilUtc",
+              "wallTime"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "id",
+          "profileId",
+          "previousEventId",
+          "clock",
+          "schedule",
+          "event"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "format",
+    "formatVersion",
+    "exportedAt",
+    "profile",
+    "attempts",
+    "savedTargets",
+    "reviewRecords"
+  ],
+  "additionalProperties": false
+}
