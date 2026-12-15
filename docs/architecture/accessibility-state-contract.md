@@ -47,6 +47,21 @@ Each row applies at every width. Use semantic controls and visible focus. Text a
 | Research consent / export / withdrawal | Explicit choice, separate research export and progress export, accessible deletion/retry. | Explain consent scope, local storage and retention; announce locked, deletion pending or complete. No capture after refusal. |
 | Offline / recovery | Cached tasks remain usable; retry pending writes without network. | Announce offline and persistence state. Journaled actions recover after reload; memory-only actions may be lost. |
 
+## Accessible fixture relationships
+
+The DES-01 fixture uses Day 08 and the bungkus target. Preserve these relationships in headings, groups, labels and contextual navigation. The IDs below are data references. Expose meaningful learner-facing names such as “Day 08 · Kopitiam” and the visible question or target name. Keep IDs out of spoken labels unless they are meaningful to learners.
+
+| Relationship | Accessible presentation and focus |
+| --- | --- |
+| Edition `edition-08` → Puzzle `edition-08-puzzle-01` → Step `edition-08-puzzle-01-step-01` | Name the edition and puzzle heading, then group the question and options under the step position. Start moves focus to the puzzle heading. Selection stays in the group. |
+| Edition `edition-08` → Spark `spark-08` → Highlight `highlight-08-01` → Target `lex-bm-bungkus-001` | Spark is a sibling of Puzzle under Edition. Continue moves focus to the story heading. Give the highlight a readable name and an associated gloss/save control. Preserve reading order and return focus to the highlight trigger after closing its detail. |
+| ReviewPrompt `review-08-01` → Target `lex-bm-bungkus-001` | Name the new-context question and review position. Reveal target explanation after submission. Move focus to the feedback heading or announce the result once. |
+| Attempt → selected AnswerVariant → Step `edition-08-puzzle-01-step-01` | Attempt records the selected variant, outcome and time. Identify the selected answer and feedback in the step context. A/B/C are fixture choice labels, with stable variant IDs assigned by content; no separate AnswerEvent is defined. |
+| SavedTarget → Target `lex-bm-bungkus-001` | Name the saved expression and its source context. Announce confirmed save/undo or pending failure. Keep focus on the initiating control. |
+| ReviewEvent → ReviewSchedule → ReviewPrompt `review-08-01` | Present review history with prompt context, outcome and local date/time. Keep schedule and event distinct. Return focus to the originating review control or the next queue heading after completion. |
+
+The fixture's content relationships and learner-state records remain separate. Avoid making every diagram edge a tab stop. Use interactive controls only where a learner can act, and expose relationships through semantic grouping and descriptive names.
+
 ## Time and process vectors
 
 | Vector | Required outcome |
