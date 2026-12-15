@@ -1,0 +1,19 @@
+{
+  "scope": "Local verification of the evidence packet, with synthetic surrounding packs for original packet verifiers.",
+  "checks": [
+    {"command": "node artifacts/CNT-22/generate.mjs --check", "result": "pass"},
+    {"command": "node artifacts/CNT-22/verify.mjs", "result": "pass", "subjects": 369, "sourceRecords": 45, "negativeCases": 4},
+    {"command": "pnpm exec eslint artifacts/CNT-22/*.mjs", "result": "pass"},
+    {"command": "python3 artifacts/CNT-{08,09,10,11,12,13}/verify-sources.py (each individually)", "result": "pass", "scope": "Pinned Lexeme bytes, revisions, language, sense and inherited rights mappings"},
+    {"command": "node artifacts/CNT-{08,09,10,11,12,13}/verify.mjs (each individually)", "result": "pass", "scope": "Original packet structural audit and typed routes in synthetic surrounding packs"},
+    {"command": "pnpm lint", "result": "pass"},
+    {"command": "pnpm typecheck", "result": "pass"},
+    {"command": "pnpm unit", "result": "pass"},
+    {"command": "pnpm content-audit", "result": "pass"},
+    {"command": "pnpm build", "result": "pass"}
+  ],
+  "browserSmoke": "Not run locally for this evidence-only change. Required hosted CI remains authoritative.",
+  "qualifiedMalayEditor": false,
+  "learnerValidation": false,
+  "publicClearance": "not-established"
+}
