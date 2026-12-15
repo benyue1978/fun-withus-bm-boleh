@@ -112,12 +112,25 @@ test("injected route shows pre-release and Day 30 backlog without a Day 31", asy
   await expect(page.getByRole("button", { name: "Open current stop" })).toHaveCount(0);
   await capture(page, "injected-pre-release-390");
   await page.clock.setFixedTime(new Date("2027-03-02T00:00:00Z"));
-  await page.reload().catch(() => {});
-  // The fixture replaces its URL with the learner root. Reopen it to reinject.
+  // Reopen the fixture to inject the source at the learner root.
   await page.goto(base + "/tests/browser/fixtures/journey-injected.html");
   await expect(page.getByRole("heading", { name: "Day 30" })).toBeVisible();
   await expect(page.getByRole("heading", { name: "Catch up · Day 01" })).toBeVisible();
   await expect(page.getByText("Day 31")).toHaveCount(0);
   await page.setViewportSize({ width: 1440, height: 900 });
   await capture(page, "injected-day30-backlog-1440");
+});
+
+test("a released matching stop persists its selected pairs and resumes", async ({ page }) => {
+  await page.clock.setFixedTime(new Date("2027-02-04T00:00:00Z"));
+  await page.goto(base + "/learn/archive");
+  await page.getByRole("button", { name: "Open Day 04" }).click();
+  await expect(page.getByRole("heading", { name: "Match context and expression" })).toBeVisible();
+  const choices = page.getByRole("combobox");
+  await choices.nth(0).selectOption("edition-04-step-1-expression-1");
+  await expect(choices.nth(0)).toHaveValue("edition-04-step-1-expression-1");
+  await page.getByRole("button", { name: "Return to route" }).click();
+  await page.getByRole("button", { name: "Archive" }).click();
+  await page.getByRole("button", { name: "Resume Day 04" }).click();
+  await expect(page.getByRole("combobox").nth(0)).toHaveValue("edition-04-step-1-expression-1");
 });

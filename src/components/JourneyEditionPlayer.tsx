@@ -7,6 +7,7 @@ import { reviewSessionStore, type ReviewSourceProjection } from "../learner/revi
 import { SituationPuzzle } from "./SituationPuzzle";
 import { WordFormMeaning } from "./WordFormMeaning";
 import { SentenceOrderingPuzzle } from "./SentenceOrderingPuzzle";
+import { ContextExpressionPuzzle } from "./ContextExpressionPuzzle";
 
 type Projection = { editions: { id: string; puzzleInstanceId: string }[];
   puzzles: { id: string; editionId: string; templateRef: { id: string }; steps: { id: string }[] }[] };
@@ -57,7 +58,8 @@ export function JourneyEditionPlayer({ editionId, loadBundle, onFeedback, onResu
   }, [store]);
   const ordering = data?.template === "sentence-ordering.v1";
   const Component = data?.template === "situation-register.v1" ? SituationPuzzle
-    : data?.template === "word-form-meaning.v1" ? WordFormMeaning : null;
+    : data?.template === "word-form-meaning.v1" ? WordFormMeaning
+    : data?.template === "context-expression-matching.v1" ? ContextExpressionPuzzle : null;
   if (failed || (data && !Component && !ordering)) return <section><h1>Content unavailable</h1>
     <p role="alert">This stop cannot be opened with the available content. Your earlier progress is preserved.</p>
     <button onClick={onExit}>Return to route</button></section>;
