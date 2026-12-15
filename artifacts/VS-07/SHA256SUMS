@@ -7,4 +7,4 @@ ba8172f2a974d0aac00cb2985b7f356db3c62ddc8a959730f26aab5cf389d1c3  src/adapters/i
 6deb5bd7edf082929e6664d149d07715bbd6dabaf62216f611749e6b9e44281d  tests/review-progress.test.ts
 bbfcaded91cd70b08892a75198886f28ca250339bbd01974605c73e41e8914a5  tests/browser/review-progress.spec.ts
 692548dbc0053e5608f4045ddc26d98b621ce9c4f5c28db573775749a3c36f84  tests/browser/offline-recovery.spec.ts
-616c46250bbc69ca2f1859cdd1be9bd75dd30beb1d5b26bea9d95f68ec1db4e4  docs/planning/03-task-backlog.md
+ee137a03cd0063218f2541ac159d781587e661cd3815318e56d3143a1ad64c28  docs/planning/03-task-backlog.md
