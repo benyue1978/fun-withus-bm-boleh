@@ -37,4 +37,4 @@ shasum -a 256 -c artifacts/TPL-01/SHA256SUMS
 git diff --check
 ```
 
-The isolated browser run uses port 4274. The standard CI browser suite remains required on the PR. Independent template review is pending. No public content release or migration is included.
+The isolated browser run uses port 4274. The standard CI browser suite remains required on the PR. Independent template review identified TPL01-R1 (S2) on the office hints. The four hints now use the declared ms-MY locale and a regression checks their exact text and locale. The updated head requires independent recheck. See the [review finding](https://github.com/benyue1978/fun-withus-bm-boleh/pull/108#issuecomment-7740933768). No public content release or migration is included.

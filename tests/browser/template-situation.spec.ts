@@ -67,3 +67,16 @@ test("office fixture binds the separate meeting-room target", async ({ page }) =
   await page.getByRole("button", { name: "Check answer" }).click();
   await expect(page.getByText("Soalan ini meminta izin untuk masuk.")).toBeVisible();
 });
+
+test("office fixture hints match their declared learning locale", () => {
+  const { projection } = createSituationTestData("office");
+  const steps = projection.puzzles.find(p => p.id === "edition-01-puzzle")!.steps;
+  const expected = [
+    ["Fikirkan cara meminta izin untuk meminjam sesuatu.", "Mulakan permintaan sopan dengan ungkapan boleh saya."],
+    ["Anda perlu meminta izin sebelum masuk.", "Cari ungkapan yang meminta izin untuk masuk."],
+  ];
+  for (const [index, texts] of expected.entries()) {
+    expect(steps[index].hints.map(h => h.locale)).toEqual(["ms-MY", "ms-MY"]);
+    expect(steps[index].hints.map(h => h.text)).toEqual(texts);
+  }
+});
