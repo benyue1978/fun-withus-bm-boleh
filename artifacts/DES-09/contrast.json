@@ -1,0 +1,65 @@
+[
+  {
+    "state": "Body text on page",
+    "foreground": "#112f37",
+    "background": "#eff7f4",
+    "ratio": 12.978383208566811,
+    "minimum": 4.5
+  },
+  {
+    "state": "Text on card and secondary button",
+    "foreground": "#112f37",
+    "background": "#fffdf3",
+    "ratio": 13.86390920628486,
+    "minimum": 4.5
+  },
+  {
+    "state": "Card label and border",
+    "foreground": "#246c79",
+    "background": "#fffdf3",
+    "ratio": 5.891172036793501,
+    "minimum": 4.5
+  },
+  {
+    "state": "Status border on page",
+    "foreground": "#246c79",
+    "background": "#eff7f4",
+    "ratio": 5.514886681920768,
+    "minimum": 3
+  },
+  {
+    "state": "Navigation text",
+    "foreground": "#fffdf3",
+    "background": "#112f37",
+    "ratio": 13.86390920628486,
+    "minimum": 4.5
+  },
+  {
+    "state": "Active navigation text and underline",
+    "foreground": "#f3c94d",
+    "background": "#112f37",
+    "ratio": 8.934231348812183,
+    "minimum": 4.5
+  },
+  {
+    "state": "Primary button text",
+    "foreground": "#112f37",
+    "background": "#f3c94d",
+    "ratio": 8.934231348812183,
+    "minimum": 4.5
+  },
+  {
+    "state": "Button border and focus on page",
+    "foreground": "#246c79",
+    "background": "#eff7f4",
+    "ratio": 5.514886681920768,
+    "minimum": 3
+  },
+  {
+    "state": "Disabled button text, exempt",
+    "foreground": "#465b60",
+    "background": "#d8e1de",
+    "ratio": 5.381393959607177,
+    "minimum": null
+  }
+]
