@@ -1,0 +1,22 @@
+{
+  "actorId": "/root/design_merge",
+  "roleId": "content-author",
+  "runId": "not-exposed-by-runtime",
+  "origin": "Original provisional agent-authored narratives and titles. Lexical evidence is inherited from accepted target graphs.",
+  "rightsStatus": "pending",
+  "permittedUses": [
+    "internal draft evaluation"
+  ],
+  "editorialDecision": "not-reviewed",
+  "items": [
+    {
+      "id": "spark-29",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "spark-30",
+      "rightsStatus": "pending"
+    }
+  ],
+  "limits": "No qualified Malay approval, legal clearance or public release is asserted."
+}

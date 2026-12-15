@@ -1,0 +1,169 @@
+{
+  "reportVersion": "1.0.0",
+  "sourceIssue": "https://github.com/benyue1978/fun-withus-bm-boleh/issues/190",
+  "reviewIssue": "https://github.com/benyue1978/fun-withus-bm-boleh/pull/191",
+  "scope": "Independent five-lens review and S2 recheck of CNT-27 at 226d549765d57ec937ed42c2bc8c79a131f3242a.",
+  "content": {
+    "path": "content/overrides/cnt-27-transfer-models.json",
+    "sha256": "d45357aadf14f471759955625705f8be2e2339de438ad6efe869e71f53d35013",
+    "schemaVersion": "override-1",
+    "contentVersion": "cnt-27-transfer-models-v1"
+  },
+  "author": {
+    "actorId": "/root",
+    "roleId": "content-author",
+    "runId": "not-exposed-by-runtime"
+  },
+  "reviewer": {
+    "actorId": "/root/content_ops02",
+    "roleId": "content-review",
+    "runId": "not-exposed-by-runtime"
+  },
+  "schema": {
+    "path": "content/schema/content.schema.v1.2.0.json",
+    "sha256": "559b3a031ff2a80edd860faa1d672ec91e11bf8dafb79511ced72a1485f4a8c8",
+    "revision": "e4bb163e9d55449a264e2cd32fb939dee8593602"
+  },
+  "authorSkill": {
+    "path": "skills/bm-boleh-content-author/SKILL.md",
+    "sha256": "76146556c651727b04780774620691bed79c7261b4e08c056346216e8fde522f",
+    "version": "1.0.0"
+  },
+  "reviewerSkill": {
+    "path": "skills/bm-boleh-content-review/SKILL.md",
+    "sha256": "e61d92f9bed3578ca7c10027de9720046eb18d3c8a6e7c2e1fa3ce7b104b27a2",
+    "version": "1.0.0"
+  },
+  "dependencies": [
+    {
+      "path": "content/drafts/cnt-01-target-graph.json",
+      "sha256": "45146b48e0d468d2f825b6c4b5f850ca34f844bdfa54bfa257b7bd308e1acac7",
+      "revision": "247f41fccc7f051bcd70a19defa93fc3559b635c"
+    },
+    {
+      "path": "content/drafts/cnt-03-puzzles-transfer.json",
+      "sha256": "7531650f529d00aacd5962b81867fb1fd30a8a1a80cf5d94762cb8058e66ea49",
+      "revision": "5b199d637aea5fd4900b95f3cdedb8e5a6ada5bf"
+    },
+    {
+      "path": "content/drafts/cnt-14-arc4.json",
+      "sha256": "f7fbb21d90520c7af378c9f3daae48b9fd217350b281d1e5d98809fdfb068e2e",
+      "revision": "f9d3e2382bd1f1722d1f750d1392f918e80697f7"
+    },
+    {
+      "path": "artifacts/CNT-03/provenance-overlay.json",
+      "sha256": "8dcd231d46f63ee0aca294d6ffb899006e0a3f81c11adde584bd9322788faefd",
+      "revision": "ee039df77c0712366ae5eaec99d133e9b91813bd"
+    },
+    {
+      "path": "content/schema/content.schema.v1.2.0.json",
+      "sha256": "559b3a031ff2a80edd860faa1d672ec91e11bf8dafb79511ced72a1485f4a8c8",
+      "revision": "e4bb163e9d55449a264e2cd32fb939dee8593602"
+    },
+    {
+      "path": "skills/bm-boleh-content-author/SKILL.md",
+      "sha256": "76146556c651727b04780774620691bed79c7261b4e08c056346216e8fde522f",
+      "revision": "4f7ee8f99e849da7dc67d79e5b1a8bdf7837cde4"
+    },
+    {
+      "path": "skills/bm-boleh-content-review/SKILL.md",
+      "sha256": "e61d92f9bed3578ca7c10027de9720046eb18d3c8a6e7c2e1fa3ce7b104b27a2",
+      "revision": "de45ff8b85d3578a89bc408ada390c6ea6553b95"
+    }
+  ],
+  "artifactPaths": [
+    "content/overrides/cnt-27-transfer-models.json",
+    "artifacts/CNT-27/README.md",
+    "artifacts/CNT-27/apply.mjs",
+    "artifacts/CNT-27/build.mjs",
+    "artifacts/CNT-27/graph.mjs",
+    "artifacts/CNT-27/input-revisions.json",
+    "artifacts/CNT-27/verification.json",
+    "artifacts/CNT-27/verify.mjs",
+    "artifacts/CNT-27/SHA256SUMS"
+  ],
+  "lenses": [
+    {
+      "lensId": "language-source-evidence",
+      "result": "pass",
+      "evidence": [
+        "Compared each prompt and model with its target. Makan and minum state the consumption and drinking actions; kedai identifies the shop visited to buy soap; the nurse request asks for help. The linked CC0 Lexeme facts support only the lexical senses. Historical PRPM rights remain unknown."
+      ],
+      "findingIds": [
+        "CNT27-R2"
+      ]
+    },
+    {
+      "lensId": "static-graph-answer-integrity",
+      "result": "pass",
+      "evidence": [
+        "Verified original prompt, target, evidence, source, rights and editorial hashes. All four replacements retain prompt, target, context and introduction IDs. Schema validation passed and the other prompts and puzzles remain unchanged."
+      ],
+      "findingIds": []
+    },
+    {
+      "lensId": "temporal-release-review-state",
+      "result": "pass",
+      "evidence": [
+        "Days 02 and 28 retain their original introduction editions. Replacement editorial records remain not-reviewed and not-assessed; no runtime schedule or release state changes."
+      ],
+      "findingIds": []
+    },
+    {
+      "lensId": "learner-journey-transfer-recovery",
+      "result": "pass",
+      "evidence": [
+        "The first candidate still defined kedai. The revised model states going to the shop to buy soap, answering the place question in context. The nurse model requests help and the other two models describe the actions asked about."
+      ],
+      "findingIds": [
+        "CNT27-R1"
+      ]
+    },
+    {
+      "lensId": "process-portable-handoff",
+      "result": "pass",
+      "evidence": [
+        "Verified all seven pinned Git revisions and all 24 stale-object mutations, repeated application, focused ESLint and diff checks. In a fresh Git archive with Git environment unset, installed frozen dependencies offline, rebuilt byte-identically and passed verification and SHA256SUMS."
+      ],
+      "findingIds": []
+    }
+  ],
+  "findings": [
+    {
+      "id": "CNT27-R1",
+      "severity": "S2",
+      "lensId": "learner-journey-transfer-recovery",
+      "evidence": "At 417ee5c, Kedai ialah tempat orang menjual barang defined a shop but did not describe the place visited to buy soap.",
+      "disposition": "fixed",
+      "fixReference": "226d549765d57ec937ed42c2bc8c79a131f3242a",
+      "recheck": {
+        "actorId": "/root/content_ops02",
+        "roleId": "content-review",
+        "result": "verified",
+        "evidence": "The replacement Saya pergi ke kedai untuk membeli sabun names the shop and the purpose of the visit. The original prompt and target remain unchanged.",
+        "contentSha256": "d45357aadf14f471759955625705f8be2e2339de438ad6efe869e71f53d35013"
+      }
+    },
+    {
+      "id": "CNT27-R2",
+      "severity": "S3",
+      "lensId": "language-source-evidence",
+      "evidence": "The revised sentences remain provisional original wording. Lexical facts alone do not establish naturalness, register or legal clearance.",
+      "disposition": "deferred",
+      "fixReference": "Qualified Malay editor to review contextual language.",
+      "recheck": {
+        "actorId": "unassigned",
+        "roleId": "qualified-malay-editor",
+        "result": "pending",
+        "evidence": "Qualified approval and learner validation remain pending.",
+        "contentSha256": "d45357aadf14f471759955625705f8be2e2339de438ad6efe869e71f53d35013"
+      }
+    }
+  ],
+  "verdict": "pass",
+  "nextOwner": "CNT-20 and CNT-23 evidence reviewers to bind accepted corrections; qualified Malay editor for contextual review.",
+  "limits": [
+    "Agent review does not establish qualified Malay approval, legal rights clearance or learner validation.",
+    "This provisional override does not authorize a candidate or public release."
+  ]
+}

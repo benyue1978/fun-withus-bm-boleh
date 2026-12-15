@@ -1,0 +1,11 @@
+{
+  "result": "pass",
+  "overlaySha256": "7ea42b5778161d52f3b3417f30991eb837fcff293f69f040de725dcf7d65ed6f",
+  "transfers": 2,
+  "orderingSteps": 1,
+  "typedRoutes": 4,
+  "acceptedOrderings": 3,
+  "rejectedOrderings": 1,
+  "staleInputsRejected": true,
+  "scope": "Real corrections in a synthetic evaluator harness. Qualified Malay and public rights review remain pending."
+}
