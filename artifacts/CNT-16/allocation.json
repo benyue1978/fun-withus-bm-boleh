@@ -1,0 +1,93 @@
+{
+  "priorGraphs": [
+    "content/drafts/cnt-01-target-graph.json",
+    "content/drafts/cnt-04-target-graph.json",
+    "content/drafts/cnt-06-target-graph.json",
+    "content/drafts/cnt-08-arc3.json",
+    "content/drafts/cnt-10-arc3.json",
+    "content/drafts/cnt-12-arc4.json",
+    "content/drafts/cnt-14-arc4.json"
+  ],
+  "steps": [
+    {
+      "editionId": "edition-29",
+      "puzzleId": "edition-29-puzzle-01",
+      "stepId": "edition-29-puzzle-01-step-01",
+      "targetId": "lex-bm-tiket-001",
+      "evidenceId": "cnt16-evidence-edition-29-puzzle-01-step-01",
+      "sourceId": "cnt08-source-l269860"
+    },
+    {
+      "editionId": "edition-29",
+      "puzzleId": "edition-29-puzzle-01",
+      "stepId": "edition-29-puzzle-01-step-02",
+      "targetId": "lex-bm-pemandu-001",
+      "evidenceId": "cnt16-evidence-edition-29-puzzle-01-step-02",
+      "sourceId": "cnt08-source-l673725"
+    },
+    {
+      "editionId": "edition-29",
+      "puzzleId": "edition-29-puzzle-01",
+      "stepId": "edition-29-puzzle-01-step-03",
+      "targetId": "lex-bm-harga-001",
+      "evidenceId": "cnt16-evidence-edition-29-puzzle-01-step-03",
+      "sourceId": "cnt04-source-l409435"
+    },
+    {
+      "editionId": "edition-29",
+      "puzzleId": "edition-29-puzzle-01",
+      "stepId": "edition-29-puzzle-01-step-04",
+      "targetId": "lex-bm-bayar-001",
+      "evidenceId": "cnt16-evidence-edition-29-puzzle-01-step-04",
+      "sourceId": "cnt06-source-l617896"
+    },
+    {
+      "editionId": "edition-29",
+      "puzzleId": "edition-29-puzzle-01",
+      "stepId": "edition-29-puzzle-01-step-05",
+      "targetId": "lex-bm-bilik-001",
+      "evidenceId": "cnt16-evidence-edition-29-puzzle-01-step-05",
+      "sourceId": "cnt04-source-l408863"
+    },
+    {
+      "editionId": "edition-30",
+      "puzzleId": "edition-30-puzzle-01",
+      "stepId": "edition-30-puzzle-01-step-01",
+      "targetId": "lex-bm-klinik-001",
+      "evidenceId": "cnt16-evidence-edition-30-puzzle-01-step-01",
+      "sourceId": "cnt12-source-l483510"
+    },
+    {
+      "editionId": "edition-30",
+      "puzzleId": "edition-30-puzzle-01",
+      "stepId": "edition-30-puzzle-01-step-02",
+      "targetId": "lex-bm-ubat-001",
+      "evidenceId": "cnt16-evidence-edition-30-puzzle-01-step-02",
+      "sourceId": "cnt12-source-l310891"
+    },
+    {
+      "editionId": "edition-30",
+      "puzzleId": "edition-30-puzzle-01",
+      "stepId": "edition-30-puzzle-01-step-03",
+      "targetId": "lex-bm-suhu-001",
+      "evidenceId": "cnt16-evidence-edition-30-puzzle-01-step-03",
+      "sourceId": "cnt14-source-l577684"
+    },
+    {
+      "editionId": "edition-30",
+      "puzzleId": "edition-30-puzzle-01",
+      "stepId": "edition-30-puzzle-01-step-04",
+      "targetId": "lex-bm-pemeriksaan-001",
+      "evidenceId": "cnt16-evidence-edition-30-puzzle-01-step-04",
+      "sourceId": "cnt14-source-l625055"
+    },
+    {
+      "editionId": "edition-30",
+      "puzzleId": "edition-30-puzzle-01",
+      "stepId": "edition-30-puzzle-01-step-05",
+      "targetId": "lex-bm-saiz-001",
+      "evidenceId": "cnt16-evidence-edition-30-puzzle-01-step-05",
+      "sourceId": "cnt12-source-l480582"
+    }
+  ]
+}
