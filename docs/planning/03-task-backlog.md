@@ -212,3 +212,9 @@
 - [12-week roadmap](02-12-week-roadmap.md)
 - [Review protocol and log](05-review-protocol-and-log.md)
 - [Quality and release gates](04-quality-release-and-risks.md)
+
+## Static host handoff
+
+| ID | Role | Depends | Size | Output and acceptance evidence | Independent reviewer |
+|---|---|---|---|---|---|
+| HOST-01 | Static hosting + release engineering | REPO-03, OFF-01, PACK-02 | S | Issue [#203](https://github.com/benyue1978/fun-withus-bm-boleh/issues/203). `vercel.json` configures Vite static output, explicit learner and smoke deep links, revalidation and immutable hashed assets. `artifacts/HOST-01/` records local routing, asset, offline identity and production-guard checks against official Vercel semantics. No deployment or project creation; Production requires separate launch authorization. | Independent static-host / portability reviewer |
