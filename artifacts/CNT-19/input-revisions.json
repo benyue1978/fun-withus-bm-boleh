@@ -1,0 +1,37 @@
+[
+  {
+    "path": "content/drafts/cnt-14-arc4.json",
+    "sha256": "f7fbb21d90520c7af378c9f3daae48b9fd217350b281d1e5d98809fdfb068e2e",
+    "revision": "f9d3e2382bd1f1722d1f750d1392f918e80697f7"
+  },
+  {
+    "path": "content/templates/puzzle-template-contracts.v1.0.0.json",
+    "sha256": "a41d302bc3ec921339bb69df0b150912fea354888d6a60915ee568b218559cab",
+    "revision": "d347e20cfdf3d53803bf9c190b1d0baea0be5e14"
+  },
+  {
+    "path": "content/schema/content.schema.v1.2.0.json",
+    "sha256": "559b3a031ff2a80edd860faa1d672ec91e11bf8dafb79511ced72a1485f4a8c8",
+    "revision": "e4bb163e9d55449a264e2cd32fb939dee8593602"
+  },
+  {
+    "path": "skills/bm-boleh-content-author/SKILL.md",
+    "sha256": "76146556c651727b04780774620691bed79c7261b4e08c056346216e8fde522f",
+    "revision": "4f7ee8f99e849da7dc67d79e5b1a8bdf7837cde4"
+  },
+  {
+    "path": "skills/bm-boleh-content-review/SKILL.md",
+    "sha256": "e61d92f9bed3578ca7c10027de9720046eb18d3c8a6e7c2e1fa3ce7b104b27a2",
+    "revision": "de45ff8b85d3578a89bc408ada390c6ea6553b95"
+  },
+  {
+    "path": "artifacts/CNT-14/author-manifest.json",
+    "sha256": "bb675e70268f7eaf87c30137e9f04c24bd89787085f95515994401b65d153dc1",
+    "revision": "d8ea44f703a96a021a6e961903f2ccf9cadd8724"
+  },
+  {
+    "path": "artifacts/CNT-15/author-manifest.json",
+    "sha256": "9648d72703dc980c162a201aa00ea49a316b6b41cea2f7c8c8d45b38e0c8f3db",
+    "revision": "b8e73c58324a7be75ac0ea79b27402ba3f7c0b23"
+  }
+]

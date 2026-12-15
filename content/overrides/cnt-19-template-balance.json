@@ -1,0 +1,1482 @@
+{
+  "format": "bm-boleh-puzzle-override",
+  "formatVersion": 1,
+  "sourceIssue": "https://github.com/benyue1978/fun-withus-bm-boleh/issues/176",
+  "intakeRevision": "62e1514c4bfd94113b0bf87d974a8443ad3c894e",
+  "inputs": [
+    {
+      "path": "content/drafts/cnt-14-arc4.json",
+      "sha256": "f7fbb21d90520c7af378c9f3daae48b9fd217350b281d1e5d98809fdfb068e2e",
+      "revision": "f9d3e2382bd1f1722d1f750d1392f918e80697f7"
+    },
+    {
+      "path": "content/templates/puzzle-template-contracts.v1.0.0.json",
+      "sha256": "a41d302bc3ec921339bb69df0b150912fea354888d6a60915ee568b218559cab",
+      "revision": "d347e20cfdf3d53803bf9c190b1d0baea0be5e14"
+    },
+    {
+      "path": "content/schema/content.schema.v1.2.0.json",
+      "sha256": "559b3a031ff2a80edd860faa1d672ec91e11bf8dafb79511ced72a1485f4a8c8",
+      "revision": "e4bb163e9d55449a264e2cd32fb939dee8593602"
+    },
+    {
+      "path": "skills/bm-boleh-content-author/SKILL.md",
+      "sha256": "76146556c651727b04780774620691bed79c7261b4e08c056346216e8fde522f",
+      "revision": "4f7ee8f99e849da7dc67d79e5b1a8bdf7837cde4"
+    },
+    {
+      "path": "skills/bm-boleh-content-review/SKILL.md",
+      "sha256": "e61d92f9bed3578ca7c10027de9720046eb18d3c8a6e7c2e1fa3ce7b104b27a2",
+      "revision": "de45ff8b85d3578a89bc408ada390c6ea6553b95"
+    },
+    {
+      "path": "artifacts/CNT-14/author-manifest.json",
+      "sha256": "bb675e70268f7eaf87c30137e9f04c24bd89787085f95515994401b65d153dc1",
+      "revision": "d8ea44f703a96a021a6e961903f2ccf9cadd8724"
+    },
+    {
+      "path": "artifacts/CNT-15/author-manifest.json",
+      "sha256": "9648d72703dc980c162a201aa00ea49a316b6b41cea2f7c8c8d45b38e0c8f3db",
+      "revision": "b8e73c58324a7be75ac0ea79b27402ba3f7c0b23"
+    }
+  ],
+  "originalPuzzleChecksums": [
+    {
+      "id": "edition-25-puzzle-01",
+      "checksum": "aee02fc70b3bb78261ac833e267cab97136ac16946ae3f8d17e0aa501c445afe"
+    },
+    {
+      "id": "edition-26-puzzle-01",
+      "checksum": "8aa2e4db73a030de2bfffa20b3cd2ca231ca4caa64e228766571cd88e773e474"
+    }
+  ],
+  "supersedes": {
+    "puzzleIds": [
+      "edition-25-puzzle-01",
+      "edition-26-puzzle-01"
+    ],
+    "answerVariantIds": [
+      "edition-25-puzzle-01-step-01-answer-accept",
+      "edition-25-puzzle-01-step-01-answer-reject",
+      "edition-25-puzzle-01-step-02-answer-accept",
+      "edition-25-puzzle-01-step-02-answer-reject",
+      "edition-25-puzzle-01-step-03-answer-accept",
+      "edition-25-puzzle-01-step-03-answer-reject",
+      "edition-25-puzzle-01-step-04-answer-accept",
+      "edition-25-puzzle-01-step-04-answer-reject",
+      "edition-25-puzzle-01-step-05-answer-accept",
+      "edition-25-puzzle-01-step-05-answer-reject",
+      "edition-26-puzzle-01-step-01-answer-accept",
+      "edition-26-puzzle-01-step-01-answer-reject",
+      "edition-26-puzzle-01-step-02-answer-accept",
+      "edition-26-puzzle-01-step-02-answer-reject",
+      "edition-26-puzzle-01-step-03-answer-accept",
+      "edition-26-puzzle-01-step-03-answer-reject",
+      "edition-26-puzzle-01-step-04-answer-accept",
+      "edition-26-puzzle-01-step-04-answer-reject",
+      "edition-26-puzzle-01-step-05-answer-accept",
+      "edition-26-puzzle-01-step-05-answer-reject"
+    ],
+    "editorialReviewIds": [
+      "edition-25-puzzle-01-step-01-answer-accept-editorial",
+      "edition-25-puzzle-01-step-01-answer-reject-editorial",
+      "edition-25-puzzle-01-step-01-editorial",
+      "edition-25-puzzle-01-step-02-answer-accept-editorial",
+      "edition-25-puzzle-01-step-02-answer-reject-editorial",
+      "edition-25-puzzle-01-step-02-editorial",
+      "edition-25-puzzle-01-step-03-answer-accept-editorial",
+      "edition-25-puzzle-01-step-03-answer-reject-editorial",
+      "edition-25-puzzle-01-step-03-editorial",
+      "edition-25-puzzle-01-step-04-answer-accept-editorial",
+      "edition-25-puzzle-01-step-04-answer-reject-editorial",
+      "edition-25-puzzle-01-step-04-editorial",
+      "edition-25-puzzle-01-step-05-answer-accept-editorial",
+      "edition-25-puzzle-01-step-05-answer-reject-editorial",
+      "edition-25-puzzle-01-step-05-editorial",
+      "edition-26-puzzle-01-step-01-answer-accept-editorial",
+      "edition-26-puzzle-01-step-01-answer-reject-editorial",
+      "edition-26-puzzle-01-step-01-editorial",
+      "edition-26-puzzle-01-step-02-answer-accept-editorial",
+      "edition-26-puzzle-01-step-02-answer-reject-editorial",
+      "edition-26-puzzle-01-step-02-editorial",
+      "edition-26-puzzle-01-step-03-answer-accept-editorial",
+      "edition-26-puzzle-01-step-03-answer-reject-editorial",
+      "edition-26-puzzle-01-step-03-editorial",
+      "edition-26-puzzle-01-step-04-answer-accept-editorial",
+      "edition-26-puzzle-01-step-04-answer-reject-editorial",
+      "edition-26-puzzle-01-step-04-editorial",
+      "edition-26-puzzle-01-step-05-answer-accept-editorial",
+      "edition-26-puzzle-01-step-05-answer-reject-editorial",
+      "edition-26-puzzle-01-step-05-editorial"
+    ]
+  },
+  "puzzleInstances": [
+    {
+      "id": "edition-25-puzzle-01",
+      "editionId": "edition-25",
+      "templateRef": {
+        "id": "context-expression-matching.v1",
+        "version": 1
+      },
+      "authoringLocale": "ms-MY",
+      "learningLocale": "ms-MY",
+      "prompt": "Padankan setiap situasi dengan ayat yang sesuai.",
+      "stepIds": [
+        "edition-25-puzzle-01-step-01",
+        "edition-25-puzzle-01-step-02",
+        "edition-25-puzzle-01-step-03",
+        "edition-25-puzzle-01-step-04",
+        "edition-25-puzzle-01-step-05"
+      ],
+      "targetIds": [
+        "lex-bm-promosi-001",
+        "lex-bm-tawaran-001",
+        "lex-bm-tukar-001",
+        "lex-bm-belanja-001",
+        "lex-bm-barang-001"
+      ],
+      "steps": [
+        {
+          "id": "edition-25-puzzle-01-step-01",
+          "sequence": 1,
+          "targetId": "lex-bm-promosi-001",
+          "prompt": "Padankan setiap situasi dengan ayat yang sesuai.",
+          "interaction": {
+            "kind": "context-expression-matching",
+            "leftItems": [
+              {
+                "id": "edition-25-puzzle-01-step-01-cnt19-context-1",
+                "text": "Anda melihat kedai mengadakan kempen jualan khas."
+              },
+              {
+                "id": "edition-25-puzzle-01-step-01-cnt19-context-2",
+                "text": "Anda membaca harga biasa pada rak."
+              }
+            ],
+            "rightItems": [
+              {
+                "id": "edition-25-puzzle-01-step-01-cnt19-expression-1",
+                "text": "Kedai itu sedang mengadakan promosi."
+              },
+              {
+                "id": "edition-25-puzzle-01-step-01-cnt19-expression-2",
+                "text": "Harga biasa tertera pada rak."
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "edition-25-puzzle-01-step-01-cnt19-answer-accept",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "edition-25-puzzle-01-step-01-cnt19-context-1",
+                    "rightItemId": "edition-25-puzzle-01-step-01-cnt19-expression-1"
+                  },
+                  {
+                    "leftItemId": "edition-25-puzzle-01-step-01-cnt19-context-2",
+                    "rightItemId": "edition-25-puzzle-01-step-01-cnt19-expression-2"
+                  }
+                ]
+              },
+              "decision": "accept",
+              "rationale": "Promosi sepadan dengan kempen jualan khas, manakala harga biasa tertera pada rak.",
+              "feedbackRefId": "edition-25-puzzle-01-step-01-feedback-accept",
+              "editorialReviewIds": [
+                "edition-25-puzzle-01-step-01-cnt19-answer-accept-editorial"
+              ]
+            },
+            {
+              "id": "edition-25-puzzle-01-step-01-cnt19-answer-reject",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "edition-25-puzzle-01-step-01-cnt19-context-1",
+                    "rightItemId": "edition-25-puzzle-01-step-01-cnt19-expression-2"
+                  },
+                  {
+                    "leftItemId": "edition-25-puzzle-01-step-01-cnt19-context-2",
+                    "rightItemId": "edition-25-puzzle-01-step-01-cnt19-expression-1"
+                  }
+                ]
+              },
+              "decision": "reject",
+              "rationale": "Ayat tentang harga biasa tidak menyebut kempen jualan.",
+              "feedbackRefId": "edition-25-puzzle-01-step-01-feedback-reject",
+              "editorialReviewIds": [
+                "edition-25-puzzle-01-step-01-cnt19-answer-reject-editorial"
+              ]
+            }
+          ],
+          "hints": [
+            {
+              "id": "edition-25-puzzle-01-step-01-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Fikirkan tujuan kempen kedai."
+            },
+            {
+              "id": "edition-25-puzzle-01-step-01-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Bezakan kempen jualan dengan harga biasa."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "edition-25-puzzle-01-step-01-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Promosi sepadan dengan kempen jualan khas, manakala harga biasa tertera pada rak."
+            },
+            {
+              "id": "edition-25-puzzle-01-step-01-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Ayat tentang harga biasa tidak menyebut kempen jualan."
+            }
+          ]
+        },
+        {
+          "id": "edition-25-puzzle-01-step-02",
+          "sequence": 2,
+          "targetId": "lex-bm-tawaran-001",
+          "prompt": "Padankan setiap situasi dengan ayat yang sesuai.",
+          "interaction": {
+            "kind": "context-expression-matching",
+            "leftItems": [
+              {
+                "id": "edition-25-puzzle-01-step-02-cnt19-context-1",
+                "text": "Anda bersetuju menerima harga khas daripada penjual."
+              },
+              {
+                "id": "edition-25-puzzle-01-step-02-cnt19-context-2",
+                "text": "Anda membayar harga biasa di kaunter."
+              }
+            ],
+            "rightItems": [
+              {
+                "id": "edition-25-puzzle-01-step-02-cnt19-expression-2",
+                "text": "Saya membayar harga biasa di kaunter."
+              },
+              {
+                "id": "edition-25-puzzle-01-step-02-cnt19-expression-1",
+                "text": "Saya mahu menerima tawaran itu."
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "edition-25-puzzle-01-step-02-cnt19-answer-accept",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "edition-25-puzzle-01-step-02-cnt19-context-1",
+                    "rightItemId": "edition-25-puzzle-01-step-02-cnt19-expression-1"
+                  },
+                  {
+                    "leftItemId": "edition-25-puzzle-01-step-02-cnt19-context-2",
+                    "rightItemId": "edition-25-puzzle-01-step-02-cnt19-expression-2"
+                  }
+                ]
+              },
+              "decision": "accept",
+              "rationale": "Tawaran itu diterima apabila penjual memberikan harga khas.",
+              "feedbackRefId": "edition-25-puzzle-01-step-02-feedback-accept",
+              "editorialReviewIds": [
+                "edition-25-puzzle-01-step-02-cnt19-answer-accept-editorial"
+              ]
+            },
+            {
+              "id": "edition-25-puzzle-01-step-02-cnt19-answer-reject",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "edition-25-puzzle-01-step-02-cnt19-context-1",
+                    "rightItemId": "edition-25-puzzle-01-step-02-cnt19-expression-2"
+                  },
+                  {
+                    "leftItemId": "edition-25-puzzle-01-step-02-cnt19-context-2",
+                    "rightItemId": "edition-25-puzzle-01-step-02-cnt19-expression-1"
+                  }
+                ]
+              },
+              "decision": "reject",
+              "rationale": "Membayar harga biasa tidak menyatakan penerimaan tawaran.",
+              "feedbackRefId": "edition-25-puzzle-01-step-02-feedback-reject",
+              "editorialReviewIds": [
+                "edition-25-puzzle-01-step-02-cnt19-answer-reject-editorial"
+              ]
+            }
+          ],
+          "hints": [
+            {
+              "id": "edition-25-puzzle-01-step-02-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Cari keadaan apabila penjual memberikan pilihan harga khas."
+            },
+            {
+              "id": "edition-25-puzzle-01-step-02-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Bezakan menerima tawaran dengan membayar harga biasa."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "edition-25-puzzle-01-step-02-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Tawaran itu diterima apabila penjual memberikan harga khas."
+            },
+            {
+              "id": "edition-25-puzzle-01-step-02-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Membayar harga biasa tidak menyatakan penerimaan tawaran."
+            }
+          ]
+        },
+        {
+          "id": "edition-25-puzzle-01-step-03",
+          "sequence": 3,
+          "targetId": "lex-bm-tukar-001",
+          "prompt": "Padankan setiap situasi dengan ayat yang sesuai.",
+          "interaction": {
+            "kind": "context-expression-matching",
+            "leftItems": [
+              {
+                "id": "edition-25-puzzle-01-step-03-cnt19-context-1",
+                "text": "Anda mahu menggantikan baju yang dibeli dengan saiz lain."
+              },
+              {
+                "id": "edition-25-puzzle-01-step-03-cnt19-context-2",
+                "text": "Anda mahu mencuba baju sebelum membelinya."
+              }
+            ],
+            "rightItems": [
+              {
+                "id": "edition-25-puzzle-01-step-03-cnt19-expression-1",
+                "text": "Saya mahu tukar baju ini dengan saiz lain."
+              },
+              {
+                "id": "edition-25-puzzle-01-step-03-cnt19-expression-2",
+                "text": "Saya mahu mencuba baju ini dahulu."
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "edition-25-puzzle-01-step-03-cnt19-answer-accept",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "edition-25-puzzle-01-step-03-cnt19-context-1",
+                    "rightItemId": "edition-25-puzzle-01-step-03-cnt19-expression-1"
+                  },
+                  {
+                    "leftItemId": "edition-25-puzzle-01-step-03-cnt19-context-2",
+                    "rightItemId": "edition-25-puzzle-01-step-03-cnt19-expression-2"
+                  }
+                ]
+              },
+              "decision": "accept",
+              "rationale": "Tukar sesuai apabila baju yang dibeli diganti dengan saiz lain.",
+              "feedbackRefId": "edition-25-puzzle-01-step-03-feedback-accept",
+              "editorialReviewIds": [
+                "edition-25-puzzle-01-step-03-cnt19-answer-accept-editorial"
+              ]
+            },
+            {
+              "id": "edition-25-puzzle-01-step-03-cnt19-answer-reject",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "edition-25-puzzle-01-step-03-cnt19-context-1",
+                    "rightItemId": "edition-25-puzzle-01-step-03-cnt19-expression-2"
+                  },
+                  {
+                    "leftItemId": "edition-25-puzzle-01-step-03-cnt19-context-2",
+                    "rightItemId": "edition-25-puzzle-01-step-03-cnt19-expression-1"
+                  }
+                ]
+              },
+              "decision": "reject",
+              "rationale": "Mencuba baju berlaku sebelum pembelian, tanpa menggantikan baju.",
+              "feedbackRefId": "edition-25-puzzle-01-step-03-feedback-reject",
+              "editorialReviewIds": [
+                "edition-25-puzzle-01-step-03-cnt19-answer-reject-editorial"
+              ]
+            }
+          ],
+          "hints": [
+            {
+              "id": "edition-25-puzzle-01-step-03-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Fikirkan tindakan terhadap baju yang sudah dibeli."
+            },
+            {
+              "id": "edition-25-puzzle-01-step-03-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Bezakan menggantikan saiz dengan mencuba sebelum membeli."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "edition-25-puzzle-01-step-03-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Tukar sesuai apabila baju yang dibeli diganti dengan saiz lain."
+            },
+            {
+              "id": "edition-25-puzzle-01-step-03-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Mencuba baju berlaku sebelum pembelian, tanpa menggantikan baju."
+            }
+          ]
+        },
+        {
+          "id": "edition-25-puzzle-01-step-04",
+          "sequence": 4,
+          "targetId": "lex-bm-belanja-001",
+          "prompt": "Padankan setiap situasi dengan ayat yang sesuai.",
+          "interaction": {
+            "kind": "context-expression-matching",
+            "leftItems": [
+              {
+                "id": "edition-25-puzzle-01-step-04-cnt19-context-1",
+                "text": "Anda mengingatkan adik supaya menyimpan sebahagian wang."
+              },
+              {
+                "id": "edition-25-puzzle-01-step-04-cnt19-context-2",
+                "text": "Anda meminta adik mengira wang yang ada."
+              }
+            ],
+            "rightItems": [
+              {
+                "id": "edition-25-puzzle-01-step-04-cnt19-expression-2",
+                "text": "Kira wang yang ada dahulu."
+              },
+              {
+                "id": "edition-25-puzzle-01-step-04-cnt19-expression-1",
+                "text": "Jangan belanja semua wang itu."
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "edition-25-puzzle-01-step-04-cnt19-answer-accept",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "edition-25-puzzle-01-step-04-cnt19-context-1",
+                    "rightItemId": "edition-25-puzzle-01-step-04-cnt19-expression-1"
+                  },
+                  {
+                    "leftItemId": "edition-25-puzzle-01-step-04-cnt19-context-2",
+                    "rightItemId": "edition-25-puzzle-01-step-04-cnt19-expression-2"
+                  }
+                ]
+              },
+              "decision": "accept",
+              "rationale": "Belanja merujuk penggunaan wang, jadi nasihat itu menghalang semua wang dihabiskan.",
+              "feedbackRefId": "edition-25-puzzle-01-step-04-feedback-accept",
+              "editorialReviewIds": [
+                "edition-25-puzzle-01-step-04-cnt19-answer-accept-editorial"
+              ]
+            },
+            {
+              "id": "edition-25-puzzle-01-step-04-cnt19-answer-reject",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "edition-25-puzzle-01-step-04-cnt19-context-1",
+                    "rightItemId": "edition-25-puzzle-01-step-04-cnt19-expression-2"
+                  },
+                  {
+                    "leftItemId": "edition-25-puzzle-01-step-04-cnt19-context-2",
+                    "rightItemId": "edition-25-puzzle-01-step-04-cnt19-expression-1"
+                  }
+                ]
+              },
+              "decision": "reject",
+              "rationale": "Mengira wang tidak menyatakan nasihat tentang perbelanjaan.",
+              "feedbackRefId": "edition-25-puzzle-01-step-04-feedback-reject",
+              "editorialReviewIds": [
+                "edition-25-puzzle-01-step-04-cnt19-answer-reject-editorial"
+              ]
+            }
+          ],
+          "hints": [
+            {
+              "id": "edition-25-puzzle-01-step-04-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Cari nasihat tentang menggunakan wang."
+            },
+            {
+              "id": "edition-25-puzzle-01-step-04-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Bezakan menggunakan wang dengan mengiranya."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "edition-25-puzzle-01-step-04-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Belanja merujuk penggunaan wang, jadi nasihat itu menghalang semua wang dihabiskan."
+            },
+            {
+              "id": "edition-25-puzzle-01-step-04-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Mengira wang tidak menyatakan nasihat tentang perbelanjaan."
+            }
+          ]
+        },
+        {
+          "id": "edition-25-puzzle-01-step-05",
+          "sequence": 5,
+          "targetId": "lex-bm-barang-001",
+          "prompt": "Padankan setiap situasi dengan ayat yang sesuai.",
+          "interaction": {
+            "kind": "context-expression-matching",
+            "leftItems": [
+              {
+                "id": "edition-25-puzzle-01-step-05-cnt19-context-1",
+                "text": "Anda memberitahu rakan bahawa benda yang dibeli ada di dalam beg."
+              },
+              {
+                "id": "edition-25-puzzle-01-step-05-cnt19-context-2",
+                "text": "Anda memberitahu rakan bahawa beg itu kosong."
+              }
+            ],
+            "rightItems": [
+              {
+                "id": "edition-25-puzzle-01-step-05-cnt19-expression-1",
+                "text": "Barang itu ada di dalam beg."
+              },
+              {
+                "id": "edition-25-puzzle-01-step-05-cnt19-expression-2",
+                "text": "Beg itu kosong."
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "edition-25-puzzle-01-step-05-cnt19-answer-accept",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "edition-25-puzzle-01-step-05-cnt19-context-1",
+                    "rightItemId": "edition-25-puzzle-01-step-05-cnt19-expression-1"
+                  },
+                  {
+                    "leftItemId": "edition-25-puzzle-01-step-05-cnt19-context-2",
+                    "rightItemId": "edition-25-puzzle-01-step-05-cnt19-expression-2"
+                  }
+                ]
+              },
+              "decision": "accept",
+              "rationale": "Barang merujuk benda yang dibeli dan disimpan di dalam beg.",
+              "feedbackRefId": "edition-25-puzzle-01-step-05-feedback-accept",
+              "editorialReviewIds": [
+                "edition-25-puzzle-01-step-05-cnt19-answer-accept-editorial"
+              ]
+            },
+            {
+              "id": "edition-25-puzzle-01-step-05-cnt19-answer-reject",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "edition-25-puzzle-01-step-05-cnt19-context-1",
+                    "rightItemId": "edition-25-puzzle-01-step-05-cnt19-expression-2"
+                  },
+                  {
+                    "leftItemId": "edition-25-puzzle-01-step-05-cnt19-context-2",
+                    "rightItemId": "edition-25-puzzle-01-step-05-cnt19-expression-1"
+                  }
+                ]
+              },
+              "decision": "reject",
+              "rationale": "Beg kosong tidak mengandungi barang yang disebut.",
+              "feedbackRefId": "edition-25-puzzle-01-step-05-feedback-reject",
+              "editorialReviewIds": [
+                "edition-25-puzzle-01-step-05-cnt19-answer-reject-editorial"
+              ]
+            }
+          ],
+          "hints": [
+            {
+              "id": "edition-25-puzzle-01-step-05-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Fikirkan benda yang dibeli."
+            },
+            {
+              "id": "edition-25-puzzle-01-step-05-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Bezakan benda di dalam beg dengan beg yang kosong."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "edition-25-puzzle-01-step-05-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Barang merujuk benda yang dibeli dan disimpan di dalam beg."
+            },
+            {
+              "id": "edition-25-puzzle-01-step-05-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Beg kosong tidak mengandungi barang yang disebut."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "edition-26-puzzle-01",
+      "editionId": "edition-26",
+      "templateRef": {
+        "id": "context-expression-matching.v1",
+        "version": 1
+      },
+      "authoringLocale": "ms-MY",
+      "learningLocale": "ms-MY",
+      "prompt": "Padankan setiap situasi dengan ayat yang sesuai.",
+      "stepIds": [
+        "edition-26-puzzle-01-step-01",
+        "edition-26-puzzle-01-step-02",
+        "edition-26-puzzle-01-step-03",
+        "edition-26-puzzle-01-step-04",
+        "edition-26-puzzle-01-step-05"
+      ],
+      "targetIds": [
+        "lex-bm-berat-001",
+        "lex-bm-ringan-001",
+        "lex-bm-besar-001",
+        "lex-bm-kecil-001",
+        "lex-bm-pakaian-001"
+      ],
+      "steps": [
+        {
+          "id": "edition-26-puzzle-01-step-01",
+          "sequence": 1,
+          "targetId": "lex-bm-berat-001",
+          "prompt": "Padankan setiap situasi dengan ayat yang sesuai.",
+          "interaction": {
+            "kind": "context-expression-matching",
+            "leftItems": [
+              {
+                "id": "edition-26-puzzle-01-step-01-cnt19-context-1",
+                "text": "Beg sukar diangkat kerana isinya banyak."
+              },
+              {
+                "id": "edition-26-puzzle-01-step-01-cnt19-context-2",
+                "text": "Beg mudah diangkat kerana isinya sedikit."
+              }
+            ],
+            "rightItems": [
+              {
+                "id": "edition-26-puzzle-01-step-01-cnt19-expression-2",
+                "text": "Beg itu ringan."
+              },
+              {
+                "id": "edition-26-puzzle-01-step-01-cnt19-expression-1",
+                "text": "Beg itu berat."
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "edition-26-puzzle-01-step-01-cnt19-answer-accept",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "edition-26-puzzle-01-step-01-cnt19-context-1",
+                    "rightItemId": "edition-26-puzzle-01-step-01-cnt19-expression-1"
+                  },
+                  {
+                    "leftItemId": "edition-26-puzzle-01-step-01-cnt19-context-2",
+                    "rightItemId": "edition-26-puzzle-01-step-01-cnt19-expression-2"
+                  }
+                ]
+              },
+              "decision": "accept",
+              "rationale": "Berat sesuai untuk beg yang sukar diangkat kerana isinya banyak.",
+              "feedbackRefId": "edition-26-puzzle-01-step-01-feedback-accept",
+              "editorialReviewIds": [
+                "edition-26-puzzle-01-step-01-cnt19-answer-accept-editorial"
+              ]
+            },
+            {
+              "id": "edition-26-puzzle-01-step-01-cnt19-answer-reject",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "edition-26-puzzle-01-step-01-cnt19-context-1",
+                    "rightItemId": "edition-26-puzzle-01-step-01-cnt19-expression-2"
+                  },
+                  {
+                    "leftItemId": "edition-26-puzzle-01-step-01-cnt19-context-2",
+                    "rightItemId": "edition-26-puzzle-01-step-01-cnt19-expression-1"
+                  }
+                ]
+              },
+              "decision": "reject",
+              "rationale": "Ringan menerangkan beg yang mudah diangkat.",
+              "feedbackRefId": "edition-26-puzzle-01-step-01-feedback-reject",
+              "editorialReviewIds": [
+                "edition-26-puzzle-01-step-01-cnt19-answer-reject-editorial"
+              ]
+            }
+          ],
+          "hints": [
+            {
+              "id": "edition-26-puzzle-01-step-01-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Fikirkan usaha yang diperlukan untuk mengangkat beg."
+            },
+            {
+              "id": "edition-26-puzzle-01-step-01-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Bezakan beg yang sukar diangkat dengan beg yang mudah diangkat."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "edition-26-puzzle-01-step-01-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Berat sesuai untuk beg yang sukar diangkat kerana isinya banyak."
+            },
+            {
+              "id": "edition-26-puzzle-01-step-01-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Ringan menerangkan beg yang mudah diangkat."
+            }
+          ]
+        },
+        {
+          "id": "edition-26-puzzle-01-step-02",
+          "sequence": 2,
+          "targetId": "lex-bm-ringan-001",
+          "prompt": "Padankan setiap situasi dengan ayat yang sesuai.",
+          "interaction": {
+            "kind": "context-expression-matching",
+            "leftItems": [
+              {
+                "id": "edition-26-puzzle-01-step-02-cnt19-context-1",
+                "text": "Kotak mudah diangkat dengan sebelah tangan."
+              },
+              {
+                "id": "edition-26-puzzle-01-step-02-cnt19-context-2",
+                "text": "Kotak terlalu berat untuk diangkat sendirian."
+              }
+            ],
+            "rightItems": [
+              {
+                "id": "edition-26-puzzle-01-step-02-cnt19-expression-1",
+                "text": "Kotak itu ringan."
+              },
+              {
+                "id": "edition-26-puzzle-01-step-02-cnt19-expression-2",
+                "text": "Kotak itu berat."
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "edition-26-puzzle-01-step-02-cnt19-answer-accept",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "edition-26-puzzle-01-step-02-cnt19-context-1",
+                    "rightItemId": "edition-26-puzzle-01-step-02-cnt19-expression-1"
+                  },
+                  {
+                    "leftItemId": "edition-26-puzzle-01-step-02-cnt19-context-2",
+                    "rightItemId": "edition-26-puzzle-01-step-02-cnt19-expression-2"
+                  }
+                ]
+              },
+              "decision": "accept",
+              "rationale": "Ringan sesuai untuk kotak yang mudah diangkat dengan sebelah tangan.",
+              "feedbackRefId": "edition-26-puzzle-01-step-02-feedback-accept",
+              "editorialReviewIds": [
+                "edition-26-puzzle-01-step-02-cnt19-answer-accept-editorial"
+              ]
+            },
+            {
+              "id": "edition-26-puzzle-01-step-02-cnt19-answer-reject",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "edition-26-puzzle-01-step-02-cnt19-context-1",
+                    "rightItemId": "edition-26-puzzle-01-step-02-cnt19-expression-2"
+                  },
+                  {
+                    "leftItemId": "edition-26-puzzle-01-step-02-cnt19-context-2",
+                    "rightItemId": "edition-26-puzzle-01-step-02-cnt19-expression-1"
+                  }
+                ]
+              },
+              "decision": "reject",
+              "rationale": "Berat menerangkan kotak yang sukar diangkat sendirian.",
+              "feedbackRefId": "edition-26-puzzle-01-step-02-feedback-reject",
+              "editorialReviewIds": [
+                "edition-26-puzzle-01-step-02-cnt19-answer-reject-editorial"
+              ]
+            }
+          ],
+          "hints": [
+            {
+              "id": "edition-26-puzzle-01-step-02-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Fikirkan berat kotak ketika diangkat."
+            },
+            {
+              "id": "edition-26-puzzle-01-step-02-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Bezakan kotak yang mudah diangkat dengan kotak yang memerlukan bantuan."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "edition-26-puzzle-01-step-02-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Ringan sesuai untuk kotak yang mudah diangkat dengan sebelah tangan."
+            },
+            {
+              "id": "edition-26-puzzle-01-step-02-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Berat menerangkan kotak yang sukar diangkat sendirian."
+            }
+          ]
+        },
+        {
+          "id": "edition-26-puzzle-01-step-03",
+          "sequence": 3,
+          "targetId": "lex-bm-besar-001",
+          "prompt": "Padankan setiap situasi dengan ayat yang sesuai.",
+          "interaction": {
+            "kind": "context-expression-matching",
+            "leftItems": [
+              {
+                "id": "edition-26-puzzle-01-step-03-cnt19-context-1",
+                "text": "Kotak boleh memuatkan banyak barang kerana saiznya."
+              },
+              {
+                "id": "edition-26-puzzle-01-step-03-cnt19-context-2",
+                "text": "Kotak hanya boleh memuatkan satu barang kecil."
+              }
+            ],
+            "rightItems": [
+              {
+                "id": "edition-26-puzzle-01-step-03-cnt19-expression-2",
+                "text": "Kotak itu kecil."
+              },
+              {
+                "id": "edition-26-puzzle-01-step-03-cnt19-expression-1",
+                "text": "Kotak itu besar."
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "edition-26-puzzle-01-step-03-cnt19-answer-accept",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "edition-26-puzzle-01-step-03-cnt19-context-1",
+                    "rightItemId": "edition-26-puzzle-01-step-03-cnt19-expression-1"
+                  },
+                  {
+                    "leftItemId": "edition-26-puzzle-01-step-03-cnt19-context-2",
+                    "rightItemId": "edition-26-puzzle-01-step-03-cnt19-expression-2"
+                  }
+                ]
+              },
+              "decision": "accept",
+              "rationale": "Besar sesuai untuk kotak yang boleh memuatkan banyak barang.",
+              "feedbackRefId": "edition-26-puzzle-01-step-03-feedback-accept",
+              "editorialReviewIds": [
+                "edition-26-puzzle-01-step-03-cnt19-answer-accept-editorial"
+              ]
+            },
+            {
+              "id": "edition-26-puzzle-01-step-03-cnt19-answer-reject",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "edition-26-puzzle-01-step-03-cnt19-context-1",
+                    "rightItemId": "edition-26-puzzle-01-step-03-cnt19-expression-2"
+                  },
+                  {
+                    "leftItemId": "edition-26-puzzle-01-step-03-cnt19-context-2",
+                    "rightItemId": "edition-26-puzzle-01-step-03-cnt19-expression-1"
+                  }
+                ]
+              },
+              "decision": "reject",
+              "rationale": "Kecil menerangkan kotak yang hanya memuatkan satu barang kecil.",
+              "feedbackRefId": "edition-26-puzzle-01-step-03-feedback-reject",
+              "editorialReviewIds": [
+                "edition-26-puzzle-01-step-03-cnt19-answer-reject-editorial"
+              ]
+            }
+          ],
+          "hints": [
+            {
+              "id": "edition-26-puzzle-01-step-03-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Fikirkan ruang di dalam kotak."
+            },
+            {
+              "id": "edition-26-puzzle-01-step-03-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Bezakan kotak yang memuatkan banyak barang dengan kotak yang kecil."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "edition-26-puzzle-01-step-03-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Besar sesuai untuk kotak yang boleh memuatkan banyak barang."
+            },
+            {
+              "id": "edition-26-puzzle-01-step-03-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Kecil menerangkan kotak yang hanya memuatkan satu barang kecil."
+            }
+          ]
+        },
+        {
+          "id": "edition-26-puzzle-01-step-04",
+          "sequence": 4,
+          "targetId": "lex-bm-kecil-001",
+          "prompt": "Padankan setiap situasi dengan ayat yang sesuai.",
+          "interaction": {
+            "kind": "context-expression-matching",
+            "leftItems": [
+              {
+                "id": "edition-26-puzzle-01-step-04-cnt19-context-1",
+                "text": "Beg muat di ruang sempit kerana saiznya."
+              },
+              {
+                "id": "edition-26-puzzle-01-step-04-cnt19-context-2",
+                "text": "Beg tidak muat di ruang sempit kerana saiznya."
+              }
+            ],
+            "rightItems": [
+              {
+                "id": "edition-26-puzzle-01-step-04-cnt19-expression-1",
+                "text": "Beg itu kecil."
+              },
+              {
+                "id": "edition-26-puzzle-01-step-04-cnt19-expression-2",
+                "text": "Beg itu besar."
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "edition-26-puzzle-01-step-04-cnt19-answer-accept",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "edition-26-puzzle-01-step-04-cnt19-context-1",
+                    "rightItemId": "edition-26-puzzle-01-step-04-cnt19-expression-1"
+                  },
+                  {
+                    "leftItemId": "edition-26-puzzle-01-step-04-cnt19-context-2",
+                    "rightItemId": "edition-26-puzzle-01-step-04-cnt19-expression-2"
+                  }
+                ]
+              },
+              "decision": "accept",
+              "rationale": "Kecil sesuai apabila beg muat di ruang sempit.",
+              "feedbackRefId": "edition-26-puzzle-01-step-04-feedback-accept",
+              "editorialReviewIds": [
+                "edition-26-puzzle-01-step-04-cnt19-answer-accept-editorial"
+              ]
+            },
+            {
+              "id": "edition-26-puzzle-01-step-04-cnt19-answer-reject",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "edition-26-puzzle-01-step-04-cnt19-context-1",
+                    "rightItemId": "edition-26-puzzle-01-step-04-cnt19-expression-2"
+                  },
+                  {
+                    "leftItemId": "edition-26-puzzle-01-step-04-cnt19-context-2",
+                    "rightItemId": "edition-26-puzzle-01-step-04-cnt19-expression-1"
+                  }
+                ]
+              },
+              "decision": "reject",
+              "rationale": "Besar menerangkan beg yang tidak muat di ruang sempit.",
+              "feedbackRefId": "edition-26-puzzle-01-step-04-feedback-reject",
+              "editorialReviewIds": [
+                "edition-26-puzzle-01-step-04-cnt19-answer-reject-editorial"
+              ]
+            }
+          ],
+          "hints": [
+            {
+              "id": "edition-26-puzzle-01-step-04-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Fikirkan saiz beg berbanding ruang itu."
+            },
+            {
+              "id": "edition-26-puzzle-01-step-04-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Bezakan beg yang muat dengan beg yang terlalu besar."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "edition-26-puzzle-01-step-04-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Kecil sesuai apabila beg muat di ruang sempit."
+            },
+            {
+              "id": "edition-26-puzzle-01-step-04-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Besar menerangkan beg yang tidak muat di ruang sempit."
+            }
+          ]
+        },
+        {
+          "id": "edition-26-puzzle-01-step-05",
+          "sequence": 5,
+          "targetId": "lex-bm-pakaian-001",
+          "prompt": "Padankan setiap situasi dengan ayat yang sesuai.",
+          "interaction": {
+            "kind": "context-expression-matching",
+            "leftItems": [
+              {
+                "id": "edition-26-puzzle-01-step-05-cnt19-context-1",
+                "text": "Pekerja menyusun benda yang dipakai pada badan di rak."
+              },
+              {
+                "id": "edition-26-puzzle-01-step-05-cnt19-context-2",
+                "text": "Pekerja menyusun kasut di ruang pameran."
+              }
+            ],
+            "rightItems": [
+              {
+                "id": "edition-26-puzzle-01-step-05-cnt19-expression-2",
+                "text": "Kasut itu disusun di ruang pameran."
+              },
+              {
+                "id": "edition-26-puzzle-01-step-05-cnt19-expression-1",
+                "text": "Pakaian itu disusun di rak."
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "edition-26-puzzle-01-step-05-cnt19-answer-accept",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "edition-26-puzzle-01-step-05-cnt19-context-1",
+                    "rightItemId": "edition-26-puzzle-01-step-05-cnt19-expression-1"
+                  },
+                  {
+                    "leftItemId": "edition-26-puzzle-01-step-05-cnt19-context-2",
+                    "rightItemId": "edition-26-puzzle-01-step-05-cnt19-expression-2"
+                  }
+                ]
+              },
+              "decision": "accept",
+              "rationale": "Pakaian merujuk benda yang dipakai pada badan dan disusun di rak.",
+              "feedbackRefId": "edition-26-puzzle-01-step-05-feedback-accept",
+              "editorialReviewIds": [
+                "edition-26-puzzle-01-step-05-cnt19-answer-accept-editorial"
+              ]
+            },
+            {
+              "id": "edition-26-puzzle-01-step-05-cnt19-answer-reject",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "edition-26-puzzle-01-step-05-cnt19-context-1",
+                    "rightItemId": "edition-26-puzzle-01-step-05-cnt19-expression-2"
+                  },
+                  {
+                    "leftItemId": "edition-26-puzzle-01-step-05-cnt19-context-2",
+                    "rightItemId": "edition-26-puzzle-01-step-05-cnt19-expression-1"
+                  }
+                ]
+              },
+              "decision": "reject",
+              "rationale": "Ayat tentang kasut menerangkan benda yang disusun di ruang pameran.",
+              "feedbackRefId": "edition-26-puzzle-01-step-05-feedback-reject",
+              "editorialReviewIds": [
+                "edition-26-puzzle-01-step-05-cnt19-answer-reject-editorial"
+              ]
+            }
+          ],
+          "hints": [
+            {
+              "id": "edition-26-puzzle-01-step-05-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Fikirkan benda yang dipakai pada badan."
+            },
+            {
+              "id": "edition-26-puzzle-01-step-05-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Bezakan pakaian di rak dengan kasut di ruang pameran."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "edition-26-puzzle-01-step-05-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Pakaian merujuk benda yang dipakai pada badan dan disusun di rak."
+            },
+            {
+              "id": "edition-26-puzzle-01-step-05-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Ayat tentang kasut menerangkan benda yang disusun di ruang pameran."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "editorialReviews": [
+    {
+      "id": "edition-25-puzzle-01-step-01-cnt19-answer-accept-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-25-puzzle-01-step-01-cnt19-answer-accept",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional replacement. Qualified language and rights review remain pending."
+    },
+    {
+      "id": "edition-25-puzzle-01-step-01-cnt19-answer-reject-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-25-puzzle-01-step-01-cnt19-answer-reject",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional replacement. Qualified language and rights review remain pending."
+    },
+    {
+      "id": "edition-25-puzzle-01-step-01-cnt19-editorial",
+      "subjectType": "step",
+      "subjectId": "edition-25-puzzle-01-step-01",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional replacement. Qualified language and rights review remain pending."
+    },
+    {
+      "id": "edition-25-puzzle-01-step-02-cnt19-answer-accept-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-25-puzzle-01-step-02-cnt19-answer-accept",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional replacement. Qualified language and rights review remain pending."
+    },
+    {
+      "id": "edition-25-puzzle-01-step-02-cnt19-answer-reject-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-25-puzzle-01-step-02-cnt19-answer-reject",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional replacement. Qualified language and rights review remain pending."
+    },
+    {
+      "id": "edition-25-puzzle-01-step-02-cnt19-editorial",
+      "subjectType": "step",
+      "subjectId": "edition-25-puzzle-01-step-02",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional replacement. Qualified language and rights review remain pending."
+    },
+    {
+      "id": "edition-25-puzzle-01-step-03-cnt19-answer-accept-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-25-puzzle-01-step-03-cnt19-answer-accept",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional replacement. Qualified language and rights review remain pending."
+    },
+    {
+      "id": "edition-25-puzzle-01-step-03-cnt19-answer-reject-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-25-puzzle-01-step-03-cnt19-answer-reject",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional replacement. Qualified language and rights review remain pending."
+    },
+    {
+      "id": "edition-25-puzzle-01-step-03-cnt19-editorial",
+      "subjectType": "step",
+      "subjectId": "edition-25-puzzle-01-step-03",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional replacement. Qualified language and rights review remain pending."
+    },
+    {
+      "id": "edition-25-puzzle-01-step-04-cnt19-answer-accept-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-25-puzzle-01-step-04-cnt19-answer-accept",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional replacement. Qualified language and rights review remain pending."
+    },
+    {
+      "id": "edition-25-puzzle-01-step-04-cnt19-answer-reject-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-25-puzzle-01-step-04-cnt19-answer-reject",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional replacement. Qualified language and rights review remain pending."
+    },
+    {
+      "id": "edition-25-puzzle-01-step-04-cnt19-editorial",
+      "subjectType": "step",
+      "subjectId": "edition-25-puzzle-01-step-04",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional replacement. Qualified language and rights review remain pending."
+    },
+    {
+      "id": "edition-25-puzzle-01-step-05-cnt19-answer-accept-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-25-puzzle-01-step-05-cnt19-answer-accept",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional replacement. Qualified language and rights review remain pending."
+    },
+    {
+      "id": "edition-25-puzzle-01-step-05-cnt19-answer-reject-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-25-puzzle-01-step-05-cnt19-answer-reject",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional replacement. Qualified language and rights review remain pending."
+    },
+    {
+      "id": "edition-25-puzzle-01-step-05-cnt19-editorial",
+      "subjectType": "step",
+      "subjectId": "edition-25-puzzle-01-step-05",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional replacement. Qualified language and rights review remain pending."
+    },
+    {
+      "id": "edition-26-puzzle-01-step-01-cnt19-answer-accept-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-26-puzzle-01-step-01-cnt19-answer-accept",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional replacement. Qualified language and rights review remain pending."
+    },
+    {
+      "id": "edition-26-puzzle-01-step-01-cnt19-answer-reject-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-26-puzzle-01-step-01-cnt19-answer-reject",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional replacement. Qualified language and rights review remain pending."
+    },
+    {
+      "id": "edition-26-puzzle-01-step-01-cnt19-editorial",
+      "subjectType": "step",
+      "subjectId": "edition-26-puzzle-01-step-01",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional replacement. Qualified language and rights review remain pending."
+    },
+    {
+      "id": "edition-26-puzzle-01-step-02-cnt19-answer-accept-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-26-puzzle-01-step-02-cnt19-answer-accept",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional replacement. Qualified language and rights review remain pending."
+    },
+    {
+      "id": "edition-26-puzzle-01-step-02-cnt19-answer-reject-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-26-puzzle-01-step-02-cnt19-answer-reject",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional replacement. Qualified language and rights review remain pending."
+    },
+    {
+      "id": "edition-26-puzzle-01-step-02-cnt19-editorial",
+      "subjectType": "step",
+      "subjectId": "edition-26-puzzle-01-step-02",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional replacement. Qualified language and rights review remain pending."
+    },
+    {
+      "id": "edition-26-puzzle-01-step-03-cnt19-answer-accept-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-26-puzzle-01-step-03-cnt19-answer-accept",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional replacement. Qualified language and rights review remain pending."
+    },
+    {
+      "id": "edition-26-puzzle-01-step-03-cnt19-answer-reject-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-26-puzzle-01-step-03-cnt19-answer-reject",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional replacement. Qualified language and rights review remain pending."
+    },
+    {
+      "id": "edition-26-puzzle-01-step-03-cnt19-editorial",
+      "subjectType": "step",
+      "subjectId": "edition-26-puzzle-01-step-03",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional replacement. Qualified language and rights review remain pending."
+    },
+    {
+      "id": "edition-26-puzzle-01-step-04-cnt19-answer-accept-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-26-puzzle-01-step-04-cnt19-answer-accept",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional replacement. Qualified language and rights review remain pending."
+    },
+    {
+      "id": "edition-26-puzzle-01-step-04-cnt19-answer-reject-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-26-puzzle-01-step-04-cnt19-answer-reject",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional replacement. Qualified language and rights review remain pending."
+    },
+    {
+      "id": "edition-26-puzzle-01-step-04-cnt19-editorial",
+      "subjectType": "step",
+      "subjectId": "edition-26-puzzle-01-step-04",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional replacement. Qualified language and rights review remain pending."
+    },
+    {
+      "id": "edition-26-puzzle-01-step-05-cnt19-answer-accept-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-26-puzzle-01-step-05-cnt19-answer-accept",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional replacement. Qualified language and rights review remain pending."
+    },
+    {
+      "id": "edition-26-puzzle-01-step-05-cnt19-answer-reject-editorial",
+      "subjectType": "answerVariant",
+      "subjectId": "edition-26-puzzle-01-step-05-cnt19-answer-reject",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional replacement. Qualified language and rights review remain pending."
+    },
+    {
+      "id": "edition-26-puzzle-01-step-05-cnt19-editorial",
+      "subjectType": "step",
+      "subjectId": "edition-26-puzzle-01-step-05",
+      "locale": "ms-MY",
+      "reviewerQualification": "not-assessed",
+      "decision": "not-reviewed",
+      "date": null,
+      "notes": "Original provisional replacement. Qualified language and rights review remain pending."
+    }
+  ],
+  "limits": "Original source evidence remains lexical only. New copy is provisional and has no qualified-editor or public rights approval."
+}

@@ -1,0 +1,7 @@
+{
+  "result": "pass",
+  "renderedSteps": 10,
+  "locale": "ms-MY",
+  "overlaySha256": "ad78e5d08377416647ecd3445181fe5cfc2751c8301fec8fbeacc9f86973703a",
+  "scope": "Actual matching component with synthetic surrounding content. Keyboard and responsive browser behavior are covered by the accepted runtime tests."
+}

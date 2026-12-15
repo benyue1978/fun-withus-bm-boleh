@@ -1,0 +1,24 @@
+{
+  "result": "pass",
+  "overlaySha256": "ad78e5d08377416647ecd3445181fe5cfc2751c8301fec8fbeacc9f86973703a",
+  "replacementPuzzles": 2,
+  "replacementSteps": 10,
+  "typedRoutes": 20,
+  "arc4Assignments": {
+    "context-expression-matching.v1": 3,
+    "sentence-ordering.v1": 1
+  },
+  "effectiveFirst28": {
+    "situation-register.v1": 7,
+    "word-form-meaning.v1": 7,
+    "sentence-ordering.v1": 8,
+    "context-expression-matching.v1": 6
+  },
+  "requiredCapstone": {
+    "template": "context-expression-matching.v1",
+    "count": 2
+  },
+  "structuralAudit": "pass",
+  "candidateStatus": "blocked",
+  "scope": "Real override checked in a synthetic complete-pack harness. Other content and targets are synthetic. No rights or qualified language approval."
+}
