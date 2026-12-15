@@ -57,6 +57,7 @@ function WordFormSession(props: WordFormMeaningProps) {
     return result.kind === "resumed" ? result.state : null;
   });
   const [busy, setBusy] = useState(false);
+  const [optimisticMeaning, setOptimisticMeaning] = useState<string | null>(null);
   const [notice, setNotice] = useState("");
   const [retryAction, setRetryAction] = useState<(() => Promise<void>) | null>(null);
   const lock = useRef(false);
@@ -68,7 +69,7 @@ function WordFormSession(props: WordFormMeaningProps) {
     <p role="alert">This word exercise is unavailable.</p><button onClick={() => props.onExit(null)}>Return to route</button>
   </section>;
   const feedback = ["accepted", "rejected", "unmatched", "debrief-or-exit"].includes(state.phase);
-  const selected = record(state.draft) && state.draft.kind === "word-form-meaning" ? state.draft.meaningId : null;
+  const selected = optimisticMeaning ?? (record(state.draft) && state.draft.kind === "word-form-meaning" ? state.draft.meaningId : null);
   const accepted = state.phase === "accepted" || state.phase === "debrief-or-exit";
   const message = view.feedback.find(m => m.id === state.feedbackRefId);
   const focus = (target: "feedback" | "input") => requestAnimationFrame(() =>
@@ -84,9 +85,11 @@ function WordFormSession(props: WordFormMeaningProps) {
   };
   const checkpoint = async (next: AttemptState, after?: () => void) => {
     await props.onCheckpoint?.(next, null);
-    setState(next); after?.();
+    setState(next); setOptimisticMeaning(null); after?.();
   };
   const edit = (meaningId: string) => {
+    if (lock.current) return;
+    setOptimisticMeaning(meaningId);
     submission.current = null;
     const next = transitionAttempt(context, state, { kind: "edit",
       draft: { kind: "word-form-meaning", formId: view.form.id, meaningId } }).state;
@@ -138,9 +141,11 @@ function WordFormSession(props: WordFormMeaningProps) {
     <h2 id={id + "-question"} lang={view.authoringLocale}>{view.question}</h2>
     <p id={id + "-form"}>Word form · <strong lang={view.locale}>{view.form.text}</strong></p>
     {!feedback && <>
-      <fieldset className="situation-puzzle__choices" aria-labelledby={id + "-question"} aria-describedby={id + "-form"} disabled={busy || !!retryAction}>
+      <fieldset className="situation-puzzle__choices" aria-labelledby={id + "-question"} aria-describedby={id + "-form"}
+        aria-busy={busy} disabled={!!retryAction}>
         {view.meanings.map((m, index) => <label className="situation-puzzle__choice" key={m.id}>
-          <input ref={index === 0 ? first : undefined} type="radio" name={id} value={m.id} checked={selected === m.id} onChange={() => edit(m.id)} />
+          <input ref={index === 0 ? first : undefined} type="radio" name={id} value={m.id} checked={selected === m.id}
+            onClick={event => { if (lock.current) event.preventDefault(); }} onChange={() => edit(m.id)} />
           <span lang={view.locale}>{String.fromCharCode(65 + index)}. {m.text}</span>
         </label>)}
       </fieldset>

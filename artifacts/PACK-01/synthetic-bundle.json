@@ -1,0 +1,26 @@
+{
+  "scope": "synthetic test only",
+  "metadata": {
+    "formatVersion": 1,
+    "packId": "synthetic-conformance-pack",
+    "packVersion": "1.2.0",
+    "contentVersionId": "pack-version-1",
+    "contentChecksum": "8054341d28c21c4822a841c3271ea976d7fd6063739eaca9b9e9497128c58550",
+    "projection": {
+      "path": "content/learner/projection-03c5c454502bc30c574ed307a88ec4df1bef91a22c2a8ff864bf0f651700bbe2.json",
+      "sha256": "03c5c454502bc30c574ed307a88ec4df1bef91a22c2a8ff864bf0f651700bbe2"
+    },
+    "evaluator": {
+      "path": "content/learner/evaluator-0423c07d62e0e4a20fa552caeab83e87b1049d96549c713393b49e8eb0f5a2cc.json",
+      "sha256": "0423c07d62e0e4a20fa552caeab83e87b1049d96549c713393b49e8eb0f5a2cc"
+    }
+  },
+  "editions": 30,
+  "steps": 150,
+  "templateCounts": {
+    "situation-register.v1": 8,
+    "word-form-meaning.v1": 8,
+    "sentence-ordering.v1": 7,
+    "context-expression-matching.v1": 7
+  }
+}
