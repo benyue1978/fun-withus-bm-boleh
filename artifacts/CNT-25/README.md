@@ -13,4 +13,4 @@ node artifacts/CNT-25/verify.mjs --write
 shasum -a 256 -c artifacts/CNT-25/SHA256SUMS
 ```
 
-The [input revisions](input-revisions.json) pin the historical inputs. The [verification](verification.json) checks schema, stable IDs, the intended model and stale-input rejection. The correction does not establish qualified Malay approval, public rights clearance or learner validation.
+The [input revisions](input-revisions.json) pin the historical inputs. The [verification](verification.json) checks schema, stable IDs, the intended model and stale-input rejection. The [independent review](review.json) verifies the corrected model. Run `node artifacts/CNT-25/verify-review-record.mjs` to check its recorded evidence. The correction does not establish qualified Malay approval, public rights clearance or learner validation.
