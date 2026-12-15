@@ -17,9 +17,10 @@ python3 artifacts/CNT-15/verify-sources.py
 node --experimental-strip-types artifacts/CNT-15/verify.mjs --write
 node artifacts/CNT-15/make-manifest.mjs
 node artifacts/CNT-15/make-manifest.mjs --check
+node artifacts/CNT-15/verify-review-record.mjs
 shasum -a 256 -c artifacts/CNT-15/SHA256SUMS
 ```
 
 The source check uses the accepted CNT-14 verifier and requires network access. Set `CNT15_WRITE_SOURCE_REPORT=1` to refresh the recorded source report. The verification script checks all scalar spans and source links, then inserts the actual CNT-14 graph and CNT-15 Sparks into an otherwise synthetic complete-pack harness. It exercises the real typed evaluator and structural pack audit. Candidate eligibility remains blocked.
 
-The author is `/root/design_merge` in the content-author role. The runtime did not expose a model run ID. A distinct reviewer must review the exact draft hash across all five lenses. Qualified Malay-editor review, rights reconciliation and real learner validation remain separate gates. No learner projection or public release is authorized here.
+The author is `/root/design_merge` in the content-author role. The runtime did not expose a model run ID. The [independent five-lens review](review.json) by `/root/eng04_finish` passed the scoped candidate at `1a8295fc4a0ca5d04734d5aee467f45ef416b966`. CNT15-R1 is a deferred S3 contextual phrasing and register check for a qualified editor. The review record is included unchanged, and its verifier checks identity, schema, findings, content and dependency hashes. Qualified Malay-editor review, rights reconciliation and real learner validation remain separate gates. No learner projection or public release is authorized here.
