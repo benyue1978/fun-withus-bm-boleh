@@ -1,0 +1,385 @@
+{
+  "scope": "Provisional internal rationales. Lexical sources do not verify naturalness or regional usage.",
+  "transfers": [
+    {
+      "id": "review-08-01",
+      "targetId": "lex-bm-bungkus-001",
+      "rationale": "The request names the packing action for the worker. The short takeaway reply remains a provisional usage candidate.",
+      "evidenceLinkId": "cnt07-evidence-review-08-01",
+      "decision": "provisional"
+    },
+    {
+      "id": "review-08-02",
+      "targetId": "lex-bm-manis-001",
+      "rationale": "The model describes the fruit's sugar-like taste, using manis as a predicate.",
+      "evidenceLinkId": "cnt07-evidence-review-08-02",
+      "decision": "provisional"
+    },
+    {
+      "id": "review-08-03",
+      "targetId": "lex-bm-panas-001",
+      "rationale": "The model requests water at a high temperature using panas.",
+      "evidenceLinkId": "cnt07-evidence-review-08-03",
+      "decision": "provisional"
+    },
+    {
+      "id": "review-08-04",
+      "targetId": "lex-bm-cawan-001",
+      "rationale": "The model locates the requested drinking vessel in a cupboard.",
+      "evidenceLinkId": "cnt07-evidence-review-08-04",
+      "decision": "provisional"
+    },
+    {
+      "id": "review-08-05",
+      "targetId": "lex-bm-teh-001",
+      "rationale": "The model names tea as the breakfast drink choice.",
+      "evidenceLinkId": "cnt07-evidence-review-08-05",
+      "decision": "provisional"
+    },
+    {
+      "id": "review-09-01",
+      "targetId": "lex-bm-kopi-001",
+      "rationale": "The model states the coffee order in a new written order context.",
+      "evidenceLinkId": "cnt07-evidence-review-09-01",
+      "decision": "provisional"
+    },
+    {
+      "id": "review-09-02",
+      "targetId": "lex-bm-gula-001",
+      "rationale": "The request asks for an addition of sugar to a drink.",
+      "evidenceLinkId": "cnt07-evidence-review-09-02",
+      "decision": "provisional"
+    },
+    {
+      "id": "review-09-03",
+      "targetId": "lex-bm-susu-001",
+      "rationale": "The question asks whether milk is available for purchase.",
+      "evidenceLinkId": "cnt07-evidence-review-09-03",
+      "decision": "provisional"
+    },
+    {
+      "id": "review-09-04",
+      "targetId": "lex-bm-garam-001",
+      "rationale": "The request asks someone to pass the salt at the table.",
+      "evidenceLinkId": "cnt07-evidence-review-09-04",
+      "decision": "provisional"
+    },
+    {
+      "id": "review-09-05",
+      "targetId": "lex-bm-roti-001",
+      "rationale": "The model orders bread for breakfast.",
+      "evidenceLinkId": "cnt07-evidence-review-09-05",
+      "decision": "provisional"
+    },
+    {
+      "id": "review-10-01",
+      "targetId": "lex-bm-ayam-001",
+      "rationale": "The sentence describes cooked chicken as available for serving.",
+      "evidenceLinkId": "cnt07-evidence-review-10-01",
+      "decision": "provisional"
+    },
+    {
+      "id": "review-10-02",
+      "targetId": "lex-bm-ikan-001",
+      "rationale": "The model describes the selected fish as fresh.",
+      "evidenceLinkId": "cnt07-evidence-review-10-02",
+      "decision": "provisional"
+    },
+    {
+      "id": "review-10-03",
+      "targetId": "lex-bm-sayur-001",
+      "rationale": "The model tells the cook that the washed vegetables are ready to use.",
+      "evidenceLinkId": "cnt07-evidence-review-10-03",
+      "decision": "provisional"
+    },
+    {
+      "id": "review-10-04",
+      "targetId": "lex-bm-telur-001",
+      "rationale": "The model locates the cooked eggs for a guest.",
+      "evidenceLinkId": "cnt07-evidence-review-10-04",
+      "decision": "provisional"
+    },
+    {
+      "id": "review-10-05",
+      "targetId": "lex-bm-sup-001",
+      "rationale": "The model directs the guest to the table for soup.",
+      "evidenceLinkId": "cnt07-evidence-review-10-05",
+      "decision": "provisional"
+    },
+    {
+      "id": "review-11-01",
+      "targetId": "lex-bm-pisang-001",
+      "rationale": "The answer names the selected banana in a breakfast list.",
+      "evidenceLinkId": "cnt07-evidence-review-11-01",
+      "decision": "provisional"
+    },
+    {
+      "id": "review-11-02",
+      "targetId": "lex-bm-mangga-001",
+      "rationale": "The question asks whether the mango is still young.",
+      "evidenceLinkId": "cnt07-evidence-review-11-02",
+      "decision": "provisional"
+    },
+    {
+      "id": "review-11-03",
+      "targetId": "lex-bm-durian-001",
+      "rationale": "The model identifies durian as the fruit purchased.",
+      "evidenceLinkId": "cnt07-evidence-review-11-03",
+      "decision": "provisional"
+    },
+    {
+      "id": "review-11-04",
+      "targetId": "lex-bm-buah-001",
+      "rationale": "The question asks the price of the displayed fruit.",
+      "evidenceLinkId": "cnt07-evidence-review-11-04",
+      "decision": "provisional"
+    },
+    {
+      "id": "review-11-05",
+      "targetId": "lex-bm-jagung-001",
+      "rationale": "The request names boiled corn for takeaway.",
+      "evidenceLinkId": "cnt07-evidence-review-11-05",
+      "decision": "provisional"
+    },
+    {
+      "id": "review-12-01",
+      "targetId": "lex-bm-kentang-001",
+      "rationale": "The model identifies potatoes as the ingredient to boil.",
+      "evidenceLinkId": "cnt07-evidence-review-12-01",
+      "decision": "provisional"
+    },
+    {
+      "id": "review-12-02",
+      "targetId": "lex-bm-kari-001",
+      "rationale": "The model tells the family that chicken curry is being prepared.",
+      "evidenceLinkId": "cnt07-evidence-review-12-02",
+      "decision": "provisional"
+    },
+    {
+      "id": "review-12-03",
+      "targetId": "lex-bm-bawang-001",
+      "rationale": "The model requests two onions at the market.",
+      "evidenceLinkId": "cnt07-evidence-review-12-03",
+      "decision": "provisional"
+    },
+    {
+      "id": "review-12-04",
+      "targetId": "lex-bm-pedas-001",
+      "rationale": "The question asks whether the dish is spicy.",
+      "evidenceLinkId": "cnt07-evidence-review-12-04",
+      "decision": "provisional"
+    },
+    {
+      "id": "review-12-05",
+      "targetId": "lex-bm-masin-001",
+      "rationale": "The model tells the cook that the fish is too salty.",
+      "evidenceLinkId": "cnt07-evidence-review-12-05",
+      "decision": "provisional"
+    },
+    {
+      "id": "review-13-01",
+      "targetId": "lex-bm-bayar-001",
+      "rationale": "The question asks whether card payment is allowed at the counter.",
+      "evidenceLinkId": "cnt07-evidence-review-13-01",
+      "decision": "provisional"
+    },
+    {
+      "id": "review-13-02",
+      "targetId": "lex-bm-kad-001",
+      "rationale": "The model identifies the card's location in the bag.",
+      "evidenceLinkId": "cnt07-evidence-review-13-02",
+      "decision": "provisional"
+    },
+    {
+      "id": "review-13-03",
+      "targetId": "lex-bm-baki-001",
+      "rationale": "The model names the remaining money to be checked after purchase.",
+      "evidenceLinkId": "cnt07-evidence-review-13-03",
+      "decision": "provisional"
+    },
+    {
+      "id": "review-13-04",
+      "targetId": "lex-bm-pilih-001",
+      "rationale": "The model identifies a mango as the choice from the stall.",
+      "evidenceLinkId": "cnt07-evidence-review-13-04",
+      "decision": "provisional"
+    },
+    {
+      "id": "review-13-05",
+      "targetId": "lex-bm-tambah-001",
+      "rationale": "The request asks for another serving to be added.",
+      "evidenceLinkId": "cnt07-evidence-review-13-05",
+      "decision": "provisional"
+    },
+    {
+      "id": "review-14-01",
+      "targetId": "lex-bm-petang-001",
+      "rationale": "The model gives an afternoon appointment time.",
+      "evidenceLinkId": "cnt07-evidence-review-14-01",
+      "decision": "provisional"
+    },
+    {
+      "id": "review-14-02",
+      "targetId": "lex-bm-malam-001",
+      "rationale": "The model gives the stall's closing time after sunset.",
+      "evidenceLinkId": "cnt07-evidence-review-14-02",
+      "decision": "provisional"
+    },
+    {
+      "id": "review-14-03",
+      "targetId": "lex-bm-lapar-001",
+      "rationale": "The model tells a friend that the speaker is hungry before ordering.",
+      "evidenceLinkId": "cnt07-evidence-review-14-03",
+      "decision": "provisional"
+    },
+    {
+      "id": "review-14-04",
+      "targetId": "lex-bm-kenyang-001",
+      "rationale": "The model politely declines another serving because the speaker is full.",
+      "evidenceLinkId": "cnt07-evidence-review-14-04",
+      "decision": "provisional"
+    },
+    {
+      "id": "review-14-05",
+      "targetId": "lex-bm-cukup-001",
+      "rationale": "The model reassures the guest that the soup will serve two people.",
+      "evidenceLinkId": "cnt07-evidence-review-14-05",
+      "decision": "provisional"
+    }
+  ],
+  "sparks": [
+    {
+      "id": "spark-08",
+      "rationale": "The narrative supplies a reading context for the five allocated targets.",
+      "highlightRefIds": [
+        "spark-08-highlight-bungkus-001",
+        "spark-08-highlight-manis-001",
+        "spark-08-highlight-panas-001",
+        "spark-08-highlight-cawan-001",
+        "spark-08-highlight-teh-001"
+      ],
+      "evidenceLinkIds": [
+        "cnt07-evidence-spark-08-1",
+        "cnt07-evidence-spark-08-2",
+        "cnt07-evidence-spark-08-3",
+        "cnt07-evidence-spark-08-4",
+        "cnt07-evidence-spark-08-5"
+      ],
+      "decision": "provisional"
+    },
+    {
+      "id": "spark-09",
+      "rationale": "The narrative supplies a reading context for the five allocated targets.",
+      "highlightRefIds": [
+        "spark-09-highlight-kopi-001",
+        "spark-09-highlight-gula-001",
+        "spark-09-highlight-susu-001",
+        "spark-09-highlight-garam-001",
+        "spark-09-highlight-roti-001"
+      ],
+      "evidenceLinkIds": [
+        "cnt07-evidence-spark-09-1",
+        "cnt07-evidence-spark-09-2",
+        "cnt07-evidence-spark-09-3",
+        "cnt07-evidence-spark-09-4",
+        "cnt07-evidence-spark-09-5"
+      ],
+      "decision": "provisional"
+    },
+    {
+      "id": "spark-10",
+      "rationale": "The narrative supplies a reading context for the five allocated targets.",
+      "highlightRefIds": [
+        "spark-10-highlight-ayam-001",
+        "spark-10-highlight-ikan-001",
+        "spark-10-highlight-sayur-001",
+        "spark-10-highlight-telur-001",
+        "spark-10-highlight-sup-001"
+      ],
+      "evidenceLinkIds": [
+        "cnt07-evidence-spark-10-1",
+        "cnt07-evidence-spark-10-2",
+        "cnt07-evidence-spark-10-3",
+        "cnt07-evidence-spark-10-4",
+        "cnt07-evidence-spark-10-5"
+      ],
+      "decision": "provisional"
+    },
+    {
+      "id": "spark-11",
+      "rationale": "The narrative supplies a reading context for the five allocated targets.",
+      "highlightRefIds": [
+        "spark-11-highlight-pisang-001",
+        "spark-11-highlight-mangga-001",
+        "spark-11-highlight-durian-001",
+        "spark-11-highlight-buah-001",
+        "spark-11-highlight-jagung-001"
+      ],
+      "evidenceLinkIds": [
+        "cnt07-evidence-spark-11-1",
+        "cnt07-evidence-spark-11-2",
+        "cnt07-evidence-spark-11-3",
+        "cnt07-evidence-spark-11-4",
+        "cnt07-evidence-spark-11-5"
+      ],
+      "decision": "provisional"
+    },
+    {
+      "id": "spark-12",
+      "rationale": "The narrative supplies a reading context for the five allocated targets.",
+      "highlightRefIds": [
+        "spark-12-highlight-kentang-001",
+        "spark-12-highlight-kari-001",
+        "spark-12-highlight-bawang-001",
+        "spark-12-highlight-pedas-001",
+        "spark-12-highlight-masin-001"
+      ],
+      "evidenceLinkIds": [
+        "cnt07-evidence-spark-12-1",
+        "cnt07-evidence-spark-12-2",
+        "cnt07-evidence-spark-12-3",
+        "cnt07-evidence-spark-12-4",
+        "cnt07-evidence-spark-12-5"
+      ],
+      "decision": "provisional"
+    },
+    {
+      "id": "spark-13",
+      "rationale": "The narrative supplies a reading context for the five allocated targets.",
+      "highlightRefIds": [
+        "spark-13-highlight-bayar-001",
+        "spark-13-highlight-kad-001",
+        "spark-13-highlight-baki-001",
+        "spark-13-highlight-pilih-001",
+        "spark-13-highlight-tambah-001"
+      ],
+      "evidenceLinkIds": [
+        "cnt07-evidence-spark-13-1",
+        "cnt07-evidence-spark-13-2",
+        "cnt07-evidence-spark-13-3",
+        "cnt07-evidence-spark-13-4",
+        "cnt07-evidence-spark-13-5"
+      ],
+      "decision": "provisional"
+    },
+    {
+      "id": "spark-14",
+      "rationale": "The narrative supplies a reading context for the five allocated targets.",
+      "highlightRefIds": [
+        "spark-14-highlight-petang-001",
+        "spark-14-highlight-malam-001",
+        "spark-14-highlight-lapar-001",
+        "spark-14-highlight-kenyang-001",
+        "spark-14-highlight-cukup-001"
+      ],
+      "evidenceLinkIds": [
+        "cnt07-evidence-spark-14-1",
+        "cnt07-evidence-spark-14-2",
+        "cnt07-evidence-spark-14-3",
+        "cnt07-evidence-spark-14-4",
+        "cnt07-evidence-spark-14-5"
+      ],
+      "decision": "provisional"
+    }
+  ]
+}

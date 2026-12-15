@@ -1,0 +1,42 @@
+{
+  "result": "pass",
+  "puzzles": 7,
+  "steps": 35,
+  "transfers": 35,
+  "sparks": [
+    {
+      "id": "spark-08",
+      "count": 199
+    },
+    {
+      "id": "spark-09",
+      "count": 195
+    },
+    {
+      "id": "spark-10",
+      "count": 191
+    },
+    {
+      "id": "spark-11",
+      "count": 205
+    },
+    {
+      "id": "spark-12",
+      "count": 201
+    },
+    {
+      "id": "spark-13",
+      "count": 193
+    },
+    {
+      "id": "spark-14",
+      "count": 202
+    }
+  ],
+  "highlights": 35,
+  "typedRoutes": 71,
+  "evidenceLinks": 110,
+  "authoredItems": 148,
+  "draftSha256": "40452bfb95a710a1235dbf674352c304b909e5993f9288485fe1d0a9b1ac7b69",
+  "scope": "Fragment schema, graph, Day 08 identity, NFC highlights, word counts and typed evaluator in a synthetic fixture. Full-pack and language validation remain separate."
+}
