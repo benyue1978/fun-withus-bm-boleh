@@ -8,9 +8,11 @@ describe("review-v1 calendar primitives", () => {
   it("reads the pack-local midnight and profile slots at inclusive boundaries", () => {
     expect(localDateTimeAt("2026-01-02T15:59:59Z", my, rules)).toEqual({
       localDate: "2026-01-02", localTime: "23:59:59.000", offsetMinutesEast: 480,
+      timeZone: my, rulesVersion: rules,
     });
     expect(localDateTimeAt("2026-01-02T16:00:00Z", my, rules)).toEqual({
       localDate: "2026-01-03", localTime: "00:00:00.000", offsetMinutesEast: 480,
+      timeZone: my, rulesVersion: rules,
     });
     expect(localDateTimeAt("2026-01-03T20:59:59Z", my, rules).localTime).toBe("04:59:59.000");
     expect(localDateTimeAt("2026-01-03T21:00:00Z", my, rules).localTime).toBe("05:00:00.000");
@@ -57,5 +59,19 @@ describe("review-v1 calendar primitives", () => {
     expect(() => resolveWallTime("2026-01-01", "05:00", my, "iana-older")).toThrow("unsupported-time-zone-rules-version");
     expect(() => resolveWallTime("2011-12-30", "05:00", "Pacific/Apia", rules)).toThrow("nonexistent-local-date");
     expect(() => addLocalDays("2399-12-31", 1)).toThrow("date-outside-supported-range");
+  });
+
+  it("round trips supported local dates across UTC year boundaries", () => {
+    const first = resolveWallTime("1900-01-01", "00:00", "Asia/Tokyo", rules);
+    expect(first.instantUtc).toBe("1899-12-31T15:00:00.000Z");
+    expect(localDateTimeAt(first.instantUtc, first.timeZone, rules)).toMatchObject({
+      localDate: "1900-01-01", localTime: "00:00:00.000",
+    });
+    const last = resolveWallTime("2399-12-31", "23:59", ny, rules);
+    expect(last.instantUtc).toBe("2400-01-01T04:59:00.000Z");
+    expect(localDateTimeAt(last.instantUtc, ny, rules)).toMatchObject({
+      localDate: "2399-12-31", localTime: "23:59:00.000",
+    });
+    expect(() => localDateTimeAt("1899-01-01T00:00:00Z", "UTC", rules)).toThrow("date-outside-supported-range");
   });
 });

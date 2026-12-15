@@ -15,11 +15,14 @@ export interface LocalDateTime {
   offsetMinutesEast: number;
 }
 
-export interface ResolvedWallTime extends LocalDateTime {
-  requestedLocalDate: string;
-  requestedLocalTime: string;
+export interface ZonedDateTime extends LocalDateTime {
   timeZone: string;
   rulesVersion: typeof TIME_ZONE_RULES_VERSION;
+}
+
+export interface ResolvedWallTime extends ZonedDateTime {
+  requestedLocalDate: string;
+  requestedLocalTime: string;
   instantUtc: string;
   resolution: WallTimeResolution;
 }
@@ -67,7 +70,12 @@ function parseInstant(instantUtc: string) {
   if (!Number.isFinite(value) || new Date(value).toISOString() !== normalized) {
     throw new RangeError("invalid-utc-instant");
   }
-  requireSupportedYear(Number(normalized.slice(0, 4)));
+  // A supported local date can fall in the adjacent UTC year. The local
+  // result is checked against the supported range in localParts.
+  const utcYear = Number(normalized.slice(0, 4));
+  if (utcYear < MIN_YEAR - 1 || utcYear > MAX_YEAR + 1) {
+    throw new RangeError("date-outside-supported-range");
+  }
   return value;
 }
 
@@ -88,10 +96,10 @@ function localParts(instant: number, minutesWest: number): LocalDateTime {
 }
 
 /** Read a UTC instant using only the bundled rules, never the device's timezone. */
-export function localDateTimeAt(instantUtc: string, timeZone: string, rulesVersion: string): LocalDateTime {
+export function localDateTimeAt(instantUtc: string, timeZone: string, rulesVersion: string): ZonedDateTime {
   const zone = requireZone(timeZone, rulesVersion);
   const instant = parseInstant(instantUtc);
-  return localParts(instant, zone.utcOffset(instant));
+  return { ...localParts(instant, zone.utcOffset(instant)), timeZone, rulesVersion: TIME_ZONE_RULES_VERSION };
 }
 
 /** Add Gregorian calendar dates, independent of the elapsed duration in a zone. */

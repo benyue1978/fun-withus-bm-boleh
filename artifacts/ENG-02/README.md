@@ -6,7 +6,7 @@ Issue #66; prerequisite ARC-05 at f06f98c, docs/architecture/review-v1.md. This 
 
 ## Rules and portability
 
-The exact dependency moment-timezone 0.6.6 and its transitive moment 2.31.0 are locked with integrity hashes in pnpm-lock.yaml. Its full data bundle reports 2026f; calls reject any other requested rules version or loaded data version. The IANA release is https://www.iana.org/time-zones/releases/2026f ; the library documents data and zone offsets at https://momentjs.com/timezone/docs/ . The implementation uses the bundled zone transitions, never the device timezone or host Intl data. Gregorian dates and UTC instants are strictly parsed, with supported years 1900–2399; day increments must be safe integers within 200,000 days. Local gaps resolve to the first valid instant on the requested date; a fully skipped date is rejected. Folds choose the earlier instant. Historical offsets may include seconds, represented as fractional minutes east of UTC.
+The exact dependency moment-timezone 0.6.6 and its transitive moment 2.31.0 are locked with integrity hashes in pnpm-lock.yaml. Its full data bundle reports 2026f; calls reject any other requested rules version or loaded data version. The IANA release is https://www.iana.org/time-zones/releases/2026f ; the library documents data and zone offsets at https://momentjs.com/timezone/docs/ . The implementation uses the bundled zone transitions, never the device timezone or host Intl data. Gregorian local dates and UTC instants are strictly parsed, with supported local years 1900–2399; UTC instants may spill into an adjacent year when the resulting local date is supported; day increments must be safe integers within 200,000 days. Local gaps resolve to the first valid instant on the requested date; a fully skipped date is rejected. Folds choose the earlier instant. Historical offsets may include seconds, represented as fractional minutes east of UTC.
 
 The data dependency is large; it is not imported by the neutral shell. A later integration must measure the shipped bundle and preserve the same versioned rules. A future rules upgrade requires an explicit new version and tests; existing UTC deadlines stay fixed. This module does not implement scheduling, clock high-water state, persistence, or release eligibility.
 
@@ -14,8 +14,8 @@ The data dependency is large; it is not imported by the neutral shell. A later i
 
 | Path | SHA-256 |
 |---|---|
-| src/domain/calendar.ts | 794dff20cf6519fca56fa5d3228af7283b10d4a60a4e8f51efe1dd1604c8390c |
-| tests/calendar.test.ts | a82125637e355844067e891bee6c127db399878f6b8fd83ca97e14c8fec88cbf |
+| src/domain/calendar.ts | 48b8e107bde62f3ba7bb4a65838e09e002619fe560ad43d682c3932cfbbe2d33 |
+| tests/calendar.test.ts | b77c51367cf06c419027c9f4b8b1d257cc5b1a2d11894cceb7d4914c1bad1e82 |
 | tests/browser/calendar-primitives.spec.ts | f7aaceb62c688dd4d9a51e694495e0da398df32c37611592f277b740b43b2f8f |
 | vite.config.ts | e89c2a7ac5c2a5a6d9dd6d1146b0b2412e594a2bfe17b1da4d6a2225dce20565 |
 | package.json | 497003f70adec93d9145a27f1cac13f02a19fa90cb883749818e697838327ca7 |
