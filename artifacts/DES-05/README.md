@@ -31,7 +31,7 @@ rsvg-convert -o /tmp/pocket-quest-log.png artifacts/DES-05/pocket-quest-log.svg
 rsvg-convert -o /tmp/pocket-quest-log-selected.png artifacts/DES-05/pocket-quest-log-selected.svg
 ```
 
-The dated PNGs were rendered locally from the SVGs with rsvg-convert. Review the SVG and render together. Independent visual review remains pending.
+The dated PNGs were rendered locally from the SVGs with rsvg-convert. Review the SVG and render together. Independent visual review is recorded below.
 
 ## Revision evidence
 
@@ -57,8 +57,8 @@ The compatibility derivative at `96420a7` uses explicit SVG attributes in place 
 
 | ID | Severity | Reviewed revision | Evidence | Disposition |
 | --- | --- | --- | --- | --- |
-| DES05-R1 | S2 | `027069f` | Native selected export `78:570` has a broad heading; default `79:2` retains the condensed heading and disabled action. | Historical native-only blocker superseded by DES-12. Repository typography and capture require independent recheck. |
-| DES05-R2 | S3 | `027069f` | Native PNGs and import provenance were absent from the README inventory. | Documentation updated here; independent recheck pending. |
+| DES05-R1 | S2 | `027069f` | Native selected export `78:570` has a broad heading; default `79:2` retains the condensed heading and disabled action. | Historical native-only blocker superseded by DES-12. Repository typography and capture were independently rechecked below. |
+| DES05-R2 | S3 | `027069f` | Native PNGs and import provenance were absent from the README inventory. | Documentation updated and independently verified. |
 
 Reviewer: independent visual and journey agent. Static fixture relationships, timing, learner path, process and portability were inspected. Runtime behavior and learner preference remain unverified. The original reviewer or a documented independent substitute must recheck each finding against the final revision.
 
@@ -91,4 +91,15 @@ git diff --check
 
 The capture uses pinned Karla and Barlow fonts. Both 390 × 844 states retain the situation, question and A/B/C order. The default has no selection and a disabled check; the selected state shows A and enables checking without correctness feedback. The situation slip and step markers support the journal direction. Vertical space remains the principal readability cost. Responsive variants belong to DES-09.
 
-DES05-R1 (S2) concerned the broad heading in historical native selected frame 78:570. Its native-only closure condition is superseded. The repository selected source and browser capture provide the typography evidence for independent recheck. DES05-R2 (S3) inventory was previously verified. Neither finding is closed by the author. The reviewer must verify both source/capture pairs, fixture order, selected and disabled states, time and journey notes, and record the exact revision and disposition. Runtime accessibility and learner preference remain unverified.
+DES05-R1 (S2) concerned the broad heading in historical native selected frame 78:570. Its native-only closure condition is superseded. The repository selected source and browser capture provide the typography evidence for independent recheck. DES05-R2 (S3) inventory was previously verified. The independent disposition is recorded below. Runtime accessibility and learner preference remain unverified.
+
+### Independent repository recheck
+
+Reviewer `/root` independently passed revision `aec8b819a71c048ed3cd0493b46955b1b9d26d65`. The reviewer inspected the selected capture, reproduced both browser captures byte-identically with the documented arguments, and verified the source, fixture, choice order, states and historical record.
+
+| Finding | Disposition | Independent evidence |
+| --- | --- | --- |
+| DES05-R1 (S2) | Closed for repository acceptance | DES-12 supersedes the native-only closure condition. The selected repository SVG and Chromium capture show the intended condensed heading. The historical native export remains unchanged. |
+| DES05-R2 (S3) | Closed | The reviewer verified the source and capture inventory and historical native export provenance. |
+
+The packet-only commit following the reviewed revision records this result. Learner preference, qualified Malay editing and runtime accessibility remain unverified.
