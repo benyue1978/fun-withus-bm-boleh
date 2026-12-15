@@ -9,7 +9,7 @@
   "runId": "not-exposed-by-runtime",
   "scope": "Three Arc 3 Sparks for editions 15–17",
   "schemaVersion": "1.2.0",
-  "status": "agent-review-pending",
+  "status": "agent-reviewed",
   "candidateStatus": "blocked",
   "qualifiedMalayEditor": false,
   "learnerValidation": false,
@@ -188,11 +188,19 @@
     },
     {
       "path": "artifacts/CNT-09/make-manifest.mjs",
-      "sha256": "d3ed5756bdcc15408453461b47c8772e276a5dc68ef702e912823375541d590f"
+      "sha256": "64239f58d977e43f63b40343d58c99117d61f6ef0cfa4f6f3df695df77c1b689"
+    },
+    {
+      "path": "artifacts/CNT-09/review.json",
+      "sha256": "2a018dd391f13057a7a2c27523dfba172779ff002da4860dad9651dc7e6f2c4c"
+    },
+    {
+      "path": "artifacts/CNT-09/verify-review-record.mjs",
+      "sha256": "5e987e737a5b9e78af181e4b2863d63e724cc7f39d2b379107f7d23940fcfee7"
     }
   ],
   "blockers": [
-    "Independent five-lens review pending",
+    "CNT09-R1 contextual language review deferred",
     "Original narrative rights, context and register unreviewed",
     "Qualified Malay-editor review, rights reconciliation and real learner validation remain separate gates"
   ],
@@ -202,6 +210,7 @@
     "node --experimental-strip-types artifacts/CNT-09/verify.mjs --write",
     "node artifacts/CNT-09/make-manifest.mjs",
     "node artifacts/CNT-09/make-manifest.mjs --check",
+    "node artifacts/CNT-09/verify-review-record.mjs",
     "shasum -a 256 -c artifacts/CNT-09/SHA256SUMS"
   ],
   "limits": "The synthetic pack audit is structural only. Lexical sources do not verify narrative naturalness or authorize public release."
