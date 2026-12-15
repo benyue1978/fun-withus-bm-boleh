@@ -14,25 +14,25 @@ for (const [i, row] of copy.entries()) {
   const day = String(Math.floor(i / 5) + 8).padStart(2, "0"), position = String(i % 5 + 1).padStart(2, "0");
   const edition = "edition-" + day, puzzle = edition + "-puzzle-01", step = puzzle + "-step-" + position;
   const data = pin.type === "wikidata";
-  const source = data ? "cnt06-source-" + pin.lexeme.toLowerCase() : "cnt06-source-shellabear-1912-p22";
+  const source = data ? "cnt06-source-" + pin.lexeme.toLowerCase() : "cnt06-source-crawfurd-1852-p200";
   const right = source + "-rights", ev = "cnt06-evidence-" + slug;
-  const locator = data ? pin.sense + ", revision " + pin.revision : "1912 second edition, printed p. 22, PDF p. 38";
-  sources.push({ id: source, title: data ? "Wikidata Lexeme " + pin.lexeme : "W. G. Shellabear, Malay-English Vocabulary, second edition (1912)",
-    creatorAttribution: data ? "Wikidata contributors" : "W. G. Shellabear",
-    publisher: data ? "Wikimedia Foundation" : "Methodist Publishing House, Singapore",
+  const locator = data ? pin.sense + ", revision " + pin.revision : "1852 vol. II, printed p. 200, PDF p. 416";
+  sources.push({ id: source, title: data ? "Wikidata Lexeme " + pin.lexeme : "John Crawfurd, A Grammar and Dictionary of the Malay Language, vol. II (1852)",
+    creatorAttribution: data ? "Wikidata contributors" : "John Crawfurd",
+    publisher: data ? "Wikimedia Foundation" : "Smith, Elder and Co., London",
     canonicalUrl: pin.url, accessDate: pins.accessDate,
-    attributionText: data ? "Wikidata contributors, " + locator : "W. G. Shellabear, Malay-English Vocabulary (1912), p. 22; Internet Archive scan via Wikimedia Commons",
-    usageMode: data ? "CC0 structured Lexeme sense only" : "Historical scan lexical reference; US public-domain designation, other jurisdictions pending",
+    attributionText: data ? "Wikidata contributors, " + locator : "John Crawfurd, A Grammar and Dictionary of the Malay Language (1852), vol. II, p. 200; Internet Archive scan via Wikimedia Commons",
+    usageMode: data ? "CC0 structured Lexeme sense only" : "Historical public-domain work, internal lexical reference only; no scan, transcription or source wording distributed",
     rightsRecordIds: [right] });
   rightsRecords.push({ id: right, subjectType: "sourceRecord", subjectId: source,
-    licenseOrConsent: data ? "Wikidata structured Lexeme data, CC0 1.0" : "Commons PD-1923 designation for United States; jurisdiction review pending",
+    licenseOrConsent: data ? "Wikidata structured Lexeme data, CC0 1.0" : "Original 1852 work: author died 1868; Malaysia Copyright Act 1987 s17(1) life + 50 expired. Commons identifies public-domain status in life + 100 or shorter jurisdictions. Internal learner-projection only for independently authored lexical gloss and examples; scan, transcription and source wording excluded.",
     attribution: data ? "Wikidata contributors; " + pins.wikidataLicenseUrl
-      : "W. G. Shellabear, Malay-English Vocabulary, 2nd ed. (1912), p. 22; " + pin.url,
-    permittedUses: data ? ["structured lexical facts"] : [],
-    status: data ? "eligible" : "pending" });
+      : "John Crawfurd, A Grammar and Dictionary of the Malay Language (1852), vol. II, p. 200; " + pin.url,
+    permittedUses: data ? ["structured lexical facts", "learner-projection"] : ["learner-projection"],
+    status: "eligible" });
   evidenceLinks.push({ id: ev, subjectType: "target", subjectId: id, sourceId: source, locator,
     claim: data ? "Lexical sense reference for " + row.form + ": " + row.gloss + ". Context and register remain unverified."
-      : "The historical entry gives the base noun as a parcel or bundle and the derived bungkuskan as wrapping. Bare-form verb use and modern takeaway context remain unverified." });
+      : "The 1852 English–Malay entry lists bungkus for wrapping or enveloping. Modern takeaway usage and register remain unverified." });
   targets.push({ id, kind: i === 0 ? "expression" : "word", forms: [row.form],
     glosses: [{ locale: "en", text: row.gloss }], register: ["unreviewed"], region: ["unspecified"],
     introducedByStepId: step, evidenceLinkIds: [ev] });
@@ -64,6 +64,8 @@ const forms = [...priorGraphs.flatMap(g => g.targets), ...targets].flatMap(t => 
 if (new Set(forms).size !== 70) throw Error("Duplicate form");
 for (const e of evidenceLinks) if (!ids.has(e.subjectId) || !ids.has(e.sourceId)) throw Error("Bad evidence " + e.id);
 for (const r of rightsRecords) if (!ids.has(r.subjectId)) throw Error("Bad rights " + r.id);
+const historicalRights = rightsRecords.find(r => r.subjectId === "cnt06-source-crawfurd-1852-p200");
+if (!historicalRights?.attribution.includes("John Crawfurd") || !historicalRights.attribution.includes("1852") || !historicalRights.attribution.includes("p. 200")) throw Error("Historical attribution mismatch");
 for (const a of current) if (!ids.has(a.targetId) || ![2, 3].includes(a.linguisticRecordIds.length)
   || ![...a.linguisticRecordIds, ...a.evidenceLinkIds].every(id => ids.has(id))) throw Error("Bad allocation");
 const counts = Object.fromEntries([...new Set(current.map(a => a.editionId))].map(id => [id, current.filter(a => a.editionId === id).length]));

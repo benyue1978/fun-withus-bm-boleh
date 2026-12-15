@@ -26,13 +26,13 @@
   },
   "rights": {
     "wikidata": "CC0 structured Lexeme facts only",
-    "historicalScan": "W. G. Shellabear, Malay-English Vocabulary, second edition, 1912, printed p. 22, PDF p. 38. Commons identifies US public domain under PD-1923. Other jurisdictions require review; rights status pending and permitted uses empty.",
+    "historicalScan": "John Crawfurd, A Grammar and Dictionary of the Malay Language, vol. II (1852), printed p. 200, PDF p. 416. Original work term expired under Malaysia Copyright Act s17(1), author died 1868. Commons identifies life-plus-100-or-shorter public domain. Scoped to lexical reference for internal learner projection; no scan or transcription distributed. Public release requires separate review.",
     "designFixture": "DES-02 PRPM rights unknown and pragmatic claims unverified. No PRPM text copied."
   },
   "blockers": [
     "Independent five-lens review pending",
     "Context, register and region unverified",
-    "Historical scan rights in relevant jurisdictions require review",
+    "Historical source scope and public-release rights require separate review",
     "Historical PRPM rights remain unknown",
     "CNT-07 puzzle, transfer and Spark content and full-pack validation remain outstanding",
     "Qualified Malay-editor review, rights clearance and real learner validation remain separate gates"
@@ -122,7 +122,7 @@
   "outputs": [
     {
       "path": "content/drafts/cnt-06-target-graph.json",
-      "sha256": "be5bb61e8ce9d96a434b99e091059394e091cf4bf11a43529f8ccbeacb2b1399"
+      "sha256": "20fe349f6dd4e4cd0bb3c006dec51311dd6fd8a47e3b5c1a52df610f6582c8c8"
     },
     {
       "path": "artifacts/CNT-06/allocation.json",
@@ -138,7 +138,7 @@
     },
     {
       "path": "artifacts/CNT-06/source-pins.json",
-      "sha256": "cfa195eba2b0fc824cb53923760280788238e357e871e6564f5b951a2288fbbe"
+      "sha256": "995a838a58aabda93a4c93f790557d8b1d6a68edeb74ce57b7ef3352a093186d"
     },
     {
       "path": "artifacts/CNT-06/source-verification.json",
@@ -146,15 +146,15 @@
     },
     {
       "path": "artifacts/CNT-06/build.mjs",
-      "sha256": "48cbcacfd0cd1c128448e9d248b9e9c53ead893d3404b313bab750228645a2c8"
+      "sha256": "aab25f16e8467ec6b04cc4a99986f138ecd728e40816a7b6fd1f36f6770ec1aa"
     },
     {
       "path": "artifacts/CNT-06/verify-sources.py",
-      "sha256": "0a00c0805ce41fd0da34c69b7a00ba9ecd757e4ec3725fc7c4d5a0a7eb095af1"
+      "sha256": "cddb97058cbb8f44a016793bf2fecc2e855b119002a0ce145cd73a0d26261705"
     },
     {
       "path": "artifacts/CNT-06/make-manifest.mjs",
-      "sha256": "57a73fee3e0bc77048ea21676d79527e621150c783d5aa3714712a3472ce5242"
+      "sha256": "163c0b7271d6279903dc2dcd10957affd68cd134eb02e9c1adda9e6c3d8cee63"
     }
   ],
   "verification": [

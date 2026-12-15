@@ -1583,24 +1583,24 @@
       "id": "cnt06-evidence-bungkus",
       "subjectType": "target",
       "subjectId": "lex-bm-bungkus-001",
-      "sourceId": "cnt06-source-shellabear-1912-p22",
-      "locator": "1912 second edition, printed p. 22, PDF p. 38",
-      "claim": "The historical entry gives the base noun as a parcel or bundle and the derived bungkuskan as wrapping. Bare-form verb use and modern takeaway context remain unverified."
+      "sourceId": "cnt06-source-crawfurd-1852-p200",
+      "locator": "1852 vol. II, printed p. 200, PDF p. 416",
+      "claim": "The 1852 English–Malay entry lists bungkus for wrapping or enveloping. Modern takeaway usage and register remain unverified."
     },
     {
       "id": "cnt06-evidence-bungkus-ling-1",
       "subjectType": "linguisticRecord",
       "subjectId": "lex-bm-bungkus-001-ling-1",
-      "sourceId": "cnt06-source-shellabear-1912-p22",
-      "locator": "1912 second edition, printed p. 22, PDF p. 38",
+      "sourceId": "cnt06-source-crawfurd-1852-p200",
+      "locator": "1852 vol. II, printed p. 200, PDF p. 416",
       "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
     },
     {
       "id": "cnt06-evidence-bungkus-ling-2",
       "subjectType": "linguisticRecord",
       "subjectId": "lex-bm-bungkus-001-ling-2",
-      "sourceId": "cnt06-source-shellabear-1912-p22",
-      "locator": "1912 second edition, printed p. 22, PDF p. 38",
+      "sourceId": "cnt06-source-crawfurd-1852-p200",
+      "locator": "1852 vol. II, printed p. 200, PDF p. 416",
       "claim": "Lexical sense reference only. This original example and its context have not been independently verified."
     },
     {
@@ -2422,16 +2422,16 @@
   ],
   "sources": [
     {
-      "id": "cnt06-source-shellabear-1912-p22",
-      "title": "W. G. Shellabear, Malay-English Vocabulary, second edition (1912)",
-      "creatorAttribution": "W. G. Shellabear",
-      "publisher": "Methodist Publishing House, Singapore",
-      "canonicalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Malay-English_vocabulary%3B_containing_over_7000_Malay_words_or_phrases_with_their_English_equivalents_together_with_an_appendix_of_household%2C_nautical_and_medical_terms_%28IA_malayenglishvoca00sheliala%29.pdf#page=38",
+      "id": "cnt06-source-crawfurd-1852-p200",
+      "title": "John Crawfurd, A Grammar and Dictionary of the Malay Language, vol. II (1852)",
+      "creatorAttribution": "John Crawfurd",
+      "publisher": "Smith, Elder and Co., London",
+      "canonicalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/78/A_Grammar_and_Dictionary_of_the_Malay_Language_with_a_Preliminary_Disssertation-_Malay_and_English_and_English_and_Malay_Dictionaries%2C_in_Two_Volumes%2C_Vol._II_%28IA_dli.granth.52857%29.pdf#page=416",
       "accessDate": "2026-12-16",
-      "attributionText": "W. G. Shellabear, Malay-English Vocabulary (1912), p. 22; Internet Archive scan via Wikimedia Commons",
-      "usageMode": "Historical scan lexical reference; US public-domain designation, other jurisdictions pending",
+      "attributionText": "John Crawfurd, A Grammar and Dictionary of the Malay Language (1852), vol. II, p. 200; Internet Archive scan via Wikimedia Commons",
+      "usageMode": "Historical public-domain work, internal lexical reference only; no scan, transcription or source wording distributed",
       "rightsRecordIds": [
-        "cnt06-source-shellabear-1912-p22-rights"
+        "cnt06-source-crawfurd-1852-p200-rights"
       ]
     },
     {
@@ -2879,13 +2879,15 @@
   ],
   "rightsRecords": [
     {
-      "id": "cnt06-source-shellabear-1912-p22-rights",
+      "id": "cnt06-source-crawfurd-1852-p200-rights",
       "subjectType": "sourceRecord",
-      "subjectId": "cnt06-source-shellabear-1912-p22",
-      "licenseOrConsent": "Commons PD-1923 designation for United States; jurisdiction review pending",
-      "attribution": "W. G. Shellabear, Malay-English Vocabulary, 2nd ed. (1912), p. 22; https://upload.wikimedia.org/wikipedia/commons/a/a0/Malay-English_vocabulary%3B_containing_over_7000_Malay_words_or_phrases_with_their_English_equivalents_together_with_an_appendix_of_household%2C_nautical_and_medical_terms_%28IA_malayenglishvoca00sheliala%29.pdf#page=38",
-      "permittedUses": [],
-      "status": "pending"
+      "subjectId": "cnt06-source-crawfurd-1852-p200",
+      "licenseOrConsent": "Original 1852 work: author died 1868; Malaysia Copyright Act 1987 s17(1) life + 50 expired. Commons identifies public-domain status in life + 100 or shorter jurisdictions. Internal learner-projection only for independently authored lexical gloss and examples; scan, transcription and source wording excluded.",
+      "attribution": "John Crawfurd, A Grammar and Dictionary of the Malay Language (1852), vol. II, p. 200; https://upload.wikimedia.org/wikipedia/commons/7/78/A_Grammar_and_Dictionary_of_the_Malay_Language_with_a_Preliminary_Disssertation-_Malay_and_English_and_English_and_Malay_Dictionaries%2C_in_Two_Volumes%2C_Vol._II_%28IA_dli.granth.52857%29.pdf#page=416",
+      "permittedUses": [
+        "learner-projection"
+      ],
+      "status": "eligible"
     },
     {
       "id": "cnt06-source-l585278-rights",
@@ -2894,7 +2896,8 @@
       "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
       "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
       "permittedUses": [
-        "structured lexical facts"
+        "structured lexical facts",
+        "learner-projection"
       ],
       "status": "eligible"
     },
@@ -2905,7 +2908,8 @@
       "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
       "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
       "permittedUses": [
-        "structured lexical facts"
+        "structured lexical facts",
+        "learner-projection"
       ],
       "status": "eligible"
     },
@@ -2916,7 +2920,8 @@
       "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
       "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
       "permittedUses": [
-        "structured lexical facts"
+        "structured lexical facts",
+        "learner-projection"
       ],
       "status": "eligible"
     },
@@ -2927,7 +2932,8 @@
       "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
       "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
       "permittedUses": [
-        "structured lexical facts"
+        "structured lexical facts",
+        "learner-projection"
       ],
       "status": "eligible"
     },
@@ -2938,7 +2944,8 @@
       "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
       "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
       "permittedUses": [
-        "structured lexical facts"
+        "structured lexical facts",
+        "learner-projection"
       ],
       "status": "eligible"
     },
@@ -2949,7 +2956,8 @@
       "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
       "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
       "permittedUses": [
-        "structured lexical facts"
+        "structured lexical facts",
+        "learner-projection"
       ],
       "status": "eligible"
     },
@@ -2960,7 +2968,8 @@
       "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
       "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
       "permittedUses": [
-        "structured lexical facts"
+        "structured lexical facts",
+        "learner-projection"
       ],
       "status": "eligible"
     },
@@ -2971,7 +2980,8 @@
       "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
       "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
       "permittedUses": [
-        "structured lexical facts"
+        "structured lexical facts",
+        "learner-projection"
       ],
       "status": "eligible"
     },
@@ -2982,7 +2992,8 @@
       "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
       "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
       "permittedUses": [
-        "structured lexical facts"
+        "structured lexical facts",
+        "learner-projection"
       ],
       "status": "eligible"
     },
@@ -2993,7 +3004,8 @@
       "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
       "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
       "permittedUses": [
-        "structured lexical facts"
+        "structured lexical facts",
+        "learner-projection"
       ],
       "status": "eligible"
     },
@@ -3004,7 +3016,8 @@
       "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
       "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
       "permittedUses": [
-        "structured lexical facts"
+        "structured lexical facts",
+        "learner-projection"
       ],
       "status": "eligible"
     },
@@ -3015,7 +3028,8 @@
       "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
       "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
       "permittedUses": [
-        "structured lexical facts"
+        "structured lexical facts",
+        "learner-projection"
       ],
       "status": "eligible"
     },
@@ -3026,7 +3040,8 @@
       "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
       "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
       "permittedUses": [
-        "structured lexical facts"
+        "structured lexical facts",
+        "learner-projection"
       ],
       "status": "eligible"
     },
@@ -3037,7 +3052,8 @@
       "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
       "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
       "permittedUses": [
-        "structured lexical facts"
+        "structured lexical facts",
+        "learner-projection"
       ],
       "status": "eligible"
     },
@@ -3048,7 +3064,8 @@
       "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
       "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
       "permittedUses": [
-        "structured lexical facts"
+        "structured lexical facts",
+        "learner-projection"
       ],
       "status": "eligible"
     },
@@ -3059,7 +3076,8 @@
       "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
       "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
       "permittedUses": [
-        "structured lexical facts"
+        "structured lexical facts",
+        "learner-projection"
       ],
       "status": "eligible"
     },
@@ -3070,7 +3088,8 @@
       "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
       "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
       "permittedUses": [
-        "structured lexical facts"
+        "structured lexical facts",
+        "learner-projection"
       ],
       "status": "eligible"
     },
@@ -3081,7 +3100,8 @@
       "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
       "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
       "permittedUses": [
-        "structured lexical facts"
+        "structured lexical facts",
+        "learner-projection"
       ],
       "status": "eligible"
     },
@@ -3092,7 +3112,8 @@
       "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
       "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
       "permittedUses": [
-        "structured lexical facts"
+        "structured lexical facts",
+        "learner-projection"
       ],
       "status": "eligible"
     },
@@ -3103,7 +3124,8 @@
       "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
       "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
       "permittedUses": [
-        "structured lexical facts"
+        "structured lexical facts",
+        "learner-projection"
       ],
       "status": "eligible"
     },
@@ -3114,7 +3136,8 @@
       "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
       "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
       "permittedUses": [
-        "structured lexical facts"
+        "structured lexical facts",
+        "learner-projection"
       ],
       "status": "eligible"
     },
@@ -3125,7 +3148,8 @@
       "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
       "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
       "permittedUses": [
-        "structured lexical facts"
+        "structured lexical facts",
+        "learner-projection"
       ],
       "status": "eligible"
     },
@@ -3136,7 +3160,8 @@
       "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
       "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
       "permittedUses": [
-        "structured lexical facts"
+        "structured lexical facts",
+        "learner-projection"
       ],
       "status": "eligible"
     },
@@ -3147,7 +3172,8 @@
       "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
       "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
       "permittedUses": [
-        "structured lexical facts"
+        "structured lexical facts",
+        "learner-projection"
       ],
       "status": "eligible"
     },
@@ -3158,7 +3184,8 @@
       "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
       "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
       "permittedUses": [
-        "structured lexical facts"
+        "structured lexical facts",
+        "learner-projection"
       ],
       "status": "eligible"
     },
@@ -3169,7 +3196,8 @@
       "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
       "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
       "permittedUses": [
-        "structured lexical facts"
+        "structured lexical facts",
+        "learner-projection"
       ],
       "status": "eligible"
     },
@@ -3180,7 +3208,8 @@
       "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
       "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
       "permittedUses": [
-        "structured lexical facts"
+        "structured lexical facts",
+        "learner-projection"
       ],
       "status": "eligible"
     },
@@ -3191,7 +3220,8 @@
       "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
       "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
       "permittedUses": [
-        "structured lexical facts"
+        "structured lexical facts",
+        "learner-projection"
       ],
       "status": "eligible"
     },
@@ -3202,7 +3232,8 @@
       "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
       "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
       "permittedUses": [
-        "structured lexical facts"
+        "structured lexical facts",
+        "learner-projection"
       ],
       "status": "eligible"
     },
@@ -3213,7 +3244,8 @@
       "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
       "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
       "permittedUses": [
-        "structured lexical facts"
+        "structured lexical facts",
+        "learner-projection"
       ],
       "status": "eligible"
     },
@@ -3224,7 +3256,8 @@
       "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
       "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
       "permittedUses": [
-        "structured lexical facts"
+        "structured lexical facts",
+        "learner-projection"
       ],
       "status": "eligible"
     },
@@ -3235,7 +3268,8 @@
       "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
       "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
       "permittedUses": [
-        "structured lexical facts"
+        "structured lexical facts",
+        "learner-projection"
       ],
       "status": "eligible"
     },
@@ -3246,7 +3280,8 @@
       "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
       "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
       "permittedUses": [
-        "structured lexical facts"
+        "structured lexical facts",
+        "learner-projection"
       ],
       "status": "eligible"
     },
@@ -3257,7 +3292,8 @@
       "licenseOrConsent": "Wikidata structured Lexeme data, CC0 1.0",
       "attribution": "Wikidata contributors; https://www.wikidata.org/wiki/Wikidata:Licensing",
       "permittedUses": [
-        "structured lexical facts"
+        "structured lexical facts",
+        "learner-projection"
       ],
       "status": "eligible"
     }

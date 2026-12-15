@@ -44,7 +44,7 @@ for pin, row in zip(pins["entries"], copy, strict=True):
             scan.flush()
             page = subprocess.check_output(["pdftotext", "-f", str(pin["pdfPage"]), "-l", str(pin["pdfPage"]),
                                             "-layout", scan.name, "-"], text=True)
-        assert "parcel, bundle" in page.lower() and "to wrap up" in page.lower()
+        assert "wrap, to involve, to envelope. bungkus" in page.lower()
         verified.append({"type": "historical-scan", "editionYear": pin["editionYear"],
                          "printedPage": pin["printedPage"], "pdfPage": pin["pdfPage"], "sha256": pin["pdfSha256"]})
     time.sleep(1)

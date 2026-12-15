@@ -4,10 +4,10 @@
   "verified": [
     {
       "type": "historical-scan",
-      "editionYear": 1912,
-      "printedPage": 22,
-      "pdfPage": 38,
-      "sha256": "96a40e882ffb92083a9c6ed2f482a102c53d4d006469032326b04cdf7d9d9815"
+      "editionYear": 1852,
+      "printedPage": 200,
+      "pdfPage": 416,
+      "sha256": "77b7283acffaf7530495adb5eff6d566674e1b16fc5beddb325f5aa1d580c664"
     },
     {
       "type": "wikidata",

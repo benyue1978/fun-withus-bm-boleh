@@ -34,11 +34,11 @@ const manifest = {
     wikidataSenses: 34, historicalScans: 1, arc1TargetsChecked: 35, editions: 7, targetsPerEdition: 5 },
   rights: {
     wikidata: "CC0 structured Lexeme facts only",
-    historicalScan: "W. G. Shellabear, Malay-English Vocabulary, second edition, 1912, printed p. 22, PDF p. 38. Commons identifies US public domain under PD-1923. Other jurisdictions require review; rights status pending and permitted uses empty.",
+    historicalScan: "John Crawfurd, A Grammar and Dictionary of the Malay Language, vol. II (1852), printed p. 200, PDF p. 416. Original work term expired under Malaysia Copyright Act s17(1), author died 1868. Commons identifies life-plus-100-or-shorter public domain. Scoped to lexical reference for internal learner projection; no scan or transcription distributed. Public release requires separate review.",
     designFixture: "DES-02 PRPM rights unknown and pragmatic claims unverified. No PRPM text copied."
   },
   blockers: ["Independent five-lens review pending", "Context, register and region unverified",
-    "Historical scan rights in relevant jurisdictions require review",
+    "Historical source scope and public-release rights require separate review",
     "Historical PRPM rights remain unknown", "CNT-07 puzzle, transfer and Spark content and full-pack validation remain outstanding",
     "Qualified Malay-editor review, rights clearance and real learner validation remain separate gates"],
   dependencies, outputs,
