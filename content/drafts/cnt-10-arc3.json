@@ -2263,7 +2263,7 @@
                 "optionId": "edition-18-puzzle-01-step-01-option-a"
               },
               "decision": "accept",
-              "rationale": "Jawapan ini sepadan dengan maksud yang diminta.",
+              "rationale": "Ayat ini menyatakan hotel sebagai tempat menginap.",
               "feedbackRefId": "edition-18-puzzle-01-step-01-feedback-accept",
               "editorialReviewIds": [
                 "edition-18-puzzle-01-step-01-answer-accept-editorial"
@@ -2276,7 +2276,7 @@
                 "optionId": "edition-18-puzzle-01-step-01-option-b"
               },
               "decision": "reject",
-              "rationale": "Semak maksud dan hubungan dalam situasi sebelum mencuba lagi.",
+              "rationale": "Ayat itu menyebut rumah sebagai tempat menginap.",
               "feedbackRefId": "edition-18-puzzle-01-step-01-feedback-reject",
               "editorialReviewIds": [
                 "edition-18-puzzle-01-step-01-answer-reject-editorial"
@@ -2301,12 +2301,12 @@
             {
               "id": "edition-18-puzzle-01-step-01-feedback-accept",
               "locale": "ms-MY",
-              "text": "Jawapan ini sepadan dengan maksud yang diminta."
+              "text": "Ayat ini menyatakan hotel sebagai tempat menginap."
             },
             {
               "id": "edition-18-puzzle-01-step-01-feedback-reject",
               "locale": "ms-MY",
-              "text": "Semak maksud dan hubungan dalam situasi sebelum mencuba lagi."
+              "text": "Ayat itu menyebut rumah sebagai tempat menginap."
             }
           ]
         },
@@ -2338,7 +2338,7 @@
                 "optionId": "edition-18-puzzle-01-step-02-option-b"
               },
               "decision": "accept",
-              "rationale": "Jawapan ini sepadan dengan maksud yang diminta.",
+              "rationale": "Ayat ini meletakkan penutur di terminal bas.",
               "feedbackRefId": "edition-18-puzzle-01-step-02-feedback-accept",
               "editorialReviewIds": [
                 "edition-18-puzzle-01-step-02-answer-accept-editorial"
@@ -2351,7 +2351,7 @@
                 "optionId": "edition-18-puzzle-01-step-02-option-a"
               },
               "decision": "reject",
-              "rationale": "Semak maksud dan hubungan dalam situasi sebelum mencuba lagi.",
+              "rationale": "Ayat itu meletakkan penutur di dalam bas, bukan di terminal.",
               "feedbackRefId": "edition-18-puzzle-01-step-02-feedback-reject",
               "editorialReviewIds": [
                 "edition-18-puzzle-01-step-02-answer-reject-editorial"
@@ -2376,12 +2376,12 @@
             {
               "id": "edition-18-puzzle-01-step-02-feedback-accept",
               "locale": "ms-MY",
-              "text": "Jawapan ini sepadan dengan maksud yang diminta."
+              "text": "Ayat ini meletakkan penutur di terminal bas."
             },
             {
               "id": "edition-18-puzzle-01-step-02-feedback-reject",
               "locale": "ms-MY",
-              "text": "Semak maksud dan hubungan dalam situasi sebelum mencuba lagi."
+              "text": "Ayat itu meletakkan penutur di dalam bas, bukan di terminal."
             }
           ]
         },
@@ -2413,7 +2413,7 @@
                 "optionId": "edition-18-puzzle-01-step-03-option-a"
               },
               "decision": "accept",
-              "rationale": "Jawapan ini sepadan dengan maksud yang diminta.",
+              "rationale": "Ayat ini menyebut kaunter sebagai tempat bertanya.",
               "feedbackRefId": "edition-18-puzzle-01-step-03-feedback-accept",
               "editorialReviewIds": [
                 "edition-18-puzzle-01-step-03-answer-accept-editorial"
@@ -2426,7 +2426,7 @@
                 "optionId": "edition-18-puzzle-01-step-03-option-b"
               },
               "decision": "reject",
-              "rationale": "Semak maksud dan hubungan dalam situasi sebelum mencuba lagi.",
+              "rationale": "Ayat itu menyebut bilik sebagai tempat bertanya.",
               "feedbackRefId": "edition-18-puzzle-01-step-03-feedback-reject",
               "editorialReviewIds": [
                 "edition-18-puzzle-01-step-03-answer-reject-editorial"
@@ -2451,12 +2451,12 @@
             {
               "id": "edition-18-puzzle-01-step-03-feedback-accept",
               "locale": "ms-MY",
-              "text": "Jawapan ini sepadan dengan maksud yang diminta."
+              "text": "Ayat ini menyebut kaunter sebagai tempat bertanya."
             },
             {
               "id": "edition-18-puzzle-01-step-03-feedback-reject",
               "locale": "ms-MY",
-              "text": "Semak maksud dan hubungan dalam situasi sebelum mencuba lagi."
+              "text": "Ayat itu menyebut bilik sebagai tempat bertanya."
             }
           ]
         },
@@ -2488,7 +2488,7 @@
                 "optionId": "edition-18-puzzle-01-step-04-option-b"
               },
               "decision": "accept",
-              "rationale": "Jawapan ini sepadan dengan maksud yang diminta.",
+              "rationale": "Ayat ini menyebut simpang sebagai tempat membelok.",
               "feedbackRefId": "edition-18-puzzle-01-step-04-feedback-accept",
               "editorialReviewIds": [
                 "edition-18-puzzle-01-step-04-answer-accept-editorial"
@@ -2501,7 +2501,7 @@
                 "optionId": "edition-18-puzzle-01-step-04-option-a"
               },
               "decision": "reject",
-              "rationale": "Semak maksud dan hubungan dalam situasi sebelum mencuba lagi.",
+              "rationale": "Ayat itu menyebut bahagian hadapan hotel sebagai tempat berhenti.",
               "feedbackRefId": "edition-18-puzzle-01-step-04-feedback-reject",
               "editorialReviewIds": [
                 "edition-18-puzzle-01-step-04-answer-reject-editorial"
@@ -2526,12 +2526,12 @@
             {
               "id": "edition-18-puzzle-01-step-04-feedback-accept",
               "locale": "ms-MY",
-              "text": "Jawapan ini sepadan dengan maksud yang diminta."
+              "text": "Ayat ini menyebut simpang sebagai tempat membelok."
             },
             {
               "id": "edition-18-puzzle-01-step-04-feedback-reject",
               "locale": "ms-MY",
-              "text": "Semak maksud dan hubungan dalam situasi sebelum mencuba lagi."
+              "text": "Ayat itu menyebut bahagian hadapan hotel sebagai tempat berhenti."
             }
           ]
         },
@@ -2563,7 +2563,7 @@
                 "optionId": "edition-18-puzzle-01-step-05-option-a"
               },
               "decision": "accept",
-              "rationale": "Jawapan ini sepadan dengan maksud yang diminta.",
+              "rationale": "Peta menunjukkan jalan yang boleh dilihat.",
               "feedbackRefId": "edition-18-puzzle-01-step-05-feedback-accept",
               "editorialReviewIds": [
                 "edition-18-puzzle-01-step-05-answer-accept-editorial"
@@ -2576,7 +2576,7 @@
                 "optionId": "edition-18-puzzle-01-step-05-option-b"
               },
               "decision": "reject",
-              "rationale": "Semak maksud dan hubungan dalam situasi sebelum mencuba lagi.",
+              "rationale": "Tiket ialah bukti perjalanan dan tidak menunjukkan jalan.",
               "feedbackRefId": "edition-18-puzzle-01-step-05-feedback-reject",
               "editorialReviewIds": [
                 "edition-18-puzzle-01-step-05-answer-reject-editorial"
@@ -2601,12 +2601,12 @@
             {
               "id": "edition-18-puzzle-01-step-05-feedback-accept",
               "locale": "ms-MY",
-              "text": "Jawapan ini sepadan dengan maksud yang diminta."
+              "text": "Peta menunjukkan jalan yang boleh dilihat."
             },
             {
               "id": "edition-18-puzzle-01-step-05-feedback-reject",
               "locale": "ms-MY",
-              "text": "Semak maksud dan hubungan dalam situasi sebelum mencuba lagi."
+              "text": "Tiket ialah bukti perjalanan dan tidak menunjukkan jalan."
             }
           ]
         }
@@ -2670,7 +2670,7 @@
                 "meaningId": "edition-19-puzzle-01-step-01-meaning-2"
               },
               "decision": "accept",
-              "rationale": "Jawapan ini sepadan dengan maksud yang diminta.",
+              "rationale": "Lampu ialah alat yang menerangi ruang.",
               "feedbackRefId": "edition-19-puzzle-01-step-01-feedback-accept",
               "editorialReviewIds": [
                 "edition-19-puzzle-01-step-01-answer-accept-editorial"
@@ -2684,7 +2684,7 @@
                 "meaningId": "edition-19-puzzle-01-step-01-meaning-1"
               },
               "decision": "reject",
-              "rationale": "Semak maksud dan hubungan dalam situasi sebelum mencuba lagi.",
+              "rationale": "Tanda yang menyampaikan mesej ialah isyarat.",
               "feedbackRefId": "edition-19-puzzle-01-step-01-feedback-reject",
               "editorialReviewIds": [
                 "edition-19-puzzle-01-step-01-answer-reject-editorial"
@@ -2709,12 +2709,12 @@
             {
               "id": "edition-19-puzzle-01-step-01-feedback-accept",
               "locale": "ms-MY",
-              "text": "Jawapan ini sepadan dengan maksud yang diminta."
+              "text": "Lampu ialah alat yang menerangi ruang."
             },
             {
               "id": "edition-19-puzzle-01-step-01-feedback-reject",
               "locale": "ms-MY",
-              "text": "Semak maksud dan hubungan dalam situasi sebelum mencuba lagi."
+              "text": "Tanda yang menyampaikan mesej ialah isyarat."
             }
           ]
         },
@@ -2751,7 +2751,7 @@
                 "meaningId": "edition-19-puzzle-01-step-02-meaning-1"
               },
               "decision": "accept",
-              "rationale": "Jawapan ini sepadan dengan maksud yang diminta.",
+              "rationale": "Isyarat ialah tanda yang menyampaikan mesej.",
               "feedbackRefId": "edition-19-puzzle-01-step-02-feedback-accept",
               "editorialReviewIds": [
                 "edition-19-puzzle-01-step-02-answer-accept-editorial"
@@ -2765,7 +2765,7 @@
                 "meaningId": "edition-19-puzzle-01-step-02-meaning-2"
               },
               "decision": "reject",
-              "rationale": "Semak maksud dan hubungan dalam situasi sebelum mencuba lagi.",
+              "rationale": "Ukuran jauh antara tempat menerangkan jarak.",
               "feedbackRefId": "edition-19-puzzle-01-step-02-feedback-reject",
               "editorialReviewIds": [
                 "edition-19-puzzle-01-step-02-answer-reject-editorial"
@@ -2790,12 +2790,12 @@
             {
               "id": "edition-19-puzzle-01-step-02-feedback-accept",
               "locale": "ms-MY",
-              "text": "Jawapan ini sepadan dengan maksud yang diminta."
+              "text": "Isyarat ialah tanda yang menyampaikan mesej."
             },
             {
               "id": "edition-19-puzzle-01-step-02-feedback-reject",
               "locale": "ms-MY",
-              "text": "Semak maksud dan hubungan dalam situasi sebelum mencuba lagi."
+              "text": "Ukuran jauh antara tempat menerangkan jarak."
             }
           ]
         },
@@ -2832,7 +2832,7 @@
                 "meaningId": "edition-19-puzzle-01-step-03-meaning-2"
               },
               "decision": "accept",
-              "rationale": "Jawapan ini sepadan dengan maksud yang diminta.",
+              "rationale": "Arah menunjukkan hala yang dituju.",
               "feedbackRefId": "edition-19-puzzle-01-step-03-feedback-accept",
               "editorialReviewIds": [
                 "edition-19-puzzle-01-step-03-answer-accept-editorial"
@@ -2846,7 +2846,7 @@
                 "meaningId": "edition-19-puzzle-01-step-03-meaning-1"
               },
               "decision": "reject",
-              "rationale": "Semak maksud dan hubungan dalam situasi sebelum mencuba lagi.",
+              "rationale": "Tempat menunggu bas tidak menerangkan hala tujuan.",
               "feedbackRefId": "edition-19-puzzle-01-step-03-feedback-reject",
               "editorialReviewIds": [
                 "edition-19-puzzle-01-step-03-answer-reject-editorial"
@@ -2871,12 +2871,12 @@
             {
               "id": "edition-19-puzzle-01-step-03-feedback-accept",
               "locale": "ms-MY",
-              "text": "Jawapan ini sepadan dengan maksud yang diminta."
+              "text": "Arah menunjukkan hala yang dituju."
             },
             {
               "id": "edition-19-puzzle-01-step-03-feedback-reject",
               "locale": "ms-MY",
-              "text": "Semak maksud dan hubungan dalam situasi sebelum mencuba lagi."
+              "text": "Tempat menunggu bas tidak menerangkan hala tujuan."
             }
           ]
         },
@@ -2913,7 +2913,7 @@
                 "meaningId": "edition-19-puzzle-01-step-04-meaning-1"
               },
               "decision": "accept",
-              "rationale": "Jawapan ini sepadan dengan maksud yang diminta.",
+              "rationale": "Jarak mengukur sejauh mana dua tempat terpisah.",
               "feedbackRefId": "edition-19-puzzle-01-step-04-feedback-accept",
               "editorialReviewIds": [
                 "edition-19-puzzle-01-step-04-answer-accept-editorial"
@@ -2927,7 +2927,7 @@
                 "meaningId": "edition-19-puzzle-01-step-04-meaning-2"
               },
               "decision": "reject",
-              "rationale": "Semak maksud dan hubungan dalam situasi sebelum mencuba lagi.",
+              "rationale": "Hala tujuan menerangkan arah, bukan jarak.",
               "feedbackRefId": "edition-19-puzzle-01-step-04-feedback-reject",
               "editorialReviewIds": [
                 "edition-19-puzzle-01-step-04-answer-reject-editorial"
@@ -2952,12 +2952,12 @@
             {
               "id": "edition-19-puzzle-01-step-04-feedback-accept",
               "locale": "ms-MY",
-              "text": "Jawapan ini sepadan dengan maksud yang diminta."
+              "text": "Jarak mengukur sejauh mana dua tempat terpisah."
             },
             {
               "id": "edition-19-puzzle-01-step-04-feedback-reject",
               "locale": "ms-MY",
-              "text": "Semak maksud dan hubungan dalam situasi sebelum mencuba lagi."
+              "text": "Hala tujuan menerangkan arah, bukan jarak."
             }
           ]
         },
@@ -2994,7 +2994,7 @@
                 "meaningId": "edition-19-puzzle-01-step-05-meaning-2"
               },
               "decision": "accept",
-              "rationale": "Jawapan ini sepadan dengan maksud yang diminta.",
+              "rationale": "Tingkat merujuk kepada aras dalam bangunan.",
               "feedbackRefId": "edition-19-puzzle-01-step-05-feedback-accept",
               "editorialReviewIds": [
                 "edition-19-puzzle-01-step-05-answer-accept-editorial"
@@ -3008,7 +3008,7 @@
                 "meaningId": "edition-19-puzzle-01-step-05-meaning-1"
               },
               "decision": "reject",
-              "rationale": "Semak maksud dan hubungan dalam situasi sebelum mencuba lagi.",
+              "rationale": "Jalan menghubungkan tempat dan tidak merujuk kepada aras bangunan.",
               "feedbackRefId": "edition-19-puzzle-01-step-05-feedback-reject",
               "editorialReviewIds": [
                 "edition-19-puzzle-01-step-05-answer-reject-editorial"
@@ -3033,12 +3033,12 @@
             {
               "id": "edition-19-puzzle-01-step-05-feedback-accept",
               "locale": "ms-MY",
-              "text": "Jawapan ini sepadan dengan maksud yang diminta."
+              "text": "Tingkat merujuk kepada aras dalam bangunan."
             },
             {
               "id": "edition-19-puzzle-01-step-05-feedback-reject",
               "locale": "ms-MY",
-              "text": "Semak maksud dan hubungan dalam situasi sebelum mencuba lagi."
+              "text": "Jalan menghubungkan tempat dan tidak merujuk kepada aras bangunan."
             }
           ]
         }
@@ -3108,7 +3108,7 @@
                 ]
               },
               "decision": "accept",
-              "rationale": "Jawapan ini sepadan dengan maksud yang diminta.",
+              "rationale": "Ayat bermula dengan kami, diikuti masuk ke hotel.",
               "feedbackRefId": "edition-20-puzzle-01-step-01-feedback-accept",
               "editorialReviewIds": [
                 "edition-20-puzzle-01-step-01-answer-accept-editorial"
@@ -3126,7 +3126,7 @@
                 ]
               },
               "decision": "reject",
-              "rationale": "Semak maksud dan hubungan dalam situasi sebelum mencuba lagi.",
+              "rationale": "Kata ke perlu hadir sebelum hotel, selepas masuk.",
               "feedbackRefId": "edition-20-puzzle-01-step-01-feedback-reject",
               "editorialReviewIds": [
                 "edition-20-puzzle-01-step-01-answer-reject-editorial"
@@ -3151,12 +3151,12 @@
             {
               "id": "edition-20-puzzle-01-step-01-feedback-accept",
               "locale": "ms-MY",
-              "text": "Jawapan ini sepadan dengan maksud yang diminta."
+              "text": "Ayat bermula dengan kami, diikuti masuk ke hotel."
             },
             {
               "id": "edition-20-puzzle-01-step-01-feedback-reject",
               "locale": "ms-MY",
-              "text": "Semak maksud dan hubungan dalam situasi sebelum mencuba lagi."
+              "text": "Kata ke perlu hadir sebelum hotel, selepas masuk."
             }
           ]
         },
@@ -3199,7 +3199,7 @@
                 ]
               },
               "decision": "accept",
-              "rationale": "Jawapan ini sepadan dengan maksud yang diminta.",
+              "rationale": "Ayat menyebut dia, keluar, kemudian dari rumah.",
               "feedbackRefId": "edition-20-puzzle-01-step-02-feedback-accept",
               "editorialReviewIds": [
                 "edition-20-puzzle-01-step-02-answer-accept-editorial"
@@ -3217,7 +3217,7 @@
                 ]
               },
               "decision": "reject",
-              "rationale": "Semak maksud dan hubungan dalam situasi sebelum mencuba lagi.",
+              "rationale": "Frasa dari rumah mengikuti kata kerja keluar.",
               "feedbackRefId": "edition-20-puzzle-01-step-02-feedback-reject",
               "editorialReviewIds": [
                 "edition-20-puzzle-01-step-02-answer-reject-editorial"
@@ -3242,12 +3242,12 @@
             {
               "id": "edition-20-puzzle-01-step-02-feedback-accept",
               "locale": "ms-MY",
-              "text": "Jawapan ini sepadan dengan maksud yang diminta."
+              "text": "Ayat menyebut dia, keluar, kemudian dari rumah."
             },
             {
               "id": "edition-20-puzzle-01-step-02-feedback-reject",
               "locale": "ms-MY",
-              "text": "Semak maksud dan hubungan dalam situasi sebelum mencuba lagi."
+              "text": "Frasa dari rumah mengikuti kata kerja keluar."
             }
           ]
         },
@@ -3290,7 +3290,7 @@
                 ]
               },
               "decision": "accept",
-              "rationale": "Jawapan ini sepadan dengan maksud yang diminta.",
+              "rationale": "Kata sila mendahului tunggu, diikuti tempat di kaunter.",
               "feedbackRefId": "edition-20-puzzle-01-step-03-feedback-accept",
               "editorialReviewIds": [
                 "edition-20-puzzle-01-step-03-answer-accept-editorial"
@@ -3308,7 +3308,7 @@
                 ]
               },
               "decision": "reject",
-              "rationale": "Semak maksud dan hubungan dalam situasi sebelum mencuba lagi.",
+              "rationale": "Letakkan tunggu selepas sila dan di sebelum kaunter.",
               "feedbackRefId": "edition-20-puzzle-01-step-03-feedback-reject",
               "editorialReviewIds": [
                 "edition-20-puzzle-01-step-03-answer-reject-editorial"
@@ -3333,12 +3333,12 @@
             {
               "id": "edition-20-puzzle-01-step-03-feedback-accept",
               "locale": "ms-MY",
-              "text": "Jawapan ini sepadan dengan maksud yang diminta."
+              "text": "Kata sila mendahului tunggu, diikuti tempat di kaunter."
             },
             {
               "id": "edition-20-puzzle-01-step-03-feedback-reject",
               "locale": "ms-MY",
-              "text": "Semak maksud dan hubungan dalam situasi sebelum mencuba lagi."
+              "text": "Letakkan tunggu selepas sila dan di sebelum kaunter."
             }
           ]
         },
@@ -3386,7 +3386,7 @@
                 ]
               },
               "decision": "accept",
-              "rationale": "Jawapan ini sepadan dengan maksud yang diminta.",
+              "rationale": "Frasa bas itu diikuti sampai di stesen.",
               "feedbackRefId": "edition-20-puzzle-01-step-04-feedback-accept",
               "editorialReviewIds": [
                 "edition-20-puzzle-01-step-04-answer-accept-editorial"
@@ -3405,7 +3405,7 @@
                 ]
               },
               "decision": "reject",
-              "rationale": "Semak maksud dan hubungan dalam situasi sebelum mencuba lagi.",
+              "rationale": "Letakkan itu selepas bas dan di sebelum stesen.",
               "feedbackRefId": "edition-20-puzzle-01-step-04-feedback-reject",
               "editorialReviewIds": [
                 "edition-20-puzzle-01-step-04-answer-reject-editorial"
@@ -3430,12 +3430,12 @@
             {
               "id": "edition-20-puzzle-01-step-04-feedback-accept",
               "locale": "ms-MY",
-              "text": "Jawapan ini sepadan dengan maksud yang diminta."
+              "text": "Frasa bas itu diikuti sampai di stesen."
             },
             {
               "id": "edition-20-puzzle-01-step-04-feedback-reject",
               "locale": "ms-MY",
-              "text": "Semak maksud dan hubungan dalam situasi sebelum mencuba lagi."
+              "text": "Letakkan itu selepas bas dan di sebelum stesen."
             }
           ]
         },
@@ -3483,7 +3483,7 @@
                 ]
               },
               "decision": "accept",
-              "rationale": "Jawapan ini sepadan dengan maksud yang diminta.",
+              "rationale": "Frasa bas itu diikuti lewat hari ini.",
               "feedbackRefId": "edition-20-puzzle-01-step-05-feedback-accept",
               "editorialReviewIds": [
                 "edition-20-puzzle-01-step-05-answer-accept-editorial"
@@ -3502,7 +3502,7 @@
                 ]
               },
               "decision": "reject",
-              "rationale": "Semak maksud dan hubungan dalam situasi sebelum mencuba lagi.",
+              "rationale": "Kata lewat hadir sebelum hari ini.",
               "feedbackRefId": "edition-20-puzzle-01-step-05-feedback-reject",
               "editorialReviewIds": [
                 "edition-20-puzzle-01-step-05-answer-reject-editorial"
@@ -3527,12 +3527,12 @@
             {
               "id": "edition-20-puzzle-01-step-05-feedback-accept",
               "locale": "ms-MY",
-              "text": "Jawapan ini sepadan dengan maksud yang diminta."
+              "text": "Frasa bas itu diikuti lewat hari ini."
             },
             {
               "id": "edition-20-puzzle-01-step-05-feedback-reject",
               "locale": "ms-MY",
-              "text": "Semak maksud dan hubungan dalam situasi sebelum mencuba lagi."
+              "text": "Kata lewat hadir sebelum hari ini."
             }
           ]
         }
@@ -3608,7 +3608,7 @@
                 ]
               },
               "decision": "accept",
-              "rationale": "Jawapan ini sepadan dengan maksud yang diminta.",
+              "rationale": "Ayat tentang kunci sesuai dengan pintu berkunci, manakala ayat kedua meminta pintu ditutup.",
               "feedbackRefId": "edition-21-puzzle-01-step-01-feedback-accept",
               "editorialReviewIds": [
                 "edition-21-puzzle-01-step-01-answer-accept-editorial"
@@ -3630,7 +3630,7 @@
                 ]
               },
               "decision": "reject",
-              "rationale": "Semak maksud dan hubungan dalam situasi sebelum mencuba lagi.",
+              "rationale": "Permintaan menutup pintu tidak sepadan dengan keperluan membuka pintu.",
               "feedbackRefId": "edition-21-puzzle-01-step-01-feedback-reject",
               "editorialReviewIds": [
                 "edition-21-puzzle-01-step-01-answer-reject-editorial"
@@ -3655,12 +3655,12 @@
             {
               "id": "edition-21-puzzle-01-step-01-feedback-accept",
               "locale": "ms-MY",
-              "text": "Jawapan ini sepadan dengan maksud yang diminta."
+              "text": "Ayat tentang kunci sesuai dengan pintu berkunci, manakala ayat kedua meminta pintu ditutup."
             },
             {
               "id": "edition-21-puzzle-01-step-01-feedback-reject",
               "locale": "ms-MY",
-              "text": "Semak maksud dan hubungan dalam situasi sebelum mencuba lagi."
+              "text": "Permintaan menutup pintu tidak sepadan dengan keperluan membuka pintu."
             }
           ]
         },
@@ -3709,7 +3709,7 @@
                 ]
               },
               "decision": "accept",
-              "rationale": "Jawapan ini sepadan dengan maksud yang diminta.",
+              "rationale": "Pertanyaan alamat membantu menentukan tempat surat dihantar.",
               "feedbackRefId": "edition-21-puzzle-01-step-02-feedback-accept",
               "editorialReviewIds": [
                 "edition-21-puzzle-01-step-02-answer-accept-editorial"
@@ -3731,7 +3731,7 @@
                 ]
               },
               "decision": "reject",
-              "rationale": "Semak maksud dan hubungan dalam situasi sebelum mencuba lagi.",
+              "rationale": "Ayat tentang pulang ke rumah tidak meminta alamat penerima.",
               "feedbackRefId": "edition-21-puzzle-01-step-02-feedback-reject",
               "editorialReviewIds": [
                 "edition-21-puzzle-01-step-02-answer-reject-editorial"
@@ -3756,12 +3756,12 @@
             {
               "id": "edition-21-puzzle-01-step-02-feedback-accept",
               "locale": "ms-MY",
-              "text": "Jawapan ini sepadan dengan maksud yang diminta."
+              "text": "Pertanyaan alamat membantu menentukan tempat surat dihantar."
             },
             {
               "id": "edition-21-puzzle-01-step-02-feedback-reject",
               "locale": "ms-MY",
-              "text": "Semak maksud dan hubungan dalam situasi sebelum mencuba lagi."
+              "text": "Ayat tentang pulang ke rumah tidak meminta alamat penerima."
             }
           ]
         },
@@ -3810,7 +3810,7 @@
                 ]
               },
               "decision": "accept",
-              "rationale": "Jawapan ini sepadan dengan maksud yang diminta.",
+              "rationale": "Pertanyaan nombor meminta angka pada tiket dan ayat kedua menunjukkan tiket.",
               "feedbackRefId": "edition-21-puzzle-01-step-03-feedback-accept",
               "editorialReviewIds": [
                 "edition-21-puzzle-01-step-03-answer-accept-editorial"
@@ -3832,7 +3832,7 @@
                 ]
               },
               "decision": "reject",
-              "rationale": "Semak maksud dan hubungan dalam situasi sebelum mencuba lagi.",
+              "rationale": "Menunjukkan tiket tidak menjawab situasi yang meminta angkanya.",
               "feedbackRefId": "edition-21-puzzle-01-step-03-feedback-reject",
               "editorialReviewIds": [
                 "edition-21-puzzle-01-step-03-answer-reject-editorial"
@@ -3857,12 +3857,12 @@
             {
               "id": "edition-21-puzzle-01-step-03-feedback-accept",
               "locale": "ms-MY",
-              "text": "Jawapan ini sepadan dengan maksud yang diminta."
+              "text": "Pertanyaan nombor meminta angka pada tiket dan ayat kedua menunjukkan tiket."
             },
             {
               "id": "edition-21-puzzle-01-step-03-feedback-reject",
               "locale": "ms-MY",
-              "text": "Semak maksud dan hubungan dalam situasi sebelum mencuba lagi."
+              "text": "Menunjukkan tiket tidak menjawab situasi yang meminta angkanya."
             }
           ]
         },
@@ -3911,7 +3911,7 @@
                 ]
               },
               "decision": "accept",
-              "rationale": "Jawapan ini sepadan dengan maksud yang diminta.",
+              "rationale": "Ayat tentang telefon sepadan dengan alat untuk menghubungi orang, manakala peta membantu mencari laluan.",
               "feedbackRefId": "edition-21-puzzle-01-step-04-feedback-accept",
               "editorialReviewIds": [
                 "edition-21-puzzle-01-step-04-answer-accept-editorial"
@@ -3933,7 +3933,7 @@
                 ]
               },
               "decision": "reject",
-              "rationale": "Semak maksud dan hubungan dalam situasi sebelum mencuba lagi.",
+              "rationale": "Peta membantu mencari laluan dan tidak digunakan untuk menghubungi rakan.",
               "feedbackRefId": "edition-21-puzzle-01-step-04-feedback-reject",
               "editorialReviewIds": [
                 "edition-21-puzzle-01-step-04-answer-reject-editorial"
@@ -3958,12 +3958,12 @@
             {
               "id": "edition-21-puzzle-01-step-04-feedback-accept",
               "locale": "ms-MY",
-              "text": "Jawapan ini sepadan dengan maksud yang diminta."
+              "text": "Ayat tentang telefon sepadan dengan alat untuk menghubungi orang, manakala peta membantu mencari laluan."
             },
             {
               "id": "edition-21-puzzle-01-step-04-feedback-reject",
               "locale": "ms-MY",
-              "text": "Semak maksud dan hubungan dalam situasi sebelum mencuba lagi."
+              "text": "Peta membantu mencari laluan dan tidak digunakan untuk menghubungi rakan."
             }
           ]
         },
@@ -4012,7 +4012,7 @@
                 ]
               },
               "decision": "accept",
-              "rationale": "Jawapan ini sepadan dengan maksud yang diminta.",
+              "rationale": "Ayat tentang pejabat sepadan dengan tempat urusan syarikat, manakala stesen ialah tempat menunggu kereta api.",
               "feedbackRefId": "edition-21-puzzle-01-step-05-feedback-accept",
               "editorialReviewIds": [
                 "edition-21-puzzle-01-step-05-answer-accept-editorial"
@@ -4034,7 +4034,7 @@
                 ]
               },
               "decision": "reject",
-              "rationale": "Semak maksud dan hubungan dalam situasi sebelum mencuba lagi.",
+              "rationale": "Ayat tentang stesen tidak menyatakan tempat urusan syarikat.",
               "feedbackRefId": "edition-21-puzzle-01-step-05-feedback-reject",
               "editorialReviewIds": [
                 "edition-21-puzzle-01-step-05-answer-reject-editorial"
@@ -4059,12 +4059,12 @@
             {
               "id": "edition-21-puzzle-01-step-05-feedback-accept",
               "locale": "ms-MY",
-              "text": "Jawapan ini sepadan dengan maksud yang diminta."
+              "text": "Ayat tentang pejabat sepadan dengan tempat urusan syarikat, manakala stesen ialah tempat menunggu kereta api."
             },
             {
               "id": "edition-21-puzzle-01-step-05-feedback-reject",
               "locale": "ms-MY",
-              "text": "Semak maksud dan hubungan dalam situasi sebelum mencuba lagi."
+              "text": "Ayat tentang stesen tidak menyatakan tempat urusan syarikat."
             }
           ]
         }
@@ -4105,8 +4105,8 @@
     {
       "id": "edition-18-review-4",
       "targetId": "lex-bm-simpang-001",
-      "transferContext": "Anda sedang memberi arah kepada rakan. Nyatakan tempat dia perlu membelok.",
-      "answerModel": "Belok kiri di simpang seterusnya.",
+      "transferContext": "Anda melihat sebuah kedai di tempat dua jalan bertemu. Terangkan lokasi kedai itu.",
+      "answerModel": "Kedai itu di simpang jalan.",
       "introducedByEditionId": "edition-18",
       "editorialReviewIds": [
         "edition-18-review-4-editorial"
@@ -4195,8 +4195,8 @@
     {
       "id": "edition-20-review-3",
       "targetId": "lex-bm-tunggu-001",
-      "transferContext": "Anda mahu meminta rakan menunggu bas di stesen. Bina satu permintaan.",
-      "answerModel": "Tolong tunggu bas di stesen.",
+      "transferContext": "Anda tiba di hotel sebelum bilik siap. Terangkan apa yang akan anda lakukan sementara menunggu.",
+      "answerModel": "Saya akan tunggu di lobi sehingga bilik siap.",
       "introducedByEditionId": "edition-20",
       "editorialReviewIds": [
         "edition-20-review-3-editorial"
@@ -4236,7 +4236,7 @@
       "id": "edition-21-review-2",
       "targetId": "lex-bm-alamat-001",
       "transferContext": "Di kaunter, pekerja meminta lokasi tempat tinggal anda. Jawab dengan ayat yang menyebut alamat.",
-      "answerModel": "Saya boleh tulis alamat rumah saya.",
+      "answerModel": "Alamat rumah saya di Jalan Melur.",
       "introducedByEditionId": "edition-21",
       "editorialReviewIds": [
         "edition-21-review-2-editorial"

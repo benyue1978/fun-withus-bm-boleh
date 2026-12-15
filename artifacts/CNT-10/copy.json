@@ -19,8 +19,8 @@
     "hint2": "Bandingkan hotel dengan rumah.",
     "transfer": "Anda perlu bertanya tentang lokasi hotel kepada pemandu. Bina satu soalan.",
     "model": "Di manakah hotel itu?",
-    "acceptReason": "Jawapan ini sepadan dengan maksud yang diminta.",
-    "rejectReason": "Semak maksud dan hubungan dalam situasi sebelum mencuba lagi."
+    "acceptReason": "Ayat ini menyatakan hotel sebagai tempat menginap.",
+    "rejectReason": "Ayat itu menyebut rumah sebagai tempat menginap."
   },
   {
     "form": "terminal",
@@ -42,8 +42,8 @@
     "hint2": "Bezakan tempat berhenti dengan bahagian dalam bas.",
     "transfer": "Anda mahu memberitahu rakan tempat anda akan bertemu sebelum menaiki bas. Bina ayat.",
     "model": "Kita jumpa di terminal bas.",
-    "acceptReason": "Jawapan ini sepadan dengan maksud yang diminta.",
-    "rejectReason": "Semak maksud dan hubungan dalam situasi sebelum mencuba lagi."
+    "acceptReason": "Ayat ini meletakkan penutur di terminal bas.",
+    "rejectReason": "Ayat itu meletakkan penutur di dalam bas, bukan di terminal."
   },
   {
     "form": "kaunter",
@@ -65,8 +65,8 @@
     "hint2": "Bezakan kaunter dengan bilik.",
     "transfer": "Di hotel, anda mahu meminta bantuan di tempat layanan. Bina satu ayat.",
     "model": "Saya perlukan bantuan di kaunter.",
-    "acceptReason": "Jawapan ini sepadan dengan maksud yang diminta.",
-    "rejectReason": "Semak maksud dan hubungan dalam situasi sebelum mencuba lagi."
+    "acceptReason": "Ayat ini menyebut kaunter sebagai tempat bertanya.",
+    "rejectReason": "Ayat itu menyebut bilik sebagai tempat bertanya."
   },
   {
     "form": "simpang",
@@ -86,10 +86,10 @@
     "reject": "Berhenti di hadapan hotel.",
     "hint1": "Cari tempat jalan bertemu.",
     "hint2": "Bandingkan tempat membelok dengan bangunan.",
-    "transfer": "Anda sedang memberi arah kepada rakan. Nyatakan tempat dia perlu membelok.",
-    "model": "Belok kiri di simpang seterusnya.",
-    "acceptReason": "Jawapan ini sepadan dengan maksud yang diminta.",
-    "rejectReason": "Semak maksud dan hubungan dalam situasi sebelum mencuba lagi."
+    "transfer": "Anda melihat sebuah kedai di tempat dua jalan bertemu. Terangkan lokasi kedai itu.",
+    "model": "Kedai itu di simpang jalan.",
+    "acceptReason": "Ayat ini menyebut simpang sebagai tempat membelok.",
+    "rejectReason": "Ayat itu menyebut bahagian hadapan hotel sebagai tempat berhenti."
   },
   {
     "form": "peta",
@@ -111,8 +111,8 @@
     "hint2": "Bezakan peta daripada bukti perjalanan.",
     "transfer": "Anda mahu meminta sesuatu untuk mencari jalan ke stesen. Bina permintaan.",
     "model": "Boleh saya minta peta?",
-    "acceptReason": "Jawapan ini sepadan dengan maksud yang diminta.",
-    "rejectReason": "Semak maksud dan hubungan dalam situasi sebelum mencuba lagi."
+    "acceptReason": "Peta menunjukkan jalan yang boleh dilihat.",
+    "rejectReason": "Tiket ialah bukti perjalanan dan tidak menunjukkan jalan."
   },
   {
     "form": "lampu",
@@ -134,8 +134,8 @@
     "hint2": "Bezakan alat penerang dengan tanda isyarat.",
     "transfer": "Anda masuk ke bilik yang gelap. Minta seseorang menyalakan alat penerang.",
     "model": "Tolong hidupkan lampu.",
-    "acceptReason": "Jawapan ini sepadan dengan maksud yang diminta.",
-    "rejectReason": "Semak maksud dan hubungan dalam situasi sebelum mencuba lagi."
+    "acceptReason": "Lampu ialah alat yang menerangi ruang.",
+    "rejectReason": "Tanda yang menyampaikan mesej ialah isyarat."
   },
   {
     "form": "isyarat",
@@ -157,8 +157,8 @@
     "hint2": "Cari tanda yang membawa mesej.",
     "transfer": "Anda mahu menerangkan tanda yang diberikan sebelum bas bergerak. Bina ayat.",
     "model": "Pemandu memberi isyarat untuk bergerak.",
-    "acceptReason": "Jawapan ini sepadan dengan maksud yang diminta.",
-    "rejectReason": "Semak maksud dan hubungan dalam situasi sebelum mencuba lagi."
+    "acceptReason": "Isyarat ialah tanda yang menyampaikan mesej.",
+    "rejectReason": "Ukuran jauh antara tempat menerangkan jarak."
   },
   {
     "form": "arah",
@@ -180,8 +180,8 @@
     "hint2": "Cari perkataan yang berkaitan dengan hala tujuan.",
     "transfer": "Seorang pelawat bertanya tentang jalan ke terminal. Bina soalan menggunakan arah.",
     "model": "Boleh tunjukkan arah ke terminal?",
-    "acceptReason": "Jawapan ini sepadan dengan maksud yang diminta.",
-    "rejectReason": "Semak maksud dan hubungan dalam situasi sebelum mencuba lagi."
+    "acceptReason": "Arah menunjukkan hala yang dituju.",
+    "rejectReason": "Tempat menunggu bas tidak menerangkan hala tujuan."
   },
   {
     "form": "jarak",
@@ -203,8 +203,8 @@
     "hint2": "Cari ukuran jauh, bukan nama tempat.",
     "transfer": "Anda mahu bertanya sejauh mana hotel dari stesen. Bina soalan.",
     "model": "Berapakah jarak dari stesen ke hotel?",
-    "acceptReason": "Jawapan ini sepadan dengan maksud yang diminta.",
-    "rejectReason": "Semak maksud dan hubungan dalam situasi sebelum mencuba lagi."
+    "acceptReason": "Jarak mengukur sejauh mana dua tempat terpisah.",
+    "rejectReason": "Hala tujuan menerangkan arah, bukan jarak."
   },
   {
     "form": "tingkat",
@@ -226,8 +226,8 @@
     "hint2": "Cari aras seperti tingkat satu atau dua.",
     "transfer": "Anda mahu bertanya lokasi bilik di sebuah bangunan. Bina soalan.",
     "model": "Bilik itu di tingkat berapa?",
-    "acceptReason": "Jawapan ini sepadan dengan maksud yang diminta.",
-    "rejectReason": "Semak maksud dan hubungan dalam situasi sebelum mencuba lagi."
+    "acceptReason": "Tingkat merujuk kepada aras dalam bangunan.",
+    "rejectReason": "Jalan menghubungkan tempat dan tidak merujuk kepada aras bangunan."
   },
   {
     "form": "masuk",
@@ -253,8 +253,8 @@
     "hint2": "Letakkan ke hotel selepas masuk.",
     "transfer": "Anda mahu memberitahu rakan bahawa anda akan memasuki bilik selepas mengetuk pintu.",
     "model": "Saya masuk ke bilik selepas mengetuk pintu.",
-    "acceptReason": "Jawapan ini sepadan dengan maksud yang diminta.",
-    "rejectReason": "Semak maksud dan hubungan dalam situasi sebelum mencuba lagi."
+    "acceptReason": "Ayat bermula dengan kami, diikuti masuk ke hotel.",
+    "rejectReason": "Kata ke perlu hadir sebelum hotel, selepas masuk."
   },
   {
     "form": "keluar",
@@ -280,8 +280,8 @@
     "hint2": "Letakkan dari rumah selepas keluar.",
     "transfer": "Anda mahu memberitahu rakan bahawa anda akan meninggalkan pejabat.",
     "model": "Saya keluar dari pejabat sekarang.",
-    "acceptReason": "Jawapan ini sepadan dengan maksud yang diminta.",
-    "rejectReason": "Semak maksud dan hubungan dalam situasi sebelum mencuba lagi."
+    "acceptReason": "Ayat menyebut dia, keluar, kemudian dari rumah.",
+    "rejectReason": "Frasa dari rumah mengikuti kata kerja keluar."
   },
   {
     "form": "tunggu",
@@ -305,10 +305,10 @@
     ],
     "hint1": "Mulakan dengan kata permintaan sopan.",
     "hint2": "Letakkan di kaunter selepas tunggu.",
-    "transfer": "Anda mahu meminta rakan menunggu bas di stesen. Bina satu permintaan.",
-    "model": "Tolong tunggu bas di stesen.",
-    "acceptReason": "Jawapan ini sepadan dengan maksud yang diminta.",
-    "rejectReason": "Semak maksud dan hubungan dalam situasi sebelum mencuba lagi."
+    "transfer": "Anda tiba di hotel sebelum bilik siap. Terangkan apa yang akan anda lakukan sementara menunggu.",
+    "model": "Saya akan tunggu di lobi sehingga bilik siap.",
+    "acceptReason": "Kata sila mendahului tunggu, diikuti tempat di kaunter.",
+    "rejectReason": "Letakkan tunggu selepas sila dan di sebelum kaunter."
   },
   {
     "form": "sampai",
@@ -335,8 +335,8 @@
     "hint2": "Letakkan di stesen selepas sampai.",
     "transfer": "Anda mahu memberitahu keluarga tentang ketibaan anda di rumah.",
     "model": "Saya sampai di rumah pada waktu malam.",
-    "acceptReason": "Jawapan ini sepadan dengan maksud yang diminta.",
-    "rejectReason": "Semak maksud dan hubungan dalam situasi sebelum mencuba lagi."
+    "acceptReason": "Frasa bas itu diikuti sampai di stesen.",
+    "rejectReason": "Letakkan itu selepas bas dan di sebelum stesen."
   },
   {
     "form": "lewat",
@@ -363,8 +363,8 @@
     "hint2": "Letakkan hari ini selepas lewat.",
     "transfer": "Anda mahu memberitahu rakan bahawa anda akan tiba lewat di hotel.",
     "model": "Saya akan tiba lewat di hotel.",
-    "acceptReason": "Jawapan ini sepadan dengan maksud yang diminta.",
-    "rejectReason": "Semak maksud dan hubungan dalam situasi sebelum mencuba lagi."
+    "acceptReason": "Frasa bas itu diikuti lewat hari ini.",
+    "rejectReason": "Kata lewat hadir sebelum hari ini."
   },
   {
     "form": "kunci",
@@ -392,8 +392,8 @@
     "hint2": "Padankan alat itu dengan pintu yang berkunci.",
     "transfer": "Anda tidak menemui benda untuk membuka rumah. Beritahu ahli keluarga.",
     "model": "Saya tidak jumpa kunci rumah.",
-    "acceptReason": "Jawapan ini sepadan dengan maksud yang diminta.",
-    "rejectReason": "Semak maksud dan hubungan dalam situasi sebelum mencuba lagi."
+    "acceptReason": "Ayat tentang kunci sesuai dengan pintu berkunci, manakala ayat kedua meminta pintu ditutup.",
+    "rejectReason": "Permintaan menutup pintu tidak sepadan dengan keperluan membuka pintu."
   },
   {
     "form": "alamat",
@@ -420,9 +420,9 @@
     "hint1": "Cari maklumat tempat surat dihantar.",
     "hint2": "Padankan pertanyaan alamat dengan penghantaran surat.",
     "transfer": "Di kaunter, pekerja meminta lokasi tempat tinggal anda. Jawab dengan ayat yang menyebut alamat.",
-    "model": "Saya boleh tulis alamat rumah saya.",
-    "acceptReason": "Jawapan ini sepadan dengan maksud yang diminta.",
-    "rejectReason": "Semak maksud dan hubungan dalam situasi sebelum mencuba lagi."
+    "model": "Alamat rumah saya di Jalan Melur.",
+    "acceptReason": "Pertanyaan alamat membantu menentukan tempat surat dihantar.",
+    "rejectReason": "Ayat tentang pulang ke rumah tidak meminta alamat penerima."
   },
   {
     "form": "nombor",
@@ -450,8 +450,8 @@
     "hint2": "Padankan nombor dengan angka pada tiket.",
     "transfer": "Anda melihat bilik hotel dan mahu bertanya angka pengenalannya.",
     "model": "Apakah nombor bilik itu?",
-    "acceptReason": "Jawapan ini sepadan dengan maksud yang diminta.",
-    "rejectReason": "Semak maksud dan hubungan dalam situasi sebelum mencuba lagi."
+    "acceptReason": "Pertanyaan nombor meminta angka pada tiket dan ayat kedua menunjukkan tiket.",
+    "rejectReason": "Menunjukkan tiket tidak menjawab situasi yang meminta angkanya."
   },
   {
     "form": "telefon",
@@ -479,8 +479,8 @@
     "hint2": "Bezakan telefon daripada peta yang menunjukkan jalan.",
     "transfer": "Anda mahu meminjam alat untuk menghubungi keluarga. Bina permintaan.",
     "model": "Boleh saya pinjam telefon?",
-    "acceptReason": "Jawapan ini sepadan dengan maksud yang diminta.",
-    "rejectReason": "Semak maksud dan hubungan dalam situasi sebelum mencuba lagi."
+    "acceptReason": "Ayat tentang telefon sepadan dengan alat untuk menghubungi orang, manakala peta membantu mencari laluan.",
+    "rejectReason": "Peta membantu mencari laluan dan tidak digunakan untuk menghubungi rakan."
   },
   {
     "form": "pejabat",
@@ -508,7 +508,7 @@
     "hint2": "Padankan pejabat dengan tempat bekerja.",
     "transfer": "Anda mahu memberitahu rakan tempat mesyuarat diadakan.",
     "model": "Mesyuarat itu di pejabat.",
-    "acceptReason": "Jawapan ini sepadan dengan maksud yang diminta.",
-    "rejectReason": "Semak maksud dan hubungan dalam situasi sebelum mencuba lagi."
+    "acceptReason": "Ayat tentang pejabat sepadan dengan tempat urusan syarikat, manakala stesen ialah tempat menunggu kereta api.",
+    "rejectReason": "Ayat tentang stesen tidak menyatakan tempat urusan syarikat."
   }
 ]

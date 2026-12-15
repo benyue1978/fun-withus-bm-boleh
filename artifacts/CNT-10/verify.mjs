@@ -13,6 +13,8 @@ const read=p=>JSON.parse(readFileSync(p,"utf8"));
 const sha=b=>createHash("sha256").update(b).digest("hex");
 const draft=read("content/drafts/cnt-10-arc3.json"),allocation=read("artifacts/CNT-10/allocation.json").current;
 const pins=read("artifacts/CNT-10/source-pins.json").wikidata,copy=read("artifacts/CNT-10/copy.json");
+assert.equal(new Set(copy.map(r=>r.acceptReason)).size,20);
+assert.equal(new Set(copy.map(r=>r.rejectReason)).size,20);
 assert.equal(allocation.length,20);assert.equal(draft.targets.length,20);assert.equal(draft.reviewPrompts.length,20);
 for(const [i,a] of allocation.entries()){
  const target=draft.targets.find(t=>t.id===a.targetId),puzzle=draft.puzzleInstances.find(p=>p.id===a.puzzleId);

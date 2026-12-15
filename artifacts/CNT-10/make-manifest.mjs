@@ -53,6 +53,11 @@ const manifest = {
   qualifiedMalayEditor: false, learnerValidation: false,
   counts: { targets: 20, examples: 40, puzzles: 4, steps: 20, transferPrompts: 20, typedRoutes: 40, sourceRecords: 20 },
   dependencies, outputs: outputPaths.map((path) => ({ path, sha256: sha(path) })),
+  reviewFindings: [
+    { id: 'CNT10-R1', severity: 'S2', disposition: reviewed ? 'fixed-verified' : 'fixed-awaiting-independent-recheck', priorRevision: '22d2946e16e0e8b8ec51a2a09128ca53519c54e5', evidence: 'Replaced generic rationale and feedback with specific response contrasts for all 20 steps.' },
+    { id: 'CNT10-R2', severity: 'S2', disposition: reviewed ? 'fixed-verified' : 'fixed-awaiting-independent-recheck', priorRevision: '22d2946e16e0e8b8ec51a2a09128ca53519c54e5', evidence: 'Reauthored junction and waiting transfers as different communicative tasks.' },
+    { id: 'CNT10-R3', severity: 'S2', disposition: reviewed ? 'fixed-verified' : 'fixed-awaiting-independent-recheck', priorRevision: '22d2946e16e0e8b8ec51a2a09128ca53519c54e5', evidence: 'The address model now supplies a fictional address.' },
+  ],
   blockers: ['Original copy, context and register unreviewed by a qualified editor',
     'Qualified Malay-editor review, rights clearance and real learner validation remain separate gates',
     'Complete-pack assembly and CNT-11 Sparks remain outstanding'],
