@@ -4,8 +4,8 @@
   "deviceScaleFactor": 1,
   "sources": {
     "index.html": "1f2484a5abd5036391fac288dac92c0c245b58ed7aa6ab203143d032873e2217",
-    "study.css": "95b624f16b507b58771de7268638edea0313189bae2ad5392aa9d3b33ab67196",
-    "study.js": "e442d7d8dad4a8a3b89b8ab8cc4c1cef06ece78d21522b0ab418935ff801b15c"
+    "study.css": "86daac94b3ef966134ba5f138f6443f6bdbdbf77dc4a6c0e68a615f6a75c6761",
+    "study.js": "35535998c4f4992639b8902e71375300144fa7dbd80dddca3a06d87da2ee5018"
   },
   "keyboard": {
     "tag": "BUTTON",
@@ -133,11 +133,11 @@
         844
       ],
       "capture": "today-320.png",
-      "sha256": "2a028491564936107e3f7355c64d3b47be99089700537f0d39a5aaccd6466942",
+      "sha256": "8cef3f73351a49033fd432c768fdabddb0a742f25d9a5a730326712a76f2f99a",
       "metrics": {
         "scrollWidth": 320,
         "out": [],
-        "pageHeight": 844,
+        "pageHeight": 989,
         "colors": [
           "rgb(17, 47, 55)",
           "rgb(239, 247, 244)",
@@ -199,18 +199,18 @@
         844
       ],
       "capture": "day-30-320.png",
-      "sha256": "e4db9e8abd8585a2e8b71d57c3124b8a4d42a3fdde1b52bbf1d82d8948689bb3",
+      "sha256": "61cae92c39a7ce57f8e1f61c73961552a84a262adecb3d657dc300ca955bf099",
       "metrics": {
         "scrollWidth": 320,
         "out": [],
-        "pageHeight": 844,
+        "pageHeight": 977,
         "colors": [
           "rgb(17, 47, 55)",
           "rgb(239, 247, 244)",
           "rgb(255, 253, 243)",
           "rgb(36, 108, 121)",
           "rgb(17, 47, 55)",
-          "rgb(243, 201, 77)"
+          "rgb(255, 253, 243)"
         ]
       }
     },
@@ -331,7 +331,7 @@
         844
       ],
       "capture": "today-390.png",
-      "sha256": "0f1c67237b502e501bdce000e9ced82b333e4b271471dc3f7f7b3ec8f803f1b1",
+      "sha256": "7aedebd06548c0ed0e8c81b9c681f86ccf2f6e027e05d96447f4f381f2c62151",
       "metrics": {
         "scrollWidth": 390,
         "out": [],
@@ -397,18 +397,18 @@
         844
       ],
       "capture": "day-30-390.png",
-      "sha256": "587f400e49b75fed9b34c87bc962c01d6cbda4053a548b2dacca2a642b305ad9",
+      "sha256": "7f025fcf41c94a2b0c7e65ec7d73f51648c42c5a182d106e1c91fe4f8b95b9c7",
       "metrics": {
         "scrollWidth": 390,
         "out": [],
-        "pageHeight": 844,
+        "pageHeight": 859,
         "colors": [
           "rgb(17, 47, 55)",
           "rgb(239, 247, 244)",
           "rgb(255, 253, 243)",
           "rgb(36, 108, 121)",
           "rgb(17, 47, 55)",
-          "rgb(243, 201, 77)"
+          "rgb(255, 253, 243)"
         ]
       }
     },
@@ -529,7 +529,7 @@
         900
       ],
       "capture": "today-768.png",
-      "sha256": "d6a95e00de1f95fa74998038194d99d14eb4144aa039d5438ada029a2bd82c5e",
+      "sha256": "b36473d7e26e2fa8e3826e5eec3f580e1798d43d3c00d6a76d19e6f8a5e741ed",
       "metrics": {
         "scrollWidth": 768,
         "out": [],
@@ -595,7 +595,7 @@
         900
       ],
       "capture": "day-30-768.png",
-      "sha256": "c8a171a60b454c88f966bf38711c0a5025ac3f0fff05cfcad37ad243c8754680",
+      "sha256": "ffbeeda1c951330c3f0d68a77d36a4806c5915689f2cc022ca9494b67caf8e5b",
       "metrics": {
         "scrollWidth": 768,
         "out": [],
@@ -606,7 +606,7 @@
           "rgb(255, 253, 243)",
           "rgb(36, 108, 121)",
           "rgb(17, 47, 55)",
-          "rgb(243, 201, 77)"
+          "rgb(255, 253, 243)"
         ]
       }
     },
@@ -727,7 +727,7 @@
         900
       ],
       "capture": "today-1440.png",
-      "sha256": "9c3ab450c4c1dda68ebc3d44e33f3506f774740acefe706284299a659ddfea18",
+      "sha256": "af1197ddb3be2dfe3c3a048b2855354fcbbce4a0399ad4f8dc9aa53be2794519",
       "metrics": {
         "scrollWidth": 1440,
         "out": [],
@@ -793,7 +793,7 @@
         900
       ],
       "capture": "day-30-1440.png",
-      "sha256": "5547b8fa0eb2561a5b4239634bf26d31307742888722e3d80c9aa73b9d111002",
+      "sha256": "391c731a67f5f331073e88e5031f66deb8a620dc7daeb04fac1d6702d0ece3c7",
       "metrics": {
         "scrollWidth": 1440,
         "out": [],
@@ -804,7 +804,7 @@
           "rgb(255, 253, 243)",
           "rgb(36, 108, 121)",
           "rgb(17, 47, 55)",
-          "rgb(243, 201, 77)"
+          "rgb(255, 253, 243)"
         ]
       }
     }

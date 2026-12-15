@@ -42,6 +42,12 @@ try {
       });
       if (metrics.scrollWidth > width || metrics.out.length) throw new Error(`Overflow ${state} ${width}: ${JSON.stringify(metrics)}`);
       if (state.startsWith('hint') && !await page.getByRole('button',{name:'Check answer'}).isDisabled()) throw new Error('Check must be disabled');
+      if (state === 'today' || state === 'day-30') {
+        if (!await page.getByRole('region',{name:'Route stops'}).isVisible()) throw new Error('Route stops missing');
+        const action = state === 'today' ? 'Start today’s route' : 'Open edition 30';
+        if (!await page.getByRole('button',{name:action}).isVisible()) throw new Error('Mission action missing');
+        if (state === 'day-30' && !await page.getByRole('button',{name:'Catch up on edition 17'}).isVisible()) throw new Error('Catch-up missing');
+      }
       const name = `${state}-${width}.png`;
       const png = await page.screenshot({fullPage:true});
       await writeFile(new URL(name,output),png);

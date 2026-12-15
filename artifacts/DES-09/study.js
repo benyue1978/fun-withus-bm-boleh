@@ -14,7 +14,30 @@ if (!Object.hasOwn(states,key)) throw new Error('Unknown study state');
 const [title,description,actions] = states[key];
 const active = ['review','zone-due'].includes(key) ? 'Review' : 'Today';
 const study = document.querySelector('#study');
-study.innerHTML = `<header><span class="brand">BM Boleh</span><nav aria-label="Main navigation">${['Today','Route','Review','Pocket'].map(n=>`<span ${n===active?'class="active" aria-current="page"':''}>${n}</span>`).join('')}</nav></header>
+if (key === 'today' || key === 'day-30') {
+  const final = key === 'day-30';
+  const day = final ? 30 : 8;
+  study.innerHTML = `<header><span class="brand">BM Boleh</span><nav aria-label="Main navigation">${['Today','Route','Review','Pocket'].map(n=>`<span ${n==='Today'?'class="active" aria-current="page"':''}>${n}</span>`).join('')}</nav></header>
+  <article class="today-layout"><p class="tag">${final?'30 Jan 2026 · MYT':'Monday · 8 Feb 2027'}</p>
+  <h1>${final?'Edition 30':'A drink for the road'}</h1>
+  <p>Day ${String(day).padStart(2,'0')} / 30 · ${final?'Final stop':'Food &amp; Markets · Kopitiam'}</p>
+  <div class="today-grid"><div class="route-column">
+    <section class="route-track" aria-label="Route stops"><div class="stops">
+      <div><i></i><span>Day ${String(day-1).padStart(2,'0')}</span></div>
+      <div class="current-stop"><i></i><span>Day ${String(day).padStart(2,'0')} · Active</span></div>
+      <div><i></i><span>${final?'Archive':'Day 09'}</span></div>
+    </div></section>
+    <div class="review-summary"><h2>${final?'Catch up remains available':'No reviews due'}</h2>
+      <p>${final?'Edition 17 is your oldest unfinished stop.':'Day 08 transfer practice · next due 9 Feb 2027 at 05:00 MYT'}</p>
+      ${final?'<button>Catch up on edition 17</button>':''}</div>
+  </div>
+  <section class="mission"><p class="tag">TODAY’S MISSION</p>
+    <h2>${final?'Open the final stop':'At the kopitiam counter'}</h2>
+    <p>${final?'Work through edition 30 while older stops remain available.':'Order a drink to take away. Choose the reply that gets it packed for the journey.'}</p>
+    <p class="tag">${final?'Five language choices · then a linked story':'5 quick language choices · then a linked story'}</p>
+    <button class="primary">${final?'Open edition 30':'Start today’s route'}</button>
+  </section></div></article>`;
+} else study.innerHTML = `<header><span class="brand">BM Boleh</span><nav aria-label="Main navigation">${['Today','Route','Review','Pocket'].map(n=>`<span ${n===active?'class="active" aria-current="page"':''}>${n}</span>`).join('')}</nav></header>
 <article><div class="reading"><p class="tag">${key.startsWith('hint')?'Puzzle · Step 1 of 5':'Jalan Kata'}</p><h1>${title}</h1>
 ${key.startsWith('hint')?'<div class="progress" aria-label="Step 1 of 5"><i></i><i></i><i></i><i></i><i></i></div>':''}
 <section><p class="tag">${key.startsWith('hint')?'Kopitiam':'Route update'}</p><p>${description}</p></section>

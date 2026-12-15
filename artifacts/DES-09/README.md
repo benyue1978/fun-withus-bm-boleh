@@ -49,3 +49,13 @@ The capture script starts a loopback-only Python HTTP server on port 18765 and s
 ## Independent review
 
 The accessibility/visual reviewer must inspect the source and captures at all four widths, verify time vectors, clipping, target and focus dimensions, status and reduced-motion evidence, and check contrast against actual colors. Record exact revision, findings, severity, fixes and independent recheck. DES08-R3 is proposed addressed by the revised question typography and reading margins. The author has not closed it. DES-10 owns complete journey wiring and DES-11 owns the final five-lens review.
+
+## DES09-R1 correction for recheck
+
+The independent review at `ad7dcd8d0add19d7ca320858f341d8987998dd11` found
+S2 DES09-R1 because Today and Day 30 showed a generic update card. The
+revised source preserves the route track, active stop, review summary, mission
+and primary action at all four widths. Day 30 remains open alongside the
+separate Edition 17 catch-up action. The capture script now checks the route,
+mission and catch-up controls in addition to bounds. The refreshed captures
+are ready for independent recheck. DES09-R1 remains open until that recheck.
