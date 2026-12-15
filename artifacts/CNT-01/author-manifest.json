@@ -44,8 +44,8 @@
     },
     {
       "path": "content/drafts/cnt-01-target-graph.json",
-      "sha256": "4e0168bbe98e9d4826827d68512e3017a13ba413a00cce4a4c91e51d8d87b934",
-      "revision": "a89457875bab7dc9979b37599391d6c5f3160e58"
+      "sha256": "45146b48e0d468d2f825b6c4b5f850ca34f844bdfa54bfa257b7bd308e1acac7",
+      "revision": "247f41fccc7f051bcd70a19defa93fc3559b635c"
     },
     {
       "path": "artifacts/CNT-01/allocation.json",
@@ -54,8 +54,8 @@
     },
     {
       "path": "artifacts/CNT-01/build.mjs",
-      "sha256": "89a944d9a95fe8b464b5b255f8b5ca2eb3242fd36ce2c5c2a2169054364e23c6",
-      "revision": "a89457875bab7dc9979b37599391d6c5f3160e58"
+      "sha256": "40dd31cb302bfdf18c62443dca05664939f243dc343f6776314b9d2e1599d65b",
+      "revision": "247f41fccc7f051bcd70a19defa93fc3559b635c"
     }
   ],
   "verification": "node artifacts/CNT-01/build.mjs",
