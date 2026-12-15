@@ -140,11 +140,11 @@
   "outputs": [
     {
       "path": "content/drafts/cnt-11-sparks.json",
-      "sha256": "6553b7d2cad9a36996df3fe8da59833239019bbca3e6cb208fca90dd4eb7c667"
+      "sha256": "02b6ceaadd0a03539cab57f2d226d9b58f9f8d5a10fabc8c4fe9eb097c91e0ca"
     },
     {
       "path": "artifacts/CNT-11/copy.json",
-      "sha256": "c6851cbd5aaec681f9a4ee37a37e1907e3197d123bcdb383735257afa99e2945"
+      "sha256": "17b588f1f27c1da166c2a817d07b71ecfbec204f0dd7c6c217e389f6c7cd05c5"
     },
     {
       "path": "artifacts/CNT-11/source-pins.json",
@@ -164,11 +164,11 @@
     },
     {
       "path": "artifacts/CNT-11/graph-report.json",
-      "sha256": "7393351594cf773c32268e513cf519a52b7148d52077490814bc6302ad945d2b"
+      "sha256": "ae41427ea715f4097bbf9bf8d0a0b406f2ebe32cbf35c8101c2ac3dd62e186d5"
     },
     {
       "path": "artifacts/CNT-11/verification.json",
-      "sha256": "4c3deeb6412dd4d759afca58514305495a0b243e8e62ab05f41c7446afb16f92"
+      "sha256": "9eab51ba24be45a1f9b92f5b43fa4bcad6514b2e1fae9ed140a980dfb5308757"
     },
     {
       "path": "artifacts/CNT-11/build.mjs",
