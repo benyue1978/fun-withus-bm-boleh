@@ -9,7 +9,7 @@
   "runId": "not-exposed-by-runtime",
   "scope": "Arc 4 editions 25–28 targets, examples, puzzles and first-transfer prompts",
   "schemaVersion": "1.2.0",
-  "status": "agent-review-pending",
+  "status": "agent-reviewed",
   "candidateStatus": "blocked",
   "qualifiedMalayEditor": false,
   "learnerValidation": false,
@@ -301,10 +301,47 @@
     },
     {
       "path": "artifacts/CNT-14/make-manifest.mjs",
-      "sha256": "fcf61c43482e37cf9405fd1e11f5a7924bb19eb4a1167eb6135a2f50a180be54"
+      "sha256": "fbf80eff82fd8a8e5b7a21b75c3a8300dff11e6e064475dc1ed3e90c1f589461"
+    },
+    {
+      "path": "artifacts/CNT-14/review.json",
+      "sha256": "c83f97bdc26b281eaa83cb9267ccc04c8b32055f1068c88898f6565477768fbc"
+    },
+    {
+      "path": "artifacts/CNT-14/verify-review-record.mjs",
+      "sha256": "81f12c9477bc0e71a16d438ab1adf4090da4d0e9d402b11a7a8e1e71f97b4bd5"
     }
   ],
-  "reviewFindings": [],
+  "reviewFindings": [
+    {
+      "id": "CNT14-R1",
+      "severity": "S2",
+      "disposition": "fixed-verified",
+      "fixReference": "f9d3e2382bd1f1722d1f750d1392f918e80697f7",
+      "evidence": "At f9d3e238 extracted a new git archive, unset Git environment variables, confirmed no Git context, installed frozen dependencies, ran build, source, authorship, typed/render checks and manifest check. Regenerated the manifest byte-identically and verified SHA256SUMS. Also verified history-based checks in a Git checkout."
+    },
+    {
+      "id": "CNT14-R2",
+      "severity": "S2",
+      "disposition": "fixed-verified",
+      "fixReference": "f9d3e2382bd1f1722d1f750d1392f918e80697f7",
+      "evidence": "The transfer now asks staff to show the emergency exit. The model asks where it is and requests help, a distinct task."
+    },
+    {
+      "id": "CNT14-R3",
+      "severity": "S3",
+      "disposition": "fixed-verified",
+      "fixReference": "f9d3e2382bd1f1722d1f750d1392f918e80697f7",
+      "evidence": "The model now says the small bag is needed because the space is narrow."
+    },
+    {
+      "id": "CNT14-R4",
+      "severity": "S3",
+      "disposition": "fixed-verified",
+      "fixReference": "f9d3e2382bd1f1722d1f750d1392f918e80697f7",
+      "evidence": "The model now directly asks where clothing is sold."
+    }
+  ],
   "blockers": [
     "Original copy, context and register unreviewed by a qualified editor",
     "Qualified Malay-editor review, rights clearance and real learner validation remain separate gates",

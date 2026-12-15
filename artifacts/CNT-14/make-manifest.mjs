@@ -70,7 +70,10 @@ const manifest = {
   qualifiedMalayEditor: false, learnerValidation: false,
   counts: { targets: 20, examples: 40, puzzles: 4, steps: 20, transferPrompts: 20, typedRoutes: 40, sourceRecords: 20 },
   dependencies, outputs: outputPaths.map((path) => ({ path, sha256: sha(path) })),
-  reviewFindings: [],
+  reviewFindings: reviewed ? read('artifacts/CNT-14/review.json').findings.map((f) => ({
+    id: f.id, severity: f.severity, disposition: f.disposition === 'fixed' && f.recheck.result === 'verified' ? 'fixed-verified' : f.disposition,
+    fixReference: f.fixReference, evidence: f.recheck.evidence,
+  })) : [],
   blockers: ['Original copy, context and register unreviewed by a qualified editor',
     'Qualified Malay-editor review, rights clearance and real learner validation remain separate gates',
     'Complete-pack assembly and CNT-15 Sparks remain outstanding'],
