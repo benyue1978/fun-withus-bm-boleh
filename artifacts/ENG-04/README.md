@@ -30,3 +30,5 @@ All six verification commands above were rerun after the fix and passed. Browser
 ## Integration with ENG-03
 
 Merged main `7b357854` into this task branch. The backlog retains both ENG-03 and ENG-04, and their live backlog checksum references are refreshed. The integrated tree passed lint, typecheck, unit, content-audit, build and browser-smoke (34 tests). /root independently rechecked the integration record at `fd2fb97efcabeb298261b864bfc6c9b6fc982cfc` and returned PASS. Source and tests were unchanged from `9030182`, the ENG-03 row was preserved, and diff-check and ENG-04 hashes passed. Existing scoped ENG-04 review remains bound to `78633aa8c9ffbfe0f741692974257fb82e0586f9`.
+
+The branch also merged main `23ca0589` to incorporate the accepted design packets. ENG-04 source, tests and hashes are unchanged. All six checks passed again, including 34 browser tests. This merge record awaits independent consistency recheck.
