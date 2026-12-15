@@ -173,3 +173,66 @@ test("conflicting domain IDs are rejected before they enter the journal", async 
   expect(recovery).toEqual({ count: 1, outcome: "persisted", conflict: "ActionConflict", remaining: 0 });
   await second.close();
 });
+
+test("overlapping failures retain previously acknowledged durability", async ({ page }) => {
+  await page.goto(url);
+  await page.waitForFunction(() => !!window.progressHarness);
+  const result = await page.evaluate(async () => {
+    const h = window.progressHarness;
+    await h.open("browser-ack-overlap", ["before-commit", "before-inspect"]);
+    const action = h.attemptAction();
+    await h.repo.stageAction(action);
+    const commits = await Promise.all([h.repo.commitAction(action.id), h.repo.commitAction(action.id)]);
+    await h.open("browser-ack-stage", ["before-journal", "before-inspect"]);
+    await h.repo.stageAction(action); // The injected failure is consumed before the first acknowledgement.
+    const stages = await Promise.all([h.repo.stageAction(action), h.repo.commitAction(action.id)]);
+    return { commits: commits.map(x => x.kind), stages: stages.map(x => x.kind) };
+  });
+  expect(result.commits).toContain("persisted");
+  expect(result.commits).not.toContain("memory-only-pending");
+  expect(result.stages).toEqual(["journaled-pending", "persisted"]);
+});
+
+test("one recovery conflict preserves unrelated journal entries", async ({ page, context }) => {
+  const second = await context.newPage();
+  await Promise.all([page.goto(url), second.goto(url)]);
+  await Promise.all([page.waitForFunction(() => !!window.progressHarness), second.waitForFunction(() => !!window.progressHarness)]);
+  await page.evaluate(async () => {
+    const h = window.progressHarness;
+    await h.open("browser-recovery-conflict", ["before-journal"]);
+    await h.repo.stageAction(h.attemptAction());
+  });
+  await second.evaluate(async () => {
+    const h = window.progressHarness;
+    await h.open("browser-recovery-conflict");
+    const conflicting = h.attemptAction();
+    conflicting.attempt.outcome = "incorrect";
+    await h.repo.stageAction(conflicting);
+    await h.repo.stageAction(h.saveAction());
+  });
+  const result = await page.evaluate(async () => {
+    const h = window.progressHarness;
+    const actions = await h.repo.recoverPendingActions();
+    const conflicts = h.repo.recoveryConflicts();
+    const outcomes = await Promise.all(actions.map(x => h.repo.retryAction(x.id)));
+    let conflict = "";
+    try { await h.repo.retryAction("action-1"); } catch (error) { conflict = (error as Error).name; }
+    return { ids: actions.map(x => x.id), conflicts, outcomes: outcomes.map(x => x.kind), conflict };
+  });
+  expect(result).toEqual({ ids: ["save-1"], conflicts: ["action-1"], outcomes: ["persisted"], conflict: "ActionConflict" });
+  await second.close();
+});
+
+test("acknowledged writes survive a subsequent fault and failed inspection", async ({ page }) => {
+  await page.goto(url);
+  await page.waitForFunction(() => !!window.progressHarness);
+  const result = await page.evaluate(async () => {
+    const h = window.progressHarness;
+    await h.open("browser-ack-fault", ["after-journal", "before-inspect", "after-commit"]);
+    const action = h.attemptAction();
+    const staged = await h.repo.stageAction(action);
+    const committed = await h.repo.commitAction(action.id);
+    return { staged: staged.kind, committed: committed.kind, attempts: (await h.repo.readAttempts("profile-1")).length };
+  });
+  expect(result).toEqual({ staged: "journaled-pending", committed: "persisted", attempts: 1 });
+});

@@ -34,3 +34,11 @@ VS04-R02 (S2) — concurrent staging reserves the action ID before awaiting stor
 VS04-R03 (S3) — staging checks the existing domain record and reserves its typed record ID in a unique journal index within the same transaction. Concurrent tabs with distinct action IDs cannot stage conflicting records under the same domain ID. The browser regression checks both pending and committed collisions and recovery of the valid action. This prevents collisions through the adapter; externally corrupted storage is outside this initial schema contract.
 
 `/root/arc04_review` independently rechecked R01–R03 at `840e3952826cbbd569a2f2c340ad650c2440d309`: pass, eight targeted Chromium tests plus typecheck, lint and diff check. The reviewer also passed merge head `201a974d074930a3dcce89a5a7c7df32ba65b8fc`; only upstream ARC-06 files changed. No blocking findings remain for this task.
+
+## CodeRabbit review dispositions
+
+- Duplicate save: `persisted` confirms the action receipt. If the profile already saved the target, the original saved record and context remain; the duplicate record ID and context do not appear in reads.
+- Overlapping calls: retain the durability observed at entry and acknowledgements received by the current call. A later failed inspection cannot downgrade that confirmed state.
+- Recovery conflict: skip the conflicting entry, retain it in the journal and expose its ID through `recoveryConflicts()`. Other acknowledged actions remain recoverable. The conflicting in-memory payload is preserved for explicit resolution.
+
+Targeted CodeRabbit regressions run with `pnpm exec playwright test tests/browser/progress.spec.ts`, covering overlapping acknowledgements, failed inspection, and recovery with a conflicting local action.

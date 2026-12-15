@@ -3,7 +3,7 @@ import type {
   Attempt, LocalAction, ProgressRepository, SavedTarget, WriteOutcome,
 } from "../domain/progress";
 
-type FaultPoint = "before-journal" | "after-journal" | "before-commit" | "during-commit" | "after-commit";
+type FaultPoint = "before-journal" | "after-journal" | "before-commit" | "before-inspect" | "during-commit" | "after-commit";
 interface Options {
   databaseName?: string;
   /** Adapter-only fault injection for synthetic conformance tests. */
@@ -31,6 +31,7 @@ export class IndexedDBProgressRepository implements ProgressRepository {
   private memory = new Map<string, Entry>();
   private confirmed = new Map<string, Entry>();
   private staging = new Map<string, { entry: Entry; count: number }>();
+  private recoveryConflictIds: string[] = [];
   constructor(private readonly options: Options = {}) {}
 
   private open(): Promise<IDBDatabase> {
@@ -86,6 +87,7 @@ export class IndexedDBProgressRepository implements ProgressRepository {
   }
 
   private async inspect(id: string): Promise<{ receipt?: Receipt; pending?: Entry }> {
+    this.options.fault?.("before-inspect");
     return this.transaction(["receipts", "pendingActions"], "readonly", async tx => ({
       receipt: await request<Receipt | undefined>(tx.objectStore("receipts").get(id)),
       pending: await request<Entry | undefined>(tx.objectStore("pendingActions").get(id)),
@@ -125,6 +127,8 @@ export class IndexedDBProgressRepository implements ProgressRepository {
 
   private async stagePrepared(entry: Entry): Promise<WriteOutcome> {
     const record = entry.action.kind === "record-attempt" ? entry.action.attempt : entry.action.savedTarget;
+    const previouslyDurable = this.confirmed.has(entry.id);
+    let acknowledged: boolean | undefined;
     try {
       this.options.fault?.("before-journal");
       const committed = await this.transaction([...stores], "readwrite", async tx => {
@@ -146,6 +150,7 @@ export class IndexedDBProgressRepository implements ProgressRepository {
         }
         return false;
       });
+      acknowledged = committed;
       this.options.fault?.("after-journal");
       if (committed) {
         this.memory.delete(entry.id); this.confirmed.delete(entry.id);
@@ -154,6 +159,11 @@ export class IndexedDBProgressRepository implements ProgressRepository {
       return this.remember(entry, true);
     } catch (error) {
       if (error instanceof ActionConflict) throw error;
+      if (acknowledged === true) {
+        this.memory.delete(entry.id); this.confirmed.delete(entry.id);
+        return { kind: "persisted", actionId: entry.id };
+      }
+      if (acknowledged === false) return this.remember(entry, true);
       try {
         const state = await this.inspect(entry.id);
         if (state.receipt) {
@@ -168,12 +178,14 @@ export class IndexedDBProgressRepository implements ProgressRepository {
       } catch (inspectionError) {
         if (inspectionError instanceof ActionConflict) throw inspectionError;
       }
-      return this.remember(entry, this.confirmed.has(entry.id));
+      return this.remember(entry, previouslyDurable);
     }
   }
 
   async commitAction(id: string): Promise<WriteOutcome> {
     const known = this.confirmed.get(id) ?? this.memory.get(id);
+    const previouslyDurable = this.confirmed.has(id);
+    let acknowledged = false;
     try {
       this.options.fault?.("before-commit");
       const found = await this.transaction([...stores], "readwrite", async tx => {
@@ -209,6 +221,7 @@ export class IndexedDBProgressRepository implements ProgressRepository {
         await request(journal.delete(id));
         return true;
       });
+      acknowledged = found;
       this.options.fault?.("after-commit");
       if (!found) {
         if (this.memory.has(id)) return this.remember(this.memory.get(id)!, false);
@@ -218,6 +231,10 @@ export class IndexedDBProgressRepository implements ProgressRepository {
       return { kind: "persisted", actionId: id };
     } catch (error) {
       if (error instanceof ActionConflict) throw error;
+      if (acknowledged) {
+        this.memory.delete(id); this.confirmed.delete(id);
+        return { kind: "persisted", actionId: id };
+      }
       if (!known && error instanceof Error && error.message.startsWith("Unknown action ")) throw error;
       try {
         const state = await this.inspect(id);
@@ -233,7 +250,7 @@ export class IndexedDBProgressRepository implements ProgressRepository {
       } catch (inspectionError) {
         if (inspectionError instanceof ActionConflict) throw inspectionError;
       }
-      if (known) return this.remember(known, this.confirmed.has(id));
+      if (known) return this.remember(known, previouslyDurable);
       throw error;
     }
   }
@@ -250,10 +267,24 @@ export class IndexedDBProgressRepository implements ProgressRepository {
   async recoverPendingActions(): Promise<LocalAction[]> {
     return this.transaction(["pendingActions"], "readonly", async tx => {
       const entries = await request<Entry[]>(tx.objectStore("pendingActions").getAll());
-      for (const entry of entries) this.remember(entry, true);
-      return entries.map(entry => entry.action);
+      const recovered: LocalAction[] = [];
+      const conflicts: string[] = [];
+      for (const entry of entries) {
+        try {
+          this.remember(entry, true);
+          recovered.push(entry.action);
+        } catch (error) {
+          if (!(error instanceof ActionConflict)) throw error;
+          conflicts.push(entry.id);
+        }
+      }
+      this.recoveryConflictIds = conflicts;
+      return recovered;
     });
   }
+
+  /** IDs skipped by the most recent recovery because of a local payload conflict. */
+  recoveryConflicts(): string[] { return [...this.recoveryConflictIds]; }
 
   private async write(action: LocalAction): Promise<WriteOutcome> {
     const staged = await this.stageAction(action);

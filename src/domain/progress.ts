@@ -45,6 +45,7 @@ export interface ProgressRepository {
   commitAction(actionId: string): Promise<WriteOutcome>;
   retryAction(actionId: string): Promise<WriteOutcome>;
   recoverPendingActions(): Promise<LocalAction[]>;
+  recoveryConflicts(): string[];
   recordAttempt(action: Extract<LocalAction, { kind: "record-attempt" }>): Promise<WriteOutcome>;
   saveTarget(action: Extract<LocalAction, { kind: "save-target" }>): Promise<WriteOutcome>;
   readAttempts(profileId: string): Promise<Attempt[]>;
