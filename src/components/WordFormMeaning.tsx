@@ -1,6 +1,7 @@
 import { useId, useRef, useState } from "react";
 import { initialAttempt, resumeAttempt, transitionAttempt, type AttemptContext, type AttemptEffect, type AttemptState } from "../domain/puzzle-attempt";
 import type { Attempt } from "../domain/progress";
+import { typedResponseIdentity } from "../domain/response-evaluator";
 import type { SituationPuzzleProps } from "./SituationPuzzle";
 import "./SituationPuzzle.css";
 
@@ -104,9 +105,10 @@ function WordFormSession(props: WordFormMeaningProps) {
       if (effect) {
         const copy = view.feedback.find(m => m.id === effect.result.feedbackRefId);
         if (!copy) throw new Error("Missing feedback");
-        const response = effect.snapshot.response as { meaningId: string };
+        const answerVariantId = typedResponseIdentity(effect.snapshot.response);
+        if (!answerVariantId) throw new Error("Invalid response identity");
         const attempt: Attempt = { id: effect.snapshot.id, profileId: props.profileId ?? "", stepId: context.ref.stepId,
-          contentVersionId: context.ref.pack.contentVersionId, answerVariantId: response.meaningId,
+          contentVersionId: context.ref.pack.contentVersionId, answerVariantId,
           outcome: effect.result.outcome === "accepted" ? "correct" : "incorrect", answeredAt: effect.snapshot.submittedAtUtc,
           snapshot: { prompt: view.prompt + "\n" + view.question + "\n" + view.form.text, options: view.meanings.map(m => m.text), feedback: copy.text } };
         await props.onCheckpoint?.(next.state, attempt);
