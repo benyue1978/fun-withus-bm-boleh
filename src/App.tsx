@@ -2,14 +2,18 @@ import { lazy, Suspense, useCallback, useEffect, useRef, useState } from "react"
 import type { RuntimePack } from "./types";
 import { firstStopAvailable, firstStopReleaseAtUtc } from "./learner/route-release";
 import { JourneyArchive, JourneyTodayDetails } from "./components/JourneyOverview";
-import { loadJourneyOverview } from "./learner/journey-overview";
+import { loadJourneyOverview, type JourneySource } from "./learner/journey-overview";
+import { loadDevPuzzleBundle } from "./learner/dev-projection-cache";
 import { resolveWallTime, TIME_ZONE_RULES_VERSION } from "./domain/calendar";
 import type { DailyJourney } from "./domain/daily-journey";
 
-const JourneyEditionPlayer = import.meta.env.DEV ? lazy(() => import("./components/JourneyEditionPlayer")
-  .then(module => ({ default: module.JourneyEditionPlayer }))) : null;
-const JourneyEditionSpark = import.meta.env.DEV ? lazy(() => import("./components/JourneyEditionSpark")
-  .then(module => ({ default: module.JourneyEditionSpark }))) : null;
+const JourneyEditionPlayer = lazy(() => import("./components/JourneyEditionPlayer")
+  .then(module => ({ default: module.JourneyEditionPlayer })));
+const JourneyEditionSpark = lazy(() => import("./components/JourneyEditionSpark")
+  .then(module => ({ default: module.JourneyEditionSpark })));
+const JourneyDueReview = lazy(() => import("./components/JourneyDueReview")
+  .then(module => ({ default: module.JourneyDueReview })));
+const developmentSource: JourneySource | null = import.meta.env.DEV ? { loadBundle: loadDevPuzzleBundle } : null;
 
 const DevSituationPuzzle = import.meta.env.DEV
   ? lazy(() => import("./components/DevSituationPuzzle").then(module => ({ default: module.DevSituationPuzzle })))
@@ -26,6 +30,7 @@ type AppProps = {
   buildId: string;
   pack: RuntimePack;
   offlineStatus?: string;
+  journeySource?: JourneySource;
 };
 
 type Screen = "today" | "archive" | "puzzle" | "feedback" | "spark" | "review";
@@ -87,7 +92,9 @@ function Today({ available, onStart, onReview }: { available: boolean; onStart: 
   </>;
 }
 
-export function LearnerJourney() {
+export function LearnerJourney({ journeySource }: { journeySource?: JourneySource } = {}) {
+  const source = journeySource ?? developmentSource;
+  const loadBundle = source?.loadBundle;
   const [now, setNow] = useState(() => Date.now());
   const [requested, setRequested] = useState<Screen>(screenAtPath);
   const [selected, setSelected] = useState<string | null>(selectedAtPath);
@@ -95,9 +102,10 @@ export function LearnerJourney() {
   selectedRef.current = selected;
   const [journey, setJourney] = useState<DailyJourney | null>(null);
   const [journeyFailed, setJourneyFailed] = useState(false);
+  const [journeyRetry, setJourneyRetry] = useState(0);
   const [hasFeedback, setHasFeedback] = useState(false);
   const [sparkUnlocked, setSparkUnlocked] = useState(false);
-  const [restoringSpark, setRestoringSpark] = useState(() => screenAtPath() === "spark" && firstStopAvailable(Date.now()));
+  const [restoringSpark, setRestoringSpark] = useState(() => screenAtPath() === "spark" && (!!journeySource || firstStopAvailable(Date.now())));
   const [progressPending, setProgressPending] = useState(false);
   const pendingRef = useRef(false);
   const requestedRef = useRef(requested);
@@ -106,7 +114,8 @@ export function LearnerJourney() {
   const previousScreen = useRef<Screen | null>(null);
   const available = journey ? !!journey.current : firstStopAvailable(now);
   const selectedStop = journey?.stops.find(s => s.id === selected);
-  const blockedSelection = !!selected && !!journey && (!selectedStop || selectedStop.status === "upcoming" || selectedStop.status === "unavailable");
+  const blockedSelection = (!!selected && !!journey && (!selectedStop || selectedStop.status === "upcoming" || selectedStop.status === "unavailable"))
+    || (!!journeySource && !selected && ["puzzle", "feedback", "spark"].includes(requested));
   const screen = requested === "archive" ? "archive"
     : !available || blockedSelection ? "today"
     : requested === "spark" && !sparkUnlocked ? "today"
@@ -123,10 +132,10 @@ export function LearnerJourney() {
   }, []);
 
   useEffect(() => {
-    if (!import.meta.env.DEV) return;
+    if (!loadBundle) return;
     let cancelled = false;
     const refresh = () => {
-      void loadJourneyOverview().then(result => {
+      void loadJourneyOverview(loadBundle).then(result => {
         if (!cancelled) { setJourney(result.journey); setJourneyFailed(false); }
       }).catch(() => { if (!cancelled) setJourneyFailed(true); });
     };
@@ -134,21 +143,21 @@ export function LearnerJourney() {
     window.addEventListener("focus", refresh);
     document.addEventListener("visibilitychange", refresh);
     return () => { cancelled = true; window.removeEventListener("focus", refresh); document.removeEventListener("visibilitychange", refresh); };
-  }, [requested, now]);
+  }, [requested, now, loadBundle, journeyRetry]);
 
   useEffect(() => {
     if (!restoringSpark) return;
     let cancelled = false;
     const restore = async () => {
       let recoverable = false;
-      if (import.meta.env.DEV && selectedRef.current && selectedRef.current !== "edition-01") {
-        const { journey: restored } = await loadJourneyOverview();
+      if (loadBundle && selectedRef.current && (journeySource || selectedRef.current !== "edition-01")) {
+        const { journey: restored } = await loadJourneyOverview(loadBundle);
         recoverable = restored.stops.some(s => s.id === selectedRef.current && s.completedSteps === 5);
       } else if (import.meta.env.DEV) {
         const { hasRecoverableDevSpark } = await import("./components/DevSparkReading");
         recoverable = await hasRecoverableDevSpark();
         if (!recoverable) {
-          const { journey: restored } = await loadJourneyOverview();
+          const { journey: restored } = await loadJourneyOverview(loadBundle!);
           recoverable = restored.stops.some(s => s.id === "edition-01" && s.completedSteps === 5);
         }
       }
@@ -156,7 +165,7 @@ export function LearnerJourney() {
     };
     void restore().catch(() => { if (!cancelled) setRestoringSpark(false); });
     return () => { cancelled = true; };
-  }, [restoringSpark]);
+  }, [restoringSpark, loadBundle, journeySource]);
 
   useEffect(() => {
     const onPop = () => {
@@ -189,21 +198,32 @@ export function LearnerJourney() {
   }, [now, journey]);
 
   useEffect(() => {
-    if (!restoringSpark && requested !== screen) navigate(screen, true);
+    if (!(journeySource && !journey) && !restoringSpark && requested !== screen) navigate(screen, true);
     if (previousScreen.current !== null && previousScreen.current !== screen)
       headingContainer.current?.querySelector<HTMLElement>("h1")?.focus();
     previousScreen.current = screen;
-  }, [requested, screen, navigate, restoringSpark]);
+  }, [requested, screen, navigate, restoringSpark, journeySource, journey]);
 
   const setPending = useCallback((pending: boolean) => { pendingRef.current = pending; setProgressPending(pending); }, []);
   const goToday = () => { if (pendingRef.current) return; setHasFeedback(false); setSparkUnlocked(false); navigate("today"); };
   const selectEdition = (id: string) => {
     if (pendingRef.current) return;
     setHasFeedback(false); setSparkUnlocked(false);
-    navigate("puzzle", false, id === "edition-01" ? null : id);
+    navigate("puzzle", false, !journeySource && id === "edition-01" ? null : id);
+  };
+  const readStory = (id: string) => {
+    if (pendingRef.current) return;
+    setHasFeedback(false); setSparkUnlocked(true);
+    navigate("spark", false, !journeySource && id === "edition-01" ? null : id);
   };
   const showFeedback = () => { setHasFeedback(true); navigate("feedback", true); };
   const resumePuzzle = () => { setHasFeedback(false); navigate("puzzle", true); };
+
+  if (journeySource && !journey) return <div className="learner-app"><main className="learner-main">
+    {journeyFailed ? <><h1>Route unavailable</h1><p role="alert">The route could not be loaded. Your local progress is preserved.</p>
+      <button onClick={() => { setJourneyFailed(false); setJourneyRetry(n => n + 1); }}>Try again</button></>
+      : <p role="status">Loading route…</p>}
+  </main></div>;
 
   return <div className="learner-app">
     <header className="learner-header">
@@ -219,17 +239,18 @@ export function LearnerJourney() {
     </header>
     <main className="learner-main" ref={headingContainer}>
       {restoringSpark && <p role="status">Checking for a pending Spark change…</p>}
-      {!restoringSpark && screen === "today" && (journey?.current && (journey.current.ordinal > 1 || journey.packComplete
-        || journey.current.status === "complete" || journey.current.status === "revised" || journey.current.status === "unavailable")
-        ? <JourneyTodayDetails journey={journey} onSelect={selectEdition} onReview={() => navigate("review")} />
+      {!restoringSpark && screen === "today" && (journey && (journeySource || (journey.current && (journey.current.ordinal > 1 || journey.packComplete
+        || journey.current.status === "complete" || journey.current.status === "revised" || journey.current.status === "unavailable")))
+        ? <JourneyTodayDetails journey={journey} onSelect={selectEdition} onReadStory={readStory} onReview={() => navigate("review")} />
         : <Today available={available} onStart={() => { setHasFeedback(false); navigate("puzzle", false, null); }} onReview={() => navigate("review")} />)}
-      {screen === "archive" && (journey ? <JourneyArchive journey={journey} onSelect={selectEdition} onToday={goToday} />
+      {screen === "archive" && (journey ? <JourneyArchive journey={journey} onSelect={selectEdition} onReadStory={readStory} onToday={goToday} />
         : journeyFailed || !import.meta.env.DEV ? <section><h1>Archive unavailable</h1>
           <p role="alert">Connect an accepted content pack to view the archive.</p><button onClick={goToday}>Back to today</button></section>
         : <p role="status">Loading archive…</p>)}
       {(screen === "puzzle" || screen === "feedback") && (
-        selected && JourneyEditionPlayer ? <Suspense fallback={<p role="status">Loading puzzle…</p>}>
-          {!journey ? <p role="status">Checking stop availability…</p> : <JourneyEditionPlayer key={selected} editionId={selected}
+        selected && loadBundle ? <Suspense fallback={<p role="status">Loading puzzle…</p>}>
+          {!journey ? journeyFailed ? <section><h1>Content unavailable</h1><p role="alert">Reconnect to load this stop.</p>
+            <button onClick={goToday}>Return to route</button></section> : <p role="status">Checking stop availability…</p> : <JourneyEditionPlayer key={selected} editionId={selected} loadBundle={loadBundle}
             onFeedback={showFeedback} onResume={resumePuzzle} onPendingChange={setPending} onExit={goToday}
             onContinue={() => { setHasFeedback(false); setSparkUnlocked(true); navigate("spark", true); }} />}
         </Suspense> : DevSituationPuzzle ? <Suspense fallback={<p role="status">Loading puzzle…</p>}>
@@ -241,21 +262,24 @@ export function LearnerJourney() {
           <button onClick={goToday}>Return to route</button>
         </section>
       )}
-      {screen === "spark" && (selected && JourneyEditionSpark ? <Suspense fallback={<p role="status">Loading Spark…</p>}>
-        <JourneyEditionSpark key={selected} editionId={selected} onExit={goToday} onPendingChange={setPending} />
+      {screen === "spark" && (selected && loadBundle ? <Suspense fallback={<p role="status">Loading Spark…</p>}>
+        <JourneyEditionSpark key={selected} editionId={selected} loadBundle={loadBundle} onExit={goToday} onPendingChange={setPending} />
       </Suspense> : DevSparkReading ? <Suspense fallback={<p role="status">Loading Spark…</p>}>
         <DevSparkReading onFinish={goToday} onExit={goToday} onPendingChange={setPending} />
       </Suspense> : <p role="alert">This story is unavailable. Return to today to continue.</p>)}
-      {screen === "review" && (DevDueReview ? <Suspense fallback={<p role="status">Loading review…</p>}>
+      {screen === "review" && (journeySource ? <Suspense fallback={<p role="status">Loading review…</p>}>
+        <JourneyDueReview loadBundle={journeySource.loadBundle} onExit={goToday} onPendingChange={setPending} />
+      </Suspense> : DevDueReview ? <Suspense fallback={<p role="status">Loading review…</p>}>
         <DevDueReview onExit={goToday} onPendingChange={setPending} />
       </Suspense> : <p role="alert">Review is unavailable until an accepted content pack is connected.</p>)}
     </main>
   </div>;
 }
 
-export function App({ buildId, pack, offlineStatus }: AppProps) {
-  if (window.location.pathname === learnPath || window.location.pathname.startsWith(learnPath + "/"))
-    return <LearnerJourney />;
+export function App({ buildId, pack, offlineStatus, journeySource }: AppProps) {
+  const pathname = window.location.pathname;
+  if ((journeySource && pathname === basePath) || pathname === learnPath || pathname.startsWith(learnPath + "/"))
+    return <LearnerJourney journeySource={journeySource} />;
 
   return <main className="smoke-shell">
     <h1>BM Boleh PWA scaffold</h1>

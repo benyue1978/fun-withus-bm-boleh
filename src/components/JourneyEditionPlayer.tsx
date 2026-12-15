@@ -1,18 +1,19 @@
 import { useEffect, useState } from "react";
-import { initialAttempt, openAttemptContext, resumeAttempt, type AttemptState } from "../domain/puzzle-attempt";
+import { initialAttempt, openAttemptContext, resumeAttempt, type AttemptEffect, type AttemptState } from "../domain/puzzle-attempt";
 import type { PuzzleSession } from "../domain/puzzle-progress";
-import { loadDevPuzzleBundle } from "../learner/dev-projection-cache";
+import type { JourneyBundleLoader } from "../learner/journey-overview";
 import { PuzzleSessionStore, puzzleProfileId } from "../learner/puzzle-session";
 import { reviewSessionStore, type ReviewSourceProjection } from "../learner/review-session";
 import { SituationPuzzle } from "./SituationPuzzle";
 import { WordFormMeaning } from "./WordFormMeaning";
+import { SentenceOrderingPuzzle } from "./SentenceOrderingPuzzle";
 
 type Projection = { editions: { id: string; puzzleInstanceId: string }[];
   puzzles: { id: string; editionId: string; templateRef: { id: string }; steps: { id: string }[] }[] };
 
 /** Selected-edition controller. All writes use the same pinned attempt and review stores. */
-export function JourneyEditionPlayer({ editionId, onFeedback, onResume, onContinue, onExit, onPendingChange }: {
-  editionId: string; onFeedback: () => void; onResume: () => void; onContinue: () => void;
+export function JourneyEditionPlayer({ editionId, loadBundle, onFeedback, onResume, onContinue, onExit, onPendingChange }: {
+  editionId: string; loadBundle: JourneyBundleLoader; onFeedback: () => void; onResume: () => void; onContinue: () => void;
   onExit: () => void; onPendingChange: (pending: boolean) => void;
 }) {
   const [store] = useState(() => new PuzzleSessionStore());
@@ -25,7 +26,7 @@ export function JourneyEditionPlayer({ editionId, onFeedback, onResume, onContin
   useEffect(() => {
     let cancelled = false;
     const load = async () => {
-      const pair = await loadDevPuzzleBundle();
+      const pair = await loadBundle();
       const p = pair.projection as Projection;
       const edition = p.editions.find(e => e.id === editionId);
       const puzzle = p.puzzles.find(x => x.id === edition?.puzzleInstanceId && x.editionId === editionId);
@@ -46,7 +47,7 @@ export function JourneyEditionPlayer({ editionId, onFeedback, onResume, onContin
     };
     void load().catch(() => { if (!cancelled) setFailed(true); });
     return () => { cancelled = true; };
-  }, [editionId, store, reload]);
+  }, [editionId, loadBundle, store, reload]);
   useEffect(() => {
     const warn = (event: BeforeUnloadEvent) => {
       if (store.hasPending() || reviewSessionStore.hasPending()) { event.preventDefault(); event.returnValue = ""; }
@@ -54,12 +55,13 @@ export function JourneyEditionPlayer({ editionId, onFeedback, onResume, onContin
     window.addEventListener("beforeunload", warn);
     return () => window.removeEventListener("beforeunload", warn);
   }, [store]);
+  const ordering = data?.template === "sentence-ordering.v1";
   const Component = data?.template === "situation-register.v1" ? SituationPuzzle
     : data?.template === "word-form-meaning.v1" ? WordFormMeaning : null;
-  if (failed || (data && !Component)) return <section><h1>Content unavailable</h1>
+  if (failed || (data && !Component && !ordering)) return <section><h1>Content unavailable</h1>
     <p role="alert">This stop cannot be opened with the available content. Your earlier progress is preserved.</p>
     <button onClick={onExit}>Return to route</button></section>;
-  if (!data || !Component) return <p role="status">Loading stop…</p>;
+  if (!data || (!Component && !ordering)) return <p role="status">Loading stop…</p>;
   if (revised) return <section><h1>New content version</h1><p role="status">Earlier progress is preserved for its original version.</p>
     <button onClick={() => setRevised(false)}>Start new version</button><button onClick={onExit}>Return to route</button></section>;
   const context = openAttemptContext(data.manifest, data.projection, data.puzzleId, data.steps[step]);
@@ -67,18 +69,50 @@ export function JourneyEditionPlayer({ editionId, onFeedback, onResume, onContin
     onPendingChange(true);
     try { await store.save(state, attempt); } finally { onPendingChange(store.hasPending() || reviewSessionStore.hasPending()); }
   };
+  const schedule = async (effect: Extract<AttemptEffect, { kind: "record-attempt" }>) => {
+    if (effect.result.outcome !== "accepted") return;
+    onPendingChange(true);
+    try { await reviewSessionStore.schedulePrimary(data.projection as ReviewSourceProjection,
+      data.puzzleId, effect.snapshot.ref.stepId, store.get(effect.snapshot.ref)); }
+    finally { onPendingChange(store.hasPending() || reviewSessionStore.hasPending()); }
+  };
+  if (ordering) return <SentenceOrderingPuzzle context={context} projection={data.projection}
+    savedAttempt={session?.state.ref.stepId === context?.ref.stepId ? session?.state : undefined}
+    createSubmission={() => ({ id: "attempt-" + crypto.randomUUID(), submittedAtUtc: new Date().toISOString() })}
+    onCheckpoint={async (state, effect) => {
+      type OrderData = { puzzles: { id: string; prompt: string; steps: { id: string; prompt: string;
+        interaction: { items: { text: string }[] }; feedbackMessages: { id: string; text: string }[] }[] }[] };
+      let attempt: Parameters<PuzzleSessionStore["save"]>[1] = null;
+      if (effect) {
+        const puzzle = (data.projection as OrderData).puzzles.find(p => p.id === data.puzzleId);
+        const current = puzzle?.steps.find(s => s.id === state.ref.stepId);
+        const feedback = current?.feedbackMessages.find(f => f.id === effect.result.feedbackRefId);
+        if (!puzzle || !current || !feedback) throw new Error("Feedback unavailable");
+        attempt = { id: effect.snapshot.id, profileId: puzzleProfileId, stepId: state.ref.stepId,
+          contentVersionId: state.ref.pack.contentVersionId, answerVariantId: effect.answerVariantId,
+          outcome: effect.result.outcome === "accepted" ? "correct" : "incorrect", answeredAt: effect.snapshot.submittedAtUtc,
+          snapshot: { prompt: puzzle.prompt + "\n" + current.prompt, options: current.interaction.items.map(i => i.text), feedback: feedback.text } };
+      }
+      await checkpoint(state, attempt);
+      if (effect) await schedule(effect);
+      // The renderer's continuation is synchronous. Confirm the next checkpoint
+      // before allowing it to navigate, so a failed write can be retried in place.
+      if (state.phase === "debrief-or-exit" && step < data.steps.length - 1) {
+        const next = openAttemptContext(data.manifest, data.projection, data.puzzleId, data.steps[step + 1]);
+        if (!next) throw new Error("Next step unavailable");
+        await checkpoint(initialAttempt(next), null);
+      }
+    }}
+    onContinue={() => {
+      if (step === data.steps.length - 1) onContinue();
+      else { setSession(null); setStep(step + 1); onResume(); }
+    }} onExit={onExit} />;
+  if (!Component) return null;
   return <Component context={context} projection={data.projection} profileId={puzzleProfileId}
     savedAttempt={session?.state.ref.stepId === context?.ref.stepId ? session?.state : undefined}
     createSubmission={() => ({ id: "attempt-" + crypto.randomUUID(), submittedAtUtc: new Date().toISOString() })}
     onCheckpoint={checkpoint} onReload={() => { setData(null); setFailed(false); setSession(null); setStep(0); setReload(n => n + 1); }}
-    onRecordAttempt={async effect => {
-      if (effect.result.outcome === "accepted") {
-        onPendingChange(true);
-        try { await reviewSessionStore.schedulePrimary(data.projection as ReviewSourceProjection,
-          data.puzzleId, effect.snapshot.ref.stepId, store.get(effect.snapshot.ref)); }
-        finally { onPendingChange(store.hasPending() || reviewSessionStore.hasPending()); }
-      }
-    }}
+    onRecordAttempt={schedule}
     onFeedback={onFeedback} onRetry={onResume}
     onContinue={async () => {
       if (step === data.steps.length - 1) { onContinue(); return; }

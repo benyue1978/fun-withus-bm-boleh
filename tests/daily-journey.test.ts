@@ -58,6 +58,8 @@ describe("daily journey", () => {
   it("preserves old-version progress and rejects missing content", () => {
     const progress = completedProgress([1]);
     progress.sessions[0].state.ref.pack.checksum = "0".repeat(64);
+    expect(at("2027-02-01T00:00:00Z", progress).current?.status).toBe("unavailable");
+    progress.sessions[0].state.ref.pack.contentVersionId = "older-version";
     expect(at("2027-02-01T00:00:00Z", progress).current?.status).toBe("revised");
     const broken = { ...projection, puzzles: projection.puzzles.slice(1) };
     expect(deriveDailyJourney(broken, empty(), "2027-02-01T00:00:00Z", "2027-02-01T00:00:00Z").current?.status).toBe("unavailable");

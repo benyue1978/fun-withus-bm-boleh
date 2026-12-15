@@ -1,14 +1,16 @@
 import { IndexedDBProgressRepository } from "../adapters/indexeddb-progress";
 import { deriveDailyJourney, type DailyJourney, type JourneyProjection } from "../domain/daily-journey";
 import { listDueReviews } from "../domain/review-scheduling";
-import { loadDevPuzzleBundle } from "./dev-projection-cache";
 import { puzzleProfileId } from "./puzzle-session";
 import { reviewSessionStore } from "./review-session";
 
+/** The caller supplies a validated matching projection and evaluator manifest. */
+export type JourneyBundleLoader = () => Promise<{ projection: unknown; manifest: unknown }>;
+export interface JourneySource { loadBundle: JourneyBundleLoader }
+
 /** Read a verified projection and one local progress snapshot for route presentation. */
-export async function loadJourneyOverview(): Promise<{ journey: DailyJourney; projection: JourneyProjection }> {
-  if (!import.meta.env.DEV) throw new Error("No accepted journey pack is connected.");
-  const { projection } = await loadDevPuzzleBundle();
+export async function loadJourneyOverview(loadBundle: JourneyBundleLoader): Promise<{ journey: DailyJourney; projection: JourneyProjection }> {
+  const { projection } = await loadBundle();
   const repo = new IndexedDBProgressRepository();
   try {
     const { clock, heads } = await reviewSessionStore.load();

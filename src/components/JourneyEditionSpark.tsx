@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useState } from "react";
 import { IndexedDBProgressRepository } from "../adapters/indexeddb-progress";
 import { EditionOpenStore } from "../learner/edition-open";
-import { loadDevPuzzleBundle } from "../learner/dev-projection-cache";
+import type { JourneyBundleLoader } from "../learner/journey-overview";
 import type { EditionOpen } from "../domain/edition-progress";
 import { SparkReading } from "./SparkReading";
 
@@ -10,8 +10,8 @@ type Projection = { editions: { id: string; puzzleInstanceId: string; sparkId: s
   sparks: { id: string; highlightRefIds: string[] }[]; highlightRefs: { id: string; targetId: string; sparkId: string }[] };
 
 /** Connect the selected edition's linked story to the verified opening store. */
-export function JourneyEditionSpark({ editionId, onExit, onPendingChange }: {
-  editionId: string; onExit: () => void; onPendingChange: (pending: boolean) => void;
+export function JourneyEditionSpark({ editionId, loadBundle, onExit, onPendingChange }: {
+  editionId: string; loadBundle: JourneyBundleLoader; onExit: () => void; onPendingChange: (pending: boolean) => void;
 }) {
   const [repo] = useState(() => new IndexedDBProgressRepository());
   const [store] = useState(() => new EditionOpenStore(repo));
@@ -19,7 +19,7 @@ export function JourneyEditionSpark({ editionId, onExit, onPendingChange }: {
   const [failed, setFailed] = useState(false);
   useEffect(() => {
     let cancelled = false;
-    void loadDevPuzzleBundle().then(({ projection }) => {
+    void loadBundle().then(({ projection }) => {
       const p = projection as Projection;
       const edition = p.editions.find(e => e.id === editionId);
       const puzzle = p.puzzles.find(x => x.id === edition?.puzzleInstanceId);
@@ -30,7 +30,7 @@ export function JourneyEditionSpark({ editionId, onExit, onPendingChange }: {
       if (!cancelled) setData({ projection, targetId: ref.targetId });
     }).catch(() => { if (!cancelled) setFailed(true); });
     return () => { cancelled = true; void repo.close(); };
-  }, [editionId, repo]);
+  }, [editionId, loadBundle, repo]);
   const opened = useCallback((ref: Pick<EditionOpen, "editionId" | "sparkId" | "contentVersionId" | "packChecksum">) =>
     store.open(ref), [store]);
   if (failed) return <section><h1>Story unavailable</h1><p role="alert">The linked story could not be loaded.</p>
