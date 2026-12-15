@@ -1,0 +1,42 @@
+{
+  "result": "pass",
+  "draftSha256": "5fb8a713e89fff55c8d70343d93ffd776e9029f095f365f0071b62bc160b2900",
+  "counts": [
+    {
+      "id": "spark-25",
+      "words": 188,
+      "bodyChecksum": "3d9cc61dc7252b566b9d57d5b5572c44e36c368a33481f6a6e0df445bd4d13a8"
+    },
+    {
+      "id": "spark-26",
+      "words": 200,
+      "bodyChecksum": "b31f237962448f43bc1804afd7d7233515324a28185da47fd2b7e09c5529dbb7"
+    },
+    {
+      "id": "spark-27",
+      "words": 191,
+      "bodyChecksum": "61f40edf92d872af1a98fd42b326e35b8520e93124ee7ade208df153885143bb"
+    },
+    {
+      "id": "spark-28",
+      "words": 195,
+      "bodyChecksum": "0f99f83a4d0dbef4637654b7e3711d605000db3c3d4b71201834831e024a01c5"
+    }
+  ],
+  "sparks": 4,
+  "highlights": 20,
+  "typedRoutes": 40,
+  "packAudit": {
+    "structuralStatus": "pass",
+    "candidateStatus": "blocked",
+    "errorIds": [
+      "PROV-USAGE-001",
+      "WORDCOUNT-SPARK-001"
+    ],
+    "blockerIds": [
+      "REVIEW-STATUS-001",
+      "RIGHTS-STATUS-001"
+    ],
+    "scope": "Actual CNT-14 graph and CNT-15 Sparks in an otherwise synthetic complete pack. Not a release evaluation."
+  }
+}
