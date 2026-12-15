@@ -1,0 +1,40 @@
+{
+  "format": "bm-boleh-progress-export",
+  "formatVersion": "1.0.0",
+  "exportedAt": "2027-02-08T06:05:00Z",
+  "profile": {
+    "id": "synthetic-profile-1",
+    "reviewTimezone": "Asia/Kuala_Lumpur",
+    "createdAt": "2027-02-08T06:00:00Z",
+    "lastObservedNowUtc": "2027-02-08T06:05:00Z"
+  },
+  "attempts": [
+    {
+      "id": "synthetic-attempt-1",
+      "profileId": "synthetic-profile-1",
+      "stepId": "edition-08-puzzle-01-step-01",
+      "contentVersionId": "synthetic-content-v1",
+      "answerVariantId": "synthetic-variant-a",
+      "outcome": "correct",
+      "answeredAt": "2027-02-08T06:01:00Z",
+      "snapshot": {
+        "prompt": "Synthetic question",
+        "options": [
+          "Synthetic A",
+          "Synthetic B"
+        ],
+        "feedback": "Synthetic feedback"
+      }
+    }
+  ],
+  "savedTargets": [
+    {
+      "id": "synthetic-save-1",
+      "profileId": "synthetic-profile-1",
+      "targetId": "lex-bm-bungkus-001",
+      "contextRef": "spark-08",
+      "contentVersionId": "synthetic-content-v1",
+      "createdAt": "2027-02-08T06:02:00Z"
+    }
+  ]
+}

@@ -1,4 +1,6 @@
 import { ActionConflict, canonicalProgressValue, prepareAction } from "../domain/progress";
+import { planProgressImport, validateProgressFile } from "../domain/progress-transfer";
+import type { ImportPreview, ImportReport, PortableProgressFile, ProgressExport, ProgressProfile, ProgressTransferRepository, TransferEntry } from "../domain/progress-transfer";
 import type {
   Attempt, LocalAction, ProgressRepository, SavedTarget, WriteOutcome,
 } from "../domain/progress";
@@ -11,7 +13,7 @@ interface Options {
 }
 interface Entry { id: string; fingerprint: string; action: LocalAction; recordKey: string }
 interface Receipt { id: string; fingerprint: string }
-const stores = ["pendingActions", "receipts", "attemptEvents", "savedTargets"] as const;
+const stores = ["pendingActions", "receipts", "attemptEvents", "savedTargets", "profiles"] as const;
 const warning = "Progress is only in this session and may be lost if you reload or close it.";
 
 function request<T>(req: IDBRequest<T>): Promise<T> {
@@ -26,7 +28,7 @@ function same(id: string, expected: string, actual: string) {
   if (expected !== actual) throw new ActionConflict(id);
 }
 
-export class IndexedDBProgressRepository implements ProgressRepository {
+export class IndexedDBProgressRepository implements ProgressRepository, ProgressTransferRepository {
   private connection?: Promise<IDBDatabase>;
   private memory = new Map<string, Entry>();
   private confirmed = new Map<string, Entry>();
@@ -37,7 +39,7 @@ export class IndexedDBProgressRepository implements ProgressRepository {
   private open(): Promise<IDBDatabase> {
     if (!this.connection) {
       const opening = new Promise<IDBDatabase>((resolve, reject) => {
-        const req = indexedDB.open(this.options.databaseName ?? "bm-boleh-progress", 1);
+        const req = indexedDB.open(this.options.databaseName ?? "bm-boleh-progress", 2);
         let blocked = false;
         req.onupgradeneeded = () => {
           for (const store of stores) {
@@ -300,6 +302,79 @@ export class IndexedDBProgressRepository implements ProgressRepository {
   async readSavedTargets(profileId: string): Promise<SavedTarget[]> {
     return this.transaction(["savedTargets"], "readonly", async tx =>
       (await request<SavedTarget[]>(tx.objectStore("savedTargets").getAll())).filter(x => x.profileId === profileId));
+  }
+
+  /** Initialize metadata for a new guest profile without replacing an existing one. */
+  async initializeProfile(profile: ProgressProfile): Promise<void> {
+    const checked = validateProgressFile({
+      format: "bm-boleh-progress-export", formatVersion: "1.0.0", exportedAt: profile.createdAt,
+      profile, attempts: [], savedTargets: [],
+    }).profile;
+    await this.transaction(["profiles"], "readwrite", async tx => {
+      const store = tx.objectStore("profiles");
+      const prior = await request<ProgressProfile | undefined>(store.get(checked.id));
+      if (prior) same(checked.id, canonicalProgressValue(checked), canonicalProgressValue(prior));
+      else await request(store.add(checked));
+    });
+  }
+
+  async exportProgress(profileId: string, exportedAt: string): Promise<ProgressExport> {
+    return this.transaction([...stores], "readonly", async tx => {
+      const profile = await request<ProgressProfile | undefined>(tx.objectStore("profiles").get(profileId));
+      if (!profile) throw new Error("Initialize the profile before exporting progress");
+      const attempts = await request<Attempt[]>(tx.objectStore("attemptEvents").getAll());
+      const saved = await request<SavedTarget[]>(tx.objectStore("savedTargets").getAll());
+      const pending = await request<Entry[]>(tx.objectStore("pendingActions").getAll());
+      const journaled = pending.filter(x => x.action.profileId === profileId);
+      const memoryOnly = [...this.memory.values()].filter(x => x.action.profileId === profileId && !journaled.some(p => p.id === x.id));
+      const file = validateProgressFile({
+        format: "bm-boleh-progress-export", formatVersion: "1.0.0", exportedAt, profile,
+        attempts: attempts.filter(x => x.profileId === profileId).sort((a, b) => a.id < b.id ? -1 : a.id > b.id ? 1 : 0),
+        savedTargets: saved.filter(x => x.profileId === profileId).sort((a, b) => a.id < b.id ? -1 : a.id > b.id ? 1 : 0),
+      });
+      return { file, pending: { journaled: journaled.length, memoryOnly: memoryOnly.length } };
+    });
+  }
+
+  private async transferPlan(tx: IDBTransaction, file: PortableProgressFile): Promise<TransferEntry[]> {
+    const profile = await request<ProgressProfile | undefined>(tx.objectStore("profiles").get(file.profile.id));
+    const attempts = await request<Attempt[]>(tx.objectStore("attemptEvents").getAll());
+    const saved = await request<SavedTarget[]>(tx.objectStore("savedTargets").getAll());
+    const pending = await request<Entry[]>(tx.objectStore("pendingActions").getAll());
+    return planProgressImport(file, profile, attempts, saved, pending.map(x => x.recordKey));
+  }
+
+  async previewImport(input: unknown): Promise<ImportPreview> {
+    const file = validateProgressFile(input);
+    return this.transaction([...stores], "readonly", async tx => ({
+      file, fileFingerprint: canonicalProgressValue(file), entries: await this.transferPlan(tx, file),
+    }));
+  }
+
+  async applyImport(preview: ImportPreview): Promise<ImportReport> {
+    // Revalidate caller-owned data and recompute under the write lock.
+    const file = validateProgressFile(preview.file);
+    if (canonicalProgressValue(file) !== preview.fileFingerprint) throw new Error("Import preview file changed");
+    const expected = canonicalProgressValue(preview.entries);
+    return this.transaction([...stores], "readwrite", async tx => {
+      const entries = await this.transferPlan(tx, file);
+      if (canonicalProgressValue(entries) !== expected) throw new Error("Import preview is stale");
+      if (entries[0].disposition === "conflict") return { entries };
+      for (const entry of entries) {
+        if (entry.disposition === "update" && entry.collection === "profile") {
+          await request(tx.objectStore("profiles").put(file.profile));
+          continue;
+        }
+        if (entry.disposition !== "addition") continue;
+        if (entry.collection === "profile") await request(tx.objectStore("profiles").add(file.profile));
+        else if (entry.collection === "attempts") {
+          await request(tx.objectStore("attemptEvents").add(file.attempts.find(x => x.id === entry.id)!));
+        } else {
+          await request(tx.objectStore("savedTargets").add(file.savedTargets.find(x => x.id === entry.id)!));
+        }
+      }
+      return { entries };
+    });
   }
 
   async close(): Promise<void> {
