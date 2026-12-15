@@ -117,7 +117,7 @@ function SituationPuzzleSession(props: SituationPuzzleProps) {
   const editable = !showingFeedback && state.phase !== "debrief-or-exit" && state.phase !== "unavailable" && state.phase !== "exited";
   const checkpoint = async (next: AttemptState, done?: () => void): Promise<boolean> => {
     if (submitting.current) return false;
-    if (!props.onCheckpoint) { setState(next); done?.(); return true; }
+    if (!props.onCheckpoint) { setState(next); setOptimisticOption(null); done?.(); return true; }
     submitting.current = true;
     setPending(true);
     setNotice("");
