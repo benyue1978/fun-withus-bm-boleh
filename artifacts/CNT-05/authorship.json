@@ -1,0 +1,350 @@
+{
+  "actorId": "/root/design_merge",
+  "roleId": "content-author",
+  "runId": "not-exposed-by-runtime",
+  "origin": "Original provisional agent-authored text; lexical evidence is separately pinned to CNT-04.",
+  "rightsStatus": "pending",
+  "permittedUses": [
+    "internal draft evaluation"
+  ],
+  "editorialDecision": "not-reviewed",
+  "limits": "No third-party text permission, qualified Malay approval or public release is asserted.",
+  "items": [
+    {
+      "id": "edition-04-step-1",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-04-step-1-answer-accept",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-04-step-1-answer-reject",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-04-step-2",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-04-step-2-answer-accept",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-04-step-2-answer-reject",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-04-step-3",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-04-step-3-answer-accept",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-04-step-3-answer-reject",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-04-step-4",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-04-step-4-answer-accept",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-04-step-4-answer-reject",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-04-step-5",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-04-step-5-answer-accept",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-04-step-5-answer-reject",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-05-step-1",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-05-step-1-answer-accept",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-05-step-1-answer-reject",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-05-step-2",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-05-step-2-answer-accept",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-05-step-2-answer-reject",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-05-step-3",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-05-step-3-answer-accept",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-05-step-3-answer-reject",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-05-step-4",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-05-step-4-answer-accept",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-05-step-4-answer-reject",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-05-step-5",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-05-step-5-answer-accept",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-05-step-5-answer-reject",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-06-step-1",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-06-step-1-answer-accept",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-06-step-1-answer-reject",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-06-step-2",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-06-step-2-answer-accept",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-06-step-2-answer-reject",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-06-step-3",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-06-step-3-answer-accept",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-06-step-3-answer-reject",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-06-step-4",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-06-step-4-answer-accept",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-06-step-4-answer-reject",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-06-step-5",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-06-step-5-answer-accept",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-06-step-5-answer-reject",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-07-step-1",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-07-step-1-answer-accept",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-07-step-1-answer-reject",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-07-step-2",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-07-step-2-answer-accept",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-07-step-2-answer-reject",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-07-step-3",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-07-step-3-answer-accept",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-07-step-3-answer-reject",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-07-step-4",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-07-step-4-answer-accept",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-07-step-4-answer-reject",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-07-step-5",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-07-step-5-answer-accept",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-07-step-5-answer-reject",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-04-review-1",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-04-review-2",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-04-review-3",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-04-review-4",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-04-review-5",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-05-review-1",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-05-review-2",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-05-review-3",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-05-review-4",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-05-review-5",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-06-review-1",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-06-review-2",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-06-review-3",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-06-review-4",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-06-review-5",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-07-review-1",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-07-review-2",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-07-review-3",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-07-review-4",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "edition-07-review-5",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "spark-04",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "spark-05",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "spark-06",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "spark-07",
+      "rightsStatus": "pending"
+    }
+  ]
+}
