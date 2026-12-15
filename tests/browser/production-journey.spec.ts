@@ -66,6 +66,7 @@ test("a corrupted learner asset fails closed before showing the route", async ({
 });
 
 test("the neutral smoke route remains separate from the learner landing", async ({ page }) => {
+  await page.clock.setFixedTime(new Date("2027-02-01T02:00:00Z"));
   await page.goto("/smoke");
   await expect(page.getByRole("heading", { name: "BM Boleh PWA scaffold" })).toBeVisible();
   await expect(page.getByRole("button", { name: "Open current stop" })).toHaveCount(0);
