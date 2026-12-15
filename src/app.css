@@ -331,3 +331,21 @@ body { margin: 0; }
 @media (min-width: 768px) {
   .today-grid .route-track { align-self: start; }
 }
+
+.learner-pocket, .pocket-list { display: grid; gap: 1rem; }
+.pocket-list { list-style: none; margin: 0; padding: 0; grid-template-columns: minmax(0, 1fr); }
+.pocket-list li {
+  min-width: 0; padding: 1.25rem; border: 1px solid #b7ccc8;
+  border-radius: .75rem; background: var(--surface); overflow-wrap: anywhere;
+}
+.pocket-list h2 { margin-top: 0; }
+.pocket-context { color: var(--ink); }
+.learner-pocket button {
+  min-height: 44px; margin: .25rem .5rem .25rem 0; padding: 8px 14px;
+  border: 2px solid var(--route); border-radius: 10px; background: var(--surface);
+  color: var(--ink); font-weight: 700;
+}
+.learner-pocket button:disabled { opacity: .7; }
+@media (min-width: 768px) {
+  .pocket-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
