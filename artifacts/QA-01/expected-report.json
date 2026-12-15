@@ -261,11 +261,11 @@
   "dependencies": [
     {
       "path": "package.json",
-      "sha256": "8804fa1bbcd540abe300a2c56689767ffb7574157f791ddfa4253fbd463c3e78"
+      "sha256": "514f282f14b82ad83141e4a6eafa56a916b8a1ffdc4c4ff47a2d0a2807116659"
     },
     {
       "path": "pnpm-lock.yaml",
-      "sha256": "8b7babb5207c1875eb50929ca396292f517e0f8bbb1da8d21dcc094b35075586"
+      "sha256": "210ac0960cd97d0c4de5515c50534228587d519adc18fe8d453bc80c816397b7"
     },
     {
       "path": "docs/architecture/content-entity-graph.md",

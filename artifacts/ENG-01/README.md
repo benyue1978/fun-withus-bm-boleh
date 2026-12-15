@@ -58,3 +58,9 @@ The independent game-system / portability recheck at `a8d6180e24d7bd009cdd7b0dab
 | Portability | Inspect browser bundle, exact JSON identity rules and absence of framework or storage dependencies. |
 
 The fixture is synthetic and does not establish Malay correctness, rights clearance, learner validation or release authorization. DES-11 and FONT-01 remain gates for player-facing screens.
+
+## Integration with ENG-02 and OFF-01
+
+ENG-02 (#68) and OFF-01 are now on main. The integration merge at 6436b8373d48455bedbdde404c4eca27251d88f5 changes the shared package and lockfile and adds offline shell behavior; it does not change the evaluator API or conformance contract. QA-01 report and checksum evidence were regenerated from the combined sources. On the merged tree, lint, typecheck, unit, content-audit, build and ARC-03 conformance pass. Browser-smoke exercises 32 cases; its first integrated run exposed ENG01-IR1 below. The checksums below identify the merged revision. Independent review of this merge delta and final CI are required for this PR.
+
+Integration review found ENG01-IR1 (S2): the old offline test adapter imported the Node manifest builder and expected its former evaluator API. The shared evaluator exports the bound domain API, so that test failed after merge because evaluateResponse was not exported. The offline adapter now imports and calls the same canonical domain binder/evaluator as the browser engine and injects that exact module into its data-URL harness. This keeps private routes in the test input and learner feedback in the projection. The focused offline browser case passes; the full 32-test suite is being rerun. Independent review and recheck are pending.
