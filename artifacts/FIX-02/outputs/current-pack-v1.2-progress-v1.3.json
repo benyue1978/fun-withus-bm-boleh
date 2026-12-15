@@ -1,0 +1,197 @@
+{
+  "attempts": [
+    {
+      "answerVariantId": "edition-01-step-1-option-a",
+      "answeredAt": "2027-02-08T06:01:00.000Z",
+      "contentVersionId": "pack-version-1",
+      "id": "current-attempt",
+      "outcome": "correct",
+      "profileId": "synthetic-profile-1",
+      "snapshot": {
+        "feedback": "Synthetic current feedback",
+        "options": [
+          "A",
+          "B"
+        ],
+        "prompt": "Synthetic current question"
+      },
+      "stepId": "edition-01-step-1"
+    },
+    {
+      "answerVariantId": "edition-02-step-1-answer-1",
+      "answeredAt": "2027-02-08T06:01:00Z",
+      "contentVersionId": "pack-version-1",
+      "id": "synthetic-attempt-1",
+      "outcome": "correct",
+      "profileId": "synthetic-profile-1",
+      "snapshot": {
+        "feedback": "Synthetic feedback",
+        "options": [
+          "Synthetic A",
+          "Synthetic B"
+        ],
+        "prompt": "Synthetic question"
+      },
+      "stepId": "edition-02-step-1"
+    }
+  ],
+  "editionOpens": [
+    {
+      "contentVersionId": "pack-version-1",
+      "editionId": "edition-01",
+      "id": "eo-19-synthetic-profile-1-14-pack-version-1-64-be8f56343e8cf1950ddaed32f1becee976cd1adb41c3ba928ac1466948472ee1-10-edition-01-16-edition-01-spark",
+      "openedAtUtc": "2027-02-08T06:01:00.000Z",
+      "packChecksum": "be8f56343e8cf1950ddaed32f1becee976cd1adb41c3ba928ac1466948472ee1",
+      "profileId": "synthetic-profile-1",
+      "sparkId": "edition-01-spark"
+    }
+  ],
+  "exportedAt": "2027-02-08T06:05:00.000Z",
+  "format": "bm-boleh-progress-export",
+  "formatVersion": "1.3.0",
+  "profile": {
+    "createdAt": "2027-02-08T06:00:00Z",
+    "id": "synthetic-profile-1",
+    "lastObservedNowUtc": "2027-02-08T06:05:00Z",
+    "reviewTimezone": "Asia/Kuala_Lumpur"
+  },
+  "puzzleSessions": [
+    {
+      "id": "ps-19-synthetic-profile-1-be8f56343e8cf1950ddaed32f1becee976cd1adb41c3ba928ac1466948472ee1-33345e328e7cba414498a62100ca4e817478fb77fb55f5d34e7e42a70ac65b88",
+      "profileId": "synthetic-profile-1",
+      "revision": 1,
+      "scheduleAnchorUtc": "2027-02-08T06:01:00.000Z",
+      "state": {
+        "draft": {
+          "kind": "situation-register-choice",
+          "optionId": "edition-01-step-1-option-a"
+        },
+        "exitedFrom": null,
+        "feedbackRefId": "edition-01-step-1-feedback-accept",
+        "hintLevel": 0,
+        "lastSubmission": {
+          "hintLevel": 0,
+          "id": "current-attempt",
+          "ref": {
+            "pack": {
+              "checksum": "be8f56343e8cf1950ddaed32f1becee976cd1adb41c3ba928ac1466948472ee1",
+              "contentVersionId": "pack-version-1",
+              "packId": "synthetic-conformance-pack",
+              "packVersion": "1.2.0",
+              "schemaVersion": "1.2.0"
+            },
+            "puzzle": {
+              "checksum": "33345e328e7cba414498a62100ca4e817478fb77fb55f5d34e7e42a70ac65b88",
+              "contentVersionId": "edition-01-puzzle-version-1",
+              "id": "edition-01-puzzle"
+            },
+            "stepId": "edition-01-step-1",
+            "template": {
+              "id": "situation-register.v1",
+              "version": 1
+            }
+          },
+          "response": {
+            "kind": "situation-register-choice",
+            "optionId": "edition-01-step-1-option-a"
+          },
+          "submittedAtUtc": "2027-02-08T06:01:00.000Z"
+        },
+        "modelVersion": "puzzle-attempt-v1",
+        "phase": "accepted",
+        "ref": {
+          "pack": {
+            "checksum": "be8f56343e8cf1950ddaed32f1becee976cd1adb41c3ba928ac1466948472ee1",
+            "contentVersionId": "pack-version-1",
+            "packId": "synthetic-conformance-pack",
+            "packVersion": "1.2.0",
+            "schemaVersion": "1.2.0"
+          },
+          "puzzle": {
+            "checksum": "33345e328e7cba414498a62100ca4e817478fb77fb55f5d34e7e42a70ac65b88",
+            "contentVersionId": "edition-01-puzzle-version-1",
+            "id": "edition-01-puzzle"
+          },
+          "stepId": "edition-01-step-1",
+          "template": {
+            "id": "situation-register.v1",
+            "version": 1
+          }
+        },
+        "submissionCount": 1
+      }
+    }
+  ],
+  "reviewRecords": [
+    {
+      "clock": {
+        "algorithm": "review-v1",
+        "lastObservedNowUtc": "2027-02-08T06:01:00.000Z",
+        "nowUtc": "2027-02-08T06:01:00.000Z",
+        "profileTimezone": "Asia/Kuala_Lumpur",
+        "timezoneRulesVersion": "iana-2026f",
+        "version": "1.0.0"
+      },
+      "event": {
+        "algorithm": "review-v1",
+        "answer": null,
+        "deferUntilUtc": null,
+        "dueAtUtc": "2027-02-08T21:00:00.000Z",
+        "effectiveNowUtc": "2027-02-08T06:01:00.000Z",
+        "eventId": "historic-review-event",
+        "hintUsed": null,
+        "inputStage": null,
+        "kind": "scheduled",
+        "localDate": "2027-02-08",
+        "occurredAtUtc": "2027-02-08T06:01:00.000Z",
+        "profileId": "synthetic-profile-1",
+        "profileTimezone": "Asia/Kuala_Lumpur",
+        "promptContentVersionId": "pack-version-1",
+        "resultingStage": 1,
+        "reviewPromptId": "edition-02-review-1",
+        "scheduleId": "historic-schedule",
+        "targetId": "target-006",
+        "timezoneRulesVersion": "iana-2026f",
+        "version": "1.0.0",
+        "wallTime": {
+          "instantUtc": "2027-02-08T21:00:00.000Z",
+          "localDate": "2027-02-09",
+          "localTime": "05:00:00.000",
+          "offsetMinutesEast": 480,
+          "requestedLocalDate": "2027-02-09",
+          "requestedLocalTime": "05:00:00.000",
+          "resolution": "exact",
+          "rulesVersion": "iana-2026f",
+          "timeZone": "Asia/Kuala_Lumpur"
+        }
+      },
+      "id": "historic-review-event",
+      "previousEventId": null,
+      "profileId": "synthetic-profile-1",
+      "schedule": {
+        "algorithm": "review-v1",
+        "deferUntilUtc": null,
+        "dueAtUtc": "2027-02-08T21:00:00.000Z",
+        "editionOrdinal": 2,
+        "profileId": "synthetic-profile-1",
+        "promptContentVersionId": "pack-version-1",
+        "reviewPromptId": "edition-02-review-1",
+        "scheduleId": "historic-schedule",
+        "scheduledAtUtc": "2027-02-08T06:01:00.000Z",
+        "stage": 1,
+        "targetId": "target-006",
+        "version": "1.0.0"
+      }
+    }
+  ],
+  "savedTargets": [
+    {
+      "contentVersionId": "pack-version-1",
+      "contextRef": "edition-02-spark",
+      "createdAt": "2027-02-08T06:02:00Z",
+      "id": "synthetic-save-1",
+      "profileId": "synthetic-profile-1",
+      "targetId": "target-006"
+    }
+  ]
+}
