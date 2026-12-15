@@ -1,7 +1,19 @@
 import { expect, test } from "@playwright/test";
 
+test("unconfigured learner entry offers recovery and keeps smoke separate", async ({ page }) => {
+  for (const path of ["/", "/learn", "/learn/puzzle"]) {
+    await page.goto(path);
+    await expect(page.getByRole("heading", { name: "Route unavailable" })).toBeVisible();
+    await expect(page.getByRole("alert")).toContainText("try again");
+    await page.getByRole("button", { name: "Try again" }).click();
+    await expect(page.getByRole("heading", { name: "Route unavailable" })).toBeVisible();
+  }
+  await page.goto("/smoke");
+  await expect(page.getByRole("heading", { name: "BM Boleh PWA scaffold" })).toBeVisible();
+});
+
 test("loads the versioned neutral shell and content fixture after an offline reload", async ({ page, context }) => {
-  await page.goto("/");
+  await page.goto("/smoke");
   await page.waitForLoadState("networkidle");
   await expect(page.getByRole("heading", { name: "BM Boleh PWA scaffold" })).toBeVisible();
   await page.waitForFunction(() => navigator.serviceWorker.controller !== null);
@@ -56,7 +68,7 @@ test("keeps the online shell usable when service worker registration is unavaila
     });
   });
 
-  await page.goto("/");
+  await page.goto("/smoke");
   await page.waitForLoadState("networkidle");
   await expect(page.getByRole("heading", { name: "BM Boleh PWA scaffold" })).toBeVisible();
 });

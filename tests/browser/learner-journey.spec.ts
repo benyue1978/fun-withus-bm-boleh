@@ -72,9 +72,8 @@ test("unavailable development data offers a safe exit", async ({ page }) => {
 test("production keeps the synthetic puzzle unavailable", async ({ page }) => {
   await page.clock.setFixedTime(boundary);
   await page.goto("/learn/puzzle");
-  await expect(page.getByRole("alert")).toContainText("This puzzle is unavailable");
+  await expect(page.getByRole("alert")).toContainText("The learning content is unavailable");
   await expect(page.getByRole("radio")).toHaveCount(0);
-  await page.getByRole("button", { name: "Return to route" }).click();
-  await expect(page.getByText("This route is unavailable until an accepted content pack is connected.")).toBeVisible();
+  await expect(page.getByRole("button", { name: "Try again" })).toBeVisible();
   await expect(page.getByRole("button", { name: "Start today’s route" })).toHaveCount(0);
 });
