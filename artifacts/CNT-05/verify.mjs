@@ -36,6 +36,19 @@ for(const [i,a] of allocation.entries()){
   assert(evidence.some(e=>e.subjectType===type&&e.subjectId===id&&e.sourceId===graph.evidenceLinks.find(x=>x.subjectId===a.targetId).sourceId));
  assert.equal(step.hints.map(h=>h.level).join(","),"1,2");
 }
+// Regression for CNT05-R1. The transfer asks for an address, a ticket
+// description and a landmark respectively, with a model for each purpose.
+const transferChecks=[
+ ["edition-06-review-1","Nama jalan itu Jalan Melur.","Jalan itu sibuk."],
+ ["edition-06-review-2","Saya ada tiket bas.","Bas itu sudah tiba."],
+ ["edition-06-review-5","Pejabat itu di sebelah stesen.","Saya menunggu di stesen."]
+];
+for(const [id,model,original] of transferChecks){
+ const prompt=draft.reviewPrompts.find(p=>p.id===id);
+ assert(prompt&&prompt.answerModel===model&&prompt.answerModel!==original);
+ const target=graph.targets.find(t=>t.id===prompt.targetId);
+ assert(prompt.answerModel.toLowerCase().includes(target.forms[0].toLowerCase()));
+}
 const counts=[];
 for(const spark of draft.sparks){
  assert.equal(spark.body,spark.body.normalize("NFC"));
@@ -67,7 +80,7 @@ for(const puzzle of draft.puzzleInstances)for(const step of puzzle.steps){
  }
 }
 const result={result:"pass",puzzles:4,steps:20,transfers:20,sparks:counts,highlights:20,typedRoutes:routes,
- evidenceLinks:evidence.length,authoredItems:authored.items.length,
+ evidenceLinks:evidence.length,authoredItems:authored.items.length,transferRegression:transferChecks.map(([id])=>id),
  draftSha256:sha(readFileSync("content/drafts/cnt-05-puzzles-sparks.json")),
  scope:"Schema fragments, graph links, NFC scalar highlights, word counts and actual evaluator in a synthetic fixture. Full-pack release and language quality remain unverified."};
 if(process.argv.includes("--write"))writeFileSync("artifacts/CNT-05/verification.json",JSON.stringify(result,null,2)+"\n");

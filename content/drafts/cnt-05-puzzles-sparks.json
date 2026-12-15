@@ -1929,8 +1929,8 @@
     {
       "id": "edition-06-review-1",
       "targetId": "lex-bm-jalan-001",
-      "transferContext": "Anda melihat jalan yang sibuk di bandar. Terangkan keadaannya dalam satu ayat.",
-      "answerModel": "Jalan di bandar itu sibuk.",
+      "transferContext": "Pada sampul surat tertera alamat Jalan Melur. Anda perlu mengisi ruang nama jalan dalam borang. Apakah yang anda tulis?",
+      "answerModel": "Nama jalan itu Jalan Melur.",
       "introducedByEditionId": "edition-06",
       "editorialReviewIds": [
         "edition-06-review-1-editorial"
@@ -1939,8 +1939,8 @@
     {
       "id": "edition-06-review-2",
       "targetId": "lex-bm-bas-001",
-      "transferContext": "Di perhentian, bas yang anda tunggu sudah sampai. Beritahu rakan bahawa bas itu sudah tiba.",
-      "answerModel": "Bas itu sudah tiba.",
+      "transferContext": "Pada tiket perjalanan tertera “Bas Ekspres”. Beritahu rakan jenis pengangkutan yang tercatat pada tiket anda.",
+      "answerModel": "Saya ada tiket bas.",
       "introducedByEditionId": "edition-06",
       "editorialReviewIds": [
         "edition-06-review-2-editorial"
@@ -1969,8 +1969,8 @@
     {
       "id": "edition-06-review-5",
       "targetId": "lex-bm-stesen-001",
-      "transferContext": "Anda menunggu bas di sebuah stesen. Nyatakan tempat anda menunggu.",
-      "answerModel": "Saya menunggu di stesen.",
+      "transferContext": "Seorang pelawat mencari pejabat yang terletak di sebelah stesen. Berikan petunjuk menggunakan stesen sebagai tanda tempat.",
+      "answerModel": "Pejabat itu di sebelah stesen.",
       "introducedByEditionId": "edition-06",
       "editorialReviewIds": [
         "edition-06-review-5-editorial"
@@ -2055,7 +2055,7 @@
       "id": "spark-05",
       "editionId": "edition-05",
       "title": "Persediaan untuk kelas",
-      "body": "Pada awal pagi, Farid tiba di kelas sebelum guru masuk. Dia meletakkan beg di sebelah kerusi dan membuka buku yang dibawanya dari rumah. Hari itu kelas mereka akan membuat peta kecil kawasan sekolah. Guru meminta setiap murid membawa pen dan beberapa helai kertas. Farid memeriksa begnya sekali lagi. Buku dan pen sudah ada, tetapi dia terlupa membawa kertas. Dia bertanya kepada rakannya sama ada dia boleh meminta sehelai kertas. Rakannya memberikan dua helai dan menyuruhnya menyimpan satu untuk kegunaan kemudian. Apabila guru masuk, semua murid duduk di kerusi masing-masing. Guru melukis satu contoh peta pada papan. Farid menulis nama tempat pada kertas pertama. Dia menggunakan pen untuk menandakan kawasan perpustakaan dan tempat letak basikal. Rakannya membaca arahan dalam buku sambil membantu menyemak nama tempat. Mereka mendapati satu nama telah ditulis pada tempat yang salah. Farid membetulkannya sebelum menyerahkan hasil kerja kepada guru. Pada akhir kelas, dia memasukkan buku dan pen ke dalam beg. Kertas yang kedua masih bersih, jadi dia menyimpannya untuk latihan pada hari esok. Semasa menyemak peta, Farid mendapati kedudukan pintu masuk kurang jelas. Dia melukis anak panah pada kertas kedua untuk mencuba susunan yang lain. Rakannya menunjukkan arah jalan dari pagar sekolah. Selepas berbincang, mereka memilih anak panah yang paling mudah diikuti.",
+      "body": "Pada awal pagi, Farid tiba di kelas sebelum guru masuk. Dia meletakkan beg di sebelah kerusi dan membuka buku yang dibawanya dari rumah. Hari itu kelas mereka akan membuat peta kecil kawasan sekolah. Guru meminta setiap murid membawa pen dan beberapa helai kertas. Farid memeriksa begnya sekali lagi. Buku dan pen sudah ada, tetapi dia terlupa membawa kertas. Dia bertanya kepada rakannya sama ada dia boleh meminta sehelai kertas. Rakannya memberikan dua helai dan menyuruhnya menyimpan satu untuk kegunaan kemudian. Apabila guru masuk, semua murid duduk di kerusi masing-masing. Guru melukis satu contoh peta pada papan. Farid menulis nama tempat pada kertas pertama. Dia menggunakan pen untuk menandakan kawasan perpustakaan dan tempat letak basikal. Rakannya membaca arahan dalam buku sambil membantu menyemak nama tempat. Mereka mendapati satu nama telah ditulis pada tempat yang salah. Farid membetulkannya sebelum menyerahkan hasil kerja kepada guru. Semasa menyemak peta, Farid mendapati kedudukan pintu masuk kurang jelas. Dia melukis anak panah pada kertas kedua untuk mencuba susunan yang lain. Rakannya menunjukkan arah jalan dari pagar sekolah. Selepas berbincang, mereka memilih anak panah yang paling mudah diikuti. Pada akhir kelas, dia memasukkan buku dan pen ke dalam beg. Dia menyimpan kertas kedua untuk menunjukkan arah pada hari esok.",
       "highlightRefIds": [
         "spark-05-highlight-1",
         "spark-05-highlight-2",
@@ -2174,7 +2174,7 @@
       "locale": "ms-MY",
       "startOffset": 86,
       "endOffset": 92,
-      "bodyChecksum": "842d756cea4570bf8bd50bba52473f4ce80650a1812612d13c8fcfd67699aba3"
+      "bodyChecksum": "d914ed3f2ac26fd0e8a5d8050553b559ccb73b9da5c8c4f648cff7564d6638b1"
     },
     {
       "id": "spark-05-highlight-2",
@@ -2183,7 +2183,7 @@
       "locale": "ms-MY",
       "startOffset": 105,
       "endOffset": 109,
-      "bodyChecksum": "842d756cea4570bf8bd50bba52473f4ce80650a1812612d13c8fcfd67699aba3"
+      "bodyChecksum": "d914ed3f2ac26fd0e8a5d8050553b559ccb73b9da5c8c4f648cff7564d6638b1"
     },
     {
       "id": "spark-05-highlight-3",
@@ -2192,7 +2192,7 @@
       "locale": "ms-MY",
       "startOffset": 234,
       "endOffset": 237,
-      "bodyChecksum": "842d756cea4570bf8bd50bba52473f4ce80650a1812612d13c8fcfd67699aba3"
+      "bodyChecksum": "d914ed3f2ac26fd0e8a5d8050553b559ccb73b9da5c8c4f648cff7564d6638b1"
     },
     {
       "id": "spark-05-highlight-4",
@@ -2201,7 +2201,7 @@
       "locale": "ms-MY",
       "startOffset": 71,
       "endOffset": 74,
-      "bodyChecksum": "842d756cea4570bf8bd50bba52473f4ce80650a1812612d13c8fcfd67699aba3"
+      "bodyChecksum": "d914ed3f2ac26fd0e8a5d8050553b559ccb73b9da5c8c4f648cff7564d6638b1"
     },
     {
       "id": "spark-05-highlight-5",
@@ -2210,7 +2210,7 @@
       "locale": "ms-MY",
       "startOffset": 257,
       "endOffset": 263,
-      "bodyChecksum": "842d756cea4570bf8bd50bba52473f4ce80650a1812612d13c8fcfd67699aba3"
+      "bodyChecksum": "d914ed3f2ac26fd0e8a5d8050553b559ccb73b9da5c8c4f648cff7564d6638b1"
     },
     {
       "id": "spark-06-highlight-1",

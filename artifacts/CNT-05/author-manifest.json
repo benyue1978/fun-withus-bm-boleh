@@ -25,7 +25,7 @@
   },
   "sparkWordCounts": [
     206,
-    205,
+    202,
     205,
     214
   ],
@@ -125,11 +125,11 @@
   "outputs": [
     {
       "path": "content/drafts/cnt-05-puzzles-sparks.json",
-      "sha256": "88d6c38ae5e7d61709628c82a1b74e23878024f335b33d19c9db29a4c661c4e4"
+      "sha256": "bcd7a763cea40dfc3c725d16389e75fb18596e7143133af40f29ddd274dbc70d"
     },
     {
       "path": "artifacts/CNT-05/copy.json",
-      "sha256": "67e289a1a3edd8cbb4a122549c6b17de4401b9098d5fe333182c88b92eaba894"
+      "sha256": "3fca547ef99bc1b0d90cd914a31125db4545cd9d5044e388dce925bb36e4d23e"
     },
     {
       "path": "artifacts/CNT-05/provenance-overlay.json",
@@ -141,11 +141,11 @@
     },
     {
       "path": "artifacts/CNT-05/verification.json",
-      "sha256": "02e8b6d1b0effbd4dee8b82572005818ee983d6737216e405add8ac43193fb9e"
+      "sha256": "0d27be0543d56122e8dd745b1a481f725630c15c3cb9cd57387d774f948ba494"
     },
     {
       "path": "artifacts/CNT-05/render-verification.json",
-      "sha256": "e405f1a8ba5f1d03c9f729ca4f674be01931dd0cd823c656cd288213f83b5c2f"
+      "sha256": "0059642a26147008561688db76f41669088939524c6e32055bf5b605a59261a8"
     },
     {
       "path": "artifacts/CNT-05/build.mjs",
@@ -157,7 +157,7 @@
     },
     {
       "path": "artifacts/CNT-05/verify.mjs",
-      "sha256": "61b9eb55abff7fa7e336106181b107d8dc5e3549ed0897dc3fbc3681e714bddd"
+      "sha256": "22177e8f47ebc4476331c9a5b6fdfcea5fc3fc7e33e0de12b337a1443ce6ba93"
     },
     {
       "path": "artifacts/CNT-05/verify-render.mjs",
@@ -165,7 +165,16 @@
     },
     {
       "path": "artifacts/CNT-05/make-manifest.mjs",
-      "sha256": "646f92298650e95bc6ab65b618dd744c0f97e9c67ec87a656b749f8c13a52ac8"
+      "sha256": "8c024030f23151f55df6f996d61139b04fe4b85f40ed3a92eb1ddc1001dea777"
+    }
+  ],
+  "reviewFindings": [
+    {
+      "id": "CNT05-R1",
+      "severity": "S2",
+      "disposition": "fixed-awaiting-independent-recheck",
+      "priorDraftSha256": "88d6c38ae5e7d61709628c82a1b74e23878024f335b33d19c9db29a4c661c4e4",
+      "evidence": "Edition 06 transfers now ask for an address field, a ticket description and a landmark. Models retain the target and change the communicative purpose. The Spark 05 paper continuity was also clarified."
     }
   ],
   "blockers": [

@@ -142,8 +142,8 @@
       "hint2": "Letakkan itu selepas jalan.",
       "acceptReason": "Jalan itu sibuk menerangkan keadaan jalan tersebut.",
       "rejectReason": "Itu perlu mengikuti jalan dalam susunan yang dimaksudkan.",
-      "transfer": "Anda melihat jalan yang sibuk di bandar. Terangkan keadaannya dalam satu ayat.",
-      "model": "Jalan di bandar itu sibuk."
+      "transfer": "Pada sampul surat tertera alamat Jalan Melur. Anda perlu mengisi ruang nama jalan dalam borang. Apakah yang anda tulis?",
+      "model": "Nama jalan itu Jalan Melur."
     },
     {
       "form": "bas",
@@ -162,8 +162,8 @@
       "hint2": "Letakkan itu selepas bas.",
       "acceptReason": "Bas itu sudah tiba menyatakan ketibaan bas tersebut.",
       "rejectReason": "Itu mengikuti bas dalam ayat yang dimaksudkan.",
-      "transfer": "Di perhentian, bas yang anda tunggu sudah sampai. Beritahu rakan bahawa bas itu sudah tiba.",
-      "model": "Bas itu sudah tiba."
+      "transfer": "Pada tiket perjalanan tertera “Bas Ekspres”. Beritahu rakan jenis pengangkutan yang tercatat pada tiket anda.",
+      "model": "Saya ada tiket bas."
     },
     {
       "form": "kereta",
@@ -224,8 +224,8 @@
       "hint2": "Letakkan tempat selepas perbuatan menunggu.",
       "acceptReason": "Saya menunggu di stesen menyatakan tempat anda menunggu.",
       "rejectReason": "Susunan ini meletakkan saya di akhir dan tidak membentuk ayat yang dimaksudkan.",
-      "transfer": "Anda menunggu bas di sebuah stesen. Nyatakan tempat anda menunggu.",
-      "model": "Saya menunggu di stesen."
+      "transfer": "Seorang pelawat mencari pejabat yang terletak di sebelah stesen. Berikan petunjuk menggunakan stesen sebagai tanda tempat.",
+      "model": "Pejabat itu di sebelah stesen."
     },
     {
       "form": "wang",
@@ -325,7 +325,7 @@
     },
     {
       "title": "Persediaan untuk kelas",
-      "body": "Pada awal pagi, Farid tiba di kelas sebelum guru masuk. Dia meletakkan beg di sebelah kerusi dan membuka buku yang dibawanya dari rumah. Hari itu kelas mereka akan membuat peta kecil kawasan sekolah. Guru meminta setiap murid membawa pen dan beberapa helai kertas. Farid memeriksa begnya sekali lagi. Buku dan pen sudah ada, tetapi dia terlupa membawa kertas. Dia bertanya kepada rakannya sama ada dia boleh meminta sehelai kertas. Rakannya memberikan dua helai dan menyuruhnya menyimpan satu untuk kegunaan kemudian. Apabila guru masuk, semua murid duduk di kerusi masing-masing. Guru melukis satu contoh peta pada papan. Farid menulis nama tempat pada kertas pertama. Dia menggunakan pen untuk menandakan kawasan perpustakaan dan tempat letak basikal. Rakannya membaca arahan dalam buku sambil membantu menyemak nama tempat. Mereka mendapati satu nama telah ditulis pada tempat yang salah. Farid membetulkannya sebelum menyerahkan hasil kerja kepada guru. Pada akhir kelas, dia memasukkan buku dan pen ke dalam beg. Kertas yang kedua masih bersih, jadi dia menyimpannya untuk latihan pada hari esok. Semasa menyemak peta, Farid mendapati kedudukan pintu masuk kurang jelas. Dia melukis anak panah pada kertas kedua untuk mencuba susunan yang lain. Rakannya menunjukkan arah jalan dari pagar sekolah. Selepas berbincang, mereka memilih anak panah yang paling mudah diikuti."
+      "body": "Pada awal pagi, Farid tiba di kelas sebelum guru masuk. Dia meletakkan beg di sebelah kerusi dan membuka buku yang dibawanya dari rumah. Hari itu kelas mereka akan membuat peta kecil kawasan sekolah. Guru meminta setiap murid membawa pen dan beberapa helai kertas. Farid memeriksa begnya sekali lagi. Buku dan pen sudah ada, tetapi dia terlupa membawa kertas. Dia bertanya kepada rakannya sama ada dia boleh meminta sehelai kertas. Rakannya memberikan dua helai dan menyuruhnya menyimpan satu untuk kegunaan kemudian. Apabila guru masuk, semua murid duduk di kerusi masing-masing. Guru melukis satu contoh peta pada papan. Farid menulis nama tempat pada kertas pertama. Dia menggunakan pen untuk menandakan kawasan perpustakaan dan tempat letak basikal. Rakannya membaca arahan dalam buku sambil membantu menyemak nama tempat. Mereka mendapati satu nama telah ditulis pada tempat yang salah. Farid membetulkannya sebelum menyerahkan hasil kerja kepada guru. Semasa menyemak peta, Farid mendapati kedudukan pintu masuk kurang jelas. Dia melukis anak panah pada kertas kedua untuk mencuba susunan yang lain. Rakannya menunjukkan arah jalan dari pagar sekolah. Selepas berbincang, mereka memilih anak panah yang paling mudah diikuti. Pada akhir kelas, dia memasukkan buku dan pen ke dalam beg. Dia menyimpan kertas kedua untuk menunjukkan arah pada hari esok."
     },
     {
       "title": "Perjalanan ke stesen",

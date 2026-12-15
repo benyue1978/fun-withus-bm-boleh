@@ -10,7 +10,7 @@
     },
     {
       "id": "spark-05",
-      "count": 205
+      "count": 202
     },
     {
       "id": "spark-06",
@@ -25,6 +25,11 @@
   "typedRoutes": 40,
   "evidenceLinks": 65,
   "authoredItems": 84,
-  "draftSha256": "88d6c38ae5e7d61709628c82a1b74e23878024f335b33d19c9db29a4c661c4e4",
+  "transferRegression": [
+    "edition-06-review-1",
+    "edition-06-review-2",
+    "edition-06-review-5"
+  ],
+  "draftSha256": "bcd7a763cea40dfc3c725d16389e75fb18596e7143133af40f29ddd274dbc70d",
   "scope": "Schema fragments, graph links, NFC scalar highlights, word counts and actual evaluator in a synthetic fixture. Full-pack release and language quality remain unverified."
 }
