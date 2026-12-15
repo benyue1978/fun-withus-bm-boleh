@@ -15,7 +15,7 @@ The accompanying OFL 1.1 notices identify the copyright holders and permit redis
 
 ## Glyph coverage
 
-[Glyph report](glyph-report.json) lists the tested Unicode code points and missing glyphs per font. The audit extracts the Day 08 fixture's text, labels, scenario, target form and highlight text, and includes [current UI copy](ui-copy.txt). All three fonts cover the 60 distinct non-whitespace code points in this scope. Future pack text needs a new audit, including any new Malay variants and punctuation.
+[Historical glyph report](glyph-report.json) lists the tested Unicode code points and missing glyphs per font. The [current toolchain report](../FONT-102/glyph-report.json) repeats the audit with the refreshed pin. The audit extracts the Day 08 fixture's text, labels, scenario, target form and highlight text, and includes [current UI copy](ui-copy.txt). All three fonts cover the 60 distinct non-whitespace code points in this scope. Future pack text needs a new audit, including any new Malay variants and punctuation.
 
 From the repository root, install the pinned audit dependency in a Python environment and run
 
