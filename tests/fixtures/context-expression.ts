@@ -10,7 +10,7 @@ const scenarios = {
     hints: ["Perhatikan tujuan setiap permintaan.", "Satu permintaan untuk pesan, satu lagi untuk bayar."],
     feedback: ["Kedua-dua ungkapan sesuai dengan situasi.", "Semak tujuan setiap permintaan semula."] },
   office: { edition: "08", scene: "At an office, match each request to the situation.", question: "Which expression fits each office situation?",
-    left: ["Anda mahu masuk ke bilik mesyuarat.", "Anda mahu meminjam pen."], right: ["Boleh saya masuk?", "Boleh saya pinjam pen?"] ,
+    left: ["Anda mahu masuk ke bilik mesyuarat.", "Anda mahu meminjam pen."], right: ["Boleh saya masuk?", "Saya boleh pinjam pen?"] ,
     hints: ["Fikirkan perkara yang diminta.", "Cari ungkapan untuk masuk dan untuk meminjam."],
     feedback: ["Kedua-dua permintaan sesuai.", "Padankan permintaan dengan tujuannya."] },
 };

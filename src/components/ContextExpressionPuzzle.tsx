@@ -1,4 +1,4 @@
-import { useId, useRef, useState } from "react";
+import { useEffect, useId, useRef, useState } from "react";
 import { initialAttempt, resumeAttempt, transitionAttempt, type AttemptEffect, type AttemptState } from "../domain/puzzle-attempt";
 import { attemptVariantId } from "../domain/puzzle-progress";
 import { situationPresentation } from "./SituationPuzzle";
@@ -66,12 +66,23 @@ function Session(props: Props) {
   const [notice, setNotice] = useState("");
   const [failed, setFailed] = useState(false);
   const [draft, setDraft] = useState<Pair[] | null>(null);
+  const [focusRevision, setFocusRevision] = useState(0);
   const operation = useRef<(() => Promise<void>) | null>(null);
   const running = useRef(false);
   const submission = useRef<ReturnType<Props["createSubmission"]> | null>(null);
   const feedbackHeading = useRef<HTMLHeadingElement>(null);
   const first = useRef<HTMLSelectElement>(null);
+  const controls = useRef(new Map<string, HTMLSelectElement>());
+  const restoreFocus = useRef<string | null>(null);
+  const retryControl = useRef<HTMLButtonElement>(null);
   const id = useId();
+  useEffect(() => {
+    if (busy || failed || !restoreFocus.current) return;
+    const control = controls.current.get(restoreFocus.current);
+    const active = document.activeElement;
+    if (control && (active === document.body || active === control || active === retryControl.current)) control.focus();
+    restoreFocus.current = null;
+  }, [busy, failed, focusRevision]);
   const run = async (work: () => Promise<void>) => {
     if (running.current) return;
     running.current = true; setBusy(true); setNotice(""); setFailed(false);
@@ -88,6 +99,7 @@ function Session(props: Props) {
   const checkpoint = async (next: AttemptState) => { await props.onCheckpoint?.(next, null); setState(next); setDraft(null); };
   const choose = (leftItemId: string, rightItemId: string) => {
     submission.current = null;
+    restoreFocus.current = leftItemId;
     const nextPairs = pairs.filter(p => p.leftItemId !== leftItemId);
     if (rightItemId) nextPairs.push({ leftItemId, rightItemId });
     setDraft(nextPairs);
@@ -96,6 +108,7 @@ function Session(props: Props) {
     const remaining = view.left.length - nextPairs.length;
     void run(async () => {
       await checkpoint(next);
+      setFocusRevision(n => n + 1);
       setNotice(`Pair ${position} ${rightItemId ? "selected" : "removed"}. ${remaining === 0
         ? "All matches selected." : `${remaining} ${remaining === 1 ? "match" : "matches"} remaining.`}`);
     });
@@ -153,7 +166,10 @@ function Session(props: Props) {
         {view.left.map((left, index) => <label key={left.id}>
           <span className="context-puzzle__item"><b aria-hidden="true">{String(index + 1).padStart(2, "0")}</b>
             <span lang={view.locale}>{left.text}</span></span>
-          <select ref={index === 0 ? first : undefined} value={pairs.find(p => p.leftItemId === left.id)?.rightItemId ?? ""}
+          <select ref={element => {
+            if (element) { controls.current.set(left.id, element); if (index === 0) first.current = element; }
+            else controls.current.delete(left.id);
+          }} value={pairs.find(p => p.leftItemId === left.id)?.rightItemId ?? ""}
             onChange={e => choose(left.id, e.target.value)}>
             <option value="">Choose an expression</option>
             {view.right.map(right => <option key={right.id} value={right.id} lang={view.locale}
@@ -174,7 +190,7 @@ function Session(props: Props) {
         {presentation.outcome === "accepted" ? "Continue" : "Retry"}</button>
     </div>}
     <p role="status" aria-live="polite" aria-atomic="true">{busy ? "Saving progress." : notice}</p>
-    {failed && <button type="button" onClick={() => { if (operation.current) void run(operation.current); }}>Retry saving progress</button>}
+    {failed && <button ref={retryControl} type="button" onClick={() => { if (operation.current) void run(operation.current); }}>Retry saving progress</button>}
     <button type="button" disabled={busy || failed} onClick={exit}>Return to route</button>
   </section>;
 }
