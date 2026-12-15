@@ -120,13 +120,15 @@ test("four templates: catch-up, hints, rejection, archive resume, acceptance and
   }
   await page.getByRole("button", { name: "Archive" }).click();
   await page.getByRole("button", { name: "Read story Day 01" }).click();
-  await expect(page.getByRole("button", { name: "Finish edition" })).toBeVisible();
+  const finishStory = page.getByRole("button", { name: "Finish edition" });
+  await expect(finishStory).toBeEnabled();
+  await expect(page.getByRole("status").filter({ hasText: "Not saved to Pocket." })).toBeVisible();
   await inspect("archive-story");
   if (process.env.QA03_WRITE_BROWSER_REPORT === "1") {
     mkdirSync("artifacts/QA-03", { recursive: true });
     const production = process.env.QA03_PRODUCTION === "1";
     writeFileSync("artifacts/QA-03/" + (production ? "production-browser-observations.json" : "browser-observations.json"), JSON.stringify({
-      result: "pass", sourceRevision: process.env.QA03_SOURCE_REVISION ?? "2b31e4868f26f852caa08d35bef59ccc7f570060",
+      result: "pass", sourceRevision: process.env.QA03_SOURCE_REVISION ?? "6a1e07626cd7caae6c2bac6f71c784acd63fa3ed",
       mode: production ? "synthetic-production" : "synthetic-development",
       templates: 4, completedSteps: 20, observations,
       scope: "Chromium DOM and Playwright accessibility snapshots, synthetic journey; no real assistive technology session."

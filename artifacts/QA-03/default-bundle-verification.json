@@ -1,6 +1,6 @@
 {
   "result": "pass",
-  "sourceRevision": "2b31e4868f26f852caa08d35bef59ccc7f570060",
+  "sourceRevision": "6a1e07626cd7caae6c2bac6f71c784acd63fa3ed",
   "fixture": {
     "path": "content/schema/fixtures/v1.2.0/valid-complete-pack.json",
     "sha256": "69eff23c308a56525e4fd12974f0988148a58f80002ff6e299f6fc5179763165"
@@ -13,36 +13,36 @@
     "projection": null,
     "assets": [
       {
-        "path": "assets/index-CHxVDa9y.js",
-        "sha256": "97eb0deaeca208e6813c0653346b59b61d1d1ce5d9dfce2f23299d3c0a5fbad5"
+        "path": "assets/index-Dc31tJnp.js",
+        "sha256": "1290e4650ba5487e30f7898847c867c817ff69995ae9ecce03d8f8f1f5eb870f"
       },
       {
-        "path": "assets/index-D5y_43pq.css",
-        "sha256": "5333a68e7fadb35b85e16ce48237b03d43b27221637a38a45d416b6a84283009"
+        "path": "assets/index-DMW8wXZz.css",
+        "sha256": "ac34a6be0a57acf27783b97df8a63b4df29b2d932e8e463fa76ca94c8a8b1df6"
       },
       {
-        "path": "assets/JourneyDueReview-3AmvtD4K.js",
-        "sha256": "86fb5948e3d0d194ee2a51d4d47657978f3943c79581170de578f3ce36cff32f"
+        "path": "assets/JourneyDueReview-6BXKN_jz.js",
+        "sha256": "b0707eef271b1d6a59c5cc944b0fcdb975be8f180e591ec66e1084400adcdad6"
       },
       {
         "path": "assets/JourneyDueReview-CqZNLp1P.css",
         "sha256": "e9771f10645b8f31c59caa0116e78275034eac0549353d6efd77569fba079cd6"
       },
       {
-        "path": "assets/JourneyEditionPlayer-Bt5-a0WK.css",
-        "sha256": "f8055ffa97c27d60637d7e22d1c55a5fcf72c3c538bfda0e6d02970f9be83e37"
+        "path": "assets/JourneyEditionPlayer-B0ZV20ss.js",
+        "sha256": "44ea9067cd6e29c69e19bb614c4565ba1184f14064e753ce9558ab7e5203b17d"
       },
       {
-        "path": "assets/JourneyEditionPlayer-D8pIw9ar.js",
-        "sha256": "1f61f86a81e18ac15a14a28b2de81c60f978a04699703dde519d1c5f1ed6062d"
+        "path": "assets/JourneyEditionPlayer-Bt5-a0WK.css",
+        "sha256": "f8055ffa97c27d60637d7e22d1c55a5fcf72c3c538bfda0e6d02970f9be83e37"
       },
       {
         "path": "assets/JourneyEditionSpark-CRKbDak2.css",
         "sha256": "a21f4e0307bc3b9f37353d4419d11f56b03f10e7d868ed9b4fa0858d8982d94c"
       },
       {
-        "path": "assets/JourneyEditionSpark-D_DHoaxd.js",
-        "sha256": "c781323831b03550ce7c2e2010793c08986d632fd1d842c9f4b01b5d840e48ac"
+        "path": "assets/JourneyEditionSpark-DCxE0M4c.js",
+        "sha256": "abd971629757c39f1776d38976b00a7f6b38b961c528e36d3215862408e787d9"
       },
       {
         "path": "content/offline-example-v1.json",
@@ -102,7 +102,7 @@
       },
       {
         "path": "index.html",
-        "sha256": "82272d2e59806d88b5c66b9daf0e067cca884d9e74ff7dff8da5088c0d9871c1"
+        "sha256": "1f3dd64f1c4f7dcf4264e22a3bb8af5373f234ebc10443fcd24f22422de09ae7"
       },
       {
         "path": "manifest.webmanifest",
@@ -110,11 +110,11 @@
       },
       {
         "path": "offline-manifest.json",
-        "sha256": "ecca050bc3ff54937b2acc8fb3b586773aba22038964c846434b4914cbd6f20f"
+        "sha256": "55be500a1f73a7b6fbe0445e233f2deeed7fc445e0758d11c7c9e5b6c4c2f1fd"
       },
       {
         "path": "sw.js",
-        "sha256": "ab51e47387455021c9cf72abba7aeb436eda0a4c608c2e1cf096ce308d6f90e9"
+        "sha256": "03e841f9660ac6bf49262761ac6d095a3f5091a80da441785b58b2182929a496"
       }
     ]
   },

@@ -42,7 +42,7 @@ for (let i = 1; i < dates.length; i++)
   assert.equal(Date.parse(dates[i]) - Date.parse(dates[i-1]), 86_400_000);
 assert.equal(steps, 150);
 assert.equal(Object.keys(templates).length, 4);
-const result = {result:"pass", sourceRevision:"2b31e4868f26f852caa08d35bef59ccc7f570060",
+const result = {result:"pass", sourceRevision:"6a1e07626cd7caae6c2bac6f71c784acd63fa3ed",
   inputs:paths.map(path => ({path,sha256:hash(path)})), editions:dates.length, steps,
   routes, templates, firstRelease:dates[0], lastRelease:dates.at(-1),
   timeZone:projection.editionTimezone, releaseLocalTime:projection.editionReleaseLocalTime,

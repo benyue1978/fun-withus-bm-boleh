@@ -2,7 +2,7 @@
 
 ## Scope and revisions
 
-This is an internal conformance review using synthetic content. The development journey and static checks use main revision `2b31e4868f26f852caa08d35bef59ccc7f570060`. The production check uses PACK-01 candidate `b5e1372b2a2e8140b2e4f0963d904abb52205594`, built from a clean Git archive with `BM_PACK_MODE=synthetic-test` and `BUILD_ID` set to that revision. The default main build was checked separately. The production candidate is a synthetic test build and is not a release authorization.
+This is an internal conformance review using synthetic content. The development journey and static checks use main revision `6a1e07626cd7caae6c2bac6f71c784acd63fa3ed`. The production check uses PACK-01 candidate `b5e1372b2a2e8140b2e4f0963d904abb52205594`, built from a clean Git archive with `BM_PACK_MODE=synthetic-test` and `BUILD_ID` set to that revision. The default main build was checked separately. The production candidate is a synthetic test build and is not a release authorization.
 
 ## Findings and disposition
 
@@ -65,3 +65,5 @@ The QA config starts a separate development server on port 4196. Set `QA03_PORT`
 ## Verification results
 
 The six standard checks passed on the QA branch for lint, typecheck, unit, content-audit and build. The first full browser-smoke run reported 113 passed and a teardown error from an in-flight `route.fetch` in the existing `persisted-review.spec.ts`. A repeat with `pnpm browser-smoke --workers=4` passed all 114 tests. This is a test-run observation and does not establish the cause of the first failure. Both isolated QA browser runs passed 2/2, in development and on the production candidate. The added QA scripts and test also passed ESLint.
+
+Archive-story observations wait for the enabled Finish edition control and the settled Pocket status. Two consecutive runs in both development and production produced identical observation files.
