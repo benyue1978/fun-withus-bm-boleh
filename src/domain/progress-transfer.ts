@@ -216,8 +216,10 @@ export function planProgressImport(
   existingOpens: EditionOpen[] = [],
 ): TransferEntry[] {
   const equal = (a: unknown, b: unknown) => canonicalProgressValue(a) === canonicalProgressValue(b);
-  const profileConflict = profile && (profile.id !== file.profile.id || profile.createdAt !== file.profile.createdAt
-    || profile.reviewTimezone !== file.profile.reviewTimezone);
+  // Profile IDs are stable across devices. A fresh installation may have
+  // initialized the same local profile at a different instant before a backup
+  // is imported, so creation-time differences alone are not an identity clash.
+  const profileConflict = profile && (profile.id !== file.profile.id || profile.reviewTimezone !== file.profile.reviewTimezone);
   const newerClock = profile && Date.parse(file.profile.lastObservedNowUtc) > Date.parse(profile.lastObservedNowUtc);
   const entries: TransferEntry[] = [{
     collection: "profile", id: file.profile.id,
