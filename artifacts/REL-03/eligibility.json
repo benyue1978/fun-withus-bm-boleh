@@ -432,9 +432,9 @@
       "details": "No whitespace errors in the REL-03 authoring diff."
     },
     {
-      "command": "Independent review of REL-03 ledger",
-      "result": "PENDING",
-      "details": "A distinct quality/release reviewer must record exact revision, findings and disposition, then independently recheck any fixes; the author is not reviewer."
+      "command": "Independent review of REL-03 ledger at 568d9429675f6d2aebb615c708c14d8865ea76e3",
+      "result": "PASS",
+      "details": "No S1/S2; REL03-R1 S3 fixed and independently rechecked. Review comment https://github.com/benyue1978/fun-withus-bm-boleh/pull/214#issuecomment-7756304080"
     }
   ],
   "limits": [
@@ -447,11 +447,25 @@
     {
       "id": "REL03-R1",
       "severity": "S3",
-      "status": "fixed-on-this-PR",
+      "status": "fixed-and-independently-rechecked",
       "evidence": "The initial artifact-inventory command used literal path ranges such as artifacts/LANG-01..04, which shells do not expand into separate directories.",
       "disposition": "Replaced it with a check for each of the 13 exact gate artifact directories. The missing-artifact inventory remains unchanged and independently reproducible.",
       "fixReference": "PR #214 update to artifacts/REL-03/eligibility.json verification command and result.",
-      "independentRecheck": "The independent review comment on PR #214 records the exact updated head and recheck result."
+      "independentRecheck": {
+        "reviewer": "/root/design_merge",
+        "reviewedHead": "568d9429675f6d2aebb615c708c14d8865ea76e3",
+        "result": "PASS",
+        "comment": "https://github.com/benyue1978/fun-withus-bm-boleh/pull/214#issuecomment-7756304080"
+      }
+    },
+    {
+      "id": "REL03-R2",
+      "severity": "S3",
+      "status": "fixed-on-this-PR",
+      "evidence": "At exact head 1630a314acfa7213e9388746d186ffdb7fb5a15f, eligibility.json still showed the independent review as pending although a review had been posted, and README wording did not distinguish the fixed REL03-R1 from four inherited deferred findings.",
+      "disposition": "Updated eligibility.json to record the independent PASS and REL03-R1 recheck. Updated README to distinguish fixed review-process findings from inherited S3/S4 findings that remain deferred-open.",
+      "fixReference": "PR #214 follow-up changes to artifacts/REL-03/README.md and artifacts/REL-03/eligibility.json.",
+      "independentRecheck": "Final exact-head recheck evidence is recorded in the PR #214 review conversation."
     }
   ]
 }
