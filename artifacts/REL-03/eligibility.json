@@ -417,9 +417,9 @@
       "details": "All hashes match the exact values recorded in this ledger."
     },
     {
-      "command": "for p in artifacts/GATE-01 artifacts/LANG-01..04 artifacts/BETA-01..05 artifacts/MET-01 artifacts/TRI-01..02; do test -e $p; done",
+      "command": "for p in artifacts/GATE-01 artifacts/LANG-01 artifacts/LANG-02 artifacts/LANG-03 artifacts/LANG-04 artifacts/BETA-01 artifacts/BETA-02 artifacts/BETA-03 artifacts/BETA-04 artifacts/BETA-05 artifacts/MET-01 artifacts/TRI-01 artifacts/TRI-02; do if [ -e \"$p\" ]; then printf \"PRESENT %s\\n\" \"$p\"; else printf \"MISSING %s\\n\" \"$p\"; fi; done",
       "result": "MISSING_EXTERNAL_GATE_ARTIFACTS",
-      "details": "All listed artifacts are absent in this worktree. No participant, editor, metrics or triage approval evidence is inferred."
+      "details": "Checked 13 exact gate directories individually. All are missing in this worktree; no external approvals or evidence are inferred."
     },
     {
       "command": "gh api repos/benyue1978/fun-withus-bm-boleh/issues/213/comments",
@@ -442,5 +442,16 @@
     "Agent reviews and deterministic CI are not external approvals.",
     "No public launch, content distribution, host project creation, or deployment is authorized.",
     "Public repository visibility is an observed exposure, not a rights grant."
+  ],
+  "reviewFindings": [
+    {
+      "id": "REL03-R1",
+      "severity": "S3",
+      "status": "fixed-on-this-PR",
+      "evidence": "The initial artifact-inventory command used literal path ranges such as artifacts/LANG-01..04, which shells do not expand into separate directories.",
+      "disposition": "Replaced it with a check for each of the 13 exact gate artifact directories. The missing-artifact inventory remains unchanged and independently reproducible.",
+      "fixReference": "PR #214 update to artifacts/REL-03/eligibility.json verification command and result.",
+      "independentRecheck": "The independent review comment on PR #214 records the exact updated head and recheck result."
+    }
   ]
 }
