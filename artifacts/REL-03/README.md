@@ -2,7 +2,7 @@
 
 Issue [#162](https://github.com/benyue1978/fun-withus-bm-boleh/issues/162) records the conditional external gates against the accepted REL-04 candidate. **Decision: NOT READY / BLOCKED for public beta.** The candidate is accepted only for local internal draft evaluation. This record authorizes no launch, content distribution, host setup, or deployment.
 
-The machine-readable gate ledger is [eligibility.json](eligibility.json), bound by [SHA256SUMS](SHA256SUMS). Its author attestation records `/root/content_ops02`; the runtime does not expose a run ID. This is an authored decision record, not a cryptographic signature or external approval. Independent quality/release review remains pending.
+The machine-readable gate ledger is [eligibility.json](eligibility.json), bound by [SHA256SUMS](SHA256SUMS). Its author attestation records `/root/content_ops02`; the runtime does not expose a run ID. This is an authored decision record, not a cryptographic signature or external approval. The independent quality/release review and S3 recheck are recorded in the [PR #214 discussion](https://github.com/benyue1978/fun-withus-bm-boleh/pull/214).
 
 ## Decision and evidence boundary
 
