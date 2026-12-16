@@ -1,0 +1,78 @@
+{
+  "issue": 202,
+  "task": "PORT-01",
+  "baseRevision": "365694bd18be6272ecdc5afe78921d9aec89047a",
+  "workingTree": "uncommitted author worktree",
+  "checks": [
+    {
+      "command": "pnpm exec eslint src/components/LearnerProgressTransfer.tsx tests/browser/progress-file-transfer.spec.ts src/domain/progress-transfer.ts tests/progress-transfer.test.ts src/App.tsx",
+      "result": "PASS"
+    },
+    {
+      "command": "pnpm lint",
+      "result": "PASS"
+    },
+    {
+      "command": "pnpm typecheck",
+      "result": "PASS"
+    },
+    {
+      "command": "pnpm unit",
+      "result": "PASS",
+      "vitest": "27 files, 108 tests passed",
+      "nodeTestRunner": "48 tests passed, 0 failed"
+    },
+    {
+      "command": "pnpm exec vitest run tests/progress-transfer.test.ts",
+      "result": "PASS",
+      "tests": "6 passed"
+    },
+    {
+      "command": "pnpm content-audit",
+      "result": "PASS",
+      "output": "3/3 schema versions structurally valid; 3 synthetic candidates blocked; ARC-03 25 cases; internal release gate fixtures passed"
+    },
+    {
+      "command": "pnpm build",
+      "result": "PASS",
+      "note": "Existing initial JavaScript chunk size warning remains"
+    },
+    {
+      "command": "pnpm exec playwright test tests/browser/progress-file-transfer.spec.ts --workers=1",
+      "result": "PASS",
+      "tests": "8 passed",
+      "coverage": [
+        "portable progress v1.0-v1.4",
+        "clean profile import and explicit apply",
+        "duplicate, conflict, invalid file, and cancel behavior",
+        "confirmed-only export and pending exclusion",
+        "keyboard and widths 320, 390, 768, and 1440 CSS pixels",
+        "offline preview after verified service worker install"
+      ]
+    },
+    {
+      "command": "pnpm browser-smoke",
+      "result": "PASS",
+      "tests": "150 passed"
+    },
+    {
+      "command": "node artifacts/PACK-02/verify.mjs --git",
+      "result": "PASS",
+      "candidateSha256": "889c214df6ada9f9e7e9b136515d682f036bb4cbd0b2171f34d97aa720d70e22",
+      "projectionSha256": "476bc70130f83e3b7e87edcbf673737c4b52f457233021d3f8be7cde06f81c70",
+      "evaluatorSha256": "329bc3dab7499676191062b6a509f7191cd0a775c4cbf874f9510e1f2ea67bba",
+      "publicRelease": "blocked"
+    },
+    {
+      "command": "git diff --check",
+      "result": "PASS"
+    }
+  ],
+  "visualEvidence": [
+    "captures/empty-320.png",
+    "captures/empty-390.png",
+    "captures/empty-768.png",
+    "captures/empty-1440.png"
+  ],
+  "scopeNote": "Checks establish local structural and browser behavior only. They do not establish qualified Malay editorial approval, rights clearance, or learner validation. No deployment or release is authorized."
+}

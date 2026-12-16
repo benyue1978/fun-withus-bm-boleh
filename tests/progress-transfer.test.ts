@@ -57,6 +57,15 @@ describe("portable progress validation", () => {
     const entries = planProgressImport(file, file.profile, file.attempts, file.savedTargets, [pending]);
     expect(entries.find(entry => entry.collection === "savedTargets" && entry.id === savedTarget.id)?.disposition).toBe("conflict");
   });
+  it("imports a same-identity backup into a fresh profile initialized at a different time", () => {
+    const file = validateProgressFile(fixture());
+    const fresh = { ...file.profile, createdAt: "2027-02-10T06:00:00Z",
+      lastObservedNowUtc: "2027-02-10T06:00:00Z" };
+    const entries = planProgressImport(file, fresh, [], [], []);
+    expect(entries[0]).toMatchObject({ collection: "profile", disposition: "duplicate" });
+    expect(entries.some(entry => entry.collection === "attempts" && entry.disposition === "addition")).toBe(true);
+    expect(entries.some(entry => entry.disposition === "conflict")).toBe(false);
+  });
   it("rejects versions, extra fields, duplicate IDs, invalid dates and zones", () => {
     for (const mutate of [
       (f: ReturnType<typeof fixture>) => { f.formatVersion = "9.0.0"; },
