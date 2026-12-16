@@ -1,0 +1,446 @@
+{
+  "format": "bm-boleh-rel-03-public-beta-eligibility-v1",
+  "issue": {
+    "number": 162,
+    "backlogId": "REL-03",
+    "url": "https://github.com/benyue1978/fun-withus-bm-boleh/issues/162"
+  },
+  "record": {
+    "evaluatedAt": "2026-12-16",
+    "baseRevision": "8d7e03ccabdf123681406e1cc85236d9e6d4c564",
+    "actor": "/root/content_ops02",
+    "role": "public-beta eligibility ledger author",
+    "runId": "not-exposed-by-runtime",
+    "attestation": "Authored decision record; no external or qualified approval is represented."
+  },
+  "decision": {
+    "publicBeta": "NOT READY / BLOCKED",
+    "internalCandidate": "complete-for-local-internal-draft-evaluation",
+    "launchAuthorized": false,
+    "deploymentAuthorized": false,
+    "contentDistributionAuthorized": false,
+    "reasons": [
+      "Original-content public rights are not established.",
+      "Qualified Malay-editor approval is not assessed; editor availability is unconfirmed.",
+      "No real participant studies or participant metrics are available.",
+      "No real assistive-technology validation is recorded.",
+      "Hosted delivery behavior has not been verified and no host/deployment is authorized.",
+      "The repository and candidate files are publicly visible; internal-only intent does not make them confidential or clear public-use rights."
+    ]
+  },
+  "repository": {
+    "url": "https://github.com/benyue1978/fun-withus-bm-boleh",
+    "visibility": "PUBLIC",
+    "observedBy": "gh repo view benyue1978/fun-withus-bm-boleh --json nameWithOwner,visibility,url",
+    "result": "visibility=PUBLIC",
+    "observationDate": "2026-12-16",
+    "implication": "Candidate files are externally accessible. This observation grants no permission, does not establish rights, and does not make the repository private."
+  },
+  "candidate": {
+    "status": "local-internal-draft-evaluation-only",
+    "acceptedRel04Merge": "8d7e03ccabdf123681406e1cc85236d9e6d4c564",
+    "packPath": "content/packs/bm-boleh-internal-v1.json",
+    "packSha256": "889c214df6ada9f9e7e9b136515d682f036bb4cbd0b2171f34d97aa720d70e22",
+    "runtimeCandidatePath": "content/runtime-candidate.json",
+    "runtimeCandidateSha256": "d973107acce3d766f29357a829fbd0ea329c7625d02716581dad17c020dc8c37",
+    "rightsScopePath": "artifacts/CNT-18/rights-scope.json",
+    "rightsScopeSha256": "1bd6135d04d98bc7c643ace65a724cf8332501f4735010e1ff5d9a568887d904",
+    "originalMaterialCount": 22,
+    "sourceScopeCount": 140,
+    "rightsScopePublicRelease": "blocked",
+    "rightsScopeOriginalCopyPublicClearance": "not-established",
+    "contentChecksum": "6b74f41a1faacd11653f0b2594d447f41b79b3dc9378620db25ef68c8dcdd732",
+    "learnerProjectionSha256": "476bc70130f83e3b7e87edcbf673737c4b52f457233021d3f8be7cde06f81c70",
+    "evaluatorSha256": "329bc3dab7499676191062b6a509f7191cd0a775c4cbf874f9510e1f2ea67bba",
+    "runtimeConfigSha256": "d973107acce3d766f29357a829fbd0ea329c7625d02716581dad17c020dc8c37",
+    "evidence": [
+      {
+        "path": "content/packs/bm-boleh-internal-v1.json",
+        "sha256": "889c214df6ada9f9e7e9b136515d682f036bb4cbd0b2171f34d97aa720d70e22"
+      },
+      {
+        "path": "artifacts/CNT-18/rights-scope.json",
+        "sha256": "1bd6135d04d98bc7c643ace65a724cf8332501f4735010e1ff5d9a568887d904"
+      },
+      {
+        "path": "artifacts/REL-04/report.json",
+        "sha256": "862c34dba12d9e7a7310235e5aa6460e5a7309bd01446f2c8e7e74096a98f0d9"
+      }
+    ]
+  },
+  "dependencies": [
+    {
+      "id": "REL-04",
+      "issue": 161,
+      "pr": 213,
+      "reviewedHead": "6209b21ca987f533bc5f4093bdf8b544ebf49458",
+      "acceptedMerge": "8d7e03ccabdf123681406e1cc85236d9e6d4c564",
+      "report": "artifacts/REL-04/report.json",
+      "reportSha256": "862c34dba12d9e7a7310235e5aa6460e5a7309bd01446f2c8e7e74096a98f0d9",
+      "independentReviewComment": "https://github.com/benyue1978/fun-withus-bm-boleh/pull/213#issuecomment-7755785844",
+      "author": "/root/eng04_finish",
+      "reviewRole": "independent-final-quality-release-reviewer",
+      "reviewBase": "4eeae63c64e4aba5f88bdb5b805ebc9bb53be878",
+      "runId": "not-exposed-by-runtime",
+      "decision": "complete for local internal draft evaluation only; public beta blocked"
+    },
+    {
+      "id": "REL-02",
+      "issue": 158,
+      "pr": 210,
+      "reviewedHead": "5e98a4db1f223ea0a4647976937c2bf765ddb0b7",
+      "acceptedMerge": "6a0755c5155594d64cfc84fbd9d8e8436ef73144",
+      "report": "artifacts/REL-02/report.json",
+      "reportSha256": "f7f8ca62bdef78ee99726d5a4aa9fddee880bb21dcf0fde144d4649cd710cd70",
+      "reviewComment": "https://github.com/benyue1978/fun-withus-bm-boleh/pull/210#issuecomment-7755044348",
+      "disposition": "internal acceptance only; public beta blocked"
+    },
+    {
+      "id": "FIX-03",
+      "issue": 159,
+      "pr": 211,
+      "reviewedHead": "4e7054c8405d199855f0966529eef4b140c57272",
+      "acceptedMerge": "2f890633a8aab3b8244a78b069c6d923d976711e",
+      "report": "artifacts/FIX-03/report.json",
+      "reportSha256": "211d8110547be318261928082cb84d5d493d036c7e92c0952a98c75cf4697e88",
+      "disposition": "no-fix; four S3/S4 findings retained as deferred"
+    },
+    {
+      "id": "QA-05",
+      "issue": 160,
+      "pr": 212,
+      "reviewedHead": "8a928e1f9fdbcfa8e943bb13ce12f8e2d73a6c57",
+      "acceptedMerge": "4eeae63c64e4aba5f88bdb5b805ebc9bb53be878",
+      "report": "artifacts/QA-05/report.json",
+      "reportSha256": "3d21d2dc7d2d340e33eea4e3686dba0e31e31726559beffe46d0da61db4e630c",
+      "disposition": "no new deterministic audit finding; exact pack/projection/evaluator equality recorded"
+    }
+  ],
+  "gates": [
+    {
+      "id": "original-content-rights",
+      "status": "BLOCKED",
+      "requirement": "Public-use rights clearance for every original text/content asset, with permitted public use established; source licenses alone do not cover original examples, tasks, or narratives.",
+      "source": {
+        "path": "docs/planning/04-quality-release-and-risks.md",
+        "sha256": "347f09cb143105b16581e0a96baa782faa2d69556c6abb4135ea382a0cabe603",
+        "section": "Content and public-beta gate"
+      },
+      "evidence": {
+        "path": "artifacts/CNT-18/rights-scope.json",
+        "sha256": "1bd6135d04d98bc7c643ace65a724cf8332501f4735010e1ff5d9a568887d904",
+        "publicRelease": "blocked",
+        "originalCopyPublicClearance": "not-established",
+        "originalMaterials": 22,
+        "sourceScopes": 140
+      },
+      "missingArtifact": "Signed rights-owner clearance or equivalent documented permission covering every original asset and the intended public distribution; no such artifact is present.",
+      "notes": "The 140 source scopes cover cited lexical facts/references only. No license status is inferred from those source records or from public repository visibility."
+    },
+    {
+      "id": "qualified-malay-editor",
+      "status": "BLOCKED",
+      "requirement": "Qualified Malay editor's per-item and synthesis approval for shipped learning text, including answer models and contexts.",
+      "source": {
+        "path": "docs/planning/00-mvp-charter.md",
+        "sha256": "73430bded3542a85e20b5dd68f86cc8600fec1742fc4da393bea8fd450008ecd",
+        "section": "External validation gates"
+      },
+      "evidence": [
+        {
+          "path": "artifacts/EXT-01/README.md",
+          "sha256": "473cd515ff62fbb65ddc154749cfd5f932660e8149d9095f0ef2fd848f6d46d1",
+          "status": "qualified editor availability unconfirmed; no real recruitment or review recorded"
+        },
+        {
+          "path": "docs/research/malay-editor-review-brief.md",
+          "sha256": "cef38419fe4b0f5f3bd73345c0069bcb72866bf2149f7a98b9964bf88f3cff4a",
+          "status": "brief only; not an approval"
+        }
+      ],
+      "missingArtifact": "Qualified editor's signed, item-level review/approval manifest bound to exact candidate and revision.",
+      "notes": "Agent reviews, historical source evidence and deterministic audits are not qualified Malay-editor approval. LANG-01 through LANG-04 public approval artifacts are absent."
+    },
+    {
+      "id": "w1-discovery-study",
+      "status": "BLOCKED / NOT PERFORMED",
+      "requirement": "W1 discovery with 8–10 target learners; anonymized needs, current habits and language-context findings with changed assumptions.",
+      "source": {
+        "path": "docs/planning/00-mvp-charter.md",
+        "sha256": "73430bded3542a85e20b5dd68f86cc8600fec1742fc4da393bea8fd450008ecd",
+        "section": "External validation gates / W1"
+      },
+      "missingArtifact": "No completed study report, sample counts, anonymized notes or changed-assumption record is present. DISC planning artifacts do not claim participant evidence.",
+      "statusArtifactPaths": [
+        "artifacts/DISC-01/README.md",
+        "artifacts/DISC-02/README.md",
+        "artifacts/DISC-03/README.md",
+        "artifacts/DISC-04/README.md",
+        "artifacts/DISC-05/README.md"
+      ]
+    },
+    {
+      "id": "w2-concept-study",
+      "status": "BLOCKED / NOT PERFORMED",
+      "requirement": "W2 concept study with 5–8 target learners comparing the same task across three visual concepts, with comprehension and preference evidence.",
+      "source": {
+        "path": "docs/planning/00-mvp-charter.md",
+        "sha256": "73430bded3542a85e20b5dd68f86cc8600fec1742fc4da393bea8fd450008ecd",
+        "section": "External validation gates / W2"
+      },
+      "missingArtifact": "No participant sample, task observations, comprehension/preferences report or decision record is present."
+    },
+    {
+      "id": "w8-formative-usability",
+      "status": "BLOCKED / NOT PERFORMED",
+      "requirement": "W8 formative usability with 8–10 target learners, core journey and responsive observations, including keyboard/screen-reader or low-vision perspectives where recruitable; resolve P0/P1 interaction problems before closed beta.",
+      "source": {
+        "path": "docs/planning/00-mvp-charter.md",
+        "sha256": "73430bded3542a85e20b5dd68f86cc8600fec1742fc4da393bea8fd450008ecd",
+        "section": "External validation gates / W8"
+      },
+      "evidence": {
+        "path": "artifacts/ACC-01/README.md",
+        "sha256": "a37f64a29efdc93fb2390778114a4e32bb99fc7cf4e7d0255a9132491d0192ff",
+        "scope": "implementation/accessibility evidence only; no real learner session or assistive-technology validation"
+      },
+      "missingArtifact": "No external participant session records, synthesized findings, or P0/P1 disposition exists."
+    },
+    {
+      "id": "w10-w11-closed-beta",
+      "status": "BLOCKED / NOT PERFORMED",
+      "requirement": "20–30 real external learners over 14 days, with enrollment/sample, funnel, delayed-transfer, data-loss and qualitative-feedback evidence; no agents count as participants.",
+      "source": {
+        "path": "docs/planning/00-mvp-charter.md",
+        "sha256": "73430bded3542a85e20b5dd68f86cc8600fec1742fc4da393bea8fd450008ecd",
+        "section": "External validation gates / W10–11"
+      },
+      "missingArtifact": "No consented enrollment, 14-day observations, attrition/censoring summary or beta feedback/triage artifacts exist (BETA-01 through BETA-05, TRI-01/02 absent)."
+    },
+    {
+      "id": "privacy-consent-and-research-operations",
+      "status": "BLOCKED / NOT READY TO RECRUIT",
+      "requirement": "Reviewed consent, participant instructions, support route, data minimization, retention/withdrawal/deletion terms, and no event recording before consent.",
+      "source": {
+        "path": "docs/planning/03-task-backlog.md",
+        "sha256": "76248fe867222f0c453c95ac95e1cc6a6b15f7ffd22ad8ec3e74140e6525e7cf",
+        "section": "W10 BETA-01; ARC-04"
+      },
+      "evidence": {
+        "path": "docs/architecture/progress-and-event-ports.md",
+        "sha256": "0c6448d54b0bcdec864aaee381f18dc6baf122b42a2706be5460a7e146d90fc8",
+        "scope": "local-only research event port architecture; not a reviewed participant consent/research protocol"
+      },
+      "missingArtifact": "No accepted BETA-01 consent/participant-support package or approved retention and withdrawal protocol is present. Do not recruit or collect research data under this ledger."
+    },
+    {
+      "id": "real-participant-metrics",
+      "status": "BLOCKED / UNAVAILABLE (not zero)",
+      "requirement": "Report participant-derived task success ≥80%, activation ≥70%, D7 return ≥25%, and delayed transfer ≥70% as n/N with pre-defined exclusions, sample, window and limitations.",
+      "source": {
+        "path": "docs/planning/00-mvp-charter.md",
+        "sha256": "73430bded3542a85e20b5dd68f86cc8600fec1742fc4da393bea8fd450008ecd",
+        "section": "Completion evidence and proposed thresholds"
+      },
+      "evidence": {
+        "path": "artifacts/REL-04/report.json",
+        "sha256": "862c34dba12d9e7a7310235e5aa6460e5a7309bd01446f2c8e7e74096a98f0d9",
+        "status": "learner study not performed; no participant metrics; no S1/S2 does not imply public readiness"
+      },
+      "missingArtifact": "No consented participant dataset or aggregate report; BETA-04, BETA-05 and MET-01 evidence absent.",
+      "notes": "Values are unavailable, not 0/N and not passed. Internal structural checks are not participant outcomes. Content traceability is separately recorded as an internal structural result; neither it nor CI establishes public rights, language approval or learner outcomes."
+    },
+    {
+      "id": "content-traceability",
+      "status": "PASS FOR INTERNAL STRUCTURAL AUDIT; PUBLIC RIGHTS GATE STILL BLOCKED",
+      "requirement": "100% of released text/language/media records trace to source, rights state, version and review record.",
+      "source": {
+        "path": "docs/planning/00-mvp-charter.md",
+        "sha256": "73430bded3542a85e20b5dd68f86cc8600fec1742fc4da393bea8fd450008ecd",
+        "section": "Completion evidence and proposed thresholds"
+      },
+      "evidence": {
+        "path": "artifacts/REL-04/report.json",
+        "sha256": "862c34dba12d9e7a7310235e5aa6460e5a7309bd01446f2c8e7e74096a98f0d9",
+        "details": "REL-04 accepted CNT-18/QA-04/PACK-02 structural audits for this internal candidate; CNT-18 records 1203 reviewed subjects, 140 source scopes and rights status fields."
+      },
+      "limit": "Structural traceability does not prove legal rights for original content or authorize public distribution; rights-scope explicitly says original public clearance is not established."
+    },
+    {
+      "id": "assistive-technology-validation",
+      "status": "BLOCKED / NOT PERFORMED",
+      "requirement": "Real screen-reader/assistive-technology and accessibility-conformance assessment; include learner perspectives as recruitable in W8.",
+      "source": {
+        "path": "docs/planning/04-quality-release-and-risks.md",
+        "sha256": "347f09cb143105b16581e0a96baa782faa2d69556c6abb4135ea382a0cabe603",
+        "section": "Public beta gate; QA03-R2"
+      },
+      "evidence": {
+        "path": "artifacts/REL-04/report.json",
+        "sha256": "862c34dba12d9e7a7310235e5aa6460e5a7309bd01446f2c8e7e74096a98f0d9",
+        "finding": "QA03-R2 S4 deferred; no real screen-reader or learner session"
+      },
+      "missingArtifact": "No actual AT session log, conformance assessment, or real user evidence. Keyboard tests, static accessibility snapshots, and agent review are not substitutes."
+    },
+    {
+      "id": "authorized-host-and-deployment",
+      "status": "BLOCKED / NOT AUTHORIZED",
+      "requirement": "Separately authorized host setup and observed hosted routing, CDN/cache headers and content-asset behavior, with release/rollback ownership. No deployment by this task.",
+      "source": {
+        "path": "docs/planning/04-quality-release-and-risks.md",
+        "sha256": "347f09cb143105b16581e0a96baa782faa2d69556c6abb4135ea382a0cabe603",
+        "section": "release gates; HOST01-R1"
+      },
+      "evidence": {
+        "path": "artifacts/HOST-01/verification.json",
+        "sha256": "f5637544f70210399463efdfd2d2b09b81afe0b2f9fe47a1a3630f5513ea455e",
+        "status": "local configuration model passes; hosted behavior remains unverified; automatic Git deployments false"
+      },
+      "missingArtifact": "No host project authorization, production deployment, hosted response/header observation, or explicit launch approval exists.",
+      "notes": "Local host configuration verification is not hosted evidence. No deployment is authorized by REL-03."
+    },
+    {
+      "id": "explicit-public-release-authorization",
+      "status": "BLOCKED / MISSING",
+      "requirement": "Separate explicit product release decision after all external gates; internal completion and merge do not authorize launch.",
+      "source": {
+        "path": "docs/planning/04-quality-release-and-risks.md",
+        "sha256": "347f09cb143105b16581e0a96baa782faa2d69556c6abb4135ea382a0cabe603",
+        "section": "Public beta gates"
+      },
+      "evidence": {
+        "path": "artifacts/REL-04/report.json",
+        "sha256": "862c34dba12d9e7a7310235e5aa6460e5a7309bd01446f2c8e7e74096a98f0d9",
+        "notAuthorized": [
+          "public release",
+          "distribution of candidate content",
+          "deployment"
+        ]
+      },
+      "missingArtifact": "No explicit launch authorization exists; this ledger does not grant one."
+    }
+  ],
+  "openFindings": [
+    {
+      "id": "PACK02-R1",
+      "severity": "S3",
+      "status": "deferred-open",
+      "disposition": "Retained by REL-02, FIX-03, QA-05 and REL-04. Historical evidence does not establish current Malay register/naturalness; original public rights remain unestablished; qualified Malay editor required.",
+      "owner": "qualified Malay editor and rights owner"
+    },
+    {
+      "id": "QA03-R1",
+      "severity": "S3",
+      "status": "deferred-open",
+      "disposition": "Entry bundle remains 1,117.07 kB minified / 155.40 kB gzip; performance follow-up not resolved.",
+      "owner": "frontend maintainer"
+    },
+    {
+      "id": "QA03-R2",
+      "severity": "S4",
+      "status": "deferred-open",
+      "disposition": "No real screen-reader or learner session; no conformance or learner validation claim.",
+      "owner": "accessibility owner"
+    },
+    {
+      "id": "HOST01-R1",
+      "severity": "S3",
+      "status": "deferred-open",
+      "disposition": "Hosted CDN routing and response headers unobserved; no deployment authorized or performed.",
+      "owner": "host/release owner"
+    }
+  ],
+  "verification": [
+    {
+      "command": "gh issue view 162 --json number,title,body,url",
+      "result": "PASS",
+      "details": "Confirmed issue output, acceptance, dependency REL-04 and independent release reviewer requirement."
+    },
+    {
+      "command": "gh pr view 213 --json headRefOid,mergeCommit,state,url",
+      "result": "PASS",
+      "details": "PR #213 merged; reviewed head 6209b21ca987f533bc5f4093bdf8b544ebf49458; merge 8d7e03ccabdf123681406e1cc85236d9e6d4c564."
+    },
+    {
+      "command": "gh repo view benyue1978/fun-withus-bm-boleh --json nameWithOwner,visibility,url",
+      "result": "PASS",
+      "details": "Visibility is PUBLIC."
+    },
+    {
+      "command": "pnpm install --frozen-lockfile",
+      "result": "PASS",
+      "details": "Installed 198 locked packages; lockfile unchanged."
+    },
+    {
+      "command": "node artifacts/CNT-18/assemble.mjs --check",
+      "result": "PASS",
+      "details": "Assembled 1203 reviewed subjects into 30 editions."
+    },
+    {
+      "command": "node --experimental-strip-types artifacts/CNT-18/verify.mjs --check",
+      "result": "PASS",
+      "details": "Full audit passed: 313 typed routes, 1203 reviewed subjects."
+    },
+    {
+      "command": "node --experimental-strip-types artifacts/QA-04/audit.mjs",
+      "result": "PASS",
+      "details": "QA-04 pack SHA and 313 typed routes matched."
+    },
+    {
+      "command": "node --experimental-strip-types artifacts/QA-04/audit.mjs --git",
+      "result": "PASS",
+      "details": "QA-04 Git revision and source pins validated."
+    },
+    {
+      "command": "node artifacts/PACK-02/verify.mjs --git",
+      "result": "PASS",
+      "details": "75 inputs; pack/projection/evaluator match; publicRelease remains blocked."
+    },
+    {
+      "command": "node artifacts/HOST-01/verify.mjs",
+      "result": "PASS_LOCAL_CONFIGURATION_ONLY",
+      "details": "9 explicit routes, automatic Git deployments false; hosted behavior remains unverified. Current offline file count 25."
+    },
+    {
+      "command": "shasum -a 256 -c artifacts/REL-03/SHA256SUMS",
+      "result": "PASS",
+      "details": "README and eligibility ledger hashes matched the manifest."
+    },
+    {
+      "command": "shasum -a 256 -c artifacts/HOST-01/SHA256SUMS",
+      "result": "PASS",
+      "details": "HOST-01 README, verification JSON and verifier hashes passed."
+    },
+    {
+      "command": "Recompute SHA-256 for REL-02, FIX-03, QA-05, REL-04, CNT-18 rights scope and HOST-01 verification",
+      "result": "PASS",
+      "details": "All hashes match the exact values recorded in this ledger."
+    },
+    {
+      "command": "for p in artifacts/GATE-01 artifacts/LANG-01..04 artifacts/BETA-01..05 artifacts/MET-01 artifacts/TRI-01..02; do test -e $p; done",
+      "result": "MISSING_EXTERNAL_GATE_ARTIFACTS",
+      "details": "All listed artifacts are absent in this worktree. No participant, editor, metrics or triage approval evidence is inferred."
+    },
+    {
+      "command": "gh api repos/benyue1978/fun-withus-bm-boleh/issues/213/comments",
+      "result": "PASS",
+      "details": "Located REL-04 independent review comment 7755785844 by benyue1978; exact URL is recorded above."
+    },
+    {
+      "command": "git diff --check",
+      "result": "PASS",
+      "details": "No whitespace errors in the REL-03 authoring diff."
+    },
+    {
+      "command": "Independent review of REL-03 ledger",
+      "result": "PENDING",
+      "details": "A distinct quality/release reviewer must record exact revision, findings and disposition, then independently recheck any fixes; the author is not reviewer."
+    }
+  ],
+  "limits": [
+    "This ledger reports recorded evidence only. It does not establish linguistic truth, legal rights, learner outcomes, accessibility conformance, or hosted behavior.",
+    "Agent reviews and deterministic CI are not external approvals.",
+    "No public launch, content distribution, host project creation, or deployment is authorized.",
+    "Public repository visibility is an observed exposure, not a rights grant."
+  ]
+}
