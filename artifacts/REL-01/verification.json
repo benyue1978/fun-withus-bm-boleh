@@ -1,0 +1,695 @@
+{
+  "format": "bm-boleh-rel01-verification-v1",
+  "issue": 157,
+  "asOf": "2026-12-16",
+  "worktree": {
+    "branch": "codex/157-rel-01-internal-release-packet",
+    "baseRevision": "d0274697e9703916cc21b8b72490d0b0fd5829b9",
+    "baseMatchesOriginMain": true,
+    "authorRole": "release-packet-author"
+  },
+  "scope": "No learner-facing product release or deployment. The GitHub source repository and candidate files are publicly accessible by user request. Public-rights clearance for original content remains not-established.",
+  "dependencies": [
+    {
+      "id": "FIX-01",
+      "issue": 155,
+      "pr": 165,
+      "mergeRevision": "9ec15c4e028ef5eec8fce54450e85826619dd2d6",
+      "reviewedRevision": "37085f0f405c05271b58bc488bd886d29637ce55",
+      "reviewComment": "https://github.com/benyue1978/fun-withus-bm-boleh/pull/165#issuecomment-7745851601",
+      "disposition": "pass; ACC01-R3 rechecked fixed; QA03-R1 S3 and QA03-R2 S4 remain deferred",
+      "artifacts": [
+        {
+          "path": "artifacts/FIX-01/README.md",
+          "sha256": "134a8de826123ffe4c7d60de8a14cbc55970800d97042f0f7269de0cce60cd41"
+        },
+        {
+          "path": "artifacts/FIX-01/SHA256SUMS",
+          "sha256": "4f841b4a5379db1a77982fcebeee33d44942557c74a2d771bd75f38bc97362cf"
+        }
+      ]
+    },
+    {
+      "id": "FIX-02",
+      "issue": 126,
+      "pr": 128,
+      "mergeRevision": "2b31e4868f26f852caa08d35bef59ccc7f570060",
+      "reviewedRevision": "0aad8630c862560feb1239e2f75450b2abbcce66",
+      "syncRecheckRevision": "a7b588c13e712dff599b62b9f1b4e8f484341eed",
+      "reviewComment": "https://github.com/benyue1978/fun-withus-bm-boleh/pull/128#issuecomment-7744360754",
+      "disposition": "pass; reviewed synthetic history and exact sync patch; manifest passes at accepted merge tree; later source drift is recorded in manifest check",
+      "artifacts": [
+        {
+          "path": "artifacts/FIX-02/README.md",
+          "sha256": "da2fcff3c2508562ffd2a46b4e0856d78d9e4bd650b0370a19b9a2239e343043"
+        },
+        {
+          "path": "artifacts/FIX-02/SHA256SUMS",
+          "sha256": "21cae16a1d36e4bba2ae4681d13f25d487d0e54755885963d87c58a35f9ea738"
+        }
+      ]
+    },
+    {
+      "id": "QA-04",
+      "issue": 156,
+      "pr": 200,
+      "mergeRevision": "836ff98e42c531f09261ec68aaecbc3204ec52b9",
+      "reviewedRevision": "da3eb6db8e2d0b01e6bbe3f891998c75aed3dc82",
+      "reviewComment": "https://github.com/benyue1978/fun-withus-bm-boleh/pull/200#issuecomment-7752492859",
+      "disposition": "scoped pass; no S1/S2; qualified editor not-assessed; learner validation pending; public release blocked",
+      "artifacts": [
+        {
+          "path": "artifacts/QA-04/README.md",
+          "sha256": "a31334d524f0fe26164026e720c659d6245515d84fccbda31af1a17cd5de1588"
+        },
+        {
+          "path": "artifacts/QA-04/report.json",
+          "sha256": "39deb8233fbe18381d318a4700e05699f66549ed225ffe629b825a552f95737b"
+        },
+        {
+          "path": "artifacts/QA-04/SHA256SUMS",
+          "sha256": "707deb37b288439d72ce622827ac22683683427a19fdd878a19d3b7c2e54294a"
+        }
+      ]
+    },
+    {
+      "id": "PACK-01",
+      "issue": 96,
+      "pr": 136,
+      "mergeRevision": "6a1e07626cd7caae6c2bac6f71c784acd63fa3ed",
+      "reviewedRevision": "b5e1372b2a2e8140b2e4f0963d904abb52205594",
+      "syncRecheckRevision": "a1a2389978c74de33ab29095e36cfedc6d1a7c2b",
+      "reviewComment": "https://github.com/benyue1978/fun-withus-bm-boleh/pull/136#issuecomment-7745244527",
+      "disposition": "pass after route/time fixes; final checksum-only sync recheck passed; S3 bundle-size follow-up remains",
+      "artifacts": [
+        {
+          "path": "artifacts/PACK-01/README.md",
+          "sha256": "a28c2ec92efe26b440c0d32b5243f8614ce4f12d7807663b7ba9108bb0088184"
+        },
+        {
+          "path": "artifacts/PACK-01/SHA256SUMS",
+          "sha256": "a16a9abdf1b02639298089cc90edcbf57e49d0493c636c1ca8c4b75d5cfcde0e"
+        },
+        {
+          "path": "artifacts/PACK-01/synthetic-bundle.json",
+          "sha256": "44b01c6d83f8016344a2e9a4c728b48879d219d9b025a24f12dba0c61e0b6feb"
+        }
+      ]
+    },
+    {
+      "id": "LIB-01",
+      "issue": 201,
+      "pr": 206,
+      "mergeRevision": "8fe9dd56c35694868604a5e6fbce54118cde9f95",
+      "reviewedRevision": "8a6518aafabf516846c78595033d0efb56594159",
+      "reviewComment": "https://github.com/benyue1978/fun-withus-bm-boleh/pull/206#issuecomment-7753242964",
+      "disposition": "pass; bundle-failure access and exact checksum binding S2 findings fixed and rechecked",
+      "artifacts": [
+        {
+          "path": "artifacts/LIB-01/README.md",
+          "sha256": "e32594675a4e7336b39675a965b1baab4b1e69f5925be89d4aa6d3ac6fa82d18"
+        },
+        {
+          "path": "artifacts/LIB-01/SHA256SUMS",
+          "sha256": "f0b54a96994feb5b2f69d1498830afbcc8e809590ceba6a882c0abe6946066b2"
+        }
+      ]
+    },
+    {
+      "id": "PORT-01",
+      "issue": 202,
+      "pr": 208,
+      "mergeRevision": "d0274697e9703916cc21b8b72490d0b0fd5829b9",
+      "reviewedRevision": "32d7bf30655e1664c6bf25c93162a309cfcaee72",
+      "reviewComment": "https://github.com/benyue1978/fun-withus-bm-boleh/pull/208#issuecomment-7754114562",
+      "disposition": "scoped pass; import/export, conflicts, versions 1.0-1.4, keyboard, responsive and offline checks passed; no S1/S2",
+      "artifacts": [
+        {
+          "path": "artifacts/PORT-01/README.md",
+          "sha256": "9766cc3f5b9877cfd5a2809e3f29c19bdc278f8f9a4de348de315ebf388beb21"
+        },
+        {
+          "path": "artifacts/PORT-01/verification.json",
+          "sha256": "cb414e0f44413975c45016476a645e58a02b158cd9685a0721a804f400e6a0b3"
+        },
+        {
+          "path": "artifacts/PORT-01/SHA256SUMS",
+          "sha256": "1a5783bc487b16784ffde45fe20fa69278561a8ac1298c1822210fd8a20fb608"
+        }
+      ]
+    },
+    {
+      "id": "HOST-01",
+      "issue": 203,
+      "pr": 205,
+      "mergeRevision": "7e920bf39939fc46dd3d3adbaf4082c39659bd01",
+      "reviewedRevision": "02f0d0f73734770d7350d0bfb94b81d80ea5d204",
+      "reviewComment": "https://github.com/benyue1978/fun-withus-bm-boleh/pull/205#issuecomment-7752805920",
+      "disposition": "pass after global automatic-deployment disable recheck; HOST01-R1 S3 hosted verification remains deferred",
+      "artifacts": [
+        {
+          "path": "artifacts/HOST-01/README.md",
+          "sha256": "3f02ec8445df02197f08540c9b54d1ddeb05a1e006c08d5f47aefa54b2f73ab4"
+        },
+        {
+          "path": "artifacts/HOST-01/verification.json",
+          "sha256": "f5637544f70210399463efdfd2d2b09b81afe0b2f9fe47a1a3630f5513ea455e"
+        },
+        {
+          "path": "artifacts/HOST-01/SHA256SUMS",
+          "sha256": "1474847edf6bba90ab7ab24e68b43cc9bf42895c2e977fd40c2860795147ccb6"
+        }
+      ]
+    },
+    {
+      "id": "OFF-03",
+      "issue": 204,
+      "pr": 207,
+      "mergeRevision": "365694bd18be6272ecdc5afe78921d9aec89047a",
+      "reviewedRevision": "59ec8f88217b077be6ed11d57e593989f30706b2",
+      "reviewComment": "https://github.com/benyue1978/fun-withus-bm-boleh/pull/207#issuecomment-7753655262",
+      "disposition": "scoped pass; offline and progress recovery reviewed; hosted CDN and real screen-reader behavior are outside evidence",
+      "artifacts": [
+        {
+          "path": "artifacts/OFF-03/README.md",
+          "sha256": "c14d78be284d7ac0e67f676886ed28f5a9f820ea86968bef9f2c7131b1ddace6"
+        },
+        {
+          "path": "artifacts/OFF-03/verification.json",
+          "sha256": "5fe2dfcbb18b8983165f95cb71cdeb493fad14bf0a2af77cc650bc82a1ab6d2c"
+        },
+        {
+          "path": "artifacts/OFF-03/SHA256SUMS",
+          "sha256": "63279575d24852708dde5a17cc6045236787ea1b290fbf9f0c0be677c5c3f7fc"
+        }
+      ]
+    }
+  ],
+  "dependencyManifestCheck": {
+    "format": "bm-boleh-rel01-dependency-manifests-v1",
+    "checkedAtHead": "d0274697e9703916cc21b8b72490d0b0fd5829b9",
+    "dependencies": [
+      {
+        "dependency": "FIX-01",
+        "acceptedRevision": "9ec15c4e028ef5eec8fce54450e85826619dd2d6",
+        "manifestSha256": "4f841b4a5379db1a77982fcebeee33d44942557c74a2d771bd75f38bc97362cf",
+        "entries": 8,
+        "acceptedRevisionResult": "pass",
+        "mismatches": [],
+        "currentTreeDrift": []
+      },
+      {
+        "dependency": "FIX-02",
+        "acceptedRevision": "2b31e4868f26f852caa08d35bef59ccc7f570060",
+        "manifestSha256": "21cae16a1d36e4bba2ae4681d13f25d487d0e54755885963d87c58a35f9ea738",
+        "entries": 36,
+        "acceptedRevisionResult": "pass",
+        "mismatches": [],
+        "currentTreeDrift": [
+          "src/adapters/indexeddb-progress.ts",
+          "src/domain/progress-transfer.ts",
+          "src/domain/progress.ts"
+        ]
+      },
+      {
+        "dependency": "QA-04",
+        "acceptedRevision": "836ff98e42c531f09261ec68aaecbc3204ec52b9",
+        "manifestSha256": "707deb37b288439d72ce622827ac22683683427a19fdd878a19d3b7c2e54294a",
+        "entries": 3,
+        "acceptedRevisionResult": "pass",
+        "mismatches": [],
+        "currentTreeDrift": []
+      },
+      {
+        "dependency": "PACK-01",
+        "acceptedRevision": "6a1e07626cd7caae6c2bac6f71c784acd63fa3ed",
+        "manifestSha256": "a16a9abdf1b02639298089cc90edcbf57e49d0493c636c1ca8c4b75d5cfcde0e",
+        "entries": 31,
+        "acceptedRevisionResult": "pass",
+        "mismatches": [],
+        "currentTreeDrift": [
+          "content/runtime-candidate.json",
+          "scripts/production-pack.mjs",
+          "src/app.css",
+          "tests/production-pack.test.mjs",
+          "playwright.config.ts"
+        ]
+      },
+      {
+        "dependency": "LIB-01",
+        "acceptedRevision": "8fe9dd56c35694868604a5e6fbce54118cde9f95",
+        "manifestSha256": "f0b54a96994feb5b2f69d1498830afbcc8e809590ceba6a882c0abe6946066b2",
+        "entries": 9,
+        "acceptedRevisionResult": "pass",
+        "mismatches": [],
+        "currentTreeDrift": []
+      },
+      {
+        "dependency": "PORT-01",
+        "acceptedRevision": "d0274697e9703916cc21b8b72490d0b0fd5829b9",
+        "manifestSha256": "1a5783bc487b16784ffde45fe20fa69278561a8ac1298c1822210fd8a20fb608",
+        "entries": 13,
+        "acceptedRevisionResult": "pass",
+        "mismatches": [],
+        "currentTreeDrift": []
+      },
+      {
+        "dependency": "HOST-01",
+        "acceptedRevision": "7e920bf39939fc46dd3d3adbaf4082c39659bd01",
+        "manifestSha256": "1474847edf6bba90ab7ab24e68b43cc9bf42895c2e977fd40c2860795147ccb6",
+        "entries": 3,
+        "acceptedRevisionResult": "pass",
+        "mismatches": [],
+        "currentTreeDrift": []
+      },
+      {
+        "dependency": "OFF-03",
+        "acceptedRevision": "365694bd18be6272ecdc5afe78921d9aec89047a",
+        "manifestSha256": "63279575d24852708dde5a17cc6045236787ea1b290fbf9f0c0be677c5c3f7fc",
+        "entries": 14,
+        "acceptedRevisionResult": "pass",
+        "mismatches": [],
+        "currentTreeDrift": [
+          "docs/planning/03-task-backlog.md",
+          "src/App.tsx",
+          "src/app.css"
+        ]
+      }
+    ],
+    "result": "PASS for all eight accepted revisions"
+  },
+  "candidate": {
+    "sourceIssue": 154,
+    "packPath": "content/packs/bm-boleh-internal-v1.json",
+    "packSha256": "889c214df6ada9f9e7e9b136515d682f036bb4cbd0b2171f34d97aa720d70e22",
+    "contentChecksum": "6b74f41a1faacd11653f0b2594d447f41b79b3dc9378620db25ef68c8dcdd732",
+    "projectionSha256": "476bc70130f83e3b7e87edcbf673737c4b52f457233021d3f8be7cde06f81c70",
+    "evaluatorSha256": "329bc3dab7499676191062b6a509f7191cd0a775c4cbf874f9510e1f2ea67bba",
+    "runtimeConfigPath": "content/runtime-candidate.json",
+    "runtimeConfigSha256": "d973107acce3d766f29357a829fbd0ea329c7625d02716581dad17c020dc8c37",
+    "packReportPath": "artifacts/PACK-02/review.json",
+    "packReportSha256": "e1174bdd2e38b1d6df68f7f77dcb9bd3199ade2f07a1a9d903bd487f6986c388",
+    "releaseBindingsPath": "artifacts/PACK-02/release-bindings.json",
+    "releaseBindingsSha256": "72bcba3bd6c68a5e00ce9b3e5a08a8f5eeffcbb38774f58f4b646f5fb2363268",
+    "dependencyInputCount": 75,
+    "qa04ReportPath": "artifacts/QA-04/report.json",
+    "qa04ReportSha256": "39deb8233fbe18381d318a4700e05699f66549ed225ffe629b825a552f95737b",
+    "qa04Result": "pass",
+    "publicRelease": "blocked",
+    "totals": {
+      "editions": 30,
+      "puzzles": 30,
+      "steps": 150,
+      "targets": 140,
+      "linguisticRecords": 280,
+      "transfers": 140,
+      "sparks": 30,
+      "highlights": 150,
+      "sourceRecords": 140,
+      "reviewedSubjects": 1203,
+      "typedRoutes": 313
+    },
+    "templateAssignments": {
+      "situation-register.v1": 7,
+      "word-form-meaning.v1": 7,
+      "sentence-ordering.v1": 8,
+      "context-expression-matching.v1": 8
+    }
+  },
+  "build": {
+    "node": "v24.21.0",
+    "pnpm": "12.9.1",
+    "vite": "8.4.1",
+    "buildId": "d0274697e970",
+    "command": "BUILD_ID=d0274697e970 pnpm build",
+    "repeatRuns": 2,
+    "treeComparison": "identical",
+    "distTreeSha256": "57dd65ff7ce6b8e1a82984b68ef8216f796b048e4a912151d26f251827891cfb",
+    "files": [
+      {
+        "path": "dist/assets/JourneyDueReview-CqZNLp1P.css",
+        "bytes": 2132,
+        "sha256": "e9771f10645b8f31c59caa0116e78275034eac0549353d6efd77569fba079cd6"
+      },
+      {
+        "path": "dist/assets/JourneyDueReview-k-0auzri.js",
+        "bytes": 8802,
+        "sha256": "3896875d25ae4a04fd97e425c2e8049a026ec53f49ebb716952132882f88d14b"
+      },
+      {
+        "path": "dist/assets/JourneyEditionPlayer-Bt5-a0WK.css",
+        "bytes": 5793,
+        "sha256": "f8055ffa97c27d60637d7e22d1c55a5fcf72c3c538bfda0e6d02970f9be83e37"
+      },
+      {
+        "path": "dist/assets/JourneyEditionPlayer-vFd0aEV_.js",
+        "bytes": 35331,
+        "sha256": "e4b14b4dc7ffcfd0d82ffe56e290fb52b55c108866ccc8154a5d28167c4045c7"
+      },
+      {
+        "path": "dist/assets/JourneyEditionSpark-BnAWnSb1.js",
+        "bytes": 10439,
+        "sha256": "99822579bb29dbec326f459b2b54d586b53e738f9eb0e0ab98a6bb2d62f39d7b"
+      },
+      {
+        "path": "dist/assets/JourneyEditionSpark-CRKbDak2.css",
+        "bytes": 1390,
+        "sha256": "a21f4e0307bc3b9f37353d4419d11f56b03f10e7d868ed9b4fa0858d8982d94c"
+      },
+      {
+        "path": "dist/assets/LearnerPocket-B80qBJw_.js",
+        "bytes": 5634,
+        "sha256": "f7256028f3d6c442efd743fa4500cb6b52ec6740bd81ee9bf684dfed4b082f8a"
+      },
+      {
+        "path": "dist/assets/LearnerProgressTransfer-CssdvUtQ.js",
+        "bytes": 7676,
+        "sha256": "772e9af1e82a0b588c9ea19167278d0653fdc100af9d36ebe0e2e336e14ecdde"
+      },
+      {
+        "path": "dist/assets/index--KLg25Z-.css",
+        "bytes": 9396,
+        "sha256": "aa25c1b8c578b902c16c3783d8edd377ebc153d408119f46d443542cfa0eb0ee"
+      },
+      {
+        "path": "dist/assets/index-urQOsCCa.js",
+        "bytes": 1117075,
+        "sha256": "34a285da23770f9c81e358b10dc02d41179c1fa68385e26e216b99e8a83480fc"
+      },
+      {
+        "path": "dist/content/learner/evaluator-329bc3dab7499676191062b6a509f7191cd0a775c4cbf874f9510e1f2ea67bba.json",
+        "bytes": 94367,
+        "sha256": "329bc3dab7499676191062b6a509f7191cd0a775c4cbf874f9510e1f2ea67bba"
+      },
+      {
+        "path": "dist/content/learner/projection-476bc70130f83e3b7e87edcbf673737c4b52f457233021d3f8be7cde06f81c70.json",
+        "bytes": 303893,
+        "sha256": "476bc70130f83e3b7e87edcbf673737c4b52f457233021d3f8be7cde06f81c70"
+      },
+      {
+        "path": "dist/fonts/barlowcondensed/BarlowCondensed-Bold.ttf",
+        "bytes": 109912,
+        "sha256": "e476562ec9c1e16cf16475895b511f08c804f438cc9a9f80a44ea50a0eeb5b65"
+      },
+      {
+        "path": "dist/fonts/barlowcondensed/BarlowCondensed-SemiBold.ttf",
+        "bytes": 109428,
+        "sha256": "7b619d14bc2327509a9ef32b0890f709626f7ecc9ff61191c2a4314c5499d2d9"
+      },
+      {
+        "path": "dist/fonts/barlowcondensed/METADATA.pb",
+        "bytes": 5579,
+        "sha256": "98a3536f4249221471a88fa1c8459aaf6ed9981f2c6c410137687c765e53859e"
+      },
+      {
+        "path": "dist/fonts/barlowcondensed/OFL.txt",
+        "bytes": 4377,
+        "sha256": "186d750eb496a4c17a76385f82be6aea2ac1cf2de074a811d63786cf374ea73f"
+      },
+      {
+        "path": "dist/fonts/barlowcondensed/upstream_info.md",
+        "bytes": 4310,
+        "sha256": "e6bcea06bdd3499cc37368c8647adbedb070af4ac79a1adf95ce1bc653dd3c08"
+      },
+      {
+        "path": "dist/fonts/fonts.css",
+        "bytes": 674,
+        "sha256": "1d397f217c6c2460a832d6b153c80aacf81117dcb5eed473ae5ff2784af47e87"
+      },
+      {
+        "path": "dist/fonts/karla/Karla[wght].ttf",
+        "bytes": 94016,
+        "sha256": "ed3ca4cd9bdd899c543927c30bf5ff50706b24b3f2b7328e64b25f7d2a9d23dc"
+      },
+      {
+        "path": "dist/fonts/karla/METADATA.pb",
+        "bytes": 1168,
+        "sha256": "6bf0bf977bd80e6d6655a302450bd4fc566857b577f056db4d8d054bbc7c67dd"
+      },
+      {
+        "path": "dist/fonts/karla/OFL.txt",
+        "bytes": 4384,
+        "sha256": "edf2c840acb9570fe02f40721126aa0da4e4011a0030cc6dce30780569f609b6"
+      },
+      {
+        "path": "dist/fonts/karla/upstream_info.md",
+        "bytes": 1477,
+        "sha256": "efdf6f9407c52a5c425117ee5d19dfe2400f072e516f9bfc047442b7bf453c57"
+      },
+      {
+        "path": "dist/icons/app-icon.svg",
+        "bytes": 291,
+        "sha256": "8960045b36a8317e515fce17ac8d1d163c0986cb3724e852459cfd11c2cfab21"
+      },
+      {
+        "path": "dist/index.html",
+        "bytes": 513,
+        "sha256": "c6927d72b7eae667aea21afa7f9902a678baec66867a442ed74f1215524e06c5"
+      },
+      {
+        "path": "dist/manifest.webmanifest",
+        "bytes": 331,
+        "sha256": "d8dc48c2d44f072620cee99a67428951f8cfce1a5c4f7c071f96ab3489bc7c96"
+      },
+      {
+        "path": "dist/offline-manifest.json",
+        "bytes": 3347,
+        "sha256": "4b23bc62a9ebe2d26db0e66e9ade1c297a94f16ed8b1aa3e08ac84f635fc1c72"
+      },
+      {
+        "path": "dist/sw.js",
+        "bytes": 7784,
+        "sha256": "cfec3f8324ca001f483a27cece015aae48f432c0025614161b6aea768c6e0ad9"
+      }
+    ],
+    "entryBundle": {
+      "path": "dist/assets/index-urQOsCCa.js",
+      "bytes": 1117075,
+      "displayedMinifiedSize": "1,117.07 kB",
+      "displayedGzipSize": "155.40 kB",
+      "finding": "QA03-R1 / S3 performance follow-up remains"
+    }
+  },
+  "checks": [
+    {
+      "command": "node artifacts/CNT-18/assemble.mjs --check",
+      "result": "PASS",
+      "summary": "1203 reviewed subjects assembled into 30 editions"
+    },
+    {
+      "command": "node --experimental-strip-types artifacts/CNT-18/verify.mjs --check",
+      "result": "PASS",
+      "summary": "313 typed routes and 1203 reviewed subjects"
+    },
+    {
+      "command": "node --experimental-strip-types artifacts/QA-04/audit.mjs",
+      "result": "PASS",
+      "summary": "exact pack hash and 313 typed routes"
+    },
+    {
+      "command": "node --experimental-strip-types artifacts/QA-04/audit.mjs --git",
+      "result": "PASS",
+      "summary": "Git revision and byte pins valid"
+    },
+    {
+      "command": "node artifacts/PACK-02/verify.mjs --git",
+      "result": "PASS",
+      "summary": "75 inputs; pack, projection and evaluator pins match; public release blocked"
+    },
+    {
+      "command": "pnpm lint",
+      "result": "PASS"
+    },
+    {
+      "command": "pnpm typecheck",
+      "result": "PASS"
+    },
+    {
+      "command": "pnpm unit",
+      "result": "PASS",
+      "vitest": {
+        "files": 27,
+        "passed": 108
+      },
+      "nodeTestRunner": {
+        "passed": 48,
+        "failed": 0
+      }
+    },
+    {
+      "command": "pnpm content-audit",
+      "result": "PASS",
+      "summary": "3 schema versions and 25 ARC-03 cases; deterministic release-gate fixtures pass"
+    },
+    {
+      "command": "BUILD_ID=d0274697e970 pnpm build (two consecutive runs)",
+      "result": "PASS",
+      "summary": "all sorted dist path, byte-size and SHA-256 records identical"
+    },
+    {
+      "command": "node artifacts/PACK-02/verify.mjs --dist",
+      "result": "PASS",
+      "summary": "generated content projection and evaluator verified; public release blocked"
+    },
+    {
+      "command": "CI=1 pnpm browser-smoke",
+      "result": "PASS",
+      "passed": 150
+    },
+    {
+      "command": "shasum -a 256 -c artifacts/PACK-02/SHA256SUMS",
+      "result": "PASS"
+    },
+    {
+      "command": "node artifacts/REL-01/verify-dependency-manifests.mjs",
+      "result": "PASS",
+      "summary": "all eight dependency manifests match their exact accepted merge revisions"
+    },
+    {
+      "command": "pnpm exec eslint artifacts/REL-01/verify-dependency-manifests.mjs",
+      "result": "PASS"
+    },
+    {
+      "command": "git diff --check",
+      "result": "PASS"
+    }
+  ],
+  "status": {
+    "internalCandidate": "pass for local draft evaluation only",
+    "qualifiedMalayEditor": "not-assessed",
+    "publicRightsForOriginalCopy": "not-established",
+    "learnerValidation": "pending; no real participant study or outcomes claimed",
+    "publicRelease": "blocked",
+    "deployment": "none; Vercel automatic Git deployment disabled",
+    "publicRepositoryVisibility": "public as explicitly requested; source and candidate files are accessible",
+    "candidateContentRedistribution": "unresolved; do not interpret the public repository or internal candidate gate as rights clearance"
+  },
+  "findings": [
+    {
+      "id": "PACK02-R1",
+      "severity": "S3",
+      "status": "deferred",
+      "evidence": "Historical Crawfurd bungkus reference does not establish contemporary register or naturalness; public rights for original copy remain unestablished.",
+      "owner": "qualified Malay editor and rights owner before public beta"
+    },
+    {
+      "id": "QA03-R1",
+      "severity": "S3",
+      "status": "deferred",
+      "evidence": "The current production entry chunk is 1,117.07 kB minified and 155.40 kB gzip.",
+      "owner": "frontend maintainer to measure and assess before launch"
+    },
+    {
+      "id": "QA03-R2",
+      "severity": "S4",
+      "status": "deferred",
+      "evidence": "No real screen-reader or learner session was performed.",
+      "owner": "accessibility owner before public beta"
+    },
+    {
+      "id": "HOST01-R1",
+      "severity": "S3",
+      "status": "deferred",
+      "evidence": "Hosted CDN routing and response headers were not observed.",
+      "owner": "host/release owner after separately authorized setup"
+    }
+  ],
+  "independentReleaseReview": {
+    "status": "pending",
+    "required": true,
+    "exactRevisionToRecordAfterReview": "the final REL-01 packet revision",
+    "authorMayNotSelfReview": true
+  },
+  "dependencyManifestReport": {
+    "format": "bm-boleh-rel01-dependency-manifests-v1",
+    "checkedAtHead": "d0274697e9703916cc21b8b72490d0b0fd5829b9",
+    "dependencies": [
+      {
+        "dependency": "FIX-01",
+        "acceptedRevision": "9ec15c4e028ef5eec8fce54450e85826619dd2d6",
+        "manifestSha256": "4f841b4a5379db1a77982fcebeee33d44942557c74a2d771bd75f38bc97362cf",
+        "entries": 8,
+        "acceptedRevisionResult": "pass",
+        "mismatches": [],
+        "currentTreeDrift": []
+      },
+      {
+        "dependency": "FIX-02",
+        "acceptedRevision": "2b31e4868f26f852caa08d35bef59ccc7f570060",
+        "manifestSha256": "21cae16a1d36e4bba2ae4681d13f25d487d0e54755885963d87c58a35f9ea738",
+        "entries": 36,
+        "acceptedRevisionResult": "pass",
+        "mismatches": [],
+        "currentTreeDrift": [
+          "src/adapters/indexeddb-progress.ts",
+          "src/domain/progress-transfer.ts",
+          "src/domain/progress.ts"
+        ]
+      },
+      {
+        "dependency": "QA-04",
+        "acceptedRevision": "836ff98e42c531f09261ec68aaecbc3204ec52b9",
+        "manifestSha256": "707deb37b288439d72ce622827ac22683683427a19fdd878a19d3b7c2e54294a",
+        "entries": 3,
+        "acceptedRevisionResult": "pass",
+        "mismatches": [],
+        "currentTreeDrift": []
+      },
+      {
+        "dependency": "PACK-01",
+        "acceptedRevision": "6a1e07626cd7caae6c2bac6f71c784acd63fa3ed",
+        "manifestSha256": "a16a9abdf1b02639298089cc90edcbf57e49d0493c636c1ca8c4b75d5cfcde0e",
+        "entries": 31,
+        "acceptedRevisionResult": "pass",
+        "mismatches": [],
+        "currentTreeDrift": [
+          "content/runtime-candidate.json",
+          "scripts/production-pack.mjs",
+          "src/app.css",
+          "tests/production-pack.test.mjs",
+          "playwright.config.ts"
+        ]
+      },
+      {
+        "dependency": "LIB-01",
+        "acceptedRevision": "8fe9dd56c35694868604a5e6fbce54118cde9f95",
+        "manifestSha256": "f0b54a96994feb5b2f69d1498830afbcc8e809590ceba6a882c0abe6946066b2",
+        "entries": 9,
+        "acceptedRevisionResult": "pass",
+        "mismatches": [],
+        "currentTreeDrift": []
+      },
+      {
+        "dependency": "PORT-01",
+        "acceptedRevision": "d0274697e9703916cc21b8b72490d0b0fd5829b9",
+        "manifestSha256": "1a5783bc487b16784ffde45fe20fa69278561a8ac1298c1822210fd8a20fb608",
+        "entries": 13,
+        "acceptedRevisionResult": "pass",
+        "mismatches": [],
+        "currentTreeDrift": []
+      },
+      {
+        "dependency": "HOST-01",
+        "acceptedRevision": "7e920bf39939fc46dd3d3adbaf4082c39659bd01",
+        "manifestSha256": "1474847edf6bba90ab7ab24e68b43cc9bf42895c2e977fd40c2860795147ccb6",
+        "entries": 3,
+        "acceptedRevisionResult": "pass",
+        "mismatches": [],
+        "currentTreeDrift": []
+      },
+      {
+        "dependency": "OFF-03",
+        "acceptedRevision": "365694bd18be6272ecdc5afe78921d9aec89047a",
+        "manifestSha256": "63279575d24852708dde5a17cc6045236787ea1b290fbf9f0c0be677c5c3f7fc",
+        "entries": 14,
+        "acceptedRevisionResult": "pass",
+        "mismatches": [],
+        "currentTreeDrift": [
+          "docs/planning/03-task-backlog.md",
+          "src/App.tsx",
+          "src/app.css"
+        ]
+      }
+    ]
+  }
+}
