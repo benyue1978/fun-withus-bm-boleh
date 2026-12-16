@@ -2,7 +2,16 @@
 
 本目录保存产品研究、体验/游戏设计、架构提案和 MVP 执行计划。内容会区分来源事实、假设、建议和审查状态。仓库另有一个中性的 PWA 冒烟框架；它不是已完成的游戏 UI 或学习者体验。
 
-仓库根目录的 [ARCHITECTURE.md](../ARCHITECTURE.md) 定义静态 PWA 运行和部署边界；[AGENTS.md](../AGENTS.md) 定义 agent 的 Issue/PR 工作流。GitHub Actions 和 `main` 分支保护已实际配置并通过检查；设置证据见 [`artifacts/REPO-03/`](../artifacts/REPO-03/README.md)。Vercel 项目配置和 Production 发布仍是单独事项。
+仓库根目录的 [ARCHITECTURE.md](../ARCHITECTURE.md) 定义静态 PWA 运行和部署边界；[AGENTS.md](../AGENTS.md) 定义 agent 的 Issue/PR 工作流。GitHub Actions 和 `main` 分支保护已实际配置并通过检查；设置证据见 [`artifacts/REPO-03/`](../artifacts/REPO-03/README.md)。Vercel 静态路由配置已在本地验证，但托管响应行为尚未核验；没有创建托管项目或部署，Production 发布仍需单独授权。
+
+## 当前发布状态
+
+REL-04 已接受候选用于**本地内部草稿评估**；REL-03 的 public beta 决定为 **NOT READY / BLOCKED**。GitHub 仓库和候选文件目前为公开可访问，原始内容的公开使用权尚未确立。合格马来语编辑、真实学习者研究/指标、真实辅助技术核验、托管交付核验及明确发布授权均缺失。不得将内部评审或校验和解释为这些批准。四个继承发现 `PACK02-R1` (S3)、`QA03-R1` (S3)、`QA03-R2` (S4)、`HOST01-R1` (S3) 仍为 deferred-open；没有部署、公开发布或内容分发授权。此索引和日志更新对应 [DOC-01 Issue #163](https://github.com/benyue1978/fun-withus-bm-boleh/issues/163)。
+
+- [REL-01 内部候选及构建验证](../artifacts/REL-01/README.md) · [REL-02 独立发布评审](../artifacts/REL-02/README.md)
+- [REL-03 public-beta 资格台账](../artifacts/REL-03/README.md) · [REL-04 内部最终接受](../artifacts/REL-04/README.md)
+- [DOC-01 文档链接校验与证据](../artifacts/DOC-01/README.md)
+- 精确 PR/merge、工件哈希、复核证据和验证命令见[评审日志第 24 节](planning/05-review-protocol-and-log.md#rel-release-decision-2026-12-16)。
 
 公开仓库的漏洞私密报告、依赖告警、Dependabot 安全更新、secret scanning 与 push protection 的当前设置记录在 [`artifacts/REPO-01/`](../artifacts/REPO-01/README.md)。
 
