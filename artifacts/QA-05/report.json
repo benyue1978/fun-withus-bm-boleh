@@ -1,0 +1,200 @@
+{
+  "format": "bm-boleh-qa-05-final-content-audit-v1",
+  "issue": {
+    "number": 160,
+    "backlogId": "QA-05",
+    "url": "https://github.com/benyue1978/fun-withus-bm-boleh/issues/160"
+  },
+  "sourceRevision": "2f890633a8aab3b8244a78b069c6d923d976711e",
+  "worktree": {
+    "branch": "codex/160-qa-05-final-content-audit",
+    "baseMatchesOriginMain": true,
+    "authorRole": "content-quality-audit-author"
+  },
+  "dependencies": [
+    {
+      "id": "QA-04",
+      "issue": 156,
+      "pr": 200,
+      "mergeRevision": "836ff98e42c531f09261ec68aaecbc3204ec52b9",
+      "reviewedHead": "da3eb6db8e2d0b01e6bbe3f891998c75aed3dc82",
+      "reportPath": "artifacts/QA-04/report.json",
+      "reportSha256": "39deb8233fbe18381d318a4700e05699f66549ed225ffe629b825a552f95737b",
+      "reviewComment": "https://github.com/benyue1978/fun-withus-bm-boleh/pull/200#issuecomment-7752492859",
+      "reviewCommentSha": "7752492859",
+      "reviewResult": "scoped independent PASS; no S1/S2; external gates preserved"
+    },
+    {
+      "id": "FIX-03",
+      "issue": 159,
+      "pr": 211,
+      "mergeRevision": "2f890633a8aab3b8244a78b069c6d923d976711e",
+      "reviewedRel02Head": "5e98a4db1f223ea0a4647976937c2bf765ddb0b7",
+      "reportPath": "artifacts/FIX-03/report.json",
+      "reportSha256": "211d8110547be318261928082cb84d5d493d036c7e92c0952a98c75cf4697e88",
+      "rel02ReportPath": "artifacts/REL-02/report.json",
+      "rel02ReportSha256": "f7f8ca62bdef78ee99726d5a4aa9fddee880bb21dcf0fde144d4649cd710cd70",
+      "rel02ReviewComment": "https://github.com/benyue1978/fun-withus-bm-boleh/pull/210#issuecomment-7755044348",
+      "disposition": "no-fix; no S1/S2; four S3/S4 findings remain deferred"
+    }
+  ],
+  "candidate": {
+    "qa04ReportPath": "artifacts/QA-04/report.json",
+    "qa04SourceRevision": "785acae5f021d127a136401ac0e66f9f2bd01211",
+    "packPath": "content/packs/bm-boleh-internal-v1.json",
+    "packSha256": "889c214df6ada9f9e7e9b136515d682f036bb4cbd0b2171f34d97aa720d70e22",
+    "contentChecksum": "6b74f41a1faacd11653f0b2594d447f41b79b3dc9378620db25ef68c8dcdd732",
+    "projectionSha256": "476bc70130f83e3b7e87edcbf673737c4b52f457233021d3f8be7cde06f81c70",
+    "evaluatorSha256": "329bc3dab7499676191062b6a509f7191cd0a775c4cbf874f9510e1f2ea67bba",
+    "runtimeConfigSha256": "d973107acce3d766f29357a829fbd0ea329c7625d02716581dad17c020dc8c37",
+    "qa04CandidateStatus": "recorded-fields-clear",
+    "publicRelease": "blocked",
+    "totals": {
+      "editions": 30,
+      "puzzles": 30,
+      "steps": 150,
+      "targets": 140,
+      "linguisticRecords": 280,
+      "transfers": 140,
+      "sparks": 30,
+      "highlights": 150,
+      "sourceRecords": 140,
+      "reviewedSubjects": 1203,
+      "typedRoutes": 313
+    },
+    "templateAssignments": {
+      "situation-register.v1": 7,
+      "word-form-meaning.v1": 7,
+      "sentence-ordering.v1": 8,
+      "context-expression-matching.v1": 8
+    }
+  },
+  "comparison": {
+    "qa04PackSha256": "889c214df6ada9f9e7e9b136515d682f036bb4cbd0b2171f34d97aa720d70e22",
+    "fix03PackBeforeSha256": "889c214df6ada9f9e7e9b136515d682f036bb4cbd0b2171f34d97aa720d70e22",
+    "fix03PackAfterSha256": "889c214df6ada9f9e7e9b136515d682f036bb4cbd0b2171f34d97aa720d70e22",
+    "currentPackSha256": "889c214df6ada9f9e7e9b136515d682f036bb4cbd0b2171f34d97aa720d70e22",
+    "packBytesUnchanged": true,
+    "projectionExpectedSha256": "476bc70130f83e3b7e87edcbf673737c4b52f457233021d3f8be7cde06f81c70",
+    "projectionBuiltSha256": "476bc70130f83e3b7e87edcbf673737c4b52f457233021d3f8be7cde06f81c70",
+    "projectionBytesUnchanged": true,
+    "evaluatorExpectedSha256": "329bc3dab7499676191062b6a509f7191cd0a775c4cbf874f9510e1f2ea67bba",
+    "evaluatorBuiltSha256": "329bc3dab7499676191062b6a509f7191cd0a775c4cbf874f9510e1f2ea67bba",
+    "evaluatorBytesUnchanged": true,
+    "distTreeExpectedSha256": "57dd65ff7ce6b8e1a82984b68ef8216f796b048e4a912151d26f251827891cfb",
+    "distTreeActualSha256": "57dd65ff7ce6b8e1a82984b68ef8216f796b048e4a912151d26f251827891cfb",
+    "distFileCount": 27,
+    "distBytesUnchanged": true,
+    "qa04ReuseUnchanged": true
+  },
+  "decision": {
+    "result": "reuse-qa-04-unchanged",
+    "reason": "The accepted pack bytes, canonical checksum, generated learner projection and paired evaluator all match QA-04, FIX-03 and REL-02 evidence. The CNT-18, QA-04 and PACK-02 checks rerun successfully on the current base.",
+    "noNewContentFindingFromDeterministicAudit": true,
+    "independentQa05Review": "pending; this report is authored by the audit runner and does not replace independent content review"
+  },
+  "inheritedFindings": [
+    {
+      "id": "PACK02-R1",
+      "severity": "S3",
+      "status": "deferred",
+      "disposition": "Historical lexical evidence does not establish contemporary register or naturalness. Public rights for original copy remain unestablished."
+    },
+    {
+      "id": "QA03-R1",
+      "severity": "S3",
+      "status": "deferred",
+      "disposition": "Entry chunk is 1,117.07 kB minified / 155.40 kB gzip; performance follow-up remains."
+    },
+    {
+      "id": "QA03-R2",
+      "severity": "S4",
+      "status": "deferred",
+      "disposition": "No real screen-reader or learner session is recorded."
+    },
+    {
+      "id": "HOST01-R1",
+      "severity": "S3",
+      "status": "deferred",
+      "disposition": "Hosted CDN routing and response headers remain unobserved."
+    }
+  ],
+  "externalGates": {
+    "repositoryVisibility": "PUBLIC; candidate content is accessible",
+    "qualifiedMalayEditor": "not-assessed",
+    "publicRightsForOriginalCopy": "not-established",
+    "learnerValidation": "pending; no real participant study or outcomes claimed",
+    "assistiveTechnologyValidation": "pending",
+    "hostingAndDeployment": "not authorized or performed",
+    "publicRelease": "blocked"
+  },
+  "verification": [
+    {
+      "command": "pnpm install --frozen-lockfile",
+      "result": "PASS",
+      "output": "Lockfile current; 198 packages installed, no lockfile change"
+    },
+    {
+      "command": "node artifacts/CNT-18/assemble.mjs --check",
+      "result": "PASS",
+      "output": "Assembled 1203 reviewed subjects into 30 editions"
+    },
+    {
+      "command": "node --experimental-strip-types artifacts/CNT-18/verify.mjs --check",
+      "result": "PASS",
+      "output": "Full audit passed: 313 typed routes, 1203 reviewed subjects"
+    },
+    {
+      "command": "node --experimental-strip-types artifacts/QA-04/audit.mjs",
+      "result": "PASS",
+      "output": "QA-04 passed for exact pack hash with 313 typed routes"
+    },
+    {
+      "command": "node --experimental-strip-types artifacts/QA-04/audit.mjs --git",
+      "result": "PASS",
+      "output": "QA-04 Git revision and file pins valid"
+    },
+    {
+      "command": "node artifacts/PACK-02/verify.mjs --git",
+      "result": "PASS",
+      "packSha256": "889c214df6ada9f9e7e9b136515d682f036bb4cbd0b2171f34d97aa720d70e22",
+      "projectionSha256": "476bc70130f83e3b7e87edcbf673737c4b52f457233021d3f8be7cde06f81c70",
+      "evaluatorSha256": "329bc3dab7499676191062b6a509f7191cd0a775c4cbf874f9510e1f2ea67bba",
+      "dependencies": 75,
+      "publicRelease": "blocked"
+    },
+    {
+      "command": "BUILD_ID=d0274697e970 pnpm build",
+      "result": "PASS",
+      "output": "Production build passed; existing entry-chunk warning remains"
+    },
+    {
+      "command": "node artifacts/PACK-02/verify.mjs --dist",
+      "result": "PASS",
+      "output": "Generated projection and evaluator assets verified; public release blocked"
+    },
+    {
+      "command": "Compare sorted dist path, byte length and SHA-256 records against REL-02 tree hash",
+      "result": "PASS",
+      "fileCount": 27,
+      "treeSha256": "57dd65ff7ce6b8e1a82984b68ef8216f796b048e4a912151d26f251827891cfb"
+    },
+    {
+      "command": "shasum -a 256 -c artifacts/QA-04/SHA256SUMS",
+      "result": "PASS"
+    },
+    {
+      "command": "shasum -a 256 -c artifacts/PACK-02/SHA256SUMS",
+      "result": "PASS"
+    },
+    {
+      "command": "shasum -a 256 -c artifacts/FIX-03/SHA256SUMS",
+      "result": "PASS before QA-05 backlog update"
+    }
+  ],
+  "noSourceContentRuntimeChanges": {
+    "pathsChecked": ["src/", "content/", "public/"],
+    "result": "PASS",
+    "command": "git diff --name-only 2f890633a8aab3b8244a78b069c6d923d976711e -- src content public"
+  }
+}
