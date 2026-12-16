@@ -1,0 +1,223 @@
+{
+  "format": "bm-boleh-fix-03-no-fix-disposition-v1",
+  "issue": {
+    "number": 159,
+    "backlogId": "FIX-03",
+    "url": "https://github.com/benyue1978/fun-withus-bm-boleh/issues/159"
+  },
+  "baseRevision": "6a0755c5155594d64cfc84fbd9d8e8436ef73144",
+  "rel02": {
+    "issue": 158,
+    "pr": 210,
+    "reviewedHead": "5e98a4db1f223ea0a4647976937c2bf765ddb0b7",
+    "acceptedMergeRevision": "6a0755c5155594d64cfc84fbd9d8e8436ef73144",
+    "reviewedPacketPr": 209,
+    "reviewedPacketHead": "69e00f8f13afa4c48c872b832c9c194ddd4e7c8b",
+    "reviewedPacketMerge": "222676649641bf4de56f016587062aa8e653ecaa",
+    "reportPath": "artifacts/REL-02/report.json",
+    "reportSha256": "f7f8ca62bdef78ee99726d5a4aa9fddee880bb21dcf0fde144d4649cd710cd70",
+    "readmePath": "artifacts/REL-02/README.md",
+    "readmeSha256": "bf24684f124dcd6795a3dd84179a5b17b2f51682bcfbb8497f7eb3ea0dc457c4",
+    "manifestPath": "artifacts/REL-02/SHA256SUMS",
+    "manifestSha256": "42814d34494346f5180190f2e417a1624b8b2d288c0d846ad20b81589e9b7963",
+    "independentReviewComment": "https://github.com/benyue1978/fun-withus-bm-boleh/pull/210#issuecomment-7755044348",
+    "reviewCommentSha": "7755044348",
+    "reviewer": {
+      "actorId": "/root/design_merge",
+      "roleId": "independent-quality-release-reviewer",
+      "runId": "not-exposed-by-runtime",
+      "independentOfRel01Author": true
+    },
+    "verdict": "pass-for-scoped-internal-completion; public-beta-blocked",
+    "newS1S2Findings": [],
+    "recommendation": "recommend-complete-for-local-internal-draft-evaluation",
+    "notAuthorized": [
+      "public release",
+      "deployment",
+      "distribution of candidate content"
+    ]
+  },
+  "disposition": {
+    "result": "no-fix",
+    "reason": "The accepted REL-02 exact report records no new S1/S2 and an empty blockingFindings list. No internal S1/S2 fix is required by Issue #159.",
+    "sourceChanges": [],
+    "contentChanges": [],
+    "runtimeChanges": [],
+    "rel02ReportChanged": false,
+    "rel02ReviewerCommentChanged": false,
+    "externalApprovalClaimed": false
+  },
+  "candidateBeforeAfter": {
+    "sourceRevision": "d0274697e9703916cc21b8b72490d0b0fd5829b9",
+    "buildId": "d0274697e970",
+    "packPath": "content/packs/bm-boleh-internal-v1.json",
+    "packSha256": {
+      "before": "889c214df6ada9f9e7e9b136515d682f036bb4cbd0b2171f34d97aa720d70e22",
+      "after": "889c214df6ada9f9e7e9b136515d682f036bb4cbd0b2171f34d97aa720d70e22",
+      "equal": true
+    },
+    "contentChecksum": {
+      "before": "6b74f41a1faacd11653f0b2594d447f41b79b3dc9378620db25ef68c8dcdd732",
+      "after": "6b74f41a1faacd11653f0b2594d447f41b79b3dc9378620db25ef68c8dcdd732",
+      "equal": true
+    },
+    "projectionSha256": {
+      "before": "476bc70130f83e3b7e87edcbf673737c4b52f457233021d3f8be7cde06f81c70",
+      "after": "476bc70130f83e3b7e87edcbf673737c4b52f457233021d3f8be7cde06f81c70",
+      "equal": true
+    },
+    "evaluatorSha256": {
+      "before": "329bc3dab7499676191062b6a509f7191cd0a775c4cbf874f9510e1f2ea67bba",
+      "after": "329bc3dab7499676191062b6a509f7191cd0a775c4cbf874f9510e1f2ea67bba",
+      "equal": true
+    },
+    "runtimeConfigSha256": {
+      "before": "d973107acce3d766f29357a829fbd0ea329c7625d02716581dad17c020dc8c37",
+      "after": "d973107acce3d766f29357a829fbd0ea329c7625d02716581dad17c020dc8c37",
+      "equal": true
+    },
+    "distFileCount": {
+      "before": 27,
+      "after": 27,
+      "equal": true
+    },
+    "distTreeSha256": {
+      "before": "57dd65ff7ce6b8e1a82984b68ef8216f796b048e4a912151d26f251827891cfb",
+      "after": "57dd65ff7ce6b8e1a82984b68ef8216f796b048e4a912151d26f251827891cfb",
+      "equal": true
+    }
+  },
+  "findings": [
+    {
+      "id": "PACK02-R1",
+      "severity": "S3",
+      "status": "deferred",
+      "evidence": "Historical source evidence does not establish contemporary Malay register/naturalness. Public clearance for original copy is not established; the repository is public.",
+      "disposition": "Retain deferred. Does not block scoped local internal completion. Obtain qualified Malay-editor review and rights-owner clearance before public learner release.",
+      "ownerRole": "qualified Malay editor and rights owner",
+      "followUp": "REL-03 public-beta eligibility ledger"
+    },
+    {
+      "id": "QA03-R1",
+      "severity": "S3",
+      "status": "deferred",
+      "evidence": "The candidate entry bundle is 1,117.07 kB minified / 155.40 kB gzip.",
+      "disposition": "Retain deferred. Measure and assess code splitting before launch.",
+      "ownerRole": "frontend maintainer",
+      "followUp": "REL-03 / launch performance review"
+    },
+    {
+      "id": "QA03-R2",
+      "severity": "S4",
+      "status": "deferred",
+      "evidence": "No real screen-reader or learner session was conducted.",
+      "disposition": "Retain deferred. Do not claim accessibility conformance or learner validation.",
+      "ownerRole": "accessibility owner",
+      "followUp": "before public beta"
+    },
+    {
+      "id": "HOST01-R1",
+      "severity": "S3",
+      "status": "deferred",
+      "evidence": "Hosted CDN routing and response headers were not observed; no deployment was made.",
+      "disposition": "Retain deferred. Verify only after separate host authorization.",
+      "ownerRole": "host/release owner",
+      "followUp": "after separately authorized host setup"
+    }
+  ],
+  "externalGates": {
+    "repositoryVisibility": "PUBLIC; candidate material is accessible",
+    "qualifiedMalayEditor": "not-assessed",
+    "publicRightsForOriginalCopy": "not-established",
+    "learnerValidation": "pending; no real participant study or outcomes claimed",
+    "assistiveTechnologyValidation": "pending",
+    "hostingAndDeployment": "not authorized or performed",
+    "publicRelease": "blocked"
+  },
+  "verification": [
+    {
+      "command": "pnpm install --frozen-lockfile",
+      "result": "PASS",
+      "output": "Lockfile current; 198 packages installed, no lockfile change"
+    },
+    {
+      "command": "node artifacts/CNT-18/assemble.mjs --check",
+      "result": "PASS",
+      "output": "Assembled 1203 reviewed subjects into 30 editions"
+    },
+    {
+      "command": "node --experimental-strip-types artifacts/CNT-18/verify.mjs --check",
+      "result": "PASS",
+      "output": "Full audit passed: 313 typed routes, 1203 reviewed subjects"
+    },
+    {
+      "command": "node --experimental-strip-types artifacts/QA-04/audit.mjs",
+      "result": "PASS",
+      "output": "QA-04 passed for pack SHA 889c214df6ada9f9e7e9b136515d682f036bb4cbd0b2171f34d97aa720d70e22 with 313 typed routes"
+    },
+    {
+      "command": "node --experimental-strip-types artifacts/QA-04/audit.mjs --git",
+      "result": "PASS",
+      "output": "QA-04 passed with Git revision and file pins"
+    },
+    {
+      "command": "node artifacts/PACK-02/verify.mjs --git",
+      "result": "PASS",
+      "packSha256": "889c214df6ada9f9e7e9b136515d682f036bb4cbd0b2171f34d97aa720d70e22",
+      "projectionSha256": "476bc70130f83e3b7e87edcbf673737c4b52f457233021d3f8be7cde06f81c70",
+      "evaluatorSha256": "329bc3dab7499676191062b6a509f7191cd0a775c4cbf874f9510e1f2ea67bba",
+      "dependencies": 75,
+      "publicRelease": "blocked"
+    },
+    {
+      "command": "BUILD_ID=d0274697e970 pnpm build",
+      "result": "PASS",
+      "output": "Production build passed; existing 1,117.07 kB entry-chunk warning remains"
+    },
+    {
+      "command": "node artifacts/PACK-02/verify.mjs --dist",
+      "result": "PASS",
+      "output": "Generated content assets verified; public release blocked"
+    },
+    {
+      "command": "Hash dist file paths, byte lengths and SHA-256 values; compare canonical tree hash to REL-02 report",
+      "result": "PASS",
+      "fileCount": 27,
+      "treeSha256": "57dd65ff7ce6b8e1a82984b68ef8216f796b048e4a912151d26f251827891cfb"
+    },
+    {
+      "command": "shasum -a 256 -c artifacts/REL-02/SHA256SUMS",
+      "result": "PASS before updating the FIX-03 backlog row",
+      "note": "The preserved REL-02 historical manifest pins the prior backlog bytes; it will identify only docs/planning/03-task-backlog.md as changed in the current FIX-03 worktree. REL-02 report, README and manifest remain unchanged."
+    },
+    {
+      "command": "git diff --name-only 6a0755c5155594d64cfc84fbd9d8e8436ef73144 -- src content public",
+      "result": "PASS",
+      "output": "No source, content or public runtime paths changed"
+    },
+    {
+      "command": "git diff --check",
+      "result": "PASS"
+    }
+  ],
+  "noSourceContentRuntimeChanges": {
+    "pathsChecked": [
+      "src/",
+      "content/",
+      "public/"
+    ],
+    "result": "PASS",
+    "afterCommand": "git diff --name-only 6a0755c5155594d64cfc84fbd9d8e8436ef73144 -- src content public"
+  },
+  "reviewRechecks": {
+    "newS1S2": [],
+    "originalFindingReviewers": "No S1/S2 finding requires a fix or recheck. Existing S3/S4 findings remain deferred and are not marked rechecked or resolved by FIX-03."
+  },
+  "rel02ManifestAfterBacklogUpdate": {
+    "command": "shasum -a 256 -c artifacts/REL-02/SHA256SUMS",
+    "result": "expected one historical checksum difference after FIX-03 backlog edit",
+    "differingPath": "docs/planning/03-task-backlog.md",
+    "preservedReviewedReportSha256": "f7f8ca62bdef78ee99726d5a4aa9fddee880bb21dcf0fde144d4649cd710cd70",
+    "note": "REL-02 report, README and manifest bytes remain unchanged. The exact reviewed manifest passed before this dependent backlog change."
+  }
+}
