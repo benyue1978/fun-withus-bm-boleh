@@ -1,0 +1,192 @@
+{
+  "format": "bm-boleh-rel02-final-review-v1",
+  "issue": 158,
+  "task": "REL-02",
+  "reviewedPacket": {
+    "pr": 209,
+    "headRevision": "69e00f8f13afa4c48c872b832c9c194ddd4e7c8b",
+    "mergeRevision": "222676649641bf4de56f016587062aa8e653ecaa",
+    "artifactPaths": [
+      "artifacts/REL-01/README.md",
+      "artifacts/REL-01/verification.json",
+      "artifacts/REL-01/verify-dependency-manifests.mjs",
+      "artifacts/REL-01/SHA256SUMS"
+    ],
+    "artifactSha256": {
+      "artifacts/REL-01/README.md": "5c23393af5eed9c49a455dd0747e5647ee9e3366adaabc6435688fbc5a362cef",
+      "artifacts/REL-01/verification.json": "b11dc7e37d11e44c4ce48addd2a5b72b63cbadd334926e921f43f79a98590a12",
+      "artifacts/REL-01/verify-dependency-manifests.mjs": "79adaa2cbd00c2a5a6455f060efceddcaf2767654ebf9fe0925be12aa2e9526b",
+      "content/packs/bm-boleh-internal-v1.json": "889c214df6ada9f9e7e9b136515d682f036bb4cbd0b2171f34d97aa720d70e22",
+      "content/runtime-candidate.json": "d973107acce3d766f29357a829fbd0ea329c7625d02716581dad17c020dc8c37",
+      "artifacts/PACK-02/review.json": "e1174bdd2e38b1d6df68f7f77dcb9bd3199ade2f07a1a9d903bd487f6986c388",
+      "artifacts/PACK-02/release-bindings.json": "72bcba3bd6c68a5e00ce9b3e5a08a8f5eeffcbb38774f58f4b646f5fb2363268",
+      "artifacts/QA-04/report.json": "39deb8233fbe18381d318a4700e05699f66549ed225ffe629b825a552f95737b",
+      "artifacts/CNT-18/rights-scope.json": "1bd6135d04d98bc7c643ace65a724cf8332501f4735010e1ff5d9a568887d904"
+    }
+  },
+  "reviewer": {
+    "actorId": "/root/design_merge",
+    "roleId": "independent-quality-release-reviewer",
+    "runId": "not-exposed-by-runtime",
+    "independentOfRel01Author": true
+  },
+  "scope": "Final internal release-packet review. This review does not approve public distribution, deployment, Malay language quality, legal rights, or real-learner outcomes.",
+  "dependencies": [
+    {"id":"FIX-01","issue":155,"pr":165,"acceptedRevision":"9ec15c4e028ef5eec8fce54450e85826619dd2d6","reviewedRevision":"37085f0f405c05271b58bc488bd886d29637ce55"},
+    {"id":"FIX-02","issue":126,"pr":128,"acceptedRevision":"2b31e4868f26f852caa08d35bef59ccc7f570060","reviewedRevision":"0aad8630c862560feb1239e2f75450b2abbcce66","syncRecheckRevision":"a7b588c13e712dff599b62b9f1b4e8f484341eed"},
+    {"id":"QA-04","issue":156,"pr":200,"acceptedRevision":"836ff98e42c531f09261ec68aaecbc3204ec52b9","reviewedRevision":"da3eb6db8e2d0b01e6bbe3f891998c75aed3dc82"},
+    {"id":"PACK-01","issue":96,"pr":136,"acceptedRevision":"6a1e07626cd7caae6c2bac6f71c784acd63fa3ed","reviewedRevision":"a1a2389978c74de33ab29095e36cfedc6d1a7c2b"},
+    {"id":"LIB-01","issue":201,"pr":206,"acceptedRevision":"8fe9dd56c35694868604a5e6fbce54118cde9f95","reviewedRevision":"8a6518aafabf516846c78595033d0efb56594159"},
+    {"id":"PORT-01","issue":202,"pr":208,"acceptedRevision":"d0274697e9703916cc21b8b72490d0b0fd5829b9","reviewedRevision":"32d7bf30655e1664c6bf25c93162a309cfcaee72"},
+    {"id":"HOST-01","issue":203,"pr":205,"acceptedRevision":"7e920bf39939fc46dd3d3adbaf4082c39659bd01","reviewedRevision":"02f0d0f73734770d7350d0bfb94b81d80ea5d204"},
+    {"id":"OFF-03","issue":204,"pr":207,"acceptedRevision":"365694bd18be6272ecdc5afe78921d9aec89047a","reviewedRevision":"59ec8f88217b077be6ed11d57e593989f30706b2"}
+  ],
+  "candidate": {
+    "sourceRevision": "d0274697e9703916cc21b8b72490d0b0fd5829b9",
+    "packSha256": "889c214df6ada9f9e7e9b136515d682f036bb4cbd0b2171f34d97aa720d70e22",
+    "contentChecksum": "6b74f41a1faacd11653f0b2594d447f41b79b3dc9378620db25ef68c8dcdd732",
+    "projectionSha256": "476bc70130f83e3b7e87edcbf673737c4b52f457233021d3f8be7cde06f81c70",
+    "evaluatorSha256": "329bc3dab7499676191062b6a509f7191cd0a775c4cbf874f9510e1f2ea67bba",
+    "runtimeConfigSha256": "d973107acce3d766f29357a829fbd0ea329c7625d02716581dad17c020dc8c37",
+    "buildId": "d0274697e970",
+    "distTreeSha256": "57dd65ff7ce6b8e1a82984b68ef8216f796b048e4a912151d26f251827891cfb",
+    "distFileCount": 27,
+    "repositoryVisibility": "PUBLIC",
+    "publicRelease": "blocked",
+    "deployment": "none; automatic Vercel Git deployment disabled"
+  },
+  "lenses": [
+    {
+      "id": "static-data-rights-privacy",
+      "result": "pass-with-public-beta-gate",
+      "evidence": [
+        "PACK-02 Git verification passed with 75 pinned inputs; the current candidate pack, content checksum, learner projection, evaluator, and runtime configuration match their recorded SHA-256 values.",
+        "CNT-18/QA-04 review bindings and graph audit report 30 editions, 150 puzzle steps, 140 targets, 280 linguistic records, 140 transfers, 30 Sparks, 150 highlights, 1203 reviewed subjects, and 313 typed routes. Independent checks reproduced the 1203-subject verifier and QA-04 report.",
+        "The built projection/evaluator contain the learner allowlist and PACK-02 --dist verification passed. Review/workflow statuses remain repository-side; no status is represented as learner approval.",
+        "The GitHub repository is currently PUBLIC and the candidate pack/source files are accessible. CNT-18 rights scope limits original copy to local internal draft evaluation, records public clearance as not established, and blocks public release. The packet discloses this exposure; that disclosure is not rights clearance. The user-directed public repository setting is preserved, and no legal conclusion is made."
+      ],
+      "boundary": "Internal candidate evidence supports only local draft evaluation. Public repository accessibility is a recorded exposure; original-content public clearance remains a pre-beta gate."
+    },
+    {
+      "id": "time-version-build-identity",
+      "result": "pass",
+      "evidence": [
+        "Candidate source revision, pack checksum, projection/evaluator hashes, runtime candidate, fixed BUILD_ID, tool versions, and all 27 dist file hashes are bound in REL-01 verification.json.",
+        "Two independent fixed-ID builds in this review matched the exact recorded path/length/SHA-256 set for all 27 dist files; PACK-02 --dist verification passed after the second build.",
+        "CNT-18 audit and 150-case browser suite include fixed local calendar/time-zone, release boundary, Day 30, backlog, clock rollback, and review scheduling paths. These are local deterministic checks, not hosted-time observations."
+      ],
+      "boundary": "No hosted/CDN time, cache, or response behavior was observed."
+    },
+    {
+      "id": "learner-journey-recovery",
+      "result": "pass",
+      "evidence": [
+        "The 150-case Chromium browser suite passed. It includes the configured production-mode candidate on its separate preview server; the suite exercises four puzzle templates, hint/rejection/retry/resume, Spark/save, due review, offline completion/reload/recovery, progress export/import/conflict handling, and route integrity.",
+        "Inspected PACK-02 production-candidate captures for Today and puzzle at 320, 390, 768, and 1440 CSS px, plus Spark and due review. The screens correspond to the reported route and state, with no observed horizontal overflow in the displayed narrow captures."
+      ],
+      "boundary": "Browser evidence uses Chromium and deterministic synthetic/local records; it is not a real learner study."
+    },
+    {
+      "id": "production-process-handoff",
+      "result": "pass-with-explicit-nondeployment",
+      "evidence": [
+        "All eight named dependency PRs are merged at the recorded accepted revisions; gh pr view confirmed each PR head/merge revision against REL-01 verification.json.",
+        "The dependency-manifest checker passed all eight accepted-revision manifests. Historical source drift is recorded for FIX-02, PACK-01, PORT-01 and OFF-03; those manifests are validated at their accepted historical trees rather than silently compared as current source.",
+        "The REL-01 packet SHA manifest passed in a clean git archive of its exact reviewed head. This REL-02 task updates the backlog row, a file pinned by the historical REL-01 manifest; the REL-01 artifact itself is preserved unchanged, and its manifest should be checked against its pinned tree rather than current main.",
+        "REL-01 includes support/recovery guidance, internal draft release notes, exact reproduction commands, known limitations, and named follow-up owners. vercel.json disables automatic Git deployments; no Preview or Production deployment exists."
+      ],
+      "boundary": "The handoff is reproducible locally; hosted CDN, response headers, support service, and deployment operations remain unobserved/unconfigured."
+    },
+    {
+      "id": "portability-accessibility",
+      "result": "pass-with-external-validation-pending",
+      "evidence": [
+        "Progress file v1.0–v1.4 compatibility, clean-profile transfer, duplicates, conflict/no-overwrite, pending exclusion, keyboard and offline paths are covered by PORT-01; independent PORT-01 review and all acceptance checks are recorded.",
+        "PACK-02 browser evidence covers keyboard, DOM/text/accessibility snapshots, and 320/390/768/1440 CSS-pixel Today/puzzle layouts. The corresponding captures were inspected in this review.",
+        "QA03-R2 explicitly records that real screen-reader and learner sessions were not performed."
+      ],
+      "boundary": "This does not establish WCAG conformance, real assistive-technology behavior, or learner usability."
+    }
+  ],
+  "findings": [
+    {
+      "id": "PACK02-R1",
+      "severity": "S3",
+      "status": "deferred",
+      "evidence": "The historical source evidence does not establish contemporary Malay register/naturalness. The rights ledger marks original-copy public clearance not established. The repository is public, so the original copy is accessible despite its local-internal intended use.",
+      "disposition": "Nonblocking for scoped local internal completion; public beta remains blocked. Keep the public repository/content boundary explicit and obtain qualified Malay-editor review and rights-owner clearance before any public learner release.",
+      "ownerRole": "qualified Malay editor and rights owner",
+      "followUp": "REL-03 public-beta eligibility ledger"
+    },
+    {
+      "id": "QA03-R1",
+      "severity": "S3",
+      "status": "deferred",
+      "evidence": "The entry bundle is 1,117.07 kB minified / 155.40 kB gzip in the exact reproducible candidate build.",
+      "disposition": "Nonblocking for local internal evaluation; measure and assess code splitting before launch.",
+      "ownerRole": "frontend maintainer",
+      "followUp": "REL-03 / launch performance review"
+    },
+    {
+      "id": "QA03-R2",
+      "severity": "S4",
+      "status": "deferred",
+      "evidence": "No real screen-reader or learner session was conducted; only browser DOM/accessibility snapshots and deterministic tests are available.",
+      "disposition": "Record as external validation pending; do not claim accessibility conformance or learner validation.",
+      "ownerRole": "accessibility owner",
+      "followUp": "before public beta"
+    },
+    {
+      "id": "HOST01-R1",
+      "severity": "S3",
+      "status": "deferred",
+      "evidence": "Hosted CDN routing and response headers were not observed; Vercel automatic Git deployments are disabled and no deployment was made.",
+      "disposition": "Nonblocking for local internal evaluation; verify only after separate host authorization.",
+      "ownerRole": "host/release owner",
+      "followUp": "after separately authorized host setup"
+    }
+  ],
+  "newS1S2Findings": [],
+  "recommendation": {
+    "internalMvp": "recommend-complete-for-local-internal-draft-evaluation",
+    "blockingFindings": [],
+    "publicBeta": "blocked",
+    "pendingExternalGates": [
+      "qualified Malay-editor approval",
+      "public rights clearance for original examples, tasks, Sparks and narratives, including resolution of the already-public repository/content boundary",
+      "real learner/participant validation",
+      "separately authorized deployment and hosted delivery verification",
+      "assistive-technology validation"
+    ],
+    "notAuthorized": ["public release", "deployment", "distribution of candidate content"]
+  },
+  "commands": [
+    {"command":"pnpm install --frozen-lockfile","result":"PASS","details":"Installed locked dependencies; no lockfile change."},
+    {"command":"node artifacts/CNT-18/assemble.mjs --check","result":"PASS","details":"1203 reviewed subjects into 30 editions."},
+    {"command":"node --experimental-strip-types artifacts/CNT-18/verify.mjs --check","result":"PASS","details":"313 typed routes and 1203 subjects."},
+    {"command":"node --experimental-strip-types artifacts/QA-04/audit.mjs","result":"PASS","details":"Exact candidate content hash and 313 typed routes."},
+    {"command":"node --experimental-strip-types artifacts/QA-04/audit.mjs --git","result":"PASS","details":"Git revision and byte pins valid."},
+    {"command":"node artifacts/PACK-02/verify.mjs --git","result":"PASS","details":"75 inputs and pack/projection/evaluator hashes match; public release blocked."},
+    {"command":"node artifacts/REL-01/verify-dependency-manifests.mjs","result":"PASS","details":"All eight accepted-revision manifests match; documented current-tree drift only."},
+    {"command":"pnpm lint","result":"PASS"},
+    {"command":"pnpm typecheck","result":"PASS"},
+    {"command":"pnpm unit","result":"PASS","details":"27 Vitest files/108 tests and 48 Node tests."},
+    {"command":"pnpm content-audit","result":"PASS","details":"Schemas, release gate fixtures and ARC-03 cases; tool explicitly disclaims legal/language approval."},
+    {"command":"BUILD_ID=d0274697e970 pnpm build (twice)","result":"PASS","details":"Both builds matched the packet's 27 dist file path/size/SHA-256 records; dist tree SHA 57dd65ff7ce6b8e1a82984b68ef8216f796b048e4a912151d26f251827891cfb."},
+    {"command":"node artifacts/PACK-02/verify.mjs --dist","result":"PASS","details":"Generated learner projection/evaluator verified; public release blocked."},
+    {"command":"CI=1 pnpm browser-smoke","result":"PASS","details":"150 Chromium browser tests."},
+    {"command":"git archive 69e00f8f13afa4c48c872b832c9c194ddd4e7c8b | tar -x -C <temporary-directory>; (cd <temporary-directory> && shasum -a 256 -c artifacts/REL-01/SHA256SUMS)","result":"PASS","details":"Every packet and pinned source hash matches at the exact reviewed packet head. The current REL-02 backlog edit is an expected historical-tree drift for that old pin."},
+    {"command":"git diff --name-status 69e00f8f13afa4c48c872b832c9c194ddd4e7c8b..222676649641bf4de56f016587062aa8e653ecaa -- artifacts/REL-01","result":"PASS","details":"No REL-01 artifact changes between reviewed PR head and merge commit."},
+    {"command":"git diff --check","result":"PASS"},
+    {"command":"gh repo view --json nameWithOwner,visibility,isPrivate,url","result":"PASS","details":"benyue1978/fun-withus-bm-boleh is PUBLIC."},
+    {"command":"gh pr view <dependency PRs> --json state,headRefOid,mergeCommit","result":"PASS","details":"All eight dependency PRs are MERGED; heads and merge SHAs match the packet."}
+  ],
+  "limits": [
+    "Deterministic content and gate checks validate structure and recorded evidence, not semantic truth, reviewer identity, qualified Malay fluency, legal rights, or learner outcomes.",
+    "No production or Preview deployment was created. Hosted CDN, headers, and production operations were not observed.",
+    "The public source repository exposes candidate files; the recorded rights scope does not establish permission to redistribute original content.",
+    "The review relies on accepted independent per-subject content reviews and audits for item-level semantic judgments; it does not repeat all 1203 item reviews."
+  ],
+  "verdict": "pass-for-scoped-internal-completion; public-beta-blocked",
+  "reviewStatus": "recorded-for-independent-follow-up; no findings rechecked by this report's author"
+}
