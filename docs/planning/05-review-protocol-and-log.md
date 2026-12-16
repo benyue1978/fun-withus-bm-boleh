@@ -419,3 +419,53 @@ Issue #75 changes future design acceptance to the versioned repository sources a
 **DES11-R2 (S2)** identified missing direct hashes for the DES-10 entry, styles and browser checker and the DES-08/09 reproduction tools. The author added those hashes to the manifest. /root adjudicated S2 for portable handoff integrity. Both independent reviewers confirmed the fix at 5ae88366f8c488af2181a3003a0fc45bd86726c8 and closed R2. DES11-R1 remains S3 with the author owning the source-path note and the coordinator owning any Issue reference follow-up.
 
 **Final review status:** /root/eng03_fix and /root/eng04_finish independently passed all five lenses at 5ae88366f8c488af2181a3003a0fc45bd86726c8. Both verified 41 source files, 50 captures and simulated mismatches. DES11-R2 is closed. DES11-R1 is deferred as S3 with the coordinator owning the Issue path follow-up. FONT-01 was accepted separately. The verdict covers design evidence only. Qualified Malay/editor review, content rights clearance, learner preference, runtime behavior and launch readiness remain outside this verdict.
+
+<a id="rel-release-decision-2026-12-16"></a>
+## 24. REL-01–REL-04 release decision and external blockers — 2026-12-16
+
+This index/log update fulfills [DOC-01 Issue #163](https://github.com/benyue1978/fun-withus-bm-boleh/issues/163). Its worktree is based on accepted main revision `9ce87f4174d50fe818cc729db46e35786c98b528`; the DOC-01 exact candidate revision and independent documentation review remain to be recorded by its PR.
+
+**Current decision:** REL-04 accepts the candidate for **local internal draft evaluation only**. REL-03 records **public beta NOT READY / BLOCKED**. The repository and candidate files are publicly accessible; public rights for original content are not established. Qualified Malay-editor approval, real learner studies and metrics, real assistive-technology assessment, hosted delivery evidence, and explicit launch authorization are absent. The internal decision is not external approval. No public release, content distribution, host setup, or deployment is authorized.
+
+### Accepted task and artifact revisions
+
+| Task | Issue / PR | Reviewed PR head → accepted merge | Accepted evidence and SHA-256 |
+|---|---|---|---|
+| REL-01 internal candidate | #157 / [PR #209](https://github.com/benyue1978/fun-withus-bm-boleh/pull/209) | `69e00f8f13afa4c48c872b832c9c194ddd4e7c8b` → `222676649641bf4de56f016587062aa8e653ecaa` | [`artifacts/REL-01/verification.json`](../../artifacts/REL-01/verification.json): `b11dc7e37d11e44c4ce48addd2a5b72b63cbadd334926e921f43f79a98590a12`; build/content pins in that packet. |
+| REL-02 independent release review | #158 / [PR #210](https://github.com/benyue1978/fun-withus-bm-boleh/pull/210) | `5e98a4db1f223ea0a4647976937c2bf765ddb0b7` → `6a0755c5155594d64cfc84fbd9d8e8436ef73144` | [`artifacts/REL-02/report.json`](../../artifacts/REL-02/report.json): `f7f8ca62bdef78ee99726d5a4aa9fddee880bb21dcf0fde144d4649cd710cd70`; independent review [comment](https://github.com/benyue1978/fun-withus-bm-boleh/pull/210#issuecomment-7755044348). |
+| FIX-03 no-fix disposition | #159 / [PR #211](https://github.com/benyue1978/fun-withus-bm-boleh/pull/211) | `4e7054c8405d199855f0966529eef4b140c57272` → `2f890633a8aab3b8244a78b069c6d923d976711e` | [`artifacts/FIX-03/report.json`](../../artifacts/FIX-03/report.json): `211d8110547be318261928082cb84d5d493d036c7e92c0952a98c75cf4697e88`; no S1/S2 to fix; inherited S3/S4 remain deferred. |
+| QA-05 final content audit | #160 / [PR #212](https://github.com/benyue1978/fun-withus-bm-boleh/pull/212) | `8a928e1f9fdbcfa8e943bb13ce12f8e2d73a6c57` → `4eeae63c64e4aba5f88bdb5b805ebc9bb53be878` | [`artifacts/QA-05/report.json`](../../artifacts/QA-05/report.json): `3d21d2dc7d2d340e33eea4e3686dba0e31e31726559beffe46d0da61db4e630c`; no new deterministic finding; pack/projection/evaluator bytes equal QA-04. |
+| REL-04 final internal acceptance | #161 / [PR #213](https://github.com/benyue1978/fun-withus-bm-boleh/pull/213) | `6209b21ca987f533bc5f4093bdf8b544ebf49458` → `8d7e03ccabdf123681406e1cc85236d9e6d4c564` | [`artifacts/REL-04/report.json`](../../artifacts/REL-04/report.json): `862c34dba12d9e7a7310235e5aa6460e5a7309bd01446f2c8e7e74096a98f0d9`; independent review [comment](https://github.com/benyue1978/fun-withus-bm-boleh/pull/213#issuecomment-7755785844). |
+| REL-03 conditional public-beta ledger | #162 / [PR #214](https://github.com/benyue1978/fun-withus-bm-boleh/pull/214) | `eb6ba46a3b647f62057c6dc9e4eeec3ef192976e` → `9ce87f4174d50fe818cc729db46e35786c98b528` | [`artifacts/REL-03/eligibility.json`](../../artifacts/REL-03/eligibility.json): `74771e1aecb4ec6e66a07da1319e824ead107591ad1b848f56a534072c39b80f`; [final exact-head review](https://github.com/benyue1978/fun-withus-bm-boleh/pull/214#issuecomment-7756452888), and [REL03-R1 recheck](https://github.com/benyue1978/fun-withus-bm-boleh/pull/214#issuecomment-7756304080). |
+
+The candidate pack is [`content/packs/bm-boleh-internal-v1.json`](../../content/packs/bm-boleh-internal-v1.json), SHA-256 `889c214df6ada9f9e7e9b136515d682f036bb4cbd0b2171f34d97aa720d70e22`; learner projection SHA-256 `476bc70130f83e3b7e87edcbf673737c4b52f457233021d3f8be7cde06f81c70`; matching evaluator SHA-256 `329bc3dab7499676191062b6a509f7191cd0a775c4cbf874f9510e1f2ea67bba`; runtime candidate SHA-256 `d973107acce3d766f29357a829fbd0ea329c7625d02716581dad17c020dc8c37`. [`artifacts/CNT-18/rights-scope.json`](../../artifacts/CNT-18/rights-scope.json), SHA-256 `1bd6135d04d98bc7c643ace65a724cf8332501f4735010e1ff5d9a568887d904`, records 22 original materials, 140 source scopes, `publicRelease: blocked`, and `originalCopyPublicClearance: not-established`. Its source licenses do not clear original examples, tasks, or narratives for public use.
+
+### External gate disposition
+
+REL-03 records each gate, its source and current evidence or missing artifact in [`artifacts/REL-03/eligibility.json`](../../artifacts/REL-03/eligibility.json). The confirmed status is:
+
+- Repository visibility is **PUBLIC** and candidate source/files are externally accessible. This creates exposure; it does not grant rights.
+- Original-content public rights are **not established**. Qualified Malay-editor approval is **not assessed**; EXT-01 says editor availability is unconfirmed. No LANG-01–04 approval artifacts exist.
+- W1 (8–10 learners), W2 (5–8), W8 (8–10) and W10–11 (20–30 learners over 14 days) studies were not performed. No accepted BETA consent/participant-operations package, study data, or MET-01 `n/N` report exists. Participant metrics are unavailable, not zero.
+- No real assistive-technology session or accessibility-conformance assessment is recorded. Keyboard automation, static evidence, agent review and deterministic checks do not substitute.
+- HOST-01 verifies only local static configuration. Hosted routes, CDN behavior and response headers remain unobserved; no host project or deployment is authorized or exists.
+- No separate authorization to launch exists; REL-03's decision is blocked. Checksums and merge status identify artifacts only; they grant no release authority.
+
+### Findings and rechecks
+
+All four inherited findings remain **deferred-open**; neither internal acceptance nor this index closes them:
+
+| Finding | Severity | Evidence / disposition |
+|---|---|---|
+| `PACK02-R1` | S3 | Historical lexical evidence does not establish contemporary Malay register/naturalness. Original-content public rights remain unestablished; qualified editor and rights-owner decisions are still needed. |
+| `QA03-R1` | S3 | Entry bundle remains 1,117.07 kB minified / 155.40 kB gzip; performance follow-up remains. |
+| `QA03-R2` | S4 | No real screen-reader or learner session; no conformance or learner-validation claim. |
+| `HOST01-R1` | S3 | Hosted CDN routing/headers unobserved; no deployment authorized or performed. |
+
+REL-02, FIX-03, QA-05 and REL-04 record no unresolved blocking S1/S2 for their internal evaluation scope. REL-03's independent exact-head review passed with no S1/S2 or new findings; the two REL-03 documentation findings were fixed and rechecked in PR #214. Those scoped reviews are agent evidence, not human/editor/learner approval.
+
+### Reproducible verification and documentation links
+
+REL-04 recorded passes for `pnpm install --frozen-lockfile`; `node artifacts/CNT-18/assemble.mjs --check`; `node --experimental-strip-types artifacts/CNT-18/verify.mjs --check`; QA-04 audit and `--git`; `node artifacts/PACK-02/verify.mjs --git`; `BUILD_ID=d0274697e970 pnpm build`; PACK-02 `--dist`; comparison of 27 built-file rows to REL-01 with zero mismatches; and REL-02/FIX-03/QA-05 clean-archive manifests. REL-03 additionally verified its manifest, recomputed referenced hashes, checked the public repository status, inventoried 13 expected external-gate paths (all missing), and reran CNT-18, QA-04, PACK-02 and local HOST-01 configuration verification. Exact outputs are in the linked reports; HOST-01 continues to say hosted behavior is unverified.
+
+For this documentation diff, `python3 artifacts/DOC-01/check-links.py` checked local destinations and heading fragments in `docs/README.md`, this review log, and the DOC-01 evidence packet; result: **81 links checked, 0 broken**. `git diff --check` passed. The reproducible checker and exact file hashes are in [`artifacts/DOC-01/README.md`](../../artifacts/DOC-01/README.md). A link check confirms local destinations/fragments only; it does not validate release claims. DOC-01 Issue #163 remains subject to its independent documentation review and exact-head recheck.
