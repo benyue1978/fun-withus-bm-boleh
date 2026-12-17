@@ -1,0 +1,45 @@
+{
+  "formatVersion": "1.0.0",
+  "sourceIssue": "https://github.com/benyue1978/fun-withus-bm-boleh/issues/256",
+  "priorRevision": "a10e829da07670406f8d54cce4ac6a17e1c1666a",
+  "reviewReference": "artifacts/CONTENT-02H/review-a10e829.json",
+  "author": {
+    "actorId": "/root",
+    "roleId": "content-author",
+    "runId": null,
+    "runIdAvailability": "unavailable"
+  },
+  "status": "independent-recheck-pending",
+  "fixes": [
+    {
+      "findingId": "H01",
+      "change": "Retain original source claim and component limitations for every story highlight."
+    },
+    {
+      "findingId": "H02",
+      "change": "Provide two distinct situations per target and verify each is used once per lesson."
+    }
+  ],
+  "outputs": [
+    {
+      "path": "content/public-drafts/content-02h/contexts.json",
+      "sha256": "8812fbdebbec0f00b5b9018b685f95b84748fddc789f16b6e3dcccc3c4a4c7dd"
+    },
+    {
+      "path": "content/public-drafts/content-02h/pack.json",
+      "sha256": "7c6a790f8c86a8561fc6dbbbf6858f36fa34abba344ffe2f8feeab8e9d55e2a1"
+    },
+    {
+      "path": "content/public-drafts/content-02h/source-packs.json",
+      "sha256": "e843b5b0464bd52a8a0f8b0247f649ed6bb160caeed5637c44fb03a2880fe328"
+    },
+    {
+      "path": "content/public-drafts/content-02h/stories.json",
+      "sha256": "d9fabba66c6a1eca259855a10a98470f9a739aef1f933a4b0adeef61b7b7dd92"
+    },
+    {
+      "path": "content/public-drafts/content-02h/word-challenges.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    }
+  ]
+}

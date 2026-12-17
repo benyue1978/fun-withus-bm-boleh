@@ -1,0 +1,42 @@
+[
+  {
+    "path": "content/public-drafts/content-01/pack.json",
+    "sha256": "58088d4fa29c03807500eb7960d6d2dca1cb791085bf99aa6ba77be21fa2b840",
+    "revision": "cae0aa32289fdee7e70189e4d5de47e925f544b9"
+  },
+  {
+    "path": "content/public-drafts/content-02a/pack.json",
+    "sha256": "6f81cceffeebe7723c0021169ce4c0da7f3e2248016a812bba8ba50d18a27c0d",
+    "revision": "70ca9ff15851f947a14721e390e67a823a500994"
+  },
+  {
+    "path": "content/public-drafts/content-02b/pack.json",
+    "sha256": "adc6803cd39a8c68e8befe48e1cb96ba77a521de1c25e82a8dbb854d95a2b117",
+    "revision": "3a631c2ab0f7738d7bdbebd2861fcfede737b7dc"
+  },
+  {
+    "path": "content/public-drafts/content-02c/pack.json",
+    "sha256": "597e7a8f364ee8f2088c5d2566890fb65db6cdb74271ae71123411125d8203db",
+    "revision": "5220caaab854b132f1af803ab7cb23a458ed4fd1"
+  },
+  {
+    "path": "content/public-drafts/content-02d/pack.json",
+    "sha256": "451a4514fa346a06335ecc69bcf4072fc3132616ffa5f0caa81e58191ec5e037",
+    "revision": "9ca0533b7d3bc5565620b7a30e41ab11e370ecd3"
+  },
+  {
+    "path": "content/public-drafts/content-02e/pack.json",
+    "sha256": "4ea6e9d647129ef56c5a91f784c3fe2152a62d15f2e5b0d312fac45cf2a65761",
+    "revision": "6d78c8a36422f8fe1f0de14aa3d876614f2abb90"
+  },
+  {
+    "path": "content/public-drafts/content-02f/pack.json",
+    "sha256": "4b1cd398cb94de8c637460b2a4605d33f7c16e1afc69d67737e14d74f3a704a4",
+    "revision": "ce622f0cc7517e277808b654c983fc078da7e959"
+  },
+  {
+    "path": "content/public-drafts/content-02g/pack.json",
+    "sha256": "2e291c029016b751f5bc0025c9696c90139d731edd5a118699a62374e8b83f09",
+    "revision": "385cfac52d66610bdfa31c4907ee5bb166c1009d"
+  }
+]

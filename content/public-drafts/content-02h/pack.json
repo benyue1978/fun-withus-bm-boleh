@@ -1,0 +1,3545 @@
+{
+  "format": "bm-boleh-content-pack",
+  "schemaVersion": "1.3.0",
+  "packId": "content-02h-draft",
+  "packVersion": "1.3.0",
+  "locale": "en-MY",
+  "editionTimezone": "Asia/Kuala_Lumpur",
+  "editionReleaseLocalTime": "00:00",
+  "arcIds": [],
+  "editionIds": [
+    "l57",
+    "l58",
+    "l59",
+    "l60"
+  ],
+  "arcs": [],
+  "editions": [
+    {
+      "id": "l57",
+      "releaseLocalDate": "2027-03-29",
+      "editionType": "synthesis",
+      "arcId": null,
+      "puzzleInstanceId": "l57-puzzle",
+      "sparkId": "l57-spark",
+      "newTargetIds": [],
+      "reviewPromptIds": []
+    },
+    {
+      "id": "l58",
+      "releaseLocalDate": "2027-03-30",
+      "editionType": "synthesis",
+      "arcId": null,
+      "puzzleInstanceId": "l58-puzzle",
+      "sparkId": "l58-spark",
+      "newTargetIds": [],
+      "reviewPromptIds": []
+    },
+    {
+      "id": "l59",
+      "releaseLocalDate": "2027-03-31",
+      "editionType": "synthesis",
+      "arcId": null,
+      "puzzleInstanceId": "l59-puzzle",
+      "sparkId": "l59-spark",
+      "newTargetIds": [],
+      "reviewPromptIds": []
+    },
+    {
+      "id": "l60",
+      "releaseLocalDate": "2027-04-01",
+      "editionType": "synthesis",
+      "arcId": null,
+      "puzzleInstanceId": "l60-puzzle",
+      "sparkId": "l60-spark",
+      "newTargetIds": [],
+      "reviewPromptIds": []
+    }
+  ],
+  "targets": [],
+  "linguisticRecords": [],
+  "templates": [
+    {
+      "id": "situation-register.v1",
+      "version": 1,
+      "interactionKind": "situation-register-choice",
+      "normalizationPolicy": "option-id-exact",
+      "evaluationPolicy": "single-response",
+      "a11yContract": "semantic-option-list"
+    },
+    {
+      "id": "word-form-meaning.v1",
+      "version": 1,
+      "interactionKind": "word-form-meaning",
+      "normalizationPolicy": "id-pair-exact",
+      "evaluationPolicy": "single-pair",
+      "a11yContract": "semantic-form-and-meaning"
+    },
+    {
+      "id": "sentence-ordering.v1",
+      "version": 1,
+      "interactionKind": "sentence-ordering",
+      "normalizationPolicy": "id-sequence-exact",
+      "evaluationPolicy": "full-order",
+      "a11yContract": "keyboard-reorder"
+    },
+    {
+      "id": "context-expression-matching.v1",
+      "version": 1,
+      "interactionKind": "context-expression-matching",
+      "normalizationPolicy": "id-pairs-exact",
+      "evaluationPolicy": "one-to-one-matching",
+      "a11yContract": "keyboard-pairing"
+    }
+  ],
+  "puzzleInstances": [
+    {
+      "id": "l57-puzzle",
+      "editionId": "l57",
+      "templateRef": {
+        "id": "context-expression-matching.v1",
+        "version": 1
+      },
+      "authoringLocale": "en-MY",
+      "learningLocale": "ms-MY",
+      "prompt": "Match situations to familiar expressions.",
+      "stepIds": [
+        "l57-step-1",
+        "l57-step-2",
+        "l57-step-3",
+        "l57-step-4",
+        "l57-step-5",
+        "l57-step-6",
+        "l57-step-7",
+        "l57-step-8"
+      ],
+      "targetIds": [
+        "l01-t01",
+        "l02-t02",
+        "l04-t03",
+        "l05-t04",
+        "l06-t05",
+        "l15-t06",
+        "l16-t07",
+        "l20-t08"
+      ],
+      "steps": [
+        {
+          "id": "l57-step-1",
+          "sequence": 1,
+          "targetId": "l01-t01",
+          "prompt": "Match each situation with the Malay expression.",
+          "interaction": {
+            "kind": "context-expression-matching",
+            "leftItems": [
+              {
+                "id": "l57-step-1-left-1",
+                "text": "Greet a visitor when they arrive."
+              },
+              {
+                "id": "l57-step-1-left-2",
+                "text": "Use the familiar word for you when asking a friend."
+              }
+            ],
+            "rightItems": [
+              {
+                "id": "l57-step-1-right-1",
+                "text": "helo"
+              },
+              {
+                "id": "l57-step-1-right-2",
+                "text": "awak"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "l57-step-1-answer-1",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "l57-step-1-left-1",
+                    "rightItemId": "l57-step-1-right-1"
+                  },
+                  {
+                    "leftItemId": "l57-step-1-left-2",
+                    "rightItemId": "l57-step-1-right-2"
+                  }
+                ]
+              },
+              "decision": "accept",
+              "rationale": "Each expression fits its corresponding situation.",
+              "feedbackRefId": "l57-step-1-correct"
+            },
+            {
+              "id": "l57-step-1-answer-2",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "l57-step-1-left-1",
+                    "rightItemId": "l57-step-1-right-2"
+                  },
+                  {
+                    "leftItemId": "l57-step-1-left-2",
+                    "rightItemId": "l57-step-1-right-1"
+                  }
+                ]
+              },
+              "decision": "reject",
+              "rationale": "The expressions match the other situations.",
+              "feedbackRefId": "l57-step-1-retry"
+            }
+          ],
+          "hints": [
+            {
+              "id": "l57-step-1-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Perhatikan maksud setiap situasi."
+            },
+            {
+              "id": "l57-step-1-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Padankan satu ungkapan dengan setiap situasi."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "l57-step-1-correct",
+              "locale": "ms-MY",
+              "text": "Kedua-dua padanan sesuai dengan situasi."
+            },
+            {
+              "id": "l57-step-1-retry",
+              "locale": "ms-MY",
+              "text": "Semak semula maksud kedua-dua ungkapan."
+            }
+          ]
+        },
+        {
+          "id": "l57-step-2",
+          "sequence": 2,
+          "targetId": "l02-t02",
+          "prompt": "Match each situation with the Malay expression.",
+          "interaction": {
+            "kind": "context-expression-matching",
+            "leftItems": [
+              {
+                "id": "l57-step-2-left-1",
+                "text": "Address one familiar visitor directly as you."
+              },
+              {
+                "id": "l57-step-2-left-2",
+                "text": "Ask permission to borrow a pen."
+              }
+            ],
+            "rightItems": [
+              {
+                "id": "l57-step-2-right-2",
+                "text": "boleh"
+              },
+              {
+                "id": "l57-step-2-right-1",
+                "text": "awak"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "l57-step-2-answer-1",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "l57-step-2-left-1",
+                    "rightItemId": "l57-step-2-right-1"
+                  },
+                  {
+                    "leftItemId": "l57-step-2-left-2",
+                    "rightItemId": "l57-step-2-right-2"
+                  }
+                ]
+              },
+              "decision": "accept",
+              "rationale": "Each expression fits its corresponding situation.",
+              "feedbackRefId": "l57-step-2-correct"
+            },
+            {
+              "id": "l57-step-2-answer-2",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "l57-step-2-left-1",
+                    "rightItemId": "l57-step-2-right-2"
+                  },
+                  {
+                    "leftItemId": "l57-step-2-left-2",
+                    "rightItemId": "l57-step-2-right-1"
+                  }
+                ]
+              },
+              "decision": "reject",
+              "rationale": "The expressions match the other situations.",
+              "feedbackRefId": "l57-step-2-retry"
+            }
+          ],
+          "hints": [
+            {
+              "id": "l57-step-2-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Perhatikan maksud setiap situasi."
+            },
+            {
+              "id": "l57-step-2-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Padankan satu ungkapan dengan setiap situasi."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "l57-step-2-correct",
+              "locale": "ms-MY",
+              "text": "Kedua-dua padanan sesuai dengan situasi."
+            },
+            {
+              "id": "l57-step-2-retry",
+              "locale": "ms-MY",
+              "text": "Semak semula maksud kedua-dua ungkapan."
+            }
+          ]
+        },
+        {
+          "id": "l57-step-3",
+          "sequence": 3,
+          "targetId": "l04-t03",
+          "prompt": "Match each situation with the Malay expression.",
+          "interaction": {
+            "kind": "context-expression-matching",
+            "leftItems": [
+              {
+                "id": "l57-step-3-left-1",
+                "text": "Ask whether a visitor may bring a friend."
+              },
+              {
+                "id": "l57-step-3-left-2",
+                "text": "Ask a reader to pronounce a word slowly."
+              }
+            ],
+            "rightItems": [
+              {
+                "id": "l57-step-3-right-1",
+                "text": "boleh"
+              },
+              {
+                "id": "l57-step-3-right-2",
+                "text": "perlahan-lahan"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "l57-step-3-answer-1",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "l57-step-3-left-1",
+                    "rightItemId": "l57-step-3-right-1"
+                  },
+                  {
+                    "leftItemId": "l57-step-3-left-2",
+                    "rightItemId": "l57-step-3-right-2"
+                  }
+                ]
+              },
+              "decision": "accept",
+              "rationale": "Each expression fits its corresponding situation.",
+              "feedbackRefId": "l57-step-3-correct"
+            },
+            {
+              "id": "l57-step-3-answer-2",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "l57-step-3-left-1",
+                    "rightItemId": "l57-step-3-right-2"
+                  },
+                  {
+                    "leftItemId": "l57-step-3-left-2",
+                    "rightItemId": "l57-step-3-right-1"
+                  }
+                ]
+              },
+              "decision": "reject",
+              "rationale": "The expressions match the other situations.",
+              "feedbackRefId": "l57-step-3-retry"
+            }
+          ],
+          "hints": [
+            {
+              "id": "l57-step-3-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Perhatikan maksud setiap situasi."
+            },
+            {
+              "id": "l57-step-3-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Padankan satu ungkapan dengan setiap situasi."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "l57-step-3-correct",
+              "locale": "ms-MY",
+              "text": "Kedua-dua padanan sesuai dengan situasi."
+            },
+            {
+              "id": "l57-step-3-retry",
+              "locale": "ms-MY",
+              "text": "Semak semula maksud kedua-dua ungkapan."
+            }
+          ]
+        },
+        {
+          "id": "l57-step-4",
+          "sequence": 4,
+          "targetId": "l05-t04",
+          "prompt": "Match each situation with the Malay expression.",
+          "interaction": {
+            "kind": "context-expression-matching",
+            "leftItems": [
+              {
+                "id": "l57-step-4-left-1",
+                "text": "Ask a guide to speak slowly."
+              },
+              {
+                "id": "l57-step-4-left-2",
+                "text": "Identify the bags left beside the chairs."
+              }
+            ],
+            "rightItems": [
+              {
+                "id": "l57-step-4-right-2",
+                "text": "beg-beg"
+              },
+              {
+                "id": "l57-step-4-right-1",
+                "text": "perlahan-lahan"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "l57-step-4-answer-1",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "l57-step-4-left-1",
+                    "rightItemId": "l57-step-4-right-1"
+                  },
+                  {
+                    "leftItemId": "l57-step-4-left-2",
+                    "rightItemId": "l57-step-4-right-2"
+                  }
+                ]
+              },
+              "decision": "accept",
+              "rationale": "Each expression fits its corresponding situation.",
+              "feedbackRefId": "l57-step-4-correct"
+            },
+            {
+              "id": "l57-step-4-answer-2",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "l57-step-4-left-1",
+                    "rightItemId": "l57-step-4-right-2"
+                  },
+                  {
+                    "leftItemId": "l57-step-4-left-2",
+                    "rightItemId": "l57-step-4-right-1"
+                  }
+                ]
+              },
+              "decision": "reject",
+              "rationale": "The expressions match the other situations.",
+              "feedbackRefId": "l57-step-4-retry"
+            }
+          ],
+          "hints": [
+            {
+              "id": "l57-step-4-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Perhatikan maksud setiap situasi."
+            },
+            {
+              "id": "l57-step-4-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Padankan satu ungkapan dengan setiap situasi."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "l57-step-4-correct",
+              "locale": "ms-MY",
+              "text": "Kedua-dua padanan sesuai dengan situasi."
+            },
+            {
+              "id": "l57-step-4-retry",
+              "locale": "ms-MY",
+              "text": "Semak semula maksud kedua-dua ungkapan."
+            }
+          ]
+        },
+        {
+          "id": "l57-step-5",
+          "sequence": 5,
+          "targetId": "l06-t05",
+          "prompt": "Match each situation with the Malay expression.",
+          "interaction": {
+            "kind": "context-expression-matching",
+            "leftItems": [
+              {
+                "id": "l57-step-5-left-1",
+                "text": "Point out several bags to store safely."
+              },
+              {
+                "id": "l57-step-5-left-2",
+                "text": "Name the shop across from the library."
+              }
+            ],
+            "rightItems": [
+              {
+                "id": "l57-step-5-right-1",
+                "text": "beg-beg"
+              },
+              {
+                "id": "l57-step-5-right-2",
+                "text": "kedai"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "l57-step-5-answer-1",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "l57-step-5-left-1",
+                    "rightItemId": "l57-step-5-right-1"
+                  },
+                  {
+                    "leftItemId": "l57-step-5-left-2",
+                    "rightItemId": "l57-step-5-right-2"
+                  }
+                ]
+              },
+              "decision": "accept",
+              "rationale": "Each expression fits its corresponding situation.",
+              "feedbackRefId": "l57-step-5-correct"
+            },
+            {
+              "id": "l57-step-5-answer-2",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "l57-step-5-left-1",
+                    "rightItemId": "l57-step-5-right-2"
+                  },
+                  {
+                    "leftItemId": "l57-step-5-left-2",
+                    "rightItemId": "l57-step-5-right-1"
+                  }
+                ]
+              },
+              "decision": "reject",
+              "rationale": "The expressions match the other situations.",
+              "feedbackRefId": "l57-step-5-retry"
+            }
+          ],
+          "hints": [
+            {
+              "id": "l57-step-5-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Perhatikan maksud setiap situasi."
+            },
+            {
+              "id": "l57-step-5-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Padankan satu ungkapan dengan setiap situasi."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "l57-step-5-correct",
+              "locale": "ms-MY",
+              "text": "Kedua-dua padanan sesuai dengan situasi."
+            },
+            {
+              "id": "l57-step-5-retry",
+              "locale": "ms-MY",
+              "text": "Semak semula maksud kedua-dua ungkapan."
+            }
+          ]
+        },
+        {
+          "id": "l57-step-6",
+          "sequence": 6,
+          "targetId": "l15-t06",
+          "prompt": "Match each situation with the Malay expression.",
+          "interaction": {
+            "kind": "context-expression-matching",
+            "leftItems": [
+              {
+                "id": "l57-step-6-left-1",
+                "text": "Identify the small shop beside the hall."
+              },
+              {
+                "id": "l57-step-6-left-2",
+                "text": "Point to the entrance to a meeting room."
+              }
+            ],
+            "rightItems": [
+              {
+                "id": "l57-step-6-right-2",
+                "text": "pintu masuk"
+              },
+              {
+                "id": "l57-step-6-right-1",
+                "text": "kedai"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "l57-step-6-answer-1",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "l57-step-6-left-1",
+                    "rightItemId": "l57-step-6-right-1"
+                  },
+                  {
+                    "leftItemId": "l57-step-6-left-2",
+                    "rightItemId": "l57-step-6-right-2"
+                  }
+                ]
+              },
+              "decision": "accept",
+              "rationale": "Each expression fits its corresponding situation.",
+              "feedbackRefId": "l57-step-6-correct"
+            },
+            {
+              "id": "l57-step-6-answer-2",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "l57-step-6-left-1",
+                    "rightItemId": "l57-step-6-right-2"
+                  },
+                  {
+                    "leftItemId": "l57-step-6-left-2",
+                    "rightItemId": "l57-step-6-right-1"
+                  }
+                ]
+              },
+              "decision": "reject",
+              "rationale": "The expressions match the other situations.",
+              "feedbackRefId": "l57-step-6-retry"
+            }
+          ],
+          "hints": [
+            {
+              "id": "l57-step-6-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Perhatikan maksud setiap situasi."
+            },
+            {
+              "id": "l57-step-6-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Padankan satu ungkapan dengan setiap situasi."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "l57-step-6-correct",
+              "locale": "ms-MY",
+              "text": "Kedua-dua padanan sesuai dengan situasi."
+            },
+            {
+              "id": "l57-step-6-retry",
+              "locale": "ms-MY",
+              "text": "Semak semula maksud kedua-dua ungkapan."
+            }
+          ]
+        },
+        {
+          "id": "l57-step-7",
+          "sequence": 7,
+          "targetId": "l16-t07",
+          "prompt": "Match each situation with the Malay expression.",
+          "interaction": {
+            "kind": "context-expression-matching",
+            "leftItems": [
+              {
+                "id": "l57-step-7-left-1",
+                "text": "Show the entrance on the map."
+              },
+              {
+                "id": "l57-step-7-left-2",
+                "text": "Say when the next club meeting will happen."
+              }
+            ],
+            "rightItems": [
+              {
+                "id": "l57-step-7-right-1",
+                "text": "pintu masuk"
+              },
+              {
+                "id": "l57-step-7-right-2",
+                "text": "minggu depan"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "l57-step-7-answer-1",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "l57-step-7-left-1",
+                    "rightItemId": "l57-step-7-right-1"
+                  },
+                  {
+                    "leftItemId": "l57-step-7-left-2",
+                    "rightItemId": "l57-step-7-right-2"
+                  }
+                ]
+              },
+              "decision": "accept",
+              "rationale": "Each expression fits its corresponding situation.",
+              "feedbackRefId": "l57-step-7-correct"
+            },
+            {
+              "id": "l57-step-7-answer-2",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "l57-step-7-left-1",
+                    "rightItemId": "l57-step-7-right-2"
+                  },
+                  {
+                    "leftItemId": "l57-step-7-left-2",
+                    "rightItemId": "l57-step-7-right-1"
+                  }
+                ]
+              },
+              "decision": "reject",
+              "rationale": "The expressions match the other situations.",
+              "feedbackRefId": "l57-step-7-retry"
+            }
+          ],
+          "hints": [
+            {
+              "id": "l57-step-7-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Perhatikan maksud setiap situasi."
+            },
+            {
+              "id": "l57-step-7-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Padankan satu ungkapan dengan setiap situasi."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "l57-step-7-correct",
+              "locale": "ms-MY",
+              "text": "Kedua-dua padanan sesuai dengan situasi."
+            },
+            {
+              "id": "l57-step-7-retry",
+              "locale": "ms-MY",
+              "text": "Semak semula maksud kedua-dua ungkapan."
+            }
+          ]
+        },
+        {
+          "id": "l57-step-8",
+          "sequence": 8,
+          "targetId": "l20-t08",
+          "prompt": "Match each situation with the Malay expression.",
+          "interaction": {
+            "kind": "context-expression-matching",
+            "leftItems": [
+              {
+                "id": "l57-step-8-left-1",
+                "text": "Invite the visitors to return next week."
+              },
+              {
+                "id": "l57-step-8-left-2",
+                "text": "Say hello when a new neighbor answers the door."
+              }
+            ],
+            "rightItems": [
+              {
+                "id": "l57-step-8-right-2",
+                "text": "helo"
+              },
+              {
+                "id": "l57-step-8-right-1",
+                "text": "minggu depan"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "l57-step-8-answer-1",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "l57-step-8-left-1",
+                    "rightItemId": "l57-step-8-right-1"
+                  },
+                  {
+                    "leftItemId": "l57-step-8-left-2",
+                    "rightItemId": "l57-step-8-right-2"
+                  }
+                ]
+              },
+              "decision": "accept",
+              "rationale": "Each expression fits its corresponding situation.",
+              "feedbackRefId": "l57-step-8-correct"
+            },
+            {
+              "id": "l57-step-8-answer-2",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "l57-step-8-left-1",
+                    "rightItemId": "l57-step-8-right-2"
+                  },
+                  {
+                    "leftItemId": "l57-step-8-left-2",
+                    "rightItemId": "l57-step-8-right-1"
+                  }
+                ]
+              },
+              "decision": "reject",
+              "rationale": "The expressions match the other situations.",
+              "feedbackRefId": "l57-step-8-retry"
+            }
+          ],
+          "hints": [
+            {
+              "id": "l57-step-8-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Perhatikan maksud setiap situasi."
+            },
+            {
+              "id": "l57-step-8-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Padankan satu ungkapan dengan setiap situasi."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "l57-step-8-correct",
+              "locale": "ms-MY",
+              "text": "Kedua-dua padanan sesuai dengan situasi."
+            },
+            {
+              "id": "l57-step-8-retry",
+              "locale": "ms-MY",
+              "text": "Semak semula maksud kedua-dua ungkapan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l58-puzzle",
+      "editionId": "l58",
+      "templateRef": {
+        "id": "context-expression-matching.v1",
+        "version": 1
+      },
+      "authoringLocale": "en-MY",
+      "learningLocale": "ms-MY",
+      "prompt": "Match situations to familiar expressions.",
+      "stepIds": [
+        "l58-step-1",
+        "l58-step-2",
+        "l58-step-3",
+        "l58-step-4",
+        "l58-step-5",
+        "l58-step-6",
+        "l58-step-7",
+        "l58-step-8"
+      ],
+      "targetIds": [
+        "l08-t01",
+        "l10-t02",
+        "l12-t03",
+        "l14-t04",
+        "l17-t05",
+        "l19-t06",
+        "l21-t07",
+        "l42-t08"
+      ],
+      "steps": [
+        {
+          "id": "l58-step-1",
+          "sequence": 1,
+          "targetId": "l08-t01",
+          "prompt": "Match each situation with the Malay expression.",
+          "interaction": {
+            "kind": "context-expression-matching",
+            "leftItems": [
+              {
+                "id": "l58-step-1-left-1",
+                "text": "Order rice at the food stall."
+              },
+              {
+                "id": "l58-step-1-left-2",
+                "text": "Tell a server what you are ordering."
+              }
+            ],
+            "rightItems": [
+              {
+                "id": "l58-step-1-right-2",
+                "text": "saya pesan"
+              },
+              {
+                "id": "l58-step-1-right-1",
+                "text": "nasi"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "l58-step-1-answer-1",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "l58-step-1-left-1",
+                    "rightItemId": "l58-step-1-right-1"
+                  },
+                  {
+                    "leftItemId": "l58-step-1-left-2",
+                    "rightItemId": "l58-step-1-right-2"
+                  }
+                ]
+              },
+              "decision": "accept",
+              "rationale": "Each expression fits its corresponding situation.",
+              "feedbackRefId": "l58-step-1-correct"
+            },
+            {
+              "id": "l58-step-1-answer-2",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "l58-step-1-left-1",
+                    "rightItemId": "l58-step-1-right-2"
+                  },
+                  {
+                    "leftItemId": "l58-step-1-left-2",
+                    "rightItemId": "l58-step-1-right-1"
+                  }
+                ]
+              },
+              "decision": "reject",
+              "rationale": "The expressions match the other situations.",
+              "feedbackRefId": "l58-step-1-retry"
+            }
+          ],
+          "hints": [
+            {
+              "id": "l58-step-1-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Perhatikan maksud setiap situasi."
+            },
+            {
+              "id": "l58-step-1-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Padankan satu ungkapan dengan setiap situasi."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "l58-step-1-correct",
+              "locale": "ms-MY",
+              "text": "Kedua-dua padanan sesuai dengan situasi."
+            },
+            {
+              "id": "l58-step-1-retry",
+              "locale": "ms-MY",
+              "text": "Semak semula maksud kedua-dua ungkapan."
+            }
+          ]
+        },
+        {
+          "id": "l58-step-2",
+          "sequence": 2,
+          "targetId": "l10-t02",
+          "prompt": "Match each situation with the Malay expression.",
+          "interaction": {
+            "kind": "context-expression-matching",
+            "leftItems": [
+              {
+                "id": "l58-step-2-left-1",
+                "text": "State that you are ordering something."
+              },
+              {
+                "id": "l58-step-2-left-2",
+                "text": "State a preference for fruit over cake."
+              }
+            ],
+            "rightItems": [
+              {
+                "id": "l58-step-2-right-1",
+                "text": "saya pesan"
+              },
+              {
+                "id": "l58-step-2-right-2",
+                "text": "lebih suka"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "l58-step-2-answer-1",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "l58-step-2-left-1",
+                    "rightItemId": "l58-step-2-right-1"
+                  },
+                  {
+                    "leftItemId": "l58-step-2-left-2",
+                    "rightItemId": "l58-step-2-right-2"
+                  }
+                ]
+              },
+              "decision": "accept",
+              "rationale": "Each expression fits its corresponding situation.",
+              "feedbackRefId": "l58-step-2-correct"
+            },
+            {
+              "id": "l58-step-2-answer-2",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "l58-step-2-left-1",
+                    "rightItemId": "l58-step-2-right-2"
+                  },
+                  {
+                    "leftItemId": "l58-step-2-left-2",
+                    "rightItemId": "l58-step-2-right-1"
+                  }
+                ]
+              },
+              "decision": "reject",
+              "rationale": "The expressions match the other situations.",
+              "feedbackRefId": "l58-step-2-retry"
+            }
+          ],
+          "hints": [
+            {
+              "id": "l58-step-2-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Perhatikan maksud setiap situasi."
+            },
+            {
+              "id": "l58-step-2-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Padankan satu ungkapan dengan setiap situasi."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "l58-step-2-correct",
+              "locale": "ms-MY",
+              "text": "Kedua-dua padanan sesuai dengan situasi."
+            },
+            {
+              "id": "l58-step-2-retry",
+              "locale": "ms-MY",
+              "text": "Semak semula maksud kedua-dua ungkapan."
+            }
+          ]
+        },
+        {
+          "id": "l58-step-3",
+          "sequence": 3,
+          "targetId": "l12-t03",
+          "prompt": "Match each situation with the Malay expression.",
+          "interaction": {
+            "kind": "context-expression-matching",
+            "leftItems": [
+              {
+                "id": "l58-step-3-left-1",
+                "text": "Say you prefer fruit from home."
+              },
+              {
+                "id": "l58-step-3-left-2",
+                "text": "Ask how to pay using cash."
+              }
+            ],
+            "rightItems": [
+              {
+                "id": "l58-step-3-right-2",
+                "text": "tunai"
+              },
+              {
+                "id": "l58-step-3-right-1",
+                "text": "lebih suka"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "l58-step-3-answer-1",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "l58-step-3-left-1",
+                    "rightItemId": "l58-step-3-right-1"
+                  },
+                  {
+                    "leftItemId": "l58-step-3-left-2",
+                    "rightItemId": "l58-step-3-right-2"
+                  }
+                ]
+              },
+              "decision": "accept",
+              "rationale": "Each expression fits its corresponding situation.",
+              "feedbackRefId": "l58-step-3-correct"
+            },
+            {
+              "id": "l58-step-3-answer-2",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "l58-step-3-left-1",
+                    "rightItemId": "l58-step-3-right-2"
+                  },
+                  {
+                    "leftItemId": "l58-step-3-left-2",
+                    "rightItemId": "l58-step-3-right-1"
+                  }
+                ]
+              },
+              "decision": "reject",
+              "rationale": "The expressions match the other situations.",
+              "feedbackRefId": "l58-step-3-retry"
+            }
+          ],
+          "hints": [
+            {
+              "id": "l58-step-3-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Perhatikan maksud setiap situasi."
+            },
+            {
+              "id": "l58-step-3-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Padankan satu ungkapan dengan setiap situasi."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "l58-step-3-correct",
+              "locale": "ms-MY",
+              "text": "Kedua-dua padanan sesuai dengan situasi."
+            },
+            {
+              "id": "l58-step-3-retry",
+              "locale": "ms-MY",
+              "text": "Semak semula maksud kedua-dua ungkapan."
+            }
+          ]
+        },
+        {
+          "id": "l58-step-4",
+          "sequence": 4,
+          "targetId": "l14-t04",
+          "prompt": "Match each situation with the Malay expression.",
+          "interaction": {
+            "kind": "context-expression-matching",
+            "leftItems": [
+              {
+                "id": "l58-step-4-left-1",
+                "text": "Ask whether the stall accepts cash."
+              },
+              {
+                "id": "l58-step-4-left-2",
+                "text": "Describe going to the park on foot."
+              }
+            ],
+            "rightItems": [
+              {
+                "id": "l58-step-4-right-1",
+                "text": "tunai"
+              },
+              {
+                "id": "l58-step-4-right-2",
+                "text": "berjalan kaki"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "l58-step-4-answer-1",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "l58-step-4-left-1",
+                    "rightItemId": "l58-step-4-right-1"
+                  },
+                  {
+                    "leftItemId": "l58-step-4-left-2",
+                    "rightItemId": "l58-step-4-right-2"
+                  }
+                ]
+              },
+              "decision": "accept",
+              "rationale": "Each expression fits its corresponding situation.",
+              "feedbackRefId": "l58-step-4-correct"
+            },
+            {
+              "id": "l58-step-4-answer-2",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "l58-step-4-left-1",
+                    "rightItemId": "l58-step-4-right-2"
+                  },
+                  {
+                    "leftItemId": "l58-step-4-left-2",
+                    "rightItemId": "l58-step-4-right-1"
+                  }
+                ]
+              },
+              "decision": "reject",
+              "rationale": "The expressions match the other situations.",
+              "feedbackRefId": "l58-step-4-retry"
+            }
+          ],
+          "hints": [
+            {
+              "id": "l58-step-4-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Perhatikan maksud setiap situasi."
+            },
+            {
+              "id": "l58-step-4-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Padankan satu ungkapan dengan setiap situasi."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "l58-step-4-correct",
+              "locale": "ms-MY",
+              "text": "Kedua-dua padanan sesuai dengan situasi."
+            },
+            {
+              "id": "l58-step-4-retry",
+              "locale": "ms-MY",
+              "text": "Semak semula maksud kedua-dua ungkapan."
+            }
+          ]
+        },
+        {
+          "id": "l58-step-5",
+          "sequence": 5,
+          "targetId": "l17-t05",
+          "prompt": "Match each situation with the Malay expression.",
+          "interaction": {
+            "kind": "context-expression-matching",
+            "leftItems": [
+              {
+                "id": "l58-step-5-left-1",
+                "text": "Suggest walking to the meeting point."
+              },
+              {
+                "id": "l58-step-5-left-2",
+                "text": "Say when a night shift ends at midnight."
+              }
+            ],
+            "rightItems": [
+              {
+                "id": "l58-step-5-right-2",
+                "text": "tengah malam"
+              },
+              {
+                "id": "l58-step-5-right-1",
+                "text": "berjalan kaki"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "l58-step-5-answer-1",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "l58-step-5-left-1",
+                    "rightItemId": "l58-step-5-right-1"
+                  },
+                  {
+                    "leftItemId": "l58-step-5-left-2",
+                    "rightItemId": "l58-step-5-right-2"
+                  }
+                ]
+              },
+              "decision": "accept",
+              "rationale": "Each expression fits its corresponding situation.",
+              "feedbackRefId": "l58-step-5-correct"
+            },
+            {
+              "id": "l58-step-5-answer-2",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "l58-step-5-left-1",
+                    "rightItemId": "l58-step-5-right-2"
+                  },
+                  {
+                    "leftItemId": "l58-step-5-left-2",
+                    "rightItemId": "l58-step-5-right-1"
+                  }
+                ]
+              },
+              "decision": "reject",
+              "rationale": "The expressions match the other situations.",
+              "feedbackRefId": "l58-step-5-retry"
+            }
+          ],
+          "hints": [
+            {
+              "id": "l58-step-5-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Perhatikan maksud setiap situasi."
+            },
+            {
+              "id": "l58-step-5-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Padankan satu ungkapan dengan setiap situasi."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "l58-step-5-correct",
+              "locale": "ms-MY",
+              "text": "Kedua-dua padanan sesuai dengan situasi."
+            },
+            {
+              "id": "l58-step-5-retry",
+              "locale": "ms-MY",
+              "text": "Semak semula maksud kedua-dua ungkapan."
+            }
+          ]
+        },
+        {
+          "id": "l58-step-6",
+          "sequence": 6,
+          "targetId": "l19-t06",
+          "prompt": "Match each situation with the Malay expression.",
+          "interaction": {
+            "kind": "context-expression-matching",
+            "leftItems": [
+              {
+                "id": "l58-step-6-left-1",
+                "text": "Explain that a friend works until midnight."
+              },
+              {
+                "id": "l58-step-6-left-2",
+                "text": "Explain that an appointment must be cancelled."
+              }
+            ],
+            "rightItems": [
+              {
+                "id": "l58-step-6-right-1",
+                "text": "tengah malam"
+              },
+              {
+                "id": "l58-step-6-right-2",
+                "text": "membatalkan temu janji"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "l58-step-6-answer-1",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "l58-step-6-left-1",
+                    "rightItemId": "l58-step-6-right-1"
+                  },
+                  {
+                    "leftItemId": "l58-step-6-left-2",
+                    "rightItemId": "l58-step-6-right-2"
+                  }
+                ]
+              },
+              "decision": "accept",
+              "rationale": "Each expression fits its corresponding situation.",
+              "feedbackRefId": "l58-step-6-correct"
+            },
+            {
+              "id": "l58-step-6-answer-2",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "l58-step-6-left-1",
+                    "rightItemId": "l58-step-6-right-2"
+                  },
+                  {
+                    "leftItemId": "l58-step-6-left-2",
+                    "rightItemId": "l58-step-6-right-1"
+                  }
+                ]
+              },
+              "decision": "reject",
+              "rationale": "The expressions match the other situations.",
+              "feedbackRefId": "l58-step-6-retry"
+            }
+          ],
+          "hints": [
+            {
+              "id": "l58-step-6-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Perhatikan maksud setiap situasi."
+            },
+            {
+              "id": "l58-step-6-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Padankan satu ungkapan dengan setiap situasi."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "l58-step-6-correct",
+              "locale": "ms-MY",
+              "text": "Kedua-dua padanan sesuai dengan situasi."
+            },
+            {
+              "id": "l58-step-6-retry",
+              "locale": "ms-MY",
+              "text": "Semak semula maksud kedua-dua ungkapan."
+            }
+          ]
+        },
+        {
+          "id": "l58-step-7",
+          "sequence": 7,
+          "targetId": "l21-t07",
+          "prompt": "Match each situation with the Malay expression.",
+          "interaction": {
+            "kind": "context-expression-matching",
+            "leftItems": [
+              {
+                "id": "l58-step-7-left-1",
+                "text": "Discuss cancelling an appointment."
+              },
+              {
+                "id": "l58-step-7-left-2",
+                "text": "Name the report sent after a meeting."
+              }
+            ],
+            "rightItems": [
+              {
+                "id": "l58-step-7-right-2",
+                "text": "laporan"
+              },
+              {
+                "id": "l58-step-7-right-1",
+                "text": "membatalkan temu janji"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "l58-step-7-answer-1",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "l58-step-7-left-1",
+                    "rightItemId": "l58-step-7-right-1"
+                  },
+                  {
+                    "leftItemId": "l58-step-7-left-2",
+                    "rightItemId": "l58-step-7-right-2"
+                  }
+                ]
+              },
+              "decision": "accept",
+              "rationale": "Each expression fits its corresponding situation.",
+              "feedbackRefId": "l58-step-7-correct"
+            },
+            {
+              "id": "l58-step-7-answer-2",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "l58-step-7-left-1",
+                    "rightItemId": "l58-step-7-right-2"
+                  },
+                  {
+                    "leftItemId": "l58-step-7-left-2",
+                    "rightItemId": "l58-step-7-right-1"
+                  }
+                ]
+              },
+              "decision": "reject",
+              "rationale": "The expressions match the other situations.",
+              "feedbackRefId": "l58-step-7-retry"
+            }
+          ],
+          "hints": [
+            {
+              "id": "l58-step-7-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Perhatikan maksud setiap situasi."
+            },
+            {
+              "id": "l58-step-7-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Padankan satu ungkapan dengan setiap situasi."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "l58-step-7-correct",
+              "locale": "ms-MY",
+              "text": "Kedua-dua padanan sesuai dengan situasi."
+            },
+            {
+              "id": "l58-step-7-retry",
+              "locale": "ms-MY",
+              "text": "Semak semula maksud kedua-dua ungkapan."
+            }
+          ]
+        },
+        {
+          "id": "l58-step-8",
+          "sequence": 8,
+          "targetId": "l42-t08",
+          "prompt": "Match each situation with the Malay expression.",
+          "interaction": {
+            "kind": "context-expression-matching",
+            "leftItems": [
+              {
+                "id": "l58-step-8-left-1",
+                "text": "Identify the written report for the group leader."
+              },
+              {
+                "id": "l58-step-8-left-2",
+                "text": "Name the cooked rice served with lunch."
+              }
+            ],
+            "rightItems": [
+              {
+                "id": "l58-step-8-right-1",
+                "text": "laporan"
+              },
+              {
+                "id": "l58-step-8-right-2",
+                "text": "nasi"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "l58-step-8-answer-1",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "l58-step-8-left-1",
+                    "rightItemId": "l58-step-8-right-1"
+                  },
+                  {
+                    "leftItemId": "l58-step-8-left-2",
+                    "rightItemId": "l58-step-8-right-2"
+                  }
+                ]
+              },
+              "decision": "accept",
+              "rationale": "Each expression fits its corresponding situation.",
+              "feedbackRefId": "l58-step-8-correct"
+            },
+            {
+              "id": "l58-step-8-answer-2",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "l58-step-8-left-1",
+                    "rightItemId": "l58-step-8-right-2"
+                  },
+                  {
+                    "leftItemId": "l58-step-8-left-2",
+                    "rightItemId": "l58-step-8-right-1"
+                  }
+                ]
+              },
+              "decision": "reject",
+              "rationale": "The expressions match the other situations.",
+              "feedbackRefId": "l58-step-8-retry"
+            }
+          ],
+          "hints": [
+            {
+              "id": "l58-step-8-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Perhatikan maksud setiap situasi."
+            },
+            {
+              "id": "l58-step-8-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Padankan satu ungkapan dengan setiap situasi."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "l58-step-8-correct",
+              "locale": "ms-MY",
+              "text": "Kedua-dua padanan sesuai dengan situasi."
+            },
+            {
+              "id": "l58-step-8-retry",
+              "locale": "ms-MY",
+              "text": "Semak semula maksud kedua-dua ungkapan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l59-puzzle",
+      "editionId": "l59",
+      "templateRef": {
+        "id": "context-expression-matching.v1",
+        "version": 1
+      },
+      "authoringLocale": "en-MY",
+      "learningLocale": "ms-MY",
+      "prompt": "Match situations to familiar expressions.",
+      "stepIds": [
+        "l59-step-1",
+        "l59-step-2",
+        "l59-step-3",
+        "l59-step-4",
+        "l59-step-5",
+        "l59-step-6",
+        "l59-step-7",
+        "l59-step-8"
+      ],
+      "targetIds": [
+        "l29-t01",
+        "l30-t02",
+        "l31-t03",
+        "l32-t04",
+        "l33-t05",
+        "l34-t06",
+        "l35-t07",
+        "l42-t08"
+      ],
+      "steps": [
+        {
+          "id": "l59-step-1",
+          "sequence": 1,
+          "targetId": "l29-t01",
+          "prompt": "Match each situation with the Malay expression.",
+          "interaction": {
+            "kind": "context-expression-matching",
+            "leftItems": [
+              {
+                "id": "l59-step-1-left-1",
+                "text": "Identify one shirt brought for repair."
+              },
+              {
+                "id": "l59-step-1-left-2",
+                "text": "Select a smaller replacement part."
+              }
+            ],
+            "rightItems": [
+              {
+                "id": "l59-step-1-right-1",
+                "text": "sehelai baju"
+              },
+              {
+                "id": "l59-step-1-right-2",
+                "text": "lebih kecil"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "l59-step-1-answer-1",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "l59-step-1-left-1",
+                    "rightItemId": "l59-step-1-right-1"
+                  },
+                  {
+                    "leftItemId": "l59-step-1-left-2",
+                    "rightItemId": "l59-step-1-right-2"
+                  }
+                ]
+              },
+              "decision": "accept",
+              "rationale": "Each expression fits its corresponding situation.",
+              "feedbackRefId": "l59-step-1-correct"
+            },
+            {
+              "id": "l59-step-1-answer-2",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "l59-step-1-left-1",
+                    "rightItemId": "l59-step-1-right-2"
+                  },
+                  {
+                    "leftItemId": "l59-step-1-left-2",
+                    "rightItemId": "l59-step-1-right-1"
+                  }
+                ]
+              },
+              "decision": "reject",
+              "rationale": "The expressions match the other situations.",
+              "feedbackRefId": "l59-step-1-retry"
+            }
+          ],
+          "hints": [
+            {
+              "id": "l59-step-1-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Perhatikan maksud setiap situasi."
+            },
+            {
+              "id": "l59-step-1-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Padankan satu ungkapan dengan setiap situasi."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "l59-step-1-correct",
+              "locale": "ms-MY",
+              "text": "Kedua-dua padanan sesuai dengan situasi."
+            },
+            {
+              "id": "l59-step-1-retry",
+              "locale": "ms-MY",
+              "text": "Semak semula maksud kedua-dua ungkapan."
+            }
+          ]
+        },
+        {
+          "id": "l59-step-2",
+          "sequence": 2,
+          "targetId": "l30-t02",
+          "prompt": "Match each situation with the Malay expression.",
+          "interaction": {
+            "kind": "context-expression-matching",
+            "leftItems": [
+              {
+                "id": "l59-step-2-left-1",
+                "text": "Choose the smaller of two receipts."
+              },
+              {
+                "id": "l59-step-2-left-2",
+                "text": "Say you are looking for the receipt."
+              }
+            ],
+            "rightItems": [
+              {
+                "id": "l59-step-2-right-2",
+                "text": "mencari"
+              },
+              {
+                "id": "l59-step-2-right-1",
+                "text": "lebih kecil"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "l59-step-2-answer-1",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "l59-step-2-left-1",
+                    "rightItemId": "l59-step-2-right-1"
+                  },
+                  {
+                    "leftItemId": "l59-step-2-left-2",
+                    "rightItemId": "l59-step-2-right-2"
+                  }
+                ]
+              },
+              "decision": "accept",
+              "rationale": "Each expression fits its corresponding situation.",
+              "feedbackRefId": "l59-step-2-correct"
+            },
+            {
+              "id": "l59-step-2-answer-2",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "l59-step-2-left-1",
+                    "rightItemId": "l59-step-2-right-2"
+                  },
+                  {
+                    "leftItemId": "l59-step-2-left-2",
+                    "rightItemId": "l59-step-2-right-1"
+                  }
+                ]
+              },
+              "decision": "reject",
+              "rationale": "The expressions match the other situations.",
+              "feedbackRefId": "l59-step-2-retry"
+            }
+          ],
+          "hints": [
+            {
+              "id": "l59-step-2-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Perhatikan maksud setiap situasi."
+            },
+            {
+              "id": "l59-step-2-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Padankan satu ungkapan dengan setiap situasi."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "l59-step-2-correct",
+              "locale": "ms-MY",
+              "text": "Kedua-dua padanan sesuai dengan situasi."
+            },
+            {
+              "id": "l59-step-2-retry",
+              "locale": "ms-MY",
+              "text": "Semak semula maksud kedua-dua ungkapan."
+            }
+          ]
+        },
+        {
+          "id": "l59-step-3",
+          "sequence": 3,
+          "targetId": "l31-t03",
+          "prompt": "Match each situation with the Malay expression.",
+          "interaction": {
+            "kind": "context-expression-matching",
+            "leftItems": [
+              {
+                "id": "l59-step-3-left-1",
+                "text": "Say you are looking for the purchase receipt."
+              },
+              {
+                "id": "l59-step-3-left-2",
+                "text": "Read a price ending in fifty sen."
+              }
+            ],
+            "rightItems": [
+              {
+                "id": "l59-step-3-right-1",
+                "text": "mencari"
+              },
+              {
+                "id": "l59-step-3-right-2",
+                "text": "lima puluh sen"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "l59-step-3-answer-1",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "l59-step-3-left-1",
+                    "rightItemId": "l59-step-3-right-1"
+                  },
+                  {
+                    "leftItemId": "l59-step-3-left-2",
+                    "rightItemId": "l59-step-3-right-2"
+                  }
+                ]
+              },
+              "decision": "accept",
+              "rationale": "Each expression fits its corresponding situation.",
+              "feedbackRefId": "l59-step-3-correct"
+            },
+            {
+              "id": "l59-step-3-answer-2",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "l59-step-3-left-1",
+                    "rightItemId": "l59-step-3-right-2"
+                  },
+                  {
+                    "leftItemId": "l59-step-3-left-2",
+                    "rightItemId": "l59-step-3-right-1"
+                  }
+                ]
+              },
+              "decision": "reject",
+              "rationale": "The expressions match the other situations.",
+              "feedbackRefId": "l59-step-3-retry"
+            }
+          ],
+          "hints": [
+            {
+              "id": "l59-step-3-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Perhatikan maksud setiap situasi."
+            },
+            {
+              "id": "l59-step-3-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Padankan satu ungkapan dengan setiap situasi."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "l59-step-3-correct",
+              "locale": "ms-MY",
+              "text": "Kedua-dua padanan sesuai dengan situasi."
+            },
+            {
+              "id": "l59-step-3-retry",
+              "locale": "ms-MY",
+              "text": "Semak semula maksud kedua-dua ungkapan."
+            }
+          ]
+        },
+        {
+          "id": "l59-step-4",
+          "sequence": 4,
+          "targetId": "l32-t04",
+          "prompt": "Match each situation with the Malay expression.",
+          "interaction": {
+            "kind": "context-expression-matching",
+            "leftItems": [
+              {
+                "id": "l59-step-4-left-1",
+                "text": "Read the amount of fifty sen."
+              },
+              {
+                "id": "l59-step-4-left-2",
+                "text": "Confirm that you agree with a quoted price."
+              }
+            ],
+            "rightItems": [
+              {
+                "id": "l59-step-4-right-2",
+                "text": "bersetuju dengan harga"
+              },
+              {
+                "id": "l59-step-4-right-1",
+                "text": "lima puluh sen"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "l59-step-4-answer-1",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "l59-step-4-left-1",
+                    "rightItemId": "l59-step-4-right-1"
+                  },
+                  {
+                    "leftItemId": "l59-step-4-left-2",
+                    "rightItemId": "l59-step-4-right-2"
+                  }
+                ]
+              },
+              "decision": "accept",
+              "rationale": "Each expression fits its corresponding situation.",
+              "feedbackRefId": "l59-step-4-correct"
+            },
+            {
+              "id": "l59-step-4-answer-2",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "l59-step-4-left-1",
+                    "rightItemId": "l59-step-4-right-2"
+                  },
+                  {
+                    "leftItemId": "l59-step-4-left-2",
+                    "rightItemId": "l59-step-4-right-1"
+                  }
+                ]
+              },
+              "decision": "reject",
+              "rationale": "The expressions match the other situations.",
+              "feedbackRefId": "l59-step-4-retry"
+            }
+          ],
+          "hints": [
+            {
+              "id": "l59-step-4-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Perhatikan maksud setiap situasi."
+            },
+            {
+              "id": "l59-step-4-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Padankan satu ungkapan dengan setiap situasi."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "l59-step-4-correct",
+              "locale": "ms-MY",
+              "text": "Kedua-dua padanan sesuai dengan situasi."
+            },
+            {
+              "id": "l59-step-4-retry",
+              "locale": "ms-MY",
+              "text": "Semak semula maksud kedua-dua ungkapan."
+            }
+          ]
+        },
+        {
+          "id": "l59-step-5",
+          "sequence": 5,
+          "targetId": "l33-t05",
+          "prompt": "Match each situation with the Malay expression.",
+          "interaction": {
+            "kind": "context-expression-matching",
+            "leftItems": [
+              {
+                "id": "l59-step-5-left-1",
+                "text": "Confirm agreement with the repair price."
+              },
+              {
+                "id": "l59-step-5-left-2",
+                "text": "Ask whether an old sewing machine still works."
+              }
+            ],
+            "rightItems": [
+              {
+                "id": "l59-step-5-right-1",
+                "text": "bersetuju dengan harga"
+              },
+              {
+                "id": "l59-step-5-right-2",
+                "text": "masih berfungsi"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "l59-step-5-answer-1",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "l59-step-5-left-1",
+                    "rightItemId": "l59-step-5-right-1"
+                  },
+                  {
+                    "leftItemId": "l59-step-5-left-2",
+                    "rightItemId": "l59-step-5-right-2"
+                  }
+                ]
+              },
+              "decision": "accept",
+              "rationale": "Each expression fits its corresponding situation.",
+              "feedbackRefId": "l59-step-5-correct"
+            },
+            {
+              "id": "l59-step-5-answer-2",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "l59-step-5-left-1",
+                    "rightItemId": "l59-step-5-right-2"
+                  },
+                  {
+                    "leftItemId": "l59-step-5-left-2",
+                    "rightItemId": "l59-step-5-right-1"
+                  }
+                ]
+              },
+              "decision": "reject",
+              "rationale": "The expressions match the other situations.",
+              "feedbackRefId": "l59-step-5-retry"
+            }
+          ],
+          "hints": [
+            {
+              "id": "l59-step-5-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Perhatikan maksud setiap situasi."
+            },
+            {
+              "id": "l59-step-5-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Padankan satu ungkapan dengan setiap situasi."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "l59-step-5-correct",
+              "locale": "ms-MY",
+              "text": "Kedua-dua padanan sesuai dengan situasi."
+            },
+            {
+              "id": "l59-step-5-retry",
+              "locale": "ms-MY",
+              "text": "Semak semula maksud kedua-dua ungkapan."
+            }
+          ]
+        },
+        {
+          "id": "l59-step-6",
+          "sequence": 6,
+          "targetId": "l34-t06",
+          "prompt": "Match each situation with the Malay expression.",
+          "interaction": {
+            "kind": "context-expression-matching",
+            "leftItems": [
+              {
+                "id": "l59-step-6-left-1",
+                "text": "Ask whether the old machine still works."
+              },
+              {
+                "id": "l59-step-6-left-2",
+                "text": "Ask which payment method the counter accepts."
+              }
+            ],
+            "rightItems": [
+              {
+                "id": "l59-step-6-right-2",
+                "text": "cara bayaran"
+              },
+              {
+                "id": "l59-step-6-right-1",
+                "text": "masih berfungsi"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "l59-step-6-answer-1",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "l59-step-6-left-1",
+                    "rightItemId": "l59-step-6-right-1"
+                  },
+                  {
+                    "leftItemId": "l59-step-6-left-2",
+                    "rightItemId": "l59-step-6-right-2"
+                  }
+                ]
+              },
+              "decision": "accept",
+              "rationale": "Each expression fits its corresponding situation.",
+              "feedbackRefId": "l59-step-6-correct"
+            },
+            {
+              "id": "l59-step-6-answer-2",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "l59-step-6-left-1",
+                    "rightItemId": "l59-step-6-right-2"
+                  },
+                  {
+                    "leftItemId": "l59-step-6-left-2",
+                    "rightItemId": "l59-step-6-right-1"
+                  }
+                ]
+              },
+              "decision": "reject",
+              "rationale": "The expressions match the other situations.",
+              "feedbackRefId": "l59-step-6-retry"
+            }
+          ],
+          "hints": [
+            {
+              "id": "l59-step-6-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Perhatikan maksud setiap situasi."
+            },
+            {
+              "id": "l59-step-6-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Padankan satu ungkapan dengan setiap situasi."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "l59-step-6-correct",
+              "locale": "ms-MY",
+              "text": "Kedua-dua padanan sesuai dengan situasi."
+            },
+            {
+              "id": "l59-step-6-retry",
+              "locale": "ms-MY",
+              "text": "Semak semula maksud kedua-dua ungkapan."
+            }
+          ]
+        },
+        {
+          "id": "l59-step-7",
+          "sequence": 7,
+          "targetId": "l35-t07",
+          "prompt": "Match each situation with the Malay expression.",
+          "interaction": {
+            "kind": "context-expression-matching",
+            "leftItems": [
+              {
+                "id": "l59-step-7-left-1",
+                "text": "Ask which payment method is accepted."
+              },
+              {
+                "id": "l59-step-7-left-2",
+                "text": "Name a written report about a repair."
+              }
+            ],
+            "rightItems": [
+              {
+                "id": "l59-step-7-right-1",
+                "text": "cara bayaran"
+              },
+              {
+                "id": "l59-step-7-right-2",
+                "text": "laporan"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "l59-step-7-answer-1",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "l59-step-7-left-1",
+                    "rightItemId": "l59-step-7-right-1"
+                  },
+                  {
+                    "leftItemId": "l59-step-7-left-2",
+                    "rightItemId": "l59-step-7-right-2"
+                  }
+                ]
+              },
+              "decision": "accept",
+              "rationale": "Each expression fits its corresponding situation.",
+              "feedbackRefId": "l59-step-7-correct"
+            },
+            {
+              "id": "l59-step-7-answer-2",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "l59-step-7-left-1",
+                    "rightItemId": "l59-step-7-right-2"
+                  },
+                  {
+                    "leftItemId": "l59-step-7-left-2",
+                    "rightItemId": "l59-step-7-right-1"
+                  }
+                ]
+              },
+              "decision": "reject",
+              "rationale": "The expressions match the other situations.",
+              "feedbackRefId": "l59-step-7-retry"
+            }
+          ],
+          "hints": [
+            {
+              "id": "l59-step-7-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Perhatikan maksud setiap situasi."
+            },
+            {
+              "id": "l59-step-7-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Padankan satu ungkapan dengan setiap situasi."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "l59-step-7-correct",
+              "locale": "ms-MY",
+              "text": "Kedua-dua padanan sesuai dengan situasi."
+            },
+            {
+              "id": "l59-step-7-retry",
+              "locale": "ms-MY",
+              "text": "Semak semula maksud kedua-dua ungkapan."
+            }
+          ]
+        },
+        {
+          "id": "l59-step-8",
+          "sequence": 8,
+          "targetId": "l42-t08",
+          "prompt": "Match each situation with the Malay expression.",
+          "interaction": {
+            "kind": "context-expression-matching",
+            "leftItems": [
+              {
+                "id": "l59-step-8-left-1",
+                "text": "Identify the written report about the repair."
+              },
+              {
+                "id": "l59-step-8-left-2",
+                "text": "Describe the single shirt needing a new seam."
+              }
+            ],
+            "rightItems": [
+              {
+                "id": "l59-step-8-right-2",
+                "text": "sehelai baju"
+              },
+              {
+                "id": "l59-step-8-right-1",
+                "text": "laporan"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "l59-step-8-answer-1",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "l59-step-8-left-1",
+                    "rightItemId": "l59-step-8-right-1"
+                  },
+                  {
+                    "leftItemId": "l59-step-8-left-2",
+                    "rightItemId": "l59-step-8-right-2"
+                  }
+                ]
+              },
+              "decision": "accept",
+              "rationale": "Each expression fits its corresponding situation.",
+              "feedbackRefId": "l59-step-8-correct"
+            },
+            {
+              "id": "l59-step-8-answer-2",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "l59-step-8-left-1",
+                    "rightItemId": "l59-step-8-right-2"
+                  },
+                  {
+                    "leftItemId": "l59-step-8-left-2",
+                    "rightItemId": "l59-step-8-right-1"
+                  }
+                ]
+              },
+              "decision": "reject",
+              "rationale": "The expressions match the other situations.",
+              "feedbackRefId": "l59-step-8-retry"
+            }
+          ],
+          "hints": [
+            {
+              "id": "l59-step-8-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Perhatikan maksud setiap situasi."
+            },
+            {
+              "id": "l59-step-8-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Padankan satu ungkapan dengan setiap situasi."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "l59-step-8-correct",
+              "locale": "ms-MY",
+              "text": "Kedua-dua padanan sesuai dengan situasi."
+            },
+            {
+              "id": "l59-step-8-retry",
+              "locale": "ms-MY",
+              "text": "Semak semula maksud kedua-dua ungkapan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l60-puzzle",
+      "editionId": "l60",
+      "templateRef": {
+        "id": "context-expression-matching.v1",
+        "version": 1
+      },
+      "authoringLocale": "en-MY",
+      "learningLocale": "ms-MY",
+      "prompt": "Match situations to familiar expressions.",
+      "stepIds": [
+        "l60-step-1",
+        "l60-step-2",
+        "l60-step-3",
+        "l60-step-4",
+        "l60-step-5",
+        "l60-step-6",
+        "l60-step-7",
+        "l60-step-8"
+      ],
+      "targetIds": [
+        "l50-t01",
+        "l51-t02",
+        "l52-t03",
+        "l53-t04",
+        "l54-t05",
+        "l55-t06",
+        "l56-t07",
+        "l40-t08"
+      ],
+      "steps": [
+        {
+          "id": "l60-step-1",
+          "sequence": 1,
+          "targetId": "l50-t01",
+          "prompt": "Match each situation with the Malay expression.",
+          "interaction": {
+            "kind": "context-expression-matching",
+            "leftItems": [
+              {
+                "id": "l60-step-1-left-1",
+                "text": "Identify the luggage at the hotel desk."
+              },
+              {
+                "id": "l60-step-1-left-2",
+                "text": "Say that a colleague is late for the meeting."
+              }
+            ],
+            "rightItems": [
+              {
+                "id": "l60-step-1-right-2",
+                "text": "lewat"
+              },
+              {
+                "id": "l60-step-1-right-1",
+                "text": "bagasi"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "l60-step-1-answer-1",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "l60-step-1-left-1",
+                    "rightItemId": "l60-step-1-right-1"
+                  },
+                  {
+                    "leftItemId": "l60-step-1-left-2",
+                    "rightItemId": "l60-step-1-right-2"
+                  }
+                ]
+              },
+              "decision": "accept",
+              "rationale": "Each expression fits its corresponding situation.",
+              "feedbackRefId": "l60-step-1-correct"
+            },
+            {
+              "id": "l60-step-1-answer-2",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "l60-step-1-left-1",
+                    "rightItemId": "l60-step-1-right-2"
+                  },
+                  {
+                    "leftItemId": "l60-step-1-left-2",
+                    "rightItemId": "l60-step-1-right-1"
+                  }
+                ]
+              },
+              "decision": "reject",
+              "rationale": "The expressions match the other situations.",
+              "feedbackRefId": "l60-step-1-retry"
+            }
+          ],
+          "hints": [
+            {
+              "id": "l60-step-1-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Perhatikan maksud setiap situasi."
+            },
+            {
+              "id": "l60-step-1-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Padankan satu ungkapan dengan setiap situasi."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "l60-step-1-correct",
+              "locale": "ms-MY",
+              "text": "Kedua-dua padanan sesuai dengan situasi."
+            },
+            {
+              "id": "l60-step-1-retry",
+              "locale": "ms-MY",
+              "text": "Semak semula maksud kedua-dua ungkapan."
+            }
+          ]
+        },
+        {
+          "id": "l60-step-2",
+          "sequence": 2,
+          "targetId": "l51-t02",
+          "prompt": "Match each situation with the Malay expression.",
+          "interaction": {
+            "kind": "context-expression-matching",
+            "leftItems": [
+              {
+                "id": "l60-step-2-left-1",
+                "text": "Explain that a traveler arrived late."
+              },
+              {
+                "id": "l60-step-2-left-2",
+                "text": "Suggest an earlier time for departure."
+              }
+            ],
+            "rightItems": [
+              {
+                "id": "l60-step-2-right-1",
+                "text": "lewat"
+              },
+              {
+                "id": "l60-step-2-right-2",
+                "text": "lebih awal"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "l60-step-2-answer-1",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "l60-step-2-left-1",
+                    "rightItemId": "l60-step-2-right-1"
+                  },
+                  {
+                    "leftItemId": "l60-step-2-left-2",
+                    "rightItemId": "l60-step-2-right-2"
+                  }
+                ]
+              },
+              "decision": "accept",
+              "rationale": "Each expression fits its corresponding situation.",
+              "feedbackRefId": "l60-step-2-correct"
+            },
+            {
+              "id": "l60-step-2-answer-2",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "l60-step-2-left-1",
+                    "rightItemId": "l60-step-2-right-2"
+                  },
+                  {
+                    "leftItemId": "l60-step-2-left-2",
+                    "rightItemId": "l60-step-2-right-1"
+                  }
+                ]
+              },
+              "decision": "reject",
+              "rationale": "The expressions match the other situations.",
+              "feedbackRefId": "l60-step-2-retry"
+            }
+          ],
+          "hints": [
+            {
+              "id": "l60-step-2-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Perhatikan maksud setiap situasi."
+            },
+            {
+              "id": "l60-step-2-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Padankan satu ungkapan dengan setiap situasi."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "l60-step-2-correct",
+              "locale": "ms-MY",
+              "text": "Kedua-dua padanan sesuai dengan situasi."
+            },
+            {
+              "id": "l60-step-2-retry",
+              "locale": "ms-MY",
+              "text": "Semak semula maksud kedua-dua ungkapan."
+            }
+          ]
+        },
+        {
+          "id": "l60-step-3",
+          "sequence": 3,
+          "targetId": "l52-t03",
+          "prompt": "Match each situation with the Malay expression.",
+          "interaction": {
+            "kind": "context-expression-matching",
+            "leftItems": [
+              {
+                "id": "l60-step-3-left-1",
+                "text": "Suggest meeting earlier tomorrow."
+              },
+              {
+                "id": "l60-step-3-left-2",
+                "text": "Describe a habit from the past."
+              }
+            ],
+            "rightItems": [
+              {
+                "id": "l60-step-3-right-2",
+                "text": "dulu"
+              },
+              {
+                "id": "l60-step-3-right-1",
+                "text": "lebih awal"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "l60-step-3-answer-1",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "l60-step-3-left-1",
+                    "rightItemId": "l60-step-3-right-1"
+                  },
+                  {
+                    "leftItemId": "l60-step-3-left-2",
+                    "rightItemId": "l60-step-3-right-2"
+                  }
+                ]
+              },
+              "decision": "accept",
+              "rationale": "Each expression fits its corresponding situation.",
+              "feedbackRefId": "l60-step-3-correct"
+            },
+            {
+              "id": "l60-step-3-answer-2",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "l60-step-3-left-1",
+                    "rightItemId": "l60-step-3-right-2"
+                  },
+                  {
+                    "leftItemId": "l60-step-3-left-2",
+                    "rightItemId": "l60-step-3-right-1"
+                  }
+                ]
+              },
+              "decision": "reject",
+              "rationale": "The expressions match the other situations.",
+              "feedbackRefId": "l60-step-3-retry"
+            }
+          ],
+          "hints": [
+            {
+              "id": "l60-step-3-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Perhatikan maksud setiap situasi."
+            },
+            {
+              "id": "l60-step-3-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Padankan satu ungkapan dengan setiap situasi."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "l60-step-3-correct",
+              "locale": "ms-MY",
+              "text": "Kedua-dua padanan sesuai dengan situasi."
+            },
+            {
+              "id": "l60-step-3-retry",
+              "locale": "ms-MY",
+              "text": "Semak semula maksud kedua-dua ungkapan."
+            }
+          ]
+        },
+        {
+          "id": "l60-step-4",
+          "sequence": 4,
+          "targetId": "l53-t04",
+          "prompt": "Match each situation with the Malay expression.",
+          "interaction": {
+            "kind": "context-expression-matching",
+            "leftItems": [
+              {
+                "id": "l60-step-4-left-1",
+                "text": "Describe how the group used to plan things."
+              },
+              {
+                "id": "l60-step-4-left-2",
+                "text": "Explain the result of missing the bus."
+              }
+            ],
+            "rightItems": [
+              {
+                "id": "l60-step-4-right-1",
+                "text": "dulu"
+              },
+              {
+                "id": "l60-step-4-right-2",
+                "text": "akibatnya"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "l60-step-4-answer-1",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "l60-step-4-left-1",
+                    "rightItemId": "l60-step-4-right-1"
+                  },
+                  {
+                    "leftItemId": "l60-step-4-left-2",
+                    "rightItemId": "l60-step-4-right-2"
+                  }
+                ]
+              },
+              "decision": "accept",
+              "rationale": "Each expression fits its corresponding situation.",
+              "feedbackRefId": "l60-step-4-correct"
+            },
+            {
+              "id": "l60-step-4-answer-2",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "l60-step-4-left-1",
+                    "rightItemId": "l60-step-4-right-2"
+                  },
+                  {
+                    "leftItemId": "l60-step-4-left-2",
+                    "rightItemId": "l60-step-4-right-1"
+                  }
+                ]
+              },
+              "decision": "reject",
+              "rationale": "The expressions match the other situations.",
+              "feedbackRefId": "l60-step-4-retry"
+            }
+          ],
+          "hints": [
+            {
+              "id": "l60-step-4-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Perhatikan maksud setiap situasi."
+            },
+            {
+              "id": "l60-step-4-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Padankan satu ungkapan dengan setiap situasi."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "l60-step-4-correct",
+              "locale": "ms-MY",
+              "text": "Kedua-dua padanan sesuai dengan situasi."
+            },
+            {
+              "id": "l60-step-4-retry",
+              "locale": "ms-MY",
+              "text": "Semak semula maksud kedua-dua ungkapan."
+            }
+          ]
+        },
+        {
+          "id": "l60-step-5",
+          "sequence": 5,
+          "targetId": "l54-t05",
+          "prompt": "Match each situation with the Malay expression.",
+          "interaction": {
+            "kind": "context-expression-matching",
+            "leftItems": [
+              {
+                "id": "l60-step-5-left-1",
+                "text": "Explain the result of reading the wrong room number."
+              },
+              {
+                "id": "l60-step-5-left-2",
+                "text": "Restate a complicated instruction in other words."
+              }
+            ],
+            "rightItems": [
+              {
+                "id": "l60-step-5-right-2",
+                "text": "dengan kata lain"
+              },
+              {
+                "id": "l60-step-5-right-1",
+                "text": "akibatnya"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "l60-step-5-answer-1",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "l60-step-5-left-1",
+                    "rightItemId": "l60-step-5-right-1"
+                  },
+                  {
+                    "leftItemId": "l60-step-5-left-2",
+                    "rightItemId": "l60-step-5-right-2"
+                  }
+                ]
+              },
+              "decision": "accept",
+              "rationale": "Each expression fits its corresponding situation.",
+              "feedbackRefId": "l60-step-5-correct"
+            },
+            {
+              "id": "l60-step-5-answer-2",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "l60-step-5-left-1",
+                    "rightItemId": "l60-step-5-right-2"
+                  },
+                  {
+                    "leftItemId": "l60-step-5-left-2",
+                    "rightItemId": "l60-step-5-right-1"
+                  }
+                ]
+              },
+              "decision": "reject",
+              "rationale": "The expressions match the other situations.",
+              "feedbackRefId": "l60-step-5-retry"
+            }
+          ],
+          "hints": [
+            {
+              "id": "l60-step-5-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Perhatikan maksud setiap situasi."
+            },
+            {
+              "id": "l60-step-5-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Padankan satu ungkapan dengan setiap situasi."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "l60-step-5-correct",
+              "locale": "ms-MY",
+              "text": "Kedua-dua padanan sesuai dengan situasi."
+            },
+            {
+              "id": "l60-step-5-retry",
+              "locale": "ms-MY",
+              "text": "Semak semula maksud kedua-dua ungkapan."
+            }
+          ]
+        },
+        {
+          "id": "l60-step-6",
+          "sequence": 6,
+          "targetId": "l55-t06",
+          "prompt": "Match each situation with the Malay expression.",
+          "interaction": {
+            "kind": "context-expression-matching",
+            "leftItems": [
+              {
+                "id": "l60-step-6-left-1",
+                "text": "Introduce a restatement in other words."
+              },
+              {
+                "id": "l60-step-6-left-2",
+                "text": "Politely disagree with a proposed route."
+              }
+            ],
+            "rightItems": [
+              {
+                "id": "l60-step-6-right-1",
+                "text": "dengan kata lain"
+              },
+              {
+                "id": "l60-step-6-right-2",
+                "text": "saya kurang bersetuju"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "l60-step-6-answer-1",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "l60-step-6-left-1",
+                    "rightItemId": "l60-step-6-right-1"
+                  },
+                  {
+                    "leftItemId": "l60-step-6-left-2",
+                    "rightItemId": "l60-step-6-right-2"
+                  }
+                ]
+              },
+              "decision": "accept",
+              "rationale": "Each expression fits its corresponding situation.",
+              "feedbackRefId": "l60-step-6-correct"
+            },
+            {
+              "id": "l60-step-6-answer-2",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "l60-step-6-left-1",
+                    "rightItemId": "l60-step-6-right-2"
+                  },
+                  {
+                    "leftItemId": "l60-step-6-left-2",
+                    "rightItemId": "l60-step-6-right-1"
+                  }
+                ]
+              },
+              "decision": "reject",
+              "rationale": "The expressions match the other situations.",
+              "feedbackRefId": "l60-step-6-retry"
+            }
+          ],
+          "hints": [
+            {
+              "id": "l60-step-6-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Perhatikan maksud setiap situasi."
+            },
+            {
+              "id": "l60-step-6-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Padankan satu ungkapan dengan setiap situasi."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "l60-step-6-correct",
+              "locale": "ms-MY",
+              "text": "Kedua-dua padanan sesuai dengan situasi."
+            },
+            {
+              "id": "l60-step-6-retry",
+              "locale": "ms-MY",
+              "text": "Semak semula maksud kedua-dua ungkapan."
+            }
+          ]
+        },
+        {
+          "id": "l60-step-7",
+          "sequence": 7,
+          "targetId": "l56-t07",
+          "prompt": "Match each situation with the Malay expression.",
+          "interaction": {
+            "kind": "context-expression-matching",
+            "leftItems": [
+              {
+                "id": "l60-step-7-left-1",
+                "text": "Disagree politely with the proposed meeting time."
+              },
+              {
+                "id": "l60-step-7-left-2",
+                "text": "Explain why reading the map was difficult."
+              }
+            ],
+            "rightItems": [
+              {
+                "id": "l60-step-7-right-2",
+                "text": "sukar"
+              },
+              {
+                "id": "l60-step-7-right-1",
+                "text": "saya kurang bersetuju"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "l60-step-7-answer-1",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "l60-step-7-left-1",
+                    "rightItemId": "l60-step-7-right-1"
+                  },
+                  {
+                    "leftItemId": "l60-step-7-left-2",
+                    "rightItemId": "l60-step-7-right-2"
+                  }
+                ]
+              },
+              "decision": "accept",
+              "rationale": "Each expression fits its corresponding situation.",
+              "feedbackRefId": "l60-step-7-correct"
+            },
+            {
+              "id": "l60-step-7-answer-2",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "l60-step-7-left-1",
+                    "rightItemId": "l60-step-7-right-2"
+                  },
+                  {
+                    "leftItemId": "l60-step-7-left-2",
+                    "rightItemId": "l60-step-7-right-1"
+                  }
+                ]
+              },
+              "decision": "reject",
+              "rationale": "The expressions match the other situations.",
+              "feedbackRefId": "l60-step-7-retry"
+            }
+          ],
+          "hints": [
+            {
+              "id": "l60-step-7-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Perhatikan maksud setiap situasi."
+            },
+            {
+              "id": "l60-step-7-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Padankan satu ungkapan dengan setiap situasi."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "l60-step-7-correct",
+              "locale": "ms-MY",
+              "text": "Kedua-dua padanan sesuai dengan situasi."
+            },
+            {
+              "id": "l60-step-7-retry",
+              "locale": "ms-MY",
+              "text": "Semak semula maksud kedua-dua ungkapan."
+            }
+          ]
+        },
+        {
+          "id": "l60-step-8",
+          "sequence": 8,
+          "targetId": "l40-t08",
+          "prompt": "Match each situation with the Malay expression.",
+          "interaction": {
+            "kind": "context-expression-matching",
+            "leftItems": [
+              {
+                "id": "l60-step-8-left-1",
+                "text": "Describe why choosing a meeting place was difficult."
+              },
+              {
+                "id": "l60-step-8-left-2",
+                "text": "Name the luggage placed in a hotel room."
+              }
+            ],
+            "rightItems": [
+              {
+                "id": "l60-step-8-right-1",
+                "text": "sukar"
+              },
+              {
+                "id": "l60-step-8-right-2",
+                "text": "bagasi"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "l60-step-8-answer-1",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "l60-step-8-left-1",
+                    "rightItemId": "l60-step-8-right-1"
+                  },
+                  {
+                    "leftItemId": "l60-step-8-left-2",
+                    "rightItemId": "l60-step-8-right-2"
+                  }
+                ]
+              },
+              "decision": "accept",
+              "rationale": "Each expression fits its corresponding situation.",
+              "feedbackRefId": "l60-step-8-correct"
+            },
+            {
+              "id": "l60-step-8-answer-2",
+              "response": {
+                "kind": "context-expression-matching",
+                "pairs": [
+                  {
+                    "leftItemId": "l60-step-8-left-1",
+                    "rightItemId": "l60-step-8-right-2"
+                  },
+                  {
+                    "leftItemId": "l60-step-8-left-2",
+                    "rightItemId": "l60-step-8-right-1"
+                  }
+                ]
+              },
+              "decision": "reject",
+              "rationale": "The expressions match the other situations.",
+              "feedbackRefId": "l60-step-8-retry"
+            }
+          ],
+          "hints": [
+            {
+              "id": "l60-step-8-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Perhatikan maksud setiap situasi."
+            },
+            {
+              "id": "l60-step-8-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Padankan satu ungkapan dengan setiap situasi."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "l60-step-8-correct",
+              "locale": "ms-MY",
+              "text": "Kedua-dua padanan sesuai dengan situasi."
+            },
+            {
+              "id": "l60-step-8-retry",
+              "locale": "ms-MY",
+              "text": "Semak semula maksud kedua-dua ungkapan."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sparks": [
+    {
+      "id": "l57-spark",
+      "editionId": "l57",
+      "title": "At the welcome desk",
+      "body": "Helo, selamat datang ke meja sambutan kami, kata Nadia kepada dua orang pengunjung yang baru tiba. Mereka datang untuk mengenali kegiatan kelab di dewan komuniti. Di atas meja ada peta kecil, beberapa pen dan senarai ruang yang boleh digunakan. Nadia meminta mereka menulis nama pada kad kosong. Seorang pengunjung bertanya sama ada dia boleh membawa rakannya pada minggu depan. Nadia menerangkan bahawa pendaftaran dibuat di kedai kecil sebelah dewan untuk sesi petang itu. Dia bercakap perlahan-lahan sambil menunjukkan pintu masuk pada peta. Pengunjung yang seorang lagi mahu tahu tempat meletakkan beg. Nadia menunjukkan rak di tepi dinding dan meminta mereka menyimpan beg-beg di situ supaya laluan tidak sempit. Seorang ahli kelab datang membawa kerusi tambahan. Nadia memperkenalkannya kepada kedua-dua pengunjung. Mereka berbual tentang kegiatan membaca dan pertemuan seterusnya. Sebelum masuk ke dewan, seorang pengunjung menyemak semula waktu pertemuan pada kad. Nadia menulis nombor meja pada belakang kad itu. Mereka mengucapkan terima kasih dan berjalan ke arah ruang bacaan bersama ahli kelab tadi. Di ruang itu terdapat papan maklumat dengan jadual aktiviti minggu depan. Nadia meminta pengunjung memeriksa jadual tersebut sebelum memilih sesi. Mereka mendapati waktu bacaan petang sesuai dan menyimpan kad masing-masing untuk ditunjukkan semasa datang semula.",
+      "highlightRefIds": [
+        "l57-highlight"
+      ],
+      "evidenceLinkIds": [
+        "l57-spark-evidence"
+      ]
+    },
+    {
+      "id": "l58-spark",
+      "editionId": "l58",
+      "title": "Planning a picnic",
+      "body": "Pagi itu kumpulan Rina merancang perkelahan di taman selepas menyelesaikan urusan di pasar. Mereka bertemu di gerai makanan untuk memilih bekalan. Rina berkata, saya pesan nasi untuk dua orang, lalu bertanya siapa yang mahu makanan lain. Seorang rakan lebih suka membawa buah dari rumah. Penjual menerangkan harga setiap bekas dan bertanya sama ada mereka mahu membayar secara tunai. Mereka membahagikan bayaran sebelum berjalan kaki ke tempat pertemuan. Di situ, seorang rakan menunjukkan mesej tentang perubahan jadual bas. Mereka perlu memilih masa yang sesuai supaya semua orang sempat sampai sebelum taman ditutup. Seorang rakan yang bekerja sehingga tengah malam meminta mereka menghubunginya selepas dia berehat. Rina tidak mahu membatalkan temu janji tanpa memberitahu semua orang. Dia menulis ringkasan keputusan untuk laporan ringkas kepada ketua kumpulan. Mereka bersetuju untuk menyemak keadaan sekali lagi sebelum bertolak. Sementara menunggu jawapan terakhir, mereka menyimpan resit dan memastikan bekalan yang sudah dibeli tidak tertinggal di gerai. Mereka memilih tempat berteduh yang mudah dicapai dengan berjalan kaki. Rina meminta setiap orang membawa bekas air sendiri. Selepas semua bersetuju, mereka menghantar lokasi pertemuan dan menunggu pengesahan daripada rakan yang masih bekerja.",
+      "highlightRefIds": [
+        "l58-highlight"
+      ],
+      "evidenceLinkIds": [
+        "l58-spark-evidence"
+      ]
+    },
+    {
+      "id": "l59-spark",
+      "editionId": "l59",
+      "title": "At the repair counter",
+      "body": "Sehelai baju yang dibawa ke kedai itu mempunyai jahitan longgar pada bahagian lengan. Farid datang untuk meminta pembaikan dan mencari resit pembelian dalam begnya. Dia menemui dua resit yang hampir sama. Pekerja di kaunter meminta Farid memilih kertas yang lebih kecil dan membaca tarikh pada bahagian atas. Harga pada resit itu tertera dalam ringgit dan lima puluh sen. Mereka menyemak nombor rujukan bersama-sama. Pekerja menerangkan kos jahitan tambahan sebelum Farid bersetuju dengan harga tersebut. Farid juga bertanya sama ada mesin jahit lama di sudut kedai masih berfungsi. Pekerja menjawab bahawa mesin itu digunakan untuk kerja kecil sahaja. Di kaunter bayaran, Farid meminta penjelasan tentang cara bayaran yang diterima. Selepas membuat bayaran, dia menyimpan resit baharu bersama catatan pembaikan. Pekerja menulis laporan ringkas tentang bahagian yang perlu dijahit semula dan tarikh pengambilan. Farid membaca catatan itu sebelum pulang. Dia akan menghubungi kedai jika nombor rujukan pada mesej pengambilan berbeza daripada nombor pada resit. Dia mengambil gambar catatan itu untuk rujukan sendiri. Sebelum beredar, dia bertanya kepada pekerja sama ada dia boleh datang pada hari yang sama minggu depan. Pekerja menyemak jadual dan meminta Farid menunggu mesej pengesahan dahulu.",
+      "highlightRefIds": [
+        "l59-highlight"
+      ],
+      "evidenceLinkIds": [
+        "l59-spark-evidence"
+      ]
+    },
+    {
+      "id": "l60-spark",
+      "editionId": "l60",
+      "title": "A journey recap",
+      "body": "Bagasi kami sudah diletakkan di tepi kaunter ketika saya menerima mesej daripada seorang rakan. Dia tiba lewat kerana perlu menukar kereta di stesen sebelumnya. Saya mencadangkan supaya kami bertemu lebih awal pada hari berikutnya untuk melihat tempat yang belum sempat dilawati. Dulu kami selalu merancang perjalanan melalui panggilan telefon, tetapi kali ini kami menggunakan catatan bersama. Seorang ahli kumpulan tersalah membaca nombor bilik. Akibatnya, dia menunggu di tingkat yang berbeza. Saya berkata, dengan kata lain, kita perlu menyemak nombor pada kad sebelum naik ke bilik. Rakan saya mencadangkan supaya semua orang berkumpul di ruang masuk selepas sarapan. Saya kurang bersetuju dengan masa itu kerana kaunter hanya dibuka kemudian. Kami berbincang dengan tenang dan memilih masa yang membolehkan semua orang mengambil bagasi dahulu. Sebelum pulang, kami menceritakan semula urutan perjalanan kepada ahli kelab yang tidak dapat ikut. Mereka bertanya tentang pertukaran kereta dan masa menunggu. Saya mencatat soalan mereka untuk perbualan seterusnya. Pada mulanya, sukar untuk menentukan tempat berkumpul kerana dua stesen mempunyai nama yang hampir sama. Mereka menyemak peta bersama dan menandakan stesen yang betul. Catatan itu membantu ahli lain memahami mengapa rancangan perjalanan berubah.",
+      "highlightRefIds": [
+        "l60-highlight"
+      ],
+      "evidenceLinkIds": [
+        "l60-spark-evidence"
+      ]
+    }
+  ],
+  "highlightRefs": [
+    {
+      "id": "l57-highlight",
+      "sparkId": "l57-spark",
+      "targetId": "l01-t01",
+      "locale": "ms-MY",
+      "startOffset": 0,
+      "endOffset": 4,
+      "bodyChecksum": "35bfa476eb35137e272b48bfe8217816fdc32e49b1bbdcd5ab85c4b48cf28c8f"
+    },
+    {
+      "id": "l58-highlight",
+      "sparkId": "l58-spark",
+      "targetId": "l08-t01",
+      "locale": "ms-MY",
+      "startOffset": 172,
+      "endOffset": 176,
+      "bodyChecksum": "616c7e532852ebf059fb234dcfa00c49268b7cefc5cc7a660c7cc976985dc1d5"
+    },
+    {
+      "id": "l59-highlight",
+      "sparkId": "l59-spark",
+      "targetId": "l29-t01",
+      "locale": "ms-MY",
+      "startOffset": 0,
+      "endOffset": 12,
+      "bodyChecksum": "062da33f2ec5c6cd3e23058ca4269320c53cceb4e77d274fb950a60337417bf9"
+    },
+    {
+      "id": "l60-highlight",
+      "sparkId": "l60-spark",
+      "targetId": "l50-t01",
+      "locale": "ms-MY",
+      "startOffset": 0,
+      "endOffset": 6,
+      "bodyChecksum": "ca881ee9143e27365d5cd598dcacd1d40461bd675cc57c5cdcee56a37c8f427a"
+    }
+  ],
+  "reviewPrompts": [],
+  "sources": [
+    {
+      "id": "prior-1-source-talpco",
+      "title": "TUFS Asian Language Parallel Corpus",
+      "creatorAttribution": "Hiroki Nomoto, Kenji Okano, David Moeljadi and Hideo Sawada",
+      "publisher": "TUFS / TALPCo",
+      "canonicalUrl": "https://github.com/matbahasa/TALPCo/blob/eb4746249830e2c0a8b192a464a74616da3e0453/zsm/data_zsm.txt",
+      "publishedAt": null,
+      "accessDate": "2026-12-17",
+      "attributionText": "Nomoto, Okano, Moeljadi and Sawada (2018), TUFS Asian Language Parallel Corpus, https://github.com/matbahasa/TALPCo, CC BY 4.0. Indicate changes.",
+      "usageMode": "Lexical background for an original fictional story; no source prose is reproduced.",
+      "rightsRecordIds": [
+        "prior-1-rights-talpco"
+      ]
+    },
+    {
+      "id": "prior-2-source-talpco",
+      "title": "TUFS Asian Language Parallel Corpus",
+      "creatorAttribution": "Hiroki Nomoto, Kenji Okano, David Moeljadi and Hideo Sawada",
+      "publisher": "TUFS / TALPCo",
+      "canonicalUrl": "https://github.com/matbahasa/TALPCo/blob/eb4746249830e2c0a8b192a464a74616da3e0453/zsm/data_zsm.txt",
+      "publishedAt": null,
+      "accessDate": "2026-12-17",
+      "attributionText": "Nomoto, Okano, Moeljadi and Sawada (2018), TUFS Asian Language Parallel Corpus, https://github.com/matbahasa/TALPCo, CC BY 4.0. Indicate changes.",
+      "usageMode": "Lexical background for an original fictional story; no source prose is reproduced.",
+      "rightsRecordIds": [
+        "prior-2-rights-talpco"
+      ]
+    },
+    {
+      "id": "prior-3-source-talpco",
+      "title": "TUFS Asian Language Parallel Corpus",
+      "creatorAttribution": "Hiroki Nomoto, Kenji Okano, David Moeljadi and Hideo Sawada",
+      "publisher": "TUFS / TALPCo",
+      "canonicalUrl": "https://github.com/matbahasa/TALPCo/blob/eb4746249830e2c0a8b192a464a74616da3e0453/zsm/data_zsm.txt",
+      "publishedAt": null,
+      "accessDate": "2026-12-17",
+      "attributionText": "Nomoto, Okano, Moeljadi and Sawada (2018), TUFS Asian Language Parallel Corpus, https://github.com/matbahasa/TALPCo, CC BY 4.0. Indicate changes.",
+      "usageMode": "Lexical background for an original fictional story; no source prose is reproduced.",
+      "rightsRecordIds": [
+        "prior-3-rights-talpco"
+      ]
+    },
+    {
+      "id": "prior-4-source-talpco",
+      "title": "TUFS Asian Language Parallel Corpus",
+      "creatorAttribution": "Hiroki Nomoto, Kenji Okano, David Moeljadi and Hideo Sawada",
+      "publisher": "TUFS / TALPCo",
+      "canonicalUrl": "https://github.com/matbahasa/TALPCo/blob/eb4746249830e2c0a8b192a464a74616da3e0453/zsm/data_zsm.txt",
+      "publishedAt": null,
+      "accessDate": "2026-12-17",
+      "attributionText": "Nomoto, Okano, Moeljadi and Sawada (2018), TUFS Asian Language Parallel Corpus, https://github.com/matbahasa/TALPCo, CC BY 4.0. Indicate changes.",
+      "usageMode": "Lexical background for an original fictional story; no source prose is reproduced.",
+      "rightsRecordIds": [
+        "prior-4-rights-talpco"
+      ]
+    }
+  ],
+  "contentAssets": [],
+  "evidenceLinks": [
+    {
+      "id": "l57-spark-evidence",
+      "subjectType": "spark",
+      "subjectId": "l57-spark",
+      "sourceId": "prior-1-source-talpco",
+      "locator": "TALPCo Malay sentence 2548",
+      "claim": "Prior target evidence for l01-t01: Lookup for helo; proposed gloss: hello (Exact form with plausible aligned sense; review required; matched component: helo; source sense status candidate; semantic fit, register and naturalness require review.) The fictional context is original and requires review."
+    },
+    {
+      "id": "l58-spark-evidence",
+      "subjectType": "spark",
+      "subjectId": "l58-spark",
+      "sourceId": "prior-2-source-talpco",
+      "locator": "TALPCo Malay sentence 2807",
+      "claim": "Prior target evidence for l08-t01: Lookup for nasi; proposed gloss: cooked rice (Corpus occurrence supports the lexical candidate; contextual sense requires independent review; matched component: nasi; source sense status candidate; semantic fit, register and naturalness require review.) The fictional context is original and requires review."
+    },
+    {
+      "id": "l59-spark-evidence",
+      "subjectType": "spark",
+      "subjectId": "l59-spark",
+      "sourceId": "prior-3-source-talpco",
+      "locator": "TALPCo Malay sentence 1435",
+      "claim": "Prior target evidence for l29-t01: Lookup for sehelai baju; proposed gloss: a shirt (Aligned component occurrence only; full expression and contextual sense are original proposals requiring review; matched component: baju; source sense status component-only; semantic fit, register and naturalness require review.) The fictional context is original and requires review."
+    },
+    {
+      "id": "l60-spark-evidence",
+      "subjectType": "spark",
+      "subjectId": "l60-spark",
+      "sourceId": "prior-4-source-talpco",
+      "locator": "TALPCo Malay sentence 1794",
+      "claim": "Prior target evidence for l50-t01: Lookup for bagasi; proposed gloss: luggage (Aligned lexical occurrence; English cue baggage; matched component: bagasi; source sense status corpus-alignment; semantic fit, register and naturalness require review.) The fictional context is original and requires review."
+    }
+  ],
+  "rightsRecords": [
+    {
+      "id": "prior-1-rights-talpco",
+      "subjectType": "sourceRecord",
+      "subjectId": "prior-1-source-talpco",
+      "licenseOrConsent": "https://creativecommons.org/licenses/by/4.0/legalcode",
+      "attribution": "Nomoto, Okano, Moeljadi and Sawada (2018), TUFS Asian Language Parallel Corpus, https://github.com/matbahasa/TALPCo, CC BY 4.0. Indicate changes.",
+      "permittedUses": [
+        "learner-projection"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "prior-2-rights-talpco",
+      "subjectType": "sourceRecord",
+      "subjectId": "prior-2-source-talpco",
+      "licenseOrConsent": "https://creativecommons.org/licenses/by/4.0/legalcode",
+      "attribution": "Nomoto, Okano, Moeljadi and Sawada (2018), TUFS Asian Language Parallel Corpus, https://github.com/matbahasa/TALPCo, CC BY 4.0. Indicate changes.",
+      "permittedUses": [
+        "learner-projection"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "prior-3-rights-talpco",
+      "subjectType": "sourceRecord",
+      "subjectId": "prior-3-source-talpco",
+      "licenseOrConsent": "https://creativecommons.org/licenses/by/4.0/legalcode",
+      "attribution": "Nomoto, Okano, Moeljadi and Sawada (2018), TUFS Asian Language Parallel Corpus, https://github.com/matbahasa/TALPCo, CC BY 4.0. Indicate changes.",
+      "permittedUses": [
+        "learner-projection"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "prior-4-rights-talpco",
+      "subjectType": "sourceRecord",
+      "subjectId": "prior-4-source-talpco",
+      "licenseOrConsent": "https://creativecommons.org/licenses/by/4.0/legalcode",
+      "attribution": "Nomoto, Okano, Moeljadi and Sawada (2018), TUFS Asian Language Parallel Corpus, https://github.com/matbahasa/TALPCo, CC BY 4.0. Indicate changes.",
+      "permittedUses": [
+        "learner-projection"
+      ],
+      "status": "eligible"
+    }
+  ],
+  "editorialReviews": [],
+  "contentVersions": [
+    {
+      "id": "content-02h-version",
+      "packId": "content-02h-draft",
+      "entityType": "pack",
+      "entityId": "content-02h-draft",
+      "entityVersion": "1.3.0",
+      "checksum": "96c7f3beb834748a048beebb1793cd1d579b0f0aec7c5f0b88bffa722a3b652f",
+      "status": "immutable"
+    },
+    {
+      "id": "l57-puzzle-version",
+      "packId": "content-02h-draft",
+      "entityType": "puzzle",
+      "entityId": "l57-puzzle",
+      "entityVersion": "1.3.0",
+      "checksum": "3200d022e547e8097dce840f877f4efc08e5bdac85236d0396f8ea66e23e52a7",
+      "status": "immutable"
+    },
+    {
+      "id": "l58-puzzle-version",
+      "packId": "content-02h-draft",
+      "entityType": "puzzle",
+      "entityId": "l58-puzzle",
+      "entityVersion": "1.3.0",
+      "checksum": "01f347b0d7ee1543d1c2e8f004aab9a976d8c15c996991cd3bb6945fed635e4e",
+      "status": "immutable"
+    },
+    {
+      "id": "l59-puzzle-version",
+      "packId": "content-02h-draft",
+      "entityType": "puzzle",
+      "entityId": "l59-puzzle",
+      "entityVersion": "1.3.0",
+      "checksum": "0400c64ac753978b67f323b9103db45b564a3269d0ca15af18bf915b7bca2e45",
+      "status": "immutable"
+    },
+    {
+      "id": "l60-puzzle-version",
+      "packId": "content-02h-draft",
+      "entityType": "puzzle",
+      "entityId": "l60-puzzle",
+      "entityVersion": "1.3.0",
+      "checksum": "566cff4939063ffe321b17698c9d75b6dc73d48305607f622247855aa53e3e60",
+      "status": "immutable"
+    }
+  ]
+}
