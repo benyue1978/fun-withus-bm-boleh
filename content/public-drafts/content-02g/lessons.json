@@ -1,0 +1,373 @@
+[
+  {
+    "title": "Tiba di hotel",
+    "rows": [
+      [
+        "bagasi",
+        "luggage",
+        "Tell the receptionist how much luggage you have.",
+        "Ask where to leave your luggage."
+      ],
+      [
+        "perjalanan",
+        "trip",
+        "Describe a trip by train.",
+        "Describe a trip with your family."
+      ],
+      [
+        "menginap",
+        "stay overnight",
+        "Say you will stay at the hotel.",
+        "Say where you stayed overnight."
+      ],
+      [
+        "tempahan",
+        "booking",
+        "Ask about your booking.",
+        "Confirm a booking at reception."
+      ],
+      [
+        "tetamu",
+        "guest",
+        "Introduce yourself as a guest.",
+        "Ask where another guest should wait."
+      ],
+      [
+        "kunci bilik",
+        "room key",
+        "Ask for your room key.",
+        "Explain that you have the room key."
+      ],
+      [
+        "daftar masuk",
+        "check in",
+        "Ask when you can check in.",
+        "Say you want to check in now."
+      ],
+      [
+        "daftar keluar",
+        "check out",
+        "Ask when to check out.",
+        "Say you want to check out early."
+      ]
+    ]
+  },
+  {
+    "title": "Masalah di stesen",
+    "rows": [
+      [
+        "hilang",
+        "missing",
+        "Report a missing travel document.",
+        "Report a missing phone."
+      ],
+      [
+        "lewat",
+        "late",
+        "Say the train is late.",
+        "Say your bus is late."
+      ],
+      [
+        "perkhidmatan dibatalkan",
+        "service cancelled",
+        "Report that a service was cancelled.",
+        "Explain that the evening service was cancelled."
+      ],
+      [
+        "beg hilang",
+        "bag missing",
+        "Report a missing bag at the station.",
+        "Report a missing bag at the hotel."
+      ],
+      [
+        "bilik yang salah",
+        "wrong room",
+        "Explain that you were given the wrong room.",
+        "Tell the desk you entered the wrong room."
+      ],
+      [
+        "pengganti",
+        "replacement",
+        "Ask for a replacement ticket.",
+        "Ask for a replacement room key."
+      ],
+      [
+        "kaunter bantuan",
+        "help desk",
+        "Ask where the help desk is.",
+        "Direct a traveller to the help desk."
+      ],
+      [
+        "nombor rujukan",
+        "reference number",
+        "Ask for a reference number.",
+        "Give a reference number at the hotel."
+      ]
+    ]
+  },
+  {
+    "title": "Catatan lawatan",
+    "rows": [
+      [
+        "malam tadi",
+        "last night",
+        "Say what happened last night.",
+        "Tell your family what you did last night."
+      ],
+      [
+        "minggu lepas",
+        "last week",
+        "Say where you went last week.",
+        "Mention a visit from last week."
+      ],
+      [
+        "lebih awal",
+        "earlier",
+        "Say you arrived earlier.",
+        "Say someone called earlier."
+      ],
+      [
+        "berlaku",
+        "happened",
+        "Ask what happened at the station.",
+        "Ask what happened during the trip."
+      ],
+      [
+        "melawat",
+        "visited",
+        "Say you visited a museum.",
+        "Say you visited a relative."
+      ],
+      [
+        "berjumpa",
+        "met",
+        "Say whom you met at the station.",
+        "Say whom you met on the trip."
+      ],
+      [
+        "melihat",
+        "saw",
+        "Say what you saw at the station.",
+        "Say what you saw during the trip."
+      ],
+      [
+        "kembali",
+        "returned",
+        "Say when you returned to the hotel.",
+        "Say when you returned home."
+      ]
+    ]
+  },
+  {
+    "title": "Jadual perjalanan baharu",
+    "rows": [
+      [
+        "pernah",
+        "have been",
+        "Say you have been to Penang.",
+        "Say you have been to the station."
+      ],
+      [
+        "belum lagi",
+        "not yet",
+        "Say you have not yet arrived.",
+        "Say you have not yet checked in."
+      ],
+      [
+        "sedang",
+        "currently",
+        "Say you are currently travelling.",
+        "Say you are currently waiting."
+      ],
+      [
+        "dulu",
+        "formerly",
+        "Say you used to often travel by bus.",
+        "Say you used to often visit the town."
+      ],
+      [
+        "baru sahaja",
+        "just now",
+        "Say you have just arrived.",
+        "Say you have just checked in."
+      ],
+      [
+        "sejak",
+        "since",
+        "Say you have waited since noon.",
+        "Say you have stayed since Monday."
+      ],
+      [
+        "selama",
+        "for a duration",
+        "Say you stayed for two nights.",
+        "Say you waited for an hour."
+      ],
+      [
+        "sehingga",
+        "until",
+        "Say you waited until noon.",
+        "Say you stayed until Sunday."
+      ]
+    ]
+  },
+  {
+    "title": "Menghubungkan peristiwa",
+    "rows": [
+      [
+        "walaupun",
+        "although",
+        "Link rain and a completed journey.",
+        "Link a delay and a completed visit."
+      ],
+      [
+        "namun begitu",
+        "however",
+        "Contrast a delay with a successful trip.",
+        "Contrast a problem with a good outcome."
+      ],
+      [
+        "sementara itu",
+        "meanwhile",
+        "Describe what a companion did meanwhile.",
+        "Describe what the desk staff did meanwhile."
+      ],
+      [
+        "selepas itu",
+        "afterwards",
+        "Describe what happened afterwards at the station.",
+        "Describe what happened afterwards at the hotel."
+      ],
+      [
+        "akibatnya",
+        "as a result",
+        "Describe the result of a missed bus.",
+        "Describe the result of a booking error."
+      ],
+      [
+        "ketika",
+        "while",
+        "Link waiting with reading.",
+        "Link travelling with talking."
+      ],
+      [
+        "serta-merta",
+        "immediately",
+        "Say the staff acted immediately.",
+        "Say you called immediately."
+      ],
+      [
+        "pada akhirnya",
+        "in the end",
+        "Describe how the trip ended.",
+        "Describe how the problem was settled."
+      ]
+    ]
+  },
+  {
+    "title": "Menjelaskan cerita kelab",
+    "rows": [
+      [
+        "siapa sebenarnya",
+        "who exactly",
+        "Ask who exactly met the traveller.",
+        "Ask who exactly made the booking."
+      ],
+      [
+        "bila sebenarnya",
+        "when exactly",
+        "Ask when exactly the train arrived.",
+        "Ask when exactly the visit happened."
+      ],
+      [
+        "di mana sebenarnya",
+        "where exactly",
+        "Ask where exactly the bag was found.",
+        "Ask where exactly the group met."
+      ],
+      [
+        "apa yang berlaku seterusnya",
+        "what happened next",
+        "Ask what happened next in the journey.",
+        "Ask what happened next in the club account."
+      ],
+      [
+        "maksud awak",
+        "you mean",
+        "Ask whether the speaker means the hotel.",
+        "Ask whether the speaker means the station."
+      ],
+      [
+        "dengan kata lain",
+        "in other words",
+        "Restate a route in other words.",
+        "Restate a club story in other words."
+      ],
+      [
+        "betul-betul begitu",
+        "is that really right",
+        "Check whether the visit really happened as described.",
+        "Check whether the booking really happened as described."
+      ],
+      [
+        "biar saya jelaskan satu-satu",
+        "let me clarify one by one",
+        "Offer to clarify the stops one by one.",
+        "Offer to clarify the club events one by one."
+      ]
+    ]
+  },
+  {
+    "title": "Berbual di pertemuan komuniti",
+    "rows": [
+      [
+        "oh ya",
+        "by the way",
+        "Introduce a related travel detail.",
+        "Introduce a related community detail."
+      ],
+      [
+        "contohnya",
+        "for example",
+        "Give an example of a travel delay.",
+        "Give an example of a reunion activity."
+      ],
+      [
+        "berdasarkan pengalaman saya",
+        "in my experience",
+        "Describe a journey from your experience.",
+        "Describe a meeting from your experience."
+      ],
+      [
+        "bagaimana pula dengan awak",
+        "what about you",
+        "Ask about the visitor's journey.",
+        "Ask about a neighbour's experience."
+      ],
+      [
+        "boleh jelaskan",
+        "could you explain",
+        "Ask someone to explain a travel problem.",
+        "Ask someone to explain a reunion plan."
+      ],
+      [
+        "saya setuju",
+        "I agree",
+        "Agree with a travel suggestion.",
+        "Agree with a community suggestion."
+      ],
+      [
+        "saya kurang bersetuju",
+        "I disagree politely",
+        "Disagree politely about a route.",
+        "Disagree politely about a meeting time."
+      ],
+      [
+        "mari kita ringkaskan",
+        "let us summarize",
+        "Invite a summary of the journey.",
+        "Invite a summary of the reunion plan."
+      ]
+    ]
+  }
+]

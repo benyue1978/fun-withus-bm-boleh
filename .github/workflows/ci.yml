@@ -28,7 +28,9 @@ jobs:
       - run: corepack prepare pnpm@12.9.1 --activate
       - run: pnpm install --frozen-lockfile
       - run: pnpm lint
-      - run: pnpm exec eslint scripts/build-content-02h.mjs scripts/check-content-02h.mjs tests/content-02h.test.mjs
+      - run: pnpm exec eslint scripts/production-pack.mjs tests/assembled-internal-pack.test.mjs tests/fixtures/public-candidate-assembly.mjs tests/public-candidate-assembly.test.mjs
+      - run: pnpm exec eslint tools/content-operations/assemble-public-candidate.mjs tools/content-operations/assemble-public-candidate-cli.mjs tools/content-operations/curriculum-template-plan.mjs tools/content-operations/normalize-curriculum-templates.mjs tests/public-candidate-assembly.test.mjs
+      - run: pnpm exec eslint scripts/*content-02*.mjs tests/content-02*.test.mjs
       - run: pnpm exec eslint tools/content-operations/bounded-batch-v1.1.mjs tools/content-operations/validate-bounded-batch.mjs tests/content-operations/observed-batch.test.mjs
       - run: pnpm exec eslint scripts/schema-validate-bounded-v1.mjs tools/content-operations/bounded-batch-v1.mjs tools/content-operations/validate-bounded-batch.mjs tests/content-operations/bounded-batch.test.mjs tests/bounded-batch-fixture.mjs
       - run: pnpm exec eslint tools/content-operations/public-v1.3.mjs tests/content-operations/public-v1.3.test.mjs
@@ -63,6 +65,8 @@ jobs:
       - run: corepack prepare pnpm@12.9.1 --activate
       - run: pnpm install --frozen-lockfile
       - run: pnpm unit
+      - run: node --test tests/assembled-internal-pack.test.mjs
+      - run: node --test tests/content-02*.test.mjs
       - run: node --test tests/pwa-identity.test.mjs
       - run: node --test tests/content-schema/public-v1.3.test.mjs
       - run: node --test artifacts/CONTENT-OPS-06/check.test.mjs
@@ -84,7 +88,8 @@ jobs:
       - run: corepack prepare pnpm@12.9.1 --activate
       - run: pnpm install --frozen-lockfile
       - run: pnpm content-audit
-      - run: node scripts/check-content-02h.mjs && node --test tests/content-02h.test.mjs
+      - run: node --test tests/public-candidate-assembly.test.mjs
+      - run: for check in scripts/check-content-02*.mjs; do node "$check" || exit 1; done
       - run: node --test tests/content-release/gate.test.mjs
       - run: node --test tests/content-operations/coordinator.test.mjs tests/content-operations/public-v1.3.test.mjs
       - run: node scripts/check-content-01.mjs && node scripts/check-content-01-senses.mjs
