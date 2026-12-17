@@ -6,6 +6,7 @@ import path from 'node:path';
 import process from 'node:process';
 import { fileURLToPath, URL } from 'node:url';
 import { prepareProductionPack } from './production-pack.mjs';
+import { curriculumTemplatePlan } from '../tools/content-operations/curriculum-template-plan.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const args = new Set(process.argv.slice(2));
@@ -30,11 +31,27 @@ function verifyPins(value) {
 }
 
 verifyPins(ledger);
+const sums = read('artifacts/REL-05/SHA256SUMS').toString('utf8').trim().split('\n');
+const expectedSumFiles = new Set(['eligibility.json', 'build-files.json']);
+for (const line of sums) {
+  const match = /^([a-f0-9]{64}) {2}(eligibility\.json|build-files\.json)$/.exec(line);
+  assert(match && expectedSumFiles.delete(match[2]), 'Invalid checksum record');
+  assert(hash(read('artifacts/REL-05/' + match[2])) === match[1], 'Checksum mismatch: ' + match[2]);
+}
+assert(expectedSumFiles.size === 0, 'Missing checksum record');
 assert(ledger.issue === 296 && ledger.formatVersion === 1, 'Unexpected ledger');
 assert(ledger.decision.localInternalEvaluation === 'accepted' &&
   ledger.decision.publicBeta === 'blocked' && !ledger.decision.launchAuthorized &&
   !ledger.decision.deploymentAuthorized && !ledger.decision.publicDistributionAuthorized,
 'Public authorization must remain blocked');
+if (args.has('--git')) {
+  for (const dependency of ledger.dependencies) {
+    for (const [ancestor, descendant] of [[dependency.head, dependency.merge], [dependency.merge, ledger.baseline]]) {
+      assert(/^[a-f0-9]{40}$/.test(ancestor) && /^[a-f0-9]{40}$/.test(descendant), 'Invalid dependency revision');
+      execFileSync('git', ['merge-base', '--is-ancestor', ancestor, descendant], { cwd: root });
+    }
+  }
+}
 assert(ledger.gates.every(gate => gate.status === 'pending' || gate.status === 'blocked'),
   'Unexpected public gate approval');
 const pack = json('artifacts/PACK-04/candidate/pack.json');
@@ -52,8 +69,35 @@ for (const puzzle of pack.puzzleInstances) {
 }
 assert(counts.size === scope.templates && [...counts.values()].every(count => count === scope.lessonsPerTemplate),
   'Template distribution mismatch');
-assert(ledger.scopeAlignment.status === 'decision-required' && ledger.scopeAlignment.interactiveTemplates === counts.size,
+assert(ledger.scopeAlignment.status === 'mapped-for-internal-review' && ledger.scopeAlignment.interactiveTemplates === counts.size &&
+  ledger.scopeAlignment.independentPerLessonWarmup && ledger.scopeAlignment.independentPerLessonActiveUse,
   'Scope alignment decision must remain open');
+const blueprintRows = read('docs/curriculum/blueprint.md').toString('utf8').split('\n')
+  .filter(line => /^\| L\d\d \|/.test(line))
+  .map(line => line.split('|').slice(1, -1).map(cell => cell.trim()));
+const categories = ledger.scopeAlignment.categories;
+const descriptors = json('artifacts/PACK-04/candidate/wordChallenges.json');
+assert(blueprintRows.length === scope.lessons && curriculumTemplatePlan.length === scope.lessons &&
+  categories.length >= ledger.scopeAlignment.plannedGameplayRange[0] &&
+  categories.length <= ledger.scopeAlignment.plannedGameplayRange[1], 'Gameplay mapping incomplete');
+const actualCategories = new Map();
+for (const [index, row] of blueprintRows.entries()) {
+  const editionId = row[0].toLowerCase();
+  const label = row[index < scope.lessons - scope.synthesisLessons ? 5 : 4];
+  const category = categories.find(item => item.blueprintLabel === label);
+  const plan = curriculumTemplatePlan.find(item => item.editionId === editionId);
+  const puzzle = pack.puzzleInstances.find(item => item.editionId === editionId);
+  assert(category && plan && puzzle && category.templates.includes(plan.templateId) &&
+    puzzle.templateRef.id === plan.templateId, 'Gameplay template mismatch: ' + editionId);
+  if (plan.challengeKind) {
+    const descriptor = descriptors.find(item => item.editionId === editionId);
+    assert(descriptor?.kind === plan.challengeKind && descriptor.puzzleId === puzzle.id,
+      'Word challenge mismatch: ' + editionId);
+  }
+  actualCategories.set(label, (actualCategories.get(label) ?? 0) + 1);
+}
+assert(actualCategories.size === categories.length &&
+  categories.every(item => actualCategories.get(item.blueprintLabel) === item.lessons), 'Gameplay count mismatch');
 assert(pack.contentVersions.some(version => version.checksum === ledger.candidate.canonicalChecksum),
   'Canonical checksum not bound');
 const build = json(ledger.candidate.buildFiles.path);
