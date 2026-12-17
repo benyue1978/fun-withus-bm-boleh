@@ -1,4 +1,4 @@
-import { useId, useRef, useState } from "react";
+import { useEffect, useId, useRef, useState } from "react";
 import { initialAttempt, resumeAttempt, transitionAttempt, type AttemptContext, type AttemptEffect, type AttemptState } from "../domain/runtime-puzzle-attempt";
 import type { Attempt } from "../domain/progress";
 import { typedResponseIdentity } from "../domain/response-evaluator";
@@ -64,6 +64,12 @@ function WordFormSession(props: WordFormMeaningProps) {
   const submission = useRef<ReturnType<WordFormMeaningProps["createSubmission"]> | null>(null);
   const feedbackHeading = useRef<HTMLHeadingElement>(null);
   const first = useRef<HTMLInputElement>(null);
+  const focusIntent = useRef<"feedback" | "input" | null>(null);
+  useEffect(() => {
+    if (busy || !focusIntent.current) return;
+    const control = focusIntent.current === "feedback" ? feedbackHeading.current : first.current;
+    if (control) { control.focus(); focusIntent.current = null; }
+  }, [busy, state?.phase]);
   const id = useId();
   if (!context || !view || !state) return <section className="situation-puzzle" aria-label="Word form">
     <p role="alert">This word exercise is unavailable.</p><button onClick={() => props.onExit(null)}>Return to route</button>
@@ -72,8 +78,7 @@ function WordFormSession(props: WordFormMeaningProps) {
   const selected = optimisticMeaning ?? (record(state.draft) && state.draft.kind === "word-form-meaning" ? state.draft.meaningId : null);
   const accepted = state.phase === "accepted" || state.phase === "debrief-or-exit";
   const message = view.feedback.find(m => m.id === state.feedbackRefId);
-  const focus = (target: "feedback" | "input") => requestAnimationFrame(() =>
-    (target === "feedback" ? feedbackHeading.current : first.current)?.focus());
+  const focus = (target: "feedback" | "input") => { focusIntent.current = target; };
   const run = async (operation: () => Promise<void>) => {
     if (lock.current) return;
     lock.current = true; setBusy(true); setNotice("");
