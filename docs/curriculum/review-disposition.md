@@ -1,3 +1,9 @@
 # CURR-01 review disposition
 
 The independent review identified overlap risks in the English planning labels. The author removed the stray L03 text and replaced L13 demonstratives, L26 frequency, L31 polite desire and L50 journey with order number/item count, getting dressed, fitting room and luggage respectively. L06 retains demonstrative identification, L10 retains desire for food, L28 retains frequency, and L50 retains trip. Story settings now name locations or events without repeating the outcome. Independent recheck is required at the fix revision. These changes do not establish Malay lexical distinctness.
+
+## Independent recheck
+
+Reviewed fix 064eb3a8464b6a92c12cce5536ef1b21f16ae2e7 independently of the author. The stray L03 text is removed. L13 now identifies order number and item count, L26 gets dressed, L31 names a fitting room, and L50 distinguishes luggage from trip. The previously flagged repeated functions retain distinct English planning meanings in their original lessons. Story focus cells now describe settings without repeating outcomes. All prior overlap and story-setting findings are resolved for the planning artifact. Malay lexical distinctness and cultural validity remain subject to authoring and qualified review.
+
+`node --test docs/curriculum/blueprint.test.mjs` passed 4/4. A separate scan found no repeated exact English target labels across daily lessons. These checks do not establish semantic or linguistic validity.
