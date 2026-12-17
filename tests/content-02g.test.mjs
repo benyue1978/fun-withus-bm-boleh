@@ -69,3 +69,8 @@ test('clarification reduplication choices distinguish emphasis and distribution'
   assert.deepEqual(steps[7].interaction.meanings.map(m => m.text).sort(),
     ['let me clarify one by one', 'let me clarify one item only'].sort());
 });
+
+test('release dates follow the preceding curriculum batch without overlap', () => {
+  assert.deepEqual(pack.editions.map(e => e.releaseLocalDate),
+    Array.from({ length: 7 }, (_, i) => '2027-03-' + (22 + i)));
+});
