@@ -95,6 +95,7 @@ jobs:
       - run: pnpm content-audit
       - run: node scripts/verify-rel-05.mjs --guard
       - run: node scripts/verify-rights-01.mjs && node --test tests/rights-01.test.mjs
+      - run: node scripts/verify-rights-02.mjs && node --test tests/rights-02.test.mjs
       - run: node --test tests/pack-04-evidence.test.mjs tests/pack-04-adaptations.test.mjs tests/pack-04-real-candidate.test.mjs
       - run: node --test tests/public-candidate-assembly.test.mjs
       - run: for check in scripts/check-content-02*.mjs; do node "$check" || exit 1; done

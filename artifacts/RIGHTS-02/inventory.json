@@ -1,0 +1,1575 @@
+{
+  "formatVersion": 1,
+  "packChecksum": "2ee1db3dbc13fec38894d739bc4d6cf3756f66917e375e727bfebc5069ded34c",
+  "packSha256": "2198ea5ded29040efb809015e73b541fea950df1a621964fec32f3cd08cb0a4e",
+  "publicClearance": false,
+  "counts": {
+    "policy-reference": 146,
+    "primary-page": 11,
+    "indexed-primary-pdf": 7,
+    "primary-pdf": 30,
+    "jurisdiction-policy": 1
+  },
+  "entries": [
+    {
+      "sourceId": "b01-source-talpco",
+      "rightsRecordId": "b01-rights-talpco",
+      "recordedLicense": "https://creativecommons.org/licenses/by/4.0/legalcode",
+      "method": "policy-reference",
+      "evidenceUrl": "https://github.com/matbahasa/TALPCo/tree/eb4746249830e2c0a8b192a464a74616da3e0453",
+      "scope": "Repository states CC BY 4.0 for TALPCo. Confirm any separate third-party rights."
+    },
+    {
+      "sourceId": "b01-source-reduplication",
+      "rightsRecordId": "b01-rights-reduplication",
+      "recordedLicense": "https://creativecommons.org/licenses/by/4.0/",
+      "method": "primary-page",
+      "evidenceUrl": "https://www.mdpi.com/2226-471X/11/3/38",
+      "scope": "Article page identifies CC BY 4.0."
+    },
+    {
+      "sourceId": "b01-source-fatwa",
+      "rightsRecordId": "b01-rights-fatwa",
+      "recordedLicense": "https://creativecommons.org/licenses/by/4.0/",
+      "method": "primary-page",
+      "evidenceUrl": "https://jfatwa.usim.edu.my/index.php/jfatwa/article/view/115",
+      "scope": "Article page identifies CC BY 4.0."
+    },
+    {
+      "sourceId": "b01-source-nomoto",
+      "rightsRecordId": "b01-rights-nomoto",
+      "recordedLicense": "https://creativecommons.org/licenses/by/4.0/",
+      "method": "indexed-primary-pdf",
+      "evidenceUrl": "https://tufs.repo.nii.ac.jp/record/1598/files/aall016003.pdf",
+      "scope": "Indexed pages 45–46 state CC BY 4.0."
+    },
+    {
+      "sourceId": "b01-source-jised",
+      "rightsRecordId": "b01-rights-jised",
+      "recordedLicense": "https://creativecommons.org/licenses/by/4.0/",
+      "method": "primary-pdf",
+      "evidenceUrl": "https://academicinspired.com/jised/article/download/2840/2834/18016",
+      "scope": "Article-level CC BY 4.0 statement observed. Publisher copyright notices may also appear."
+    },
+    {
+      "sourceId": "b01-source-usim",
+      "rightsRecordId": "b01-rights-usim",
+      "recordedLicense": "https://creativecommons.org/licenses/by/4.0/",
+      "method": "primary-page",
+      "evidenceUrl": "https://jcicom.usim.edu.my/index.php/journal/article/view/45",
+      "scope": "Article page identifies CC BY 4.0."
+    },
+    {
+      "sourceId": "b02-source-talpco",
+      "rightsRecordId": "b02-rights-talpco",
+      "recordedLicense": "https://creativecommons.org/licenses/by/4.0/legalcode",
+      "method": "policy-reference",
+      "evidenceUrl": "https://github.com/matbahasa/TALPCo/tree/eb4746249830e2c0a8b192a464a74616da3e0453",
+      "scope": "Repository states CC BY 4.0 for TALPCo. Confirm any separate third-party rights."
+    },
+    {
+      "sourceId": "b02-source-nomoto",
+      "rightsRecordId": "b02-rights-nomoto",
+      "recordedLicense": "https://creativecommons.org/licenses/by/4.0/legalcode",
+      "method": "indexed-primary-pdf",
+      "evidenceUrl": "https://tufs.repo.nii.ac.jp/record/1598/files/aall016003.pdf",
+      "scope": "Indexed pages 45–46 state CC BY 4.0."
+    },
+    {
+      "sourceId": "b02-source-hamdan",
+      "rightsRecordId": "b02-rights-hamdan",
+      "recordedLicense": "https://creativecommons.org/licenses/by/4.0/",
+      "method": "primary-pdf",
+      "evidenceUrl": "https://gaexcellence.com/ijcrei/article/download/121/101/349",
+      "scope": "Article-level CC BY 4.0 statement observed. Publisher copyright notices may also appear."
+    },
+    {
+      "sourceId": "b02-source-asad",
+      "rightsRecordId": "b02-rights-asad",
+      "recordedLicense": "https://creativecommons.org/licenses/by/4.0/",
+      "method": "indexed-primary-pdf",
+      "evidenceUrl": "https://ptsldigital.ukm.edu.my/bitstream/123456789/576835/1/ukmvital_115741%2BSource01%2BSource010.PDF",
+      "scope": "Indexed first page states CC BY 4.0. Direct retrieval was unavailable locally."
+    },
+    {
+      "sourceId": "b02-source-ramli",
+      "rightsRecordId": "b02-rights-ramli",
+      "recordedLicense": "https://creativecommons.org/licenses/by/4.0/",
+      "method": "indexed-primary-pdf",
+      "evidenceUrl": "https://magiex.my/wp-content/uploads/2023/11/APSVol8.pdf",
+      "scope": "Indexed article page 122 states CC BY 4.0. Direct retrieval was unavailable locally."
+    },
+    {
+      "sourceId": "b02-source-aziz",
+      "rightsRecordId": "b02-rights-aziz",
+      "recordedLicense": "https://creativecommons.org/licenses/by/4.0/",
+      "method": "primary-pdf",
+      "evidenceUrl": "https://gaexcellence.com/ijmoe/article/download/1744/1411/5333",
+      "scope": "Article-level CC BY 4.0 statement observed. Publisher copyright notices may also appear."
+    },
+    {
+      "sourceId": "b02-source-ambon",
+      "rightsRecordId": "b02-rights-ambon",
+      "recordedLicense": "https://creativecommons.org/licenses/by/4.0/",
+      "method": "primary-pdf",
+      "evidenceUrl": "https://gaexcellence.com/ijepc/article/download/4267/3928/15328",
+      "scope": "Article-level CC BY 4.0 statement observed. Publisher copyright notices may also appear."
+    },
+    {
+      "sourceId": "b02-source-nasri",
+      "rightsRecordId": "b02-rights-nasri",
+      "recordedLicense": "https://creativecommons.org/licenses/by/4.0/",
+      "method": "primary-pdf",
+      "evidenceUrl": "https://gaexcellence.com/ijlgc/article/download/4438/4067/15768",
+      "scope": "Article-level CC BY 4.0 statement observed. Publisher copyright notices may also appear."
+    },
+    {
+      "sourceId": "b02-source-rashid",
+      "rightsRecordId": "b02-rights-rashid",
+      "recordedLicense": "https://creativecommons.org/licenses/by/4.0/",
+      "method": "primary-pdf",
+      "evidenceUrl": "https://gaexcellence.com/index.php/ijlgc/article/download/2292/1959/7525",
+      "scope": "Article-level CC BY 4.0 statement observed. Publisher copyright notices may also appear."
+    },
+    {
+      "sourceId": "b02-source-saufi",
+      "rightsRecordId": "b02-rights-saufi",
+      "recordedLicense": "https://creativecommons.org/licenses/by/4.0/",
+      "method": "primary-pdf",
+      "evidenceUrl": "https://gaexcellence.com/ijhpl/article/download/5147/4778/17851",
+      "scope": "Article-level CC BY 4.0 statement observed. Publisher copyright notices may also appear."
+    },
+    {
+      "sourceId": "b02-source-nabtalian",
+      "rightsRecordId": "b02-rights-nabtalian",
+      "recordedLicense": "https://creativecommons.org/licenses/by/4.0/",
+      "method": "primary-pdf",
+      "evidenceUrl": "https://gaexcellence.com/ijepc/article/download/3586/3253/12701",
+      "scope": "Article-level CC BY 4.0 statement observed. Publisher copyright notices may also appear."
+    },
+    {
+      "sourceId": "b02-source-pawa",
+      "rightsRecordId": "b02-rights-pawa",
+      "recordedLicense": "https://creativecommons.org/licenses/by/4.0/",
+      "method": "primary-page",
+      "evidenceUrl": "https://pawa.world/latihan/matematik-tahun-2/soalan-akhir-tahun/",
+      "scope": "FAQ identifies CC BY 4.0 for paper questions, answer key and images; brand, logo, pet and characters excluded."
+    },
+    {
+      "sourceId": "b03-source-talpco",
+      "rightsRecordId": "b03-rights-talpco",
+      "recordedLicense": "https://creativecommons.org/licenses/by/4.0/legalcode",
+      "method": "policy-reference",
+      "evidenceUrl": "https://github.com/matbahasa/TALPCo/tree/eb4746249830e2c0a8b192a464a74616da3e0453",
+      "scope": "Repository states CC BY 4.0 for TALPCo. Confirm any separate third-party rights."
+    },
+    {
+      "sourceId": "b03-source-mjssh",
+      "rightsRecordId": "b03-rights-mjssh",
+      "recordedLicense": "https://creativecommons.org/licenses/by/4.0/",
+      "method": "indexed-primary-pdf",
+      "evidenceUrl": "https://psasir.upm.edu.my/id/eprint/125585/1/125585.pdf",
+      "scope": "Indexed first page states CC BY 4.0."
+    },
+    {
+      "sourceId": "b03-source-reduplication",
+      "rightsRecordId": "b03-rights-reduplication",
+      "recordedLicense": "https://creativecommons.org/licenses/by/4.0/",
+      "method": "primary-page",
+      "evidenceUrl": "https://www.mdpi.com/2226-471X/11/3/38",
+      "scope": "Article page identifies CC BY 4.0."
+    },
+    {
+      "sourceId": "b03-source-wd-klinik",
+      "rightsRecordId": "b03-rights-wd-klinik",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b03-source-wd-platform",
+      "rightsRecordId": "b03-rights-wd-platform",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b03-source-wd-destinasi",
+      "rightsRecordId": "b03-rights-wd-destinasi",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b03-source-wd-batal",
+      "rightsRecordId": "b03-rights-wd-batal",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b03-source-wd-seterusnya",
+      "rightsRecordId": "b03-rights-wd-seterusnya",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b03-source-wt-laluan",
+      "rightsRecordId": "b03-rights-wt-laluan",
+      "recordedLicense": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://en.wiktionary.org/wiki/Wiktionary:Copyrights",
+      "scope": "Dictionary text is subject to the applicable Wiktionary terms and attribution."
+    },
+    {
+      "sourceId": "b03-source-wt-perhentian",
+      "rightsRecordId": "b03-rights-wt-perhentian",
+      "recordedLicense": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://en.wiktionary.org/wiki/Wiktionary:Copyrights",
+      "scope": "Dictionary text is subject to the applicable Wiktionary terms and attribution."
+    },
+    {
+      "sourceId": "b03-source-wt-berangkat",
+      "rightsRecordId": "b03-rights-wt-berangkat",
+      "recordedLicense": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://en.wiktionary.org/wiki/Wiktionary:Copyrights",
+      "scope": "Dictionary text is subject to the applicable Wiktionary terms and attribution."
+    },
+    {
+      "sourceId": "b03-source-wt-tukar",
+      "rightsRecordId": "b03-rights-wt-tukar",
+      "recordedLicense": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://en.wiktionary.org/wiki/Wiktionary:Copyrights",
+      "scope": "Dictionary text is subject to the applicable Wiktionary terms and attribution."
+    },
+    {
+      "sourceId": "b03-source-wt-suku",
+      "rightsRecordId": "b03-rights-wt-suku",
+      "recordedLicense": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://en.wiktionary.org/wiki/Wiktionary:Copyrights",
+      "scope": "Dictionary text is subject to the applicable Wiktionary terms and attribution."
+    },
+    {
+      "sourceId": "b03-source-wt-awal",
+      "rightsRecordId": "b03-rights-wt-awal",
+      "recordedLicense": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://en.wiktionary.org/wiki/Wiktionary:Copyrights",
+      "scope": "Dictionary text is subject to the applicable Wiktionary terms and attribution."
+    },
+    {
+      "sourceId": "b03-source-wt-mengesahkan",
+      "rightsRecordId": "b03-rights-wt-mengesahkan",
+      "recordedLicense": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://en.wiktionary.org/wiki/Wiktionary:Copyrights",
+      "scope": "Dictionary text is subject to the applicable Wiktionary terms and attribution."
+    },
+    {
+      "sourceId": "b03-source-shellabear",
+      "rightsRecordId": "b03-rights-shellabear",
+      "recordedLicense": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "method": "jurisdiction-policy",
+      "evidenceUrl": "https://commons.wikimedia.org/wiki/File:A_practical_Malay_grammar_(IA_practicalmalaygr00sheliala).pdf",
+      "scope": "Commons identifies the 1912 edition as public domain in the United States. Other jurisdictions require separate assessment."
+    },
+    {
+      "sourceId": "b04-source-talpco",
+      "rightsRecordId": "b04-rights-talpco",
+      "recordedLicense": "https://creativecommons.org/licenses/by/4.0/legalcode",
+      "method": "policy-reference",
+      "evidenceUrl": "https://github.com/matbahasa/TALPCo/tree/eb4746249830e2c0a8b192a464a74616da3e0453",
+      "scope": "Repository states CC BY 4.0 for TALPCo. Confirm any separate third-party rights."
+    },
+    {
+      "sourceId": "b04-source-nomoto",
+      "rightsRecordId": "b04-rights-nomoto",
+      "recordedLicense": "https://creativecommons.org/licenses/by/4.0/legalcode",
+      "method": "indexed-primary-pdf",
+      "evidenceUrl": "https://tufs.repo.nii.ac.jp/record/1598/files/aall016003.pdf",
+      "scope": "Indexed pages 45–46 state CC BY 4.0."
+    },
+    {
+      "sourceId": "b04-source-roslan",
+      "rightsRecordId": "b04-rights-roslan",
+      "recordedLicense": "https://creativecommons.org/licenses/by/4.0/",
+      "method": "primary-pdf",
+      "evidenceUrl": "https://academicinspired.com/jised/article/download/2847/2841/18044",
+      "scope": "Article-level CC BY 4.0 statement observed. Publisher copyright notices may also appear."
+    },
+    {
+      "sourceId": "b04-source-hadigunawan",
+      "rightsRecordId": "b04-rights-hadigunawan",
+      "recordedLicense": "https://creativecommons.org/licenses/by/4.0/",
+      "method": "primary-pdf",
+      "evidenceUrl": "https://gaexcellence.com/ijlgc/article/download/2303/1970/7569",
+      "scope": "Article-level CC BY 4.0 statement observed. Publisher copyright notices may also appear."
+    },
+    {
+      "sourceId": "b04-source-hussin",
+      "rightsRecordId": "b04-rights-hussin",
+      "recordedLicense": "https://creativecommons.org/licenses/by/4.0/",
+      "method": "primary-pdf",
+      "evidenceUrl": "https://gaexcellence.com/ijepc/article/download/4604/4233/16268",
+      "scope": "Article-level CC BY 4.0 statement observed. Publisher copyright notices may also appear."
+    },
+    {
+      "sourceId": "b04-source-noorashid",
+      "rightsRecordId": "b04-rights-noorashid",
+      "recordedLicense": "https://creativecommons.org/licenses/by/4.0/",
+      "method": "primary-page",
+      "evidenceUrl": "https://ejournal.usm.my/kajh/article/view/kajh_vol28-no-2-2021_7",
+      "scope": "Article page identifies CC BY 4.0."
+    },
+    {
+      "sourceId": "b04-source-aziz",
+      "rightsRecordId": "b04-rights-aziz",
+      "recordedLicense": "https://creativecommons.org/licenses/by/4.0/",
+      "method": "primary-pdf",
+      "evidenceUrl": "https://gaexcellence.com/index.php/ijepc/article/download/3316/2983/11621",
+      "scope": "Article-level CC BY 4.0 statement observed. Publisher copyright notices may also appear."
+    },
+    {
+      "sourceId": "b04-source-wikidata-datuk",
+      "rightsRecordId": "b04-rights-wikidata-datuk",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b05-source-talpco",
+      "rightsRecordId": "b05-rights-talpco",
+      "recordedLicense": "https://creativecommons.org/licenses/by/4.0/legalcode",
+      "method": "policy-reference",
+      "evidenceUrl": "https://github.com/matbahasa/TALPCo/tree/eb4746249830e2c0a8b192a464a74616da3e0453",
+      "scope": "Repository states CC BY 4.0 for TALPCo. Confirm any separate third-party rights."
+    },
+    {
+      "sourceId": "b05-source-roslan",
+      "rightsRecordId": "b05-rights-roslan",
+      "recordedLicense": "https://creativecommons.org/licenses/by/4.0/",
+      "method": "primary-pdf",
+      "evidenceUrl": "https://academicinspired.com/jised/article/download/2847/2841/18044",
+      "scope": "Article-level CC BY 4.0 statement observed. Publisher copyright notices may also appear."
+    },
+    {
+      "sourceId": "b05-source-hussin",
+      "rightsRecordId": "b05-rights-hussin",
+      "recordedLicense": "https://creativecommons.org/licenses/by/4.0/",
+      "method": "primary-pdf",
+      "evidenceUrl": "https://gaexcellence.com/ijepc/article/download/4604/4233/16268",
+      "scope": "Article-level CC BY 4.0 statement observed. Publisher copyright notices may also appear."
+    },
+    {
+      "sourceId": "b05-source-aye",
+      "rightsRecordId": "b05-rights-aye",
+      "recordedLicense": "https://creativecommons.org/licenses/by/4.0/",
+      "method": "primary-page",
+      "evidenceUrl": "https://apics-online.info/surveys/67",
+      "scope": "APiCS Online page footer identifies CC BY 4.0; third-party examples may have separate rights."
+    },
+    {
+      "sourceId": "b05-source-wikidata-baju",
+      "rightsRecordId": "b05-rights-wikidata-baju",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b05-source-wikidata-kasut",
+      "rightsRecordId": "b05-rights-wikidata-kasut",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b05-source-wikidata-cuba",
+      "rightsRecordId": "b05-rights-wikidata-cuba",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b05-source-wikidata-buku",
+      "rightsRecordId": "b05-rights-wikidata-buku",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b06-source-talpco",
+      "rightsRecordId": "b06-rights-talpco",
+      "recordedLicense": "https://creativecommons.org/licenses/by/4.0/legalcode",
+      "method": "policy-reference",
+      "evidenceUrl": "https://github.com/matbahasa/TALPCo/tree/eb4746249830e2c0a8b192a464a74616da3e0453",
+      "scope": "Repository states CC BY 4.0 for TALPCo. Confirm any separate third-party rights."
+    },
+    {
+      "sourceId": "b06-source-nomoto",
+      "rightsRecordId": "b06-rights-nomoto",
+      "recordedLicense": "https://creativecommons.org/licenses/by/4.0/legalcode",
+      "method": "indexed-primary-pdf",
+      "evidenceUrl": "https://tufs.repo.nii.ac.jp/record/1598/files/aall016003.pdf",
+      "scope": "Indexed pages 45–46 state CC BY 4.0."
+    },
+    {
+      "sourceId": "b06-source-wd-l676847",
+      "rightsRecordId": "b06-rights-wd-l676847",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b06-source-wd-l641201",
+      "rightsRecordId": "b06-rights-wd-l641201",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b06-source-wd-l474848",
+      "rightsRecordId": "b06-rights-wd-l474848",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b06-source-hussin",
+      "rightsRecordId": "b06-rights-hussin",
+      "recordedLicense": "https://creativecommons.org/licenses/by/4.0/",
+      "method": "primary-pdf",
+      "evidenceUrl": "https://gaexcellence.com/ijepc/article/download/4604/4233/16268",
+      "scope": "Article-level CC BY 4.0 statement observed. Publisher copyright notices may also appear."
+    },
+    {
+      "sourceId": "b06-source-wd-l617857",
+      "rightsRecordId": "b06-rights-wd-l617857",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b06-source-wd-l1339262",
+      "rightsRecordId": "b06-rights-wd-l1339262",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b06-source-wd-l480592",
+      "rightsRecordId": "b06-rights-wd-l480592",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b06-source-wd-l476588",
+      "rightsRecordId": "b06-rights-wd-l476588",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b06-source-zakaria",
+      "rightsRecordId": "b06-rights-zakaria",
+      "recordedLicense": "https://creativecommons.org/licenses/by/4.0/",
+      "method": "primary-pdf",
+      "evidenceUrl": "https://gaexcellence.com/ijepc/article/download/6433/5842/21319",
+      "scope": "Article-level CC BY 4.0 statement observed. Publisher copyright notices may also appear."
+    },
+    {
+      "sourceId": "b06-source-roslan",
+      "rightsRecordId": "b06-rights-roslan",
+      "recordedLicense": "https://creativecommons.org/licenses/by/4.0/",
+      "method": "primary-pdf",
+      "evidenceUrl": "https://academicinspired.com/jised/article/download/2847/2841/18044",
+      "scope": "Article-level CC BY 4.0 statement observed. Publisher copyright notices may also appear."
+    },
+    {
+      "sourceId": "b06-source-wd-l675920",
+      "rightsRecordId": "b06-rights-wd-l675920",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b06-source-wd-l625054",
+      "rightsRecordId": "b06-rights-wd-l625054",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b06-source-wd-l697775",
+      "rightsRecordId": "b06-rights-wd-l697775",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b06-source-wd-l465096",
+      "rightsRecordId": "b06-rights-wd-l465096",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b06-source-wd-l480969",
+      "rightsRecordId": "b06-rights-wd-l480969",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b06-source-wd-l688134",
+      "rightsRecordId": "b06-rights-wd-l688134",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b06-source-wd-l476788",
+      "rightsRecordId": "b06-rights-wd-l476788",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b06-source-wd-l476790",
+      "rightsRecordId": "b06-rights-wd-l476790",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b06-source-wd-l618674",
+      "rightsRecordId": "b06-rights-wd-l618674",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b06-source-wd-l476782",
+      "rightsRecordId": "b06-rights-wd-l476782",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b06-source-noorashid",
+      "rightsRecordId": "b06-rights-noorashid",
+      "recordedLicense": "https://creativecommons.org/licenses/by/4.0/",
+      "method": "primary-page",
+      "evidenceUrl": "https://ejournal.usm.my/kajh/article/view/kajh_vol28-no-2-2021_7",
+      "scope": "Article page identifies CC BY 4.0."
+    },
+    {
+      "sourceId": "b06-source-wd-l1196087",
+      "rightsRecordId": "b06-rights-wd-l1196087",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b06-source-wd-l1327848",
+      "rightsRecordId": "b06-rights-wd-l1327848",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b06-source-wd-l465071",
+      "rightsRecordId": "b06-rights-wd-l465071",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b06-source-wd-l481456",
+      "rightsRecordId": "b06-rights-wd-l481456",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b06-source-wd-l643291",
+      "rightsRecordId": "b06-rights-wd-l643291",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b06-source-wd-l475592",
+      "rightsRecordId": "b06-rights-wd-l475592",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b06-source-wd-l617874",
+      "rightsRecordId": "b06-rights-wd-l617874",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b06-source-wd-l475841",
+      "rightsRecordId": "b06-rights-wd-l475841",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b06-source-wd-l480581",
+      "rightsRecordId": "b06-rights-wd-l480581",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b06-source-hadigunawan",
+      "rightsRecordId": "b06-rights-hadigunawan",
+      "recordedLicense": "https://creativecommons.org/licenses/by/4.0/",
+      "method": "primary-pdf",
+      "evidenceUrl": "https://gaexcellence.com/ijlgc/article/download/2303/1970/7569",
+      "scope": "Article-level CC BY 4.0 statement observed. Publisher copyright notices may also appear."
+    },
+    {
+      "sourceId": "b06-source-wd-l1453910",
+      "rightsRecordId": "b06-rights-wd-l1453910",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b06-source-wd-l1415300",
+      "rightsRecordId": "b06-rights-wd-l1415300",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b06-source-wd-l1454333",
+      "rightsRecordId": "b06-rights-wd-l1454333",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b06-source-wd-l1347923",
+      "rightsRecordId": "b06-rights-wd-l1347923",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b06-source-wd-l1420650",
+      "rightsRecordId": "b06-rights-wd-l1420650",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b06-source-wd-l483806",
+      "rightsRecordId": "b06-rights-wd-l483806",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b06-source-wd-l660765",
+      "rightsRecordId": "b06-rights-wd-l660765",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b06-source-wd-l479847",
+      "rightsRecordId": "b06-rights-wd-l479847",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b06-source-wd-l480007",
+      "rightsRecordId": "b06-rights-wd-l480007",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b06-source-wd-l618676",
+      "rightsRecordId": "b06-rights-wd-l618676",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b06-source-wd-l618668",
+      "rightsRecordId": "b06-rights-wd-l618668",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b06-source-wd-l412691",
+      "rightsRecordId": "b06-rights-wd-l412691",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b06-source-mustaffa",
+      "rightsRecordId": "b06-rights-mustaffa",
+      "recordedLicense": "https://creativecommons.org/licenses/by/4.0/",
+      "method": "primary-page",
+      "evidenceUrl": "https://e-journal.uum.edu.my/index.php/jps/article/view/jps.22.2019.12680",
+      "scope": "Journal article page identifies CC BY 4.0."
+    },
+    {
+      "sourceId": "b06-source-goy",
+      "rightsRecordId": "b06-rights-goy",
+      "recordedLicense": "https://creativecommons.org/licenses/by/4.0/",
+      "method": "primary-pdf",
+      "evidenceUrl": "https://www.ukm.my/jem/wp-content/uploads/2021/06/jeko_461-2.pdf",
+      "scope": "Article PDF identifies CC BY 4.0."
+    },
+    {
+      "sourceId": "b07-source-hussin",
+      "rightsRecordId": "b07-rights-hussin",
+      "recordedLicense": "https://creativecommons.org/licenses/by/4.0/",
+      "method": "primary-pdf",
+      "evidenceUrl": "https://gaexcellence.com/ijepc/article/download/4604/4233/16268",
+      "scope": "Article-level CC BY 4.0 statement observed. Publisher copyright notices may also appear."
+    },
+    {
+      "sourceId": "b07-source-roslan",
+      "rightsRecordId": "b07-rights-roslan",
+      "recordedLicense": "https://creativecommons.org/licenses/by/4.0/",
+      "method": "primary-pdf",
+      "evidenceUrl": "https://academicinspired.com/jised/article/download/2847/2841/18044",
+      "scope": "Article-level CC BY 4.0 statement observed. Publisher copyright notices may also appear."
+    },
+    {
+      "sourceId": "b07-source-delay",
+      "rightsRecordId": "b07-rights-delay",
+      "recordedLicense": "https://creativecommons.org/licenses/by/4.0/",
+      "method": "primary-pdf",
+      "evidenceUrl": "https://academicinspired.com/jised/article/download/3158/3185/19300",
+      "scope": "Article-level CC BY 4.0 statement observed. Publisher copyright notices may also appear."
+    },
+    {
+      "sourceId": "b07-source-talpco",
+      "rightsRecordId": "b07-rights-talpco",
+      "recordedLicense": "https://creativecommons.org/licenses/by/4.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://github.com/matbahasa/TALPCo/tree/eb4746249830e2c0a8b192a464a74616da3e0453",
+      "scope": "Repository states CC BY 4.0 for TALPCo. Confirm any separate third-party rights."
+    },
+    {
+      "sourceId": "b07-source-wikidata-komuniti",
+      "rightsRecordId": "b07-rights-wikidata-komuniti",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b07-source-wikidata-acara",
+      "rightsRecordId": "b07-rights-wikidata-acara",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b07-source-wikidata-pesta",
+      "rightsRecordId": "b07-rights-wikidata-pesta",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b07-source-wikidata-volunteer",
+      "rightsRecordId": "b07-rights-wikidata-volunteer",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b07-source-wikidata-anjur",
+      "rightsRecordId": "b07-rights-wikidata-anjur",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b07-source-wikidata-hadir",
+      "rightsRecordId": "b07-rights-wikidata-hadir",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b07-source-wikidata-jemput",
+      "rightsRecordId": "b07-rights-wikidata-jemput",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b07-source-wikidata-datang",
+      "rightsRecordId": "b07-rights-wikidata-datang",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b07-source-wikidata-jemputan",
+      "rightsRecordId": "b07-rights-wikidata-jemputan",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b07-source-wikidata-mungkin",
+      "rightsRecordId": "b07-rights-wikidata-mungkin",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b07-source-wikidata-hujan",
+      "rightsRecordId": "b07-rights-wikidata-hujan",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b07-source-wikidata-angin",
+      "rightsRecordId": "b07-rights-wikidata-angin",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b07-source-wikidata-ramalan",
+      "rightsRecordId": "b07-rights-wikidata-ramalan",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b07-source-wikidata-payung",
+      "rightsRecordId": "b07-rights-wikidata-payung",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b07-source-wikidata-dewan",
+      "rightsRecordId": "b07-rights-wikidata-dewan",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b07-source-wikidata-kerana",
+      "rightsRecordId": "b07-rights-wikidata-kerana",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b07-source-wikidata-baharu",
+      "rightsRecordId": "b07-rights-wikidata-baharu",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b07-source-wikidata-pilihan",
+      "rightsRecordId": "b07-rights-wikidata-pilihan",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b07-source-wikidata-maklum",
+      "rightsRecordId": "b07-rights-wikidata-maklum",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b07-source-wikidata-sah",
+      "rightsRecordId": "b07-rights-wikidata-sah",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b07-source-wikidata-minta",
+      "rightsRecordId": "b07-rights-wikidata-minta",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b07-source-wikidata-perlu",
+      "rightsRecordId": "b07-rights-wikidata-perlu",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b07-source-wikidata-akses",
+      "rightsRecordId": "b07-rights-wikidata-akses",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b07-source-wikidata-barang",
+      "rightsRecordId": "b07-rights-wikidata-barang",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b07-source-wikidata-lokasi",
+      "rightsRecordId": "b07-rights-wikidata-lokasi",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b07-source-wikidata-penerangan",
+      "rightsRecordId": "b07-rights-wikidata-penerangan",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b07-source-wikidata-bantu",
+      "rightsRecordId": "b07-rights-wikidata-bantu",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b07-source-wikidata-arah",
+      "rightsRecordId": "b07-rights-wikidata-arah",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b07-source-wikidata-tunggu",
+      "rightsRecordId": "b07-rights-wikidata-tunggu",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b07-source-wikidata-daftar",
+      "rightsRecordId": "b07-rights-wikidata-daftar",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b07-source-wikidata-peserta",
+      "rightsRecordId": "b07-rights-wikidata-peserta",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b07-source-wikidata-bawa",
+      "rightsRecordId": "b07-rights-wikidata-bawa",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b07-source-wikidata-tempat",
+      "rightsRecordId": "b07-rights-wikidata-tempat",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b07-source-wikidata-mula",
+      "rightsRecordId": "b07-rights-wikidata-mula",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b07-source-wikidata-kumpulan",
+      "rightsRecordId": "b07-rights-wikidata-kumpulan",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b07-source-wikidata-peringatan",
+      "rightsRecordId": "b07-rights-wikidata-peringatan",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b07-source-aye",
+      "rightsRecordId": "b07-rights-aye",
+      "recordedLicense": "https://creativecommons.org/licenses/by/4.0/",
+      "method": "primary-page",
+      "evidenceUrl": "https://apics-online.info/surveys/67",
+      "scope": "APiCS Online page footer identifies CC BY 4.0; third-party examples may have separate rights."
+    },
+    {
+      "sourceId": "b07-source-wikidata-tempat-noun",
+      "rightsRecordId": "b07-rights-wikidata-tempat-noun",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b07-source-wikidata-arah-noun",
+      "rightsRecordId": "b07-rights-wikidata-arah-noun",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b08-source-talpco",
+      "rightsRecordId": "b08-rights-talpco",
+      "recordedLicense": "https://creativecommons.org/licenses/by/4.0/legalcode",
+      "method": "policy-reference",
+      "evidenceUrl": "https://github.com/matbahasa/TALPCo/tree/eb4746249830e2c0a8b192a464a74616da3e0453",
+      "scope": "Repository states CC BY 4.0 for TALPCo. Confirm any separate third-party rights."
+    },
+    {
+      "sourceId": "b08-source-wd-perjalanan",
+      "rightsRecordId": "b08-rights-wd-perjalanan",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b08-source-tour2",
+      "rightsRecordId": "b08-rights-tour2",
+      "recordedLicense": "https://creativecommons.org/licenses/by/4.0/",
+      "method": "primary-pdf",
+      "evidenceUrl": "https://gaexcellence.com/index.php/jthem/article/download/2390/2057",
+      "scope": "Article-level CC BY 4.0 statement observed. Publisher copyright notices may also appear."
+    },
+    {
+      "sourceId": "b08-source-kelupis",
+      "rightsRecordId": "b08-rights-kelupis",
+      "recordedLicense": "https://creativecommons.org/licenses/by/4.0/",
+      "method": "primary-pdf",
+      "evidenceUrl": "https://gaexcellence.com/jthem/article/download/2500/2167/8357",
+      "scope": "Article-level CC BY 4.0 statement observed. Publisher copyright notices may also appear."
+    },
+    {
+      "sourceId": "b08-source-wd-kunci",
+      "rightsRecordId": "b08-rights-wd-kunci",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b08-source-wd-bilik",
+      "rightsRecordId": "b08-rights-wd-bilik",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b08-source-wd-daftar",
+      "rightsRecordId": "b08-rights-wd-daftar",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b08-source-wd-masuk",
+      "rightsRecordId": "b08-rights-wd-masuk",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b08-source-wd-keluar",
+      "rightsRecordId": "b08-rights-wd-keluar",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b08-source-wd-hilang",
+      "rightsRecordId": "b08-rights-wd-hilang",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b08-source-wd-perkhidmatan",
+      "rightsRecordId": "b08-rights-wd-perkhidmatan",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b08-source-wd-batal",
+      "rightsRecordId": "b08-rights-wd-batal",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b08-source-wd-beg",
+      "rightsRecordId": "b08-rights-wd-beg",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b08-source-wd-salah",
+      "rightsRecordId": "b08-rights-wd-salah",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b08-source-replacement",
+      "rightsRecordId": "b08-rights-replacement",
+      "recordedLicense": "https://creativecommons.org/licenses/by/4.0/",
+      "method": "primary-pdf",
+      "evidenceUrl": "https://academicinspired.com/jossr/article/download/2883/2889/18202",
+      "scope": "Article-level CC BY 4.0 statement observed. Publisher copyright notices may also appear."
+    },
+    {
+      "sourceId": "b08-source-wd-kaunter",
+      "rightsRecordId": "b08-rights-wd-kaunter",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b08-source-wd-bantuan",
+      "rightsRecordId": "b08-rights-wd-bantuan",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b08-source-wd-nombor",
+      "rightsRecordId": "b08-rights-wd-nombor",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b08-source-wd-rujukan",
+      "rightsRecordId": "b08-rights-wd-rujukan",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b08-source-wd-awal",
+      "rightsRecordId": "b08-rights-wd-awal",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b08-source-semantik",
+      "rightsRecordId": "b08-rights-semantik",
+      "recordedLicense": "https://creativecommons.org/licenses/by/4.0/",
+      "method": "primary-pdf",
+      "evidenceUrl": "https://www.gaexcellence.com/index.php/ijhpl/article/download/538/626/2439",
+      "scope": "Article-level CC BY 4.0 statement observed. Publisher copyright notices may also appear."
+    },
+    {
+      "sourceId": "b08-source-wd-kembali",
+      "rightsRecordId": "b08-rights-wd-kembali",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b08-source-wd-sedang",
+      "rightsRecordId": "b08-rights-wd-sedang",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b08-source-noorashid",
+      "rightsRecordId": "b08-rights-noorashid",
+      "recordedLicense": "https://creativecommons.org/licenses/by/4.0/",
+      "method": "primary-page",
+      "evidenceUrl": "https://ejournal.usm.my/kajh/article/view/kajh_vol28-no-2-2021_7",
+      "scope": "Article page identifies CC BY 4.0."
+    },
+    {
+      "sourceId": "b08-source-wd-baru",
+      "rightsRecordId": "b08-rights-wd-baru",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b08-source-wd-sejak",
+      "rightsRecordId": "b08-rights-wd-sejak",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b08-source-aziz",
+      "rightsRecordId": "b08-rights-aziz",
+      "recordedLicense": "https://creativecommons.org/licenses/by/4.0/",
+      "method": "primary-pdf",
+      "evidenceUrl": "https://gaexcellence.com/index.php/ijepc/article/download/3316/2983/11621",
+      "scope": "Article-level CC BY 4.0 statement observed. Publisher copyright notices may also appear."
+    },
+    {
+      "sourceId": "b08-source-pay",
+      "rightsRecordId": "b08-rights-pay",
+      "recordedLicense": "https://creativecommons.org/licenses/by/4.0/",
+      "method": "primary-pdf",
+      "evidenceUrl": "https://gaexcellence.com/ijepc/article/download/3586/3253/12701",
+      "scope": "Article-level CC BY 4.0 statement observed. Publisher copyright notices may also appear."
+    },
+    {
+      "sourceId": "b08-source-pamaya",
+      "rightsRecordId": "b08-rights-pamaya",
+      "recordedLicense": "https://creativecommons.org/licenses/by/4.0/",
+      "method": "primary-pdf",
+      "evidenceUrl": "https://gaexcellence.com/index.php/ijepc/article/download/6270/5727",
+      "scope": "Article-level CC BY 4.0 statement observed. Publisher copyright notices may also appear."
+    },
+    {
+      "sourceId": "b08-source-wd-ketika",
+      "rightsRecordId": "b08-rights-wd-ketika",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b08-source-immediate",
+      "rightsRecordId": "b08-rights-immediate",
+      "recordedLicense": "https://creativecommons.org/licenses/by/4.0/",
+      "method": "primary-pdf",
+      "evidenceUrl": "https://academicinspired.com/jised/article/download/2721/2754/17704",
+      "scope": "Article-level CC BY 4.0 statement observed. Publisher copyright notices may also appear."
+    },
+    {
+      "sourceId": "b08-source-wd-akhirnya",
+      "rightsRecordId": "b08-rights-wd-akhirnya",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b08-source-wd-siapa",
+      "rightsRecordId": "b08-rights-wd-siapa",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b08-source-wd-sebenarnya",
+      "rightsRecordId": "b08-rights-wd-sebenarnya",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b08-source-wd-bila",
+      "rightsRecordId": "b08-rights-wd-bila",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b08-source-wd-mana",
+      "rightsRecordId": "b08-rights-wd-mana",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b08-source-wd-seterusnya",
+      "rightsRecordId": "b08-rights-wd-seterusnya",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b08-source-wd-maksud",
+      "rightsRecordId": "b08-rights-wd-maksud",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b08-source-wd-awak",
+      "rightsRecordId": "b08-rights-wd-awak",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b08-source-wd-begitu",
+      "rightsRecordId": "b08-rights-wd-begitu",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b08-source-wd-jelas",
+      "rightsRecordId": "b08-rights-wd-jelas",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b08-source-wd-ya",
+      "rightsRecordId": "b08-rights-wd-ya",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b08-source-wd-saya",
+      "rightsRecordId": "b08-rights-wd-saya",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b08-source-wd-bagaimana",
+      "rightsRecordId": "b08-rights-wd-bagaimana",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b08-source-wd-pula",
+      "rightsRecordId": "b08-rights-wd-pula",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b08-source-wd-boleh",
+      "rightsRecordId": "b08-rights-wd-boleh",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b08-source-wd-setuju",
+      "rightsRecordId": "b08-rights-wd-setuju",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b08-source-wd-kurang",
+      "rightsRecordId": "b08-rights-wd-kurang",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b08-source-wd-mari",
+      "rightsRecordId": "b08-rights-wd-mari",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b08-source-wd-kita",
+      "rightsRecordId": "b08-rights-wd-kita",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b08-source-wd-ringkas",
+      "rightsRecordId": "b08-rights-wd-ringkas",
+      "recordedLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "policy-reference",
+      "evidenceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "scope": "Structured data only. Page text and third-party material are outside this policy."
+    },
+    {
+      "sourceId": "b09-prior-1-source-talpco",
+      "rightsRecordId": "b09-prior-1-rights-talpco",
+      "recordedLicense": "https://creativecommons.org/licenses/by/4.0/legalcode",
+      "method": "policy-reference",
+      "evidenceUrl": "https://github.com/matbahasa/TALPCo/tree/eb4746249830e2c0a8b192a464a74616da3e0453",
+      "scope": "Repository states CC BY 4.0 for TALPCo. Confirm any separate third-party rights."
+    },
+    {
+      "sourceId": "b09-prior-2-source-talpco",
+      "rightsRecordId": "b09-prior-2-rights-talpco",
+      "recordedLicense": "https://creativecommons.org/licenses/by/4.0/legalcode",
+      "method": "policy-reference",
+      "evidenceUrl": "https://github.com/matbahasa/TALPCo/tree/eb4746249830e2c0a8b192a464a74616da3e0453",
+      "scope": "Repository states CC BY 4.0 for TALPCo. Confirm any separate third-party rights."
+    },
+    {
+      "sourceId": "b09-prior-3-source-talpco",
+      "rightsRecordId": "b09-prior-3-rights-talpco",
+      "recordedLicense": "https://creativecommons.org/licenses/by/4.0/legalcode",
+      "method": "policy-reference",
+      "evidenceUrl": "https://github.com/matbahasa/TALPCo/tree/eb4746249830e2c0a8b192a464a74616da3e0453",
+      "scope": "Repository states CC BY 4.0 for TALPCo. Confirm any separate third-party rights."
+    },
+    {
+      "sourceId": "b09-prior-4-source-talpco",
+      "rightsRecordId": "b09-prior-4-rights-talpco",
+      "recordedLicense": "https://creativecommons.org/licenses/by/4.0/legalcode",
+      "method": "policy-reference",
+      "evidenceUrl": "https://github.com/matbahasa/TALPCo/tree/eb4746249830e2c0a8b192a464a74616da3e0453",
+      "scope": "Repository states CC BY 4.0 for TALPCo. Confirm any separate third-party rights."
+    }
+  ]
+}
