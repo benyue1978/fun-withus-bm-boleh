@@ -137,12 +137,12 @@
   ],
   [
     [
-      "Saya suka nasi.",
-      "Saya suka ikan."
+      "Hana menyukai ikan.",
+      "Kawan saya menyukai sayur."
     ],
     [
-      "Saya tidak suka makanan pedas.",
-      "Saya tidak suka susu."
+      "Saya tidak menyukai makanan pedas.",
+      "Saya tidak menyukai susu."
     ],
     [
       "Saya lebih suka nasi daripada roti.",
@@ -153,16 +153,16 @@
       "Buah itu manis."
     ],
     [
+      "Sup ini masin.",
+      "Ikan itu masin."
+    ],
+    [
       "Kari ini pedas.",
       "Adakah makanan ini pedas?"
     ],
     [
-      "Dia menyukai ikan.",
-      "Kawan saya menyukai sayur."
-    ],
-    [
-      "Ikan disukai oleh tetamu.",
-      "Nasi disukai oleh kanak-kanak."
+      "Sup ini tawar.",
+      "Mi itu tawar."
     ],
     [
       "Saya paling suka nasi.",
@@ -191,16 +191,16 @@
       "Di mana barang-barang itu?"
     ],
     [
-      "Apakah nombor pesanan awak?",
-      "Nombor pesanan saya ada di slip ini."
+      "Pesanan baharu menggantikan pesanan lama.",
+      "Slip ini menggantikan slip lama."
     ],
     [
-      "Bukan pesanan saya.",
-      "Ini bukan slip saya."
+      "Pekerja mengesahkan pesanan itu.",
+      "Pelanggan mengesahkan nombor itu."
     ],
     [
-      "Sebut nombor itu sekali lagi.",
-      "Saya semak nombor itu sekali lagi."
+      "Saya mahu menukar minuman itu.",
+      "Saya mahu menukar slip ini."
     ]
   ],
   [
@@ -209,32 +209,32 @@
       "Berapakah harga buah ini?"
     ],
     [
-      "Hidangan ini mahal.",
-      "Buah itu mahal."
+      "Boleh saya minta bil?",
+      "Boleh saya lihat bil itu?"
     ],
     [
-      "Makanan ini murah.",
-      "Sayur itu murah."
+      "Saya mahu bayar sekarang.",
+      "Di mana saya boleh bayar?"
+    ],
+    [
+      "Saya mahu bayar dengan wang tunai.",
+      "Boleh saya bayar secara tunai?"
     ],
     [
       "Saya mahu guna kad kredit.",
       "Boleh guna kad kredit?"
     ],
     [
-      "Ada wang di dalam dompet saya.",
-      "Di mana wang itu?"
+      "Boleh saya minta resit?",
+      "Saya sudah simpan resit itu."
     ],
     [
-      "Dompet saya ada di dalam beg.",
-      "Di mana dompet awak?"
+      "Saya sudah terima baki.",
+      "Berapakah baki saya?"
     ],
     [
-      "Saya mahu beli nasi.",
-      "Saya mahu beli buah."
-    ],
-    [
-      "Duit saya sudah sedia.",
-      "Awak ada duit?"
+      "Berapakah jumlah semuanya?",
+      "Jumlahnya sepuluh ringgit."
     ]
   ]
 ]

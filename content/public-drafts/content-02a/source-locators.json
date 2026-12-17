@@ -7,6 +7,13 @@
     "senseStatus": "candidate"
   },
   {
+    "form": "daging",
+    "sentenceId": "2949",
+    "matchedText": "daging",
+    "support": "Corpus occurrence supports the lexical candidate; contextual sense requires independent review",
+    "senseStatus": "candidate"
+  },
+  {
     "form": "roti",
     "sentenceId": "1532",
     "matchedText": "roti",
@@ -45,13 +52,6 @@
     "form": "ayam",
     "sentenceId": "2957",
     "matchedText": "ayam",
-    "support": "Corpus occurrence supports the lexical candidate; contextual sense requires independent review",
-    "senseStatus": "candidate"
-  },
-  {
-    "form": "daging",
-    "sentenceId": "2949",
-    "matchedText": "daging",
     "support": "Corpus occurrence supports the lexical candidate; contextual sense requires independent review",
     "senseStatus": "candidate"
   },
@@ -215,13 +215,6 @@
     "senseStatus": "candidate"
   },
   {
-    "form": "keping",
-    "sentenceId": "3114",
-    "matchedText": "keping",
-    "support": "Corpus occurrence supports the lexical candidate; contextual sense requires independent review",
-    "senseStatus": "candidate"
-  },
-  {
     "form": "helai",
     "sentenceId": "1326",
     "matchedText": "helai",
@@ -236,18 +229,27 @@
     "senseStatus": "candidate"
   },
   {
-    "form": "suka",
-    "sentenceId": "1848",
-    "matchedText": "suka",
+    "form": "keping",
+    "sentenceId": "3114",
+    "matchedText": "keping",
     "support": "Corpus occurrence supports the lexical candidate; contextual sense requires independent review",
     "senseStatus": "candidate"
   },
   {
-    "form": "tidak suka",
-    "sentenceId": "1849",
-    "matchedText": "tidak suka",
-    "support": "Corpus occurrence supports the lexical candidate; contextual sense requires independent review",
-    "senseStatus": "candidate"
+    "form": "menyukai",
+    "sourceId": "source-hamdan",
+    "locator": "p. 1 abstract; p. 9 discussion",
+    "matchedText": "menyukai",
+    "support": "Article usage supports the cited lexical component; original context and any inflection or narrower sense require review",
+    "senseStatus": "contextual-inference"
+  },
+  {
+    "form": "tidak menyukai",
+    "sourceId": "source-hamdan",
+    "locator": "p. 1 abstract; p. 9 discussion",
+    "matchedText": "menyukai",
+    "support": "The article attests menyukai. The negative phrase is an original composition with tidak; its context requires review.",
+    "senseStatus": "contextual-inference"
   },
   {
     "form": "lebih suka",
@@ -264,6 +266,14 @@
     "senseStatus": "candidate"
   },
   {
+    "form": "masin",
+    "sourceId": "source-asad",
+    "locator": "p. 211, discussion of salted foods",
+    "matchedText": "masin",
+    "support": "Article usage supports the cited lexical component; original context and any inflection or narrower sense require review",
+    "senseStatus": "contextual-inference"
+  },
+  {
     "form": "pedas",
     "sentenceId": "3215",
     "matchedText": "pedas",
@@ -271,18 +281,12 @@
     "senseStatus": "candidate"
   },
   {
-    "form": "menyukai",
-    "sentenceId": "3378",
-    "matchedText": "disukai",
-    "support": "The corpus attests disukai in a related meaning. The active/passive forms and the suffix analysis are proposed teaching inferences; Nomoto describes the general voice prefixes.",
-    "senseStatus": "constructed"
-  },
-  {
-    "form": "disukai",
-    "sentenceId": "3378",
-    "matchedText": "disukai",
-    "support": "The corpus attests disukai in a related meaning. The active/passive forms and the suffix analysis are proposed teaching inferences; Nomoto describes the general voice prefixes.",
-    "senseStatus": "candidate"
+    "form": "tawar",
+    "sourceId": "source-ramli",
+    "locator": "p. 122 abstract and p. 124 table 1",
+    "matchedText": "tawar",
+    "support": "Article usage supports the cited lexical component; original context and any inflection or narrower sense require review",
+    "senseStatus": "contextual-inference"
   },
   {
     "form": "paling suka",
@@ -327,37 +331,28 @@
     "senseStatus": "constructed"
   },
   {
-    "form": "nombor pesanan",
-    "sentenceId": "2007",
-    "matchedText": "nombor",
-    "support": "Corpus attests nombor and pesan separately. The derived noun pesanan and full order-number phrase are original inferences.",
-    "senseStatus": "constructed",
-    "components": [
-      {
-        "matchedText": "pesan",
-        "sentenceId": "3093"
-      }
-    ]
+    "form": "menggantikan",
+    "sourceId": "source-aziz",
+    "locator": "p. 49 abstract",
+    "matchedText": "menggantikan",
+    "support": "Article usage supports the cited lexical component; original context and any inflection or narrower sense require review",
+    "senseStatus": "contextual-inference"
   },
   {
-    "form": "bukan",
-    "sentenceId": "3784",
-    "matchedText": "bukan",
-    "support": "Corpus occurrence supports the lexical candidate; contextual sense requires independent review",
-    "senseStatus": "candidate"
+    "form": "mengesahkan",
+    "sourceId": "source-ambon",
+    "locator": "p. 735 abstract conclusion",
+    "matchedText": "mengesahkan",
+    "support": "Article usage supports the cited lexical component; original context and any inflection or narrower sense require review",
+    "senseStatus": "contextual-inference"
   },
   {
-    "form": "sekali lagi",
-    "sentenceId": "1679",
-    "matchedText": "lagi",
-    "support": "Corpus attests sekali and lagi separately. Their combination for another repetition is an original inference.",
-    "senseStatus": "constructed",
-    "components": [
-      {
-        "matchedText": "sekali",
-        "sentenceId": "3863"
-      }
-    ]
+    "form": "menukar",
+    "sourceId": "source-nasri",
+    "locator": "p. 24 introduction",
+    "matchedText": "menukar",
+    "support": "Article usage supports the cited lexical component; original context and any inflection or narrower sense require review",
+    "senseStatus": "contextual-inference"
   },
   {
     "form": "harga",
@@ -367,18 +362,28 @@
     "senseStatus": "candidate"
   },
   {
-    "form": "mahal",
-    "sentenceId": "1418",
-    "matchedText": "mahal",
-    "support": "Corpus occurrence supports the lexical candidate; contextual sense requires independent review",
-    "senseStatus": "candidate"
+    "form": "bil",
+    "sourceId": "source-rashid",
+    "locator": "p. 91 discussion of payments",
+    "matchedText": "bil utiliti",
+    "support": "Article usage supports the cited lexical component; original context and any inflection or narrower sense require review",
+    "senseStatus": "contextual-inference"
   },
   {
-    "form": "murah",
-    "sentenceId": "2047",
-    "matchedText": "murah",
-    "support": "Corpus occurrence supports the lexical candidate; contextual sense requires independent review",
-    "senseStatus": "candidate"
+    "form": "bayar",
+    "sourceId": "source-rashid",
+    "locator": "p. 91 discussion of payments",
+    "matchedText": "membayar",
+    "support": "Article usage supports the cited lexical component; original context and any inflection or narrower sense require review",
+    "senseStatus": "contextual-inference"
+  },
+  {
+    "form": "tunai",
+    "sourceId": "source-rashid",
+    "locator": "p. 91 discussion of payments",
+    "matchedText": "bayaran tunai",
+    "support": "Article usage supports the cited lexical component; original context and any inflection or narrower sense require review",
+    "senseStatus": "contextual-inference"
   },
   {
     "form": "kad kredit",
@@ -388,31 +393,27 @@
     "senseStatus": "candidate"
   },
   {
-    "form": "wang",
-    "sentenceId": "1233",
-    "matchedText": "wang",
-    "support": "Corpus occurrence supports the lexical candidate; contextual sense requires independent review",
-    "senseStatus": "candidate"
+    "form": "resit",
+    "sourceId": "source-nabtalian",
+    "locator": "p. 404 discussion of payment",
+    "matchedText": "resit pembayaran",
+    "support": "Article usage supports the cited lexical component; original context and any inflection or narrower sense require review",
+    "senseStatus": "contextual-inference"
   },
   {
-    "form": "dompet",
-    "sentenceId": "2828",
-    "matchedText": "dompet",
-    "support": "Corpus occurrence supports the lexical candidate; contextual sense requires independent review",
-    "senseStatus": "candidate"
+    "form": "baki",
+    "sourceId": "source-saufi",
+    "locator": "p. 87 financial literacy discussion",
+    "matchedText": "baki kad kredit",
+    "support": "Article usage supports the cited lexical component; original context and any inflection or narrower sense require review",
+    "senseStatus": "contextual-inference"
   },
   {
-    "form": "beli",
-    "sentenceId": "1286",
-    "matchedText": "beli",
-    "support": "Corpus occurrence supports the lexical candidate; contextual sense requires independent review",
-    "senseStatus": "candidate"
-  },
-  {
-    "form": "duit",
-    "sentenceId": "2828",
-    "matchedText": "duit",
-    "support": "Corpus occurrence supports the lexical candidate; contextual sense requires independent review",
-    "senseStatus": "candidate"
+    "form": "jumlah",
+    "sourceId": "source-saufi",
+    "locator": "p. 87 financial literacy discussion",
+    "matchedText": "jumlah bayaran",
+    "support": "Article usage supports the cited lexical component; original context and any inflection or narrower sense require review",
+    "senseStatus": "contextual-inference"
   }
 ]

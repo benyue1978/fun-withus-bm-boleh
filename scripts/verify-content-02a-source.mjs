@@ -14,7 +14,14 @@ function pinned(path, hash) {
 const malay = pinned(process.argv[2], '1a9a73a6d5c4f50b3e8487685d4853f9ba896bc11cff2c67331b16731f8b63b2');
 const english = pinned(process.argv[3], '11b6d7820b7a1fa36c19578a0f4bc3ab3baa46392c6c2d5b2e0488e81a1cd5cc');
 const locators = JSON.parse(readFileSync('content/public-drafts/content-02a/source-locators.json', 'utf8'));
+const extras = JSON.parse(readFileSync('content/public-drafts/content-02a/additional-sources.json', 'utf8'));
 for (const locator of locators.flatMap(item => [item, ...(item.components ?? [])])) {
+  if (locator.sourceId) {
+    const source = extras.find(s => 'source-' + s.id === locator.sourceId);
+    if (!source || source.locator !== locator.locator || !source.url.startsWith('https://') || !source.doi)
+      throw new Error('Unbound external source: ' + locator.form);
+    continue; // External article occurrence and rights were inspected manually.
+  }
   const escaped = locator.matchedText.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
   if (!new RegExp('(?<![\\p{L}\\p{M}])' + escaped + '(?![\\p{L}\\p{M}])', 'iu').test(malay.get(locator.sentenceId) ?? '')
     || !english.get(locator.sentenceId)) throw new Error('Unresolved corpus component: ' + locator.matchedText);

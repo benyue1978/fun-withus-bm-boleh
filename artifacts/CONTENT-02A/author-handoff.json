@@ -76,31 +76,31 @@
   "outputs": [
     {
       "path": "content/public-drafts/content-02a/lessons.json",
-      "sha256": "44de1360193fa8b1ed5fb41c4e3f6835e2954017811e3964d7d81fc8b9d4f300"
+      "sha256": "10cbba772d50ba9e2241cad73e53abdd20361df19ec6d0047c681297e2d6a3ec"
     },
     {
       "path": "content/public-drafts/content-02a/pack.json",
-      "sha256": "6ed92bbe2baceffa765de19d89c9aa88e68c954018d4a1754b845015611f625e"
+      "sha256": "b9effe27841c16f11612b9b38d440abc19ac5df12fe0817ff9dba8bc0eaafd25"
     },
     {
       "path": "content/public-drafts/content-02a/source-locators.json",
-      "sha256": "68def908a5865b6a53733cd45b0f7585b1a2849cdb66ce9407740ae77cc59209"
+      "sha256": "7b318fab30cd2e86135d803c1d9415becd8bc7fbd5da7270c5951af5257bbfd9"
     },
     {
       "path": "content/public-drafts/content-02a/stories.json",
-      "sha256": "2fce3ebd2fa8b39bd66bc69a7d574bf7d55f278662481e9abbb92c0a86bb78f4"
+      "sha256": "4b6852cdbf460f804352b8e843b8adfc0b5361d13fcaec63b8b8c570fab72dc6"
     },
     {
       "path": "content/public-drafts/content-02a/transfer-models.json",
-      "sha256": "338ff2e603ddd18961c574ba05c6be1b2ba18c4d90b542b4a452dc3501fa7bc5"
+      "sha256": "c1379e6362674c38b69568cc0be43754025da9f2a320959ee634a43c4e142c97"
     },
     {
       "path": "content/public-drafts/content-02a/word-challenges.json",
-      "sha256": "e42ef2772182c3de1bdcc716cb40147e5d345fb4d9cc59e3fa76892b01d6e432"
+      "sha256": "9e62ac3a9607948840f5c7763df800340c874685f898e230792e89b8d46217ee"
     },
     {
       "path": "artifacts/CONTENT-02A/blueprint-scope.json",
-      "sha256": "ebfb3ce8c6dda1314126eee17d12fb84cc5261e500bc2f38289924e571b209d5"
+      "sha256": "3065be3b96afbbfb76ef32c6864e192b0d88ea36ac71bfff7e6ddb11c66f3ea8"
     },
     {
       "path": "artifacts/CONTENT-02A/source-issue.json",
@@ -108,7 +108,7 @@
     },
     {
       "path": "scripts/build-content-02a.mjs",
-      "sha256": "5b59379ee0b630de45f9f0e2af99b6315b2f0f2e93cae63ad3062ada6ff46f84"
+      "sha256": "3d93ea41ba5a24307d3bd5216ae65402a64f200e5e4c9114407a0ff82e835466"
     },
     {
       "path": "scripts/check-content-02a.mjs",
@@ -116,11 +116,15 @@
     },
     {
       "path": "scripts/verify-content-02a-source.mjs",
-      "sha256": "b8e21b32df2546b3b55906e52fbf717fdb2b6c40a942a02228027e11fe84d847"
+      "sha256": "65515648a686e217e5616669d82a45c6d404ecadb06b700d6c77d96680737b05"
     },
     {
       "path": "tests/content-02a.test.mjs",
       "sha256": "6950806411638680001c6dcc296f8e2876ef465485c6cc20ba63a24f422e2aca"
+    },
+    {
+      "path": "content/public-drafts/content-02a/additional-sources.json",
+      "sha256": "f7efe4dbb43f6107a524dd19b2126a007f049aa07129f1e268941e0564ef3fa1"
     }
   ],
   "schemaVersion": "1.3.0",
@@ -137,7 +141,7 @@
       "scope": "CC BY 4.0 article p. 45, general voice and optional nominal reduplication only. Exact derivations and contexts are proposed analyses."
     }
   ],
-  "uncertainty": "Register and region unreviewed. All answers and transfer models are provisional. Blueprint substitutions and absent senses are recorded in blueprint-scope.json, especially L14. Independent review may require reauthoring. No qualified approval, legal clearance or learner validation claimed.",
+  "uncertainty": "Register and region unreviewed. All answers and transfer models are provisional. L13 replacement and L14 cash change use contextual inferences. Independent review and public gates remain pending.",
   "verification": [
     {
       "command": "node scripts/build-content-02a.mjs",

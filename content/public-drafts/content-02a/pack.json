@@ -1031,12 +1031,12 @@
       "id": "l12-t01",
       "kind": "word",
       "forms": [
-        "suka"
+        "menyukai"
       ],
       "glosses": [
         {
           "locale": "en",
-          "text": "like"
+          "text": "like a particular thing"
         }
       ],
       "register": [
@@ -1047,14 +1047,15 @@
       ],
       "introducedByStepId": "l12-step-1",
       "evidenceLinkIds": [
-        "l12-t01-evidence"
+        "l12-t01-evidence",
+        "l12-t01-grammar"
       ]
     },
     {
       "id": "l12-t02",
       "kind": "phrase",
       "forms": [
-        "tidak suka"
+        "tidak menyukai"
       ],
       "glosses": [
         {
@@ -1070,7 +1071,8 @@
       ],
       "introducedByStepId": "l12-step-2",
       "evidenceLinkIds": [
-        "l12-t02-evidence"
+        "l12-t02-evidence",
+        "l12-t02-grammar"
       ]
     },
     {
@@ -1123,12 +1125,12 @@
       "id": "l12-t05",
       "kind": "word",
       "forms": [
-        "pedas"
+        "masin"
       ],
       "glosses": [
         {
           "locale": "en",
-          "text": "spicy"
+          "text": "salty"
         }
       ],
       "register": [
@@ -1146,12 +1148,12 @@
       "id": "l12-t06",
       "kind": "word",
       "forms": [
-        "menyukai"
+        "pedas"
       ],
       "glosses": [
         {
           "locale": "en",
-          "text": "like a particular thing"
+          "text": "spicy"
         }
       ],
       "register": [
@@ -1162,20 +1164,19 @@
       ],
       "introducedByStepId": "l12-step-6",
       "evidenceLinkIds": [
-        "l12-t06-evidence",
-        "l12-t06-grammar"
+        "l12-t06-evidence"
       ]
     },
     {
       "id": "l12-t07",
       "kind": "word",
       "forms": [
-        "disukai"
+        "tawar"
       ],
       "glosses": [
         {
           "locale": "en",
-          "text": "liked"
+          "text": "bland"
         }
       ],
       "register": [
@@ -1186,8 +1187,7 @@
       ],
       "introducedByStepId": "l12-step-7",
       "evidenceLinkIds": [
-        "l12-t07-evidence",
-        "l12-t07-grammar"
+        "l12-t07-evidence"
       ]
     },
     {
@@ -1332,14 +1332,14 @@
     },
     {
       "id": "l13-t06",
-      "kind": "phrase",
+      "kind": "word",
       "forms": [
-        "nombor pesanan"
+        "menggantikan"
       ],
       "glosses": [
         {
           "locale": "en",
-          "text": "order number"
+          "text": "replace"
         }
       ],
       "register": [
@@ -1350,20 +1350,19 @@
       ],
       "introducedByStepId": "l13-step-6",
       "evidenceLinkIds": [
-        "l13-t06-evidence",
-        "l13-t06-component-1"
+        "l13-t06-evidence"
       ]
     },
     {
       "id": "l13-t07",
       "kind": "word",
       "forms": [
-        "bukan"
+        "mengesahkan"
       ],
       "glosses": [
         {
           "locale": "en",
-          "text": "is not or no"
+          "text": "confirm"
         }
       ],
       "register": [
@@ -1379,14 +1378,14 @@
     },
     {
       "id": "l13-t08",
-      "kind": "phrase",
+      "kind": "word",
       "forms": [
-        "sekali lagi"
+        "menukar"
       ],
       "glosses": [
         {
           "locale": "en",
-          "text": "once more"
+          "text": "change or exchange"
         }
       ],
       "register": [
@@ -1397,8 +1396,7 @@
       ],
       "introducedByStepId": "l13-step-8",
       "evidenceLinkIds": [
-        "l13-t08-evidence",
-        "l13-t08-component-1"
+        "l13-t08-evidence"
       ]
     },
     {
@@ -1428,12 +1426,12 @@
       "id": "l14-t02",
       "kind": "word",
       "forms": [
-        "mahal"
+        "bil"
       ],
       "glosses": [
         {
           "locale": "en",
-          "text": "expensive"
+          "text": "bill"
         }
       ],
       "register": [
@@ -1451,12 +1449,12 @@
       "id": "l14-t03",
       "kind": "word",
       "forms": [
-        "murah"
+        "bayar"
       ],
       "glosses": [
         {
           "locale": "en",
-          "text": "cheap"
+          "text": "pay"
         }
       ],
       "register": [
@@ -1472,14 +1470,14 @@
     },
     {
       "id": "l14-t04",
-      "kind": "phrase",
+      "kind": "word",
       "forms": [
-        "kad kredit"
+        "tunai"
       ],
       "glosses": [
         {
           "locale": "en",
-          "text": "credit card"
+          "text": "cash"
         }
       ],
       "register": [
@@ -1495,14 +1493,14 @@
     },
     {
       "id": "l14-t05",
-      "kind": "word",
+      "kind": "phrase",
       "forms": [
-        "wang"
+        "kad kredit"
       ],
       "glosses": [
         {
           "locale": "en",
-          "text": "money"
+          "text": "credit card"
         }
       ],
       "register": [
@@ -1520,12 +1518,12 @@
       "id": "l14-t06",
       "kind": "word",
       "forms": [
-        "dompet"
+        "resit"
       ],
       "glosses": [
         {
           "locale": "en",
-          "text": "wallet"
+          "text": "receipt"
         }
       ],
       "register": [
@@ -1543,12 +1541,12 @@
       "id": "l14-t07",
       "kind": "word",
       "forms": [
-        "beli"
+        "baki"
       ],
       "glosses": [
         {
           "locale": "en",
-          "text": "buy"
+          "text": "change (money returned)"
         }
       ],
       "register": [
@@ -1566,12 +1564,12 @@
       "id": "l14-t08",
       "kind": "word",
       "forms": [
-        "duit"
+        "jumlah"
       ],
       "glosses": [
         {
           "locale": "en",
-          "text": "money"
+          "text": "total"
         }
       ],
       "register": [
@@ -2296,7 +2294,7 @@
       "targetId": "l12-t01",
       "kind": "example",
       "locale": "ms-MY",
-      "text": "suka",
+      "text": "menyukai",
       "context": "Headword in the original lesson.",
       "evidenceLinkIds": [
         "l12-t01-ling-1-evidence"
@@ -2307,7 +2305,7 @@
       "targetId": "l12-t01",
       "kind": "usage-note",
       "locale": "en",
-      "text": "Proposed meaning: like. Check register in the two transfer settings.",
+      "text": "Proposed meaning: like a particular thing. Check register in the two transfer settings.",
       "context": "Original draft; usage requires independent review.",
       "evidenceLinkIds": [
         "l12-t01-ling-2-evidence"
@@ -2318,7 +2316,7 @@
       "targetId": "l12-t02",
       "kind": "example",
       "locale": "ms-MY",
-      "text": "tidak suka",
+      "text": "tidak menyukai",
       "context": "Headword in the original lesson.",
       "evidenceLinkIds": [
         "l12-t02-ling-1-evidence"
@@ -2384,7 +2382,7 @@
       "targetId": "l12-t05",
       "kind": "example",
       "locale": "ms-MY",
-      "text": "pedas",
+      "text": "masin",
       "context": "Headword in the original lesson.",
       "evidenceLinkIds": [
         "l12-t05-ling-1-evidence"
@@ -2395,7 +2393,7 @@
       "targetId": "l12-t05",
       "kind": "usage-note",
       "locale": "en",
-      "text": "Proposed meaning: spicy. Check register in the two transfer settings.",
+      "text": "Proposed meaning: salty. Check register in the two transfer settings.",
       "context": "Original draft; usage requires independent review.",
       "evidenceLinkIds": [
         "l12-t05-ling-2-evidence"
@@ -2406,7 +2404,7 @@
       "targetId": "l12-t06",
       "kind": "example",
       "locale": "ms-MY",
-      "text": "menyukai",
+      "text": "pedas",
       "context": "Headword in the original lesson.",
       "evidenceLinkIds": [
         "l12-t06-ling-1-evidence"
@@ -2417,7 +2415,7 @@
       "targetId": "l12-t06",
       "kind": "usage-note",
       "locale": "en",
-      "text": "Proposed meaning: like a particular thing. Check register in the two transfer settings.",
+      "text": "Proposed meaning: spicy. Check register in the two transfer settings.",
       "context": "Original draft; usage requires independent review.",
       "evidenceLinkIds": [
         "l12-t06-ling-2-evidence"
@@ -2428,7 +2426,7 @@
       "targetId": "l12-t07",
       "kind": "example",
       "locale": "ms-MY",
-      "text": "disukai",
+      "text": "tawar",
       "context": "Headword in the original lesson.",
       "evidenceLinkIds": [
         "l12-t07-ling-1-evidence"
@@ -2439,7 +2437,7 @@
       "targetId": "l12-t07",
       "kind": "usage-note",
       "locale": "en",
-      "text": "Proposed meaning: liked. Check register in the two transfer settings.",
+      "text": "Proposed meaning: bland. Check register in the two transfer settings.",
       "context": "Original draft; usage requires independent review.",
       "evidenceLinkIds": [
         "l12-t07-ling-2-evidence"
@@ -2582,7 +2580,7 @@
       "targetId": "l13-t06",
       "kind": "example",
       "locale": "ms-MY",
-      "text": "nombor pesanan",
+      "text": "menggantikan",
       "context": "Headword in the original lesson.",
       "evidenceLinkIds": [
         "l13-t06-ling-1-evidence"
@@ -2593,7 +2591,7 @@
       "targetId": "l13-t06",
       "kind": "usage-note",
       "locale": "en",
-      "text": "Proposed meaning: order number. Check register in the two transfer settings.",
+      "text": "Proposed meaning: replace. Check register in the two transfer settings.",
       "context": "Original draft; usage requires independent review.",
       "evidenceLinkIds": [
         "l13-t06-ling-2-evidence"
@@ -2604,7 +2602,7 @@
       "targetId": "l13-t07",
       "kind": "example",
       "locale": "ms-MY",
-      "text": "bukan",
+      "text": "mengesahkan",
       "context": "Headword in the original lesson.",
       "evidenceLinkIds": [
         "l13-t07-ling-1-evidence"
@@ -2615,7 +2613,7 @@
       "targetId": "l13-t07",
       "kind": "usage-note",
       "locale": "en",
-      "text": "Proposed meaning: is not or no. Check register in the two transfer settings.",
+      "text": "Proposed meaning: confirm. Check register in the two transfer settings.",
       "context": "Original draft; usage requires independent review.",
       "evidenceLinkIds": [
         "l13-t07-ling-2-evidence"
@@ -2626,7 +2624,7 @@
       "targetId": "l13-t08",
       "kind": "example",
       "locale": "ms-MY",
-      "text": "sekali lagi",
+      "text": "menukar",
       "context": "Headword in the original lesson.",
       "evidenceLinkIds": [
         "l13-t08-ling-1-evidence"
@@ -2637,7 +2635,7 @@
       "targetId": "l13-t08",
       "kind": "usage-note",
       "locale": "en",
-      "text": "Proposed meaning: once more. Check register in the two transfer settings.",
+      "text": "Proposed meaning: change or exchange. Check register in the two transfer settings.",
       "context": "Original draft; usage requires independent review.",
       "evidenceLinkIds": [
         "l13-t08-ling-2-evidence"
@@ -2670,7 +2668,7 @@
       "targetId": "l14-t02",
       "kind": "example",
       "locale": "ms-MY",
-      "text": "mahal",
+      "text": "bil",
       "context": "Headword in the original lesson.",
       "evidenceLinkIds": [
         "l14-t02-ling-1-evidence"
@@ -2681,7 +2679,7 @@
       "targetId": "l14-t02",
       "kind": "usage-note",
       "locale": "en",
-      "text": "Proposed meaning: expensive. Check register in the two transfer settings.",
+      "text": "Proposed meaning: bill. Check register in the two transfer settings.",
       "context": "Original draft; usage requires independent review.",
       "evidenceLinkIds": [
         "l14-t02-ling-2-evidence"
@@ -2692,7 +2690,7 @@
       "targetId": "l14-t03",
       "kind": "example",
       "locale": "ms-MY",
-      "text": "murah",
+      "text": "bayar",
       "context": "Headword in the original lesson.",
       "evidenceLinkIds": [
         "l14-t03-ling-1-evidence"
@@ -2703,7 +2701,7 @@
       "targetId": "l14-t03",
       "kind": "usage-note",
       "locale": "en",
-      "text": "Proposed meaning: cheap. Check register in the two transfer settings.",
+      "text": "Proposed meaning: pay. Check register in the two transfer settings.",
       "context": "Original draft; usage requires independent review.",
       "evidenceLinkIds": [
         "l14-t03-ling-2-evidence"
@@ -2714,7 +2712,7 @@
       "targetId": "l14-t04",
       "kind": "example",
       "locale": "ms-MY",
-      "text": "kad kredit",
+      "text": "tunai",
       "context": "Headword in the original lesson.",
       "evidenceLinkIds": [
         "l14-t04-ling-1-evidence"
@@ -2725,7 +2723,7 @@
       "targetId": "l14-t04",
       "kind": "usage-note",
       "locale": "en",
-      "text": "Proposed meaning: credit card. Check register in the two transfer settings.",
+      "text": "Proposed meaning: cash. Check register in the two transfer settings.",
       "context": "Original draft; usage requires independent review.",
       "evidenceLinkIds": [
         "l14-t04-ling-2-evidence"
@@ -2736,7 +2734,7 @@
       "targetId": "l14-t05",
       "kind": "example",
       "locale": "ms-MY",
-      "text": "wang",
+      "text": "kad kredit",
       "context": "Headword in the original lesson.",
       "evidenceLinkIds": [
         "l14-t05-ling-1-evidence"
@@ -2747,7 +2745,7 @@
       "targetId": "l14-t05",
       "kind": "usage-note",
       "locale": "en",
-      "text": "Proposed meaning: money. Check register in the two transfer settings.",
+      "text": "Proposed meaning: credit card. Check register in the two transfer settings.",
       "context": "Original draft; usage requires independent review.",
       "evidenceLinkIds": [
         "l14-t05-ling-2-evidence"
@@ -2758,7 +2756,7 @@
       "targetId": "l14-t06",
       "kind": "example",
       "locale": "ms-MY",
-      "text": "dompet",
+      "text": "resit",
       "context": "Headword in the original lesson.",
       "evidenceLinkIds": [
         "l14-t06-ling-1-evidence"
@@ -2769,7 +2767,7 @@
       "targetId": "l14-t06",
       "kind": "usage-note",
       "locale": "en",
-      "text": "Proposed meaning: wallet. Check register in the two transfer settings.",
+      "text": "Proposed meaning: receipt. Check register in the two transfer settings.",
       "context": "Original draft; usage requires independent review.",
       "evidenceLinkIds": [
         "l14-t06-ling-2-evidence"
@@ -2780,7 +2778,7 @@
       "targetId": "l14-t07",
       "kind": "example",
       "locale": "ms-MY",
-      "text": "beli",
+      "text": "baki",
       "context": "Headword in the original lesson.",
       "evidenceLinkIds": [
         "l14-t07-ling-1-evidence"
@@ -2791,7 +2789,7 @@
       "targetId": "l14-t07",
       "kind": "usage-note",
       "locale": "en",
-      "text": "Proposed meaning: buy. Check register in the two transfer settings.",
+      "text": "Proposed meaning: change (money returned). Check register in the two transfer settings.",
       "context": "Original draft; usage requires independent review.",
       "evidenceLinkIds": [
         "l14-t07-ling-2-evidence"
@@ -2802,7 +2800,7 @@
       "targetId": "l14-t08",
       "kind": "example",
       "locale": "ms-MY",
-      "text": "duit",
+      "text": "jumlah",
       "context": "Headword in the original lesson.",
       "evidenceLinkIds": [
         "l14-t08-ling-1-evidence"
@@ -2813,7 +2811,7 @@
       "targetId": "l14-t08",
       "kind": "usage-note",
       "locale": "en",
-      "text": "Proposed meaning: money. Check register in the two transfer settings.",
+      "text": "Proposed meaning: total. Check register in the two transfer settings.",
       "context": "Original draft; usage requires independent review.",
       "evidenceLinkIds": [
         "l14-t08-ling-2-evidence"
@@ -5566,19 +5564,19 @@
           "id": "l12-step-1",
           "sequence": 1,
           "targetId": "l12-t01",
-          "prompt": "Choose the meaning of the expression.",
+          "prompt": "At lunch, say Hana likes fish. Compare suka and menyukai. Choose the meaning of menyukai.",
           "interaction": {
             "kind": "word-form-meaning",
             "forms": [
               {
                 "id": "l12-step-1-form",
-                "text": "suka"
+                "text": "menyukai"
               }
             ],
             "meanings": [
               {
                 "id": "l12-step-1-meaning-a",
-                "text": "like"
+                "text": "like a particular thing"
               },
               {
                 "id": "l12-step-1-meaning-b",
@@ -5595,7 +5593,7 @@
                 "meaningId": "l12-step-1-meaning-a"
               },
               "decision": "accept",
-              "rationale": "The proposed response expresses like; independent language review pending.",
+              "rationale": "The proposed response expresses like a particular thing; independent language review pending.",
               "feedbackRefId": "l12-step-1-feedback-accept"
             },
             {
@@ -5615,7 +5613,7 @@
               "id": "l12-step-1-hint-1",
               "level": 1,
               "locale": "ms-MY",
-              "text": "Perhatikan huruf pertama: S."
+              "text": "Perhatikan huruf pertama: M."
             },
             {
               "id": "l12-step-1-hint-2",
@@ -5641,13 +5639,13 @@
           "id": "l12-step-2",
           "sequence": 2,
           "targetId": "l12-t02",
-          "prompt": "Choose the meaning of the expression.",
+          "prompt": "At lunch, say you do not like spicy food. Compare suka and tidak menyukai. Choose the meaning of tidak menyukai.",
           "interaction": {
             "kind": "word-form-meaning",
             "forms": [
               {
                 "id": "l12-step-2-form",
-                "text": "tidak suka"
+                "text": "tidak menyukai"
               }
             ],
             "meanings": [
@@ -5807,7 +5805,7 @@
               },
               {
                 "id": "l12-step-4-meaning-b",
-                "text": "spicy"
+                "text": "salty"
               }
             ]
           },
@@ -5872,17 +5870,17 @@
             "forms": [
               {
                 "id": "l12-step-5-form",
-                "text": "pedas"
+                "text": "masin"
               }
             ],
             "meanings": [
               {
                 "id": "l12-step-5-meaning-b",
-                "text": "like a particular thing"
+                "text": "spicy"
               },
               {
                 "id": "l12-step-5-meaning-a",
-                "text": "spicy"
+                "text": "salty"
               }
             ]
           },
@@ -5895,7 +5893,7 @@
                 "meaningId": "l12-step-5-meaning-a"
               },
               "decision": "accept",
-              "rationale": "The proposed response expresses spicy; independent language review pending.",
+              "rationale": "The proposed response expresses salty; independent language review pending.",
               "feedbackRefId": "l12-step-5-feedback-accept"
             },
             {
@@ -5915,7 +5913,7 @@
               "id": "l12-step-5-hint-1",
               "level": 1,
               "locale": "ms-MY",
-              "text": "Perhatikan huruf pertama: P."
+              "text": "Perhatikan huruf pertama: M."
             },
             {
               "id": "l12-step-5-hint-2",
@@ -5941,23 +5939,23 @@
           "id": "l12-step-6",
           "sequence": 6,
           "targetId": "l12-t06",
-          "prompt": "At lunch, say a guest likes fish. Compare suka and menyukai. Choose the meaning of menyukai.",
+          "prompt": "Choose the meaning of the expression.",
           "interaction": {
             "kind": "word-form-meaning",
             "forms": [
               {
                 "id": "l12-step-6-form",
-                "text": "menyukai"
+                "text": "pedas"
               }
             ],
             "meanings": [
               {
                 "id": "l12-step-6-meaning-a",
-                "text": "like a particular thing"
+                "text": "spicy"
               },
               {
                 "id": "l12-step-6-meaning-b",
-                "text": "liked"
+                "text": "bland"
               }
             ]
           },
@@ -5970,7 +5968,7 @@
                 "meaningId": "l12-step-6-meaning-a"
               },
               "decision": "accept",
-              "rationale": "The proposed response expresses like a particular thing; independent language review pending.",
+              "rationale": "The proposed response expresses spicy; independent language review pending.",
               "feedbackRefId": "l12-step-6-feedback-accept"
             },
             {
@@ -5990,7 +5988,7 @@
               "id": "l12-step-6-hint-1",
               "level": 1,
               "locale": "ms-MY",
-              "text": "Perhatikan huruf pertama: M."
+              "text": "Perhatikan huruf pertama: P."
             },
             {
               "id": "l12-step-6-hint-2",
@@ -6016,13 +6014,13 @@
           "id": "l12-step-7",
           "sequence": 7,
           "targetId": "l12-t07",
-          "prompt": "At lunch, describe a dish that is liked by guests. Compare suka and disukai. Choose the meaning of disukai.",
+          "prompt": "Choose the meaning of the expression.",
           "interaction": {
             "kind": "word-form-meaning",
             "forms": [
               {
                 "id": "l12-step-7-form",
-                "text": "disukai"
+                "text": "tawar"
               }
             ],
             "meanings": [
@@ -6032,7 +6030,7 @@
               },
               {
                 "id": "l12-step-7-meaning-a",
-                "text": "liked"
+                "text": "bland"
               }
             ]
           },
@@ -6045,7 +6043,7 @@
                 "meaningId": "l12-step-7-meaning-a"
               },
               "decision": "accept",
-              "rationale": "The proposed response expresses liked; independent language review pending.",
+              "rationale": "The proposed response expresses bland; independent language review pending.",
               "feedbackRefId": "l12-step-7-feedback-accept"
             },
             {
@@ -6065,7 +6063,7 @@
               "id": "l12-step-7-hint-1",
               "level": 1,
               "locale": "ms-MY",
-              "text": "Perhatikan huruf pertama: D."
+              "text": "Perhatikan huruf pertama: T."
             },
             {
               "id": "l12-step-7-hint-2",
@@ -6103,7 +6101,7 @@
             "meanings": [
               {
                 "id": "l12-step-8-meaning-b",
-                "text": "like"
+                "text": "like a particular thing"
               },
               {
                 "id": "l12-step-8-meaning-a",
@@ -6580,17 +6578,17 @@
             "forms": [
               {
                 "id": "l13-step-6-form",
-                "text": "nombor pesanan"
+                "text": "menggantikan"
               }
             ],
             "meanings": [
               {
                 "id": "l13-step-6-meaning-b",
-                "text": "is not or no"
+                "text": "confirm"
               },
               {
                 "id": "l13-step-6-meaning-a",
-                "text": "order number"
+                "text": "replace"
               }
             ]
           },
@@ -6603,7 +6601,7 @@
                 "meaningId": "l13-step-6-meaning-a"
               },
               "decision": "accept",
-              "rationale": "The proposed response expresses order number; independent language review pending.",
+              "rationale": "The proposed response expresses replace; independent language review pending.",
               "feedbackRefId": "l13-step-6-feedback-accept"
             },
             {
@@ -6623,13 +6621,13 @@
               "id": "l13-step-6-hint-1",
               "level": 1,
               "locale": "ms-MY",
-              "text": "Perhatikan huruf pertama: N."
+              "text": "Perhatikan huruf pertama: M."
             },
             {
               "id": "l13-step-6-hint-2",
               "level": 2,
               "locale": "ms-MY",
-              "text": "Bentuk yang dicari mempunyai 2 perkataan."
+              "text": "Bentuk yang dicari mempunyai 1 perkataan."
             }
           ],
           "feedbackMessages": [
@@ -6655,17 +6653,17 @@
             "forms": [
               {
                 "id": "l13-step-7-form",
-                "text": "bukan"
+                "text": "mengesahkan"
               }
             ],
             "meanings": [
               {
                 "id": "l13-step-7-meaning-b",
-                "text": "once more"
+                "text": "change or exchange"
               },
               {
                 "id": "l13-step-7-meaning-a",
-                "text": "is not or no"
+                "text": "confirm"
               }
             ]
           },
@@ -6678,7 +6676,7 @@
                 "meaningId": "l13-step-7-meaning-a"
               },
               "decision": "accept",
-              "rationale": "The proposed response expresses is not or no; independent language review pending.",
+              "rationale": "The proposed response expresses confirm; independent language review pending.",
               "feedbackRefId": "l13-step-7-feedback-accept"
             },
             {
@@ -6698,7 +6696,7 @@
               "id": "l13-step-7-hint-1",
               "level": 1,
               "locale": "ms-MY",
-              "text": "Perhatikan huruf pertama: B."
+              "text": "Perhatikan huruf pertama: M."
             },
             {
               "id": "l13-step-7-hint-2",
@@ -6730,13 +6728,13 @@
             "forms": [
               {
                 "id": "l13-step-8-form",
-                "text": "sekali lagi"
+                "text": "menukar"
               }
             ],
             "meanings": [
               {
                 "id": "l13-step-8-meaning-a",
-                "text": "once more"
+                "text": "change or exchange"
               },
               {
                 "id": "l13-step-8-meaning-b",
@@ -6753,7 +6751,7 @@
                 "meaningId": "l13-step-8-meaning-a"
               },
               "decision": "accept",
-              "rationale": "The proposed response expresses once more; independent language review pending.",
+              "rationale": "The proposed response expresses change or exchange; independent language review pending.",
               "feedbackRefId": "l13-step-8-feedback-accept"
             },
             {
@@ -6773,13 +6771,13 @@
               "id": "l13-step-8-hint-1",
               "level": 1,
               "locale": "ms-MY",
-              "text": "Perhatikan huruf pertama: S."
+              "text": "Perhatikan huruf pertama: M."
             },
             {
               "id": "l13-step-8-hint-2",
               "level": 2,
               "locale": "ms-MY",
-              "text": "Bentuk yang dicari mempunyai 2 perkataan."
+              "text": "Bentuk yang dicari mempunyai 1 perkataan."
             }
           ],
           "feedbackMessages": [
@@ -6911,21 +6909,21 @@
           "id": "l14-step-2",
           "sequence": 2,
           "targetId": "l14-t02",
-          "prompt": "Arrange the parts to make a sentence about expensive.",
+          "prompt": "Arrange the parts to make a sentence about bill.",
           "interaction": {
             "kind": "sentence-ordering",
             "items": [
               {
                 "id": "l14-step-2-part-3",
-                "text": "mahal."
+                "text": "minta bil."
               },
               {
                 "id": "l14-step-2-part-1",
-                "text": "Hidangan"
+                "text": "Boleh"
               },
               {
                 "id": "l14-step-2-part-2",
-                "text": "ini"
+                "text": "saya"
               }
             ]
           },
@@ -6941,7 +6939,7 @@
                 ]
               },
               "decision": "accept",
-              "rationale": "The proposed response expresses expensive; independent language review pending.",
+              "rationale": "The proposed response expresses bill; independent language review pending.",
               "feedbackRefId": "l14-step-2-feedback-accept"
             },
             {
@@ -6964,7 +6962,7 @@
               "id": "l14-step-2-hint-1",
               "level": 1,
               "locale": "ms-MY",
-              "text": "Perhatikan huruf pertama: M."
+              "text": "Perhatikan huruf pertama: B."
             },
             {
               "id": "l14-step-2-hint-2",
@@ -6990,21 +6988,21 @@
           "id": "l14-step-3",
           "sequence": 3,
           "targetId": "l14-t03",
-          "prompt": "Arrange the parts to make a sentence about cheap.",
+          "prompt": "Arrange the parts to make a sentence about pay.",
           "interaction": {
             "kind": "sentence-ordering",
             "items": [
               {
                 "id": "l14-step-3-part-2",
-                "text": "ini"
+                "text": "mahu"
               },
               {
                 "id": "l14-step-3-part-3",
-                "text": "murah."
+                "text": "bayar sekarang."
               },
               {
                 "id": "l14-step-3-part-1",
-                "text": "Makanan"
+                "text": "Saya"
               }
             ]
           },
@@ -7020,7 +7018,7 @@
                 ]
               },
               "decision": "accept",
-              "rationale": "The proposed response expresses cheap; independent language review pending.",
+              "rationale": "The proposed response expresses pay; independent language review pending.",
               "feedbackRefId": "l14-step-3-feedback-accept"
             },
             {
@@ -7043,7 +7041,7 @@
               "id": "l14-step-3-hint-1",
               "level": 1,
               "locale": "ms-MY",
-              "text": "Perhatikan huruf pertama: M."
+              "text": "Perhatikan huruf pertama: B."
             },
             {
               "id": "l14-step-3-hint-2",
@@ -7069,21 +7067,21 @@
           "id": "l14-step-4",
           "sequence": 4,
           "targetId": "l14-t04",
-          "prompt": "Arrange the parts to make a sentence about credit card.",
+          "prompt": "Arrange the parts to make a sentence about cash.",
           "interaction": {
             "kind": "sentence-ordering",
             "items": [
               {
                 "id": "l14-step-4-part-3",
-                "text": "guna kad kredit."
+                "text": "wang tunai."
               },
               {
                 "id": "l14-step-4-part-1",
-                "text": "Saya"
+                "text": "Saya mahu"
               },
               {
                 "id": "l14-step-4-part-2",
-                "text": "mahu"
+                "text": "bayar dengan"
               }
             ]
           },
@@ -7099,7 +7097,7 @@
                 ]
               },
               "decision": "accept",
-              "rationale": "The proposed response expresses credit card; independent language review pending.",
+              "rationale": "The proposed response expresses cash; independent language review pending.",
               "feedbackRefId": "l14-step-4-feedback-accept"
             },
             {
@@ -7122,13 +7120,13 @@
               "id": "l14-step-4-hint-1",
               "level": 1,
               "locale": "ms-MY",
-              "text": "Perhatikan huruf pertama: K."
+              "text": "Perhatikan huruf pertama: T."
             },
             {
               "id": "l14-step-4-hint-2",
               "level": 2,
               "locale": "ms-MY",
-              "text": "Bentuk yang dicari mempunyai 2 perkataan."
+              "text": "Bentuk yang dicari mempunyai 1 perkataan."
             }
           ],
           "feedbackMessages": [
@@ -7148,21 +7146,21 @@
           "id": "l14-step-5",
           "sequence": 5,
           "targetId": "l14-t05",
-          "prompt": "Arrange the parts to make a sentence about money.",
+          "prompt": "Arrange the parts to make a sentence about credit card.",
           "interaction": {
             "kind": "sentence-ordering",
             "items": [
               {
                 "id": "l14-step-5-part-2",
-                "text": "di dalam"
+                "text": "mahu"
               },
               {
                 "id": "l14-step-5-part-3",
-                "text": "dompet saya."
+                "text": "guna kad kredit."
               },
               {
                 "id": "l14-step-5-part-1",
-                "text": "Ada wang"
+                "text": "Saya"
               }
             ]
           },
@@ -7178,7 +7176,7 @@
                 ]
               },
               "decision": "accept",
-              "rationale": "The proposed response expresses money; independent language review pending.",
+              "rationale": "The proposed response expresses credit card; independent language review pending.",
               "feedbackRefId": "l14-step-5-feedback-accept"
             },
             {
@@ -7201,13 +7199,13 @@
               "id": "l14-step-5-hint-1",
               "level": 1,
               "locale": "ms-MY",
-              "text": "Perhatikan huruf pertama: W."
+              "text": "Perhatikan huruf pertama: K."
             },
             {
               "id": "l14-step-5-hint-2",
               "level": 2,
               "locale": "ms-MY",
-              "text": "Bentuk yang dicari mempunyai 1 perkataan."
+              "text": "Bentuk yang dicari mempunyai 2 perkataan."
             }
           ],
           "feedbackMessages": [
@@ -7227,21 +7225,21 @@
           "id": "l14-step-6",
           "sequence": 6,
           "targetId": "l14-t06",
-          "prompt": "Arrange the parts to make a sentence about wallet.",
+          "prompt": "Arrange the parts to make a sentence about receipt.",
           "interaction": {
             "kind": "sentence-ordering",
             "items": [
               {
                 "id": "l14-step-6-part-3",
-                "text": "dalam beg."
+                "text": "minta resit."
               },
               {
                 "id": "l14-step-6-part-1",
-                "text": "Dompet saya"
+                "text": "Boleh"
               },
               {
                 "id": "l14-step-6-part-2",
-                "text": "ada di"
+                "text": "saya"
               }
             ]
           },
@@ -7257,7 +7255,7 @@
                 ]
               },
               "decision": "accept",
-              "rationale": "The proposed response expresses wallet; independent language review pending.",
+              "rationale": "The proposed response expresses receipt; independent language review pending.",
               "feedbackRefId": "l14-step-6-feedback-accept"
             },
             {
@@ -7280,7 +7278,7 @@
               "id": "l14-step-6-hint-1",
               "level": 1,
               "locale": "ms-MY",
-              "text": "Perhatikan huruf pertama: D."
+              "text": "Perhatikan huruf pertama: R."
             },
             {
               "id": "l14-step-6-hint-2",
@@ -7306,17 +7304,17 @@
           "id": "l14-step-7",
           "sequence": 7,
           "targetId": "l14-t07",
-          "prompt": "Arrange the parts to make a sentence about buy.",
+          "prompt": "Arrange the parts to make a sentence about change (money returned).",
           "interaction": {
             "kind": "sentence-ordering",
             "items": [
               {
                 "id": "l14-step-7-part-2",
-                "text": "mahu"
+                "text": "sudah"
               },
               {
                 "id": "l14-step-7-part-3",
-                "text": "beli nasi."
+                "text": "terima baki."
               },
               {
                 "id": "l14-step-7-part-1",
@@ -7336,7 +7334,7 @@
                 ]
               },
               "decision": "accept",
-              "rationale": "The proposed response expresses buy; independent language review pending.",
+              "rationale": "The proposed response expresses change (money returned); independent language review pending.",
               "feedbackRefId": "l14-step-7-feedback-accept"
             },
             {
@@ -7385,21 +7383,21 @@
           "id": "l14-step-8",
           "sequence": 8,
           "targetId": "l14-t08",
-          "prompt": "Arrange the parts to make a sentence about money.",
+          "prompt": "Arrange the parts to make a sentence about total.",
           "interaction": {
             "kind": "sentence-ordering",
             "items": [
               {
                 "id": "l14-step-8-part-3",
-                "text": "sudah sedia."
+                "text": "semuanya."
               },
               {
                 "id": "l14-step-8-part-1",
-                "text": "Duit"
+                "text": "Berapakah"
               },
               {
                 "id": "l14-step-8-part-2",
-                "text": "saya"
+                "text": "jumlah"
               }
             ]
           },
@@ -7415,7 +7413,7 @@
                 ]
               },
               "decision": "accept",
-              "rationale": "The proposed response expresses money; independent language review pending.",
+              "rationale": "The proposed response expresses total; independent language review pending.",
               "feedbackRefId": "l14-step-8-feedback-accept"
             },
             {
@@ -7438,7 +7436,7 @@
               "id": "l14-step-8-hint-1",
               "level": 1,
               "locale": "ms-MY",
-              "text": "Perhatikan huruf pertama: D."
+              "text": "Perhatikan huruf pertama: J."
             },
             {
               "id": "l14-step-8-hint-2",
@@ -7516,7 +7514,7 @@
       "id": "l12-spark",
       "editionId": "l12",
       "title": "Pilihan makan tengah hari",
-      "body": "Pada waktu makan tengah hari, Hana duduk bersama rakan-rakannya di kantin. Mereka melihat pilihan makanan di papan menu. Ada nasi dengan ikan, sup sayur dan beberapa kuih di kaunter. Hana suka nasi tetapi tidak suka makanan yang terlalu pedas. Dia bertanya kepada pekerja sama ada kuah itu pedas. Pekerja menerangkan bahawa kuah boleh diletakkan berasingan. Rakan Hana lebih suka sup sayur daripada nasi. Seorang lagi memilih kuih yang manis untuk dikongsi selepas makan. Mereka membawa dulang ke meja kosong dan menerangkan pilihan masing-masing. Hana berkata bahawa ikan ialah hidangan yang paling disukainya hari itu. Rakannya pula menyukai sup kerana rasanya ringan. Mereka membincangkan makanan yang biasa disediakan di rumah tanpa mengatakan bahawa semua orang perlu memilih perkara yang sama. Apabila seorang rakan datang lewat, Hana menunjukkan menu dan bertanya makanan yang disukainya. Rakan itu memilih nasi dengan sayur dan meminta sedikit kuah. Selepas makan, mereka mengumpulkan pinggan dan membersihkan meja. Hana mencatat pilihan untuk pertemuan minggu depan supaya kumpulan boleh memilih tempat yang mempunyai beberapa jenis makanan. Seorang lagi rakan bertanya sama ada mereka boleh memilih tempat yang mempunyai makanan kurang pedas. Hana bersetuju dan menambah cadangan itu pada catatannya sebelum mereka kembali ke kelas masing-masing.",
+      "body": "Pada waktu makan tengah hari, Hana duduk bersama rakan-rakannya di kantin. Mereka melihat pilihan makanan di papan menu. Ada nasi dengan ikan, sup sayur dan beberapa kuih di kaunter. Hana menyukai nasi tetapi tidak suka makanan yang terlalu pedas. Dia bertanya kepada pekerja sama ada kuah itu pedas. Pekerja menerangkan bahawa kuah boleh diletakkan berasingan. Rakan Hana lebih suka sup sayur daripada nasi. Seorang lagi memilih kuih yang manis untuk dikongsi selepas makan. Sup itu agak masin, manakala mi yang baru sampai terasa tawar. Mereka membawa dulang ke meja kosong dan menerangkan pilihan masing-masing. Hana berkata bahawa ikan ialah hidangan yang paling disukainya hari itu. Rakannya pula menyukai sup kerana rasanya ringan. Mereka membincangkan makanan yang biasa disediakan di rumah tanpa mengatakan bahawa semua orang perlu memilih perkara yang sama. Apabila seorang rakan datang lewat, Hana menunjukkan menu dan bertanya makanan yang disukainya. Rakan itu memilih nasi dengan sayur dan meminta sedikit kuah. Selepas makan, mereka mengumpulkan pinggan dan membersihkan meja. Hana mencatat pilihan untuk pertemuan minggu depan supaya kumpulan boleh memilih tempat yang mempunyai beberapa jenis makanan. Seorang lagi rakan bertanya sama ada mereka boleh memilih tempat yang mempunyai makanan kurang pedas. Hana bersetuju dan menambah cadangan itu pada catatannya sebelum mereka kembali ke kelas masing-masing.",
       "highlightRefIds": [
         "l12-highlight-1"
       ],
@@ -7528,7 +7526,7 @@
       "id": "l13-spark",
       "editionId": "l13",
       "title": "Semak nombor pesanan",
-      "body": "Pada waktu sibuk, Amir membantu di kaunter sebuah kafe. Dia menyusun slip pesanan mengikut nombor supaya pekerja boleh mencari setiap pesanan dengan cepat. Seorang pelanggan datang untuk mengambil minuman dan bertanya yang mana satu miliknya. Amir meminta nombor pada slip pelanggan itu. Pelanggan membaca nombor tersebut tetapi suara mesin kopi terlalu kuat. Amir meminta nombor itu disebut sekali lagi. Dia kemudian membandingkannya dengan nombor pada dua slip di hadapannya. Salah satu slip bukan milik pelanggan itu. Amir menunjukkan slip yang betul dan menyemak barang yang sudah disediakan. Ada dua minuman dan satu hidangan nasi dalam pesanan tersebut. Pelanggan bertanya berapa barang yang masih belum sampai. Amir melihat nombor pada bekas dan bertanya kepada pekerja di dapur. Pekerja menjelaskan bahawa nasi sedang disediakan. Amir memberitahu pelanggan supaya menunggu di tepi kaunter. Apabila nasi tiba, mereka menyemak semua barang bersama-sama. Amir meletakkan slip yang selesai di dalam bekas berasingan. Sebelum pelanggan beredar, Amir memastikan kedua-dua minuman dan nasi telah diterima. Dia kembali menyusun nombor pesanan lain yang masih menunggu. Seorang pekerja baharu datang untuk membantu. Amir menunjukkan tempat slip disimpan dan menerangkan cara memadankan nombor dengan barang. Mereka menyemak dua pesanan berikutnya bersama-sama sebelum pelanggan lain tiba.",
+      "body": "Pada waktu sibuk, Amir membantu di kaunter sebuah kafe. Dia menyusun slip pesanan mengikut nombor supaya pekerja boleh mencari setiap pesanan dengan cepat. Seorang pelanggan datang untuk mengambil minuman dan bertanya yang mana satu miliknya. Amir meminta nombor pada slip pelanggan itu. Pelanggan membaca nombor tersebut tetapi suara mesin kopi terlalu kuat. Amir meminta nombor itu disebut sekali lagi. Dia kemudian membandingkannya dengan nombor pada dua slip di hadapannya. Salah satu slip bukan milik pelanggan itu. Pelanggan mengesahkan nombor itu dan meminta untuk menukar minumannya. Amir menunjukkan slip yang betul dan menyemak barang yang sudah disediakan. Ada dua minuman dan satu hidangan nasi dalam pesanan tersebut. Pelanggan bertanya berapa barang yang masih belum sampai. Amir melihat nombor pada bekas dan bertanya kepada pekerja di dapur. Pekerja menjelaskan bahawa nasi sedang disediakan. Amir memberitahu pelanggan supaya menunggu di tepi kaunter. Apabila nasi tiba, mereka menyemak semua barang bersama-sama. Slip baharu itu akan menggantikan slip lama. Amir meletakkan slip yang selesai di dalam bekas berasingan. Sebelum pelanggan beredar, Amir memastikan kedua-dua minuman dan nasi telah diterima. Dia kembali menyusun nombor pesanan lain yang masih menunggu. Seorang pekerja baharu datang untuk membantu. Amir menunjukkan tempat slip disimpan dan menerangkan cara memadankan nombor dengan barang. Mereka menyemak dua pesanan berikutnya bersama-sama sebelum pelanggan lain tiba.",
       "highlightRefIds": [
         "l13-highlight-1"
       ],
@@ -7540,7 +7538,7 @@
       "id": "l14-spark",
       "editionId": "l14",
       "title": "Di kaunter bayaran",
-      "body": "Pada petang Jumaat, Ravi menemani kakaknya membayar makanan di sebuah restoran. Mereka membawa bil ke kaunter selepas semua orang selesai makan. Kakaknya menyemak harga setiap hidangan dan bertanya tentang satu minuman yang tidak dipesan. Pekerja menyemak catatan dan membetulkan bil itu. Ravi melihat bahawa harga nasi lebih murah daripada harga hidangan ikan. Dia menyimpan wang di dalam dompet sementara kakaknya bertanya sama ada kad kredit boleh digunakan. Pekerja menerangkan pilihan bayaran yang tersedia. Kakaknya memilih untuk menggunakan kad kredit dan menunggu sehingga bayaran disahkan. Pekerja menyerahkan resit yang menunjukkan jumlah akhir. Ravi meminta kakaknya menyimpan resit supaya mereka boleh menyemaknya kemudian. Mereka berjalan ke pasar kecil di sebelah restoran untuk membeli buah. Di sana, Ravi bertanya harga buah sebelum memilih beberapa biji. Penjual memberitahu harga dan Ravi mengeluarkan duit daripada dompetnya. Dia mengira wang bersama penjual dan menerima baki. Kakaknya membantu memasukkan buah ke dalam beg. Sebelum pulang, mereka menyemak bahawa kad, dompet dan resit sudah disimpan dengan selamat. Ravi mencatat perbelanjaan makanan dan buah supaya mudah membandingkan kos apabila mereka merancang makan bersama lagi. Di rumah, Ravi melihat semula catatannya dan membandingkan harga buah dengan harga di pasar minggu lalu. Dia mendapati beberapa buah lebih murah kali ini lalu menandakan perbezaan itu dalam buku kecilnya.",
+      "body": "Pada petang Jumaat, Ravi menemani kakaknya membayar makanan di sebuah restoran. Mereka membawa bil ke kaunter selepas semua orang selesai makan. Kakaknya menyemak harga setiap hidangan dan bertanya tentang satu minuman yang tidak dipesan. Pekerja menyemak catatan dan membetulkan bil itu. Ravi melihat bahawa harga nasi lebih murah daripada harga hidangan ikan. Dia menyimpan wang di dalam dompet sementara kakaknya bertanya sama ada kad kredit boleh digunakan. Pekerja menerangkan pilihan bayaran yang tersedia. Kakaknya memilih untuk menggunakan kad kredit dan menunggu sehingga bayaran disahkan. Pekerja menyerahkan resit yang menunjukkan jumlah akhir. Ravi meminta kakaknya menyimpan resit supaya mereka boleh menyemaknya kemudian. Mereka berjalan ke pasar kecil di sebelah restoran untuk membeli buah. Di sana, Ravi bertanya harga buah sebelum memilih beberapa biji. Penjual memberitahu harga dan Ravi mengeluarkan wang tunai daripada dompetnya. Dia mengira wang bersama penjual dan menerima baki. Kakaknya membantu memasukkan buah ke dalam beg. Sebelum pulang, mereka menyemak bahawa kad, dompet dan resit sudah disimpan dengan selamat. Ravi mencatat perbelanjaan makanan dan buah supaya mudah membandingkan kos apabila mereka merancang makan bersama lagi. Di rumah, Ravi melihat semula catatannya dan membandingkan harga buah dengan harga di pasar minggu lalu. Dia mendapati beberapa buah lebih murah kali ini lalu menandakan perbezaan itu dalam buku kecilnya.",
       "highlightRefIds": [
         "l14-highlight-1"
       ],
@@ -7592,8 +7590,8 @@
       "targetId": "l12-t01",
       "locale": "ms-MY",
       "startOffset": 188,
-      "endOffset": 192,
-      "bodyChecksum": "c8476983e57be196ea230c210d44bdf8d5c8883054785e0854bd34ba0ad3356b"
+      "endOffset": 196,
+      "bodyChecksum": "544bf56aca1b4934d5e11c86401a56af3c3bee4847572f33f502f95f0e0e7d42"
     },
     {
       "id": "l13-highlight-1",
@@ -7602,7 +7600,7 @@
       "locale": "ms-MY",
       "startOffset": 218,
       "endOffset": 227,
-      "bodyChecksum": "aaed4b5f1683d9ba1a8814db91d1977830e99f04536131126b12e41d52aa13e0"
+      "bodyChecksum": "0ff3c33e1199a47afb85464b07b1ff6c0b689ab544d4858cb13aa1e83d37f4ad"
     },
     {
       "id": "l14-highlight-1",
@@ -7611,7 +7609,7 @@
       "locale": "ms-MY",
       "startOffset": 163,
       "endOffset": 168,
-      "bodyChecksum": "4926d65feefad47cdfeadedceabe397b08f87c44ef61f8dbfd5c321f4bd492cd"
+      "bodyChecksum": "942fb0349805f642d3b2962263fa851dced8c6dc4b11f46d0b82239f5dcce651"
     }
   ],
   "reviewPrompts": [
@@ -8067,29 +8065,29 @@
       "id": "l12-transfer-1",
       "targetId": "l12-t01",
       "introducedByEditionId": "l12",
-      "transferContext": "At lunch, say you like rice.",
-      "answerModel": "Saya suka nasi."
+      "transferContext": "At lunch, say Hana likes fish.",
+      "answerModel": "Hana menyukai ikan."
     },
     {
       "id": "l12-transfer-2",
       "targetId": "l12-t01",
       "introducedByEditionId": "l12",
-      "transferContext": "At dinner, tell a friend you like fish.",
-      "answerModel": "Saya suka ikan."
+      "transferContext": "At dinner, say your friend likes vegetables.",
+      "answerModel": "Kawan saya menyukai sayur."
     },
     {
       "id": "l12-transfer-3",
       "targetId": "l12-t02",
       "introducedByEditionId": "l12",
       "transferContext": "At lunch, say you do not like spicy food.",
-      "answerModel": "Saya tidak suka makanan pedas."
+      "answerModel": "Saya tidak menyukai makanan pedas."
     },
     {
       "id": "l12-transfer-4",
       "targetId": "l12-t02",
       "introducedByEditionId": "l12",
       "transferContext": "At dinner, tell a friend you do not like milk.",
-      "answerModel": "Saya tidak suka susu."
+      "answerModel": "Saya tidak menyukai susu."
     },
     {
       "id": "l12-transfer-5",
@@ -8123,43 +8121,43 @@
       "id": "l12-transfer-9",
       "targetId": "l12-t05",
       "introducedByEditionId": "l12",
-      "transferContext": "At lunch, describe the spicy curry.",
-      "answerModel": "Kari ini pedas."
+      "transferContext": "At lunch, say the soup is salty.",
+      "answerModel": "Sup ini masin."
     },
     {
       "id": "l12-transfer-10",
       "targetId": "l12-t05",
       "introducedByEditionId": "l12",
-      "transferContext": "At dinner, ask if the food is spicy.",
-      "answerModel": "Adakah makanan ini pedas?"
+      "transferContext": "At dinner, describe the salty fish.",
+      "answerModel": "Ikan itu masin."
     },
     {
       "id": "l12-transfer-11",
       "targetId": "l12-t06",
       "introducedByEditionId": "l12",
-      "transferContext": "At lunch, say a guest likes fish.",
-      "answerModel": "Dia menyukai ikan."
+      "transferContext": "At lunch, describe the spicy curry.",
+      "answerModel": "Kari ini pedas."
     },
     {
       "id": "l12-transfer-12",
       "targetId": "l12-t06",
       "introducedByEditionId": "l12",
-      "transferContext": "At dinner, say your friend likes vegetables.",
-      "answerModel": "Kawan saya menyukai sayur."
+      "transferContext": "At dinner, ask if the food is spicy.",
+      "answerModel": "Adakah makanan ini pedas?"
     },
     {
       "id": "l12-transfer-13",
       "targetId": "l12-t07",
       "introducedByEditionId": "l12",
-      "transferContext": "At lunch, describe a dish that is liked by guests.",
-      "answerModel": "Ikan disukai oleh tetamu."
+      "transferContext": "At lunch, say the soup tastes bland.",
+      "answerModel": "Sup ini tawar."
     },
     {
       "id": "l12-transfer-14",
       "targetId": "l12-t07",
       "introducedByEditionId": "l12",
-      "transferContext": "At dinner, identify food liked by children.",
-      "answerModel": "Nasi disukai oleh kanak-kanak."
+      "transferContext": "At dinner, describe the bland noodles.",
+      "answerModel": "Mi itu tawar."
     },
     {
       "id": "l12-transfer-15",
@@ -8249,43 +8247,43 @@
       "id": "l13-transfer-11",
       "targetId": "l13-t06",
       "introducedByEditionId": "l13",
-      "transferContext": "At a cafe, ask for the order number.",
-      "answerModel": "Apakah nombor pesanan awak?"
+      "transferContext": "At a cafe, say the new order replaces the old one.",
+      "answerModel": "Pesanan baharu menggantikan pesanan lama."
     },
     {
       "id": "l13-transfer-12",
       "targetId": "l13-t06",
       "introducedByEditionId": "l13",
-      "transferContext": "At a delivery desk, read out the order number.",
-      "answerModel": "Nombor pesanan saya ada di slip ini."
+      "transferContext": "At a delivery desk, say the new slip replaces the old slip.",
+      "answerModel": "Slip ini menggantikan slip lama."
     },
     {
       "id": "l13-transfer-13",
       "targetId": "l13-t07",
       "introducedByEditionId": "l13",
-      "transferContext": "At a cafe, correct an order that is not yours.",
-      "answerModel": "Bukan pesanan saya."
+      "transferContext": "At a cafe, say the worker confirms the order.",
+      "answerModel": "Pekerja mengesahkan pesanan itu."
     },
     {
       "id": "l13-transfer-14",
       "targetId": "l13-t07",
       "introducedByEditionId": "l13",
-      "transferContext": "At a delivery desk, say a slip is not the right one.",
-      "answerModel": "Ini bukan slip saya."
+      "transferContext": "At a delivery desk, say the customer confirms the number.",
+      "answerModel": "Pelanggan mengesahkan nombor itu."
     },
     {
       "id": "l13-transfer-15",
       "targetId": "l13-t08",
       "introducedByEditionId": "l13",
-      "transferContext": "At a cafe, ask someone to say the number once more.",
-      "answerModel": "Sebut nombor itu sekali lagi."
+      "transferContext": "At a cafe, say you want to change the drink.",
+      "answerModel": "Saya mahu menukar minuman itu."
     },
     {
       "id": "l13-transfer-16",
       "targetId": "l13-t08",
       "introducedByEditionId": "l13",
-      "transferContext": "At a delivery desk, check the number once more.",
-      "answerModel": "Saya semak nombor itu sekali lagi."
+      "transferContext": "At a delivery desk, say you want to exchange the slip.",
+      "answerModel": "Saya mahu menukar slip ini."
     },
     {
       "id": "l14-transfer-1",
@@ -8305,99 +8303,99 @@
       "id": "l14-transfer-3",
       "targetId": "l14-t02",
       "introducedByEditionId": "l14",
-      "transferContext": "At a register, say a dish is expensive.",
-      "answerModel": "Hidangan ini mahal."
+      "transferContext": "At a restaurant, ask for the bill.",
+      "answerModel": "Boleh saya minta bil?"
     },
     {
       "id": "l14-transfer-4",
       "targetId": "l14-t02",
       "introducedByEditionId": "l14",
-      "transferContext": "At a market checkout, say the fruit is expensive.",
-      "answerModel": "Buah itu mahal."
+      "transferContext": "At a cafe, ask to see the bill.",
+      "answerModel": "Boleh saya lihat bil itu?"
     },
     {
       "id": "l14-transfer-5",
       "targetId": "l14-t03",
       "introducedByEditionId": "l14",
-      "transferContext": "At a register, say the meal is cheap.",
-      "answerModel": "Makanan ini murah."
+      "transferContext": "At a restaurant, say you want to pay.",
+      "answerModel": "Saya mahu bayar sekarang."
     },
     {
       "id": "l14-transfer-6",
       "targetId": "l14-t03",
       "introducedByEditionId": "l14",
-      "transferContext": "At a market checkout, say the vegetables are cheap.",
-      "answerModel": "Sayur itu murah."
+      "transferContext": "At a market, ask where to pay.",
+      "answerModel": "Di mana saya boleh bayar?"
     },
     {
       "id": "l14-transfer-7",
       "targetId": "l14-t04",
       "introducedByEditionId": "l14",
-      "transferContext": "At a register, say you want to use a credit card.",
-      "answerModel": "Saya mahu guna kad kredit."
+      "transferContext": "At a register, say you want to pay in cash.",
+      "answerModel": "Saya mahu bayar dengan wang tunai."
     },
     {
       "id": "l14-transfer-8",
       "targetId": "l14-t04",
       "introducedByEditionId": "l14",
-      "transferContext": "At a market checkout, ask whether a credit card is accepted.",
-      "answerModel": "Boleh guna kad kredit?"
+      "transferContext": "At a market, ask if you can pay in cash.",
+      "answerModel": "Boleh saya bayar secara tunai?"
     },
     {
       "id": "l14-transfer-9",
       "targetId": "l14-t05",
       "introducedByEditionId": "l14",
-      "transferContext": "At a register, say you have money in your wallet.",
-      "answerModel": "Ada wang di dalam dompet saya."
+      "transferContext": "At a register, say you want to use a credit card.",
+      "answerModel": "Saya mahu guna kad kredit."
     },
     {
       "id": "l14-transfer-10",
       "targetId": "l14-t05",
       "introducedByEditionId": "l14",
-      "transferContext": "At a market checkout, ask where the money is.",
-      "answerModel": "Di mana wang itu?"
+      "transferContext": "At a market checkout, ask whether a credit card is accepted.",
+      "answerModel": "Boleh guna kad kredit?"
     },
     {
       "id": "l14-transfer-11",
       "targetId": "l14-t06",
       "introducedByEditionId": "l14",
-      "transferContext": "At a register, say your wallet is in your bag.",
-      "answerModel": "Dompet saya ada di dalam beg."
+      "transferContext": "At a register, ask for a receipt.",
+      "answerModel": "Boleh saya minta resit?"
     },
     {
       "id": "l14-transfer-12",
       "targetId": "l14-t06",
       "introducedByEditionId": "l14",
-      "transferContext": "At a market checkout, ask a friend for their wallet.",
-      "answerModel": "Di mana dompet awak?"
+      "transferContext": "At a market, say you have kept the receipt.",
+      "answerModel": "Saya sudah simpan resit itu."
     },
     {
       "id": "l14-transfer-13",
       "targetId": "l14-t07",
       "introducedByEditionId": "l14",
-      "transferContext": "At a register, say what you want to buy.",
-      "answerModel": "Saya mahu beli nasi."
+      "transferContext": "At a register, say you have received your change.",
+      "answerModel": "Saya sudah terima baki."
     },
     {
       "id": "l14-transfer-14",
       "targetId": "l14-t07",
       "introducedByEditionId": "l14",
-      "transferContext": "At a market checkout, say you want to buy fruit.",
-      "answerModel": "Saya mahu beli buah."
+      "transferContext": "At a market, ask about the change the seller owes you.",
+      "answerModel": "Berapakah baki saya?"
     },
     {
       "id": "l14-transfer-15",
       "targetId": "l14-t08",
       "introducedByEditionId": "l14",
-      "transferContext": "At a register, say you have the money ready.",
-      "answerModel": "Duit saya sudah sedia."
+      "transferContext": "At a register, ask for the total.",
+      "answerModel": "Berapakah jumlah semuanya?"
     },
     {
       "id": "l14-transfer-16",
       "targetId": "l14-t08",
       "introducedByEditionId": "l14",
-      "transferContext": "At a market checkout, ask if a friend has the money.",
-      "answerModel": "Awak ada duit?"
+      "transferContext": "At a market checkout, say the total is ten ringgit.",
+      "answerModel": "Jumlahnya sepuluh ringgit."
     }
   ],
   "sources": [
@@ -8427,6 +8425,132 @@
       "usageMode": "General grammar account for original form contrasts; article text only.",
       "rightsRecordIds": [
         "rights-nomoto"
+      ]
+    },
+    {
+      "id": "source-hamdan",
+      "title": "‘Menawan Hati Melayu’: Perspektif Pengarang Syair Tuan Hampris Terhadap Kolonial",
+      "creatorAttribution": "Rahimah Hamdan",
+      "publisher": "International Journal of Creative Industries",
+      "canonicalUrl": "https://gaexcellence.com/ijcrei/article/download/121/101/349",
+      "publishedAt": null,
+      "accessDate": "2026-12-18",
+      "attributionText": "Rahimah Hamdan, ‘Menawan Hati Melayu’: Perspektif Pengarang Syair Tuan Hampris Terhadap Kolonial, DOI 10.35631/IJCREI.25001, CC BY 4.0",
+      "usageMode": "Lexical lookup only; original contexts and narrower senses require review.",
+      "rightsRecordIds": [
+        "rights-hamdan"
+      ]
+    },
+    {
+      "id": "source-asad",
+      "title": "Abstraksi Objek Konkrit dalam Peribahasa Melayu: Analisis Semantik Inkuisitif",
+      "creatorAttribution": "Asad Mohamed and Nor Hashimah Jalaluddin",
+      "publisher": "Jurnal Bahasa",
+      "canonicalUrl": "https://ptsldigital.ukm.edu.my/bitstream/123456789/576835/1/ukmvital_115741%2BSource01%2BSource010.PDF",
+      "publishedAt": null,
+      "accessDate": "2026-12-18",
+      "attributionText": "Asad Mohamed and Nor Hashimah Jalaluddin, Abstraksi Objek Konkrit dalam Peribahasa Melayu: Analisis Semantik Inkuisitif, DOI 10.37052/jb18(2)no1, CC BY 4.0",
+      "usageMode": "Lexical lookup only; original contexts and narrower senses require review.",
+      "rightsRecordIds": [
+        "rights-asad"
+      ]
+    },
+    {
+      "id": "source-ramli",
+      "title": "Kajian Awal Pembangunan Produk Inovasi Makanan Kuetiau Okara",
+      "creatorAttribution": "Rahiza Shima Ramli, Nur Nafisa Shafie @ Mohd Alias and Ainul Husna Abdul Halim",
+      "publisher": "APS Proceedings Volume 8",
+      "canonicalUrl": "https://magiex.my/wp-content/uploads/2023/11/APSVol8.pdf",
+      "publishedAt": null,
+      "accessDate": "2026-12-18",
+      "attributionText": "Rahiza Shima Ramli, Nur Nafisa Shafie @ Mohd Alias and Ainul Husna Abdul Halim, Kajian Awal Pembangunan Produk Inovasi Makanan Kuetiau Okara, DOI 10.5281/zenodo.10079421, CC BY 4.0",
+      "usageMode": "Lexical lookup only; original contexts and narrower senses require review.",
+      "rightsRecordIds": [
+        "rights-ramli"
+      ]
+    },
+    {
+      "id": "source-aziz",
+      "title": "Tinjauan Keperluan Peralatan Pelajar Untuk Persediaan Pembelajaran Atas Talian Di Kolej Komuniti Gerik",
+      "creatorAttribution": "N. A. Aziz, S. Borhan and N. H. M. Hussin",
+      "publisher": "Journal of Modern Education",
+      "canonicalUrl": "https://gaexcellence.com/ijmoe/article/download/1744/1411/5333",
+      "publishedAt": null,
+      "accessDate": "2026-12-18",
+      "attributionText": "N. A. Aziz, S. Borhan and N. H. M. Hussin, Tinjauan Keperluan Peralatan Pelajar Untuk Persediaan Pembelajaran Atas Talian Di Kolej Komuniti Gerik, DOI 10.35631/IJMOE.38005, CC BY 4.0",
+      "usageMode": "Lexical lookup only; original contexts and narrower senses require review.",
+      "rightsRecordIds": [
+        "rights-aziz"
+      ]
+    },
+    {
+      "id": "source-ambon",
+      "title": "Kompetensi Kepimpinan Sekolah: Penilaian Dan Perspektif Guru",
+      "creatorAttribution": "J. Ambon, B. S. Alias and A. N. Mansor",
+      "publisher": "International Journal of Education, Psychology and Counseling",
+      "canonicalUrl": "https://gaexcellence.com/ijepc/article/download/4267/3928/15328",
+      "publishedAt": null,
+      "accessDate": "2026-12-18",
+      "attributionText": "J. Ambon, B. S. Alias and A. N. Mansor, Kompetensi Kepimpinan Sekolah: Penilaian Dan Perspektif Guru, DOI 10.35631/IJEPC.955050, CC BY 4.0",
+      "usageMode": "Lexical lookup only; original contexts and narrower senses require review.",
+      "rightsRecordIds": [
+        "rights-ambon"
+      ]
+    },
+    {
+      "id": "source-nasri",
+      "title": "Pemakaian Keterangan Pendapat Sebagai Kaedah Pembuktian Dalam Jenayah Sihir Di Mahkamah Syariah",
+      "creatorAttribution": "Mohd Sabree Nasri, Ruzman Md Noor, Mohamad Afandi Md Ismail, Mohamad Azhan Yahya and Abdul Karim Ibrhim",
+      "publisher": "International Journal of Law, Government and Communication",
+      "canonicalUrl": "https://gaexcellence.com/ijlgc/article/download/4438/4067/15768",
+      "publishedAt": null,
+      "accessDate": "2026-12-18",
+      "attributionText": "Mohd Sabree Nasri, Ruzman Md Noor, Mohamad Afandi Md Ismail, Mohamad Azhan Yahya and Abdul Karim Ibrhim, Pemakaian Keterangan Pendapat Sebagai Kaedah Pembuktian Dalam Jenayah Sihir Di Mahkamah Syariah, DOI 10.35631/IJLGC.938003, CC BY 4.0",
+      "usageMode": "Lexical lookup only; original contexts and narrower senses require review.",
+      "rightsRecordIds": [
+        "rights-nasri"
+      ]
+    },
+    {
+      "id": "source-rashid",
+      "title": "E-Dagang: Kontrak Dan Transaksi",
+      "creatorAttribution": "Nurul Izzati Md Rashid and Farihana Abdul Razak",
+      "publisher": "International Journal of Law, Government and Communication",
+      "canonicalUrl": "https://gaexcellence.com/index.php/ijlgc/article/download/2292/1959/7525",
+      "publishedAt": null,
+      "accessDate": "2026-12-18",
+      "attributionText": "Nurul Izzati Md Rashid and Farihana Abdul Razak, E-Dagang: Kontrak Dan Transaksi, DOI 10.35631/IJLGC.831007, CC BY 4.0",
+      "usageMode": "Lexical lookup only; original contexts and narrower senses require review.",
+      "rightsRecordIds": [
+        "rights-rashid"
+      ]
+    },
+    {
+      "id": "source-saufi",
+      "title": "Literasi Dan Daya Tahan Kewangan Dalam Kalangan Pelajar IPT: Implikasi Terhadap Kesejahteraan Dan Pembangunan Manusia",
+      "creatorAttribution": "Suraini Saufi, Wan Nadiah Wan Mohd Nasir, Hallieyana Sha’ari and Mujiburrahman Muhammad Saleh",
+      "publisher": "International Journal of Humanities, Philosophy and Language",
+      "canonicalUrl": "https://gaexcellence.com/ijhpl/article/download/5147/4778/17851",
+      "publishedAt": null,
+      "accessDate": "2026-12-18",
+      "attributionText": "Suraini Saufi, Wan Nadiah Wan Mohd Nasir, Hallieyana Sha’ari and Mujiburrahman Muhammad Saleh, Literasi Dan Daya Tahan Kewangan Dalam Kalangan Pelajar IPT: Implikasi Terhadap Kesejahteraan Dan Pembangunan Manusia, DOI 10.35631/IJHPL.829007, CC BY 4.0",
+      "usageMode": "Lexical lookup only; original contexts and narrower senses require review.",
+      "rightsRecordIds": [
+        "rights-saufi"
+      ]
+    },
+    {
+      "id": "source-nabtalian",
+      "title": "Pendidikan Dan Jaringan Sosial Kanak-kanak Tiada Kewarganegaraan Di Sekolah Kebangsaan Pulau Mabul, Semporna Sabah",
+      "creatorAttribution": "Norsaherah Nabtalian and Badariah Saibeh",
+      "publisher": "International Journal of Education, Psychology and Counselling",
+      "canonicalUrl": "https://gaexcellence.com/ijepc/article/download/3586/3253/12701",
+      "publishedAt": null,
+      "accessDate": "2026-12-18",
+      "attributionText": "Norsaherah Nabtalian and Badariah Saibeh, Pendidikan Dan Jaringan Sosial Kanak-kanak Tiada Kewarganegaraan Di Sekolah Kebangsaan Pulau Mabul, Semporna Sabah, DOI 10.35631/IJEPC.748030, CC BY 4.0",
+      "usageMode": "Lexical lookup only; original contexts and narrower senses require review.",
+      "rightsRecordIds": [
+        "rights-nabtalian"
       ]
     }
   ],
@@ -9252,49 +9376,65 @@
       "id": "l12-t01-evidence",
       "subjectType": "target",
       "subjectId": "l12-t01",
-      "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 1848",
-      "claim": "Lookup for suka; proposed gloss: like (Corpus occurrence supports the lexical candidate; contextual sense requires independent review; matched component: suka; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-hamdan",
+      "locator": "p. 1 abstract; p. 9 discussion",
+      "claim": "Lookup for menyukai; proposed gloss: like a particular thing (Article usage supports the cited lexical component; original context and any inflection or narrower sense require review; matched component: menyukai; source sense status contextual-inference; semantic fit, register and naturalness require review.)"
+    },
+    {
+      "id": "l12-t01-grammar",
+      "subjectType": "target",
+      "subjectId": "l12-t01",
+      "sourceId": "source-nomoto",
+      "locator": "p. 45, introduction",
+      "claim": "General grammar context for menyukai (General voice prefix account; exact suffix and negative construction are contextual inferences; matched component: menyukai; source sense status grammar-lookup; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l12-t01-ling-1-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l12-t01-ling-1",
-      "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 1848",
-      "claim": "Lexical lookup for suka (Corpus occurrence supports the lexical candidate; contextual sense requires independent review; matched component: suka; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-hamdan",
+      "locator": "p. 1 abstract; p. 9 discussion",
+      "claim": "Lexical lookup for menyukai (Article usage supports the cited lexical component; original context and any inflection or narrower sense require review; matched component: menyukai; source sense status contextual-inference; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l12-t01-ling-2-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l12-t01-ling-2",
-      "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 1848",
-      "claim": "Lexical lookup for suka (Corpus occurrence supports the lexical candidate; contextual sense requires independent review; matched component: suka; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-hamdan",
+      "locator": "p. 1 abstract; p. 9 discussion",
+      "claim": "Lexical lookup for menyukai (Article usage supports the cited lexical component; original context and any inflection or narrower sense require review; matched component: menyukai; source sense status contextual-inference; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l12-t02-evidence",
       "subjectType": "target",
       "subjectId": "l12-t02",
-      "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 1849",
-      "claim": "Lookup for tidak suka; proposed gloss: do not like (Corpus occurrence supports the lexical candidate; contextual sense requires independent review; matched component: tidak suka; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-hamdan",
+      "locator": "p. 1 abstract; p. 9 discussion",
+      "claim": "Lookup for tidak menyukai; proposed gloss: do not like (The article attests menyukai. The negative phrase is an original composition with tidak; its context requires review.; matched component: menyukai; source sense status contextual-inference; semantic fit, register and naturalness require review.)"
+    },
+    {
+      "id": "l12-t02-grammar",
+      "subjectType": "target",
+      "subjectId": "l12-t02",
+      "sourceId": "source-nomoto",
+      "locator": "p. 45, introduction",
+      "claim": "General grammar context for tidak menyukai (General voice prefix account; exact suffix and negative construction are contextual inferences; matched component: tidak menyukai; source sense status grammar-lookup; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l12-t02-ling-1-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l12-t02-ling-1",
-      "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 1849",
-      "claim": "Lexical lookup for tidak suka (Corpus occurrence supports the lexical candidate; contextual sense requires independent review; matched component: tidak suka; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-hamdan",
+      "locator": "p. 1 abstract; p. 9 discussion",
+      "claim": "Lexical lookup for tidak menyukai (The article attests menyukai. The negative phrase is an original composition with tidak; its context requires review.; matched component: menyukai; source sense status contextual-inference; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l12-t02-ling-2-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l12-t02-ling-2",
-      "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 1849",
-      "claim": "Lexical lookup for tidak suka (Corpus occurrence supports the lexical candidate; contextual sense requires independent review; matched component: tidak suka; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-hamdan",
+      "locator": "p. 1 abstract; p. 9 discussion",
+      "claim": "Lexical lookup for tidak menyukai (The article attests menyukai. The negative phrase is an original composition with tidak; its context requires review.; matched component: menyukai; source sense status contextual-inference; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l12-t03-evidence",
@@ -9348,89 +9488,73 @@
       "id": "l12-t05-evidence",
       "subjectType": "target",
       "subjectId": "l12-t05",
-      "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 3215",
-      "claim": "Lookup for pedas; proposed gloss: spicy (Corpus occurrence supports the lexical candidate; contextual sense requires independent review; matched component: pedas; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-asad",
+      "locator": "p. 211, discussion of salted foods",
+      "claim": "Lookup for masin; proposed gloss: salty (Article usage supports the cited lexical component; original context and any inflection or narrower sense require review; matched component: masin; source sense status contextual-inference; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l12-t05-ling-1-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l12-t05-ling-1",
-      "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 3215",
-      "claim": "Lexical lookup for pedas (Corpus occurrence supports the lexical candidate; contextual sense requires independent review; matched component: pedas; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-asad",
+      "locator": "p. 211, discussion of salted foods",
+      "claim": "Lexical lookup for masin (Article usage supports the cited lexical component; original context and any inflection or narrower sense require review; matched component: masin; source sense status contextual-inference; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l12-t05-ling-2-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l12-t05-ling-2",
-      "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 3215",
-      "claim": "Lexical lookup for pedas (Corpus occurrence supports the lexical candidate; contextual sense requires independent review; matched component: pedas; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-asad",
+      "locator": "p. 211, discussion of salted foods",
+      "claim": "Lexical lookup for masin (Article usage supports the cited lexical component; original context and any inflection or narrower sense require review; matched component: masin; source sense status contextual-inference; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l12-t06-evidence",
       "subjectType": "target",
       "subjectId": "l12-t06",
       "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 3378",
-      "claim": "Lookup for menyukai; proposed gloss: like a particular thing (The corpus attests disukai in a related meaning. The active/passive forms and the suffix analysis are proposed teaching inferences; Nomoto describes the general voice prefixes.; matched component: disukai; source sense status constructed; semantic fit, register and naturalness require review.)"
-    },
-    {
-      "id": "l12-t06-grammar",
-      "subjectType": "target",
-      "subjectId": "l12-t06",
-      "sourceId": "source-nomoto",
-      "locator": "p. 45, introduction",
-      "claim": "General grammar context for menyukai (General active and passive voice prefix account; exact forms are contextual inferences; matched component: menyukai; source sense status grammar-lookup; semantic fit, register and naturalness require review.)"
+      "locator": "TALPCo Malay sentence 3215",
+      "claim": "Lookup for pedas; proposed gloss: spicy (Corpus occurrence supports the lexical candidate; contextual sense requires independent review; matched component: pedas; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l12-t06-ling-1-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l12-t06-ling-1",
       "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 3378",
-      "claim": "Lexical lookup for menyukai (The corpus attests disukai in a related meaning. The active/passive forms and the suffix analysis are proposed teaching inferences; Nomoto describes the general voice prefixes.; matched component: disukai; source sense status constructed; semantic fit, register and naturalness require review.)"
+      "locator": "TALPCo Malay sentence 3215",
+      "claim": "Lexical lookup for pedas (Corpus occurrence supports the lexical candidate; contextual sense requires independent review; matched component: pedas; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l12-t06-ling-2-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l12-t06-ling-2",
       "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 3378",
-      "claim": "Lexical lookup for menyukai (The corpus attests disukai in a related meaning. The active/passive forms and the suffix analysis are proposed teaching inferences; Nomoto describes the general voice prefixes.; matched component: disukai; source sense status constructed; semantic fit, register and naturalness require review.)"
+      "locator": "TALPCo Malay sentence 3215",
+      "claim": "Lexical lookup for pedas (Corpus occurrence supports the lexical candidate; contextual sense requires independent review; matched component: pedas; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l12-t07-evidence",
       "subjectType": "target",
       "subjectId": "l12-t07",
-      "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 3378",
-      "claim": "Lookup for disukai; proposed gloss: liked (The corpus attests disukai in a related meaning. The active/passive forms and the suffix analysis are proposed teaching inferences; Nomoto describes the general voice prefixes.; matched component: disukai; source sense status candidate; semantic fit, register and naturalness require review.)"
-    },
-    {
-      "id": "l12-t07-grammar",
-      "subjectType": "target",
-      "subjectId": "l12-t07",
-      "sourceId": "source-nomoto",
-      "locator": "p. 45, introduction",
-      "claim": "General grammar context for disukai (General active and passive voice prefix account; exact forms are contextual inferences; matched component: disukai; source sense status grammar-lookup; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-ramli",
+      "locator": "p. 122 abstract and p. 124 table 1",
+      "claim": "Lookup for tawar; proposed gloss: bland (Article usage supports the cited lexical component; original context and any inflection or narrower sense require review; matched component: tawar; source sense status contextual-inference; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l12-t07-ling-1-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l12-t07-ling-1",
-      "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 3378",
-      "claim": "Lexical lookup for disukai (The corpus attests disukai in a related meaning. The active/passive forms and the suffix analysis are proposed teaching inferences; Nomoto describes the general voice prefixes.; matched component: disukai; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-ramli",
+      "locator": "p. 122 abstract and p. 124 table 1",
+      "claim": "Lexical lookup for tawar (Article usage supports the cited lexical component; original context and any inflection or narrower sense require review; matched component: tawar; source sense status contextual-inference; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l12-t07-ling-2-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l12-t07-ling-2",
-      "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 3378",
-      "claim": "Lexical lookup for disukai (The corpus attests disukai in a related meaning. The active/passive forms and the suffix analysis are proposed teaching inferences; Nomoto describes the general voice prefixes.; matched component: disukai; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-ramli",
+      "locator": "p. 122 abstract and p. 124 table 1",
+      "claim": "Lexical lookup for tawar (Article usage supports the cited lexical component; original context and any inflection or narrower sense require review; matched component: tawar; source sense status contextual-inference; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l12-t08-evidence",
@@ -9460,9 +9584,9 @@
       "id": "l12-spark-evidence",
       "subjectType": "spark",
       "subjectId": "l12-spark",
-      "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 1848",
-      "claim": "Lexical background for the highlighted expression only; story is original fiction (Corpus occurrence supports the lexical candidate; contextual sense requires independent review; matched component: suka; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-hamdan",
+      "locator": "p. 1 abstract; p. 9 discussion",
+      "claim": "Lexical background for the highlighted expression only; story is original fiction (Article usage supports the cited lexical component; original context and any inflection or narrower sense require review; matched component: menyukai; source sense status contextual-inference; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l13-t01-evidence",
@@ -9604,89 +9728,73 @@
       "id": "l13-t06-evidence",
       "subjectType": "target",
       "subjectId": "l13-t06",
-      "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 2007",
-      "claim": "Lookup for nombor pesanan; proposed gloss: order number (Corpus attests nombor and pesan separately. The derived noun pesanan and full order-number phrase are original inferences.; matched component: nombor; source sense status constructed; semantic fit, register and naturalness require review.)"
-    },
-    {
-      "id": "l13-t06-component-1",
-      "subjectType": "target",
-      "subjectId": "l13-t06",
-      "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 3093",
-      "claim": "Component lookup for pesan in nombor pesanan (Attested component only; original composition requires review; matched component: pesan; source sense status component-only; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-aziz",
+      "locator": "p. 49 abstract",
+      "claim": "Lookup for menggantikan; proposed gloss: replace (Article usage supports the cited lexical component; original context and any inflection or narrower sense require review; matched component: menggantikan; source sense status contextual-inference; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l13-t06-ling-1-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l13-t06-ling-1",
-      "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 2007",
-      "claim": "Lexical lookup for nombor pesanan (Corpus attests nombor and pesan separately. The derived noun pesanan and full order-number phrase are original inferences.; matched component: nombor; source sense status constructed; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-aziz",
+      "locator": "p. 49 abstract",
+      "claim": "Lexical lookup for menggantikan (Article usage supports the cited lexical component; original context and any inflection or narrower sense require review; matched component: menggantikan; source sense status contextual-inference; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l13-t06-ling-2-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l13-t06-ling-2",
-      "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 2007",
-      "claim": "Lexical lookup for nombor pesanan (Corpus attests nombor and pesan separately. The derived noun pesanan and full order-number phrase are original inferences.; matched component: nombor; source sense status constructed; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-aziz",
+      "locator": "p. 49 abstract",
+      "claim": "Lexical lookup for menggantikan (Article usage supports the cited lexical component; original context and any inflection or narrower sense require review; matched component: menggantikan; source sense status contextual-inference; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l13-t07-evidence",
       "subjectType": "target",
       "subjectId": "l13-t07",
-      "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 3784",
-      "claim": "Lookup for bukan; proposed gloss: is not or no (Corpus occurrence supports the lexical candidate; contextual sense requires independent review; matched component: bukan; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-ambon",
+      "locator": "p. 735 abstract conclusion",
+      "claim": "Lookup for mengesahkan; proposed gloss: confirm (Article usage supports the cited lexical component; original context and any inflection or narrower sense require review; matched component: mengesahkan; source sense status contextual-inference; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l13-t07-ling-1-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l13-t07-ling-1",
-      "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 3784",
-      "claim": "Lexical lookup for bukan (Corpus occurrence supports the lexical candidate; contextual sense requires independent review; matched component: bukan; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-ambon",
+      "locator": "p. 735 abstract conclusion",
+      "claim": "Lexical lookup for mengesahkan (Article usage supports the cited lexical component; original context and any inflection or narrower sense require review; matched component: mengesahkan; source sense status contextual-inference; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l13-t07-ling-2-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l13-t07-ling-2",
-      "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 3784",
-      "claim": "Lexical lookup for bukan (Corpus occurrence supports the lexical candidate; contextual sense requires independent review; matched component: bukan; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-ambon",
+      "locator": "p. 735 abstract conclusion",
+      "claim": "Lexical lookup for mengesahkan (Article usage supports the cited lexical component; original context and any inflection or narrower sense require review; matched component: mengesahkan; source sense status contextual-inference; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l13-t08-evidence",
       "subjectType": "target",
       "subjectId": "l13-t08",
-      "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 1679",
-      "claim": "Lookup for sekali lagi; proposed gloss: once more (Corpus attests sekali and lagi separately. Their combination for another repetition is an original inference.; matched component: lagi; source sense status constructed; semantic fit, register and naturalness require review.)"
-    },
-    {
-      "id": "l13-t08-component-1",
-      "subjectType": "target",
-      "subjectId": "l13-t08",
-      "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 3863",
-      "claim": "Component lookup for sekali in sekali lagi (Attested component only; original composition requires review; matched component: sekali; source sense status component-only; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-nasri",
+      "locator": "p. 24 introduction",
+      "claim": "Lookup for menukar; proposed gloss: change or exchange (Article usage supports the cited lexical component; original context and any inflection or narrower sense require review; matched component: menukar; source sense status contextual-inference; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l13-t08-ling-1-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l13-t08-ling-1",
-      "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 1679",
-      "claim": "Lexical lookup for sekali lagi (Corpus attests sekali and lagi separately. Their combination for another repetition is an original inference.; matched component: lagi; source sense status constructed; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-nasri",
+      "locator": "p. 24 introduction",
+      "claim": "Lexical lookup for menukar (Article usage supports the cited lexical component; original context and any inflection or narrower sense require review; matched component: menukar; source sense status contextual-inference; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l13-t08-ling-2-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l13-t08-ling-2",
-      "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 1679",
-      "claim": "Lexical lookup for sekali lagi (Corpus attests sekali and lagi separately. Their combination for another repetition is an original inference.; matched component: lagi; source sense status constructed; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-nasri",
+      "locator": "p. 24 introduction",
+      "claim": "Lexical lookup for menukar (Article usage supports the cited lexical component; original context and any inflection or narrower sense require review; matched component: menukar; source sense status contextual-inference; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l13-spark-evidence",
@@ -9724,169 +9832,169 @@
       "id": "l14-t02-evidence",
       "subjectType": "target",
       "subjectId": "l14-t02",
-      "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 1418",
-      "claim": "Lookup for mahal; proposed gloss: expensive (Corpus occurrence supports the lexical candidate; contextual sense requires independent review; matched component: mahal; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-rashid",
+      "locator": "p. 91 discussion of payments",
+      "claim": "Lookup for bil; proposed gloss: bill (Article usage supports the cited lexical component; original context and any inflection or narrower sense require review; matched component: bil utiliti; source sense status contextual-inference; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l14-t02-ling-1-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l14-t02-ling-1",
-      "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 1418",
-      "claim": "Lexical lookup for mahal (Corpus occurrence supports the lexical candidate; contextual sense requires independent review; matched component: mahal; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-rashid",
+      "locator": "p. 91 discussion of payments",
+      "claim": "Lexical lookup for bil (Article usage supports the cited lexical component; original context and any inflection or narrower sense require review; matched component: bil utiliti; source sense status contextual-inference; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l14-t02-ling-2-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l14-t02-ling-2",
-      "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 1418",
-      "claim": "Lexical lookup for mahal (Corpus occurrence supports the lexical candidate; contextual sense requires independent review; matched component: mahal; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-rashid",
+      "locator": "p. 91 discussion of payments",
+      "claim": "Lexical lookup for bil (Article usage supports the cited lexical component; original context and any inflection or narrower sense require review; matched component: bil utiliti; source sense status contextual-inference; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l14-t03-evidence",
       "subjectType": "target",
       "subjectId": "l14-t03",
-      "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 2047",
-      "claim": "Lookup for murah; proposed gloss: cheap (Corpus occurrence supports the lexical candidate; contextual sense requires independent review; matched component: murah; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-rashid",
+      "locator": "p. 91 discussion of payments",
+      "claim": "Lookup for bayar; proposed gloss: pay (Article usage supports the cited lexical component; original context and any inflection or narrower sense require review; matched component: membayar; source sense status contextual-inference; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l14-t03-ling-1-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l14-t03-ling-1",
-      "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 2047",
-      "claim": "Lexical lookup for murah (Corpus occurrence supports the lexical candidate; contextual sense requires independent review; matched component: murah; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-rashid",
+      "locator": "p. 91 discussion of payments",
+      "claim": "Lexical lookup for bayar (Article usage supports the cited lexical component; original context and any inflection or narrower sense require review; matched component: membayar; source sense status contextual-inference; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l14-t03-ling-2-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l14-t03-ling-2",
-      "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 2047",
-      "claim": "Lexical lookup for murah (Corpus occurrence supports the lexical candidate; contextual sense requires independent review; matched component: murah; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-rashid",
+      "locator": "p. 91 discussion of payments",
+      "claim": "Lexical lookup for bayar (Article usage supports the cited lexical component; original context and any inflection or narrower sense require review; matched component: membayar; source sense status contextual-inference; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l14-t04-evidence",
       "subjectType": "target",
       "subjectId": "l14-t04",
-      "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 3098",
-      "claim": "Lookup for kad kredit; proposed gloss: credit card (Corpus occurrence supports the lexical candidate; contextual sense requires independent review; matched component: kad kredit; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-rashid",
+      "locator": "p. 91 discussion of payments",
+      "claim": "Lookup for tunai; proposed gloss: cash (Article usage supports the cited lexical component; original context and any inflection or narrower sense require review; matched component: bayaran tunai; source sense status contextual-inference; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l14-t04-ling-1-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l14-t04-ling-1",
-      "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 3098",
-      "claim": "Lexical lookup for kad kredit (Corpus occurrence supports the lexical candidate; contextual sense requires independent review; matched component: kad kredit; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-rashid",
+      "locator": "p. 91 discussion of payments",
+      "claim": "Lexical lookup for tunai (Article usage supports the cited lexical component; original context and any inflection or narrower sense require review; matched component: bayaran tunai; source sense status contextual-inference; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l14-t04-ling-2-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l14-t04-ling-2",
-      "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 3098",
-      "claim": "Lexical lookup for kad kredit (Corpus occurrence supports the lexical candidate; contextual sense requires independent review; matched component: kad kredit; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-rashid",
+      "locator": "p. 91 discussion of payments",
+      "claim": "Lexical lookup for tunai (Article usage supports the cited lexical component; original context and any inflection or narrower sense require review; matched component: bayaran tunai; source sense status contextual-inference; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l14-t05-evidence",
       "subjectType": "target",
       "subjectId": "l14-t05",
       "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 1233",
-      "claim": "Lookup for wang; proposed gloss: money (Corpus occurrence supports the lexical candidate; contextual sense requires independent review; matched component: wang; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "locator": "TALPCo Malay sentence 3098",
+      "claim": "Lookup for kad kredit; proposed gloss: credit card (Corpus occurrence supports the lexical candidate; contextual sense requires independent review; matched component: kad kredit; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l14-t05-ling-1-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l14-t05-ling-1",
       "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 1233",
-      "claim": "Lexical lookup for wang (Corpus occurrence supports the lexical candidate; contextual sense requires independent review; matched component: wang; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "locator": "TALPCo Malay sentence 3098",
+      "claim": "Lexical lookup for kad kredit (Corpus occurrence supports the lexical candidate; contextual sense requires independent review; matched component: kad kredit; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l14-t05-ling-2-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l14-t05-ling-2",
       "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 1233",
-      "claim": "Lexical lookup for wang (Corpus occurrence supports the lexical candidate; contextual sense requires independent review; matched component: wang; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "locator": "TALPCo Malay sentence 3098",
+      "claim": "Lexical lookup for kad kredit (Corpus occurrence supports the lexical candidate; contextual sense requires independent review; matched component: kad kredit; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l14-t06-evidence",
       "subjectType": "target",
       "subjectId": "l14-t06",
-      "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 2828",
-      "claim": "Lookup for dompet; proposed gloss: wallet (Corpus occurrence supports the lexical candidate; contextual sense requires independent review; matched component: dompet; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-nabtalian",
+      "locator": "p. 404 discussion of payment",
+      "claim": "Lookup for resit; proposed gloss: receipt (Article usage supports the cited lexical component; original context and any inflection or narrower sense require review; matched component: resit pembayaran; source sense status contextual-inference; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l14-t06-ling-1-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l14-t06-ling-1",
-      "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 2828",
-      "claim": "Lexical lookup for dompet (Corpus occurrence supports the lexical candidate; contextual sense requires independent review; matched component: dompet; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-nabtalian",
+      "locator": "p. 404 discussion of payment",
+      "claim": "Lexical lookup for resit (Article usage supports the cited lexical component; original context and any inflection or narrower sense require review; matched component: resit pembayaran; source sense status contextual-inference; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l14-t06-ling-2-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l14-t06-ling-2",
-      "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 2828",
-      "claim": "Lexical lookup for dompet (Corpus occurrence supports the lexical candidate; contextual sense requires independent review; matched component: dompet; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-nabtalian",
+      "locator": "p. 404 discussion of payment",
+      "claim": "Lexical lookup for resit (Article usage supports the cited lexical component; original context and any inflection or narrower sense require review; matched component: resit pembayaran; source sense status contextual-inference; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l14-t07-evidence",
       "subjectType": "target",
       "subjectId": "l14-t07",
-      "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 1286",
-      "claim": "Lookup for beli; proposed gloss: buy (Corpus occurrence supports the lexical candidate; contextual sense requires independent review; matched component: beli; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-saufi",
+      "locator": "p. 87 financial literacy discussion",
+      "claim": "Lookup for baki; proposed gloss: change (money returned) (Article usage supports the cited lexical component; original context and any inflection or narrower sense require review; matched component: baki kad kredit; source sense status contextual-inference; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l14-t07-ling-1-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l14-t07-ling-1",
-      "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 1286",
-      "claim": "Lexical lookup for beli (Corpus occurrence supports the lexical candidate; contextual sense requires independent review; matched component: beli; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-saufi",
+      "locator": "p. 87 financial literacy discussion",
+      "claim": "Lexical lookup for baki (Article usage supports the cited lexical component; original context and any inflection or narrower sense require review; matched component: baki kad kredit; source sense status contextual-inference; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l14-t07-ling-2-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l14-t07-ling-2",
-      "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 1286",
-      "claim": "Lexical lookup for beli (Corpus occurrence supports the lexical candidate; contextual sense requires independent review; matched component: beli; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-saufi",
+      "locator": "p. 87 financial literacy discussion",
+      "claim": "Lexical lookup for baki (Article usage supports the cited lexical component; original context and any inflection or narrower sense require review; matched component: baki kad kredit; source sense status contextual-inference; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l14-t08-evidence",
       "subjectType": "target",
       "subjectId": "l14-t08",
-      "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 2828",
-      "claim": "Lookup for duit; proposed gloss: money (Corpus occurrence supports the lexical candidate; contextual sense requires independent review; matched component: duit; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-saufi",
+      "locator": "p. 87 financial literacy discussion",
+      "claim": "Lookup for jumlah; proposed gloss: total (Article usage supports the cited lexical component; original context and any inflection or narrower sense require review; matched component: jumlah bayaran; source sense status contextual-inference; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l14-t08-ling-1-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l14-t08-ling-1",
-      "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 2828",
-      "claim": "Lexical lookup for duit (Corpus occurrence supports the lexical candidate; contextual sense requires independent review; matched component: duit; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-saufi",
+      "locator": "p. 87 financial literacy discussion",
+      "claim": "Lexical lookup for jumlah (Article usage supports the cited lexical component; original context and any inflection or narrower sense require review; matched component: jumlah bayaran; source sense status contextual-inference; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l14-t08-ling-2-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l14-t08-ling-2",
-      "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 2828",
-      "claim": "Lexical lookup for duit (Corpus occurrence supports the lexical candidate; contextual sense requires independent review; matched component: duit; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-saufi",
+      "locator": "p. 87 financial literacy discussion",
+      "claim": "Lexical lookup for jumlah (Article usage supports the cited lexical component; original context and any inflection or narrower sense require review; matched component: jumlah bayaran; source sense status contextual-inference; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l14-spark-evidence",
@@ -9919,6 +10027,105 @@
         "learner-projection"
       ],
       "status": "eligible"
+    },
+    {
+      "id": "rights-hamdan",
+      "subjectType": "sourceRecord",
+      "subjectId": "source-hamdan",
+      "licenseOrConsent": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Rahimah Hamdan, ‘Menawan Hati Melayu’: Perspektif Pengarang Syair Tuan Hampris Terhadap Kolonial, DOI 10.35631/IJCREI.25001, CC BY 4.0",
+      "permittedUses": [
+        "learner-projection"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "rights-asad",
+      "subjectType": "sourceRecord",
+      "subjectId": "source-asad",
+      "licenseOrConsent": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Asad Mohamed and Nor Hashimah Jalaluddin, Abstraksi Objek Konkrit dalam Peribahasa Melayu: Analisis Semantik Inkuisitif, DOI 10.37052/jb18(2)no1, CC BY 4.0",
+      "permittedUses": [
+        "learner-projection"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "rights-ramli",
+      "subjectType": "sourceRecord",
+      "subjectId": "source-ramli",
+      "licenseOrConsent": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Rahiza Shima Ramli, Nur Nafisa Shafie @ Mohd Alias and Ainul Husna Abdul Halim, Kajian Awal Pembangunan Produk Inovasi Makanan Kuetiau Okara, DOI 10.5281/zenodo.10079421, CC BY 4.0",
+      "permittedUses": [
+        "learner-projection"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "rights-aziz",
+      "subjectType": "sourceRecord",
+      "subjectId": "source-aziz",
+      "licenseOrConsent": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "N. A. Aziz, S. Borhan and N. H. M. Hussin, Tinjauan Keperluan Peralatan Pelajar Untuk Persediaan Pembelajaran Atas Talian Di Kolej Komuniti Gerik, DOI 10.35631/IJMOE.38005, CC BY 4.0",
+      "permittedUses": [
+        "learner-projection"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "rights-ambon",
+      "subjectType": "sourceRecord",
+      "subjectId": "source-ambon",
+      "licenseOrConsent": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "J. Ambon, B. S. Alias and A. N. Mansor, Kompetensi Kepimpinan Sekolah: Penilaian Dan Perspektif Guru, DOI 10.35631/IJEPC.955050, CC BY 4.0",
+      "permittedUses": [
+        "learner-projection"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "rights-nasri",
+      "subjectType": "sourceRecord",
+      "subjectId": "source-nasri",
+      "licenseOrConsent": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Mohd Sabree Nasri, Ruzman Md Noor, Mohamad Afandi Md Ismail, Mohamad Azhan Yahya and Abdul Karim Ibrhim, Pemakaian Keterangan Pendapat Sebagai Kaedah Pembuktian Dalam Jenayah Sihir Di Mahkamah Syariah, DOI 10.35631/IJLGC.938003, CC BY 4.0",
+      "permittedUses": [
+        "learner-projection"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "rights-rashid",
+      "subjectType": "sourceRecord",
+      "subjectId": "source-rashid",
+      "licenseOrConsent": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Nurul Izzati Md Rashid and Farihana Abdul Razak, E-Dagang: Kontrak Dan Transaksi, DOI 10.35631/IJLGC.831007, CC BY 4.0",
+      "permittedUses": [
+        "learner-projection"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "rights-saufi",
+      "subjectType": "sourceRecord",
+      "subjectId": "source-saufi",
+      "licenseOrConsent": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Suraini Saufi, Wan Nadiah Wan Mohd Nasir, Hallieyana Sha’ari and Mujiburrahman Muhammad Saleh, Literasi Dan Daya Tahan Kewangan Dalam Kalangan Pelajar IPT: Implikasi Terhadap Kesejahteraan Dan Pembangunan Manusia, DOI 10.35631/IJHPL.829007, CC BY 4.0",
+      "permittedUses": [
+        "learner-projection"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "rights-nabtalian",
+      "subjectType": "sourceRecord",
+      "subjectId": "source-nabtalian",
+      "licenseOrConsent": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Norsaherah Nabtalian and Badariah Saibeh, Pendidikan Dan Jaringan Sosial Kanak-kanak Tiada Kewarganegaraan Di Sekolah Kebangsaan Pulau Mabul, Semporna Sabah, DOI 10.35631/IJEPC.748030, CC BY 4.0",
+      "permittedUses": [
+        "learner-projection"
+      ],
+      "status": "eligible"
     }
   ],
   "editorialReviews": [],
@@ -9929,7 +10136,7 @@
       "entityType": "pack",
       "entityId": "content-02a-draft",
       "entityVersion": "1.3.0",
-      "checksum": "49db5fc7ea7202cb5a46e42069f75fee1a0ad0ac0cc43ba962e6d5c9008b8e46",
+      "checksum": "2b7d3d1439e6adc5cc75019e69bc21718a4c47575761ced77995ee234f267dab",
       "status": "immutable"
     },
     {
@@ -9974,7 +10181,7 @@
       "entityType": "puzzle",
       "entityId": "l12-puzzle",
       "entityVersion": "1.3.0",
-      "checksum": "9b09a9e8f4dd7187441581dfb6563cc6b355a3ea07060f19156cd79225b001d3",
+      "checksum": "64d71a8f0f7cbbf07d2d74de6fca1d74122e5cf9c69d28a8cf2668b12715ff4c",
       "status": "immutable"
     },
     {
@@ -9983,7 +10190,7 @@
       "entityType": "puzzle",
       "entityId": "l13-puzzle",
       "entityVersion": "1.3.0",
-      "checksum": "8b151d969d7ca993c4d952eff05030e06d30ce464d6fcb433d39b336525948fd",
+      "checksum": "0e5e90c0d9cf61c895a215cf757cb81d13abfcc3977af214406ff38b4d7547a8",
       "status": "immutable"
     },
     {
@@ -9992,7 +10199,7 @@
       "entityType": "puzzle",
       "entityId": "l14-puzzle",
       "entityVersion": "1.3.0",
-      "checksum": "6fd378b5af2e5c069ea88041f7793b54521290330c947907dd46488532543d3a",
+      "checksum": "a62a88829d252f9fb64c7c61ac04bcdd34412627aa1ec211133db5d63dc4ec3e",
       "status": "immutable"
     }
   ]

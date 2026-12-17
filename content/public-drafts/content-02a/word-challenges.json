@@ -5,18 +5,18 @@
       "schemaVersion": "1.3.0",
       "packId": "content-02a-draft",
       "packVersion": "1.3.0",
-      "checksum": "49db5fc7ea7202cb5a46e42069f75fee1a0ad0ac0cc43ba962e6d5c9008b8e46"
+      "checksum": "2b7d3d1439e6adc5cc75019e69bc21718a4c47575761ced77995ee234f267dab"
     },
     "editionId": "l12",
     "puzzleId": "l12-puzzle",
     "targets": [
       {
-        "form": "suka",
+        "form": "menyukai",
         "stepId": "l12-step-1",
         "targetId": "l12-t01"
       },
       {
-        "form": "tidak suka",
+        "form": "tidak menyukai",
         "stepId": "l12-step-2",
         "targetId": "l12-t02"
       },
@@ -31,17 +31,17 @@
         "targetId": "l12-t04"
       },
       {
-        "form": "pedas",
+        "form": "masin",
         "stepId": "l12-step-5",
         "targetId": "l12-t05"
       },
       {
-        "form": "menyukai",
+        "form": "pedas",
         "stepId": "l12-step-6",
         "targetId": "l12-t06"
       },
       {
-        "form": "disukai",
+        "form": "tawar",
         "stepId": "l12-step-7",
         "targetId": "l12-t07"
       },
@@ -58,7 +58,7 @@
       "schemaVersion": "1.3.0",
       "packId": "content-02a-draft",
       "packVersion": "1.3.0",
-      "checksum": "49db5fc7ea7202cb5a46e42069f75fee1a0ad0ac0cc43ba962e6d5c9008b8e46"
+      "checksum": "2b7d3d1439e6adc5cc75019e69bc21718a4c47575761ced77995ee234f267dab"
     },
     "editionId": "l13",
     "puzzleId": "l13-puzzle",
@@ -89,17 +89,17 @@
         "targetId": "l13-t05"
       },
       {
-        "form": "nombor pesanan",
+        "form": "menggantikan",
         "stepId": "l13-step-6",
         "targetId": "l13-t06"
       },
       {
-        "form": "bukan",
+        "form": "mengesahkan",
         "stepId": "l13-step-7",
         "targetId": "l13-t07"
       },
       {
-        "form": "sekali lagi",
+        "form": "menukar",
         "stepId": "l13-step-8",
         "targetId": "l13-t08"
       }

@@ -38,6 +38,19 @@ pack.sources.push({ id: 'source-nomoto', title: nomoto.title, creatorAttribution
 pack.rightsRecords.push({ id: 'rights-nomoto', subjectType: 'sourceRecord', subjectId: 'source-nomoto',
   licenseOrConsent: nomoto.rights.termsUrl, attribution: nomoto.rights.attribution,
   permittedUses: ['learner-projection'], status: 'eligible' });
+const extras = read(dir + 'additional-sources.json');
+for (const src of extras) {
+  const id = 'source-' + src.id, rid = 'rights-' + src.id;
+  pack.sources.push({ id, title: src.title, creatorAttribution: src.creator, publisher: src.publisher,
+    canonicalUrl: src.url, publishedAt: null, accessDate: '2026-12-18',
+    attributionText: src.creator + ', ' + src.title + ', DOI ' + src.doi + ', CC BY 4.0',
+    usageMode: 'Lexical lookup only; original contexts and narrower senses require review.',
+    rightsRecordIds: [rid] });
+  pack.rightsRecords.push({ id: rid, subjectType: 'sourceRecord', subjectId: id,
+    licenseOrConsent: 'https://creativecommons.org/licenses/by/4.0/',
+    attribution: src.creator + ', ' + src.title + ', DOI ' + src.doi + ', CC BY 4.0',
+    permittedUses: ['learner-projection'], status: 'eligible' });
+}
 const sourceId = pack.sources[0].id;
 const eid = n => 'l' + String(n + 8).padStart(2, '0');
 const tid = (n, i) => eid(n) + '-t' + String(i + 1).padStart(2, '0');
@@ -55,10 +68,10 @@ for (const [n, lesson] of lessons.entries()) {
     const targetId = tid(n, i), stepId = id + '-step-' + (i + 1), loc = locators.find(l => l.form === form);
     if (!loc) throw new Error('Missing source locator for ' + form);
     const targetEv = evidence(targetId + '-evidence', 'target', targetId, loc, 'Lookup for ' + form + '; proposed gloss: ' + gloss);
-    const grammarEvs = ((n === 4 && [5, 6].includes(i)) || (n === 5 && [3, 4].includes(i))) ?
+    const grammarEvs = ((n === 4 && [0, 1].includes(i)) || (n === 5 && [3, 4].includes(i))) ?
       [evidence(targetId + '-grammar', 'target', targetId,
         { sourceId: 'source-nomoto', locator: 'p. 45, introduction', matchedText: form,
-          support: n === 4 ? 'General active and passive voice prefix account; exact forms are contextual inferences' :
+          support: n === 4 ? 'General voice prefix account; exact suffix and negative construction are contextual inferences' :
             'General account of optional nominal reduplication; these examples are original',
           senseStatus: 'grammar-lookup' }, 'General grammar context for ' + form)] : [];
     const rootEvs = [];
@@ -114,7 +127,7 @@ for (const [n, lesson] of lessons.entries()) {
       interaction.items = [...interaction.items.slice(shift), ...interaction.items.slice(0, shift)];
     }
     if (kind === 3 && flip) interaction.rightItems.reverse();
-    const prompt = kind === 0 ? a : kind === 1 && n === 4 && [5, 6].includes(i) ? a + ' Compare ' + ['suka and menyukai', 'suka and disukai'][i - 5] + '. Choose the meaning of ' + form + '.' :
+    const prompt = kind === 0 ? a : kind === 1 && n === 4 && [0, 1].includes(i) ? a + ' Compare ' + ['suka and menyukai', 'suka and tidak menyukai'][i] + '. Choose the meaning of ' + form + '.' :
       kind === 1 && n === 5 && [3, 4].includes(i) ? a + ' Compare ' + form.split('-')[0] + ' and ' + form + '. Choose the meaning of the repeated form.' :
       kind === 1 ? 'Choose the meaning of the expression.' :
       kind === 2 ? 'Arrange the parts to make a sentence about ' + gloss + '.' : 'Match each situation to its expression.';

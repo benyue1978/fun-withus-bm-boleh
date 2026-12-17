@@ -215,13 +215,13 @@
     "title": "Pilihan makan tengah hari",
     "rows": [
       [
-        "suka",
-        "like",
-        "At lunch, say you like rice.",
-        "At dinner, tell a friend you like fish."
+        "menyukai",
+        "like a particular thing",
+        "At lunch, say Hana likes fish.",
+        "At dinner, say your friend likes vegetables."
       ],
       [
-        "tidak suka",
+        "tidak menyukai",
         "do not like",
         "At lunch, say you do not like spicy food.",
         "At dinner, tell a friend you do not like milk."
@@ -239,22 +239,22 @@
         "At dinner, describe the sweet fruit."
       ],
       [
+        "masin",
+        "salty",
+        "At lunch, say the soup is salty.",
+        "At dinner, describe the salty fish."
+      ],
+      [
         "pedas",
         "spicy",
         "At lunch, describe the spicy curry.",
         "At dinner, ask if the food is spicy."
       ],
       [
-        "menyukai",
-        "like a particular thing",
-        "At lunch, say a guest likes fish.",
-        "At dinner, say your friend likes vegetables."
-      ],
-      [
-        "disukai",
-        "liked",
-        "At lunch, describe a dish that is liked by guests.",
-        "At dinner, identify food liked by children."
+        "tawar",
+        "bland",
+        "At lunch, say the soup tastes bland.",
+        "At dinner, describe the bland noodles."
       ],
       [
         "paling suka",
@@ -298,22 +298,22 @@
         "At a delivery desk, ask where the items are."
       ],
       [
-        "nombor pesanan",
-        "order number",
-        "At a cafe, ask for the order number.",
-        "At a delivery desk, read out the order number."
+        "menggantikan",
+        "replace",
+        "At a cafe, say the new order replaces the old one.",
+        "At a delivery desk, say the new slip replaces the old slip."
       ],
       [
-        "bukan",
-        "is not or no",
-        "At a cafe, correct an order that is not yours.",
-        "At a delivery desk, say a slip is not the right one."
+        "mengesahkan",
+        "confirm",
+        "At a cafe, say the worker confirms the order.",
+        "At a delivery desk, say the customer confirms the number."
       ],
       [
-        "sekali lagi",
-        "once more",
-        "At a cafe, ask someone to say the number once more.",
-        "At a delivery desk, check the number once more."
+        "menukar",
+        "change or exchange",
+        "At a cafe, say you want to change the drink.",
+        "At a delivery desk, say you want to exchange the slip."
       ]
     ]
   },
@@ -327,16 +327,22 @@
         "At a market checkout, ask the price of fruit."
       ],
       [
-        "mahal",
-        "expensive",
-        "At a register, say a dish is expensive.",
-        "At a market checkout, say the fruit is expensive."
+        "bil",
+        "bill",
+        "At a restaurant, ask for the bill.",
+        "At a cafe, ask to see the bill."
       ],
       [
-        "murah",
-        "cheap",
-        "At a register, say the meal is cheap.",
-        "At a market checkout, say the vegetables are cheap."
+        "bayar",
+        "pay",
+        "At a restaurant, say you want to pay.",
+        "At a market, ask where to pay."
+      ],
+      [
+        "tunai",
+        "cash",
+        "At a register, say you want to pay in cash.",
+        "At a market, ask if you can pay in cash."
       ],
       [
         "kad kredit",
@@ -345,28 +351,22 @@
         "At a market checkout, ask whether a credit card is accepted."
       ],
       [
-        "wang",
-        "money",
-        "At a register, say you have money in your wallet.",
-        "At a market checkout, ask where the money is."
+        "resit",
+        "receipt",
+        "At a register, ask for a receipt.",
+        "At a market, say you have kept the receipt."
       ],
       [
-        "dompet",
-        "wallet",
-        "At a register, say your wallet is in your bag.",
-        "At a market checkout, ask a friend for their wallet."
+        "baki",
+        "change (money returned)",
+        "At a register, say you have received your change.",
+        "At a market, ask about the change the seller owes you."
       ],
       [
-        "beli",
-        "buy",
-        "At a register, say what you want to buy.",
-        "At a market checkout, say you want to buy fruit."
-      ],
-      [
-        "duit",
-        "money",
-        "At a register, say you have the money ready.",
-        "At a market checkout, ask if a friend has the money."
+        "jumlah",
+        "total",
+        "At a register, ask for the total.",
+        "At a market checkout, say the total is ten ringgit."
       ]
     ]
   }
