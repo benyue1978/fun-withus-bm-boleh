@@ -60,7 +60,7 @@ function fixture() {
     return put(stage + '.json', { stage, scope: 'Synthetic only', ...who, dispatchId, dispatchEvidence, inputs, outputs, ...extra });
   }
 
-  const resolveArtifact = p => ({ bytes: read(p), revision: dependencies[0].revision });
+  const resolveArtifact = p => ({ bytes: read(p), revision: dependencies.find(d => d.path === p)?.revision });
   const result = evaluateRelease({ report, sourceIssue: report.sourceIssue, resolveArtifact });
   const authorHandoff = put('author-handoff.json', { contentSha256: content.sha256, actorId: actor.actorId,
       sourceIssue: report.sourceIssue, schemaVersion: '1.3.0', scope: 'Synthetic only',
