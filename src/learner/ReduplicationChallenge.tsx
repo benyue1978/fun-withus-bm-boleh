@@ -14,5 +14,5 @@ export function ReduplicationChallenge({ loadBundle, editionId, descriptor, ...p
       throw new Error("Challenge is unavailable");
     return bundle;
   }, [loadBundle, editionId, descriptor]);
-  return <JourneyEditionPlayer {...props} editionId={editionId} loadBundle={checkedLoader} />;
+  return <section aria-label="Reduplication practice"><JourneyEditionPlayer {...props} editionId={editionId} loadBundle={checkedLoader} /></section>;
 }

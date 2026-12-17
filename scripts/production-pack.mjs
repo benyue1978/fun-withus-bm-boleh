@@ -69,6 +69,7 @@ export async function prepareProductionPack(root, mode = 'configured') {
   const wordChallenges = bindWordChallenges(
     JSON.parse(readWithin(root, 'content/runtime-word-challenges.json')), result.projection);
   const metadata = {
+    storyTopics: Object.fromEntries((pack.arcs ?? []).filter(a => typeof a.title === "string").map(a => [a.id, a.title])),
     wordChallenges,
     formatVersion: 1, packId: pack.packId, packVersion: pack.packVersion,
     contentVersionId: result.projection.contentVersionRef.id, contentChecksum: result.projection.contentVersionRef.checksum,

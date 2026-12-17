@@ -21,6 +21,7 @@ export const localReviewProfile = "local-profile";
 /** Local persistence boundary shared by the puzzle and review bridges. */
 export class ReviewSessionStore {
   private readonly pending = new Map<string, ReviewAction>();
+  private readonly pendingSchedules = new Map<string, string>();
   constructor(
     private readonly repository: ReviewRepository = new IndexedDBProgressRepository(),
     private readonly now = () => new Date().toISOString(),
@@ -67,18 +68,28 @@ export class ReviewSessionStore {
     try {
       const outcome = await this.repository.recordReview(action);
       if (outcome.kind !== "persisted") throw new Error("Review write not confirmed");
-      this.pending.delete(key);
+      this.pending.delete(key); this.pendingSchedules.delete(key);
     } catch (error) {
       // A conflict is a definitive rejection. A subsequent attempt must read
       // the latest head and clock before creating a new transition.
-      if (error instanceof ActionConflict) this.pending.delete(key);
+      if (error instanceof ActionConflict) { this.pending.delete(key); this.pendingSchedules.delete(key); }
       throw error;
     }
   }
 
-  private async retryPending(targetId: string, kind: ReviewRecord["event"]["kind"], answer?: "correct" | "wrong") {
+  private async retryPending(targetId: string, kind: ReviewRecord["event"]["kind"], answer?: "correct" | "wrong", schedule?: ReviewScheduleV1) {
     const pending = this.pending.get(targetId);
     if (!pending) return null;
+    if (schedule && this.pendingSchedules.get(targetId) !== canonicalProgressValue(schedule)) {
+      const heads = await this.repository.readReviewHeads(localReviewProfile);
+      const head = heads.find(h => h.targetId === targetId);
+      if (head && head.lastEventId !== pending.review.previousEventId) {
+        this.pending.delete(targetId);
+        this.pendingSchedules.delete(targetId);
+        throw new Error("Review has changed. Reload the queue.");
+      }
+      throw new Error("A different review change is awaiting confirmation");
+    }
     if (pending.review.event.kind !== kind || (answer && pending.review.event.answer !== answer))
       throw new Error("A different review change is awaiting confirmation");
     await this.commit(pending.review);
@@ -101,7 +112,11 @@ export class ReviewSessionStore {
       && projection.editions.some((e, index) => e.id === p.introducedByEditionId && index < ordinal));
     const current = prompts.filter(p => p.introducedByEditionId === edition.id);
     const matches = current.length ? current : prompts;
-    if (matches.length !== 1) throw new Error("Review content unavailable");
+    // A target can have multiple transfer contexts. Bind the first stable ID
+    // for this schedule; never depend on the array order of a new projection.
+    if (!matches.length || new Set(matches.map(p => p.id)).size !== matches.length)
+      throw new Error("Review content unavailable");
+    const primary = [...matches].sort((a, b) => a.id < b.id ? -1 : a.id > b.id ? 1 : 0)[0];
     if (source) {
       const state = source.state;
       const phase = state.phase === "exited" ? state.exitedFrom : state.phase;
@@ -114,7 +129,7 @@ export class ReviewSessionStore {
       clock = { ...clock, nowUtc: state.lastSubmission.submittedAtUtc, lastObservedNowUtc: source.scheduleAnchorUtc };
     }
     const transition = firstReviewSchedule({ clock, eventId: this.createId(), scheduleId: this.createId(),
-      profileId: localReviewProfile, targetId: step.targetId, reviewPromptId: matches[0].id,
+      profileId: localReviewProfile, targetId: step.targetId, reviewPromptId: primary.id,
       promptContentVersionId: projection.contentVersionRef.id, editionOrdinal: ordinal });
     await this.commit(reviewRecord(clock, transition, null), source?.id);
   }
@@ -126,7 +141,7 @@ export class ReviewSessionStore {
     const feedback = assessment
       ? (correct ? "You marked your reply as fitting the model. " : "You marked this for more practice. ") + model
       : (correct ? "Your reply matches the model. " : "Compare your reply with the model. ") + model;
-    const retried = await this.retryPending(schedule.targetId, "answered", correct ? "correct" : "wrong");
+    const retried = await this.retryPending(schedule.targetId, "answered", correct ? "correct" : "wrong", schedule);
     if (retried) return { feedback };
     const { clock, heads } = await this.load();
     const head = heads.find(h => h.id === schedule.scheduleId);
@@ -134,18 +149,20 @@ export class ReviewSessionStore {
       throw new Error("Review has changed. Reload the queue.");
     const transition = answerReview({ clock, eventId: this.createId(), schedule: head.schedule,
       answer: correct ? "correct" : "wrong", hintUsed: false });
+    this.pendingSchedules.set(schedule.targetId, canonicalProgressValue(schedule));
     await this.commit(reviewRecord(clock, transition, head.lastEventId));
     return { feedback };
   }
 
   async defer(schedule: ReviewScheduleV1): Promise<{ untilUtc: string; clock: ReviewClockV1 }> {
-    const retried = await this.retryPending(schedule.targetId, "deferred");
+    const retried = await this.retryPending(schedule.targetId, "deferred", undefined, schedule);
     if (retried) return { untilUtc: retried.schedule.deferUntilUtc!, clock: retried.clock };
     const { clock, heads } = await this.load();
     const head = heads.find(h => h.id === schedule.scheduleId);
     if (!head || canonicalProgressValue(head.schedule) !== canonicalProgressValue(schedule))
       throw new Error("Review has changed. Reload the queue.");
     const transition = deferReview({ clock, eventId: this.createId(), schedule: head.schedule });
+    this.pendingSchedules.set(schedule.targetId, canonicalProgressValue(schedule));
     await this.commit(reviewRecord(clock, transition, head.lastEventId));
     return { untilUtc: transition.schedule.deferUntilUtc!, clock };
   }

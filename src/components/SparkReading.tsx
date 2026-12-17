@@ -17,6 +17,7 @@ export interface SparkReadingProps {
   nowUtc: () => string;
   onPendingChange?: (pending: boolean) => void;
   onOpened?: (reference: Pick<EditionOpen, "editionId" | "sparkId" | "contentVersionId" | "packChecksum">) => Promise<void>;
+  onSaved?: (targetId: string) => void;
   onFinish: () => void;
   onExit: () => void;
 }
@@ -111,7 +112,7 @@ function StoryExplorer(props: SparkReadingProps) {
     marks={marks} locked={locked} onSelect={select} explored={explored.current} />;
 }
 
-function SparkSession({ projection, editionId, targetId, profileId, repository, createId, nowUtc, onPendingChange, onOpened, onFinish, onExit, marks, locked, onSelect, explored, selectedRef }: SparkReadingProps & {
+function SparkSession({ projection, editionId, targetId, profileId, repository, createId, nowUtc, onPendingChange, onOpened, onSaved, onFinish, onExit, marks, locked, onSelect, explored, selectedRef }: SparkReadingProps & {
   marks: StoryMark[]; locked: boolean; explored: boolean; selectedRef?: string; onSelect: (id: string, ref: string) => void;
 }) {
   const [view, setView] = useState<SparkView | null | undefined>(undefined);
@@ -131,6 +132,7 @@ function SparkSession({ projection, editionId, targetId, profileId, repository, 
   const heading = useRef<HTMLHeadingElement>(null);
   const activeHighlight = useRef<HTMLButtonElement>(null);
   const focused = useRef(false);
+  const retryOpenFocus = useRef(false);
   useEffect(() => {
     mounted.current = true;
     let cancelled = false;
@@ -192,6 +194,12 @@ function SparkSession({ projection, editionId, targetId, profileId, repository, 
     return () => { cancelled = true; };
   }, [view, onOpened, projection, editionId, openAttempt]);
   useEffect(() => {
+    if (openStatus === "saved" && retryOpenFocus.current) {
+      if (document.activeElement === document.body) heading.current?.focus();
+      retryOpenFocus.current = false;
+    }
+  }, [openStatus]);
+  useEffect(() => {
     onPendingChange?.(!!pending || busy || openStatus === "pending" || openStatus === "failed");
     return () => onPendingChange?.(false);
   }, [pending, busy, openStatus, onPendingChange]);
@@ -217,6 +225,7 @@ function SparkSession({ projection, editionId, targetId, profileId, repository, 
       const current = items.find(item => item.targetId === targetId);
       const matches = current && view && current.contentVersionId === view.versionId && current.packChecksum === view.packChecksum
         && current.contextRef === view.highlightId;
+      if (matches && action.kind === "save-target") onSaved?.(targetId);
       setSaved(matches ? current : null); setOtherSaved(!!current && !matches);
       setPending(null);
     } catch {
@@ -253,24 +262,31 @@ function SparkSession({ projection, editionId, targetId, profileId, repository, 
         {view.body.slice(index === 0 ? 0 : marks[index - 1].view.end, mark.view.start).join("")}
         <button ref={mark.view.highlightId === view.highlightId ? activeHighlight : undefined} type="button" className="spark-reading__highlight" lang={mark.view.locale}
           aria-expanded={mark.view.highlightId === view.highlightId && gloss} aria-controls="spark-gloss"
-          disabled={locked || busy || !!pending}
-          onClick={() => selectMark(mark)}>
+          aria-disabled={locked || busy || !!pending}
+          onClick={() => { if (!locked && !busy && !pending) selectMark(mark); }}>
           {view.body.slice(mark.view.start, mark.view.end).join("")}</button>
       </span>)}{view.body.slice(marks[marks.length - 1].view.end).join("")}</p>
       <details className="spark-reading__words" onToggle={event => setWordListOpen(event.currentTarget.open)}>
         <summary>Highlighted word list</summary>
-        <div hidden={!wordListOpen}>{marks.map(mark => <button key={mark.view.highlightId} type="button" disabled={locked || busy || !!pending}
+        <div hidden={!wordListOpen}>{marks.map(mark => <button key={mark.view.highlightId} type="button" aria-disabled={locked || busy || !!pending}
           aria-expanded={mark.view.highlightId === view.highlightId && gloss} aria-controls="spark-gloss"
-          onClick={() => selectMark(mark)}>{mark.view.body.slice(mark.view.start, mark.view.end).join("")}</button>)}</div>
+          onClick={() => { if (!locked && !busy && !pending) selectMark(mark); }}>{mark.view.body.slice(mark.view.start, mark.view.end).join("")}</button>)}</div>
       </details>
       <div id="spark-gloss" hidden={!gloss}><p><strong>In this story</strong></p><p>{view.gloss}</p></div>
     </article>
     <div className="spark-reading__actions">
       {openStatus === "failed" && <div><p role="alert">Story progress could not be confirmed. Retry to keep this opening. {openWarning}</p>
-        <button type="button" onClick={() => setOpenAttempt(n => n + 1)}>Retry story progress</button></div>}
+        <button type="button" onClick={() => { retryOpenFocus.current = true; setOpenAttempt(n => n + 1); }}>Retry story progress</button></div>}
       {openStatus === "pending" && <p role="status">Saving story progress…</p>}
-      {pending ? <button type="button" disabled={busy} onClick={() => void perform(pending.action, pending.outcome !== null)}>Retry {pending.action.kind === "save-target" ? "save" : "undo"}</button>
-        : <button className="spark-reading__save" type="button" disabled={!ready || busy || otherSaved} onClick={toggleSave}>{saved ? "Undo save" : "Save to Pocket"}</button>}
+      <button className="spark-reading__save" type="button"
+        aria-disabled={pending ? busy : !ready || busy || otherSaved}
+        onClick={() => {
+          if (busy || inFlight.current) return;
+          if (pending) void perform(pending.action, pending.outcome !== null);
+          else toggleSave();
+        }}>
+        {pending ? `Retry ${pending.action.kind === "save-target" ? "save" : "undo"}` : saved ? "Undo save" : "Save to Pocket"}
+      </button>
       <p role="status">{busy ? "Confirming local change…" : pending
         ? pending.outcome?.kind === "journaled-pending" ? "Change pending in the local journal. Retry to confirm."
           : pending.outcome?.kind === "memory-only-pending" ? "Change is only in this session. Reloading or closing may lose it."

@@ -47,7 +47,7 @@ function fixture() {
   };
   const store = new ReviewSessionStore(repository as unknown as ConstructorParameters<typeof ReviewSessionStore>[0],
     () => time, () => "id-" + ++sequence);
-  return { store, writes, references, setTime: (t: string) => { time = t; }, failNext: () => { fail = true; } };
+  return { store, writes, references, commitElsewhere: () => { head = validateReviewRecord(writes.at(-1)!, head); }, setTime: (t: string) => { time = t; }, failNext: () => { fail = true; } };
 }
 
 describe("persisted review session", () => {
@@ -55,6 +55,18 @@ describe("persisted review session", () => {
     expect(matchesReviewModel("  SELAMAT   pagi. ", "Selamat pagi")).toBe(true);
     expect(matchesReviewModel("Selamat petang", "Selamat pagi")).toBe(false);
     expect(matchesReviewModel("...", "")).toBe(false);
+  });
+
+  it("selects a stable primary among multiple transfer contexts", async () => {
+    const second = { ...projection.reviewPrompts[0], id: "prompt-2", answerModel: "Second context" };
+    for (const prompts of [[second, ...projection.reviewPrompts], [...projection.reviewPrompts, second]]) {
+      const f = fixture();
+      await f.store.schedulePrimary({ ...projection, reviewPrompts: prompts }, "puzzle-1", "step-1");
+      expect(f.writes[0].schedule.reviewPromptId).toBe("prompt-1");
+    }
+    const f = fixture();
+    await expect(f.store.schedulePrimary({ ...projection, reviewPrompts: [second, second] }, "puzzle-1", "step-1")).rejects.toThrow();
+    await expect(f.store.schedulePrimary({ ...projection, reviewPrompts: [] }, "puzzle-1", "step-1")).rejects.toThrow();
   });
 
   it("schedules once and retries the same unconfirmed transition", async () => {
@@ -112,4 +124,29 @@ describe("persisted review session", () => {
     expect(f.writes[1].event.effectiveNowUtc).toBe("2027-02-01T16:01:00.000Z");
     expect(f.writes[1].schedule.dueAtUtc).toBe("2027-02-02T21:00:00.000Z");
   });
+});
+
+it("does not confirm a later schedule by replaying an earlier pending answer", async () => {
+  const f = fixture();
+  await f.store.schedulePrimary(projection, "puzzle-1", "step-1");
+  f.setTime("2027-02-01T21:00:00.000Z");
+  const schedule = (await f.store.load()).heads[0].schedule;
+  f.failNext();
+  await expect(f.store.answer(schedule, "Selamat pagi", "Selamat pagi")).rejects.toThrow();
+  await expect(f.store.answer({ ...schedule, stage: 2 }, "Selamat pagi", "Selamat pagi")).rejects.toThrow();
+  await f.store.answer(schedule, "Selamat pagi", "Selamat pagi");
+  expect(f.writes.at(-1)).toEqual(f.writes.at(-2));
+});
+
+it("clears a stale pending answer when another tab advances the head", async () => {
+  const f = fixture();
+  await f.store.schedulePrimary(projection, "puzzle-1", "step-1");
+  f.setTime("2027-02-01T21:00:00.000Z");
+  const schedule = (await f.store.load()).heads[0].schedule;
+  f.failNext();
+  await expect(f.store.answer(schedule, "Selamat pagi", "Selamat pagi")).rejects.toThrow();
+  f.commitElsewhere();
+  const advanced = (await f.store.load()).heads[0].schedule;
+  await expect(f.store.answer(advanced, "Selamat pagi", "Selamat pagi")).rejects.toThrow("changed");
+  expect(f.store.hasPending()).toBe(false);
 });

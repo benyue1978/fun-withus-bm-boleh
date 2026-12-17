@@ -2,7 +2,8 @@ import process from 'node:process';
 import console from 'node:console';
 import { readFileSync, realpathSync } from 'node:fs';
 import path from 'node:path';
-import { validateBoundedBatch } from './bounded-batch-v1.mjs';
+import { validateBoundedBatch as validateLegacyBatch } from './bounded-batch-v1.mjs';
+import { validateBoundedBatch as validateObservedBatch } from './bounded-batch-v1.1.mjs';
 
 const root = realpathSync(process.cwd());
 function read(relative) {
@@ -14,7 +15,7 @@ function read(relative) {
 }
 try {
   const batch = JSON.parse(read(process.argv[2]));
-  const result = validateBoundedBatch(batch, read);
+  const result = (batch.contractVersion === '1.0.0' ? validateLegacyBatch : validateObservedBatch)(batch, read);
   console.log(JSON.stringify(result, null, 2));
   if (result.status !== 'valid-internal-batch') process.exitCode = 1;
 } catch (error) {

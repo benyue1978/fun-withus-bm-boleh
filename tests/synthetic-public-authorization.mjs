@@ -1,0 +1,89 @@
+import { Buffer } from 'node:buffer';
+import { createHash } from 'node:crypto';
+import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+import path from 'node:path';
+import { createPublicSchemaFixture } from '../scripts/build-public-schema-fixture.mjs';
+import { canonicalChecksum, packContentChecksum } from '../scripts/canonical-content.mjs';
+import { buildFingerprint } from '../scripts/public-release.mjs';
+import { projectLearnerPack } from '../scripts/public-contract-v1.3.mjs';
+import { REQUIRED_LENSES } from '../tools/content-release/public-v1.3-gate.mjs';
+const hash = bytes => createHash('sha256').update(bytes).digest('hex');
+export function writeSyntheticPublicAuthorization(tmp) {
+    const put = (name, value) => {
+      const bytes = Buffer.from(JSON.stringify(value) + '\n');
+      mkdirSync(path.dirname(path.join(tmp, name)), { recursive: true });
+      writeFileSync(path.join(tmp, name), bytes);
+      return hash(bytes);
+    };
+    const { pack } = createPublicSchemaFixture();
+    for (const r of pack.rightsRecords) {
+      r.status = 'eligible'; r.permittedUses = ['learner-projection']; r.licenseOrConsent = 'synthetic only';
+    }
+    // Synthetic word-template forms must be explicitly present on their targets.
+    for (const puzzle of pack.puzzleInstances.filter(p => ['edition-02', 'edition-06'].includes(p.editionId))) {
+      for (const step of puzzle.steps) {
+        const target = pack.targets.find(t => t.id === step.targetId);
+        target.forms = [...new Set([...target.forms, step.interaction.forms[0].text])];
+      }
+    }
+    const groups = [['target', pack.targets], ['linguisticRecord', pack.linguisticRecords],
+      ['spark', pack.sparks], ['reviewPrompt', pack.reviewPrompts],
+      ['step', pack.puzzleInstances.flatMap(p => p.steps)],
+      ['answerVariant', pack.puzzleInstances.flatMap(p => p.steps.flatMap(s => s.answerVariants))]];
+    for (const [subjectType, subjects] of groups) for (const subject of subjects) {
+      const id = subject.id + '-synthetic-review';
+      pack.editorialReviews.push({ id, subjectType, subjectId: subject.id, locale: 'ms-MY',
+        reviewerQualification: 'synthetic-agent-only', decision: 'approve', date: null, notes: 'Synthetic only.' });
+    }
+    const entities = { arc: pack.arcs, edition: pack.editions, target: pack.targets,
+      puzzle: pack.puzzleInstances, spark: pack.sparks, reviewPrompt: pack.reviewPrompts };
+    for (const v of pack.contentVersions) v.checksum = v.entityType === 'pack' ? packContentChecksum(pack)
+      : canonicalChecksum(entities[v.entityType].find(e => e.id === v.entityId));
+    const contentPath = 'synthetic/content.json';
+    const contentSha256 = put(contentPath, pack);
+    const schema = 'content/schema/content.schema.v1.3.0.json';
+    const author = 'skills/bm-boleh-content-author/SKILL.md';
+    const reviewer = 'skills/bm-boleh-content-review/SKILL.md';
+    const dep = 'docs/architecture/content-entity-graph.md';
+    const revision = 'a'.repeat(40);
+    const pin = p => ({ path: p, sha256: hash(readFileSync(path.join(tmp, p))), revision });
+    const sourceIssue = 'https://github.com/example/synthetic/issues/1';
+    const report = { reportVersion: '1.0.0', sourceIssue, reviewIssue: sourceIssue, scope: 'Synthetic only',
+      content: { path: contentPath, sha256: contentSha256, schemaVersion: '1.3.0', contentVersion: 'pack-version-1' },
+      author: { actorId: 'synthetic-author', roleId: 'author', runId: 'synthetic' },
+      reviewer: { actorId: 'synthetic-reviewer', roleId: 'reviewer', runId: 'synthetic' },
+      schema: pin(schema), authorSkill: { path: author, sha256: pin(author).sha256, version: '1.0.0' },
+      reviewerSkill: { path: reviewer, sha256: pin(reviewer).sha256, version: '1.0.0' }, dependencies: [pin(dep)],
+      artifactPaths: [contentPath, dep], lenses: REQUIRED_LENSES.map(lensId => ({
+        lensId, result: 'pass', evidence: ['Synthetic only'], findingIds: [] })),
+      findings: [], verdict: 'pass', nextOwner: 'synthetic', limits: ['Synthetic only'] };
+    const reportPath = 'synthetic/report.json', bindingsPath = 'synthetic/bindings.json';
+    const reportSha256 = put(reportPath, report);
+    const bindingsSha256 = put(bindingsPath, { sourceIssue, revisions: { [schema]: revision, [dep]: revision } });
+    const projection = projectLearnerPack(pack);
+    const descriptors = ['edition-02', 'edition-06'].map((id, index) => {
+      const puzzle = projection.puzzles.find(p => p.editionId === id);
+      return { kind: index ? 'reduplication' : 'root-affix', pack: {
+        schemaVersion: projection.schemaVersion, packId: projection.packId,
+        packVersion: projection.packVersion, checksum: projection.contentVersionRef.checksum },
+        editionId: id, puzzleId: puzzle.id, internalNote: 'never ship',
+        targets: puzzle.steps.map(step => ({ stepId: step.id, targetId: step.targetId,
+          form: step.interaction.forms[0].text, internalNote: 'never ship' })) };
+    });
+    put('content/runtime-word-challenges.json', descriptors);
+    const subject = { contentPath, contentSha256, reportPath, reportSha256, bindingsPath, bindingsSha256,
+      buildSha256: buildFingerprint(tmp) };
+    const subjectSha256 = hash(JSON.stringify([contentPath, contentSha256, reportPath, reportSha256,
+      bindingsPath, bindingsSha256, subject.buildSha256]));
+    const evidence = {};
+    for (const kind of ['editorial', 'rights', 'pilot', 'privacy', 'qa', 'rollback']) {
+      const file = 'synthetic/' + kind + '.json';
+      evidence[kind] = { path: file, sha256: put(file, { formatVersion: 1, kind, subjectSha256,
+        decision: 'approved', authority: 'synthetic', qualification: 'qualified-malay-editor',
+        scope: 'public-distribution', rollbackTarget: 'synthetic' }) };
+    }
+    const authorization = { formatVersion: 1, decision: 'approved', authority: 'synthetic',
+      releaseId: 'synthetic', subject, evidence };
+    put('synthetic/authorization.json', authorization);
+    put('content/public-release.json', { formatVersion: 1, authorization: 'synthetic/authorization.json' });
+}

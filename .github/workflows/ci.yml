@@ -28,6 +28,7 @@ jobs:
       - run: corepack prepare pnpm@12.9.1 --activate
       - run: pnpm install --frozen-lockfile
       - run: pnpm lint
+      - run: pnpm exec eslint tools/content-operations/bounded-batch-v1.1.mjs tools/content-operations/validate-bounded-batch.mjs tests/content-operations/observed-batch.test.mjs
       - run: pnpm exec eslint scripts/schema-validate-bounded-v1.mjs tools/content-operations/bounded-batch-v1.mjs tools/content-operations/validate-bounded-batch.mjs tests/content-operations/bounded-batch.test.mjs tests/bounded-batch-fixture.mjs
       - run: pnpm exec eslint tools/content-operations/public-v1.3.mjs tests/content-operations/public-v1.3.test.mjs
       - run: pnpm exec eslint scripts/build-public-schema-fixture.mjs tests/content-schema/public-v1.3.test.mjs scripts/public-contract-v1.3.mjs scripts/schema-validate-v1.3.mjs tools/content-audit/public-v1.3.mjs tools/content-release/public-v1.3-gate.mjs
@@ -59,9 +60,11 @@ jobs:
       - run: corepack prepare pnpm@12.9.1 --activate
       - run: pnpm install --frozen-lockfile
       - run: pnpm unit
+      - run: node --test tests/pwa-identity.test.mjs
       - run: node --test tests/content-schema/public-v1.3.test.mjs
       - run: node --test artifacts/CONTENT-OPS-06/check.test.mjs
       - run: node --test tests/pilot-metrics/metrics.test.mjs
+      - run: node --test tests/public-release.test.mjs tests/public-release-build.test.mjs
       - run: node --test docs/curriculum/blueprint.test.mjs
       - run: node --test tests/content-operations/bounded-batch.test.mjs
 
@@ -94,6 +97,7 @@ jobs:
       - run: corepack prepare pnpm@12.9.1 --activate
       - run: pnpm install --frozen-lockfile
       - run: pnpm build
+      - run: PWA_ASSET_DIR=dist node --test tests/pwa-identity.test.mjs
 
   browser-smoke:
     name: browser-smoke
