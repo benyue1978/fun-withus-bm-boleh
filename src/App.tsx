@@ -291,7 +291,7 @@ export function LearnerJourney({ journeySource, offlineStatus }: { journeySource
         : journeyFailed || !import.meta.env.DEV ? <section><h1>Archive unavailable</h1>
           <p role="alert">Connect an accepted content pack to view the archive.</p><button onClick={goToday}>Back to today</button></section>
         : <p role="status">Loading archive…</p>)}
-      {screen === "explore" && !journey && !journeyFailed && loadBundle ? <p role="status">Loading stories…</p> : screen === "explore" && <StoryDiscovery stories={journey ? storyTopics(discoveryProjection, journey) : []}
+      {screen === "explore" && !journey && !journeyFailed && loadBundle ? <p role="status">Loading stories…</p> : screen === "explore" && <StoryDiscovery stories={journey ? storyTopics(discoveryProjection, journey, source?.storyTopics) : []}
         offline={offline} failed={journeyFailed && !journey || !loadBundle}
         onRetry={() => { setJourneyFailed(false); setJourneyRetry(n => n + 1); }}
         onPocket={() => navigate("pocket")} onRead={story => {

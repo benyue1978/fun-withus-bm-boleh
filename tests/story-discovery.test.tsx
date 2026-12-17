@@ -1,6 +1,6 @@
 import { cleanup, fireEvent, render, screen } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { StoryDiscovery } from "../src/components/StoryDiscovery";
+import { StoryDiscovery, storyTopics } from "../src/components/StoryDiscovery";
 
 const stories = [
   { editionId: "one", title: "First story", topics: ["Arc 1"], versionId: "v1", checksum: "a" },
@@ -26,4 +26,18 @@ describe("story discovery", () => {
     fireEvent.click(screen.getByText("Open saved phrases"));
     expect(onPocket).toHaveBeenCalled();
   });
+});
+
+it("uses authored arc titles for completed stories in the matching projection", () => {
+  const projection = {
+    contentVersionRef: { id: "v1", checksum: "hash" },
+    editions: [{ id: "one", arcId: "arc-01", sparkId: "s", puzzleInstanceId: "p" }],
+    sparks: [{ id: "s", editionId: "one", title: "A story" }],
+    puzzles: [{ id: "p", editionId: "one", steps: [] }], targets: []
+  };
+  const journey = { stops: [{ id: "one", status: "complete" }] } as unknown as import("../src/domain/daily-journey").DailyJourney;
+  expect(storyTopics(projection, journey, { "arc-01": "Food and markets" })).toEqual([
+    { editionId: "one", title: "A story", topics: ["Food and markets"], versionId: "v1", checksum: "hash" }
+  ]);
+  expect(storyTopics(projection, journey)[0].topics).toEqual([]);
 });

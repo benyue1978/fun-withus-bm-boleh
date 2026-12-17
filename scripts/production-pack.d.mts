@@ -1,5 +1,6 @@
 export interface PackAsset { path: string; sha256: string; bytes: Buffer }
 export interface JourneyBundleMetadata {
+  storyTopics?: Record<string, string>;
   formatVersion: 1;
   packId: string;
   packVersion: string;

@@ -10,7 +10,7 @@ export interface StoryTopic {
 }
 
 /** Topics use the linked lesson's target labels within the current projection. */
-export function storyTopics(projection: unknown, journey: DailyJourney): StoryTopic[] {
+export function storyTopics(projection: unknown, journey: DailyJourney, topicTitles: Record<string, string> = {}): StoryTopic[] {
   const p = projection as {
     contentVersionRef: { id: string; checksum: string };
     editions: { id: string; sparkId: string; puzzleInstanceId: string; arcId?: string | null }[];
@@ -27,12 +27,8 @@ export function storyTopics(projection: unknown, journey: DailyJourney): StoryTo
     const sparks = p.sparks.filter(s => s.id === edition.sparkId && s.editionId === edition.id);
     const puzzles = p.puzzles.filter(x => x.id === edition.puzzleInstanceId && x.editionId === edition.id);
     if (sparks.length !== 1 || puzzles.length !== 1 || !sparks[0].title) return [];
-    const topics = [...new Set(puzzles[0].steps.flatMap(step => {
-      const t = p.targets.filter(target => target.id === step.targetId);
-      const label = t.length === 1 && t[0].kind;
-      return label ? [label] : [];
-    }))];
-    if (edition.arcId) topics.unshift(edition.arcId.replace(/^arc-/, "Arc "));
+    const title = edition.arcId && Object.hasOwn(topicTitles, edition.arcId) ? topicTitles[edition.arcId] : undefined;
+    const topics = title ? [title] : [];
     return [{ editionId: edition.id, title: sparks[0].title, topics,
       versionId: p.contentVersionRef.id, checksum: p.contentVersionRef.checksum }];
   });

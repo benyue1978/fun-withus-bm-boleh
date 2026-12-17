@@ -6,7 +6,8 @@ import { reviewSessionStore } from "./review-session";
 
 /** The caller supplies a validated matching projection and evaluator manifest. */
 export type JourneyBundleLoader = () => Promise<{ projection: unknown; manifest: unknown }>;
-export interface JourneySource { loadBundle: JourneyBundleLoader }
+export interface JourneySource {
+  storyTopics?: Record<string, string>; loadBundle: JourneyBundleLoader }
 
 /** Read a verified projection and one local progress snapshot for route presentation. */
 export async function loadJourneyOverview(loadBundle: JourneyBundleLoader): Promise<{ journey: DailyJourney; projection: JourneyProjection }> {

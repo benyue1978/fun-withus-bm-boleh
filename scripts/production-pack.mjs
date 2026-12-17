@@ -64,6 +64,7 @@ export async function prepareProductionPack(root, mode = 'configured') {
   };
   const projection = asset('projection', projectionBytes), evaluator = asset('evaluator', manifestBytes);
   const metadata = {
+    storyTopics: Object.fromEntries((pack.arcs ?? []).filter(a => typeof a.title === "string").map(a => [a.id, a.title])),
     formatVersion: 1, packId: pack.packId, packVersion: pack.packVersion,
     contentVersionId: result.projection.contentVersionRef.id, contentChecksum: result.projection.contentVersionRef.checksum,
     projection: { path: projection.path, sha256: projection.sha256 },
