@@ -13,3 +13,9 @@ This recheck covers source and test inspection. Legacy content remains unchanged
 Reviewer /root/story_discovery_author inspected `73ac457c268353e080d8686d0dd8b54b3e39f7a3`. The dedicated Playwright configuration exports the Vite server origin derived from its port. The shared spec uses that origin for fixture navigation and retains the default development origin for the general suite.
 
 `CI=1 GAME03_PORT=45224 pnpm exec playwright test -c playwright.game03.config.ts` passed all three tests using a clean development server.
+
+## PR #264 follow-up
+
+PRRT_kwDOWIviuM7Fm52p (S3) identified an inherited GAME03_ORIGIN that could disagree with GAME03_PORT. The dedicated configuration now always sets the origin from its server port. The shared spec retains the general-suite development origin when this configuration is absent. Independent recheck remains pending.
+
+`CI=1 GAME03_ORIGIN=http://127.0.0.1:1 GAME03_PORT=45224 pnpm exec playwright test -c playwright.game03.config.ts` passed all three tests with the conflicting inherited origin.
