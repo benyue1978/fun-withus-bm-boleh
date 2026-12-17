@@ -18,3 +18,7 @@ Issue #234. The v1.3 contract supports 60 editions, 400–500 targets, 7–9 ste
 - Local lint, typecheck, unit, content-audit, schema validation, ARC-03 conformance and build passed.
 - Browser smoke passed 149 tests. Dedicated QA-04/PACK-02 and production-pack checks passed in independent review.
 - Synthetic strings do not establish semantic transfer diversity, Malay accuracy or rights. Variable-length learner runtime is tracked separately in #236.
+
+### CI pin correction
+
+At commit 13099c643df39dcc03e81606e7a0bd99aba772ac, the independent reviewer `/root/language_research` verified that package.json and QA-01 remain byte-identical to main, the CI jobs explicitly invoke the new checks, and coordinator, unit and public schema checks pass. The prior hosted failure was STALE-ARTIFACT from the pinned QA-01 report. No new finding was identified in this correction.
