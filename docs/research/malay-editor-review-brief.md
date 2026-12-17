@@ -49,21 +49,26 @@ Synthetic example only, not an actual editorial decision
 
 The example is a handoff record shape. The schema's EditorialReview fields belong to internal review metadata; store extra handoff fields in the separate review packet. Do not include these records in learner projections. A signed manifest or authenticated approval record must identify the actual qualified reviewer, exact approved item versions and date. A synthetic record supplies no approval.
 
-## Desired handoffs
+## Candidate and handoffs
 
-These are planning targets relative to the roadmap's unanchored project weeks. Calendar dates require an agreed project start. Reforecast with the editor before committing dates.
+The handoff covers the exact PACK-04 60-lesson candidate, content checksum `2ee1db3dbc13fec38894d739bc4d6cf3756f66917e375e727bfebc5069ded34c`. The [candidate manifest](../../artifacts/PACK-04/candidate-manifest.json) pins source inputs. The [pack](../../artifacts/PACK-04/candidate/pack.json) has file SHA-256 `2198ea5ded29040efb809015e73b541fea950df1a621964fec32f3cd08cb0a4e`. These are different checksum domains. The coordinator must confirm both before exporting a restricted review packet.
 
-| Desired date | Packet | Expected result |
+| Packet | Lessons | Expected output |
 | --- | --- | --- |
-| W6 Friday | Arc 1, LANG-01 | Per-item decisions or explicit unavailable/revision blocker |
-| W7 Friday | Arc 2, LANG-02 | Per-item decisions and outstanding fixes |
-| W8 Friday | Arc 3, LANG-03 | Per-item decisions and source/rights referrals |
-| W9 Friday | Arc 4 and synthesis Days 29–30, LANG-04 | Decisions on reused targets, new contexts, Sparks and answer models; complete blocker ledger |
+| LANG-01 | L01–L07 | Per-item decisions and findings |
+| LANG-02 | L08–L14 | Per-item decisions and findings |
+| LANG-03 | L15–L21 | Per-item decisions and findings |
+| LANG-04 | L22–L28 | Per-item decisions and findings |
+| LANG-05 | L29–L35 | Per-item decisions and findings |
+| LANG-06 | L36–L42 | Per-item decisions and findings |
+| LANG-07 | L43–L49 | Per-item decisions and findings |
+| LANG-08 | L50–L56 | Per-item decisions and findings |
+| LANG-09 | L57–L60 | Reused targets, new contexts and synthesis decisions |
 
-The coordinator supplies exact revisions and tracks outstanding items. If a packet is incomplete or an editor unavailable, record the affected scope and next review date as unconfirmed. No dates imply a booking.
+Each packet includes its steps, language records, transfer prompts, stories and highlighted spans, source and rights references. Trace reused targets to their original introduction and review the new context separately. Include source claim and locator checks, register and cultural claims, and all answer variants. The coordinator tracks coverage and routes revisions to an independent qualified recheck. Scheduling depends on actual reviewer availability; no booking or approval is implied.
 
 ## Portable handoff and release decision
 
-Deliver the manifest, item decisions, source/rights references, open findings, fix revisions and recheck records as versioned files that another reviewer can open without a vendor tool. Store only minimal reviewer references in repository evidence and keep sensitive qualification records restricted. The coordinator checks complete item coverage and records missing, rejected or stale decisions. LANG-01–LANG-04 require qualified decisions or explicit blockers.
+Deliver the manifest, item decisions, source/rights references, open findings, fix revisions and recheck records as versioned files that another reviewer can open without a vendor tool. Store only minimal reviewer references in repository evidence and keep sensitive qualification records restricted. The coordinator checks complete item coverage and records missing, rejected or stale decisions. LANG-01–LANG-09 require qualified decisions or explicit blockers.
 
 Internal candidate eligibility uses the repository's independent agent review and deterministic gates. Closed-beta entry requires the GATE-01 packet, qualified editorial approvals and rights evidence. Public-beta readiness additionally requires separate rights clearance and real learner validation evidence and the release eligibility decision. Record missing evidence as blocked or pending. A merge, automated audit or agent review cannot authorize public beta or production launch.
