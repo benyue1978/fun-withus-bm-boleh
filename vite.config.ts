@@ -3,7 +3,7 @@ import { createHash } from "node:crypto";
 import { copyFileSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { join, relative, resolve, sep } from "node:path";
 import { prepareProductionPack } from "./scripts/production-pack.mjs";
-import { buildFingerprint, preparePublicPack } from "./scripts/public-release.mjs";
+import { publicBuildId, preparePublicPack } from "./scripts/public-release.mjs";
 import react from "@vitejs/plugin-react";
 import { defineConfig, type Plugin } from "vite";
 
@@ -11,7 +11,6 @@ const packPath = resolve("content/packs/smoke-pack.v1.json");
 const runtimePack = JSON.parse(readFileSync(packPath, "utf8")) as { id: string; version: string };
 
 function currentBuildId() {
-  if (process.env.BM_PACK_MODE === "public-v1") return buildFingerprint(process.cwd()).slice(0, 12);
   const providedBuildId = process.env.BUILD_ID ?? process.env.GITHUB_SHA;
   if (providedBuildId) return providedBuildId.slice(0, 12);
   try {
@@ -21,13 +20,14 @@ function currentBuildId() {
   }
 }
 
-if (process.env.BM_PACK_MODE === "public-v1" && process.env.VITE_BASE_PATH && process.env.VITE_BASE_PATH !== "/")
+if (process.env.BM_PACK_MODE === "public-v1" && process.env.VITE_BASE_PATH !== undefined && process.env.VITE_BASE_PATH !== "/")
   throw new Error("Public build requires root base path");
 const buildDir = process.env.BM_BUILD_DIR ?? "dist";
-const buildId = currentBuildId();
 const candidate = process.env.BM_PACK_MODE === "public-v1"
   ? await preparePublicPack(process.cwd())
   : await prepareProductionPack(process.cwd(), process.env.BM_PACK_MODE ?? "configured");
+const buildId = process.env.BM_PACK_MODE === "public-v1" && candidate
+  ? publicBuildId(process.cwd(), candidate.metadata) : currentBuildId();
 if (![runtimePack.id, runtimePack.version].every(value => /^[A-Za-z0-9._-]+$/.test(value)))
   throw new Error("Pack IDs and versions must be safe path segments");
 const packAssetPath = `content/${runtimePack.id}/${runtimePack.version}.json`;
@@ -43,6 +43,10 @@ function offlineAssets(directory: string): string[] {
 function prepareOfflineBundle(): Plugin {
   return {
     name: "prepare-versioned-offline-bundle",
+    configResolved(config) {
+      if (process.env.BM_PACK_MODE === "public-v1" && config.base !== "/")
+        throw new Error("Public build requires root base path");
+    },
     configureServer(server) {
       server.middlewares.use((req, res, next) => {
         const pathname = new URL(req.url ?? "/", "http://localhost").pathname;

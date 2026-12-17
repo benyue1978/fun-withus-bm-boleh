@@ -1,3 +1,4 @@
+import { Buffer } from 'node:buffer';
 import { createHash } from 'node:crypto';
 import { execFileSync } from 'node:child_process';
 import { readFileSync, realpathSync } from 'node:fs';
@@ -15,6 +16,12 @@ export function buildFingerprint(root) {
   const files = execFileSync('git', ['ls-files', '--cached', '--others', '--exclude-standard', '-z', '--', 'content/packs/smoke-pack.v1.json', 'src', 'public', 'scripts', 'tools', 'content/schema', 'vite.config.ts', 'package.json', 'pnpm-lock.yaml', 'tsconfig*.json', 'index.html', 'vercel.json'], { cwd: root }).toString().split('\0').filter(Boolean).sort();
   if (!files.includes('vite.config.ts') || !files.includes('pnpm-lock.yaml')) throw new Error('Build inputs unavailable');
   return hash(JSON.stringify(files.map(file => [file, hash(readFileSync(path.join(root, file)))])));
+}
+
+// Cache identity binds both the application and the approved learner assets.
+export function publicBuildId(root, metadata) {
+  if (!metadata?.projection?.sha256 || !metadata?.evaluator?.sha256) throw new Error('Missing public asset identity');
+  return hash(JSON.stringify([buildFingerprint(root), metadata])).slice(0, 12);
 }
 
 // The record is an explicit release decision. Identity and truth require independent verification.
