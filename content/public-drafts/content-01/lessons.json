@@ -9,8 +9,8 @@
         "Open a message to a new teammate with a casual greeting."
       ],
       [
-        "selamat tinggal",
-        "goodbye to someone staying",
+        "jumpa lagi",
+        "see you again",
         "Say goodbye as you leave a neighbour’s home.",
         "Say goodbye to teammates as you move to another town."
       ],
@@ -27,10 +27,10 @@
         "Open an evening meeting with a greeting."
       ],
       [
-        "selamat datang",
-        "welcome",
-        "Welcome a new member at the reading club door.",
-        "Welcome guests arriving for your class exhibition."
+        "sila masuk",
+        "please come in",
+        "Invite a new member inside the reading club.",
+        "Invite guests into your class exhibition."
       ],
       [
         "terima kasih",
@@ -45,10 +45,10 @@
         "Apologise for missing a promised call."
       ],
       [
-        "maafkan saya",
-        "excuse me",
+        "tumpang tanya",
+        "excuse me, may I ask",
         "Get a passenger’s attention to ask a question.",
-        "Excuse yourself before asking a colleague for help."
+        "Ask a colleague for help after getting their attention."
       ]
     ]
   },
@@ -98,8 +98,8 @@
         "Ask which country a visiting student comes from."
       ],
       [
-        "gembira berjumpa",
-        "pleased to meet you",
+        "seronok berjumpa",
+        "pleased to meet",
         "Respond warmly after a classmate introduces herself.",
         "Greet a newly introduced member of a volunteer team."
       ]
@@ -139,10 +139,10 @@
         "Ask who the person in a blue shirt is."
       ],
       [
-        "orang ramai",
-        "people in a crowd",
-        "Describe the crowd at the club open day.",
-        "Tell a colleague that many people are waiting outside."
+        "ramai orang",
+        "many people",
+        "Describe the people in a crowded group photo.",
+        "Describe a crowd at a family gathering."
       ],
       [
         "orang ini",
@@ -192,22 +192,22 @@
         "Say that the room is not available."
       ],
       [
-        "tunggu sebentar",
+        "tunggu sekejap",
         "wait a moment",
-        "Ask a visitor to wait while you check a list.",
-        "Ask a colleague to wait while you find a key."
+        "Ask a library visitor to wait briefly.",
+        "Ask a customer to wait while you check a table."
       ],
       [
-        "maaf mengganggu",
-        "sorry to bother you",
-        "Interrupt a busy librarian to ask a question.",
-        "Approach a colleague working at a shared desk."
+        "maaf",
+        "sorry",
+        "Apologise for interrupting a library visitor.",
+        "Apologise for disturbing a customer at the cafe."
       ],
       [
-        "sudah tentu",
-        "of course",
-        "Agree readily to lend a pen.",
-        "Agree to help a friend find a room."
+        "baiklah",
+        "all right",
+        "Agree to check a library booking.",
+        "Agree to bring a customer a menu."
       ]
     ]
   },
@@ -227,10 +227,10 @@
         "Signal that a written instruction is unclear to you."
       ],
       [
-        "ulang",
-        "repeat",
-        "Ask a guide to repeat the room number.",
-        "Ask a partner to repeat the last instruction."
+        "cakap lagi",
+        "speak again",
+        "Ask a guide to say the room number again.",
+        "Ask a partner to speak again about the last instruction."
       ],
       [
         "perlahan-lahan",

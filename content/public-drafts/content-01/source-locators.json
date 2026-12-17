@@ -8,13 +8,12 @@
     "englishKeywordPattern": "hello"
   },
   {
-    "form": "selamat tinggal",
-    "sentenceId": null,
-    "matchedText": null,
-    "support": "DBP lexical lookup only; contextual use and rights require independent review",
-    "senseStatus": "lookup-only",
-    "sourceId": "source-dbp-prpm",
-    "locator": "https://prpmv1.dbp.gov.my/Search.aspx?k=goodbye"
+    "form": "jumpa lagi",
+    "sentenceId": "2562",
+    "matchedText": "jumpa lagi",
+    "senseStatus": "candidate",
+    "support": "Aligned corpus attests the matched form",
+    "englishKeywordPattern": "see you again"
   },
   {
     "form": "selamat pagi",
@@ -26,21 +25,19 @@
   },
   {
     "form": "selamat malam",
-    "sentenceId": null,
-    "matchedText": null,
-    "support": "DBP lexical lookup only; contextual use and rights require independent review",
-    "senseStatus": "lookup-only",
-    "sourceId": "source-dbp-prpm",
-    "locator": "https://prpm.dbp.gov.my/Cari1?d=175768&keyword=selamat+malam"
+    "sentenceId": "3766",
+    "matchedText": "selamat malam",
+    "senseStatus": "candidate",
+    "support": "Exact form with plausible aligned sense; review required",
+    "englishKeywordPattern": "good evening"
   },
   {
-    "form": "selamat datang",
-    "sentenceId": null,
-    "matchedText": null,
-    "support": "DBP lexical lookup only; contextual use and rights require independent review",
-    "senseStatus": "lookup-only",
-    "sourceId": "source-dbp-prpm",
-    "locator": "https://prpmv1.dbp.gov.my/Search.aspx?k=welcome"
+    "form": "sila masuk",
+    "sentenceId": "1647",
+    "matchedText": "sila masuk",
+    "senseStatus": "candidate",
+    "support": "Aligned corpus attests the matched form",
+    "englishKeywordPattern": "please go inside"
   },
   {
     "form": "terima kasih",
@@ -59,13 +56,12 @@
     "englishKeywordPattern": "sorry"
   },
   {
-    "form": "maafkan saya",
-    "sentenceId": null,
-    "matchedText": null,
-    "support": "DBP lexical lookup only; contextual use and rights require independent review",
-    "senseStatus": "lookup-only",
-    "sourceId": "source-dbp-prpm",
-    "locator": "https://prpmv1.dbp.gov.my/Search.aspx?k=excuse%20me"
+    "form": "tumpang tanya",
+    "sentenceId": "1305",
+    "matchedText": "tumpang tanya",
+    "senseStatus": "candidate",
+    "support": "Aligned corpus attests the matched form",
+    "englishKeywordPattern": "excuse me"
   },
   {
     "form": "saya",
@@ -103,9 +99,16 @@
     "form": "nama awak",
     "sentenceId": "1714",
     "matchedText": "nama",
-    "support": "Related component with aligned sense; full expression unverified",
+    "support": "Aligned corpus attests the named component only; the phrase is an original composition requiring independent contextual review",
     "senseStatus": "component-only",
-    "englishKeywordPattern": "your name"
+    "englishKeywordPattern": "your name",
+    "components": [
+      {
+        "matchedText": "awak",
+        "sentenceId": "1286",
+        "englishKeywordPattern": "you"
+      }
+    ]
   },
   {
     "form": "dari",
@@ -124,12 +127,19 @@
     "englishKeywordPattern": "country"
   },
   {
-    "form": "gembira berjumpa",
+    "form": "seronok berjumpa",
     "sentenceId": "1551",
     "matchedText": "berjumpa",
-    "support": "Related component with aligned sense; full expression unverified",
     "senseStatus": "component-only",
-    "englishKeywordPattern": "meet|meeting"
+    "support": "Aligned corpus attests the named component only; the phrase is an original composition requiring independent contextual review",
+    "englishKeywordPattern": "meet",
+    "components": [
+      {
+        "matchedText": "seronok",
+        "sentenceId": "1862",
+        "englishKeywordPattern": "fun"
+      }
+    ]
   },
   {
     "form": "dia",
@@ -172,21 +182,27 @@
     "englishKeywordPattern": "person|people"
   },
   {
-    "form": "orang ramai",
-    "sentenceId": null,
-    "matchedText": null,
-    "support": "DBP lexical lookup only; contextual use and rights require independent review",
-    "senseStatus": "lookup-only",
-    "sourceId": "source-dbp-prpm",
-    "locator": "https://prpmv1.dbp.gov.my/Search.aspx?k=crowd"
+    "form": "ramai orang",
+    "sentenceId": "3808",
+    "matchedText": "ramai orang",
+    "senseStatus": "candidate",
+    "support": "Aligned corpus attests the matched form",
+    "englishKeywordPattern": "many people"
   },
   {
     "form": "orang ini",
     "sentenceId": "1476",
     "matchedText": "orang",
-    "support": "Occurrence only; aligned sentence does not establish the proposed sense",
+    "support": "Aligned corpus attests the named component only; the phrase is an original composition requiring independent contextual review",
     "senseStatus": "unsupported",
-    "englishKeywordPattern": "this person"
+    "englishKeywordPattern": "this person",
+    "components": [
+      {
+        "matchedText": "ini",
+        "sentenceId": "1259",
+        "englishKeywordPattern": "this"
+      }
+    ]
   },
   {
     "form": "orang itu",
@@ -237,31 +253,28 @@
     "englishKeywordPattern": "not|no"
   },
   {
-    "form": "tunggu sebentar",
-    "sentenceId": null,
-    "matchedText": null,
-    "support": "DBP lexical lookup only; contextual use and rights require independent review",
-    "senseStatus": "lookup-only",
-    "sourceId": "source-dbp-prpm",
-    "locator": "https://prpmv1.dbp.gov.my/Search.aspx?k=wait%20a%20moment"
+    "form": "tunggu sekejap",
+    "sentenceId": "1720",
+    "matchedText": "tunggu sekejap",
+    "senseStatus": "candidate",
+    "support": "Aligned corpus attests the matched form",
+    "englishKeywordPattern": "wait a second"
   },
   {
-    "form": "maaf mengganggu",
-    "sentenceId": null,
-    "matchedText": null,
-    "support": "DBP lexical lookup only; contextual use and rights require independent review",
-    "senseStatus": "lookup-only",
-    "sourceId": "source-dbp-prpm",
-    "locator": "https://prpmv1.dbp.gov.my/Search.aspx?k=sorry%20to%20bother"
+    "form": "maaf",
+    "sentenceId": "3718",
+    "matchedText": "maaf",
+    "senseStatus": "candidate",
+    "support": "Aligned corpus attests the matched form",
+    "englishKeywordPattern": "i'm sorry"
   },
   {
-    "form": "sudah tentu",
-    "sentenceId": null,
-    "matchedText": null,
-    "support": "DBP lexical lookup only; contextual use and rights require independent review",
-    "senseStatus": "lookup-only",
-    "sourceId": "source-dbp-prpm",
-    "locator": "https://prpm.dbp.gov.my/Cari1?d=72508&keyword=sudah+tentu"
+    "form": "baiklah",
+    "sentenceId": "1715",
+    "matchedText": "baiklah",
+    "senseStatus": "candidate",
+    "support": "Aligned corpus attests the matched form",
+    "englishKeywordPattern": "all right"
   },
   {
     "form": "faham",
@@ -280,13 +293,19 @@
     "englishKeywordPattern": "did not understand"
   },
   {
-    "form": "ulang",
-    "sentenceId": null,
-    "matchedText": null,
-    "support": "DBP lexical lookup only; contextual use and rights require independent review",
-    "senseStatus": "lookup-only",
-    "sourceId": "source-dbp-prpm",
-    "locator": "https://prpm.dbp.gov.my/Cari1?d=72508&keyword=mengulang+1+"
+    "form": "cakap lagi",
+    "sentenceId": "3736",
+    "matchedText": "cakap",
+    "senseStatus": "component-only",
+    "support": "Aligned corpus attests the named component only; the phrase is an original composition requiring independent contextual review",
+    "englishKeywordPattern": "talk",
+    "components": [
+      {
+        "matchedText": "lagi",
+        "sentenceId": "2562",
+        "englishKeywordPattern": "again"
+      }
+    ]
   },
   {
     "form": "perlahan-lahan",

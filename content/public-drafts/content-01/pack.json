@@ -316,12 +316,12 @@
       "id": "l01-t02",
       "kind": "phrase",
       "forms": [
-        "selamat tinggal"
+        "jumpa lagi"
       ],
       "glosses": [
         {
           "locale": "en",
-          "text": "goodbye to someone staying"
+          "text": "see you again"
         }
       ],
       "register": [
@@ -385,12 +385,12 @@
       "id": "l01-t05",
       "kind": "phrase",
       "forms": [
-        "selamat datang"
+        "sila masuk"
       ],
       "glosses": [
         {
           "locale": "en",
-          "text": "welcome"
+          "text": "please come in"
         }
       ],
       "register": [
@@ -454,12 +454,12 @@
       "id": "l01-t08",
       "kind": "phrase",
       "forms": [
-        "maafkan saya"
+        "tumpang tanya"
       ],
       "glosses": [
         {
           "locale": "en",
-          "text": "excuse me"
+          "text": "excuse me, may I ask"
         }
       ],
       "register": [
@@ -585,7 +585,8 @@
       ],
       "introducedByStepId": "l02-step-5",
       "evidenceLinkIds": [
-        "l02-t05-evidence"
+        "l02-t05-evidence",
+        "l02-t05-component-1"
       ]
     },
     {
@@ -638,12 +639,12 @@
       "id": "l02-t08",
       "kind": "phrase",
       "forms": [
-        "gembira berjumpa"
+        "seronok berjumpa"
       ],
       "glosses": [
         {
           "locale": "en",
-          "text": "pleased to meet you"
+          "text": "pleased to meet"
         }
       ],
       "register": [
@@ -654,7 +655,8 @@
       ],
       "introducedByStepId": "l02-step-8",
       "evidenceLinkIds": [
-        "l02-t08-evidence"
+        "l02-t08-evidence",
+        "l02-t08-component-1"
       ]
     },
     {
@@ -776,12 +778,12 @@
       "id": "l03-t06",
       "kind": "phrase",
       "forms": [
-        "orang ramai"
+        "ramai orang"
       ],
       "glosses": [
         {
           "locale": "en",
-          "text": "people in a crowd"
+          "text": "many people"
         }
       ],
       "register": [
@@ -815,7 +817,8 @@
       ],
       "introducedByStepId": "l03-step-7",
       "evidenceLinkIds": [
-        "l03-t07-evidence"
+        "l03-t07-evidence",
+        "l03-t07-component-1"
       ]
     },
     {
@@ -960,7 +963,7 @@
       "id": "l04-t06",
       "kind": "phrase",
       "forms": [
-        "tunggu sebentar"
+        "tunggu sekejap"
       ],
       "glosses": [
         {
@@ -981,14 +984,14 @@
     },
     {
       "id": "l04-t07",
-      "kind": "phrase",
+      "kind": "word",
       "forms": [
-        "maaf mengganggu"
+        "maaf"
       ],
       "glosses": [
         {
           "locale": "en",
-          "text": "sorry to bother you"
+          "text": "sorry"
         }
       ],
       "register": [
@@ -1004,14 +1007,14 @@
     },
     {
       "id": "l04-t08",
-      "kind": "phrase",
+      "kind": "word",
       "forms": [
-        "sudah tentu"
+        "baiklah"
       ],
       "glosses": [
         {
           "locale": "en",
-          "text": "of course"
+          "text": "all right"
         }
       ],
       "register": [
@@ -1073,14 +1076,14 @@
     },
     {
       "id": "l05-t03",
-      "kind": "word",
+      "kind": "phrase",
       "forms": [
-        "ulang"
+        "cakap lagi"
       ],
       "glosses": [
         {
           "locale": "en",
-          "text": "repeat"
+          "text": "speak again"
         }
       ],
       "register": [
@@ -1091,7 +1094,8 @@
       ],
       "introducedByStepId": "l05-step-3",
       "evidenceLinkIds": [
-        "l05-t03-evidence"
+        "l05-t03-evidence",
+        "l05-t03-component-1"
       ]
     },
     {
@@ -1606,7 +1610,7 @@
       "targetId": "l01-t02",
       "kind": "example",
       "locale": "ms-MY",
-      "text": "selamat tinggal",
+      "text": "jumpa lagi",
       "context": "Headword in the original lesson.",
       "evidenceLinkIds": [
         "l01-t02-ling-1-evidence"
@@ -1617,7 +1621,7 @@
       "targetId": "l01-t02",
       "kind": "usage-note",
       "locale": "en",
-      "text": "Proposed meaning: goodbye to someone staying. Check register in the two transfer settings.",
+      "text": "Proposed meaning: see you again. Check register in the two transfer settings.",
       "context": "Original draft; usage requires independent review.",
       "evidenceLinkIds": [
         "l01-t02-ling-2-evidence"
@@ -1672,7 +1676,7 @@
       "targetId": "l01-t05",
       "kind": "example",
       "locale": "ms-MY",
-      "text": "selamat datang",
+      "text": "sila masuk",
       "context": "Headword in the original lesson.",
       "evidenceLinkIds": [
         "l01-t05-ling-1-evidence"
@@ -1683,7 +1687,7 @@
       "targetId": "l01-t05",
       "kind": "usage-note",
       "locale": "en",
-      "text": "Proposed meaning: welcome. Check register in the two transfer settings.",
+      "text": "Proposed meaning: please come in. Check register in the two transfer settings.",
       "context": "Original draft; usage requires independent review.",
       "evidenceLinkIds": [
         "l01-t05-ling-2-evidence"
@@ -1738,7 +1742,7 @@
       "targetId": "l01-t08",
       "kind": "example",
       "locale": "ms-MY",
-      "text": "maafkan saya",
+      "text": "tumpang tanya",
       "context": "Headword in the original lesson.",
       "evidenceLinkIds": [
         "l01-t08-ling-1-evidence"
@@ -1749,7 +1753,7 @@
       "targetId": "l01-t08",
       "kind": "usage-note",
       "locale": "en",
-      "text": "Proposed meaning: excuse me. Check register in the two transfer settings.",
+      "text": "Proposed meaning: excuse me, may I ask. Check register in the two transfer settings.",
       "context": "Original draft; usage requires independent review.",
       "evidenceLinkIds": [
         "l01-t08-ling-2-evidence"
@@ -1914,7 +1918,7 @@
       "targetId": "l02-t08",
       "kind": "example",
       "locale": "ms-MY",
-      "text": "gembira berjumpa",
+      "text": "seronok berjumpa",
       "context": "Headword in the original lesson.",
       "evidenceLinkIds": [
         "l02-t08-ling-1-evidence"
@@ -1925,7 +1929,7 @@
       "targetId": "l02-t08",
       "kind": "usage-note",
       "locale": "en",
-      "text": "Proposed meaning: pleased to meet you. Check register in the two transfer settings.",
+      "text": "Proposed meaning: pleased to meet. Check register in the two transfer settings.",
       "context": "Original draft; usage requires independent review.",
       "evidenceLinkIds": [
         "l02-t08-ling-2-evidence"
@@ -2046,7 +2050,7 @@
       "targetId": "l03-t06",
       "kind": "example",
       "locale": "ms-MY",
-      "text": "orang ramai",
+      "text": "ramai orang",
       "context": "Headword in the original lesson.",
       "evidenceLinkIds": [
         "l03-t06-ling-1-evidence"
@@ -2057,7 +2061,7 @@
       "targetId": "l03-t06",
       "kind": "usage-note",
       "locale": "en",
-      "text": "Proposed meaning: people in a crowd. Check register in the two transfer settings.",
+      "text": "Proposed meaning: many people. Check register in the two transfer settings.",
       "context": "Original draft; usage requires independent review.",
       "evidenceLinkIds": [
         "l03-t06-ling-2-evidence"
@@ -2222,7 +2226,7 @@
       "targetId": "l04-t06",
       "kind": "example",
       "locale": "ms-MY",
-      "text": "tunggu sebentar",
+      "text": "tunggu sekejap",
       "context": "Headword in the original lesson.",
       "evidenceLinkIds": [
         "l04-t06-ling-1-evidence"
@@ -2244,7 +2248,7 @@
       "targetId": "l04-t07",
       "kind": "example",
       "locale": "ms-MY",
-      "text": "maaf mengganggu",
+      "text": "maaf",
       "context": "Headword in the original lesson.",
       "evidenceLinkIds": [
         "l04-t07-ling-1-evidence"
@@ -2255,7 +2259,7 @@
       "targetId": "l04-t07",
       "kind": "usage-note",
       "locale": "en",
-      "text": "Proposed meaning: sorry to bother you. Check register in the two transfer settings.",
+      "text": "Proposed meaning: sorry. Check register in the two transfer settings.",
       "context": "Original draft; usage requires independent review.",
       "evidenceLinkIds": [
         "l04-t07-ling-2-evidence"
@@ -2266,7 +2270,7 @@
       "targetId": "l04-t08",
       "kind": "example",
       "locale": "ms-MY",
-      "text": "sudah tentu",
+      "text": "baiklah",
       "context": "Headword in the original lesson.",
       "evidenceLinkIds": [
         "l04-t08-ling-1-evidence"
@@ -2277,7 +2281,7 @@
       "targetId": "l04-t08",
       "kind": "usage-note",
       "locale": "en",
-      "text": "Proposed meaning: of course. Check register in the two transfer settings.",
+      "text": "Proposed meaning: all right. Check register in the two transfer settings.",
       "context": "Original draft; usage requires independent review.",
       "evidenceLinkIds": [
         "l04-t08-ling-2-evidence"
@@ -2332,7 +2336,7 @@
       "targetId": "l05-t03",
       "kind": "example",
       "locale": "ms-MY",
-      "text": "ulang",
+      "text": "cakap lagi",
       "context": "Headword in the original lesson.",
       "evidenceLinkIds": [
         "l05-t03-ling-1-evidence"
@@ -2343,7 +2347,7 @@
       "targetId": "l05-t03",
       "kind": "usage-note",
       "locale": "en",
-      "text": "Proposed meaning: repeat. Check register in the two transfer settings.",
+      "text": "Proposed meaning: speak again. Check register in the two transfer settings.",
       "context": "Original draft; usage requires independent review.",
       "evidenceLinkIds": [
         "l05-t03-ling-2-evidence"
@@ -2888,7 +2892,7 @@
             "options": [
               {
                 "id": "l01-step-1-option-b",
-                "label": "selamat tinggal",
+                "label": "jumpa lagi",
                 "register": "neutral"
               },
               {
@@ -2957,7 +2961,7 @@
             "options": [
               {
                 "id": "l01-step-2-option-a",
-                "label": "selamat tinggal",
+                "label": "jumpa lagi",
                 "register": "neutral"
               },
               {
@@ -2975,7 +2979,7 @@
                 "optionId": "l01-step-2-option-a"
               },
               "decision": "accept",
-              "rationale": "The proposed response expresses goodbye to someone staying; independent language review pending.",
+              "rationale": "The proposed response expresses see you again; independent language review pending.",
               "feedbackRefId": "l01-step-2-feedback-accept"
             },
             {
@@ -2994,7 +2998,7 @@
               "id": "l01-step-2-hint-1",
               "level": 1,
               "locale": "ms-MY",
-              "text": "Perhatikan huruf pertama: S."
+              "text": "Perhatikan huruf pertama: J."
             },
             {
               "id": "l01-step-2-hint-2",
@@ -3095,7 +3099,7 @@
             "options": [
               {
                 "id": "l01-step-4-option-b",
-                "label": "selamat datang",
+                "label": "sila masuk",
                 "register": "neutral"
               },
               {
@@ -3158,13 +3162,13 @@
           "id": "l01-step-5",
           "sequence": 5,
           "targetId": "l01-t05",
-          "prompt": "Welcome a new member at the reading club door.",
+          "prompt": "Invite a new member inside the reading club.",
           "interaction": {
             "kind": "situation-register-choice",
             "options": [
               {
                 "id": "l01-step-5-option-a",
-                "label": "selamat datang",
+                "label": "sila masuk",
                 "register": "neutral"
               },
               {
@@ -3182,7 +3186,7 @@
                 "optionId": "l01-step-5-option-a"
               },
               "decision": "accept",
-              "rationale": "The proposed response expresses welcome; independent language review pending.",
+              "rationale": "The proposed response expresses please come in; independent language review pending.",
               "feedbackRefId": "l01-step-5-feedback-accept"
             },
             {
@@ -3302,7 +3306,7 @@
             "options": [
               {
                 "id": "l01-step-7-option-b",
-                "label": "maafkan saya",
+                "label": "tumpang tanya",
                 "register": "neutral"
               },
               {
@@ -3371,7 +3375,7 @@
             "options": [
               {
                 "id": "l01-step-8-option-a",
-                "label": "maafkan saya",
+                "label": "tumpang tanya",
                 "register": "neutral"
               },
               {
@@ -3389,7 +3393,7 @@
                 "optionId": "l01-step-8-option-a"
               },
               "decision": "accept",
-              "rationale": "The proposed response expresses excuse me; independent language review pending.",
+              "rationale": "The proposed response expresses excuse me, may I ask; independent language review pending.",
               "feedbackRefId": "l01-step-8-feedback-accept"
             },
             {
@@ -3408,7 +3412,7 @@
               "id": "l01-step-8-hint-1",
               "level": 1,
               "locale": "ms-MY",
-              "text": "Perhatikan huruf pertama: M."
+              "text": "Perhatikan huruf pertama: T."
             },
             {
               "id": "l01-step-8-hint-2",
@@ -3933,7 +3937,7 @@
               },
               {
                 "id": "l02-step-7-meaning-b",
-                "text": "pleased to meet you"
+                "text": "pleased to meet"
               }
             ]
           },
@@ -3998,7 +4002,7 @@
             "forms": [
               {
                 "id": "l02-step-8-form",
-                "text": "gembira berjumpa"
+                "text": "seronok berjumpa"
               }
             ],
             "meanings": [
@@ -4008,7 +4012,7 @@
               },
               {
                 "id": "l02-step-8-meaning-a",
-                "text": "pleased to meet you"
+                "text": "pleased to meet"
               }
             ]
           },
@@ -4021,7 +4025,7 @@
                 "meaningId": "l02-step-8-meaning-a"
               },
               "decision": "accept",
-              "rationale": "The proposed response expresses pleased to meet you; independent language review pending.",
+              "rationale": "The proposed response expresses pleased to meet; independent language review pending.",
               "feedbackRefId": "l02-step-8-feedback-accept"
             },
             {
@@ -4041,7 +4045,7 @@
               "id": "l02-step-8-hint-1",
               "level": 1,
               "locale": "ms-MY",
-              "text": "Perhatikan huruf pertama: G."
+              "text": "Perhatikan huruf pertama: S."
             },
             {
               "id": "l02-step-8-hint-2",
@@ -4495,7 +4499,7 @@
           "id": "l03-step-6",
           "sequence": 6,
           "targetId": "l03-t06",
-          "prompt": "Arrange the parts to make a sentence about people in a crowd.",
+          "prompt": "Arrange the parts to make a sentence about many people.",
           "interaction": {
             "kind": "sentence-ordering",
             "items": [
@@ -4525,7 +4529,7 @@
                 ]
               },
               "decision": "accept",
-              "rationale": "The proposed response expresses people in a crowd; independent language review pending.",
+              "rationale": "The proposed response expresses many people; independent language review pending.",
               "feedbackRefId": "l03-step-6-feedback-accept"
             },
             {
@@ -4548,7 +4552,7 @@
               "id": "l03-step-6-hint-1",
               "level": 1,
               "locale": "ms-MY",
-              "text": "Perhatikan huruf pertama: O."
+              "text": "Perhatikan huruf pertama: R."
             },
             {
               "id": "l03-step-6-hint-2",
@@ -5155,7 +5159,7 @@
               },
               {
                 "id": "l04-step-5-context-2",
-                "text": "Ask a visitor to wait while you check a list."
+                "text": "Ask a library visitor to wait briefly."
               }
             ],
             "rightItems": [
@@ -5165,7 +5169,7 @@
               },
               {
                 "id": "l04-step-5-expression-2",
-                "text": "tunggu sebentar"
+                "text": "tunggu sekejap"
               }
             ]
           },
@@ -5246,21 +5250,21 @@
             "leftItems": [
               {
                 "id": "l04-step-6-context-1",
-                "text": "Ask a visitor to wait while you check a list."
+                "text": "Ask a library visitor to wait briefly."
               },
               {
                 "id": "l04-step-6-context-2",
-                "text": "Interrupt a busy librarian to ask a question."
+                "text": "Apologise for interrupting a library visitor."
               }
             ],
             "rightItems": [
               {
                 "id": "l04-step-6-expression-2",
-                "text": "maaf mengganggu"
+                "text": "maaf"
               },
               {
                 "id": "l04-step-6-expression-1",
-                "text": "tunggu sebentar"
+                "text": "tunggu sekejap"
               }
             ]
           },
@@ -5341,21 +5345,21 @@
             "leftItems": [
               {
                 "id": "l04-step-7-context-1",
-                "text": "Interrupt a busy librarian to ask a question."
+                "text": "Apologise for interrupting a library visitor."
               },
               {
                 "id": "l04-step-7-context-2",
-                "text": "Agree readily to lend a pen."
+                "text": "Agree to check a library booking."
               }
             ],
             "rightItems": [
               {
                 "id": "l04-step-7-expression-1",
-                "text": "maaf mengganggu"
+                "text": "maaf"
               },
               {
                 "id": "l04-step-7-expression-2",
-                "text": "sudah tentu"
+                "text": "baiklah"
               }
             ]
           },
@@ -5376,7 +5380,7 @@
                 ]
               },
               "decision": "accept",
-              "rationale": "The proposed response expresses sorry to bother you; independent language review pending.",
+              "rationale": "The proposed response expresses sorry; independent language review pending.",
               "feedbackRefId": "l04-step-7-feedback-accept"
             },
             {
@@ -5410,7 +5414,7 @@
               "id": "l04-step-7-hint-2",
               "level": 2,
               "locale": "ms-MY",
-              "text": "Bentuk yang dicari mempunyai 2 perkataan."
+              "text": "Bentuk yang dicari mempunyai 1 perkataan."
             }
           ],
           "feedbackMessages": [
@@ -5436,7 +5440,7 @@
             "leftItems": [
               {
                 "id": "l04-step-8-context-1",
-                "text": "Agree readily to lend a pen."
+                "text": "Agree to check a library booking."
               },
               {
                 "id": "l04-step-8-context-2",
@@ -5450,7 +5454,7 @@
               },
               {
                 "id": "l04-step-8-expression-1",
-                "text": "sudah tentu"
+                "text": "baiklah"
               }
             ]
           },
@@ -5471,7 +5475,7 @@
                 ]
               },
               "decision": "accept",
-              "rationale": "The proposed response expresses of course; independent language review pending.",
+              "rationale": "The proposed response expresses all right; independent language review pending.",
               "feedbackRefId": "l04-step-8-feedback-accept"
             },
             {
@@ -5499,13 +5503,13 @@
               "id": "l04-step-8-hint-1",
               "level": 1,
               "locale": "ms-MY",
-              "text": "Perhatikan huruf pertama: S."
+              "text": "Perhatikan huruf pertama: B."
             },
             {
               "id": "l04-step-8-hint-2",
               "level": 2,
               "locale": "ms-MY",
-              "text": "Bentuk yang dicari mempunyai 2 perkataan."
+              "text": "Bentuk yang dicari mempunyai 1 perkataan."
             }
           ],
           "feedbackMessages": [
@@ -5649,7 +5653,7 @@
               },
               {
                 "id": "l05-step-2-meaning-b",
-                "text": "repeat"
+                "text": "speak again"
               }
             ]
           },
@@ -5714,7 +5718,7 @@
             "forms": [
               {
                 "id": "l05-step-3-form",
-                "text": "ulang"
+                "text": "cakap lagi"
               }
             ],
             "meanings": [
@@ -5724,7 +5728,7 @@
               },
               {
                 "id": "l05-step-3-meaning-a",
-                "text": "repeat"
+                "text": "speak again"
               }
             ]
           },
@@ -5737,7 +5741,7 @@
                 "meaningId": "l05-step-3-meaning-a"
               },
               "decision": "accept",
-              "rationale": "The proposed response expresses repeat; independent language review pending.",
+              "rationale": "The proposed response expresses speak again; independent language review pending.",
               "feedbackRefId": "l05-step-3-feedback-accept"
             },
             {
@@ -5757,13 +5761,13 @@
               "id": "l05-step-3-hint-1",
               "level": 1,
               "locale": "ms-MY",
-              "text": "Perhatikan huruf pertama: U."
+              "text": "Perhatikan huruf pertama: C."
             },
             {
               "id": "l05-step-3-hint-2",
               "level": 2,
               "locale": "ms-MY",
-              "text": "Bentuk yang dicari mempunyai 1 perkataan."
+              "text": "Bentuk yang dicari mempunyai 2 perkataan."
             }
           ],
           "feedbackMessages": [
@@ -7380,7 +7384,7 @@
       "id": "l01-spark",
       "editionId": "l01",
       "title": "Jiran baharu di hujung jalan",
-      "body": "Pada malam itu, Lina sedang menyiram pokok di halaman rumah apabila sebuah kereta berhenti di rumah sebelah. Seorang perempuan turun sambil membawa beg kain. Lina meletakkan penyiram di tepi pasu lalu berjalan ke pagar. “Selamat malam. Saya Lina,” katanya. Perempuan itu tersenyum dan memperkenalkan dirinya sebagai Mariam. Dia baru berpindah bersama adiknya. Mereka masih mencari kotak yang berisi cawan dan pinggan. Lina menawarkan air kosong kerana cuaca agak panas. Mariam mengucapkan terima kasih dan menerima segelas air. Ketika mereka berbual, adik Mariam datang membawa kotak kecil. Dia tersalah membawa kotak yang penuh dengan buku. Dia ketawa lalu berkata bahawa kotak cawan mungkin masih di dalam kereta. Lina menunjukkan tempat mereka boleh meletakkan barang sementara pintu dibuka. Selepas membantu mengangkat satu beg, Lina meminta diri kerana pokoknya belum habis disiram. Lina mengucapkan selamat tinggal kepada Mariam sebelum pulang. Mariam melambai dari pintu. Keesokan paginya, Lina menemui sekeping nota kecil di pagar. Mariam menulis namanya dan mengajak Lina singgah apabila mereka sudah selesai mengemas. Lina menyimpan nota itu di dalam rumah supaya tidak basah jika hujan turun. Pada hujung minggu, Lina membawa satu pasu kecil ke rumah Mariam. Mereka berbual tentang pokok yang sesuai diletakkan di tepi tingkap. Adik Mariam sudah menemui kotak cawan itu.",
+      "body": "Pada malam itu, Lina sedang menyiram pokok di halaman rumah apabila sebuah kereta berhenti di rumah sebelah. Seorang perempuan turun sambil membawa beg kain. Lina meletakkan penyiram di tepi pasu lalu berjalan ke pagar. “Selamat malam. Saya Lina,” katanya. Perempuan itu tersenyum dan memperkenalkan dirinya sebagai Mariam. Dia baru berpindah bersama adiknya. Mereka masih mencari kotak yang berisi cawan dan pinggan. Lina menawarkan air kosong kerana cuaca agak panas. Mariam mengucapkan terima kasih dan menerima segelas air. Ketika mereka berbual, adik Mariam datang membawa kotak kecil. Dia tersalah membawa kotak yang penuh dengan buku. Dia ketawa lalu berkata bahawa kotak cawan mungkin masih di dalam kereta. Lina menunjukkan tempat mereka boleh meletakkan barang sementara pintu dibuka. Selepas membantu mengangkat satu beg, Lina meminta diri kerana pokoknya belum habis disiram. Lina berkata, “Jumpa lagi,” kepada Mariam sebelum pulang. Mariam melambai dari pintu. Keesokan paginya, Lina menemui sekeping nota kecil di pagar. Mariam menulis namanya dan mengajak Lina singgah apabila mereka sudah selesai mengemas. Lina menyimpan nota itu di dalam rumah supaya tidak basah jika hujan turun. Pada hujung minggu, Lina membawa satu pasu kecil ke rumah Mariam. Mereka berbual tentang pokok yang sesuai diletakkan di tepi tingkap. Adik Mariam sudah menemui kotak cawan itu.",
       "highlightRefIds": [
         "l01-highlight-1"
       ],
@@ -7467,9 +7471,9 @@
       "sparkId": "l01-spark",
       "targetId": "l01-t02",
       "locale": "ms-MY",
-      "startOffset": 905,
-      "endOffset": 920,
-      "bodyChecksum": "90e280c049687ff7547022c99df25fc32c8601a92a20d713d4ef41085402936d"
+      "startOffset": 903,
+      "endOffset": 913,
+      "bodyChecksum": "51ec80c49c529dc217556f4c0bb4efdad9474bb7e5b23972475afbd8874e9e10"
     },
     {
       "id": "l02-highlight-1",
@@ -7546,14 +7550,14 @@
       "targetId": "l01-t02",
       "introducedByEditionId": "l01",
       "transferContext": "Say goodbye as you leave a neighbour’s home.",
-      "answerModel": "Selamat tinggal, saya pulang dahulu."
+      "answerModel": "Jumpa lagi, saya pulang dahulu."
     },
     {
       "id": "l01-transfer-4",
       "targetId": "l01-t02",
       "introducedByEditionId": "l01",
       "transferContext": "Say goodbye to teammates as you move to another town.",
-      "answerModel": "Selamat tinggal, semua. Saya akan berpindah ke bandar lain."
+      "answerModel": "Jumpa lagi, semua. Saya akan berpindah ke bandar lain."
     },
     {
       "id": "l01-transfer-5",
@@ -7587,15 +7591,15 @@
       "id": "l01-transfer-9",
       "targetId": "l01-t05",
       "introducedByEditionId": "l01",
-      "transferContext": "Welcome a new member at the reading club door.",
-      "answerModel": "Selamat datang ke kelab kami."
+      "transferContext": "Invite a new member inside the reading club.",
+      "answerModel": "Sila masuk ke kelab kami."
     },
     {
       "id": "l01-transfer-10",
       "targetId": "l01-t05",
       "introducedByEditionId": "l01",
-      "transferContext": "Welcome guests arriving for your class exhibition.",
-      "answerModel": "Selamat datang ke pameran kelas kami."
+      "transferContext": "Invite guests into your class exhibition.",
+      "answerModel": "Sila masuk ke pameran kelas kami."
     },
     {
       "id": "l01-transfer-11",
@@ -7630,14 +7634,14 @@
       "targetId": "l01-t08",
       "introducedByEditionId": "l01",
       "transferContext": "Get a passenger’s attention to ask a question.",
-      "answerModel": "Maafkan saya, boleh saya tanya sesuatu?"
+      "answerModel": "Tumpang tanya, bas ini ke mana?"
     },
     {
       "id": "l01-transfer-16",
       "targetId": "l01-t08",
       "introducedByEditionId": "l01",
-      "transferContext": "Excuse yourself before asking a colleague for help.",
-      "answerModel": "Maafkan saya, boleh bantu saya sebentar?"
+      "transferContext": "Ask a colleague for help after getting their attention.",
+      "answerModel": "Tumpang tanya, boleh bantu saya?"
     },
     {
       "id": "l02-transfer-1",
@@ -7742,14 +7746,14 @@
       "targetId": "l02-t08",
       "introducedByEditionId": "l02",
       "transferContext": "Respond warmly after a classmate introduces herself.",
-      "answerModel": "Gembira berjumpa dengan awak."
+      "answerModel": "Seronok berjumpa dengan awak."
     },
     {
       "id": "l02-transfer-16",
       "targetId": "l02-t08",
       "introducedByEditionId": "l02",
       "transferContext": "Greet a newly introduced member of a volunteer team.",
-      "answerModel": "Saya gembira berjumpa dengan awak hari ini."
+      "answerModel": "Saya seronok berjumpa dengan awak hari ini."
     },
     {
       "id": "l03-transfer-1",
@@ -7825,15 +7829,15 @@
       "id": "l03-transfer-11",
       "targetId": "l03-t06",
       "introducedByEditionId": "l03",
-      "transferContext": "Describe the crowd at the club open day.",
-      "answerModel": "Orang ramai sedang melihat lukisan."
+      "transferContext": "Describe the people in a crowded group photo.",
+      "answerModel": "Ramai orang ada dalam gambar itu."
     },
     {
       "id": "l03-transfer-12",
       "targetId": "l03-t06",
       "introducedByEditionId": "l03",
-      "transferContext": "Tell a colleague that many people are waiting outside.",
-      "answerModel": "Orang ramai sedang menunggu di luar."
+      "transferContext": "Describe a crowd at a family gathering.",
+      "answerModel": "Ramai orang datang ke majlis itu."
     },
     {
       "id": "l03-transfer-13",
@@ -7937,43 +7941,43 @@
       "id": "l04-transfer-11",
       "targetId": "l04-t06",
       "introducedByEditionId": "l04",
-      "transferContext": "Ask a visitor to wait while you check a list.",
-      "answerModel": "Tunggu sebentar sementara saya semak senarai."
+      "transferContext": "Ask a library visitor to wait briefly.",
+      "answerModel": "Tunggu sekejap, saya semak dahulu."
     },
     {
       "id": "l04-transfer-12",
       "targetId": "l04-t06",
       "introducedByEditionId": "l04",
-      "transferContext": "Ask a colleague to wait while you find a key.",
-      "answerModel": "Tunggu sebentar, saya cari kuncinya."
+      "transferContext": "Ask a customer to wait while you check a table.",
+      "answerModel": "Boleh tunggu sekejap?"
     },
     {
       "id": "l04-transfer-13",
       "targetId": "l04-t07",
       "introducedByEditionId": "l04",
-      "transferContext": "Interrupt a busy librarian to ask a question.",
-      "answerModel": "Maaf mengganggu, saya hendak bertanya."
+      "transferContext": "Apologise for interrupting a library visitor.",
+      "answerModel": "Maaf, boleh saya tanya tentang bilik ini?"
     },
     {
       "id": "l04-transfer-14",
       "targetId": "l04-t07",
       "introducedByEditionId": "l04",
-      "transferContext": "Approach a colleague working at a shared desk.",
-      "answerModel": "Maaf mengganggu, boleh saya tanya sesuatu?"
+      "transferContext": "Apologise for disturbing a customer at the cafe.",
+      "answerModel": "Maaf, boleh saya ambil pesanan?"
     },
     {
       "id": "l04-transfer-15",
       "targetId": "l04-t08",
       "introducedByEditionId": "l04",
-      "transferContext": "Agree readily to lend a pen.",
-      "answerModel": "Sudah tentu saya boleh pinjamkan pen."
+      "transferContext": "Agree to check a library booking.",
+      "answerModel": "Baiklah, saya semak tempahan itu."
     },
     {
       "id": "l04-transfer-16",
       "targetId": "l04-t08",
       "introducedByEditionId": "l04",
-      "transferContext": "Agree to help a friend find a room.",
-      "answerModel": "Sudah tentu saya boleh tunjukkan bilik itu."
+      "transferContext": "Agree to bring a customer a menu.",
+      "answerModel": "Baiklah, saya ambilkan menu."
     },
     {
       "id": "l05-transfer-1",
@@ -8007,15 +8011,15 @@
       "id": "l05-transfer-5",
       "targetId": "l05-t03",
       "introducedByEditionId": "l05",
-      "transferContext": "Ask a guide to repeat the room number.",
-      "answerModel": "Boleh ulang nombor bilik itu?"
+      "transferContext": "Ask a guide to say the room number again.",
+      "answerModel": "Boleh cakap lagi nombor bilik itu?"
     },
     {
       "id": "l05-transfer-6",
       "targetId": "l05-t03",
       "introducedByEditionId": "l05",
-      "transferContext": "Ask a partner to repeat the last instruction.",
-      "answerModel": "Boleh ulang arahan terakhir tadi?"
+      "transferContext": "Ask a partner to speak again about the last instruction.",
+      "answerModel": "Boleh cakap lagi tentang arahan tadi?"
     },
     {
       "id": "l05-transfer-7",
@@ -8326,20 +8330,6 @@
       "rightsRecordIds": [
         "rights-talpco"
       ]
-    },
-    {
-      "id": "source-dbp-prpm",
-      "title": "Pusat Rujukan Persuratan Melayu",
-      "creatorAttribution": "Dewan Bahasa dan Pustaka",
-      "publisher": "Dewan Bahasa dan Pustaka",
-      "canonicalUrl": "https://prpm.dbp.gov.my/",
-      "publishedAt": null,
-      "accessDate": "2026-12-18",
-      "attributionText": "Dewan Bahasa dan Pustaka, PRPM; lookup only.",
-      "usageMode": "Lexical lookup only; no source definitions or examples reproduced.",
-      "rightsRecordIds": [
-        "rights-dbp-prpm"
-      ]
     }
   ],
   "contentAssets": [],
@@ -8350,7 +8340,7 @@
       "subjectId": "l01-t01",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 2548",
-      "claim": "Lookup for helo; proposed gloss: hello (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lookup for helo; proposed gloss: hello (Exact form with plausible aligned sense; review required; matched component: helo; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l01-t01-ling-1-evidence",
@@ -8358,7 +8348,7 @@
       "subjectId": "l01-t01-ling-1",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 2548",
-      "claim": "Lexical lookup for helo (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for helo (Exact form with plausible aligned sense; review required; matched component: helo; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l01-t01-ling-2-evidence",
@@ -8366,31 +8356,31 @@
       "subjectId": "l01-t01-ling-2",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 2548",
-      "claim": "Lexical lookup for helo (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for helo (Exact form with plausible aligned sense; review required; matched component: helo; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l01-t02-evidence",
       "subjectType": "target",
       "subjectId": "l01-t02",
-      "sourceId": "source-dbp-prpm",
-      "locator": "https://prpmv1.dbp.gov.my/Search.aspx?k=goodbye",
-      "claim": "Lookup for selamat tinggal; proposed gloss: goodbye to someone staying (DBP lexical lookup only; contextual use and rights require independent review; source sense status lookup-only; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-talpco",
+      "locator": "TALPCo Malay sentence 2562",
+      "claim": "Lookup for jumpa lagi; proposed gloss: see you again (Aligned corpus attests the matched form; matched component: jumpa lagi; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l01-t02-ling-1-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l01-t02-ling-1",
-      "sourceId": "source-dbp-prpm",
-      "locator": "https://prpmv1.dbp.gov.my/Search.aspx?k=goodbye",
-      "claim": "Lexical lookup for selamat tinggal (DBP lexical lookup only; contextual use and rights require independent review; source sense status lookup-only; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-talpco",
+      "locator": "TALPCo Malay sentence 2562",
+      "claim": "Lexical lookup for jumpa lagi (Aligned corpus attests the matched form; matched component: jumpa lagi; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l01-t02-ling-2-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l01-t02-ling-2",
-      "sourceId": "source-dbp-prpm",
-      "locator": "https://prpmv1.dbp.gov.my/Search.aspx?k=goodbye",
-      "claim": "Lexical lookup for selamat tinggal (DBP lexical lookup only; contextual use and rights require independent review; source sense status lookup-only; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-talpco",
+      "locator": "TALPCo Malay sentence 2562",
+      "claim": "Lexical lookup for jumpa lagi (Aligned corpus attests the matched form; matched component: jumpa lagi; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l01-t03-evidence",
@@ -8398,7 +8388,7 @@
       "subjectId": "l01-t03",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1694",
-      "claim": "Lookup for selamat pagi; proposed gloss: morning greeting (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lookup for selamat pagi; proposed gloss: morning greeting (Exact form with plausible aligned sense; review required; matched component: selamat pagi; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l01-t03-ling-1-evidence",
@@ -8406,7 +8396,7 @@
       "subjectId": "l01-t03-ling-1",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1694",
-      "claim": "Lexical lookup for selamat pagi (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for selamat pagi (Exact form with plausible aligned sense; review required; matched component: selamat pagi; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l01-t03-ling-2-evidence",
@@ -8414,55 +8404,55 @@
       "subjectId": "l01-t03-ling-2",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1694",
-      "claim": "Lexical lookup for selamat pagi (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for selamat pagi (Exact form with plausible aligned sense; review required; matched component: selamat pagi; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l01-t04-evidence",
       "subjectType": "target",
       "subjectId": "l01-t04",
-      "sourceId": "source-dbp-prpm",
-      "locator": "https://prpm.dbp.gov.my/Cari1?d=175768&keyword=selamat+malam",
-      "claim": "Lookup for selamat malam; proposed gloss: evening greeting (DBP lexical lookup only; contextual use and rights require independent review; source sense status lookup-only; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-talpco",
+      "locator": "TALPCo Malay sentence 3766",
+      "claim": "Lookup for selamat malam; proposed gloss: evening greeting (Exact form with plausible aligned sense; review required; matched component: selamat malam; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l01-t04-ling-1-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l01-t04-ling-1",
-      "sourceId": "source-dbp-prpm",
-      "locator": "https://prpm.dbp.gov.my/Cari1?d=175768&keyword=selamat+malam",
-      "claim": "Lexical lookup for selamat malam (DBP lexical lookup only; contextual use and rights require independent review; source sense status lookup-only; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-talpco",
+      "locator": "TALPCo Malay sentence 3766",
+      "claim": "Lexical lookup for selamat malam (Exact form with plausible aligned sense; review required; matched component: selamat malam; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l01-t04-ling-2-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l01-t04-ling-2",
-      "sourceId": "source-dbp-prpm",
-      "locator": "https://prpm.dbp.gov.my/Cari1?d=175768&keyword=selamat+malam",
-      "claim": "Lexical lookup for selamat malam (DBP lexical lookup only; contextual use and rights require independent review; source sense status lookup-only; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-talpco",
+      "locator": "TALPCo Malay sentence 3766",
+      "claim": "Lexical lookup for selamat malam (Exact form with plausible aligned sense; review required; matched component: selamat malam; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l01-t05-evidence",
       "subjectType": "target",
       "subjectId": "l01-t05",
-      "sourceId": "source-dbp-prpm",
-      "locator": "https://prpmv1.dbp.gov.my/Search.aspx?k=welcome",
-      "claim": "Lookup for selamat datang; proposed gloss: welcome (DBP lexical lookup only; contextual use and rights require independent review; source sense status lookup-only; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-talpco",
+      "locator": "TALPCo Malay sentence 1647",
+      "claim": "Lookup for sila masuk; proposed gloss: please come in (Aligned corpus attests the matched form; matched component: sila masuk; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l01-t05-ling-1-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l01-t05-ling-1",
-      "sourceId": "source-dbp-prpm",
-      "locator": "https://prpmv1.dbp.gov.my/Search.aspx?k=welcome",
-      "claim": "Lexical lookup for selamat datang (DBP lexical lookup only; contextual use and rights require independent review; source sense status lookup-only; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-talpco",
+      "locator": "TALPCo Malay sentence 1647",
+      "claim": "Lexical lookup for sila masuk (Aligned corpus attests the matched form; matched component: sila masuk; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l01-t05-ling-2-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l01-t05-ling-2",
-      "sourceId": "source-dbp-prpm",
-      "locator": "https://prpmv1.dbp.gov.my/Search.aspx?k=welcome",
-      "claim": "Lexical lookup for selamat datang (DBP lexical lookup only; contextual use and rights require independent review; source sense status lookup-only; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-talpco",
+      "locator": "TALPCo Malay sentence 1647",
+      "claim": "Lexical lookup for sila masuk (Aligned corpus attests the matched form; matched component: sila masuk; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l01-t06-evidence",
@@ -8470,7 +8460,7 @@
       "subjectId": "l01-t06",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 2391",
-      "claim": "Lookup for terima kasih; proposed gloss: thank you (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lookup for terima kasih; proposed gloss: thank you (Exact form with plausible aligned sense; review required; matched component: terima kasih; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l01-t06-ling-1-evidence",
@@ -8478,7 +8468,7 @@
       "subjectId": "l01-t06-ling-1",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 2391",
-      "claim": "Lexical lookup for terima kasih (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for terima kasih (Exact form with plausible aligned sense; review required; matched component: terima kasih; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l01-t06-ling-2-evidence",
@@ -8486,7 +8476,7 @@
       "subjectId": "l01-t06-ling-2",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 2391",
-      "claim": "Lexical lookup for terima kasih (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for terima kasih (Exact form with plausible aligned sense; review required; matched component: terima kasih; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l01-t07-evidence",
@@ -8494,7 +8484,7 @@
       "subjectId": "l01-t07",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 3718",
-      "claim": "Lookup for maaf; proposed gloss: sorry (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lookup for maaf; proposed gloss: sorry (Exact form with plausible aligned sense; review required; matched component: maaf; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l01-t07-ling-1-evidence",
@@ -8502,7 +8492,7 @@
       "subjectId": "l01-t07-ling-1",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 3718",
-      "claim": "Lexical lookup for maaf (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for maaf (Exact form with plausible aligned sense; review required; matched component: maaf; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l01-t07-ling-2-evidence",
@@ -8510,39 +8500,39 @@
       "subjectId": "l01-t07-ling-2",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 3718",
-      "claim": "Lexical lookup for maaf (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for maaf (Exact form with plausible aligned sense; review required; matched component: maaf; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l01-t08-evidence",
       "subjectType": "target",
       "subjectId": "l01-t08",
-      "sourceId": "source-dbp-prpm",
-      "locator": "https://prpmv1.dbp.gov.my/Search.aspx?k=excuse%20me",
-      "claim": "Lookup for maafkan saya; proposed gloss: excuse me (DBP lexical lookup only; contextual use and rights require independent review; source sense status lookup-only; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-talpco",
+      "locator": "TALPCo Malay sentence 1305",
+      "claim": "Lookup for tumpang tanya; proposed gloss: excuse me, may I ask (Aligned corpus attests the matched form; matched component: tumpang tanya; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l01-t08-ling-1-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l01-t08-ling-1",
-      "sourceId": "source-dbp-prpm",
-      "locator": "https://prpmv1.dbp.gov.my/Search.aspx?k=excuse%20me",
-      "claim": "Lexical lookup for maafkan saya (DBP lexical lookup only; contextual use and rights require independent review; source sense status lookup-only; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-talpco",
+      "locator": "TALPCo Malay sentence 1305",
+      "claim": "Lexical lookup for tumpang tanya (Aligned corpus attests the matched form; matched component: tumpang tanya; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l01-t08-ling-2-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l01-t08-ling-2",
-      "sourceId": "source-dbp-prpm",
-      "locator": "https://prpmv1.dbp.gov.my/Search.aspx?k=excuse%20me",
-      "claim": "Lexical lookup for maafkan saya (DBP lexical lookup only; contextual use and rights require independent review; source sense status lookup-only; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-talpco",
+      "locator": "TALPCo Malay sentence 1305",
+      "claim": "Lexical lookup for tumpang tanya (Aligned corpus attests the matched form; matched component: tumpang tanya; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l01-spark-evidence",
       "subjectType": "spark",
       "subjectId": "l01-spark",
-      "sourceId": "source-dbp-prpm",
-      "locator": "https://prpmv1.dbp.gov.my/Search.aspx?k=goodbye",
-      "claim": "Lexical background for the highlighted expression only; story is original fiction (DBP lexical lookup only; contextual use and rights require independent review; source sense status lookup-only; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-talpco",
+      "locator": "TALPCo Malay sentence 2562",
+      "claim": "Lexical background for the highlighted expression only; story is original fiction (Aligned corpus attests the matched form; matched component: jumpa lagi; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l02-t01-evidence",
@@ -8550,7 +8540,7 @@
       "subjectId": "l02-t01",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1178",
-      "claim": "Lookup for saya; proposed gloss: I (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lookup for saya; proposed gloss: I (Exact form with plausible aligned sense; review required; matched component: saya; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l02-t01-ling-1-evidence",
@@ -8558,7 +8548,7 @@
       "subjectId": "l02-t01-ling-1",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1178",
-      "claim": "Lexical lookup for saya (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for saya (Exact form with plausible aligned sense; review required; matched component: saya; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l02-t01-ling-2-evidence",
@@ -8566,7 +8556,7 @@
       "subjectId": "l02-t01-ling-2",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1178",
-      "claim": "Lexical lookup for saya (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for saya (Exact form with plausible aligned sense; review required; matched component: saya; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l02-t02-evidence",
@@ -8574,7 +8564,7 @@
       "subjectId": "l02-t02",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1286",
-      "claim": "Lookup for awak; proposed gloss: you (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lookup for awak; proposed gloss: you (Exact form with plausible aligned sense; review required; matched component: awak; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l02-t02-ling-1-evidence",
@@ -8582,7 +8572,7 @@
       "subjectId": "l02-t02-ling-1",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1286",
-      "claim": "Lexical lookup for awak (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for awak (Exact form with plausible aligned sense; review required; matched component: awak; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l02-t02-ling-2-evidence",
@@ -8590,7 +8580,7 @@
       "subjectId": "l02-t02-ling-2",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1286",
-      "claim": "Lexical lookup for awak (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for awak (Exact form with plausible aligned sense; review required; matched component: awak; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l02-t03-evidence",
@@ -8598,7 +8588,7 @@
       "subjectId": "l02-t03",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1714",
-      "claim": "Lookup for nama; proposed gloss: name (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lookup for nama; proposed gloss: name (Exact form with plausible aligned sense; review required; matched component: nama; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l02-t03-ling-1-evidence",
@@ -8606,7 +8596,7 @@
       "subjectId": "l02-t03-ling-1",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1714",
-      "claim": "Lexical lookup for nama (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for nama (Exact form with plausible aligned sense; review required; matched component: nama; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l02-t03-ling-2-evidence",
@@ -8614,7 +8604,7 @@
       "subjectId": "l02-t03-ling-2",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1714",
-      "claim": "Lexical lookup for nama (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for nama (Exact form with plausible aligned sense; review required; matched component: nama; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l02-t04-evidence",
@@ -8622,7 +8612,7 @@
       "subjectId": "l02-t04",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 2878",
-      "claim": "Lookup for nama saya; proposed gloss: my name (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lookup for nama saya; proposed gloss: my name (Exact form with plausible aligned sense; review required; matched component: nama saya; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l02-t04-ling-1-evidence",
@@ -8630,7 +8620,7 @@
       "subjectId": "l02-t04-ling-1",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 2878",
-      "claim": "Lexical lookup for nama saya (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for nama saya (Exact form with plausible aligned sense; review required; matched component: nama saya; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l02-t04-ling-2-evidence",
@@ -8638,7 +8628,7 @@
       "subjectId": "l02-t04-ling-2",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 2878",
-      "claim": "Lexical lookup for nama saya (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for nama saya (Exact form with plausible aligned sense; review required; matched component: nama saya; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l02-t05-evidence",
@@ -8646,7 +8636,15 @@
       "subjectId": "l02-t05",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1714",
-      "claim": "Lookup for nama awak; proposed gloss: your name (Related component with aligned sense; full expression unverified; source sense status component-only; semantic fit, register and naturalness require review.)"
+      "claim": "Lookup for nama awak; proposed gloss: your name (Aligned corpus attests the named component only; the phrase is an original composition requiring independent contextual review; matched component: nama; source sense status component-only; semantic fit, register and naturalness require review.)"
+    },
+    {
+      "id": "l02-t05-component-1",
+      "subjectType": "target",
+      "subjectId": "l02-t05",
+      "sourceId": "source-talpco",
+      "locator": "TALPCo Malay sentence 1286",
+      "claim": "Component lookup for awak in nama awak (Attested component only; original composition requires review; matched component: awak; source sense status component-only; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l02-t05-ling-1-evidence",
@@ -8654,7 +8652,7 @@
       "subjectId": "l02-t05-ling-1",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1714",
-      "claim": "Lexical lookup for nama awak (Related component with aligned sense; full expression unverified; source sense status component-only; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for nama awak (Aligned corpus attests the named component only; the phrase is an original composition requiring independent contextual review; matched component: nama; source sense status component-only; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l02-t05-ling-2-evidence",
@@ -8662,7 +8660,7 @@
       "subjectId": "l02-t05-ling-2",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1714",
-      "claim": "Lexical lookup for nama awak (Related component with aligned sense; full expression unverified; source sense status component-only; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for nama awak (Aligned corpus attests the named component only; the phrase is an original composition requiring independent contextual review; matched component: nama; source sense status component-only; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l02-t06-evidence",
@@ -8670,7 +8668,7 @@
       "subjectId": "l02-t06",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1586",
-      "claim": "Lookup for dari; proposed gloss: from (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lookup for dari; proposed gloss: from (Exact form with plausible aligned sense; review required; matched component: dari; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l02-t06-ling-1-evidence",
@@ -8678,7 +8676,7 @@
       "subjectId": "l02-t06-ling-1",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1586",
-      "claim": "Lexical lookup for dari (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for dari (Exact form with plausible aligned sense; review required; matched component: dari; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l02-t06-ling-2-evidence",
@@ -8686,7 +8684,7 @@
       "subjectId": "l02-t06-ling-2",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1586",
-      "claim": "Lexical lookup for dari (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for dari (Exact form with plausible aligned sense; review required; matched component: dari; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l02-t07-evidence",
@@ -8694,7 +8692,7 @@
       "subjectId": "l02-t07",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 2943",
-      "claim": "Lookup for negara; proposed gloss: country (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lookup for negara; proposed gloss: country (Exact form with plausible aligned sense; review required; matched component: negara; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l02-t07-ling-1-evidence",
@@ -8702,7 +8700,7 @@
       "subjectId": "l02-t07-ling-1",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 2943",
-      "claim": "Lexical lookup for negara (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for negara (Exact form with plausible aligned sense; review required; matched component: negara; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l02-t07-ling-2-evidence",
@@ -8710,7 +8708,7 @@
       "subjectId": "l02-t07-ling-2",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 2943",
-      "claim": "Lexical lookup for negara (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for negara (Exact form with plausible aligned sense; review required; matched component: negara; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l02-t08-evidence",
@@ -8718,7 +8716,15 @@
       "subjectId": "l02-t08",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1551",
-      "claim": "Lookup for gembira berjumpa; proposed gloss: pleased to meet you (Related component with aligned sense; full expression unverified; source sense status component-only; semantic fit, register and naturalness require review.)"
+      "claim": "Lookup for seronok berjumpa; proposed gloss: pleased to meet (Aligned corpus attests the named component only; the phrase is an original composition requiring independent contextual review; matched component: berjumpa; source sense status component-only; semantic fit, register and naturalness require review.)"
+    },
+    {
+      "id": "l02-t08-component-1",
+      "subjectType": "target",
+      "subjectId": "l02-t08",
+      "sourceId": "source-talpco",
+      "locator": "TALPCo Malay sentence 1862",
+      "claim": "Component lookup for seronok in seronok berjumpa (Attested component only; original composition requires review; matched component: seronok; source sense status component-only; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l02-t08-ling-1-evidence",
@@ -8726,7 +8732,7 @@
       "subjectId": "l02-t08-ling-1",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1551",
-      "claim": "Lexical lookup for gembira berjumpa (Related component with aligned sense; full expression unverified; source sense status component-only; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for seronok berjumpa (Aligned corpus attests the named component only; the phrase is an original composition requiring independent contextual review; matched component: berjumpa; source sense status component-only; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l02-t08-ling-2-evidence",
@@ -8734,7 +8740,7 @@
       "subjectId": "l02-t08-ling-2",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1551",
-      "claim": "Lexical lookup for gembira berjumpa (Related component with aligned sense; full expression unverified; source sense status component-only; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for seronok berjumpa (Aligned corpus attests the named component only; the phrase is an original composition requiring independent contextual review; matched component: berjumpa; source sense status component-only; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l02-spark-evidence",
@@ -8742,7 +8748,7 @@
       "subjectId": "l02-spark",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1178",
-      "claim": "Lexical background for the highlighted expression only; story is original fiction (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical background for the highlighted expression only; story is original fiction (Exact form with plausible aligned sense; review required; matched component: saya; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l03-t01-evidence",
@@ -8750,7 +8756,7 @@
       "subjectId": "l03-t01",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 2925",
-      "claim": "Lookup for dia; proposed gloss: he or she (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lookup for dia; proposed gloss: he or she (Exact form with plausible aligned sense; review required; matched component: dia; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l03-t01-ling-1-evidence",
@@ -8758,7 +8764,7 @@
       "subjectId": "l03-t01-ling-1",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 2925",
-      "claim": "Lexical lookup for dia (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for dia (Exact form with plausible aligned sense; review required; matched component: dia; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l03-t01-ling-2-evidence",
@@ -8766,7 +8772,7 @@
       "subjectId": "l03-t01-ling-2",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 2925",
-      "claim": "Lexical lookup for dia (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for dia (Exact form with plausible aligned sense; review required; matched component: dia; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l03-t02-evidence",
@@ -8774,7 +8780,7 @@
       "subjectId": "l03-t02",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1548",
-      "claim": "Lookup for kawan; proposed gloss: friend (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lookup for kawan; proposed gloss: friend (Exact form with plausible aligned sense; review required; matched component: kawan; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l03-t02-ling-1-evidence",
@@ -8782,7 +8788,7 @@
       "subjectId": "l03-t02-ling-1",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1548",
-      "claim": "Lexical lookup for kawan (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for kawan (Exact form with plausible aligned sense; review required; matched component: kawan; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l03-t02-ling-2-evidence",
@@ -8790,7 +8796,7 @@
       "subjectId": "l03-t02-ling-2",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1548",
-      "claim": "Lexical lookup for kawan (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for kawan (Exact form with plausible aligned sense; review required; matched component: kawan; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l03-t03-evidence",
@@ -8798,7 +8804,7 @@
       "subjectId": "l03-t03",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1178",
-      "claim": "Lookup for guru; proposed gloss: teacher (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lookup for guru; proposed gloss: teacher (Exact form with plausible aligned sense; review required; matched component: guru; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l03-t03-ling-1-evidence",
@@ -8806,7 +8812,7 @@
       "subjectId": "l03-t03-ling-1",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1178",
-      "claim": "Lexical lookup for guru (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for guru (Exact form with plausible aligned sense; review required; matched component: guru; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l03-t03-ling-2-evidence",
@@ -8814,7 +8820,7 @@
       "subjectId": "l03-t03-ling-2",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1178",
-      "claim": "Lexical lookup for guru (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for guru (Exact form with plausible aligned sense; review required; matched component: guru; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l03-t04-evidence",
@@ -8822,7 +8828,7 @@
       "subjectId": "l03-t04",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1176",
-      "claim": "Lookup for pelajar; proposed gloss: student (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lookup for pelajar; proposed gloss: student (Exact form with plausible aligned sense; review required; matched component: pelajar; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l03-t04-ling-1-evidence",
@@ -8830,7 +8836,7 @@
       "subjectId": "l03-t04-ling-1",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1176",
-      "claim": "Lexical lookup for pelajar (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for pelajar (Exact form with plausible aligned sense; review required; matched component: pelajar; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l03-t04-ling-2-evidence",
@@ -8838,7 +8844,7 @@
       "subjectId": "l03-t04-ling-2",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1176",
-      "claim": "Lexical lookup for pelajar (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for pelajar (Exact form with plausible aligned sense; review required; matched component: pelajar; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l03-t05-evidence",
@@ -8846,7 +8852,7 @@
       "subjectId": "l03-t05",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1476",
-      "claim": "Lookup for orang; proposed gloss: person (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lookup for orang; proposed gloss: person (Exact form with plausible aligned sense; review required; matched component: orang; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l03-t05-ling-1-evidence",
@@ -8854,7 +8860,7 @@
       "subjectId": "l03-t05-ling-1",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1476",
-      "claim": "Lexical lookup for orang (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for orang (Exact form with plausible aligned sense; review required; matched component: orang; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l03-t05-ling-2-evidence",
@@ -8862,31 +8868,31 @@
       "subjectId": "l03-t05-ling-2",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1476",
-      "claim": "Lexical lookup for orang (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for orang (Exact form with plausible aligned sense; review required; matched component: orang; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l03-t06-evidence",
       "subjectType": "target",
       "subjectId": "l03-t06",
-      "sourceId": "source-dbp-prpm",
-      "locator": "https://prpmv1.dbp.gov.my/Search.aspx?k=crowd",
-      "claim": "Lookup for orang ramai; proposed gloss: people in a crowd (DBP lexical lookup only; contextual use and rights require independent review; source sense status lookup-only; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-talpco",
+      "locator": "TALPCo Malay sentence 3808",
+      "claim": "Lookup for ramai orang; proposed gloss: many people (Aligned corpus attests the matched form; matched component: ramai orang; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l03-t06-ling-1-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l03-t06-ling-1",
-      "sourceId": "source-dbp-prpm",
-      "locator": "https://prpmv1.dbp.gov.my/Search.aspx?k=crowd",
-      "claim": "Lexical lookup for orang ramai (DBP lexical lookup only; contextual use and rights require independent review; source sense status lookup-only; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-talpco",
+      "locator": "TALPCo Malay sentence 3808",
+      "claim": "Lexical lookup for ramai orang (Aligned corpus attests the matched form; matched component: ramai orang; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l03-t06-ling-2-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l03-t06-ling-2",
-      "sourceId": "source-dbp-prpm",
-      "locator": "https://prpmv1.dbp.gov.my/Search.aspx?k=crowd",
-      "claim": "Lexical lookup for orang ramai (DBP lexical lookup only; contextual use and rights require independent review; source sense status lookup-only; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-talpco",
+      "locator": "TALPCo Malay sentence 3808",
+      "claim": "Lexical lookup for ramai orang (Aligned corpus attests the matched form; matched component: ramai orang; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l03-t07-evidence",
@@ -8894,7 +8900,15 @@
       "subjectId": "l03-t07",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1476",
-      "claim": "Lookup for orang ini; proposed gloss: this person (Occurrence only; aligned sentence does not establish the proposed sense; source sense status unsupported; semantic fit, register and naturalness require review.)"
+      "claim": "Lookup for orang ini; proposed gloss: this person (Aligned corpus attests the named component only; the phrase is an original composition requiring independent contextual review; matched component: orang; source sense status unsupported; semantic fit, register and naturalness require review.)"
+    },
+    {
+      "id": "l03-t07-component-1",
+      "subjectType": "target",
+      "subjectId": "l03-t07",
+      "sourceId": "source-talpco",
+      "locator": "TALPCo Malay sentence 1259",
+      "claim": "Component lookup for ini in orang ini (Attested component only; original composition requires review; matched component: ini; source sense status component-only; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l03-t07-ling-1-evidence",
@@ -8902,7 +8916,7 @@
       "subjectId": "l03-t07-ling-1",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1476",
-      "claim": "Lexical lookup for orang ini (Occurrence only; aligned sentence does not establish the proposed sense; source sense status unsupported; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for orang ini (Aligned corpus attests the named component only; the phrase is an original composition requiring independent contextual review; matched component: orang; source sense status unsupported; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l03-t07-ling-2-evidence",
@@ -8910,7 +8924,7 @@
       "subjectId": "l03-t07-ling-2",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1476",
-      "claim": "Lexical lookup for orang ini (Occurrence only; aligned sentence does not establish the proposed sense; source sense status unsupported; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for orang ini (Aligned corpus attests the named component only; the phrase is an original composition requiring independent contextual review; matched component: orang; source sense status unsupported; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l03-t08-evidence",
@@ -8918,7 +8932,7 @@
       "subjectId": "l03-t08",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1476",
-      "claim": "Lookup for orang itu; proposed gloss: that person (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lookup for orang itu; proposed gloss: that person (Exact form with plausible aligned sense; review required; matched component: orang itu; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l03-t08-ling-1-evidence",
@@ -8926,7 +8940,7 @@
       "subjectId": "l03-t08-ling-1",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1476",
-      "claim": "Lexical lookup for orang itu (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for orang itu (Exact form with plausible aligned sense; review required; matched component: orang itu; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l03-t08-ling-2-evidence",
@@ -8934,7 +8948,7 @@
       "subjectId": "l03-t08-ling-2",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1476",
-      "claim": "Lexical lookup for orang itu (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for orang itu (Exact form with plausible aligned sense; review required; matched component: orang itu; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l03-spark-evidence",
@@ -8942,7 +8956,7 @@
       "subjectId": "l03-spark",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 2925",
-      "claim": "Lexical background for the highlighted expression only; story is original fiction (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical background for the highlighted expression only; story is original fiction (Exact form with plausible aligned sense; review required; matched component: dia; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l04-t01-evidence",
@@ -8950,7 +8964,7 @@
       "subjectId": "l04-t01",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1478",
-      "claim": "Lookup for sila; proposed gloss: please, invitation (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lookup for sila; proposed gloss: please, invitation (Exact form with plausible aligned sense; review required; matched component: sila; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l04-t01-ling-1-evidence",
@@ -8958,7 +8972,7 @@
       "subjectId": "l04-t01-ling-1",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1478",
-      "claim": "Lexical lookup for sila (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for sila (Exact form with plausible aligned sense; review required; matched component: sila; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l04-t01-ling-2-evidence",
@@ -8966,7 +8980,7 @@
       "subjectId": "l04-t01-ling-2",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1478",
-      "claim": "Lexical lookup for sila (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for sila (Exact form with plausible aligned sense; review required; matched component: sila; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l04-t02-evidence",
@@ -8974,7 +8988,7 @@
       "subjectId": "l04-t02",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1748",
-      "claim": "Lookup for tolong; proposed gloss: please help (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lookup for tolong; proposed gloss: please help (Exact form with plausible aligned sense; review required; matched component: tolong; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l04-t02-ling-1-evidence",
@@ -8982,7 +8996,7 @@
       "subjectId": "l04-t02-ling-1",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1748",
-      "claim": "Lexical lookup for tolong (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for tolong (Exact form with plausible aligned sense; review required; matched component: tolong; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l04-t02-ling-2-evidence",
@@ -8990,7 +9004,7 @@
       "subjectId": "l04-t02-ling-2",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1748",
-      "claim": "Lexical lookup for tolong (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for tolong (Exact form with plausible aligned sense; review required; matched component: tolong; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l04-t03-evidence",
@@ -8998,7 +9012,7 @@
       "subjectId": "l04-t03",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1474",
-      "claim": "Lookup for boleh; proposed gloss: can or may (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lookup for boleh; proposed gloss: can or may (Exact form with plausible aligned sense; review required; matched component: boleh; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l04-t03-ling-1-evidence",
@@ -9006,7 +9020,7 @@
       "subjectId": "l04-t03-ling-1",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1474",
-      "claim": "Lexical lookup for boleh (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for boleh (Exact form with plausible aligned sense; review required; matched component: boleh; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l04-t03-ling-2-evidence",
@@ -9014,7 +9028,7 @@
       "subjectId": "l04-t03-ling-2",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1474",
-      "claim": "Lexical lookup for boleh (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for boleh (Exact form with plausible aligned sense; review required; matched component: boleh; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l04-t04-evidence",
@@ -9022,7 +9036,7 @@
       "subjectId": "l04-t04",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1715",
-      "claim": "Lookup for ya; proposed gloss: yes (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lookup for ya; proposed gloss: yes (Exact form with plausible aligned sense; review required; matched component: ya; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l04-t04-ling-1-evidence",
@@ -9030,7 +9044,7 @@
       "subjectId": "l04-t04-ling-1",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1715",
-      "claim": "Lexical lookup for ya (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for ya (Exact form with plausible aligned sense; review required; matched component: ya; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l04-t04-ling-2-evidence",
@@ -9038,7 +9052,7 @@
       "subjectId": "l04-t04-ling-2",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1715",
-      "claim": "Lexical lookup for ya (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for ya (Exact form with plausible aligned sense; review required; matched component: ya; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l04-t05-evidence",
@@ -9046,7 +9060,7 @@
       "subjectId": "l04-t05",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1233",
-      "claim": "Lookup for tidak; proposed gloss: no (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lookup for tidak; proposed gloss: no (Exact form with plausible aligned sense; review required; matched component: tidak; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l04-t05-ling-1-evidence",
@@ -9054,7 +9068,7 @@
       "subjectId": "l04-t05-ling-1",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1233",
-      "claim": "Lexical lookup for tidak (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for tidak (Exact form with plausible aligned sense; review required; matched component: tidak; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l04-t05-ling-2-evidence",
@@ -9062,79 +9076,79 @@
       "subjectId": "l04-t05-ling-2",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1233",
-      "claim": "Lexical lookup for tidak (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for tidak (Exact form with plausible aligned sense; review required; matched component: tidak; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l04-t06-evidence",
       "subjectType": "target",
       "subjectId": "l04-t06",
-      "sourceId": "source-dbp-prpm",
-      "locator": "https://prpmv1.dbp.gov.my/Search.aspx?k=wait%20a%20moment",
-      "claim": "Lookup for tunggu sebentar; proposed gloss: wait a moment (DBP lexical lookup only; contextual use and rights require independent review; source sense status lookup-only; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-talpco",
+      "locator": "TALPCo Malay sentence 1720",
+      "claim": "Lookup for tunggu sekejap; proposed gloss: wait a moment (Aligned corpus attests the matched form; matched component: tunggu sekejap; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l04-t06-ling-1-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l04-t06-ling-1",
-      "sourceId": "source-dbp-prpm",
-      "locator": "https://prpmv1.dbp.gov.my/Search.aspx?k=wait%20a%20moment",
-      "claim": "Lexical lookup for tunggu sebentar (DBP lexical lookup only; contextual use and rights require independent review; source sense status lookup-only; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-talpco",
+      "locator": "TALPCo Malay sentence 1720",
+      "claim": "Lexical lookup for tunggu sekejap (Aligned corpus attests the matched form; matched component: tunggu sekejap; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l04-t06-ling-2-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l04-t06-ling-2",
-      "sourceId": "source-dbp-prpm",
-      "locator": "https://prpmv1.dbp.gov.my/Search.aspx?k=wait%20a%20moment",
-      "claim": "Lexical lookup for tunggu sebentar (DBP lexical lookup only; contextual use and rights require independent review; source sense status lookup-only; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-talpco",
+      "locator": "TALPCo Malay sentence 1720",
+      "claim": "Lexical lookup for tunggu sekejap (Aligned corpus attests the matched form; matched component: tunggu sekejap; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l04-t07-evidence",
       "subjectType": "target",
       "subjectId": "l04-t07",
-      "sourceId": "source-dbp-prpm",
-      "locator": "https://prpmv1.dbp.gov.my/Search.aspx?k=sorry%20to%20bother",
-      "claim": "Lookup for maaf mengganggu; proposed gloss: sorry to bother you (DBP lexical lookup only; contextual use and rights require independent review; source sense status lookup-only; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-talpco",
+      "locator": "TALPCo Malay sentence 3718",
+      "claim": "Lookup for maaf; proposed gloss: sorry (Exact form with plausible aligned sense; review required; matched component: maaf; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l04-t07-ling-1-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l04-t07-ling-1",
-      "sourceId": "source-dbp-prpm",
-      "locator": "https://prpmv1.dbp.gov.my/Search.aspx?k=sorry%20to%20bother",
-      "claim": "Lexical lookup for maaf mengganggu (DBP lexical lookup only; contextual use and rights require independent review; source sense status lookup-only; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-talpco",
+      "locator": "TALPCo Malay sentence 3718",
+      "claim": "Lexical lookup for maaf (Exact form with plausible aligned sense; review required; matched component: maaf; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l04-t07-ling-2-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l04-t07-ling-2",
-      "sourceId": "source-dbp-prpm",
-      "locator": "https://prpmv1.dbp.gov.my/Search.aspx?k=sorry%20to%20bother",
-      "claim": "Lexical lookup for maaf mengganggu (DBP lexical lookup only; contextual use and rights require independent review; source sense status lookup-only; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-talpco",
+      "locator": "TALPCo Malay sentence 3718",
+      "claim": "Lexical lookup for maaf (Exact form with plausible aligned sense; review required; matched component: maaf; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l04-t08-evidence",
       "subjectType": "target",
       "subjectId": "l04-t08",
-      "sourceId": "source-dbp-prpm",
-      "locator": "https://prpm.dbp.gov.my/Cari1?d=72508&keyword=sudah+tentu",
-      "claim": "Lookup for sudah tentu; proposed gloss: of course (DBP lexical lookup only; contextual use and rights require independent review; source sense status lookup-only; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-talpco",
+      "locator": "TALPCo Malay sentence 1715",
+      "claim": "Lookup for baiklah; proposed gloss: all right (Aligned corpus attests the matched form; matched component: baiklah; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l04-t08-ling-1-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l04-t08-ling-1",
-      "sourceId": "source-dbp-prpm",
-      "locator": "https://prpm.dbp.gov.my/Cari1?d=72508&keyword=sudah+tentu",
-      "claim": "Lexical lookup for sudah tentu (DBP lexical lookup only; contextual use and rights require independent review; source sense status lookup-only; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-talpco",
+      "locator": "TALPCo Malay sentence 1715",
+      "claim": "Lexical lookup for baiklah (Aligned corpus attests the matched form; matched component: baiklah; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l04-t08-ling-2-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l04-t08-ling-2",
-      "sourceId": "source-dbp-prpm",
-      "locator": "https://prpm.dbp.gov.my/Cari1?d=72508&keyword=sudah+tentu",
-      "claim": "Lexical lookup for sudah tentu (DBP lexical lookup only; contextual use and rights require independent review; source sense status lookup-only; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-talpco",
+      "locator": "TALPCo Malay sentence 1715",
+      "claim": "Lexical lookup for baiklah (Aligned corpus attests the matched form; matched component: baiklah; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l04-spark-evidence",
@@ -9142,7 +9156,7 @@
       "subjectId": "l04-spark",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1474",
-      "claim": "Lexical background for the highlighted expression only; story is original fiction (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical background for the highlighted expression only; story is original fiction (Exact form with plausible aligned sense; review required; matched component: boleh; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l05-t01-evidence",
@@ -9150,7 +9164,7 @@
       "subjectId": "l05-t01",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 3385",
-      "claim": "Lookup for faham; proposed gloss: understand (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lookup for faham; proposed gloss: understand (Exact form with plausible aligned sense; review required; matched component: faham; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l05-t01-ling-1-evidence",
@@ -9158,7 +9172,7 @@
       "subjectId": "l05-t01-ling-1",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 3385",
-      "claim": "Lexical lookup for faham (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for faham (Exact form with plausible aligned sense; review required; matched component: faham; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l05-t01-ling-2-evidence",
@@ -9166,7 +9180,7 @@
       "subjectId": "l05-t01-ling-2",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 3385",
-      "claim": "Lexical lookup for faham (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for faham (Exact form with plausible aligned sense; review required; matched component: faham; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l05-t02-evidence",
@@ -9174,7 +9188,7 @@
       "subjectId": "l05-t02",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 3177",
-      "claim": "Lookup for tidak faham; proposed gloss: do not understand (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lookup for tidak faham; proposed gloss: do not understand (Exact form with plausible aligned sense; review required; matched component: tidak faham; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l05-t02-ling-1-evidence",
@@ -9182,7 +9196,7 @@
       "subjectId": "l05-t02-ling-1",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 3177",
-      "claim": "Lexical lookup for tidak faham (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for tidak faham (Exact form with plausible aligned sense; review required; matched component: tidak faham; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l05-t02-ling-2-evidence",
@@ -9190,31 +9204,39 @@
       "subjectId": "l05-t02-ling-2",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 3177",
-      "claim": "Lexical lookup for tidak faham (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for tidak faham (Exact form with plausible aligned sense; review required; matched component: tidak faham; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l05-t03-evidence",
       "subjectType": "target",
       "subjectId": "l05-t03",
-      "sourceId": "source-dbp-prpm",
-      "locator": "https://prpm.dbp.gov.my/Cari1?d=72508&keyword=mengulang+1+",
-      "claim": "Lookup for ulang; proposed gloss: repeat (DBP lexical lookup only; contextual use and rights require independent review; source sense status lookup-only; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-talpco",
+      "locator": "TALPCo Malay sentence 3736",
+      "claim": "Lookup for cakap lagi; proposed gloss: speak again (Aligned corpus attests the named component only; the phrase is an original composition requiring independent contextual review; matched component: cakap; source sense status component-only; semantic fit, register and naturalness require review.)"
+    },
+    {
+      "id": "l05-t03-component-1",
+      "subjectType": "target",
+      "subjectId": "l05-t03",
+      "sourceId": "source-talpco",
+      "locator": "TALPCo Malay sentence 2562",
+      "claim": "Component lookup for lagi in cakap lagi (Attested component only; original composition requires review; matched component: lagi; source sense status component-only; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l05-t03-ling-1-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l05-t03-ling-1",
-      "sourceId": "source-dbp-prpm",
-      "locator": "https://prpm.dbp.gov.my/Cari1?d=72508&keyword=mengulang+1+",
-      "claim": "Lexical lookup for ulang (DBP lexical lookup only; contextual use and rights require independent review; source sense status lookup-only; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-talpco",
+      "locator": "TALPCo Malay sentence 3736",
+      "claim": "Lexical lookup for cakap lagi (Aligned corpus attests the named component only; the phrase is an original composition requiring independent contextual review; matched component: cakap; source sense status component-only; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l05-t03-ling-2-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l05-t03-ling-2",
-      "sourceId": "source-dbp-prpm",
-      "locator": "https://prpm.dbp.gov.my/Cari1?d=72508&keyword=mengulang+1+",
-      "claim": "Lexical lookup for ulang (DBP lexical lookup only; contextual use and rights require independent review; source sense status lookup-only; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-talpco",
+      "locator": "TALPCo Malay sentence 3736",
+      "claim": "Lexical lookup for cakap lagi (Aligned corpus attests the named component only; the phrase is an original composition requiring independent contextual review; matched component: cakap; source sense status component-only; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l05-t04-evidence",
@@ -9222,7 +9244,7 @@
       "subjectId": "l05-t04",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 3736",
-      "claim": "Lookup for perlahan-lahan; proposed gloss: slowly (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lookup for perlahan-lahan; proposed gloss: slowly (Exact form with plausible aligned sense; review required; matched component: perlahan-lahan; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l05-t04-ling-1-evidence",
@@ -9230,7 +9252,7 @@
       "subjectId": "l05-t04-ling-1",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 3736",
-      "claim": "Lexical lookup for perlahan-lahan (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for perlahan-lahan (Exact form with plausible aligned sense; review required; matched component: perlahan-lahan; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l05-t04-ling-2-evidence",
@@ -9238,7 +9260,7 @@
       "subjectId": "l05-t04-ling-2",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 3736",
-      "claim": "Lexical lookup for perlahan-lahan (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for perlahan-lahan (Exact form with plausible aligned sense; review required; matched component: perlahan-lahan; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l05-t05-evidence",
@@ -9246,7 +9268,7 @@
       "subjectId": "l05-t05",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1492",
-      "claim": "Lookup for apa; proposed gloss: what (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lookup for apa; proposed gloss: what (Exact form with plausible aligned sense; review required; matched component: apa; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l05-t05-ling-1-evidence",
@@ -9254,7 +9276,7 @@
       "subjectId": "l05-t05-ling-1",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1492",
-      "claim": "Lexical lookup for apa (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for apa (Exact form with plausible aligned sense; review required; matched component: apa; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l05-t05-ling-2-evidence",
@@ -9262,7 +9284,7 @@
       "subjectId": "l05-t05-ling-2",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1492",
-      "claim": "Lexical lookup for apa (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for apa (Exact form with plausible aligned sense; review required; matched component: apa; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l05-t06-evidence",
@@ -9270,7 +9292,7 @@
       "subjectId": "l05-t06",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 3177",
-      "claim": "Lookup for maksud; proposed gloss: meaning (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lookup for maksud; proposed gloss: meaning (Exact form with plausible aligned sense; review required; matched component: maksud; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l05-t06-ling-1-evidence",
@@ -9278,7 +9300,7 @@
       "subjectId": "l05-t06-ling-1",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 3177",
-      "claim": "Lexical lookup for maksud (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for maksud (Exact form with plausible aligned sense; review required; matched component: maksud; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l05-t06-ling-2-evidence",
@@ -9286,7 +9308,7 @@
       "subjectId": "l05-t06-ling-2",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 3177",
-      "claim": "Lexical lookup for maksud (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for maksud (Exact form with plausible aligned sense; review required; matched component: maksud; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l05-t07-evidence",
@@ -9294,7 +9316,7 @@
       "subjectId": "l05-t07",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 2562",
-      "claim": "Lookup for lagi; proposed gloss: again (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lookup for lagi; proposed gloss: again (Exact form with plausible aligned sense; review required; matched component: lagi; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l05-t07-ling-1-evidence",
@@ -9302,7 +9324,7 @@
       "subjectId": "l05-t07-ling-1",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 2562",
-      "claim": "Lexical lookup for lagi (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for lagi (Exact form with plausible aligned sense; review required; matched component: lagi; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l05-t07-ling-2-evidence",
@@ -9310,7 +9332,7 @@
       "subjectId": "l05-t07-ling-2",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 2562",
-      "claim": "Lexical lookup for lagi (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for lagi (Exact form with plausible aligned sense; review required; matched component: lagi; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l05-t08-evidence",
@@ -9318,7 +9340,7 @@
       "subjectId": "l05-t08",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 3777",
-      "claim": "Lookup for betul; proposed gloss: correct (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lookup for betul; proposed gloss: correct (Exact form with plausible aligned sense; review required; matched component: betul; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l05-t08-ling-1-evidence",
@@ -9326,7 +9348,7 @@
       "subjectId": "l05-t08-ling-1",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 3777",
-      "claim": "Lexical lookup for betul (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for betul (Exact form with plausible aligned sense; review required; matched component: betul; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l05-t08-ling-2-evidence",
@@ -9334,7 +9356,7 @@
       "subjectId": "l05-t08-ling-2",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 3777",
-      "claim": "Lexical lookup for betul (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for betul (Exact form with plausible aligned sense; review required; matched component: betul; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l05-spark-evidence",
@@ -9342,7 +9364,7 @@
       "subjectId": "l05-spark",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 3385",
-      "claim": "Lexical background for the highlighted expression only; story is original fiction (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical background for the highlighted expression only; story is original fiction (Exact form with plausible aligned sense; review required; matched component: faham; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l06-t01-evidence",
@@ -9350,7 +9372,7 @@
       "subjectId": "l06-t01",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1259",
-      "claim": "Lookup for ini; proposed gloss: this (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lookup for ini; proposed gloss: this (Exact form with plausible aligned sense; review required; matched component: ini; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l06-t01-ling-1-evidence",
@@ -9358,7 +9380,7 @@
       "subjectId": "l06-t01-ling-1",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1259",
-      "claim": "Lexical lookup for ini (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for ini (Exact form with plausible aligned sense; review required; matched component: ini; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l06-t01-ling-2-evidence",
@@ -9366,7 +9388,7 @@
       "subjectId": "l06-t01-ling-2",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1259",
-      "claim": "Lexical lookup for ini (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for ini (Exact form with plausible aligned sense; review required; matched component: ini; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l06-t02-evidence",
@@ -9374,7 +9396,7 @@
       "subjectId": "l06-t02",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1268",
-      "claim": "Lookup for itu; proposed gloss: that (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lookup for itu; proposed gloss: that (Exact form with plausible aligned sense; review required; matched component: itu; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l06-t02-ling-1-evidence",
@@ -9382,7 +9404,7 @@
       "subjectId": "l06-t02-ling-1",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1268",
-      "claim": "Lexical lookup for itu (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for itu (Exact form with plausible aligned sense; review required; matched component: itu; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l06-t02-ling-2-evidence",
@@ -9390,7 +9412,7 @@
       "subjectId": "l06-t02-ling-2",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1268",
-      "claim": "Lexical lookup for itu (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for itu (Exact form with plausible aligned sense; review required; matched component: itu; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l06-t03-evidence",
@@ -9398,7 +9420,7 @@
       "subjectId": "l06-t03",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1244",
-      "claim": "Lookup for buku; proposed gloss: book (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lookup for buku; proposed gloss: book (Exact form with plausible aligned sense; review required; matched component: buku; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l06-t03-ling-1-evidence",
@@ -9406,7 +9428,7 @@
       "subjectId": "l06-t03-ling-1",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1244",
-      "claim": "Lexical lookup for buku (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for buku (Exact form with plausible aligned sense; review required; matched component: buku; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l06-t03-ling-2-evidence",
@@ -9414,7 +9436,7 @@
       "subjectId": "l06-t03-ling-2",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1244",
-      "claim": "Lexical lookup for buku (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for buku (Exact form with plausible aligned sense; review required; matched component: buku; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l06-t04-evidence",
@@ -9422,7 +9444,7 @@
       "subjectId": "l06-t04",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1259",
-      "claim": "Lookup for pen; proposed gloss: pen (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lookup for pen; proposed gloss: pen (Exact form with plausible aligned sense; review required; matched component: pen; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l06-t04-ling-1-evidence",
@@ -9430,7 +9452,7 @@
       "subjectId": "l06-t04-ling-1",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1259",
-      "claim": "Lexical lookup for pen (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for pen (Exact form with plausible aligned sense; review required; matched component: pen; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l06-t04-ling-2-evidence",
@@ -9438,7 +9460,7 @@
       "subjectId": "l06-t04-ling-2",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1259",
-      "claim": "Lexical lookup for pen (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for pen (Exact form with plausible aligned sense; review required; matched component: pen; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l06-t05-evidence",
@@ -9446,7 +9468,7 @@
       "subjectId": "l06-t05",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1245",
-      "claim": "Lookup for beg; proposed gloss: bag (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lookup for beg; proposed gloss: bag (Exact form with plausible aligned sense; review required; matched component: beg; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l06-t05-ling-1-evidence",
@@ -9454,7 +9476,7 @@
       "subjectId": "l06-t05-ling-1",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1245",
-      "claim": "Lexical lookup for beg (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for beg (Exact form with plausible aligned sense; review required; matched component: beg; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l06-t05-ling-2-evidence",
@@ -9462,7 +9484,7 @@
       "subjectId": "l06-t05-ling-2",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1245",
-      "claim": "Lexical lookup for beg (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for beg (Exact form with plausible aligned sense; review required; matched component: beg; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l06-t06-evidence",
@@ -9470,7 +9492,7 @@
       "subjectId": "l06-t06",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 2767",
-      "claim": "Lookup for kerusi; proposed gloss: chair (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lookup for kerusi; proposed gloss: chair (Exact form with plausible aligned sense; review required; matched component: kerusi; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l06-t06-ling-1-evidence",
@@ -9478,7 +9500,7 @@
       "subjectId": "l06-t06-ling-1",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 2767",
-      "claim": "Lexical lookup for kerusi (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for kerusi (Exact form with plausible aligned sense; review required; matched component: kerusi; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l06-t06-ling-2-evidence",
@@ -9486,7 +9508,7 @@
       "subjectId": "l06-t06-ling-2",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 2767",
-      "claim": "Lexical lookup for kerusi (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for kerusi (Exact form with plausible aligned sense; review required; matched component: kerusi; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l06-t07-evidence",
@@ -9494,7 +9516,7 @@
       "subjectId": "l06-t07",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 3075",
-      "claim": "Lookup for meja; proposed gloss: table (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lookup for meja; proposed gloss: table (Exact form with plausible aligned sense; review required; matched component: meja; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l06-t07-ling-1-evidence",
@@ -9502,7 +9524,7 @@
       "subjectId": "l06-t07-ling-1",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 3075",
-      "claim": "Lexical lookup for meja (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for meja (Exact form with plausible aligned sense; review required; matched component: meja; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l06-t07-ling-2-evidence",
@@ -9510,7 +9532,7 @@
       "subjectId": "l06-t07-ling-2",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 3075",
-      "claim": "Lexical lookup for meja (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for meja (Exact form with plausible aligned sense; review required; matched component: meja; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l06-t08-evidence",
@@ -9518,7 +9540,7 @@
       "subjectId": "l06-t08",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 3347",
-      "claim": "Lookup for benda; proposed gloss: thing (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lookup for benda; proposed gloss: thing (Exact form with plausible aligned sense; review required; matched component: benda; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l06-t08-ling-1-evidence",
@@ -9526,7 +9548,7 @@
       "subjectId": "l06-t08-ling-1",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 3347",
-      "claim": "Lexical lookup for benda (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for benda (Exact form with plausible aligned sense; review required; matched component: benda; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l06-t08-ling-2-evidence",
@@ -9534,7 +9556,7 @@
       "subjectId": "l06-t08-ling-2",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 3347",
-      "claim": "Lexical lookup for benda (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for benda (Exact form with plausible aligned sense; review required; matched component: benda; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l06-spark-evidence",
@@ -9542,7 +9564,7 @@
       "subjectId": "l06-spark",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1259",
-      "claim": "Lexical background for the highlighted expression only; story is original fiction (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical background for the highlighted expression only; story is original fiction (Exact form with plausible aligned sense; review required; matched component: ini; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l07-t01-evidence",
@@ -9550,7 +9572,7 @@
       "subjectId": "l07-t01",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1647",
-      "claim": "Lookup for satu; proposed gloss: one (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lookup for satu; proposed gloss: one (Exact form with plausible aligned sense; review required; matched component: satu; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l07-t01-ling-1-evidence",
@@ -9558,7 +9580,7 @@
       "subjectId": "l07-t01-ling-1",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1647",
-      "claim": "Lexical lookup for satu (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for satu (Exact form with plausible aligned sense; review required; matched component: satu; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l07-t01-ling-2-evidence",
@@ -9566,7 +9588,7 @@
       "subjectId": "l07-t01-ling-2",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1647",
-      "claim": "Lexical lookup for satu (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for satu (Exact form with plausible aligned sense; review required; matched component: satu; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l07-t02-evidence",
@@ -9574,7 +9596,7 @@
       "subjectId": "l07-t02",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1323",
-      "claim": "Lookup for dua; proposed gloss: two (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lookup for dua; proposed gloss: two (Exact form with plausible aligned sense; review required; matched component: dua; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l07-t02-ling-1-evidence",
@@ -9582,7 +9604,7 @@
       "subjectId": "l07-t02-ling-1",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1323",
-      "claim": "Lexical lookup for dua (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for dua (Exact form with plausible aligned sense; review required; matched component: dua; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l07-t02-ling-2-evidence",
@@ -9590,7 +9612,7 @@
       "subjectId": "l07-t02-ling-2",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1323",
-      "claim": "Lexical lookup for dua (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for dua (Exact form with plausible aligned sense; review required; matched component: dua; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l07-t03-evidence",
@@ -9598,7 +9620,7 @@
       "subjectId": "l07-t03",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1322",
-      "claim": "Lookup for tiga; proposed gloss: three (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lookup for tiga; proposed gloss: three (Exact form with plausible aligned sense; review required; matched component: tiga; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l07-t03-ling-1-evidence",
@@ -9606,7 +9628,7 @@
       "subjectId": "l07-t03-ling-1",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1322",
-      "claim": "Lexical lookup for tiga (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for tiga (Exact form with plausible aligned sense; review required; matched component: tiga; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l07-t03-ling-2-evidence",
@@ -9614,7 +9636,7 @@
       "subjectId": "l07-t03-ling-2",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1322",
-      "claim": "Lexical lookup for tiga (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for tiga (Exact form with plausible aligned sense; review required; matched component: tiga; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l07-t04-evidence",
@@ -9622,7 +9644,7 @@
       "subjectId": "l07-t04",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 2871",
-      "claim": "Lookup for empat; proposed gloss: four (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lookup for empat; proposed gloss: four (Exact form with plausible aligned sense; review required; matched component: empat; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l07-t04-ling-1-evidence",
@@ -9630,7 +9652,7 @@
       "subjectId": "l07-t04-ling-1",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 2871",
-      "claim": "Lexical lookup for empat (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for empat (Exact form with plausible aligned sense; review required; matched component: empat; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l07-t04-ling-2-evidence",
@@ -9638,7 +9660,7 @@
       "subjectId": "l07-t04-ling-2",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 2871",
-      "claim": "Lexical lookup for empat (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for empat (Exact form with plausible aligned sense; review required; matched component: empat; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l07-t05-evidence",
@@ -9646,7 +9668,7 @@
       "subjectId": "l07-t05",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1330",
-      "claim": "Lookup for lima; proposed gloss: five (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lookup for lima; proposed gloss: five (Exact form with plausible aligned sense; review required; matched component: lima; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l07-t05-ling-1-evidence",
@@ -9654,7 +9676,7 @@
       "subjectId": "l07-t05-ling-1",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1330",
-      "claim": "Lexical lookup for lima (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for lima (Exact form with plausible aligned sense; review required; matched component: lima; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l07-t05-ling-2-evidence",
@@ -9662,7 +9684,7 @@
       "subjectId": "l07-t05-ling-2",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1330",
-      "claim": "Lexical lookup for lima (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for lima (Exact form with plausible aligned sense; review required; matched component: lima; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l07-t06-evidence",
@@ -9670,7 +9692,7 @@
       "subjectId": "l07-t06",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 3537",
-      "claim": "Lookup for enam; proposed gloss: six (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lookup for enam; proposed gloss: six (Exact form with plausible aligned sense; review required; matched component: enam; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l07-t06-ling-1-evidence",
@@ -9678,7 +9700,7 @@
       "subjectId": "l07-t06-ling-1",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 3537",
-      "claim": "Lexical lookup for enam (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for enam (Exact form with plausible aligned sense; review required; matched component: enam; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l07-t06-ling-2-evidence",
@@ -9686,7 +9708,7 @@
       "subjectId": "l07-t06-ling-2",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 3537",
-      "claim": "Lexical lookup for enam (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for enam (Exact form with plausible aligned sense; review required; matched component: enam; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l07-t07-evidence",
@@ -9694,7 +9716,7 @@
       "subjectId": "l07-t07",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1319",
-      "claim": "Lookup for tujuh; proposed gloss: seven (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lookup for tujuh; proposed gloss: seven (Exact form with plausible aligned sense; review required; matched component: tujuh; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l07-t07-ling-1-evidence",
@@ -9702,7 +9724,7 @@
       "subjectId": "l07-t07-ling-1",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1319",
-      "claim": "Lexical lookup for tujuh (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for tujuh (Exact form with plausible aligned sense; review required; matched component: tujuh; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l07-t07-ling-2-evidence",
@@ -9710,7 +9732,7 @@
       "subjectId": "l07-t07-ling-2",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1319",
-      "claim": "Lexical lookup for tujuh (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for tujuh (Exact form with plausible aligned sense; review required; matched component: tujuh; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l07-t08-evidence",
@@ -9718,7 +9740,7 @@
       "subjectId": "l07-t08",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 2993",
-      "claim": "Lookup for lapan; proposed gloss: eight (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lookup for lapan; proposed gloss: eight (Exact form with plausible aligned sense; review required; matched component: lapan; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l07-t08-ling-1-evidence",
@@ -9726,7 +9748,7 @@
       "subjectId": "l07-t08-ling-1",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 2993",
-      "claim": "Lexical lookup for lapan (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for lapan (Exact form with plausible aligned sense; review required; matched component: lapan; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l07-t08-ling-2-evidence",
@@ -9734,7 +9756,7 @@
       "subjectId": "l07-t08-ling-2",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 2993",
-      "claim": "Lexical lookup for lapan (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for lapan (Exact form with plausible aligned sense; review required; matched component: lapan; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l07-spark-evidence",
@@ -9742,7 +9764,7 @@
       "subjectId": "l07-spark",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1647",
-      "claim": "Lexical background for the highlighted expression only; story is original fiction (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical background for the highlighted expression only; story is original fiction (Exact form with plausible aligned sense; review required; matched component: satu; source sense status candidate; semantic fit, register and naturalness require review.)"
     }
   ],
   "rightsRecords": [
@@ -9756,15 +9778,6 @@
         "learner-projection"
       ],
       "status": "eligible"
-    },
-    {
-      "id": "rights-dbp-prpm",
-      "subjectType": "sourceRecord",
-      "subjectId": "source-dbp-prpm",
-      "licenseOrConsent": "Unknown. Lookup only; reuse permission has not been established.",
-      "attribution": "Dewan Bahasa dan Pustaka, PRPM",
-      "permittedUses": [],
-      "status": "unknown"
     }
   ],
   "editorialReviews": [],
@@ -9775,7 +9788,7 @@
       "entityType": "pack",
       "entityId": "content-01-draft",
       "entityVersion": "1.3.0",
-      "checksum": "78ab0e873de0511063285a8e504d7c3184c093e26eab58e3ede637842d9894a7",
+      "checksum": "7b4197d81c783ee4328dbd0034471dfabf0b4bbf834fe4c9baea16058bc8ef43",
       "status": "immutable"
     },
     {
@@ -9784,7 +9797,7 @@
       "entityType": "puzzle",
       "entityId": "l01-puzzle",
       "entityVersion": "1.3.0",
-      "checksum": "43f9a7996319d1e55d0c228b9b00b4dde1c53a33581c368e912e9233e97b8dc9",
+      "checksum": "b6f570c30fa719dd4f4c0840ffb1a1b8bbaaa24155b5807a6f1901f5037d96bc",
       "status": "immutable"
     },
     {
@@ -9793,7 +9806,7 @@
       "entityType": "puzzle",
       "entityId": "l02-puzzle",
       "entityVersion": "1.3.0",
-      "checksum": "7bbe08cc5791ed0131224d5f01f07014562bb80a275db64357f40277bdeb11ee",
+      "checksum": "3aeb5238852b7b57650768d05e01118b9f8e6edf609987f2998c224ffb0c7e1c",
       "status": "immutable"
     },
     {
@@ -9802,7 +9815,7 @@
       "entityType": "puzzle",
       "entityId": "l03-puzzle",
       "entityVersion": "1.3.0",
-      "checksum": "f69a2b7dbc9c174c3f33dc93c4e699378ec60ef3277878e891133726777cc823",
+      "checksum": "0ea8f695ed96c005c8012dcb7a73268c02820d7dc99083763e19ccacff1d2325",
       "status": "immutable"
     },
     {
@@ -9811,7 +9824,7 @@
       "entityType": "puzzle",
       "entityId": "l04-puzzle",
       "entityVersion": "1.3.0",
-      "checksum": "a26e31d0296f9eeba054be04db1c447804d3fac1a8a1f1a14fc77ebaf0d22319",
+      "checksum": "e6f8b0694aa7909410d7d1c3ce06c9078472168efa98390e92b3ddd054ba1583",
       "status": "immutable"
     },
     {
@@ -9820,7 +9833,7 @@
       "entityType": "puzzle",
       "entityId": "l05-puzzle",
       "entityVersion": "1.3.0",
-      "checksum": "828d7628cbcc28a2975556bc06cdf9fa86c579824cf2fb09a471bd15b88bf39e",
+      "checksum": "379a1c6fecc5de43875ff04adefdfca5d8ff05bb28ba05e9e6ae4cf38b878a66",
       "status": "immutable"
     },
     {

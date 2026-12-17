@@ -5,8 +5,8 @@
       "Helo, saya ahli pasukan baharu."
     ],
     [
-      "Selamat tinggal, saya pulang dahulu.",
-      "Selamat tinggal, semua. Saya akan berpindah ke bandar lain."
+      "Jumpa lagi, saya pulang dahulu.",
+      "Jumpa lagi, semua. Saya akan berpindah ke bandar lain."
     ],
     [
       "Selamat pagi, saya ada janji temu.",
@@ -17,8 +17,8 @@
       "Selamat malam, kita mulakan mesyuarat."
     ],
     [
-      "Selamat datang ke kelab kami.",
-      "Selamat datang ke pameran kelas kami."
+      "Sila masuk ke kelab kami.",
+      "Sila masuk ke pameran kelas kami."
     ],
     [
       "Terima kasih kerana memulangkan kunci saya.",
@@ -29,8 +29,8 @@
       "Maaf, saya terlupa menelefon awak."
     ],
     [
-      "Maafkan saya, boleh saya tanya sesuatu?",
-      "Maafkan saya, boleh bantu saya sebentar?"
+      "Tumpang tanya, bas ini ke mana?",
+      "Tumpang tanya, boleh bantu saya?"
     ]
   ],
   [
@@ -63,8 +63,8 @@
       "Awak datang dari negara mana?"
     ],
     [
-      "Gembira berjumpa dengan awak.",
-      "Saya gembira berjumpa dengan awak hari ini."
+      "Seronok berjumpa dengan awak.",
+      "Saya seronok berjumpa dengan awak hari ini."
     ]
   ],
   [
@@ -89,8 +89,8 @@
       "Orang yang berbaju biru itu ketua kumpulan."
     ],
     [
-      "Orang ramai sedang melihat lukisan.",
-      "Orang ramai sedang menunggu di luar."
+      "Ramai orang ada dalam gambar itu.",
+      "Ramai orang datang ke majlis itu."
     ],
     [
       "Orang ini berdiri di sebelah saya.",
@@ -123,16 +123,16 @@
       "Tidak, bilik itu belum boleh digunakan."
     ],
     [
-      "Tunggu sebentar sementara saya semak senarai.",
-      "Tunggu sebentar, saya cari kuncinya."
+      "Tunggu sekejap, saya semak dahulu.",
+      "Boleh tunggu sekejap?"
     ],
     [
-      "Maaf mengganggu, saya hendak bertanya.",
-      "Maaf mengganggu, boleh saya tanya sesuatu?"
+      "Maaf, boleh saya tanya tentang bilik ini?",
+      "Maaf, boleh saya ambil pesanan?"
     ],
     [
-      "Sudah tentu saya boleh pinjamkan pen.",
-      "Sudah tentu saya boleh tunjukkan bilik itu."
+      "Baiklah, saya semak tempahan itu.",
+      "Baiklah, saya ambilkan menu."
     ]
   ],
   [
@@ -145,8 +145,8 @@
       "Saya tidak faham ayat pada notis itu."
     ],
     [
-      "Boleh ulang nombor bilik itu?",
-      "Boleh ulang arahan terakhir tadi?"
+      "Boleh cakap lagi nombor bilik itu?",
+      "Boleh cakap lagi tentang arahan tadi?"
     ],
     [
       "Tolong bercakap perlahan-lahan.",

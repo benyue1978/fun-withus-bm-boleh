@@ -30,22 +30,12 @@ const pack = {
     permittedUses: ['learner-projection'], status: 'eligible' }],
   editorialReviews: [], contentVersions: []
 };
-// DBP entries are lookup-only. No reuse grant or candidate rights are asserted.
-pack.sources.push({ id: 'source-dbp-prpm', title: 'Pusat Rujukan Persuratan Melayu',
-  creatorAttribution: 'Dewan Bahasa dan Pustaka', publisher: 'Dewan Bahasa dan Pustaka',
-  canonicalUrl: 'https://prpm.dbp.gov.my/', publishedAt: null, accessDate: '2026-12-18',
-  attributionText: 'Dewan Bahasa dan Pustaka, PRPM; lookup only.',
-  usageMode: 'Lexical lookup only; no source definitions or examples reproduced.',
-  rightsRecordIds: ['rights-dbp-prpm'] });
-pack.rightsRecords.push({ id: 'rights-dbp-prpm', subjectType: 'sourceRecord', subjectId: 'source-dbp-prpm',
-  licenseOrConsent: 'Unknown. Lookup only; reuse permission has not been established.',
-  attribution: 'Dewan Bahasa dan Pustaka, PRPM', permittedUses: [], status: 'unknown' });
 const sourceId = pack.sources[0].id;
 const eid = n => 'l' + String(n + 1).padStart(2, '0');
 const tid = (n, i) => eid(n) + '-t' + String(i + 1).padStart(2, '0');
 const evidence = (id, type, subjectId, loc, claim) => {
   pack.evidenceLinks.push({ id, subjectType: type, subjectId, sourceId: loc.sourceId ?? sourceId, locator: loc.locator ?? 'TALPCo Malay sentence ' + loc.sentenceId,
-    claim: claim + ' (' + loc.support + '; source sense status ' + loc.senseStatus + '; semantic fit, register and naturalness require review.)' });
+    claim: claim + ' (' + loc.support + '; matched component: ' + loc.matchedText + '; source sense status ' + loc.senseStatus + '; semantic fit, register and naturalness require review.)' });
   return id;
 };
 const ordering = [
@@ -62,9 +52,12 @@ for (const [n, lesson] of lessons.entries()) {
     const targetId = tid(n, i), stepId = id + '-step-' + (i + 1), loc = locators.find(l => l.form === form);
     if (!loc) throw new Error('Missing source locator for ' + form);
     const targetEv = evidence(targetId + '-evidence', 'target', targetId, loc, 'Lookup for ' + form + '; proposed gloss: ' + gloss);
+    const componentEvs = (loc.components ?? []).map((component, j) => evidence(targetId + '-component-' + (j + 1),
+      'target', targetId, { ...component, senseStatus: 'component-only', support: 'Attested component only; original composition requires review' },
+      'Component lookup for ' + component.matchedText + ' in ' + form));
     pack.targets.push({ id: targetId, kind: form.includes(' ') ? 'phrase' : 'word', forms: [form],
       glosses: [{ locale: 'en', text: gloss }], register: ['unreviewed'], region: ['unspecified'],
-      introducedByStepId: stepId, evidenceLinkIds: [targetEv] });
+      introducedByStepId: stepId, evidenceLinkIds: [targetEv, ...componentEvs] });
     for (const [j, recordKind] of ['example', 'usage-note'].entries()) {
       const rid = targetId + '-ling-' + (j + 1);
       const ev = evidence(rid + '-evidence', 'linguisticRecord', rid, loc, 'Lexical lookup for ' + form);
