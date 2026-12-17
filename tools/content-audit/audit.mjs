@@ -13,7 +13,7 @@ import { validateRuntimePack } from '../../scripts/content-audit.mjs';
 export const REPO_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 export const WORD_COUNT_POLICY = Object.freeze({ min: 180, max: 250, unit: 'unicode-word-token-v1' });
 const sha256 = (bytes) => createHash('sha256').update(bytes).digest('hex');
-const acceptedVersions = new Set(['1.0.0', '1.1.0', '1.2.0']);
+const acceptedVersions = new Set(['1.0.0', '1.1.0', '1.2.0', '1.3.0']);
 const schemaVersions = ['1.0.0', '1.1.0', '1.2.0'];
 const list = (value) => Array.isArray(value) ? value : [];
 const ajv = new Ajv2020({ allErrors: true, strict: true });
@@ -22,6 +22,7 @@ for (const [version, files] of [
   ['1.0.0', ['content.schema.json', 'learner-projection.schema.json', null]],
   ['1.1.0', ['content.schema.v1.1.0.json', 'learner-projection.v1.1.0.schema.json', 'evaluation-manifest.v1.1.0.schema.json']],
   ['1.2.0', ['content.schema.v1.2.0.json', 'learner-projection.v1.2.0.schema.json', 'evaluation-manifest.v1.2.0.schema.json']],
+  ['1.3.0', ['content.schema.v1.3.0.json', 'learner-projection.v1.3.0.schema.json', 'evaluation-manifest.v1.3.0.schema.json']],
 ]) {
   const contentSchema = JSON.parse(readFileSync(path.join(REPO_ROOT, 'content/schema', files[0]), 'utf8'));
   const projectionSchema = JSON.parse(readFileSync(path.join(REPO_ROOT, 'content/schema', files[1]), 'utf8'));
@@ -115,7 +116,7 @@ function parseArtifact(bytes, kind, schemaVersion) {
   const scan = scanJsonSource(source);
   if (scan.duplicates.length) ids.push(`${kind}-JSON-DUPLICATE-KEY-001`);
   const effectiveVersion = schemaVersion ?? value?.schemaVersion;
-  if (['1.1.0', '1.2.0'].includes(effectiveVersion) && scan.numbers.some(({ token }) => !safeIntegerToken(token))) ids.push(`${kind}-NUMBER-001`);
+  if (['1.1.0', '1.2.0', '1.3.0'].includes(effectiveVersion) && scan.numbers.some(({ token }) => !safeIntegerToken(token))) ids.push(`${kind}-NUMBER-001`);
   return { value, errorIds: ids };
 }
 const schemaFixtureByVersion = new Map([
@@ -406,10 +407,53 @@ function validateContentArtifacts({ pack, learnerProjection, evaluationManifest,
       if (sparkMatches.length !== 1 || (pack.sparks ?? []).filter((spark) => spark.editionId === edition.id).length !== 1) report('GRAPH-SPARK-001', `$.editions[${index}].sparkId`);
       if (edition.arcId && !pack.arcs?.find(({ id }) => id === edition.arcId)?.editionIds.includes(edition.id)) report('GRAPH-ARC-REF-001', `$.editions[${index}].arcId`);
     }
+    if (pack.schemaVersion === '1.3.0') {
+      if (pack.arcs.length !== 8 || pack.editions.length !== 60 || pack.puzzleInstances.length !== 60
+        || pack.sparks.length !== 60 || pack.targets.length < 400 || pack.targets.length > 500
+        || pack.reviewPrompts.length !== pack.targets.length * 2) report('GRAPH-CARDINALITY-001', '$');
+      for (const [index, arc] of pack.arcs.entries()) {
+        const ids = pack.editions.slice(index * 7, index * 7 + 7).map(({ id }) => id);
+        if (arc.sequence !== index + 1 || !isDeepStrictEqual(arc.editionIds, ids)) report('GRAPH-ARC-ORDER-001', `$.arcs[${index}]`);
+      }
+      for (const [index, edition] of pack.editions.entries()) {
+        const daily = index < 56;
+        const parsed = new Date(`${edition.releaseLocalDate}T00:00:00Z`);
+        if (!Number.isFinite(parsed.getTime()) || parsed.toISOString().slice(0, 10) !== edition.releaseLocalDate
+          || (index > 0 && edition.releaseLocalDate <= pack.editions[index - 1].releaseLocalDate)) report('GRAPH-EDITION-ORDER-001', `$.editions[${index}]`);
+        if (daily ? edition.editionType !== 'daily' || edition.arcId !== pack.arcs[Math.floor(index / 7)]?.id
+          || edition.newTargetIds.length < 7 || edition.newTargetIds.length > 9
+          || edition.reviewPromptIds.length !== edition.newTargetIds.length * 2
+          : edition.editionType !== 'synthesis' || edition.arcId !== null || edition.newTargetIds.length !== 0 || edition.reviewPromptIds.length !== 0) {
+          report('GRAPH-EDITION-ARC-001', `$.editions[${index}]`);
+        }
+        if (daily) {
+          const puzzle = pack.puzzleInstances.find(({ id }) => id === edition.puzzleInstanceId);
+          const ids = puzzle?.steps.map(({ targetId }) => targetId) ?? [];
+          const promptTargets = edition.reviewPromptIds.map((id) => pack.reviewPrompts.find((prompt) => prompt.id === id && prompt.introducedByEditionId === edition.id)?.targetId);
+          if (new Set(ids).size !== ids.length || !isDeepStrictEqual(ids, edition.newTargetIds)
+            || promptTargets.length !== ids.length * 2 || ids.some((id) => promptTargets.filter((targetId) => targetId === id).length !== 2)) report('GRAPH-EDITION-OWNERSHIP-001', `$.editions[${index}]`);
+        }
+      }
+      for (const [index, puzzle] of pack.puzzleInstances.entries()) {
+        if (!isDeepStrictEqual(puzzle.stepIds, puzzle.steps.map(({ id }) => id))
+          || !isDeepStrictEqual(puzzle.targetIds, puzzle.steps.map(({ targetId }) => targetId))
+          || puzzle.steps.some((step, i) => step.sequence !== i + 1 || !hasExactly('target', step.targetId))) report('GRAPH-STEP-001', `$.puzzleInstances[${index}]`);
+      }
+      for (const [index, target] of pack.targets.entries()) {
+        const records = pack.linguisticRecords.filter(({ targetId }) => targetId === target.id);
+        if (records.length < 2 || records.length > 3) report('GRAPH-LINGUISTIC-CARDINALITY-001', `$.targets[${index}]`);
+        const prompts = pack.reviewPrompts.filter(({ targetId }) => targetId === target.id);
+        const contexts = new Set(prompts.map(({ transferContext }) => transferContext.normalize('NFC').trim().replace(/\s+/gu, ' ').toLocaleLowerCase('en')));
+        if (prompts.length !== 2 || contexts.size !== 2) report('GRAPH-TRANSFER-001', `$.targets[${index}]`);
+      }
+      for (const template of pack.templates) {
+        if (pack.puzzleInstances.filter(({ templateRef }) => templateRef.id === template.id && templateRef.version === template.version).length !== 15) report('GRAPH-TEMPLATE-DISTRIBUTION-001', '$.templates');
+      }
+    }
     const allSteps = (pack.puzzleInstances ?? []).flatMap((puzzle) => puzzle.steps ?? []);
     for (const [index, target] of (pack.targets ?? []).entries()) {
       if (allSteps.filter((step) => step.id === target.introducedByStepId && step.targetId === target.id).length !== 1) report('GRAPH-TARGET-REF-001', `$.targets[${index}].introducedByStepId`);
-      if ((pack.reviewPrompts ?? []).filter((prompt) => prompt.targetId === target.id).length !== 1) report('GRAPH-TRANSFER-REF-001', `$.targets[${index}]`);
+      if ((pack.reviewPrompts ?? []).filter((prompt) => prompt.targetId === target.id).length !== (pack.schemaVersion === '1.3.0' ? 2 : 1)) report('GRAPH-TRANSFER-REF-001', `$.targets[${index}]`);
     }
     for (const [index, record] of (pack.linguisticRecords ?? []).entries()) if (!hasExactly('target', record.targetId)) {
       report('GRAPH-RECORD-REF-001', `$.linguisticRecords[${index}].targetId`);
@@ -479,7 +523,7 @@ function validateContentArtifacts({ pack, learnerProjection, evaluationManifest,
       }
     }
 
-    if (['1.1.0', '1.2.0'].includes(pack.schemaVersion)) {
+    if (['1.1.0', '1.2.0', '1.3.0'].includes(pack.schemaVersion)) {
       const versionsByEntity = new Map();
       for (const [index, version] of (pack.contentVersions ?? []).entries()) {
         const entity = version.entityType === 'pack' ? pack : byTypeAndId.get(`${version.entityType}:${version.entityId}`);
@@ -505,7 +549,7 @@ function validateContentArtifacts({ pack, learnerProjection, evaluationManifest,
 
     for (const [index, puzzle] of (pack.puzzleInstances ?? []).entries()) {
       const templates = (pack.templates ?? []).filter(({ id, version }) => id === puzzle.templateRef.id && version === puzzle.templateRef.version);
-      if (['1.1.0', '1.2.0'].includes(pack.schemaVersion) && templates.length !== 1) report('INTERACTION-TEMPLATE-001', `$.puzzleInstances[${index}].templateRef`);
+      if (['1.1.0', '1.2.0', '1.3.0'].includes(pack.schemaVersion) && templates.length !== 1) report('INTERACTION-TEMPLATE-001', `$.puzzleInstances[${index}].templateRef`);
       for (const [stepIndex, step] of (puzzle.steps ?? []).entries()) {
         const location = `$.puzzleInstances[${index}].steps[${stepIndex}]`;
         if (!step.interaction) continue;
@@ -575,7 +619,7 @@ export function auditStandaloneFiles({ packPath, projectionPath, evaluatorPath }
   if (!projection && pack && acceptedVersions.has(pack.schemaVersion)) {
     try { projection = projectLearnerPack(pack); } catch { /* schema findings explain invalid source packs */ }
   }
-  if (!evaluator && pack && ['1.1.0', '1.2.0'].includes(pack.schemaVersion)) {
+  if (!evaluator && pack && ['1.1.0', '1.2.0', '1.3.0'].includes(pack.schemaVersion)) {
     try { evaluator = buildEvaluationManifest(pack); } catch { /* schema findings explain invalid source packs */ }
   }
   const parseErrorIds = [
@@ -618,6 +662,9 @@ export function dependencyPins() {
     'content/schema/content.schema.v1.2.0.json',
     'content/schema/learner-projection.v1.2.0.schema.json',
     'content/schema/evaluation-manifest.v1.2.0.schema.json',
+    'content/schema/content.schema.v1.3.0.json',
+    'content/schema/learner-projection.v1.3.0.schema.json',
+    'content/schema/evaluation-manifest.v1.3.0.schema.json',
     'scripts/schema-validate.mjs',
     'scripts/content-audit.mjs',
     'scripts/canonical-content.mjs',

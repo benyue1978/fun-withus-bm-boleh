@@ -261,7 +261,7 @@
   "dependencies": [
     {
       "path": "package.json",
-      "sha256": "514f282f14b82ad83141e4a6eafa56a916b8a1ffdc4c4ff47a2d0a2807116659"
+      "sha256": "7241f009fd050a13d7ad9e934bad69e186081a2ac4677f808c2b61f4c2c804ca"
     },
     {
       "path": "pnpm-lock.yaml",
@@ -316,8 +316,20 @@
       "sha256": "3e3fd34dd8d3d7f86e98ff9a05e0fb2ebd961cceba0cc245ec6ae3072a889aea"
     },
     {
+      "path": "content/schema/content.schema.v1.3.0.json",
+      "sha256": "22d2383598c68d1fca552fa86e1b74c1c4f03a17822194e26d66c6675fc86d89"
+    },
+    {
+      "path": "content/schema/learner-projection.v1.3.0.schema.json",
+      "sha256": "0d819aa1b0e2d8b4447ab796c31c4fee6560a3a561b236793add8e389a56d759"
+    },
+    {
+      "path": "content/schema/evaluation-manifest.v1.3.0.schema.json",
+      "sha256": "f03212184a854d504d99968f374c8009b94242f9e233e9654d50784c35067a97"
+    },
+    {
       "path": "scripts/schema-validate.mjs",
-      "sha256": "fab6498210ecee1a029d99317f64f68f4597a5726ce6467fbb8994bf96f8f4ec"
+      "sha256": "d3687326b3426012412f681a03ac3624508c72b16ad4f69a422a564c46cedf94"
     },
     {
       "path": "scripts/content-audit.mjs",
@@ -329,11 +341,11 @@
     },
     {
       "path": "scripts/learner-projection.mjs",
-      "sha256": "2de3c643de9fa80c25f4aa4eb263fa9784e0b01872e66f161d88a68d6cf8b809"
+      "sha256": "abf6c4e8a836683d4aa1997e73d2e2246883452dac8924e7a51178461421bb0d"
     },
     {
       "path": "scripts/evaluation-manifest.mjs",
-      "sha256": "7ad44952f71819833aa26846aedf4d257d759e31f3da5924badc169448db9563"
+      "sha256": "164b4ee58635d7406f2635dbd455c317025e2ffea6ca0134184e3f4db8e5b5cc"
     },
     {
       "path": "src/domain/response-evaluator.ts",
@@ -353,7 +365,7 @@
     },
     {
       "path": "scripts/arc03-conformance.mjs",
-      "sha256": "12b69a7ee5cf8f1141710fcede9620d3c9a10ea450b63602ef1c2d2cdb49a3a6"
+      "sha256": "f482f217b62ab1ec75cf589f53d3c0a9024139ccc9b3c880c8d3ca3daa03e960"
     },
     {
       "path": "artifacts/ARC-02/README.md",
@@ -377,7 +389,7 @@
     },
     {
       "path": "tools/content-audit/audit.mjs",
-      "sha256": "78edb36a59f729221a3c9f85146ddc0aabd55102145f0aafe03742ac2bdce94d"
+      "sha256": "2db005cef061736624ea026d3f91c85995aeeba41d645b524deca93ca901550a"
     },
     {
       "path": "tools/content-audit/cli.mjs",

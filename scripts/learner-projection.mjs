@@ -57,7 +57,10 @@ function projectLearnerPackV12(sourcePack) {
 }
 
 export function projectLearnerPack(sourcePack) {
-  if (sourcePack.schemaVersion === '1.2.0') return projectLearnerPackV12(sourcePack);
+  if (!sourcePack || !['1.0.0', '1.1.0', '1.2.0', '1.3.0'].includes(sourcePack.schemaVersion)) {
+    throw new Error(`No learner projection contract for ${sourcePack?.schemaVersion}.`);
+  }
+  if (['1.2.0', '1.3.0'].includes(sourcePack.schemaVersion)) return projectLearnerPackV12(sourcePack);
   if (sourcePack.schemaVersion === '1.1.0') return projectLearnerPackV11(sourcePack);
   return {
     format: sourcePack.format, schemaVersion: sourcePack.schemaVersion, packId: sourcePack.packId,

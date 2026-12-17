@@ -39,9 +39,13 @@ function validateSourcePins(contract) {
     contract.sourceContract.sourceEvidencePacket,
     contract.sourceContract.sourceEvidenceManifest,
   ]) {
-    // ARC-02B pins the original builder before ENG-01 unified its identity export.
-    const sourcePath = pin === contract.sourceContract.evaluationManifestTool
-      ? "artifacts/ENG-01/historical/evaluation-manifest.v1.2.mjs.txt" : pin.path;
+    // Preserve the source revisions pinned by the immutable ARC-03 contract.
+    const historicalTools = new Map([
+      [contract.sourceContract.schemaValidator, 'artifacts/SCHEMA-01/historical/schema-validate.v1.2.mjs.txt'],
+      [contract.sourceContract.learnerProjectionTool, 'artifacts/SCHEMA-01/historical/learner-projection.v1.2.mjs.txt'],
+      [contract.sourceContract.evaluationManifestTool, 'artifacts/ENG-01/historical/evaluation-manifest.v1.2.mjs.txt'],
+    ]);
+    const sourcePath = historicalTools.get(pin) ?? pin.path;
     const bytes = readBytes(path.join(root, sourcePath));
     assert.equal(sha256(bytes), pin.sha256, `SHA-256 pin mismatch for ${pin.path}.`);
   }

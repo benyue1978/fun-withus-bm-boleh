@@ -146,37 +146,53 @@ function checkPack(pack, errors) {
   const editorialReviews = byId(pack.editorialReviews);
   if (JSON.stringify(pack.arcIds) !== JSON.stringify((pack.arcs ?? []).map((arc) => arc.id))) issue(errors, 'GRAPH-PACK-REF-001', 'Pack arcIds must exactly match ordered Arc records.');
   if (JSON.stringify(pack.editionIds) !== JSON.stringify((pack.editions ?? []).map((edition) => edition.id))) issue(errors, 'GRAPH-PACK-REF-001', 'Pack editionIds must exactly match ordered Edition records.');
-  if (pack.arcs?.length !== 4) issue(errors, 'GRAPH-ARC-001', 'Pack must contain exactly four Arcs.');
-  if (pack.editions?.length !== 30) issue(errors, 'GRAPH-EDITION-001', 'Pack must contain exactly 30 editions.');
-  if (pack.targets?.length !== 140) issue(errors, 'GRAPH-TARGET-001', 'Pack must contain exactly 140 primary targets.');
+  const expanded = pack.schemaVersion === '1.3.0';
+  if (pack.arcs?.length !== (expanded ? 8 : 4)) issue(errors, 'GRAPH-ARC-001', expanded ? 'Pack must contain exactly eight Arcs.' : 'Pack must contain exactly four Arcs.');
+  if (pack.editions?.length !== (expanded ? 60 : 30)) issue(errors, 'GRAPH-EDITION-001', expanded ? 'Pack must contain exactly 60 editions.' : 'Pack must contain exactly 30 editions.');
+  if ((expanded ? pack.targets?.length < 400 || pack.targets?.length > 500 : pack.targets?.length !== 140)) issue(errors, 'GRAPH-TARGET-001', expanded ? 'Pack must contain 400–500 primary targets.' : 'Pack must contain exactly 140 primary targets.');
   const totalSteps = (pack.puzzleInstances ?? []).reduce((total, puzzle) => total + puzzle.steps.length, 0);
-  if (pack.puzzleInstances?.length !== 30 || totalSteps !== 150) issue(errors, 'GRAPH-PUZZLE-CARDINALITY-001', 'Pack must contain exactly 30 puzzles and 150 steps.');
-  if (pack.sparks?.length !== 30) issue(errors, 'GRAPH-SPARK-CARDINALITY-001', 'Pack must contain exactly 30 Sparks.');
+  if (pack.puzzleInstances?.length !== (expanded ? 60 : 30) || (!expanded && totalSteps !== 150)) issue(errors, 'GRAPH-PUZZLE-CARDINALITY-001', expanded ? 'Pack must contain exactly 60 puzzles.' : 'Pack must contain exactly 30 puzzles and 150 steps.');
+  if (pack.sparks?.length !== (expanded ? 60 : 30)) issue(errors, 'GRAPH-SPARK-CARDINALITY-001', expanded ? 'Pack must contain exactly 60 Sparks.' : 'Pack must contain exactly 30 Sparks.');
   if (pack.templates?.length !== 4) issue(errors, 'GRAPH-TEMPLATE-COUNT-001', 'Pack must contain four supported templates.');
 
+  if (expanded) {
+    const dates = (pack.editions ?? []).map((edition) => edition.releaseLocalDate);
+    for (const [index, date] of dates.entries()) {
+      const parsed = new Date(`${date}T00:00:00Z`);
+      if (!Number.isFinite(parsed.getTime()) || parsed.toISOString().slice(0, 10) !== date || (index > 0 && date <= dates[index - 1])) {
+        issue(errors, 'GRAPH-EDITION-ORDER-001', `Edition at index ${index} must have a valid, strictly increasing local date.`);
+      }
+    }
+    for (const [index, arc] of (pack.arcs ?? []).entries()) {
+      const expected = (pack.editions ?? []).slice(index * 7, index * 7 + 7).map(({ id }) => id);
+      if (!isDeepStrictEqual(arc.editionIds, expected)) issue(errors, 'GRAPH-ARC-ORDER-001', `Arc ${arc.id} must list its seven consecutive daily editions in order.`);
+    }
+  }
   const templateCounts = new Map([...templates.keys()].map((id) => [id, 0]));
   for (const [index, arc] of (pack.arcs ?? []).entries()) {
     if (arc.sequence !== index + 1 || arc.editionIds.some((id) => !editions.has(id))) issue(errors, 'GRAPH-ARC-REF-001', `Arc ${arc.id} sequence or edition references are invalid.`);
   }
   for (const [index, edition] of (pack.editions ?? []).entries()) {
-    const daily = index < 28;
+    const daily = index < (expanded ? 56 : 28);
     if ((daily && (edition.editionType !== 'daily' || !edition.arcId || !arcs.has(edition.arcId))) || (!daily && (edition.editionType !== 'synthesis' || edition.arcId !== null))) {
       issue(errors, 'GRAPH-EDITION-ARC-001', `Edition ${edition.id} has an invalid type/Arc relationship.`);
     }
     if (!puzzles.has(edition.puzzleInstanceId) || puzzles.get(edition.puzzleInstanceId).editionId !== edition.id || pack.puzzleInstances.filter((puzzle) => puzzle.editionId === edition.id).length !== 1) issue(errors, 'GRAPH-PUZZLE-001', `Edition ${edition.id} must have exactly one matching puzzle.`);
     if (!sparks.has(edition.sparkId) || sparks.get(edition.sparkId).editionId !== edition.id || pack.sparks.filter((spark) => spark.editionId === edition.id).length !== 1) issue(errors, 'GRAPH-SPARK-001', `Edition ${edition.id} must have exactly one matching Spark.`);
-    if (daily && (edition.newTargetIds.length !== 5 || edition.reviewPromptIds.length !== 5)) issue(errors, 'GRAPH-EDITION-CARDINALITY-001', `Daily edition ${edition.id} must introduce five targets and prompts.`);
+    if (daily && (expanded ? edition.newTargetIds.length < 7 || edition.newTargetIds.length > 9 || edition.reviewPromptIds.length !== edition.newTargetIds.length * 2 : edition.newTargetIds.length !== 5 || edition.reviewPromptIds.length !== 5)) issue(errors, 'GRAPH-EDITION-CARDINALITY-001', `Daily edition ${edition.id} has invalid target and prompt counts.`);
     if (!daily && (edition.newTargetIds.length !== 0 || edition.reviewPromptIds.length !== 0)) issue(errors, 'GRAPH-SYNTHESIS-001', `Synthesis edition ${edition.id} must not introduce targets or prompts.`);
     for (const targetId of edition.newTargetIds) if (!targets.has(targetId)) issue(errors, 'GRAPH-EDITION-REF-001', `Edition ${edition.id} references missing target ${targetId}.`);
     for (const promptId of edition.reviewPromptIds) if (!prompts.has(promptId) || prompts.get(promptId).introducedByEditionId !== edition.id) issue(errors, 'GRAPH-EDITION-REF-001', `Edition ${edition.id} references invalid transfer prompt ${promptId}.`);
+    if (expanded && daily && edition.arcId !== pack.arcs[Math.floor(index / 7)]?.id) issue(errors, 'GRAPH-ARC-ORDER-001', `Edition ${edition.id} belongs to the wrong Arc.`);
     const arc = arcs.get(edition.arcId);
     if (arc && !arc.editionIds.includes(edition.id)) issue(errors, 'GRAPH-ARC-REF-001', `Arc ${arc.id} does not list ${edition.id}.`);
     if (daily) {
       const puzzle = puzzles.get(edition.puzzleInstanceId);
       const newTargetSet = new Set(edition.newTargetIds);
-      if (puzzle && !sameSet(newTargetSet, puzzle.steps.map((step) => step.targetId))) issue(errors, 'GRAPH-EDITION-OWNERSHIP-001', `Edition ${edition.id} new targets do not match its introducing puzzle steps.`);
+      if (puzzle && (expanded ? !isDeepStrictEqual(edition.newTargetIds, puzzle.steps.map((step) => step.targetId)) : !sameSet(newTargetSet, puzzle.steps.map((step) => step.targetId)))) issue(errors, 'GRAPH-EDITION-OWNERSHIP-001', `Edition ${edition.id} new targets do not match its introducing puzzle steps.`);
       const promptTargetSet = edition.reviewPromptIds.map((id) => prompts.get(id)?.targetId).filter(Boolean);
-      if (promptTargetSet.length !== edition.reviewPromptIds.length || !sameSet(newTargetSet, promptTargetSet)) issue(errors, 'GRAPH-TRANSFER-OWNERSHIP-001', `Edition ${edition.id} transfer prompts do not cover its new targets.`);
+      const promptCoverage = expanded ? [...newTargetSet].every((id) => promptTargetSet.filter((targetId) => targetId === id).length === 2) : sameSet(newTargetSet, promptTargetSet);
+      if (promptTargetSet.length !== edition.reviewPromptIds.length || !promptCoverage) issue(errors, 'GRAPH-TRANSFER-OWNERSHIP-001', `Edition ${edition.id} transfer prompts do not cover its new targets.`);
     }
   }
   for (const puzzle of pack.puzzleInstances ?? []) {
@@ -184,7 +200,7 @@ function checkPack(pack, errors) {
     const template = templates.get(puzzle.templateRef.id);
     if (!template || template.version !== puzzle.templateRef.version) issue(errors, 'GRAPH-TEMPLATE-001', `Puzzle ${puzzle.id} references an unsupported template version.`);
     else templateCounts.set(template.id, (templateCounts.get(template.id) ?? 0) + 1);
-    if (puzzle.steps.length !== 5 || puzzle.steps.some((step, i) => step.id !== puzzle.stepIds[i] || step.targetId !== puzzle.targetIds[i])) issue(errors, 'GRAPH-STEP-001', `Puzzle ${puzzle.id} step arrays do not match ordered step records.`);
+    if (puzzle.stepIds.length !== puzzle.steps.length || puzzle.targetIds.length !== puzzle.steps.length || (!expanded && puzzle.steps.length !== 5) || puzzle.steps.some((step, i) => step.id !== puzzle.stepIds[i] || step.targetId !== puzzle.targetIds[i])) issue(errors, 'GRAPH-STEP-001', `Puzzle ${puzzle.id} step arrays do not match ordered step records.`);
     for (const [index, step] of puzzle.steps.entries()) {
       if (step.sequence !== index + 1) issue(errors, 'GRAPH-STEP-SEQUENCE-001', `Puzzle ${puzzle.id} step ${step.id} has sequence ${step.sequence}; expected ${index + 1}.`);
       if (!targets.has(step.targetId)) issue(errors, 'GRAPH-TARGET-REF-001', `Step ${step.id} references missing target ${step.targetId}.`);
@@ -192,11 +208,11 @@ function checkPack(pack, errors) {
         if (step.options.filter((option) => option.correct).length !== 1) issue(errors, 'GRAPH-ANSWER-001', `Step ${step.id} must have exactly one correct option.`);
         if (step.options.some((option) => !option.rationale.trim())) issue(errors, 'GRAPH-ANSWER-001', `Step ${step.id} has an option without a rationale.`);
       } else checkInteractionStep(step, template, errors);
-      if (pack.schemaVersion === '1.2.0') checkHintsAndFeedback(puzzle, step, errors);
+      if (['1.2.0', '1.3.0'].includes(pack.schemaVersion)) checkHintsAndFeedback(puzzle, step, errors);
       if (step.answerVariants.some((answer) => !answer.rationale.trim())) issue(errors, 'GRAPH-ANSWER-001', `Step ${step.id} has an answer without a rationale.`);
     }
   }
-  for (const [id, count] of templateCounts) if (count < 7 || count > 8) issue(errors, 'GRAPH-TEMPLATE-DISTRIBUTION-001', `Template ${id} is assigned ${count} times; expected 7–8.`);
+  for (const [id, count] of templateCounts) if (expanded ? count !== 15 : count < 7 || count > 8) issue(errors, 'GRAPH-TEMPLATE-DISTRIBUTION-001', `Template ${id} is assigned ${count} times; expected ${expanded ? '15' : '7–8'}.`);
   for (const target of pack.targets ?? []) {
     const introduction = steps.get(target.introducedByStepId);
     const introductionPuzzle = (pack.puzzleInstances ?? []).find((puzzle) => puzzle.steps.some((step) => step.id === target.introducedByStepId));
@@ -207,9 +223,13 @@ function checkPack(pack, errors) {
     if (!pack.editions.some((edition) => edition.newTargetIds.includes(target.id))) issue(errors, 'GRAPH-EDITION-REF-001', `Target ${target.id} is not listed by an introducing edition.`);
   }
   for (const record of pack.linguisticRecords ?? []) if (!targets.has(record.targetId)) issue(errors, 'GRAPH-LINGUISTIC-REF-001', `Linguistic record ${record.id} references missing target ${record.targetId}.`);
-  if (pack.linguisticRecords?.length < 280 || pack.linguisticRecords?.length > 420) issue(errors, 'GRAPH-LINGUISTIC-TOTAL-001', 'Pack needs 280–420 linguistic records.');
-  if (pack.reviewPrompts?.length !== 140) issue(errors, 'GRAPH-TRANSFER-001', 'Pack must contain exactly one first-transfer prompt per target.');
-  for (const target of pack.targets ?? []) if ((pack.reviewPrompts ?? []).filter((prompt) => prompt.targetId === target.id).length !== 1) issue(errors, 'GRAPH-TRANSFER-001', `Target ${target.id} must have exactly one transfer prompt.`);
+  if (pack.linguisticRecords?.length < (expanded ? pack.targets.length * 2 : 280) || pack.linguisticRecords?.length > (expanded ? pack.targets.length * 3 : 420)) issue(errors, 'GRAPH-LINGUISTIC-TOTAL-001', expanded ? 'Each target needs 2–3 linguistic records.' : 'Pack needs 280–420 linguistic records.');
+  if (pack.reviewPrompts?.length !== (expanded ? pack.targets.length * 2 : 140)) issue(errors, 'GRAPH-TRANSFER-001', expanded ? 'Pack must contain exactly two transfer prompts per target.' : 'Pack must contain exactly one first-transfer prompt per target.');
+  for (const target of pack.targets ?? []) {
+    const prompts = (pack.reviewPrompts ?? []).filter((prompt) => prompt.targetId === target.id);
+    const contexts = new Set(prompts.map(({ transferContext }) => transferContext.normalize('NFC').trim().replace(/\s+/gu, ' ').toLocaleLowerCase('en')));
+    if (prompts.length !== (expanded ? 2 : 1) || (expanded && contexts.size !== 2)) issue(errors, 'GRAPH-TRANSFER-001', `Target ${target.id} needs distinct transfer contexts in the required count.`);
+  }
   for (const prompt of pack.reviewPrompts ?? []) if (!targets.has(prompt.targetId) || !editions.has(prompt.introducedByEditionId)) issue(errors, 'GRAPH-TRANSFER-REF-001', `Prompt ${prompt.id} has a dangling target or edition.`);
 
   for (const link of pack.evidenceLinks ?? []) {
@@ -256,14 +276,14 @@ function checkPack(pack, errors) {
   };
   const matchingPackVersions = (pack.contentVersions ?? []).filter((version) => version.entityType === 'pack' && version.entityId === pack.packId && version.entityVersion === pack.packVersion);
   if (matchingPackVersions.length !== 1) issue(errors, 'VERSION-CARDINALITY-001', 'Pack requires exactly one ContentVersion matching its current pack ID and version.');
-  if (['1.1.0', '1.2.0'].includes(pack.schemaVersion)) for (const puzzle of pack.puzzleInstances ?? []) {
+  if (['1.1.0', '1.2.0', '1.3.0'].includes(pack.schemaVersion)) for (const puzzle of pack.puzzleInstances ?? []) {
     const puzzleVersions = (pack.contentVersions ?? []).filter((version) => version.entityType === 'puzzle' && version.entityId === puzzle.id);
     if (puzzleVersions.length !== 1) issue(errors, 'VERSION-PUZZLE-CARDINALITY-001', `Puzzle ${puzzle.id} requires exactly one ContentVersion for attempt snapshots.`);
   }
   for (const version of pack.contentVersions ?? []) {
     if (version.packId !== pack.packId || !versionEntities[version.entityType]?.has(version.entityId)) issue(errors, 'VERSION-REF-001', `Content version ${version.id} does not resolve to a supported entity in this pack.`);
     if (version.entityType === 'pack' && version.entityVersion !== pack.packVersion) issue(errors, 'VERSION-REF-001', `Content version ${version.id} does not match the current pack version.`);
-    if (['1.1.0', '1.2.0'].includes(pack.schemaVersion) && versionEntities[version.entityType]?.has(version.entityId)) {
+    if (['1.1.0', '1.2.0', '1.3.0'].includes(pack.schemaVersion) && versionEntities[version.entityType]?.has(version.entityId)) {
       try {
         const actualChecksum = version.entityType === 'pack'
           ? packContentChecksum(pack)
@@ -281,13 +301,13 @@ function checkProjection(projection, errors, validateProjection, expectedProject
   const schemaValid = validateProjection(projection);
   if (!schemaValid) issue(errors, 'PROJECTION-SCHEMA-001', `Learner projection failed its allowlist schema: ${ajv.errorsText(validateProjection.errors)}`);
   if (!projection || typeof projection !== 'object' || Array.isArray(projection)) return;
-  if (['1.1.0', '1.2.0'].includes(schemaVersion) && containsIllFormedUnicode(projection)) {
+  if (['1.1.0', '1.2.0', '1.3.0'].includes(schemaVersion) && containsIllFormedUnicode(projection)) {
     issue(errors, 'PROJECTION-UNICODE-001', 'Learner projection contains ill-formed Unicode; preserve valid Unicode scalar values without repair before validation.');
     return;
   }
 
   const allowedProjectionKeys = new Set(projectionKeys);
-  if (['1.1.0', '1.2.0'].includes(schemaVersion)) allowedProjectionKeys.add('contentVersionRef');
+  if (['1.1.0', '1.2.0', '1.3.0'].includes(schemaVersion)) allowedProjectionKeys.add('contentVersionRef');
   if (Object.keys(projection).some((key) => !allowedProjectionKeys.has(key)) || [...allowedProjectionKeys].some((key) => !(key in projection))) issue(errors, 'PROJECTION-ALLOWLIST-001', 'Learner projection does not match the explicit top-level allowlist.');
   const checkItems = (items, allowed, label) => {
     if (!Array.isArray(items)) return;
@@ -302,7 +322,7 @@ function checkProjection(projection, errors, validateProjection, expectedProject
   const options = steps.flatMap((step) => Array.isArray(step?.options) ? step.options : []);
   checkItems(projection.editions, new Set(['id', 'releaseLocalDate', 'editionType', 'arcId', 'puzzleInstanceId', 'sparkId']), 'Edition projection');
   checkItems(projection.targets, new Set(['id', 'kind', 'forms', 'glosses', 'register', 'region']), 'Target projection');
-  checkItems(projection.puzzles, new Set(['id', 'editionId', 'templateRef', 'authoringLocale', 'learningLocale', 'prompt', ...(['1.1.0', '1.2.0'].includes(schemaVersion) ? ['contentVersionRef'] : []), 'steps']), 'Puzzle projection');
+  checkItems(projection.puzzles, new Set(['id', 'editionId', 'templateRef', 'authoringLocale', 'learningLocale', 'prompt', ...(['1.1.0', '1.2.0', '1.3.0'].includes(schemaVersion) ? ['contentVersionRef'] : []), 'steps']), 'Puzzle projection');
   if (schemaVersion === '1.0.0') {
     checkItems(steps, new Set(['id', 'sequence', 'targetId', 'prompt', 'options']), 'Step projection');
     checkItems(options, new Set(['id', 'label', 'correct', 'rationale']), 'Option projection');
@@ -358,7 +378,7 @@ function checkEvaluationManifest(manifest, pack, errors, validateManifest, proje
     return;
   }
   if (!isDeepStrictEqual(manifest, buildEvaluationManifest(pack))) issue(errors, 'EVALUATOR-MISMATCH-001', 'Evaluator manifest does not exactly match the pack version, puzzle/template references, and typed response routes.');
-  if (pack.schemaVersion === '1.2.0' && isDeepStrictEqual(manifest, buildEvaluationManifest(pack))) {
+  if (['1.2.0', '1.3.0'].includes(pack.schemaVersion) && isDeepStrictEqual(manifest, buildEvaluationManifest(pack))) {
     const projectedMessages = new Map();
     for (const puzzle of projection?.puzzles ?? []) for (const step of puzzle.steps ?? []) {
       projectedMessages.set(`${puzzle.id}:${step.id}`, new Map((step.feedbackMessages ?? []).map((message) => [message.id, message])));
@@ -375,6 +395,7 @@ const contracts = new Map();
 for (const [schemaVersion, schemaFile, projectionFile, evaluatorFile] of [
   ['1.0.0', 'content.schema.json', 'learner-projection.schema.json', null],
   ['1.1.0', 'content.schema.v1.1.0.json', 'learner-projection.v1.1.0.schema.json', 'evaluation-manifest.v1.1.0.schema.json'],
+  ['1.3.0', 'content.schema.v1.3.0.json', 'learner-projection.v1.3.0.schema.json', 'evaluation-manifest.v1.3.0.schema.json'],
   ['1.2.0', 'content.schema.v1.2.0.json', 'learner-projection.v1.2.0.schema.json', 'evaluation-manifest.v1.2.0.schema.json'],
 ]) {
   const contentSchema = JSON.parse(readFileSync(path.join(root, 'content/schema', schemaFile), 'utf8'));
@@ -487,13 +508,13 @@ function isExactSafeIntegerToken(token) {
 }
 
 function numberTokenErrorIds(scan, kind, schemaVersion) {
-  if (!['1.1.0', '1.2.0'].includes(schemaVersion)) return [];
+  if (!['1.1.0', '1.2.0', '1.3.0'].includes(schemaVersion)) return [];
   const prefix = { CONTENT: 'CONTENT', PROJECTION: 'PROJECTION', EVALUATOR: 'EVALUATOR' }[kind];
   return scan.numbers.some(({ token }) => !isExactSafeIntegerToken(token)) ? [`${prefix}-NUMBER-001`] : [];
 }
 
 function fixtureNumberTokenErrorIds(scan, schemaVersion) {
-  if (!['1.1.0', '1.2.0'].includes(schemaVersion)) return [];
+  if (!['1.1.0', '1.2.0', '1.3.0'].includes(schemaVersion)) return [];
   const kinds = [
     ['CONTENT', '$.pack.'], ['PROJECTION', '$.learnerProjection.'], ['EVALUATOR', '$.evaluationManifest.'],
   ];
@@ -503,7 +524,7 @@ function fixtureNumberTokenErrorIds(scan, schemaVersion) {
 }
 
 function mutationNumberTokenErrorIds(scan, mutations, schemaVersion) {
-  if (!['1.1.0', '1.2.0'].includes(schemaVersion)) return [];
+  if (!['1.1.0', '1.2.0', '1.3.0'].includes(schemaVersion)) return [];
   const errorIds = new Set();
   for (const [index, mutation] of (mutations ?? []).entries()) {
     if (!['replace', 'add', 'append'].includes(mutation.op)) continue;
@@ -523,7 +544,7 @@ function parseFixtureJson(buffer) {
   const source = buffer.toString('utf8');
   const value = JSON.parse(source);
   let hasMalformedUtf8 = false;
-  if (['1.1.0', '1.2.0'].includes(value.pack?.schemaVersion)) {
+  if (['1.1.0', '1.2.0', '1.3.0'].includes(value.pack?.schemaVersion)) {
     try {
       new TextDecoder('utf-8', { fatal: true }).decode(buffer);
     } catch {
@@ -544,7 +565,7 @@ function readExternalArtifact(fullPath, kind, schemaVersion, fixture) {
     }
   }
   let source;
-  if (['1.1.0', '1.2.0'].includes(effectiveSchemaVersion)) {
+  if (['1.1.0', '1.2.0', '1.3.0'].includes(effectiveSchemaVersion)) {
     try {
       source = new TextDecoder('utf-8', { fatal: true }).decode(buffer);
     } catch {
@@ -638,7 +659,7 @@ for (const name of names) {
   } else if (hasAmbiguousContentJson) {
     // A duplicate member name makes the source bytes ambiguous; do not hash the parsed last-value-wins object.
   } else if (!contract.validatePack(fixture.pack)) issue(errors, 'SCHEMA-001', `JSON Schema rejected pack: ${ajv.errorsText(contract.validatePack.errors)}`);
-  else if (['1.1.0', '1.2.0'].includes(fixture.pack.schemaVersion) && containsIllFormedUnicode(fixture.pack)) issue(errors, 'CONTENT-UNICODE-001', 'Content pack contains ill-formed Unicode; preserve valid Unicode scalar values without repair before validation.');
+  else if (['1.1.0', '1.2.0', '1.3.0'].includes(fixture.pack.schemaVersion) && containsIllFormedUnicode(fixture.pack)) issue(errors, 'CONTENT-UNICODE-001', 'Content pack contains ill-formed Unicode; preserve valid Unicode scalar values without repair before validation.');
   else {
     const packErrors = [];
     checkUniqueIds(fixture.pack, packErrors);

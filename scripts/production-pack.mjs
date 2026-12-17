@@ -52,7 +52,7 @@ export async function prepareProductionPack(root, mode = 'configured') {
   const source = request.resolveArtifact(request.report.content.path);
   if (!source || hash(source.bytes) !== request.report.content.sha256) throw new Error('Candidate content changed');
   const pack = JSON.parse(source.bytes);
-  if (pack.schemaVersion !== '1.2.0') throw new Error('Unsupported runtime content schema');
+  if (!['1.2.0', '1.3.0'].includes(pack.schemaVersion)) throw new Error('Unsupported runtime content schema');
   const manifest = buildEvaluationManifest(pack);
   const projectionBytes = jsonBytes(result.projection), manifestBytes = jsonBytes(manifest);
   const asset = (kind, bytes) => {

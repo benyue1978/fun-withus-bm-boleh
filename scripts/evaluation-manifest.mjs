@@ -4,10 +4,10 @@ import { packContentChecksum } from './canonical-content.mjs';
 export { typedResponseIdentity } from '../src/domain/response-evaluator.ts';
 
 export function buildEvaluationManifest(sourcePack) {
-  if (sourcePack.schemaVersion === '1.2.0') {
+  if (['1.2.0', '1.3.0'].includes(sourcePack.schemaVersion)) {
     return {
       format: 'bm-boleh-evaluation-manifest',
-      manifestVersion: '1.2.0',
+      manifestVersion: sourcePack.schemaVersion,
       contentRef: {
         schemaVersion: sourcePack.schemaVersion,
         packId: sourcePack.packId,
