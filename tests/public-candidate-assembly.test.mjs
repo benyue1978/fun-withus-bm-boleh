@@ -172,3 +172,24 @@ test('ordering fallback binds the selected model to its own situation', async ()
   normalizeCurriculumTemplates(adapted);
   assert.match(adapted.puzzleInstances[0].steps[0].prompt, /Second situation/);
 });
+
+function replacePin(f, pin, change) {
+  const value = JSON.parse(f.files.get(pin.path));
+  change(value);
+  const bytes = Buffer.from(JSON.stringify(value));
+  f.files.set(pin.path, bytes);
+  pin.sha256 = hash(bytes);
+}
+
+test('rejects duplicate scopes, unaccepted receipts and mismatched synthesis dependencies', () => {
+  const duplicate = fixture();
+  replacePin(duplicate, duplicate.entries[1].batch, b => { b.scopeId = 'synthetic-0'; });
+  assert.throws(() => assemblePublicCandidate(duplicate.entries, duplicate.read), /DUPLICATE-SCOPE/);
+  const unaccepted = fixture();
+  replacePin(unaccepted, unaccepted.entries[0].receipt, r => { r.disposition = 'pending'; });
+  assert.throws(() => assemblePublicCandidate(unaccepted.entries, unaccepted.read), /REVIEW-RECEIPT/);
+  const synthesis = fixture();
+  replacePin(synthesis, synthesis.entries[8].batch, b => { b.acceptedBatches.reverse(); });
+  replacePin(synthesis, synthesis.entries[8].receipt, r => { r.batchSha256 = synthesis.entries[8].batch.sha256; });
+  assert.throws(() => assemblePublicCandidate(synthesis.entries, synthesis.read), /SYNTHESIS-DEPENDENCIES/);
+});
