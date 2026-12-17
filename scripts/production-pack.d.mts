@@ -1,6 +1,7 @@
 export interface PackAsset { path: string; sha256: string; bytes: Buffer }
 export interface JourneyBundleMetadata {
   storyTopics?: Record<string, string>;
+  wordChallenges?: readonly { kind: "root-affix" | "reduplication"; pack: { schemaVersion: string; packId: string; packVersion: string; checksum: string }; editionId: string; puzzleId: string; targets: { stepId: string; targetId: string; form: string }[] }[];
   formatVersion: 1;
   packId: string;
   packVersion: string;
