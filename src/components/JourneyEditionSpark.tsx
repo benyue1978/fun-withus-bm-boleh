@@ -3,6 +3,7 @@ import { IndexedDBProgressRepository } from "../adapters/indexeddb-progress";
 import { EditionOpenStore } from "../learner/edition-open";
 import type { JourneyBundleLoader } from "../learner/journey-overview";
 import type { EditionOpen } from "../domain/edition-progress";
+import { researchFact } from "../learner/research-instrumentation";
 import { SparkReading } from "./SparkReading";
 
 type Projection = { editions: { id: string; puzzleInstanceId: string; sparkId: string }[];
@@ -38,5 +39,5 @@ export function JourneyEditionSpark({ editionId, targetId, loadBundle, onExit, o
   if (!data) return <p role="status">Loading story…</p>;
   return <SparkReading projection={data.projection} editionId={editionId} targetId={data.targetId}
     profileId="local-profile" repository={repo} createId={() => crypto.randomUUID()} nowUtc={() => new Date().toISOString()}
-    onOpened={opened} onPendingChange={onPendingChange} onFinish={onExit} onExit={onExit} />;
+    onOpened={opened} onSaved={target => researchFact({ type: "save", targetId: target })} onPendingChange={onPendingChange} onFinish={onExit} onExit={onExit} />;
 }

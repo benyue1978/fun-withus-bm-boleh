@@ -29,6 +29,9 @@ const DevDueReview = import.meta.env.DEV
   ? lazy(() => import("./components/DevDueReview").then(module => ({ default: module.DevDueReview })))
   : null;
 import "./app.css";
+import { approvedStudyPlan, markLearningOpened } from "./learner/research-study";
+import { ResearchControls } from "./components/ResearchControls";
+import { observeResearchInteractions, researchFact } from "./learner/research-instrumentation";
 
 type AppProps = {
   buildId: string;
@@ -111,6 +114,12 @@ function OfflineRecoveryStatus({ message }: { message?: string }) {
 }
 
 export function LearnerJourney({ journeySource, offlineStatus }: { journeySource?: JourneySource; offlineStatus?: string } = {}) {
+  const [researchControls, setResearchControls] = useState(false);
+  useEffect(() => {
+    if (!approvedStudyPlan) return;
+    markLearningOpened();
+    return observeResearchInteractions();
+  }, []);
   const source = journeySource ?? developmentSource;
   const loadBundle = source?.loadBundle;
   const [now, setNow] = useState(() => Date.now());
@@ -231,11 +240,13 @@ export function LearnerJourney({ journeySource, offlineStatus }: { journeySource
   const selectEdition = (id: string) => {
     if (pendingRef.current) return;
     setHasFeedback(false); setSparkUnlocked(false);
+    researchFact({ type: "edition-start", editionId: id });
     navigate("puzzle", false, !journeySource && id === "edition-01" ? null : id);
   };
   const readStory = (id: string) => {
     if (pendingRef.current) return;
     setHasFeedback(false); setSparkUnlocked(true);
+    researchFact({ type: "spark-open", editionId: id });
     navigate("spark", false, !journeySource && id === "edition-01" ? null : id);
   };
   const showFeedback = () => { setHasFeedback(true); navigate("feedback", true); };
@@ -268,6 +279,9 @@ export function LearnerJourney({ journeySource, offlineStatus }: { journeySource
     </header>
     <main className="learner-main" ref={headingContainer}>
       <OfflineRecoveryStatus message={offlineStatus} />
+      {approvedStudyPlan && screen === "progress" && (researchControls
+        ? <ResearchControls plan={approvedStudyPlan} onContinue={() => setResearchControls(false)} />
+        : <button onClick={() => setResearchControls(true)}>Manage optional research</button>)}
       {restoringSpark && <p role="status">Checking for a pending Spark change…</p>}
       {!restoringSpark && screen === "today" && (journeyFailed && !journey ? <section><h1>Route unavailable</h1>
         <p role="alert">The route could not be loaded. Your local progress is preserved.</p>
@@ -295,7 +309,10 @@ export function LearnerJourney({ journeySource, offlineStatus }: { journeySource
           {!journey ? journeyFailed ? <section><h1>Content unavailable</h1><p role="alert">Reconnect to load this stop.</p>
             <button onClick={goToday}>Return to route</button></section> : <p role="status">Checking stop availability…</p> : <JourneyEditionPlayer key={selected} editionId={selected} loadBundle={loadBundle}
             onFeedback={showFeedback} onResume={resumePuzzle} onPendingChange={setPending} onExit={goToday}
-            onContinue={() => { setHasFeedback(false); setSparkUnlocked(true); navigate("spark", true); }} />}
+            onContinue={() => { if (selected) {
+              researchFact({ type: "edition-complete", editionId: selected });
+              researchFact({ type: "spark-open", editionId: selected });
+            } setHasFeedback(false); setSparkUnlocked(true); navigate("spark", true); }} />}
         </Suspense> : DevSituationPuzzle ? <Suspense fallback={<p role="status">Loading puzzle…</p>}>
           <DevSituationPuzzle onFeedback={showFeedback} onResume={resumePuzzle}
             onContinue={() => { setHasFeedback(false); setSparkUnlocked(true); navigate("spark", true); }} onExit={goToday} onPendingChange={setPending} />

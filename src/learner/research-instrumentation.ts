@@ -1,0 +1,21 @@
+import { studyPlanCurrent } from "./research-study";
+import { localResearch } from "../adapters/local-research";
+import type { ResearchFact } from "../domain/research-events";
+/** Research failures must never block the learning path. */
+export function researchFact(fact: Exclude<ResearchFact, { type: "session-start" | "activation" }>) {
+  if (!studyPlanCurrent()) return;
+  void localResearch.record(fact).catch(() => undefined);
+}
+export function observeResearchInteractions() {
+  if (!studyPlanCurrent()) return () => undefined;
+  let last = 0;
+  const interact = () => {
+    const at = Date.now();
+    if (!studyPlanCurrent() || document.visibilityState === "hidden" || at - last < 1000) return;
+    last = at;
+    void localResearch.interaction().catch(() => undefined);
+  };
+  window.addEventListener("pointerdown", interact);
+  window.addEventListener("keydown", interact);
+  return () => { window.removeEventListener("pointerdown", interact); window.removeEventListener("keydown", interact); };
+}

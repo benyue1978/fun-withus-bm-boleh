@@ -1,4 +1,4 @@
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { localDateTimeAt } from "../domain/calendar";
 import { matchesReviewModel } from "../domain/review-response";
 import { deferReview, listDueReviews, type ReviewClockV1, type ReviewScheduleV1 } from "../domain/review-scheduling";
@@ -26,6 +26,7 @@ export interface DueReviewProps {
   /** Commit the review-v1 deferral through the caller's progress adapter. */
   onDefer: (schedule: ReviewScheduleV1) => void | { untilUtc: string; clock: ReviewClockV1 }
     | Promise<void | { untilUtc: string; clock: ReviewClockV1 }>;
+  onOffered?: (schedule: ReviewScheduleV1) => void;
   onExit: () => void;
   exitBlocked?: boolean;
   /** Offer a learner self-check for replies that differ from the model. */
@@ -51,7 +52,15 @@ export function DueReview(props: DueReviewProps) {
   return <ReviewSession key={`${props.profileId}:${props.projection.contentVersionRef.id}`} {...props} />;
 }
 
-function ReviewSession({ schedules, clock, profileId, projection, onAnswer, onDefer, onExit, exitBlocked, selfCheck }: DueReviewProps) {
+function Offered({ schedule, onOffered }: { schedule: ReviewScheduleV1; onOffered?: DueReviewProps["onOffered"] }) {
+  const sent = useRef(false);
+  useEffect(() => {
+    if (!sent.current) { sent.current = true; onOffered?.(schedule); }
+  }, [schedule, onOffered]);
+  return null;
+}
+
+function ReviewSession({ schedules, clock, profileId, projection, onAnswer, onDefer, onOffered, onExit, exitBlocked, selfCheck }: DueReviewProps) {
   const [completed, setCompleted] = useState<string[]>([]);
   const [receipt, setReceipt] = useState<Receipt | null>(null);
   const [draft, setDraft] = useState({ scheduleId: "", text: "" });
@@ -138,6 +147,7 @@ function ReviewSession({ schedules, clock, profileId, projection, onAnswer, onDe
       <p role="status">This review’s original content is unavailable. Return to today and try again.</p>
       <button type="button" onClick={onExit}>Back to today</button>
     </> : <>
+      <Offered key={item.scheduleId} schedule={item} onOffered={onOffered} />
       <h1 ref={heading} tabIndex={-1}>A word in a new setting</h1>
       <p className="due-review__position">Position {position} of {total} · {due.length} due</p>
       <div className="due-review__layout">

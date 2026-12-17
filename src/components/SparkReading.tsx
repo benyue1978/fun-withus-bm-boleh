@@ -17,6 +17,7 @@ export interface SparkReadingProps {
   nowUtc: () => string;
   onPendingChange?: (pending: boolean) => void;
   onOpened?: (reference: Pick<EditionOpen, "editionId" | "sparkId" | "contentVersionId" | "packChecksum">) => Promise<void>;
+  onSaved?: (targetId: string) => void;
   onFinish: () => void;
   onExit: () => void;
 }
@@ -69,7 +70,7 @@ export function SparkReading(props: SparkReadingProps) {
   return <SparkSession key={JSON.stringify([props.profileId, version, checksum, props.editionId, props.targetId])} {...props} />;
 }
 
-function SparkSession({ projection, editionId, targetId, profileId, repository, createId, nowUtc, onPendingChange, onOpened, onFinish, onExit }: SparkReadingProps) {
+function SparkSession({ projection, editionId, targetId, profileId, repository, createId, nowUtc, onPendingChange, onOpened, onSaved, onFinish, onExit }: SparkReadingProps) {
   const [view, setView] = useState<SparkView | null | undefined>(undefined);
   const [saved, setSaved] = useState<SavedTarget | null>(null);
   const [otherSaved, setOtherSaved] = useState(false);
@@ -165,6 +166,7 @@ function SparkSession({ projection, editionId, targetId, profileId, repository, 
       const current = items.find(item => item.targetId === targetId);
       const matches = current && view && current.contentVersionId === view.versionId && current.packChecksum === view.packChecksum
         && current.contextRef === view.highlightId;
+      if (matches && action.kind === "save-target") onSaved?.(targetId);
       setSaved(matches ? current : null); setOtherSaved(!!current && !matches);
       setPending(null);
     } catch {

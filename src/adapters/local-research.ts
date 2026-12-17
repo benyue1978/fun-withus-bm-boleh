@@ -1,0 +1,138 @@
+import { localDateTimeAt, TIME_ZONE_RULES_VERSION } from "../domain/calendar";
+import { validateResearchEvent, type ResearchEvent, type ResearchFact } from "../domain/research-events";
+
+type State = {
+  epoch: string; status: "active" | "revoked"; pseudonym?: string; version?: string; consentedAt?: string;
+  revokedAt?: string; events: ResearchEvent[]; sessionId?: string; lastInteraction?: string;
+  firstOpen?: string; firstEdition?: string; completed?: boolean; activated?: boolean;
+};
+export const CONSENT_VERSION = "pilot-v1";
+const uuid = () => crypto.randomUUID();
+const now = () => new Date().toISOString();
+const zone = () => Intl.DateTimeFormat().resolvedOptions().timeZone;
+
+export class LocalResearch {
+  private db?: Promise<IDBDatabase>;
+  private epoch?: string;
+  private locked = false;
+  private open() {
+    if (!this.db) this.db = new Promise((resolve, reject) => {
+      const request = indexedDB.open("bm-boleh-research", 1);
+      request.onupgradeneeded = () => request.result.createObjectStore("state");
+      request.onsuccess = () => resolve(request.result);
+      request.onerror = () => reject(request.error);
+      request.onblocked = () => reject(new Error("Research storage blocked"));
+    });
+    return this.db;
+  }
+  private async transaction<T>(fn: (state: State | undefined, put: (s: State) => void) => T): Promise<T> {
+    const db = await this.open();
+    return new Promise((resolve, reject) => {
+      const tx = db.transaction("state", "readwrite");
+      const store = tx.objectStore("state");
+      const req = store.get("current");
+      let result: T;
+      req.onsuccess = () => {
+        try { result = fn(req.result as State | undefined, s => store.put(s, "current")); }
+        catch { tx.abort(); }
+      };
+      tx.oncomplete = () => resolve(result);
+      tx.onabort = () => reject(tx.error ?? new Error("Research transaction failed"));
+      tx.onerror = () => reject(tx.error);
+    });
+  }
+  status() {
+    return this.transaction(s => !s ? "empty" : s.status === "revoked" ? "revoked" :
+      !this.locked && this.epoch === s.epoch ? "active" : "quarantined");
+  }
+  async grantConsent(pseudonym: string, reauthorize = false, firstOpen = false) {
+    if (!/^[a-zA-Z0-9_-]{8,64}$/.test(pseudonym)) throw new Error("Invalid study code");
+    const epoch = await this.transaction((s, put) => {
+      if (this.locked) throw new Error("Cleanup required");
+      if (s?.status === "revoked") {
+        if (s.events.length) throw new Error("Cleanup required");
+        s = undefined;
+      }
+      if (s) {
+        if (!reauthorize || s.version !== CONSENT_VERSION || s.pseudonym !== pseudonym) throw new Error("Explicit reauthorization required");
+        return s.epoch;
+      }
+      const created: State = { epoch: uuid(), status: "active", pseudonym, version: CONSENT_VERSION, consentedAt: now(), events: [] };
+      if (firstOpen) {
+        created.firstOpen = created.consentedAt;
+        this.interact(created, created.consentedAt!);
+      }
+      put(created);
+      return created.epoch;
+    });
+    this.epoch = epoch;
+  }
+  private active(s: State | undefined): s is State {
+    return !!s && !this.locked && s.status === "active" && s.epoch === this.epoch;
+  }
+  private append(s: State, fact: ResearchFact, at: string) {
+    const timezone = zone();
+    const event = { ...fact, eventId: uuid(), sessionId: s.sessionId!, occurredAt: at, timezone,
+      localDate: localDateTimeAt(at, timezone, TIME_ZONE_RULES_VERSION).localDate } as ResearchEvent;
+    if (!validateResearchEvent(event)) throw new Error("Invalid event");
+    s.events.push(event);
+  }
+  private interact(s: State, at: string) {
+    if (!s.sessionId || !s.lastInteraction || Date.parse(at) - Date.parse(s.lastInteraction) >= 1_800_000) {
+      const initial = !s.sessionId;
+      s.sessionId = uuid();
+      this.append(s, { type: "session-start", startKind: initial ? "initial" : "subsequent" }, at);
+    }
+    if (!s.lastInteraction || at > s.lastInteraction) s.lastInteraction = at;
+  }
+  async interaction() {
+    return this.transaction((s, put) => {
+      if (!this.active(s)) return;
+      this.interact(s, now()); put(s);
+    });
+  }
+  async record(fact: Exclude<ResearchFact, { type: "session-start" | "activation" }>) {
+    return this.transaction((s, put) => {
+      if (!this.active(s)) return;
+      const at = now();
+      this.interact(s, at);
+      this.append(s, fact, at);
+      if (fact.type === "edition-start" && !s.firstEdition) s.firstEdition = fact.editionId;
+      if (fact.type === "edition-complete" && fact.editionId === s.firstEdition) s.completed = true;
+      if (fact.type === "spark-open" && fact.editionId === s.firstEdition && s.completed && !s.activated
+        && s.firstOpen && Date.parse(at) >= Date.parse(s.firstOpen) && Date.parse(at) - Date.parse(s.firstOpen) <= 86_400_000) {
+        this.append(s, { type: "activation" }, at); s.activated = true;
+      }
+      put(s);
+    });
+  }
+  async exportResearch() {
+    return this.transaction(s => {
+      if (!this.active(s)) throw new Error("Consent required");
+      return { format: "bm-boleh-research-events", formatVersion: "1.0.0", studyPseudonym: s.pseudonym,
+        consentVersion: s.version, consentedAt: s.consentedAt, exportedAt: now(), events: s.events };
+    });
+  }
+  async deleteResearch() {
+    this.locked = true;
+    this.epoch = undefined;
+    // Persist the withdrawal marker before cleanup. Other tabs check this
+    // marker in every transaction, including after an interrupted cleanup.
+    await this.transaction((s, put) => {
+      put({ epoch: s?.epoch ?? uuid(), status: "revoked", revokedAt: now(), events: s?.events ?? [] });
+    });
+    await this.transaction((s, put) => {
+      if (s?.status === "revoked") put({ epoch: s.epoch, status: "revoked", revokedAt: s.revokedAt, events: [] });
+    });
+    this.locked = false;
+  }
+  async resetRevoked() {
+    if (this.locked) throw new Error("Retry deletion first");
+    await this.transaction((s, put) => {
+      if (s?.status !== "revoked") throw new Error("Cleanup required");
+      // Empty revoked marker remains until a new explicit grant.
+      put({ epoch: s.epoch, status: "revoked", revokedAt: s.revokedAt, events: [] });
+    });
+  }
+}
+export const localResearch = new LocalResearch();

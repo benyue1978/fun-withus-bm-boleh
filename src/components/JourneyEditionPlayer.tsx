@@ -1,7 +1,8 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { initialAttempt, openAttemptContext, resumeAttempt, type AttemptEffect, type AttemptState } from "../domain/runtime-puzzle-attempt";
 import type { PuzzleSession } from "../domain/puzzle-progress";
 import type { JourneyBundleLoader } from "../learner/journey-overview";
+import { researchFact } from "../learner/research-instrumentation";
 import { PuzzleSessionStore, puzzleProfileId } from "../learner/puzzle-session";
 import { reviewSessionStore, type ReviewSourceProjection } from "../learner/review-session";
 import { SituationPuzzle } from "./RuntimeSituationPuzzle";
@@ -17,6 +18,7 @@ export function JourneyEditionPlayer({ editionId, loadBundle, onFeedback, onResu
   editionId: string; loadBundle: JourneyBundleLoader; onFeedback: () => void; onResume: () => void; onContinue: () => void;
   onExit: () => void; onPendingChange: (pending: boolean) => void;
 }) {
+  const lastHint = useRef("");
   const [store] = useState(() => new PuzzleSessionStore());
   const [data, setData] = useState<{ projection: unknown; manifest: unknown; puzzleId: string; steps: string[]; template: string } | null>(null);
   const [session, setSession] = useState<PuzzleSession | null>(null);
@@ -69,7 +71,16 @@ export function JourneyEditionPlayer({ editionId, loadBundle, onFeedback, onResu
   const context = openAttemptContext(data.manifest, data.projection, data.puzzleId, data.steps[step]);
   const checkpoint = async (state: AttemptState, attempt: Parameters<PuzzleSessionStore["save"]>[1]) => {
     onPendingChange(true);
-    try { await store.save(state, attempt); } finally { onPendingChange(store.hasPending() || reviewSessionStore.hasPending()); }
+    try {
+      await store.save(state, attempt);
+      if ((state.phase === "hint-1-shown" || state.phase === "hint-2-shown") && state.hintLevel) {
+        const key = state.ref.stepId + ":" + state.hintLevel;
+        if (lastHint.current !== key) {
+          researchFact({ type: "hint", stepId: state.ref.stepId, hintLevel: state.hintLevel });
+          lastHint.current = key;
+        }
+      }
+    } finally { onPendingChange(store.hasPending() || reviewSessionStore.hasPending()); }
   };
   const schedule = async (effect: Extract<AttemptEffect, { kind: "record-attempt" }>) => {
     if (effect.result.outcome !== "accepted") return;

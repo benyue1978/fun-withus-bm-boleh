@@ -1,4 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from "react";
+import { researchFact } from "../learner/research-instrumentation";
+import { matchesReviewModel } from "../domain/review-response";
 import { DueReview, type ReviewProjection } from "./DueReview";
 import { localReviewProfile, reviewSessionStore } from "../learner/review-session";
 import type { JourneyBundleLoader } from "../learner/journey-overview";
@@ -71,11 +73,20 @@ export function JourneyDueReview({ loadBundle, onExit, onPendingChange }: {
     <button disabled={pending} onClick={onExit}>Back to today</button></section>;
   if (!session) return <p role="status">Loading review…</p>;
   return <div ref={container}><DueReview profileId={localReviewProfile} projection={session.projection} clock={session.clock}
+    onOffered={schedule => researchFact({ type: "delayed-transfer", reviewPromptId: schedule.reviewPromptId, stage: schedule.stage, action: "offered" })}
     schedules={session.schedules} selfCheck exitBlocked={pending} onExit={() => { if (!pending) onExit(); }}
     onAnswer={({ schedule, response, assessment }) => perform(async () => {
       const prompts = session.projection.reviewPrompts.filter(p => p.id === schedule.reviewPromptId && p.targetId === schedule.targetId);
       if (prompts.length !== 1 || schedule.promptContentVersionId !== session.projection.contentVersionRef.id)
         throw new Error("Review content unavailable");
-      return reviewSessionStore.answer(schedule, response, prompts[0].answerModel, assessment);
-    })} onDefer={schedule => perform(() => reviewSessionStore.defer(schedule))} /></div>;
+      const result = await reviewSessionStore.answer(schedule, response, prompts[0].answerModel, assessment);
+      const acceptable = assessment ? assessment === "correct" : matchesReviewModel(response, prompts[0].answerModel);
+      researchFact({ type: "delayed-transfer", reviewPromptId: schedule.reviewPromptId, stage: schedule.stage,
+        action: "answered", outcome: acceptable ? "acceptable" : "incorrect" });
+      return result;
+    })} onDefer={schedule => perform(async () => {
+      const result = await reviewSessionStore.defer(schedule);
+      researchFact({ type: "delayed-transfer", reviewPromptId: schedule.reviewPromptId, stage: schedule.stage, action: "deferred" });
+      return result;
+    })} /></div>;
 }
