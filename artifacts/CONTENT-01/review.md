@@ -105,3 +105,19 @@ C03's two draft descriptors and exact bindings pass the focused tests. Their les
 Unresolved items include register and regional preferences, the original greeting and permission contexts, the standalone affirmative use of *sudah tentu*, and naturalness of the six repeated nouns in the authored contexts. The grammar source supports optional noun repetition and does not establish that repetition is preferred. The *seronok berjumpa* greeting and *orang ini* construction use component evidence. Qualified Malay-editor review, independent rights clearance and real learner validation remain separate. These decisions do not authorize release. No model-run ID was exposed.
 
 The source-sense gate still reads the author's locator decisions and exits 1. A coordinator must bind this independent assessment to the accepted handoff under the applicable contract; the report alone does not change the source gate or approve a candidate.
+
+## Bounded internal draft dispositions
+
+Independent reviewer `/root/game_synthesis_author` rechecked source revision `cae0aa32289fdee7e70189e4d5de47e925f544b9`, pack SHA-256 `58088d4fa29c03807500eb7960d6d2dca1cb791085bf99aa6ba77be21fa2b840`. The per-target decisions are in [the sense assessment](sense-review-cae0aa3.json). The following dispositions concern the bounded internal draft only.
+
+| ID | Severity | Disposition and recheck evidence |
+| --- | --- | --- |
+| C01 | S2 | Verified for bounded scope. All 56 target forms, glosses and source locators were individually assessed in the linked report. Lexical, contextual-inference and constructed decisions distinguish direct sense support from inferred usage. The revised greeting and affirmative locators support the lexical sense; original dialogue extensions remain provisional. |
+| C02 | S2 | Verified for bounded scope. The revised transfer models correct the earlier agency, missing name and phrasing issues. Both models per target were checked against the proposed form and intended context. This is provisional wording inspection. |
+| C03 | S2 | Verified for bounded scope. The two draft descriptors bind exact forms and steps. Three L05 contrasts and six L06 repeated nouns have general grammatical support from Nomoto p. 45 and Franco and Lorusso §4.1, respectively. Other steps are lexical. Repetition is optional and context-dependent. This does not establish idiomatic preference. |
+| C04 | S2 | Verified. The builder varies display positions while preserving typed response identities. The focused content test checks positions and matching identities. |
+| C05 | S2 | Verified. Only the dedicated supported steps are declared in the two draft descriptors. The sidecar binding test checks the exact pack and rejects a stale checksum. |
+| C07 | S2 | Verified for bounded scope. The evening, welcome and morphology meanings were restored. The revised L04-T08 uses *sudah tentu* with certainty evidence in the USIM journal abstract; the affirmative dialogue use is an original inference. |
+| C08 | S2 | Verified for bounded scope. The revised *mengulang* target and repeat-request models use educational source evidence for the verb. Classroom wording remains an original contextual application. |
+
+No S1 or S2 finding remains open for this bounded draft assessment. Qualified Malay-editor approval, regional and register assessment, independent rights clearance and real learner validation remain separate public gates. This assessment supplies no public release authorization. The reviewer run ID was unavailable.
