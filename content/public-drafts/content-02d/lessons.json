@@ -1,0 +1,373 @@
+[
+  {
+    "title": "Pakaian untuk majlis",
+    "rows": [
+      [
+        "sehelai baju",
+        "a shirt",
+        "Ask to see a shirt on a rack.",
+        "Ask to see a shirt behind the counter."
+      ],
+      [
+        "sepasang kasut",
+        "a pair of shoes",
+        "Ask to see a pair of shoes in the window.",
+        "Request a pair of shoes for a school event."
+      ],
+      [
+        "berapa besar",
+        "how big",
+        "Ask how big a shirt is.",
+        "Ask how big a bag is."
+      ],
+      [
+        "warna pilihan",
+        "preferred colour",
+        "Tell a seller your preferred colour is green.",
+        "Tell a seller your preferred colour is blue."
+      ],
+      [
+        "terlalu besar",
+        "too big",
+        "Explain that a shirt is too big.",
+        "Explain that a pair of shoes is too big."
+      ],
+      [
+        "terlalu kecil",
+        "too small",
+        "Explain that a hat is too small.",
+        "Explain that a shirt is too small."
+      ],
+      [
+        "cuba dahulu",
+        "try first",
+        "Ask to try a shirt first.",
+        "Ask to try shoes first."
+      ],
+      [
+        "ada saiz lain",
+        "another size available",
+        "Ask whether another shirt size is available.",
+        "Ask whether another shoe size is available."
+      ]
+    ]
+  },
+  {
+    "title": "Membandingkan hadiah",
+    "rows": [
+      [
+        "lebih besar",
+        "bigger",
+        "Compare two bags and identify the red one as bigger.",
+        "Compare two shirts and identify the blue one as bigger."
+      ],
+      [
+        "lebih kecil",
+        "smaller",
+        "Compare two baskets and identify the yellow one as smaller.",
+        "Compare two notebooks and identify the thin one as smaller in size."
+      ],
+      [
+        "lebih murah",
+        "cheaper",
+        "Compare the prices of two baskets.",
+        "Compare the prices of two notebooks."
+      ],
+      [
+        "lebih mahal",
+        "more expensive",
+        "Compare two sets of fruit by price.",
+        "Compare two books by price."
+      ],
+      [
+        "lebih baik",
+        "better",
+        "Compare two lamps for reading.",
+        "Compare two bags for carrying heavy books."
+      ],
+      [
+        "sama harganya",
+        "the same price",
+        "Tell a friend two baskets have the same price.",
+        "Tell a seller two books have the same price."
+      ],
+      [
+        "berbeza bentuk",
+        "different in shape",
+        "Describe the different shapes of two baskets.",
+        "Describe the different shapes of two lamps."
+      ],
+      [
+        "paling murah",
+        "the cheapest",
+        "Identify the cheapest fruit at a stall.",
+        "Identify the cheapest notebook in a shop."
+      ]
+    ]
+  },
+  {
+    "title": "Lampu di kaunter",
+    "rows": [
+      [
+        "tunjukkan",
+        "show",
+        "Ask a seller to show a shirt.",
+        "Ask a bookseller to show a map."
+      ],
+      [
+        "bawa",
+        "bring or carry",
+        "Ask someone to bring a basket to the counter.",
+        "Ask a repair worker to bring a lamp inside."
+      ],
+      [
+        "mencari",
+        "look for",
+        "Tell a seller to look for a smaller shirt.",
+        "Ask a worker to look for a spare part."
+      ],
+      [
+        "saya perlu",
+        "I need",
+        "Tell a seller you need a pair of shoes.",
+        "Tell a repair worker you need a receipt."
+      ],
+      [
+        "bilik persalinan",
+        "fitting room",
+        "Ask where the fitting room is.",
+        "Ask whether the shop has a fitting room."
+      ],
+      [
+        "satu lagi",
+        "one more",
+        "Request one more shirt to compare.",
+        "Request one more sample at a repair desk."
+      ],
+      [
+        "cukup",
+        "enough",
+        "Tell the seller two shirts are enough.",
+        "Tell a worker the information is enough."
+      ],
+      [
+        "nombor yang betul",
+        "the correct number",
+        "Ask for the correct number on a shirt label.",
+        "Ask for the correct part number."
+      ]
+    ]
+  },
+  {
+    "title": "Kad di muzium",
+    "rows": [
+      [
+        "seratus",
+        "one hundred",
+        "Confirm a price of one hundred ringgit.",
+        "Confirm a quantity of one hundred cards."
+      ],
+      [
+        "seribu",
+        "one thousand",
+        "Confirm a price of one thousand ringgit.",
+        "Confirm a quantity of one thousand flyers."
+      ],
+      [
+        "harga dalam ringgit",
+        "price in ringgit",
+        "State the currency used for a local price.",
+        "State the currency used for a book price."
+      ],
+      [
+        "lima puluh sen",
+        "fifty sen",
+        "State a price of fifty sen.",
+        "State that the change is fifty sen."
+      ],
+      [
+        "harga jualan",
+        "selling price",
+        "Ask for the selling price of a cup.",
+        "Ask for the selling price of a museum card."
+      ],
+      [
+        "potongan harga",
+        "price reduction",
+        "Ask whether a basket has a price reduction.",
+        "Ask about a price reduction for a book."
+      ],
+      [
+        "tawaran harga",
+        "price offer",
+        "Ask how long an offer lasts.",
+        "Ask what an offer includes."
+      ],
+      [
+        "harga tetap",
+        "fixed price",
+        "Ask whether the price of a vase is fixed.",
+        "Explain that the price on a museum item is fixed."
+      ]
+    ]
+  },
+  {
+    "title": "Harga pasu di pasar kraf",
+    "rows": [
+      [
+        "kurangkan harga",
+        "reduce the price",
+        "Ask a seller to reduce the price.",
+        "Ask a seller to reduce the price including delivery."
+      ],
+      [
+        "harga berpatutan",
+        "reasonable price",
+        "Say a quoted price is reasonable.",
+        "Ask for a reasonable price for two baskets."
+      ],
+      [
+        "terlalu mahal",
+        "too expensive",
+        "Explain that a vase is too expensive.",
+        "Explain that a group order is too expensive."
+      ],
+      [
+        "harga lebih rendah",
+        "lower price",
+        "Ask for a lower price on three baskets.",
+        "Ask for a lower price on a group order."
+      ],
+      [
+        "bersetuju dengan harga",
+        "agree with the price",
+        "Say you agree to the price.",
+        "Say your group agrees to the offer."
+      ],
+      [
+        "sepakat tentang harga",
+        "in agreement about the price",
+        "Tell a seller the group agrees on the price.",
+        "Tell a maker both buyers agree on the order."
+      ],
+      [
+        "harga akhir",
+        "final price",
+        "Confirm the final price of a vase.",
+        "Confirm the final price including delivery."
+      ],
+      [
+        "berunding tentang harga",
+        "negotiate about price",
+        "Ask whether you may negotiate at a craft stall.",
+        "Suggest negotiating the price of a group order."
+      ]
+    ]
+  },
+  {
+    "title": "Lampu yang perlu ditukar",
+    "rows": [
+      [
+        "salinan resit",
+        "copy of the receipt",
+        "Request a copy of a receipt at the returns desk.",
+        "Request a receipt copy for a collection order."
+      ],
+      [
+        "barang-barang rosak",
+        "damaged goods",
+        "Report that several items are damaged.",
+        "Tell a worker several items arrived damaged."
+      ],
+      [
+        "barang yang salah",
+        "the wrong item",
+        "Explain that you received the wrong item.",
+        "Tell a collection worker the parcel contains the wrong item."
+      ],
+      [
+        "tukar barang",
+        "exchange an item",
+        "Ask to exchange a shirt.",
+        "Ask to exchange a damaged cup."
+      ],
+      [
+        "bayaran balik",
+        "refund",
+        "Request a refund for a broken lamp.",
+        "Ask about a refund for a cancelled order."
+      ],
+      [
+        "masih berfungsi",
+        "still works",
+        "Explain that a replacement lamp works.",
+        "Confirm that a replacement clock works."
+      ],
+      [
+        "cawan pecah",
+        "broken cup",
+        "Report a broken cup.",
+        "Report another broken cup in a box."
+      ],
+      [
+        "pulangkan barang",
+        "return an item",
+        "Ask where to return an item.",
+        "Tell a worker you want to return an item tomorrow."
+      ]
+    ]
+  },
+  {
+    "title": "Buku untuk kelab",
+    "rows": [
+      [
+        "ada stok",
+        "in stock",
+        "Ask if a market stall has an item in stock.",
+        "Ask if a shop has a particular book in stock."
+      ],
+      [
+        "tiada stok",
+        "out of stock",
+        "Tell a friend a stall is out of stock.",
+        "Tell a caller a shop is out of stock."
+      ],
+      [
+        "tempah buku",
+        "order or reserve a book",
+        "Ask to reserve a book at the market.",
+        "Ask to order a particular book by phone."
+      ],
+      [
+        "ambil",
+        "collect",
+        "Ask when you can collect a basket.",
+        "Tell a seller you will collect a book tomorrow."
+      ],
+      [
+        "penghantaran barang",
+        "goods delivery",
+        "Ask whether delivery is available for a basket.",
+        "Ask how much delivery costs for books."
+      ],
+      [
+        "tidak lebih daripada",
+        "no more than",
+        "Ask whether the offer allows no more than two books.",
+        "Ask whether each customer can take no more than three books."
+      ],
+      [
+        "cara bayaran",
+        "payment method",
+        "Ask what payment methods are available.",
+        "Ask about the payment method for a phone order."
+      ],
+      [
+        "membuat pembelian",
+        "make a purchase",
+        "Tell a seller you are ready to make a purchase.",
+        "Tell a friend you need a receipt after making a purchase."
+      ]
+    ]
+  }
+]

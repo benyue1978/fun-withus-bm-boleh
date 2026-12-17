@@ -1,0 +1,108 @@
+[
+  {
+    "kind": "root-affix",
+    "pack": {
+      "schemaVersion": "1.3.0",
+      "packId": "content-02d-draft",
+      "packVersion": "1.3.0",
+      "checksum": "cbbfe6f6453f9da5565f018a60aa89d68776f1b04605008564b60c7ddfaccc79"
+    },
+    "editionId": "l33",
+    "puzzleId": "l33-puzzle",
+    "targets": [
+      {
+        "form": "kurangkan harga",
+        "stepId": "l33-step-1",
+        "targetId": "l33-t01"
+      },
+      {
+        "form": "harga berpatutan",
+        "stepId": "l33-step-2",
+        "targetId": "l33-t02"
+      },
+      {
+        "form": "terlalu mahal",
+        "stepId": "l33-step-3",
+        "targetId": "l33-t03"
+      },
+      {
+        "form": "harga lebih rendah",
+        "stepId": "l33-step-4",
+        "targetId": "l33-t04"
+      },
+      {
+        "form": "bersetuju dengan harga",
+        "stepId": "l33-step-5",
+        "targetId": "l33-t05"
+      },
+      {
+        "form": "sepakat tentang harga",
+        "stepId": "l33-step-6",
+        "targetId": "l33-t06"
+      },
+      {
+        "form": "harga akhir",
+        "stepId": "l33-step-7",
+        "targetId": "l33-t07"
+      },
+      {
+        "form": "berunding tentang harga",
+        "stepId": "l33-step-8",
+        "targetId": "l33-t08"
+      }
+    ]
+  },
+  {
+    "kind": "reduplication",
+    "pack": {
+      "schemaVersion": "1.3.0",
+      "packId": "content-02d-draft",
+      "packVersion": "1.3.0",
+      "checksum": "cbbfe6f6453f9da5565f018a60aa89d68776f1b04605008564b60c7ddfaccc79"
+    },
+    "editionId": "l34",
+    "puzzleId": "l34-puzzle",
+    "targets": [
+      {
+        "form": "salinan resit",
+        "stepId": "l34-step-1",
+        "targetId": "l34-t01"
+      },
+      {
+        "form": "barang-barang rosak",
+        "stepId": "l34-step-2",
+        "targetId": "l34-t02"
+      },
+      {
+        "form": "barang yang salah",
+        "stepId": "l34-step-3",
+        "targetId": "l34-t03"
+      },
+      {
+        "form": "tukar barang",
+        "stepId": "l34-step-4",
+        "targetId": "l34-t04"
+      },
+      {
+        "form": "bayaran balik",
+        "stepId": "l34-step-5",
+        "targetId": "l34-t05"
+      },
+      {
+        "form": "masih berfungsi",
+        "stepId": "l34-step-6",
+        "targetId": "l34-t06"
+      },
+      {
+        "form": "cawan pecah",
+        "stepId": "l34-step-7",
+        "targetId": "l34-t07"
+      },
+      {
+        "form": "pulangkan barang",
+        "stepId": "l34-step-8",
+        "targetId": "l34-t08"
+      }
+    ]
+  }
+]
