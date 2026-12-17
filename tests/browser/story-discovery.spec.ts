@@ -11,9 +11,9 @@ for (const width of [320, 390, 768, 1440]) {
     await page.getByRole("button", { name: "Clear filters" }).focus();
     await page.keyboard.press("Enter");
     await expect(page.getByRole("searchbox")).toHaveValue("");
+    expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
     await page.getByRole("button", { name: "Open saved phrases" }).focus();
     await page.keyboard.press("Enter");
     await expect(page).toHaveURL(/\/learn\/pocket/);
-    expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
   });
 }
