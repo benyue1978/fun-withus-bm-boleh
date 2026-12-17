@@ -1,0 +1,30 @@
+# CONTENT-01 author handoff
+
+Issue [#226](https://github.com/benyue1978/fun-withus-bm-boleh/issues/226) covers L01–L07. This is an internal draft awaiting independent review. The [author handoff](author-handoff.json) pins the exact input and output bytes. The [draft directory](../../content/public-drafts/content-01/) contains seven original Malay stories, 56 proposed targets, 112 distinct transfer situations and their provisional Malay models.
+
+## Reproduce
+
+From the repository root with the pinned Node and pnpm versions installed, run
+
+```sh
+pnpm install --frozen-lockfile
+node scripts/build-content-01.mjs
+node scripts/check-content-01.mjs
+pnpm exec eslint scripts/build-content-01.mjs scripts/check-content-01.mjs scripts/verify-content-01-source.mjs
+```
+
+The builder uses the lesson, story, transfer-model and locator data in the draft directory. It writes the pack and the two word-challenge declarations. Each future batch should retain its own inputs and stable lesson IDs. Rebind the declarations to the assembled pack's version and checksum and validate them with `bindWordChallenges` before appending to the runtime registry. Do not enable these draft declarations in the production registry.
+
+To reproduce the source occurrence checks, download the [pinned Malay corpus](https://raw.githubusercontent.com/matbahasa/TALPCo/eb4746249830e2c0a8b192a464a74616da3e0453/zsm/data_zsm.txt) and run
+
+```sh
+node scripts/verify-content-01-source.mjs /path/to/data_zsm.txt
+```
+
+The source check verifies the file hash and all 56 sentence locators. It checks occurrences of the form or a related component. It does not establish the proposed gloss, pragmatic fit or morphological interpretation. The catalog records CC BY 4.0 for the Malay corpus text and requires attribution. No audio, source sentences or external assets are reproduced in the draft. The pack retains source attribution and usage scope.
+
+## Review and limits
+
+Review the exact pack hash in the handoff using the five content-review lenses. Check each prompt and model against its target, story highlights and scalar offsets, time and version bindings, the two morphology declarations, provenance and the portable handoff. Pay particular attention to register of *awak*, greetings by time of day, and plural reduplication. The source does not establish all these uses. Record findings, fixes and an independent recheck against the changed hash.
+
+The bounded schema and graph preflight, coverage, projection cleanliness and descriptor binding checks passed. The independent review receipt remains pending, so the BATCH-01 reviewed envelope has not been asserted. This draft cannot pass the full 60-lesson release gate. Qualified Malay-editor review, legal rights clearance and real learner validation remain outstanding. No public release or human approval is claimed.

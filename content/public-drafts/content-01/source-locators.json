@@ -1,0 +1,338 @@
+[
+  {
+    "form": "helo",
+    "sentenceId": "2548",
+    "matchedText": "helo",
+    "support": "exact form occurrence"
+  },
+  {
+    "form": "selamat tinggal",
+    "sentenceId": "1694",
+    "matchedText": "selamat",
+    "support": "component only; phrase use unverified"
+  },
+  {
+    "form": "selamat pagi",
+    "sentenceId": "1694",
+    "matchedText": "selamat pagi",
+    "support": "exact form occurrence"
+  },
+  {
+    "form": "selamat petang",
+    "sentenceId": "1694",
+    "matchedText": "selamat",
+    "support": "component only; phrase use unverified"
+  },
+  {
+    "form": "selamat datang",
+    "sentenceId": "1694",
+    "matchedText": "selamat",
+    "support": "component only; phrase use unverified"
+  },
+  {
+    "form": "terima kasih",
+    "sentenceId": "2391",
+    "matchedText": "terima kasih",
+    "support": "exact form occurrence"
+  },
+  {
+    "form": "maaf",
+    "sentenceId": "3718",
+    "matchedText": "maaf",
+    "support": "exact form occurrence"
+  },
+  {
+    "form": "tumpang lalu",
+    "sentenceId": "1305",
+    "matchedText": "tumpang",
+    "support": "component only; phrase use unverified"
+  },
+  {
+    "form": "saya",
+    "sentenceId": "1178",
+    "matchedText": "saya",
+    "support": "exact form occurrence"
+  },
+  {
+    "form": "awak",
+    "sentenceId": "1286",
+    "matchedText": "awak",
+    "support": "exact form occurrence"
+  },
+  {
+    "form": "nama",
+    "sentenceId": "1714",
+    "matchedText": "nama",
+    "support": "exact form occurrence"
+  },
+  {
+    "form": "nama saya",
+    "sentenceId": "2878",
+    "matchedText": "nama saya",
+    "support": "exact form occurrence"
+  },
+  {
+    "form": "nama awak",
+    "sentenceId": "1714",
+    "matchedText": "nama",
+    "support": "component only; phrase use unverified"
+  },
+  {
+    "form": "dari",
+    "sentenceId": "1553",
+    "matchedText": "dari",
+    "support": "exact form occurrence"
+  },
+  {
+    "form": "negara",
+    "sentenceId": "1883",
+    "matchedText": "negara",
+    "support": "exact form occurrence"
+  },
+  {
+    "form": "gembira berjumpa",
+    "sentenceId": "1551",
+    "matchedText": "berjumpa",
+    "support": "component only; phrase use unverified"
+  },
+  {
+    "form": "dia",
+    "sentenceId": "2925",
+    "matchedText": "dia",
+    "support": "exact form occurrence"
+  },
+  {
+    "form": "kawan",
+    "sentenceId": "1548",
+    "matchedText": "kawan",
+    "support": "exact form occurrence"
+  },
+  {
+    "form": "guru",
+    "sentenceId": "1178",
+    "matchedText": "guru",
+    "support": "exact form occurrence"
+  },
+  {
+    "form": "pelajar",
+    "sentenceId": "1176",
+    "matchedText": "pelajar",
+    "support": "exact form occurrence"
+  },
+  {
+    "form": "orang",
+    "sentenceId": "1476",
+    "matchedText": "orang",
+    "support": "exact form occurrence"
+  },
+  {
+    "form": "orang ramai",
+    "sentenceId": "1476",
+    "matchedText": "orang",
+    "support": "component only; phrase use unverified"
+  },
+  {
+    "form": "orang ini",
+    "sentenceId": "1476",
+    "matchedText": "orang",
+    "support": "component only; phrase use unverified"
+  },
+  {
+    "form": "orang itu",
+    "sentenceId": "1476",
+    "matchedText": "orang itu",
+    "support": "exact form occurrence"
+  },
+  {
+    "form": "sila",
+    "sentenceId": "1478",
+    "matchedText": "sila",
+    "support": "exact form occurrence"
+  },
+  {
+    "form": "tolong",
+    "sentenceId": "1748",
+    "matchedText": "tolong",
+    "support": "exact form occurrence"
+  },
+  {
+    "form": "boleh",
+    "sentenceId": "1474",
+    "matchedText": "boleh",
+    "support": "exact form occurrence"
+  },
+  {
+    "form": "ya",
+    "sentenceId": "1435",
+    "matchedText": "ya",
+    "support": "exact form occurrence"
+  },
+  {
+    "form": "tidak",
+    "sentenceId": "1233",
+    "matchedText": "tidak",
+    "support": "exact form occurrence"
+  },
+  {
+    "form": "tunggu sebentar",
+    "sentenceId": "3839",
+    "matchedText": "sebentar",
+    "support": "component only; phrase use unverified"
+  },
+  {
+    "form": "maaf mengganggu",
+    "sentenceId": "3718",
+    "matchedText": "maaf",
+    "support": "component only; phrase use unverified"
+  },
+  {
+    "form": "sudah tentu",
+    "sentenceId": "1513",
+    "matchedText": "sudah",
+    "support": "component only; phrase use unverified"
+  },
+  {
+    "form": "memahami",
+    "sentenceId": "3177",
+    "matchedText": "faham",
+    "support": "Related base form only; morphological interpretation and usage unverified"
+  },
+  {
+    "form": "tidak memahami",
+    "sentenceId": "3177",
+    "matchedText": "tidak faham",
+    "support": "Related base form only; morphological interpretation and usage unverified"
+  },
+  {
+    "form": "cakap sekali lagi",
+    "sentenceId": "3559",
+    "matchedText": "sekali",
+    "support": "component only; phrase use unverified"
+  },
+  {
+    "form": "perlahan-lahan",
+    "sentenceId": "3736",
+    "matchedText": "perlahan-lahan",
+    "support": "exact form occurrence"
+  },
+  {
+    "form": "apa",
+    "sentenceId": "1492",
+    "matchedText": "apa",
+    "support": "exact form occurrence"
+  },
+  {
+    "form": "maksud",
+    "sentenceId": "3177",
+    "matchedText": "maksud",
+    "support": "exact form occurrence"
+  },
+  {
+    "form": "lagi",
+    "sentenceId": "1532",
+    "matchedText": "lagi",
+    "support": "exact form occurrence"
+  },
+  {
+    "form": "betul",
+    "sentenceId": "3777",
+    "matchedText": "betul",
+    "support": "exact form occurrence"
+  },
+  {
+    "form": "ini",
+    "sentenceId": "1259",
+    "matchedText": "ini",
+    "support": "exact form occurrence"
+  },
+  {
+    "form": "itu",
+    "sentenceId": "1268",
+    "matchedText": "itu",
+    "support": "exact form occurrence"
+  },
+  {
+    "form": "buku-buku",
+    "sentenceId": "1244",
+    "matchedText": "buku",
+    "support": "Related base form only; morphological interpretation and usage unverified"
+  },
+  {
+    "form": "pen-pen",
+    "sentenceId": "1259",
+    "matchedText": "pen",
+    "support": "Related base form only; morphological interpretation and usage unverified"
+  },
+  {
+    "form": "beg-beg",
+    "sentenceId": "1245",
+    "matchedText": "beg",
+    "support": "Related base form only; morphological interpretation and usage unverified"
+  },
+  {
+    "form": "kerusi-kerusi",
+    "sentenceId": "2767",
+    "matchedText": "kerusi",
+    "support": "Related base form only; morphological interpretation and usage unverified"
+  },
+  {
+    "form": "meja-meja",
+    "sentenceId": "1244",
+    "matchedText": "meja",
+    "support": "Related base form only; morphological interpretation and usage unverified"
+  },
+  {
+    "form": "benda-benda",
+    "sentenceId": "3347",
+    "matchedText": "benda",
+    "support": "Related base form only; morphological interpretation and usage unverified"
+  },
+  {
+    "form": "satu",
+    "sentenceId": "1334",
+    "matchedText": "satu",
+    "support": "exact form occurrence"
+  },
+  {
+    "form": "dua",
+    "sentenceId": "1323",
+    "matchedText": "dua",
+    "support": "exact form occurrence"
+  },
+  {
+    "form": "tiga",
+    "sentenceId": "1322",
+    "matchedText": "tiga",
+    "support": "exact form occurrence"
+  },
+  {
+    "form": "empat",
+    "sentenceId": "2871",
+    "matchedText": "empat",
+    "support": "exact form occurrence"
+  },
+  {
+    "form": "lima",
+    "sentenceId": "1330",
+    "matchedText": "lima",
+    "support": "exact form occurrence"
+  },
+  {
+    "form": "enam",
+    "sentenceId": "3435",
+    "matchedText": "enam",
+    "support": "exact form occurrence"
+  },
+  {
+    "form": "tujuh",
+    "sentenceId": "1319",
+    "matchedText": "tujuh",
+    "support": "exact form occurrence"
+  },
+  {
+    "form": "lapan",
+    "sentenceId": "1553",
+    "matchedText": "lapan",
+    "support": "exact form occurrence"
+  }
+]

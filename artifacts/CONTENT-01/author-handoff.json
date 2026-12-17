@@ -1,0 +1,109 @@
+{
+  "formatVersion": "1.0.0",
+  "backlogId": "CONTENT-01",
+  "sourceIssue": "https://github.com/benyue1978/fun-withus-bm-boleh/issues/226",
+  "issueSnapshot": {
+    "path": "artifacts/CONTENT-01/source-issue.json",
+    "sha256": "22effc6095bb0ecc73a58d6af352ec81b7dbb60e686d62a292f55a3f2c494891"
+  },
+  "scope": "L01–L07, 56 targets, 112 transfer prompts, seven original Sparks",
+  "author": {
+    "actorId": "/root/story_discovery_author",
+    "roleId": "content-author",
+    "runId": null,
+    "runIdAvailability": "unavailable"
+  },
+  "status": "agent-review-pending",
+  "review": {
+    "roleId": "content-review",
+    "actorId": null,
+    "runId": null,
+    "status": "not performed"
+  },
+  "dependencies": [
+    {
+      "path": "content/schema/content.schema.v1.3.0.json",
+      "sha256": "22d2383598c68d1fca552fa86e1b74c1c4f03a17822194e26d66c6675fc86d89",
+      "revision": "77a375061e99d040ee86dd55693f2aab068c6c71"
+    },
+    {
+      "path": "content/schema/bounded-batch.v1.0.0.schema.json",
+      "sha256": "dc277339fd46927f3e836e17b08f02e22d5d9a7930c4f20d5d8cb118d0a8e3b2",
+      "revision": "77a375061e99d040ee86dd55693f2aab068c6c71"
+    },
+    {
+      "path": "skills/bm-boleh-content-author/SKILL.md",
+      "sha256": "76146556c651727b04780774620691bed79c7261b4e08c056346216e8fde522f",
+      "revision": "77a375061e99d040ee86dd55693f2aab068c6c71"
+    },
+    {
+      "path": "skills/bm-boleh-content-review/SKILL.md",
+      "sha256": "e61d92f9bed3578ca7c10027de9720046eb18d3c8a6e7c2e1fa3ce7b104b27a2",
+      "revision": "77a375061e99d040ee86dd55693f2aab068c6c71"
+    },
+    {
+      "path": "docs/curriculum/blueprint.md",
+      "sha256": "aea7df8887d3f89d93597f54d064280206d6cc489701929603f3ba43f1a429e8",
+      "revision": "77a375061e99d040ee86dd55693f2aab068c6c71"
+    },
+    {
+      "path": "artifacts/CONTENT-OPS-06/catalog.json",
+      "sha256": "31554faae55820795d031c23957214a9e25fa7d8dcc55e5d2070c5931e643ffb",
+      "revision": "77a375061e99d040ee86dd55693f2aab068c6c71"
+    },
+    {
+      "path": "scripts/schema-validate-bounded-v1.mjs",
+      "sha256": "3c65c49dfc8d24d419086dc6d32ce10f077c8b80db2f24539ffd59b154a6af69",
+      "revision": "77a375061e99d040ee86dd55693f2aab068c6c71"
+    },
+    {
+      "path": "scripts/word-challenge-descriptors.mjs",
+      "sha256": "0381226dbd49720fe43ece221fee89b075f612309abf13f2d828451fa85c9dfa",
+      "revision": "77a375061e99d040ee86dd55693f2aab068c6c71"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "content/public-drafts/content-01/lessons.json",
+      "sha256": "b7207fa8b22b5b2b4dfe9f4ebfdeaa61f3eb45eb27177ec04f3c69f3d84c5841"
+    },
+    {
+      "path": "content/public-drafts/content-01/stories.json",
+      "sha256": "5d523a8a4fac9022985576c9fe14b6bda047a53864ec5c79627e3a5c048a9e5a"
+    },
+    {
+      "path": "content/public-drafts/content-01/transfer-models.json",
+      "sha256": "94ec80ab0891bbab0d1b60693bd669151f1b0d037e6a0e1105f403179c1d66ec"
+    },
+    {
+      "path": "content/public-drafts/content-01/source-locators.json",
+      "sha256": "5b98edc47da267fdb18ac477eb149e0f55b2eee935813e83ce591c7d518b992e"
+    },
+    {
+      "path": "content/public-drafts/content-01/pack.json",
+      "sha256": "bc95e7514ad1d1aac6cb8cdf5dc99c7143823a1fb146370f13a895353131754e"
+    },
+    {
+      "path": "content/public-drafts/content-01/word-challenges.json",
+      "sha256": "18cfffa4bc36bd83cea0101b341e7a268e434a0f37e3e0f0145d9050683dc5bc"
+    }
+  ],
+  "buildTool": {
+    "path": "scripts/build-content-01.mjs",
+    "sha256": "717b01d960106b43d89d928419d8eb93730d87aaade7ca49b639af3cb6e18d65"
+  },
+  "source": {
+    "catalogId": "talpco-2018",
+    "revision": "eb4746249830e2c0a8b192a464a74616da3e0453",
+    "url": "https://github.com/matbahasa/TALPCo/blob/eb4746249830e2c0a8b192a464a74616da3e0453/zsm/data_zsm.txt",
+    "sha256": "1a9a73a6d5c4f50b3e8487685d4853f9ba896bc11cff2c67331b16731f8b63b2",
+    "accessed": "2026-12-17",
+    "rights": "Catalog records CC BY 4.0 for Malay text; attribution retained. No audio or external assets used. Original draft text remains subject to independent rights clearance."
+  },
+  "limits": [
+    "Lexical occurrence and component lookups only; translations do not establish naturalness or regional frequency.",
+    "All Malay wording, morphology, feedback and transfer models remain provisional.",
+    "No qualified Malay editor, rights clearance, learner validation or public release is claimed.",
+    "Independent reviewer must inspect exact output hashes and record all five lenses, findings and rechecks."
+  ]
+}
