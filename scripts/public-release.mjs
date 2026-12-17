@@ -5,6 +5,7 @@ import { readFileSync, realpathSync } from 'node:fs';
 import path from 'node:path';
 import { evaluateRelease } from '../tools/content-release/public-v1.3-gate.mjs';
 import { buildEvaluationManifest } from './public-contract-v1.3.mjs';
+import { bindWordChallenges } from './word-challenge-descriptors.mjs';
 import process from 'node:process';
 
 const hash = bytes => createHash('sha256').update(bytes).digest('hex');
@@ -13,7 +14,7 @@ const kinds = ['editorial', 'rights', 'pilot', 'privacy', 'qa', 'rollback'];
 
 // Hash working bytes, including uncommitted changes, of tracked build inputs.
 export function buildFingerprint(root) {
-  const files = execFileSync('git', ['ls-files', '--cached', '--others', '--exclude-standard', '-z', '--', 'content/packs/smoke-pack.v1.json', 'src', 'public', 'scripts', 'tools', 'content/schema', 'vite.config.ts', 'package.json', 'pnpm-lock.yaml', 'tsconfig*.json', 'index.html', 'vercel.json'], { cwd: root }).toString().split('\0').filter(Boolean).sort();
+  const files = execFileSync('git', ['ls-files', '--cached', '--others', '--exclude-standard', '-z', '--', 'content/packs/smoke-pack.v1.json', 'content/runtime-word-challenges.json', 'src', 'public', 'scripts', 'tools', 'content/schema', 'vite.config.ts', 'package.json', 'pnpm-lock.yaml', 'tsconfig*.json', 'index.html', 'vercel.json'], { cwd: root }).toString().split('\0').filter(Boolean).sort();
   if (!files.includes('vite.config.ts') || !files.includes('pnpm-lock.yaml')) throw new Error('Build inputs unavailable');
   return hash(JSON.stringify(files.map(file => [file, hash(readFileSync(path.join(root, file)))])));
 }
@@ -93,9 +94,10 @@ export async function preparePublicPack(root) {
     const sha256 = hash(bytes);
     return { path: 'content/learner/' + kind + '-' + sha256 + '.json', sha256, bytes };
   };
+  const wordChallenges = bindWordChallenges(JSON.parse(resolveArtifact('content/runtime-word-challenges.json').bytes), projection);
   const projectionAsset = asset('projection', projection);
   const evaluator = asset('evaluator', buildEvaluationManifest(pack));
-  return { metadata: { formatVersion: 1, packId: pack.packId, packVersion: pack.packVersion,
+  return { metadata: { wordChallenges, formatVersion: 1, packId: pack.packId, packVersion: pack.packVersion,
     contentVersionId: projection.contentVersionRef.id, contentChecksum: projection.contentVersionRef.checksum,
     projection: { path: projectionAsset.path, sha256: projectionAsset.sha256 },
     evaluator: { path: evaluator.path, sha256: evaluator.sha256 } }, assets: [projectionAsset, evaluator] };

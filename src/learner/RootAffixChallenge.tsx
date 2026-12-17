@@ -14,5 +14,5 @@ export function RootAffixChallenge({ loadBundle, editionId, descriptor, ...props
       throw new Error("Challenge is unavailable");
     return bundle;
   }, [loadBundle, editionId, descriptor]);
-  return <JourneyEditionPlayer {...props} editionId={editionId} loadBundle={checkedLoader} />;
+  return <section aria-label="Root and affix practice"><JourneyEditionPlayer {...props} editionId={editionId} loadBundle={checkedLoader} /></section>;
 }

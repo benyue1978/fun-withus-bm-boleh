@@ -57,6 +57,18 @@ describe("persisted review session", () => {
     expect(matchesReviewModel("...", "")).toBe(false);
   });
 
+  it("selects a stable primary among multiple transfer contexts", async () => {
+    const second = { ...projection.reviewPrompts[0], id: "prompt-2", answerModel: "Second context" };
+    for (const prompts of [[second, ...projection.reviewPrompts], [...projection.reviewPrompts, second]]) {
+      const f = fixture();
+      await f.store.schedulePrimary({ ...projection, reviewPrompts: prompts }, "puzzle-1", "step-1");
+      expect(f.writes[0].schedule.reviewPromptId).toBe("prompt-1");
+    }
+    const f = fixture();
+    await expect(f.store.schedulePrimary({ ...projection, reviewPrompts: [second, second] }, "puzzle-1", "step-1")).rejects.toThrow();
+    await expect(f.store.schedulePrimary({ ...projection, reviewPrompts: [] }, "puzzle-1", "step-1")).rejects.toThrow();
+  });
+
   it("schedules once and retries the same unconfirmed transition", async () => {
     const f = fixture();
     f.failNext();
