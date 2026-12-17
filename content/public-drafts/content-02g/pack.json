@@ -37,7 +37,7 @@
   "editions": [
     {
       "id": "l50",
-      "releaseLocalDate": "2027-03-01",
+      "releaseLocalDate": "2027-03-22",
       "editionType": "daily",
       "arcId": "arc-08",
       "puzzleInstanceId": "l50-puzzle",
@@ -73,7 +73,7 @@
     },
     {
       "id": "l51",
-      "releaseLocalDate": "2027-03-02",
+      "releaseLocalDate": "2027-03-23",
       "editionType": "daily",
       "arcId": "arc-08",
       "puzzleInstanceId": "l51-puzzle",
@@ -109,7 +109,7 @@
     },
     {
       "id": "l52",
-      "releaseLocalDate": "2027-03-03",
+      "releaseLocalDate": "2027-03-24",
       "editionType": "daily",
       "arcId": "arc-08",
       "puzzleInstanceId": "l52-puzzle",
@@ -145,7 +145,7 @@
     },
     {
       "id": "l53",
-      "releaseLocalDate": "2027-03-04",
+      "releaseLocalDate": "2027-03-25",
       "editionType": "daily",
       "arcId": "arc-08",
       "puzzleInstanceId": "l53-puzzle",
@@ -181,7 +181,7 @@
     },
     {
       "id": "l54",
-      "releaseLocalDate": "2027-03-05",
+      "releaseLocalDate": "2027-03-26",
       "editionType": "daily",
       "arcId": "arc-08",
       "puzzleInstanceId": "l54-puzzle",
@@ -217,7 +217,7 @@
     },
     {
       "id": "l55",
-      "releaseLocalDate": "2027-03-06",
+      "releaseLocalDate": "2027-03-27",
       "editionType": "daily",
       "arcId": "arc-08",
       "puzzleInstanceId": "l55-puzzle",
@@ -253,7 +253,7 @@
     },
     {
       "id": "l56",
-      "releaseLocalDate": "2027-03-07",
+      "releaseLocalDate": "2027-03-28",
       "editionType": "daily",
       "arcId": "arc-08",
       "puzzleInstanceId": "l56-puzzle",
@@ -11782,7 +11782,7 @@
       "entityType": "pack",
       "entityId": "content-02g-draft",
       "entityVersion": "1.3.0",
-      "checksum": "f5c464113140923ae6e91ca0ef82abb9255173430e20c57059f5a3d977dd1d0b",
+      "checksum": "f8cbfd09f75dc124f58bb0f780fb4bc9f0c0f9a31701585c73054a23807a8c74",
       "status": "immutable"
     },
     {

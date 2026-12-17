@@ -94,7 +94,10 @@ test("late consent and reauthorized opens start sessions at the boundary", async
 
 test("research storage retries after an initial open failure", async ({ page }) => {
   const origin = process.env.RESEARCH_TEST_ORIGIN ?? "http://127.0.0.1:4174";
-  await page.goto(origin + "/learn");
+  // Load a same-origin Vite module as the document. The learner application
+  // must not mount while this test intercepts IndexedDB opens.
+  await page.goto(origin + "/src/adapters/local-research.ts");
+  await expect(page.locator("#root")).toHaveCount(0);
   const result = await page.evaluate(async () => {
     const path = "/src/adapters/local-research.ts";
     const { LocalResearch } = await import(/* @vite-ignore */ path);

@@ -8,6 +8,13 @@ const read = p => JSON.parse(readFileSync(p, 'utf8'));
 const hash = bytes => createHash('sha256').update(bytes).digest('hex');
 const pack = read(dir + 'pack.json');
 
+test('the corrected final daily batch precedes synthesis without duplicate dates', () => {
+  const pins = read(dir + 'source-packs.json');
+  const finalDaily = read(pins.at(-1).path);
+  const dates = [...finalDaily.editions, ...pack.editions].map(e => Date.parse(e.releaseLocalDate));
+  for (let i = 1; i < dates.length; i++) assert.equal(dates[i] - dates[i - 1], 86_400_000);
+});
+
 test('four synthesis lessons reuse eight earlier targets without introducing new targets', () => {
   const sources = read(dir + 'source-packs.json').flatMap(p => read(p.path).targets);
   assert.deepEqual(pack.editionIds, ['l57', 'l58', 'l59', 'l60']);
