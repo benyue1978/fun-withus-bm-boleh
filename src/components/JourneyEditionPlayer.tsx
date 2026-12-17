@@ -1,15 +1,15 @@
 import { useEffect, useState } from "react";
-import { initialAttempt, openAttemptContext, resumeAttempt, type AttemptEffect, type AttemptState } from "../domain/puzzle-attempt";
+import { initialAttempt, openAttemptContext, resumeAttempt, type AttemptEffect, type AttemptState } from "../domain/runtime-puzzle-attempt";
 import type { PuzzleSession } from "../domain/puzzle-progress";
 import type { JourneyBundleLoader } from "../learner/journey-overview";
 import { PuzzleSessionStore, puzzleProfileId } from "../learner/puzzle-session";
 import { reviewSessionStore, type ReviewSourceProjection } from "../learner/review-session";
-import { SituationPuzzle } from "./SituationPuzzle";
-import { WordFormMeaning } from "./WordFormMeaning";
-import { SentenceOrderingPuzzle } from "./SentenceOrderingPuzzle";
-import { ContextExpressionPuzzle } from "./ContextExpressionPuzzle";
+import { SituationPuzzle } from "./RuntimeSituationPuzzle";
+import { WordFormMeaning } from "./RuntimeWordFormMeaning";
+import { SentenceOrderingPuzzle } from "./RuntimeSentenceOrderingPuzzle";
+import { ContextExpressionPuzzle } from "./RuntimeContextExpressionPuzzle";
 
-type Projection = { editions: { id: string; puzzleInstanceId: string }[];
+type Projection = { schemaVersion?: string; editions: { id: string; puzzleInstanceId: string }[];
   puzzles: { id: string; editionId: string; templateRef: { id: string }; steps: { id: string }[] }[] };
 
 /** Selected-edition controller. All writes use the same pinned attempt and review stores. */
@@ -31,7 +31,7 @@ export function JourneyEditionPlayer({ editionId, loadBundle, onFeedback, onResu
       const p = pair.projection as Projection;
       const edition = p.editions.find(e => e.id === editionId);
       const puzzle = p.puzzles.find(x => x.id === edition?.puzzleInstanceId && x.editionId === editionId);
-      if (!puzzle || puzzle.steps.length !== 5) throw new Error("Unavailable puzzle");
+      if (!puzzle || !(p.schemaVersion === "1.3.0" ? puzzle.steps.length >= 7 && puzzle.steps.length <= 9 : (p.schemaVersion === undefined || p.schemaVersion === "1.2.0") && puzzle.steps.length === 5)) throw new Error("Unavailable puzzle");
       const context = openAttemptContext(pair.manifest, pair.projection, puzzle.id, puzzle.steps[0].id);
       if (!context) throw new Error("Unbound puzzle");
       const progress = await store.load(context.ref);

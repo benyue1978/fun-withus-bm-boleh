@@ -1,5 +1,5 @@
-import { openAttemptContext } from "../domain/puzzle-attempt";
-import { wordFormView } from "../components/WordFormMeaning";
+import { openAttemptContext } from "../domain/runtime-puzzle-attempt";
+import { wordFormView } from "../components/RuntimeWordFormMeaning";
 
 export type WordChallengeKind = "root-affix" | "reduplication";
 /** Authored at content build time from reviewed evidence. Never infer kind from learner copy. */
@@ -24,7 +24,7 @@ export function matchesWordChallenge(kind: WordChallengeKind, editionId: string,
   const edition = p.editions.find(e => record(e) && e.id === editionId);
   const puzzle = p.puzzles.find(x => record(x) && x.id === descriptor.puzzleId && x.editionId === editionId);
   if (!record(edition) || edition.puzzleInstanceId !== descriptor.puzzleId || !record(puzzle)
-    || !Array.isArray(puzzle.steps) || puzzle.steps.length !== 5 || descriptor.targets.length !== 5) return false;
+    || !Array.isArray(puzzle.steps) || !(p.schemaVersion === "1.3.0" ? puzzle.steps.length >= 7 && puzzle.steps.length <= 9 : p.schemaVersion === "1.2.0" && puzzle.steps.length === 5) || descriptor.targets.length !== puzzle.steps.length) return false;
   return puzzle.steps.every((step, index) => {
     const expected = descriptor.targets[index];
     if (!record(step) || !expected || step.id !== expected.stepId || step.targetId !== expected.targetId) return false;
