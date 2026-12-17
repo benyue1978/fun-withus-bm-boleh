@@ -269,12 +269,12 @@
     "englishKeywordPattern": "i'm sorry"
   },
   {
-    "form": "baiklah",
-    "sentenceId": "1715",
-    "matchedText": "baiklah",
-    "senseStatus": "candidate",
-    "support": "Aligned corpus attests the matched form",
-    "englishKeywordPattern": "all right"
+    "form": "sudah tentu",
+    "sourceId": "source-fatwa",
+    "locator": "Ab Rahman (2018 online), Malay abstract",
+    "matchedText": "sudah tentu",
+    "senseStatus": "external",
+    "support": "The Malay abstract uses the expression to mark certainty. The standalone affirmative response is an original contextual inference requiring review."
   },
   {
     "form": "satu",

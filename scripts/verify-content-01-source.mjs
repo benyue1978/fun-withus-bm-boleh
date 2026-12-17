@@ -17,7 +17,7 @@ const english = process.argv[3] ? readPinned(process.argv[3], '11b6d7820b7a1fa36
 const locators = JSON.parse(readFileSync(dir + 'source-locators.json', 'utf8'));
 for (const loc of locators.flatMap(item => [item, ...(item.components ?? []).map(c => ({ ...c, form: item.form, senseStatus: 'component-only' }))])) {
   if (loc.sourceId === 'source-dbp-prpm' && loc.senseStatus === 'lookup-only' && /^https:\/\/prpm(?:v1)?\.dbp\.gov\.my\//.test(loc.locator ?? '')) continue;
-  if (['source-jised', 'source-usim'].includes(loc.sourceId) && loc.locator) continue;
+  if (['source-jised', 'source-usim', 'source-fatwa'].includes(loc.sourceId) && loc.locator) continue;
   const text = malay.get(loc.sentenceId);
   const escaped = loc.matchedText.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
   if (!text || !new RegExp('(?<![\\p{L}\\p{M}])' + escaped + '(?![\\p{L}\\p{M}])', 'iu').test(text))
@@ -26,4 +26,4 @@ for (const loc of locators.flatMap(item => [item, ...(item.components ?? []).map
     && !new RegExp(loc.englishKeywordPattern, 'iu').test(english.get(loc.sentenceId) ?? ''))
     throw new Error('Aligned English keyword missing for ' + loc.form);
 }
-console.log('Verified ' + (locators.length - locators.filter(l => ['source-jised', 'source-usim'].includes(l.sourceId)).length) + ' corpus locators' + (english ? ' and aligned keyword matches' : '') + ' against pinned files. Semantic review remains open.');
+console.log('Verified ' + (locators.length - locators.filter(l => ['source-jised', 'source-usim', 'source-fatwa'].includes(l.sourceId)).length) + ' corpus locators' + (english ? ' and aligned keyword matches' : '') + ' against pinned files. Semantic review remains open.');

@@ -22,18 +22,19 @@ For the pinned corpus checks, download [Malay](https://raw.githubusercontent.com
 node scripts/verify-content-01-source.mjs /path/to/data_zsm.txt /path/to/data_eng.txt
 ```
 
-The check verifies the pinned files, lexical occurrences and selected English keywords. It cannot establish semantic fit or naturalness. Constructed repeated nouns use corpus evidence for the base and the separate grammar source for the productive pattern. Four entries use external article locators, which require manual review. The [historical DBP lookup](../../content/public-drafts/content-01/dbp-lookup.json) has unknown reuse rights and is excluded from the pack.
+The check verifies the pinned files, lexical occurrences and selected English keywords. It cannot establish semantic fit or naturalness. Constructed repeated nouns use corpus evidence for the base and the separate grammar source for the productive pattern. Five entries use external article locators, which require manual review. The [historical DBP lookup](../../content/public-drafts/content-01/dbp-lookup.json) has unknown reuse rights and is excluded from the pack.
 
 ## Source scope
 
 - TALPCo is CC BY 4.0 for Malay text. Audio and external assets are excluded.
 - Abdullah, Ahmad and Abdullah (2025), [JISED](https://doi.org/10.55573/JISED.107109), pp. 100–104, is CC BY 4.0. It attests *memahami* and *mengulang* in educational contexts. The negative phrase and conversational examples are original compositions.
 - Abu Hasan et al. (2022), [Al-i’lam](https://doi.org/10.33102/jcicom.vol2no1.45), is CC BY 4.0. The title attests the welcome greeting. It does not establish all club contexts.
+- Ab Rahman (2018 online), [Journal of Fatwa Management and Research](https://doi.org/10.33102/jfatwa.vol2no1.115), is CC BY 4.0. Its Malay abstract uses *sudah tentu* for certainty. The standalone affirmative response is an original contextual inference.
 - Nomoto (2022), [p. 45](https://doi.org/10.15026/117156), is CC BY 4.0. It describes Malay voice prefixes. The precise derivation and contextual contrasts require review.
 - Franco and Lorusso (2026), [§4.1](https://doi.org/10.3390/languages11030038), is CC BY 4.0. Count-noun reduplication can mark plurality and is optional. The authored examples are not copied from the article.
 
 ## Review and limits
 
-The source-support gate `node scripts/check-content-01-senses.mjs` currently exits 1 because independent sense decisions remain open. Review the exact output hash using all five content lenses, including each target's context, grammar, source and transfer models. Record blueprint deviations and recheck any fixes. L05 and L06 include lexical steps alongside morphology-focused steps. The reviewer must decide whether their combined coverage meets the blueprint. L01 uses a contextual farewell; L04 uses an affirmative reply meaning all right.
+The source-support gate `node scripts/check-content-01-senses.mjs` currently exits 1 because independent sense decisions remain open. Review the exact output hash using all five content lenses, including each target's context, grammar, source and transfer models. Record blueprint deviations and recheck any fixes. L05 and L06 include lexical steps alongside morphology-focused steps. The reviewer must decide whether their combined coverage meets the blueprint. L01 uses a contextual farewell. L04 uses an original affirmative reply with *sudah tentu*.
 
 Structural checks do not prove language quality or legal clearance. This draft cannot pass the full 60-lesson release gate. Qualified Malay-editor review, independent rights clearance and real learner validation remain separate public-beta gates. No public release is authorized.

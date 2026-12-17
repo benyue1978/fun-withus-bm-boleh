@@ -65,27 +65,27 @@
   "outputs": [
     {
       "path": "content/public-drafts/content-01/lessons.json",
-      "sha256": "97e730ccb2eb31966dd15d105396503b38dda4f9e05bf7a23c52a286a65d8ca0"
+      "sha256": "70a5940fe338277ced9059bc5eeeed591f13b63aaa3e76c5b0978675c6d8aef8"
     },
     {
       "path": "content/public-drafts/content-01/stories.json",
-      "sha256": "021391937b8e6cb5e40d4d9c9cae849c01ba9121f6f66be4f09ac2d85041ad46"
+      "sha256": "4682aa9a8c52d12ac56c69dec1668fd48ee04d23bad2f9f436d859ba46850f93"
     },
     {
       "path": "content/public-drafts/content-01/transfer-models.json",
-      "sha256": "9f82849c0633fc1eb54d519fa1f340dc804531015f2fdfe591c1ee01fc51fb04"
+      "sha256": "036afb839f009bb270cce8d1d66f024f4b3b0e0fe5b5a7a0413ff079a232c668"
     },
     {
       "path": "content/public-drafts/content-01/source-locators.json",
-      "sha256": "466e3979a1c1ff9a6a24f1ed249a2222f7ffce1653cc95c68be7754a9b3054b5"
+      "sha256": "d612138adba74bcd740a92c582ccfd79b9b905d5cd5df92a6460558b17b1689c"
     },
     {
       "path": "content/public-drafts/content-01/pack.json",
-      "sha256": "884864e04fd68abec8dc002f47aa002a78d6e1a70d8049945f79f3f16940ff12"
+      "sha256": "58088d4fa29c03807500eb7960d6d2dca1cb791085bf99aa6ba77be21fa2b840"
     },
     {
       "path": "content/public-drafts/content-01/word-challenges.json",
-      "sha256": "deebcf16fa690928e8454804a2b1821bd5933098bf41ca049ebddfeb2512b51d"
+      "sha256": "bc82519c138f4822b137a7ec7be17e6c8b56f307dc4f922456a162a88fb6e5bf"
     },
     {
       "path": "content/public-drafts/content-01/dbp-lookup.json",
@@ -94,7 +94,7 @@
   ],
   "buildTool": {
     "path": "scripts/build-content-01.mjs",
-    "sha256": "67698ae21cc9a71cf9b868b1c9ddbd59a4bfdd904d6f1fca7c76116ae252e725"
+    "sha256": "ea2e06b9e5c20b9d57db42a2e36b59e38c3a5db28d61389a635772f27f4e562b"
   },
   "source": {
     "catalogId": "talpco-2018",
@@ -118,12 +118,13 @@
   ],
   "sourceSupport": {
     "status": "blocked-independent-sense-review",
-    "corpus": "52 lexical locators and base forms",
+    "corpus": "51 lexical locators and base forms",
     "external": [
       "JISED 2025, pp. 100–104, CC BY 4.0, https://doi.org/10.55573/JISED.107109",
       "Abu Hasan et al. 2022, CC BY 4.0, https://doi.org/10.33102/jcicom.vol2no1.45",
       "Nomoto 2022 p. 45, CC BY 4.0, https://doi.org/10.15026/117156",
-      "Franco and Lorusso 2026 §4.1, CC BY 4.0, https://doi.org/10.3390/languages11030038"
+      "Franco and Lorusso 2026 §4.1, CC BY 4.0, https://doi.org/10.3390/languages11030038",
+      "Ab Rahman 2018 online, Malay abstract, CC BY 4.0, https://doi.org/10.33102/jfatwa.vol2no1.115"
     ],
     "dbpLookup": "Historical only, unknown rights, excluded from pack",
     "gate": "scripts/check-content-01-senses.mjs",
@@ -140,7 +141,7 @@
     },
     {
       "path": "scripts/verify-content-01-source.mjs",
-      "sha256": "a2462b1c65e6c823b82194f1afe435f59be20d6d2793f50927d955138bdedb08"
+      "sha256": "47c5d44060239bfb20528ca653d660bda6aafe1f3039d3637e8a3336d286d811"
     },
     {
       "path": "tests/content-01.test.mjs",

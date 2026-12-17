@@ -1007,14 +1007,14 @@
     },
     {
       "id": "l04-t08",
-      "kind": "word",
+      "kind": "phrase",
       "forms": [
-        "baiklah"
+        "sudah tentu"
       ],
       "glosses": [
         {
           "locale": "en",
-          "text": "all right"
+          "text": "of course"
         }
       ],
       "register": [
@@ -2281,7 +2281,7 @@
       "targetId": "l04-t08",
       "kind": "example",
       "locale": "ms-MY",
-      "text": "baiklah",
+      "text": "sudah tentu",
       "context": "Headword in the original lesson.",
       "evidenceLinkIds": [
         "l04-t08-ling-1-evidence"
@@ -2292,7 +2292,7 @@
       "targetId": "l04-t08",
       "kind": "usage-note",
       "locale": "en",
-      "text": "Proposed meaning: all right. Check register in the two transfer settings.",
+      "text": "Proposed meaning: of course. Check register in the two transfer settings.",
       "context": "Original draft; usage requires independent review.",
       "evidenceLinkIds": [
         "l04-t08-ling-2-evidence"
@@ -5360,7 +5360,7 @@
               },
               {
                 "id": "l04-step-7-context-2",
-                "text": "Agree to check a library booking."
+                "text": "Confirm you will check a library booking."
               }
             ],
             "rightItems": [
@@ -5370,7 +5370,7 @@
               },
               {
                 "id": "l04-step-7-expression-2",
-                "text": "baiklah"
+                "text": "sudah tentu"
               }
             ]
           },
@@ -5451,7 +5451,7 @@
             "leftItems": [
               {
                 "id": "l04-step-8-context-1",
-                "text": "Agree to check a library booking."
+                "text": "Confirm you will check a library booking."
               },
               {
                 "id": "l04-step-8-context-2",
@@ -5465,7 +5465,7 @@
               },
               {
                 "id": "l04-step-8-expression-1",
-                "text": "baiklah"
+                "text": "sudah tentu"
               }
             ]
           },
@@ -5486,7 +5486,7 @@
                 ]
               },
               "decision": "accept",
-              "rationale": "The proposed response expresses all right; independent language review pending.",
+              "rationale": "The proposed response expresses of course; independent language review pending.",
               "feedbackRefId": "l04-step-8-feedback-accept"
             },
             {
@@ -5514,13 +5514,13 @@
               "id": "l04-step-8-hint-1",
               "level": 1,
               "locale": "ms-MY",
-              "text": "Perhatikan huruf pertama: B."
+              "text": "Perhatikan huruf pertama: S."
             },
             {
               "id": "l04-step-8-hint-2",
               "level": 2,
               "locale": "ms-MY",
-              "text": "Bentuk yang dicari mempunyai 1 perkataan."
+              "text": "Bentuk yang dicari mempunyai 2 perkataan."
             }
           ],
           "feedbackMessages": [
@@ -7431,7 +7431,7 @@
       "id": "l04-spark",
       "editionId": "l04",
       "title": "Di meja pinjaman",
-      "body": "Di perpustakaan kecil itu, Nisa menjaga meja pinjaman pada hari Sabtu. Seorang pengunjung membawa dua buah buku dan meletakkannya di atas meja. Nisa meminta kad pinjaman dengan sopan. Pengunjung itu mencari kad di dalam beg, tetapi tidak menemuinya. “Tunggu sebentar,” katanya kepada Nisa. Dia membuka poket kecil dan akhirnya menjumpai kad tersebut. Di belakangnya, seorang kanak-kanak ingin meminjam pen untuk mengisi borang. Nisa menghulurkan pen dan memintanya duduk di kerusi berhampiran. Kanak-kanak itu bertanya sama ada dia boleh membawa pen itu ke luar. Nisa menjelaskan bahawa pen perlu dipulangkan sebelum dia pergi. Dia mengangguk dan mula menulis. Seorang lelaki pula datang untuk bertanya tentang bilik bacaan. “Maaf mengganggu,” katanya sebelum bertanya sama ada bilik itu kosong. Nisa menyemak jadual dan memberitahunya bahawa bilik masih digunakan. Dia meminta lelaki itu menunggu beberapa minit. Selepas borang selesai diisi, Nisa menyimpan pen di dalam bekas. Pengunjung pertama menerima buku dan kadnya semula. Nisa mengucapkan terima kasih sebelum menyambut orang seterusnya di meja. Pada akhir giliran, Nisa menyerahkan jadual kepada petugas petang. Dia menandakan waktu bilik bacaan akan kosong dan meminta petugas itu menyemak semula jika ada pengunjung yang mahu membuat tempahan lebih awal.",
+      "body": "Di perpustakaan kecil itu, Nisa menjaga meja pinjaman pada hari Sabtu. Seorang pengunjung membawa dua buah buku dan meletakkannya di atas meja. Nisa meminta kad pinjaman dengan sopan. Pengunjung itu mencari kad di dalam beg, tetapi tidak menemuinya. “Tunggu sebentar,” katanya kepada Nisa. Dia membuka poket kecil dan akhirnya menjumpai kad tersebut. Di belakangnya, seorang kanak-kanak ingin meminjam pen untuk mengisi borang. Nisa menghulurkan pen dan memintanya duduk di kerusi berhampiran. Kanak-kanak itu bertanya sama ada dia boleh meminjam pen itu. “Sudah tentu,” jawab Nisa apabila ditanya sama ada pen boleh dipinjam. Nisa menjelaskan bahawa pen perlu dipulangkan sebelum dia pergi. Dia mengangguk dan mula menulis. Seorang lelaki pula datang untuk bertanya tentang bilik bacaan. “Saya minta maaf kerana mengganggu,” katanya sebelum bertanya sama ada bilik itu kosong. Nisa menyemak jadual dan memberitahunya bahawa bilik masih digunakan. Dia meminta lelaki itu menunggu beberapa minit. Selepas borang selesai diisi, Nisa menyimpan pen di dalam bekas. Pengunjung pertama menerima buku dan kadnya semula. Nisa mengucapkan terima kasih sebelum menyambut orang seterusnya di meja. Pada akhir giliran, Nisa menyerahkan jadual kepada petugas petang. Dia menandakan waktu bilik bacaan akan kosong dan meminta petugas itu menyemak semula jika ada pengunjung yang mahu membuat tempahan lebih awal.",
       "highlightRefIds": [
         "l04-highlight-1"
       ],
@@ -7511,7 +7511,7 @@
       "locale": "ms-MY",
       "startOffset": 532,
       "endOffset": 537,
-      "bodyChecksum": "94134ca372dce8058bb7a2347124af1206c65a8442a624191b69d624e5d9bfdf"
+      "bodyChecksum": "c82b501ba89966e008d60fc8227321840a656ac6b1117b19e96d53b0abf6904b"
     },
     {
       "id": "l05-highlight-1",
@@ -7980,15 +7980,15 @@
       "id": "l04-transfer-15",
       "targetId": "l04-t08",
       "introducedByEditionId": "l04",
-      "transferContext": "Agree to check a library booking.",
-      "answerModel": "Baiklah, saya semak tempahan itu."
+      "transferContext": "Confirm you will check a library booking.",
+      "answerModel": "Sudah tentu, saya akan semak tempahan itu."
     },
     {
       "id": "l04-transfer-16",
       "targetId": "l04-t08",
       "introducedByEditionId": "l04",
       "transferContext": "Agree to bring a customer a menu.",
-      "answerModel": "Baiklah, saya ambilkan menu."
+      "answerModel": "Sudah tentu, saya akan ambilkan menu."
     },
     {
       "id": "l05-transfer-1",
@@ -8354,6 +8354,20 @@
       "usageMode": "Grammar lookup for original count-noun contrasts; no article prose or examples reproduced.",
       "rightsRecordIds": [
         "rights-reduplication"
+      ]
+    },
+    {
+      "id": "source-fatwa",
+      "title": "Konsep Fatwa dan Cabaran Penguatkuasaannya di Wilayah Persekutuan Kuala Lumpur",
+      "creatorAttribution": "Azman Ab Rahman",
+      "publisher": "Journal of Fatwa Management and Research 2(1), 7–26",
+      "canonicalUrl": "https://doi.org/10.33102/jfatwa.vol2no1.115",
+      "publishedAt": "2018-10-23",
+      "accessDate": "2026-12-18",
+      "attributionText": "Ab Rahman (2018 online), https://doi.org/10.33102/jfatwa.vol2no1.115, CC BY 4.0. Claims paraphrased; lesson contexts original.",
+      "usageMode": "Lexical or grammatical lookup; no article prose or examples reproduced.",
+      "rightsRecordIds": [
+        "rights-fatwa"
       ]
     },
     {
@@ -9197,25 +9211,25 @@
       "id": "l04-t08-evidence",
       "subjectType": "target",
       "subjectId": "l04-t08",
-      "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 1715",
-      "claim": "Lookup for baiklah; proposed gloss: all right (Aligned corpus attests the matched form; matched component: baiklah; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-fatwa",
+      "locator": "Ab Rahman (2018 online), Malay abstract",
+      "claim": "Lookup for sudah tentu; proposed gloss: of course (The Malay abstract uses the expression to mark certainty. The standalone affirmative response is an original contextual inference requiring review.; matched component: sudah tentu; source sense status external; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l04-t08-ling-1-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l04-t08-ling-1",
-      "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 1715",
-      "claim": "Lexical lookup for baiklah (Aligned corpus attests the matched form; matched component: baiklah; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-fatwa",
+      "locator": "Ab Rahman (2018 online), Malay abstract",
+      "claim": "Lexical lookup for sudah tentu (The Malay abstract uses the expression to mark certainty. The standalone affirmative response is an original contextual inference requiring review.; matched component: sudah tentu; source sense status external; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l04-t08-ling-2-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l04-t08-ling-2",
-      "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 1715",
-      "claim": "Lexical lookup for baiklah (Aligned corpus attests the matched form; matched component: baiklah; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-fatwa",
+      "locator": "Ab Rahman (2018 online), Malay abstract",
+      "claim": "Lexical lookup for sudah tentu (The Malay abstract uses the expression to mark certainty. The standalone affirmative response is an original contextual inference requiring review.; matched component: sudah tentu; source sense status external; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l04-spark-evidence",
@@ -9946,6 +9960,17 @@
       "status": "eligible"
     },
     {
+      "id": "rights-fatwa",
+      "subjectType": "sourceRecord",
+      "subjectId": "source-fatwa",
+      "licenseOrConsent": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Ab Rahman (2018 online), https://doi.org/10.33102/jfatwa.vol2no1.115, CC BY 4.0",
+      "permittedUses": [
+        "learner-projection"
+      ],
+      "status": "eligible"
+    },
+    {
       "id": "rights-nomoto",
       "subjectType": "sourceRecord",
       "subjectId": "source-nomoto",
@@ -9987,7 +10012,7 @@
       "entityType": "pack",
       "entityId": "content-01-draft",
       "entityVersion": "1.3.0",
-      "checksum": "fd9cb91df2dd28db8f3f05240d5ac264ef2aa67480510bdc3391132352824aa6",
+      "checksum": "8dafb3742750702d59ba4b2c33940439618568693e44ebc61dadcf4d3cdb00dc",
       "status": "immutable"
     },
     {
@@ -10023,7 +10048,7 @@
       "entityType": "puzzle",
       "entityId": "l04-puzzle",
       "entityVersion": "1.3.0",
-      "checksum": "1d04bb3e6cd116e9645eb33eee780be830baa878b5bdda0cd84a70abdf880822",
+      "checksum": "cdf3a536a22029758ac2790155f99e5e8347b3e566214c37679b5cfabd4510b5",
       "status": "immutable"
     },
     {

@@ -51,6 +51,10 @@ function addLicensedSource(id, title, authors, publisher, url, date, attribution
     licenseOrConsent: 'https://creativecommons.org/licenses/by/4.0/', attribution: attribution + ', CC BY 4.0',
     permittedUses: ['learner-projection'], status: 'eligible' });
 }
+addLicensedSource('fatwa', 'Konsep Fatwa dan Cabaran Penguatkuasaannya di Wilayah Persekutuan Kuala Lumpur',
+  'Azman Ab Rahman', 'Journal of Fatwa Management and Research 2(1), 7–26',
+  'https://doi.org/10.33102/jfatwa.vol2no1.115', '2018-10-23',
+  'Ab Rahman (2018 online), https://doi.org/10.33102/jfatwa.vol2no1.115');
 addLicensedSource('nomoto', 'A Family Problems Narrative Text for SCOPIC of Standard Malay',
   'Hiroki Nomoto', 'Asian and African Languages and Linguistics 16, 45–59', 'https://doi.org/10.15026/117156',
   '2022-01-01', 'Nomoto (2022), https://doi.org/10.15026/117156');
