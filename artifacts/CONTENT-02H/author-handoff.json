@@ -1,0 +1,114 @@
+{
+  "formatVersion": "1.0.0",
+  "backlogId": "CONTENT-02H",
+  "sourceIssue": "https://github.com/benyue1978/fun-withus-bm-boleh/issues/256",
+  "issueSnapshot": {
+    "path": "artifacts/CONTENT-02H/source-issue.json",
+    "sha256": "224d0b7247e2448e0188125979c6ddbe55d564dbcd2a37e6e387ca58121f44f6"
+  },
+  "scope": "L57–L60, four synthesis Sparks, 32 reused targets, 32 matching steps",
+  "author": {
+    "actorId": "/root",
+    "roleId": "content-author",
+    "runId": null,
+    "runIdAvailability": "unavailable"
+  },
+  "status": "agent-review-pending",
+  "review": {
+    "roleId": "content-review",
+    "actorId": null,
+    "runId": null,
+    "status": "not performed"
+  },
+  "dependencies": [
+    {
+      "path": "content/schema/content.schema.v1.3.0.json",
+      "sha256": "22d2383598c68d1fca552fa86e1b74c1c4f03a17822194e26d66c6675fc86d89",
+      "revision": "044435d485d5f8381972441a27dc74a2aa677ac7"
+    },
+    {
+      "path": "skills/bm-boleh-content-author/SKILL.md",
+      "sha256": "76146556c651727b04780774620691bed79c7261b4e08c056346216e8fde522f",
+      "revision": "4f7ee8f99e849da7dc67d79e5b1a8bdf7837cde4"
+    },
+    {
+      "path": "skills/bm-boleh-content-review/SKILL.md",
+      "sha256": "e61d92f9bed3578ca7c10027de9720046eb18d3c8a6e7c2e1fa3ce7b104b27a2",
+      "revision": "de45ff8b85d3578a89bc408ada390c6ea6553b95"
+    },
+    {
+      "path": "docs/curriculum/blueprint.md",
+      "sha256": "aea7df8887d3f89d93597f54d064280206d6cc489701929603f3ba43f1a429e8",
+      "revision": "d999f8d0c22651bbe7ae97c3064c41bf96b165f7"
+    },
+    {
+      "path": "artifacts/CONTENT-OPS-06/catalog.json",
+      "sha256": "31554faae55820795d031c23957214a9e25fa7d8dcc55e5d2070c5931e643ffb",
+      "revision": "b900a7c7963242bd20494f20f4e1212b14001c1f"
+    }
+  ],
+  "sourcePacks": [
+    {
+      "path": "content/public-drafts/content-01/pack.json",
+      "sha256": "58088d4fa29c03807500eb7960d6d2dca1cb791085bf99aa6ba77be21fa2b840",
+      "revision": "cae0aa32289fdee7e70189e4d5de47e925f544b9"
+    },
+    {
+      "path": "content/public-drafts/content-02a/pack.json",
+      "sha256": "6f81cceffeebe7723c0021169ce4c0da7f3e2248016a812bba8ba50d18a27c0d",
+      "revision": "70ca9ff15851f947a14721e390e67a823a500994"
+    },
+    {
+      "path": "content/public-drafts/content-02b/pack.json",
+      "sha256": "adc6803cd39a8c68e8befe48e1cb96ba77a521de1c25e82a8dbb854d95a2b117",
+      "revision": "3a631c2ab0f7738d7bdbebd2861fcfede737b7dc"
+    },
+    {
+      "path": "content/public-drafts/content-02c/pack.json",
+      "sha256": "597e7a8f364ee8f2088c5d2566890fb65db6cdb74271ae71123411125d8203db",
+      "revision": "5220caaab854b132f1af803ab7cb23a458ed4fd1"
+    },
+    {
+      "path": "content/public-drafts/content-02d/pack.json",
+      "sha256": "451a4514fa346a06335ecc69bcf4072fc3132616ffa5f0caa81e58191ec5e037",
+      "revision": "9ca0533b7d3bc5565620b7a30e41ab11e370ecd3"
+    },
+    {
+      "path": "content/public-drafts/content-02e/pack.json",
+      "sha256": "4ea6e9d647129ef56c5a91f784c3fe2152a62d15f2e5b0d312fac45cf2a65761",
+      "revision": "6d78c8a36422f8fe1f0de14aa3d876614f2abb90"
+    },
+    {
+      "path": "content/public-drafts/content-02f/pack.json",
+      "sha256": "4b1cd398cb94de8c637460b2a4605d33f7c16e1afc69d67737e14d74f3a704a4",
+      "revision": "ce622f0cc7517e277808b654c983fc078da7e959"
+    },
+    {
+      "path": "content/public-drafts/content-02g/pack.json",
+      "sha256": "2e291c029016b751f5bc0025c9696c90139d731edd5a118699a62374e8b83f09",
+      "revision": "385cfac52d66610bdfa31c4907ee5bb166c1009d"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "content/public-drafts/content-02h/contexts.json",
+      "sha256": "6a912c638a536af180c36361fb6840247354602788f7159a20bbed0b1e347493"
+    },
+    {
+      "path": "content/public-drafts/content-02h/pack.json",
+      "sha256": "d03b9b017fa876e9227d4233cb8927cead738f89805f3b03b073fe51ff3d8163"
+    },
+    {
+      "path": "content/public-drafts/content-02h/source-packs.json",
+      "sha256": "e843b5b0464bd52a8a0f8b0247f649ed6bb160caeed5637c44fb03a2880fe328"
+    },
+    {
+      "path": "content/public-drafts/content-02h/stories.json",
+      "sha256": "d9fabba66c6a1eca259855a10a98470f9a739aef1f933a4b0adeef61b7b7dd92"
+    },
+    {
+      "path": "content/public-drafts/content-02h/word-challenges.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    }
+  ]
+}
