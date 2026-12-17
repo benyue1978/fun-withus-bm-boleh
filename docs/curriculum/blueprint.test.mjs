@@ -52,5 +52,24 @@ test('synthesis reuses eight valid earlier targets without introducing new ones'
 test('primary games rotate across the daily route', () => {
   const rotation = daily.slice(0, 7).map(row => row[5]);
   assert.equal(new Set(rotation).size, 7);
-  daily.forEach((row, index) => assert.equal(row[5], rotation[index % 7]));
+  daily.forEach((row, index) => {
+    const lesson = index + 1;
+    if (lesson === 51) assert.equal(row[5], 'matching');
+    else if (lesson === 54) assert.equal(row[5], 'mixed challenge');
+    else assert.equal(row[5], rotation[index % 7]);
+  });
+});
+
+test('template assignment meets the v1.3 distribution', () => {
+  const counts = new Map();
+  for (const [index, row] of rows.entries()) {
+    const lesson = index + 1;
+    const template = ['situational choice', 'meaning choice'].includes(row[5]) ? 'situation'
+      : ['root and affix', 'reduplication'].includes(row[5]) ? 'word'
+      : row[5] === 'sequence' ? 'ordering'
+      : row[5] === 'matching' ? 'matching'
+      : [7, 14, 21, 28, 35, 42, 49].includes(lesson) ? 'ordering' : 'matching';
+    counts.set(template, (counts.get(template) ?? 0) + 1);
+  }
+  assert.deepEqual([...counts.values()].sort((a, b) => a - b), [15, 15, 15, 15]);
 });

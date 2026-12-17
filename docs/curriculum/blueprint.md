@@ -6,7 +6,7 @@ Planning only. English labels describe intended meanings and functions, not Mala
 
 IDs L01–L60 are stable. Target IDs combine the lesson and position, for example L01-T01. Each target inherits both transfer settings on its lesson row. In each setting, write a separate prompt requiring the target meaning or function in a new situation. Vary the interlocutor, goal and evidence; do not merely substitute a name. Record actual prompts and check distinctness during content review.
 
-Daily lessons use a warm-up from the prerequisite, core challenge, active use and an original Spark. The story focus is a brief for an original 180–250-word cultural story, not a factual claim. Verify cultural details individually and avoid presenting one setting as universal. Each row gives the intended outcome and story setting through its title, outcome and first setting. Use the second setting for transfer. Games rotate as a primary focus; select other appropriate activities to cover all targets. Root/affix and reduplication activities require evidence for the forms and meaning; do not force an unsuitable form. No audio is required.
+Daily lessons use a warm-up from the prerequisite, core challenge, active use and an original Spark. The story focus is a brief for an original 180–250-word cultural story, not a factual claim. Verify cultural details individually and avoid presenting one setting as universal. Each row gives the intended outcome and story setting through its title, outcome and first setting. Use the second setting for transfer. Games rotate as a primary focus with two exceptions in L51 and L54. Select other appropriate activities to cover all targets. Root/affix and reduplication activities require evidence for the forms and meaning; do not force an unsuitable form. No audio is required.
 
 Prerequisites are recommended preparation, with L01 requiring none. For L02–L56 the prerequisite is the immediately preceding lesson. At each arc boundary, revisit the preceding arc’s core situations. Daily lessons build on the preceding lesson; learners who skip should receive a brief warm-up and a route back. Transfer draws on earlier targets and introduces a changed context. Synthesis reuses targets without introducing new ones.
 
@@ -64,10 +64,10 @@ Prerequisites are recommended preparation, with L01 requiring none. For L02–L5
 | L48 | Community | request practical help | community desk | transport office | reduplication | lost property; contact; location detail; description; could you help; directions request; wait here; thank for help |
 | L49 | Community | coordinate community participation | volunteer event | neighborhood meeting | mixed challenge | register; participant; bring along; meeting point; start time; finish time; group; reminder |
 | L50 | Travel and conversation | describe a trip | hotel reception | travel diary | situational choice | luggage; trip; stay; booking; guest; room key; check in; check out |
-| L51 | Travel and conversation | explain a travel problem | station desk | hotel desk | meaning choice | missing; delayed; cancelled service; lost bag; wrong room; replacement; help desk; reference number |
+| L51 | Travel and conversation | explain a travel problem | station desk | hotel desk | matching | missing; delayed; cancelled service; lost bag; wrong room; replacement; help desk; reference number |
 | L52 | Travel and conversation | narrate past events | travel diary | family conversation | sequence | last night; last week; earlier; happened; visited; met; saw; returned |
 | L53 | Travel and conversation | distinguish event stages | trip account | project account | matching | have been; have not yet; currently; used to; just now; since; for a duration; until |
-| L54 | Travel and conversation | link events | journey account | event report | root and affix | although; however; meanwhile; afterwards; as a result; while; immediately; in the end |
+| L54 | Travel and conversation | link events | journey account | event report | mixed challenge | although; however; meanwhile; afterwards; as a result; while; immediately; in the end |
 | L55 | Travel and conversation | clarify a narrative | travel conversation | club recap | reduplication | who exactly; when exactly; where exactly; what happened next; do you mean; in other words; is that right; let me clarify |
 | L56 | Travel and conversation | sustain an exchange | visitor conversation | community reunion | mixed challenge | by the way; for example; in my experience; what about you; could you explain; I agree; I disagree politely; let us summarize |
 
@@ -77,10 +77,14 @@ Each synthesis uses eight earlier targets, in listed order, and introduces none.
 
 | ID | Outcome / story focus | Puzzle setting | Spark setting | Primary game | Reused target IDs |
 |---|---|---|---|---|---|
-| L57 | Resolve a first visit / visitor orientation | community reception | club welcome | situational choice | L01-T01; L02-T02; L04-T03; L05-T04; L06-T05; L15-T06; L16-T07; L20-T08 |
-| L58 | Coordinate a shared outing / picnic planning | market picnic | transit meeting | sequence | L08-T01; L10-T02; L12-T03; L14-T04; L17-T05; L19-T06; L21-T07; L42-T08 |
-| L59 | Resolve a purchase / neighborhood repair shop | returns counter | work handover | matching | L29-T01; L30-T02; L31-T03; L32-T04; L33-T05; L34-T06; L35-T07; L42-T08 |
+| L57 | Resolve a first visit / visitor orientation | community reception | club welcome | mixed challenge | L01-T01; L02-T02; L04-T03; L05-T04; L06-T05; L15-T06; L16-T07; L20-T08 |
+| L58 | Coordinate a shared outing / picnic planning | market picnic | transit meeting | mixed challenge | L08-T01; L10-T02; L12-T03; L14-T04; L17-T05; L19-T06; L21-T07; L42-T08 |
+| L59 | Resolve a purchase / neighborhood repair shop | returns counter | work handover | mixed challenge | L29-T01; L30-T02; L31-T03; L32-T04; L33-T05; L34-T06; L35-T07; L42-T08 |
 | L60 | Explain a journey / reunion conversation | travel recap | club report | mixed challenge | L50-T01; L51-T02; L52-T03; L53-T04; L54-T05; L55-T06; L56-T07; L40-T08 |
+
+## Template assignment
+
+The v1.3 full pack requires 15 lessons for each template. Use situation-register-choice for situational and meaning choice, word-form-meaning for root/affix and reduplication, sentence-ordering for sequence, and context-expression-matching for matching. For mixed challenges use sentence-ordering at L07, L14, L21, L28, L35, L42 and L49. Use context-expression-matching for L54, L56 and L57–L60. This yields 15 lessons per template. The author must verify that the selected forms and contexts actually support the assigned template.
 
 ## After the route
 
