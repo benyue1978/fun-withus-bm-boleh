@@ -1,0 +1,54 @@
+{
+  "scopeId": "CONTENT-01",
+  "batchSha256": "0cb8eb03ab39d913261002e4d0445539600357ed4fdbb5875bc321be3f375045",
+  "reviewerId": "/root/game_synthesis_author",
+  "reviewerRunId": null,
+  "reviewerTraceSha256": "841a8038d7cc9d892826e3ad83805cc7e3bc0ea7262dce4190a90f6cc60c9e9d",
+  "disposition": "accepted",
+  "verdict": "pass",
+  "lenses": [
+    "language-source-evidence",
+    "static-graph-answer-integrity",
+    "temporal-release-review-state",
+    "learner-journey-transfer-recovery",
+    "process-portable-handoff"
+  ],
+  "findings": [
+    {
+      "id": "C01",
+      "severity": "S2",
+      "disposition": "verified"
+    },
+    {
+      "id": "C02",
+      "severity": "S2",
+      "disposition": "verified"
+    },
+    {
+      "id": "C03",
+      "severity": "S2",
+      "disposition": "verified"
+    },
+    {
+      "id": "C04",
+      "severity": "S2",
+      "disposition": "verified"
+    },
+    {
+      "id": "C05",
+      "severity": "S2",
+      "disposition": "verified"
+    },
+    {
+      "id": "C07",
+      "severity": "S2",
+      "disposition": "verified"
+    },
+    {
+      "id": "C08",
+      "severity": "S2",
+      "disposition": "verified"
+    }
+  ],
+  "evidenceReference": "artifacts/CONTENT-01/review.md"
+}
