@@ -26,3 +26,15 @@ Portability: bounded build, clean projection and exact descriptor bindings pass.
 ## Checks
 
 Passed `node scripts/check-content-02d.mjs`, `node --test tests/content-02d.test.mjs` (3 tests), `node scripts/verify-content-02d-source.mjs /tmp/talpco-data_zsm.txt /tmp/talpco-data_eng.txt` and focused ESLint. These checks do not establish naturalness, source rights or semantic fit.
+
+## Independent recheck of 9ca0533b7d3bc5565620b7a30e41ab11e370ecd3
+
+D01 resolved for the internal draft. L31 t08 now asks the exact price using tepatnya in both transfer models. Hussin p. 519 attests tepat; the suffix and context remain original inferences.
+
+D02 resolved for the bounded comparison. L33 t01 links the derived reduce verb to Roslan p. 193. L34 t02 links barang-barang to Aye section 9, which explicitly describes plurality and variety. Aye describes Singapore Bazaar Malay, so Malaysian usage remains unverified and requires qualified review.
+
+D03 resolved. Pack sources, rights records and target evidence now bind the four pinned Wikidata lexemes for baju, kasut, cuba and buku. Tests verify source and rights links. The evidence supports lemma senses only.
+
+D04 resolved. L29 t03 now asks clothing size with saiz in both transfer models. TALPCo 3190 uses saiznya in a trousers context, although its English alignment omits the size noun. Original request naturalness remains unverified.
+
+The deterministic build, bounded check, five focused tests, pinned corpus verifier and focused ESLint passed. These checks do not establish qualified language approval or public rights clearance.
