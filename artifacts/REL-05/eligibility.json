@@ -1,0 +1,474 @@
+{
+  "formatVersion": 1,
+  "issue": 296,
+  "baseline": "4bd6c64073d94cc97f0d80c7be7e2cb6fa554b78",
+  "decision": {
+    "localInternalEvaluation": "accepted",
+    "publicBeta": "blocked",
+    "launchAuthorized": false,
+    "deploymentAuthorized": false,
+    "publicDistributionAuthorized": false
+  },
+  "scope": {
+    "lessons": 60,
+    "sevenLessonArcs": 8,
+    "synthesisLessons": 4,
+    "steps": 480,
+    "uniqueTargets": 448,
+    "linguisticRecords": 896,
+    "transferPrompts": 896,
+    "sparks": 60,
+    "templates": 4,
+    "lessonsPerTemplate": 15,
+    "progression": "personal"
+  },
+  "dependencies": [
+    {
+      "issue": 289,
+      "pullRequest": 301,
+      "head": "5670f2e2d8afeb1470beeb566f4f1611f97848fd",
+      "merge": "fab2f221cead9c9f6f0195606d1ebde51e4c1a11",
+      "evidence": [
+        {
+          "path": "artifacts/PACK-06/README.md",
+          "sha256": "b54b01dc9f06fd486d173aea40d6cf532ea4530b8431a66e09e2042b7e9c26bb",
+          "revision": "4bd6c64073d94cc97f0d80c7be7e2cb6fa554b78"
+        },
+        {
+          "path": "artifacts/PACK-06/independent-review.md",
+          "sha256": "fd8912627be9a0014bff9ca1be5b0b2ab5b730d184221c06b12983b3f17ae364",
+          "revision": "4bd6c64073d94cc97f0d80c7be7e2cb6fa554b78"
+        },
+        {
+          "path": "artifacts/PACK-06/findings.md",
+          "sha256": "d675002599c5acc81d3db11bde661796f59af28c14b8ae9dd1211171fa884449",
+          "revision": "4bd6c64073d94cc97f0d80c7be7e2cb6fa554b78"
+        }
+      ]
+    },
+    {
+      "issue": 293,
+      "pullRequest": 295,
+      "head": "ecc69162f12de606cf3b9f4ad8e653183e62afc8",
+      "merge": "6cdc8dafffb76e09951c1ded72b941549347458b",
+      "evidence": [
+        {
+          "path": "artifacts/VIS-01/review.md",
+          "sha256": "47f0a407a8f0e33b94d2447873ccba0f9663023a772d4786863a5697fd6bca6d",
+          "revision": "4bd6c64073d94cc97f0d80c7be7e2cb6fa554b78"
+        }
+      ]
+    },
+    {
+      "issue": 291,
+      "pullRequest": 294,
+      "head": "e63deb8beb8835e03b941fbbb73e178f533f0844",
+      "merge": "b20a4b93acc2b763307c4b982061c4ed7bc3dfce",
+      "evidence": [
+        {
+          "path": "artifacts/TEST-01/README.md",
+          "sha256": "46e96d5e7d091e081b74d46aa9aec7dbae4d9a7e97c13c11c5409671a6988551",
+          "revision": "4bd6c64073d94cc97f0d80c7be7e2cb6fa554b78"
+        },
+        {
+          "path": "artifacts/TEST-01/review-f56f948.md",
+          "sha256": "cab2e57a0fcb47d8ab52bc1c9b806dd10fbc4fb8278cb7b797cfdfca404cdfc7",
+          "revision": "4bd6c64073d94cc97f0d80c7be7e2cb6fa554b78"
+        }
+      ]
+    },
+    {
+      "issue": 286,
+      "pullRequest": 300,
+      "head": "33f6fb7a18c8fd549a5f3986957d3ff897e6207f",
+      "merge": "b957a787a8a857b17dcdc5f9975233b3711b0b12",
+      "evidence": [
+        {
+          "path": "artifacts/PACK-04/candidate-manifest.json",
+          "sha256": "dd59ba3d23dccacf970c1ea29c8485e7d44d5ec6327a4620302b0de970339aff",
+          "revision": "4bd6c64073d94cc97f0d80c7be7e2cb6fa554b78"
+        },
+        {
+          "path": "artifacts/PACK-04/independent-semantic-review.md",
+          "sha256": "d23b56a0a045706b765a0a415d0abced08624aa2772ad2d4a28de94b903a79c8",
+          "revision": "4bd6c64073d94cc97f0d80c7be7e2cb6fa554b78"
+        },
+        {
+          "path": "artifacts/PACK-04/README.md",
+          "sha256": "336d99711517c27f33977af975039007ee160389ed20c25f2ed93b725d085225",
+          "revision": "4bd6c64073d94cc97f0d80c7be7e2cb6fa554b78"
+        }
+      ]
+    },
+    {
+      "issue": 304,
+      "pullRequest": 305,
+      "head": "59818e685e501f5f642711a16afcf23dcce33c21",
+      "merge": "bf1bf4c85bfcafddc4b58f517b1fb98c194dec82",
+      "evidence": [
+        {
+          "path": "artifacts/USE-01/README.md",
+          "sha256": "3c1449d7adfe517ee9a2a4d4b8dd391639d63c083bf3b6238b9d26fcacfd4151",
+          "revision": "4bd6c64073d94cc97f0d80c7be7e2cb6fa554b78"
+        },
+        {
+          "path": "artifacts/USE-01/independent-review-c3be8fd.md",
+          "sha256": "44f0436f5f395e65848286fe0cd6db4d6ba30813e8a6dad86cef70d9e8a3ccd6",
+          "revision": "4bd6c64073d94cc97f0d80c7be7e2cb6fa554b78"
+        },
+        {
+          "path": "artifacts/USE-01/recheck-a2dc0cb.md",
+          "sha256": "d5b4bc91a496316e0e4b3736809a273465785ce3e412c734ce1ef4721f6397ef",
+          "revision": "4bd6c64073d94cc97f0d80c7be7e2cb6fa554b78"
+        }
+      ]
+    },
+    {
+      "issue": 303,
+      "pullRequest": 306,
+      "head": "fa6b99460fd31176e1cd281dbc601b08c9677e74",
+      "merge": "4bd6c64073d94cc97f0d80c7be7e2cb6fa554b78",
+      "evidence": [
+        {
+          "path": "artifacts/WARM-01/README.md",
+          "sha256": "1ece5158f327e6eb127045900fd82f4fbd2d6b30df1d792e6d8cdeed1b388f61",
+          "revision": "4bd6c64073d94cc97f0d80c7be7e2cb6fa554b78"
+        },
+        {
+          "path": "artifacts/WARM-01/review-8470662.md",
+          "sha256": "0f530c65b705c350ca5a9fb97b9ab61319a13b3511158015f321a2801a5611b5",
+          "revision": "4bd6c64073d94cc97f0d80c7be7e2cb6fa554b78"
+        },
+        {
+          "path": "artifacts/WARM-01/recheck-9f0ce3c.md",
+          "sha256": "eb1fe98b784ccbafd9c286c485b2dbb0787aa035527b4f29b0391a344cbe23ae",
+          "revision": "4bd6c64073d94cc97f0d80c7be7e2cb6fa554b78"
+        },
+        {
+          "path": "artifacts/WARM-01/recheck-944a287.md",
+          "sha256": "70a570e244c56b5e69bc393661a657439ea96f0dbdb5d1db40b3b4ecebb11938",
+          "revision": "4bd6c64073d94cc97f0d80c7be7e2cb6fa554b78"
+        },
+        {
+          "path": "artifacts/WARM-01/recheck-e967caf.md",
+          "sha256": "936b4bd82f0fc2292374683b4daddea984f57eafed1a33baa589436bdbbc5e4d",
+          "revision": "4bd6c64073d94cc97f0d80c7be7e2cb6fa554b78"
+        },
+        {
+          "path": "artifacts/WARM-01/ci-browser-follow-up.md",
+          "sha256": "a7772e2347e58ba3297d5b7ec3bd52ceef234a6501be3ef3ec41d886e6c22d25",
+          "revision": "4bd6c64073d94cc97f0d80c7be7e2cb6fa554b78"
+        },
+        {
+          "path": "artifacts/WARM-01/ci-unit-follow-up.md",
+          "sha256": "ec1c7575dd61157b7c5f33b84021cb9f3747bf6dcb42fae12a15033b453760e3",
+          "revision": "4bd6c64073d94cc97f0d80c7be7e2cb6fa554b78"
+        }
+      ]
+    }
+  ],
+  "candidate": {
+    "config": {
+      "path": "content/local-assembled-candidate.json",
+      "sha256": "2590e3d1ba65cb454bc43729a11cafcb822e74b1f1939368938cae9a2d40cbcc",
+      "revision": "4bd6c64073d94cc97f0d80c7be7e2cb6fa554b78"
+    },
+    "manifest": {
+      "path": "artifacts/PACK-04/candidate-manifest.json",
+      "sha256": "dd59ba3d23dccacf970c1ea29c8485e7d44d5ec6327a4620302b0de970339aff",
+      "revision": "4bd6c64073d94cc97f0d80c7be7e2cb6fa554b78"
+    },
+    "canonicalChecksum": "2ee1db3dbc13fec38894d739bc4d6cf3756f66917e375e727bfebc5069ded34c",
+    "pack": {
+      "path": "artifacts/PACK-04/candidate/pack.json",
+      "sha256": "2198ea5ded29040efb809015e73b541fea950df1a621964fec32f3cd08cb0a4e",
+      "revision": "4bd6c64073d94cc97f0d80c7be7e2cb6fa554b78"
+    },
+    "formattedProjection": {
+      "path": "artifacts/PACK-04/candidate/learnerProjection.json",
+      "sha256": "63efe132f57762407a10cb7237276fae4365376522519f71476c3909131ed9ae",
+      "revision": "4bd6c64073d94cc97f0d80c7be7e2cb6fa554b78"
+    },
+    "formattedEvaluator": {
+      "path": "artifacts/PACK-04/candidate/evaluationManifest.json",
+      "sha256": "b057ca59b2b008fe6dbecdf5584239d094696331d8fec4a9708498a75f038d84",
+      "revision": "4bd6c64073d94cc97f0d80c7be7e2cb6fa554b78"
+    },
+    "runtimeAssets": [
+      {
+        "name": "projection",
+        "sha256": "97c9d0cbc4d8539f2cdaae4107d97a96ca69cdaaaa873a63ebef557e12d63d11"
+      },
+      {
+        "name": "evaluator",
+        "sha256": "14ff3f78b88dc652661aa733c94a9698cf44a0d9ef624dc067535528797dff0f"
+      }
+    ],
+    "buildFiles": {
+      "path": "artifacts/REL-05/build-files.json",
+      "sha256": "0157b709eedfd0041f67efbada54e2cd9751553b0b08a2eecef90ed4cbae8aff"
+    }
+  },
+  "scopeAlignment": {
+    "status": "mapped-for-internal-review",
+    "interactiveTemplates": 4,
+    "plannedGameplayRange": [
+      6,
+      8
+    ],
+    "categories": [
+      {
+        "blueprintLabel": "situational choice",
+        "lessons": 8,
+        "templates": [
+          "situation-register.v1"
+        ],
+        "objective": "Choose an expression appropriate to the situation."
+      },
+      {
+        "blueprintLabel": "meaning choice",
+        "lessons": 7,
+        "templates": [
+          "situation-register.v1"
+        ],
+        "objective": "Associate a meaning with its Malay expression."
+      },
+      {
+        "blueprintLabel": "sequence",
+        "lessons": 8,
+        "templates": [
+          "sentence-ordering.v1"
+        ],
+        "objective": "Reconstruct sentence order."
+      },
+      {
+        "blueprintLabel": "matching",
+        "lessons": 9,
+        "templates": [
+          "context-expression-matching.v1"
+        ],
+        "objective": "Match situations and expressions."
+      },
+      {
+        "blueprintLabel": "root and affix",
+        "lessons": 7,
+        "templates": [
+          "word-form-meaning.v1"
+        ],
+        "objective": "Compare word roots and affixes with their meanings."
+      },
+      {
+        "blueprintLabel": "reduplication",
+        "lessons": 8,
+        "templates": [
+          "word-form-meaning.v1"
+        ],
+        "objective": "Recognize reduplicated forms and meanings."
+      },
+      {
+        "blueprintLabel": "mixed challenge",
+        "lessons": 13,
+        "templates": [
+          "sentence-ordering.v1",
+          "context-expression-matching.v1"
+        ],
+        "objective": "Reuse targets in mixed contexts."
+      }
+    ],
+    "extensions": [
+      "root-affix",
+      "reduplication",
+      "synthesis"
+    ],
+    "independentPerLessonWarmup": true,
+    "independentPerLessonActiveUse": true,
+    "activeUseAvailableIn": [
+      "optional lesson writing",
+      "delayed transfer review",
+      "topic practice"
+    ],
+    "evidence": [
+      {
+        "path": "docs/planning/public-launch.md",
+        "sha256": "ea5784157cc1cb63d00a16cc18441702b534fcf650914f879ce7376461857144"
+      },
+      {
+        "path": "docs/planning/launch-readiness.md",
+        "sha256": "abe82e39500e20d89e415a47cf50f11b65cb23b8773ecc01e38b54a25f7e751d"
+      },
+      {
+        "path": "scripts/word-challenge-descriptors.mjs",
+        "sha256": "e554f953b61c2655f73c698df24d9584829e2f0b493ba1f5467b5645551440f8",
+        "revision": "4bd6c64073d94cc97f0d80c7be7e2cb6fa554b78"
+      },
+      {
+        "path": "src/components/JourneyEditionPlayer.tsx",
+        "sha256": "f041ee429c8f9cd4d169680d61016ce672dee9b387b465d740f3c4b3b0b9bec4",
+        "revision": "4bd6c64073d94cc97f0d80c7be7e2cb6fa554b78"
+      },
+      {
+        "path": "src/components/LessonWarmup.tsx",
+        "sha256": "101a93d462c1280bfabea74bbc67e4d33940b4dacade1e36b36064d30b7911ed",
+        "revision": "4bd6c64073d94cc97f0d80c7be7e2cb6fa554b78"
+      },
+      {
+        "path": "src/components/LessonProductivePractice.tsx",
+        "sha256": "2d5406a63cfe4bf627bb355b75ce0d9cc60b3716f9d734f2bcb905f00033a843",
+        "revision": "4bd6c64073d94cc97f0d80c7be7e2cb6fa554b78"
+      },
+      {
+        "path": "docs/curriculum/blueprint.md",
+        "sha256": "aea7df8887d3f89d93597f54d064280206d6cc489701929603f3ba43f1a429e8",
+        "revision": "4bd6c64073d94cc97f0d80c7be7e2cb6fa554b78"
+      },
+      {
+        "path": "tools/content-operations/curriculum-template-plan.mjs",
+        "sha256": "b66b98a66826974a884c5bf376b30effdab5be3976083d4235fc09587ddc5e79",
+        "revision": "4bd6c64073d94cc97f0d80c7be7e2cb6fa554b78"
+      },
+      {
+        "path": "artifacts/PACK-04/candidate/wordChallenges.json",
+        "sha256": "d34d9a2094e3ce897a28da8acd58161c08c7622c57c9c2e7943601721db522cd",
+        "revision": "4bd6c64073d94cc97f0d80c7be7e2cb6fa554b78"
+      }
+    ]
+  },
+  "gates": [
+    {
+      "id": "language",
+      "status": "pending",
+      "requirement": "Qualified Malay editorial approval for the exact candidate, including register and cultural context.",
+      "evidence": [
+        {
+          "path": "artifacts/EXT-01/README.md",
+          "sha256": "473cd515ff62fbb65ddc154749cfd5f932660e8149d9095f0ef2fd848f6d46d1",
+          "revision": "4bd6c64073d94cc97f0d80c7be7e2cb6fa554b78"
+        }
+      ]
+    },
+    {
+      "id": "rights",
+      "status": "pending",
+      "requirement": "Public-use clearance for all content and media. Internal source-scoped rights do not establish public clearance.",
+      "evidence": [
+        {
+          "path": "artifacts/PACK-04/independent-semantic-review.md",
+          "sha256": "d23b56a0a045706b765a0a415d0abced08624aa2772ad2d4a28de94b903a79c8",
+          "revision": "4bd6c64073d94cc97f0d80c7be7e2cb6fa554b78"
+        }
+      ]
+    },
+    {
+      "id": "discovery",
+      "status": "pending",
+      "requirement": "W1 8–10 target learners, needs and habits.",
+      "evidence": [
+        {
+          "path": "docs/planning/00-mvp-charter.md",
+          "sha256": "457ac29a38a286cfda8851c121180a31a20f1bb833dbb654dc58b7cd68955b98"
+        }
+      ]
+    },
+    {
+      "id": "concept",
+      "status": "pending",
+      "requirement": "W2 5–8 target learners compare three concepts.",
+      "evidence": [
+        {
+          "path": "docs/planning/00-mvp-charter.md",
+          "sha256": "457ac29a38a286cfda8851c121180a31a20f1bb833dbb654dc58b7cd68955b98"
+        }
+      ]
+    },
+    {
+      "id": "formative",
+      "status": "pending",
+      "requirement": "W8 8–10 target learners, including assistive technology perspectives when recruitable.",
+      "evidence": [
+        {
+          "path": "artifacts/VIS-01/review.md",
+          "sha256": "47f0a407a8f0e33b94d2447873ccba0f9663023a772d4786863a5697fd6bca6d",
+          "revision": "4bd6c64073d94cc97f0d80c7be7e2cb6fa554b78"
+        }
+      ]
+    },
+    {
+      "id": "beta",
+      "status": "pending",
+      "requirement": "W10–11 20–30 real learners over 14 days, with consent and privacy preparation. D30 only if observation permits.",
+      "evidence": [
+        {
+          "path": "artifacts/PILOT-PREP-01/review.md",
+          "sha256": "f37a2ec4b0ee69283b480dbfb96ae9545a55f6c71de9159790a934d6d6da3767",
+          "revision": "4bd6c64073d94cc97f0d80c7be7e2cb6fa554b78"
+        }
+      ]
+    },
+    {
+      "id": "accessibility",
+      "status": "pending",
+      "requirement": "Real assistive technology and screen reader validation. Automated keyboard and browser evidence is local only.",
+      "evidence": [
+        {
+          "path": "artifacts/PACK-06/independent-review.md",
+          "sha256": "fd8912627be9a0014bff9ca1be5b0b2ab5b730d184221c06b12983b3f17ae364",
+          "revision": "4bd6c64073d94cc97f0d80c7be7e2cb6fa554b78"
+        }
+      ]
+    },
+    {
+      "id": "privacy",
+      "status": "pending",
+      "requirement": "Independent consent, withdrawal/deletion, retention, support and minimization review.",
+      "evidence": [
+        {
+          "path": "artifacts/TEST-01/README.md",
+          "sha256": "46e96d5e7d091e081b74d46aa9aec7dbae4d9a7e97c13c11c5409671a6988551",
+          "revision": "4bd6c64073d94cc97f0d80c7be7e2cb6fa554b78"
+        }
+      ]
+    },
+    {
+      "id": "hosting",
+      "status": "pending",
+      "requirement": "Separately authorized hosted routing, caching, offline recovery and rollback verification. No deployment authorized.",
+      "evidence": [
+        {
+          "path": "artifacts/HOST-01/README.md",
+          "sha256": "3f02ec8445df02197f08540c9b54d1ddeb05a1e006c08d5f47aefa54b2f73ab4",
+          "revision": "4bd6c64073d94cc97f0d80c7be7e2cb6fa554b78"
+        },
+        {
+          "path": "artifacts/HOST-01/verification.json",
+          "sha256": "f5637544f70210399463efdfd2d2b09b81afe0b2f9fe47a1a3630f5513ea455e",
+          "revision": "4bd6c64073d94cc97f0d80c7be7e2cb6fa554b78"
+        }
+      ]
+    },
+    {
+      "id": "launch",
+      "status": "blocked",
+      "requirement": "Explicit launch decision after all public gates pass.",
+      "evidence": [
+        {
+          "path": "docs/planning/launch-readiness.md",
+          "sha256": "abe82e39500e20d89e415a47cf50f11b65cb23b8773ecc01e38b54a25f7e751d"
+        }
+      ]
+    }
+  ],
+  "metrics": {
+    "status": "unavailable",
+    "coreTaskSuccessThreshold": 0.8,
+    "firstLessonActivationThreshold": 0.7,
+    "day2To7ReturnThreshold": 0.25,
+    "delayedTransferThreshold": 0.7,
+    "delayedTransferStageLocalDays": 3,
+    "participantData": false
+  },
+  "limitations": [
+    "Automated checks do not establish Malay fluency, rights or learner outcomes.",
+    "The repository is public. Internal-use source rights do not authorize public distribution.",
+    "Build tree uses a fixed BUILD_ID and local toolchain. Hosted output and real learner studies are unverified."
+  ]
+}

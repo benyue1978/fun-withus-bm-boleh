@@ -6,8 +6,9 @@
 
 ## 当前发布状态
 
-REL-04 已接受候选用于**本地内部草稿评估**；REL-03 的 public beta 决定为 **NOT READY / BLOCKED**。GitHub 仓库和候选文件目前为公开可访问，原始内容的公开使用权尚未确立。合格马来语编辑、真实学习者研究/指标、真实辅助技术核验、托管交付核验及明确发布授权均缺失。不得将内部评审或校验和解释为这些批准。四个继承发现 `PACK02-R1` (S3)、`QA03-R1` (S3)、`QA03-R2` (S4)、`HOST01-R1` (S3) 仍为 deferred-open；没有部署、公开发布或内容分发授权。此索引和日志更新对应 [DOC-01 Issue #163](https://github.com/benyue1978/fun-withus-bm-boleh/issues/163)。
+当前 60 课候选已完成 [PACK-04 内容交接](../artifacts/PACK-04/README.md)和 [PACK-06 本地运行验证](../artifacts/PACK-06/README.md)，仅用于本地内部评估。公开 beta 为 **NOT READY / BLOCKED**。REL-03/04 对旧 30 课候选的结论保留为历史记录。GitHub 仓库和候选文件目前为公开可访问，原始内容的公开使用权尚未确立。合格马来语编辑、真实学习者研究/指标、真实辅助技术核验、托管交付核验及明确发布授权均缺失。不得将内部评审或校验和解释为这些批准。四个继承发现 `PACK02-R1` (S3)、`QA03-R1` (S3)、`QA03-R2` (S4)、`HOST01-R1` (S3) 仍为 deferred-open；没有部署、公开发布或内容分发授权。此索引和日志更新对应 [DOC-01 Issue #163](https://github.com/benyue1978/fun-withus-bm-boleh/issues/163)。
 
+- [60 课首发范围与发布门槛](planning/launch-readiness.md) · [REL-05 发布准备台账](../artifacts/REL-05/README.md)
 - [REL-01 内部候选及构建验证](../artifacts/REL-01/README.md) · [REL-02 独立发布评审](../artifacts/REL-02/README.md)
 - [REL-03 public-beta 资格台账](../artifacts/REL-03/README.md) · [REL-04 内部最终接受](../artifacts/REL-04/README.md)
 - [DOC-01 文档链接校验与证据](../artifacts/DOC-01/README.md)
@@ -23,7 +24,7 @@ REL-04 已接受候选用于**本地内部草稿评估**；REL-03 的 public bet
 2. [学习者与产品简报](research/learner-brief.md)：DISC-01 的证据、假设、未知、首个产品任务与边界；明确没有直接学习者/市场证据。
    - [学习者访谈指南](research/learner-interview-guide.md)与[隐私/数据最小化说明](research/learner-research-privacy.md)：DISC-02 研究准备材料，不表示已招募或访谈。
    - [产品决策与成功假设](research/product-decisions.md)：DISC-04 将产品范围、假设、未知和待验证阈值分开记录，不是学习者研究结果。
-3. [MVP 产品章程](planning/00-mvp-charter.md)：30 天首发范围、明确假设、时序、外部验证门槛和完成定义。
+3. [MVP 产品章程](planning/00-mvp-charter.md)：当前 60 课范围、假设和外部验证门槛，保留被取代的 30 课历史计划。
 4. [Unedo 产品拆解与马来语迁移研究](research/unedo-product-teardown.md)：公开资料、素材来源/许可风险、产品机制与内容规模的研究底稿。
 5. [可移植架构](planning/01-portable-architecture.md)：稳定 ID、JSON 内容包、时间/复习、存储接口、离线、导入导出与迁移方案。
    - [ARC-00 可移植 JSON 设计样例](../content/packs/arc-00-portable-sample.v0.json) 与 [边界图评审包](../artifacts/ARC-00/README.md)：区分只读 learner pack、内部 release manifest 与独立的本地 progress export。

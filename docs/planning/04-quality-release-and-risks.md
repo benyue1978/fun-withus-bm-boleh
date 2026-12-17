@@ -1,5 +1,7 @@
 # Quality, Release Gates, and Risks
 
+> The original 30-edition quantities and calendar examples below are historical. The current 60-lesson candidate and release gates are indexed in [launch readiness](launch-readiness.md).
+
 ## 1. Quality model
 
 Quality is evidenced across five separate dimensions: **static content and relationships**, **dynamic time**, **learner journey**, **production handoff**, and **portability/access**. Language correctness, rights, privacy and accessibility are cross-cutting gates. A PWA that renders correctly is not ready if an answer is ambiguous, a Spark points at the wrong target, a missed day strands the learner, or a local save disappears.
