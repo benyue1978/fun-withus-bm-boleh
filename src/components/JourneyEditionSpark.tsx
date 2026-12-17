@@ -7,8 +7,8 @@ import { afterConfirmedResearchTransition, researchFact } from "../learner/resea
 import { SparkReading } from "./SparkReading";
 
 type Projection = { editions: { id: string; puzzleInstanceId: string; sparkId: string }[];
-  puzzles: { id: string; steps: { targetId: string }[] }[];
-  sparks: { id: string; highlightRefIds: string[] }[]; highlightRefs: { id: string; targetId: string; sparkId: string }[] };
+  puzzles: { id: string; editionId: string; steps: { targetId: string }[] }[];
+  sparks: { id: string; editionId: string; highlightRefIds: string[] }[]; highlightRefs: { id: string; targetId: string; sparkId: string }[] };
 
 /** Connect the selected edition's linked story to the verified opening store. */
 export function JourneyEditionSpark({ editionId, targetId, loadBundle, onExit, onPendingChange }: {
@@ -23,10 +23,10 @@ export function JourneyEditionSpark({ editionId, targetId, loadBundle, onExit, o
     void loadBundle().then(({ projection }) => {
       const p = projection as Projection;
       const edition = p.editions.find(e => e.id === editionId);
-      const puzzle = p.puzzles.find(x => x.id === edition?.puzzleInstanceId);
-      const spark = p.sparks.find(x => x.id === edition?.sparkId);
-    const ref = p.highlightRefs.find(r => (!targetId || r.targetId === targetId) && r.sparkId === spark?.id && spark?.highlightRefIds.includes(r.id)
-        && puzzle?.steps.some(s => s.targetId === r.targetId));
+      const puzzles = p.puzzles.filter(x => x.id === edition?.puzzleInstanceId && x.editionId === editionId);
+      const spark = p.sparks.find(x => x.id === edition?.sparkId && x.editionId === editionId);
+      const ref = p.highlightRefs.find(r => (!targetId || r.targetId === targetId) && r.sparkId === spark?.id && spark?.highlightRefIds.includes(r.id)
+        && puzzles.length === 1);
       if (!ref) throw new Error("Missing story");
       if (!cancelled) setData({ projection, targetId: ref.targetId });
     }).catch(() => { if (!cancelled) setFailed(true); });

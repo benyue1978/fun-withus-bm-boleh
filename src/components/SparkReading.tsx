@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import type { LocalAction, ProgressRepository, SavedTarget, WriteOutcome } from "../domain/progress";
 import { EditionOpenPending, type EditionOpen } from "../domain/edition-progress";
 import "./SparkReading.css";
@@ -26,7 +26,7 @@ const record = (v: unknown): v is Record<string, unknown> => typeof v === "objec
 const text = (v: unknown): v is string => typeof v === "string" && v.trim().length > 0;
 type SparkView = { title: string; body: string[]; start: number; end: number; gloss: string; versionId: string; packChecksum: string; sparkId: string; highlightId: string; locale: string };
 
-async function sparkView(projection: unknown, editionId: string, targetId: string): Promise<SparkView | null> {
+async function sparkView(projection: unknown, editionId: string, targetId: string, highlightId?: string): Promise<SparkView | null> {
   if (!record(projection) || !record(projection.contentVersionRef) || !text(projection.contentVersionRef.id)
     || typeof projection.contentVersionRef.checksum !== "string" || !/^[a-f0-9]{64}$/.test(projection.contentVersionRef.checksum)
     || !Array.isArray(projection.editions) || !Array.isArray(projection.sparks)
@@ -34,8 +34,7 @@ async function sparkView(projection: unknown, editionId: string, targetId: strin
   const editions = projection.editions.filter(e => record(e) && e.id === editionId);
   if (editions.length !== 1 || !record(editions[0])) return null;
   const puzzles = projection.puzzles.filter(p => record(p) && p.id === editions[0].puzzleInstanceId && p.editionId === editionId);
-  if (puzzles.length !== 1 || !record(puzzles[0]) || !Array.isArray(puzzles[0].steps)
-    || !puzzles[0].steps.some(step => record(step) && step.targetId === targetId)) return null;
+  if (puzzles.length !== 1 || !record(puzzles[0]) || !Array.isArray(puzzles[0].steps)) return null;
   const sparks = projection.sparks.filter(s => record(s) && s.id === editions[0].sparkId && s.editionId === editionId);
   const targets = projection.targets.filter(t => record(t) && t.id === targetId);
   if (sparks.length !== 1 || targets.length !== 1 || !record(sparks[0]) || !record(targets[0])) return null;
@@ -44,8 +43,8 @@ async function sparkView(projection: unknown, editionId: string, targetId: strin
     || !Array.isArray(target.glosses)) return null;
   const highlightRefIds = spark.highlightRefIds;
   const refs = projection.highlightRefs.filter(r => record(r) && r.sparkId === spark.id
-    && r.targetId === targetId && highlightRefIds.includes(r.id));
-  if (refs.length !== 1 || !record(refs[0])) return null;
+    && r.targetId === targetId && (!highlightId || r.id === highlightId) && highlightRefIds.includes(r.id));
+  if ((highlightId ? refs.length !== 1 : refs.length === 0) || !record(refs[0])) return null;
   const ref = refs[0];
   if (!text(ref.id) || !text(ref.locale) || !text(ref.bodyChecksum) || !Number.isSafeInteger(ref.startOffset)
     || !Number.isSafeInteger(ref.endOffset) || spark.body.normalize("NFC") !== spark.body) return null;
@@ -67,10 +66,55 @@ async function sparkView(projection: unknown, editionId: string, targetId: strin
 export function SparkReading(props: SparkReadingProps) {
   const version = record(props.projection) && record(props.projection.contentVersionRef) ? props.projection.contentVersionRef.id : null;
   const checksum = record(props.projection) && record(props.projection.contentVersionRef) ? props.projection.contentVersionRef.checksum : null;
-  return <SparkSession key={JSON.stringify([props.profileId, version, checksum, props.editionId, props.targetId])} {...props} />;
+  return <StoryExplorer key={JSON.stringify([props.profileId, version, checksum, props.editionId, props.targetId])} {...props} />;
 }
 
-function SparkSession({ projection, editionId, targetId, profileId, repository, createId, nowUtc, onPendingChange, onOpened, onSaved, onFinish, onExit }: SparkReadingProps) {
+type StoryMark = { targetId: string; view: SparkView };
+
+function StoryExplorer(props: SparkReadingProps) {
+  const { projection, editionId, targetId, onPendingChange } = props;
+  const [marks, setMarks] = useState<StoryMark[] | null | undefined>(undefined);
+  const [selected, setSelected] = useState(targetId);
+  const [selectedRef, setSelectedRef] = useState<string | undefined>(undefined);
+  const [locked, setLocked] = useState(false);
+  const explored = useRef(false);
+  const select = (id: string, ref: string) => { explored.current = true; setSelected(id); setSelectedRef(ref); };
+  const switching = useCallback((pending: boolean) => {
+    setLocked(pending);
+    onPendingChange?.(pending);
+  }, [onPendingChange]);
+  useEffect(() => {
+    let cancelled = false;
+    const load = async () => {
+      if (!record(projection) || !Array.isArray(projection.highlightRefs)) throw new Error("Missing highlights");
+      const first = await sparkView(projection, editionId, targetId);
+      if (!first) throw new Error("Invalid initial highlight");
+      if (!Array.isArray(projection.sparks)) throw new Error("Missing story");
+      const spark = projection.sparks.find(s => record(s) && s.id === first.sparkId);
+      if (!record(spark) || !Array.isArray(spark.highlightRefIds)) throw new Error("Missing references");
+      const declared = spark.highlightRefIds;
+      const refs = projection.highlightRefs.filter(r => record(r) && r.sparkId === first.sparkId
+        && declared.includes(r.id) && text(r.targetId));
+      const resolved = await Promise.all(refs.map(async ref => ({ targetId: ref.targetId as string, view: await sparkView(projection, editionId, ref.targetId as string, ref.id as string) })));
+      if (resolved.some(mark => !mark.view)) throw new Error("Invalid story highlight");
+      const ordered = resolved as StoryMark[];
+      ordered.sort((a, b) => a.view.start - b.view.start);
+      if (ordered.some((mark, index) => index > 0 && ordered[index - 1].view.end > mark.view.start)) throw new Error("Overlapping highlights");
+      if (!cancelled) setMarks(ordered);
+    };
+    void load().catch(() => { if (!cancelled) setMarks(null); });
+    return () => { cancelled = true; };
+  }, [projection, editionId, targetId]);
+  if (marks === undefined) return <p role="status">Loading Spark…</p>;
+  if (!marks) return <section className="spark-reading"><h1 tabIndex={-1}>Spark unavailable</h1>
+    <p role="alert">The linked story could not be verified.</p><button onClick={props.onExit}>Back to today</button></section>;
+  return <SparkSession key={JSON.stringify([selected, selectedRef])} selectedRef={selectedRef} {...props} targetId={selected} onPendingChange={switching}
+    marks={marks} locked={locked} onSelect={select} explored={explored.current} />;
+}
+
+function SparkSession({ projection, editionId, targetId, profileId, repository, createId, nowUtc, onPendingChange, onOpened, onSaved, onFinish, onExit, marks, locked, onSelect, explored, selectedRef }: SparkReadingProps & {
+  marks: StoryMark[]; locked: boolean; explored: boolean; selectedRef?: string; onSelect: (id: string, ref: string) => void;
+}) {
   const [view, setView] = useState<SparkView | null | undefined>(undefined);
   const [saved, setSaved] = useState<SavedTarget | null>(null);
   const [otherSaved, setOtherSaved] = useState(false);
@@ -78,19 +122,22 @@ function SparkSession({ projection, editionId, targetId, profileId, repository, 
   const [ready, setReady] = useState(false);
   const [error, setError] = useState("");
   const [busy, setBusy] = useState(false);
-  const [gloss, setGloss] = useState(false);
+  const [gloss, setGloss] = useState(explored);
+  const [wordListOpen, setWordListOpen] = useState(false);
   const [openStatus, setOpenStatus] = useState<"idle" | "pending" | "saved" | "failed">("idle");
   const [openAttempt, setOpenAttempt] = useState(0);
   const [openWarning, setOpenWarning] = useState("");
   const inFlight = useRef(false);
   const mounted = useRef(true);
   const heading = useRef<HTMLHeadingElement>(null);
+  const activeHighlight = useRef<HTMLButtonElement>(null);
+  const focused = useRef(false);
   useEffect(() => {
     mounted.current = true;
     let cancelled = false;
     const load = async () => {
       try {
-        const resolved = await sparkView(projection, editionId, targetId);
+        const resolved = await sparkView(projection, editionId, targetId, selectedRef);
         if (cancelled) return;
         setView(resolved);
         if (!resolved) return;
@@ -117,8 +164,13 @@ function SparkSession({ projection, editionId, targetId, profileId, repository, 
     };
     void load();
     return () => { cancelled = true; mounted.current = false; };
-  }, [projection, editionId, targetId, profileId, repository]);
-  useEffect(() => { if (view) heading.current?.focus(); }, [view]);
+  }, [projection, editionId, targetId, selectedRef, profileId, repository]);
+  useEffect(() => {
+    if (!view || focused.current || (explored && locked)) return;
+    if (explored) activeHighlight.current?.focus();
+    else heading.current?.focus();
+    focused.current = true;
+  }, [view, explored, locked]);
   useEffect(() => {
     if (!view || !onOpened) return;
     let cancelled = false;
@@ -188,6 +240,10 @@ function SparkSession({ projection, editionId, targetId, profileId, repository, 
       kind: saved ? "unsave-target" : "save-target", savedTarget: item };
     void perform(action, false);
   };
+  const selectMark = (mark: StoryMark) => {
+    if (mark.view.highlightId === view?.highlightId) setGloss(!gloss);
+    else { setGloss(true); onSelect(mark.targetId, mark.view.highlightId); }
+  };
   if (view === undefined) return <p role="status">Loading Spark…</p>;
   if (!view) return <section className="spark-reading"><h1 tabIndex={-1}>Spark unavailable</h1>
     <p role="alert">The linked story could not be verified.</p><button onClick={onExit}>Back to today</button></section>;
@@ -195,9 +251,20 @@ function SparkSession({ projection, editionId, targetId, profileId, repository, 
     <p className="spark-reading__eyebrow">Spark · Reading</p>
     <h1 ref={heading} tabIndex={-1}>{view.title}</h1>
     <article className="spark-reading__story">
-      <p lang={view.locale}>{view.body.slice(0, view.start).join("")}<button type="button" className="spark-reading__highlight"
-        aria-expanded={gloss} aria-controls="spark-gloss" lang={view.locale}
-        onClick={() => setGloss(!gloss)}>{view.body.slice(view.start, view.end).join("")}</button>{view.body.slice(view.end).join("")}</p>
+      <p>{marks.map((mark, index) => <span key={mark.view.highlightId}>
+        {view.body.slice(index === 0 ? 0 : marks[index - 1].view.end, mark.view.start).join("")}
+        <button ref={mark.view.highlightId === view.highlightId ? activeHighlight : undefined} type="button" className="spark-reading__highlight" lang={mark.view.locale}
+          aria-expanded={mark.view.highlightId === view.highlightId && gloss} aria-controls="spark-gloss"
+          disabled={locked || busy || !!pending}
+          onClick={() => selectMark(mark)}>
+          {view.body.slice(mark.view.start, mark.view.end).join("")}</button>
+      </span>)}{view.body.slice(marks[marks.length - 1].view.end).join("")}</p>
+      <details className="spark-reading__words" onToggle={event => setWordListOpen(event.currentTarget.open)}>
+        <summary>Highlighted word list</summary>
+        <div hidden={!wordListOpen}>{marks.map(mark => <button key={mark.view.highlightId} type="button" disabled={locked || busy || !!pending}
+          aria-expanded={mark.view.highlightId === view.highlightId && gloss} aria-controls="spark-gloss"
+          onClick={() => selectMark(mark)}>{mark.view.body.slice(mark.view.start, mark.view.end).join("")}</button>)}</div>
+      </details>
       <div id="spark-gloss" hidden={!gloss}><p><strong>In this story</strong></p><p>{view.gloss}</p></div>
     </article>
     <div className="spark-reading__actions">
@@ -210,7 +277,7 @@ function SparkSession({ projection, editionId, targetId, profileId, repository, 
         ? pending.outcome?.kind === "journaled-pending" ? "Change pending in the local journal. Retry to confirm."
           : pending.outcome?.kind === "memory-only-pending" ? "Change is only in this session. Reloading or closing may lose it."
             : "Change not confirmed."
-        : otherSaved ? "A saved record belongs to another version. Manage it in Pocket."
+        : otherSaved ? "A saved record belongs to another context or version. Manage it in Pocket."
           : saved ? "Saved to Pocket." : ready ? "Not saved to Pocket." : ""}</p>
       {error && <p role="alert">{error}</p>}
       <button type="button" disabled={busy || !!pending || (!!onOpened && openStatus !== "saved")} onClick={onFinish}>Finish edition</button>
