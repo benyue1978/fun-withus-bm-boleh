@@ -1,0 +1,34 @@
+{
+  "scopeId": "CONTENT-02E",
+  "batchSha256": "09afe153732a025d4a781f405b2f0977fe6eb4edaf101c837fd9d8a562ef7c78",
+  "reviewerId": "/root/handoff_reviewer",
+  "reviewerRunId": null,
+  "reviewerTraceSha256": "f53ce283e6edf309a14d2be4eb8ba3f1dd18084b050c1240f9c08f88e3873277",
+  "disposition": "accepted",
+  "verdict": "pass",
+  "lenses": [
+    "language-source-evidence",
+    "static-graph-answer-integrity",
+    "temporal-release-review-state",
+    "learner-journey-transfer-recovery",
+    "process-portable-handoff"
+  ],
+  "findings": [
+    {
+      "id": "E01",
+      "severity": "S2",
+      "disposition": "verified"
+    },
+    {
+      "id": "E02",
+      "severity": "S2",
+      "disposition": "verified"
+    },
+    {
+      "id": "E03",
+      "severity": "S2",
+      "disposition": "verified"
+    }
+  ],
+  "evidenceReference": "artifacts/CONTENT-02E/recheck-6d78c8a.json"
+}

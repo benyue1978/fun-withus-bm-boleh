@@ -1,0 +1,373 @@
+[
+  {
+    "title": "Hari pertama di pejabat",
+    "rows": [
+      [
+        "pejabat",
+        "office",
+        "Identify your workplace in an introduction.",
+        "Tell a volunteer where to meet."
+      ],
+      [
+        "rakan kerja",
+        "colleague",
+        "Introduce a colleague to a visitor.",
+        "Tell a volunteer who is helping."
+      ],
+      [
+        "tugasan",
+        "task",
+        "Describe your first work task.",
+        "Ask a volunteer about their task."
+      ],
+      [
+        "mesyuarat",
+        "meeting",
+        "Mention a team meeting.",
+        "Tell a volunteer when the meeting ends."
+      ],
+      [
+        "e-mel",
+        "email",
+        "Explain how you send a work message.",
+        "Ask a volunteer to check a message."
+      ],
+      [
+        "tarikh akhir",
+        "deadline",
+        "Ask when the work is due.",
+        "Tell a volunteer about a deadline."
+      ],
+      [
+        "membantu",
+        "help",
+        "Offer help with office work.",
+        "Describe how you help on a shift."
+      ],
+      [
+        "selesai",
+        "finished",
+        "Say a work task is done.",
+        "Tell a volunteer the meeting is over."
+      ]
+    ]
+  },
+  {
+    "title": "Belajar di perpustakaan",
+    "rows": [
+      [
+        "pelajaran",
+        "lesson",
+        "Name a lesson in class.",
+        "Ask about tomorrow's lesson."
+      ],
+      [
+        "kerja rumah",
+        "homework",
+        "Discuss homework after class.",
+        "Tell a library partner why you came."
+      ],
+      [
+        "peperiksaan",
+        "exam",
+        "Ask when the exam takes place.",
+        "Tell a friend you are studying for an exam."
+      ],
+      [
+        "soalan",
+        "question",
+        "Ask about a question in class.",
+        "Tell a friend which item is difficult."
+      ],
+      [
+        "jawapan",
+        "answer",
+        "Ask for an answer after discussion.",
+        "Tell a partner to check an answer."
+      ],
+      [
+        "membaca",
+        "read",
+        "Describe an activity in class.",
+        "Tell a friend what you do in the library."
+      ],
+      [
+        "menulis",
+        "write",
+        "Describe a class activity.",
+        "Ask a partner to write a summary."
+      ],
+      [
+        "buat latihan",
+        "practice",
+        "Describe preparation for class.",
+        "Tell a friend where you practice."
+      ]
+    ]
+  },
+  {
+    "title": "Jadual sukarelawan",
+    "rows": [
+      [
+        "kerja syif",
+        "shift work",
+        "Identify a shift on the rota.",
+        "Ask about a library work shift."
+      ],
+      [
+        "rehat",
+        "break",
+        "Say when a break begins.",
+        "Arrange a library break."
+      ],
+      [
+        "sesi",
+        "session",
+        "Name the next team session.",
+        "Describe a study session."
+      ],
+      [
+        "kerja syif pagi",
+        "morning shift work",
+        "Identify the morning shift.",
+        "Tell a partner about a morning shift."
+      ],
+      [
+        "kerja syif petang",
+        "afternoon shift work",
+        "Identify the afternoon shift.",
+        "Ask who covers the afternoon."
+      ],
+      [
+        "sekali seminggu",
+        "once a week",
+        "Describe a weekly rota change.",
+        "Tell a partner how often you meet."
+      ],
+      [
+        "tempoh",
+        "duration",
+        "Ask how long a shift lasts.",
+        "Describe the length of a study session."
+      ],
+      [
+        "pada masa yang sama",
+        "at the same time",
+        "Explain an overlapping schedule.",
+        "Tell a partner when classes overlap."
+      ]
+    ]
+  },
+  {
+    "title": "Rancangan bengkel",
+    "rows": [
+      [
+        "rancangan",
+        "plan",
+        "Describe the work plan.",
+        "Ask about a weekend study plan."
+      ],
+      [
+        "akan",
+        "will",
+        "State a future work action.",
+        "Tell a friend what you will read."
+      ],
+      [
+        "berniat",
+        "intend",
+        "State your intention at work.",
+        "Describe your study intention."
+      ],
+      [
+        "nanti",
+        "later",
+        "Say when you will call later.",
+        "Tell a friend to discuss it later."
+      ],
+      [
+        "segera",
+        "soon or promptly",
+        "Ask for a prompt work response.",
+        "Tell a friend to prepare promptly."
+      ],
+      [
+        "bulan depan",
+        "next month",
+        "Name a future work period.",
+        "Tell a friend when a class begins."
+      ],
+      [
+        "siap sedia",
+        "ready",
+        "Say you are ready for a meeting.",
+        "Ask a friend to get ready to study."
+      ],
+      [
+        "berharap",
+        "hope",
+        "Express a hope about the project.",
+        "Tell a friend about your study hopes."
+      ]
+    ]
+  },
+  {
+    "title": "Sebab dan keputusan",
+    "rows": [
+      [
+        "kerana",
+        "because",
+        "Explain why a task is late.",
+        "Explain an absence from class."
+      ],
+      [
+        "oleh itu",
+        "therefore",
+        "Give a consequence in a team discussion.",
+        "Explain a study decision."
+      ],
+      [
+        "sebab",
+        "reason",
+        "Ask for a reason at work.",
+        "Explain a reason to a classmate."
+      ],
+      [
+        "supaya",
+        "so that",
+        "Explain the purpose of a reminder.",
+        "Explain why you write notes."
+      ],
+      [
+        "penting",
+        "important",
+        "Describe an important work detail.",
+        "Tell a classmate what matters."
+      ],
+      [
+        "perlu",
+        "need",
+        "Explain a required work action.",
+        "Tell a classmate what to do."
+      ],
+      [
+        "mungkin",
+        "possible or perhaps",
+        "Suggest a possible delay.",
+        "Offer a possible study time."
+      ],
+      [
+        "sukar",
+        "difficult",
+        "Describe a difficult task.",
+        "Tell a classmate a question is difficult."
+      ]
+    ]
+  },
+  {
+    "title": "Meja pendaftaran",
+    "rows": [
+      [
+        "memberi tugas",
+        "assign a task",
+        "Assign a task in a meeting.",
+        "Tell a workshop leader to assign roles."
+      ],
+      [
+        "masing-masing bertanggungjawab",
+        "each is responsible",
+        "Identify who is responsible.",
+        "Ask about individual responsibility."
+      ],
+      [
+        "semak",
+        "check",
+        "Ask a colleague to check a file.",
+        "Ask a club member to check a list."
+      ],
+      [
+        "kemas kini",
+        "update",
+        "Ask for an update in a meeting.",
+        "Tell a club member to update a list."
+      ],
+      [
+        "kemajuan",
+        "progress",
+        "Report project progress.",
+        "Ask about workshop progress."
+      ],
+      [
+        "tepat pada masanya",
+        "on time",
+        "Describe an on-time delivery.",
+        "Ask a friend to arrive on time."
+      ],
+      [
+        "tugasan lewat",
+        "late task",
+        "Identify a delayed task.",
+        "Discuss a delayed workshop task."
+      ],
+      [
+        "sokongan",
+        "support",
+        "Request support from a colleague.",
+        "Thank a club member for support."
+      ]
+    ]
+  },
+  {
+    "title": "Serah tugas",
+    "rows": [
+      [
+        "sudah",
+        "already",
+        "Report a task already done.",
+        "Tell a friend you already read the chapter."
+      ],
+      [
+        "belum",
+        "not yet",
+        "Report work not yet done.",
+        "Tell a friend you have not finished reading."
+      ],
+      [
+        "siap",
+        "finished",
+        "Report a completed document.",
+        "Tell a classmate your notes are ready."
+      ],
+      [
+        "mula",
+        "started",
+        "Say when work starts.",
+        "Tell a classmate when you start."
+      ],
+      [
+        "masih",
+        "still",
+        "Report work still in progress.",
+        "Tell a classmate you are still reading."
+      ],
+      [
+        "hampir",
+        "nearly",
+        "Report a task nearly finished.",
+        "Tell a friend you are nearly done."
+      ],
+      [
+        "hasil pembelajaran",
+        "learning outcome",
+        "Describe a learning outcome.",
+        "Discuss the outcome of practice."
+      ],
+      [
+        "laporan",
+        "report",
+        "Identify the handover report.",
+        "Tell a classmate about a study report."
+      ]
+    ]
+  }
+]
