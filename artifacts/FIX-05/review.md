@@ -16,3 +16,7 @@ The synthetic production-browser test opens each route, reloads offline and subm
 - `git diff --check f88367f^ f88367f` passed.
 
 The checks establish routing and binding integrity, not the linguistic validity of a morphology exercise or approval of real content. No source changes were made in this review.
+
+## Integration merge recheck
+
+Reviewed merge `594cfe2c2ca55918d069716b6164ef619ee6196e`, with main parent `47dd7bdcf3cf5d89f8f666eee999ad7cb78c7d2c`. The merge leaves the reviewed public binding and learner dispatch files unchanged from `f88367f`. Main's UX-03 and research changes remain in place. Typecheck, two focused Vitest tests, the synthetic public release build test and diff whitespace checks passed. No blocking overlap found.
