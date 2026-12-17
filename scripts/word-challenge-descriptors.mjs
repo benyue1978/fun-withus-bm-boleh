@@ -24,5 +24,11 @@ export function bindWordChallenges(descriptors, projection) {
         || targets.length !== 1 || !targets[0].forms.includes(expected.form)) invalid();
     }
   }
-  return descriptors;
+  // Only these learner routing fields may cross the build boundary. Sidecar
+  // annotations and editorial evidence remain in the repository.
+  return descriptors.map(({ kind, pack, editionId, puzzleId, targets }) => ({
+    kind, pack: { schemaVersion: pack.schemaVersion, packId: pack.packId,
+      packVersion: pack.packVersion, checksum: pack.checksum },
+    editionId, puzzleId, targets: targets.map(({ stepId, targetId, form }) => ({ stepId, targetId, form })),
+  }));
 }
