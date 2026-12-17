@@ -88,6 +88,15 @@ for (const [n, lesson] of lessons.entries()) {
       responses = [rightItems, [...rightItems].reverse()].map(right => ({ kind: interaction.kind,
         pairs: leftItems.map((l, j) => ({ leftItemId: l.id, rightItemId: right[j].id })) }));
     }
+    // Shuffle display order after capturing typed response identities.
+    const flip = [1, 0, 1, 1, 0, 0, 1, 0][(i + n) % 8] === 1;
+    if (kind === 0 && flip) interaction.options.reverse();
+    if (kind === 1 && flip) interaction.meanings.reverse();
+    if (kind === 2) {
+      const shift = 1 + ((i + n) % (interaction.items.length - 1));
+      interaction.items = [...interaction.items.slice(shift), ...interaction.items.slice(0, shift)];
+    }
+    if (kind === 3 && flip) interaction.rightItems.reverse();
     const prompt = kind === 0 ? a : kind === 1 && n === 4 && i < 2
       ? 'Compare faham with memahami. Choose the meaning of the expression.'
       : kind === 1 && n === 5 && i >= 2 ? 'Compare the singular form with the repeated form. Choose its meaning.'
@@ -141,11 +150,10 @@ if (!validate(pack)) errors.push(...validate.errors);
 else { checkUniqueIds(pack, errors); checkPack(pack, errors, { kind: 'daily', acceptedTargets: [] }); }
 if (errors.length) { process.stderr.write(JSON.stringify(errors.slice(0, 20), null, 2)); process.exitCode = 1; }
 else {
-  const projection = projectLearnerPack(pack);
-  const wordChallenges = [4, 5].map(n => ({ kind: n === 4 ? 'root-affix' : 'reduplication',
-    pack: { schemaVersion: pack.schemaVersion, packId: pack.packId, packVersion: pack.packVersion,
-      checksum: projection.contentVersionRef.checksum }, editionId: eid(n), puzzleId: eid(n) + '-puzzle',
-    targets: pack.puzzleInstances[n].steps.map(s => ({ stepId: s.id, targetId: s.targetId, form: s.interaction.forms[0].text })) }));
+  projectLearnerPack(pack);
+  // Morphology routing requires evidence for the full lesson's declared kind.
+  // The present beginner lessons contain foundational non-morphological items.
+  const wordChallenges = [];
   write('pack.json', pack); write('word-challenges.json', wordChallenges);
   process.stdout.write('CONTENT-01 bounded graph valid; independent review and public gates pending.\n');
 }

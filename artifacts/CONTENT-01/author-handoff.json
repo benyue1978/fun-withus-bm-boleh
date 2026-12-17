@@ -73,7 +73,7 @@
     },
     {
       "path": "content/public-drafts/content-01/transfer-models.json",
-      "sha256": "94ec80ab0891bbab0d1b60693bd669151f1b0d037e6a0e1105f403179c1d66ec"
+      "sha256": "955b47c45bc9be61f0150e9ece515cd9584b6ca00737bd0700d1af141046da2d"
     },
     {
       "path": "content/public-drafts/content-01/source-locators.json",
@@ -81,16 +81,16 @@
     },
     {
       "path": "content/public-drafts/content-01/pack.json",
-      "sha256": "bc95e7514ad1d1aac6cb8cdf5dc99c7143823a1fb146370f13a895353131754e"
+      "sha256": "deb3b7bb2eca75f6a555c99688c163125fe3e40ba84e562e4e30ba4308bf020d"
     },
     {
       "path": "content/public-drafts/content-01/word-challenges.json",
-      "sha256": "18cfffa4bc36bd83cea0101b341e7a268e434a0f37e3e0f0145d9050683dc5bc"
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
     }
   ],
   "buildTool": {
     "path": "scripts/build-content-01.mjs",
-    "sha256": "717b01d960106b43d89d928419d8eb93730d87aaade7ca49b639af3cb6e18d65"
+    "sha256": "fbdf6afdbaeb0183d98b1ee525bbf042fbb3838b2c1729f88e96607d0938d600"
   },
   "source": {
     "catalogId": "talpco-2018",
@@ -104,6 +104,7 @@
     "Lexical occurrence and component lookups only; translations do not establish naturalness or regional frequency.",
     "All Malay wording, morphology, feedback and transfer models remain provisional.",
     "No qualified Malay editor, rights clearance, learner validation or public release is claimed.",
-    "Independent reviewer must inspect exact output hashes and record all five lenses, findings and rechecks."
+    "Independent reviewer must inspect exact output hashes and record all five lenses, findings and rechecks.",
+    "No GAME-03 morphology declarations are enabled. The beginner lesson includes foundational items without supported morphology analysis. Source-specific morphology evidence and a dedicated challenge are required before binding."
   ]
 }

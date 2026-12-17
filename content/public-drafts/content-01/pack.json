@@ -2887,13 +2887,13 @@
             "kind": "situation-register-choice",
             "options": [
               {
-                "id": "l01-step-1-option-a",
-                "label": "helo",
+                "id": "l01-step-1-option-b",
+                "label": "selamat tinggal",
                 "register": "neutral"
               },
               {
-                "id": "l01-step-1-option-b",
-                "label": "selamat tinggal",
+                "id": "l01-step-1-option-a",
+                "label": "helo",
                 "register": "neutral"
               }
             ]
@@ -3025,13 +3025,13 @@
             "kind": "situation-register-choice",
             "options": [
               {
-                "id": "l01-step-3-option-a",
-                "label": "selamat pagi",
+                "id": "l01-step-3-option-b",
+                "label": "selamat petang",
                 "register": "neutral"
               },
               {
-                "id": "l01-step-3-option-b",
-                "label": "selamat petang",
+                "id": "l01-step-3-option-a",
+                "label": "selamat pagi",
                 "register": "neutral"
               }
             ]
@@ -3094,13 +3094,13 @@
             "kind": "situation-register-choice",
             "options": [
               {
-                "id": "l01-step-4-option-a",
-                "label": "selamat petang",
+                "id": "l01-step-4-option-b",
+                "label": "selamat datang",
                 "register": "neutral"
               },
               {
-                "id": "l01-step-4-option-b",
-                "label": "selamat datang",
+                "id": "l01-step-4-option-a",
+                "label": "selamat petang",
                 "register": "neutral"
               }
             ]
@@ -3301,13 +3301,13 @@
             "kind": "situation-register-choice",
             "options": [
               {
-                "id": "l01-step-7-option-a",
-                "label": "maaf",
+                "id": "l01-step-7-option-b",
+                "label": "tumpang lalu",
                 "register": "neutral"
               },
               {
-                "id": "l01-step-7-option-b",
-                "label": "tumpang lalu",
+                "id": "l01-step-7-option-a",
+                "label": "maaf",
                 "register": "neutral"
               }
             ]
@@ -3553,12 +3553,12 @@
             ],
             "meanings": [
               {
-                "id": "l02-step-2-meaning-a",
-                "text": "you"
-              },
-              {
                 "id": "l02-step-2-meaning-b",
                 "text": "name"
+              },
+              {
+                "id": "l02-step-2-meaning-a",
+                "text": "you"
               }
             ]
           },
@@ -3628,12 +3628,12 @@
             ],
             "meanings": [
               {
-                "id": "l02-step-3-meaning-a",
-                "text": "name"
-              },
-              {
                 "id": "l02-step-3-meaning-b",
                 "text": "my name"
+              },
+              {
+                "id": "l02-step-3-meaning-a",
+                "text": "name"
               }
             ]
           },
@@ -3853,12 +3853,12 @@
             ],
             "meanings": [
               {
-                "id": "l02-step-6-meaning-a",
-                "text": "from"
-              },
-              {
                 "id": "l02-step-6-meaning-b",
                 "text": "country"
+              },
+              {
+                "id": "l02-step-6-meaning-a",
+                "text": "from"
               }
             ]
           },
@@ -4003,12 +4003,12 @@
             ],
             "meanings": [
               {
-                "id": "l02-step-8-meaning-a",
-                "text": "pleased to meet you"
-              },
-              {
                 "id": "l02-step-8-meaning-b",
                 "text": "I"
+              },
+              {
+                "id": "l02-step-8-meaning-a",
+                "text": "pleased to meet you"
               }
             ]
           },
@@ -4105,16 +4105,16 @@
             "kind": "sentence-ordering",
             "items": [
               {
-                "id": "l03-step-1-part-1",
-                "text": "Dia"
-              },
-              {
                 "id": "l03-step-1-part-2",
                 "text": "guru"
               },
               {
                 "id": "l03-step-1-part-3",
                 "text": "saya."
+              },
+              {
+                "id": "l03-step-1-part-1",
+                "text": "Dia"
               }
             ]
           },
@@ -4184,16 +4184,16 @@
             "kind": "sentence-ordering",
             "items": [
               {
+                "id": "l03-step-2-part-3",
+                "text": "di sini."
+              },
+              {
                 "id": "l03-step-2-part-1",
                 "text": "Kawan saya"
               },
               {
                 "id": "l03-step-2-part-2",
                 "text": "berdiri"
-              },
-              {
-                "id": "l03-step-2-part-3",
-                "text": "di sini."
               }
             ]
           },
@@ -4263,16 +4263,16 @@
             "kind": "sentence-ordering",
             "items": [
               {
-                "id": "l03-step-3-part-1",
-                "text": "Guru itu"
-              },
-              {
                 "id": "l03-step-3-part-2",
                 "text": "membawa"
               },
               {
                 "id": "l03-step-3-part-3",
                 "text": "buku."
+              },
+              {
+                "id": "l03-step-3-part-1",
+                "text": "Guru itu"
               }
             ]
           },
@@ -4342,16 +4342,16 @@
             "kind": "sentence-ordering",
             "items": [
               {
+                "id": "l03-step-4-part-3",
+                "text": "di depan."
+              },
+              {
                 "id": "l03-step-4-part-1",
                 "text": "Pelajar itu"
               },
               {
                 "id": "l03-step-4-part-2",
                 "text": "duduk"
-              },
-              {
-                "id": "l03-step-4-part-3",
-                "text": "di depan."
               }
             ]
           },
@@ -4421,16 +4421,16 @@
             "kind": "sentence-ordering",
             "items": [
               {
-                "id": "l03-step-5-part-1",
-                "text": "Orang itu"
-              },
-              {
                 "id": "l03-step-5-part-2",
                 "text": "sedang"
               },
               {
                 "id": "l03-step-5-part-3",
                 "text": "menunggu."
+              },
+              {
+                "id": "l03-step-5-part-1",
+                "text": "Orang itu"
               }
             ]
           },
@@ -4500,16 +4500,16 @@
             "kind": "sentence-ordering",
             "items": [
               {
+                "id": "l03-step-6-part-3",
+                "text": "menunggu."
+              },
+              {
                 "id": "l03-step-6-part-1",
                 "text": "Orang ramai"
               },
               {
                 "id": "l03-step-6-part-2",
                 "text": "sedang"
-              },
-              {
-                "id": "l03-step-6-part-3",
-                "text": "menunggu."
               }
             ]
           },
@@ -4579,16 +4579,16 @@
             "kind": "sentence-ordering",
             "items": [
               {
-                "id": "l03-step-7-part-1",
-                "text": "Orang ini"
-              },
-              {
                 "id": "l03-step-7-part-2",
                 "text": "ahli"
               },
               {
                 "id": "l03-step-7-part-3",
                 "text": "kelab."
+              },
+              {
+                "id": "l03-step-7-part-1",
+                "text": "Orang ini"
               }
             ]
           },
@@ -4658,16 +4658,16 @@
             "kind": "sentence-ordering",
             "items": [
               {
+                "id": "l03-step-8-part-3",
+                "text": "beg."
+              },
+              {
                 "id": "l03-step-8-part-1",
                 "text": "Orang itu"
               },
               {
                 "id": "l03-step-8-part-2",
                 "text": "membawa"
-              },
-              {
-                "id": "l03-step-8-part-3",
-                "text": "beg."
               }
             ]
           },
@@ -4780,12 +4780,12 @@
             ],
             "rightItems": [
               {
-                "id": "l04-step-1-expression-1",
-                "text": "sila"
-              },
-              {
                 "id": "l04-step-1-expression-2",
                 "text": "tolong"
+              },
+              {
+                "id": "l04-step-1-expression-1",
+                "text": "sila"
               }
             ]
           },
@@ -5065,12 +5065,12 @@
             ],
             "rightItems": [
               {
-                "id": "l04-step-4-expression-1",
-                "text": "ya"
-              },
-              {
                 "id": "l04-step-4-expression-2",
                 "text": "tidak"
+              },
+              {
+                "id": "l04-step-4-expression-1",
+                "text": "ya"
               }
             ]
           },
@@ -5255,12 +5255,12 @@
             ],
             "rightItems": [
               {
-                "id": "l04-step-6-expression-1",
-                "text": "tunggu sebentar"
-              },
-              {
                 "id": "l04-step-6-expression-2",
                 "text": "maaf mengganggu"
+              },
+              {
+                "id": "l04-step-6-expression-1",
+                "text": "tunggu sebentar"
               }
             ]
           },
@@ -5445,12 +5445,12 @@
             ],
             "rightItems": [
               {
-                "id": "l04-step-8-expression-1",
-                "text": "sudah tentu"
-              },
-              {
                 "id": "l04-step-8-expression-2",
                 "text": "sila"
+              },
+              {
+                "id": "l04-step-8-expression-1",
+                "text": "sudah tentu"
               }
             ]
           },
@@ -5719,12 +5719,12 @@
             ],
             "meanings": [
               {
-                "id": "l05-step-3-meaning-a",
-                "text": "repeat"
-              },
-              {
                 "id": "l05-step-3-meaning-b",
                 "text": "slowly"
+              },
+              {
+                "id": "l05-step-3-meaning-a",
+                "text": "repeat"
               }
             ]
           },
@@ -5869,12 +5869,12 @@
             ],
             "meanings": [
               {
-                "id": "l05-step-5-meaning-a",
-                "text": "what"
-              },
-              {
                 "id": "l05-step-5-meaning-b",
                 "text": "meaning"
+              },
+              {
+                "id": "l05-step-5-meaning-a",
+                "text": "what"
               }
             ]
           },
@@ -6019,12 +6019,12 @@
             ],
             "meanings": [
               {
-                "id": "l05-step-7-meaning-a",
-                "text": "again"
-              },
-              {
                 "id": "l05-step-7-meaning-b",
                 "text": "correct"
+              },
+              {
+                "id": "l05-step-7-meaning-a",
+                "text": "again"
               }
             ]
           },
@@ -6094,12 +6094,12 @@
             ],
             "meanings": [
               {
-                "id": "l05-step-8-meaning-a",
-                "text": "correct"
-              },
-              {
                 "id": "l05-step-8-meaning-b",
                 "text": "understand"
+              },
+              {
+                "id": "l05-step-8-meaning-a",
+                "text": "correct"
               }
             ]
           },
@@ -6277,12 +6277,12 @@
             ],
             "meanings": [
               {
-                "id": "l06-step-2-meaning-a",
-                "text": "that"
-              },
-              {
                 "id": "l06-step-2-meaning-b",
                 "text": "books"
+              },
+              {
+                "id": "l06-step-2-meaning-a",
+                "text": "that"
               }
             ]
           },
@@ -6427,12 +6427,12 @@
             ],
             "meanings": [
               {
-                "id": "l06-step-4-meaning-a",
-                "text": "pens"
-              },
-              {
                 "id": "l06-step-4-meaning-b",
                 "text": "bags"
+              },
+              {
+                "id": "l06-step-4-meaning-a",
+                "text": "pens"
               }
             ]
           },
@@ -6577,12 +6577,12 @@
             ],
             "meanings": [
               {
-                "id": "l06-step-6-meaning-a",
-                "text": "chairs"
-              },
-              {
                 "id": "l06-step-6-meaning-b",
                 "text": "tables"
+              },
+              {
+                "id": "l06-step-6-meaning-a",
+                "text": "chairs"
               }
             ]
           },
@@ -6652,12 +6652,12 @@
             ],
             "meanings": [
               {
-                "id": "l06-step-7-meaning-a",
-                "text": "tables"
-              },
-              {
                 "id": "l06-step-7-meaning-b",
                 "text": "things"
+              },
+              {
+                "id": "l06-step-7-meaning-a",
+                "text": "tables"
               }
             ]
           },
@@ -6829,13 +6829,13 @@
             "kind": "situation-register-choice",
             "options": [
               {
-                "id": "l07-step-1-option-a",
-                "label": "satu",
+                "id": "l07-step-1-option-b",
+                "label": "dua",
                 "register": "neutral"
               },
               {
-                "id": "l07-step-1-option-b",
-                "label": "dua",
+                "id": "l07-step-1-option-a",
+                "label": "satu",
                 "register": "neutral"
               }
             ]
@@ -6967,13 +6967,13 @@
             "kind": "situation-register-choice",
             "options": [
               {
-                "id": "l07-step-3-option-a",
-                "label": "tiga",
+                "id": "l07-step-3-option-b",
+                "label": "empat",
                 "register": "neutral"
               },
               {
-                "id": "l07-step-3-option-b",
-                "label": "empat",
+                "id": "l07-step-3-option-a",
+                "label": "tiga",
                 "register": "neutral"
               }
             ]
@@ -7105,13 +7105,13 @@
             "kind": "situation-register-choice",
             "options": [
               {
-                "id": "l07-step-5-option-a",
-                "label": "lima",
+                "id": "l07-step-5-option-b",
+                "label": "enam",
                 "register": "neutral"
               },
               {
-                "id": "l07-step-5-option-b",
-                "label": "enam",
+                "id": "l07-step-5-option-a",
+                "label": "lima",
                 "register": "neutral"
               }
             ]
@@ -7174,13 +7174,13 @@
             "kind": "situation-register-choice",
             "options": [
               {
-                "id": "l07-step-6-option-a",
-                "label": "enam",
+                "id": "l07-step-6-option-b",
+                "label": "tujuh",
                 "register": "neutral"
               },
               {
-                "id": "l07-step-6-option-b",
-                "label": "tujuh",
+                "id": "l07-step-6-option-a",
+                "label": "enam",
                 "register": "neutral"
               }
             ]
@@ -7833,7 +7833,7 @@
       "targetId": "l03-t06",
       "introducedByEditionId": "l03",
       "transferContext": "Tell a colleague that many people are waiting outside.",
-      "answerModel": "Ramai orang menunggu di luar."
+      "answerModel": "Orang ramai sedang menunggu di luar."
     },
     {
       "id": "l03-transfer-13",
@@ -8120,7 +8120,7 @@
       "targetId": "l06-t03",
       "introducedByEditionId": "l06",
       "transferContext": "Name the books laid out on the class desk.",
-      "answerModel": "Buku itu disusun di atas meja."
+      "answerModel": "Buku-buku itu disusun di atas meja."
     },
     {
       "id": "l06-transfer-6",
@@ -9752,7 +9752,7 @@
       "entityType": "pack",
       "entityId": "content-01-draft",
       "entityVersion": "1.3.0",
-      "checksum": "83bc176d6e983d24407a7ae8ddb5c58b85d046f27aaf0630c784af2deeefcc11",
+      "checksum": "6219592e182be3def9928cde93f5d75d3362615c2552f2277d9c15cbeb41eff2",
       "status": "immutable"
     },
     {
@@ -9761,7 +9761,7 @@
       "entityType": "puzzle",
       "entityId": "l01-puzzle",
       "entityVersion": "1.3.0",
-      "checksum": "0fd2cdaeed11a00e879ac26f9f115ee36e6a97bc809b27d02b1ca62b2c964b16",
+      "checksum": "defdf34746c429fec6af71ac5bfad622fb8ee404ace750282aaeea1b5509c635",
       "status": "immutable"
     },
     {
@@ -9770,7 +9770,7 @@
       "entityType": "puzzle",
       "entityId": "l02-puzzle",
       "entityVersion": "1.3.0",
-      "checksum": "626edf59a2cc0eb6fd8cdf6aa8591854b2297ce169d4c49e6e5e4ff45b5f709b",
+      "checksum": "7bbe08cc5791ed0131224d5f01f07014562bb80a275db64357f40277bdeb11ee",
       "status": "immutable"
     },
     {
@@ -9779,7 +9779,7 @@
       "entityType": "puzzle",
       "entityId": "l03-puzzle",
       "entityVersion": "1.3.0",
-      "checksum": "1b6acdf841dbc0c534d70dd70f9e4f2aac0152d835fd0437bbe5054fd15bcb92",
+      "checksum": "f69a2b7dbc9c174c3f33dc93c4e699378ec60ef3277878e891133726777cc823",
       "status": "immutable"
     },
     {
@@ -9788,7 +9788,7 @@
       "entityType": "puzzle",
       "entityId": "l04-puzzle",
       "entityVersion": "1.3.0",
-      "checksum": "f614a9f03c6d182d703545c05d717cba63c36d63ab813cf57d1340460970b4af",
+      "checksum": "a26e31d0296f9eeba054be04db1c447804d3fac1a8a1f1a14fc77ebaf0d22319",
       "status": "immutable"
     },
     {
@@ -9797,7 +9797,7 @@
       "entityType": "puzzle",
       "entityId": "l05-puzzle",
       "entityVersion": "1.3.0",
-      "checksum": "5955e6c450a29d81a55a57e50776db765baeb8fff048841ca1fb7d751fa774ba",
+      "checksum": "6bcc1f0c50e533919ca784136256063760234d3bc40566d00baadb0f6060f8b6",
       "status": "immutable"
     },
     {
@@ -9806,7 +9806,7 @@
       "entityType": "puzzle",
       "entityId": "l06-puzzle",
       "entityVersion": "1.3.0",
-      "checksum": "b5bd074ae01dfd9b9ac94f405a3d222f93a9a4907aabc949d07f91082adb2d3f",
+      "checksum": "f6e25b1aeb37cc1c567abe7681889aad17a02882b497f56bd3d4738b3b23054c",
       "status": "immutable"
     },
     {
@@ -9815,7 +9815,7 @@
       "entityType": "puzzle",
       "entityId": "l07-puzzle",
       "entityVersion": "1.3.0",
-      "checksum": "4b8835a66bf10c8207cda514d29008064bec33fd002f0ae69a9a56b366405aff",
+      "checksum": "0cc4837986b4c3f9ba420a321699a37f9a5256940441dcec749595ef6648e73a",
       "status": "immutable"
     }
   ]
