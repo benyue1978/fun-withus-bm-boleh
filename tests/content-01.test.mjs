@@ -36,10 +36,11 @@ test('all transfer models contain their proposed form', () => {
   }
 });
 
-test('morphology lessons contain four distinct form contrasts each', () => {
-  const lessons = JSON.parse(readFileSync('content/public-drafts/content-01/lessons.json', 'utf8'));
-  assert.deepEqual(lessons[4].rows.map(([form]) => form),
-    ['baca', 'membaca', 'tulis', 'menulis', 'ambil', 'mengambil', 'dengar', 'mendengar']);
-  assert.deepEqual(lessons[5].rows.map(([form]) => form),
-    ['buku', 'buku-buku', 'pen', 'pen-pen', 'beg', 'beg-beg', 'kerusi', 'kerusi-kerusi']);
+test('authored morphology descriptors bind the draft projection', async () => {
+  const { bindWordChallenges } = await import('../scripts/word-challenge-descriptors.mjs');
+  const { projectLearnerPack } = await import('../scripts/public-contract-v1.3.mjs');
+  const descriptors = JSON.parse(readFileSync(dir + 'word-challenges.json', 'utf8'));
+  assert.deepEqual(descriptors.map(d => d.kind), ['root-affix', 'reduplication']);
+  assert.deepEqual(bindWordChallenges(descriptors, projectLearnerPack(pack)), descriptors);
+  assert.throws(() => bindWordChallenges([{ ...descriptors[0], pack: { ...descriptors[0].pack, checksum: 'stale' } }], projectLearnerPack(pack)));
 });

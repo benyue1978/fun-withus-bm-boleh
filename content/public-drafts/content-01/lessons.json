@@ -27,10 +27,10 @@
         "Open an evening meeting with a greeting."
       ],
       [
-        "sila masuk",
-        "please come in",
-        "Invite a new member inside the reading club.",
-        "Invite guests into your class exhibition."
+        "selamat datang",
+        "welcome",
+        "Welcome a new member at the reading club door.",
+        "Welcome guests arriving for your class exhibition."
       ],
       [
         "terima kasih",
@@ -215,52 +215,52 @@
     "title": "Taklimat di bilik mesyuarat",
     "rows": [
       [
-        "baca",
-        "read — base form",
-        "Read the notice aloud.",
-        "Use the base form of read in a club briefing."
+        "memahami",
+        "understand",
+        "Tell a guide that you understand the directions.",
+        "Confirm understanding of a new club rule."
       ],
       [
-        "membaca",
-        "read — prefixed form",
-        "The guide is reading the notice.",
-        "Use the prefixed form of read in a club briefing."
+        "tidak memahami",
+        "do not understand",
+        "Tell a speaker you do not understand a rule.",
+        "Signal that a written instruction is unclear to you."
       ],
       [
-        "tulis",
-        "write — base form",
-        "Write the room number.",
-        "Use the base form of write in a club briefing."
+        "mengulang",
+        "repeat",
+        "Ask the guide to repeat the room number.",
+        "Ask a partner to repeat the last instruction."
       ],
       [
-        "menulis",
-        "write — prefixed form",
-        "A participant writes the room number.",
-        "Use the prefixed form of write in a club briefing."
+        "perlahan-lahan",
+        "slowly",
+        "Ask a presenter to speak slowly.",
+        "Ask a guide to read the directions slowly."
       ],
       [
-        "ambil",
-        "take — base form",
-        "Take the handout.",
-        "Use the base form of take in a club briefing."
+        "apa",
+        "what",
+        "Ask what an unfamiliar sign says.",
+        "Ask what the next task is."
       ],
       [
-        "mengambil",
-        "take — prefixed form",
-        "A participant takes a handout.",
-        "Use the prefixed form of take in a club briefing."
+        "maksud",
+        "meaning",
+        "Ask the meaning of a word on a notice.",
+        "Ask what a colleague means by a phrase."
       ],
       [
-        "dengar",
-        "hear or listen — base form",
-        "Listen to the instructions.",
-        "Use the base form of hear or listen in a club briefing."
+        "lagi",
+        "again",
+        "Ask to hear the announcement again.",
+        "Ask a partner to demonstrate the movement again."
       ],
       [
-        "mendengar",
-        "hear or listen — prefixed form",
-        "Participants are listening to the instructions.",
-        "Use the prefixed form of hear or listen in a club briefing."
+        "betul",
+        "correct",
+        "Check whether the room number is correct.",
+        "Confirm that a written name is correct."
       ]
     ]
   },
@@ -268,52 +268,52 @@
     "title": "Meja untuk kelas petang",
     "rows": [
       [
-        "buku",
-        "book — base form",
-        "Point to one book on the classroom desk.",
-        "Identify the base form of book at a shared office."
+        "ini",
+        "this",
+        "Identify a book held in your hand.",
+        "Point to the form directly in front of you."
+      ],
+      [
+        "itu",
+        "that",
+        "Identify a bag across the room.",
+        "Point to a sign at the far end of a corridor."
       ],
       [
         "buku-buku",
-        "book — repeated form",
-        "Point to several books at the shared office.",
-        "Identify the repeated form of book at a shared office."
-      ],
-      [
-        "pen",
-        "pen — base form",
-        "Point to one pen on the classroom desk.",
-        "Identify the base form of pen at a shared office."
+        "books",
+        "Identify several books on the classroom desk.",
+        "Refer to several books in a shared office."
       ],
       [
         "pen-pen",
-        "pen — repeated form",
-        "Point to several pens at the shared office.",
-        "Identify the repeated form of pen at a shared office."
-      ],
-      [
-        "beg",
-        "bag — base form",
-        "Point to one bag on the classroom desk.",
-        "Identify the base form of bag at a shared office."
+        "pens",
+        "Identify several pens on the classroom desk.",
+        "Refer to several pens in a shared office."
       ],
       [
         "beg-beg",
-        "bag — repeated form",
-        "Point to several bags at the shared office.",
-        "Identify the repeated form of bag at a shared office."
-      ],
-      [
-        "kerusi",
-        "chair — base form",
-        "Point to one chair on the classroom desk.",
-        "Identify the base form of chair at a shared office."
+        "bags",
+        "Identify several bags on the classroom desk.",
+        "Refer to several bags in a shared office."
       ],
       [
         "kerusi-kerusi",
-        "chair — repeated form",
-        "Point to several chairs at the shared office.",
-        "Identify the repeated form of chair at a shared office."
+        "chairs",
+        "Identify several chairs on the classroom desk.",
+        "Refer to several chairs in a shared office."
+      ],
+      [
+        "meja-meja",
+        "tables",
+        "Identify several tables on the classroom desk.",
+        "Refer to several tables in a shared office."
+      ],
+      [
+        "benda-benda",
+        "things",
+        "Identify several things on the classroom desk.",
+        "Refer to several things in a shared office."
       ]
     ]
   },

@@ -65,27 +65,27 @@
   "outputs": [
     {
       "path": "content/public-drafts/content-01/lessons.json",
-      "sha256": "b0d4df7f30ac52c8ecbfaad56c50aac0c78a8a3fcea5e07acf8c2e42a9ac618a"
+      "sha256": "97e730ccb2eb31966dd15d105396503b38dda4f9e05bf7a23c52a286a65d8ca0"
     },
     {
       "path": "content/public-drafts/content-01/stories.json",
-      "sha256": "b615f141ea59bdccc7b22e1a90224c87e847d07c38603aba0932eb5288e8ed4a"
+      "sha256": "021391937b8e6cb5e40d4d9c9cae849c01ba9121f6f66be4f09ac2d85041ad46"
     },
     {
       "path": "content/public-drafts/content-01/transfer-models.json",
-      "sha256": "0764821b3c010c96742c2a5d72c099ea639896c70ffa6196c3e6e72c312fedff"
+      "sha256": "9f82849c0633fc1eb54d519fa1f340dc804531015f2fdfe591c1ee01fc51fb04"
     },
     {
       "path": "content/public-drafts/content-01/source-locators.json",
-      "sha256": "62851e513483ee2180aac4328123f0586273916998904906f025e310f6a5dbba"
+      "sha256": "466e3979a1c1ff9a6a24f1ed249a2222f7ffce1653cc95c68be7754a9b3054b5"
     },
     {
       "path": "content/public-drafts/content-01/pack.json",
-      "sha256": "876c1311cfba1b0615c434ca0092d558f3dce6e2fd116704b27f076d5cd337c8"
+      "sha256": "884864e04fd68abec8dc002f47aa002a78d6e1a70d8049945f79f3f16940ff12"
     },
     {
       "path": "content/public-drafts/content-01/word-challenges.json",
-      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+      "sha256": "deebcf16fa690928e8454804a2b1821bd5933098bf41ca049ebddfeb2512b51d"
     },
     {
       "path": "content/public-drafts/content-01/dbp-lookup.json",
@@ -94,7 +94,7 @@
   ],
   "buildTool": {
     "path": "scripts/build-content-01.mjs",
-    "sha256": "3793eeac93671c9244dbbfca440909310a24c7ba316decd487eb88115956c0b0"
+    "sha256": "67698ae21cc9a71cf9b868b1c9ddbd59a4bfdd904d6f1fca7c76116ae252e725"
   },
   "source": {
     "catalogId": "talpco-2018",
@@ -110,16 +110,21 @@
     }
   },
   "limits": [
-    "Corpus keyword matches do not establish contextual naturalness. Four L06 repeated forms are original constructions supported by a general optional count-noun account. Independent sense and contextual decisions remain open.",
+    "Corpus keyword matches and article locators do not establish contextual naturalness. Constructed plural and negative forms require independent review.",
     "All Malay wording, morphology, feedback and transfer models remain provisional.",
     "No qualified Malay editor, rights clearance, learner validation or public release is claimed.",
     "Independent reviewer must inspect exact output hashes and record all five lenses, findings and rechecks.",
-    "No GAME-03 morphology declarations are enabled. L05 and L06 form contrasts and blueprint deviations require independent approval and later dedicated challenge binding."
+    "Two draft-only GAME-03 descriptors bind L05 and L06. The morphology-focused steps and lexical steps require independent blueprint acceptance. Rebind to the assembled pack before integration."
   ],
   "sourceSupport": {
     "status": "blocked-independent-sense-review",
-    "corpus": "Lexical forms and components",
-    "grammar": "Franco and Lorusso (2026), §4.1, CC BY 4.0, https://doi.org/10.3390/languages11030038",
+    "corpus": "52 lexical locators and base forms",
+    "external": [
+      "JISED 2025, pp. 100–104, CC BY 4.0, https://doi.org/10.55573/JISED.107109",
+      "Abu Hasan et al. 2022, CC BY 4.0, https://doi.org/10.33102/jcicom.vol2no1.45",
+      "Nomoto 2022 p. 45, CC BY 4.0, https://doi.org/10.15026/117156",
+      "Franco and Lorusso 2026 §4.1, CC BY 4.0, https://doi.org/10.3390/languages11030038"
+    ],
     "dbpLookup": "Historical only, unknown rights, excluded from pack",
     "gate": "scripts/check-content-01-senses.mjs",
     "gateResult": "expected exit 1; independent sense decisions required"
@@ -135,11 +140,11 @@
     },
     {
       "path": "scripts/verify-content-01-source.mjs",
-      "sha256": "61ca5c6222c45ed46563cdb116427824a0927099880c26c9dc9c27c2f78ad506"
+      "sha256": "a2462b1c65e6c823b82194f1afe435f59be20d6d2793f50927d955138bdedb08"
     },
     {
       "path": "tests/content-01.test.mjs",
-      "sha256": "bb5d71c94d82cbe87d57cf0131e0e9dd994be55f4af7d4c496dc400d0478b612"
+      "sha256": "3a18f6c3f60f927ead256a37cd1f0d9884139f110cc406ca7db007cf288cebc0"
     }
   ]
 }

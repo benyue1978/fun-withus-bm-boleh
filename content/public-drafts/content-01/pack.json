@@ -385,12 +385,12 @@
       "id": "l01-t05",
       "kind": "phrase",
       "forms": [
-        "sila masuk"
+        "selamat datang"
       ],
       "glosses": [
         {
           "locale": "en",
-          "text": "please come in"
+          "text": "welcome"
         }
       ],
       "register": [
@@ -1032,12 +1032,12 @@
       "id": "l05-t01",
       "kind": "word",
       "forms": [
-        "baca"
+        "memahami"
       ],
       "glosses": [
         {
           "locale": "en",
-          "text": "read — base form"
+          "text": "understand"
         }
       ],
       "register": [
@@ -1048,19 +1048,21 @@
       ],
       "introducedByStepId": "l05-step-1",
       "evidenceLinkIds": [
-        "l05-t01-evidence"
+        "l05-t01-evidence",
+        "l05-t01-root-contrast",
+        "l05-t01-prefix-context"
       ]
     },
     {
       "id": "l05-t02",
-      "kind": "word",
+      "kind": "phrase",
       "forms": [
-        "membaca"
+        "tidak memahami"
       ],
       "glosses": [
         {
           "locale": "en",
-          "text": "read — prefixed form"
+          "text": "do not understand"
         }
       ],
       "register": [
@@ -1071,19 +1073,21 @@
       ],
       "introducedByStepId": "l05-step-2",
       "evidenceLinkIds": [
-        "l05-t02-evidence"
+        "l05-t02-evidence",
+        "l05-t02-root-contrast",
+        "l05-t02-prefix-context"
       ]
     },
     {
       "id": "l05-t03",
       "kind": "word",
       "forms": [
-        "tulis"
+        "mengulang"
       ],
       "glosses": [
         {
           "locale": "en",
-          "text": "write — base form"
+          "text": "repeat"
         }
       ],
       "register": [
@@ -1094,19 +1098,21 @@
       ],
       "introducedByStepId": "l05-step-3",
       "evidenceLinkIds": [
-        "l05-t03-evidence"
+        "l05-t03-evidence",
+        "l05-t03-root-contrast",
+        "l05-t03-prefix-context"
       ]
     },
     {
       "id": "l05-t04",
       "kind": "word",
       "forms": [
-        "menulis"
+        "perlahan-lahan"
       ],
       "glosses": [
         {
           "locale": "en",
-          "text": "write — prefixed form"
+          "text": "slowly"
         }
       ],
       "register": [
@@ -1124,12 +1130,12 @@
       "id": "l05-t05",
       "kind": "word",
       "forms": [
-        "ambil"
+        "apa"
       ],
       "glosses": [
         {
           "locale": "en",
-          "text": "take — base form"
+          "text": "what"
         }
       ],
       "register": [
@@ -1147,12 +1153,12 @@
       "id": "l05-t06",
       "kind": "word",
       "forms": [
-        "mengambil"
+        "maksud"
       ],
       "glosses": [
         {
           "locale": "en",
-          "text": "take — prefixed form"
+          "text": "meaning"
         }
       ],
       "register": [
@@ -1170,12 +1176,12 @@
       "id": "l05-t07",
       "kind": "word",
       "forms": [
-        "dengar"
+        "lagi"
       ],
       "glosses": [
         {
           "locale": "en",
-          "text": "hear or listen — base form"
+          "text": "again"
         }
       ],
       "register": [
@@ -1193,12 +1199,12 @@
       "id": "l05-t08",
       "kind": "word",
       "forms": [
-        "mendengar"
+        "betul"
       ],
       "glosses": [
         {
           "locale": "en",
-          "text": "hear or listen — prefixed form"
+          "text": "correct"
         }
       ],
       "register": [
@@ -1216,12 +1222,12 @@
       "id": "l06-t01",
       "kind": "word",
       "forms": [
-        "buku"
+        "ini"
       ],
       "glosses": [
         {
           "locale": "en",
-          "text": "book — base form"
+          "text": "this"
         }
       ],
       "register": [
@@ -1239,12 +1245,12 @@
       "id": "l06-t02",
       "kind": "word",
       "forms": [
-        "buku-buku"
+        "itu"
       ],
       "glosses": [
         {
           "locale": "en",
-          "text": "book — repeated form"
+          "text": "that"
         }
       ],
       "register": [
@@ -1255,20 +1261,19 @@
       ],
       "introducedByStepId": "l06-step-2",
       "evidenceLinkIds": [
-        "l06-t02-evidence",
-        "l06-t02-grammar"
+        "l06-t02-evidence"
       ]
     },
     {
       "id": "l06-t03",
       "kind": "word",
       "forms": [
-        "pen"
+        "buku-buku"
       ],
       "glosses": [
         {
           "locale": "en",
-          "text": "pen — base form"
+          "text": "books"
         }
       ],
       "register": [
@@ -1279,7 +1284,8 @@
       ],
       "introducedByStepId": "l06-step-3",
       "evidenceLinkIds": [
-        "l06-t03-evidence"
+        "l06-t03-evidence",
+        "l06-t03-grammar"
       ]
     },
     {
@@ -1291,7 +1297,7 @@
       "glosses": [
         {
           "locale": "en",
-          "text": "pen — repeated form"
+          "text": "pens"
         }
       ],
       "register": [
@@ -1310,12 +1316,12 @@
       "id": "l06-t05",
       "kind": "word",
       "forms": [
-        "beg"
+        "beg-beg"
       ],
       "glosses": [
         {
           "locale": "en",
-          "text": "bag — base form"
+          "text": "bags"
         }
       ],
       "register": [
@@ -1326,19 +1332,20 @@
       ],
       "introducedByStepId": "l06-step-5",
       "evidenceLinkIds": [
-        "l06-t05-evidence"
+        "l06-t05-evidence",
+        "l06-t05-grammar"
       ]
     },
     {
       "id": "l06-t06",
       "kind": "word",
       "forms": [
-        "beg-beg"
+        "kerusi-kerusi"
       ],
       "glosses": [
         {
           "locale": "en",
-          "text": "bag — repeated form"
+          "text": "chairs"
         }
       ],
       "register": [
@@ -1357,12 +1364,12 @@
       "id": "l06-t07",
       "kind": "word",
       "forms": [
-        "kerusi"
+        "meja-meja"
       ],
       "glosses": [
         {
           "locale": "en",
-          "text": "chair — base form"
+          "text": "tables"
         }
       ],
       "register": [
@@ -1373,19 +1380,20 @@
       ],
       "introducedByStepId": "l06-step-7",
       "evidenceLinkIds": [
-        "l06-t07-evidence"
+        "l06-t07-evidence",
+        "l06-t07-grammar"
       ]
     },
     {
       "id": "l06-t08",
       "kind": "word",
       "forms": [
-        "kerusi-kerusi"
+        "benda-benda"
       ],
       "glosses": [
         {
           "locale": "en",
-          "text": "chair — repeated form"
+          "text": "things"
         }
       ],
       "register": [
@@ -1679,7 +1687,7 @@
       "targetId": "l01-t05",
       "kind": "example",
       "locale": "ms-MY",
-      "text": "sila masuk",
+      "text": "selamat datang",
       "context": "Headword in the original lesson.",
       "evidenceLinkIds": [
         "l01-t05-ling-1-evidence"
@@ -1690,7 +1698,7 @@
       "targetId": "l01-t05",
       "kind": "usage-note",
       "locale": "en",
-      "text": "Proposed meaning: please come in. Check register in the two transfer settings.",
+      "text": "Proposed meaning: welcome. Check register in the two transfer settings.",
       "context": "Original draft; usage requires independent review.",
       "evidenceLinkIds": [
         "l01-t05-ling-2-evidence"
@@ -2295,7 +2303,7 @@
       "targetId": "l05-t01",
       "kind": "example",
       "locale": "ms-MY",
-      "text": "baca",
+      "text": "memahami",
       "context": "Headword in the original lesson.",
       "evidenceLinkIds": [
         "l05-t01-ling-1-evidence"
@@ -2306,7 +2314,7 @@
       "targetId": "l05-t01",
       "kind": "usage-note",
       "locale": "en",
-      "text": "Proposed meaning: read — base form. Check register in the two transfer settings.",
+      "text": "Proposed meaning: understand. Check register in the two transfer settings.",
       "context": "Original draft; usage requires independent review.",
       "evidenceLinkIds": [
         "l05-t01-ling-2-evidence"
@@ -2317,7 +2325,7 @@
       "targetId": "l05-t02",
       "kind": "example",
       "locale": "ms-MY",
-      "text": "membaca",
+      "text": "tidak memahami",
       "context": "Headword in the original lesson.",
       "evidenceLinkIds": [
         "l05-t02-ling-1-evidence"
@@ -2328,7 +2336,7 @@
       "targetId": "l05-t02",
       "kind": "usage-note",
       "locale": "en",
-      "text": "Proposed meaning: read — prefixed form. Check register in the two transfer settings.",
+      "text": "Proposed meaning: do not understand. Check register in the two transfer settings.",
       "context": "Original draft; usage requires independent review.",
       "evidenceLinkIds": [
         "l05-t02-ling-2-evidence"
@@ -2339,7 +2347,7 @@
       "targetId": "l05-t03",
       "kind": "example",
       "locale": "ms-MY",
-      "text": "tulis",
+      "text": "mengulang",
       "context": "Headword in the original lesson.",
       "evidenceLinkIds": [
         "l05-t03-ling-1-evidence"
@@ -2350,7 +2358,7 @@
       "targetId": "l05-t03",
       "kind": "usage-note",
       "locale": "en",
-      "text": "Proposed meaning: write — base form. Check register in the two transfer settings.",
+      "text": "Proposed meaning: repeat. Check register in the two transfer settings.",
       "context": "Original draft; usage requires independent review.",
       "evidenceLinkIds": [
         "l05-t03-ling-2-evidence"
@@ -2361,7 +2369,7 @@
       "targetId": "l05-t04",
       "kind": "example",
       "locale": "ms-MY",
-      "text": "menulis",
+      "text": "perlahan-lahan",
       "context": "Headword in the original lesson.",
       "evidenceLinkIds": [
         "l05-t04-ling-1-evidence"
@@ -2372,7 +2380,7 @@
       "targetId": "l05-t04",
       "kind": "usage-note",
       "locale": "en",
-      "text": "Proposed meaning: write — prefixed form. Check register in the two transfer settings.",
+      "text": "Proposed meaning: slowly. Check register in the two transfer settings.",
       "context": "Original draft; usage requires independent review.",
       "evidenceLinkIds": [
         "l05-t04-ling-2-evidence"
@@ -2383,7 +2391,7 @@
       "targetId": "l05-t05",
       "kind": "example",
       "locale": "ms-MY",
-      "text": "ambil",
+      "text": "apa",
       "context": "Headword in the original lesson.",
       "evidenceLinkIds": [
         "l05-t05-ling-1-evidence"
@@ -2394,7 +2402,7 @@
       "targetId": "l05-t05",
       "kind": "usage-note",
       "locale": "en",
-      "text": "Proposed meaning: take — base form. Check register in the two transfer settings.",
+      "text": "Proposed meaning: what. Check register in the two transfer settings.",
       "context": "Original draft; usage requires independent review.",
       "evidenceLinkIds": [
         "l05-t05-ling-2-evidence"
@@ -2405,7 +2413,7 @@
       "targetId": "l05-t06",
       "kind": "example",
       "locale": "ms-MY",
-      "text": "mengambil",
+      "text": "maksud",
       "context": "Headword in the original lesson.",
       "evidenceLinkIds": [
         "l05-t06-ling-1-evidence"
@@ -2416,7 +2424,7 @@
       "targetId": "l05-t06",
       "kind": "usage-note",
       "locale": "en",
-      "text": "Proposed meaning: take — prefixed form. Check register in the two transfer settings.",
+      "text": "Proposed meaning: meaning. Check register in the two transfer settings.",
       "context": "Original draft; usage requires independent review.",
       "evidenceLinkIds": [
         "l05-t06-ling-2-evidence"
@@ -2427,7 +2435,7 @@
       "targetId": "l05-t07",
       "kind": "example",
       "locale": "ms-MY",
-      "text": "dengar",
+      "text": "lagi",
       "context": "Headword in the original lesson.",
       "evidenceLinkIds": [
         "l05-t07-ling-1-evidence"
@@ -2438,7 +2446,7 @@
       "targetId": "l05-t07",
       "kind": "usage-note",
       "locale": "en",
-      "text": "Proposed meaning: hear or listen — base form. Check register in the two transfer settings.",
+      "text": "Proposed meaning: again. Check register in the two transfer settings.",
       "context": "Original draft; usage requires independent review.",
       "evidenceLinkIds": [
         "l05-t07-ling-2-evidence"
@@ -2449,7 +2457,7 @@
       "targetId": "l05-t08",
       "kind": "example",
       "locale": "ms-MY",
-      "text": "mendengar",
+      "text": "betul",
       "context": "Headword in the original lesson.",
       "evidenceLinkIds": [
         "l05-t08-ling-1-evidence"
@@ -2460,7 +2468,7 @@
       "targetId": "l05-t08",
       "kind": "usage-note",
       "locale": "en",
-      "text": "Proposed meaning: hear or listen — prefixed form. Check register in the two transfer settings.",
+      "text": "Proposed meaning: correct. Check register in the two transfer settings.",
       "context": "Original draft; usage requires independent review.",
       "evidenceLinkIds": [
         "l05-t08-ling-2-evidence"
@@ -2471,7 +2479,7 @@
       "targetId": "l06-t01",
       "kind": "example",
       "locale": "ms-MY",
-      "text": "buku",
+      "text": "ini",
       "context": "Headword in the original lesson.",
       "evidenceLinkIds": [
         "l06-t01-ling-1-evidence"
@@ -2482,7 +2490,7 @@
       "targetId": "l06-t01",
       "kind": "usage-note",
       "locale": "en",
-      "text": "Proposed meaning: book — base form. Check register in the two transfer settings.",
+      "text": "Proposed meaning: this. Check register in the two transfer settings.",
       "context": "Original draft; usage requires independent review.",
       "evidenceLinkIds": [
         "l06-t01-ling-2-evidence"
@@ -2493,7 +2501,7 @@
       "targetId": "l06-t02",
       "kind": "example",
       "locale": "ms-MY",
-      "text": "buku-buku",
+      "text": "itu",
       "context": "Headword in the original lesson.",
       "evidenceLinkIds": [
         "l06-t02-ling-1-evidence"
@@ -2504,7 +2512,7 @@
       "targetId": "l06-t02",
       "kind": "usage-note",
       "locale": "en",
-      "text": "Proposed meaning: book — repeated form. Check register in the two transfer settings.",
+      "text": "Proposed meaning: that. Check register in the two transfer settings.",
       "context": "Original draft; usage requires independent review.",
       "evidenceLinkIds": [
         "l06-t02-ling-2-evidence"
@@ -2515,7 +2523,7 @@
       "targetId": "l06-t03",
       "kind": "example",
       "locale": "ms-MY",
-      "text": "pen",
+      "text": "buku-buku",
       "context": "Headword in the original lesson.",
       "evidenceLinkIds": [
         "l06-t03-ling-1-evidence"
@@ -2526,7 +2534,7 @@
       "targetId": "l06-t03",
       "kind": "usage-note",
       "locale": "en",
-      "text": "Proposed meaning: pen — base form. Check register in the two transfer settings.",
+      "text": "Proposed meaning: books. Check register in the two transfer settings.",
       "context": "Original draft; usage requires independent review.",
       "evidenceLinkIds": [
         "l06-t03-ling-2-evidence"
@@ -2548,7 +2556,7 @@
       "targetId": "l06-t04",
       "kind": "usage-note",
       "locale": "en",
-      "text": "Proposed meaning: pen — repeated form. Check register in the two transfer settings.",
+      "text": "Proposed meaning: pens. Check register in the two transfer settings.",
       "context": "Original draft; usage requires independent review.",
       "evidenceLinkIds": [
         "l06-t04-ling-2-evidence"
@@ -2559,7 +2567,7 @@
       "targetId": "l06-t05",
       "kind": "example",
       "locale": "ms-MY",
-      "text": "beg",
+      "text": "beg-beg",
       "context": "Headword in the original lesson.",
       "evidenceLinkIds": [
         "l06-t05-ling-1-evidence"
@@ -2570,7 +2578,7 @@
       "targetId": "l06-t05",
       "kind": "usage-note",
       "locale": "en",
-      "text": "Proposed meaning: bag — base form. Check register in the two transfer settings.",
+      "text": "Proposed meaning: bags. Check register in the two transfer settings.",
       "context": "Original draft; usage requires independent review.",
       "evidenceLinkIds": [
         "l06-t05-ling-2-evidence"
@@ -2581,7 +2589,7 @@
       "targetId": "l06-t06",
       "kind": "example",
       "locale": "ms-MY",
-      "text": "beg-beg",
+      "text": "kerusi-kerusi",
       "context": "Headword in the original lesson.",
       "evidenceLinkIds": [
         "l06-t06-ling-1-evidence"
@@ -2592,7 +2600,7 @@
       "targetId": "l06-t06",
       "kind": "usage-note",
       "locale": "en",
-      "text": "Proposed meaning: bag — repeated form. Check register in the two transfer settings.",
+      "text": "Proposed meaning: chairs. Check register in the two transfer settings.",
       "context": "Original draft; usage requires independent review.",
       "evidenceLinkIds": [
         "l06-t06-ling-2-evidence"
@@ -2603,7 +2611,7 @@
       "targetId": "l06-t07",
       "kind": "example",
       "locale": "ms-MY",
-      "text": "kerusi",
+      "text": "meja-meja",
       "context": "Headword in the original lesson.",
       "evidenceLinkIds": [
         "l06-t07-ling-1-evidence"
@@ -2614,7 +2622,7 @@
       "targetId": "l06-t07",
       "kind": "usage-note",
       "locale": "en",
-      "text": "Proposed meaning: chair — base form. Check register in the two transfer settings.",
+      "text": "Proposed meaning: tables. Check register in the two transfer settings.",
       "context": "Original draft; usage requires independent review.",
       "evidenceLinkIds": [
         "l06-t07-ling-2-evidence"
@@ -2625,7 +2633,7 @@
       "targetId": "l06-t08",
       "kind": "example",
       "locale": "ms-MY",
-      "text": "kerusi-kerusi",
+      "text": "benda-benda",
       "context": "Headword in the original lesson.",
       "evidenceLinkIds": [
         "l06-t08-ling-1-evidence"
@@ -2636,7 +2644,7 @@
       "targetId": "l06-t08",
       "kind": "usage-note",
       "locale": "en",
-      "text": "Proposed meaning: chair — repeated form. Check register in the two transfer settings.",
+      "text": "Proposed meaning: things. Check register in the two transfer settings.",
       "context": "Original draft; usage requires independent review.",
       "evidenceLinkIds": [
         "l06-t08-ling-2-evidence"
@@ -3102,7 +3110,7 @@
             "options": [
               {
                 "id": "l01-step-4-option-b",
-                "label": "sila masuk",
+                "label": "selamat datang",
                 "register": "neutral"
               },
               {
@@ -3165,13 +3173,13 @@
           "id": "l01-step-5",
           "sequence": 5,
           "targetId": "l01-t05",
-          "prompt": "Invite a new member inside the reading club.",
+          "prompt": "Welcome a new member at the reading club door.",
           "interaction": {
             "kind": "situation-register-choice",
             "options": [
               {
                 "id": "l01-step-5-option-a",
-                "label": "sila masuk",
+                "label": "selamat datang",
                 "register": "neutral"
               },
               {
@@ -3189,7 +3197,7 @@
                 "optionId": "l01-step-5-option-a"
               },
               "decision": "accept",
-              "rationale": "The proposed response expresses please come in; independent language review pending.",
+              "rationale": "The proposed response expresses welcome; independent language review pending.",
               "feedbackRefId": "l01-step-5-feedback-accept"
             },
             {
@@ -5565,23 +5573,23 @@
           "id": "l05-step-1",
           "sequence": 1,
           "targetId": "l05-t01",
-          "prompt": "Read the notice aloud. Compare baca with membaca. Choose the meaning of the first form.",
+          "prompt": "Tell a guide that you understand the directions. Compare faham and memahami. Choose the meaning of memahami.",
           "interaction": {
             "kind": "word-form-meaning",
             "forms": [
               {
                 "id": "l05-step-1-form",
-                "text": "baca"
+                "text": "memahami"
               }
             ],
             "meanings": [
               {
                 "id": "l05-step-1-meaning-a",
-                "text": "read — base form"
+                "text": "understand"
               },
               {
                 "id": "l05-step-1-meaning-b",
-                "text": "read — prefixed form"
+                "text": "do not understand"
               }
             ]
           },
@@ -5594,7 +5602,7 @@
                 "meaningId": "l05-step-1-meaning-a"
               },
               "decision": "accept",
-              "rationale": "The proposed response expresses read — base form; independent language review pending.",
+              "rationale": "The proposed response expresses understand; independent language review pending.",
               "feedbackRefId": "l05-step-1-feedback-accept"
             },
             {
@@ -5614,7 +5622,7 @@
               "id": "l05-step-1-hint-1",
               "level": 1,
               "locale": "ms-MY",
-              "text": "Perhatikan huruf pertama: B."
+              "text": "Perhatikan huruf pertama: M."
             },
             {
               "id": "l05-step-1-hint-2",
@@ -5640,23 +5648,23 @@
           "id": "l05-step-2",
           "sequence": 2,
           "targetId": "l05-t02",
-          "prompt": "The guide is reading the notice. Compare membaca with baca. Choose the meaning of the first form.",
+          "prompt": "Tell a speaker you do not understand a rule. Compare faham and tidak memahami. Choose the meaning of tidak memahami.",
           "interaction": {
             "kind": "word-form-meaning",
             "forms": [
               {
                 "id": "l05-step-2-form",
-                "text": "membaca"
+                "text": "tidak memahami"
               }
             ],
             "meanings": [
               {
                 "id": "l05-step-2-meaning-a",
-                "text": "read — prefixed form"
+                "text": "do not understand"
               },
               {
                 "id": "l05-step-2-meaning-b",
-                "text": "read — base form"
+                "text": "repeat"
               }
             ]
           },
@@ -5669,7 +5677,7 @@
                 "meaningId": "l05-step-2-meaning-a"
               },
               "decision": "accept",
-              "rationale": "The proposed response expresses read — prefixed form; independent language review pending.",
+              "rationale": "The proposed response expresses do not understand; independent language review pending.",
               "feedbackRefId": "l05-step-2-feedback-accept"
             },
             {
@@ -5689,13 +5697,13 @@
               "id": "l05-step-2-hint-1",
               "level": 1,
               "locale": "ms-MY",
-              "text": "Perhatikan huruf pertama: M."
+              "text": "Perhatikan huruf pertama: T."
             },
             {
               "id": "l05-step-2-hint-2",
               "level": 2,
               "locale": "ms-MY",
-              "text": "Bentuk yang dicari mempunyai 1 perkataan."
+              "text": "Bentuk yang dicari mempunyai 2 perkataan."
             }
           ],
           "feedbackMessages": [
@@ -5715,23 +5723,23 @@
           "id": "l05-step-3",
           "sequence": 3,
           "targetId": "l05-t03",
-          "prompt": "Write the room number. Compare tulis with menulis. Choose the meaning of the first form.",
+          "prompt": "Ask the guide to repeat the room number. Compare ulang and mengulang. Choose the meaning of mengulang.",
           "interaction": {
             "kind": "word-form-meaning",
             "forms": [
               {
                 "id": "l05-step-3-form",
-                "text": "tulis"
+                "text": "mengulang"
               }
             ],
             "meanings": [
               {
                 "id": "l05-step-3-meaning-b",
-                "text": "write — prefixed form"
+                "text": "slowly"
               },
               {
                 "id": "l05-step-3-meaning-a",
-                "text": "write — base form"
+                "text": "repeat"
               }
             ]
           },
@@ -5744,7 +5752,7 @@
                 "meaningId": "l05-step-3-meaning-a"
               },
               "decision": "accept",
-              "rationale": "The proposed response expresses write — base form; independent language review pending.",
+              "rationale": "The proposed response expresses repeat; independent language review pending.",
               "feedbackRefId": "l05-step-3-feedback-accept"
             },
             {
@@ -5764,7 +5772,7 @@
               "id": "l05-step-3-hint-1",
               "level": 1,
               "locale": "ms-MY",
-              "text": "Perhatikan huruf pertama: T."
+              "text": "Perhatikan huruf pertama: M."
             },
             {
               "id": "l05-step-3-hint-2",
@@ -5790,23 +5798,23 @@
           "id": "l05-step-4",
           "sequence": 4,
           "targetId": "l05-t04",
-          "prompt": "A participant writes the room number. Compare menulis with tulis. Choose the meaning of the first form.",
+          "prompt": "Choose the meaning of the expression.",
           "interaction": {
             "kind": "word-form-meaning",
             "forms": [
               {
                 "id": "l05-step-4-form",
-                "text": "menulis"
+                "text": "perlahan-lahan"
               }
             ],
             "meanings": [
               {
                 "id": "l05-step-4-meaning-a",
-                "text": "write — prefixed form"
+                "text": "slowly"
               },
               {
                 "id": "l05-step-4-meaning-b",
-                "text": "write — base form"
+                "text": "what"
               }
             ]
           },
@@ -5819,7 +5827,7 @@
                 "meaningId": "l05-step-4-meaning-a"
               },
               "decision": "accept",
-              "rationale": "The proposed response expresses write — prefixed form; independent language review pending.",
+              "rationale": "The proposed response expresses slowly; independent language review pending.",
               "feedbackRefId": "l05-step-4-feedback-accept"
             },
             {
@@ -5839,7 +5847,7 @@
               "id": "l05-step-4-hint-1",
               "level": 1,
               "locale": "ms-MY",
-              "text": "Perhatikan huruf pertama: M."
+              "text": "Perhatikan huruf pertama: P."
             },
             {
               "id": "l05-step-4-hint-2",
@@ -5865,23 +5873,23 @@
           "id": "l05-step-5",
           "sequence": 5,
           "targetId": "l05-t05",
-          "prompt": "Take the handout. Compare ambil with mengambil. Choose the meaning of the first form.",
+          "prompt": "Choose the meaning of the expression.",
           "interaction": {
             "kind": "word-form-meaning",
             "forms": [
               {
                 "id": "l05-step-5-form",
-                "text": "ambil"
+                "text": "apa"
               }
             ],
             "meanings": [
               {
                 "id": "l05-step-5-meaning-b",
-                "text": "take — prefixed form"
+                "text": "meaning"
               },
               {
                 "id": "l05-step-5-meaning-a",
-                "text": "take — base form"
+                "text": "what"
               }
             ]
           },
@@ -5894,7 +5902,7 @@
                 "meaningId": "l05-step-5-meaning-a"
               },
               "decision": "accept",
-              "rationale": "The proposed response expresses take — base form; independent language review pending.",
+              "rationale": "The proposed response expresses what; independent language review pending.",
               "feedbackRefId": "l05-step-5-feedback-accept"
             },
             {
@@ -5940,23 +5948,23 @@
           "id": "l05-step-6",
           "sequence": 6,
           "targetId": "l05-t06",
-          "prompt": "A participant takes a handout. Compare mengambil with ambil. Choose the meaning of the first form.",
+          "prompt": "Choose the meaning of the expression.",
           "interaction": {
             "kind": "word-form-meaning",
             "forms": [
               {
                 "id": "l05-step-6-form",
-                "text": "mengambil"
+                "text": "maksud"
               }
             ],
             "meanings": [
               {
                 "id": "l05-step-6-meaning-a",
-                "text": "take — prefixed form"
+                "text": "meaning"
               },
               {
                 "id": "l05-step-6-meaning-b",
-                "text": "take — base form"
+                "text": "again"
               }
             ]
           },
@@ -5969,7 +5977,7 @@
                 "meaningId": "l05-step-6-meaning-a"
               },
               "decision": "accept",
-              "rationale": "The proposed response expresses take — prefixed form; independent language review pending.",
+              "rationale": "The proposed response expresses meaning; independent language review pending.",
               "feedbackRefId": "l05-step-6-feedback-accept"
             },
             {
@@ -6015,23 +6023,23 @@
           "id": "l05-step-7",
           "sequence": 7,
           "targetId": "l05-t07",
-          "prompt": "Listen to the instructions. Compare dengar with mendengar. Choose the meaning of the first form.",
+          "prompt": "Choose the meaning of the expression.",
           "interaction": {
             "kind": "word-form-meaning",
             "forms": [
               {
                 "id": "l05-step-7-form",
-                "text": "dengar"
+                "text": "lagi"
               }
             ],
             "meanings": [
               {
                 "id": "l05-step-7-meaning-b",
-                "text": "hear or listen — prefixed form"
+                "text": "correct"
               },
               {
                 "id": "l05-step-7-meaning-a",
-                "text": "hear or listen — base form"
+                "text": "again"
               }
             ]
           },
@@ -6044,7 +6052,7 @@
                 "meaningId": "l05-step-7-meaning-a"
               },
               "decision": "accept",
-              "rationale": "The proposed response expresses hear or listen — base form; independent language review pending.",
+              "rationale": "The proposed response expresses again; independent language review pending.",
               "feedbackRefId": "l05-step-7-feedback-accept"
             },
             {
@@ -6064,7 +6072,7 @@
               "id": "l05-step-7-hint-1",
               "level": 1,
               "locale": "ms-MY",
-              "text": "Perhatikan huruf pertama: D."
+              "text": "Perhatikan huruf pertama: L."
             },
             {
               "id": "l05-step-7-hint-2",
@@ -6090,23 +6098,23 @@
           "id": "l05-step-8",
           "sequence": 8,
           "targetId": "l05-t08",
-          "prompt": "Participants are listening to the instructions. Compare mendengar with dengar. Choose the meaning of the first form.",
+          "prompt": "Choose the meaning of the expression.",
           "interaction": {
             "kind": "word-form-meaning",
             "forms": [
               {
                 "id": "l05-step-8-form",
-                "text": "mendengar"
+                "text": "betul"
               }
             ],
             "meanings": [
               {
                 "id": "l05-step-8-meaning-b",
-                "text": "hear or listen — base form"
+                "text": "understand"
               },
               {
                 "id": "l05-step-8-meaning-a",
-                "text": "hear or listen — prefixed form"
+                "text": "correct"
               }
             ]
           },
@@ -6119,7 +6127,7 @@
                 "meaningId": "l05-step-8-meaning-a"
               },
               "decision": "accept",
-              "rationale": "The proposed response expresses hear or listen — prefixed form; independent language review pending.",
+              "rationale": "The proposed response expresses correct; independent language review pending.",
               "feedbackRefId": "l05-step-8-feedback-accept"
             },
             {
@@ -6139,7 +6147,7 @@
               "id": "l05-step-8-hint-1",
               "level": 1,
               "locale": "ms-MY",
-              "text": "Perhatikan huruf pertama: M."
+              "text": "Perhatikan huruf pertama: B."
             },
             {
               "id": "l05-step-8-hint-2",
@@ -6198,23 +6206,23 @@
           "id": "l06-step-1",
           "sequence": 1,
           "targetId": "l06-t01",
-          "prompt": "Point to one book on the classroom desk. Compare buku with buku-buku. Choose the meaning of the first form.",
+          "prompt": "Choose the meaning of the expression.",
           "interaction": {
             "kind": "word-form-meaning",
             "forms": [
               {
                 "id": "l06-step-1-form",
-                "text": "buku"
+                "text": "ini"
               }
             ],
             "meanings": [
               {
                 "id": "l06-step-1-meaning-a",
-                "text": "book — base form"
+                "text": "this"
               },
               {
                 "id": "l06-step-1-meaning-b",
-                "text": "book — repeated form"
+                "text": "that"
               }
             ]
           },
@@ -6227,7 +6235,7 @@
                 "meaningId": "l06-step-1-meaning-a"
               },
               "decision": "accept",
-              "rationale": "The proposed response expresses book — base form; independent language review pending.",
+              "rationale": "The proposed response expresses this; independent language review pending.",
               "feedbackRefId": "l06-step-1-feedback-accept"
             },
             {
@@ -6247,7 +6255,7 @@
               "id": "l06-step-1-hint-1",
               "level": 1,
               "locale": "ms-MY",
-              "text": "Perhatikan huruf pertama: B."
+              "text": "Perhatikan huruf pertama: I."
             },
             {
               "id": "l06-step-1-hint-2",
@@ -6273,23 +6281,23 @@
           "id": "l06-step-2",
           "sequence": 2,
           "targetId": "l06-t02",
-          "prompt": "Point to several books at the shared office. Compare buku-buku with buku. Choose the meaning of the first form.",
+          "prompt": "Choose the meaning of the expression.",
           "interaction": {
             "kind": "word-form-meaning",
             "forms": [
               {
                 "id": "l06-step-2-form",
-                "text": "buku-buku"
+                "text": "itu"
               }
             ],
             "meanings": [
               {
                 "id": "l06-step-2-meaning-b",
-                "text": "book — base form"
+                "text": "books"
               },
               {
                 "id": "l06-step-2-meaning-a",
-                "text": "book — repeated form"
+                "text": "that"
               }
             ]
           },
@@ -6302,7 +6310,7 @@
                 "meaningId": "l06-step-2-meaning-a"
               },
               "decision": "accept",
-              "rationale": "The proposed response expresses book — repeated form; independent language review pending.",
+              "rationale": "The proposed response expresses that; independent language review pending.",
               "feedbackRefId": "l06-step-2-feedback-accept"
             },
             {
@@ -6322,7 +6330,7 @@
               "id": "l06-step-2-hint-1",
               "level": 1,
               "locale": "ms-MY",
-              "text": "Perhatikan huruf pertama: B."
+              "text": "Perhatikan huruf pertama: I."
             },
             {
               "id": "l06-step-2-hint-2",
@@ -6348,23 +6356,23 @@
           "id": "l06-step-3",
           "sequence": 3,
           "targetId": "l06-t03",
-          "prompt": "Point to one pen on the classroom desk. Compare pen with pen-pen. Choose the meaning of the first form.",
+          "prompt": "Identify several books on the classroom desk. Compare buku and buku-buku. Choose the meaning of the repeated form.",
           "interaction": {
             "kind": "word-form-meaning",
             "forms": [
               {
                 "id": "l06-step-3-form",
-                "text": "pen"
+                "text": "buku-buku"
               }
             ],
             "meanings": [
               {
                 "id": "l06-step-3-meaning-a",
-                "text": "pen — base form"
+                "text": "books"
               },
               {
                 "id": "l06-step-3-meaning-b",
-                "text": "pen — repeated form"
+                "text": "one book"
               }
             ]
           },
@@ -6377,7 +6385,7 @@
                 "meaningId": "l06-step-3-meaning-a"
               },
               "decision": "accept",
-              "rationale": "The proposed response expresses pen — base form; independent language review pending.",
+              "rationale": "The proposed response expresses books; independent language review pending.",
               "feedbackRefId": "l06-step-3-feedback-accept"
             },
             {
@@ -6397,7 +6405,7 @@
               "id": "l06-step-3-hint-1",
               "level": 1,
               "locale": "ms-MY",
-              "text": "Perhatikan huruf pertama: P."
+              "text": "Perhatikan huruf pertama: B."
             },
             {
               "id": "l06-step-3-hint-2",
@@ -6423,7 +6431,7 @@
           "id": "l06-step-4",
           "sequence": 4,
           "targetId": "l06-t04",
-          "prompt": "Point to several pens at the shared office. Compare pen-pen with pen. Choose the meaning of the first form.",
+          "prompt": "Identify several pens on the classroom desk. Compare pen and pen-pen. Choose the meaning of the repeated form.",
           "interaction": {
             "kind": "word-form-meaning",
             "forms": [
@@ -6435,11 +6443,11 @@
             "meanings": [
               {
                 "id": "l06-step-4-meaning-b",
-                "text": "pen — base form"
+                "text": "one pen"
               },
               {
                 "id": "l06-step-4-meaning-a",
-                "text": "pen — repeated form"
+                "text": "pens"
               }
             ]
           },
@@ -6452,7 +6460,7 @@
                 "meaningId": "l06-step-4-meaning-a"
               },
               "decision": "accept",
-              "rationale": "The proposed response expresses pen — repeated form; independent language review pending.",
+              "rationale": "The proposed response expresses pens; independent language review pending.",
               "feedbackRefId": "l06-step-4-feedback-accept"
             },
             {
@@ -6498,23 +6506,23 @@
           "id": "l06-step-5",
           "sequence": 5,
           "targetId": "l06-t05",
-          "prompt": "Point to one bag on the classroom desk. Compare beg with beg-beg. Choose the meaning of the first form.",
+          "prompt": "Identify several bags on the classroom desk. Compare beg and beg-beg. Choose the meaning of the repeated form.",
           "interaction": {
             "kind": "word-form-meaning",
             "forms": [
               {
                 "id": "l06-step-5-form",
-                "text": "beg"
+                "text": "beg-beg"
               }
             ],
             "meanings": [
               {
                 "id": "l06-step-5-meaning-a",
-                "text": "bag — base form"
+                "text": "bags"
               },
               {
                 "id": "l06-step-5-meaning-b",
-                "text": "bag — repeated form"
+                "text": "one bag"
               }
             ]
           },
@@ -6527,7 +6535,7 @@
                 "meaningId": "l06-step-5-meaning-a"
               },
               "decision": "accept",
-              "rationale": "The proposed response expresses bag — base form; independent language review pending.",
+              "rationale": "The proposed response expresses bags; independent language review pending.",
               "feedbackRefId": "l06-step-5-feedback-accept"
             },
             {
@@ -6573,23 +6581,23 @@
           "id": "l06-step-6",
           "sequence": 6,
           "targetId": "l06-t06",
-          "prompt": "Point to several bags at the shared office. Compare beg-beg with beg. Choose the meaning of the first form.",
+          "prompt": "Identify several chairs on the classroom desk. Compare kerusi and kerusi-kerusi. Choose the meaning of the repeated form.",
           "interaction": {
             "kind": "word-form-meaning",
             "forms": [
               {
                 "id": "l06-step-6-form",
-                "text": "beg-beg"
+                "text": "kerusi-kerusi"
               }
             ],
             "meanings": [
               {
                 "id": "l06-step-6-meaning-b",
-                "text": "bag — base form"
+                "text": "one chair"
               },
               {
                 "id": "l06-step-6-meaning-a",
-                "text": "bag — repeated form"
+                "text": "chairs"
               }
             ]
           },
@@ -6602,7 +6610,7 @@
                 "meaningId": "l06-step-6-meaning-a"
               },
               "decision": "accept",
-              "rationale": "The proposed response expresses bag — repeated form; independent language review pending.",
+              "rationale": "The proposed response expresses chairs; independent language review pending.",
               "feedbackRefId": "l06-step-6-feedback-accept"
             },
             {
@@ -6622,7 +6630,7 @@
               "id": "l06-step-6-hint-1",
               "level": 1,
               "locale": "ms-MY",
-              "text": "Perhatikan huruf pertama: B."
+              "text": "Perhatikan huruf pertama: K."
             },
             {
               "id": "l06-step-6-hint-2",
@@ -6648,23 +6656,23 @@
           "id": "l06-step-7",
           "sequence": 7,
           "targetId": "l06-t07",
-          "prompt": "Point to one chair on the classroom desk. Compare kerusi with kerusi-kerusi. Choose the meaning of the first form.",
+          "prompt": "Identify several tables on the classroom desk. Compare meja and meja-meja. Choose the meaning of the repeated form.",
           "interaction": {
             "kind": "word-form-meaning",
             "forms": [
               {
                 "id": "l06-step-7-form",
-                "text": "kerusi"
+                "text": "meja-meja"
               }
             ],
             "meanings": [
               {
                 "id": "l06-step-7-meaning-b",
-                "text": "chair — repeated form"
+                "text": "one table"
               },
               {
                 "id": "l06-step-7-meaning-a",
-                "text": "chair — base form"
+                "text": "tables"
               }
             ]
           },
@@ -6677,7 +6685,7 @@
                 "meaningId": "l06-step-7-meaning-a"
               },
               "decision": "accept",
-              "rationale": "The proposed response expresses chair — base form; independent language review pending.",
+              "rationale": "The proposed response expresses tables; independent language review pending.",
               "feedbackRefId": "l06-step-7-feedback-accept"
             },
             {
@@ -6697,7 +6705,7 @@
               "id": "l06-step-7-hint-1",
               "level": 1,
               "locale": "ms-MY",
-              "text": "Perhatikan huruf pertama: K."
+              "text": "Perhatikan huruf pertama: M."
             },
             {
               "id": "l06-step-7-hint-2",
@@ -6723,23 +6731,23 @@
           "id": "l06-step-8",
           "sequence": 8,
           "targetId": "l06-t08",
-          "prompt": "Point to several chairs at the shared office. Compare kerusi-kerusi with kerusi. Choose the meaning of the first form.",
+          "prompt": "Identify several things on the classroom desk. Compare benda and benda-benda. Choose the meaning of the repeated form.",
           "interaction": {
             "kind": "word-form-meaning",
             "forms": [
               {
                 "id": "l06-step-8-form",
-                "text": "kerusi-kerusi"
+                "text": "benda-benda"
               }
             ],
             "meanings": [
               {
                 "id": "l06-step-8-meaning-a",
-                "text": "chair — repeated form"
+                "text": "things"
               },
               {
                 "id": "l06-step-8-meaning-b",
-                "text": "chair — base form"
+                "text": "one thing"
               }
             ]
           },
@@ -6752,7 +6760,7 @@
                 "meaningId": "l06-step-8-meaning-a"
               },
               "decision": "accept",
-              "rationale": "The proposed response expresses chair — repeated form; independent language review pending.",
+              "rationale": "The proposed response expresses things; independent language review pending.",
               "feedbackRefId": "l06-step-8-feedback-accept"
             },
             {
@@ -6772,7 +6780,7 @@
               "id": "l06-step-8-hint-1",
               "level": 1,
               "locale": "ms-MY",
-              "text": "Perhatikan huruf pertama: K."
+              "text": "Perhatikan huruf pertama: B."
             },
             {
               "id": "l06-step-8-hint-2",
@@ -7435,7 +7443,7 @@
       "id": "l05-spark",
       "editionId": "l05",
       "title": "Taklimat di bilik mesyuarat",
-      "body": "Pada pagi Isnin, ahli baharu kelab berkumpul untuk mendengar taklimat keselamatan. Hakim duduk di barisan tengah dengan buku nota terbuka. “Baca notis di hadapan dahulu,” kata pemandu taklimat sambil menunjuk ke arah pintu. Hakim membaca notis itu dengan teliti. Di sebelahnya, seorang peserta menulis nombor bilik dalam buku nota. Pemandu meminta semua orang mencatat nombor tersebut. “Tulis nombor bilik itu di sini,” katanya kepada peserta yang baru tiba. Peserta itu mengambil sehelai pelan dari meja. Hakim juga mahu mengambil pelan untuk dibawa pulang. Pemandu mengingatkan mereka supaya melihat tanda pada setiap pintu. “Dengar arahan saya sebelum kita berjalan,” katanya. Hakim mendengar penerangan tentang jalan keluar dari bangunan. Dia faham bahagian pertama, tetapi masih keliru tentang pintu di tingkat atas. Dia mengangkat tangan dan meminta penjelasan. Pemandu menunjuk anak panah pada pelan dan menerangkan laluan itu sekali lagi. Selepas taklimat, mereka berjalan bersama ke pintu yang ditandakan. Seorang rakan menyebut nombor bilik yang sama. Hakim menyemak catatannya dan mengangguk. Mereka kembali ke bilik mesyuarat untuk meletakkan pelan di atas meja. Sebelum pulang, Hakim menunjukkan catatannya kepada rakan yang datang lewat. Mereka membaca nombor bilik pada pelan dan menyalinnya ke dalam buku kecil.",
+      "body": "Pada pagi Isnin, ahli baharu kelab berkumpul untuk mendengar taklimat keselamatan. Hakim duduk di barisan tengah dengan buku nota terbuka. Pemandu taklimat menerangkan jalan keluar dari bangunan. Hakim cuba memahami arahan itu. Dia faham bahagian pertama, tetapi tidak faham arahan tentang pintu di tingkat atas. Dia mengangkat tangan dan meminta pemandu itu mengulang nombor bilik. Pemandu mengulang nombor tersebut dengan perlahan-lahan sambil menunjukkannya pada pelan. Hakim menulis nombor itu di sebelah lakaran tangga. Seorang peserta di belakang bertanya tentang maksud satu perkataan pada pelan. Pemandu menerangkan bahawa perkataan itu merujuk kepada ruang di antara dua bilik. Hakim bertanya sama ada mereka perlu melalui ruang itu juga. Pemandu mengangguk dan meminta semua orang melihat anak panah pada pelan. Selepas taklimat, mereka berjalan mengikut laluan yang ditunjukkan. Hakim berhenti di hadapan pintu dan menyemak nombornya sekali lagi. Seorang rakan menyebut nombor yang sama. Hakim mengesahkan bahawa nombor itu betul. Mereka kembali ke bilik mesyuarat dan meletakkan pelan di atas meja untuk peserta sesi berikutnya. Sebelum pulang, Hakim menunjukkan catatannya kepada rakan yang datang lewat. Mereka menyemak nombor bilik pada pelan sekali lagi. Rakan itu menyalin laluan ke dalam buku kecilnya sendiri.",
       "highlightRefIds": [
         "l05-highlight-1"
       ],
@@ -7447,7 +7455,7 @@
       "id": "l06-spark",
       "editionId": "l06",
       "title": "Meja untuk kelas petang",
-      "body": "Di kelas petang, guru meminta murid menyusun barang di atas meja sebelum latihan bermula. Izzat membuka beg dan mengeluarkan buku, pen serta sehelai kertas. Dia memegang buku itu sambil menunggu arahan guru. Di belakangnya, beberapa buku lain masih tersusun di atas rak. Guru meminta murid mengumpulkan buku-buku yang sudah dibaca. Izzat meletakkan buku di atas meja kecil dekat tingkap. Seorang rakan membawa pen untuk mengisi borang pinjaman. Di dalam kotak ada beberapa pen, dan pen-pen itu perlu disimpan semula selepas digunakan. Guru menunjuk ke arah rak tempat murid boleh menyimpan beg. Izzat membawa begnya ke sana. Beg-beg yang lain sudah disusun di bawah rak. Mereka mendapati ruang di sebelah meja agak sempit. Guru menarik sebuah kerusi dari dekat pintu untuk seorang murid yang baru tiba. Beberapa kerusi lagi masih tersandar di dinding. Selepas latihan, murid diminta mengembalikan kerusi-kerusi itu ke tempat asal. Izzat menyemak meja dan menemui sebatang pen di sebelah buku nota. Dia menyerahkan pen itu kepada guru. Mereka mengemas bilik bersama-sama dan memastikan laluan ke pintu tidak terhalang. Sebelum keluar, Izzat melihat semula rak buku dan kotak pen. Dia memberitahu guru bahawa semua barang sudah disimpan supaya kelas seterusnya dapat bermula dengan mudah.",
+      "body": "Di kelas petang, guru meminta murid menyusun barang di atas meja sebelum latihan bermula. Izzat membuka beg dan mengeluarkan buku, pen serta sehelai kertas. Dia memegang buku itu dan bertanya sama ada buku ini yang perlu dibaca. Guru mengangguk sambil menunjuk ke arah rak di hujung bilik. Di sana terdapat sebuah kotak dengan beg lain di sebelahnya. Izzat menunjuk ke arah itu dan bertanya tentang barang yang perlu disimpan. Seorang rakan menarik kerusi untuk duduk di sebelahnya. Guru meminta mereka menyusun buku-buku, pen-pen dan beg-beg di tepi meja. Kerusi-kerusi dan meja-meja di belakang bilik juga perlu dikemas. Mereka mendapati meja mereka terlalu sempit untuk membuka dua buku serentak. Guru membawa sebuah meja kecil dari dekat tingkap. Mereka meletakkan buku di atas meja itu dan menyimpan beg di bawah kerusi. Benda-benda kecil perlu diperiksa sebelum disimpan. Ketika mencari pen, Izzat terdengar bunyi benda kecil jatuh ke lantai. Dia tunduk dan melihat pemadam di sebelah kaki meja. Rakannya mengambil benda itu lalu menyerahkannya kepada guru. Guru menerangkan bahawa pemadam tersebut milik kelas. Izzat mencatat tempat barang itu disimpan supaya mudah mencarinya kemudian. Apabila kelas tamat, mereka mengembalikan kerusi ke tempat asal dan memastikan meja bersih. Sebelum keluar, Izzat bertanya kepada guru tentang pemadam tadi. Guru menunjukkan bekas alat tulis di rak. Izzat memasukkannya ke dalam bekas itu supaya murid lain mudah mencarinya.",
       "highlightRefIds": [
         "l06-highlight-1"
       ],
@@ -7510,18 +7518,18 @@
       "sparkId": "l05-spark",
       "targetId": "l05-t01",
       "locale": "ms-MY",
-      "startOffset": 140,
-      "endOffset": 144,
-      "bodyChecksum": "4092dedb8a6a60c418d7794ec391e944427c28f89d240e4313581984f9818057"
+      "startOffset": 207,
+      "endOffset": 215,
+      "bodyChecksum": "041424f3162cb257ba5266c101eea4fda4e36eaefe72924357ac927e570b505b"
     },
     {
       "id": "l06-highlight-1",
       "sparkId": "l06-spark",
       "targetId": "l06-t01",
       "locale": "ms-MY",
-      "startOffset": 125,
-      "endOffset": 129,
-      "bodyChecksum": "a3a8ed13115cf4f8b00c58d9fedfe8edf23ed1678db403e57a040302fa3f6615"
+      "startOffset": 206,
+      "endOffset": 209,
+      "bodyChecksum": "8f5105efefc115de17f54a6dbdad28f6125c14b809d26bf03151893bf6be449b"
     },
     {
       "id": "l07-highlight-1",
@@ -7594,15 +7602,15 @@
       "id": "l01-transfer-9",
       "targetId": "l01-t05",
       "introducedByEditionId": "l01",
-      "transferContext": "Invite a new member inside the reading club.",
-      "answerModel": "Sila masuk ke kelab kami."
+      "transferContext": "Welcome a new member at the reading club door.",
+      "answerModel": "Selamat datang ke kelab kami."
     },
     {
       "id": "l01-transfer-10",
       "targetId": "l01-t05",
       "introducedByEditionId": "l01",
-      "transferContext": "Invite guests into your class exhibition.",
-      "answerModel": "Sila masuk ke pameran kelas kami."
+      "transferContext": "Welcome guests arriving for your class exhibition.",
+      "answerModel": "Selamat datang ke pameran kelas kami."
     },
     {
       "id": "l01-transfer-11",
@@ -7986,225 +7994,225 @@
       "id": "l05-transfer-1",
       "targetId": "l05-t01",
       "introducedByEditionId": "l05",
-      "transferContext": "Read the notice aloud.",
-      "answerModel": "Sila baca notis itu."
+      "transferContext": "Tell a guide that you understand the directions.",
+      "answerModel": "Saya memahami arahan itu."
     },
     {
       "id": "l05-transfer-2",
       "targetId": "l05-t01",
       "introducedByEditionId": "l05",
-      "transferContext": "Use the base form of read in a club briefing.",
-      "answerModel": "Baca arahan ini dahulu."
+      "transferContext": "Confirm understanding of a new club rule.",
+      "answerModel": "Saya memahami peraturan baharu itu."
     },
     {
       "id": "l05-transfer-3",
       "targetId": "l05-t02",
       "introducedByEditionId": "l05",
-      "transferContext": "The guide is reading the notice.",
-      "answerModel": "Pemandu sedang membaca notis itu."
+      "transferContext": "Tell a speaker you do not understand a rule.",
+      "answerModel": "Saya tidak memahami arahan tadi."
     },
     {
       "id": "l05-transfer-4",
       "targetId": "l05-t02",
       "introducedByEditionId": "l05",
-      "transferContext": "Use the prefixed form of read in a club briefing.",
-      "answerModel": "Saya membaca arahan ini."
+      "transferContext": "Signal that a written instruction is unclear to you.",
+      "answerModel": "Saya tidak memahami ayat pada notis itu."
     },
     {
       "id": "l05-transfer-5",
       "targetId": "l05-t03",
       "introducedByEditionId": "l05",
-      "transferContext": "Write the room number.",
-      "answerModel": "Tulis nombor bilik itu."
+      "transferContext": "Ask the guide to repeat the room number.",
+      "answerModel": "Bolehkah cikgu mengulang nombor bilik itu?"
     },
     {
       "id": "l05-transfer-6",
       "targetId": "l05-t03",
       "introducedByEditionId": "l05",
-      "transferContext": "Use the base form of write in a club briefing.",
-      "answerModel": "Tulis nama awak di sini."
+      "transferContext": "Ask a partner to repeat the last instruction.",
+      "answerModel": "Bolehkah awak mengulang arahan terakhir itu?"
     },
     {
       "id": "l05-transfer-7",
       "targetId": "l05-t04",
       "introducedByEditionId": "l05",
-      "transferContext": "A participant writes the room number.",
-      "answerModel": "Peserta itu menulis nombor bilik."
+      "transferContext": "Ask a presenter to speak slowly.",
+      "answerModel": "Tolong bercakap perlahan-lahan."
     },
     {
       "id": "l05-transfer-8",
       "targetId": "l05-t04",
       "introducedByEditionId": "l05",
-      "transferContext": "Use the prefixed form of write in a club briefing.",
-      "answerModel": "Saya menulis nama saya di sini."
+      "transferContext": "Ask a guide to read the directions slowly.",
+      "answerModel": "Boleh baca arahan itu perlahan-lahan?"
     },
     {
       "id": "l05-transfer-9",
       "targetId": "l05-t05",
       "introducedByEditionId": "l05",
-      "transferContext": "Take the handout.",
-      "answerModel": "Ambil helaian itu."
+      "transferContext": "Ask what an unfamiliar sign says.",
+      "answerModel": "Apa yang tertulis pada papan itu?"
     },
     {
       "id": "l05-transfer-10",
       "targetId": "l05-t05",
       "introducedByEditionId": "l05",
-      "transferContext": "Use the base form of take in a club briefing.",
-      "answerModel": "Ambil pelan ini."
+      "transferContext": "Ask what the next task is.",
+      "answerModel": "Apa tugas kita selepas ini?"
     },
     {
       "id": "l05-transfer-11",
       "targetId": "l05-t06",
       "introducedByEditionId": "l05",
-      "transferContext": "A participant takes a handout.",
-      "answerModel": "Peserta itu mengambil helaian."
+      "transferContext": "Ask the meaning of a word on a notice.",
+      "answerModel": "Apakah maksud perkataan ini?"
     },
     {
       "id": "l05-transfer-12",
       "targetId": "l05-t06",
       "introducedByEditionId": "l05",
-      "transferContext": "Use the prefixed form of take in a club briefing.",
-      "answerModel": "Saya mengambil pelan ini."
+      "transferContext": "Ask what a colleague means by a phrase.",
+      "answerModel": "Apakah maksud frasa yang awak gunakan?"
     },
     {
       "id": "l05-transfer-13",
       "targetId": "l05-t07",
       "introducedByEditionId": "l05",
-      "transferContext": "Listen to the instructions.",
-      "answerModel": "Dengar arahan itu."
+      "transferContext": "Ask to hear the announcement again.",
+      "answerModel": "Boleh saya dengar pengumuman itu lagi?"
     },
     {
       "id": "l05-transfer-14",
       "targetId": "l05-t07",
       "introducedByEditionId": "l05",
-      "transferContext": "Use the base form of hear or listen in a club briefing.",
-      "answerModel": "Dengar penerangan ini."
+      "transferContext": "Ask a partner to demonstrate the movement again.",
+      "answerModel": "Tunjukkan gerakan itu lagi, ya."
     },
     {
       "id": "l05-transfer-15",
       "targetId": "l05-t08",
       "introducedByEditionId": "l05",
-      "transferContext": "Participants are listening to the instructions.",
-      "answerModel": "Peserta sedang mendengar arahan."
+      "transferContext": "Check whether the room number is correct.",
+      "answerModel": "Adakah nombor bilik ini betul?"
     },
     {
       "id": "l05-transfer-16",
       "targetId": "l05-t08",
       "introducedByEditionId": "l05",
-      "transferContext": "Use the prefixed form of hear or listen in a club briefing.",
-      "answerModel": "Saya mendengar penerangan itu."
+      "transferContext": "Confirm that a written name is correct.",
+      "answerModel": "Ya, ejaan nama itu betul."
     },
     {
       "id": "l06-transfer-1",
       "targetId": "l06-t01",
       "introducedByEditionId": "l06",
-      "transferContext": "Point to one book on the classroom desk.",
-      "answerModel": "Ini buku saya."
+      "transferContext": "Identify a book held in your hand.",
+      "answerModel": "Buku ini yang saya pegang."
     },
     {
       "id": "l06-transfer-2",
       "targetId": "l06-t01",
       "introducedByEditionId": "l06",
-      "transferContext": "Identify the base form of book at a shared office.",
-      "answerModel": "Tolong ambil buku itu."
+      "transferContext": "Point to the form directly in front of you.",
+      "answerModel": "Borang ini perlu saya isi."
     },
     {
       "id": "l06-transfer-3",
       "targetId": "l06-t02",
       "introducedByEditionId": "l06",
-      "transferContext": "Point to several books at the shared office.",
-      "answerModel": "Tolong kumpulkan buku-buku itu."
+      "transferContext": "Identify a bag across the room.",
+      "answerModel": "Beg itu di sebelah sana."
     },
     {
       "id": "l06-transfer-4",
       "targetId": "l06-t02",
       "introducedByEditionId": "l06",
-      "transferContext": "Identify the repeated form of book at a shared office.",
-      "answerModel": "Kita perlu menyimpan buku-buku ini."
+      "transferContext": "Point to a sign at the far end of a corridor.",
+      "answerModel": "Papan tanda itu di hujung koridor."
     },
     {
       "id": "l06-transfer-5",
       "targetId": "l06-t03",
       "introducedByEditionId": "l06",
-      "transferContext": "Point to one pen on the classroom desk.",
-      "answerModel": "Ini pen saya."
+      "transferContext": "Identify several books on the classroom desk.",
+      "answerModel": "Buku-buku itu ada di dalam bilik."
     },
     {
       "id": "l06-transfer-6",
       "targetId": "l06-t03",
       "introducedByEditionId": "l06",
-      "transferContext": "Identify the base form of pen at a shared office.",
-      "answerModel": "Tolong ambil pen itu."
+      "transferContext": "Refer to several books in a shared office.",
+      "answerModel": "Tolong kumpulkan buku-buku itu di pejabat."
     },
     {
       "id": "l06-transfer-7",
       "targetId": "l06-t04",
       "introducedByEditionId": "l06",
-      "transferContext": "Point to several pens at the shared office.",
-      "answerModel": "Tolong kumpulkan pen-pen itu."
+      "transferContext": "Identify several pens on the classroom desk.",
+      "answerModel": "Pen-pen itu ada di dalam bilik."
     },
     {
       "id": "l06-transfer-8",
       "targetId": "l06-t04",
       "introducedByEditionId": "l06",
-      "transferContext": "Identify the repeated form of pen at a shared office.",
-      "answerModel": "Kita perlu menyimpan pen-pen ini."
+      "transferContext": "Refer to several pens in a shared office.",
+      "answerModel": "Tolong kumpulkan pen-pen itu di pejabat."
     },
     {
       "id": "l06-transfer-9",
       "targetId": "l06-t05",
       "introducedByEditionId": "l06",
-      "transferContext": "Point to one bag on the classroom desk.",
-      "answerModel": "Ini beg saya."
+      "transferContext": "Identify several bags on the classroom desk.",
+      "answerModel": "Beg-beg itu ada di dalam bilik."
     },
     {
       "id": "l06-transfer-10",
       "targetId": "l06-t05",
       "introducedByEditionId": "l06",
-      "transferContext": "Identify the base form of bag at a shared office.",
-      "answerModel": "Tolong ambil beg itu."
+      "transferContext": "Refer to several bags in a shared office.",
+      "answerModel": "Tolong kumpulkan beg-beg itu di pejabat."
     },
     {
       "id": "l06-transfer-11",
       "targetId": "l06-t06",
       "introducedByEditionId": "l06",
-      "transferContext": "Point to several bags at the shared office.",
-      "answerModel": "Tolong kumpulkan beg-beg itu."
+      "transferContext": "Identify several chairs on the classroom desk.",
+      "answerModel": "Kerusi-kerusi itu ada di dalam bilik."
     },
     {
       "id": "l06-transfer-12",
       "targetId": "l06-t06",
       "introducedByEditionId": "l06",
-      "transferContext": "Identify the repeated form of bag at a shared office.",
-      "answerModel": "Kita perlu menyimpan beg-beg ini."
+      "transferContext": "Refer to several chairs in a shared office.",
+      "answerModel": "Tolong kumpulkan kerusi-kerusi itu di pejabat."
     },
     {
       "id": "l06-transfer-13",
       "targetId": "l06-t07",
       "introducedByEditionId": "l06",
-      "transferContext": "Point to one chair on the classroom desk.",
-      "answerModel": "Ini kerusi saya."
+      "transferContext": "Identify several tables on the classroom desk.",
+      "answerModel": "Meja-meja itu ada di dalam bilik."
     },
     {
       "id": "l06-transfer-14",
       "targetId": "l06-t07",
       "introducedByEditionId": "l06",
-      "transferContext": "Identify the base form of chair at a shared office.",
-      "answerModel": "Tolong ambil kerusi itu."
+      "transferContext": "Refer to several tables in a shared office.",
+      "answerModel": "Tolong kumpulkan meja-meja itu di pejabat."
     },
     {
       "id": "l06-transfer-15",
       "targetId": "l06-t08",
       "introducedByEditionId": "l06",
-      "transferContext": "Point to several chairs at the shared office.",
-      "answerModel": "Tolong kumpulkan kerusi-kerusi itu."
+      "transferContext": "Identify several things on the classroom desk.",
+      "answerModel": "Benda-benda itu ada di dalam bilik."
     },
     {
       "id": "l06-transfer-16",
       "targetId": "l06-t08",
       "introducedByEditionId": "l06",
-      "transferContext": "Identify the repeated form of chair at a shared office.",
-      "answerModel": "Kita perlu menyimpan kerusi-kerusi ini."
+      "transferContext": "Refer to several things in a shared office.",
+      "answerModel": "Tolong kumpulkan benda-benda itu di pejabat."
     },
     {
       "id": "l07-transfer-1",
@@ -8347,6 +8355,48 @@
       "rightsRecordIds": [
         "rights-reduplication"
       ]
+    },
+    {
+      "id": "source-nomoto",
+      "title": "A Family Problems Narrative Text for SCOPIC of Standard Malay",
+      "creatorAttribution": "Hiroki Nomoto",
+      "publisher": "Asian and African Languages and Linguistics 16, 45–59",
+      "canonicalUrl": "https://doi.org/10.15026/117156",
+      "publishedAt": "2022-01-01",
+      "accessDate": "2026-12-18",
+      "attributionText": "Nomoto (2022), https://doi.org/10.15026/117156, CC BY 4.0. Claims paraphrased; lesson contexts original.",
+      "usageMode": "Lexical or grammatical lookup; no article prose or examples reproduced.",
+      "rightsRecordIds": [
+        "rights-nomoto"
+      ]
+    },
+    {
+      "id": "source-jised",
+      "title": "Isu Pengajaran dan Pembelajaran Fardu Ain di Pusat Bimbingan Islam Sultan Abdul Halim Mu’adzam Shah",
+      "creatorAttribution": "Syahrul Faizaz Abdullah, Saudah Ahmad and Syahrina Abdullah",
+      "publisher": "Journal of Islamic, Social, Economics and Development",
+      "canonicalUrl": "https://doi.org/10.55573/JISED.107109",
+      "publishedAt": "2025-03-20",
+      "accessDate": "2026-12-18",
+      "attributionText": "Abdullah, Ahmad and Abdullah (2025), https://doi.org/10.55573/JISED.107109, CC BY 4.0. Claims paraphrased; lesson contexts original.",
+      "usageMode": "Lexical or grammatical lookup; no article prose or examples reproduced.",
+      "rightsRecordIds": [
+        "rights-jised"
+      ]
+    },
+    {
+      "id": "source-usim",
+      "title": "Hello, Selamat Datang! A Preliminary Proposed Model of Tourism Interpersonal Communication from an Islamic Perspective Amongst Frontliners",
+      "creatorAttribution": "Nurul Nadirah Abu Hasan, Muhammad Raqib Mohd Sofian, Afiqah Mior Kamarulbaid and Izwan Harith Md. Ithnan",
+      "publisher": "Al-i’lam Journal of Contemporary Islamic Communication and Media",
+      "canonicalUrl": "https://doi.org/10.33102/jcicom.vol2no1.45",
+      "publishedAt": "2022-07-24",
+      "accessDate": "2026-12-18",
+      "attributionText": "Abu Hasan et al. (2022), https://doi.org/10.33102/jcicom.vol2no1.45, CC BY 4.0. Claims paraphrased; lesson contexts original.",
+      "usageMode": "Lexical or grammatical lookup; no article prose or examples reproduced.",
+      "rightsRecordIds": [
+        "rights-usim"
+      ]
     }
   ],
   "contentAssets": [],
@@ -8451,25 +8501,25 @@
       "id": "l01-t05-evidence",
       "subjectType": "target",
       "subjectId": "l01-t05",
-      "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 1647",
-      "claim": "Lookup for sila masuk; proposed gloss: please come in (Aligned corpus attests the matched form; matched component: sila masuk; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-usim",
+      "locator": "Abu Hasan et al. (2022), article title",
+      "claim": "Lookup for selamat datang; proposed gloss: welcome (Title uses the greeting in a tourism communication setting; the authored club contexts require review; matched component: selamat datang; source sense status external; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l01-t05-ling-1-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l01-t05-ling-1",
-      "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 1647",
-      "claim": "Lexical lookup for sila masuk (Aligned corpus attests the matched form; matched component: sila masuk; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-usim",
+      "locator": "Abu Hasan et al. (2022), article title",
+      "claim": "Lexical lookup for selamat datang (Title uses the greeting in a tourism communication setting; the authored club contexts require review; matched component: selamat datang; source sense status external; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l01-t05-ling-2-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l01-t05-ling-2",
-      "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 1647",
-      "claim": "Lexical lookup for sila masuk (Aligned corpus attests the matched form; matched component: sila masuk; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-usim",
+      "locator": "Abu Hasan et al. (2022), article title",
+      "claim": "Lexical lookup for selamat datang (Title uses the greeting in a tourism communication setting; the authored club contexts require review; matched component: selamat datang; source sense status external; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l01-t06-evidence",
@@ -9179,281 +9229,329 @@
       "id": "l05-t01-evidence",
       "subjectType": "target",
       "subjectId": "l05-t01",
-      "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 1599",
-      "claim": "Lookup for baca; proposed gloss: read — base form (Aligned corpus attests this form and a plausible sense; the form contrast is an original teaching analysis; matched component: baca; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-jised",
+      "locator": "Abdullah et al. (2025), pp. 100–104",
+      "claim": "Lookup for memahami; proposed gloss: understand (Article attests the derived verb in an educational context; negation is an original composition where used; matched component: memahami; source sense status external; semantic fit, register and naturalness require review.)"
+    },
+    {
+      "id": "l05-t01-root-contrast",
+      "subjectType": "target",
+      "subjectId": "l05-t01",
+      "sourceId": "source-jised",
+      "locator": "Abdullah et al. (2025), pp. 100–104",
+      "claim": "Compare the base with the derived form in this context (Derived verb attested in educational context; comparison to the base is an original teaching analysis; matched component: memahami; source sense status external; semantic fit, register and naturalness require review.)"
+    },
+    {
+      "id": "l05-t01-prefix-context",
+      "subjectType": "target",
+      "subjectId": "l05-t01",
+      "sourceId": "source-nomoto",
+      "locator": "p. 45",
+      "claim": "General morphology context for the original base/derived comparison (Describes Malay voice prefixes; exact derivation and usage here require review; matched component: memahami; source sense status grammar-lookup; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l05-t01-ling-1-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l05-t01-ling-1",
-      "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 1599",
-      "claim": "Lexical lookup for baca (Aligned corpus attests this form and a plausible sense; the form contrast is an original teaching analysis; matched component: baca; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-jised",
+      "locator": "Abdullah et al. (2025), pp. 100–104",
+      "claim": "Lexical lookup for memahami (Article attests the derived verb in an educational context; negation is an original composition where used; matched component: memahami; source sense status external; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l05-t01-ling-2-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l05-t01-ling-2",
-      "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 1599",
-      "claim": "Lexical lookup for baca (Aligned corpus attests this form and a plausible sense; the form contrast is an original teaching analysis; matched component: baca; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-jised",
+      "locator": "Abdullah et al. (2025), pp. 100–104",
+      "claim": "Lexical lookup for memahami (Article attests the derived verb in an educational context; negation is an original composition where used; matched component: memahami; source sense status external; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l05-t02-evidence",
       "subjectType": "target",
       "subjectId": "l05-t02",
-      "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 1491",
-      "claim": "Lookup for membaca; proposed gloss: read — prefixed form (Aligned corpus attests this form and a plausible sense; the form contrast is an original teaching analysis; matched component: membaca; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-jised",
+      "locator": "Abdullah et al. (2025), pp. 100–104",
+      "claim": "Lookup for tidak memahami; proposed gloss: do not understand (Article attests the derived verb in an educational context; negation is an original composition where used; matched component: memahami; source sense status constructed; semantic fit, register and naturalness require review.)"
+    },
+    {
+      "id": "l05-t02-root-contrast",
+      "subjectType": "target",
+      "subjectId": "l05-t02",
+      "sourceId": "source-jised",
+      "locator": "Abdullah et al. (2025), pp. 100–104",
+      "claim": "Compare the base with the derived form in this context (Derived verb attested in educational context; comparison to the base is an original teaching analysis; matched component: memahami; source sense status external; semantic fit, register and naturalness require review.)"
+    },
+    {
+      "id": "l05-t02-prefix-context",
+      "subjectType": "target",
+      "subjectId": "l05-t02",
+      "sourceId": "source-nomoto",
+      "locator": "p. 45",
+      "claim": "General morphology context for the original base/derived comparison (Describes Malay voice prefixes; exact derivation and usage here require review; matched component: tidak memahami; source sense status grammar-lookup; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l05-t02-ling-1-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l05-t02-ling-1",
-      "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 1491",
-      "claim": "Lexical lookup for membaca (Aligned corpus attests this form and a plausible sense; the form contrast is an original teaching analysis; matched component: membaca; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-jised",
+      "locator": "Abdullah et al. (2025), pp. 100–104",
+      "claim": "Lexical lookup for tidak memahami (Article attests the derived verb in an educational context; negation is an original composition where used; matched component: memahami; source sense status constructed; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l05-t02-ling-2-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l05-t02-ling-2",
-      "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 1491",
-      "claim": "Lexical lookup for membaca (Aligned corpus attests this form and a plausible sense; the form contrast is an original teaching analysis; matched component: membaca; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-jised",
+      "locator": "Abdullah et al. (2025), pp. 100–104",
+      "claim": "Lexical lookup for tidak memahami (Article attests the derived verb in an educational context; negation is an original composition where used; matched component: memahami; source sense status constructed; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l05-t03-evidence",
       "subjectType": "target",
       "subjectId": "l05-t03",
-      "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 1714",
-      "claim": "Lookup for tulis; proposed gloss: write — base form (Aligned corpus attests this form and a plausible sense; the form contrast is an original teaching analysis; matched component: tulis; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-jised",
+      "locator": "Abdullah et al. (2025), pp. 100–104",
+      "claim": "Lookup for mengulang; proposed gloss: repeat (Article attests the derived verb in an educational context; negation is an original composition where used; matched component: mengulang; source sense status external; semantic fit, register and naturalness require review.)"
+    },
+    {
+      "id": "l05-t03-root-contrast",
+      "subjectType": "target",
+      "subjectId": "l05-t03",
+      "sourceId": "source-jised",
+      "locator": "Abdullah et al. (2025), pp. 100–104",
+      "claim": "Compare the base with the derived form in this context (Derived verb attested in educational context; comparison to the base is an original teaching analysis; matched component: mengulang; source sense status external; semantic fit, register and naturalness require review.)"
+    },
+    {
+      "id": "l05-t03-prefix-context",
+      "subjectType": "target",
+      "subjectId": "l05-t03",
+      "sourceId": "source-nomoto",
+      "locator": "p. 45",
+      "claim": "General morphology context for the original base/derived comparison (Describes Malay voice prefixes; exact derivation and usage here require review; matched component: mengulang; source sense status grammar-lookup; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l05-t03-ling-1-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l05-t03-ling-1",
-      "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 1714",
-      "claim": "Lexical lookup for tulis (Aligned corpus attests this form and a plausible sense; the form contrast is an original teaching analysis; matched component: tulis; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-jised",
+      "locator": "Abdullah et al. (2025), pp. 100–104",
+      "claim": "Lexical lookup for mengulang (Article attests the derived verb in an educational context; negation is an original composition where used; matched component: mengulang; source sense status external; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l05-t03-ling-2-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l05-t03-ling-2",
-      "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 1714",
-      "claim": "Lexical lookup for tulis (Aligned corpus attests this form and a plausible sense; the form contrast is an original teaching analysis; matched component: tulis; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-jised",
+      "locator": "Abdullah et al. (2025), pp. 100–104",
+      "claim": "Lexical lookup for mengulang (Article attests the derived verb in an educational context; negation is an original composition where used; matched component: mengulang; source sense status external; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l05-t04-evidence",
       "subjectType": "target",
       "subjectId": "l05-t04",
       "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 1667",
-      "claim": "Lookup for menulis; proposed gloss: write — prefixed form (Aligned corpus attests this form and a plausible sense; the form contrast is an original teaching analysis; matched component: menulis; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "locator": "TALPCo Malay sentence 3736",
+      "claim": "Lookup for perlahan-lahan; proposed gloss: slowly (Exact form with plausible aligned sense; review required; matched component: perlahan-lahan; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l05-t04-ling-1-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l05-t04-ling-1",
       "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 1667",
-      "claim": "Lexical lookup for menulis (Aligned corpus attests this form and a plausible sense; the form contrast is an original teaching analysis; matched component: menulis; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "locator": "TALPCo Malay sentence 3736",
+      "claim": "Lexical lookup for perlahan-lahan (Exact form with plausible aligned sense; review required; matched component: perlahan-lahan; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l05-t04-ling-2-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l05-t04-ling-2",
       "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 1667",
-      "claim": "Lexical lookup for menulis (Aligned corpus attests this form and a plausible sense; the form contrast is an original teaching analysis; matched component: menulis; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "locator": "TALPCo Malay sentence 3736",
+      "claim": "Lexical lookup for perlahan-lahan (Exact form with plausible aligned sense; review required; matched component: perlahan-lahan; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l05-t05-evidence",
       "subjectType": "target",
       "subjectId": "l05-t05",
       "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 2794",
-      "claim": "Lookup for ambil; proposed gloss: take — base form (Aligned corpus attests this form and a plausible sense; the form contrast is an original teaching analysis; matched component: ambil; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "locator": "TALPCo Malay sentence 1492",
+      "claim": "Lookup for apa; proposed gloss: what (Exact form with plausible aligned sense; review required; matched component: apa; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l05-t05-ling-1-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l05-t05-ling-1",
       "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 2794",
-      "claim": "Lexical lookup for ambil (Aligned corpus attests this form and a plausible sense; the form contrast is an original teaching analysis; matched component: ambil; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "locator": "TALPCo Malay sentence 1492",
+      "claim": "Lexical lookup for apa (Exact form with plausible aligned sense; review required; matched component: apa; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l05-t05-ling-2-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l05-t05-ling-2",
       "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 2794",
-      "claim": "Lexical lookup for ambil (Aligned corpus attests this form and a plausible sense; the form contrast is an original teaching analysis; matched component: ambil; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "locator": "TALPCo Malay sentence 1492",
+      "claim": "Lexical lookup for apa (Exact form with plausible aligned sense; review required; matched component: apa; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l05-t06-evidence",
       "subjectType": "target",
       "subjectId": "l05-t06",
       "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 2180",
-      "claim": "Lookup for mengambil; proposed gloss: take — prefixed form (Aligned corpus attests this form and a plausible sense; the form contrast is an original teaching analysis; matched component: mengambil; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "locator": "TALPCo Malay sentence 3177",
+      "claim": "Lookup for maksud; proposed gloss: meaning (Exact form with plausible aligned sense; review required; matched component: maksud; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l05-t06-ling-1-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l05-t06-ling-1",
       "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 2180",
-      "claim": "Lexical lookup for mengambil (Aligned corpus attests this form and a plausible sense; the form contrast is an original teaching analysis; matched component: mengambil; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "locator": "TALPCo Malay sentence 3177",
+      "claim": "Lexical lookup for maksud (Exact form with plausible aligned sense; review required; matched component: maksud; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l05-t06-ling-2-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l05-t06-ling-2",
       "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 2180",
-      "claim": "Lexical lookup for mengambil (Aligned corpus attests this form and a plausible sense; the form contrast is an original teaching analysis; matched component: mengambil; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "locator": "TALPCo Malay sentence 3177",
+      "claim": "Lexical lookup for maksud (Exact form with plausible aligned sense; review required; matched component: maksud; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l05-t07-evidence",
       "subjectType": "target",
       "subjectId": "l05-t07",
       "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 1947",
-      "claim": "Lookup for dengar; proposed gloss: hear or listen — base form (Aligned corpus attests this form and a plausible sense; the form contrast is an original teaching analysis; matched component: dengar; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "locator": "TALPCo Malay sentence 2562",
+      "claim": "Lookup for lagi; proposed gloss: again (Exact form with plausible aligned sense; review required; matched component: lagi; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l05-t07-ling-1-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l05-t07-ling-1",
       "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 1947",
-      "claim": "Lexical lookup for dengar (Aligned corpus attests this form and a plausible sense; the form contrast is an original teaching analysis; matched component: dengar; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "locator": "TALPCo Malay sentence 2562",
+      "claim": "Lexical lookup for lagi (Exact form with plausible aligned sense; review required; matched component: lagi; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l05-t07-ling-2-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l05-t07-ling-2",
       "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 1947",
-      "claim": "Lexical lookup for dengar (Aligned corpus attests this form and a plausible sense; the form contrast is an original teaching analysis; matched component: dengar; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "locator": "TALPCo Malay sentence 2562",
+      "claim": "Lexical lookup for lagi (Exact form with plausible aligned sense; review required; matched component: lagi; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l05-t08-evidence",
       "subjectType": "target",
       "subjectId": "l05-t08",
       "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 1558",
-      "claim": "Lookup for mendengar; proposed gloss: hear or listen — prefixed form (Aligned corpus attests this form and a plausible sense; the form contrast is an original teaching analysis; matched component: mendengar; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "locator": "TALPCo Malay sentence 3777",
+      "claim": "Lookup for betul; proposed gloss: correct (Exact form with plausible aligned sense; review required; matched component: betul; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l05-t08-ling-1-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l05-t08-ling-1",
       "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 1558",
-      "claim": "Lexical lookup for mendengar (Aligned corpus attests this form and a plausible sense; the form contrast is an original teaching analysis; matched component: mendengar; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "locator": "TALPCo Malay sentence 3777",
+      "claim": "Lexical lookup for betul (Exact form with plausible aligned sense; review required; matched component: betul; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l05-t08-ling-2-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l05-t08-ling-2",
       "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 1558",
-      "claim": "Lexical lookup for mendengar (Aligned corpus attests this form and a plausible sense; the form contrast is an original teaching analysis; matched component: mendengar; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "locator": "TALPCo Malay sentence 3777",
+      "claim": "Lexical lookup for betul (Exact form with plausible aligned sense; review required; matched component: betul; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l05-spark-evidence",
       "subjectType": "spark",
       "subjectId": "l05-spark",
-      "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 1599",
-      "claim": "Lexical background for the highlighted expression only; story is original fiction (Aligned corpus attests this form and a plausible sense; the form contrast is an original teaching analysis; matched component: baca; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-jised",
+      "locator": "Abdullah et al. (2025), pp. 100–104",
+      "claim": "Lexical background for the highlighted expression only; story is original fiction (Article attests the derived verb in an educational context; negation is an original composition where used; matched component: memahami; source sense status external; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l06-t01-evidence",
       "subjectType": "target",
       "subjectId": "l06-t01",
       "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 1244",
-      "claim": "Lookup for buku; proposed gloss: book — base form (Aligned corpus attests the noun base and plausible sense; matched component: buku; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "locator": "TALPCo Malay sentence 1259",
+      "claim": "Lookup for ini; proposed gloss: this (Exact form with plausible aligned sense; review required; matched component: ini; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l06-t01-ling-1-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l06-t01-ling-1",
       "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 1244",
-      "claim": "Lexical lookup for buku (Aligned corpus attests the noun base and plausible sense; matched component: buku; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "locator": "TALPCo Malay sentence 1259",
+      "claim": "Lexical lookup for ini (Exact form with plausible aligned sense; review required; matched component: ini; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l06-t01-ling-2-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l06-t01-ling-2",
       "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 1244",
-      "claim": "Lexical lookup for buku (Aligned corpus attests the noun base and plausible sense; matched component: buku; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "locator": "TALPCo Malay sentence 1259",
+      "claim": "Lexical lookup for ini (Exact form with plausible aligned sense; review required; matched component: ini; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l06-t02-evidence",
       "subjectType": "target",
       "subjectId": "l06-t02",
       "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 1244",
-      "claim": "Lookup for buku-buku; proposed gloss: book — repeated form (Aligned corpus attests the noun base only; repeated form is an original construction supported by the separate grammar source; matched component: buku; source sense status constructed; semantic fit, register and naturalness require review.)"
-    },
-    {
-      "id": "l06-t02-grammar",
-      "subjectType": "target",
-      "subjectId": "l06-t02",
-      "sourceId": "source-reduplication",
-      "locator": "Section 4.1",
-      "claim": "General count-noun reduplication account for buku-buku (Describes optional count-noun reduplication; the example here is original and context-dependent; matched component: buku; source sense status grammar-lookup; semantic fit, register and naturalness require review.)"
+      "locator": "TALPCo Malay sentence 1268",
+      "claim": "Lookup for itu; proposed gloss: that (Exact form with plausible aligned sense; review required; matched component: itu; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l06-t02-ling-1-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l06-t02-ling-1",
       "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 1244",
-      "claim": "Lexical lookup for buku-buku (Aligned corpus attests the noun base only; repeated form is an original construction supported by the separate grammar source; matched component: buku; source sense status constructed; semantic fit, register and naturalness require review.)"
+      "locator": "TALPCo Malay sentence 1268",
+      "claim": "Lexical lookup for itu (Exact form with plausible aligned sense; review required; matched component: itu; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l06-t02-ling-2-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l06-t02-ling-2",
       "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 1244",
-      "claim": "Lexical lookup for buku-buku (Aligned corpus attests the noun base only; repeated form is an original construction supported by the separate grammar source; matched component: buku; source sense status constructed; semantic fit, register and naturalness require review.)"
+      "locator": "TALPCo Malay sentence 1268",
+      "claim": "Lexical lookup for itu (Exact form with plausible aligned sense; review required; matched component: itu; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l06-t03-evidence",
       "subjectType": "target",
       "subjectId": "l06-t03",
       "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 1259",
-      "claim": "Lookup for pen; proposed gloss: pen — base form (Aligned corpus attests the noun base and plausible sense; matched component: pen; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "locator": "TALPCo Malay sentence 1244",
+      "claim": "Lookup for buku-buku; proposed gloss: books (Corpus attests the noun base; repeated form is an original context-dependent construction supported by the grammar source; matched component: buku; source sense status constructed; semantic fit, register and naturalness require review.)"
+    },
+    {
+      "id": "l06-t03-grammar",
+      "subjectType": "target",
+      "subjectId": "l06-t03",
+      "sourceId": "source-reduplication",
+      "locator": "Section 4.1",
+      "claim": "General count-noun reduplication account for buku-buku (Describes optional count-noun reduplication; the example here is original and context-dependent; matched component: buku; source sense status grammar-lookup; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l06-t03-ling-1-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l06-t03-ling-1",
       "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 1259",
-      "claim": "Lexical lookup for pen (Aligned corpus attests the noun base and plausible sense; matched component: pen; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "locator": "TALPCo Malay sentence 1244",
+      "claim": "Lexical lookup for buku-buku (Corpus attests the noun base; repeated form is an original context-dependent construction supported by the grammar source; matched component: buku; source sense status constructed; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l06-t03-ling-2-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l06-t03-ling-2",
       "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 1259",
-      "claim": "Lexical lookup for pen (Aligned corpus attests the noun base and plausible sense; matched component: pen; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "locator": "TALPCo Malay sentence 1244",
+      "claim": "Lexical lookup for buku-buku (Corpus attests the noun base; repeated form is an original context-dependent construction supported by the grammar source; matched component: buku; source sense status constructed; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l06-t04-evidence",
@@ -9461,7 +9559,7 @@
       "subjectId": "l06-t04",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1259",
-      "claim": "Lookup for pen-pen; proposed gloss: pen — repeated form (Aligned corpus attests the noun base only; repeated form is an original construction supported by the separate grammar source; matched component: pen; source sense status constructed; semantic fit, register and naturalness require review.)"
+      "claim": "Lookup for pen-pen; proposed gloss: pens (Corpus attests the noun base; repeated form is an original context-dependent construction supported by the grammar source; matched component: pen; source sense status constructed; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l06-t04-grammar",
@@ -9477,7 +9575,7 @@
       "subjectId": "l06-t04-ling-1",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1259",
-      "claim": "Lexical lookup for pen-pen (Aligned corpus attests the noun base only; repeated form is an original construction supported by the separate grammar source; matched component: pen; source sense status constructed; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for pen-pen (Corpus attests the noun base; repeated form is an original context-dependent construction supported by the grammar source; matched component: pen; source sense status constructed; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l06-t04-ling-2-evidence",
@@ -9485,7 +9583,7 @@
       "subjectId": "l06-t04-ling-2",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1259",
-      "claim": "Lexical lookup for pen-pen (Aligned corpus attests the noun base only; repeated form is an original construction supported by the separate grammar source; matched component: pen; source sense status constructed; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for pen-pen (Corpus attests the noun base; repeated form is an original context-dependent construction supported by the grammar source; matched component: pen; source sense status constructed; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l06-t05-evidence",
@@ -9493,7 +9591,15 @@
       "subjectId": "l06-t05",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1245",
-      "claim": "Lookup for beg; proposed gloss: bag — base form (Aligned corpus attests the noun base and plausible sense; matched component: beg; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lookup for beg-beg; proposed gloss: bags (Corpus attests the noun base; repeated form is an original context-dependent construction supported by the grammar source; matched component: beg; source sense status constructed; semantic fit, register and naturalness require review.)"
+    },
+    {
+      "id": "l06-t05-grammar",
+      "subjectType": "target",
+      "subjectId": "l06-t05",
+      "sourceId": "source-reduplication",
+      "locator": "Section 4.1",
+      "claim": "General count-noun reduplication account for beg-beg (Describes optional count-noun reduplication; the example here is original and context-dependent; matched component: beg; source sense status grammar-lookup; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l06-t05-ling-1-evidence",
@@ -9501,7 +9607,7 @@
       "subjectId": "l06-t05-ling-1",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1245",
-      "claim": "Lexical lookup for beg (Aligned corpus attests the noun base and plausible sense; matched component: beg; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for beg-beg (Corpus attests the noun base; repeated form is an original context-dependent construction supported by the grammar source; matched component: beg; source sense status constructed; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l06-t05-ling-2-evidence",
@@ -9509,15 +9615,15 @@
       "subjectId": "l06-t05-ling-2",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1245",
-      "claim": "Lexical lookup for beg (Aligned corpus attests the noun base and plausible sense; matched component: beg; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for beg-beg (Corpus attests the noun base; repeated form is an original context-dependent construction supported by the grammar source; matched component: beg; source sense status constructed; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l06-t06-evidence",
       "subjectType": "target",
       "subjectId": "l06-t06",
       "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 1245",
-      "claim": "Lookup for beg-beg; proposed gloss: bag — repeated form (Aligned corpus attests the noun base only; repeated form is an original construction supported by the separate grammar source; matched component: beg; source sense status constructed; semantic fit, register and naturalness require review.)"
+      "locator": "TALPCo Malay sentence 2767",
+      "claim": "Lookup for kerusi-kerusi; proposed gloss: chairs (Corpus attests the noun base; repeated form is an original context-dependent construction supported by the grammar source; matched component: kerusi; source sense status constructed; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l06-t06-grammar",
@@ -9525,55 +9631,63 @@
       "subjectId": "l06-t06",
       "sourceId": "source-reduplication",
       "locator": "Section 4.1",
-      "claim": "General count-noun reduplication account for beg-beg (Describes optional count-noun reduplication; the example here is original and context-dependent; matched component: beg; source sense status grammar-lookup; semantic fit, register and naturalness require review.)"
+      "claim": "General count-noun reduplication account for kerusi-kerusi (Describes optional count-noun reduplication; the example here is original and context-dependent; matched component: kerusi; source sense status grammar-lookup; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l06-t06-ling-1-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l06-t06-ling-1",
       "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 1245",
-      "claim": "Lexical lookup for beg-beg (Aligned corpus attests the noun base only; repeated form is an original construction supported by the separate grammar source; matched component: beg; source sense status constructed; semantic fit, register and naturalness require review.)"
+      "locator": "TALPCo Malay sentence 2767",
+      "claim": "Lexical lookup for kerusi-kerusi (Corpus attests the noun base; repeated form is an original context-dependent construction supported by the grammar source; matched component: kerusi; source sense status constructed; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l06-t06-ling-2-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l06-t06-ling-2",
       "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 1245",
-      "claim": "Lexical lookup for beg-beg (Aligned corpus attests the noun base only; repeated form is an original construction supported by the separate grammar source; matched component: beg; source sense status constructed; semantic fit, register and naturalness require review.)"
+      "locator": "TALPCo Malay sentence 2767",
+      "claim": "Lexical lookup for kerusi-kerusi (Corpus attests the noun base; repeated form is an original context-dependent construction supported by the grammar source; matched component: kerusi; source sense status constructed; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l06-t07-evidence",
       "subjectType": "target",
       "subjectId": "l06-t07",
       "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 2767",
-      "claim": "Lookup for kerusi; proposed gloss: chair — base form (Aligned corpus attests the noun base and plausible sense; matched component: kerusi; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "locator": "TALPCo Malay sentence 3075",
+      "claim": "Lookup for meja-meja; proposed gloss: tables (Corpus attests the noun base; repeated form is an original context-dependent construction supported by the grammar source; matched component: meja; source sense status constructed; semantic fit, register and naturalness require review.)"
+    },
+    {
+      "id": "l06-t07-grammar",
+      "subjectType": "target",
+      "subjectId": "l06-t07",
+      "sourceId": "source-reduplication",
+      "locator": "Section 4.1",
+      "claim": "General count-noun reduplication account for meja-meja (Describes optional count-noun reduplication; the example here is original and context-dependent; matched component: meja; source sense status grammar-lookup; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l06-t07-ling-1-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l06-t07-ling-1",
       "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 2767",
-      "claim": "Lexical lookup for kerusi (Aligned corpus attests the noun base and plausible sense; matched component: kerusi; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "locator": "TALPCo Malay sentence 3075",
+      "claim": "Lexical lookup for meja-meja (Corpus attests the noun base; repeated form is an original context-dependent construction supported by the grammar source; matched component: meja; source sense status constructed; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l06-t07-ling-2-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l06-t07-ling-2",
       "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 2767",
-      "claim": "Lexical lookup for kerusi (Aligned corpus attests the noun base and plausible sense; matched component: kerusi; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "locator": "TALPCo Malay sentence 3075",
+      "claim": "Lexical lookup for meja-meja (Corpus attests the noun base; repeated form is an original context-dependent construction supported by the grammar source; matched component: meja; source sense status constructed; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l06-t08-evidence",
       "subjectType": "target",
       "subjectId": "l06-t08",
       "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 2767",
-      "claim": "Lookup for kerusi-kerusi; proposed gloss: chair — repeated form (Aligned corpus attests the noun base only; repeated form is an original construction supported by the separate grammar source; matched component: kerusi; source sense status constructed; semantic fit, register and naturalness require review.)"
+      "locator": "TALPCo Malay sentence 3347",
+      "claim": "Lookup for benda-benda; proposed gloss: things (Corpus attests the noun base; repeated form is an original context-dependent construction supported by the grammar source; matched component: benda; source sense status constructed; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l06-t08-grammar",
@@ -9581,31 +9695,31 @@
       "subjectId": "l06-t08",
       "sourceId": "source-reduplication",
       "locator": "Section 4.1",
-      "claim": "General count-noun reduplication account for kerusi-kerusi (Describes optional count-noun reduplication; the example here is original and context-dependent; matched component: kerusi; source sense status grammar-lookup; semantic fit, register and naturalness require review.)"
+      "claim": "General count-noun reduplication account for benda-benda (Describes optional count-noun reduplication; the example here is original and context-dependent; matched component: benda; source sense status grammar-lookup; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l06-t08-ling-1-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l06-t08-ling-1",
       "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 2767",
-      "claim": "Lexical lookup for kerusi-kerusi (Aligned corpus attests the noun base only; repeated form is an original construction supported by the separate grammar source; matched component: kerusi; source sense status constructed; semantic fit, register and naturalness require review.)"
+      "locator": "TALPCo Malay sentence 3347",
+      "claim": "Lexical lookup for benda-benda (Corpus attests the noun base; repeated form is an original context-dependent construction supported by the grammar source; matched component: benda; source sense status constructed; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l06-t08-ling-2-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l06-t08-ling-2",
       "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 2767",
-      "claim": "Lexical lookup for kerusi-kerusi (Aligned corpus attests the noun base only; repeated form is an original construction supported by the separate grammar source; matched component: kerusi; source sense status constructed; semantic fit, register and naturalness require review.)"
+      "locator": "TALPCo Malay sentence 3347",
+      "claim": "Lexical lookup for benda-benda (Corpus attests the noun base; repeated form is an original context-dependent construction supported by the grammar source; matched component: benda; source sense status constructed; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l06-spark-evidence",
       "subjectType": "spark",
       "subjectId": "l06-spark",
       "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 1244",
-      "claim": "Lexical background for the highlighted expression only; story is original fiction (Aligned corpus attests the noun base and plausible sense; matched component: buku; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "locator": "TALPCo Malay sentence 1259",
+      "claim": "Lexical background for the highlighted expression only; story is original fiction (Exact form with plausible aligned sense; review required; matched component: ini; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l07-t01-evidence",
@@ -9830,6 +9944,39 @@
         "learner-projection"
       ],
       "status": "eligible"
+    },
+    {
+      "id": "rights-nomoto",
+      "subjectType": "sourceRecord",
+      "subjectId": "source-nomoto",
+      "licenseOrConsent": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Nomoto (2022), https://doi.org/10.15026/117156, CC BY 4.0",
+      "permittedUses": [
+        "learner-projection"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "rights-jised",
+      "subjectType": "sourceRecord",
+      "subjectId": "source-jised",
+      "licenseOrConsent": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Abdullah, Ahmad and Abdullah (2025), https://doi.org/10.55573/JISED.107109, CC BY 4.0",
+      "permittedUses": [
+        "learner-projection"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "rights-usim",
+      "subjectType": "sourceRecord",
+      "subjectId": "source-usim",
+      "licenseOrConsent": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Abu Hasan et al. (2022), https://doi.org/10.33102/jcicom.vol2no1.45, CC BY 4.0",
+      "permittedUses": [
+        "learner-projection"
+      ],
+      "status": "eligible"
     }
   ],
   "editorialReviews": [],
@@ -9840,7 +9987,7 @@
       "entityType": "pack",
       "entityId": "content-01-draft",
       "entityVersion": "1.3.0",
-      "checksum": "c15c1f6b170777248280eb2569c0a34881038945629777e44500f24642612986",
+      "checksum": "fd9cb91df2dd28db8f3f05240d5ac264ef2aa67480510bdc3391132352824aa6",
       "status": "immutable"
     },
     {
@@ -9849,7 +9996,7 @@
       "entityType": "puzzle",
       "entityId": "l01-puzzle",
       "entityVersion": "1.3.0",
-      "checksum": "b6f570c30fa719dd4f4c0840ffb1a1b8bbaaa24155b5807a6f1901f5037d96bc",
+      "checksum": "491c709e76370e9ab39eefdba6d43f17e7e75c151a67b70ba84bb25056a24ebb",
       "status": "immutable"
     },
     {
@@ -9885,7 +10032,7 @@
       "entityType": "puzzle",
       "entityId": "l05-puzzle",
       "entityVersion": "1.3.0",
-      "checksum": "85d8d1eec2beee452619f899077d4405e076a189c7f9e18c0c5e97161ad97a1e",
+      "checksum": "6528a6c3f64d765e089dea1505a7307db83b43caf9eeb081a665e7aac3b5e74d",
       "status": "immutable"
     },
     {
@@ -9894,7 +10041,7 @@
       "entityType": "puzzle",
       "entityId": "l06-puzzle",
       "entityVersion": "1.3.0",
-      "checksum": "94d0b42b46df6290bc22cff12845aec8e6aca19ceee0fc9458f22ad1ee8b48d1",
+      "checksum": "a7c2b19ec053c30d48065421b6e97ab5bbac713e6b3b5b92a68eb09bfdbdde55",
       "status": "immutable"
     },
     {

@@ -32,12 +32,12 @@
     "englishKeywordPattern": "good evening"
   },
   {
-    "form": "sila masuk",
-    "sentenceId": "1647",
-    "matchedText": "sila masuk",
-    "senseStatus": "candidate",
-    "support": "Aligned corpus attests the matched form",
-    "englishKeywordPattern": "please go inside"
+    "form": "selamat datang",
+    "sourceId": "source-usim",
+    "locator": "Abu Hasan et al. (2022), article title",
+    "matchedText": "selamat datang",
+    "senseStatus": "external",
+    "support": "Title uses the greeting in a tourism communication setting; the authored club contexts require review"
   },
   {
     "form": "terima kasih",
@@ -341,131 +341,131 @@
     "englishKeywordPattern": "eight"
   },
   {
-    "form": "baca",
-    "sentenceId": "1599",
-    "matchedText": "baca",
-    "senseStatus": "candidate",
-    "support": "Aligned corpus attests this form and a plausible sense; the form contrast is an original teaching analysis",
-    "englishKeywordPattern": "read"
+    "form": "memahami",
+    "sourceId": "source-jised",
+    "locator": "Abdullah et al. (2025), pp. 100–104",
+    "matchedText": "memahami",
+    "senseStatus": "external",
+    "support": "Article attests the derived verb in an educational context; negation is an original composition where used"
   },
   {
-    "form": "membaca",
-    "sentenceId": "1491",
-    "matchedText": "membaca",
-    "senseStatus": "candidate",
-    "support": "Aligned corpus attests this form and a plausible sense; the form contrast is an original teaching analysis",
-    "englishKeywordPattern": "reading"
+    "form": "tidak memahami",
+    "sourceId": "source-jised",
+    "locator": "Abdullah et al. (2025), pp. 100–104",
+    "matchedText": "memahami",
+    "senseStatus": "constructed",
+    "support": "Article attests the derived verb in an educational context; negation is an original composition where used"
   },
   {
-    "form": "tulis",
-    "sentenceId": "1714",
-    "matchedText": "tulis",
-    "senseStatus": "candidate",
-    "support": "Aligned corpus attests this form and a plausible sense; the form contrast is an original teaching analysis",
-    "englishKeywordPattern": "write"
+    "form": "mengulang",
+    "sourceId": "source-jised",
+    "locator": "Abdullah et al. (2025), pp. 100–104",
+    "matchedText": "mengulang",
+    "senseStatus": "external",
+    "support": "Article attests the derived verb in an educational context; negation is an original composition where used"
   },
   {
-    "form": "menulis",
-    "sentenceId": "1667",
-    "matchedText": "menulis",
+    "form": "perlahan-lahan",
+    "sentenceId": "3736",
+    "matchedText": "perlahan-lahan",
+    "support": "Exact form with plausible aligned sense; review required",
     "senseStatus": "candidate",
-    "support": "Aligned corpus attests this form and a plausible sense; the form contrast is an original teaching analysis",
-    "englishKeywordPattern": "write"
+    "englishKeywordPattern": "slowly"
   },
   {
-    "form": "ambil",
-    "sentenceId": "2794",
-    "matchedText": "ambil",
+    "form": "apa",
+    "sentenceId": "1492",
+    "matchedText": "apa",
+    "support": "Exact form with plausible aligned sense; review required",
     "senseStatus": "candidate",
-    "support": "Aligned corpus attests this form and a plausible sense; the form contrast is an original teaching analysis",
-    "englishKeywordPattern": "took"
+    "englishKeywordPattern": "what"
   },
   {
-    "form": "mengambil",
-    "sentenceId": "2180",
-    "matchedText": "mengambil",
+    "form": "maksud",
+    "sentenceId": "3177",
+    "matchedText": "maksud",
+    "support": "Exact form with plausible aligned sense; review required",
     "senseStatus": "candidate",
-    "support": "Aligned corpus attests this form and a plausible sense; the form contrast is an original teaching analysis",
-    "englishKeywordPattern": "took"
+    "englishKeywordPattern": "meaning|mean"
   },
   {
-    "form": "dengar",
-    "sentenceId": "1947",
-    "matchedText": "dengar",
+    "form": "lagi",
+    "sentenceId": "2562",
+    "matchedText": "lagi",
+    "support": "Exact form with plausible aligned sense; review required",
     "senseStatus": "candidate",
-    "support": "Aligned corpus attests this form and a plausible sense; the form contrast is an original teaching analysis",
-    "englishKeywordPattern": "heard"
+    "englishKeywordPattern": "again"
   },
   {
-    "form": "mendengar",
-    "sentenceId": "1558",
-    "matchedText": "mendengar",
+    "form": "betul",
+    "sentenceId": "3777",
+    "matchedText": "betul",
+    "support": "Exact form with plausible aligned sense; review required",
     "senseStatus": "candidate",
-    "support": "Aligned corpus attests this form and a plausible sense; the form contrast is an original teaching analysis",
-    "englishKeywordPattern": "listening"
+    "englishKeywordPattern": "correct|true|right"
   },
   {
-    "form": "buku",
-    "sentenceId": "1244",
-    "matchedText": "buku",
+    "form": "ini",
+    "sentenceId": "1259",
+    "matchedText": "ini",
+    "support": "Exact form with plausible aligned sense; review required",
     "senseStatus": "candidate",
-    "support": "Aligned corpus attests the noun base and plausible sense",
-    "englishKeywordPattern": "book"
+    "englishKeywordPattern": "this"
+  },
+  {
+    "form": "itu",
+    "sentenceId": "1268",
+    "matchedText": "itu",
+    "support": "Exact form with plausible aligned sense; review required",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "that"
   },
   {
     "form": "buku-buku",
     "sentenceId": "1244",
     "matchedText": "buku",
     "senseStatus": "constructed",
-    "support": "Aligned corpus attests the noun base only; repeated form is an original construction supported by the separate grammar source",
+    "support": "Corpus attests the noun base; repeated form is an original context-dependent construction supported by the grammar source",
     "englishKeywordPattern": "book"
-  },
-  {
-    "form": "pen",
-    "sentenceId": "1259",
-    "matchedText": "pen",
-    "senseStatus": "candidate",
-    "support": "Aligned corpus attests the noun base and plausible sense",
-    "englishKeywordPattern": "pen"
   },
   {
     "form": "pen-pen",
     "sentenceId": "1259",
     "matchedText": "pen",
     "senseStatus": "constructed",
-    "support": "Aligned corpus attests the noun base only; repeated form is an original construction supported by the separate grammar source",
+    "support": "Corpus attests the noun base; repeated form is an original context-dependent construction supported by the grammar source",
     "englishKeywordPattern": "pen"
-  },
-  {
-    "form": "beg",
-    "sentenceId": "1245",
-    "matchedText": "beg",
-    "senseStatus": "candidate",
-    "support": "Aligned corpus attests the noun base and plausible sense",
-    "englishKeywordPattern": "bag"
   },
   {
     "form": "beg-beg",
     "sentenceId": "1245",
     "matchedText": "beg",
     "senseStatus": "constructed",
-    "support": "Aligned corpus attests the noun base only; repeated form is an original construction supported by the separate grammar source",
+    "support": "Corpus attests the noun base; repeated form is an original context-dependent construction supported by the grammar source",
     "englishKeywordPattern": "bag"
-  },
-  {
-    "form": "kerusi",
-    "sentenceId": "2767",
-    "matchedText": "kerusi",
-    "senseStatus": "candidate",
-    "support": "Aligned corpus attests the noun base and plausible sense",
-    "englishKeywordPattern": "chair"
   },
   {
     "form": "kerusi-kerusi",
     "sentenceId": "2767",
     "matchedText": "kerusi",
     "senseStatus": "constructed",
-    "support": "Aligned corpus attests the noun base only; repeated form is an original construction supported by the separate grammar source",
+    "support": "Corpus attests the noun base; repeated form is an original context-dependent construction supported by the grammar source",
     "englishKeywordPattern": "chair"
+  },
+  {
+    "form": "meja-meja",
+    "sentenceId": "3075",
+    "matchedText": "meja",
+    "senseStatus": "constructed",
+    "support": "Corpus attests the noun base; repeated form is an original context-dependent construction supported by the grammar source",
+    "englishKeywordPattern": "table"
+  },
+  {
+    "form": "benda-benda",
+    "sentenceId": "3347",
+    "matchedText": "benda",
+    "senseStatus": "constructed",
+    "support": "Corpus attests the noun base; repeated form is an original context-dependent construction supported by the grammar source",
+    "englishKeywordPattern": "things"
   }
 ]

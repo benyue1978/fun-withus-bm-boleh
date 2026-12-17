@@ -41,6 +41,26 @@ pack.sources.push({ id: 'source-reduplication', title: 'A Unified Morphosyntacti
 pack.rightsRecords.push({ id: 'rights-reduplication', subjectType: 'sourceRecord', subjectId: 'source-reduplication',
   licenseOrConsent: 'https://creativecommons.org/licenses/by/4.0/', attribution: 'Franco and Lorusso (2026), Languages 11(3), 38, CC BY 4.0, https://doi.org/10.3390/languages11030038',
   permittedUses: ['learner-projection'], status: 'eligible' });
+function addLicensedSource(id, title, authors, publisher, url, date, attribution) {
+  pack.sources.push({ id: 'source-' + id, title, creatorAttribution: authors, publisher,
+    canonicalUrl: url, publishedAt: date, accessDate: '2026-12-18',
+    attributionText: attribution + ', CC BY 4.0. Claims paraphrased; lesson contexts original.',
+    usageMode: 'Lexical or grammatical lookup; no article prose or examples reproduced.',
+    rightsRecordIds: ['rights-' + id] });
+  pack.rightsRecords.push({ id: 'rights-' + id, subjectType: 'sourceRecord', subjectId: 'source-' + id,
+    licenseOrConsent: 'https://creativecommons.org/licenses/by/4.0/', attribution: attribution + ', CC BY 4.0',
+    permittedUses: ['learner-projection'], status: 'eligible' });
+}
+addLicensedSource('nomoto', 'A Family Problems Narrative Text for SCOPIC of Standard Malay',
+  'Hiroki Nomoto', 'Asian and African Languages and Linguistics 16, 45–59', 'https://doi.org/10.15026/117156',
+  '2022-01-01', 'Nomoto (2022), https://doi.org/10.15026/117156');
+addLicensedSource('jised', 'Isu Pengajaran dan Pembelajaran Fardu Ain di Pusat Bimbingan Islam Sultan Abdul Halim Mu’adzam Shah',
+  'Syahrul Faizaz Abdullah, Saudah Ahmad and Syahrina Abdullah', 'Journal of Islamic, Social, Economics and Development',
+  'https://doi.org/10.55573/JISED.107109', '2025-03-20', 'Abdullah, Ahmad and Abdullah (2025), https://doi.org/10.55573/JISED.107109');
+addLicensedSource('usim', 'Hello, Selamat Datang! A Preliminary Proposed Model of Tourism Interpersonal Communication from an Islamic Perspective Amongst Frontliners',
+  'Nurul Nadirah Abu Hasan, Muhammad Raqib Mohd Sofian, Afiqah Mior Kamarulbaid and Izwan Harith Md. Ithnan',
+  'Al-i’lam Journal of Contemporary Islamic Communication and Media', 'https://doi.org/10.33102/jcicom.vol2no1.45',
+  '2022-07-24', 'Abu Hasan et al. (2022), https://doi.org/10.33102/jcicom.vol2no1.45');
 const sourceId = pack.sources[0].id;
 const eid = n => 'l' + String(n + 1).padStart(2, '0');
 const tid = (n, i) => eid(n) + '-t' + String(i + 1).padStart(2, '0');
@@ -67,12 +87,20 @@ for (const [n, lesson] of lessons.entries()) {
       { sourceId: 'source-reduplication', locator: 'Section 4.1', matchedText: form.split('-')[0],
         support: 'Describes optional count-noun reduplication; the example here is original and context-dependent', senseStatus: 'grammar-lookup' },
       'General count-noun reduplication account for ' + form)] : [];
+    const rootEvs = n === 4 && i < 3 ? [evidence(targetId + '-root-contrast', 'target', targetId,
+      { sourceId: 'source-jised', locator: 'Abdullah et al. (2025), pp. 100–104', matchedText: i < 2 ? 'memahami' : 'mengulang',
+        support: 'Derived verb attested in educational context; comparison to the base is an original teaching analysis', senseStatus: 'external' },
+      'Compare the base with the derived form in this context')] : [];
     const componentEvs = (loc.components ?? []).map((component, j) => evidence(targetId + '-component-' + (j + 1),
       'target', targetId, { ...component, senseStatus: 'component-only', support: 'Attested component only; original composition requires review' },
       'Component lookup for ' + component.matchedText + ' in ' + form));
     pack.targets.push({ id: targetId, kind: form.includes(' ') ? 'phrase' : 'word', forms: [form],
       glosses: [{ locale: 'en', text: gloss }], register: ['unreviewed'], region: ['unspecified'],
-      introducedByStepId: stepId, evidenceLinkIds: [targetEv, ...componentEvs, ...grammarEvs] });
+      introducedByStepId: stepId, evidenceLinkIds: [targetEv, ...componentEvs, ...grammarEvs, ...rootEvs,
+      ...(n === 4 && i < 3 ? [evidence(targetId + '-prefix-context', 'target', targetId,
+        { sourceId: 'source-nomoto', locator: 'p. 45', matchedText: form,
+          support: 'Describes Malay voice prefixes; exact derivation and usage here require review', senseStatus: 'grammar-lookup' },
+        'General morphology context for the original base/derived comparison')] : [])] });
     for (const [j, recordKind] of ['example', 'usage-note'].entries()) {
       const rid = targetId + '-ling-' + (j + 1);
       const ev = evidence(rid + '-evidence', 'linguisticRecord', rid, loc, 'Lexical lookup for ' + form);
@@ -83,7 +111,7 @@ for (const [n, lesson] of lessons.entries()) {
     }
     const accept = stepId + '-feedback-accept', reject = stepId + '-feedback-reject';
     let interaction, responses;
-    const next = rows[n === 4 || n === 5 ? (i ^ 1) : (i + 1) % rows.length];
+    const next = rows[(i + 1) % rows.length];
     if (kind === 0) {
       const one = stepId + '-option-a', two = stepId + '-option-b';
       interaction = { kind: 'situation-register-choice', options: [
@@ -92,7 +120,7 @@ for (const [n, lesson] of lessons.entries()) {
     } else if (kind === 1) {
       const formId = stepId + '-form', one = stepId + '-meaning-a', two = stepId + '-meaning-b';
       interaction = { kind: 'word-form-meaning', forms: [{ id: formId, text: form }],
-        meanings: [{ id: one, text: gloss }, { id: two, text: next[1] }] };
+        meanings: [{ id: one, text: gloss }, { id: two, text: n === 5 && i >= 2 ? 'one ' + ['book', 'pen', 'bag', 'chair', 'table', 'thing'][i - 2] : next[1] }] };
       responses = [one, two].map(meaningId => ({ kind: interaction.kind, formId, meaningId }));
     } else if (kind === 2) {
       const items = ordering[i].map((text, j) => ({ id: stepId + '-part-' + (j + 1), text }));
@@ -115,7 +143,8 @@ for (const [n, lesson] of lessons.entries()) {
       interaction.items = [...interaction.items.slice(shift), ...interaction.items.slice(0, shift)];
     }
     if (kind === 3 && flip) interaction.rightItems.reverse();
-    const prompt = kind === 0 ? a : kind === 1 && (n === 4 || n === 5) ? a + ' Compare ' + form + ' with ' + next[0] + '. Choose the meaning of the first form.' :
+    const prompt = kind === 0 ? a : kind === 1 && n === 4 && i < 3 ? a + ' Compare ' + ['faham and memahami', 'faham and tidak memahami', 'ulang and mengulang'][i] + '. Choose the meaning of ' + form + '.' :
+      kind === 1 && n === 5 && i >= 2 ? a + ' Compare ' + form.split('-')[0] + ' and ' + form + '. Choose the meaning of the repeated form.' :
       kind === 1 ? 'Choose the meaning of the expression.' :
       kind === 2 ? 'Arrange the parts to make a sentence about ' + gloss + '.' : 'Match each situation to its expression.';
     steps.push({ id: stepId, sequence: i + 1, targetId, prompt, interaction,
@@ -167,9 +196,17 @@ else { checkUniqueIds(pack, errors); checkPack(pack, errors, { kind: 'daily', ac
 if (errors.length) { process.stderr.write(JSON.stringify(errors.slice(0, 20), null, 2)); process.exitCode = 1; }
 else {
   projectLearnerPack(pack);
-  // Morphology routing requires evidence for the full lesson's declared kind.
-  // The present beginner lessons contain foundational non-morphological items.
-  const wordChallenges = [];
+  // Explicit authored routing for the two lessons. Other steps remain lexical
+  // practice within these lessons and are not presented as affix operations.
+  const authored = [
+    { kind: 'root-affix', editionId: 'l05', forms: ['memahami', 'tidak memahami', 'mengulang', 'perlahan-lahan', 'apa', 'maksud', 'lagi', 'betul'] },
+    { kind: 'reduplication', editionId: 'l06', forms: ['ini', 'itu', 'buku-buku', 'pen-pen', 'beg-beg', 'kerusi-kerusi', 'meja-meja', 'benda-benda'] }
+  ];
+  const wordChallenges = authored.map(({ kind, editionId, forms }) => ({
+    kind, pack: { schemaVersion: pack.schemaVersion, packId: pack.packId, packVersion: pack.packVersion,
+      checksum: pack.contentVersions[0].checksum }, editionId, puzzleId: editionId + '-puzzle',
+    targets: forms.map((form, i) => ({ form, stepId: editionId + '-step-' + (i + 1), targetId: tid(Number(editionId.slice(1)) - 1, i) }))
+  }));
   write('pack.json', pack); write('word-challenges.json', wordChallenges);
   process.stdout.write('CONTENT-01 bounded graph valid; independent review and public gates pending.\n');
 }

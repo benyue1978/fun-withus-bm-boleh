@@ -1,38 +1,39 @@
 # CONTENT-01 author handoff
 
-Issue [#226](https://github.com/benyue1978/fun-withus-bm-boleh/issues/226) covers L01–L07. This is an internal draft awaiting independent review. The [author handoff](author-handoff.json) pins the exact input and output bytes. The [draft directory](../../content/public-drafts/content-01/) contains seven original Malay stories, 56 proposed targets, 112 distinct transfer situations and their provisional Malay models.
+Issue [#226](https://github.com/benyue1978/fun-withus-bm-boleh/issues/226) covers L01–L07. This internal draft contains seven original Malay stories, 56 proposed targets and 112 transfer prompts. The [handoff](author-handoff.json) pins the output and dependency bytes. Independent review remains pending.
 
 ## Reproduce
 
-From the repository root with the pinned Node and pnpm versions installed, run
+From the repository root, using the pinned toolchain, run
 
 ```sh
 pnpm install --frozen-lockfile
 node scripts/build-content-01.mjs
 node scripts/check-content-01.mjs
-pnpm exec eslint scripts/build-content-01.mjs scripts/check-content-01.mjs scripts/check-content-01-senses.mjs scripts/verify-content-01-source.mjs
+node --test tests/content-01.test.mjs
+pnpm exec eslint scripts/*content-01*.mjs tests/content-01.test.mjs
 ```
 
-The builder uses the lesson, story, transfer-model and locator data in the draft directory. It writes the pack and an empty word-challenge declaration list. Each future batch should retain its own inputs and stable lesson IDs. Rebind the declarations to the assembled pack's version and checksum and validate them with `bindWordChallenges` before appending to the runtime registry. Do not enable these draft declarations in the production registry.
+The builder consumes the lesson, story, transfer-model and locator files. It writes the pack and two explicitly authored, draft-only word-challenge descriptors. The descriptors bind to this pack's checksum and ordered step/target IDs. Rebind and validate them against the assembled pack before any integration. Do not copy them into the production registry as an approval step.
 
-To reproduce the source occurrence checks, download the [pinned Malay corpus](https://raw.githubusercontent.com/matbahasa/TALPCo/eb4746249830e2c0a8b192a464a74616da3e0453/zsm/data_zsm.txt) and run
+For the pinned corpus checks, download [Malay](https://raw.githubusercontent.com/matbahasa/TALPCo/eb4746249830e2c0a8b192a464a74616da3e0453/zsm/data_zsm.txt) and [English](https://raw.githubusercontent.com/matbahasa/TALPCo/eb4746249830e2c0a8b192a464a74616da3e0453/eng/data_eng.txt), then run
 
 ```sh
-node scripts/verify-content-01-source.mjs /path/to/data_zsm.txt
+node scripts/verify-content-01-source.mjs /path/to/data_zsm.txt /path/to/data_eng.txt
 ```
 
-For aligned keyword checks, also supply the [pinned English corpus](https://raw.githubusercontent.com/matbahasa/TALPCo/eb4746249830e2c0a8b192a464a74616da3e0453/eng/data_eng.txt) as the second argument. The check verifies file hashes, 56 primary Malay occurrences and additional component occurrences and selected English keywords. Keyword matches are heuristic and do not establish the intended sense, pragmatic fit or morphology.
+The check verifies the pinned files, lexical occurrences and selected English keywords. It cannot establish semantic fit or naturalness. Constructed repeated nouns use corpus evidence for the base and the separate grammar source for the productive pattern. Four entries use external article locators, which require manual review. The [historical DBP lookup](../../content/public-drafts/content-01/dbp-lookup.json) has unknown reuse rights and is excluded from the pack.
 
-The [DBP lookup notes](../../content/public-drafts/content-01/dbp-lookup.json) retain historical entry-specific references. DBP is excluded from the pack because reuse rights are unknown. TALPCo attests the lexical forms or their components. L06 repeated forms are original constructions supported by Franco and Lorusso's [CC BY article](https://doi.org/10.3390/languages11030038), §4.1. The source describes optional count-noun reduplication. It does not establish the naturalness of each authored context.
+## Source scope
 
-## Blueprint deviations for independent decision
-
-L05 uses four base/prefixed contrasts for reading, writing, taking and listening during an orientation. These preserve the instruction/understanding setting while replacing the original understanding/repetition vocabulary. Prefixes are not presented as obligatory in all contexts. L06 uses four object nouns and their repeated forms in one-item and several-item contexts. This retains classroom/shared-office objects and reduplication while omitting the blueprint's demonstratives, table and thing targets. L01 uses an invitation inside for the welcome setting, and L04 uses an affirmative reply meaning all right. The narrower uses require reviewer approval against the blueprint. No dedicated GAME-03 descriptors are enabled in this draft.
-
-Run `node scripts/check-content-01-senses.mjs` for the source-support handoff gate. It currently exits 1. All 56 targets require independently recorded sense decisions. The historical DBP lookup has unknown rights and is excluded from the pack. The gate records decisions and cannot establish semantic truth. Reviewers must resolve unsupported uses with appropriate evidence or replace them and rerun the checks.
+- TALPCo is CC BY 4.0 for Malay text. Audio and external assets are excluded.
+- Abdullah, Ahmad and Abdullah (2025), [JISED](https://doi.org/10.55573/JISED.107109), pp. 100–104, is CC BY 4.0. It attests *memahami* and *mengulang* in educational contexts. The negative phrase and conversational examples are original compositions.
+- Abu Hasan et al. (2022), [Al-i’lam](https://doi.org/10.33102/jcicom.vol2no1.45), is CC BY 4.0. The title attests the welcome greeting. It does not establish all club contexts.
+- Nomoto (2022), [p. 45](https://doi.org/10.15026/117156), is CC BY 4.0. It describes Malay voice prefixes. The precise derivation and contextual contrasts require review.
+- Franco and Lorusso (2026), [§4.1](https://doi.org/10.3390/languages11030038), is CC BY 4.0. Count-noun reduplication can mark plurality and is optional. The authored examples are not copied from the article.
 
 ## Review and limits
 
-Review the exact pack hash in the handoff using the five content-review lenses. Check each prompt and model against its target, story highlights and scalar offsets, time and version bindings, the absence of morphology declarations, provenance and the portable handoff. Pay particular attention to register of *awak*, greetings by time of day, and plural reduplication. L05 and L06 include explicit form contrasts. Dedicated GAME-03 challenge bindings remain an integration requirement. The initial morphology declarations were removed because the lessons include foundational items without sufficient source-specific morphology support. Add declarations only for a dedicated, independently supported challenge. The source does not establish all these uses. Record findings, fixes and an independent recheck against the changed hash.
+The source-support gate `node scripts/check-content-01-senses.mjs` currently exits 1 because independent sense decisions remain open. Review the exact output hash using all five content lenses, including each target's context, grammar, source and transfer models. Record blueprint deviations and recheck any fixes. L05 and L06 include lexical steps alongside morphology-focused steps. The reviewer must decide whether their combined coverage meets the blueprint. L01 uses a contextual farewell; L04 uses an affirmative reply meaning all right.
 
-The bounded schema and graph preflight, coverage, projection cleanliness and descriptor binding checks passed for the internal draft. DBP is excluded from the draft pack. The independent review receipt remains pending, so the BATCH-01 reviewed envelope has not been asserted. This draft cannot pass the full 60-lesson release gate. Qualified Malay-editor review, legal rights clearance and real learner validation remain outstanding. No public release or human approval is claimed.
+Structural checks do not prove language quality or legal clearance. This draft cannot pass the full 60-lesson release gate. Qualified Malay-editor review, independent rights clearance and real learner validation remain separate public-beta gates. No public release is authorized.
