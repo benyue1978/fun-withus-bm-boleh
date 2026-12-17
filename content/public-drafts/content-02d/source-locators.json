@@ -1,0 +1,450 @@
+[
+  {
+    "form": "sehelai baju",
+    "sentenceId": "1435",
+    "matchedText": "baju",
+    "support": "Aligned component occurrence only; full expression and contextual sense are original proposals requiring review",
+    "senseStatus": "component-only",
+    "englishKeywordPattern": "\\b(?:shirt|clothes)\\b"
+  },
+  {
+    "form": "sepasang kasut",
+    "sentenceId": "1286",
+    "matchedText": "kasut",
+    "support": "Aligned component occurrence only; full expression and contextual sense are original proposals requiring review",
+    "senseStatus": "component-only",
+    "englishKeywordPattern": "\\b(?:shoes?|boots?)\\b"
+  },
+  {
+    "form": "saiz",
+    "sentenceId": "3190",
+    "matchedText": "saiznya",
+    "support": "Corpus attests inflected saiznya as size; clothing context is original",
+    "senseStatus": "component-only",
+    "englishKeywordPattern": "\\b(?:trousers|pants)\\b"
+  },
+  {
+    "form": "warna pilihan",
+    "sentenceId": "3244",
+    "matchedText": "warna",
+    "support": "Aligned component occurrence only; full expression and contextual sense are original proposals requiring review",
+    "senseStatus": "component-only",
+    "englishKeywordPattern": "\\b(?:colou?r)\\b"
+  },
+  {
+    "form": "terlalu besar",
+    "sentenceId": "1302",
+    "matchedText": "besar",
+    "support": "Aligned component occurrence only; full expression and contextual sense are original proposals requiring review",
+    "senseStatus": "component-only",
+    "englishKeywordPattern": "\\b(?:big|large)\\b"
+  },
+  {
+    "form": "terlalu kecil",
+    "sentenceId": "1275",
+    "matchedText": "kecil",
+    "support": "Aligned component occurrence only; full expression and contextual sense are original proposals requiring review",
+    "senseStatus": "component-only",
+    "englishKeywordPattern": "\\b(?:small|little)\\b"
+  },
+  {
+    "form": "cuba dahulu",
+    "sentenceId": "2130",
+    "matchedText": "cuba",
+    "support": "Aligned component occurrence only; full expression and contextual sense are original proposals requiring review",
+    "senseStatus": "component-only",
+    "englishKeywordPattern": "\\b(?:try|tried)\\b"
+  },
+  {
+    "form": "ada saiz lain",
+    "sentenceId": "3848",
+    "matchedText": "lain",
+    "support": "Aligned component occurrence only; full expression and contextual sense are original proposals requiring review",
+    "senseStatus": "component-only",
+    "englishKeywordPattern": "\\b(?:other|another|else)\\b"
+  },
+  {
+    "form": "lebih besar",
+    "sentenceId": "1302",
+    "matchedText": "besar",
+    "support": "Aligned component occurrence only; full expression and contextual sense are original proposals requiring review",
+    "senseStatus": "component-only",
+    "englishKeywordPattern": "\\b(?:big|large)\\b"
+  },
+  {
+    "form": "lebih kecil",
+    "sentenceId": "3841",
+    "matchedText": "lebih kecil",
+    "support": "Aligned lexical occurrence for the proposed sense; context and register remain provisional",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "\\b(?:smaller)\\b"
+  },
+  {
+    "form": "lebih murah",
+    "sentenceId": "2952",
+    "matchedText": "lebih murah",
+    "support": "Aligned lexical occurrence for the proposed sense; context and register remain provisional",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "\\b(?:cheaper)\\b"
+  },
+  {
+    "form": "lebih mahal",
+    "sentenceId": "1418",
+    "matchedText": "mahal",
+    "support": "Aligned component occurrence only; full expression and contextual sense are original proposals requiring review",
+    "senseStatus": "component-only",
+    "englishKeywordPattern": "\\b(?:expensive|costly)\\b"
+  },
+  {
+    "form": "lebih baik",
+    "sentenceId": "2823",
+    "matchedText": "lebih baik",
+    "support": "Aligned lexical occurrence for the proposed sense; context and register remain provisional",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "\\b(?:better|good)\\b"
+  },
+  {
+    "form": "sama harganya",
+    "sentenceId": "1692",
+    "matchedText": "sama",
+    "support": "Aligned component occurrence only; full expression and contextual sense are original proposals requiring review",
+    "senseStatus": "component-only",
+    "englishKeywordPattern": "\\b(?:same)\\b"
+  },
+  {
+    "form": "berbeza bentuk",
+    "sentenceId": "1693",
+    "matchedText": "berbeza",
+    "support": "Aligned component occurrence only; full expression and contextual sense are original proposals requiring review",
+    "senseStatus": "component-only",
+    "englishKeywordPattern": "\\b(?:different|differ)\\b"
+  },
+  {
+    "form": "paling murah",
+    "sentenceId": "3786",
+    "matchedText": "paling murah",
+    "support": "Aligned lexical occurrence for the proposed sense; context and register remain provisional",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "\\b(?:cheapest)\\b"
+  },
+  {
+    "form": "tunjukkan",
+    "sentenceId": "3059",
+    "matchedText": "tunjukkan",
+    "support": "Aligned lexical occurrence for the proposed sense; context and register remain provisional",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "\\b(?:show|showed)\\b"
+  },
+  {
+    "form": "bawa",
+    "sentenceId": "1794",
+    "matchedText": "bawa",
+    "support": "Aligned lexical occurrence for the proposed sense; context and register remain provisional",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "\\b(?:carry|bring|hold)\\b"
+  },
+  {
+    "form": "mencari",
+    "sentenceId": "2775",
+    "matchedText": "mencari",
+    "support": "Aligned lexical occurrence for the proposed sense; context and register remain provisional",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "\\b(?:look|search|find)\\b"
+  },
+  {
+    "form": "saya perlu",
+    "sentenceId": "3338",
+    "matchedText": "perlu",
+    "support": "Aligned component occurrence only; full expression and contextual sense are original proposals requiring review",
+    "senseStatus": "component-only",
+    "englishKeywordPattern": "\\b(?:need|must)\\b"
+  },
+  {
+    "form": "bilik persalinan",
+    "sentenceId": "1426",
+    "matchedText": "bilik",
+    "support": "Aligned component occurrence only; full expression and contextual sense are original proposals requiring review",
+    "senseStatus": "component-only",
+    "englishKeywordPattern": "\\b(?:room)\\b"
+  },
+  {
+    "form": "satu lagi",
+    "sentenceId": "1679",
+    "matchedText": "lagi",
+    "support": "Aligned component occurrence only; full expression and contextual sense are original proposals requiring review",
+    "senseStatus": "component-only",
+    "englishKeywordPattern": "\\b(?:again|more)\\b"
+  },
+  {
+    "form": "cukup",
+    "sentenceId": "3706",
+    "matchedText": "cukup",
+    "support": "Aligned lexical occurrence for the proposed sense; context and register remain provisional",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "\\b(?:enough)\\b"
+  },
+  {
+    "form": "tepatnya",
+    "sourceId": "source-hussin",
+    "locator": "Article p. 519",
+    "matchedText": "tepat",
+    "support": "Article attests tepat meaning accurate; suffix and exact-price context are original inferences",
+    "senseStatus": "component-only"
+  },
+  {
+    "form": "seratus",
+    "sentenceId": "3894",
+    "matchedText": "seratus",
+    "support": "Aligned lexical occurrence for the proposed sense; context and register remain provisional",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "\\b(?:hundred)\\b"
+  },
+  {
+    "form": "seribu",
+    "sentenceId": "3895",
+    "matchedText": "seribu",
+    "support": "Aligned lexical occurrence for the proposed sense; context and register remain provisional",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "\\b(?:thousand)\\b"
+  },
+  {
+    "form": "harga dalam ringgit",
+    "sentenceId": "1320",
+    "matchedText": "harga",
+    "support": "Aligned component occurrence only; full expression and contextual sense are original proposals requiring review",
+    "senseStatus": "component-only",
+    "englishKeywordPattern": "\\b(?:price|cost|much)\\b"
+  },
+  {
+    "form": "lima puluh sen",
+    "sentenceId": "3834",
+    "matchedText": "lima puluh",
+    "support": "Aligned component occurrence only; full expression and contextual sense are original proposals requiring review",
+    "senseStatus": "component-only",
+    "englishKeywordPattern": "\\b(?:fifty|50)\\b"
+  },
+  {
+    "form": "harga jualan",
+    "sentenceId": "1320",
+    "matchedText": "harga",
+    "support": "Aligned component occurrence only; full expression and contextual sense are original proposals requiring review",
+    "senseStatus": "component-only",
+    "englishKeywordPattern": "\\b(?:price|cost|much)\\b"
+  },
+  {
+    "form": "potongan harga",
+    "sentenceId": "1320",
+    "matchedText": "harga",
+    "support": "Aligned component occurrence only; full expression and contextual sense are original proposals requiring review",
+    "senseStatus": "component-only",
+    "englishKeywordPattern": "\\b(?:price|cost|much)\\b"
+  },
+  {
+    "form": "tawaran harga",
+    "sentenceId": "1320",
+    "matchedText": "harga",
+    "support": "Aligned component occurrence only; full expression and contextual sense are original proposals requiring review",
+    "senseStatus": "component-only",
+    "englishKeywordPattern": "\\b(?:price|cost|much)\\b"
+  },
+  {
+    "form": "harga tetap",
+    "sentenceId": "1320",
+    "matchedText": "harga",
+    "support": "Aligned component occurrence only; full expression and contextual sense are original proposals requiring review",
+    "senseStatus": "component-only",
+    "englishKeywordPattern": "\\b(?:price|cost|much)\\b"
+  },
+  {
+    "form": "kurangkan harga",
+    "sentenceId": "1320",
+    "matchedText": "harga",
+    "support": "Aligned component occurrence only; full expression and contextual sense are original proposals requiring review",
+    "senseStatus": "component-only",
+    "englishKeywordPattern": "\\b(?:price|cost|much)\\b"
+  },
+  {
+    "form": "harga berpatutan",
+    "sentenceId": "1320",
+    "matchedText": "harga",
+    "support": "Aligned component occurrence only; full expression and contextual sense are original proposals requiring review",
+    "senseStatus": "component-only",
+    "englishKeywordPattern": "\\b(?:price|cost|much)\\b"
+  },
+  {
+    "form": "terlalu mahal",
+    "sentenceId": "1418",
+    "matchedText": "mahal",
+    "support": "Aligned component occurrence only; full expression and contextual sense are original proposals requiring review",
+    "senseStatus": "component-only",
+    "englishKeywordPattern": "\\b(?:expensive|costly)\\b"
+  },
+  {
+    "form": "harga lebih rendah",
+    "sentenceId": "1320",
+    "matchedText": "harga",
+    "support": "Aligned component occurrence only; full expression and contextual sense are original proposals requiring review",
+    "senseStatus": "component-only",
+    "englishKeywordPattern": "\\b(?:price|cost|much)\\b"
+  },
+  {
+    "form": "bersetuju dengan harga",
+    "sentenceId": "1320",
+    "matchedText": "harga",
+    "support": "Aligned component occurrence only; full expression and contextual sense are original proposals requiring review",
+    "senseStatus": "component-only",
+    "englishKeywordPattern": "\\b(?:price|cost|much)\\b"
+  },
+  {
+    "form": "sepakat tentang harga",
+    "sentenceId": "1320",
+    "matchedText": "harga",
+    "support": "Aligned component occurrence only; full expression and contextual sense are original proposals requiring review",
+    "senseStatus": "component-only",
+    "englishKeywordPattern": "\\b(?:price|cost|much)\\b"
+  },
+  {
+    "form": "harga akhir",
+    "sentenceId": "1320",
+    "matchedText": "harga",
+    "support": "Aligned component occurrence only; full expression and contextual sense are original proposals requiring review",
+    "senseStatus": "component-only",
+    "englishKeywordPattern": "\\b(?:price|cost|much)\\b"
+  },
+  {
+    "form": "berunding tentang harga",
+    "sentenceId": "1320",
+    "matchedText": "harga",
+    "support": "Aligned component occurrence only; full expression and contextual sense are original proposals requiring review",
+    "senseStatus": "component-only",
+    "englishKeywordPattern": "\\b(?:price|cost|much)\\b"
+  },
+  {
+    "form": "salinan resit",
+    "sentenceId": "2976",
+    "matchedText": "salinan",
+    "support": "Aligned component occurrence only; full expression and contextual sense are original proposals requiring review",
+    "senseStatus": "component-only",
+    "englishKeywordPattern": "\\b(?:copy)\\b"
+  },
+  {
+    "form": "barang-barang rosak",
+    "sentenceId": "3333",
+    "matchedText": "barang",
+    "support": "Aligned component occurrence only; full expression and contextual sense are original proposals requiring review",
+    "senseStatus": "component-only",
+    "englishKeywordPattern": "\\b(?:things?|goods?|items?)\\b"
+  },
+  {
+    "form": "barang yang salah",
+    "sentenceId": "3333",
+    "matchedText": "barang",
+    "support": "Aligned component occurrence only; full expression and contextual sense are original proposals requiring review",
+    "senseStatus": "component-only",
+    "englishKeywordPattern": "\\b(?:things?|goods?|items?)\\b"
+  },
+  {
+    "form": "tukar barang",
+    "sentenceId": "3333",
+    "matchedText": "barang",
+    "support": "Aligned component occurrence only; full expression and contextual sense are original proposals requiring review",
+    "senseStatus": "component-only",
+    "englishKeywordPattern": "\\b(?:things?|goods?|items?)\\b"
+  },
+  {
+    "form": "bayaran balik",
+    "sentenceId": "1367",
+    "matchedText": "balik",
+    "support": "Aligned component occurrence only; full expression and contextual sense are original proposals requiring review",
+    "senseStatus": "component-only",
+    "englishKeywordPattern": "\\b(?:back|return|home)\\b"
+  },
+  {
+    "form": "masih berfungsi",
+    "sentenceId": "3588",
+    "matchedText": "masih",
+    "support": "Aligned component occurrence only; full expression and contextual sense are original proposals requiring review",
+    "senseStatus": "component-only",
+    "englishKeywordPattern": "\\b(?:still)\\b"
+  },
+  {
+    "form": "cawan pecah",
+    "sentenceId": "2825",
+    "matchedText": "cawan",
+    "support": "Aligned component occurrence only; full expression and contextual sense are original proposals requiring review",
+    "senseStatus": "component-only",
+    "englishKeywordPattern": "\\b(?:cup)\\b"
+  },
+  {
+    "form": "pulangkan barang",
+    "sentenceId": "2796",
+    "matchedText": "pulangkan",
+    "support": "Aligned component occurrence only; full expression and contextual sense are original proposals requiring review",
+    "senseStatus": "component-only",
+    "englishKeywordPattern": "\\b(?:give back|return)\\b"
+  },
+  {
+    "form": "ada stok",
+    "sentenceId": "1222",
+    "matchedText": "ada",
+    "support": "Aligned component occurrence only; full expression and contextual sense are original proposals requiring review",
+    "senseStatus": "component-only",
+    "englishKeywordPattern": "\\b(?:there|have|is)\\b"
+  },
+  {
+    "form": "tiada stok",
+    "sentenceId": "1935",
+    "matchedText": "tiada",
+    "support": "Aligned component occurrence only; full expression and contextual sense are original proposals requiring review",
+    "senseStatus": "component-only",
+    "englishKeywordPattern": "\\b(?:no|not|none)\\b"
+  },
+  {
+    "form": "tempah buku",
+    "sentenceId": "1244",
+    "matchedText": "buku",
+    "support": "Aligned component occurrence only; full expression and contextual sense are original proposals requiring review",
+    "senseStatus": "component-only",
+    "englishKeywordPattern": "\\b(?:book)\\b"
+  },
+  {
+    "form": "ambil",
+    "sentenceId": "2794",
+    "matchedText": "ambil",
+    "support": "Aligned lexical occurrence for the proposed sense; context and register remain provisional",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "\\b(?:take|collect|took)\\b"
+  },
+  {
+    "form": "penghantaran barang",
+    "sentenceId": "3333",
+    "matchedText": "barang",
+    "support": "Aligned component occurrence only; full expression and contextual sense are original proposals requiring review",
+    "senseStatus": "component-only",
+    "englishKeywordPattern": "\\b(?:things?|goods?|items?)\\b"
+  },
+  {
+    "form": "tidak lebih daripada",
+    "sentenceId": "2821",
+    "matchedText": "lebih",
+    "support": "Aligned component occurrence only; full expression and contextual sense are original proposals requiring review",
+    "senseStatus": "component-only",
+    "englishKeywordPattern": "\\b(?:more)\\b"
+  },
+  {
+    "form": "cara bayaran",
+    "sentenceId": "2064",
+    "matchedText": "cara",
+    "support": "Aligned component occurrence only; full expression and contextual sense are original proposals requiring review",
+    "senseStatus": "component-only",
+    "englishKeywordPattern": "\\b(?:how|way)\\b"
+  },
+  {
+    "form": "membuat pembelian",
+    "sentenceId": "1683",
+    "matchedText": "membuat",
+    "support": "Aligned component occurrence only; full expression and contextual sense are original proposals requiring review",
+    "senseStatus": "component-only",
+    "englishKeywordPattern": "\\b(?:make|made|making|do)\\b"
+  }
+]
