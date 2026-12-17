@@ -59,6 +59,7 @@ jobs:
       - run: pnpm unit
       - run: node --test tests/content-schema/public-v1.3.test.mjs
       - run: node --test artifacts/CONTENT-OPS-06/check.test.mjs
+      - run: node --test tests/pilot-metrics/metrics.test.mjs
 
   content-audit:
     name: content-audit
