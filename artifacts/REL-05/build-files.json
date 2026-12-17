@@ -1,0 +1,174 @@
+{
+  "formatVersion": 1,
+  "buildId": "fab2f221cead",
+  "fileCount": 33,
+  "treeSha256": "88e06a1d4ea0ba8cd6b920fe9e0d3c70d86a2788e9dee6825d8e72daffb36a1b",
+  "treeHashMethod": "SHA-256 of UTF-8 JSON.stringify(files), sorted by path using code-unit order",
+  "files": [
+    {
+      "path": "assets/ChallengeRoute-BiXiTLp5.js",
+      "bytes": 38875,
+      "sha256": "f9678157edbffc95cf4c517b1ef25be36cb17135e4912eae28da25db30517fef"
+    },
+    {
+      "path": "assets/ChallengeRoute-Bt5-a0WK.css",
+      "bytes": 5793,
+      "sha256": "f8055ffa97c27d60637d7e22d1c55a5fcf72c3c538bfda0e6d02970f9be83e37"
+    },
+    {
+      "path": "assets/JourneyDueReview-BuyMaos8.js",
+      "bytes": 10703,
+      "sha256": "d0120180dadabe51cd36be34d5c70834fa6e2b4ff108580bcc323db7379a54cf"
+    },
+    {
+      "path": "assets/JourneyDueReview-CqZNLp1P.css",
+      "bytes": 2132,
+      "sha256": "e9771f10645b8f31c59caa0116e78275034eac0549353d6efd77569fba079cd6"
+    },
+    {
+      "path": "assets/JourneyEditionSpark-DvVCoJvB.css",
+      "bytes": 1643,
+      "sha256": "c1a95d6fb3c04a22ac69df1f2018ffa2c492a42b68d78d504dadc1606c910a48"
+    },
+    {
+      "path": "assets/JourneyEditionSpark-yQUdwDps.js",
+      "bytes": 13656,
+      "sha256": "1ec9feec6ea36a415f20f87b34c8cb21bb99834add6d62b666b6f1d1861cc0c9"
+    },
+    {
+      "path": "assets/LearnerPocket-N9lA0uvA.js",
+      "bytes": 5575,
+      "sha256": "7ac0b83f8fdd96dc2072c263804a2b369fc26270aff92b2c4fdd964aedd17ffa"
+    },
+    {
+      "path": "assets/LearnerProgressTransfer-CpfeQIbp.js",
+      "bytes": 7676,
+      "sha256": "4597de8fcf5f16d1c28d523f5c8513e6b90461b0f2556041f6bdd78c94d4e838"
+    },
+    {
+      "path": "assets/TopicPractice-DwlKGW-_.js",
+      "bytes": 7245,
+      "sha256": "b572b0eb9be13f2eb8b8a4f8cb6b7f2a628bcbfb6be90f2680a2543e827f9be9"
+    },
+    {
+      "path": "assets/index-DeHAppM4.css",
+      "bytes": 14616,
+      "sha256": "24ca4df46a37c2f7515ff7a7253410e9dcf37f6de2a0d61cf7d3afe241b50d41"
+    },
+    {
+      "path": "assets/index-QWnLt47O.js",
+      "bytes": 1177206,
+      "sha256": "5a52735fa72982b8f30f3f6cf7ee899b7e758f1ad5fca5efc7238c17e52b988c"
+    },
+    {
+      "path": "content/learner/evaluator-14ff3f78b88dc652661aa733c94a9698cf44a0d9ef624dc067535528797dff0f.json",
+      "bytes": 213272,
+      "sha256": "14ff3f78b88dc652661aa733c94a9698cf44a0d9ef624dc067535528797dff0f"
+    },
+    {
+      "path": "content/learner/projection-97c9d0cbc4d8539f2cdaae4107d97a96ca69cdaaaa873a63ebef557e12d63d11.json",
+      "bytes": 751084,
+      "sha256": "97c9d0cbc4d8539f2cdaae4107d97a96ca69cdaaaa873a63ebef557e12d63d11"
+    },
+    {
+      "path": "fonts/barlowcondensed/BarlowCondensed-Bold.ttf",
+      "bytes": 109912,
+      "sha256": "e476562ec9c1e16cf16475895b511f08c804f438cc9a9f80a44ea50a0eeb5b65"
+    },
+    {
+      "path": "fonts/barlowcondensed/BarlowCondensed-SemiBold.ttf",
+      "bytes": 109428,
+      "sha256": "7b619d14bc2327509a9ef32b0890f709626f7ecc9ff61191c2a4314c5499d2d9"
+    },
+    {
+      "path": "fonts/barlowcondensed/METADATA.pb",
+      "bytes": 5579,
+      "sha256": "98a3536f4249221471a88fa1c8459aaf6ed9981f2c6c410137687c765e53859e"
+    },
+    {
+      "path": "fonts/barlowcondensed/OFL.txt",
+      "bytes": 4377,
+      "sha256": "186d750eb496a4c17a76385f82be6aea2ac1cf2de074a811d63786cf374ea73f"
+    },
+    {
+      "path": "fonts/barlowcondensed/upstream_info.md",
+      "bytes": 4310,
+      "sha256": "e6bcea06bdd3499cc37368c8647adbedb070af4ac79a1adf95ce1bc653dd3c08"
+    },
+    {
+      "path": "fonts/fonts.css",
+      "bytes": 674,
+      "sha256": "1d397f217c6c2460a832d6b153c80aacf81117dcb5eed473ae5ff2784af47e87"
+    },
+    {
+      "path": "fonts/karla/Karla[wght].ttf",
+      "bytes": 94016,
+      "sha256": "ed3ca4cd9bdd899c543927c30bf5ff50706b24b3f2b7328e64b25f7d2a9d23dc"
+    },
+    {
+      "path": "fonts/karla/METADATA.pb",
+      "bytes": 1168,
+      "sha256": "6bf0bf977bd80e6d6655a302450bd4fc566857b577f056db4d8d054bbc7c67dd"
+    },
+    {
+      "path": "fonts/karla/OFL.txt",
+      "bytes": 4384,
+      "sha256": "edf2c840acb9570fe02f40721126aa0da4e4011a0030cc6dce30780569f609b6"
+    },
+    {
+      "path": "fonts/karla/upstream_info.md",
+      "bytes": 1477,
+      "sha256": "efdf6f9407c52a5c425117ee5d19dfe2400f072e516f9bfc047442b7bf453c57"
+    },
+    {
+      "path": "icons/app-icon-192.png",
+      "bytes": 4522,
+      "sha256": "e6c4b627abb0ce9759b0042bc133ce28204a8068bef3e1d795a8542315253e14"
+    },
+    {
+      "path": "icons/app-icon-512.png",
+      "bytes": 13105,
+      "sha256": "c937737181d0901372680d8782e34acfd415f8073e0d3ffba4ca6ab657e13e93"
+    },
+    {
+      "path": "icons/app-icon-maskable-512.png",
+      "bytes": 6603,
+      "sha256": "8cec0b4298a9bc8f9e740e79c9a6899411288bb82f9db31da45302439100f980"
+    },
+    {
+      "path": "icons/app-icon-maskable.svg",
+      "bytes": 345,
+      "sha256": "f608aaa7ae14a102775c1803997b711b62c2bb4a3af99040905a0111e17ae7ba"
+    },
+    {
+      "path": "icons/app-icon.svg",
+      "bytes": 291,
+      "sha256": "8960045b36a8317e515fce17ac8d1d163c0986cb3724e852459cfd11c2cfab21"
+    },
+    {
+      "path": "icons/apple-touch-icon.png",
+      "bytes": 2253,
+      "sha256": "6b6186d6f32dd257bcdab55853863fdd822b3c2e0bf3685e50571df6005f466a"
+    },
+    {
+      "path": "index.html",
+      "bytes": 643,
+      "sha256": "1ab48e8a49e9d3cdc37e3bc2d0d33c64a4e68ae141fd4906de9988e53d58f860"
+    },
+    {
+      "path": "manifest.webmanifest",
+      "bytes": 690,
+      "sha256": "ed66f2262d4390d004f6c7fb4580337155d801fdda9c2d390a0e48483d14b738"
+    },
+    {
+      "path": "offline-manifest.json",
+      "bytes": 4034,
+      "sha256": "d4ef5b01ab921ac1a95ea1ce3f2870b3c9e9b41e0f12061a08b2f7e50f7980d5"
+    },
+    {
+      "path": "sw.js",
+      "bytes": 7784,
+      "sha256": "5314da9707ec0e09e08fc0ccc4bcebcc33faa231353d8f3225db19b344313cb9"
+    }
+  ]
+}

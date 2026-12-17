@@ -6,7 +6,7 @@ BM Boleh is a Malay-learning game for English-reading adults. The local 60-lesso
 
 The React/Vite PWA runs locally with a pinned, independently reviewed internal candidate of 60 lessons, 448 targets and four puzzle templates. Progress begins with the learner's first lesson and advances at their own pace. The illustrated entry and responsive evidence are in [VIS-01](artifacts/VIS-01/review.md), and the reproducible content and reviews are in [PACK-04](artifacts/PACK-04/README.md).
 
-Public beta remains blocked pending qualified Malay editing, rights clearance, real learner and assistive-technology validation, hosted verification and explicit launch authorization. The public repository exposes candidate files. Internal review does not establish public-use rights. No deployment is authorized. See the [release gates](docs/planning/04-quality-release-and-risks.md) and [task backlog](docs/planning/03-task-backlog.md).
+Public beta remains blocked pending qualified Malay editing, rights clearance, real learner and assistive-technology validation, hosted verification and explicit launch authorization. The public repository exposes candidate files. Internal review does not establish public-use rights. No deployment is authorized. See [launch readiness](docs/planning/launch-readiness.md), the [release gates](docs/planning/04-quality-release-and-risks.md) and [task backlog](docs/planning/03-task-backlog.md).
 
 ## MVP runtime
 
