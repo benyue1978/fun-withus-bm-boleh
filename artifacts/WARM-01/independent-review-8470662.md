@@ -1,6 +1,8 @@
 # WARM-01 independent client and journey review
 
-Reviewed 84706624b4297025bf98ddd1f4d48490923ee47c by /root/handoff_reviewer, distinct from the author. Run ID unavailable. PASS with no blocking findings.
+**Historical verdict superseded.** The PASS recorded in 9023896 was superseded by [W01-R1](review-8470662.md), which identified the missing Lesson 01 target/context binding. The fix at e967caf was independently verified in [the final recheck](recheck-e967caf.md). Use that recheck for the current disposition.
+
+Reviewed 84706624b4297025bf98ddd1f4d48490923ee47c by /root/handoff_reviewer, distinct from the author. Run ID unavailable. The original PASS is superseded as noted above.
 
 ## Evidence
 
