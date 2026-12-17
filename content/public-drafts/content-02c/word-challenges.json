@@ -1,0 +1,108 @@
+[
+  {
+    "kind": "root-affix",
+    "pack": {
+      "schemaVersion": "1.3.0",
+      "packId": "content-02c-draft",
+      "packVersion": "1.3.0",
+      "checksum": "f58ec651fed827ae30f0093af4f90f3cea8a064472e1f56c0a2daf0f86185d90"
+    },
+    "editionId": "l26",
+    "puzzleId": "l26-puzzle",
+    "targets": [
+      {
+        "form": "bangun",
+        "stepId": "l26-step-1",
+        "targetId": "l26-t01"
+      },
+      {
+        "form": "membasuh",
+        "stepId": "l26-step-2",
+        "targetId": "l26-t02"
+      },
+      {
+        "form": "makan",
+        "stepId": "l26-step-3",
+        "targetId": "l26-t03"
+      },
+      {
+        "form": "bekerja",
+        "stepId": "l26-step-4",
+        "targetId": "l26-t04"
+      },
+      {
+        "form": "belajar",
+        "stepId": "l26-step-5",
+        "targetId": "l26-t05"
+      },
+      {
+        "form": "tidur",
+        "stepId": "l26-step-6",
+        "targetId": "l26-t06"
+      },
+      {
+        "form": "berpakaian",
+        "stepId": "l26-step-7",
+        "targetId": "l26-t07"
+      },
+      {
+        "form": "rutin pagi",
+        "stepId": "l26-step-8",
+        "targetId": "l26-t08"
+      }
+    ]
+  },
+  {
+    "kind": "reduplication",
+    "pack": {
+      "schemaVersion": "1.3.0",
+      "packId": "content-02c-draft",
+      "packVersion": "1.3.0",
+      "checksum": "f58ec651fed827ae30f0093af4f90f3cea8a064472e1f56c0a2daf0f86185d90"
+    },
+    "editionId": "l27",
+    "puzzleId": "l27-puzzle",
+    "targets": [
+      {
+        "form": "mula-mula",
+        "stepId": "l27-step-1",
+        "targetId": "l27-t01"
+      },
+      {
+        "form": "kemudian",
+        "stepId": "l27-step-2",
+        "targetId": "l27-t02"
+      },
+      {
+        "form": "sebelum makan tengah hari",
+        "stepId": "l27-step-3",
+        "targetId": "l27-t03"
+      },
+      {
+        "form": "akhirnya",
+        "stepId": "l27-step-4",
+        "targetId": "l27-t04"
+      },
+      {
+        "form": "memulakan",
+        "stepId": "l27-step-5",
+        "targetId": "l27-t05"
+      },
+      {
+        "form": "berakhir",
+        "stepId": "l27-step-6",
+        "targetId": "l27-t06"
+      },
+      {
+        "form": "terus belajar",
+        "stepId": "l27-step-7",
+        "targetId": "l27-t07"
+      },
+      {
+        "form": "terlebih dahulu",
+        "stepId": "l27-step-8",
+        "targetId": "l27-t08"
+      }
+    ]
+  }
+]
