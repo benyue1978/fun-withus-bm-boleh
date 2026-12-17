@@ -26,3 +26,29 @@ Portability: deterministic bounded build and sidecar bindings, with no author st
 ## Checks
 
 Passed `node scripts/check-content-02b.mjs`, `node --test tests/content-02b.test.mjs` (3 tests), `node scripts/verify-content-02b-source.mjs /tmp/talpco-data_zsm.txt /tmp/talpco-data_eng.txt` and focused ESLint. These checks do not establish semantic correctness or rights.
+
+## Independent recheck of 3a631c2ab0f7738d7bdbebd2861fcfede737b7dc
+
+Reviewer /root/game_synthesis_author, content-review role, run ID unavailable.
+The findings below apply to the bounded internal draft only.
+
+| ID | Disposition | Evidence and recheck |
+| --- | --- | --- |
+| B01 | Resolved | L18 t01–t08 now assess *laluan*, *perhentian seterusnya*, *menukar bas*, *tiba*, *berangkat*, *pulang*, *destinasi*, *arah*. The two models per target use the intended route/transfer/departure senses. The source links distinguish lexical lookup from original bus contexts. |
+| B02 | Resolved | L19 t03–t04 assess 7:15 and 7:45 directly. Shellabear 1912 §§37–39 describes quarter-hour placement and subtraction from the following hour. The modernized examples remain provisional. T07–t08 contrast *awal/terawal* in actual departures. |
+| B03 | Resolved | L21 t06–t08 ask for changing time, cancelling an appointment and confirming time. The paired responses enact these actions. The source links support the verbs; the specific appointment contexts are original. |
+| B04 | Resolved | L15 t08 uses *klinik* in medical-clinic contexts, linked to L483510-S1. L17 t08 uses *platform* in railway contexts, linked to L908499-S1 and Q64896574. |
+
+### Five lenses at recheck
+
+Static relationships: seven editions, 56 targets, 112 distinct transfer settings and answer identities pass the bounded checks. The corrected targets appear in their models.
+
+Temporal safety: the clock examples distinguish 7:15 and 7:45 and use an hour anchor. No runtime scheduling behavior changes.
+
+Learner journey: the revised prompts assess the requested actions. L19 compares *awal/terawal* and L20 compares *minggu/minggu-minggu*. The latter is optional and context dependent.
+
+Production process: the pinned external responses and corpus locators verify. Historical clock grammar and lexical sources support limited claims. The original examples still need qualified Malay review, rights clearance and learner validation for public use.
+
+Portability: the draft challenge bindings validate against the exact draft projection. Rebind after assembly. Review and rights status remain outside learner projection.
+
+Passed `node scripts/check-content-02b.mjs`, `node --test tests/content-02b.test.mjs` (4 tests), corpus verification with the pinned TALPCo files, external verification with `/tmp/02b-external`, and focused ESLint. These checks do not prove naturalness or authorize release.
