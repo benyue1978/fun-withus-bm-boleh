@@ -21,7 +21,7 @@ for (const loc of locators.flatMap(item => [item, ...(item.components ?? []).map
   const escaped = loc.matchedText.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
   if (!text || !new RegExp('(?<![\\p{L}\\p{M}])' + escaped + '(?![\\p{L}\\p{M}])', 'iu').test(text))
     throw new Error('Unresolved source locator for ' + loc.form);
-  if (english && ['candidate', 'component-only'].includes(loc.senseStatus)
+  if (english && ['candidate', 'component-only', 'constructed'].includes(loc.senseStatus)
     && !new RegExp(loc.englishKeywordPattern, 'iu').test(english.get(loc.sentenceId) ?? ''))
     throw new Error('Aligned English keyword missing for ' + loc.form);
 }

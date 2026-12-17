@@ -127,8 +127,8 @@
       "Boleh tunggu sekejap?"
     ],
     [
-      "Maaf, boleh saya tanya tentang bilik ini?",
-      "Maaf, boleh saya ambil pesanan?"
+      "Saya minta maaf. Boleh saya tanya tentang bilik ini?",
+      "Saya minta maaf kerana mengganggu waktu makan."
     ],
     [
       "Baiklah, saya semak tempahan itu.",
@@ -137,70 +137,70 @@
   ],
   [
     [
-      "Saya faham arahan itu.",
-      "Saya faham peraturan baharu itu."
+      "Sila baca notis itu.",
+      "Baca arahan ini dahulu."
     ],
     [
-      "Saya tidak faham arahan tadi.",
-      "Saya tidak faham ayat pada notis itu."
+      "Pemandu sedang membaca notis itu.",
+      "Saya membaca arahan ini."
     ],
     [
-      "Boleh cakap lagi nombor bilik itu?",
-      "Boleh cakap lagi tentang arahan tadi?"
+      "Tulis nombor bilik itu.",
+      "Tulis nama awak di sini."
     ],
     [
-      "Tolong bercakap perlahan-lahan.",
-      "Boleh baca arahan itu perlahan-lahan?"
+      "Peserta itu menulis nombor bilik.",
+      "Saya menulis nama saya di sini."
     ],
     [
-      "Apa yang tertulis pada papan itu?",
-      "Apa tugas kita selepas ini?"
+      "Ambil helaian itu.",
+      "Ambil pelan ini."
     ],
     [
-      "Apakah maksud perkataan ini?",
-      "Apakah maksud frasa yang awak gunakan?"
+      "Peserta itu mengambil helaian.",
+      "Saya mengambil pelan ini."
     ],
     [
-      "Boleh saya dengar pengumuman itu lagi?",
-      "Tunjukkan gerakan itu lagi, ya."
+      "Dengar arahan itu.",
+      "Dengar penerangan ini."
     ],
     [
-      "Adakah nombor bilik ini betul?",
-      "Ya, ejaan nama itu betul."
+      "Peserta sedang mendengar arahan.",
+      "Saya mendengar penerangan itu."
     ]
   ],
   [
     [
-      "Buku ini yang saya pegang.",
-      "Borang ini perlu saya isi."
+      "Ini buku saya.",
+      "Tolong ambil buku itu."
     ],
     [
-      "Beg itu di sebelah sana.",
-      "Papan tanda itu di hujung koridor."
+      "Tolong kumpulkan buku-buku itu.",
+      "Kita perlu menyimpan buku-buku ini."
     ],
     [
-      "Buku itu di atas meja.",
-      "Saya mahu memulangkan buku ini."
+      "Ini pen saya.",
+      "Tolong ambil pen itu."
     ],
     [
-      "Pen itu ada di dalam kotak.",
-      "Tolong ambil pen di atas meja."
+      "Tolong kumpulkan pen-pen itu.",
+      "Kita perlu menyimpan pen-pen ini."
     ],
     [
-      "Beg itu disimpan di bawah rak.",
-      "Tolong alihkan beg dari pintu."
+      "Ini beg saya.",
+      "Tolong ambil beg itu."
     ],
     [
-      "Kita perlukan kerusi itu untuk kelas.",
-      "Kerusi itu di tepi dinding."
+      "Tolong kumpulkan beg-beg itu.",
+      "Kita perlu menyimpan beg-beg ini."
     ],
     [
-      "Meja itu patut diletakkan di bilik mana?",
-      "Meja itu dekat tingkap."
+      "Ini kerusi saya.",
+      "Tolong ambil kerusi itu."
     ],
     [
-      "Apakah benda ini?",
-      "Saya jumpa benda ini di dalam beg."
+      "Tolong kumpulkan kerusi-kerusi itu.",
+      "Kita perlu menyimpan kerusi-kerusi ini."
     ]
   ],
   [

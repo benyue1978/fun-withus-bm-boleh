@@ -36,10 +36,10 @@ test('all transfer models contain their proposed form', () => {
   }
 });
 
-test('classroom object glosses are English and match the intended senses', () => {
+test('morphology lessons contain four distinct form contrasts each', () => {
   const lessons = JSON.parse(readFileSync('content/public-drafts/content-01/lessons.json', 'utf8'));
-  assert.deepEqual(lessons[5].rows.map(([form, gloss]) => [form, gloss]), [
-    ['ini', 'this'], ['itu', 'that'], ['buku', 'book'], ['pen', 'pen'],
-    ['beg', 'bag'], ['kerusi', 'chair'], ['meja', 'table'], ['benda', 'thing'],
-  ]);
+  assert.deepEqual(lessons[4].rows.map(([form]) => form),
+    ['baca', 'membaca', 'tulis', 'menulis', 'ambil', 'mengambil', 'dengar', 'mendengar']);
+  assert.deepEqual(lessons[5].rows.map(([form]) => form),
+    ['buku', 'buku-buku', 'pen', 'pen-pen', 'beg', 'beg-beg', 'kerusi', 'kerusi-kerusi']);
 });

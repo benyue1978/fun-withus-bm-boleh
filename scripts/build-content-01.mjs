@@ -30,6 +30,17 @@ const pack = {
     permittedUses: ['learner-projection'], status: 'eligible' }],
   editorialReviews: [], contentVersions: []
 };
+// CC BY article supports productive count-noun reduplication. The lesson examples
+// are original and do not claim that plural marking is obligatory.
+pack.sources.push({ id: 'source-reduplication', title: 'A Unified Morphosyntactic Analysis of Reduplication as Inclusion',
+  creatorAttribution: 'Ludovico Franco and Paolo Lorusso', publisher: 'Languages, MDPI',
+  canonicalUrl: 'https://doi.org/10.3390/languages11030038', publishedAt: '2026-02-27', accessDate: '2026-12-18',
+  attributionText: 'Franco and Lorusso (2026), Languages 11(3), 38, https://doi.org/10.3390/languages11030038, CC BY 4.0. Grammar paraphrased; examples original.',
+  usageMode: 'Grammar lookup for original count-noun contrasts; no article prose or examples reproduced.',
+  rightsRecordIds: ['rights-reduplication'] });
+pack.rightsRecords.push({ id: 'rights-reduplication', subjectType: 'sourceRecord', subjectId: 'source-reduplication',
+  licenseOrConsent: 'https://creativecommons.org/licenses/by/4.0/', attribution: 'Franco and Lorusso (2026), Languages 11(3), 38, CC BY 4.0, https://doi.org/10.3390/languages11030038',
+  permittedUses: ['learner-projection'], status: 'eligible' });
 const sourceId = pack.sources[0].id;
 const eid = n => 'l' + String(n + 1).padStart(2, '0');
 const tid = (n, i) => eid(n) + '-t' + String(i + 1).padStart(2, '0');
@@ -52,12 +63,16 @@ for (const [n, lesson] of lessons.entries()) {
     const targetId = tid(n, i), stepId = id + '-step-' + (i + 1), loc = locators.find(l => l.form === form);
     if (!loc) throw new Error('Missing source locator for ' + form);
     const targetEv = evidence(targetId + '-evidence', 'target', targetId, loc, 'Lookup for ' + form + '; proposed gloss: ' + gloss);
+    const grammarEvs = n === 5 && form.includes('-') ? [evidence(targetId + '-grammar', 'target', targetId,
+      { sourceId: 'source-reduplication', locator: 'Section 4.1', matchedText: form.split('-')[0],
+        support: 'Describes optional count-noun reduplication; the example here is original and context-dependent', senseStatus: 'grammar-lookup' },
+      'General count-noun reduplication account for ' + form)] : [];
     const componentEvs = (loc.components ?? []).map((component, j) => evidence(targetId + '-component-' + (j + 1),
       'target', targetId, { ...component, senseStatus: 'component-only', support: 'Attested component only; original composition requires review' },
       'Component lookup for ' + component.matchedText + ' in ' + form));
     pack.targets.push({ id: targetId, kind: form.includes(' ') ? 'phrase' : 'word', forms: [form],
       glosses: [{ locale: 'en', text: gloss }], register: ['unreviewed'], region: ['unspecified'],
-      introducedByStepId: stepId, evidenceLinkIds: [targetEv, ...componentEvs] });
+      introducedByStepId: stepId, evidenceLinkIds: [targetEv, ...componentEvs, ...grammarEvs] });
     for (const [j, recordKind] of ['example', 'usage-note'].entries()) {
       const rid = targetId + '-ling-' + (j + 1);
       const ev = evidence(rid + '-evidence', 'linguisticRecord', rid, loc, 'Lexical lookup for ' + form);
@@ -68,7 +83,7 @@ for (const [n, lesson] of lessons.entries()) {
     }
     const accept = stepId + '-feedback-accept', reject = stepId + '-feedback-reject';
     let interaction, responses;
-    const next = rows[(i + 1) % rows.length];
+    const next = rows[n === 4 || n === 5 ? (i ^ 1) : (i + 1) % rows.length];
     if (kind === 0) {
       const one = stepId + '-option-a', two = stepId + '-option-b';
       interaction = { kind: 'situation-register-choice', options: [
@@ -100,7 +115,8 @@ for (const [n, lesson] of lessons.entries()) {
       interaction.items = [...interaction.items.slice(shift), ...interaction.items.slice(0, shift)];
     }
     if (kind === 3 && flip) interaction.rightItems.reverse();
-    const prompt = kind === 0 ? a : kind === 1 ? 'Choose the meaning of the expression.' :
+    const prompt = kind === 0 ? a : kind === 1 && (n === 4 || n === 5) ? a + ' Compare ' + form + ' with ' + next[0] + '. Choose the meaning of the first form.' :
+      kind === 1 ? 'Choose the meaning of the expression.' :
       kind === 2 ? 'Arrange the parts to make a sentence about ' + gloss + '.' : 'Match each situation to its expression.';
     steps.push({ id: stepId, sequence: i + 1, targetId, prompt, interaction,
       answerVariants: responses.map((response, j) => ({ id: stepId + '-answer-' + (j + 1), response,

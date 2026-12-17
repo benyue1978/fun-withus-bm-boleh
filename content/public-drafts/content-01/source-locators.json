@@ -48,10 +48,10 @@
     "englishKeywordPattern": "thank"
   },
   {
-    "form": "maaf",
-    "sentenceId": "3718",
-    "matchedText": "maaf",
-    "support": "Exact form with plausible aligned sense; review required",
+    "form": "minta maaf",
+    "sentenceId": "3774",
+    "matchedText": "Minta maaf",
+    "support": "Aligned corpus attests the apology expression; contextual use requires review",
     "senseStatus": "candidate",
     "englishKeywordPattern": "sorry"
   },
@@ -65,11 +65,11 @@
   },
   {
     "form": "saya",
-    "sentenceId": "1178",
+    "sentenceId": "1233",
     "matchedText": "saya",
     "support": "Exact form with plausible aligned sense; review required",
     "senseStatus": "candidate",
-    "englishKeywordPattern": "\\bI\\b|\\bmy\\b"
+    "englishKeywordPattern": "I do not"
   },
   {
     "form": "awak",
@@ -246,11 +246,11 @@
   },
   {
     "form": "tidak",
-    "sentenceId": "1233",
+    "sentenceId": "1369",
     "matchedText": "tidak",
     "support": "Exact form with plausible aligned sense; review required",
     "senseStatus": "candidate",
-    "englishKeywordPattern": "not|no"
+    "englishKeywordPattern": "No,"
   },
   {
     "form": "tunggu sekejap",
@@ -275,141 +275,6 @@
     "senseStatus": "candidate",
     "support": "Aligned corpus attests the matched form",
     "englishKeywordPattern": "all right"
-  },
-  {
-    "form": "faham",
-    "sentenceId": "3385",
-    "matchedText": "faham",
-    "support": "Exact form with plausible aligned sense; review required",
-    "senseStatus": "candidate",
-    "englishKeywordPattern": "understands"
-  },
-  {
-    "form": "tidak faham",
-    "sentenceId": "3177",
-    "matchedText": "tidak faham",
-    "support": "Exact form with plausible aligned sense; review required",
-    "senseStatus": "candidate",
-    "englishKeywordPattern": "did not understand"
-  },
-  {
-    "form": "cakap lagi",
-    "sentenceId": "3736",
-    "matchedText": "cakap",
-    "senseStatus": "component-only",
-    "support": "Aligned corpus attests the named component only; the phrase is an original composition requiring independent contextual review",
-    "englishKeywordPattern": "talk",
-    "components": [
-      {
-        "matchedText": "lagi",
-        "sentenceId": "2562",
-        "englishKeywordPattern": "again"
-      }
-    ]
-  },
-  {
-    "form": "perlahan-lahan",
-    "sentenceId": "3736",
-    "matchedText": "perlahan-lahan",
-    "support": "Exact form with plausible aligned sense; review required",
-    "senseStatus": "candidate",
-    "englishKeywordPattern": "slowly"
-  },
-  {
-    "form": "apa",
-    "sentenceId": "1492",
-    "matchedText": "apa",
-    "support": "Exact form with plausible aligned sense; review required",
-    "senseStatus": "candidate",
-    "englishKeywordPattern": "what"
-  },
-  {
-    "form": "maksud",
-    "sentenceId": "3177",
-    "matchedText": "maksud",
-    "support": "Exact form with plausible aligned sense; review required",
-    "senseStatus": "candidate",
-    "englishKeywordPattern": "meaning|mean"
-  },
-  {
-    "form": "lagi",
-    "sentenceId": "2562",
-    "matchedText": "lagi",
-    "support": "Exact form with plausible aligned sense; review required",
-    "senseStatus": "candidate",
-    "englishKeywordPattern": "again"
-  },
-  {
-    "form": "betul",
-    "sentenceId": "3777",
-    "matchedText": "betul",
-    "support": "Exact form with plausible aligned sense; review required",
-    "senseStatus": "candidate",
-    "englishKeywordPattern": "correct|true|right"
-  },
-  {
-    "form": "ini",
-    "sentenceId": "1259",
-    "matchedText": "ini",
-    "support": "Exact form with plausible aligned sense; review required",
-    "senseStatus": "candidate",
-    "englishKeywordPattern": "this"
-  },
-  {
-    "form": "itu",
-    "sentenceId": "1268",
-    "matchedText": "itu",
-    "support": "Exact form with plausible aligned sense; review required",
-    "senseStatus": "candidate",
-    "englishKeywordPattern": "that"
-  },
-  {
-    "form": "buku",
-    "sentenceId": "1244",
-    "matchedText": "buku",
-    "support": "Exact form with plausible aligned sense; review required",
-    "senseStatus": "candidate",
-    "englishKeywordPattern": "book"
-  },
-  {
-    "form": "pen",
-    "sentenceId": "1259",
-    "matchedText": "pen",
-    "support": "Exact form with plausible aligned sense; review required",
-    "senseStatus": "candidate",
-    "englishKeywordPattern": "pen"
-  },
-  {
-    "form": "beg",
-    "sentenceId": "1245",
-    "matchedText": "beg",
-    "support": "Exact form with plausible aligned sense; review required",
-    "senseStatus": "candidate",
-    "englishKeywordPattern": "bag"
-  },
-  {
-    "form": "kerusi",
-    "sentenceId": "2767",
-    "matchedText": "kerusi",
-    "support": "Exact form with plausible aligned sense; review required",
-    "senseStatus": "candidate",
-    "englishKeywordPattern": "chair"
-  },
-  {
-    "form": "meja",
-    "sentenceId": "3075",
-    "matchedText": "meja",
-    "support": "Exact form with plausible aligned sense; review required",
-    "senseStatus": "candidate",
-    "englishKeywordPattern": "table"
-  },
-  {
-    "form": "benda",
-    "sentenceId": "3347",
-    "matchedText": "benda",
-    "support": "Exact form with plausible aligned sense; review required",
-    "senseStatus": "candidate",
-    "englishKeywordPattern": "things"
   },
   {
     "form": "satu",
@@ -474,5 +339,133 @@
     "support": "Exact form with plausible aligned sense; review required",
     "senseStatus": "candidate",
     "englishKeywordPattern": "eight"
+  },
+  {
+    "form": "baca",
+    "sentenceId": "1599",
+    "matchedText": "baca",
+    "senseStatus": "candidate",
+    "support": "Aligned corpus attests this form and a plausible sense; the form contrast is an original teaching analysis",
+    "englishKeywordPattern": "read"
+  },
+  {
+    "form": "membaca",
+    "sentenceId": "1491",
+    "matchedText": "membaca",
+    "senseStatus": "candidate",
+    "support": "Aligned corpus attests this form and a plausible sense; the form contrast is an original teaching analysis",
+    "englishKeywordPattern": "reading"
+  },
+  {
+    "form": "tulis",
+    "sentenceId": "1714",
+    "matchedText": "tulis",
+    "senseStatus": "candidate",
+    "support": "Aligned corpus attests this form and a plausible sense; the form contrast is an original teaching analysis",
+    "englishKeywordPattern": "write"
+  },
+  {
+    "form": "menulis",
+    "sentenceId": "1667",
+    "matchedText": "menulis",
+    "senseStatus": "candidate",
+    "support": "Aligned corpus attests this form and a plausible sense; the form contrast is an original teaching analysis",
+    "englishKeywordPattern": "write"
+  },
+  {
+    "form": "ambil",
+    "sentenceId": "2794",
+    "matchedText": "ambil",
+    "senseStatus": "candidate",
+    "support": "Aligned corpus attests this form and a plausible sense; the form contrast is an original teaching analysis",
+    "englishKeywordPattern": "took"
+  },
+  {
+    "form": "mengambil",
+    "sentenceId": "2180",
+    "matchedText": "mengambil",
+    "senseStatus": "candidate",
+    "support": "Aligned corpus attests this form and a plausible sense; the form contrast is an original teaching analysis",
+    "englishKeywordPattern": "took"
+  },
+  {
+    "form": "dengar",
+    "sentenceId": "1947",
+    "matchedText": "dengar",
+    "senseStatus": "candidate",
+    "support": "Aligned corpus attests this form and a plausible sense; the form contrast is an original teaching analysis",
+    "englishKeywordPattern": "heard"
+  },
+  {
+    "form": "mendengar",
+    "sentenceId": "1558",
+    "matchedText": "mendengar",
+    "senseStatus": "candidate",
+    "support": "Aligned corpus attests this form and a plausible sense; the form contrast is an original teaching analysis",
+    "englishKeywordPattern": "listening"
+  },
+  {
+    "form": "buku",
+    "sentenceId": "1244",
+    "matchedText": "buku",
+    "senseStatus": "candidate",
+    "support": "Aligned corpus attests the noun base and plausible sense",
+    "englishKeywordPattern": "book"
+  },
+  {
+    "form": "buku-buku",
+    "sentenceId": "1244",
+    "matchedText": "buku",
+    "senseStatus": "constructed",
+    "support": "Aligned corpus attests the noun base only; repeated form is an original construction supported by the separate grammar source",
+    "englishKeywordPattern": "book"
+  },
+  {
+    "form": "pen",
+    "sentenceId": "1259",
+    "matchedText": "pen",
+    "senseStatus": "candidate",
+    "support": "Aligned corpus attests the noun base and plausible sense",
+    "englishKeywordPattern": "pen"
+  },
+  {
+    "form": "pen-pen",
+    "sentenceId": "1259",
+    "matchedText": "pen",
+    "senseStatus": "constructed",
+    "support": "Aligned corpus attests the noun base only; repeated form is an original construction supported by the separate grammar source",
+    "englishKeywordPattern": "pen"
+  },
+  {
+    "form": "beg",
+    "sentenceId": "1245",
+    "matchedText": "beg",
+    "senseStatus": "candidate",
+    "support": "Aligned corpus attests the noun base and plausible sense",
+    "englishKeywordPattern": "bag"
+  },
+  {
+    "form": "beg-beg",
+    "sentenceId": "1245",
+    "matchedText": "beg",
+    "senseStatus": "constructed",
+    "support": "Aligned corpus attests the noun base only; repeated form is an original construction supported by the separate grammar source",
+    "englishKeywordPattern": "bag"
+  },
+  {
+    "form": "kerusi",
+    "sentenceId": "2767",
+    "matchedText": "kerusi",
+    "senseStatus": "candidate",
+    "support": "Aligned corpus attests the noun base and plausible sense",
+    "englishKeywordPattern": "chair"
+  },
+  {
+    "form": "kerusi-kerusi",
+    "sentenceId": "2767",
+    "matchedText": "kerusi",
+    "senseStatus": "constructed",
+    "support": "Aligned corpus attests the noun base only; repeated form is an original construction supported by the separate grammar source",
+    "englishKeywordPattern": "chair"
   }
 ]

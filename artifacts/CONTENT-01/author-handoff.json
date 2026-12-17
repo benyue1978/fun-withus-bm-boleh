@@ -65,23 +65,23 @@
   "outputs": [
     {
       "path": "content/public-drafts/content-01/lessons.json",
-      "sha256": "d158ca9524ce7c29c29867e8829cbb5c2fdf90f3db748d014a016f0a42e0ba18"
+      "sha256": "b0d4df7f30ac52c8ecbfaad56c50aac0c78a8a3fcea5e07acf8c2e42a9ac618a"
     },
     {
       "path": "content/public-drafts/content-01/stories.json",
-      "sha256": "b36231b1c4111aa6d57b32d7827a0b00fa68fed6b2f1b862538ec351fd472530"
+      "sha256": "b615f141ea59bdccc7b22e1a90224c87e847d07c38603aba0932eb5288e8ed4a"
     },
     {
       "path": "content/public-drafts/content-01/transfer-models.json",
-      "sha256": "509aabe07e17cf55b6bad96696cc760012f76fc739488df28b91d7d11ad1e300"
+      "sha256": "0764821b3c010c96742c2a5d72c099ea639896c70ffa6196c3e6e72c312fedff"
     },
     {
       "path": "content/public-drafts/content-01/source-locators.json",
-      "sha256": "7ce351e2b585ace9554da3cc8417b942895d6ced904267490c00a07967681fc9"
+      "sha256": "62851e513483ee2180aac4328123f0586273916998904906f025e310f6a5dbba"
     },
     {
       "path": "content/public-drafts/content-01/pack.json",
-      "sha256": "df882b3c2dc6f7c1f3ecf0360b880ff2baa1e09950377848cd433a325735767b"
+      "sha256": "876c1311cfba1b0615c434ca0092d558f3dce6e2fd116704b27f076d5cd337c8"
     },
     {
       "path": "content/public-drafts/content-01/word-challenges.json",
@@ -94,7 +94,7 @@
   ],
   "buildTool": {
     "path": "scripts/build-content-01.mjs",
-    "sha256": "b93681c67523d9d548f960b53b01751b35b922a21aa0aaa04551674abe4454aa"
+    "sha256": "3793eeac93671c9244dbbfca440909310a24c7ba316decd487eb88115956c0b0"
   },
   "source": {
     "catalogId": "talpco-2018",
@@ -110,17 +110,17 @@
     }
   },
   "limits": [
-    "52 exact-form corpus candidates and 4 original compositions with separately attested components. Keyword matches do not establish semantic truth or contextual naturalness. Independent decisions remain open.",
+    "Corpus keyword matches do not establish contextual naturalness. Four L06 repeated forms are original constructions supported by a general optional count-noun account. Independent sense and contextual decisions remain open.",
     "All Malay wording, morphology, feedback and transfer models remain provisional.",
     "No qualified Malay editor, rights clearance, learner validation or public release is claimed.",
     "Independent reviewer must inspect exact output hashes and record all five lenses, findings and rechecks.",
-    "No GAME-03 morphology declarations are enabled. L05 and L06 use lexical targets without mandatory morphology claims. Dedicated source-specific challenges remain open."
+    "No GAME-03 morphology declarations are enabled. L05 and L06 form contrasts and blueprint deviations require independent approval and later dedicated challenge binding."
   ],
   "sourceSupport": {
     "status": "blocked-independent-sense-review",
-    "corpusCandidates": 52,
-    "originalCompositions": 4,
-    "dbpLookup": "Historical only; unknown rights, excluded from pack",
+    "corpus": "Lexical forms and components",
+    "grammar": "Franco and Lorusso (2026), §4.1, CC BY 4.0, https://doi.org/10.3390/languages11030038",
+    "dbpLookup": "Historical only, unknown rights, excluded from pack",
     "gate": "scripts/check-content-01-senses.mjs",
     "gateResult": "expected exit 1; independent sense decisions required"
   },
@@ -135,11 +135,11 @@
     },
     {
       "path": "scripts/verify-content-01-source.mjs",
-      "sha256": "5f9594c131c9fd6c349048a2710b153f601e3d868e846ccf8aa157b80ff112ce"
+      "sha256": "61ca5c6222c45ed46563cdb116427824a0927099880c26c9dc9c27c2f78ad506"
     },
     {
       "path": "tests/content-01.test.mjs",
-      "sha256": "ff26966f9a2eda345d71a12769ea9a538e199dd58fc915a93481eb39452cbcd5"
+      "sha256": "bb5d71c94d82cbe87d57cf0131e0e9dd994be55f4af7d4c496dc400d0478b612"
     }
   ]
 }
