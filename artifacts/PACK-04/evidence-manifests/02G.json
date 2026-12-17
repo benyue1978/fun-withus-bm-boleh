@@ -1,0 +1,60 @@
+{
+  "scopeId": "CONTENT-02G",
+  "kind": "daily",
+  "sourceIssue": "https://github.com/benyue1978/fun-withus-bm-boleh/issues/255",
+  "observedBy": "/root",
+  "author": {
+    "actorId": "/root/game_synthesis_author",
+    "evidence": {
+      "path": "artifacts/CONTENT-02G/author-handoff.json",
+      "sha256": "dfdb8f79eea95f8e55cfff99bae46a4160912ce678911f8c5a9cee3d087449ca",
+      "revision": "2f311aadfcaaea40d54d1c2b65e41ab004048d73"
+    },
+    "observation": "Root reports observing author draft 818cc6b, dispatching /root/story_discovery_author for blocked review 2a19c37, and receiving fix 385cfac and passing recheck 21f58ed. /root/handoff_reviewer checked the pinned records against root's supplied observation."
+  },
+  "reviewer": {
+    "actorId": "/root/story_discovery_author",
+    "evidence": {
+      "path": "artifacts/CONTENT-02G/recheck-385cfac.md",
+      "sha256": "155e16fd9d87384dd8777940f9d9ed096cf2bb7ed8e88a717483f4ecebeeba59",
+      "revision": "2f311aadfcaaea40d54d1c2b65e41ab004048d73"
+    },
+    "observation": "Root reports observing author draft 818cc6b, dispatching /root/story_discovery_author for blocked review 2a19c37, and receiving fix 385cfac and passing recheck 21f58ed. /root/handoff_reviewer checked the pinned records against root's supplied observation."
+  },
+  "pack": {
+    "path": "content/public-drafts/content-02g/pack.json",
+    "sha256": "2e291c029016b751f5bc0025c9696c90139d731edd5a118699a62374e8b83f09",
+    "revision": "2f311aadfcaaea40d54d1c2b65e41ab004048d73"
+  },
+  "dependencies": [
+    {
+      "path": "content/schema/content.schema.v1.3.0.json",
+      "sha256": "22d2383598c68d1fca552fa86e1b74c1c4f03a17822194e26d66c6675fc86d89",
+      "revision": "3d50a2daf11905a52d6f1443f6355470231cde62"
+    },
+    {
+      "path": "skills/bm-boleh-content-author/SKILL.md",
+      "sha256": "76146556c651727b04780774620691bed79c7261b4e08c056346216e8fde522f",
+      "revision": "3d50a2daf11905a52d6f1443f6355470231cde62"
+    },
+    {
+      "path": "skills/bm-boleh-content-review/SKILL.md",
+      "sha256": "e61d92f9bed3578ca7c10027de9720046eb18d3c8a6e7c2e1fa3ce7b104b27a2",
+      "revision": "3d50a2daf11905a52d6f1443f6355470231cde62"
+    },
+    {
+      "path": "docs/curriculum/blueprint.md",
+      "sha256": "aea7df8887d3f89d93597f54d064280206d6cc489701929603f3ba43f1a429e8",
+      "revision": "3d50a2daf11905a52d6f1443f6355470231cde62"
+    }
+  ],
+  "disposition": "accepted",
+  "verdict": "pass",
+  "findings": [
+    {
+      "id": "G01",
+      "severity": "S2",
+      "disposition": "verified"
+    }
+  ]
+}
