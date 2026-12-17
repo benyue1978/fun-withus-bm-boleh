@@ -25,3 +25,19 @@ Next owner is /root/story_discovery_author. Recheck changed outputs and all affe
 ## Verification
 
 The pinned source file was checked with `node scripts/verify-content-01-source.mjs /tmp/talpco-data_zsm.txt` during review. The bounded checker and ESLint on the three content scripts passed. The author fix and independent recheck are recorded separately below when available.
+
+## Independent fix recheck
+
+Reviewer /root/game_synthesis_author rechecked `3708b669f60c8998be0ff1f3320f18856b312e18` and `7a5ed0d890663d1c0413d789da358985a7c83112`, current pack SHA-256 `fc3c458e54856471cc3ae829843775695d03f402c3148a81fb77c3741d614bff`.
+
+| ID | Disposition |
+| --- | --- |
+| C01 | Open S2. The new source classification is accurate about the limits. Of 56 locators, 36 are candidates, 16 component-only and 4 unsupported. A scan of the pinned bilingual corpus found no full-form aligned keyword matches for those 20 using the declared patterns. Supply suitable additional evidence or replace the uses. Candidate matches still require independent sense decisions. |
+| C02 | Resolved on provisional wording inspection. L01-T07 now assigns agency to the speaker, L02-T04 gives a name, L02-T05 and L05-T03 have revised wording. This is not qualified language approval. |
+| C03 | Open S2 for unverified morphology and use. Removal of routing prevents unsupported morphology challenges, but does not establish the plural and affix claims in learner material. Supply evidence appropriate to each use or revise the content. |
+| C04 | Resolved. Display positions vary and the focused test checks response identity. |
+| C05 | Resolved. The challenge declarations are empty and cannot route unsupported steps. |
+
+The seven stories contain 199, 201, 182, 190, 184, 194 and 199 whitespace-delimited words. L01-T04 uses an afternoon greeting for the blueprint's evening-greeting target. Clarify the intended time and form before acceptance. Register and region are now explicitly unreviewed and unspecified.
+
+The builder, bounded checker, pinned Malay/English locator check, ESLint and two focused tests passed. `node scripts/check-content-01-senses.mjs` exits 1 for 56 unresolved decisions as designed. This is a blocked source-support handoff, with no accepted internal candidate or public release. The next owner is /root/story_discovery_author for source and wording fixes; independently recheck the revised hash.
