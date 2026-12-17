@@ -53,3 +53,7 @@ Reviewed `8771e79f47b10d2cdf3e69175f1e0fd774e0e1ec`, pack SHA-256 `2cf58b9dd2f66
 C06 (S2) — L06-T03/T05/T06/T07 have Malay words as English glosses (*buku, beg, kerusi, meja*). These drive accepted meaning choices. Replace with book, bag, chair, table and add a regression check. Routed to the author.
 
 Builder, bounded checker, pinned bilingual corpus checker and two focused tests passed. These checks do not establish gloss accuracy or rights. No public or internal candidate eligibility is asserted.
+
+## English gloss fix recheck
+
+Reviewed `c44c6eae424177c1d7c7d3d908423b7f09cf7a4f`, pack SHA-256 `233ed265af604e14743638e732ec61df75901a44d82cacea106a6554c0f004fe`. C06 is resolved. L06 now maps the four forms to book, bag, chair and table, with a focused exact-gloss regression test. The builder, bounded checker, pinned bilingual locator check, three focused tests and ESLint passed. C01 and C03 remain open as described above, with updated lexical and lookup limitations in the handoff. No public or internal candidate eligibility is asserted.
