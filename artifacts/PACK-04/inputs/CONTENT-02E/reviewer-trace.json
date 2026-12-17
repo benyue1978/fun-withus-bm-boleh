@@ -1,0 +1,18 @@
+{
+  "formatVersion": 1,
+  "kind": "reviewer",
+  "actorId": "/root/handoff_reviewer",
+  "roleId": "content-review",
+  "scopeId": "CONTENT-02E",
+  "sourceIssue": "https://github.com/benyue1978/fun-withus-bm-boleh/issues/253",
+  "contentSha256": "2a09c860b24c4db7bb4c40d948a0dbdc53d3888b1ddddfa6e84a6cacedbd5a64",
+  "runId": null,
+  "runIdAvailability": "unavailable",
+  "observedBy": "/root/story_discovery_author",
+  "observation": "Root supplied the session observation that /root/handoff_reviewer received the review and recheck dispatches and returned 4eb0f4b and c27ff6a. I checked the pinned review, recheck and Git revisions. I did not personally observe dispatch.",
+  "artifact": {
+    "path": "artifacts/PACK-04/inputs/CONTENT-02E/reviewer-artifact.json",
+    "sha256": "eef5dce1c9ab76fc147724071fc5e1b37b9845ab2cbdc435ef99bf67b9786262",
+    "revision": "62d5260e0c7bfc2355b112588c3b3a5d6c871f6e"
+  }
+}
