@@ -2,6 +2,7 @@ import { webcrypto } from "node:crypto";
 import { cleanup, fireEvent, render, screen, waitFor } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { SparkReading, type SparkReadingProps } from "../src/components/SparkReading";
+import { storyHighlights } from "./fixtures/story-highlights";
 import { sparkFixture } from "./fixtures/spark-reading";
 import type { SavedTarget } from "../src/domain/progress";
 import { EditionOpenPending } from "../src/domain/edition-progress";
@@ -107,15 +108,8 @@ describe("Spark reading", () => {
   });
   it("explores and revisits independent highlights with version-bound saves", async () => {
     const props = setup();
-    const projection = structuredClone(sparkFixture);
-    const body = [...projection.sparks[0].body];
-    const prefix = body.join("").split("Penjual")[0];
-    const start = [...prefix].length;
-    projection.sparks[0].highlightRefIds.push("highlight-02");
-    projection.highlightRefs.push({ ...projection.highlightRefs[0], id: "highlight-02", targetId: "target-02",
-      startOffset: start, endOffset: start + 7 });
-    projection.puzzles[0].steps.push({ targetId: "target-02" });
-    projection.targets.push({ id: "target-02", glosses: [{ locale: "en", text: "seller" }] });
+    const projection = storyHighlights();
+    projection.highlightRefs.push({ ...projection.highlightRefs[0], id: "undeclared", targetId: "missing" });
     render(<SparkReading {...props} projection={projection} />);
     await screen.findByRole("button", { name: "dibungkus" });
     const second = screen.getByRole("button", { name: "Penjual" });
