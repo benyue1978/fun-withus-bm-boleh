@@ -1,0 +1,5635 @@
+[
+  {
+    "editionId": "l02",
+    "puzzleId": "l02-puzzle",
+    "from": "word-form-meaning.v1",
+    "to": "situation-register.v1",
+    "before": "3aeb5238852b7b57650768d05e01118b9f8e6edf609987f2998c224ffb0c7e1c",
+    "after": "7a3555020991bcf6e1f046be70701c8e79afb0ae13fdade00c9f7d3b59ac2185",
+    "steps": [
+      {
+        "stepId": "l02-step-1",
+        "targetId": "l02-t01",
+        "prompt": "Choose the Malay expression for I. Identify yourself as the person carrying the box.",
+        "interaction": {
+          "kind": "situation-register-choice",
+          "options": [
+            {
+              "id": "l02-step-1-context-choice-1",
+              "label": "saya",
+              "register": "neutral"
+            },
+            {
+              "id": "l02-step-1-context-choice-2",
+              "label": "awak",
+              "register": "casual"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l02-step-1-context-choice-1"
+          },
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l02-step-1-context-choice-2"
+          }
+        ]
+      },
+      {
+        "stepId": "l02-step-2",
+        "targetId": "l02-t02",
+        "prompt": "Choose the Malay expression for you. Ask a peer whether they are ready.",
+        "interaction": {
+          "kind": "situation-register-choice",
+          "options": [
+            {
+              "id": "l02-step-2-context-choice-2",
+              "label": "nama",
+              "register": "neutral"
+            },
+            {
+              "id": "l02-step-2-context-choice-1",
+              "label": "awak",
+              "register": "casual"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l02-step-2-context-choice-1"
+          },
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l02-step-2-context-choice-2"
+          }
+        ]
+      },
+      {
+        "stepId": "l02-step-3",
+        "targetId": "l02-t03",
+        "prompt": "Choose the Malay expression for name. Ask for the name on a registration form.",
+        "interaction": {
+          "kind": "situation-register-choice",
+          "options": [
+            {
+              "id": "l02-step-3-context-choice-1",
+              "label": "nama",
+              "register": "neutral"
+            },
+            {
+              "id": "l02-step-3-context-choice-2",
+              "label": "nama saya",
+              "register": "neutral"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l02-step-3-context-choice-1"
+          },
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l02-step-3-context-choice-2"
+          }
+        ]
+      },
+      {
+        "stepId": "l02-step-4",
+        "targetId": "l02-t04",
+        "prompt": "Choose the Malay expression for my name. Introduce yourself before a class activity.",
+        "interaction": {
+          "kind": "situation-register-choice",
+          "options": [
+            {
+              "id": "l02-step-4-context-choice-2",
+              "label": "nama awak",
+              "register": "casual"
+            },
+            {
+              "id": "l02-step-4-context-choice-1",
+              "label": "nama saya",
+              "register": "neutral"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l02-step-4-context-choice-1"
+          },
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l02-step-4-context-choice-2"
+          }
+        ]
+      },
+      {
+        "stepId": "l02-step-5",
+        "targetId": "l02-t05",
+        "prompt": "Choose the Malay expression for your name. Ask a peer for their name at a club meeting.",
+        "interaction": {
+          "kind": "situation-register-choice",
+          "options": [
+            {
+              "id": "l02-step-5-context-choice-1",
+              "label": "nama awak",
+              "register": "casual"
+            },
+            {
+              "id": "l02-step-5-context-choice-2",
+              "label": "dari",
+              "register": "neutral"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l02-step-5-context-choice-1"
+          },
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l02-step-5-context-choice-2"
+          }
+        ]
+      },
+      {
+        "stepId": "l02-step-6",
+        "targetId": "l02-t06",
+        "prompt": "Choose the Malay expression for from. Say which town you travelled from.",
+        "interaction": {
+          "kind": "situation-register-choice",
+          "options": [
+            {
+              "id": "l02-step-6-context-choice-2",
+              "label": "negara",
+              "register": "neutral"
+            },
+            {
+              "id": "l02-step-6-context-choice-1",
+              "label": "dari",
+              "register": "neutral"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l02-step-6-context-choice-1"
+          },
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l02-step-6-context-choice-2"
+          }
+        ]
+      },
+      {
+        "stepId": "l02-step-7",
+        "targetId": "l02-t07",
+        "prompt": "Choose the Malay expression for country. Name the type of place requested on a country field.",
+        "interaction": {
+          "kind": "situation-register-choice",
+          "options": [
+            {
+              "id": "l02-step-7-context-choice-1",
+              "label": "negara",
+              "register": "neutral"
+            },
+            {
+              "id": "l02-step-7-context-choice-2",
+              "label": "seronok berjumpa",
+              "register": "neutral"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l02-step-7-context-choice-1"
+          },
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l02-step-7-context-choice-2"
+          }
+        ]
+      },
+      {
+        "stepId": "l02-step-8",
+        "targetId": "l02-t08",
+        "prompt": "Choose the Malay expression for pleased to meet. Respond warmly after a classmate introduces herself.",
+        "interaction": {
+          "kind": "situation-register-choice",
+          "options": [
+            {
+              "id": "l02-step-8-context-choice-2",
+              "label": "saya",
+              "register": "neutral"
+            },
+            {
+              "id": "l02-step-8-context-choice-1",
+              "label": "seronok berjumpa",
+              "register": "neutral"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l02-step-8-context-choice-1"
+          },
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l02-step-8-context-choice-2"
+          }
+        ]
+      }
+    ],
+    "registerAssessments": [
+      {
+        "stepId": "l02-step-1",
+        "optionId": "l02-step-1-context-choice-1",
+        "targetId": "l02-t01",
+        "text": "saya",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Identify yourself as the person carrying the box.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "I"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l02-t01-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l02-step-1",
+        "optionId": "l02-step-1-context-choice-2",
+        "targetId": "l02-t02",
+        "text": "awak",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "casual",
+        "context": "Identify yourself as the person carrying the box.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "you"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l02-t02-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The address form awak or conversational buat is provisionally treated as familiar speech in this exercise."
+      },
+      {
+        "stepId": "l02-step-2",
+        "optionId": "l02-step-2-context-choice-1",
+        "targetId": "l02-t02",
+        "text": "awak",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "casual",
+        "context": "Ask a peer whether they are ready.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "you"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l02-t02-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The address form awak or conversational buat is provisionally treated as familiar speech in this exercise."
+      },
+      {
+        "stepId": "l02-step-2",
+        "optionId": "l02-step-2-context-choice-2",
+        "targetId": "l02-t03",
+        "text": "nama",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Ask a peer whether they are ready.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "name"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l02-t03-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l02-step-3",
+        "optionId": "l02-step-3-context-choice-1",
+        "targetId": "l02-t03",
+        "text": "nama",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Ask for the name on a registration form.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "name"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l02-t03-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l02-step-3",
+        "optionId": "l02-step-3-context-choice-2",
+        "targetId": "l02-t04",
+        "text": "nama saya",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Ask for the name on a registration form.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "my name"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l02-t04-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l02-step-4",
+        "optionId": "l02-step-4-context-choice-1",
+        "targetId": "l02-t04",
+        "text": "nama saya",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Introduce yourself before a class activity.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "my name"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l02-t04-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l02-step-4",
+        "optionId": "l02-step-4-context-choice-2",
+        "targetId": "l02-t05",
+        "text": "nama awak",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "casual",
+        "context": "Introduce yourself before a class activity.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "your name"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l02-t05-evidence",
+          "l02-t05-component-1"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The address form awak or conversational buat is provisionally treated as familiar speech in this exercise."
+      },
+      {
+        "stepId": "l02-step-5",
+        "optionId": "l02-step-5-context-choice-1",
+        "targetId": "l02-t05",
+        "text": "nama awak",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "casual",
+        "context": "Ask a peer for their name at a club meeting.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "your name"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l02-t05-evidence",
+          "l02-t05-component-1"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The address form awak or conversational buat is provisionally treated as familiar speech in this exercise."
+      },
+      {
+        "stepId": "l02-step-5",
+        "optionId": "l02-step-5-context-choice-2",
+        "targetId": "l02-t06",
+        "text": "dari",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Ask a peer for their name at a club meeting.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "from"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l02-t06-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l02-step-6",
+        "optionId": "l02-step-6-context-choice-1",
+        "targetId": "l02-t06",
+        "text": "dari",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Say which town you travelled from.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "from"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l02-t06-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l02-step-6",
+        "optionId": "l02-step-6-context-choice-2",
+        "targetId": "l02-t07",
+        "text": "negara",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Say which town you travelled from.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "country"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l02-t07-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l02-step-7",
+        "optionId": "l02-step-7-context-choice-1",
+        "targetId": "l02-t07",
+        "text": "negara",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Name the type of place requested on a country field.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "country"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l02-t07-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l02-step-7",
+        "optionId": "l02-step-7-context-choice-2",
+        "targetId": "l02-t08",
+        "text": "seronok berjumpa",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Name the type of place requested on a country field.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "pleased to meet"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l02-t08-evidence",
+          "l02-t08-component-1"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l02-step-8",
+        "optionId": "l02-step-8-context-choice-1",
+        "targetId": "l02-t08",
+        "text": "seronok berjumpa",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Respond warmly after a classmate introduces herself.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "pleased to meet"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l02-t08-evidence",
+          "l02-t08-component-1"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l02-step-8",
+        "optionId": "l02-step-8-context-choice-2",
+        "targetId": "l02-t01",
+        "text": "saya",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Respond warmly after a classmate introduces herself.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "I"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l02-t01-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      }
+    ],
+    "wordingChanges": [],
+    "assumptions": [
+      "Option register values are provisional mappings. Source registers remain unreviewed; semantic fit and distractors require review."
+    ],
+    "reviewStatus": "independent-semantic-review-required"
+  },
+  {
+    "editionId": "l07",
+    "puzzleId": "l07-puzzle",
+    "from": "situation-register.v1",
+    "to": "sentence-ordering.v1",
+    "before": "0cc4837986b4c3f9ba420a321699a37f9a5256940441dcec749595ef6648e73a",
+    "after": "741b2ad81b7ca96101e28ce5ef6cddf4c0abdaa48b76c2ca13c67a8855362016",
+    "steps": [
+      {
+        "stepId": "l07-step-1",
+        "targetId": "l07-t01",
+        "prompt": "Arrange the sentence for this situation. Request one ticket at the desk.",
+        "interaction": {
+          "kind": "sentence-ordering",
+          "items": [
+            {
+              "id": "l07-step-1-order-2",
+              "text": "mahu"
+            },
+            {
+              "id": "l07-step-1-order-3",
+              "text": "satu tiket."
+            },
+            {
+              "id": "l07-step-1-order-1",
+              "text": "Saya"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "sentence-ordering",
+            "orderedItemIds": [
+              "l07-step-1-order-1",
+              "l07-step-1-order-2",
+              "l07-step-1-order-3"
+            ]
+          },
+          {
+            "kind": "sentence-ordering",
+            "orderedItemIds": [
+              "l07-step-1-order-3",
+              "l07-step-1-order-2",
+              "l07-step-1-order-1"
+            ]
+          }
+        ]
+      },
+      {
+        "stepId": "l07-step-2",
+        "targetId": "l07-t02",
+        "prompt": "Arrange the sentence for this situation. Request two seats together.",
+        "interaction": {
+          "kind": "sentence-ordering",
+          "items": [
+            {
+              "id": "l07-step-2-order-2",
+              "text": "dua tempat"
+            },
+            {
+              "id": "l07-step-2-order-3",
+              "text": "duduk bersebelahan."
+            },
+            {
+              "id": "l07-step-2-order-1",
+              "text": "Kami mahu"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "sentence-ordering",
+            "orderedItemIds": [
+              "l07-step-2-order-1",
+              "l07-step-2-order-2",
+              "l07-step-2-order-3"
+            ]
+          },
+          {
+            "kind": "sentence-ordering",
+            "orderedItemIds": [
+              "l07-step-2-order-3",
+              "l07-step-2-order-2",
+              "l07-step-2-order-1"
+            ]
+          }
+        ]
+      },
+      {
+        "stepId": "l07-step-3",
+        "targetId": "l07-t03",
+        "prompt": "Arrange the sentence for this situation. Count three tickets handed to you.",
+        "interaction": {
+          "kind": "sentence-ordering",
+          "items": [
+            {
+              "id": "l07-step-3-order-2",
+              "text": "tiga"
+            },
+            {
+              "id": "l07-step-3-order-3",
+              "text": "tiket di sini."
+            },
+            {
+              "id": "l07-step-3-order-1",
+              "text": "Ada"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "sentence-ordering",
+            "orderedItemIds": [
+              "l07-step-3-order-1",
+              "l07-step-3-order-2",
+              "l07-step-3-order-3"
+            ]
+          },
+          {
+            "kind": "sentence-ordering",
+            "orderedItemIds": [
+              "l07-step-3-order-3",
+              "l07-step-3-order-2",
+              "l07-step-3-order-1"
+            ]
+          }
+        ]
+      },
+      {
+        "stepId": "l07-step-4",
+        "targetId": "l07-t04",
+        "prompt": "Arrange the sentence for this situation. Count four chairs at a desk.",
+        "interaction": {
+          "kind": "sentence-ordering",
+          "items": [
+            {
+              "id": "l07-step-4-order-2",
+              "text": "kerusi di"
+            },
+            {
+              "id": "l07-step-4-order-3",
+              "text": "meja itu."
+            },
+            {
+              "id": "l07-step-4-order-1",
+              "text": "Ada empat"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "sentence-ordering",
+            "orderedItemIds": [
+              "l07-step-4-order-1",
+              "l07-step-4-order-2",
+              "l07-step-4-order-3"
+            ]
+          },
+          {
+            "kind": "sentence-ordering",
+            "orderedItemIds": [
+              "l07-step-4-order-3",
+              "l07-step-4-order-2",
+              "l07-step-4-order-1"
+            ]
+          }
+        ]
+      },
+      {
+        "stepId": "l07-step-5",
+        "targetId": "l07-t05",
+        "prompt": "Arrange the sentence for this situation. Request five tickets for your group.",
+        "interaction": {
+          "kind": "sentence-ordering",
+          "items": [
+            {
+              "id": "l07-step-5-order-2",
+              "text": "mahu"
+            },
+            {
+              "id": "l07-step-5-order-3",
+              "text": "lima tiket."
+            },
+            {
+              "id": "l07-step-5-order-1",
+              "text": "Kami"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "sentence-ordering",
+            "orderedItemIds": [
+              "l07-step-5-order-1",
+              "l07-step-5-order-2",
+              "l07-step-5-order-3"
+            ]
+          },
+          {
+            "kind": "sentence-ordering",
+            "orderedItemIds": [
+              "l07-step-5-order-3",
+              "l07-step-5-order-2",
+              "l07-step-5-order-1"
+            ]
+          }
+        ]
+      },
+      {
+        "stepId": "l07-step-6",
+        "targetId": "l07-t06",
+        "prompt": "Arrange the sentence for this situation. Count six people waiting for tickets.",
+        "interaction": {
+          "kind": "sentence-ordering",
+          "items": [
+            {
+              "id": "l07-step-6-order-2",
+              "text": "orang"
+            },
+            {
+              "id": "l07-step-6-order-3",
+              "text": "sedang menunggu tiket."
+            },
+            {
+              "id": "l07-step-6-order-1",
+              "text": "Enam"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "sentence-ordering",
+            "orderedItemIds": [
+              "l07-step-6-order-1",
+              "l07-step-6-order-2",
+              "l07-step-6-order-3"
+            ]
+          },
+          {
+            "kind": "sentence-ordering",
+            "orderedItemIds": [
+              "l07-step-6-order-3",
+              "l07-step-6-order-2",
+              "l07-step-6-order-1"
+            ]
+          }
+        ]
+      },
+      {
+        "stepId": "l07-step-7",
+        "targetId": "l07-t07",
+        "prompt": "Arrange the sentence for this situation. Request seven tickets for a class.",
+        "interaction": {
+          "kind": "sentence-ordering",
+          "items": [
+            {
+              "id": "l07-step-7-order-2",
+              "text": "tujuh tiket"
+            },
+            {
+              "id": "l07-step-7-order-3",
+              "text": "untuk kelas."
+            },
+            {
+              "id": "l07-step-7-order-1",
+              "text": "Saya mahu"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "sentence-ordering",
+            "orderedItemIds": [
+              "l07-step-7-order-1",
+              "l07-step-7-order-2",
+              "l07-step-7-order-3"
+            ]
+          },
+          {
+            "kind": "sentence-ordering",
+            "orderedItemIds": [
+              "l07-step-7-order-3",
+              "l07-step-7-order-2",
+              "l07-step-7-order-1"
+            ]
+          }
+        ]
+      },
+      {
+        "stepId": "l07-step-8",
+        "targetId": "l07-t08",
+        "prompt": "Arrange the sentence for this situation. Count eight tickets in a stack.",
+        "interaction": {
+          "kind": "sentence-ordering",
+          "items": [
+            {
+              "id": "l07-step-8-order-2",
+              "text": "tiket dalam"
+            },
+            {
+              "id": "l07-step-8-order-3",
+              "text": "timbunan ini."
+            },
+            {
+              "id": "l07-step-8-order-1",
+              "text": "Ada lapan"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "sentence-ordering",
+            "orderedItemIds": [
+              "l07-step-8-order-1",
+              "l07-step-8-order-2",
+              "l07-step-8-order-3"
+            ]
+          },
+          {
+            "kind": "sentence-ordering",
+            "orderedItemIds": [
+              "l07-step-8-order-3",
+              "l07-step-8-order-2",
+              "l07-step-8-order-1"
+            ]
+          }
+        ]
+      }
+    ],
+    "registerAssessments": [],
+    "wordingChanges": [],
+    "assumptions": [
+      "Sentence segmentation and reversed distractor require semantic and grammatical review."
+    ],
+    "reviewStatus": "independent-semantic-review-required"
+  },
+  {
+    "editionId": "l09",
+    "puzzleId": "l09-puzzle",
+    "from": "word-form-meaning.v1",
+    "to": "situation-register.v1",
+    "before": "eaebc1399b861eeeeca0169aac64941e0679cd1d190e15aaf531f256b839739f",
+    "after": "fa37c317765db6f097d90d63be3f2b41dda14794266d96eaab00a6aa3706f2ed",
+    "steps": [
+      {
+        "stepId": "l09-step-1",
+        "targetId": "l09-t01",
+        "prompt": "Choose the Malay expression for water. At a reception, request drinking water.",
+        "interaction": {
+          "kind": "situation-register-choice",
+          "options": [
+            {
+              "id": "l09-step-1-context-choice-1",
+              "label": "air",
+              "register": "neutral"
+            },
+            {
+              "id": "l09-step-1-context-choice-2",
+              "label": "teh",
+              "register": "neutral"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l09-step-1-context-choice-1"
+          },
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l09-step-1-context-choice-2"
+          }
+        ]
+      },
+      {
+        "stepId": "l09-step-2",
+        "targetId": "l09-t02",
+        "prompt": "Choose the Malay expression for tea. At a tea counter, ask for tea.",
+        "interaction": {
+          "kind": "situation-register-choice",
+          "options": [
+            {
+              "id": "l09-step-2-context-choice-2",
+              "label": "kopi",
+              "register": "neutral"
+            },
+            {
+              "id": "l09-step-2-context-choice-1",
+              "label": "teh",
+              "register": "neutral"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l09-step-2-context-choice-1"
+          },
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l09-step-2-context-choice-2"
+          }
+        ]
+      },
+      {
+        "stepId": "l09-step-3",
+        "targetId": "l09-t03",
+        "prompt": "Choose the Malay expression for coffee. At a cafe, order coffee.",
+        "interaction": {
+          "kind": "situation-register-choice",
+          "options": [
+            {
+              "id": "l09-step-3-context-choice-1",
+              "label": "kopi",
+              "register": "neutral"
+            },
+            {
+              "id": "l09-step-3-context-choice-2",
+              "label": "susu",
+              "register": "neutral"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l09-step-3-context-choice-1"
+          },
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l09-step-3-context-choice-2"
+          }
+        ]
+      },
+      {
+        "stepId": "l09-step-4",
+        "targetId": "l09-t04",
+        "prompt": "Choose the Malay expression for milk. At breakfast, ask for milk.",
+        "interaction": {
+          "kind": "situation-register-choice",
+          "options": [
+            {
+              "id": "l09-step-4-context-choice-2",
+              "label": "sejuk",
+              "register": "neutral"
+            },
+            {
+              "id": "l09-step-4-context-choice-1",
+              "label": "susu",
+              "register": "neutral"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l09-step-4-context-choice-1"
+          },
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l09-step-4-context-choice-2"
+          }
+        ]
+      },
+      {
+        "stepId": "l09-step-5",
+        "targetId": "l09-t05",
+        "prompt": "Choose the Malay expression for cold. At a stall, request a cold drink.",
+        "interaction": {
+          "kind": "situation-register-choice",
+          "options": [
+            {
+              "id": "l09-step-5-context-choice-1",
+              "label": "sejuk",
+              "register": "neutral"
+            },
+            {
+              "id": "l09-step-5-context-choice-2",
+              "label": "panas",
+              "register": "neutral"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l09-step-5-context-choice-1"
+          },
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l09-step-5-context-choice-2"
+          }
+        ]
+      },
+      {
+        "stepId": "l09-step-6",
+        "targetId": "l09-t06",
+        "prompt": "Choose the Malay expression for hot. At a counter, request hot tea.",
+        "interaction": {
+          "kind": "situation-register-choice",
+          "options": [
+            {
+              "id": "l09-step-6-context-choice-2",
+              "label": "cawan",
+              "register": "neutral"
+            },
+            {
+              "id": "l09-step-6-context-choice-1",
+              "label": "panas",
+              "register": "neutral"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l09-step-6-context-choice-1"
+          },
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l09-step-6-context-choice-2"
+          }
+        ]
+      },
+      {
+        "stepId": "l09-step-7",
+        "targetId": "l09-t07",
+        "prompt": "Choose the Malay expression for cup. At a cafe, identify the cup.",
+        "interaction": {
+          "kind": "situation-register-choice",
+          "options": [
+            {
+              "id": "l09-step-7-context-choice-1",
+              "label": "cawan",
+              "register": "neutral"
+            },
+            {
+              "id": "l09-step-7-context-choice-2",
+              "label": "gelas",
+              "register": "neutral"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l09-step-7-context-choice-1"
+          },
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l09-step-7-context-choice-2"
+          }
+        ]
+      },
+      {
+        "stepId": "l09-step-8",
+        "targetId": "l09-t08",
+        "prompt": "Choose the Malay expression for glass. At a stall, request a glass of water.",
+        "interaction": {
+          "kind": "situation-register-choice",
+          "options": [
+            {
+              "id": "l09-step-8-context-choice-2",
+              "label": "air",
+              "register": "neutral"
+            },
+            {
+              "id": "l09-step-8-context-choice-1",
+              "label": "gelas",
+              "register": "neutral"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l09-step-8-context-choice-1"
+          },
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l09-step-8-context-choice-2"
+          }
+        ]
+      }
+    ],
+    "registerAssessments": [
+      {
+        "stepId": "l09-step-1",
+        "optionId": "l09-step-1-context-choice-1",
+        "targetId": "l09-t01",
+        "text": "air",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "At a reception, request drinking water.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "water"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l09-t01-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l09-step-1",
+        "optionId": "l09-step-1-context-choice-2",
+        "targetId": "l09-t02",
+        "text": "teh",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "At a reception, request drinking water.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "tea"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l09-t02-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l09-step-2",
+        "optionId": "l09-step-2-context-choice-1",
+        "targetId": "l09-t02",
+        "text": "teh",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "At a tea counter, ask for tea.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "tea"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l09-t02-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l09-step-2",
+        "optionId": "l09-step-2-context-choice-2",
+        "targetId": "l09-t03",
+        "text": "kopi",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "At a tea counter, ask for tea.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "coffee"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l09-t03-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l09-step-3",
+        "optionId": "l09-step-3-context-choice-1",
+        "targetId": "l09-t03",
+        "text": "kopi",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "At a cafe, order coffee.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "coffee"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l09-t03-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l09-step-3",
+        "optionId": "l09-step-3-context-choice-2",
+        "targetId": "l09-t04",
+        "text": "susu",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "At a cafe, order coffee.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "milk"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l09-t04-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l09-step-4",
+        "optionId": "l09-step-4-context-choice-1",
+        "targetId": "l09-t04",
+        "text": "susu",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "At breakfast, ask for milk.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "milk"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l09-t04-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l09-step-4",
+        "optionId": "l09-step-4-context-choice-2",
+        "targetId": "l09-t05",
+        "text": "sejuk",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "At breakfast, ask for milk.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "cold"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l09-t05-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l09-step-5",
+        "optionId": "l09-step-5-context-choice-1",
+        "targetId": "l09-t05",
+        "text": "sejuk",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "At a stall, request a cold drink.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "cold"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l09-t05-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l09-step-5",
+        "optionId": "l09-step-5-context-choice-2",
+        "targetId": "l09-t06",
+        "text": "panas",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "At a stall, request a cold drink.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "hot"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l09-t06-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l09-step-6",
+        "optionId": "l09-step-6-context-choice-1",
+        "targetId": "l09-t06",
+        "text": "panas",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "At a counter, request hot tea.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "hot"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l09-t06-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l09-step-6",
+        "optionId": "l09-step-6-context-choice-2",
+        "targetId": "l09-t07",
+        "text": "cawan",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "At a counter, request hot tea.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "cup"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l09-t07-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l09-step-7",
+        "optionId": "l09-step-7-context-choice-1",
+        "targetId": "l09-t07",
+        "text": "cawan",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "At a cafe, identify the cup.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "cup"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l09-t07-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l09-step-7",
+        "optionId": "l09-step-7-context-choice-2",
+        "targetId": "l09-t08",
+        "text": "gelas",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "At a cafe, identify the cup.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "glass"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l09-t08-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l09-step-8",
+        "optionId": "l09-step-8-context-choice-1",
+        "targetId": "l09-t08",
+        "text": "gelas",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "At a stall, request a glass of water.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "glass"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l09-t08-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l09-step-8",
+        "optionId": "l09-step-8-context-choice-2",
+        "targetId": "l09-t01",
+        "text": "air",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "At a stall, request a glass of water.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "water"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l09-t01-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      }
+    ],
+    "wordingChanges": [],
+    "assumptions": [
+      "Option register values are provisional mappings. Source registers remain unreviewed; semantic fit and distractors require review."
+    ],
+    "reviewStatus": "independent-semantic-review-required"
+  },
+  {
+    "editionId": "l16",
+    "puzzleId": "l16-puzzle",
+    "from": "word-form-meaning.v1",
+    "to": "situation-register.v1",
+    "before": "46989cb4cbd95d3f891ab2da5a651ed7fa185b992d3a4db016248bd6d15a43d2",
+    "after": "6591eb9b6170965ac2c035f3c62ff5d2dbc78b96bb74c54ac5c619a7b02abacd",
+    "steps": [
+      {
+        "stepId": "l16-step-1",
+        "targetId": "l16-t01",
+        "prompt": "Choose the Malay expression for left. Tell a visitor which side of the lift to take.",
+        "interaction": {
+          "kind": "situation-register-choice",
+          "options": [
+            {
+              "id": "l16-step-1-context-choice-1",
+              "label": "kiri",
+              "register": "neutral"
+            },
+            {
+              "id": "l16-step-1-context-choice-2",
+              "label": "kanan",
+              "register": "neutral"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l16-step-1-context-choice-1"
+          },
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l16-step-1-context-choice-2"
+          }
+        ]
+      },
+      {
+        "stepId": "l16-step-2",
+        "targetId": "l16-t02",
+        "prompt": "Choose the Malay expression for right. Point to the right side of a counter.",
+        "interaction": {
+          "kind": "situation-register-choice",
+          "options": [
+            {
+              "id": "l16-step-2-context-choice-2",
+              "label": "jalan terus",
+              "register": "neutral"
+            },
+            {
+              "id": "l16-step-2-context-choice-1",
+              "label": "kanan",
+              "register": "neutral"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l16-step-2-context-choice-1"
+          },
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l16-step-2-context-choice-2"
+          }
+        ]
+      },
+      {
+        "stepId": "l16-step-3",
+        "targetId": "l16-t03",
+        "prompt": "Choose the Malay expression for go straight. Tell someone not to turn at a junction.",
+        "interaction": {
+          "kind": "situation-register-choice",
+          "options": [
+            {
+              "id": "l16-step-3-context-choice-1",
+              "label": "jalan terus",
+              "register": "neutral"
+            },
+            {
+              "id": "l16-step-3-context-choice-2",
+              "label": "belok",
+              "register": "neutral"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l16-step-3-context-choice-1"
+          },
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l16-step-3-context-choice-2"
+          }
+        ]
+      },
+      {
+        "stepId": "l16-step-4",
+        "targetId": "l16-t04",
+        "prompt": "Choose the Malay expression for turn. Tell a walker to turn at a bakery.",
+        "interaction": {
+          "kind": "situation-register-choice",
+          "options": [
+            {
+              "id": "l16-step-4-context-choice-2",
+              "label": "selekoh",
+              "register": "neutral"
+            },
+            {
+              "id": "l16-step-4-context-choice-1",
+              "label": "belok",
+              "register": "neutral"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l16-step-4-context-choice-1"
+          },
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l16-step-4-context-choice-2"
+          }
+        ]
+      },
+      {
+        "stepId": "l16-step-5",
+        "targetId": "l16-t05",
+        "prompt": "Choose the Malay expression for bend or corner. Warn someone about a bend on the road.",
+        "interaction": {
+          "kind": "situation-register-choice",
+          "options": [
+            {
+              "id": "l16-step-5-context-choice-1",
+              "label": "selekoh",
+              "register": "neutral"
+            },
+            {
+              "id": "l16-step-5-context-choice-2",
+              "label": "lintas",
+              "register": "neutral"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l16-step-5-context-choice-1"
+          },
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l16-step-5-context-choice-2"
+          }
+        ]
+      },
+      {
+        "stepId": "l16-step-6",
+        "targetId": "l16-t06",
+        "prompt": "Choose the Malay expression for cross. Tell a walker to cross at the lights.",
+        "interaction": {
+          "kind": "situation-register-choice",
+          "options": [
+            {
+              "id": "l16-step-6-context-choice-2",
+              "label": "pintu masuk",
+              "register": "neutral"
+            },
+            {
+              "id": "l16-step-6-context-choice-1",
+              "label": "lintas",
+              "register": "neutral"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l16-step-6-context-choice-1"
+          },
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l16-step-6-context-choice-2"
+          }
+        ]
+      },
+      {
+        "stepId": "l16-step-7",
+        "targetId": "l16-t07",
+        "prompt": "Choose the Malay expression for entrance. Identify the entrance to a museum.",
+        "interaction": {
+          "kind": "situation-register-choice",
+          "options": [
+            {
+              "id": "l16-step-7-context-choice-1",
+              "label": "pintu masuk",
+              "register": "neutral"
+            },
+            {
+              "id": "l16-step-7-context-choice-2",
+              "label": "pintu keluar",
+              "register": "neutral"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l16-step-7-context-choice-1"
+          },
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l16-step-7-context-choice-2"
+          }
+        ]
+      },
+      {
+        "stepId": "l16-step-8",
+        "targetId": "l16-t08",
+        "prompt": "Choose the Malay expression for exit. Point out the exit of a hall.",
+        "interaction": {
+          "kind": "situation-register-choice",
+          "options": [
+            {
+              "id": "l16-step-8-context-choice-2",
+              "label": "kiri",
+              "register": "neutral"
+            },
+            {
+              "id": "l16-step-8-context-choice-1",
+              "label": "pintu keluar",
+              "register": "neutral"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l16-step-8-context-choice-1"
+          },
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l16-step-8-context-choice-2"
+          }
+        ]
+      }
+    ],
+    "registerAssessments": [
+      {
+        "stepId": "l16-step-1",
+        "optionId": "l16-step-1-context-choice-1",
+        "targetId": "l16-t01",
+        "text": "kiri",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Tell a visitor which side of the lift to take.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "left"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l16-t01-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l16-step-1",
+        "optionId": "l16-step-1-context-choice-2",
+        "targetId": "l16-t02",
+        "text": "kanan",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Tell a visitor which side of the lift to take.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "right"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l16-t02-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l16-step-2",
+        "optionId": "l16-step-2-context-choice-1",
+        "targetId": "l16-t02",
+        "text": "kanan",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Point to the right side of a counter.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "right"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l16-t02-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l16-step-2",
+        "optionId": "l16-step-2-context-choice-2",
+        "targetId": "l16-t03",
+        "text": "jalan terus",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Point to the right side of a counter.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "go straight"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l16-t03-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l16-step-3",
+        "optionId": "l16-step-3-context-choice-1",
+        "targetId": "l16-t03",
+        "text": "jalan terus",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Tell someone not to turn at a junction.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "go straight"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l16-t03-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l16-step-3",
+        "optionId": "l16-step-3-context-choice-2",
+        "targetId": "l16-t04",
+        "text": "belok",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Tell someone not to turn at a junction.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "turn"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l16-t04-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l16-step-4",
+        "optionId": "l16-step-4-context-choice-1",
+        "targetId": "l16-t04",
+        "text": "belok",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Tell a walker to turn at a bakery.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "turn"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l16-t04-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l16-step-4",
+        "optionId": "l16-step-4-context-choice-2",
+        "targetId": "l16-t05",
+        "text": "selekoh",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Tell a walker to turn at a bakery.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "bend or corner"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l16-t05-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l16-step-5",
+        "optionId": "l16-step-5-context-choice-1",
+        "targetId": "l16-t05",
+        "text": "selekoh",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Warn someone about a bend on the road.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "bend or corner"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l16-t05-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l16-step-5",
+        "optionId": "l16-step-5-context-choice-2",
+        "targetId": "l16-t06",
+        "text": "lintas",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Warn someone about a bend on the road.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "cross"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l16-t06-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l16-step-6",
+        "optionId": "l16-step-6-context-choice-1",
+        "targetId": "l16-t06",
+        "text": "lintas",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Tell a walker to cross at the lights.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "cross"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l16-t06-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l16-step-6",
+        "optionId": "l16-step-6-context-choice-2",
+        "targetId": "l16-t07",
+        "text": "pintu masuk",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Tell a walker to cross at the lights.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "entrance"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l16-t07-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l16-step-7",
+        "optionId": "l16-step-7-context-choice-1",
+        "targetId": "l16-t07",
+        "text": "pintu masuk",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Identify the entrance to a museum.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "entrance"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l16-t07-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l16-step-7",
+        "optionId": "l16-step-7-context-choice-2",
+        "targetId": "l16-t08",
+        "text": "pintu keluar",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Identify the entrance to a museum.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "exit"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l16-t08-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l16-step-8",
+        "optionId": "l16-step-8-context-choice-1",
+        "targetId": "l16-t08",
+        "text": "pintu keluar",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Point out the exit of a hall.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "exit"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l16-t08-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l16-step-8",
+        "optionId": "l16-step-8-context-choice-2",
+        "targetId": "l16-t01",
+        "text": "kiri",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Point out the exit of a hall.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "left"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l16-t01-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      }
+    ],
+    "wordingChanges": [],
+    "assumptions": [
+      "Option register values are provisional mappings. Source registers remain unreviewed; semantic fit and distractors require review."
+    ],
+    "reviewStatus": "independent-semantic-review-required"
+  },
+  {
+    "editionId": "l21",
+    "puzzleId": "l21-puzzle",
+    "from": "situation-register.v1",
+    "to": "sentence-ordering.v1",
+    "before": "11ff80087ad50f4c94565e79b59e70cba01d85b3329eec6472c00813243fd208",
+    "after": "c32dde8d5b032252f1be192c9cb09373e6aa3370e55cf5f9710df4056f46e982",
+    "steps": [
+      {
+        "stepId": "l21-step-1",
+        "targetId": "l21-t01",
+        "prompt": "Arrange the sentence for this situation. Ask to make an appointment at a service desk.",
+        "interaction": {
+          "kind": "sentence-ordering",
+          "items": [
+            {
+              "id": "l21-step-1-order-2",
+              "text": "mahu"
+            },
+            {
+              "id": "l21-step-1-order-3",
+              "text": "membuat temu janji."
+            },
+            {
+              "id": "l21-step-1-order-1",
+              "text": "Saya"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "sentence-ordering",
+            "orderedItemIds": [
+              "l21-step-1-order-1",
+              "l21-step-1-order-2",
+              "l21-step-1-order-3"
+            ]
+          },
+          {
+            "kind": "sentence-ordering",
+            "orderedItemIds": [
+              "l21-step-1-order-3",
+              "l21-step-1-order-2",
+              "l21-step-1-order-1"
+            ]
+          }
+        ]
+      },
+      {
+        "stepId": "l21-step-2",
+        "targetId": "l21-t02",
+        "prompt": "Arrange the sentence for this situation. Ask a classmate when they have free time.",
+        "interaction": {
+          "kind": "sentence-ordering",
+          "items": [
+            {
+              "id": "l21-step-2-order-2",
+              "text": "awak"
+            },
+            {
+              "id": "l21-step-2-order-3",
+              "text": "ada masa lapang?"
+            },
+            {
+              "id": "l21-step-2-order-1",
+              "text": "Bila"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "sentence-ordering",
+            "orderedItemIds": [
+              "l21-step-2-order-1",
+              "l21-step-2-order-2",
+              "l21-step-2-order-3"
+            ]
+          },
+          {
+            "kind": "sentence-ordering",
+            "orderedItemIds": [
+              "l21-step-2-order-3",
+              "l21-step-2-order-2",
+              "l21-step-2-order-1"
+            ]
+          }
+        ]
+      },
+      {
+        "stepId": "l21-step-3",
+        "targetId": "l21-t03",
+        "prompt": "Arrange the sentence for this situation. Explain that you are busy at the proposed time.",
+        "interaction": {
+          "kind": "sentence-ordering",
+          "items": [
+            {
+              "id": "l21-step-3-order-2",
+              "text": "sibuk"
+            },
+            {
+              "id": "l21-step-3-order-3",
+              "text": "pada pukul dua."
+            },
+            {
+              "id": "l21-step-3-order-1",
+              "text": "Saya"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "sentence-ordering",
+            "orderedItemIds": [
+              "l21-step-3-order-1",
+              "l21-step-3-order-2",
+              "l21-step-3-order-3"
+            ]
+          },
+          {
+            "kind": "sentence-ordering",
+            "orderedItemIds": [
+              "l21-step-3-order-3",
+              "l21-step-3-order-2",
+              "l21-step-3-order-1"
+            ]
+          }
+        ]
+      },
+      {
+        "stepId": "l21-step-4",
+        "targetId": "l21-t04",
+        "prompt": "Arrange the sentence for this situation. Ask for a slot before lunch.",
+        "interaction": {
+          "kind": "sentence-ordering",
+          "items": [
+            {
+              "id": "l21-step-4-order-2",
+              "text": "jumpa sebelum"
+            },
+            {
+              "id": "l21-step-4-order-3",
+              "text": "makan tengah hari?"
+            },
+            {
+              "id": "l21-step-4-order-1",
+              "text": "Boleh kita"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "sentence-ordering",
+            "orderedItemIds": [
+              "l21-step-4-order-1",
+              "l21-step-4-order-2",
+              "l21-step-4-order-3"
+            ]
+          },
+          {
+            "kind": "sentence-ordering",
+            "orderedItemIds": [
+              "l21-step-4-order-3",
+              "l21-step-4-order-2",
+              "l21-step-4-order-1"
+            ]
+          }
+        ]
+      },
+      {
+        "stepId": "l21-step-5",
+        "targetId": "l21-t05",
+        "prompt": "Arrange the sentence for this situation. Offer a time after class.",
+        "interaction": {
+          "kind": "sentence-ordering",
+          "items": [
+            {
+              "id": "l21-step-5-order-2",
+              "text": "jumpa"
+            },
+            {
+              "id": "l21-step-5-order-3",
+              "text": "selepas kelas."
+            },
+            {
+              "id": "l21-step-5-order-1",
+              "text": "Kita"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "sentence-ordering",
+            "orderedItemIds": [
+              "l21-step-5-order-1",
+              "l21-step-5-order-2",
+              "l21-step-5-order-3"
+            ]
+          },
+          {
+            "kind": "sentence-ordering",
+            "orderedItemIds": [
+              "l21-step-5-order-3",
+              "l21-step-5-order-2",
+              "l21-step-5-order-1"
+            ]
+          }
+        ]
+      },
+      {
+        "stepId": "l21-step-6",
+        "targetId": "l21-t06",
+        "prompt": "Arrange the sentence for this situation. Ask to reschedule an appointment for a different time.",
+        "interaction": {
+          "kind": "sentence-ordering",
+          "items": [
+            {
+              "id": "l21-step-6-order-2",
+              "text": "menukar masa"
+            },
+            {
+              "id": "l21-step-6-order-3",
+              "text": "temu janji itu?"
+            },
+            {
+              "id": "l21-step-6-order-1",
+              "text": "Boleh kita"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "sentence-ordering",
+            "orderedItemIds": [
+              "l21-step-6-order-1",
+              "l21-step-6-order-2",
+              "l21-step-6-order-3"
+            ]
+          },
+          {
+            "kind": "sentence-ordering",
+            "orderedItemIds": [
+              "l21-step-6-order-3",
+              "l21-step-6-order-2",
+              "l21-step-6-order-1"
+            ]
+          }
+        ]
+      },
+      {
+        "stepId": "l21-step-7",
+        "targetId": "l21-t07",
+        "prompt": "Arrange the sentence for this situation. Tell a service desk you need to cancel an appointment.",
+        "interaction": {
+          "kind": "sentence-ordering",
+          "items": [
+            {
+              "id": "l21-step-7-order-2",
+              "text": "membatalkan temu"
+            },
+            {
+              "id": "l21-step-7-order-3",
+              "text": "janji itu."
+            },
+            {
+              "id": "l21-step-7-order-1",
+              "text": "Saya perlu"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "sentence-ordering",
+            "orderedItemIds": [
+              "l21-step-7-order-1",
+              "l21-step-7-order-2",
+              "l21-step-7-order-3"
+            ]
+          },
+          {
+            "kind": "sentence-ordering",
+            "orderedItemIds": [
+              "l21-step-7-order-3",
+              "l21-step-7-order-2",
+              "l21-step-7-order-1"
+            ]
+          }
+        ]
+      },
+      {
+        "stepId": "l21-step-8",
+        "targetId": "l21-t08",
+        "prompt": "Arrange the sentence for this situation. Confirm the time of an appointment with the desk.",
+        "interaction": {
+          "kind": "sentence-ordering",
+          "items": [
+            {
+              "id": "l21-step-8-order-2",
+              "text": "mengesahkan masa"
+            },
+            {
+              "id": "l21-step-8-order-3",
+              "text": "temu janji itu."
+            },
+            {
+              "id": "l21-step-8-order-1",
+              "text": "Saya mahu"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "sentence-ordering",
+            "orderedItemIds": [
+              "l21-step-8-order-1",
+              "l21-step-8-order-2",
+              "l21-step-8-order-3"
+            ]
+          },
+          {
+            "kind": "sentence-ordering",
+            "orderedItemIds": [
+              "l21-step-8-order-3",
+              "l21-step-8-order-2",
+              "l21-step-8-order-1"
+            ]
+          }
+        ]
+      }
+    ],
+    "registerAssessments": [],
+    "wordingChanges": [],
+    "assumptions": [
+      "Sentence segmentation and reversed distractor require semantic and grammatical review."
+    ],
+    "reviewStatus": "independent-semantic-review-required"
+  },
+  {
+    "editionId": "l23",
+    "puzzleId": "l23-puzzle",
+    "from": "word-form-meaning.v1",
+    "to": "situation-register.v1",
+    "before": "833c651d1bfa0cb185eaf520546756e3af661cb03be64fa4c9d427e80862bd03",
+    "after": "7ebc7c381458a559af7ce858fad3adfff7942cbd1dda6d97a38e7e936ccc85c1",
+    "steps": [
+      {
+        "stepId": "l23-step-1",
+        "targetId": "l23-t01",
+        "prompt": "Choose the Malay expression for mother. Introduce your mother at a gathering.",
+        "interaction": {
+          "kind": "situation-register-choice",
+          "options": [
+            {
+              "id": "l23-step-1-context-choice-1",
+              "label": "ibu",
+              "register": "neutral"
+            },
+            {
+              "id": "l23-step-1-context-choice-2",
+              "label": "bapa",
+              "register": "neutral"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l23-step-1-context-choice-1"
+          },
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l23-step-1-context-choice-2"
+          }
+        ]
+      },
+      {
+        "stepId": "l23-step-2",
+        "targetId": "l23-t02",
+        "prompt": "Choose the Malay expression for father. Identify your father in a photo.",
+        "interaction": {
+          "kind": "situation-register-choice",
+          "options": [
+            {
+              "id": "l23-step-2-context-choice-2",
+              "label": "kakak",
+              "register": "neutral"
+            },
+            {
+              "id": "l23-step-2-context-choice-1",
+              "label": "bapa",
+              "register": "neutral"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l23-step-2-context-choice-1"
+          },
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l23-step-2-context-choice-2"
+          }
+        ]
+      },
+      {
+        "stepId": "l23-step-3",
+        "targetId": "l23-t03",
+        "prompt": "Choose the Malay expression for older sister. Introduce your older sister.",
+        "interaction": {
+          "kind": "situation-register-choice",
+          "options": [
+            {
+              "id": "l23-step-3-context-choice-1",
+              "label": "kakak",
+              "register": "neutral"
+            },
+            {
+              "id": "l23-step-3-context-choice-2",
+              "label": "adik lelaki",
+              "register": "neutral"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l23-step-3-context-choice-1"
+          },
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l23-step-3-context-choice-2"
+          }
+        ]
+      },
+      {
+        "stepId": "l23-step-4",
+        "targetId": "l23-t04",
+        "prompt": "Choose the Malay expression for younger brother. Identify your younger brother.",
+        "interaction": {
+          "kind": "situation-register-choice",
+          "options": [
+            {
+              "id": "l23-step-4-context-choice-2",
+              "label": "anak",
+              "register": "neutral"
+            },
+            {
+              "id": "l23-step-4-context-choice-1",
+              "label": "adik lelaki",
+              "register": "neutral"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l23-step-4-context-choice-1"
+          },
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l23-step-4-context-choice-2"
+          }
+        ]
+      },
+      {
+        "stepId": "l23-step-5",
+        "targetId": "l23-t05",
+        "prompt": "Choose the Malay expression for child. Identify a child in a family photo.",
+        "interaction": {
+          "kind": "situation-register-choice",
+          "options": [
+            {
+              "id": "l23-step-5-context-choice-1",
+              "label": "anak",
+              "register": "neutral"
+            },
+            {
+              "id": "l23-step-5-context-choice-2",
+              "label": "ibu bapa",
+              "register": "neutral"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l23-step-5-context-choice-1"
+          },
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l23-step-5-context-choice-2"
+          }
+        ]
+      },
+      {
+        "stepId": "l23-step-6",
+        "targetId": "l23-t06",
+        "prompt": "Choose the Malay expression for parents. Say who is joining the gathering.",
+        "interaction": {
+          "kind": "situation-register-choice",
+          "options": [
+            {
+              "id": "l23-step-6-context-choice-2",
+              "label": "datuk",
+              "register": "neutral"
+            },
+            {
+              "id": "l23-step-6-context-choice-1",
+              "label": "ibu bapa",
+              "register": "neutral"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l23-step-6-context-choice-1"
+          },
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l23-step-6-context-choice-2"
+          }
+        ]
+      },
+      {
+        "stepId": "l23-step-7",
+        "targetId": "l23-t07",
+        "prompt": "Choose the Malay expression for grandfather. Introduce your grandfather.",
+        "interaction": {
+          "kind": "situation-register-choice",
+          "options": [
+            {
+              "id": "l23-step-7-context-choice-1",
+              "label": "datuk",
+              "register": "neutral"
+            },
+            {
+              "id": "l23-step-7-context-choice-2",
+              "label": "pasangan",
+              "register": "neutral"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l23-step-7-context-choice-1"
+          },
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l23-step-7-context-choice-2"
+          }
+        ]
+      },
+      {
+        "stepId": "l23-step-8",
+        "targetId": "l23-t08",
+        "prompt": "Choose the Malay expression for spouse or partner. Introduce your spouse to a relative.",
+        "interaction": {
+          "kind": "situation-register-choice",
+          "options": [
+            {
+              "id": "l23-step-8-context-choice-2",
+              "label": "ibu",
+              "register": "neutral"
+            },
+            {
+              "id": "l23-step-8-context-choice-1",
+              "label": "pasangan",
+              "register": "neutral"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l23-step-8-context-choice-1"
+          },
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l23-step-8-context-choice-2"
+          }
+        ]
+      }
+    ],
+    "registerAssessments": [
+      {
+        "stepId": "l23-step-1",
+        "optionId": "l23-step-1-context-choice-1",
+        "targetId": "l23-t01",
+        "text": "ibu",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Introduce your mother at a gathering.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "mother"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l23-t01-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l23-step-1",
+        "optionId": "l23-step-1-context-choice-2",
+        "targetId": "l23-t02",
+        "text": "bapa",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Introduce your mother at a gathering.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "father"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l23-t02-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l23-step-2",
+        "optionId": "l23-step-2-context-choice-1",
+        "targetId": "l23-t02",
+        "text": "bapa",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Identify your father in a photo.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "father"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l23-t02-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l23-step-2",
+        "optionId": "l23-step-2-context-choice-2",
+        "targetId": "l23-t03",
+        "text": "kakak",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Identify your father in a photo.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "older sister"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l23-t03-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l23-step-3",
+        "optionId": "l23-step-3-context-choice-1",
+        "targetId": "l23-t03",
+        "text": "kakak",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Introduce your older sister.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "older sister"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l23-t03-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l23-step-3",
+        "optionId": "l23-step-3-context-choice-2",
+        "targetId": "l23-t04",
+        "text": "adik lelaki",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Introduce your older sister.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "younger brother"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l23-t04-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l23-step-4",
+        "optionId": "l23-step-4-context-choice-1",
+        "targetId": "l23-t04",
+        "text": "adik lelaki",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Identify your younger brother.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "younger brother"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l23-t04-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l23-step-4",
+        "optionId": "l23-step-4-context-choice-2",
+        "targetId": "l23-t05",
+        "text": "anak",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Identify your younger brother.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "child"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l23-t05-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l23-step-5",
+        "optionId": "l23-step-5-context-choice-1",
+        "targetId": "l23-t05",
+        "text": "anak",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Identify a child in a family photo.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "child"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l23-t05-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l23-step-5",
+        "optionId": "l23-step-5-context-choice-2",
+        "targetId": "l23-t06",
+        "text": "ibu bapa",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Identify a child in a family photo.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "parents"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l23-t06-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l23-step-6",
+        "optionId": "l23-step-6-context-choice-1",
+        "targetId": "l23-t06",
+        "text": "ibu bapa",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Say who is joining the gathering.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "parents"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l23-t06-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l23-step-6",
+        "optionId": "l23-step-6-context-choice-2",
+        "targetId": "l23-t07",
+        "text": "datuk",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Say who is joining the gathering.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "grandfather"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l23-t07-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l23-step-7",
+        "optionId": "l23-step-7-context-choice-1",
+        "targetId": "l23-t07",
+        "text": "datuk",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Introduce your grandfather.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "grandfather"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l23-t07-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l23-step-7",
+        "optionId": "l23-step-7-context-choice-2",
+        "targetId": "l23-t08",
+        "text": "pasangan",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Introduce your grandfather.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "spouse or partner"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l23-t08-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l23-step-8",
+        "optionId": "l23-step-8-context-choice-1",
+        "targetId": "l23-t08",
+        "text": "pasangan",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Introduce your spouse to a relative.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "spouse or partner"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l23-t08-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l23-step-8",
+        "optionId": "l23-step-8-context-choice-2",
+        "targetId": "l23-t01",
+        "text": "ibu",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Introduce your spouse to a relative.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "mother"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l23-t01-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      }
+    ],
+    "wordingChanges": [],
+    "assumptions": [
+      "Option register values are provisional mappings. Source registers remain unreviewed; semantic fit and distractors require review."
+    ],
+    "reviewStatus": "independent-semantic-review-required"
+  },
+  {
+    "editionId": "l30",
+    "puzzleId": "l30-puzzle",
+    "from": "word-form-meaning.v1",
+    "to": "situation-register.v1",
+    "before": "352243f7ab884e78f9b4a5d20b31b01bbc0559ed673fe6168710f2f177cf8bfd",
+    "after": "eedcd4bd3d7929e2b71a1f2af28e08238f5cb72f239f5dcbeb9bf0494b840017",
+    "steps": [
+      {
+        "stepId": "l30-step-1",
+        "targetId": "l30-t01",
+        "prompt": "Choose the Malay expression for bigger. Compare two bags and identify the red one as bigger.",
+        "interaction": {
+          "kind": "situation-register-choice",
+          "options": [
+            {
+              "id": "l30-step-1-context-choice-1",
+              "label": "lebih besar",
+              "register": "neutral"
+            },
+            {
+              "id": "l30-step-1-context-choice-2",
+              "label": "lebih kecil",
+              "register": "neutral"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l30-step-1-context-choice-1"
+          },
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l30-step-1-context-choice-2"
+          }
+        ]
+      },
+      {
+        "stepId": "l30-step-2",
+        "targetId": "l30-t02",
+        "prompt": "Choose the Malay expression for smaller. Compare two baskets and identify the yellow one as smaller.",
+        "interaction": {
+          "kind": "situation-register-choice",
+          "options": [
+            {
+              "id": "l30-step-2-context-choice-2",
+              "label": "lebih murah",
+              "register": "neutral"
+            },
+            {
+              "id": "l30-step-2-context-choice-1",
+              "label": "lebih kecil",
+              "register": "neutral"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l30-step-2-context-choice-1"
+          },
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l30-step-2-context-choice-2"
+          }
+        ]
+      },
+      {
+        "stepId": "l30-step-3",
+        "targetId": "l30-t03",
+        "prompt": "Choose the Malay expression for cheaper. Compare the prices of two baskets.",
+        "interaction": {
+          "kind": "situation-register-choice",
+          "options": [
+            {
+              "id": "l30-step-3-context-choice-1",
+              "label": "lebih murah",
+              "register": "neutral"
+            },
+            {
+              "id": "l30-step-3-context-choice-2",
+              "label": "lebih mahal",
+              "register": "neutral"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l30-step-3-context-choice-1"
+          },
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l30-step-3-context-choice-2"
+          }
+        ]
+      },
+      {
+        "stepId": "l30-step-4",
+        "targetId": "l30-t04",
+        "prompt": "Choose the Malay expression for more expensive. Compare two sets of fruit by price.",
+        "interaction": {
+          "kind": "situation-register-choice",
+          "options": [
+            {
+              "id": "l30-step-4-context-choice-2",
+              "label": "lebih baik",
+              "register": "neutral"
+            },
+            {
+              "id": "l30-step-4-context-choice-1",
+              "label": "lebih mahal",
+              "register": "neutral"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l30-step-4-context-choice-1"
+          },
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l30-step-4-context-choice-2"
+          }
+        ]
+      },
+      {
+        "stepId": "l30-step-5",
+        "targetId": "l30-t05",
+        "prompt": "Choose the Malay expression for better. Compare two lamps for reading.",
+        "interaction": {
+          "kind": "situation-register-choice",
+          "options": [
+            {
+              "id": "l30-step-5-context-choice-1",
+              "label": "lebih baik",
+              "register": "neutral"
+            },
+            {
+              "id": "l30-step-5-context-choice-2",
+              "label": "sama harganya",
+              "register": "neutral"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l30-step-5-context-choice-1"
+          },
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l30-step-5-context-choice-2"
+          }
+        ]
+      },
+      {
+        "stepId": "l30-step-6",
+        "targetId": "l30-t06",
+        "prompt": "Choose the Malay expression for the same price. Tell a friend two baskets have the same price.",
+        "interaction": {
+          "kind": "situation-register-choice",
+          "options": [
+            {
+              "id": "l30-step-6-context-choice-2",
+              "label": "berbeza bentuk",
+              "register": "neutral"
+            },
+            {
+              "id": "l30-step-6-context-choice-1",
+              "label": "sama harganya",
+              "register": "neutral"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l30-step-6-context-choice-1"
+          },
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l30-step-6-context-choice-2"
+          }
+        ]
+      },
+      {
+        "stepId": "l30-step-7",
+        "targetId": "l30-t07",
+        "prompt": "Choose the Malay expression for different in shape. Describe the different shapes of two baskets.",
+        "interaction": {
+          "kind": "situation-register-choice",
+          "options": [
+            {
+              "id": "l30-step-7-context-choice-1",
+              "label": "berbeza bentuk",
+              "register": "neutral"
+            },
+            {
+              "id": "l30-step-7-context-choice-2",
+              "label": "paling murah",
+              "register": "neutral"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l30-step-7-context-choice-1"
+          },
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l30-step-7-context-choice-2"
+          }
+        ]
+      },
+      {
+        "stepId": "l30-step-8",
+        "targetId": "l30-t08",
+        "prompt": "Choose the Malay expression for the cheapest. Identify the cheapest fruit at a stall.",
+        "interaction": {
+          "kind": "situation-register-choice",
+          "options": [
+            {
+              "id": "l30-step-8-context-choice-2",
+              "label": "lebih besar",
+              "register": "neutral"
+            },
+            {
+              "id": "l30-step-8-context-choice-1",
+              "label": "paling murah",
+              "register": "neutral"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l30-step-8-context-choice-1"
+          },
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l30-step-8-context-choice-2"
+          }
+        ]
+      }
+    ],
+    "registerAssessments": [
+      {
+        "stepId": "l30-step-1",
+        "optionId": "l30-step-1-context-choice-1",
+        "targetId": "l30-t01",
+        "text": "lebih besar",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Compare two bags and identify the red one as bigger.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "bigger"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l30-t01-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l30-step-1",
+        "optionId": "l30-step-1-context-choice-2",
+        "targetId": "l30-t02",
+        "text": "lebih kecil",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Compare two bags and identify the red one as bigger.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "smaller"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l30-t02-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l30-step-2",
+        "optionId": "l30-step-2-context-choice-1",
+        "targetId": "l30-t02",
+        "text": "lebih kecil",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Compare two baskets and identify the yellow one as smaller.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "smaller"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l30-t02-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l30-step-2",
+        "optionId": "l30-step-2-context-choice-2",
+        "targetId": "l30-t03",
+        "text": "lebih murah",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Compare two baskets and identify the yellow one as smaller.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "cheaper"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l30-t03-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l30-step-3",
+        "optionId": "l30-step-3-context-choice-1",
+        "targetId": "l30-t03",
+        "text": "lebih murah",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Compare the prices of two baskets.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "cheaper"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l30-t03-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l30-step-3",
+        "optionId": "l30-step-3-context-choice-2",
+        "targetId": "l30-t04",
+        "text": "lebih mahal",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Compare the prices of two baskets.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "more expensive"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l30-t04-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l30-step-4",
+        "optionId": "l30-step-4-context-choice-1",
+        "targetId": "l30-t04",
+        "text": "lebih mahal",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Compare two sets of fruit by price.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "more expensive"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l30-t04-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l30-step-4",
+        "optionId": "l30-step-4-context-choice-2",
+        "targetId": "l30-t05",
+        "text": "lebih baik",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Compare two sets of fruit by price.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "better"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l30-t05-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l30-step-5",
+        "optionId": "l30-step-5-context-choice-1",
+        "targetId": "l30-t05",
+        "text": "lebih baik",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Compare two lamps for reading.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "better"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l30-t05-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l30-step-5",
+        "optionId": "l30-step-5-context-choice-2",
+        "targetId": "l30-t06",
+        "text": "sama harganya",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Compare two lamps for reading.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "the same price"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l30-t06-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l30-step-6",
+        "optionId": "l30-step-6-context-choice-1",
+        "targetId": "l30-t06",
+        "text": "sama harganya",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Tell a friend two baskets have the same price.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "the same price"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l30-t06-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l30-step-6",
+        "optionId": "l30-step-6-context-choice-2",
+        "targetId": "l30-t07",
+        "text": "berbeza bentuk",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Tell a friend two baskets have the same price.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "different in shape"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l30-t07-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l30-step-7",
+        "optionId": "l30-step-7-context-choice-1",
+        "targetId": "l30-t07",
+        "text": "berbeza bentuk",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Describe the different shapes of two baskets.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "different in shape"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l30-t07-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l30-step-7",
+        "optionId": "l30-step-7-context-choice-2",
+        "targetId": "l30-t08",
+        "text": "paling murah",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Describe the different shapes of two baskets.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "the cheapest"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l30-t08-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l30-step-8",
+        "optionId": "l30-step-8-context-choice-1",
+        "targetId": "l30-t08",
+        "text": "paling murah",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Identify the cheapest fruit at a stall.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "the cheapest"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l30-t08-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l30-step-8",
+        "optionId": "l30-step-8-context-choice-2",
+        "targetId": "l30-t01",
+        "text": "lebih besar",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Identify the cheapest fruit at a stall.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "bigger"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l30-t01-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      }
+    ],
+    "wordingChanges": [],
+    "assumptions": [
+      "Option register values are provisional mappings. Source registers remain unreviewed; semantic fit and distractors require review."
+    ],
+    "reviewStatus": "independent-semantic-review-required"
+  },
+  {
+    "editionId": "l35",
+    "puzzleId": "l35-puzzle",
+    "from": "situation-register.v1",
+    "to": "sentence-ordering.v1",
+    "before": "27efa79e50a0748d2974f2e3eccaff4df115589d0ea704e5b44c41f4d7036f70",
+    "after": "6be1c599b9dfa110fbc08a6db80ec9a938d2eb8cbb8645f284d9e7c9b37662ac",
+    "steps": [
+      {
+        "stepId": "l35-step-1",
+        "targetId": "l35-t01",
+        "prompt": "Arrange the sentence for this situation. Ask if a market stall has an item in stock.",
+        "interaction": {
+          "kind": "sentence-ordering",
+          "items": [
+            {
+              "id": "l35-step-1-order-2",
+              "text": "buah ini"
+            },
+            {
+              "id": "l35-step-1-order-3",
+              "text": "di gerai?"
+            },
+            {
+              "id": "l35-step-1-order-1",
+              "text": "Ada stok"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "sentence-ordering",
+            "orderedItemIds": [
+              "l35-step-1-order-1",
+              "l35-step-1-order-2",
+              "l35-step-1-order-3"
+            ]
+          },
+          {
+            "kind": "sentence-ordering",
+            "orderedItemIds": [
+              "l35-step-1-order-3",
+              "l35-step-1-order-2",
+              "l35-step-1-order-1"
+            ]
+          }
+        ]
+      },
+      {
+        "stepId": "l35-step-2",
+        "targetId": "l35-t02",
+        "prompt": "Arrange the sentence for this situation. Tell a friend a stall is out of stock.",
+        "interaction": {
+          "kind": "sentence-ordering",
+          "items": [
+            {
+              "id": "l35-step-2-order-2",
+              "text": "tiada stok"
+            },
+            {
+              "id": "l35-step-2-order-3",
+              "text": "pisang hari ini."
+            },
+            {
+              "id": "l35-step-2-order-1",
+              "text": "Gerai itu"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "sentence-ordering",
+            "orderedItemIds": [
+              "l35-step-2-order-1",
+              "l35-step-2-order-2",
+              "l35-step-2-order-3"
+            ]
+          },
+          {
+            "kind": "sentence-ordering",
+            "orderedItemIds": [
+              "l35-step-2-order-3",
+              "l35-step-2-order-2",
+              "l35-step-2-order-1"
+            ]
+          }
+        ]
+      },
+      {
+        "stepId": "l35-step-3",
+        "targetId": "l35-t03",
+        "prompt": "Arrange the sentence for this situation. Ask to reserve a book at the market.",
+        "interaction": {
+          "kind": "sentence-ordering",
+          "items": [
+            {
+              "id": "l35-step-3-order-2",
+              "text": "saya"
+            },
+            {
+              "id": "l35-step-3-order-3",
+              "text": "tempah buku ini?"
+            },
+            {
+              "id": "l35-step-3-order-1",
+              "text": "Boleh"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "sentence-ordering",
+            "orderedItemIds": [
+              "l35-step-3-order-1",
+              "l35-step-3-order-2",
+              "l35-step-3-order-3"
+            ]
+          },
+          {
+            "kind": "sentence-ordering",
+            "orderedItemIds": [
+              "l35-step-3-order-3",
+              "l35-step-3-order-2",
+              "l35-step-3-order-1"
+            ]
+          }
+        ]
+      },
+      {
+        "stepId": "l35-step-4",
+        "targetId": "l35-t04",
+        "prompt": "Arrange the sentence for this situation. Ask when you can collect a basket.",
+        "interaction": {
+          "kind": "sentence-ordering",
+          "items": [
+            {
+              "id": "l35-step-4-order-2",
+              "text": "boleh ambil"
+            },
+            {
+              "id": "l35-step-4-order-3",
+              "text": "bakul itu?"
+            },
+            {
+              "id": "l35-step-4-order-1",
+              "text": "Bila saya"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "sentence-ordering",
+            "orderedItemIds": [
+              "l35-step-4-order-1",
+              "l35-step-4-order-2",
+              "l35-step-4-order-3"
+            ]
+          },
+          {
+            "kind": "sentence-ordering",
+            "orderedItemIds": [
+              "l35-step-4-order-3",
+              "l35-step-4-order-2",
+              "l35-step-4-order-1"
+            ]
+          }
+        ]
+      },
+      {
+        "stepId": "l35-step-5",
+        "targetId": "l35-t05",
+        "prompt": "Arrange the sentence for this situation. Ask whether delivery is available for a basket.",
+        "interaction": {
+          "kind": "sentence-ordering",
+          "items": [
+            {
+              "id": "l35-step-5-order-2",
+              "text": "barang tersedia"
+            },
+            {
+              "id": "l35-step-5-order-3",
+              "text": "untuk bakul ini?"
+            },
+            {
+              "id": "l35-step-5-order-1",
+              "text": "Adakah penghantaran"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "sentence-ordering",
+            "orderedItemIds": [
+              "l35-step-5-order-1",
+              "l35-step-5-order-2",
+              "l35-step-5-order-3"
+            ]
+          },
+          {
+            "kind": "sentence-ordering",
+            "orderedItemIds": [
+              "l35-step-5-order-3",
+              "l35-step-5-order-2",
+              "l35-step-5-order-1"
+            ]
+          }
+        ]
+      },
+      {
+        "stepId": "l35-step-6",
+        "targetId": "l35-t06",
+        "prompt": "Arrange the sentence for this situation. Ask whether the offer allows you to buy no more than two books.",
+        "interaction": {
+          "kind": "sentence-ordering",
+          "items": [
+            {
+              "id": "l35-step-6-order-2",
+              "text": "membolehkan kita membeli"
+            },
+            {
+              "id": "l35-step-6-order-3",
+              "text": "tidak lebih daripada dua buku?"
+            },
+            {
+              "id": "l35-step-6-order-1",
+              "text": "Adakah tawaran ini"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "sentence-ordering",
+            "orderedItemIds": [
+              "l35-step-6-order-1",
+              "l35-step-6-order-2",
+              "l35-step-6-order-3"
+            ]
+          },
+          {
+            "kind": "sentence-ordering",
+            "orderedItemIds": [
+              "l35-step-6-order-3",
+              "l35-step-6-order-2",
+              "l35-step-6-order-1"
+            ]
+          }
+        ]
+      },
+      {
+        "stepId": "l35-step-7",
+        "targetId": "l35-t07",
+        "prompt": "Arrange the sentence for this situation. Ask what payment methods are available.",
+        "interaction": {
+          "kind": "sentence-ordering",
+          "items": [
+            {
+              "id": "l35-step-7-order-2",
+              "text": "cara"
+            },
+            {
+              "id": "l35-step-7-order-3",
+              "text": "bayaran yang tersedia?"
+            },
+            {
+              "id": "l35-step-7-order-1",
+              "text": "Apakah"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "sentence-ordering",
+            "orderedItemIds": [
+              "l35-step-7-order-1",
+              "l35-step-7-order-2",
+              "l35-step-7-order-3"
+            ]
+          },
+          {
+            "kind": "sentence-ordering",
+            "orderedItemIds": [
+              "l35-step-7-order-3",
+              "l35-step-7-order-2",
+              "l35-step-7-order-1"
+            ]
+          }
+        ]
+      },
+      {
+        "stepId": "l35-step-8",
+        "targetId": "l35-t08",
+        "prompt": "Arrange the sentence for this situation. Tell a seller you are ready to make a purchase.",
+        "interaction": {
+          "kind": "sentence-ordering",
+          "items": [
+            {
+              "id": "l35-step-8-order-2",
+              "text": "bersedia untuk"
+            },
+            {
+              "id": "l35-step-8-order-3",
+              "text": "membuat pembelian."
+            },
+            {
+              "id": "l35-step-8-order-1",
+              "text": "Saya sudah"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "sentence-ordering",
+            "orderedItemIds": [
+              "l35-step-8-order-1",
+              "l35-step-8-order-2",
+              "l35-step-8-order-3"
+            ]
+          },
+          {
+            "kind": "sentence-ordering",
+            "orderedItemIds": [
+              "l35-step-8-order-3",
+              "l35-step-8-order-2",
+              "l35-step-8-order-1"
+            ]
+          }
+        ]
+      }
+    ],
+    "registerAssessments": [],
+    "wordingChanges": [
+      {
+        "stepId": "l35-step-6",
+        "originalSentence": "Adakah tawaran ini untuk tidak lebih daripada dua buku?",
+        "originalContext": "Ask whether the offer allows no more than two books.",
+        "sentence": "Adakah tawaran ini membolehkan kita membeli tidak lebih daripada dua buku?",
+        "context": "Ask whether the offer allows you to buy no more than two books.",
+        "note": "Original proposed wording makes the relation between the offer and the purchase explicit.",
+        "status": "provisional-unreviewed"
+      }
+    ],
+    "assumptions": [
+      "Sentence segmentation and reversed distractor require semantic and grammatical review."
+    ],
+    "reviewStatus": "independent-semantic-review-required"
+  },
+  {
+    "editionId": "l37",
+    "puzzleId": "l37-puzzle",
+    "from": "word-form-meaning.v1",
+    "to": "situation-register.v1",
+    "before": "0e71e293956def7b1ae9300c4112ac46e581f866a89a3ec02aa3af0d75cd402a",
+    "after": "e1cfd8b2f1ef4306f8b2a3b85e2da7be76371e7ab2fa78c2cb24125505282126",
+    "steps": [
+      {
+        "stepId": "l37-step-1",
+        "targetId": "l37-t01",
+        "prompt": "Choose the Malay expression for lesson. Name a lesson in class.",
+        "interaction": {
+          "kind": "situation-register-choice",
+          "options": [
+            {
+              "id": "l37-step-1-context-choice-1",
+              "label": "pelajaran",
+              "register": "neutral"
+            },
+            {
+              "id": "l37-step-1-context-choice-2",
+              "label": "kerja rumah",
+              "register": "neutral"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l37-step-1-context-choice-1"
+          },
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l37-step-1-context-choice-2"
+          }
+        ]
+      },
+      {
+        "stepId": "l37-step-2",
+        "targetId": "l37-t02",
+        "prompt": "Choose the Malay expression for homework. Discuss homework after class.",
+        "interaction": {
+          "kind": "situation-register-choice",
+          "options": [
+            {
+              "id": "l37-step-2-context-choice-2",
+              "label": "peperiksaan",
+              "register": "neutral"
+            },
+            {
+              "id": "l37-step-2-context-choice-1",
+              "label": "kerja rumah",
+              "register": "neutral"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l37-step-2-context-choice-1"
+          },
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l37-step-2-context-choice-2"
+          }
+        ]
+      },
+      {
+        "stepId": "l37-step-3",
+        "targetId": "l37-t03",
+        "prompt": "Choose the Malay expression for exam. Ask when the exam takes place.",
+        "interaction": {
+          "kind": "situation-register-choice",
+          "options": [
+            {
+              "id": "l37-step-3-context-choice-1",
+              "label": "peperiksaan",
+              "register": "neutral"
+            },
+            {
+              "id": "l37-step-3-context-choice-2",
+              "label": "soalan",
+              "register": "neutral"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l37-step-3-context-choice-1"
+          },
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l37-step-3-context-choice-2"
+          }
+        ]
+      },
+      {
+        "stepId": "l37-step-4",
+        "targetId": "l37-t04",
+        "prompt": "Choose the Malay expression for question. Ask about a question in class.",
+        "interaction": {
+          "kind": "situation-register-choice",
+          "options": [
+            {
+              "id": "l37-step-4-context-choice-2",
+              "label": "jawapan",
+              "register": "neutral"
+            },
+            {
+              "id": "l37-step-4-context-choice-1",
+              "label": "soalan",
+              "register": "neutral"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l37-step-4-context-choice-1"
+          },
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l37-step-4-context-choice-2"
+          }
+        ]
+      },
+      {
+        "stepId": "l37-step-5",
+        "targetId": "l37-t05",
+        "prompt": "Choose the Malay expression for answer. Ask for an answer after discussion.",
+        "interaction": {
+          "kind": "situation-register-choice",
+          "options": [
+            {
+              "id": "l37-step-5-context-choice-1",
+              "label": "jawapan",
+              "register": "neutral"
+            },
+            {
+              "id": "l37-step-5-context-choice-2",
+              "label": "membaca",
+              "register": "neutral"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l37-step-5-context-choice-1"
+          },
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l37-step-5-context-choice-2"
+          }
+        ]
+      },
+      {
+        "stepId": "l37-step-6",
+        "targetId": "l37-t06",
+        "prompt": "Choose the Malay expression for read. Describe an activity in class.",
+        "interaction": {
+          "kind": "situation-register-choice",
+          "options": [
+            {
+              "id": "l37-step-6-context-choice-2",
+              "label": "menulis",
+              "register": "neutral"
+            },
+            {
+              "id": "l37-step-6-context-choice-1",
+              "label": "membaca",
+              "register": "neutral"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l37-step-6-context-choice-1"
+          },
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l37-step-6-context-choice-2"
+          }
+        ]
+      },
+      {
+        "stepId": "l37-step-7",
+        "targetId": "l37-t07",
+        "prompt": "Choose the Malay expression for write. Describe a class activity.",
+        "interaction": {
+          "kind": "situation-register-choice",
+          "options": [
+            {
+              "id": "l37-step-7-context-choice-1",
+              "label": "menulis",
+              "register": "neutral"
+            },
+            {
+              "id": "l37-step-7-context-choice-2",
+              "label": "buat latihan",
+              "register": "casual"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l37-step-7-context-choice-1"
+          },
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l37-step-7-context-choice-2"
+          }
+        ]
+      },
+      {
+        "stepId": "l37-step-8",
+        "targetId": "l37-t08",
+        "prompt": "Choose the Malay expression for practice. Describe preparation for class.",
+        "interaction": {
+          "kind": "situation-register-choice",
+          "options": [
+            {
+              "id": "l37-step-8-context-choice-2",
+              "label": "pelajaran",
+              "register": "neutral"
+            },
+            {
+              "id": "l37-step-8-context-choice-1",
+              "label": "buat latihan",
+              "register": "casual"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l37-step-8-context-choice-1"
+          },
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l37-step-8-context-choice-2"
+          }
+        ]
+      }
+    ],
+    "registerAssessments": [
+      {
+        "stepId": "l37-step-1",
+        "optionId": "l37-step-1-context-choice-1",
+        "targetId": "l37-t01",
+        "text": "pelajaran",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Name a lesson in class.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "lesson"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l37-t01-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l37-step-1",
+        "optionId": "l37-step-1-context-choice-2",
+        "targetId": "l37-t02",
+        "text": "kerja rumah",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Name a lesson in class.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "homework"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l37-t02-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l37-step-2",
+        "optionId": "l37-step-2-context-choice-1",
+        "targetId": "l37-t02",
+        "text": "kerja rumah",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Discuss homework after class.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "homework"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l37-t02-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l37-step-2",
+        "optionId": "l37-step-2-context-choice-2",
+        "targetId": "l37-t03",
+        "text": "peperiksaan",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Discuss homework after class.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "exam"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l37-t03-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l37-step-3",
+        "optionId": "l37-step-3-context-choice-1",
+        "targetId": "l37-t03",
+        "text": "peperiksaan",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Ask when the exam takes place.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "exam"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l37-t03-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l37-step-3",
+        "optionId": "l37-step-3-context-choice-2",
+        "targetId": "l37-t04",
+        "text": "soalan",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Ask when the exam takes place.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "question"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l37-t04-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l37-step-4",
+        "optionId": "l37-step-4-context-choice-1",
+        "targetId": "l37-t04",
+        "text": "soalan",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Ask about a question in class.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "question"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l37-t04-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l37-step-4",
+        "optionId": "l37-step-4-context-choice-2",
+        "targetId": "l37-t05",
+        "text": "jawapan",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Ask about a question in class.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "answer"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l37-t05-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l37-step-5",
+        "optionId": "l37-step-5-context-choice-1",
+        "targetId": "l37-t05",
+        "text": "jawapan",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Ask for an answer after discussion.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "answer"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l37-t05-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l37-step-5",
+        "optionId": "l37-step-5-context-choice-2",
+        "targetId": "l37-t06",
+        "text": "membaca",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Ask for an answer after discussion.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "read"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l37-t06-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l37-step-6",
+        "optionId": "l37-step-6-context-choice-1",
+        "targetId": "l37-t06",
+        "text": "membaca",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Describe an activity in class.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "read"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l37-t06-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l37-step-6",
+        "optionId": "l37-step-6-context-choice-2",
+        "targetId": "l37-t07",
+        "text": "menulis",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Describe an activity in class.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "write"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l37-t07-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l37-step-7",
+        "optionId": "l37-step-7-context-choice-1",
+        "targetId": "l37-t07",
+        "text": "menulis",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Describe a class activity.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "write"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l37-t07-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l37-step-7",
+        "optionId": "l37-step-7-context-choice-2",
+        "targetId": "l37-t08",
+        "text": "buat latihan",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "casual",
+        "context": "Describe a class activity.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "practice"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l37-t08-evidence",
+          "l37-t08-component-1"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The address form awak or conversational buat is provisionally treated as familiar speech in this exercise."
+      },
+      {
+        "stepId": "l37-step-8",
+        "optionId": "l37-step-8-context-choice-1",
+        "targetId": "l37-t08",
+        "text": "buat latihan",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "casual",
+        "context": "Describe preparation for class.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "practice"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l37-t08-evidence",
+          "l37-t08-component-1"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The address form awak or conversational buat is provisionally treated as familiar speech in this exercise."
+      },
+      {
+        "stepId": "l37-step-8",
+        "optionId": "l37-step-8-context-choice-2",
+        "targetId": "l37-t01",
+        "text": "pelajaran",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Describe preparation for class.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "lesson"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l37-t01-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      }
+    ],
+    "wordingChanges": [],
+    "assumptions": [
+      "Option register values are provisional mappings. Source registers remain unreviewed; semantic fit and distractors require review."
+    ],
+    "reviewStatus": "independent-semantic-review-required"
+  },
+  {
+    "editionId": "l44",
+    "puzzleId": "l44-puzzle",
+    "from": "word-form-meaning.v1",
+    "to": "situation-register.v1",
+    "before": "0d1608f935f05ec6ded4762a2de1f8d37d426c686d3208e5e2285e57e0b8703f",
+    "after": "047344a13a09c1a324e905783001895b1c3ca8730d25611f2b6328523e1e18d8",
+    "steps": [
+      {
+        "stepId": "l44-step-1",
+        "targetId": "l44-t01",
+        "prompt": "Choose the Malay expression for invite. Tell a neighbor you invite them to dinner.",
+        "interaction": {
+          "kind": "situation-register-choice",
+          "options": [
+            {
+              "id": "l44-step-1-context-choice-1",
+              "label": "menjemput",
+              "register": "neutral"
+            },
+            {
+              "id": "l44-step-1-context-choice-2",
+              "label": "datang",
+              "register": "neutral"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l44-step-1-context-choice-1"
+          },
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l44-step-1-context-choice-2"
+          }
+        ]
+      },
+      {
+        "stepId": "l44-step-2",
+        "targetId": "l44-t02",
+        "prompt": "Choose the Malay expression for come. Invite a friend to the club.",
+        "interaction": {
+          "kind": "situation-register-choice",
+          "options": [
+            {
+              "id": "l44-step-2-context-choice-2",
+              "label": "menerima jemputan",
+              "register": "neutral"
+            },
+            {
+              "id": "l44-step-2-context-choice-1",
+              "label": "datang",
+              "register": "neutral"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l44-step-2-context-choice-1"
+          },
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l44-step-2-context-choice-2"
+          }
+        ]
+      },
+      {
+        "stepId": "l44-step-3",
+        "targetId": "l44-t03",
+        "prompt": "Choose the Malay expression for accept an invitation. Accept a club invitation.",
+        "interaction": {
+          "kind": "situation-register-choice",
+          "options": [
+            {
+              "id": "l44-step-3-context-choice-1",
+              "label": "menerima jemputan",
+              "register": "neutral"
+            },
+            {
+              "id": "l44-step-3-context-choice-2",
+              "label": "menolak jemputan",
+              "register": "neutral"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l44-step-3-context-choice-1"
+          },
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l44-step-3-context-choice-2"
+          }
+        ]
+      },
+      {
+        "stepId": "l44-step-4",
+        "targetId": "l44-t04",
+        "prompt": "Choose the Malay expression for decline an invitation. Politely decline a club invitation.",
+        "interaction": {
+          "kind": "situation-register-choice",
+          "options": [
+            {
+              "id": "l44-step-4-context-choice-2",
+              "label": "mungkin boleh",
+              "register": "neutral"
+            },
+            {
+              "id": "l44-step-4-context-choice-1",
+              "label": "menolak jemputan",
+              "register": "neutral"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l44-step-4-context-choice-1"
+          },
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l44-step-4-context-choice-2"
+          }
+        ]
+      },
+      {
+        "stepId": "l44-step-5",
+        "targetId": "l44-t05",
+        "prompt": "Choose the Malay expression for might be able. Express uncertainty about attending.",
+        "interaction": {
+          "kind": "situation-register-choice",
+          "options": [
+            {
+              "id": "l44-step-5-context-choice-1",
+              "label": "mungkin boleh",
+              "register": "neutral"
+            },
+            {
+              "id": "l44-step-5-context-choice-2",
+              "label": "datang bersama kami",
+              "register": "neutral"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l44-step-5-context-choice-1"
+          },
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l44-step-5-context-choice-2"
+          }
+        ]
+      },
+      {
+        "stepId": "l44-step-6",
+        "targetId": "l44-t06",
+        "prompt": "Choose the Malay expression for come with us. Invite a neighbor to come with your group.",
+        "interaction": {
+          "kind": "situation-register-choice",
+          "options": [
+            {
+              "id": "l44-step-6-context-choice-2",
+              "label": "waktu lapang",
+              "register": "neutral"
+            },
+            {
+              "id": "l44-step-6-context-choice-1",
+              "label": "datang bersama kami",
+              "register": "neutral"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l44-step-6-context-choice-1"
+          },
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l44-step-6-context-choice-2"
+          }
+        ]
+      },
+      {
+        "stepId": "l44-step-7",
+        "targetId": "l44-t07",
+        "prompt": "Choose the Malay expression for free time. Ask when a friend is free.",
+        "interaction": {
+          "kind": "situation-register-choice",
+          "options": [
+            {
+              "id": "l44-step-7-context-choice-1",
+              "label": "waktu lapang",
+              "register": "neutral"
+            },
+            {
+              "id": "l44-step-7-context-choice-2",
+              "label": "maaf sekali",
+              "register": "neutral"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l44-step-7-context-choice-1"
+          },
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l44-step-7-context-choice-2"
+          }
+        ]
+      },
+      {
+        "stepId": "l44-step-8",
+        "targetId": "l44-t08",
+        "prompt": "Choose the Malay expression for sorry. Decline a club invitation politely.",
+        "interaction": {
+          "kind": "situation-register-choice",
+          "options": [
+            {
+              "id": "l44-step-8-context-choice-2",
+              "label": "menjemput",
+              "register": "neutral"
+            },
+            {
+              "id": "l44-step-8-context-choice-1",
+              "label": "maaf sekali",
+              "register": "neutral"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l44-step-8-context-choice-1"
+          },
+          {
+            "kind": "situation-register-choice",
+            "optionId": "l44-step-8-context-choice-2"
+          }
+        ]
+      }
+    ],
+    "registerAssessments": [
+      {
+        "stepId": "l44-step-1",
+        "optionId": "l44-step-1-context-choice-1",
+        "targetId": "l44-t01",
+        "text": "menjemput",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Tell a neighbor you invite them to dinner.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "invite"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l44-t01-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l44-step-1",
+        "optionId": "l44-step-1-context-choice-2",
+        "targetId": "l44-t02",
+        "text": "datang",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Tell a neighbor you invite them to dinner.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "come"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l44-t02-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l44-step-2",
+        "optionId": "l44-step-2-context-choice-1",
+        "targetId": "l44-t02",
+        "text": "datang",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Invite a friend to the club.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "come"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l44-t02-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l44-step-2",
+        "optionId": "l44-step-2-context-choice-2",
+        "targetId": "l44-t03",
+        "text": "menerima jemputan",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Invite a friend to the club.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "accept an invitation"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l44-t03-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l44-step-3",
+        "optionId": "l44-step-3-context-choice-1",
+        "targetId": "l44-t03",
+        "text": "menerima jemputan",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Accept a club invitation.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "accept an invitation"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l44-t03-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l44-step-3",
+        "optionId": "l44-step-3-context-choice-2",
+        "targetId": "l44-t04",
+        "text": "menolak jemputan",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Accept a club invitation.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "decline an invitation"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l44-t04-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l44-step-4",
+        "optionId": "l44-step-4-context-choice-1",
+        "targetId": "l44-t04",
+        "text": "menolak jemputan",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Politely decline a club invitation.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "decline an invitation"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l44-t04-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l44-step-4",
+        "optionId": "l44-step-4-context-choice-2",
+        "targetId": "l44-t05",
+        "text": "mungkin boleh",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Politely decline a club invitation.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "might be able"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l44-t05-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l44-step-5",
+        "optionId": "l44-step-5-context-choice-1",
+        "targetId": "l44-t05",
+        "text": "mungkin boleh",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Express uncertainty about attending.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "might be able"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l44-t05-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l44-step-5",
+        "optionId": "l44-step-5-context-choice-2",
+        "targetId": "l44-t06",
+        "text": "datang bersama kami",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Express uncertainty about attending.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "come with us"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l44-t06-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l44-step-6",
+        "optionId": "l44-step-6-context-choice-1",
+        "targetId": "l44-t06",
+        "text": "datang bersama kami",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Invite a neighbor to come with your group.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "come with us"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l44-t06-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l44-step-6",
+        "optionId": "l44-step-6-context-choice-2",
+        "targetId": "l44-t07",
+        "text": "waktu lapang",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Invite a neighbor to come with your group.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "free time"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l44-t07-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l44-step-7",
+        "optionId": "l44-step-7-context-choice-1",
+        "targetId": "l44-t07",
+        "text": "waktu lapang",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Ask when a friend is free.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "free time"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l44-t07-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l44-step-7",
+        "optionId": "l44-step-7-context-choice-2",
+        "targetId": "l44-t08",
+        "text": "maaf sekali",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Ask when a friend is free.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "sorry"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l44-t08-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l44-step-8",
+        "optionId": "l44-step-8-context-choice-1",
+        "targetId": "l44-t08",
+        "text": "maaf sekali",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Decline a club invitation politely.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "sorry"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l44-t08-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      },
+      {
+        "stepId": "l44-step-8",
+        "optionId": "l44-step-8-context-choice-2",
+        "targetId": "l44-t01",
+        "text": "menjemput",
+        "sourceRegister": [
+          "unreviewed"
+        ],
+        "proposedRegister": "neutral",
+        "context": "Decline a club invitation politely.",
+        "glosses": [
+          {
+            "locale": "en",
+            "text": "invite"
+          }
+        ],
+        "evidenceLinkIds": [
+          "l44-t01-evidence"
+        ],
+        "status": "provisional-unreviewed",
+        "rationale": "The expression is provisionally treated as unmarked vocabulary in the proposed context. Social register remains unreviewed."
+      }
+    ],
+    "wordingChanges": [],
+    "assumptions": [
+      "Option register values are provisional mappings. Source registers remain unreviewed; semantic fit and distractors require review."
+    ],
+    "reviewStatus": "independent-semantic-review-required"
+  },
+  {
+    "editionId": "l49",
+    "puzzleId": "l49-puzzle",
+    "from": "situation-register.v1",
+    "to": "sentence-ordering.v1",
+    "before": "792ffecc97b9137ab34ab144eee1a8e55f8cbd02019ad4f5b86ad707f55e7760",
+    "after": "5192dd1b1689785b7b1aec7b51bab2edafcbdf19206275e1f52423ecfdac3836",
+    "steps": [
+      {
+        "stepId": "l49-step-1",
+        "targetId": "l49-t01",
+        "prompt": "Arrange the sentence for this situation. Ask where you can register as a volunteer.",
+        "interaction": {
+          "kind": "sentence-ordering",
+          "items": [
+            {
+              "id": "l49-step-1-order-2",
+              "text": "saya boleh"
+            },
+            {
+              "id": "l49-step-1-order-3",
+              "text": "daftar sebagai sukarelawan?"
+            },
+            {
+              "id": "l49-step-1-order-1",
+              "text": "Di mana"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "sentence-ordering",
+            "orderedItemIds": [
+              "l49-step-1-order-1",
+              "l49-step-1-order-2",
+              "l49-step-1-order-3"
+            ]
+          },
+          {
+            "kind": "sentence-ordering",
+            "orderedItemIds": [
+              "l49-step-1-order-3",
+              "l49-step-1-order-2",
+              "l49-step-1-order-1"
+            ]
+          }
+        ]
+      },
+      {
+        "stepId": "l49-step-2",
+        "targetId": "l49-t02",
+        "prompt": "Arrange the sentence for this situation. Identify a volunteer event participant.",
+        "interaction": {
+          "kind": "sentence-ordering",
+          "items": [
+            {
+              "id": "l49-step-2-order-2",
+              "text": "sedang menunggu"
+            },
+            {
+              "id": "l49-step-2-order-3",
+              "text": "di pintu masuk."
+            },
+            {
+              "id": "l49-step-2-order-1",
+              "text": "Peserta itu"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "sentence-ordering",
+            "orderedItemIds": [
+              "l49-step-2-order-1",
+              "l49-step-2-order-2",
+              "l49-step-2-order-3"
+            ]
+          },
+          {
+            "kind": "sentence-ordering",
+            "orderedItemIds": [
+              "l49-step-2-order-3",
+              "l49-step-2-order-2",
+              "l49-step-2-order-1"
+            ]
+          }
+        ]
+      },
+      {
+        "stepId": "l49-step-3",
+        "targetId": "l49-t03",
+        "prompt": "Arrange the sentence for this situation. Ask volunteers to bring water.",
+        "interaction": {
+          "kind": "sentence-ordering",
+          "items": [
+            {
+              "id": "l49-step-3-order-2",
+              "text": "bersama botol"
+            },
+            {
+              "id": "l49-step-3-order-3",
+              "text": "air anda."
+            },
+            {
+              "id": "l49-step-3-order-1",
+              "text": "Sila bawa"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "sentence-ordering",
+            "orderedItemIds": [
+              "l49-step-3-order-1",
+              "l49-step-3-order-2",
+              "l49-step-3-order-3"
+            ]
+          },
+          {
+            "kind": "sentence-ordering",
+            "orderedItemIds": [
+              "l49-step-3-order-3",
+              "l49-step-3-order-2",
+              "l49-step-3-order-1"
+            ]
+          }
+        ]
+      },
+      {
+        "stepId": "l49-step-4",
+        "targetId": "l49-t04",
+        "prompt": "Arrange the sentence for this situation. Name the volunteer meeting point.",
+        "interaction": {
+          "kind": "sentence-ordering",
+          "items": [
+            {
+              "id": "l49-step-4-order-2",
+              "text": "ialah di"
+            },
+            {
+              "id": "l49-step-4-order-3",
+              "text": "hadapan dewan."
+            },
+            {
+              "id": "l49-step-4-order-1",
+              "text": "Tempat berkumpul"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "sentence-ordering",
+            "orderedItemIds": [
+              "l49-step-4-order-1",
+              "l49-step-4-order-2",
+              "l49-step-4-order-3"
+            ]
+          },
+          {
+            "kind": "sentence-ordering",
+            "orderedItemIds": [
+              "l49-step-4-order-3",
+              "l49-step-4-order-2",
+              "l49-step-4-order-1"
+            ]
+          }
+        ]
+      },
+      {
+        "stepId": "l49-step-5",
+        "targetId": "l49-t05",
+        "prompt": "Arrange the sentence for this situation. Ask the start time of the event.",
+        "interaction": {
+          "kind": "sentence-ordering",
+          "items": [
+            {
+              "id": "l49-step-5-order-2",
+              "text": "masa"
+            },
+            {
+              "id": "l49-step-5-order-3",
+              "text": "mula acara itu?"
+            },
+            {
+              "id": "l49-step-5-order-1",
+              "text": "Apakah"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "sentence-ordering",
+            "orderedItemIds": [
+              "l49-step-5-order-1",
+              "l49-step-5-order-2",
+              "l49-step-5-order-3"
+            ]
+          },
+          {
+            "kind": "sentence-ordering",
+            "orderedItemIds": [
+              "l49-step-5-order-3",
+              "l49-step-5-order-2",
+              "l49-step-5-order-1"
+            ]
+          }
+        ]
+      },
+      {
+        "stepId": "l49-step-6",
+        "targetId": "l49-t06",
+        "prompt": "Arrange the sentence for this situation. Ask when volunteering finishes.",
+        "interaction": {
+          "kind": "sentence-ordering",
+          "items": [
+            {
+              "id": "l49-step-6-order-2",
+              "text": "masa"
+            },
+            {
+              "id": "l49-step-6-order-3",
+              "text": "tamat aktiviti itu?"
+            },
+            {
+              "id": "l49-step-6-order-1",
+              "text": "Apakah"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "sentence-ordering",
+            "orderedItemIds": [
+              "l49-step-6-order-1",
+              "l49-step-6-order-2",
+              "l49-step-6-order-3"
+            ]
+          },
+          {
+            "kind": "sentence-ordering",
+            "orderedItemIds": [
+              "l49-step-6-order-3",
+              "l49-step-6-order-2",
+              "l49-step-6-order-1"
+            ]
+          }
+        ]
+      },
+      {
+        "stepId": "l49-step-7",
+        "targetId": "l49-t07",
+        "prompt": "Arrange the sentence for this situation. Describe the volunteer group.",
+        "interaction": {
+          "kind": "sentence-ordering",
+          "items": [
+            {
+              "id": "l49-step-7-order-2",
+              "text": "kami"
+            },
+            {
+              "id": "l49-step-7-order-3",
+              "text": "akan menyusun kerusi."
+            },
+            {
+              "id": "l49-step-7-order-1",
+              "text": "Kumpulan"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "sentence-ordering",
+            "orderedItemIds": [
+              "l49-step-7-order-1",
+              "l49-step-7-order-2",
+              "l49-step-7-order-3"
+            ]
+          },
+          {
+            "kind": "sentence-ordering",
+            "orderedItemIds": [
+              "l49-step-7-order-3",
+              "l49-step-7-order-2",
+              "l49-step-7-order-1"
+            ]
+          }
+        ]
+      },
+      {
+        "stepId": "l49-step-8",
+        "targetId": "l49-t08",
+        "prompt": "Arrange the sentence for this situation. Send a reminder about the event.",
+        "interaction": {
+          "kind": "sentence-ordering",
+          "items": [
+            {
+              "id": "l49-step-8-order-2",
+              "text": "hantar peringatan"
+            },
+            {
+              "id": "l49-step-8-order-3",
+              "text": "tentang acara itu."
+            },
+            {
+              "id": "l49-step-8-order-1",
+              "text": "Saya akan"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "kind": "sentence-ordering",
+            "orderedItemIds": [
+              "l49-step-8-order-1",
+              "l49-step-8-order-2",
+              "l49-step-8-order-3"
+            ]
+          },
+          {
+            "kind": "sentence-ordering",
+            "orderedItemIds": [
+              "l49-step-8-order-3",
+              "l49-step-8-order-2",
+              "l49-step-8-order-1"
+            ]
+          }
+        ]
+      }
+    ],
+    "registerAssessments": [],
+    "wordingChanges": [
+      {
+        "stepId": "l49-step-1",
+        "originalSentence": "Di mana saya boleh daftar sebagai sukarelawan?",
+        "originalContext": "Ask how to register for volunteering.",
+        "sentence": "Di mana saya boleh daftar sebagai sukarelawan?",
+        "context": "Ask where you can register as a volunteer.",
+        "note": "The authored sentence asks where. The adapted prompt explicitly asks where.",
+        "status": "provisional-unreviewed"
+      }
+    ],
+    "assumptions": [
+      "Sentence segmentation and reversed distractor require semantic and grammatical review."
+    ],
+    "reviewStatus": "independent-semantic-review-required"
+  }
+]
