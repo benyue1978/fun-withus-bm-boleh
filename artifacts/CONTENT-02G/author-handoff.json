@@ -1,0 +1,180 @@
+{
+  "formatVersion": "1.0.0",
+  "backlogId": "CONTENT-02G",
+  "sourceIssue": "https://github.com/benyue1978/fun-withus-bm-boleh/issues/255",
+  "issueSnapshot": {
+    "path": "artifacts/CONTENT-02G/source-issue.json",
+    "sha256": "44b68f5b78cc80315aff5c9effd4b5f9cbceaf0b5eb0c57aec7f4486caa840f5"
+  },
+  "scope": "L50–56, 56 targets, 112 transfer prompts, seven original Sparks",
+  "author": {
+    "actorId": "/root/game_synthesis_author",
+    "roleId": "content-author",
+    "runId": null,
+    "runIdAvailability": "unavailable"
+  },
+  "status": "agent-review-pending",
+  "review": {
+    "roleId": "content-review",
+    "actorId": null,
+    "runId": null,
+    "status": "Independent dispatch and review required"
+  },
+  "dependencies": [
+    {
+      "path": "content/schema/content.schema.v1.3.0.json",
+      "sha256": "22d2383598c68d1fca552fa86e1b74c1c4f03a17822194e26d66c6675fc86d89",
+      "revision": "d1a0d2459c0f1a33679fe76a1a00ab922cda1709"
+    },
+    {
+      "path": "content/schema/bounded-batch.v1.1.0.schema.json",
+      "sha256": "619548232ecfd4047bb8a56ee4689a1d556f7c34eb013d0d079a2e19ca0e9e7f",
+      "revision": "d1a0d2459c0f1a33679fe76a1a00ab922cda1709"
+    },
+    {
+      "path": "skills/bm-boleh-content-author/SKILL.md",
+      "sha256": "76146556c651727b04780774620691bed79c7261b4e08c056346216e8fde522f",
+      "revision": "d1a0d2459c0f1a33679fe76a1a00ab922cda1709"
+    },
+    {
+      "path": "skills/bm-boleh-content-review/SKILL.md",
+      "sha256": "e61d92f9bed3578ca7c10027de9720046eb18d3c8a6e7c2e1fa3ce7b104b27a2",
+      "revision": "d1a0d2459c0f1a33679fe76a1a00ab922cda1709"
+    },
+    {
+      "path": "docs/curriculum/blueprint.md",
+      "sha256": "aea7df8887d3f89d93597f54d064280206d6cc489701929603f3ba43f1a429e8",
+      "revision": "d1a0d2459c0f1a33679fe76a1a00ab922cda1709"
+    },
+    {
+      "path": "artifacts/CONTENT-OPS-06/catalog.json",
+      "sha256": "31554faae55820795d031c23957214a9e25fa7d8dcc55e5d2070c5931e643ffb",
+      "revision": "d1a0d2459c0f1a33679fe76a1a00ab922cda1709"
+    },
+    {
+      "path": "tools/content-operations/public-v1.3-contract.json",
+      "sha256": "58d1bc5d9826094244f9eb4e8e0c5ccc62f148df299861b821b33b325a34fb0d",
+      "revision": "d1a0d2459c0f1a33679fe76a1a00ab922cda1709"
+    },
+    {
+      "path": "scripts/schema-validate-bounded-v1.mjs",
+      "sha256": "3c65c49dfc8d24d419086dc6d32ce10f077c8b80db2f24539ffd59b154a6af69",
+      "revision": "d1a0d2459c0f1a33679fe76a1a00ab922cda1709"
+    },
+    {
+      "path": "scripts/word-challenge-descriptors.mjs",
+      "sha256": "e554f953b61c2655f73c698df24d9584829e2f0b493ba1f5467b5645551440f8",
+      "revision": "d1a0d2459c0f1a33679fe76a1a00ab922cda1709"
+    },
+    {
+      "path": "scripts/public-contract-v1.3.mjs",
+      "sha256": "15ef6b0dfb222db7bf2cbd207b706786a30356eafae219e2f1bff378cf312da9",
+      "revision": "d1a0d2459c0f1a33679fe76a1a00ab922cda1709"
+    },
+    {
+      "path": "content/schema/fixtures/v1.2.0/valid-complete-pack.json",
+      "sha256": "69eff23c308a56525e4fd12974f0988148a58f80002ff6e299f6fc5179763165",
+      "revision": "d1a0d2459c0f1a33679fe76a1a00ab922cda1709"
+    },
+    {
+      "path": "content/public-drafts/content-01/pack.json",
+      "sha256": "58088d4fa29c03807500eb7960d6d2dca1cb791085bf99aa6ba77be21fa2b840",
+      "revision": "d1a0d2459c0f1a33679fe76a1a00ab922cda1709"
+    },
+    {
+      "path": "src/domain/response-evaluator-v13.ts",
+      "sha256": "3184d82e96b372fccfb75a00d32d2dfdf22d5ad331ff7fb85328bb1c11ae1889",
+      "revision": "d1a0d2459c0f1a33679fe76a1a00ab922cda1709"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "content/public-drafts/content-02g/lessons.json",
+      "sha256": "39a54dd9306516334e55a754c97a170fc43e501bb17e162a89795986e441b248"
+    },
+    {
+      "path": "content/public-drafts/content-02g/pack.json",
+      "sha256": "2e291c029016b751f5bc0025c9696c90139d731edd5a118699a62374e8b83f09"
+    },
+    {
+      "path": "content/public-drafts/content-02g/source-locators.json",
+      "sha256": "5c6d796bbbee07fc4f3a1bfa5a817515b4bee15cbd95a3e898370cca3b3c9393"
+    },
+    {
+      "path": "content/public-drafts/content-02g/source-registry.json",
+      "sha256": "cb58bf973069378e8594310766130ea3749633459cc35d0cb3f3e6ffeb8a24e2"
+    },
+    {
+      "path": "content/public-drafts/content-02g/stories.json",
+      "sha256": "f2538ff2740014d233f77de0ed29b854705895db14de90f1f0d54c5c19e3b64b"
+    },
+    {
+      "path": "content/public-drafts/content-02g/transfer-models.json",
+      "sha256": "a33aab23266575e861e0288ad3ee7db1ec040773ce5cd3168c5a16f044d5bfeb"
+    },
+    {
+      "path": "content/public-drafts/content-02g/word-challenges.json",
+      "sha256": "fe78a63b586607896174fd674100941babc1550dc8ffab87d586930b45aa1477"
+    },
+    {
+      "path": "artifacts/CONTENT-02G/README.md",
+      "sha256": "5a120d94ee9153f62369db13648dadf05b59e6ce3c3bccb0011938aaf7674095"
+    },
+    {
+      "path": "artifacts/CONTENT-02G/scope-ledger.md",
+      "sha256": "34cc46a4e1c8d0ca45cb05dfe0e188d687dda2d4bd0205a1046f88f4aa13b9b0"
+    }
+  ],
+  "verificationTools": [
+    {
+      "path": "scripts/build-content-02g.mjs",
+      "sha256": "682a27f990fd919f5bb7834e035efb3c4bdf87e3ae52d59e20d685750c8e4c5a"
+    },
+    {
+      "path": "scripts/check-content-02g.mjs",
+      "sha256": "e4fa71aa87a1abdafe92825e427f05bd25a86e0c95c4223e00ffeb83bf80238a"
+    },
+    {
+      "path": "scripts/verify-content-02g-external.mjs",
+      "sha256": "eaad3e741ffc1605ec5b523125373244387b7d82911203707a3b7a8a7d53e2d2"
+    },
+    {
+      "path": "scripts/verify-content-02g-source.mjs",
+      "sha256": "931a09e645b608c8b251949963203f9b58216ac59fc4a7968022f61f8a916de3"
+    },
+    {
+      "path": "tests/content-02g.test.mjs",
+      "sha256": "c72d33ec30431d645f2a0c5086fedca8e52ca23cc9b20b5e8ff28c8469d4a483"
+    }
+  ],
+  "sourceFiles": [
+    {
+      "url": "https://github.com/matbahasa/TALPCo/blob/eb4746249830e2c0a8b192a464a74616da3e0453/zsm/data_zsm.txt",
+      "sha256": "1a9a73a6d5c4f50b3e8487685d4853f9ba896bc11cff2c67331b16731f8b63b2"
+    },
+    {
+      "url": "https://github.com/matbahasa/TALPCo/blob/eb4746249830e2c0a8b192a464a74616da3e0453/eng/data_eng.txt",
+      "sha256": "11b6d7820b7a1fa36c19578a0f4bc3ab3baa46392c6c2d5b2e0488e81a1cd5cc"
+    }
+  ],
+  "schemaVersion": "1.3.0",
+  "contentVersionId": "content-02g-version",
+  "claimLimits": "Corpus components, pinned Malay lexeme senses and article occurrences only. Context, morphology, regional usage, naturalness and public approval require independent review.",
+  "verification": {
+    "boundedGraph": "passed",
+    "corpusLocatorHashes": "passed",
+    "externalResponseHashes": "passed",
+    "focusedTests": "6 passed",
+    "eslint": "passed",
+    "publicRelease": "blocked"
+  },
+  "authorResponse": {
+    "reviewedRevision": "818cc6bb27544b1efbc1bfa3d34e31767e7506ca",
+    "findings": [
+      "G01"
+    ],
+    "evidence": "artifacts/CONTENT-02G/review-818cc6b.json",
+    "evidenceSha256": "cc1a36a04f9b89cedd455a55cc386e3b07ade25bb117a2a05b96ff3e4399c7a7",
+    "fix": "L55 steps 7–8 now contrast emphasis and distributive scope. Transfer models revised. Independent recheck pending."
+  }
+}
