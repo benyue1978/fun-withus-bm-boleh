@@ -1,0 +1,18 @@
+{
+  "formatVersion": 1,
+  "kind": "author",
+  "actorId": "/root/story_discovery_author",
+  "roleId": "content-author",
+  "scopeId": "CONTENT-02F",
+  "sourceIssue": "https://github.com/benyue1978/fun-withus-bm-boleh/issues/254",
+  "contentSha256": "a3a47111d7f312bb1e33cd44db91fc5b0bea869a2fd9d7e2e8c3ecbcddb194de",
+  "runId": null,
+  "runIdAvailability": "unavailable",
+  "observedBy": "/root",
+  "observation": "Root reports observing original author /root/handoff_reviewer hand off the draft, dispatching /root/story_discovery_author for initial review 21e0f06 and subsequent fix ce622f0, then /root/game_synthesis_author for passing recheck b70d5c1. /root/handoff_reviewer checked the pinned handoff and recheck against root's supplied observation.",
+  "artifact": {
+    "path": "artifacts/PACK-04/inputs/CONTENT-02F/author-artifact.json",
+    "sha256": "4019980335c104bfe4f86fa6f5250492bc45be39534933e33963088dcb802b7a",
+    "revision": "ca79db2ef47644a561882c181a541c14f9ff7a02"
+  }
+}
