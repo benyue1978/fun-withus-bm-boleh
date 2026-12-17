@@ -25,13 +25,28 @@ const allowedActions = ['offered', 'answered', 'deferred', 'skipped', 'unobserve
 export function summarizePilot(rows) {
   if (!Array.isArray(rows)) fail();
   const codes = new Set();
+  let lessonN = 0, lessonD = 0, start60 = 0;
+  const startSeconds = [];
   let coreN = 0, coreD = 0, activationN = 0, activationD = 0, activationCensored = 0, activationUnavailable = 0;
   let d7N = 0, d7D = 0, d7Censored = 0, d30N = 0, d30D = 0, d30Censored = 0;
   const transfer = { eligible: 0, offered: 0, answered: 0, acceptable: 0, incorrect: 0, deferred: 0, skipped: 0, unobserved: 0 };
   for (const row of rows) {
-    keys(row, ['code', 'coreTasks', 'firstOpen', 'firstEditionComplete', 'firstStoryOpen', 'activationAt', 'activationZone', 'coverageThrough', 'sessions', 'transfers']);
+    keys(row, ['code', 'coreTasks', 'firstLessonObservation', 'firstOpen', 'firstEditionComplete', 'firstStoryOpen', 'activationAt', 'activationZone', 'coverageThrough', 'sessions', 'transfers']);
     if (typeof row.code !== 'string' || !/^study-[a-z0-9-]{1,48}$/.test(row.code) || codes.has(row.code)) fail();
     codes.add(row.code);
+    if (row.firstLessonObservation !== null) {
+      const o = row.firstLessonObservation;
+      keys(o, ['startedAfterSeconds', 'completedIndependently']);
+      if (typeof o.completedIndependently !== 'boolean' || (o.startedAfterSeconds !== null
+        && (!Number.isFinite(o.startedAfterSeconds) || o.startedAfterSeconds < 0))
+        || (o.startedAfterSeconds === null && o.completedIndependently)) fail();
+      lessonD++;
+      if (o.completedIndependently) lessonN++;
+      if (o.startedAfterSeconds !== null) {
+        startSeconds.push(o.startedAfterSeconds);
+        if (o.startedAfterSeconds <= 60) start60++;
+      }
+    }
     if (row.coreTasks !== null) {
       if (!Array.isArray(row.coreTasks) || row.coreTasks.length !== 5 || row.coreTasks.some(v => typeof v !== 'boolean')) fail();
       coreD++; if (row.coreTasks.every(Boolean)) coreN++;
@@ -89,7 +104,14 @@ export function summarizePilot(rows) {
     }
   }
   // Counts only. Pseudonyms and timestamps never appear in the result.
-  return { participants: rows.length, core: { ...ratio(coreN, coreD), missing: rows.length - coreD },
+  startSeconds.sort((a, b) => a - b);
+  const middle = Math.floor(startSeconds.length / 2);
+  const median = startSeconds.length === 0 ? null : startSeconds.length % 2
+    ? startSeconds[middle] : (startSeconds[middle - 1] + startSeconds[middle]) / 2;
+  return { participants: rows.length, firstLesson: {
+    independentCompletion: ratio(lessonN, lessonD), startWithin60Seconds: ratio(start60, lessonD),
+    started: startSeconds.length, medianSecondsToStart: median, missing: rows.length - lessonD,
+  }, core: { ...ratio(coreN, coreD), missing: rows.length - coreD },
     activation: { ...ratio(activationN, activationD), censored: activationCensored, unavailable: activationUnavailable },
     d7: { ...ratio(d7N, d7D), censored: d7Censored },
     d30: { ...ratio(d30N, d30D), censored: d30Censored },

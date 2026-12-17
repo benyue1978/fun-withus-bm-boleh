@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { summarizePilot } from '../../tools/pilot-metrics/metrics.mjs';
 
 const row = (changes = {}) => ({
-  code: 'study-synthetic-a', coreTasks: [true, true, true, true, true],
+  code: 'study-synthetic-a', firstLessonObservation: { startedAfterSeconds: 25, completedIndependently: true }, coreTasks: [true, true, true, true, true],
   firstOpen: '2027-02-08T06:00:00Z', firstEditionComplete: '2027-02-08T06:10:00Z',
   firstStoryOpen: '2027-02-08T06:15:00Z', activationAt: '2027-02-08T06:15:00Z',
   activationZone: 'Asia/Kuala_Lumpur', coverageThrough: '2027-03-11T00:00:00Z',
@@ -48,4 +48,16 @@ test('distinguishes offered, deferred, skipped and unobserved opportunities', ()
   const result = summarizePilot([row({ transfers })]).transfer;
   assert.deepEqual(result, { eligible: 4, offered: 3, answered: 0, acceptable: 0, incorrect: 0,
     deferred: 1, skipped: 1, unobserved: 1, accuracy: { numerator: 0, denominator: 0, rate: null } });
+});
+
+test('reports independent first-lesson completion and 60-second start boundaries', () => {
+  const rows = [row(), row({ code: 'study-b', firstLessonObservation: { startedAfterSeconds: 60, completedIndependently: false } }),
+    row({ code: 'study-c', firstLessonObservation: { startedAfterSeconds: null, completedIndependently: false } }),
+    row({ code: 'study-d', firstLessonObservation: null })];
+  const result = summarizePilot(rows).firstLesson;
+  assert.equal(result.independentCompletion.rate, 1 / 3);
+  assert.equal(result.startWithin60Seconds.rate, 2 / 3);
+  assert.equal(result.medianSecondsToStart, 42.5);
+  assert.equal(result.missing, 1);
+  assert.throws(() => summarizePilot([row({ firstLessonObservation: { startedAfterSeconds: null, completedIndependently: true } })]), /INVALID/);
 });
