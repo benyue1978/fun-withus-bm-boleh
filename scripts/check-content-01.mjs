@@ -32,4 +32,4 @@ assertCleanProjection(projection);
 buildEvaluationManifest(pack);
 bindWordChallenges(read(dir + 'word-challenges.json'), projection);
 if (errors.length) { console.error(errors.slice(0, 20)); process.exitCode = 1; }
-else console.log('CONTENT-01: bounded schema, graph, coverage, projection and sidecar bindings passed. Review pending.');
+else console.log('CONTENT-01: bounded schema, graph, coverage, projection and sidecar bindings passed. See the separate bounded review receipt.');
