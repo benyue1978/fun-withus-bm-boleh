@@ -36,14 +36,19 @@ export function normalizeCurriculumTemplates(pack) {
           optionId: options[a.decision === 'accept' ? 0 : 1].id };
       } else {
         if (step.interaction.kind !== 'situation-register-choice') throw new Error('Invalid ordering input: ' + step.id);
-        const model = prompts.map(p => p.answerModel).find(s => typeof s === 'string'
-          && s.toLocaleLowerCase('ms').includes(target.forms[0].toLocaleLowerCase('ms')) && s.trim().split(/\s+/).length >= 3);
-        if (!model) throw new Error('No usable authored sentence: ' + step.id);
-        const words = model.trim().split(/\s+/), cut = Math.max(1, Math.floor(words.length / 3));
+        const selected = prompts.find(p => typeof p.answerModel === 'string'
+          && p.answerModel.toLocaleLowerCase('ms').includes(target.forms[0].toLocaleLowerCase('ms'))
+          && p.answerModel.trim().split(/\s+/).length >= 3);
+        if (!selected) throw new Error('No usable authored sentence: ' + step.id);
+        const words = selected.answerModel.trim().split(/\s+/), cut = Math.max(1, Math.floor(words.length / 3));
         const parts = [words.slice(0, cut), words.slice(cut, cut * 2), words.slice(cut * 2)];
         const items = parts.map((p, i) => ({ id: step.id + '-order-' + (i + 1), text: p.join(' ') }));
         step.interaction = { kind: 'sentence-ordering', items: [items[1], items[2], items[0]] };
-        step.prompt = 'Arrange the sentence for this situation. ' + prompts[0].transferContext;
+        step.prompt = 'Arrange the sentence for this situation. ' + selected.transferContext;
+        for (const hint of step.hints) {
+          if (hint.level === 1) hint.text = 'Ayat bermula dengan perkataan ' + words[0] + '.';
+          if (hint.level === 2) hint.text = 'Susun ketiga-tiga bahagian untuk membentuk satu ayat.';
+        }
         const ordered = items.map(i => i.id);
         for (const a of answer) a.response = { kind: 'sentence-ordering',
           orderedItemIds: a.decision === 'accept' ? ordered : [...ordered].reverse() };

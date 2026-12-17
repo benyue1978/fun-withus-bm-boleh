@@ -125,6 +125,13 @@ test('assembles only nine accepted ordered batches into a full internal candidat
   assert.ok(result.sourceMap.length);
   assert.equal(result.adaptations.length, 2);
   assert.ok(result.adaptations.every(a => a.reviewStatus === 'independent-semantic-review-required'));
+  const ordered = result.pack.puzzleInstances.find(p => p.editionId === 'l07');
+  for (const step of ordered.steps) {
+    const accepted = step.answerVariants.find(a => a.decision === 'accept').response;
+    const first = step.interaction.items.find(i => i.id === accepted.orderedItemIds[0]).text.split(' ')[0];
+    assert.ok(step.hints[0].text.includes(first));
+    assert.match(step.hints[1].text, /ketiga-tiga bahagian/);
+  }
   assert.equal(result.wordChallenges.length, curriculumTemplatePlan.filter(p => p.challengeKind).length);
   assert.ok(result.wordChallenges.length);
   assert.ok(result.wordChallenges.every(d => d.pack.checksum === result.checksum));
