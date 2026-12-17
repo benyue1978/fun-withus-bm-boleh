@@ -1,3 +1,4 @@
+import { rootAffixDescriptor } from "./word-challenge-descriptors";
 import { useCallback, useState } from "react";
 import { createRoot } from "react-dom/client";
 import { RootAffixChallenge } from "../../../src/learner/RootAffixChallenge";
@@ -10,7 +11,7 @@ function Harness() {
     return await response.json() as { projection: unknown; manifest: unknown };
   }, []);
   if (returned) return <main><h1>Returned</h1><button onClick={() => setReturned(false)}>Resume</button></main>;
-  return <main><RootAffixChallenge editionId="edition-02" loadBundle={loadBundle}
+  return <main><RootAffixChallenge editionId="edition-02" descriptor={rootAffixDescriptor} loadBundle={loadBundle}
     onFeedback={() => {}} onResume={() => {}} onPendingChange={() => {}}
     onContinue={() => setReturned(true)} onExit={() => setReturned(true)} /></main>;
 }
