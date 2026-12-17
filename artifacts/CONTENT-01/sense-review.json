@@ -1,0 +1,541 @@
+{
+  "formatVersion": 1,
+  "reviewerActorId": "/root/game_synthesis_author",
+  "reviewerRoleId": "content-review",
+  "reviewerRunId": null,
+  "runIdAvailability": "unavailable",
+  "sourceRevision": "5bf117c80ec5f34bd71a2b98382bd44158d3cac8",
+  "packSha256": "df882b3c2dc6f7c1f3ecf0360b880ff2baa1e09950377848cd433a325735767b",
+  "source": "TALPCo pinned Malay and English corpora, hashes in author-handoff.json",
+  "scope": "Independent lexical sense assessment of aligned source contexts only. No qualified Malay approval, contextual validation or release authorization.",
+  "decisions": [
+    {
+      "targetId": "l01-t01",
+      "form": "helo",
+      "gloss": "hello",
+      "sourceSentenceId": "2548",
+      "componentLocators": [],
+      "decision": "lexical-support",
+      "reason": "The aligned sentence supports the proposed lexical sense in its source context. Transfer phrasing, register and regional use remain provisional."
+    },
+    {
+      "targetId": "l01-t02",
+      "form": "jumpa lagi",
+      "gloss": "see you again",
+      "sourceSentenceId": "2562",
+      "componentLocators": [],
+      "decision": "lexical-support",
+      "reason": "The aligned sentence supports the proposed lexical sense in its source context. Transfer phrasing, register and regional use remain provisional."
+    },
+    {
+      "targetId": "l01-t03",
+      "form": "selamat pagi",
+      "gloss": "morning greeting",
+      "sourceSentenceId": "1694",
+      "componentLocators": [],
+      "decision": "lexical-support",
+      "reason": "The aligned sentence supports the proposed lexical sense in its source context. Transfer phrasing, register and regional use remain provisional."
+    },
+    {
+      "targetId": "l01-t04",
+      "form": "selamat malam",
+      "gloss": "evening greeting",
+      "sourceSentenceId": "3766",
+      "componentLocators": [],
+      "decision": "lexical-support",
+      "reason": "The aligned sentence supports the proposed lexical sense in its source context. Transfer phrasing, register and regional use remain provisional."
+    },
+    {
+      "targetId": "l01-t05",
+      "form": "sila masuk",
+      "gloss": "please come in",
+      "sourceSentenceId": "1647",
+      "componentLocators": [],
+      "decision": "scope-mismatch",
+      "reason": "Please enter supports invitation inside, but does not cover the blueprint’s general welcome."
+    },
+    {
+      "targetId": "l01-t06",
+      "form": "terima kasih",
+      "gloss": "thank you",
+      "sourceSentenceId": "2391",
+      "componentLocators": [],
+      "decision": "lexical-support",
+      "reason": "The aligned sentence supports the proposed lexical sense in its source context. Transfer phrasing, register and regional use remain provisional."
+    },
+    {
+      "targetId": "l01-t07",
+      "form": "maaf",
+      "gloss": "sorry",
+      "sourceSentenceId": "3718",
+      "componentLocators": [],
+      "decision": "lexical-support",
+      "reason": "The aligned sentence supports the proposed lexical sense in its source context. Transfer phrasing, register and regional use remain provisional."
+    },
+    {
+      "targetId": "l01-t08",
+      "form": "tumpang tanya",
+      "gloss": "excuse me, may I ask",
+      "sourceSentenceId": "1305",
+      "componentLocators": [],
+      "decision": "lexical-support",
+      "reason": "The aligned sentence supports the proposed lexical sense in its source context. Transfer phrasing, register and regional use remain provisional."
+    },
+    {
+      "targetId": "l02-t01",
+      "form": "saya",
+      "gloss": "I",
+      "sourceSentenceId": "1178",
+      "componentLocators": [],
+      "decision": "partial",
+      "reason": "The cited possessive my shows first-person reference. Sentence 1233 directly illustrates subject I."
+    },
+    {
+      "targetId": "l02-t02",
+      "form": "awak",
+      "gloss": "you",
+      "sourceSentenceId": "1286",
+      "componentLocators": [],
+      "decision": "lexical-support",
+      "reason": "The aligned sentence supports the proposed lexical sense in its source context. Transfer phrasing, register and regional use remain provisional."
+    },
+    {
+      "targetId": "l02-t03",
+      "form": "nama",
+      "gloss": "name",
+      "sourceSentenceId": "1714",
+      "componentLocators": [],
+      "decision": "lexical-support",
+      "reason": "The aligned sentence supports the proposed lexical sense in its source context. Transfer phrasing, register and regional use remain provisional."
+    },
+    {
+      "targetId": "l02-t04",
+      "form": "nama saya",
+      "gloss": "my name",
+      "sourceSentenceId": "2878",
+      "componentLocators": [],
+      "decision": "lexical-support",
+      "reason": "The aligned sentence supports the proposed lexical sense in its source context. Transfer phrasing, register and regional use remain provisional."
+    },
+    {
+      "targetId": "l02-t05",
+      "form": "nama awak",
+      "gloss": "your name",
+      "sourceSentenceId": "1714",
+      "componentLocators": [
+        {
+          "matchedText": "awak",
+          "sentenceId": "1286",
+          "englishKeywordPattern": "you"
+        }
+      ],
+      "decision": "composition",
+      "reason": "Name plus second-person reference is plausible by analogy with nama saya, but the phrase and register need contextual review."
+    },
+    {
+      "targetId": "l02-t06",
+      "form": "dari",
+      "gloss": "from",
+      "sourceSentenceId": "1586",
+      "componentLocators": [],
+      "decision": "lexical-support",
+      "reason": "The aligned sentence supports the proposed lexical sense in its source context. Transfer phrasing, register and regional use remain provisional."
+    },
+    {
+      "targetId": "l02-t07",
+      "form": "negara",
+      "gloss": "country",
+      "sourceSentenceId": "2943",
+      "componentLocators": [],
+      "decision": "lexical-support",
+      "reason": "The aligned sentence supports the proposed lexical sense in its source context. Transfer phrasing, register and regional use remain provisional."
+    },
+    {
+      "targetId": "l02-t08",
+      "form": "seronok berjumpa",
+      "gloss": "pleased to meet",
+      "sourceSentenceId": "1551",
+      "componentLocators": [
+        {
+          "matchedText": "seronok",
+          "sentenceId": "1862",
+          "englishKeywordPattern": "fun"
+        }
+      ],
+      "decision": "composition",
+      "reason": "The component evidence covers meeting and enjoyment separately. The intended greeting function is unverified."
+    },
+    {
+      "targetId": "l03-t01",
+      "form": "dia",
+      "gloss": "he or she",
+      "sourceSentenceId": "2925",
+      "componentLocators": [],
+      "decision": "lexical-support",
+      "reason": "The aligned sentence supports the proposed lexical sense in its source context. Transfer phrasing, register and regional use remain provisional."
+    },
+    {
+      "targetId": "l03-t02",
+      "form": "kawan",
+      "gloss": "friend",
+      "sourceSentenceId": "1548",
+      "componentLocators": [],
+      "decision": "lexical-support",
+      "reason": "The aligned sentence supports the proposed lexical sense in its source context. Transfer phrasing, register and regional use remain provisional."
+    },
+    {
+      "targetId": "l03-t03",
+      "form": "guru",
+      "gloss": "teacher",
+      "sourceSentenceId": "1178",
+      "componentLocators": [],
+      "decision": "lexical-support",
+      "reason": "The aligned sentence supports the proposed lexical sense in its source context. Transfer phrasing, register and regional use remain provisional."
+    },
+    {
+      "targetId": "l03-t04",
+      "form": "pelajar",
+      "gloss": "student",
+      "sourceSentenceId": "1176",
+      "componentLocators": [],
+      "decision": "lexical-support",
+      "reason": "The aligned sentence supports the proposed lexical sense in its source context. Transfer phrasing, register and regional use remain provisional."
+    },
+    {
+      "targetId": "l03-t05",
+      "form": "orang",
+      "gloss": "person",
+      "sourceSentenceId": "1476",
+      "componentLocators": [],
+      "decision": "lexical-support",
+      "reason": "The aligned sentence supports the proposed lexical sense in its source context. Transfer phrasing, register and regional use remain provisional."
+    },
+    {
+      "targetId": "l03-t06",
+      "form": "ramai orang",
+      "gloss": "many people",
+      "sourceSentenceId": "3808",
+      "componentLocators": [],
+      "decision": "lexical-support",
+      "reason": "The aligned sentence supports the proposed lexical sense in its source context. Transfer phrasing, register and regional use remain provisional."
+    },
+    {
+      "targetId": "l03-t07",
+      "form": "orang ini",
+      "gloss": "this person",
+      "sourceSentenceId": "1476",
+      "componentLocators": [
+        {
+          "matchedText": "ini",
+          "sentenceId": "1259",
+          "englishKeywordPattern": "this"
+        }
+      ],
+      "decision": "composition",
+      "reason": "Demonstrative ini and noun orang are supported separately; postnominal order is analogous to orang itu. Full phrase and contexts need review."
+    },
+    {
+      "targetId": "l03-t08",
+      "form": "orang itu",
+      "gloss": "that person",
+      "sourceSentenceId": "1476",
+      "componentLocators": [],
+      "decision": "lexical-support",
+      "reason": "The aligned sentence supports the proposed lexical sense in its source context. Transfer phrasing, register and regional use remain provisional."
+    },
+    {
+      "targetId": "l04-t01",
+      "form": "sila",
+      "gloss": "please, invitation",
+      "sourceSentenceId": "1478",
+      "componentLocators": [],
+      "decision": "lexical-support",
+      "reason": "The aligned sentence supports the proposed lexical sense in its source context. Transfer phrasing, register and regional use remain provisional."
+    },
+    {
+      "targetId": "l04-t02",
+      "form": "tolong",
+      "gloss": "please help",
+      "sourceSentenceId": "1748",
+      "componentLocators": [],
+      "decision": "partial",
+      "reason": "The corpus illustrates a polite request with tolong. It does not establish the combined gloss please help in isolation."
+    },
+    {
+      "targetId": "l04-t03",
+      "form": "boleh",
+      "gloss": "can or may",
+      "sourceSentenceId": "1474",
+      "componentLocators": [],
+      "decision": "lexical-support",
+      "reason": "The aligned sentence supports the proposed lexical sense in its source context. Transfer phrasing, register and regional use remain provisional."
+    },
+    {
+      "targetId": "l04-t04",
+      "form": "ya",
+      "gloss": "yes",
+      "sourceSentenceId": "1715",
+      "componentLocators": [],
+      "decision": "lexical-support",
+      "reason": "The aligned sentence supports the proposed lexical sense in its source context. Transfer phrasing, register and regional use remain provisional."
+    },
+    {
+      "targetId": "l04-t05",
+      "form": "tidak",
+      "gloss": "no",
+      "sourceSentenceId": "1233",
+      "componentLocators": [],
+      "decision": "partial",
+      "reason": "The cited sentence illustrates negation. Sentence 1369 directly illustrates a standalone negative response."
+    },
+    {
+      "targetId": "l04-t06",
+      "form": "tunggu sekejap",
+      "gloss": "wait a moment",
+      "sourceSentenceId": "1720",
+      "componentLocators": [],
+      "decision": "lexical-support",
+      "reason": "The aligned sentence supports the proposed lexical sense in its source context. Transfer phrasing, register and regional use remain provisional."
+    },
+    {
+      "targetId": "l04-t07",
+      "form": "maaf",
+      "gloss": "sorry",
+      "sourceSentenceId": "3718",
+      "componentLocators": [],
+      "decision": "scope-mismatch",
+      "reason": "Generic apology duplicates L01-T07 and does not specifically teach the planned interruption formula."
+    },
+    {
+      "targetId": "l04-t08",
+      "form": "baiklah",
+      "gloss": "all right",
+      "sourceSentenceId": "1715",
+      "componentLocators": [],
+      "decision": "scope-mismatch",
+      "reason": "The corpus supports all right. The planned target is of course, which has a different affirmative force."
+    },
+    {
+      "targetId": "l05-t01",
+      "form": "faham",
+      "gloss": "understand",
+      "sourceSentenceId": "3385",
+      "componentLocators": [],
+      "decision": "lexical-support",
+      "reason": "The aligned sentence supports the proposed lexical sense in its source context. Transfer phrasing, register and regional use remain provisional."
+    },
+    {
+      "targetId": "l05-t02",
+      "form": "tidak faham",
+      "gloss": "do not understand",
+      "sourceSentenceId": "3177",
+      "componentLocators": [],
+      "decision": "lexical-support",
+      "reason": "The aligned sentence supports the proposed lexical sense in its source context. Transfer phrasing, register and regional use remain provisional."
+    },
+    {
+      "targetId": "l05-t03",
+      "form": "cakap lagi",
+      "gloss": "speak again",
+      "sourceSentenceId": "3736",
+      "componentLocators": [
+        {
+          "matchedText": "lagi",
+          "sentenceId": "2562",
+          "englishKeywordPattern": "again"
+        }
+      ],
+      "decision": "composition",
+      "reason": "The source supports speaking and again separately. The repeat-request wording in both models needs review."
+    },
+    {
+      "targetId": "l05-t04",
+      "form": "perlahan-lahan",
+      "gloss": "slowly",
+      "sourceSentenceId": "3736",
+      "componentLocators": [],
+      "decision": "lexical-support",
+      "reason": "The aligned sentence supports the proposed lexical sense in its source context. Transfer phrasing, register and regional use remain provisional."
+    },
+    {
+      "targetId": "l05-t05",
+      "form": "apa",
+      "gloss": "what",
+      "sourceSentenceId": "1492",
+      "componentLocators": [],
+      "decision": "lexical-support",
+      "reason": "The aligned sentence supports the proposed lexical sense in its source context. Transfer phrasing, register and regional use remain provisional."
+    },
+    {
+      "targetId": "l05-t06",
+      "form": "maksud",
+      "gloss": "meaning",
+      "sourceSentenceId": "3177",
+      "componentLocators": [],
+      "decision": "lexical-support",
+      "reason": "The aligned sentence supports the proposed lexical sense in its source context. Transfer phrasing, register and regional use remain provisional."
+    },
+    {
+      "targetId": "l05-t07",
+      "form": "lagi",
+      "gloss": "again",
+      "sourceSentenceId": "2562",
+      "componentLocators": [],
+      "decision": "lexical-support",
+      "reason": "The aligned sentence supports the proposed lexical sense in its source context. Transfer phrasing, register and regional use remain provisional."
+    },
+    {
+      "targetId": "l05-t08",
+      "form": "betul",
+      "gloss": "correct",
+      "sourceSentenceId": "3777",
+      "componentLocators": [],
+      "decision": "lexical-support",
+      "reason": "The aligned sentence supports the proposed lexical sense in its source context. Transfer phrasing, register and regional use remain provisional."
+    },
+    {
+      "targetId": "l06-t01",
+      "form": "ini",
+      "gloss": "this",
+      "sourceSentenceId": "1259",
+      "componentLocators": [],
+      "decision": "lexical-support",
+      "reason": "The aligned sentence supports the proposed lexical sense in its source context. Transfer phrasing, register and regional use remain provisional."
+    },
+    {
+      "targetId": "l06-t02",
+      "form": "itu",
+      "gloss": "that",
+      "sourceSentenceId": "1268",
+      "componentLocators": [],
+      "decision": "lexical-support",
+      "reason": "The aligned sentence supports the proposed lexical sense in its source context. Transfer phrasing, register and regional use remain provisional."
+    },
+    {
+      "targetId": "l06-t03",
+      "form": "buku",
+      "gloss": "book",
+      "sourceSentenceId": "1244",
+      "componentLocators": [],
+      "decision": "lexical-support",
+      "reason": "The aligned sentence supports the proposed lexical sense in its source context. Transfer phrasing, register and regional use remain provisional."
+    },
+    {
+      "targetId": "l06-t04",
+      "form": "pen",
+      "gloss": "pen",
+      "sourceSentenceId": "1259",
+      "componentLocators": [],
+      "decision": "lexical-support",
+      "reason": "The aligned sentence supports the proposed lexical sense in its source context. Transfer phrasing, register and regional use remain provisional."
+    },
+    {
+      "targetId": "l06-t05",
+      "form": "beg",
+      "gloss": "bag",
+      "sourceSentenceId": "1245",
+      "componentLocators": [],
+      "decision": "lexical-support",
+      "reason": "The aligned sentence supports the proposed lexical sense in its source context. Transfer phrasing, register and regional use remain provisional."
+    },
+    {
+      "targetId": "l06-t06",
+      "form": "kerusi",
+      "gloss": "chair",
+      "sourceSentenceId": "2767",
+      "componentLocators": [],
+      "decision": "lexical-support",
+      "reason": "The aligned sentence supports the proposed lexical sense in its source context. Transfer phrasing, register and regional use remain provisional."
+    },
+    {
+      "targetId": "l06-t07",
+      "form": "meja",
+      "gloss": "table",
+      "sourceSentenceId": "3075",
+      "componentLocators": [],
+      "decision": "lexical-support",
+      "reason": "The aligned sentence supports the proposed lexical sense in its source context. Transfer phrasing, register and regional use remain provisional."
+    },
+    {
+      "targetId": "l06-t08",
+      "form": "benda",
+      "gloss": "thing",
+      "sourceSentenceId": "3347",
+      "componentLocators": [],
+      "decision": "lexical-support",
+      "reason": "The aligned sentence supports the proposed lexical sense in its source context. Transfer phrasing, register and regional use remain provisional."
+    },
+    {
+      "targetId": "l07-t01",
+      "form": "satu",
+      "gloss": "one",
+      "sourceSentenceId": "1647",
+      "componentLocators": [],
+      "decision": "lexical-support",
+      "reason": "The aligned sentence supports the proposed lexical sense in its source context. Transfer phrasing, register and regional use remain provisional."
+    },
+    {
+      "targetId": "l07-t02",
+      "form": "dua",
+      "gloss": "two",
+      "sourceSentenceId": "1323",
+      "componentLocators": [],
+      "decision": "lexical-support",
+      "reason": "The aligned sentence supports the proposed lexical sense in its source context. Transfer phrasing, register and regional use remain provisional."
+    },
+    {
+      "targetId": "l07-t03",
+      "form": "tiga",
+      "gloss": "three",
+      "sourceSentenceId": "1322",
+      "componentLocators": [],
+      "decision": "lexical-support",
+      "reason": "The aligned sentence supports the proposed lexical sense in its source context. Transfer phrasing, register and regional use remain provisional."
+    },
+    {
+      "targetId": "l07-t04",
+      "form": "empat",
+      "gloss": "four",
+      "sourceSentenceId": "2871",
+      "componentLocators": [],
+      "decision": "lexical-support",
+      "reason": "The aligned sentence supports the proposed lexical sense in its source context. Transfer phrasing, register and regional use remain provisional."
+    },
+    {
+      "targetId": "l07-t05",
+      "form": "lima",
+      "gloss": "five",
+      "sourceSentenceId": "1330",
+      "componentLocators": [],
+      "decision": "lexical-support",
+      "reason": "The aligned sentence supports the proposed lexical sense in its source context. Transfer phrasing, register and regional use remain provisional."
+    },
+    {
+      "targetId": "l07-t06",
+      "form": "enam",
+      "gloss": "six",
+      "sourceSentenceId": "3537",
+      "componentLocators": [],
+      "decision": "lexical-support",
+      "reason": "The aligned sentence supports the proposed lexical sense in its source context. Transfer phrasing, register and regional use remain provisional."
+    },
+    {
+      "targetId": "l07-t07",
+      "form": "tujuh",
+      "gloss": "seven",
+      "sourceSentenceId": "1319",
+      "componentLocators": [],
+      "decision": "lexical-support",
+      "reason": "The aligned sentence supports the proposed lexical sense in its source context. Transfer phrasing, register and regional use remain provisional."
+    },
+    {
+      "targetId": "l07-t08",
+      "form": "lapan",
+      "gloss": "eight",
+      "sourceSentenceId": "2993",
+      "componentLocators": [],
+      "decision": "lexical-support",
+      "reason": "The aligned sentence supports the proposed lexical sense in its source context. Transfer phrasing, register and regional use remain provisional."
+    }
+  ]
+}

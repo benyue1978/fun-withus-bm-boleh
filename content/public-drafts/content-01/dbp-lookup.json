@@ -1,0 +1,62 @@
+{
+  "source": "Dewan Bahasa dan Pustaka, PRPM",
+  "accessed": "2026-12-18",
+  "rights": "Lookup only. Reuse permission unknown. No dictionary definitions or examples are copied.",
+  "claims": [
+    {
+      "form": "selamat tinggal",
+      "url": "https://prpmv1.dbp.gov.my/Search.aspx?k=goodbye",
+      "support": "Farewell to a person remaining as the speaker leaves.",
+      "limit": "Does not establish all farewell contexts."
+    },
+    {
+      "form": "selamat datang",
+      "url": "https://prpmv1.dbp.gov.my/Search.aspx?k=welcome",
+      "support": "Welcome as a greeting to an arriving person.",
+      "limit": "Does not establish register or naturalness in every setting."
+    },
+    {
+      "form": "orang ramai",
+      "url": "https://prpmv1.dbp.gov.my/Search.aspx?k=crowd",
+      "support": "A crowd or many people.",
+      "limit": "Does not establish a fixed number of people."
+    },
+    {
+      "form": "tunggu sebentar",
+      "url": "https://prpmv1.dbp.gov.my/Search.aspx?k=wait%20a%20moment",
+      "support": "A request to wait briefly.",
+      "limit": "Does not establish politeness in all settings."
+    },
+    {
+      "form": "maaf mengganggu",
+      "url": "https://prpmv1.dbp.gov.my/Search.aspx?k=sorry%20to%20bother",
+      "support": "An apology for disturbing someone.",
+      "limit": "Does not establish register in the authored contexts."
+    },
+    {
+      "form": "ulang",
+      "url": "https://prpm.dbp.gov.my/Cari1?d=72508&keyword=mengulang+1+",
+      "support": "Repeat or say again in an imperative context.",
+      "limit": "Does not establish every grammatical construction."
+    },
+    {
+      "form": "selamat malam",
+      "url": "https://prpm.dbp.gov.my/Cari1?d=175768&keyword=selamat+malam",
+      "support": "Greeting for an evening event.",
+      "limit": "The cited advisory gives a time range for formal events; usage may vary."
+    },
+    {
+      "form": "maafkan saya",
+      "url": "https://prpmv1.dbp.gov.my/Search.aspx?k=excuse%20me",
+      "support": "An apology or polite excuse.",
+      "limit": "Does not establish every attention-getting context."
+    },
+    {
+      "form": "sudah tentu",
+      "url": "https://prpm.dbp.gov.my/Cari1?d=72508&keyword=sudah+tentu",
+      "support": "An emphatic affirmative or certainly.",
+      "limit": "Does not establish all discourse contexts."
+    }
+  ],
+  "disposition": "Historical lookup only. Excluded from the pack because reuse rights are unknown. Revised lexical targets use the pinned TALPCo text or explicitly identified original compositions."
+}

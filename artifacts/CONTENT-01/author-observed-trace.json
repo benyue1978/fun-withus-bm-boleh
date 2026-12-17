@@ -1,0 +1,18 @@
+{
+  "formatVersion": 1,
+  "kind": "author",
+  "actorId": "/root/story_discovery_author",
+  "roleId": "content-author",
+  "scopeId": "CONTENT-01",
+  "sourceIssue": "https://github.com/benyue1978/fun-withus-bm-boleh/issues/226",
+  "contentSha256": "8e662c7398ad2304f40d36271b5d47f245c8c949287d5f9c01687ea0b41d4851",
+  "runId": null,
+  "runIdAvailability": "unavailable",
+  "observedBy": "/root",
+  "observation": "Coordinator observed the author agent hand off L01–L07, then revise the authored pack in response to independent findings. The author reported the exact final pack hash.",
+  "artifact": {
+    "path": "artifacts/CONTENT-01/author-observed-artifact.json",
+    "sha256": "b56929c41a7fc8d46bcbf325dab757e7a5b3f05a21b7762d836086cbe33e3165",
+    "revision": "859b5ec77bbf27207b73e72e55b4bc92e026e49a"
+  }
+}

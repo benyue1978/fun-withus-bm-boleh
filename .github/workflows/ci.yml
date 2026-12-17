@@ -85,6 +85,9 @@ jobs:
       - run: pnpm content-audit
       - run: node --test tests/content-release/gate.test.mjs
       - run: node --test tests/content-operations/coordinator.test.mjs tests/content-operations/public-v1.3.test.mjs
+      - run: node scripts/check-content-01.mjs && node scripts/check-content-01-senses.mjs
+      - run: node tools/content-operations/validate-bounded-batch.mjs artifacts/CONTENT-01/batch.v1.1.json
+      - run: node --test tests/content-01.test.mjs tests/content-01-sense-contract.test.mjs
 
   build:
     name: build
