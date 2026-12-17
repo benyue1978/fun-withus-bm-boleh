@@ -15,3 +15,7 @@ Reviewed revision `218eee84542594ff39828a3c478814970a2ce00d`, Issue #270. Review
 `node --test tests/pwa-identity.test.mjs`, `pnpm build` and `PWA_ASSET_DIR=dist node --test tests/pwa-identity.test.mjs` passed. Inspected the build offline manifest and checked maskable alpha and foreground bounds using pixel inspection.
 
 No blocking findings. Automated tests check dimensions and paths. Pixel safe-area validation is manual for this revision.
+
+## Integration merge recheck
+
+Reviewer /root/game_synthesis_author reviewed merge `fb2a6986833aaab9571442225c687555ad5f0186`, with main parent `47dd7bdcf3cf5d89f8f666eee999ad7cb78c7d2c`. PWA changes remain limited to the manifest, icons, HTML, generation script, CI checks and evidence. Main's Spark and research changes are retained. The merge has no source conflict or unexpected PWA overlap. Source and built-output PWA tests, production build and diff whitespace checks passed. The existing chunk-size warning remains.
