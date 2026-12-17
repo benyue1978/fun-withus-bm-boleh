@@ -59,7 +59,8 @@ describe("lesson productive practice", () => {
     fireEvent.click(screen.getByText("Optional writing practice"));
     fireEvent.change(await screen.findByLabelText("Your reply"), { target: { value: "private" } });
     rerender(<LessonProductivePractice projection={projection} editionId="l01" {...expected} versionId="stale" preferredTargetId="l01-t01" />);
-    expect(screen.getByRole("status")).toHaveTextContent("unavailable");
+    expect(screen.getByText(/Optional writing practice is unavailable/)).toBeVisible();
+    expect(screen.queryByRole("status")).toBeNull();
     expect(screen.queryByLabelText("Your reply")).toBeNull();
   });
 });

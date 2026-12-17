@@ -14,7 +14,7 @@ export function LessonProductivePractice(props: Props) {
   const practice = lessonProductivePractice(props.projection, props.editionId,
     { versionId: props.versionId, checksum: props.checksum });
   if (!practice) return <section className="lesson-use" aria-label="Optional productive practice">
-    <p role="status">Optional writing practice is unavailable for this content version.</p>
+    <p>Optional writing practice is unavailable for this content version.</p>
   </section>;
   const initial = practice.prompts.find(p => p.targetId === props.preferredTargetId)?.id ?? practice.prompts[0].id;
   return <PracticeSession key={JSON.stringify([practice.editionId, practice.versionId, practice.checksum])}
