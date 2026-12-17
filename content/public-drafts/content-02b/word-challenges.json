@@ -1,0 +1,108 @@
+[
+  {
+    "kind": "root-affix",
+    "pack": {
+      "schemaVersion": "1.3.0",
+      "packId": "content-02b-draft",
+      "packVersion": "1.3.0",
+      "checksum": "761507c920565ea4c98dcb71690cbf93f6f48de63e994820e7d55252ddd59fdd"
+    },
+    "editionId": "l19",
+    "puzzleId": "l19-puzzle",
+    "targets": [
+      {
+        "form": "minit",
+        "stepId": "l19-step-1",
+        "targetId": "l19-t01"
+      },
+      {
+        "form": "pukul tujuh setengah",
+        "stepId": "l19-step-2",
+        "targetId": "l19-t02"
+      },
+      {
+        "form": "pukul tujuh suku",
+        "stepId": "l19-step-3",
+        "targetId": "l19-t03"
+      },
+      {
+        "form": "kurang suku pukul lapan",
+        "stepId": "l19-step-4",
+        "targetId": "l19-t04"
+      },
+      {
+        "form": "tengah hari",
+        "stepId": "l19-step-5",
+        "targetId": "l19-t05"
+      },
+      {
+        "form": "tengah malam",
+        "stepId": "l19-step-6",
+        "targetId": "l19-t06"
+      },
+      {
+        "form": "awal",
+        "stepId": "l19-step-7",
+        "targetId": "l19-t07"
+      },
+      {
+        "form": "terawal",
+        "stepId": "l19-step-8",
+        "targetId": "l19-t08"
+      }
+    ]
+  },
+  {
+    "kind": "reduplication",
+    "pack": {
+      "schemaVersion": "1.3.0",
+      "packId": "content-02b-draft",
+      "packVersion": "1.3.0",
+      "checksum": "761507c920565ea4c98dcb71690cbf93f6f48de63e994820e7d55252ddd59fdd"
+    },
+    "editionId": "l20",
+    "puzzleId": "l20-puzzle",
+    "targets": [
+      {
+        "form": "hari ini",
+        "stepId": "l20-step-1",
+        "targetId": "l20-t01"
+      },
+      {
+        "form": "esok",
+        "stepId": "l20-step-2",
+        "targetId": "l20-t02"
+      },
+      {
+        "form": "semalam",
+        "stepId": "l20-step-3",
+        "targetId": "l20-t03"
+      },
+      {
+        "form": "minggu",
+        "stepId": "l20-step-4",
+        "targetId": "l20-t04"
+      },
+      {
+        "form": "minggu-minggu",
+        "stepId": "l20-step-5",
+        "targetId": "l20-t05"
+      },
+      {
+        "form": "Isnin",
+        "stepId": "l20-step-6",
+        "targetId": "l20-t06"
+      },
+      {
+        "form": "hujung minggu",
+        "stepId": "l20-step-7",
+        "targetId": "l20-t07"
+      },
+      {
+        "form": "minggu depan",
+        "stepId": "l20-step-8",
+        "targetId": "l20-t08"
+      }
+    ]
+  }
+]

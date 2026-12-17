@@ -1,0 +1,436 @@
+[
+  {
+    "id": "source-hussin",
+    "title": "Pembelajaran Berasaskan Permainan (PBP): Konsep dan Implikasi dalam Pembelajaran dan Pengajaran (PdP) Pendidikan Islam",
+    "creator": "Rozlin Mat Hussin, Hahmarulazil Hassan and Norhisham Muhamad",
+    "publisher": "International Journal of Education, Psychology and Counseling, 9(56), 512–529",
+    "url": "https://doi.org/10.35631/IJEPC.956032",
+    "license": "CC BY 4.0",
+    "terms": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "a2504c607294e3803c5d005248074b711a57b044fed95f75861ef1aa7f10788a",
+    "documentUrl": "https://gaexcellence.com/ijepc/article/download/4604/4233/16268"
+  },
+  {
+    "id": "source-roslan",
+    "title": "Isu-isu Syariah dalam Penjagaan Pantang Wanita Melayu",
+    "creator": "Nur Azlina Roslan, Muhammad Yusri Yusof @ Salleh and Muhd Imran Abd Razak",
+    "publisher": "Journal of Islamic, Social, Economics and Development, 10(71), 186–200",
+    "url": "https://doi.org/10.55573/JISED.107116",
+    "license": "CC BY 4.0",
+    "terms": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "38cba2269c39ce72686a4f89a01db44d68be7945aeb334d7da633171f36d749c",
+    "documentUrl": "https://academicinspired.com/jised/article/download/2847/2841/18044"
+  },
+  {
+    "id": "source-delay",
+    "title": "Cabaran Bahagian Sokongan Keluarga (BSK) Kelantan dalam Mentadbir Penguatkuasaan Perintah Nafkah",
+    "creator": "Nur Ain Nazifa Mohd Zawawi and Farah Safura Muhammud",
+    "publisher": "Journal of Islamic, Social, Economics and Development 10(73), 810–826",
+    "url": "https://doi.org/10.55573/JISED.107365",
+    "license": "CC BY 4.0",
+    "terms": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "195e6df9c3049584985ab240893223f224ac74bdbfd919334a66c6c49637a02b",
+    "documentUrl": "https://academicinspired.com/jised/article/download/3158/3185/19300"
+  },
+  {
+    "id": "source-talpco",
+    "title": "TALPCo Malay–English parallel corpus",
+    "creator": "TALPCo contributors",
+    "publisher": "TALPCo",
+    "url": "https://github.com/matbahasa/TALPCo/tree/eb4746249830e2c0a8b192a464a74616da3e0453",
+    "license": "CC BY 4.0",
+    "terms": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "1a9a73a6d5c4f50b3e8487685d4853f9ba896bc11cff2c67331b16731f8b63b2"
+  },
+  {
+    "id": "source-wikidata-komuniti",
+    "title": "L474852",
+    "creator": "Wikidata contributors",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://www.wikidata.org/wiki/Special:EntityData/L474852.json?revision=2357403468",
+    "license": "CC0",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sha256": "aa24b40b06cabf5789f5fbd36ced54d40e4a3c714cfc9821307624d722ce16a4"
+  },
+  {
+    "id": "source-wikidata-acara",
+    "title": "L409055",
+    "creator": "Wikidata contributors",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://www.wikidata.org/wiki/Special:EntityData/L409055.json?revision=2351918600",
+    "license": "CC0",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sha256": "adbe8cf2da5a48bf71b3516eebc4519a617ee0e18c8dac6afa5c730680352f04"
+  },
+  {
+    "id": "source-wikidata-pesta",
+    "title": "L1419588",
+    "creator": "Wikidata contributors",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://www.wikidata.org/wiki/Special:EntityData/L1419588.json?revision=2327007422",
+    "license": "CC0",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sha256": "f14ab2cc5b8c28ceae7ab2d3ee87c9e64486213c7150677a12878887375b3c34"
+  },
+  {
+    "id": "source-wikidata-volunteer",
+    "title": "Wikidata Q24716636",
+    "creator": "Wikidata contributors",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://www.wikidata.org/wiki/Special:EntityData/Q24716636.json?revision=2582439889",
+    "license": "CC0",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sha256": "08d16dbbe6d6085f687cb69362a7432c869eb70386711e4564348207cf0087c2"
+  },
+  {
+    "id": "source-wikidata-anjur",
+    "title": "L1568648",
+    "creator": "Wikidata contributors",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://www.wikidata.org/wiki/Special:EntityData/L1568648.json?revision=2515493537",
+    "license": "CC0",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sha256": "e977f1569ab2f4bc929f3c108b9babc54e2ae2a889f3c2f85c17ea3683c14427"
+  },
+  {
+    "id": "source-wikidata-hadir",
+    "title": "L1196221",
+    "creator": "Wikidata contributors",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://www.wikidata.org/wiki/Special:EntityData/L1196221.json?revision=2483411354",
+    "license": "CC0",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sha256": "3471b3bcba247381ddcc0b563bbe5fff9f786e96c13ae46994cf4caf7aef384a"
+  },
+  {
+    "id": "source-wikidata-jemput",
+    "title": "L680090",
+    "creator": "Wikidata contributors",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://www.wikidata.org/wiki/Special:EntityData/L680090.json?revision=2317778451",
+    "license": "CC0",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sha256": "ddf3005c703640b0eb262ab82b0ce4b9cd1258dc9b52f2bd9113b6cba8dd28b5"
+  },
+  {
+    "id": "source-wikidata-datang",
+    "title": "L483781",
+    "creator": "Wikidata contributors",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://www.wikidata.org/wiki/Special:EntityData/L483781.json?revision=2297076380",
+    "license": "CC0",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sha256": "1817c569867d1af335ded2894c925fe2975ae92fbb9510ae103156efee83e349"
+  },
+  {
+    "id": "source-wikidata-jemputan",
+    "title": "L680091",
+    "creator": "Wikidata contributors",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://www.wikidata.org/wiki/Special:EntityData/L680091.json?revision=2351041499",
+    "license": "CC0",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sha256": "95bbf2b14d1c676fa3bc0c02b6baf6a1c9675b08310285ddba99f38f37d2275f"
+  },
+  {
+    "id": "source-wikidata-mungkin",
+    "title": "L475841",
+    "creator": "Wikidata contributors",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://www.wikidata.org/wiki/Special:EntityData/L475841.json?revision=2297137568",
+    "license": "CC0",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sha256": "79d18217534b993ac55c1e90c19beeb68e9c2da22028bbbb64b24100ce500765"
+  },
+  {
+    "id": "source-wikidata-hujan",
+    "title": "L1101140",
+    "creator": "Wikidata contributors",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://www.wikidata.org/wiki/Special:EntityData/L1101140.json?revision=2298228693",
+    "license": "CC0",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sha256": "c3703a2d149939c178a17db74931a51b4e48da180d3240216e1e7ea3af1bfc14"
+  },
+  {
+    "id": "source-wikidata-angin",
+    "title": "L131697",
+    "creator": "Wikidata contributors",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://www.wikidata.org/wiki/Special:EntityData/L131697.json?revision=2313992790",
+    "license": "CC0",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sha256": "34e2ec539414a1cfa32c52d617400ce6e47e97153137f93f7253169d26381f1c"
+  },
+  {
+    "id": "source-wikidata-ramalan",
+    "title": "L1101499",
+    "creator": "Wikidata contributors",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://www.wikidata.org/wiki/Special:EntityData/L1101499.json?revision=2447366577",
+    "license": "CC0",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sha256": "96d8847f062c1f9981469ca0c0b89a0cc44950a37eb9ca2d0d1abab1c6a3b5bf"
+  },
+  {
+    "id": "source-wikidata-payung",
+    "title": "L1011261",
+    "creator": "Wikidata contributors",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://www.wikidata.org/wiki/Special:EntityData/L1011261.json?revision=2315030593",
+    "license": "CC0",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sha256": "4e0e1825017f887d5196878e94da6e539839c744b5acc86ec03b6238a9d85ceb"
+  },
+  {
+    "id": "source-wikidata-dewan",
+    "title": "L408865",
+    "creator": "Wikidata contributors",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://www.wikidata.org/wiki/Special:EntityData/L408865.json?revision=2305993673",
+    "license": "CC0",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sha256": "19fbfa974d6f3d7c6a2f019509b6d3a12219028be76a01499574307453aa98ec"
+  },
+  {
+    "id": "source-wikidata-kerana",
+    "title": "L465071",
+    "creator": "Wikidata contributors",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://www.wikidata.org/wiki/Special:EntityData/L465071.json?revision=2302479481",
+    "license": "CC0",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sha256": "1114d6baa9a94978d728914653e0d89e49974d2cd9d1e0b11b46daa24133c54a"
+  },
+  {
+    "id": "source-wikidata-baharu",
+    "title": "L465083",
+    "creator": "Wikidata contributors",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://www.wikidata.org/wiki/Special:EntityData/L465083.json?revision=2439144894",
+    "license": "CC0",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sha256": "6872483fce95cd2252631554696fbfe16cb1c37f2e2f782e45cf7695423469f8"
+  },
+  {
+    "id": "source-wikidata-pilihan",
+    "title": "L475843",
+    "creator": "Wikidata contributors",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://www.wikidata.org/wiki/Special:EntityData/L475843.json?revision=2297470156",
+    "license": "CC0",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sha256": "00b71c3a2f815c7ab0bf11827743ff2983096ad5193e3afbe7675de0c549b89b"
+  },
+  {
+    "id": "source-wikidata-maklum",
+    "title": "L561895",
+    "creator": "Wikidata contributors",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://www.wikidata.org/wiki/Special:EntityData/L561895.json?revision=2483410147",
+    "license": "CC0",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sha256": "3eb98254a884c527b8651c68805f783246b198edf82c1fffcf6fb1c3949148c0"
+  },
+  {
+    "id": "source-wikidata-sah",
+    "title": "L689299",
+    "creator": "Wikidata contributors",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://www.wikidata.org/wiki/Special:EntityData/L689299.json?revision=2452868717",
+    "license": "CC0",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sha256": "15ff038a76613c1a1642d49ed4f9a783511e81e36cad3c24f3e11e0d906d64a0"
+  },
+  {
+    "id": "source-wikidata-minta",
+    "title": "L664908",
+    "creator": "Wikidata contributors",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://www.wikidata.org/wiki/Special:EntityData/L664908.json?revision=2544853859",
+    "license": "CC0",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sha256": "9aae49d8aa3eca10c6d212e3f0ca572fb921cac2adeca63be8e6247a96eeb2ee"
+  },
+  {
+    "id": "source-wikidata-perlu",
+    "title": "L617874",
+    "creator": "Wikidata contributors",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://www.wikidata.org/wiki/Special:EntityData/L617874.json?revision=2297084885",
+    "license": "CC0",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sha256": "30d7a9be5f529e14f6a0706d221de155720b4d76ae62a8940d003aa788bc7be9"
+  },
+  {
+    "id": "source-wikidata-akses",
+    "title": "L1381244",
+    "creator": "Wikidata contributors",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://www.wikidata.org/wiki/Special:EntityData/L1381244.json?revision=2336038023",
+    "license": "CC0",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sha256": "16ee41025310cbc1c8167e248cd116d5d638900d83b369d012003e3760b4685d"
+  },
+  {
+    "id": "source-wikidata-barang",
+    "title": "L457403",
+    "creator": "Wikidata contributors",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://www.wikidata.org/wiki/Special:EntityData/L457403.json?revision=2447365817",
+    "license": "CC0",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sha256": "ed638205b55e2f1b911260a495be753283ac9353b7727edeac11a3dbc2203ed5"
+  },
+  {
+    "id": "source-wikidata-lokasi",
+    "title": "L474854",
+    "creator": "Wikidata contributors",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://www.wikidata.org/wiki/Special:EntityData/L474854.json?revision=2331650821",
+    "license": "CC0",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sha256": "2a0c9c5ef78ffc0a1ff996ff69d9584d720e548767c65fafceb94940bb79981f"
+  },
+  {
+    "id": "source-wikidata-penerangan",
+    "title": "L1406305",
+    "creator": "Wikidata contributors",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://www.wikidata.org/wiki/Special:EntityData/L1406305.json?revision=2306981839",
+    "license": "CC0",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sha256": "3ac1ea73bb1c293a9fed2214c45932f47a1437bf2ad9b9c69967ef0b784abeff"
+  },
+  {
+    "id": "source-wikidata-bantu",
+    "title": "L480423",
+    "creator": "Wikidata contributors",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://www.wikidata.org/wiki/Special:EntityData/L480423.json?revision=2315059837",
+    "license": "CC0",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sha256": "545103a02c8a13f5800a2d8f148dcbca5ad1e82824444b789260d24253ce70cc"
+  },
+  {
+    "id": "source-wikidata-arah",
+    "title": "L675888",
+    "creator": "Wikidata contributors",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://www.wikidata.org/wiki/Special:EntityData/L675888.json?revision=2424321008",
+    "license": "CC0",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sha256": "04903c6963b5133b1b5c792a586ee8ea706495f1d776e48c44d08f5b605be2f7"
+  },
+  {
+    "id": "source-wikidata-tunggu",
+    "title": "L691922",
+    "creator": "Wikidata contributors",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://www.wikidata.org/wiki/Special:EntityData/L691922.json?revision=2287730240",
+    "license": "CC0",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sha256": "f04e1b422c9dfb0b7df5eeb1a20765063d2e1cec9f35bdf350463ef510a490e4"
+  },
+  {
+    "id": "source-wikidata-daftar",
+    "title": "L673727",
+    "creator": "Wikidata contributors",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://www.wikidata.org/wiki/Special:EntityData/L673727.json?revision=2297076548",
+    "license": "CC0",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sha256": "88840858f86b2ddc405e720ff6af54daecd8aec0180104f18817c37ea2a4c524"
+  },
+  {
+    "id": "source-wikidata-peserta",
+    "title": "L700596",
+    "creator": "Wikidata contributors",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://www.wikidata.org/wiki/Special:EntityData/L700596.json?revision=2287375069",
+    "license": "CC0",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sha256": "5b657d99a750a929b9eef29e988dbb8f65e1a4bbaec5e122216d2fed4c4ddbcf"
+  },
+  {
+    "id": "source-wikidata-bawa",
+    "title": "L480981",
+    "creator": "Wikidata contributors",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://www.wikidata.org/wiki/Special:EntityData/L480981.json?revision=2297082413",
+    "license": "CC0",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sha256": "5b74d4607feb34044a5776661a2654d59757eb484e2b3679acf786a493f6b748"
+  },
+  {
+    "id": "source-wikidata-tempat",
+    "title": "L1321379",
+    "creator": "Wikidata contributors",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://www.wikidata.org/wiki/Special:EntityData/L1321379.json?revision=2306414500",
+    "license": "CC0",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sha256": "b87167d223ea9fa71dbe87cdda73a6bd1213c5d8d4294bae684d18fa2dbd7559"
+  },
+  {
+    "id": "source-wikidata-mula",
+    "title": "L410411",
+    "creator": "Wikidata contributors",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://www.wikidata.org/wiki/Special:EntityData/L410411.json?revision=2315070023",
+    "license": "CC0",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sha256": "8ae05d54b87a0943010ac9c5b2bb509b04d795ad85bc21081690f55dc5f982e6"
+  },
+  {
+    "id": "source-wikidata-kumpulan",
+    "title": "L479857",
+    "creator": "Wikidata contributors",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://www.wikidata.org/wiki/Special:EntityData/L479857.json?revision=2301217935",
+    "license": "CC0",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sha256": "4b8ad5bcaa077c553fc85cb4f1cdc59bbb51f977ef76ecb5ed4f68106a0a9a49"
+  },
+  {
+    "id": "source-wikidata-peringatan",
+    "title": "L700274",
+    "creator": "Wikidata contributors",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://www.wikidata.org/wiki/Special:EntityData/L700274.json?revision=2355355420",
+    "license": "CC0",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sha256": "2820b70e03d1739647a60b81b5761079acde9cec83dc74fa2b6d48d10e2fff29"
+  },
+  {
+    "id": "source-aye",
+    "title": "Singapore Bazaar Malay",
+    "creator": "Khin Khin Aye",
+    "publisher": "Atlas of Pidgin and Creole Language Structures Online",
+    "url": "https://apics-online.info/surveys/67",
+    "license": "CC BY 4.0",
+    "terms": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "ef4a57c0a808cf01f1d5f02c7c0c5c1306ad35cfeb66d10e66e445682e88bfb4",
+    "scope": "Section 9 describes reduplication in Singapore Bazaar Malay; cross-variety evidence only."
+  },
+  {
+    "id": "source-wikidata-tempat-noun",
+    "title": "L465112",
+    "creator": "Wikidata contributors",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://www.wikidata.org/wiki/Special:EntityData/L465112.json?revision=2447378891",
+    "license": "CC0",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sha256": "345369db73c8a8d86d1e228d2dbf30e2476f0d05c6fdcef8cdd86dec61993567"
+  },
+  {
+    "id": "source-wikidata-arah-noun",
+    "title": "L664899",
+    "creator": "Wikidata contributors",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://www.wikidata.org/wiki/Special:EntityData/L664899.json?revision=2424320941",
+    "license": "CC0",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sha256": "89bb991325551ff8f7e0376320fa8ba0fcf30f7d5489ba7fb8857b1a93577bb5"
+  }
+]

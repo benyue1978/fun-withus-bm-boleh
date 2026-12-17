@@ -1,0 +1,108 @@
+[
+  {
+    "kind": "root-affix",
+    "pack": {
+      "schemaVersion": "1.3.0",
+      "packId": "content-02e-draft",
+      "packVersion": "1.3.0",
+      "checksum": "824f79f830699f35b4130529b5e87cd7ff25d0ec9c206dfc6a70e594f6b0aefa"
+    },
+    "editionId": "l40",
+    "puzzleId": "l40-puzzle",
+    "targets": [
+      {
+        "form": "kerana",
+        "stepId": "l40-step-1",
+        "targetId": "l40-t01"
+      },
+      {
+        "form": "oleh itu",
+        "stepId": "l40-step-2",
+        "targetId": "l40-t02"
+      },
+      {
+        "form": "sebab",
+        "stepId": "l40-step-3",
+        "targetId": "l40-t03"
+      },
+      {
+        "form": "supaya",
+        "stepId": "l40-step-4",
+        "targetId": "l40-t04"
+      },
+      {
+        "form": "penting",
+        "stepId": "l40-step-5",
+        "targetId": "l40-t05"
+      },
+      {
+        "form": "perlu",
+        "stepId": "l40-step-6",
+        "targetId": "l40-t06"
+      },
+      {
+        "form": "mungkin",
+        "stepId": "l40-step-7",
+        "targetId": "l40-t07"
+      },
+      {
+        "form": "sukar",
+        "stepId": "l40-step-8",
+        "targetId": "l40-t08"
+      }
+    ]
+  },
+  {
+    "kind": "reduplication",
+    "pack": {
+      "schemaVersion": "1.3.0",
+      "packId": "content-02e-draft",
+      "packVersion": "1.3.0",
+      "checksum": "824f79f830699f35b4130529b5e87cd7ff25d0ec9c206dfc6a70e594f6b0aefa"
+    },
+    "editionId": "l41",
+    "puzzleId": "l41-puzzle",
+    "targets": [
+      {
+        "form": "memberi tugas",
+        "stepId": "l41-step-1",
+        "targetId": "l41-t01"
+      },
+      {
+        "form": "masing-masing bertanggungjawab",
+        "stepId": "l41-step-2",
+        "targetId": "l41-t02"
+      },
+      {
+        "form": "semak",
+        "stepId": "l41-step-3",
+        "targetId": "l41-t03"
+      },
+      {
+        "form": "kemas kini",
+        "stepId": "l41-step-4",
+        "targetId": "l41-t04"
+      },
+      {
+        "form": "kemajuan",
+        "stepId": "l41-step-5",
+        "targetId": "l41-t05"
+      },
+      {
+        "form": "tepat pada masanya",
+        "stepId": "l41-step-6",
+        "targetId": "l41-t06"
+      },
+      {
+        "form": "tugasan lewat",
+        "stepId": "l41-step-7",
+        "targetId": "l41-t07"
+      },
+      {
+        "form": "sokongan",
+        "stepId": "l41-step-8",
+        "targetId": "l41-t08"
+      }
+    ]
+  }
+]
