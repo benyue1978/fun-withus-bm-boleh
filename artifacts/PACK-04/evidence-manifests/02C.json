@@ -1,0 +1,75 @@
+{
+  "scopeId": "CONTENT-02C",
+  "kind": "daily",
+  "sourceIssue": "https://github.com/benyue1978/fun-withus-bm-boleh/issues/251",
+  "observedBy": "/root/handoff_reviewer",
+  "author": {
+    "actorId": "/root",
+    "evidence": {
+      "path": "artifacts/CONTENT-02C/author-handoff.json",
+      "sha256": "2c3c80abebfece4fa9af71fc5d6779abc6556a3d441b622df4d35fa0fb88c077",
+      "revision": "3d50a2daf11905a52d6f1443f6355470231cde62"
+    },
+    "observation": "Root reported dispatch of story_discovery_author after draft 5f7aa85 and again after fix 5220caa. I checked the handoff, blocked report and passing recheck in decd489. Dispatch is attested by root; I did not directly observe it."
+  },
+  "reviewer": {
+    "actorId": "/root/story_discovery_author",
+    "evidence": {
+      "path": "artifacts/CONTENT-02C/review-5220caa.json",
+      "sha256": "783303366a776cb82bf00d06a1a83c4c9f052436b9d1354d54c37dff8e4b0fcf",
+      "revision": "3d50a2daf11905a52d6f1443f6355470231cde62"
+    },
+    "observation": "Root reported dispatch of story_discovery_author after draft 5f7aa85 and again after fix 5220caa. I checked the handoff, blocked report and passing recheck in decd489. Dispatch is attested by root; I did not directly observe it."
+  },
+  "pack": {
+    "path": "content/public-drafts/content-02c/pack.json",
+    "sha256": "597e7a8f364ee8f2088c5d2566890fb65db6cdb74271ae71123411125d8203db",
+    "revision": "3d50a2daf11905a52d6f1443f6355470231cde62"
+  },
+  "dependencies": [
+    {
+      "path": "content/schema/content.schema.v1.3.0.json",
+      "sha256": "22d2383598c68d1fca552fa86e1b74c1c4f03a17822194e26d66c6675fc86d89",
+      "revision": "3d50a2daf11905a52d6f1443f6355470231cde62"
+    },
+    {
+      "path": "skills/bm-boleh-content-author/SKILL.md",
+      "sha256": "76146556c651727b04780774620691bed79c7261b4e08c056346216e8fde522f",
+      "revision": "3d50a2daf11905a52d6f1443f6355470231cde62"
+    },
+    {
+      "path": "skills/bm-boleh-content-review/SKILL.md",
+      "sha256": "e61d92f9bed3578ca7c10027de9720046eb18d3c8a6e7c2e1fa3ce7b104b27a2",
+      "revision": "3d50a2daf11905a52d6f1443f6355470231cde62"
+    },
+    {
+      "path": "docs/curriculum/blueprint.md",
+      "sha256": "aea7df8887d3f89d93597f54d064280206d6cc489701929603f3ba43f1a429e8",
+      "revision": "3d50a2daf11905a52d6f1443f6355470231cde62"
+    }
+  ],
+  "disposition": "accepted",
+  "verdict": "pass",
+  "findings": [
+    {
+      "id": "C01",
+      "severity": "S2",
+      "disposition": "verified"
+    },
+    {
+      "id": "C02",
+      "severity": "S2",
+      "disposition": "verified"
+    },
+    {
+      "id": "C03",
+      "severity": "S2",
+      "disposition": "verified"
+    },
+    {
+      "id": "C04",
+      "severity": "S2",
+      "disposition": "verified"
+    }
+  ]
+}
