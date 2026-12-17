@@ -3587,13 +3587,13 @@
     "runIdAvailability": "unavailable",
     "authorTrace": {
       "path": "artifacts/PACK-04/inputs/CONTENT-02H/author-trace.json",
-      "sha256": "ed93107db63a5294edf205178361ad0d1e451570acc93be7365cb638c7e950bc",
-      "revision": "d19524f30aacd602cf9453ce58d2432d56f9f348"
+      "sha256": "15f2f44491bf287a2a38703ee4c9f66605c31baf5a1d15e385aa68627ed6973c",
+      "revision": "1e019824e2d882c0f7dc54516eb4bffc2df0f01a"
     },
     "reviewerTrace": {
       "path": "artifacts/PACK-04/inputs/CONTENT-02H/reviewer-trace.json",
-      "sha256": "89ed201c07f13eb7f1a066f5e92306e54a2ebaba6c02531b8d874ecdec37f892",
-      "revision": "d19524f30aacd602cf9453ce58d2432d56f9f348"
+      "sha256": "fc18fd73d2e3ba0cb348da414e157fb9363e2c823e3b5fc8316acd448d0e6370",
+      "revision": "1e019824e2d882c0f7dc54516eb4bffc2df0f01a"
     }
   },
   "acceptedBatches": [
@@ -3669,12 +3669,12 @@
     },
     {
       "path": "artifacts/PACK-04/inputs/CONTENT-02G/batch.v1.1.json",
-      "sha256": "c052d0b5b56f36f08bd42dd0646c627638bb9429edccdd757b8dbec344109c6c",
-      "revision": "155ef9b98999b5d1259f5ae09f9eb0e12f215d99",
+      "sha256": "ada2b701802225db7dc9a74c211ad70abeabf34a85f1fabc3629f2069a5c22cd",
+      "revision": "178efda1e9d30bf7a1c172e6009cea570e750f8b",
       "reviewReceipt": {
         "path": "artifacts/PACK-04/inputs/CONTENT-02G/review-receipt.json",
-        "sha256": "3209d1698711ffb66c2beca62b02dff1aa97afef8fbdf7e1019ae547070cad72",
-        "revision": "155ef9b98999b5d1259f5ae09f9eb0e12f215d99"
+        "sha256": "6dcbc9c281a407e0c07a7125c967f6c91a69b047bba146edb39ab2a16ab7ce45",
+        "revision": "178efda1e9d30bf7a1c172e6009cea570e750f8b"
       }
     }
   ]
