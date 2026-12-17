@@ -321,7 +321,7 @@
       "glosses": [
         {
           "locale": "en",
-          "text": "goodbye"
+          "text": "goodbye to someone staying"
         }
       ],
       "register": [
@@ -1617,7 +1617,7 @@
       "targetId": "l01-t02",
       "kind": "usage-note",
       "locale": "en",
-      "text": "Proposed meaning: goodbye. Check register in the two transfer settings.",
+      "text": "Proposed meaning: goodbye to someone staying. Check register in the two transfer settings.",
       "context": "Original draft; usage requires independent review.",
       "evidenceLinkIds": [
         "l01-t02-ling-2-evidence"
@@ -2951,7 +2951,7 @@
           "id": "l01-step-2",
           "sequence": 2,
           "targetId": "l01-t02",
-          "prompt": "Say goodbye to a visiting neighbour leaving for home.",
+          "prompt": "Say goodbye as you leave a neighbour’s home.",
           "interaction": {
             "kind": "situation-register-choice",
             "options": [
@@ -2975,7 +2975,7 @@
                 "optionId": "l01-step-2-option-a"
               },
               "decision": "accept",
-              "rationale": "The proposed response expresses goodbye; independent language review pending.",
+              "rationale": "The proposed response expresses goodbye to someone staying; independent language review pending.",
               "feedbackRefId": "l01-step-2-feedback-accept"
             },
             {
@@ -7380,7 +7380,7 @@
       "id": "l01-spark",
       "editionId": "l01",
       "title": "Jiran baharu di hujung jalan",
-      "body": "Pada malam itu, Lina sedang menyiram pokok di halaman rumah apabila sebuah kereta berhenti di rumah sebelah. Seorang perempuan turun sambil membawa beg kain. Lina meletakkan penyiram di tepi pasu lalu berjalan ke pagar. “Selamat malam. Saya Lina,” katanya. Perempuan itu tersenyum dan memperkenalkan dirinya sebagai Mariam. Dia baru berpindah bersama adiknya. Mereka masih mencari kotak yang berisi cawan dan pinggan. Lina menawarkan air kosong kerana cuaca agak panas. Mariam mengucapkan terima kasih dan menerima segelas air. Ketika mereka berbual, adik Mariam datang membawa kotak kecil. Dia tersalah membawa kotak yang penuh dengan buku. Dia ketawa lalu berkata bahawa kotak cawan mungkin masih di dalam kereta. Lina menunjukkan tempat mereka boleh meletakkan barang sementara pintu dibuka. Selepas membantu mengangkat satu beg, Lina meminta diri kerana pokoknya belum habis disiram. Mariam melambai dari pintu dan mengucapkan selamat tinggal. Keesokan paginya, Lina menemui sekeping nota kecil di pagar. Mariam menulis namanya dan mengajak Lina singgah apabila mereka sudah selesai mengemas. Lina menyimpan nota itu di dalam rumah supaya tidak basah jika hujan turun. Pada hujung minggu, Lina membawa satu pasu kecil ke rumah Mariam. Mereka berbual tentang pokok yang sesuai diletakkan di tepi tingkap. Adik Mariam sudah menemui kotak cawan itu.",
+      "body": "Pada malam itu, Lina sedang menyiram pokok di halaman rumah apabila sebuah kereta berhenti di rumah sebelah. Seorang perempuan turun sambil membawa beg kain. Lina meletakkan penyiram di tepi pasu lalu berjalan ke pagar. “Selamat malam. Saya Lina,” katanya. Perempuan itu tersenyum dan memperkenalkan dirinya sebagai Mariam. Dia baru berpindah bersama adiknya. Mereka masih mencari kotak yang berisi cawan dan pinggan. Lina menawarkan air kosong kerana cuaca agak panas. Mariam mengucapkan terima kasih dan menerima segelas air. Ketika mereka berbual, adik Mariam datang membawa kotak kecil. Dia tersalah membawa kotak yang penuh dengan buku. Dia ketawa lalu berkata bahawa kotak cawan mungkin masih di dalam kereta. Lina menunjukkan tempat mereka boleh meletakkan barang sementara pintu dibuka. Selepas membantu mengangkat satu beg, Lina meminta diri kerana pokoknya belum habis disiram. Lina mengucapkan selamat tinggal kepada Mariam sebelum pulang. Mariam melambai dari pintu. Keesokan paginya, Lina menemui sekeping nota kecil di pagar. Mariam menulis namanya dan mengajak Lina singgah apabila mereka sudah selesai mengemas. Lina menyimpan nota itu di dalam rumah supaya tidak basah jika hujan turun. Pada hujung minggu, Lina membawa satu pasu kecil ke rumah Mariam. Mereka berbual tentang pokok yang sesuai diletakkan di tepi tingkap. Adik Mariam sudah menemui kotak cawan itu.",
       "highlightRefIds": [
         "l01-highlight-1"
       ],
@@ -7467,9 +7467,9 @@
       "sparkId": "l01-spark",
       "targetId": "l01-t02",
       "locale": "ms-MY",
-      "startOffset": 931,
-      "endOffset": 946,
-      "bodyChecksum": "97296fd8b4220b420c89ae8bfb2110f37572fcba3865c3d5972dc7762662a2d0"
+      "startOffset": 905,
+      "endOffset": 920,
+      "bodyChecksum": "90e280c049687ff7547022c99df25fc32c8601a92a20d713d4ef41085402936d"
     },
     {
       "id": "l02-highlight-1",
@@ -7545,15 +7545,15 @@
       "id": "l01-transfer-3",
       "targetId": "l01-t02",
       "introducedByEditionId": "l01",
-      "transferContext": "Say goodbye to a visiting neighbour leaving for home.",
-      "answerModel": "Selamat tinggal, jumpa esok."
+      "transferContext": "Say goodbye as you leave a neighbour’s home.",
+      "answerModel": "Selamat tinggal, saya pulang dahulu."
     },
     {
       "id": "l01-transfer-4",
       "targetId": "l01-t02",
       "introducedByEditionId": "l01",
-      "transferContext": "Farewell a colleague who is moving to another town.",
-      "answerModel": "Selamat tinggal, semoga perjalanan lancar."
+      "transferContext": "Say goodbye to teammates as you move to another town.",
+      "answerModel": "Selamat tinggal, semua. Saya akan berpindah ke bandar lain."
     },
     {
       "id": "l01-transfer-5",
@@ -8360,7 +8360,7 @@
       "subjectId": "l01-t02",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1694",
-      "claim": "Lookup for selamat tinggal; proposed gloss: goodbye (Occurrence only; aligned sentence does not establish the proposed sense; source sense status unsupported; semantic fit, register and naturalness require review.)"
+      "claim": "Lookup for selamat tinggal; proposed gloss: goodbye to someone staying (Occurrence only; aligned sentence does not establish the proposed sense; source sense status unsupported; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l01-t02-ling-1-evidence",
@@ -9752,7 +9752,7 @@
       "entityType": "pack",
       "entityId": "content-01-draft",
       "entityVersion": "1.3.0",
-      "checksum": "8706e34ab8b0ef560b9700c1dee63bec416c5563f1cd2759f35291fd8797e906",
+      "checksum": "b3c8cfc2aae409423a82a53a865758e24c9f265bc27b6639ec18db6646a7dd1c",
       "status": "immutable"
     },
     {
@@ -9761,7 +9761,7 @@
       "entityType": "puzzle",
       "entityId": "l01-puzzle",
       "entityVersion": "1.3.0",
-      "checksum": "0ecd706e5bfaf05b328ab6bbf2ba5549f3831b61b243ca71a16acb860a52a7e3",
+      "checksum": "bb389276d001e977c8d2a055407bd23b37831c37245fcca09809b034b210580d",
       "status": "immutable"
     },
     {
