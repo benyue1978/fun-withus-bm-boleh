@@ -69,8 +69,8 @@
   ],
   [
     [
-      "Waktu bertugas saya bermula pada pukul lapan.",
-      "Pukul berapa waktu bertugas awak tamat?"
+      "Saya melakukan kerja syif pada waktu malam.",
+      "Adakah awak melakukan kerja syif?"
     ],
     [
       "Waktu rehat bermula sekarang.",
@@ -81,12 +81,12 @@
       "Sesi belajar kami selama sejam."
     ],
     [
-      "Saya memilih waktu bertugas pagi.",
-      "Waktu bertugas pagi tamat pada pukul dua belas."
+      "Saya memilih kerja syif pagi.",
+      "Kerja syif pagi tamat pada pukul dua belas."
     ],
     [
-      "Dia memilih waktu bertugas petang.",
-      "Siapa memilih waktu bertugas petang?"
+      "Dia memilih kerja syif petang.",
+      "Siapa memilih kerja syif petang?"
     ],
     [
       "Jadual itu berubah sekali seminggu.",
@@ -191,8 +191,8 @@
       "Bagaimanakah kemajuan bengkel itu?"
     ],
     [
-      "Laporan itu dihantar tepat masa.",
-      "Datang tepat masa, ya."
+      "Laporan itu dihantar tepat pada masanya.",
+      "Dia tiba tepat pada masanya."
     ],
     [
       "Tugasan lewat itu perlu disemak.",
@@ -229,8 +229,8 @@
       "Saya hampir selesai membaca."
     ],
     [
-      "Hasil projek itu dibentangkan hari ini.",
-      "Kami membincangkan hasil latihan."
+      "Hasil pembelajaran itu dibincangkan dalam kelas.",
+      "Kami menilai hasil pembelajaran selepas latihan."
     ],
     [
       "Laporan ini untuk pasukan esok.",

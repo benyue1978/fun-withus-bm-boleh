@@ -109,8 +109,8 @@
     "title": "Jadual sukarelawan",
     "rows": [
       [
-        "waktu bertugas",
-        "work shift",
+        "kerja syif",
+        "shift work",
         "Identify a shift on the rota.",
         "Ask about a library work shift."
       ],
@@ -127,14 +127,14 @@
         "Describe a study session."
       ],
       [
-        "waktu bertugas pagi",
-        "morning shift",
+        "kerja syif pagi",
+        "morning shift work",
         "Identify the morning shift.",
         "Tell a partner about a morning shift."
       ],
       [
-        "waktu bertugas petang",
-        "afternoon shift",
+        "kerja syif petang",
+        "afternoon shift work",
         "Identify the afternoon shift.",
         "Ask who covers the afternoon."
       ],
@@ -298,7 +298,7 @@
         "Ask about workshop progress."
       ],
       [
-        "tepat masa",
+        "tepat pada masanya",
         "on time",
         "Describe an on-time delivery.",
         "Ask a friend to arrive on time."
@@ -357,10 +357,10 @@
         "Tell a friend you are nearly done."
       ],
       [
-        "hasil",
-        "result",
-        "Describe a work result.",
-        "Discuss the result of practice."
+        "hasil pembelajaran",
+        "learning outcome",
+        "Describe a learning outcome.",
+        "Discuss the outcome of practice."
       ],
       [
         "laporan",

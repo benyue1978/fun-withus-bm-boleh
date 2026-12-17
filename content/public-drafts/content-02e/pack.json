@@ -664,12 +664,12 @@
       "id": "l38-t01",
       "kind": "phrase",
       "forms": [
-        "waktu bertugas"
+        "kerja syif"
       ],
       "glosses": [
         {
           "locale": "en",
-          "text": "work shift"
+          "text": "shift work"
         }
       ],
       "register": [
@@ -680,8 +680,7 @@
       ],
       "introducedByStepId": "l38-step-1",
       "evidenceLinkIds": [
-        "l38-t01-evidence",
-        "l38-t01-component-1"
+        "l38-t01-evidence"
       ]
     },
     {
@@ -734,12 +733,12 @@
       "id": "l38-t04",
       "kind": "phrase",
       "forms": [
-        "waktu bertugas pagi"
+        "kerja syif pagi"
       ],
       "glosses": [
         {
           "locale": "en",
-          "text": "morning shift"
+          "text": "morning shift work"
         }
       ],
       "register": [
@@ -751,20 +750,19 @@
       "introducedByStepId": "l38-step-4",
       "evidenceLinkIds": [
         "l38-t04-evidence",
-        "l38-t04-component-1",
-        "l38-t04-component-2"
+        "l38-t04-component-1"
       ]
     },
     {
       "id": "l38-t05",
       "kind": "phrase",
       "forms": [
-        "waktu bertugas petang"
+        "kerja syif petang"
       ],
       "glosses": [
         {
           "locale": "en",
-          "text": "afternoon shift"
+          "text": "afternoon shift work"
         }
       ],
       "register": [
@@ -776,8 +774,7 @@
       "introducedByStepId": "l38-step-5",
       "evidenceLinkIds": [
         "l38-t05-evidence",
-        "l38-t05-component-1",
-        "l38-t05-component-2"
+        "l38-t05-component-1"
       ]
     },
     {
@@ -1343,7 +1340,7 @@
       "id": "l41-t06",
       "kind": "phrase",
       "forms": [
-        "tepat masa"
+        "tepat pada masanya"
       ],
       "glosses": [
         {
@@ -1359,8 +1356,7 @@
       ],
       "introducedByStepId": "l41-step-6",
       "evidenceLinkIds": [
-        "l41-t06-evidence",
-        "l41-t06-component-1"
+        "l41-t06-evidence"
       ]
     },
     {
@@ -1550,14 +1546,14 @@
     },
     {
       "id": "l42-t07",
-      "kind": "word",
+      "kind": "phrase",
       "forms": [
-        "hasil"
+        "hasil pembelajaran"
       ],
       "glosses": [
         {
           "locale": "en",
-          "text": "result"
+          "text": "learning outcome"
         }
       ],
       "register": [
@@ -1953,7 +1949,7 @@
       "targetId": "l38-t01",
       "kind": "example",
       "locale": "ms-MY",
-      "text": "waktu bertugas",
+      "text": "kerja syif",
       "context": "Headword in the original lesson.",
       "evidenceLinkIds": [
         "l38-t01-ling-1-evidence"
@@ -1964,7 +1960,7 @@
       "targetId": "l38-t01",
       "kind": "usage-note",
       "locale": "en",
-      "text": "Proposed meaning: work shift. Check register in the two transfer settings.",
+      "text": "Proposed meaning: shift work. Check register in the two transfer settings.",
       "context": "Original draft; usage requires independent review.",
       "evidenceLinkIds": [
         "l38-t01-ling-2-evidence"
@@ -2019,7 +2015,7 @@
       "targetId": "l38-t04",
       "kind": "example",
       "locale": "ms-MY",
-      "text": "waktu bertugas pagi",
+      "text": "kerja syif pagi",
       "context": "Headword in the original lesson.",
       "evidenceLinkIds": [
         "l38-t04-ling-1-evidence"
@@ -2030,7 +2026,7 @@
       "targetId": "l38-t04",
       "kind": "usage-note",
       "locale": "en",
-      "text": "Proposed meaning: morning shift. Check register in the two transfer settings.",
+      "text": "Proposed meaning: morning shift work. Check register in the two transfer settings.",
       "context": "Original draft; usage requires independent review.",
       "evidenceLinkIds": [
         "l38-t04-ling-2-evidence"
@@ -2041,7 +2037,7 @@
       "targetId": "l38-t05",
       "kind": "example",
       "locale": "ms-MY",
-      "text": "waktu bertugas petang",
+      "text": "kerja syif petang",
       "context": "Headword in the original lesson.",
       "evidenceLinkIds": [
         "l38-t05-ling-1-evidence"
@@ -2052,7 +2048,7 @@
       "targetId": "l38-t05",
       "kind": "usage-note",
       "locale": "en",
-      "text": "Proposed meaning: afternoon shift. Check register in the two transfer settings.",
+      "text": "Proposed meaning: afternoon shift work. Check register in the two transfer settings.",
       "context": "Original draft; usage requires independent review.",
       "evidenceLinkIds": [
         "l38-t05-ling-2-evidence"
@@ -2591,7 +2587,7 @@
       "targetId": "l41-t06",
       "kind": "example",
       "locale": "ms-MY",
-      "text": "tepat masa",
+      "text": "tepat pada masanya",
       "context": "Headword in the original lesson.",
       "evidenceLinkIds": [
         "l41-t06-ling-1-evidence"
@@ -2789,7 +2785,7 @@
       "targetId": "l42-t07",
       "kind": "example",
       "locale": "ms-MY",
-      "text": "hasil",
+      "text": "hasil pembelajaran",
       "context": "Headword in the original lesson.",
       "evidenceLinkIds": [
         "l42-t07-ling-1-evidence"
@@ -2800,7 +2796,7 @@
       "targetId": "l42-t07",
       "kind": "usage-note",
       "locale": "en",
-      "text": "Proposed meaning: result. Check register in the two transfer settings.",
+      "text": "Proposed meaning: learning outcome. Check register in the two transfer settings.",
       "context": "Original draft; usage requires independent review.",
       "evidenceLinkIds": [
         "l42-t07-ling-2-evidence"
@@ -4117,21 +4113,21 @@
           "id": "l38-step-1",
           "sequence": 1,
           "targetId": "l38-t01",
-          "prompt": "Arrange the parts to make a sentence about work shift.",
+          "prompt": "Arrange the parts to make a sentence about shift work.",
           "interaction": {
             "kind": "sentence-ordering",
             "items": [
               {
                 "id": "l38-step-1-part-2",
-                "text": "saya bermula"
+                "text": "kerja syif"
               },
               {
                 "id": "l38-step-1-part-3",
-                "text": "pada pukul lapan."
+                "text": "pada waktu malam."
               },
               {
                 "id": "l38-step-1-part-1",
-                "text": "Waktu bertugas"
+                "text": "Saya melakukan"
               }
             ]
           },
@@ -4147,7 +4143,7 @@
                 ]
               },
               "decision": "accept",
-              "rationale": "The proposed response expresses work shift; independent language review pending.",
+              "rationale": "The proposed response expresses shift work; independent language review pending.",
               "feedbackRefId": "l38-step-1-feedback-accept"
             },
             {
@@ -4170,7 +4166,7 @@
               "id": "l38-step-1-hint-1",
               "level": 1,
               "locale": "ms-MY",
-              "text": "Perhatikan huruf pertama: W."
+              "text": "Perhatikan huruf pertama: K."
             },
             {
               "id": "l38-step-1-hint-2",
@@ -4354,13 +4350,13 @@
           "id": "l38-step-4",
           "sequence": 4,
           "targetId": "l38-t04",
-          "prompt": "Arrange the parts to make a sentence about morning shift.",
+          "prompt": "Arrange the parts to make a sentence about morning shift work.",
           "interaction": {
             "kind": "sentence-ordering",
             "items": [
               {
                 "id": "l38-step-4-part-3",
-                "text": "waktu bertugas pagi."
+                "text": "kerja syif pagi."
               },
               {
                 "id": "l38-step-4-part-1",
@@ -4384,7 +4380,7 @@
                 ]
               },
               "decision": "accept",
-              "rationale": "The proposed response expresses morning shift; independent language review pending.",
+              "rationale": "The proposed response expresses morning shift work; independent language review pending.",
               "feedbackRefId": "l38-step-4-feedback-accept"
             },
             {
@@ -4407,7 +4403,7 @@
               "id": "l38-step-4-hint-1",
               "level": 1,
               "locale": "ms-MY",
-              "text": "Perhatikan huruf pertama: W."
+              "text": "Perhatikan huruf pertama: K."
             },
             {
               "id": "l38-step-4-hint-2",
@@ -4433,7 +4429,7 @@
           "id": "l38-step-5",
           "sequence": 5,
           "targetId": "l38-t05",
-          "prompt": "Arrange the parts to make a sentence about afternoon shift.",
+          "prompt": "Arrange the parts to make a sentence about afternoon shift work.",
           "interaction": {
             "kind": "sentence-ordering",
             "items": [
@@ -4443,7 +4439,7 @@
               },
               {
                 "id": "l38-step-5-part-3",
-                "text": "waktu bertugas petang."
+                "text": "kerja syif petang."
               },
               {
                 "id": "l38-step-5-part-1",
@@ -4463,7 +4459,7 @@
                 ]
               },
               "decision": "accept",
-              "rationale": "The proposed response expresses afternoon shift; independent language review pending.",
+              "rationale": "The proposed response expresses afternoon shift work; independent language review pending.",
               "feedbackRefId": "l38-step-5-feedback-accept"
             },
             {
@@ -4486,7 +4482,7 @@
               "id": "l38-step-5-hint-1",
               "level": 1,
               "locale": "ms-MY",
-              "text": "Perhatikan huruf pertama: W."
+              "text": "Perhatikan huruf pertama: K."
             },
             {
               "id": "l38-step-5-hint-2",
@@ -6589,7 +6585,7 @@
             "forms": [
               {
                 "id": "l41-step-6-form",
-                "text": "tepat masa"
+                "text": "tepat pada masanya"
               }
             ],
             "meanings": [
@@ -6638,7 +6634,7 @@
               "id": "l41-step-6-hint-2",
               "level": 2,
               "locale": "ms-MY",
-              "text": "Bentuk yang dicari mempunyai 2 perkataan."
+              "text": "Bentuk yang dicari mempunyai 3 perkataan."
             }
           ],
           "feedbackMessages": [
@@ -7315,21 +7311,21 @@
           "id": "l42-step-7",
           "sequence": 7,
           "targetId": "l42-t07",
-          "prompt": "Arrange the parts to make a sentence about result.",
+          "prompt": "Arrange the parts to make a sentence about learning outcome.",
           "interaction": {
             "kind": "sentence-ordering",
             "items": [
               {
                 "id": "l42-step-7-part-2",
-                "text": "itu dibentangkan"
+                "text": "itu dibincangkan"
               },
               {
                 "id": "l42-step-7-part-3",
-                "text": "hari ini."
+                "text": "dalam kelas."
               },
               {
                 "id": "l42-step-7-part-1",
-                "text": "Hasil projek"
+                "text": "Hasil pembelajaran"
               }
             ]
           },
@@ -7345,7 +7341,7 @@
                 ]
               },
               "decision": "accept",
-              "rationale": "The proposed response expresses result; independent language review pending.",
+              "rationale": "The proposed response expresses learning outcome; independent language review pending.",
               "feedbackRefId": "l42-step-7-feedback-accept"
             },
             {
@@ -7374,7 +7370,7 @@
               "id": "l42-step-7-hint-2",
               "level": 2,
               "locale": "ms-MY",
-              "text": "Bentuk yang dicari mempunyai 1 perkataan."
+              "text": "Bentuk yang dicari mempunyai 2 perkataan."
             }
           ],
           "feedbackMessages": [
@@ -7853,14 +7849,14 @@
       "targetId": "l38-t01",
       "introducedByEditionId": "l38",
       "transferContext": "Identify a shift on the rota.",
-      "answerModel": "Waktu bertugas saya bermula pada pukul lapan."
+      "answerModel": "Saya melakukan kerja syif pada waktu malam."
     },
     {
       "id": "l38-transfer-2",
       "targetId": "l38-t01",
       "introducedByEditionId": "l38",
       "transferContext": "Ask about a library work shift.",
-      "answerModel": "Pukul berapa waktu bertugas awak tamat?"
+      "answerModel": "Adakah awak melakukan kerja syif?"
     },
     {
       "id": "l38-transfer-3",
@@ -7895,28 +7891,28 @@
       "targetId": "l38-t04",
       "introducedByEditionId": "l38",
       "transferContext": "Identify the morning shift.",
-      "answerModel": "Saya memilih waktu bertugas pagi."
+      "answerModel": "Saya memilih kerja syif pagi."
     },
     {
       "id": "l38-transfer-8",
       "targetId": "l38-t04",
       "introducedByEditionId": "l38",
       "transferContext": "Tell a partner about a morning shift.",
-      "answerModel": "Waktu bertugas pagi tamat pada pukul dua belas."
+      "answerModel": "Kerja syif pagi tamat pada pukul dua belas."
     },
     {
       "id": "l38-transfer-9",
       "targetId": "l38-t05",
       "introducedByEditionId": "l38",
       "transferContext": "Identify the afternoon shift.",
-      "answerModel": "Dia memilih waktu bertugas petang."
+      "answerModel": "Dia memilih kerja syif petang."
     },
     {
       "id": "l38-transfer-10",
       "targetId": "l38-t05",
       "introducedByEditionId": "l38",
       "transferContext": "Ask who covers the afternoon.",
-      "answerModel": "Siapa memilih waktu bertugas petang?"
+      "answerModel": "Siapa memilih kerja syif petang?"
     },
     {
       "id": "l38-transfer-11",
@@ -8259,14 +8255,14 @@
       "targetId": "l41-t06",
       "introducedByEditionId": "l41",
       "transferContext": "Describe an on-time delivery.",
-      "answerModel": "Laporan itu dihantar tepat masa."
+      "answerModel": "Laporan itu dihantar tepat pada masanya."
     },
     {
       "id": "l41-transfer-12",
       "targetId": "l41-t06",
       "introducedByEditionId": "l41",
       "transferContext": "Ask a friend to arrive on time.",
-      "answerModel": "Datang tepat masa, ya."
+      "answerModel": "Dia tiba tepat pada masanya."
     },
     {
       "id": "l41-transfer-13",
@@ -8384,15 +8380,15 @@
       "id": "l42-transfer-13",
       "targetId": "l42-t07",
       "introducedByEditionId": "l42",
-      "transferContext": "Describe a work result.",
-      "answerModel": "Hasil projek itu dibentangkan hari ini."
+      "transferContext": "Describe a learning outcome.",
+      "answerModel": "Hasil pembelajaran itu dibincangkan dalam kelas."
     },
     {
       "id": "l42-transfer-14",
       "targetId": "l42-t07",
       "introducedByEditionId": "l42",
-      "transferContext": "Discuss the result of practice.",
-      "answerModel": "Kami membincangkan hasil latihan."
+      "transferContext": "Discuss the outcome of practice.",
+      "answerModel": "Kami menilai hasil pembelajaran selepas latihan."
     },
     {
       "id": "l42-transfer-15",
@@ -9039,6 +9035,34 @@
       "rightsRecordIds": [
         "rights-wd-l412691"
       ]
+    },
+    {
+      "id": "source-mustaffa",
+      "title": "Pencapaian Perlaksanaan Program ODP di Malaysia",
+      "creatorAttribution": "J. Mustaffa, N. A. Ishak, S. R. Kamsani and N. Ibrahim",
+      "publisher": "Jurnal Pembangunan Sosial 22, 33–49",
+      "canonicalUrl": "https://doi.org/10.32890/jps.22.2019.12680",
+      "publishedAt": null,
+      "accessDate": "2026-12-18",
+      "attributionText": "J. Mustaffa, N. A. Ishak, S. R. Kamsani and N. Ibrahim, Pencapaian Perlaksanaan Program ODP di Malaysia, CC BY 4.0",
+      "usageMode": "Lexical attestation only; original examples and fiction require review.",
+      "rightsRecordIds": [
+        "rights-mustaffa"
+      ]
+    },
+    {
+      "id": "source-goy",
+      "title": "Revisiting The Impact of Occupational Segregation on the Gender Earnings Gap in Malaysia",
+      "creatorAttribution": "S. C. Goy and G. Johnes",
+      "publisher": "Jurnal Ekonomi Malaysia 46(1), 13–25",
+      "canonicalUrl": "https://www.ukm.my/jem/wp-content/uploads/2021/06/jeko_461-2.pdf",
+      "publishedAt": null,
+      "accessDate": "2026-12-18",
+      "attributionText": "S. C. Goy and G. Johnes, Revisiting The Impact of Occupational Segregation on the Gender Earnings Gap in Malaysia, CC BY 4.0",
+      "usageMode": "Lexical attestation only; original examples and fiction require review.",
+      "rightsRecordIds": [
+        "rights-goy"
+      ]
     }
   ],
   "contentAssets": [],
@@ -9471,33 +9495,25 @@
       "id": "l38-t01-evidence",
       "subjectType": "target",
       "subjectId": "l38-t01",
-      "sourceId": "source-wd-l465096",
-      "locator": "L465096-S1, revision 2452206027",
-      "claim": "Lookup for waktu bertugas; proposed gloss: work shift (Component attestations only; composition and any affixes are original proposals requiring review; matched component: waktu; source sense status component-only; semantic fit, register and naturalness require review.)"
-    },
-    {
-      "id": "l38-t01-component-1",
-      "subjectType": "target",
-      "subjectId": "l38-t01",
-      "sourceId": "source-wd-l480969",
-      "locator": "L480969-S1, revision 2297493699",
-      "claim": "Component lookup for tugas in waktu bertugas (Attested component only; original composition requires review; matched component: tugas; source sense status component-only; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-mustaffa",
+      "locator": "Article p. 38, kerja syif",
+      "claim": "Lookup for kerja syif; proposed gloss: shift work (Attested shift work; time qualifier is an original composition requiring review; matched component: kerja syif; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l38-t01-ling-1-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l38-t01-ling-1",
-      "sourceId": "source-wd-l465096",
-      "locator": "L465096-S1, revision 2452206027",
-      "claim": "Lexical lookup for waktu bertugas (Component attestations only; composition and any affixes are original proposals requiring review; matched component: waktu; source sense status component-only; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-mustaffa",
+      "locator": "Article p. 38, kerja syif",
+      "claim": "Lexical lookup for kerja syif (Attested shift work; time qualifier is an original composition requiring review; matched component: kerja syif; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l38-t01-ling-2-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l38-t01-ling-2",
-      "sourceId": "source-wd-l465096",
-      "locator": "L465096-S1, revision 2452206027",
-      "claim": "Lexical lookup for waktu bertugas (Component attestations only; composition and any affixes are original proposals requiring review; matched component: waktu; source sense status component-only; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-mustaffa",
+      "locator": "Article p. 38, kerja syif",
+      "claim": "Lexical lookup for kerja syif (Attested shift work; time qualifier is an original composition requiring review; matched component: kerja syif; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l38-t02-evidence",
@@ -9551,81 +9567,65 @@
       "id": "l38-t04-evidence",
       "subjectType": "target",
       "subjectId": "l38-t04",
-      "sourceId": "source-wd-l465096",
-      "locator": "L465096-S1, revision 2452206027",
-      "claim": "Lookup for waktu bertugas pagi; proposed gloss: morning shift (Component attestations only; composition and any affixes are original proposals requiring review; matched component: waktu; source sense status component-only; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-mustaffa",
+      "locator": "Article p. 38, kerja syif",
+      "claim": "Lookup for kerja syif pagi; proposed gloss: morning shift work (Attested shift work; time qualifier is an original composition requiring review; matched component: kerja syif; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l38-t04-component-1",
       "subjectType": "target",
       "subjectId": "l38-t04",
-      "sourceId": "source-wd-l480969",
-      "locator": "L480969-S1, revision 2297493699",
-      "claim": "Component lookup for tugas in waktu bertugas pagi (Attested component only; original composition requires review; matched component: tugas; source sense status component-only; semantic fit, register and naturalness require review.)"
-    },
-    {
-      "id": "l38-t04-component-2",
-      "subjectType": "target",
-      "subjectId": "l38-t04",
       "sourceId": "source-wd-l476788",
       "locator": "L476788-S1, revision 2347547496",
-      "claim": "Component lookup for pagi in waktu bertugas pagi (Attested component only; original composition requires review; matched component: pagi; source sense status component-only; semantic fit, register and naturalness require review.)"
+      "claim": "Component lookup for pagi in kerja syif pagi (Attested component only; original composition requires review; matched component: pagi; source sense status component-only; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l38-t04-ling-1-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l38-t04-ling-1",
-      "sourceId": "source-wd-l465096",
-      "locator": "L465096-S1, revision 2452206027",
-      "claim": "Lexical lookup for waktu bertugas pagi (Component attestations only; composition and any affixes are original proposals requiring review; matched component: waktu; source sense status component-only; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-mustaffa",
+      "locator": "Article p. 38, kerja syif",
+      "claim": "Lexical lookup for kerja syif pagi (Attested shift work; time qualifier is an original composition requiring review; matched component: kerja syif; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l38-t04-ling-2-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l38-t04-ling-2",
-      "sourceId": "source-wd-l465096",
-      "locator": "L465096-S1, revision 2452206027",
-      "claim": "Lexical lookup for waktu bertugas pagi (Component attestations only; composition and any affixes are original proposals requiring review; matched component: waktu; source sense status component-only; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-mustaffa",
+      "locator": "Article p. 38, kerja syif",
+      "claim": "Lexical lookup for kerja syif pagi (Attested shift work; time qualifier is an original composition requiring review; matched component: kerja syif; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l38-t05-evidence",
       "subjectType": "target",
       "subjectId": "l38-t05",
-      "sourceId": "source-wd-l465096",
-      "locator": "L465096-S1, revision 2452206027",
-      "claim": "Lookup for waktu bertugas petang; proposed gloss: afternoon shift (Component attestations only; composition and any affixes are original proposals requiring review; matched component: waktu; source sense status component-only; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-mustaffa",
+      "locator": "Article p. 38, kerja syif",
+      "claim": "Lookup for kerja syif petang; proposed gloss: afternoon shift work (Attested shift work; time qualifier is an original composition requiring review; matched component: kerja syif; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l38-t05-component-1",
       "subjectType": "target",
       "subjectId": "l38-t05",
-      "sourceId": "source-wd-l480969",
-      "locator": "L480969-S1, revision 2297493699",
-      "claim": "Component lookup for tugas in waktu bertugas petang (Attested component only; original composition requires review; matched component: tugas; source sense status component-only; semantic fit, register and naturalness require review.)"
-    },
-    {
-      "id": "l38-t05-component-2",
-      "subjectType": "target",
-      "subjectId": "l38-t05",
-      "sourceId": "source-wd-l476790",
-      "locator": "L476790-S1, revision 2297133004",
-      "claim": "Component lookup for petang in waktu bertugas petang (Attested component only; original composition requires review; matched component: petang; source sense status component-only; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-talpco",
+      "locator": "TALPCo Malay sentence 2795",
+      "claim": "Component lookup for petang in kerja syif petang (Attested component only; original composition requires review; matched component: petang; source sense status component-only; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l38-t05-ling-1-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l38-t05-ling-1",
-      "sourceId": "source-wd-l465096",
-      "locator": "L465096-S1, revision 2452206027",
-      "claim": "Lexical lookup for waktu bertugas petang (Component attestations only; composition and any affixes are original proposals requiring review; matched component: waktu; source sense status component-only; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-mustaffa",
+      "locator": "Article p. 38, kerja syif",
+      "claim": "Lexical lookup for kerja syif petang (Attested shift work; time qualifier is an original composition requiring review; matched component: kerja syif; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l38-t05-ling-2-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l38-t05-ling-2",
-      "sourceId": "source-wd-l465096",
-      "locator": "L465096-S1, revision 2452206027",
-      "claim": "Lexical lookup for waktu bertugas petang (Component attestations only; composition and any affixes are original proposals requiring review; matched component: waktu; source sense status component-only; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-mustaffa",
+      "locator": "Article p. 38, kerja syif",
+      "claim": "Lexical lookup for kerja syif petang (Attested shift work; time qualifier is an original composition requiring review; matched component: kerja syif; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l38-t06-evidence",
@@ -10287,33 +10287,25 @@
       "id": "l41-t06-evidence",
       "subjectType": "target",
       "subjectId": "l41-t06",
-      "sourceId": "source-wd-l1347923",
-      "locator": "L1347923-S1, revision 2424309880",
-      "claim": "Lookup for tepat masa; proposed gloss: on time (Component attestations only; composition and any affixes are original proposals requiring review; matched component: tepat; source sense status component-only; semantic fit, register and naturalness require review.)"
-    },
-    {
-      "id": "l41-t06-component-1",
-      "subjectType": "target",
-      "subjectId": "l41-t06",
-      "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 3352",
-      "claim": "Component lookup for masa in tepat masa (Attested component only; original composition requires review; matched component: masa; source sense status component-only; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-goy",
+      "locator": "Article p. 13, tepat pada masanya",
+      "claim": "Lookup for tepat pada masanya; proposed gloss: on time (Attested punctuality expression; original examples require review; matched component: tepat pada masanya; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l41-t06-ling-1-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l41-t06-ling-1",
-      "sourceId": "source-wd-l1347923",
-      "locator": "L1347923-S1, revision 2424309880",
-      "claim": "Lexical lookup for tepat masa (Component attestations only; composition and any affixes are original proposals requiring review; matched component: tepat; source sense status component-only; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-goy",
+      "locator": "Article p. 13, tepat pada masanya",
+      "claim": "Lexical lookup for tepat pada masanya (Attested punctuality expression; original examples require review; matched component: tepat pada masanya; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l41-t06-ling-2-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l41-t06-ling-2",
-      "sourceId": "source-wd-l1347923",
-      "locator": "L1347923-S1, revision 2424309880",
-      "claim": "Lexical lookup for tepat masa (Component attestations only; composition and any affixes are original proposals requiring review; matched component: tepat; source sense status component-only; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-goy",
+      "locator": "Article p. 13, tepat pada masanya",
+      "claim": "Lexical lookup for tepat pada masanya (Attested punctuality expression; original examples require review; matched component: tepat pada masanya; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l41-t07-evidence",
@@ -10527,25 +10519,25 @@
       "id": "l42-t07-evidence",
       "subjectType": "target",
       "subjectId": "l42-t07",
-      "sourceId": "source-wd-l618668",
-      "locator": "L618668-S1, revision 2452456809",
-      "claim": "Lookup for hasil; proposed gloss: result (Malay lexeme sense: product; matched component: hasil; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-hussin",
+      "locator": "Article p. 524, hasil pembelajaran",
+      "claim": "Lookup for hasil pembelajaran; proposed gloss: learning outcome (Attested learning outcome expression; matched component: hasil pembelajaran; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l42-t07-ling-1-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l42-t07-ling-1",
-      "sourceId": "source-wd-l618668",
-      "locator": "L618668-S1, revision 2452456809",
-      "claim": "Lexical lookup for hasil (Malay lexeme sense: product; matched component: hasil; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-hussin",
+      "locator": "Article p. 524, hasil pembelajaran",
+      "claim": "Lexical lookup for hasil pembelajaran (Attested learning outcome expression; matched component: hasil pembelajaran; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l42-t07-ling-2-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l42-t07-ling-2",
-      "sourceId": "source-wd-l618668",
-      "locator": "L618668-S1, revision 2452456809",
-      "claim": "Lexical lookup for hasil (Malay lexeme sense: product; matched component: hasil; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-hussin",
+      "locator": "Article p. 524, hasil pembelajaran",
+      "claim": "Lexical lookup for hasil pembelajaran (Attested learning outcome expression; matched component: hasil pembelajaran; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l42-t08-evidence",
@@ -11075,6 +11067,28 @@
         "learner-projection"
       ],
       "status": "eligible"
+    },
+    {
+      "id": "rights-mustaffa",
+      "subjectType": "sourceRecord",
+      "subjectId": "source-mustaffa",
+      "licenseOrConsent": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "J. Mustaffa, N. A. Ishak, S. R. Kamsani and N. Ibrahim, Pencapaian Perlaksanaan Program ODP di Malaysia, CC BY 4.0",
+      "permittedUses": [
+        "learner-projection"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "rights-goy",
+      "subjectType": "sourceRecord",
+      "subjectId": "source-goy",
+      "licenseOrConsent": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "S. C. Goy and G. Johnes, Revisiting The Impact of Occupational Segregation on the Gender Earnings Gap in Malaysia, CC BY 4.0",
+      "permittedUses": [
+        "learner-projection"
+      ],
+      "status": "eligible"
     }
   ],
   "editorialReviews": [],
@@ -11085,7 +11099,7 @@
       "entityType": "pack",
       "entityId": "content-02e-draft",
       "entityVersion": "1.3.0",
-      "checksum": "395dbe98889b128b34a8076b3b6d2c075804737582caf106f3ab56bccb57142a",
+      "checksum": "824f79f830699f35b4130529b5e87cd7ff25d0ec9c206dfc6a70e594f6b0aefa",
       "status": "immutable"
     },
     {
@@ -11112,7 +11126,7 @@
       "entityType": "puzzle",
       "entityId": "l38-puzzle",
       "entityVersion": "1.3.0",
-      "checksum": "8d8507865738dc1bc05e3abd17afb1e0a77a88095801b1f4156f08d0da535c16",
+      "checksum": "f1bab3cc8b66f7f14b45dd9f7503611ff14d59f9b9c645527f74574cd02de928",
       "status": "immutable"
     },
     {
@@ -11139,7 +11153,7 @@
       "entityType": "puzzle",
       "entityId": "l41-puzzle",
       "entityVersion": "1.3.0",
-      "checksum": "952b5bc1184f8ff6426fbfc6915bf43c2f0ef2a3a748bd0c069e561f4b4cc65a",
+      "checksum": "94c502e7d7c348a9a387cde72d73e5c552d4a26db9af9bdb690f4e3df2616cdb",
       "status": "immutable"
     },
     {
@@ -11148,7 +11162,7 @@
       "entityType": "puzzle",
       "entityId": "l42-puzzle",
       "entityVersion": "1.3.0",
-      "checksum": "ca80439d6da7e4e5ea73ef1f6d411b3894ae33c16799e289f7c2bb4147f857bb",
+      "checksum": "1aba7c86070f36d842a11c0b1bf2de69182fa7b261b5a310223e29192a640b7b",
       "status": "immutable"
     }
   ]

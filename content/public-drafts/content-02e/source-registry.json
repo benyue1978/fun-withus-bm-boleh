@@ -476,5 +476,29 @@
     "sha256": "91a74999ecd5ef15c4f6337e283e85cffa7c91a17bcca548ff66eda17913cee1",
     "kind": "wikidata",
     "revision": 2382019504
+  },
+  {
+    "id": "source-mustaffa",
+    "title": "Pencapaian Perlaksanaan Program ODP di Malaysia",
+    "creatorAttribution": "J. Mustaffa, N. A. Ishak, S. R. Kamsani and N. Ibrahim",
+    "publisher": "Jurnal Pembangunan Sosial 22, 33–49",
+    "canonicalUrl": "https://doi.org/10.32890/jps.22.2019.12680",
+    "pdfUrl": "https://e-journal.uum.edu.my/index.php/jps/article/download/jps.22.2019.12680/2845/37416",
+    "pdfSha256": "89439598c3121e33dac83b392e2e2de77bfbfec13fa855370b1311cbedba4d0c",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "kind": "article",
+    "sha256": "89439598c3121e33dac83b392e2e2de77bfbfec13fa855370b1311cbedba4d0c"
+  },
+  {
+    "id": "source-goy",
+    "title": "Revisiting The Impact of Occupational Segregation on the Gender Earnings Gap in Malaysia",
+    "creatorAttribution": "S. C. Goy and G. Johnes",
+    "publisher": "Jurnal Ekonomi Malaysia 46(1), 13–25",
+    "canonicalUrl": "https://www.ukm.my/jem/wp-content/uploads/2021/06/jeko_461-2.pdf",
+    "pdfUrl": "https://www.ukm.my/jem/wp-content/uploads/2021/06/jeko_461-2.pdf",
+    "pdfSha256": "c8d82e6e711410b635bed46271631e07a74b0ee4fb97c06b4fb862b3ae9e5bfb",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "kind": "article",
+    "sha256": "c8d82e6e711410b635bed46271631e07a74b0ee4fb97c06b4fb862b3ae9e5bfb"
   }
 ]

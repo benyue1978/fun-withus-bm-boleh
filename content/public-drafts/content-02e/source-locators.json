@@ -150,21 +150,12 @@
     ]
   },
   {
-    "form": "waktu bertugas",
-    "sourceId": "source-wd-l465096",
-    "locator": "L465096-S1, revision 2452206027",
-    "matchedText": "waktu",
-    "support": "Component attestations only; composition and any affixes are original proposals requiring review",
-    "senseStatus": "component-only",
-    "components": [
-      {
-        "sourceId": "source-wd-l480969",
-        "locator": "L480969-S1, revision 2297493699",
-        "matchedText": "tugas",
-        "support": "Malay lexeme sense: task",
-        "senseStatus": "candidate"
-      }
-    ]
+    "form": "kerja syif",
+    "sourceId": "source-mustaffa",
+    "locator": "Article p. 38, kerja syif",
+    "matchedText": "kerja syif",
+    "support": "Attested shift work; time qualifier is an original composition requiring review",
+    "senseStatus": "candidate"
   },
   {
     "form": "rehat",
@@ -182,20 +173,13 @@
     "senseStatus": "candidate"
   },
   {
-    "form": "waktu bertugas pagi",
-    "sourceId": "source-wd-l465096",
-    "locator": "L465096-S1, revision 2452206027",
-    "matchedText": "waktu",
-    "support": "Component attestations only; composition and any affixes are original proposals requiring review",
-    "senseStatus": "component-only",
+    "form": "kerja syif pagi",
+    "sourceId": "source-mustaffa",
+    "locator": "Article p. 38, kerja syif",
+    "matchedText": "kerja syif",
+    "support": "Attested shift work; time qualifier is an original composition requiring review",
+    "senseStatus": "candidate",
     "components": [
-      {
-        "sourceId": "source-wd-l480969",
-        "locator": "L480969-S1, revision 2297493699",
-        "matchedText": "tugas",
-        "support": "Malay lexeme sense: task",
-        "senseStatus": "candidate"
-      },
       {
         "sourceId": "source-wd-l476788",
         "locator": "L476788-S1, revision 2347547496",
@@ -206,25 +190,17 @@
     ]
   },
   {
-    "form": "waktu bertugas petang",
-    "sourceId": "source-wd-l465096",
-    "locator": "L465096-S1, revision 2452206027",
-    "matchedText": "waktu",
-    "support": "Component attestations only; composition and any affixes are original proposals requiring review",
-    "senseStatus": "component-only",
+    "form": "kerja syif petang",
+    "sourceId": "source-mustaffa",
+    "locator": "Article p. 38, kerja syif",
+    "matchedText": "kerja syif",
+    "support": "Attested shift work; time qualifier is an original composition requiring review",
+    "senseStatus": "candidate",
     "components": [
       {
-        "sourceId": "source-wd-l480969",
-        "locator": "L480969-S1, revision 2297493699",
-        "matchedText": "tugas",
-        "support": "Malay lexeme sense: task",
-        "senseStatus": "candidate"
-      },
-      {
-        "sourceId": "source-wd-l476790",
-        "locator": "L476790-S1, revision 2297133004",
+        "sentenceId": "2795",
         "matchedText": "petang",
-        "support": "Malay lexeme sense: evening",
+        "support": "Aligned corpus: afternoon in a clock-time context",
         "senseStatus": "candidate"
       }
     ]
@@ -454,20 +430,12 @@
     "senseStatus": "candidate"
   },
   {
-    "form": "tepat masa",
-    "sourceId": "source-wd-l1347923",
-    "locator": "L1347923-S1, revision 2424309880",
-    "matchedText": "tepat",
-    "support": "Component attestations only; composition and any affixes are original proposals requiring review",
-    "senseStatus": "component-only",
-    "components": [
-      {
-        "sentenceId": "3352",
-        "matchedText": "masa",
-        "support": "Aligned lexical candidate; contextual sense requires review",
-        "senseStatus": "candidate"
-      }
-    ]
+    "form": "tepat pada masanya",
+    "sourceId": "source-goy",
+    "locator": "Article p. 13, tepat pada masanya",
+    "matchedText": "tepat pada masanya",
+    "support": "Attested punctuality expression; original examples require review",
+    "senseStatus": "candidate"
   },
   {
     "form": "tugasan lewat",
@@ -542,11 +510,11 @@
     "senseStatus": "candidate"
   },
   {
-    "form": "hasil",
-    "sourceId": "source-wd-l618668",
-    "locator": "L618668-S1, revision 2452456809",
-    "matchedText": "hasil",
-    "support": "Malay lexeme sense: product",
+    "form": "hasil pembelajaran",
+    "sourceId": "source-hussin",
+    "locator": "Article p. 524, hasil pembelajaran",
+    "matchedText": "hasil pembelajaran",
+    "support": "Attested learning outcome expression",
     "senseStatus": "candidate"
   },
   {
