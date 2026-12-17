@@ -40,3 +40,12 @@ Five focused Vitest files passed (10 tests), as did typecheck, lint and three re
 Reviewer /root/game_synthesis_author reviewed `7182f3737b6b1e1fc506f8cbee32bcdab1e0f4c2`. The consent epoch is captured at enqueue and checked after asynchronous reads, including detached Spark completion work. Story opening returns after the progress write without waiting on research. Superseded pending review actions are discarded when the current head has advanced. The storage failure marker persists in session storage where available.
 
 The listed follow-up findings are resolved within the documented local-storage limitations. Five focused Vitest files passed (12 tests), as did typecheck, lint and three isolated research browser tests.
+
+## Foreground and clock follow-up
+
+| ID | Severity | Evidence | Disposition |
+| --- | --- | --- | --- |
+| RESEARCH-F9 | S3 | PR #266 imported UTC strings with and without fractional seconds sort incorrectly | Compare parsed instants and serialize the maximum; added both ordering regressions |
+| RESEARCH-F10 | S3 | PR #266 read-only foreground returns could miss a session start | Observe focus and visibility changes under the existing approved-plan and consent guards; test cleanup |
+
+Focused tests, typecheck and lint passed. Independent recheck pending.

@@ -16,8 +16,9 @@ const defaultZone = "Asia/Kuala_Lumpur";
 export function researchClock(deviceNow: string, observedAt?: string, lastInteraction?: string,
   profile?: { reviewTimezone: string; lastObservedNowUtc: string }, previousZone?: string) {
   const at = [deviceNow, observedAt, lastInteraction, profile?.lastObservedNowUtc]
-    .filter((v): v is string => !!v && Number.isFinite(Date.parse(v))).sort().at(-1)!;
-  return { at, timezone: profile?.reviewTimezone ?? previousZone ?? defaultZone };
+    .filter((v): v is string => !!v && Number.isFinite(Date.parse(v)))
+    .map(v => Date.parse(v)).reduce((latest, value) => Math.max(latest, value), -Infinity);
+  return { at: new Date(at).toISOString(), timezone: profile?.reviewTimezone ?? previousZone ?? defaultZone };
 }
 
 export class LocalResearch {

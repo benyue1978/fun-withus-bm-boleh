@@ -13,13 +13,16 @@ export function observeResearchInteractions() {
   let last = 0;
   const interact = () => {
     const at = Date.now();
-    if (!studyPlanCurrent() || document.visibilityState === "hidden" || at - last < 1000) return;
+    if (!studyPlanCurrent() || document.visibilityState === "hidden" || (at >= last && at - last < 1000)) return;
     last = at;
     void localResearch.interaction().catch(() => undefined);
   };
   window.addEventListener("pointerdown", interact);
   window.addEventListener("keydown", interact);
-  return () => { window.removeEventListener("pointerdown", interact); window.removeEventListener("keydown", interact); };
+  window.addEventListener("focus", interact);
+  document.addEventListener("visibilitychange", interact);
+  return () => { window.removeEventListener("pointerdown", interact); window.removeEventListener("keydown", interact);
+    window.removeEventListener("focus", interact); document.removeEventListener("visibilitychange", interact); };
 }
 
 /** Emit only after the underlying transition succeeds. */
