@@ -4,8 +4,8 @@ Issue #234. The v1.3 contract supports 60 editions, 400–500 targets, 7–9 ste
 
 ## Review
 
-- Independent reviewer  inspected the initial and final trees. Final tree  is commit .
-- Initial tree  is archived as commit .
+- Independent reviewer `/root/schema_review` inspected the initial and final trees. Final tree `c6d478d87823fed8b59f11bfafbb009675b3a0af` is commit `044435d485d5f8381972441a27dc74a2aa677ac7`.
+- Initial tree `8bbadcd651114578384a8eb06c1585abc3721cba` is archived as commit `7794d744baf57d00a7afec6a4e1d60db95b1a4b6`.
 - No S1/S2 findings remain after the versioned-module change and negative gate test.
 
 | ID | Severity | Evidence | Disposition | Fix and recheck |
