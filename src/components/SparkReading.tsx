@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import type { LocalAction, ProgressRepository, SavedTarget, WriteOutcome } from "../domain/progress";
 import { EditionOpenPending, type EditionOpen } from "../domain/edition-progress";
 import "./SparkReading.css";
@@ -66,10 +66,50 @@ async function sparkView(projection: unknown, editionId: string, targetId: strin
 export function SparkReading(props: SparkReadingProps) {
   const version = record(props.projection) && record(props.projection.contentVersionRef) ? props.projection.contentVersionRef.id : null;
   const checksum = record(props.projection) && record(props.projection.contentVersionRef) ? props.projection.contentVersionRef.checksum : null;
-  return <SparkSession key={JSON.stringify([props.profileId, version, checksum, props.editionId, props.targetId])} {...props} />;
+  return <StoryExplorer key={JSON.stringify([props.profileId, version, checksum, props.editionId, props.targetId])} {...props} />;
 }
 
-function SparkSession({ projection, editionId, targetId, profileId, repository, createId, nowUtc, onPendingChange, onOpened, onFinish, onExit }: SparkReadingProps) {
+type StoryMark = { targetId: string; view: SparkView };
+
+function StoryExplorer(props: SparkReadingProps) {
+  const { projection, editionId, targetId, onPendingChange } = props;
+  const [marks, setMarks] = useState<StoryMark[] | null | undefined>(undefined);
+  const [selected, setSelected] = useState(targetId);
+  const [locked, setLocked] = useState(false);
+  const explored = useRef(false);
+  const select = (id: string) => { explored.current = true; setSelected(id); };
+  const switching = useCallback((pending: boolean) => {
+    setLocked(pending);
+    onPendingChange?.(pending);
+  }, [onPendingChange]);
+  useEffect(() => {
+    let cancelled = false;
+    const load = async () => {
+      if (!record(projection) || !Array.isArray(projection.highlightRefs)) throw new Error("Missing highlights");
+      const first = await sparkView(projection, editionId, targetId);
+      if (!first) throw new Error("Invalid initial highlight");
+      const refs = projection.highlightRefs.filter(r => record(r) && r.sparkId === first.sparkId && text(r.targetId));
+      const ids = [...new Set(refs.map(r => r.targetId as string))];
+      const resolved = await Promise.all(ids.map(async id => ({ targetId: id, view: await sparkView(projection, editionId, id) })));
+      if (resolved.some(mark => !mark.view)) throw new Error("Invalid story highlight");
+      const ordered = resolved as StoryMark[];
+      ordered.sort((a, b) => a.view.start - b.view.start);
+      if (ordered.some((mark, index) => index > 0 && ordered[index - 1].view.end > mark.view.start)) throw new Error("Overlapping highlights");
+      if (!cancelled) setMarks(ordered);
+    };
+    void load().catch(() => { if (!cancelled) setMarks(null); });
+    return () => { cancelled = true; };
+  }, [projection, editionId, targetId]);
+  if (marks === undefined) return <p role="status">Loading Spark…</p>;
+  if (!marks) return <section className="spark-reading"><h1 tabIndex={-1}>Spark unavailable</h1>
+    <p role="alert">The linked story could not be verified.</p><button onClick={props.onExit}>Back to today</button></section>;
+  return <SparkSession key={selected} {...props} targetId={selected} onPendingChange={switching}
+    marks={marks} locked={locked} onSelect={select} explored={explored.current} />;
+}
+
+function SparkSession({ projection, editionId, targetId, profileId, repository, createId, nowUtc, onPendingChange, onOpened, onFinish, onExit, marks, locked, onSelect, explored }: SparkReadingProps & {
+  marks: StoryMark[]; locked: boolean; explored: boolean; onSelect: (id: string) => void;
+}) {
   const [view, setView] = useState<SparkView | null | undefined>(undefined);
   const [saved, setSaved] = useState<SavedTarget | null>(null);
   const [otherSaved, setOtherSaved] = useState(false);
@@ -77,13 +117,15 @@ function SparkSession({ projection, editionId, targetId, profileId, repository, 
   const [ready, setReady] = useState(false);
   const [error, setError] = useState("");
   const [busy, setBusy] = useState(false);
-  const [gloss, setGloss] = useState(false);
+  const [gloss, setGloss] = useState(explored);
   const [openStatus, setOpenStatus] = useState<"idle" | "pending" | "saved" | "failed">("idle");
   const [openAttempt, setOpenAttempt] = useState(0);
   const [openWarning, setOpenWarning] = useState("");
   const inFlight = useRef(false);
   const mounted = useRef(true);
   const heading = useRef<HTMLHeadingElement>(null);
+  const activeHighlight = useRef<HTMLButtonElement>(null);
+  const focused = useRef(false);
   useEffect(() => {
     mounted.current = true;
     let cancelled = false;
@@ -117,7 +159,12 @@ function SparkSession({ projection, editionId, targetId, profileId, repository, 
     void load();
     return () => { cancelled = true; mounted.current = false; };
   }, [projection, editionId, targetId, profileId, repository]);
-  useEffect(() => { if (view) heading.current?.focus(); }, [view]);
+  useEffect(() => {
+    if (!view || focused.current || (explored && locked)) return;
+    if (explored) activeHighlight.current?.focus();
+    else heading.current?.focus();
+    focused.current = true;
+  }, [view, explored, locked]);
   useEffect(() => {
     if (!view || !onOpened) return;
     let cancelled = false;
@@ -193,9 +240,14 @@ function SparkSession({ projection, editionId, targetId, profileId, repository, 
     <p className="spark-reading__eyebrow">Spark · Reading</p>
     <h1 ref={heading} tabIndex={-1}>{view.title}</h1>
     <article className="spark-reading__story">
-      <p lang={view.locale}>{view.body.slice(0, view.start).join("")}<button type="button" className="spark-reading__highlight"
-        aria-expanded={gloss} aria-controls="spark-gloss" lang={view.locale}
-        onClick={() => setGloss(!gloss)}>{view.body.slice(view.start, view.end).join("")}</button>{view.body.slice(view.end).join("")}</p>
+      <p>{marks.map((mark, index) => <span key={mark.targetId}>
+        {view.body.slice(index === 0 ? 0 : marks[index - 1].view.end, mark.view.start).join("")}
+        <button ref={mark.targetId === targetId ? activeHighlight : undefined} type="button" className="spark-reading__highlight" lang={mark.view.locale}
+          aria-expanded={mark.targetId === targetId && gloss} aria-controls="spark-gloss"
+          disabled={locked || busy || !!pending}
+          onClick={() => { if (mark.targetId === targetId) setGloss(!gloss); else { setGloss(true); onSelect(mark.targetId); } }}>
+          {view.body.slice(mark.view.start, mark.view.end).join("")}</button>
+      </span>)}{view.body.slice(marks[marks.length - 1].view.end).join("")}</p>
       <div id="spark-gloss" hidden={!gloss}><p><strong>In this story</strong></p><p>{view.gloss}</p></div>
     </article>
     <div className="spark-reading__actions">

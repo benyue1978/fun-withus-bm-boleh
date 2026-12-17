@@ -105,6 +105,35 @@ describe("Spark reading", () => {
     expect(screen.getByRole("button", { name: "Retry undo" })).toBeEnabled();
     expect(screen.getByRole("button", { name: "Back to today" })).toBeDisabled();
   });
+  it("explores and revisits independent highlights with version-bound saves", async () => {
+    const props = setup();
+    const projection = structuredClone(sparkFixture);
+    const body = [...projection.sparks[0].body];
+    const prefix = body.join("").split("Penjual")[0];
+    const start = [...prefix].length;
+    projection.sparks[0].highlightRefIds.push("highlight-02");
+    projection.highlightRefs.push({ ...projection.highlightRefs[0], id: "highlight-02", targetId: "target-02",
+      startOffset: start, endOffset: start + 7 });
+    projection.puzzles[0].steps.push({ targetId: "target-02" });
+    projection.targets.push({ id: "target-02", glosses: [{ locale: "en", text: "seller" }] });
+    render(<SparkReading {...props} projection={projection} />);
+    await screen.findByRole("button", { name: "dibungkus" });
+    const second = screen.getByRole("button", { name: "Penjual" });
+    fireEvent.click(second);
+    await screen.findByText("seller");
+    await waitFor(() => expect(screen.getByRole("button", { name: "Save to Pocket" })).toBeEnabled());
+    fireEvent.click(screen.getByRole("button", { name: "Save to Pocket" }));
+    await screen.findByText("Saved to Pocket.");
+    expect(props.repository.saveTarget).toHaveBeenCalledWith(expect.objectContaining({
+      savedTarget: expect.objectContaining({ targetId: "target-02", contextRef: "highlight-02",
+        contentVersionId: "pack-test", packChecksum: "a".repeat(64) }),
+    }));
+    fireEvent.click(screen.getByRole("button", { name: "dibungkus" }));
+    await screen.findByText("to be wrapped for takeaway");
+    await screen.findByText("Not saved to Pocket.");
+    fireEvent.click(screen.getByRole("button", { name: "Penjual" }));
+    await screen.findByText("Saved to Pocket.");
+  });
   it("rejects a mismatched target or altered body", async () => {
     const props = setup();
     const { rerender } = render(<SparkReading {...props} targetId="other" />);

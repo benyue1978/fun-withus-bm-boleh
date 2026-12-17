@@ -10,3 +10,5 @@
 .spark-reading :focus-visible { outline: 3px solid #246c79; outline-offset: 3px; }
 .spark-reading button:disabled { color: #465b60; background: #d8e1de; border-color: #a9b9b6; cursor: default; }
 @media (prefers-reduced-motion: reduce) { .spark-reading * { animation: none; transition: none; } }
+
+.spark-reading__story > p { white-space: pre-wrap; line-height: 1.8; }
