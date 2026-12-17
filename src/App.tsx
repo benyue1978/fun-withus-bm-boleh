@@ -30,6 +30,9 @@ const DevDueReview = import.meta.env.DEV
   : null;
 import { StoryDiscovery, storyTopics } from "./components/StoryDiscovery";
 import "./app.css";
+import { approvedStudyPlan, markLearningOpened } from "./learner/research-study";
+import { ResearchControls } from "./components/ResearchControls";
+import { observeResearchInteractions } from "./learner/research-instrumentation";
 
 type AppProps = {
   buildId: string;
@@ -113,6 +116,12 @@ function OfflineRecoveryStatus({ message }: { message?: string }) {
 }
 
 export function LearnerJourney({ journeySource, offlineStatus }: { journeySource?: JourneySource; offlineStatus?: string } = {}) {
+  const [researchControls, setResearchControls] = useState(false);
+  useEffect(() => {
+    markLearningOpened();
+    if (!approvedStudyPlan) return;
+    return observeResearchInteractions();
+  }, []);
   const source = journeySource ?? developmentSource;
   const loadBundle = source?.loadBundle;
   const [offline, setOffline] = useState(!navigator.onLine);
@@ -279,6 +288,9 @@ export function LearnerJourney({ journeySource, offlineStatus }: { journeySource
     </header>
     <main className="learner-main" ref={headingContainer}>
       <OfflineRecoveryStatus message={offlineStatus} />
+      {approvedStudyPlan && screen === "progress" && (researchControls
+        ? <ResearchControls plan={approvedStudyPlan} onContinue={() => setResearchControls(false)} />
+        : <button onClick={() => setResearchControls(true)}>Manage optional research</button>)}
       {restoringSpark && <p role="status">Checking for a pending Spark change…</p>}
       {!restoringSpark && screen === "today" && (journeyFailed && !journey ? <section><h1>Route unavailable</h1>
         <p role="alert">The route could not be loaded. Your local progress is preserved.</p>

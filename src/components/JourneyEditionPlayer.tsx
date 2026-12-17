@@ -1,7 +1,8 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { initialAttempt, openAttemptContext, resumeAttempt, type AttemptEffect, type AttemptState } from "../domain/runtime-puzzle-attempt";
 import type { PuzzleSession } from "../domain/puzzle-progress";
 import type { JourneyBundleLoader } from "../learner/journey-overview";
+import { researchFact } from "../learner/research-instrumentation";
 import { PuzzleSessionStore, puzzleProfileId } from "../learner/puzzle-session";
 import { reviewSessionStore, type ReviewSourceProjection } from "../learner/review-session";
 import { SituationPuzzle } from "./RuntimeSituationPuzzle";
@@ -17,6 +18,8 @@ export function JourneyEditionPlayer({ editionId, loadBundle, onFeedback, onResu
   editionId: string; loadBundle: JourneyBundleLoader; onFeedback: () => void; onResume: () => void; onContinue: () => void;
   onExit: () => void; onPendingChange: (pending: boolean) => void;
 }) {
+  const lastHint = useRef("");
+  const entered = useRef(false);
   const [store] = useState(() => new PuzzleSessionStore());
   const [data, setData] = useState<{ projection: unknown; manifest: unknown; puzzleId: string; steps: string[]; template: string; synthesis: boolean } | null>(null);
   const [session, setSession] = useState<PuzzleSession | null>(null);
@@ -58,6 +61,15 @@ export function JourneyEditionPlayer({ editionId, loadBundle, onFeedback, onResu
     return () => { cancelled = true; };
   }, [editionId, loadBundle, store, reload]);
   useEffect(() => {
+    if (data && !failed && !revised && !entered.current) {
+      entered.current = true;
+      researchFact({ type: "edition-start", editionId });
+    }
+  }, [data, failed, revised, editionId]);
+  const complete = () => {
+    onContinue();
+  };
+  useEffect(() => {
     const warn = (event: BeforeUnloadEvent) => {
       if (store.hasPending() || reviewSessionStore.hasPending()) { event.preventDefault(); event.returnValue = ""; }
     };
@@ -77,7 +89,16 @@ export function JourneyEditionPlayer({ editionId, loadBundle, onFeedback, onResu
   const context = openAttemptContext(data.manifest, data.projection, data.puzzleId, data.steps[step]);
   const checkpoint = async (state: AttemptState, attempt: Parameters<PuzzleSessionStore["save"]>[1]) => {
     onPendingChange(true);
-    try { await store.save(state, attempt); } finally { onPendingChange(store.hasPending() || reviewSessionStore.hasPending()); }
+    try {
+      await store.save(state, attempt);
+      if ((state.phase === "hint-1-shown" || state.phase === "hint-2-shown") && state.hintLevel) {
+        const key = state.ref.stepId + ":" + state.hintLevel;
+        if (lastHint.current !== key) {
+          researchFact({ type: "hint", stepId: state.ref.stepId, hintLevel: state.hintLevel });
+          lastHint.current = key;
+        }
+      }
+    } finally { onPendingChange(store.hasPending() || reviewSessionStore.hasPending()); }
   };
   const schedule = async (effect: Extract<AttemptEffect, { kind: "record-attempt" }>) => {
     if (effect.result.outcome !== "accepted") return;
@@ -114,7 +135,7 @@ export function JourneyEditionPlayer({ editionId, loadBundle, onFeedback, onResu
       }
     }}
     onContinue={() => {
-      if (step === data.steps.length - 1) onContinue();
+      if (step === data.steps.length - 1) complete();
       else { setSession(null); setStep(step + 1); onResume(); }
     }} onExit={onExit} /></>;
   if (!Component) return null;
@@ -125,7 +146,7 @@ export function JourneyEditionPlayer({ editionId, loadBundle, onFeedback, onResu
     onRecordAttempt={schedule}
     onFeedback={onFeedback} onRetry={onResume}
     onContinue={async () => {
-      if (step === data.steps.length - 1) { onContinue(); return; }
+      if (step === data.steps.length - 1) { complete(); return; }
       const next = openAttemptContext(data.manifest, data.projection, data.puzzleId, data.steps[step + 1]);
       if (!next) throw new Error("Next step unavailable");
       await checkpoint(initialAttempt(next), null);

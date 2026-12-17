@@ -17,6 +17,7 @@ export interface SparkReadingProps {
   nowUtc: () => string;
   onPendingChange?: (pending: boolean) => void;
   onOpened?: (reference: Pick<EditionOpen, "editionId" | "sparkId" | "contentVersionId" | "packChecksum">) => Promise<void>;
+  onSaved?: (targetId: string) => void;
   onFinish: () => void;
   onExit: () => void;
 }
@@ -111,7 +112,7 @@ function StoryExplorer(props: SparkReadingProps) {
     marks={marks} locked={locked} onSelect={select} explored={explored.current} />;
 }
 
-function SparkSession({ projection, editionId, targetId, profileId, repository, createId, nowUtc, onPendingChange, onOpened, onFinish, onExit, marks, locked, onSelect, explored, selectedRef }: SparkReadingProps & {
+function SparkSession({ projection, editionId, targetId, profileId, repository, createId, nowUtc, onPendingChange, onOpened, onSaved, onFinish, onExit, marks, locked, onSelect, explored, selectedRef }: SparkReadingProps & {
   marks: StoryMark[]; locked: boolean; explored: boolean; selectedRef?: string; onSelect: (id: string, ref: string) => void;
 }) {
   const [view, setView] = useState<SparkView | null | undefined>(undefined);
@@ -217,6 +218,7 @@ function SparkSession({ projection, editionId, targetId, profileId, repository, 
       const current = items.find(item => item.targetId === targetId);
       const matches = current && view && current.contentVersionId === view.versionId && current.packChecksum === view.packChecksum
         && current.contextRef === view.highlightId;
+      if (matches && action.kind === "save-target") onSaved?.(targetId);
       setSaved(matches ? current : null); setOtherSaved(!!current && !matches);
       setPending(null);
     } catch {
