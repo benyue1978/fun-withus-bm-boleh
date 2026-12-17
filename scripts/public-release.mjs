@@ -78,8 +78,20 @@ export function evaluatePublicAuthorization(request) {
   return { projection: result.projection, pack: JSON.parse(content) };
 }
 
+// A separate decision is required for any hosted production build. These
+// records bind the decision to a project and exact candidate; independent
+// verification of the authority remains a release-owner responsibility.
+export function validateLaunchAuthorization({ launch, publicBytes, authorization, buildSha256, projectId }) {
+  const fail = () => { throw new Error('Public build requires separate launch authorization'); };
+  if (!launch || launch.formatVersion !== 1 || launch.decision !== 'approved'
+    || launch.environment !== 'production' || !nonempty(launch.authority)
+    || !nonempty(projectId) || launch.projectId !== projectId
+    || !nonempty(launch.releaseId) || launch.releaseId !== authorization?.releaseId
+    || launch.buildSha256 !== buildSha256 || !/^[a-f0-9]{64}$/.test(buildSha256 ?? '')
+    || launch.publicAuthorizationSha256 !== hash(publicBytes)) fail();
+}
+
 export async function preparePublicPack(root) {
-  if (process.env.VERCEL_ENV === 'production') throw new Error('Public build requires separate launch authorization');
   const base = realpathSync(root);
   const resolveArtifact = file => {
     if (!nonempty(file) || path.isAbsolute(file) || file.split(/[\\/]/).includes('..')) throw new Error('Unsafe path');
@@ -87,10 +99,24 @@ export async function preparePublicPack(root) {
     if (!full.startsWith(base + path.sep)) throw new Error('Unsafe path');
     return { bytes: readFileSync(full) };
   };
+  const hosted = process.env.VERCEL || process.env.VERCEL_ENV || process.env.VERCEL_TARGET_ENV;
+  if (hosted && (process.env.VERCEL_ENV !== 'production'
+    || (process.env.VERCEL_TARGET_ENV && process.env.VERCEL_TARGET_ENV !== 'production')))
+    throw new Error('Public build requires separate launch authorization for Vercel Production');
   const config = JSON.parse(resolveArtifact('content/public-release.json').bytes);
   if (config.formatVersion !== 1 || !nonempty(config.authorization)) throw new Error('Public release disabled');
-  const auth = JSON.parse(resolveArtifact(config.authorization).bytes);
-  const { projection, pack } = evaluatePublicAuthorization({ authorization: auth, resolveArtifact, buildSha256: buildFingerprint(root) });
+  const publicBytes = resolveArtifact(config.authorization).bytes;
+  const auth = JSON.parse(publicBytes);
+  const buildSha256 = buildFingerprint(root);
+  if (hosted) {
+    const launchConfig = JSON.parse(resolveArtifact('content/production-launch.json').bytes);
+    if (launchConfig.formatVersion !== 1 || !nonempty(launchConfig.authorization))
+      throw new Error('Public build requires separate launch authorization');
+    const launch = JSON.parse(resolveArtifact(launchConfig.authorization).bytes);
+    validateLaunchAuthorization({ launch, publicBytes, authorization: auth, buildSha256,
+      projectId: process.env.VERCEL_PROJECT_ID });
+  }
+  const { projection, pack } = evaluatePublicAuthorization({ authorization: auth, resolveArtifact, buildSha256 });
   const asset = (kind, value) => {
     const bytes = Buffer.from(JSON.stringify(value) + '\n');
     const sha256 = hash(bytes);
@@ -99,7 +125,8 @@ export async function preparePublicPack(root) {
   const wordChallenges = bindWordChallenges(JSON.parse(resolveArtifact('content/runtime-word-challenges.json').bytes), projection);
   const projectionAsset = asset('projection', projection);
   const evaluator = asset('evaluator', buildEvaluationManifest(pack));
-  return { metadata: { wordChallenges, formatVersion: 1, packId: pack.packId, packVersion: pack.packVersion,
+  return { metadata: { storyTopics: Object.fromEntries((pack.arcs ?? []).filter(a => typeof a.title === 'string').map(a => [a.id, a.title])),
+    wordChallenges, formatVersion: 1, packId: pack.packId, packVersion: pack.packVersion,
     contentVersionId: projection.contentVersionRef.id, contentChecksum: projection.contentVersionRef.checksum,
     projection: { path: projectionAsset.path, sha256: projectionAsset.sha256 },
     evaluator: { path: evaluator.path, sha256: evaluator.sha256 } }, assets: [projectionAsset, evaluator] };

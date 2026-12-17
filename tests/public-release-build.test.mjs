@@ -8,7 +8,7 @@ import { copyFileSync, mkdtempSync, readFileSync, writeFileSync, symlinkSync, rm
 import os from 'node:os';
 import path from 'node:path';
 import test from 'node:test';
-import { buildFingerprint, preparePublicPack, publicBuildId } from '../scripts/public-release.mjs';
+import { buildFingerprint, preparePublicPack, publicBuildId, validateLaunchAuthorization } from '../scripts/public-release.mjs';
 
 const hash = bytes => createHash('sha256').update(bytes).digest('hex');
 test('synthetic public candidate builds with verified offline assets', async () => {
@@ -21,11 +21,11 @@ test('synthetic public candidate builds with verified offline assets', async () 
     symlinkSync(path.join(process.cwd(), 'node_modules'), path.join(tmp, 'node_modules'), 'dir');
     // Clone the current committed implementation. No real approval is created.
     writeSyntheticPublicAuthorization(tmp);
-    const oldEnv = process.env.VERCEL_ENV;
-    process.env.VERCEL_ENV = 'production';
-    try { await assert.rejects(preparePublicPack(tmp), /separate launch authorization/); }
-    finally { if (oldEnv === undefined) delete process.env.VERCEL_ENV; else process.env.VERCEL_ENV = oldEnv; }
+    const launchConfig = path.join(tmp, 'content/production-launch.json');
+    writeFileSync(launchConfig, JSON.stringify({ formatVersion: 1, authorization: null }));
     const metadata = (await preparePublicPack(tmp)).metadata;
+    const syntheticPack = JSON.parse(readFileSync(path.join(tmp, 'synthetic/content.json')));
+    assert.deepEqual(metadata.storyTopics, Object.fromEntries(syntheticPack.arcs.filter(a => typeof a.title === 'string').map(a => [a.id, a.title])));
     assert.deepEqual(metadata.wordChallenges.map(d => d.kind), ['root-affix', 'reduplication']);
     assert.ok(!JSON.stringify(metadata).includes('never ship'));
     assert.notEqual(publicBuildId(tmp, metadata), publicBuildId(tmp, { ...metadata, wordChallenges: [] }));
@@ -37,7 +37,8 @@ test('synthetic public candidate builds with verified offline assets', async () 
     assert.notEqual(publicBuildId(tmp, metadata), publicBuildId(tmp, {
       ...metadata, projection: { ...metadata.projection, sha256: 'b'.repeat(64) },
     }));
-    const env = { ...process.env, BM_PACK_MODE: 'public-v1', BM_BUILD_DIR: 'synthetic-dist', VERCEL_ENV: 'preview' };
+    const env = { ...process.env, BM_PACK_MODE: 'public-v1', BM_BUILD_DIR: 'synthetic-dist' };
+    delete env.VERCEL_ENV; delete env.VERCEL_TARGET_ENV; delete env.VERCEL; delete env.VERCEL_PROJECT_ID;
     const build = () => spawnSync(path.join(tmp, 'node_modules/.bin/vite'), ['build'], { cwd: tmp, env, encoding: 'utf8' });
     const result = build();
     assert.equal(result.status, 0, result.stderr + result.stdout);
@@ -61,10 +62,24 @@ test('synthetic public candidate builds with verified offline assets', async () 
     assert.match(development.stderr, /production runtime/);
     delete env.NODE_ENV;
     env.VERCEL_ENV = 'production';
+    env.VERCEL_PROJECT_ID = 'prj_synthetic';
     const production = build();
     assert.notEqual(production.status, 0);
     assert.match(production.stderr, /separate launch authorization/);
+    const publicBytes = readFileSync(path.join(tmp, 'synthetic/authorization.json'));
+    const launch = { formatVersion: 1, decision: 'approved', authority: 'synthetic only',
+      environment: 'production', projectId: 'prj_synthetic', releaseId: 'synthetic',
+      publicAuthorizationSha256: hash(publicBytes), buildSha256: buildFingerprint(tmp) };
+    writeFileSync(path.join(tmp, 'synthetic/launch.json'), JSON.stringify(launch));
+    writeFileSync(launchConfig, JSON.stringify({ formatVersion: 1, authorization: 'synthetic/launch.json' }));
+    const approved = build();
+    assert.equal(approved.status, 0, approved.stderr + approved.stdout);
+    env.VERCEL_PROJECT_ID = 'prj_other';
+    assert.match(build().stderr, /separate launch authorization/);
+    env.VERCEL_PROJECT_ID = 'prj_synthetic';
     env.VERCEL_ENV = 'preview';
+    assert.match(build().stderr, /separate launch authorization/);
+    delete env.VERCEL_ENV; delete env.VERCEL_PROJECT_ID;
     const source = path.join(tmp, 'src/App.tsx');
     const original = readFileSync(source);
     writeFileSync(source, Buffer.concat([original, Buffer.from('\n// synthetic mutation\n')]));
@@ -77,4 +92,22 @@ test('synthetic public candidate builds with verified offline assets', async () 
     assert.notEqual(staleEvidence.status, 0);
     assert.match(staleEvidence.stderr, /stale artifact/);
   } finally { rmSync(tmp, { recursive: true, force: true }); }
+});
+
+test('launch approval binds project, release, source and public authorization', () => {
+  const publicBytes = Buffer.from('synthetic public authorization');
+  const buildSha256 = 'a'.repeat(64);
+  const authorization = { releaseId: 'synthetic' };
+  const projectId = 'prj_synthetic';
+  const launch = { formatVersion: 1, decision: 'approved', authority: 'synthetic only',
+    environment: 'production', projectId, releaseId: authorization.releaseId,
+    publicAuthorizationSha256: hash(publicBytes), buildSha256 };
+  const request = { launch, publicBytes, authorization, buildSha256, projectId };
+  assert.doesNotThrow(() => validateLaunchAuthorization(request));
+  for (const patch of [
+    { decision: 'pending' }, { authority: '' }, { environment: 'preview' },
+    { projectId: 'prj_other' }, { releaseId: 'other' }, { buildSha256: 'b'.repeat(64) },
+    { publicAuthorizationSha256: 'b'.repeat(64) },
+  ]) assert.throws(() => validateLaunchAuthorization({ ...request, launch: { ...launch, ...patch } }), /separate launch authorization/);
+  assert.throws(() => validateLaunchAuthorization({ ...request, projectId: undefined }), /separate launch authorization/);
 });
