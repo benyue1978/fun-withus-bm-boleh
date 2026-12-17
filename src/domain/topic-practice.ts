@@ -1,0 +1,55 @@
+import type { DailyJourney } from "./daily-journey";
+
+type PracticeProjection = {
+  contentVersionRef: { id: string; checksum: string };
+  editions: { id: string; arcId?: string | null; puzzleInstanceId: string; sparkId: string }[];
+  puzzles: { id: string; editionId: string; steps: { id: string; targetId: string; sequence: number }[] }[];
+  sparks: { id: string; editionId: string; title: string }[];
+  reviewPrompts: { id: string; targetId: string; introducedByEditionId: string; transferContext: string; answerModel: string }[];
+};
+
+export interface TopicPracticeLesson {
+  editionId: string;
+  topicId: string;
+  topic: string;
+  title: string;
+  versionId: string;
+  checksum: string;
+  prompts: { id: string; targetId: string; context: string; model: string }[];
+}
+
+/** Offer alternate transfer contexts only for completed lessons in this exact pack.
+ * A missing or ambiguous reference makes the lesson unavailable for practice. */
+export function topicPracticeLessons(value: unknown, journey: DailyJourney, titles: Record<string, string> = {}): TopicPracticeLesson[] {
+  const p = value as PracticeProjection | null;
+  if (!p?.contentVersionRef?.id || !p.contentVersionRef.checksum || !Array.isArray(p.editions)
+    || !Array.isArray(p.puzzles) || !Array.isArray(p.sparks) || !Array.isArray(p.reviewPrompts)) return [];
+  return journey.stops.filter(s => s.status === "complete").flatMap(stop => {
+    const editions = p.editions.filter(e => e.id === stop.id);
+    if (editions.length !== 1) return [];
+    const e = editions[0];
+    const puzzles = p.puzzles.filter(q => q.id === e.puzzleInstanceId && q.editionId === e.id);
+    const sparks = p.sparks.filter(s => s.id === e.sparkId && s.editionId === e.id);
+    if (puzzles.length !== 1 || sparks.length !== 1 || !sparks[0].title || !Array.isArray(puzzles[0].steps)) return [];
+    const steps = [...puzzles[0].steps].sort((a, b) => a.sequence - b.sequence);
+    if (!steps.length || new Set(steps.map(s => s.targetId)).size !== steps.length) return [];
+    const prompts: TopicPracticeLesson["prompts"] = [];
+    for (const step of steps) {
+      const matches = p.reviewPrompts.filter(r => r.targetId === step.targetId && r.introducedByEditionId === e.id)
+        .sort((a, b) => a.id < b.id ? -1 : a.id > b.id ? 1 : 0);
+      if (matches.length < 2 || new Set(matches.map(r => r.id)).size !== matches.length
+        || new Set(matches.map(r => r.transferContext)).size !== matches.length
+        || matches.some(r => !r.id || !r.transferContext?.trim() || !r.answerModel?.trim())) return [];
+      const alternate = matches[1];
+      prompts.push({ id: alternate.id, targetId: step.targetId, context: alternate.transferContext, model: alternate.answerModel });
+    }
+    const topicId = e.arcId && Object.hasOwn(titles, e.arcId) ? e.arcId : e.id;
+    return [{ editionId: e.id, topicId, topic: Object.hasOwn(titles, topicId) ? titles[topicId] : sparks[0].title, title: sparks[0].title,
+      versionId: p.contentVersionRef.id, checksum: p.contentVersionRef.checksum, prompts }];
+  });
+}
+
+export function samePracticeLesson(a: TopicPracticeLesson, b: TopicPracticeLesson | undefined): boolean {
+  return !!b && a.editionId === b.editionId && a.versionId === b.versionId && a.checksum === b.checksum
+    && JSON.stringify(a.prompts) === JSON.stringify(b.prompts);
+}
