@@ -3,7 +3,7 @@ import { IndexedDBProgressRepository } from "../adapters/indexeddb-progress";
 import { EditionOpenStore } from "../learner/edition-open";
 import type { JourneyBundleLoader } from "../learner/journey-overview";
 import type { EditionOpen } from "../domain/edition-progress";
-import { researchFact } from "../learner/research-instrumentation";
+import { afterConfirmedResearchTransition, researchFact } from "../learner/research-instrumentation";
 import { SparkReading } from "./SparkReading";
 
 type Projection = { editions: { id: string; puzzleInstanceId: string; sparkId: string }[];
@@ -32,8 +32,9 @@ export function JourneyEditionSpark({ editionId, targetId, loadBundle, onExit, o
     }).catch(() => { if (!cancelled) setFailed(true); });
     return () => { cancelled = true; void repo.close(); };
   }, [editionId, targetId, loadBundle, repo]);
-  const opened = useCallback((ref: Pick<EditionOpen, "editionId" | "sparkId" | "contentVersionId" | "packChecksum">) =>
-    store.open(ref), [store]);
+  const opened = useCallback(async (ref: Pick<EditionOpen, "editionId" | "sparkId" | "contentVersionId" | "packChecksum">) => {
+    await afterConfirmedResearchTransition(() => store.open(ref), { type: "spark-open", editionId: ref.editionId });
+  }, [store]);
   if (failed) return <section><h1>Story unavailable</h1><p role="alert">The linked story could not be loaded.</p>
     <button onClick={onExit}>Return to route</button></section>;
   if (!data) return <p role="status">Loading story…</p>;

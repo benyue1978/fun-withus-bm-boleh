@@ -19,6 +19,7 @@ export function JourneyEditionPlayer({ editionId, loadBundle, onFeedback, onResu
   onExit: () => void; onPendingChange: (pending: boolean) => void;
 }) {
   const lastHint = useRef("");
+  const entered = useRef(false);
   const [store] = useState(() => new PuzzleSessionStore());
   const [data, setData] = useState<{ projection: unknown; manifest: unknown; puzzleId: string; steps: string[]; template: string } | null>(null);
   const [session, setSession] = useState<PuzzleSession | null>(null);
@@ -51,6 +52,16 @@ export function JourneyEditionPlayer({ editionId, loadBundle, onFeedback, onResu
     void load().catch(() => { if (!cancelled) setFailed(true); });
     return () => { cancelled = true; };
   }, [editionId, loadBundle, store, reload]);
+  useEffect(() => {
+    if (data && !failed && !revised && !entered.current) {
+      entered.current = true;
+      researchFact({ type: "edition-start", editionId });
+    }
+  }, [data, failed, revised, editionId]);
+  const complete = () => {
+    researchFact({ type: "edition-complete", editionId });
+    onContinue();
+  };
   useEffect(() => {
     const warn = (event: BeforeUnloadEvent) => {
       if (store.hasPending() || reviewSessionStore.hasPending()) { event.preventDefault(); event.returnValue = ""; }
@@ -117,7 +128,7 @@ export function JourneyEditionPlayer({ editionId, loadBundle, onFeedback, onResu
       }
     }}
     onContinue={() => {
-      if (step === data.steps.length - 1) onContinue();
+      if (step === data.steps.length - 1) complete();
       else { setSession(null); setStep(step + 1); onResume(); }
     }} onExit={onExit} />;
   if (!Component) return null;
@@ -128,7 +139,7 @@ export function JourneyEditionPlayer({ editionId, loadBundle, onFeedback, onResu
     onRecordAttempt={schedule}
     onFeedback={onFeedback} onRetry={onResume}
     onContinue={async () => {
-      if (step === data.steps.length - 1) { onContinue(); return; }
+      if (step === data.steps.length - 1) { complete(); return; }
       const next = openAttemptContext(data.manifest, data.projection, data.puzzleId, data.steps[step + 1]);
       if (!next) throw new Error("Next step unavailable");
       await checkpoint(initialAttempt(next), null);

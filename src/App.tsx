@@ -31,7 +31,7 @@ const DevDueReview = import.meta.env.DEV
 import "./app.css";
 import { approvedStudyPlan, markLearningOpened } from "./learner/research-study";
 import { ResearchControls } from "./components/ResearchControls";
-import { observeResearchInteractions, researchFact } from "./learner/research-instrumentation";
+import { observeResearchInteractions } from "./learner/research-instrumentation";
 
 type AppProps = {
   buildId: string;
@@ -240,13 +240,11 @@ export function LearnerJourney({ journeySource, offlineStatus }: { journeySource
   const selectEdition = (id: string) => {
     if (pendingRef.current) return;
     setHasFeedback(false); setSparkUnlocked(false);
-    researchFact({ type: "edition-start", editionId: id });
     navigate("puzzle", false, !journeySource && id === "edition-01" ? null : id);
   };
   const readStory = (id: string) => {
     if (pendingRef.current) return;
     setHasFeedback(false); setSparkUnlocked(true);
-    researchFact({ type: "spark-open", editionId: id });
     navigate("spark", false, !journeySource && id === "edition-01" ? null : id);
   };
   const showFeedback = () => { setHasFeedback(true); navigate("feedback", true); };
@@ -309,10 +307,7 @@ export function LearnerJourney({ journeySource, offlineStatus }: { journeySource
           {!journey ? journeyFailed ? <section><h1>Content unavailable</h1><p role="alert">Reconnect to load this stop.</p>
             <button onClick={goToday}>Return to route</button></section> : <p role="status">Checking stop availability…</p> : <JourneyEditionPlayer key={selected} editionId={selected} loadBundle={loadBundle}
             onFeedback={showFeedback} onResume={resumePuzzle} onPendingChange={setPending} onExit={goToday}
-            onContinue={() => { if (selected) {
-              researchFact({ type: "edition-complete", editionId: selected });
-              researchFact({ type: "spark-open", editionId: selected });
-            } setHasFeedback(false); setSparkUnlocked(true); navigate("spark", true); }} />}
+            onContinue={() => { setHasFeedback(false); setSparkUnlocked(true); navigate("spark", true); }} />}
         </Suspense> : DevSituationPuzzle ? <Suspense fallback={<p role="status">Loading puzzle…</p>}>
           <DevSituationPuzzle onFeedback={showFeedback} onResume={resumePuzzle}
             onContinue={() => { setHasFeedback(false); setSparkUnlocked(true); navigate("spark", true); }} onExit={goToday} onPendingChange={setPending} />

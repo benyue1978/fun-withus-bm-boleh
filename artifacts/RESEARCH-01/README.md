@@ -16,3 +16,9 @@ Research uses a separate IndexedDB database. Each transaction checks the consent
 - `tests/browser/research-local.spec.ts` passed using a temporary Playwright configuration and Vite server on port 4196. It exercises two contexts in one browser profile, quarantine, reauthorization, offline recording and export, interrupted cleanup, withdrawal and blocked reuse. It checks for zero requests after the page settles. The temporary configuration was removed.
 
 Independent privacy and journey review remains required. These synthetic tests do not establish actual participant consent, observation coverage, or approval of the study plan. Manual assistive-technology review and configured study-entry journey evidence remain outstanding.
+
+## Finding fixes
+
+R01-E1–E3 remain subject to independent recheck. Spark opening now follows successful story-open persistence, edition entry follows validated bundle and progress loading, and completion follows the final continuation. Authorized app mount and explicit consent or reauthorization update the session boundary. Tests cover failed and successful opening, direct and resumed entry, failed bundle loading, and late consent and reauthorization after an idle interval.
+
+Verification passed for the three research Vitest files, TypeScript, ESLint on src, and both isolated browser tests on port 4196. Configured full journey and assistive-technology review remain outstanding.

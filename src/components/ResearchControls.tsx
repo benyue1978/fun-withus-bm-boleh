@@ -31,6 +31,7 @@ export function ResearchControls({ plan, onContinue, beforeFirstOpen = false }: 
   };
   const grant = () => run(async () => {
     await localResearch.grantConsent(code, status === "quarantined", beforeFirstOpen && status !== "quarantined" && mayAnchorFirstOpen());
+    await localResearch.interaction();
     setMessage("Consent recorded locally.");
     onContinue();
   });

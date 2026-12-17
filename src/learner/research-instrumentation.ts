@@ -8,6 +8,7 @@ export function researchFact(fact: Exclude<ResearchFact, { type: "session-start"
 }
 export function observeResearchInteractions() {
   if (!studyPlanCurrent()) return () => undefined;
+  void localResearch.interaction().catch(() => undefined);
   let last = 0;
   const interact = () => {
     const at = Date.now();
@@ -18,4 +19,11 @@ export function observeResearchInteractions() {
   window.addEventListener("pointerdown", interact);
   window.addEventListener("keydown", interact);
   return () => { window.removeEventListener("pointerdown", interact); window.removeEventListener("keydown", interact); };
+}
+
+/** Emit only after the underlying transition succeeds. */
+export async function afterConfirmedResearchTransition<T>(operation: () => Promise<T>, fact: Exclude<ResearchFact, { type: "session-start" | "activation" }>) {
+  const result = await operation();
+  researchFact(fact);
+  return result;
 }

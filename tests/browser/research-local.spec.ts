@@ -59,3 +59,35 @@ test("local research consent, quarantine, cross-tab withdrawal and offline separ
   expect(outbound).toEqual([]);
   await context.close();
 });
+
+test("late consent and reauthorized opens start sessions at the boundary", async ({ page }) => {
+  await page.clock.install({ time: new Date("2027-02-08T06:00:00Z") });
+  await page.goto(process.env.RESEARCH_TEST_ORIGIN ?? "http://127.0.0.1:4174/learn");
+  const load = async () => page.evaluate(async () => {
+    const path = "/src/adapters/local-research.ts";
+    const { LocalResearch } = await import(/* @vite-ignore */ path);
+    (window as unknown as { r: InstanceType<typeof LocalResearch> }).r = new LocalResearch();
+  });
+  await load();
+  const operate = async (op: string) => page.evaluate(async action => {
+    const w = window as unknown as { r: { grantConsent: (code: string, reauthorize?: boolean) => Promise<void>;
+      interaction: () => Promise<void>; exportResearch: () => Promise<{ events: { type: string; startKind?: string; occurredAt: string }[] }> } };
+    if (action === "grant") return w.r.grantConsent("study-123456");
+    if (action === "reauthorize") return w.r.grantConsent("study-123456", true);
+    if (action === "open") return w.r.interaction();
+    return w.r.exportResearch();
+  }, op);
+  await operate("grant");
+  await operate("open");
+  await page.clock.fastForward(1_740_000);
+  await operate("open");
+  let file = await operate("export") as { events: { type: string; startKind?: string }[] };
+  expect(file.events.map(e => e.startKind)).toEqual(["initial"]);
+  // A new context is quarantined until the participant reauthorizes it.
+  await load();
+  await page.clock.fastForward(1_800_000);
+  await operate("reauthorize");
+  await operate("open");
+  file = await operate("export") as typeof file;
+  expect(file.events.map(e => e.startKind)).toEqual(["initial", "subsequent"]);
+});
