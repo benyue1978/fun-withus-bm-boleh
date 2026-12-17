@@ -8,7 +8,7 @@ import { buildFingerprint } from '../scripts/public-release.mjs';
 import { projectLearnerPack } from '../scripts/public-contract-v1.3.mjs';
 import { REQUIRED_LENSES } from '../tools/content-release/public-v1.3-gate.mjs';
 const hash = bytes => createHash('sha256').update(bytes).digest('hex');
-export function writeSyntheticPublicAuthorization(tmp) {
+export function writeSyntheticPublicAuthorization(tmp, { observed = false } = {}) {
     const put = (name, value) => {
       const bytes = Buffer.from(JSON.stringify(value) + '\n');
       mkdirSync(path.dirname(path.join(tmp, name)), { recursive: true });
@@ -57,9 +57,39 @@ export function writeSyntheticPublicAuthorization(tmp) {
       artifactPaths: [contentPath, dep], lenses: REQUIRED_LENSES.map(lensId => ({
         lensId, result: 'pass', evidence: ['Synthetic only'], findingIds: [] })),
       findings: [], verdict: 'pass', nextOwner: 'synthetic', limits: ['Synthetic only'] };
+    const revisions = { [schema]: revision, [dep]: revision };
+    let observedHandoff;
+    if (observed) {
+      report.reportVersion = '2.0.0';
+      report.author = { actorId: 'synthetic-author', roleId: 'content-author', runId: null, runIdAvailability: 'unavailable' };
+      report.reviewer = { actorId: 'synthetic-reviewer', roleId: 'content-review', runId: null, runIdAvailability: 'unavailable' };
+      const reportSha256 = hash(JSON.stringify(report));
+      observedHandoff = { reportSha256 };
+      for (const kind of ['author', 'reviewer']) {
+        const actor = report[kind];
+        const pinRecord = (file, value) => {
+          revisions[file] = revision;
+          return { path: file, sha256: put(file, value), revision };
+        };
+        const evidence = pinRecord('synthetic/' + kind + '-evidence.json', {
+          formatVersion: 1, kind, actorId: actor.actorId, roleId: actor.roleId,
+          sourceIssue, contentSha256, reportSha256, description: 'Synthetic dispatch only',
+          ...(kind === 'reviewer' ? { verdict: report.verdict, lenses: report.lenses.map(l => l.lensId), findings: [] } : {})
+        });
+        const artifact = pinRecord('synthetic/' + kind + '-artifact.json', {
+          formatVersion: 1, kind, actorId: actor.actorId, roleId: actor.roleId,
+          sourceIssue, contentSha256, reportSha256, evidence,
+        });
+        observedHandoff[kind] = pinRecord('synthetic/' + kind + '-trace.json', {
+          formatVersion: 1, kind, actorId: actor.actorId, roleId: actor.roleId,
+          sourceIssue, contentSha256, reportSha256, artifact, runId: null,
+          runIdAvailability: 'unavailable', observedBy: 'synthetic-coordinator', observation: 'Synthetic dispatch only',
+        });
+      }
+    }
     const reportPath = 'synthetic/report.json', bindingsPath = 'synthetic/bindings.json';
     const reportSha256 = put(reportPath, report);
-    const bindingsSha256 = put(bindingsPath, { sourceIssue, revisions: { [schema]: revision, [dep]: revision } });
+    const bindingsSha256 = put(bindingsPath, { sourceIssue, revisions, ...(observed ? { observedHandoff } : {}) });
     const projection = projectLearnerPack(pack);
     const descriptors = ['edition-02', 'edition-06'].map((id, index) => {
       const puzzle = projection.puzzles.find(p => p.editionId === id);

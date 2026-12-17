@@ -4,6 +4,7 @@ import { execFileSync } from 'node:child_process';
 import { readFileSync, realpathSync } from 'node:fs';
 import path from 'node:path';
 import { evaluateRelease } from '../tools/content-release/public-v1.3-gate.mjs';
+import { evaluateRelease as evaluateObservedRelease } from '../tools/content-release/public-v2-gate.mjs';
 import { buildEvaluationManifest } from './public-contract-v1.3.mjs';
 import { bindWordChallenges } from './word-challenge-descriptors.mjs';
 import process from 'node:process';
@@ -70,7 +71,9 @@ export function evaluatePublicAuthorization(request) {
   try { parsedReport = JSON.parse(report); parsedBindings = JSON.parse(bindings); } catch { fail('release records'); }
   if (parsedReport.content?.path !== subject.contentPath || parsedReport.content?.sha256 !== subject.contentSha256 ||
       parsedReport.content?.schemaVersion !== '1.3.0') fail('content binding');
-  const result = evaluateRelease({ report: parsedReport, sourceIssue: parsedBindings.sourceIssue,
+  const evaluate = parsedReport.reportVersion === '2.0.0' ? evaluateObservedRelease : evaluateRelease;
+  const result = evaluate({ report: parsedReport, sourceIssue: parsedBindings.sourceIssue,
+    observedHandoff: parsedBindings.observedHandoff,
     resolveArtifact: file => ({ ...resolveArtifact(file), revision: parsedBindings.revisions?.[file] }) });
   if (result.status !== 'release-eligible' || !result.projection) fail('internal integrity ' + result.codes.join(','));
   return { projection: result.projection, pack: JSON.parse(content) };
