@@ -1,6 +1,6 @@
 # CONTENT-01 author handoff
 
-Issue [#226](https://github.com/benyue1978/fun-withus-bm-boleh/issues/226) covers L01–L07. This internal draft contains seven original Malay stories, 56 proposed targets and 112 transfer prompts. The [handoff](author-handoff.json) pins the output and dependency bytes. Independent review remains pending.
+Issue [#226](https://github.com/benyue1978/fun-withus-bm-boleh/issues/226) covers L01–L07. This internal draft contains seven original Malay stories, 56 proposed targets and 112 transfer prompts. The [handoff](author-handoff.json) pins the output and dependency bytes. The [independent review](review.md) and [bounded receipt](review-receipt.json) apply to the internal draft only.
 
 ## Reproduce
 
@@ -35,6 +35,14 @@ The check verifies the pinned files, lexical occurrences and selected English ke
 
 ## Review and limits
 
-The source-support gate `node scripts/check-content-01-senses.mjs` currently exits 1 because independent sense decisions remain open. Review the exact output hash using all five content lenses, including each target's context, grammar, source and transfer models. Record blueprint deviations and recheck any fixes. L05 and L06 include lexical steps alongside morphology-focused steps. The reviewer must decide whether their combined coverage meets the blueprint. L01 uses a contextual farewell. L04 uses an original affirmative reply with *sudah tentu*.
+The independent [sense assessment](sense-review-cae0aa3.json) covers all 56 targets. The [coordinator disposition](coordinator-sense-disposition.json) binds the reviewer’s bounded findings to the exact pack and review. Run
+
+```sh
+node scripts/check-content-01-senses.mjs
+node tools/content-operations/validate-bounded-batch.mjs artifacts/CONTENT-01/batch.v1.1.json
+node --test tests/content-01.test.mjs
+```
+
+The [observed batch](batch.v1.1.json) records distinct actor identities and unavailable run IDs. Its [receipt](review-receipt.json) permits internal handoff only. Original dialogue and constructed forms retain contextual uncertainty. L05 and L06 combine supported form contrasts with lexical practice. The production registry remains unchanged.
 
 Structural checks do not prove language quality or legal clearance. This draft cannot pass the full 60-lesson release gate. Qualified Malay-editor review, independent rights clearance and real learner validation remain separate public-beta gates. No public release is authorized.
