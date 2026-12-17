@@ -26,7 +26,7 @@ export function ResearchControls({ plan, onContinue, beforeFirstOpen = false }: 
   const run = async (fn: () => Promise<void>) => {
     setBusy(true); setMessage("");
     try { await fn(); await refresh(); }
-    catch { setMessage("The research operation could not be confirmed. Research data may remain on this device. Retry deletion if withdrawing."); }
+    catch { setMessage("The research operation could not be confirmed. Research data may remain on this device. Retry deletion if withdrawing."); await refresh(); }
     finally { setBusy(false); }
   };
   const grant = () => run(async () => {

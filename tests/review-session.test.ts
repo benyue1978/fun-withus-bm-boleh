@@ -113,3 +113,15 @@ describe("persisted review session", () => {
     expect(f.writes[1].schedule.dueAtUtc).toBe("2027-02-02T21:00:00.000Z");
   });
 });
+
+it("does not confirm a later schedule by replaying an earlier pending answer", async () => {
+  const f = fixture();
+  await f.store.schedulePrimary(projection, "puzzle-1", "step-1");
+  f.setTime("2027-02-01T21:00:00.000Z");
+  const schedule = (await f.store.load()).heads[0].schedule;
+  f.failNext();
+  await expect(f.store.answer(schedule, "Selamat pagi", "Selamat pagi")).rejects.toThrow();
+  await expect(f.store.answer({ ...schedule, stage: 2 }, "Selamat pagi", "Selamat pagi")).rejects.toThrow();
+  await f.store.answer(schedule, "Selamat pagi", "Selamat pagi");
+  expect(f.writes.at(-1)).toEqual(f.writes.at(-2));
+});

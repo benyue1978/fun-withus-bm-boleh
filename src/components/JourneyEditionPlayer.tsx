@@ -59,7 +59,6 @@ export function JourneyEditionPlayer({ editionId, loadBundle, onFeedback, onResu
     }
   }, [data, failed, revised, editionId]);
   const complete = () => {
-    researchFact({ type: "edition-complete", editionId });
     onContinue();
   };
   useEffect(() => {

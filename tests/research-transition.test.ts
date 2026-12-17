@@ -10,6 +10,6 @@ it("emits an opening only after the story transition succeeds", async () => {
     { type: "spark-open", editionId: "edition-1" })).rejects.toThrow("Story unavailable");
   expect(record).not.toHaveBeenCalled();
   await afterConfirmedResearchTransition(async () => "opened", { type: "spark-open", editionId: "edition-1" });
-  expect(record).toHaveBeenCalledExactlyOnceWith({ type: "spark-open", editionId: "edition-1" });
+  await vi.waitFor(() => expect(record).toHaveBeenCalledExactlyOnceWith({ type: "spark-open", editionId: "edition-1" }));
   record.mockRestore();
 });

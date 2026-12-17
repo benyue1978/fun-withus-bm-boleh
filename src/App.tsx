@@ -116,8 +116,8 @@ function OfflineRecoveryStatus({ message }: { message?: string }) {
 export function LearnerJourney({ journeySource, offlineStatus }: { journeySource?: JourneySource; offlineStatus?: string } = {}) {
   const [researchControls, setResearchControls] = useState(false);
   useEffect(() => {
-    if (!approvedStudyPlan) return;
     markLearningOpened();
+    if (!approvedStudyPlan) return;
     return observeResearchInteractions();
   }, []);
   const source = journeySource ?? developmentSource;

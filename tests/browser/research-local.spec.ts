@@ -91,3 +91,25 @@ test("late consent and reauthorized opens start sessions at the boundary", async
   file = await operate("export") as typeof file;
   expect(file.events.map(e => e.startKind)).toEqual(["initial", "subsequent"]);
 });
+
+test("research storage retries after an initial open failure", async ({ page }) => {
+  const origin = process.env.RESEARCH_TEST_ORIGIN ?? "http://127.0.0.1:4174";
+  await page.goto(origin + "/learn");
+  const result = await page.evaluate(async () => {
+    const path = "/src/adapters/local-research.ts";
+    const { LocalResearch } = await import(/* @vite-ignore */ path);
+    const research = new LocalResearch();
+    const original = indexedDB.open.bind(indexedDB);
+    let calls = 0;
+    indexedDB.open = (...args: Parameters<IDBFactory["open"]>) => {
+      if (++calls === 1) throw new Error("Synthetic storage failure");
+      return original(...args);
+    };
+    try {
+      const failed = await research.status().then(() => false, () => true);
+      const status = await research.status();
+      return { failed, status, calls };
+    } finally { indexedDB.open = original; }
+  });
+  expect(result).toEqual({ failed: true, status: "empty", calls: 2 });
+});

@@ -1,9 +1,10 @@
 import { useCallback, useEffect, useState } from "react";
 import { IndexedDBProgressRepository } from "../adapters/indexeddb-progress";
 import { EditionOpenStore } from "../learner/edition-open";
-import type { JourneyBundleLoader } from "../learner/journey-overview";
+import { loadJourneyOverview, type JourneyBundleLoader } from "../learner/journey-overview";
 import type { EditionOpen } from "../domain/edition-progress";
-import { afterConfirmedResearchTransition, researchFact } from "../learner/research-instrumentation";
+import { researchFact } from "../learner/research-instrumentation";
+import { studyPlanCurrent } from "../learner/research-study";
 import { SparkReading } from "./SparkReading";
 
 type Projection = { editions: { id: string; puzzleInstanceId: string; sparkId: string }[];
@@ -33,8 +34,15 @@ export function JourneyEditionSpark({ editionId, targetId, loadBundle, onExit, o
     return () => { cancelled = true; void repo.close(); };
   }, [editionId, targetId, loadBundle, repo]);
   const opened = useCallback(async (ref: Pick<EditionOpen, "editionId" | "sparkId" | "contentVersionId" | "packChecksum">) => {
-    await afterConfirmedResearchTransition(() => store.open(ref), { type: "spark-open", editionId: ref.editionId });
-  }, [store]);
+    await store.open(ref);
+    if (!studyPlanCurrent()) return;
+    try {
+      const { journey } = await loadJourneyOverview(loadBundle);
+      if (journey.stops.some(s => s.id === ref.editionId && s.status === "complete"))
+        researchFact({ type: "edition-complete", editionId: ref.editionId });
+    } catch { /* Research must not block reading. */ }
+    researchFact({ type: "spark-open", editionId: ref.editionId });
+  }, [store, loadBundle]);
   if (failed) return <section><h1>Story unavailable</h1><p role="alert">The linked story could not be loaded.</p>
     <button onClick={onExit}>Return to route</button></section>;
   if (!data) return <p role="status">Loading story…</p>;

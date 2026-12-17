@@ -1,28 +1,37 @@
+import { IndexedDBProgressRepository } from "./indexeddb-progress";
 import { localDateTimeAt, TIME_ZONE_RULES_VERSION } from "../domain/calendar";
 import { validateResearchEvent, type ResearchEvent, type ResearchFact } from "../domain/research-events";
 
 type State = {
   epoch: string; status: "active" | "revoked"; pseudonym?: string; version?: string; consentedAt?: string;
   revokedAt?: string; events: ResearchEvent[]; sessionId?: string; lastInteraction?: string;
-  firstOpen?: string; firstEdition?: string; completed?: boolean; activated?: boolean;
+  observedAt?: string; timezone?: string; firstOpen?: string; firstEdition?: string; completed?: boolean; activated?: boolean;
 };
 export const CONSENT_VERSION = "pilot-v1";
 const uuid = () => crypto.randomUUID();
 const now = () => new Date().toISOString();
-const zone = () => Intl.DateTimeFormat().resolvedOptions().timeZone;
+const defaultZone = "Asia/Kuala_Lumpur";
+
+/** Effective event time cannot precede either local or profile observations. */
+export function researchClock(deviceNow: string, observedAt?: string, lastInteraction?: string,
+  profile?: { reviewTimezone: string; lastObservedNowUtc: string }, previousZone?: string) {
+  const at = [deviceNow, observedAt, lastInteraction, profile?.lastObservedNowUtc]
+    .filter((v): v is string => !!v && Number.isFinite(Date.parse(v))).sort().at(-1)!;
+  return { at, timezone: profile?.reviewTimezone ?? previousZone ?? defaultZone };
+}
 
 export class LocalResearch {
   private db?: Promise<IDBDatabase>;
   private epoch?: string;
   private locked = false;
   private open() {
-    if (!this.db) this.db = new Promise((resolve, reject) => {
+    if (!this.db) this.db = new Promise<IDBDatabase>((resolve, reject) => {
       const request = indexedDB.open("bm-boleh-research", 1);
       request.onupgradeneeded = () => request.result.createObjectStore("state");
       request.onsuccess = () => resolve(request.result);
       request.onerror = () => reject(request.error);
       request.onblocked = () => reject(new Error("Research storage blocked"));
-    });
+    }).catch(error => { this.db = undefined; throw error; });
     return this.db;
   }
   private async transaction<T>(fn: (state: State | undefined, put: (s: State) => void) => T): Promise<T> {
@@ -47,6 +56,7 @@ export class LocalResearch {
   }
   async grantConsent(pseudonym: string, reauthorize = false, firstOpen = false) {
     if (!/^[a-zA-Z0-9_-]{8,64}$/.test(pseudonym)) throw new Error("Invalid study code");
+    const profile = await this.profile();
     const epoch = await this.transaction((s, put) => {
       if (this.locked) throw new Error("Cleanup required");
       if (s?.status === "revoked") {
@@ -57,7 +67,8 @@ export class LocalResearch {
         if (!reauthorize || s.version !== CONSENT_VERSION || s.pseudonym !== pseudonym) throw new Error("Explicit reauthorization required");
         return s.epoch;
       }
-      const created: State = { epoch: uuid(), status: "active", pseudonym, version: CONSENT_VERSION, consentedAt: now(), events: [] };
+      const created: State = { epoch: uuid(), status: "active", pseudonym, version: CONSENT_VERSION, events: [] };
+      created.consentedAt = this.effective(created, profile);
       if (firstOpen) {
         created.firstOpen = created.consentedAt;
         this.interact(created, created.consentedAt!);
@@ -71,11 +82,22 @@ export class LocalResearch {
     return !!s && !this.locked && s.status === "active" && s.epoch === this.epoch;
   }
   private append(s: State, fact: ResearchFact, at: string) {
-    const timezone = zone();
+    const timezone = s.timezone ?? defaultZone;
     const event = { ...fact, eventId: uuid(), sessionId: s.sessionId!, occurredAt: at, timezone,
       localDate: localDateTimeAt(at, timezone, TIME_ZONE_RULES_VERSION).localDate } as ResearchEvent;
     if (!validateResearchEvent(event)) throw new Error("Invalid event");
     s.events.push(event);
+  }
+  private effective(s: State, profile?: { reviewTimezone: string; lastObservedNowUtc: string }) {
+    const { at, timezone } = researchClock(now(), s.observedAt, s.lastInteraction, profile, s.timezone);
+    s.observedAt = at;
+    s.timezone = timezone;
+    return at;
+  }
+  private async profile() {
+    const repo = new IndexedDBProgressRepository();
+    try { return await repo.readProfile("local-profile"); }
+    finally { await repo.close(); }
   }
   private interact(s: State, at: string) {
     if (!s.sessionId || !s.lastInteraction || Date.parse(at) - Date.parse(s.lastInteraction) >= 1_800_000) {
@@ -86,15 +108,17 @@ export class LocalResearch {
     if (!s.lastInteraction || at > s.lastInteraction) s.lastInteraction = at;
   }
   async interaction() {
+    const profile = await this.profile();
     return this.transaction((s, put) => {
       if (!this.active(s)) return;
-      this.interact(s, now()); put(s);
+      this.interact(s, this.effective(s, profile)); put(s);
     });
   }
   async record(fact: Exclude<ResearchFact, { type: "session-start" | "activation" }>) {
+    const profile = await this.profile();
     return this.transaction((s, put) => {
       if (!this.active(s)) return;
-      const at = now();
+      const at = this.effective(s, profile);
       this.interact(s, at);
       this.append(s, fact, at);
       if (fact.type === "edition-start" && !s.firstEdition) s.firstEdition = fact.editionId;

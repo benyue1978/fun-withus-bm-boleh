@@ -1,10 +1,11 @@
 import { studyPlanCurrent } from "./research-study";
 import { localResearch } from "../adapters/local-research";
 import type { ResearchFact } from "../domain/research-events";
+let queue: Promise<void> = Promise.resolve();
 /** Research failures must never block the learning path. */
 export function researchFact(fact: Exclude<ResearchFact, { type: "session-start" | "activation" }>) {
   if (!studyPlanCurrent()) return;
-  void localResearch.record(fact).catch(() => undefined);
+  queue = queue.then(() => localResearch.record(fact)).catch(() => undefined);
 }
 export function observeResearchInteractions() {
   if (!studyPlanCurrent()) return () => undefined;
