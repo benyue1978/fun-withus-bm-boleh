@@ -13,6 +13,6 @@
   "artifact": {
     "path": "artifacts/CONTENT-01/reviewer-observed-artifact.json",
     "sha256": "98be1e66d0c3c36c8b05bd0ad81faadda1e38945705ea9b536172383373e2df6",
-    "revision": ""
+    "revision": "859b5ec77bbf27207b73e72e55b4bc92e026e49a"
   }
 }
