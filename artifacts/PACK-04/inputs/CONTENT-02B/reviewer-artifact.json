@@ -1,0 +1,49 @@
+{
+  "formatVersion": 1,
+  "kind": "reviewer",
+  "actorId": "/root/game_synthesis_author",
+  "roleId": "content-review",
+  "scopeId": "CONTENT-02B",
+  "sourceIssue": "https://github.com/benyue1978/fun-withus-bm-boleh/issues/250",
+  "contentSha256": "24bab6ff00092e06eba4ebbf9943986fac158f1eadfb346c3633c263b598146d",
+  "content": {
+    "path": "content/public-drafts/content-02b/pack.json",
+    "sha256": "adc6803cd39a8c68e8befe48e1cb96ba77a521de1c25e82a8dbb854d95a2b117",
+    "revision": "f09c7e881e1fd20d73fa93afabc392c8c1281e5f"
+  },
+  "evidence": {
+    "path": "artifacts/CONTENT-02B/review.md",
+    "sha256": "a045924d0f0218e0b8c8462f54e57a52e1cba1e49b3a272b96a9f167e7b68aec",
+    "revision": "f09c7e881e1fd20d73fa93afabc392c8c1281e5f"
+  },
+  "verdict": "pass",
+  "lenses": [
+    "language-source-evidence",
+    "static-graph-answer-integrity",
+    "temporal-release-review-state",
+    "learner-journey-transfer-recovery",
+    "process-portable-handoff"
+  ],
+  "findings": [
+    {
+      "id": "B01",
+      "severity": "S2",
+      "disposition": "verified"
+    },
+    {
+      "id": "B02",
+      "severity": "S2",
+      "disposition": "verified"
+    },
+    {
+      "id": "B03",
+      "severity": "S2",
+      "disposition": "verified"
+    },
+    {
+      "id": "B04",
+      "severity": "S2",
+      "disposition": "verified"
+    }
+  ]
+}
