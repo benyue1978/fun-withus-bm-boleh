@@ -7,10 +7,18 @@ import { wordFormView } from "../src/components/WordFormMeaning";
 describe("GAME-01 root and affix challenge", () => {
   it("keeps original synthetic evidence pending and validates the bound pack", () => {
     const data = createRootAffixData();
-    expect(rootAffixEvidence.map(e => e.review)).toEqual(["pending", "pending"]);
+    expect(rootAffixEvidence.map(e => e.review)).toEqual(Array(5).fill("pending"));
     const report = auditContentPack({ pack: data.pack, learnerProjection: data.projection, evaluationManifest: data.manifest });
     expect(report.structuralStatus).toBe("pass");
     expect(report.candidateStatus).toBe("blocked");
+    const puzzle = data.pack.puzzleInstances.find(p => p.id === "edition-02-puzzle")!;
+    for (const [index, evidence] of rootAffixEvidence.entries()) {
+      const target = data.pack.targets.find(t => t.id === puzzle.steps[index].targetId)!;
+      const link = data.pack.evidenceLinks.find(e => e.subjectId === target.id)!;
+      expect(link.claim).toContain(evidence.root);
+      expect(link.claim).toContain(evidence.form);
+      expect(data.pack.sources.find(s => s.id === link.sourceId)?.usageMode).toBe("synthetic-test-only");
+    }
   });
   for (const [index, evidence] of rootAffixEvidence.entries()) {
     it("evaluates and resumes " + evidence.form, () => {
