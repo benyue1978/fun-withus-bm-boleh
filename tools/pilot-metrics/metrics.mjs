@@ -25,7 +25,7 @@ const allowedActions = ['offered', 'answered', 'deferred', 'skipped', 'unobserve
 export function summarizePilot(rows) {
   if (!Array.isArray(rows)) fail();
   const codes = new Set();
-  let coreN = 0, coreD = 0, activationN = 0, activationD = 0, activationCensored = 0;
+  let coreN = 0, coreD = 0, activationN = 0, activationD = 0, activationCensored = 0, activationUnavailable = 0;
   let d7N = 0, d7D = 0, d7Censored = 0, d30N = 0, d30D = 0, d30Censored = 0;
   const transfer = { eligible: 0, offered: 0, answered: 0, acceptable: 0, incorrect: 0, deferred: 0, skipped: 0, unobserved: 0 };
   for (const row of rows) {
@@ -47,7 +47,8 @@ export function summarizePilot(rows) {
     if (activated !== null && (complete === null || story === null || activated !== Math.max(complete, story)
         || activated - first > 86400000)) fail();
     if (complete !== null && story !== null && Math.max(complete, story) - first <= 86400000 && activated === null) fail();
-    if (first === null || through - first < 86400000) activationCensored++;
+    if (first === null) activationUnavailable++;
+    else if (through - first < 86400000) activationCensored++;
     else { activationD++; if (activated !== null) activationN++; }
     if (!Array.isArray(row.sessions) || !Array.isArray(row.transfers)) fail();
     const sessionIds = new Set();
@@ -89,7 +90,7 @@ export function summarizePilot(rows) {
   }
   // Counts only. Pseudonyms and timestamps never appear in the result.
   return { participants: rows.length, core: { ...ratio(coreN, coreD), missing: rows.length - coreD },
-    activation: { ...ratio(activationN, activationD), censored: activationCensored },
+    activation: { ...ratio(activationN, activationD), censored: activationCensored, unavailable: activationUnavailable },
     d7: { ...ratio(d7N, d7D), censored: d7Censored },
     d30: { ...ratio(d30N, d30D), censored: d30Censored },
     transfer: { ...transfer, accuracy: ratio(transfer.acceptable, transfer.answered) } };
