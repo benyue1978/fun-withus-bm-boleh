@@ -6,22 +6,36 @@
       "sourceId": "b02-source-pawa",
       "rightsRecordId": "b02-rights-pawa",
       "recordedLicense": "https://creativecommons.org/licenses/by/4.0/",
-      "disposition": "unverified-lookup-only",
-      "evidenceLinkIds": ["l14-t07-evidence", "l14-t07-ling-1-evidence", "l14-t07-ling-2-evidence"],
+      "disposition": "page-grant-scoped",
+      "evidenceLinkIds": [
+        "l14-t07-evidence",
+        "l14-t07-ling-1-evidence",
+        "l14-t07-ling-2-evidence"
+      ],
       "evidence": [
         {
           "url": "https://pawa.world/latihan/matematik-tahun-2/soalan-akhir-tahun/",
-          "observation": "The public sample contains the lexical occurrence; no CC BY grant was found on the page."
-        },
-        {
-          "url": "https://pawa.world/terms/",
-          "observation": "The public terms page does not establish a CC BY grant."
+          "observation": "The page FAQ explicitly licenses the paper questions, answer key and images under CC BY 4.0, including commercial use with Pawa attribution. Brand name, logo, pet and characters are excluded."
         }
       ],
       "corroboration": {
         "title": "Wikikamus contributors, baki, revision 336297",
         "url": "https://ms.wiktionary.org/w/index.php?title=baki&oldid=336297",
         "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "scope": {
+        "included": [
+          "paper questions",
+          "answer key",
+          "images"
+        ],
+        "excluded": [
+          "Pawa name",
+          "logo",
+          "pet",
+          "characters"
+        ],
+        "attribution": "Pawa (pawa.world)"
       }
     }
   ]
