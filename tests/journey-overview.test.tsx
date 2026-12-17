@@ -72,8 +72,8 @@ it("marks the active and completed route stops without implying progress from th
   const { container, rerender } = render(<JourneyTodayDetails journey={journey}
     onSelect={() => {}} onReview={() => {}} onArchive={() => {}} onReadStory={() => {}} />);
   expect(container.querySelector('[aria-current="step"]')).toHaveTextContent("Lesson 02");
-  expect(screen.getByText("Lesson 01 · Complete")).toBeVisible();
-  expect(screen.getByText("Lesson 03 · Not started")).toBeVisible();
+  expect(screen.getByText("Complete")).toBeVisible();
+  expect(screen.getByText("Not started")).toBeVisible();
   expect(screen.getByText("1 / 3 complete")).toBeVisible();
   expect(container.querySelector(".mission-scene")).toHaveAttribute("aria-hidden", "true");
   rerender(<JourneyTodayDetails journey={{ ...journey, current: null, packComplete: true }}
@@ -92,9 +92,9 @@ it("explains revised and unavailable stops and disables unavailable actions", ()
     stops: [revised, unavailable, upcoming], current: revised, catchUp: null, packComplete: false, dueCount: 0 };
   const props = { onSelect: vi.fn(), onReview: vi.fn(), onArchive: vi.fn(), onReadStory: vi.fn() };
   const { rerender } = render(<JourneyTodayDetails journey={journey} {...props} />);
-  expect(screen.getByText("Lesson 01 · Current · Earlier version available in history")).toBeVisible();
-  expect(screen.getByText("Lesson 02 · Content unavailable")).toBeVisible();
-  expect(screen.getByText("Lesson 03 · Not yet available")).toBeVisible();
+  expect(screen.getByText("Current")).toBeVisible();
+  expect(screen.getAllByText("Content unavailable")[0]).toBeVisible();
+  expect(screen.getByText("Not yet available")).toBeVisible();
   expect(screen.getByRole("button", { name: "Start current version" })).toBeEnabled();
   rerender(<JourneyTodayDetails journey={{ ...journey, current: unavailable }} {...props} />);
   expect(screen.getByRole("button", { name: "Content unavailable" })).toBeDisabled();

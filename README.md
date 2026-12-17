@@ -1,10 +1,12 @@
 # BM Boleh
 
-BM Boleh is a planned Malay-learning game for English-reading adult learners. Its MVP is a 30-edition, story-rich learning PWA with short puzzles, Sparks, saved phrases, and spaced review.
+BM Boleh is a Malay-learning game for English-reading adults. The local 60-lesson candidate combines contextual puzzles, original stories, saved words and spaced review.
 
 ## Current status
 
-The repository now has a neutral Vite/React smoke shell, a versioned static fixture, basic offline shell caching, and local quality-check scripts. This is infrastructure scaffolding only; it is not the learner game or an approved UI. `main` is protected with pull-request and strict `ci` requirements; evidence is in [`artifacts/REPO-03/`](artifacts/REPO-03/README.md). Public-repository security settings are enabled and recorded in [`artifacts/REPO-01/`](artifacts/REPO-01/README.md). Player-facing implementation remains gated on the Figma handoff and pinned fonts. Agent content authoring, independent review, and internal release eligibility are required MVP capabilities, tracked by GitHub Issues [#5](https://github.com/benyue1978/fun-withus-bm-boleh/issues/5)–[#7](https://github.com/benyue1978/fun-withus-bm-boleh/issues/7), but are not implemented yet. The current `content-audit` only validates the smoke fixture and checks that workflow metadata is excluded; it is not the release gate. See the open items in [`docs/design/FIGMA_HANDOFF.md`](docs/design/FIGMA_HANDOFF.md) and [the task backlog](docs/planning/03-task-backlog.md).
+The React/Vite PWA runs locally with a pinned, independently reviewed internal candidate of 60 lessons, 448 targets and four puzzle templates. Progress begins with the learner's first lesson and advances at their own pace. The illustrated entry and responsive evidence are in [VIS-01](artifacts/VIS-01/review.md), and the reproducible content and reviews are in [PACK-04](artifacts/PACK-04/README.md).
+
+Public beta remains blocked pending qualified Malay editing, rights clearance, real learner and assistive-technology validation, hosted verification and explicit launch authorization. The public repository exposes candidate files. Internal review does not establish public-use rights. No deployment is authorized. See the [release gates](docs/planning/04-quality-release-and-risks.md) and [task backlog](docs/planning/03-task-backlog.md).
 
 ## MVP runtime
 
@@ -25,7 +27,7 @@ pnpm install --frozen-lockfile
 pnpm dev
 ```
 
-The neutral scaffold checks are `pnpm lint`, `pnpm typecheck`, `pnpm unit`, `pnpm content-audit`, `pnpm build`, and `pnpm browser-smoke`. Browser smoke builds and serves the static bundle; install Chromium first with `pnpm exec playwright install chromium`.
+The quality checks are `pnpm lint`, `pnpm typecheck`, `pnpm unit`, `pnpm content-audit`, `pnpm build`, and `pnpm browser-smoke`. The default local development and build commands select the pinned 60-lesson internal candidate. To verify the production-mode PWA and offline behavior, run `pnpm build` followed by `pnpm preview` and open `/learn`. Hosted builds reject the internal candidate. Browser smoke builds and serves the static bundle; install Chromium first with `pnpm exec playwright install chromium`.
 
 ## Start here
 

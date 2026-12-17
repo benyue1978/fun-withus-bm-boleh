@@ -78,7 +78,8 @@ export function JourneyTodayDetails({ journey, onSelect, onReadStory, onReview, 
           className={stop.id === current.id ? "route-stop current-stop" : stop.status === "complete" ? "route-stop completed-stop" : "route-stop"}
           aria-current={stop.id === current.id ? "step" : undefined}>
           <span className="stop-dot" aria-hidden="true">{stop.status === "complete" ? "✓" : String(stop.ordinal).padStart(2, "0")}</span>
-          <span>{day(stop.ordinal)}{stop.id === current.id ? " · Current · " : " · "}{labels[stop.status]}</span>
+          <span className="route-stop-label"><span>{day(stop.ordinal)}</span>{" "}
+            <span>{stop.id === current.id ? "Current" : labels[stop.status]}</span></span>
         </div>)}</div>
         <button className="entry-link" onClick={onArchive}>View all lessons</button>
       </section>
