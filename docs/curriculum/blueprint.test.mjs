@@ -33,6 +33,8 @@ test('daily targets and transfer settings are complete and distinct', () => {
 });
 
 test('synthesis reuses eight valid earlier targets without introducing new ones', () => {
+  assert.match(doc, /Synthesis editions introduce no pack-level review prompts/);
+  assert.match(doc, /Puzzle setting \| Spark setting/);
   for (const row of synthesis) {
     assert.equal(row.length, 6);
     assert.notEqual(row[2].toLowerCase(), row[3].toLowerCase());

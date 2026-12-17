@@ -40,7 +40,7 @@ Prerequisites are recommended preparation, with L01 requiring none. For L02–L5
 | L24 | Home and habits | describe a person respectfully | club introduction | family photograph | sequence | tall; short; young; older; friendly; quiet; hair; wear |
 | L25 | Home and habits | identify ownership | shared kitchen | lost property desk | matching | mine; yours; his or hers; ours; theirs; belong; have; whose |
 | L26 | Home and habits | describe daily routines | home diary | workday chat | root and affix | wake up; wash; eat; work; study; sleep; get dressed; morning routine |
-| L27 | Home and habits | order routine events | morning diary | weekend chores | reduplication | first; then; after that; finally; start; finish; continue; beforehand |
+| L27 | Home and habits | order routine events | morning diary | weekend chores | reduplication | first; then; before lunch; finally; start; finish; continue; beforehand |
 | L28 | Home and habits | compare habits | family conversation | study group | mixed challenge | always; often; sometimes; rarely; never; every day; every week; usually do |
 | L29 | Shopping | ask about goods | clothing shop | craft market | situational choice | shirt; shoes; size; color; large; small; try on; available size |
 | L30 | Shopping | compare products | fruit stall | bookshop | meaning choice | bigger; smaller; cheaper; more expensive; better; same; different; most |
@@ -67,15 +67,15 @@ Prerequisites are recommended preparation, with L01 requiring none. For L02–L5
 | L51 | Travel and conversation | explain a travel problem | station desk | hotel desk | meaning choice | missing; delayed; cancelled service; lost bag; wrong room; replacement; help desk; reference number |
 | L52 | Travel and conversation | narrate past events | travel diary | family conversation | sequence | last night; last week; earlier; happened; visited; met; saw; returned |
 | L53 | Travel and conversation | distinguish event stages | trip account | project account | matching | have been; have not yet; currently; used to; just now; since; for a duration; until |
-| L54 | Travel and conversation | link events | journey account | event report | root and affix | although; however; meanwhile; afterwards; as a result; while; eventually; in the end |
+| L54 | Travel and conversation | link events | journey account | event report | root and affix | although; however; meanwhile; afterwards; as a result; while; immediately; in the end |
 | L55 | Travel and conversation | clarify a narrative | travel conversation | club recap | reduplication | who exactly; when exactly; where exactly; what happened next; do you mean; in other words; is that right; let me clarify |
 | L56 | Travel and conversation | sustain an exchange | visitor conversation | community reunion | mixed challenge | by the way; for example; in my experience; what about you; could you explain; I agree; I disagree politely; let us summarize |
 
 ## Synthesis and continuation
 
-Each synthesis uses eight earlier targets, in listed order, and introduces none. Revisit each in both settings through distinct prompts. Select an original Spark from the focus below. Prerequisites are the referenced lessons, with optional review links when skipped.
+Each synthesis uses eight earlier targets, in listed order, and introduces none. Revisit each once in the puzzle setting through eight steps. The second setting guides the original Spark and optional later practice. Synthesis editions introduce no pack-level review prompts. Prerequisites are the referenced lessons, with optional review links when skipped.
 
-| ID | Outcome / story focus | Transfer A | Transfer B | Primary game | Reused target IDs |
+| ID | Outcome / story focus | Puzzle setting | Spark setting | Primary game | Reused target IDs |
 |---|---|---|---|---|---|
 | L57 | Resolve a first visit / visitor orientation | community reception | club welcome | situational choice | L01-T01; L02-T02; L04-T03; L05-T04; L06-T05; L15-T06; L16-T07; L20-T08 |
 | L58 | Coordinate a shared outing / picnic planning | market picnic | transit meeting | sequence | L08-T01; L10-T02; L12-T03; L14-T04; L17-T05; L19-T06; L21-T07; L42-T08 |
