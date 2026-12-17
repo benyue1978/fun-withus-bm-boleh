@@ -45,6 +45,15 @@ assert(pack.editions.length === scope.lessons && pack.arcs.length === scope.seve
   pack.templates.length === scope.templates &&
   pack.puzzleInstances.reduce((sum, puzzle) => sum + puzzle.steps.length, 0) === scope.steps,
 'Scope mismatch');
+const counts = new Map();
+for (const puzzle of pack.puzzleInstances) {
+  const key = puzzle.templateRef.id;
+  counts.set(key, (counts.get(key) ?? 0) + 1);
+}
+assert(counts.size === scope.templates && [...counts.values()].every(count => count === scope.lessonsPerTemplate),
+  'Template distribution mismatch');
+assert(ledger.scopeAlignment.status === 'decision-required' && ledger.scopeAlignment.interactiveTemplates === counts.size,
+  'Scope alignment decision must remain open');
 assert(pack.contentVersions.some(version => version.checksum === ledger.candidate.canonicalChecksum),
   'Canonical checksum not bound');
 const build = json(ledger.candidate.buildFiles.path);

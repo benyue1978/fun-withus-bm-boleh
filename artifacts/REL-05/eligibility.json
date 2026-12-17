@@ -143,6 +143,45 @@
       "sha256": "93483f063f6498390111aa42f5d6c4ad1e62512b25826ee037f2e1c225531509"
     }
   },
+  "scopeAlignment": {
+    "status": "decision-required",
+    "interactiveTemplates": 4,
+    "plannedGameplayRange": [
+      6,
+      8
+    ],
+    "extensions": [
+      "root-affix",
+      "reduplication",
+      "synthesis"
+    ],
+    "independentPerLessonWarmup": false,
+    "independentPerLessonActiveUse": false,
+    "activeUseAvailableIn": [
+      "delayed transfer review",
+      "topic practice"
+    ],
+    "evidence": [
+      {
+        "path": "docs/planning/public-launch.md",
+        "sha256": "b1f83736c1887b30b46dcce2eed2689e91ca91938f45c917b18d701bc3ffc1ca"
+      },
+      {
+        "path": "docs/planning/launch-readiness.md",
+        "sha256": "a8a4d7ded1c90e196c5860fa5564ebb7d253e139487f685a621ed6abdeca3ce5"
+      },
+      {
+        "path": "scripts/word-challenge-descriptors.mjs",
+        "sha256": "e554f953b61c2655f73c698df24d9584829e2f0b493ba1f5467b5645551440f8",
+        "revision": "fab2f221cead9c9f6f0195606d1ebde51e4c1a11"
+      },
+      {
+        "path": "src/components/JourneyEditionPlayer.tsx",
+        "sha256": "596dad338deb589c73013f1e4f23ff1b19dfc202ddf8280d1b268391da5a2661",
+        "revision": "fab2f221cead9c9f6f0195606d1ebde51e4c1a11"
+      }
+    ]
+  },
   "gates": [
     {
       "id": "language",
@@ -262,7 +301,7 @@
       "evidence": [
         {
           "path": "docs/planning/launch-readiness.md",
-          "sha256": "2645714977dc0c4f1272bb4355f9f66616e5f1c69d3de0b3564bec67bc2cb55a"
+          "sha256": "a8a4d7ded1c90e196c5860fa5564ebb7d253e139487f685a621ed6abdeca3ce5"
         }
       ]
     }
