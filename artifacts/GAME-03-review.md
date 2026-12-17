@@ -19,3 +19,5 @@ Reviewer /root/story_discovery_author inspected `73ac457c268353e080d8686d0dd8b54
 PRRT_kwDOWIviuM7Fm52p (S3) identified an inherited GAME03_ORIGIN that could disagree with GAME03_PORT. The dedicated configuration now always sets the origin from its server port. The shared spec retains the general-suite development origin when this configuration is absent. Independent recheck remains pending.
 
 `CI=1 GAME03_ORIGIN=http://127.0.0.1:1 GAME03_PORT=45224 pnpm exec playwright test -c playwright.game03.config.ts` passed all three tests with the conflicting inherited origin.
+
+Independent recheck by /root/story_discovery_author of revision `9e352f4a68a341e96aff9c12f18a9934612362dc` resolved PRRT_kwDOWIviuM7Fm52p. The dedicated configuration overrides the inherited origin using its own server port. The conflicting-origin CI command above passed all three tests on a clean server.
