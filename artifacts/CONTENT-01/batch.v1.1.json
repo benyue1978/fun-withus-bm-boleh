@@ -10144,13 +10144,13 @@
     "runIdAvailability": "unavailable",
     "authorTrace": {
       "path": "artifacts/CONTENT-01/author-observed-trace.json",
-      "sha256": "3fe4e05a2e8d55afd921d7997d9b8800362daf9a6723204e7279b4bd4914e2ff",
-      "revision": ""
+      "sha256": "ee9af158626c6ddef3f9f7399bfcbe233bd17cb9c2f7692b4cf1d50765598633",
+      "revision": "3b8321d096967525c9df26b700bb2c4376026baf"
     },
     "reviewerTrace": {
       "path": "artifacts/CONTENT-01/reviewer-observed-trace.json",
-      "sha256": "841a8038d7cc9d892826e3ad83805cc7e3bc0ea7262dce4190a90f6cc60c9e9d",
-      "revision": ""
+      "sha256": "4fb01e2823b3d11f27e80e1af078be83852ab75bdc793357018634efdfeecf39",
+      "revision": "3b8321d096967525c9df26b700bb2c4376026baf"
     }
   }
 }
