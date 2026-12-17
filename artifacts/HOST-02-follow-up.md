@@ -8,7 +8,7 @@
 
 | HOST-F4 | S2 | PR #261 NODE_ENV=development disables PWA runtime checks | Reject nonproduction resolved Vite configurations and test the build |
 
-Independent recheck pending for HOST-F4. Synthetic tests do not establish a public release.
+Synthetic tests do not establish a public release.
 
 ## Independent recheck
 
@@ -21,3 +21,7 @@ Reviewer /root/game_synthesis_author reviewed `e8640f03ba84304651884e256d342e4eb
 | HOST-F3 | S2 | Resolved. The environment rejects an empty or non-root base and Vite configResolved rejects a non-root CLI override. Both synthetic build failures are tested. |
 
 Ran `node --test tests/content-release/gate.test.mjs tests/public-release.test.mjs tests/public-release-build.test.mjs` with 6 passing tests. Synthetic builds verify offline file and service-worker manifest hashes. No public launch approval is inferred.
+
+## HOST-F4 independent recheck
+
+Reviewer /root/story_discovery_author inspected revision `521c57d0a695f431f8d8e0aa1ed7a9c5a5f93cfc`. HOST-F4 (S2) is resolved. The public-v1 build rejects a resolved nonproduction Vite runtime. The synthetic build test sets NODE_ENV to development and verifies the rejection message. `node --test tests/public-release-build.test.mjs` passed. This verifies the guard and synthetic build only.
