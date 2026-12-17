@@ -13,3 +13,9 @@ The existing focus effect waits for an unlocked story before focusing the active
 ## Offline browser regression
 
 `pnpm exec playwright test tests/browser/story-pocket.spec.ts --workers=1` passed using a synthetic story with an earlier highlight outside the current puzzle steps. The test saves, switches the browser offline, opens Pocket and revisits the story. This harness exercises offline navigation within the loaded page, using an in-memory synthetic bundle. It does not verify a production service-worker offline reload.
+
+## Disposition
+
+S2 independently rechecked and covered by the loaded-page offline browser test at d2a8cf909d79b4341604c24a96130572a5079f42. Production offline reload remains a separate validation.
+
+S3 remains open as UX-03 #248. Independent inspection found that disabling a focused native save or highlight button during an asynchronous write can move focus to the document body. The initial heading normally retains focus. A later accessibility task will verify restored focus with delayed and failed writes.
