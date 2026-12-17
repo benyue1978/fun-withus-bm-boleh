@@ -71,12 +71,15 @@ export function validateBoundedBatch(batch, read, seen = new Set()) {
       const artifact = artifactBytes && JSON.parse(artifactBytes);
       if (!artifact || artifact.formatVersion !== 1 || artifact.kind !== kind || artifact.actorId !== actorId
         || artifact.roleId !== roleId || artifact.scopeId !== batch.scopeId || artifact.sourceIssue !== h.sourceIssue
-        || artifact.contentSha256 !== h.contentSha256 || !pin(artifact.evidence)) throw new Error();
+        || artifact.contentSha256 !== h.contentSha256 || !pin(artifact.evidence)
+        || artifact.evidence.path === artifact.content?.path) throw new Error();
       const contentBytes = pin(artifact.content);
       if (!contentBytes || hash(Buffer.from(JSON.stringify(JSON.parse(contentBytes)))) !== h.contentSha256) throw new Error();
       if (kind === 'reviewer' && (artifact.verdict !== 'pass' || !Array.isArray(artifact.lenses)
         || !h.lenses.every(l => artifact.lenses.includes(l)) || !Array.isArray(artifact.findings)
-        || artifact.findings.some(f => ['S1', 'S2'].includes(f.severity) && f.disposition !== 'verified'))) throw new Error();
+        || artifact.findings.some(f => !nonempty(f.id) || !['S1', 'S2', 'S3'].includes(f.severity)
+          || !['verified', 'open', 'deferred'].includes(f.disposition)
+          || (['S1', 'S2'].includes(f.severity) && f.disposition !== 'verified')))) throw new Error();
       traces.push({ ...trace, boundArtifact: artifact });
     } catch { fail('BATCH-TRACE', kind); }
   }
