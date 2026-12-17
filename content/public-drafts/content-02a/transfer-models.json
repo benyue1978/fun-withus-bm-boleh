@@ -1,0 +1,240 @@
+[
+  [
+    [
+      "Nasi sudah siap.",
+      "Saya membawa nasi untuk berkelah."
+    ],
+    [
+      "Daging itu dijual di gerai.",
+      "Sup ini mengandungi daging."
+    ],
+    [
+      "Roti ada di atas pinggan.",
+      "Saya mahu beli roti untuk perjalanan."
+    ],
+    [
+      "Sayur ada di dalam bakul.",
+      "Saya mahu sayur dengan nasi."
+    ],
+    [
+      "Buah itu sudah masak.",
+      "Sila ambil buah di atas meja."
+    ],
+    [
+      "Telur itu sudah masak.",
+      "Saya perlu beli telur."
+    ],
+    [
+      "Hidangan ini ada ikan.",
+      "Saya mahu beli ikan."
+    ],
+    [
+      "Saya pilih ayam.",
+      "Hidangan ini menggunakan ayam."
+    ]
+  ],
+  [
+    [
+      "Saya ingin minum air.",
+      "Boleh beri saya air?"
+    ],
+    [
+      "Saya ingin teh.",
+      "Tetamu itu mahu teh."
+    ],
+    [
+      "Saya pesan kopi.",
+      "Awak mahu kopi?"
+    ],
+    [
+      "Saya mahu susu.",
+      "Ada susu di atas meja."
+    ],
+    [
+      "Saya mahu air sejuk.",
+      "Air ini sejuk."
+    ],
+    [
+      "Saya ingin teh panas.",
+      "Kopi ini panas."
+    ],
+    [
+      "Cawan itu di atas meja.",
+      "Di mana cawan itu?"
+    ],
+    [
+      "Saya mahu segelas air.",
+      "Gelas itu bersih."
+    ]
+  ],
+  [
+    [
+      "Saya ingin makan nasi.",
+      "Saya ingin makan roti."
+    ],
+    [
+      "Saya pesan nasi.",
+      "Saya pesan teh."
+    ],
+    [
+      "Saya mahu satu hidangan nasi.",
+      "Saya pesan satu hidangan ikan."
+    ],
+    [
+      "Saya mahu lebih sayur.",
+      "Boleh beri lebih nasi?"
+    ],
+    [
+      "Saya mahu makanan yang kurang pedas.",
+      "Saya mahu teh yang kurang manis."
+    ],
+    [
+      "Saya pesan nasi dengan ikan.",
+      "Saya mahu roti dengan telur."
+    ],
+    [
+      "Saya mahu kopi tanpa susu.",
+      "Saya pesan teh tanpa gula."
+    ],
+    [
+      "Saya mahu bawa pulang makanan ini.",
+      "Saya mahu bawa pulang nasi ini."
+    ]
+  ],
+  [
+    [
+      "Saya mahu sembilan biji oren.",
+      "Ada sembilan biji buah."
+    ],
+    [
+      "Saya mahu sepuluh biji telur.",
+      "Ada sepuluh keping roti."
+    ],
+    [
+      "Saya mahu dua puluh biji telur.",
+      "Kami perlukan dua puluh keping roti."
+    ],
+    [
+      "Saya mahu separuh roti itu.",
+      "Potong buah itu menjadi separuh."
+    ],
+    [
+      "Saya mahu satu kilogram ikan.",
+      "Kita perlukan satu kilogram sayur."
+    ],
+    [
+      "Ada tiga helai daun.",
+      "Masukkan empat helai daun."
+    ],
+    [
+      "Saya mahu tiga batang serai.",
+      "Masukkan dua batang serai."
+    ],
+    [
+      "Saya mahu tiga keping roti.",
+      "Masukkan dua keping roti."
+    ]
+  ],
+  [
+    [
+      "Saya suka nasi.",
+      "Saya suka ikan."
+    ],
+    [
+      "Saya tidak suka makanan pedas.",
+      "Saya tidak suka susu."
+    ],
+    [
+      "Saya lebih suka nasi daripada roti.",
+      "Saya lebih suka teh daripada kopi."
+    ],
+    [
+      "Kuih ini manis.",
+      "Buah itu manis."
+    ],
+    [
+      "Kari ini pedas.",
+      "Adakah makanan ini pedas?"
+    ],
+    [
+      "Dia menyukai ikan.",
+      "Kawan saya menyukai sayur."
+    ],
+    [
+      "Ikan disukai oleh tetamu.",
+      "Nasi disukai oleh kanak-kanak."
+    ],
+    [
+      "Saya paling suka nasi.",
+      "Saya paling suka teh."
+    ]
+  ],
+  [
+    [
+      "Minuman yang mana awak mahu?",
+      "Pesanan yang mana untuk awak?"
+    ],
+    [
+      "Berapa harga makanan ini?",
+      "Ada berapa barang?"
+    ],
+    [
+      "Adakah terdapat banyak minuman?",
+      "Ada banyak barang di sini."
+    ],
+    [
+      "Nombor-nombor pesanan itu berbeza.",
+      "Semak nombor-nombor pada kedua-dua slip."
+    ],
+    [
+      "Barang-barang itu sudah dihantar.",
+      "Di mana barang-barang itu?"
+    ],
+    [
+      "Apakah nombor pesanan awak?",
+      "Nombor pesanan saya ada di slip ini."
+    ],
+    [
+      "Bukan pesanan saya.",
+      "Ini bukan slip saya."
+    ],
+    [
+      "Sebut nombor itu sekali lagi.",
+      "Saya semak nombor itu sekali lagi."
+    ]
+  ],
+  [
+    [
+      "Berapakah harga makanan ini?",
+      "Berapakah harga buah ini?"
+    ],
+    [
+      "Hidangan ini mahal.",
+      "Buah itu mahal."
+    ],
+    [
+      "Makanan ini murah.",
+      "Sayur itu murah."
+    ],
+    [
+      "Saya mahu guna kad kredit.",
+      "Boleh guna kad kredit?"
+    ],
+    [
+      "Ada wang di dalam dompet saya.",
+      "Di mana wang itu?"
+    ],
+    [
+      "Dompet saya ada di dalam beg.",
+      "Di mana dompet awak?"
+    ],
+    [
+      "Saya mahu beli nasi.",
+      "Saya mahu beli buah."
+    ],
+    [
+      "Duit saya sudah sedia.",
+      "Awak ada duit?"
+    ]
+  ]
+]

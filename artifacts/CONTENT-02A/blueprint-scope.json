@@ -1,0 +1,398 @@
+{
+  "blueprint": "docs/curriculum/blueprint.md",
+  "status": "proposed substitutions for independent decision",
+  "entries": [
+    {
+      "targetId": "l08-t01",
+      "blueprint": "rice",
+      "proposedForm": "nasi",
+      "proposedGloss": "cooked rice",
+      "scopeNote": "Proposed contextual expression for the planned function; source sense and usage require independent assessment."
+    },
+    {
+      "targetId": "l08-t02",
+      "blueprint": "noodles",
+      "proposedForm": "daging",
+      "proposedGloss": "meat",
+      "scopeNote": "Meat replaces noodles; both are food choices. The noodle sense is absent."
+    },
+    {
+      "targetId": "l08-t03",
+      "blueprint": "bread",
+      "proposedForm": "roti",
+      "proposedGloss": "bread",
+      "scopeNote": "Proposed contextual expression for the planned function; source sense and usage require independent assessment."
+    },
+    {
+      "targetId": "l08-t04",
+      "blueprint": "vegetables",
+      "proposedForm": "sayur",
+      "proposedGloss": "vegetables",
+      "scopeNote": "Proposed contextual expression for the planned function; source sense and usage require independent assessment."
+    },
+    {
+      "targetId": "l08-t05",
+      "blueprint": "fruit",
+      "proposedForm": "buah",
+      "proposedGloss": "fruit",
+      "scopeNote": "Proposed contextual expression for the planned function; source sense and usage require independent assessment."
+    },
+    {
+      "targetId": "l08-t06",
+      "blueprint": "egg",
+      "proposedForm": "telur",
+      "proposedGloss": "egg",
+      "scopeNote": "Proposed contextual expression for the planned function; source sense and usage require independent assessment."
+    },
+    {
+      "targetId": "l08-t07",
+      "blueprint": "fish",
+      "proposedForm": "ikan",
+      "proposedGloss": "fish",
+      "scopeNote": "Proposed contextual expression for the planned function; source sense and usage require independent assessment."
+    },
+    {
+      "targetId": "l08-t08",
+      "blueprint": "chicken",
+      "proposedForm": "ayam",
+      "proposedGloss": "chicken",
+      "scopeNote": "Proposed contextual expression for the planned function; source sense and usage require independent assessment."
+    },
+    {
+      "targetId": "l09-t01",
+      "blueprint": "water",
+      "proposedForm": "air",
+      "proposedGloss": "water",
+      "scopeNote": "Proposed contextual expression for the planned function; source sense and usage require independent assessment."
+    },
+    {
+      "targetId": "l09-t02",
+      "blueprint": "tea",
+      "proposedForm": "teh",
+      "proposedGloss": "tea",
+      "scopeNote": "Proposed contextual expression for the planned function; source sense and usage require independent assessment."
+    },
+    {
+      "targetId": "l09-t03",
+      "blueprint": "coffee",
+      "proposedForm": "kopi",
+      "proposedGloss": "coffee",
+      "scopeNote": "Proposed contextual expression for the planned function; source sense and usage require independent assessment."
+    },
+    {
+      "targetId": "l09-t04",
+      "blueprint": "milk",
+      "proposedForm": "susu",
+      "proposedGloss": "milk",
+      "scopeNote": "Proposed contextual expression for the planned function; source sense and usage require independent assessment."
+    },
+    {
+      "targetId": "l09-t05",
+      "blueprint": "cold",
+      "proposedForm": "sejuk",
+      "proposedGloss": "cold",
+      "scopeNote": "Proposed contextual expression for the planned function; source sense and usage require independent assessment."
+    },
+    {
+      "targetId": "l09-t06",
+      "blueprint": "hot",
+      "proposedForm": "panas",
+      "proposedGloss": "hot",
+      "scopeNote": "Proposed contextual expression for the planned function; source sense and usage require independent assessment."
+    },
+    {
+      "targetId": "l09-t07",
+      "blueprint": "cup",
+      "proposedForm": "cawan",
+      "proposedGloss": "cup",
+      "scopeNote": "Proposed contextual expression for the planned function; source sense and usage require independent assessment."
+    },
+    {
+      "targetId": "l09-t08",
+      "blueprint": "glass",
+      "proposedForm": "gelas",
+      "proposedGloss": "glass",
+      "scopeNote": "Proposed contextual expression for the planned function; source sense and usage require independent assessment."
+    },
+    {
+      "targetId": "l10-t01",
+      "blueprint": "want",
+      "proposedForm": "saya ingin",
+      "proposedGloss": "I would like",
+      "scopeNote": "Proposed contextual expression for the planned function; source sense and usage require independent assessment."
+    },
+    {
+      "targetId": "l10-t02",
+      "blueprint": "order",
+      "proposedForm": "saya pesan",
+      "proposedGloss": "I order",
+      "scopeNote": "Proposed contextual expression for the planned function; source sense and usage require independent assessment."
+    },
+    {
+      "targetId": "l10-t03",
+      "blueprint": "one serving",
+      "proposedForm": "satu hidangan",
+      "proposedGloss": "one serving",
+      "scopeNote": "Original serving phrase; corpus supports hidangan in a food context and satu separately."
+    },
+    {
+      "targetId": "l10-t04",
+      "blueprint": "more",
+      "proposedForm": "lebih",
+      "proposedGloss": "more",
+      "scopeNote": "Proposed contextual expression for the planned function; source sense and usage require independent assessment."
+    },
+    {
+      "targetId": "l10-t05",
+      "blueprint": "less",
+      "proposedForm": "kurang",
+      "proposedGloss": "less",
+      "scopeNote": "Proposed contextual expression for the planned function; source sense and usage require independent assessment."
+    },
+    {
+      "targetId": "l10-t06",
+      "blueprint": "with",
+      "proposedForm": "dengan",
+      "proposedGloss": "with",
+      "scopeNote": "Proposed contextual expression for the planned function; source sense and usage require independent assessment."
+    },
+    {
+      "targetId": "l10-t07",
+      "blueprint": "without",
+      "proposedForm": "tanpa",
+      "proposedGloss": "without",
+      "scopeNote": "Proposed contextual expression for the planned function; source sense and usage require independent assessment."
+    },
+    {
+      "targetId": "l10-t08",
+      "blueprint": "takeaway",
+      "proposedForm": "bawa pulang",
+      "proposedGloss": "take away",
+      "scopeNote": "Original takeaway wording from separately attested components; local counter usage needs review."
+    },
+    {
+      "targetId": "l11-t01",
+      "blueprint": "nine",
+      "proposedForm": "sembilan",
+      "proposedGloss": "nine",
+      "scopeNote": "Proposed contextual expression for the planned function; source sense and usage require independent assessment."
+    },
+    {
+      "targetId": "l11-t02",
+      "blueprint": "ten",
+      "proposedForm": "sepuluh",
+      "proposedGloss": "ten",
+      "scopeNote": "Proposed contextual expression for the planned function; source sense and usage require independent assessment."
+    },
+    {
+      "targetId": "l11-t03",
+      "blueprint": "twenty",
+      "proposedForm": "dua puluh",
+      "proposedGloss": "twenty",
+      "scopeNote": "Proposed contextual expression for the planned function; source sense and usage require independent assessment."
+    },
+    {
+      "targetId": "l11-t04",
+      "blueprint": "half",
+      "proposedForm": "separuh",
+      "proposedGloss": "half",
+      "scopeNote": "Proposed contextual expression for the planned function; source sense and usage require independent assessment."
+    },
+    {
+      "targetId": "l11-t05",
+      "blueprint": "kilogram",
+      "proposedForm": "kilogram",
+      "proposedGloss": "kilogram",
+      "scopeNote": "Proposed contextual expression for the planned function; source sense and usage require independent assessment."
+    },
+    {
+      "targetId": "l11-t06",
+      "blueprint": "packet",
+      "proposedForm": "helai",
+      "proposedGloss": "classifier for sheets or leaves",
+      "scopeNote": "A leaf/sheet classifier replaces packet. The food example uses leaves."
+    },
+    {
+      "targetId": "l11-t07",
+      "blueprint": "bottle",
+      "proposedForm": "batang",
+      "proposedGloss": "classifier for long items",
+      "scopeNote": "A long-item classifier replaces bottle. The food example uses lemongrass stalks."
+    },
+    {
+      "targetId": "l11-t08",
+      "blueprint": "piece",
+      "proposedForm": "keping",
+      "proposedGloss": "classifier for flat pieces",
+      "scopeNote": "Proposed contextual expression for the planned function; source sense and usage require independent assessment."
+    },
+    {
+      "targetId": "l12-t01",
+      "blueprint": "like",
+      "proposedForm": "suka",
+      "proposedGloss": "like",
+      "scopeNote": "Proposed contextual expression for the planned function; source sense and usage require independent assessment."
+    },
+    {
+      "targetId": "l12-t02",
+      "blueprint": "dislike",
+      "proposedForm": "tidak suka",
+      "proposedGloss": "do not like",
+      "scopeNote": "Proposed contextual expression for the planned function; source sense and usage require independent assessment."
+    },
+    {
+      "targetId": "l12-t03",
+      "blueprint": "prefer",
+      "proposedForm": "lebih suka",
+      "proposedGloss": "prefer",
+      "scopeNote": "Proposed contextual expression for the planned function; source sense and usage require independent assessment."
+    },
+    {
+      "targetId": "l12-t04",
+      "blueprint": "sweet",
+      "proposedForm": "manis",
+      "proposedGloss": "sweet",
+      "scopeNote": "Proposed contextual expression for the planned function; source sense and usage require independent assessment."
+    },
+    {
+      "targetId": "l12-t05",
+      "blueprint": "salty",
+      "proposedForm": "pedas",
+      "proposedGloss": "spicy",
+      "scopeNote": "Active liking form replaces salty; it supports preference expression. Salty is absent."
+    },
+    {
+      "targetId": "l12-t06",
+      "blueprint": "spicy",
+      "proposedForm": "menyukai",
+      "proposedGloss": "like a particular thing",
+      "scopeNote": "Proposed contextual expression for the planned function; source sense and usage require independent assessment."
+    },
+    {
+      "targetId": "l12-t07",
+      "blueprint": "bland",
+      "proposedForm": "disukai",
+      "proposedGloss": "liked",
+      "scopeNote": "Passive liked form replaces bland; it supports preference expression. Bland is absent."
+    },
+    {
+      "targetId": "l12-t08",
+      "blueprint": "favorite",
+      "proposedForm": "paling suka",
+      "proposedGloss": "like best",
+      "scopeNote": "Paling suka expresses liking best in context; corpus supports comparative preference, not a fixed noun meaning."
+    },
+    {
+      "targetId": "l13-t01",
+      "blueprint": "which",
+      "proposedForm": "yang mana",
+      "proposedGloss": "which one",
+      "scopeNote": "Proposed contextual expression for the planned function; source sense and usage require independent assessment."
+    },
+    {
+      "targetId": "l13-t02",
+      "blueprint": "how much",
+      "proposedForm": "berapa",
+      "proposedGloss": "how much or how many",
+      "scopeNote": "Proposed contextual expression for the planned function; source sense and usage require independent assessment."
+    },
+    {
+      "targetId": "l13-t03",
+      "blueprint": "how many",
+      "proposedForm": "banyak",
+      "proposedGloss": "many or much",
+      "scopeNote": "Banyak contributes quantity; the how-many question is composed with berapa in the models."
+    },
+    {
+      "targetId": "l13-t04",
+      "blueprint": "order number",
+      "proposedForm": "nombor-nombor",
+      "proposedGloss": "numbers",
+      "scopeNote": "Repeated number noun is an original optional plural contrast; order number is contextual."
+    },
+    {
+      "targetId": "l13-t05",
+      "blueprint": "item count",
+      "proposedForm": "barang-barang",
+      "proposedGloss": "items",
+      "scopeNote": "Repeated item noun is an original optional plural contrast; item count is asked in surrounding context."
+    },
+    {
+      "targetId": "l13-t06",
+      "blueprint": "instead",
+      "proposedForm": "nombor pesanan",
+      "proposedGloss": "order number",
+      "scopeNote": "Original order-number phrase; corpus attests nombor and pesan separately. Pesanan derivation needs review."
+    },
+    {
+      "targetId": "l13-t07",
+      "blueprint": "confirm",
+      "proposedForm": "bukan",
+      "proposedGloss": "is not or no",
+      "scopeNote": "Negation/correction replaces the planned instead expression; the specific replacement sense is absent."
+    },
+    {
+      "targetId": "l13-t08",
+      "blueprint": "change",
+      "proposedForm": "sekali lagi",
+      "proposedGloss": "once more",
+      "scopeNote": "A repeat request replaces change; sekali and lagi are separately attested. Confirmation is contextual only."
+    },
+    {
+      "targetId": "l14-t01",
+      "blueprint": "price",
+      "proposedForm": "harga",
+      "proposedGloss": "price",
+      "scopeNote": "Proposed contextual expression for the planned function; source sense and usage require independent assessment."
+    },
+    {
+      "targetId": "l14-t02",
+      "blueprint": "bill",
+      "proposedForm": "mahal",
+      "proposedGloss": "expensive",
+      "scopeNote": "Expensive replaces bill. The story supplies the bill context; a bill term is absent."
+    },
+    {
+      "targetId": "l14-t03",
+      "blueprint": "pay",
+      "proposedForm": "murah",
+      "proposedGloss": "cheap",
+      "scopeNote": "Cheap replaces pay. The story includes payment actions; the target does not express pay."
+    },
+    {
+      "targetId": "l14-t04",
+      "blueprint": "cash",
+      "proposedForm": "kad kredit",
+      "proposedGloss": "credit card",
+      "scopeNote": "Credit card narrows card to a payment instrument."
+    },
+    {
+      "targetId": "l14-t05",
+      "blueprint": "card",
+      "proposedForm": "wang",
+      "proposedGloss": "money",
+      "scopeNote": "Money replaces cash. Cash-specific wording is absent."
+    },
+    {
+      "targetId": "l14-t06",
+      "blueprint": "receipt",
+      "proposedForm": "dompet",
+      "proposedGloss": "wallet",
+      "scopeNote": "Wallet replaces receipt. The story includes a receipt; the target does not name it."
+    },
+    {
+      "targetId": "l14-t07",
+      "blueprint": "change money",
+      "proposedForm": "beli",
+      "proposedGloss": "buy",
+      "scopeNote": "Buying replaces change money. The change sense is absent."
+    },
+    {
+      "targetId": "l14-t08",
+      "blueprint": "total",
+      "proposedForm": "duit",
+      "proposedGloss": "money",
+      "scopeNote": "Money replaces total. The story mentions the final amount; the target does not express total."
+    }
+  ]
+}

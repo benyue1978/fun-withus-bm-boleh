@@ -1,0 +1,418 @@
+[
+  {
+    "form": "nasi",
+    "sentenceId": "2807",
+    "matchedText": "nasi",
+    "support": "Corpus occurrence supports the lexical candidate; contextual sense requires independent review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "roti",
+    "sentenceId": "1532",
+    "matchedText": "roti",
+    "support": "Corpus occurrence supports the lexical candidate; contextual sense requires independent review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "sayur",
+    "sentenceId": "2951",
+    "matchedText": "sayur",
+    "support": "Corpus occurrence supports the lexical candidate; contextual sense requires independent review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "buah",
+    "sentenceId": "2951",
+    "matchedText": "buah",
+    "support": "Corpus occurrence supports the lexical candidate; contextual sense requires independent review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "telur",
+    "sentenceId": "1532",
+    "matchedText": "telur",
+    "support": "Corpus occurrence supports the lexical candidate; contextual sense requires independent review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "ikan",
+    "sentenceId": "3571",
+    "matchedText": "ikan",
+    "support": "Corpus occurrence supports the lexical candidate; contextual sense requires independent review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "ayam",
+    "sentenceId": "2957",
+    "matchedText": "ayam",
+    "support": "Corpus occurrence supports the lexical candidate; contextual sense requires independent review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "daging",
+    "sentenceId": "2949",
+    "matchedText": "daging",
+    "support": "Corpus occurrence supports the lexical candidate; contextual sense requires independent review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "air",
+    "sentenceId": "1818",
+    "matchedText": "air",
+    "support": "Corpus occurrence supports the lexical candidate; contextual sense requires independent review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "teh",
+    "sentenceId": "2213",
+    "matchedText": "teh",
+    "support": "Corpus occurrence supports the lexical candidate; contextual sense requires independent review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "kopi",
+    "sentenceId": "2820",
+    "matchedText": "kopi",
+    "support": "Corpus occurrence supports the lexical candidate; contextual sense requires independent review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "susu",
+    "sentenceId": "3095",
+    "matchedText": "susu",
+    "support": "Corpus occurrence supports the lexical candidate; contextual sense requires independent review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "sejuk",
+    "sentenceId": "3481",
+    "matchedText": "sejuk",
+    "support": "Corpus occurrence supports the lexical candidate; contextual sense requires independent review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "panas",
+    "sentenceId": "3480",
+    "matchedText": "panas",
+    "support": "Corpus occurrence supports the lexical candidate; contextual sense requires independent review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "cawan",
+    "sentenceId": "3115",
+    "matchedText": "cawan",
+    "support": "Corpus occurrence supports the lexical candidate; contextual sense requires independent review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "gelas",
+    "sentenceId": "2824",
+    "matchedText": "gelas",
+    "support": "Corpus occurrence supports the lexical candidate; contextual sense requires independent review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "saya ingin",
+    "sentenceId": "1817",
+    "matchedText": "saya ingin",
+    "support": "Corpus occurrence supports the lexical candidate; contextual sense requires independent review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "saya pesan",
+    "sentenceId": "3093",
+    "matchedText": "saya pesan",
+    "support": "Corpus occurrence supports the lexical candidate; contextual sense requires independent review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "satu hidangan",
+    "sentenceId": "1419",
+    "matchedText": "hidangan",
+    "support": "Corpus attests hidangan in a food context; satu is separately attested. The serving phrase is an original composition.",
+    "senseStatus": "constructed",
+    "components": [
+      {
+        "matchedText": "satu",
+        "sentenceId": "1647"
+      }
+    ]
+  },
+  {
+    "form": "lebih",
+    "sentenceId": "2821",
+    "matchedText": "lebih",
+    "support": "Corpus occurrence supports the lexical candidate; contextual sense requires independent review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "kurang",
+    "sentenceId": "3384",
+    "matchedText": "kurang",
+    "support": "Corpus occurrence supports the lexical candidate; contextual sense requires independent review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "dengan",
+    "sentenceId": "3098",
+    "matchedText": "dengan",
+    "support": "Corpus occurrence supports the lexical candidate; contextual sense requires independent review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "tanpa",
+    "sentenceId": "3095",
+    "matchedText": "tanpa",
+    "support": "Corpus occurrence supports the lexical candidate; contextual sense requires independent review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "bawa pulang",
+    "sentenceId": "2120",
+    "matchedText": "bawa",
+    "support": "Corpus separately attests bawa and pulang. Their combination for takeaway is an original contextual inference.",
+    "senseStatus": "constructed",
+    "components": [
+      {
+        "matchedText": "pulang",
+        "sentenceId": "2912"
+      }
+    ]
+  },
+  {
+    "form": "sembilan",
+    "sentenceId": "1601",
+    "matchedText": "sembilan",
+    "support": "Corpus occurrence supports the lexical candidate; contextual sense requires independent review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "sepuluh",
+    "sentenceId": "1322",
+    "matchedText": "sepuluh",
+    "support": "Corpus occurrence supports the lexical candidate; contextual sense requires independent review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "dua puluh",
+    "sentenceId": "3556",
+    "matchedText": "dua puluh",
+    "support": "Corpus occurrence supports the lexical candidate; contextual sense requires independent review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "separuh",
+    "sentenceId": "3802",
+    "matchedText": "separuh",
+    "support": "Corpus occurrence supports the lexical candidate; contextual sense requires independent review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "kilogram",
+    "sentenceId": "3577",
+    "matchedText": "kilogram",
+    "support": "Corpus occurrence supports the lexical candidate; contextual sense requires independent review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "keping",
+    "sentenceId": "3114",
+    "matchedText": "keping",
+    "support": "Corpus occurrence supports the lexical candidate; contextual sense requires independent review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "helai",
+    "sentenceId": "1326",
+    "matchedText": "helai",
+    "support": "Corpus occurrence supports the lexical candidate; contextual sense requires independent review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "batang",
+    "sentenceId": "3574",
+    "matchedText": "batang",
+    "support": "Corpus occurrence supports the lexical candidate; contextual sense requires independent review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "suka",
+    "sentenceId": "1848",
+    "matchedText": "suka",
+    "support": "Corpus occurrence supports the lexical candidate; contextual sense requires independent review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "tidak suka",
+    "sentenceId": "1849",
+    "matchedText": "tidak suka",
+    "support": "Corpus occurrence supports the lexical candidate; contextual sense requires independent review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "lebih suka",
+    "sentenceId": "2821",
+    "matchedText": "lebih suka",
+    "support": "Corpus occurrence supports the lexical candidate; contextual sense requires independent review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "manis",
+    "sentenceId": "3199",
+    "matchedText": "manis",
+    "support": "Corpus occurrence supports the lexical candidate; contextual sense requires independent review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "pedas",
+    "sentenceId": "3215",
+    "matchedText": "pedas",
+    "support": "Corpus occurrence supports the lexical candidate; contextual sense requires independent review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "menyukai",
+    "sentenceId": "3378",
+    "matchedText": "disukai",
+    "support": "The corpus attests disukai in a related meaning. The active/passive forms and the suffix analysis are proposed teaching inferences; Nomoto describes the general voice prefixes.",
+    "senseStatus": "constructed"
+  },
+  {
+    "form": "disukai",
+    "sentenceId": "3378",
+    "matchedText": "disukai",
+    "support": "The corpus attests disukai in a related meaning. The active/passive forms and the suffix analysis are proposed teaching inferences; Nomoto describes the general voice prefixes.",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "paling suka",
+    "sentenceId": "3050",
+    "matchedText": "paling suka",
+    "support": "Corpus occurrence supports the lexical candidate; contextual sense requires independent review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "yang mana",
+    "sentenceId": "1836",
+    "matchedText": "yang mana",
+    "support": "Corpus occurrence supports the lexical candidate; contextual sense requires independent review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "berapa",
+    "sentenceId": "1326",
+    "matchedText": "berapa",
+    "support": "Corpus occurrence supports the lexical candidate; contextual sense requires independent review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "banyak",
+    "sentenceId": "1431",
+    "matchedText": "banyak",
+    "support": "Corpus occurrence supports the lexical candidate; contextual sense requires independent review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "nombor-nombor",
+    "sentenceId": "2007",
+    "matchedText": "nombor",
+    "support": "Corpus attests the base noun. Nomoto describes optional nominal reduplication. The repeated form in these contexts is an original inference.",
+    "senseStatus": "constructed"
+  },
+  {
+    "form": "barang-barang",
+    "sentenceId": "1530",
+    "matchedText": "barang",
+    "support": "Corpus attests the base noun. Nomoto describes optional nominal reduplication. The repeated form in these contexts is an original inference.",
+    "senseStatus": "constructed"
+  },
+  {
+    "form": "nombor pesanan",
+    "sentenceId": "2007",
+    "matchedText": "nombor",
+    "support": "Corpus attests nombor and pesan separately. The derived noun pesanan and full order-number phrase are original inferences.",
+    "senseStatus": "constructed",
+    "components": [
+      {
+        "matchedText": "pesan",
+        "sentenceId": "3093"
+      }
+    ]
+  },
+  {
+    "form": "bukan",
+    "sentenceId": "3784",
+    "matchedText": "bukan",
+    "support": "Corpus occurrence supports the lexical candidate; contextual sense requires independent review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "sekali lagi",
+    "sentenceId": "1679",
+    "matchedText": "lagi",
+    "support": "Corpus attests sekali and lagi separately. Their combination for another repetition is an original inference.",
+    "senseStatus": "constructed",
+    "components": [
+      {
+        "matchedText": "sekali",
+        "sentenceId": "3863"
+      }
+    ]
+  },
+  {
+    "form": "harga",
+    "sentenceId": "1320",
+    "matchedText": "harga",
+    "support": "Corpus occurrence supports the lexical candidate; contextual sense requires independent review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "mahal",
+    "sentenceId": "1418",
+    "matchedText": "mahal",
+    "support": "Corpus occurrence supports the lexical candidate; contextual sense requires independent review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "murah",
+    "sentenceId": "2047",
+    "matchedText": "murah",
+    "support": "Corpus occurrence supports the lexical candidate; contextual sense requires independent review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "kad kredit",
+    "sentenceId": "3098",
+    "matchedText": "kad kredit",
+    "support": "Corpus occurrence supports the lexical candidate; contextual sense requires independent review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "wang",
+    "sentenceId": "1233",
+    "matchedText": "wang",
+    "support": "Corpus occurrence supports the lexical candidate; contextual sense requires independent review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "dompet",
+    "sentenceId": "2828",
+    "matchedText": "dompet",
+    "support": "Corpus occurrence supports the lexical candidate; contextual sense requires independent review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "beli",
+    "sentenceId": "1286",
+    "matchedText": "beli",
+    "support": "Corpus occurrence supports the lexical candidate; contextual sense requires independent review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "duit",
+    "sentenceId": "2828",
+    "matchedText": "duit",
+    "support": "Corpus occurrence supports the lexical candidate; contextual sense requires independent review",
+    "senseStatus": "candidate"
+  }
+]
