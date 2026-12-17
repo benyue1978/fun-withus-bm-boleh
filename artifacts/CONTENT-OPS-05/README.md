@@ -28,7 +28,7 @@ JSON), `content`, `report`, `authorHandoff`, `languageEvidence`, `gate`,
 `status` and an optional `projection`. A pin contains a repository-relative
 `path` and SHA-256 `sha256`; dependency pins also carry the accepted Git
 `revision`. Events contain `stage`, `scope`, `actorId`, `roleId`, `dispatchId`, `runId`,
-`dispatchEvidence` (pin to JSON with those four identity fields and
+`dispatchEvidence` (pin to JSON with those four identity fields, `scope` and
 `evidenceSource`), and pinned `inputs` and `outputs`. Review events also carry
 `reviewedHash`. Fix events carry `findingIds`. The author or fix outputs must include the final author handoff, the review or
 recheck inputs must include it, and the reviewer or rechecker outputs must include

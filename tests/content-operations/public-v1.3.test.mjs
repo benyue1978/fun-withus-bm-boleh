@@ -56,7 +56,7 @@ function fixture() {
   const reportPin = put('report.json', report);
   function event(stage, who, inputs, outputs, extra = {}) {
     const dispatchId = stage + '-synthetic';
-    const dispatchEvidence = put(stage + '-dispatch.json', { ...who, dispatchId, evidenceSource: 'Synthetic test' });
+    const dispatchEvidence = put(stage + '-dispatch.json', { ...who, dispatchId, scope: 'Synthetic only', evidenceSource: 'Synthetic test' });
     return put(stage + '.json', { stage, scope: 'Synthetic only', ...who, dispatchId, dispatchEvidence, inputs, outputs, ...extra });
   }
 
@@ -130,4 +130,20 @@ test('substituted handoffs and mismatched scope cannot pass', () => {
   f.record.languageEvidence = f.put('replacement-language.json', { contentSha256: f.record.content.sha256,
     status: 'supported', evidenceReference: 'Substituted synthetic evidence' });
   assert.throws(() => validatePublicRun(f.record, f.read), /EVIDENCE-HANDOFF/);
+});
+
+test('coordinated scope substitution cannot rewrite dispatch scope', () => {
+  const f = fixture();
+  f.record.scope = 'Substituted scope';
+  const handoff = JSON.parse(f.read('author-handoff.json'));
+  f.record.authorHandoff = f.put('author-handoff.json', { ...handoff, scope: f.record.scope });
+  const author = JSON.parse(f.read('author.json'));
+  author.scope = f.record.scope;
+  author.outputs[1] = f.record.authorHandoff;
+  f.record.events[0] = f.put('author.json', author);
+  const review = JSON.parse(f.read('review.json'));
+  review.scope = f.record.scope;
+  review.inputs[1] = f.record.authorHandoff;
+  f.record.events[1] = f.put('review.json', review);
+  assert.throws(() => validatePublicRun(f.record, f.read), /DISPATCH-BINDING/);
 });

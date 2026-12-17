@@ -51,7 +51,7 @@ export function validatePublicRun(record, read = readArtifact) {
     [...e.inputs, ...e.outputs].forEach(pin);
     const dispatch = json(e.dispatchEvidence);
     requireThat(dispatch.actorId === e.actorId && dispatch.dispatchId === e.dispatchId &&
-      dispatch.roleId === e.roleId && dispatch.runId === e.runId &&
+      dispatch.roleId === e.roleId && dispatch.runId === e.runId && dispatch.scope === record.scope &&
       nonempty(dispatch.evidenceSource), 'DISPATCH-BINDING');
   }
   const [author, review, fix, recheck] = events;
