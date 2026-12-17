@@ -486,3 +486,16 @@ body { margin: 0; }
   padding: 8px 14px; font-weight: 700;
 }
 .topic-practice .practice-secondary:hover { background: #e0ede7; }
+
+.learner-footer {
+  width: min(100%, 1160px);
+  margin: 0 auto;
+  padding: 8px 20px 20px;
+}
+.learner-footer a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: #205d68;
+  text-decoration: underline;
+}

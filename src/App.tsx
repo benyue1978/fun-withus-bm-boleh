@@ -17,6 +17,8 @@ const LearnerPocket = lazy(() => import("./components/LearnerPocket")
   .then(module => ({ default: module.LearnerPocket })));
 const LearnerProgressTransfer = lazy(() => import("./components/LearnerProgressTransfer")
   .then(module => ({ default: module.LearnerProgressTransfer })));
+const SourceCredits = lazy(() => import("./components/SourceCredits")
+  .then(module => ({ default: module.SourceCredits })));
 const TopicPractice = lazy(() => import("./components/TopicPractice")
   .then(module => ({ default: module.TopicPractice })));
 const developmentSource: JourneySource | null = import.meta.env.DEV ? { loadBundle: loadDevPuzzleBundle } : null;
@@ -43,7 +45,7 @@ type AppProps = {
   journeySource?: JourneySource;
 };
 
-type Screen = "today" | "explore" | "archive" | "pocket" | "progress" | "puzzle" | "feedback" | "spark" | "review" | "practice";
+type Screen = "today" | "explore" | "archive" | "pocket" | "progress" | "puzzle" | "feedback" | "spark" | "review" | "practice" | "credits";
 
 const basePath = new URL(import.meta.env.BASE_URL, window.location.origin).pathname;
 const learnPath = basePath + "learn";
@@ -58,6 +60,7 @@ function screenAtPath(): Screen {
   if (window.location.pathname === learnPath + "/spark") return "spark";
   if (window.location.pathname === learnPath + "/review") return "review";
   if (window.location.pathname === learnPath + "/practice") return "practice";
+  if (window.location.pathname === learnPath + "/credits") return "credits";
   return "today";
 }
 
@@ -157,13 +160,13 @@ export function LearnerJourney({ journeySource, offlineStatus }: { journeySource
   const selectedStop = journey?.stops.find(s => s.id === selected);
   const blockedSelection = (!!selected && !!journey && (!selectedStop || selectedStop.status === "upcoming" || selectedStop.status === "unavailable"))
     || (!!journeySource && !selected && ["puzzle", "feedback", "spark"].includes(requested));
-  const screen = requested === "explore" || requested === "archive" || requested === "pocket" || requested === "progress" || requested === "practice" ? requested
+  const screen = requested === "explore" || requested === "archive" || requested === "pocket" || requested === "progress" || requested === "practice" || requested === "credits" ? requested
     : !available || blockedSelection ? "today"
     : requested === "spark" && !sparkUnlocked ? "today"
     : requested === "feedback" && !hasFeedback ? "puzzle" : requested;
 
   const navigate = useCallback((next: Screen, replace = false, editionId?: string | null, targetId?: string) => {
-    const id = next === "today" || next === "explore" || next === "archive" || next === "pocket" || next === "progress" || next === "review" || next === "practice" ? null
+    const id = next === "today" || next === "explore" || next === "archive" || next === "pocket" || next === "progress" || next === "review" || next === "practice" || next === "credits" ? null
       : editionId === undefined ? selectedRef.current : editionId;
     selectedRef.current = id;
     targetRef.current = id ? targetId : undefined;
@@ -264,7 +267,7 @@ export function LearnerJourney({ journeySource, offlineStatus }: { journeySource
   const resumePuzzle = () => { setHasFeedback(false); navigate("puzzle", true); };
 
   if (loadBundle && !journey && (journeySource || requested === "today")
-    && requested !== "pocket" && requested !== "progress") return <div className="learner-app"><main className="learner-main">
+    && requested !== "pocket" && requested !== "progress" && requested !== "credits") return <div className="learner-app"><main className="learner-main">
     <OfflineRecoveryStatus message={offlineStatus} />
     {journeyFailed ? <><h1>Route unavailable</h1><p role="alert">The route could not be loaded. Your local progress is preserved.</p>
       <button onClick={() => { setJourneyFailed(false); setJourneyRetry(n => n + 1); }}>Try again</button>
@@ -330,6 +333,9 @@ export function LearnerJourney({ journeySource, offlineStatus }: { journeySource
           } }} />
       </Suspense> : <section><h1>Pocket unavailable</h1><p role="alert">Connect a content pack to view Pocket.</p>
         <button onClick={goToday}>Back to today</button></section>)}
+      {screen === "credits" && <Suspense fallback={<p role="status">Loading source credits…</p>}>
+        <SourceCredits binding={source?.creditsBinding} onExit={goToday} />
+      </Suspense>}
       {screen === "progress" && <Suspense fallback={<p role="status">Loading progress tools…</p>}>
         <LearnerProgressTransfer onExit={goToday} onPendingChange={setPending} />
       </Suspense>}
@@ -359,6 +365,10 @@ export function LearnerJourney({ journeySource, offlineStatus }: { journeySource
         <DevDueReview onExit={goToday} onPendingChange={setPending} />
       </Suspense> : <p role="alert">Review is unavailable until an accepted content pack is connected.</p>)}
     </main>
+    {source?.creditsBinding && <footer className="learner-footer">
+      <a href={learnPath + "/credits"} aria-current={screen === "credits" ? "page" : undefined} aria-disabled={progressPending || undefined}
+        onClick={event => { event.preventDefault(); if (!pendingRef.current) navigate("credits"); }}>Source credits</a>
+    </footer>}
   </div>;
 }
 

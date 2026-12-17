@@ -8,6 +8,7 @@ import { reviewSessionStore } from "./review-session";
 export type JourneyBundleLoader = () => Promise<{ projection: unknown; manifest: unknown }>;
 export interface JourneySource {
   storyTopics?: Record<string, string>;
+  creditsBinding?: import("../components/SourceCredits").CreditsBinding;
   loadBundle: JourneyBundleLoader;
   /** Trusted build-authored descriptors supplied alongside the verified bundle. */
   wordChallenges?: readonly import("./word-challenge-binding").WordChallengeDescriptor[];

@@ -11,7 +11,8 @@ if (!rootElement) {
 
 const root = createRoot(rootElement);
 const bundle = import.meta.env.VITE_JOURNEY_BUNDLE;
-const journeySource = bundle ? { loadBundle: createJourneyBundleLoader(bundle), storyTopics: bundle.storyTopics, wordChallenges: bundle.wordChallenges } : undefined;
+const journeySource = bundle ? { loadBundle: createJourneyBundleLoader(bundle), storyTopics: bundle.storyTopics, wordChallenges: bundle.wordChallenges,
+  creditsBinding: { packId: bundle.packId, packVersion: bundle.packVersion, contentChecksum: bundle.contentChecksum } } : undefined;
 const contentUrl = new URL(`content/smoke-pack/${import.meta.env.VITE_CONTENT_PACK_VERSION}.json`, new URL(import.meta.env.BASE_URL, window.location.origin));
 
 async function start() {
