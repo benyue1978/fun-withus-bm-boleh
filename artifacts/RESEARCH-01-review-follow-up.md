@@ -14,3 +14,13 @@
 The storage probe fails closed when storage is unavailable or full. A browser that loses all durable storage cannot preserve a historical marker across a complete storage reset. No timing evidence should be inferred after such a reset.
 
 Verification includes focused research clock, anchor, transition and review-session unit tests, research browser tests including open failure and retry, typecheck and lint. Independent recheck is pending.
+
+## Independent recheck
+
+Reviewer /root/game_synthesis_author reviewed `4e3f04b028d6472182191f1f8adca35184785891`.
+
+The eight listed findings are resolved on source inspection. Effective time and timezone use the stored profile and research observations. A failed database open clears its cached promise, and consent controls refresh after failure. Learning-open marking runs before the study-plan guard and the storage probe fails closed. Review retries bind the original schedule. Confirmed Spark opening checks completion and queues the facts in order.
+
+The Spark save callback emits only after a persisted save is read back with matching content version, checksum and highlight. Undo does not emit a save event.
+
+Five focused Vitest files passed (10 tests), as did typecheck, lint and three research browser tests using an isolated Vite server. Actual study approval and configured full-study journey validation remain separate.
