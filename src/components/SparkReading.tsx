@@ -33,8 +33,7 @@ async function sparkView(projection: unknown, editionId: string, targetId: strin
   const editions = projection.editions.filter(e => record(e) && e.id === editionId);
   if (editions.length !== 1 || !record(editions[0])) return null;
   const puzzles = projection.puzzles.filter(p => record(p) && p.id === editions[0].puzzleInstanceId && p.editionId === editionId);
-  if (puzzles.length !== 1 || !record(puzzles[0]) || !Array.isArray(puzzles[0].steps)
-    || (!highlightId && !puzzles[0].steps.some(step => record(step) && step.targetId === targetId))) return null;
+  if (puzzles.length !== 1 || !record(puzzles[0]) || !Array.isArray(puzzles[0].steps)) return null;
   const sparks = projection.sparks.filter(s => record(s) && s.id === editions[0].sparkId && s.editionId === editionId);
   const targets = projection.targets.filter(t => record(t) && t.id === targetId);
   if (sparks.length !== 1 || targets.length !== 1 || !record(sparks[0]) || !record(targets[0])) return null;

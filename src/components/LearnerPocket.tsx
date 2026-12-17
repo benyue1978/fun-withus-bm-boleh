@@ -29,7 +29,7 @@ export async function resolvePocketEntry(saved: SavedTarget, p: Projection): Pro
   const spark = sparks[0], editions = p.editions.filter(e => e.id === spark.editionId && e.sparkId === spark.id);
   if (editions.length !== 1) return unavailable;
   const puzzles = p.puzzles.filter(q => q.id === editions[0].puzzleInstanceId && q.editionId === editions[0].id);
-  if (puzzles.length !== 1 || !puzzles[0].steps.some(s => s.targetId === target.id)) return unavailable;
+  if (puzzles.length !== 1) return unavailable;
   const body = [...spark.body], form = target.forms[0], gloss = target.glosses[0]?.text;
   if (!form || !gloss || !Number.isSafeInteger(ref.startOffset) || !Number.isSafeInteger(ref.endOffset)
     || ref.startOffset < 0 || ref.endOffset <= ref.startOffset || ref.endOffset > body.length) return unavailable;
