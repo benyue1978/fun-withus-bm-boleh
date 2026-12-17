@@ -1,5 +1,5 @@
 import { expect, it } from "vitest";
-import { researchClock } from "../src/adapters/local-research";
+import { LocalResearch, researchClock } from "../src/adapters/local-research";
 import { localDateTimeAt, TIME_ZONE_RULES_VERSION } from "../src/domain/calendar";
 
 it("uses the saved profile timezone and preserves the observed high-water", () => {
@@ -15,4 +15,10 @@ it("compares equivalent UTC formats as instants before normalizing", () => {
     .toBe("2026-12-17T10:00:00.500Z");
   expect(researchClock("2026-12-17T10:00:00Z", "2026-12-17T10:00:00.500Z").at)
     .toBe("2026-12-17T10:00:00.500Z");
+});
+
+it("updates the interaction high-water across equivalent UTC formats", () => {
+  const state = { sessionId: "existing", lastInteraction: "2026-12-17T10:00:00Z" };
+  new LocalResearch()["interact"](state as never, "2026-12-17T10:00:00.500Z");
+  expect(state.lastInteraction).toBe("2026-12-17T10:00:00.500Z");
 });

@@ -107,7 +107,7 @@ export class LocalResearch {
       s.sessionId = uuid();
       this.append(s, { type: "session-start", startKind: initial ? "initial" : "subsequent" }, at);
     }
-    if (!s.lastInteraction || at > s.lastInteraction) s.lastInteraction = at;
+    if (!s.lastInteraction || Date.parse(at) >= Date.parse(s.lastInteraction)) s.lastInteraction = at;
   }
   async interaction() {
     const epoch = this.captureEpoch();
