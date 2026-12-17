@@ -1,0 +1,373 @@
+[
+  {
+    "title": "Di gerai makanan",
+    "rows": [
+      [
+        "nasi",
+        "cooked rice",
+        "At a lunch stall, name the cooked rice in your bowl.",
+        "At a picnic, tell a friend which rice is ready."
+      ],
+      [
+        "daging",
+        "meat",
+        "At a stall, identify the meat for sale.",
+        "At a recipe discussion, say the soup contains meat."
+      ],
+      [
+        "roti",
+        "bread",
+        "At breakfast, name the bread on the plate.",
+        "At a shop, ask for bread for the trip."
+      ],
+      [
+        "sayur",
+        "vegetables",
+        "At the market, name the vegetables in the basket.",
+        "At dinner, ask for vegetables with your meal."
+      ],
+      [
+        "buah",
+        "fruit",
+        "At a fruit stall, name the fruit on display.",
+        "At a gathering, offer fruit to guests."
+      ],
+      [
+        "telur",
+        "egg",
+        "At breakfast, identify the egg on your plate.",
+        "While shopping, tell a friend you need eggs."
+      ],
+      [
+        "ikan",
+        "fish",
+        "At a food court, identify the fish dish.",
+        "At the market, tell a seller you want fish."
+      ],
+      [
+        "ayam",
+        "chicken",
+        "At a canteen, name the chicken dish.",
+        "At dinner, tell a guest the dish contains chicken."
+      ]
+    ]
+  },
+  {
+    "title": "Minuman untuk tetamu",
+    "rows": [
+      [
+        "air",
+        "water",
+        "At a reception, request drinking water.",
+        "After a walk, ask a friend for water."
+      ],
+      [
+        "teh",
+        "tea",
+        "At a tea counter, ask for tea.",
+        "At a meeting, offer tea to a guest."
+      ],
+      [
+        "kopi",
+        "coffee",
+        "At a cafe, order coffee.",
+        "At home, offer coffee to a visitor."
+      ],
+      [
+        "susu",
+        "milk",
+        "At breakfast, ask for milk.",
+        "At a reception, identify the milk on offer."
+      ],
+      [
+        "sejuk",
+        "cold",
+        "At a stall, request a cold drink.",
+        "At home, describe the cold water."
+      ],
+      [
+        "panas",
+        "hot",
+        "At a counter, request hot tea.",
+        "At a meeting, warn that the coffee is hot."
+      ],
+      [
+        "cawan",
+        "cup",
+        "At a cafe, identify the cup.",
+        "At a meeting, ask where the cup is."
+      ],
+      [
+        "gelas",
+        "glass",
+        "At a stall, request a glass of water.",
+        "At home, identify the clean glass."
+      ]
+    ]
+  },
+  {
+    "title": "Pesanan untuk berkelah",
+    "rows": [
+      [
+        "saya ingin",
+        "I would like",
+        "At a food court, politely start a request.",
+        "At a picnic kiosk, say what you would like to eat."
+      ],
+      [
+        "saya pesan",
+        "I order",
+        "At a stall, state that you order rice.",
+        "At a kiosk, tell a friend you order tea."
+      ],
+      [
+        "satu hidangan",
+        "one serving",
+        "At a counter, request one serving of rice.",
+        "At a picnic kiosk, request one serving of fish."
+      ],
+      [
+        "lebih",
+        "more",
+        "At a food court, ask for more vegetables.",
+        "At a kiosk, ask for more rice."
+      ],
+      [
+        "kurang",
+        "less",
+        "At a stall, request less spicy food.",
+        "At a picnic, ask for less sugar in tea."
+      ],
+      [
+        "dengan",
+        "with",
+        "At a counter, order rice with fish.",
+        "At a kiosk, request bread with egg."
+      ],
+      [
+        "tanpa",
+        "without",
+        "At a food court, request coffee without milk.",
+        "At a picnic kiosk, ask for tea without sugar."
+      ],
+      [
+        "bawa pulang",
+        "take away",
+        "At a stall, ask to take the food away.",
+        "At a picnic kiosk, say the order is to take away."
+      ]
+    ]
+  },
+  {
+    "title": "Mengira hasil pasar",
+    "rows": [
+      [
+        "sembilan",
+        "nine",
+        "At a produce stall, ask for nine oranges.",
+        "In a recipe discussion, count nine pieces of fruit."
+      ],
+      [
+        "sepuluh",
+        "ten",
+        "At a stall, request ten eggs.",
+        "In a recipe discussion, count ten slices of bread."
+      ],
+      [
+        "dua puluh",
+        "twenty",
+        "At a market, request twenty eggs.",
+        "In a recipe discussion, count twenty pieces."
+      ],
+      [
+        "separuh",
+        "half",
+        "At a stall, request half a loaf.",
+        "In a recipe discussion, describe half a fruit."
+      ],
+      [
+        "kilogram",
+        "kilogram",
+        "At a market, request a kilogram of fish.",
+        "In a recipe discussion, measure a kilogram of vegetables."
+      ],
+      [
+        "helai",
+        "classifier for sheets or leaves",
+        "At a market, count three leaves.",
+        "In a recipe discussion, count four leaves for a garnish."
+      ],
+      [
+        "batang",
+        "classifier for long items",
+        "At a market, count three stalks of lemongrass.",
+        "In a recipe discussion, count two stalks of lemongrass."
+      ],
+      [
+        "keping",
+        "classifier for flat pieces",
+        "At a stall, count three slices of bread.",
+        "In a recipe discussion, count two slices of bread."
+      ]
+    ]
+  },
+  {
+    "title": "Pilihan makan tengah hari",
+    "rows": [
+      [
+        "menyukai",
+        "like a particular thing",
+        "At lunch, say Hana likes fish.",
+        "At dinner, say your friend likes vegetables."
+      ],
+      [
+        "tidak menyukai",
+        "do not like",
+        "At lunch, say you do not like spicy food.",
+        "At dinner, tell a friend you do not like milk."
+      ],
+      [
+        "lebih suka",
+        "prefer",
+        "At lunch, say you prefer rice to bread.",
+        "At dinner, say you prefer tea to coffee."
+      ],
+      [
+        "manis",
+        "sweet",
+        "At lunch, describe the sweet snack.",
+        "At dinner, describe the sweet fruit."
+      ],
+      [
+        "masin",
+        "salty",
+        "At lunch, say the soup is salty.",
+        "At dinner, describe the salty fish."
+      ],
+      [
+        "pedas",
+        "spicy",
+        "At lunch, describe the spicy curry.",
+        "At dinner, ask if the food is spicy."
+      ],
+      [
+        "tawar",
+        "bland",
+        "At lunch, say the soup tastes bland.",
+        "At dinner, describe the bland noodles."
+      ],
+      [
+        "paling suka",
+        "like best",
+        "At lunch, name the food you like best.",
+        "At dinner, name the drink you like best."
+      ]
+    ]
+  },
+  {
+    "title": "Semak nombor pesanan",
+    "rows": [
+      [
+        "yang mana",
+        "which one",
+        "At a cafe, ask which drink a guest wants.",
+        "At a delivery desk, ask which order is meant."
+      ],
+      [
+        "berapa",
+        "how much or how many",
+        "At a cafe, ask how much the order costs.",
+        "At a delivery desk, ask how many items there are."
+      ],
+      [
+        "banyak",
+        "many or much",
+        "At a cafe, ask if there are many drinks.",
+        "At a delivery desk, say there are many items."
+      ],
+      [
+        "nombor-nombor",
+        "numbers",
+        "At a cafe, refer to several order numbers.",
+        "At a delivery desk, compare the numbers on two slips."
+      ],
+      [
+        "barang-barang",
+        "items",
+        "At a cafe, refer to several ordered items.",
+        "At a delivery desk, ask where the items are."
+      ],
+      [
+        "menggantikan",
+        "replace",
+        "At a cafe, say the new order replaces the old one.",
+        "At a delivery desk, say the new slip replaces the old slip."
+      ],
+      [
+        "mengesahkan",
+        "confirm",
+        "At a cafe, say the worker confirms the order.",
+        "At a delivery desk, say the customer confirms the number."
+      ],
+      [
+        "menukar",
+        "change or exchange",
+        "At a cafe, say you want to change the drink.",
+        "At a delivery desk, say you want to exchange the slip."
+      ]
+    ]
+  },
+  {
+    "title": "Di kaunter bayaran",
+    "rows": [
+      [
+        "harga",
+        "price",
+        "At a restaurant register, ask the price of a meal.",
+        "At a market checkout, ask the price of fruit."
+      ],
+      [
+        "bil",
+        "bill",
+        "At a restaurant, ask for the bill.",
+        "At a cafe, ask to see the bill."
+      ],
+      [
+        "bayar",
+        "pay",
+        "At a restaurant, say you want to pay.",
+        "At a market, ask where to pay."
+      ],
+      [
+        "tunai",
+        "cash",
+        "At a register, say you want to pay in cash.",
+        "At a market, ask if you can pay in cash."
+      ],
+      [
+        "kad kredit",
+        "credit card",
+        "At a register, say you want to use a credit card.",
+        "At a market checkout, ask whether a credit card is accepted."
+      ],
+      [
+        "resit",
+        "receipt",
+        "At a register, ask for a receipt.",
+        "At a market, say you have kept the receipt."
+      ],
+      [
+        "baki",
+        "change (money returned)",
+        "At a register, say you have received your change.",
+        "At a market, ask about the change the seller owes you."
+      ],
+      [
+        "jumlah",
+        "total",
+        "At a register, ask for the total.",
+        "At a market checkout, say the total is ten ringgit."
+      ]
+    ]
+  }
+]

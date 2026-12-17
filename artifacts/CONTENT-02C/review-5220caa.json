@@ -1,0 +1,190 @@
+{
+  "reportVersion": "1.0.0",
+  "sourceIssue": "https://github.com/benyue1978/fun-withus-bm-boleh/issues/251",
+  "reviewIssue": "https://github.com/benyue1978/fun-withus-bm-boleh/issues/251",
+  "scope": "Independent recheck of CONTENT-02C fixes at 5220caaab854b132f1af803ab7cb23a458ed4fd1; original findings at 5f7aa85.",
+  "content": {
+    "path": "content/public-drafts/content-02c/pack.json",
+    "sha256": "597e7a8f364ee8f2088c5d2566890fb65db6cdb74271ae71123411125d8203db",
+    "schemaVersion": "1.3.0",
+    "contentVersion": "content-02c-version"
+  },
+  "author": {
+    "actorId": "/root",
+    "roleId": "content-author",
+    "runId": "unavailable"
+  },
+  "reviewer": {
+    "actorId": "/root/story_discovery_author",
+    "roleId": "content-review",
+    "runId": "unavailable"
+  },
+  "schema": {
+    "path": "content/schema/content.schema.v1.3.0.json",
+    "sha256": "22d2383598c68d1fca552fa86e1b74c1c4f03a17822194e26d66c6675fc86d89",
+    "revision": "26dcb8835f69cfa29e929f5d932c47c3e5363dd6"
+  },
+  "authorSkill": {
+    "path": "skills/bm-boleh-content-author/SKILL.md",
+    "sha256": "76146556c651727b04780774620691bed79c7261b4e08c056346216e8fde522f",
+    "version": "1.0.0"
+  },
+  "reviewerSkill": {
+    "path": "skills/bm-boleh-content-review/SKILL.md",
+    "sha256": "e61d92f9bed3578ca7c10027de9720046eb18d3c8a6e7c2e1fa3ce7b104b27a2",
+    "version": "1.0.0"
+  },
+  "dependencies": [
+    {
+      "path": "content/schema/bounded-batch.v1.0.0.schema.json",
+      "sha256": "dc277339fd46927f3e836e17b08f02e22d5d9a7930c4f20d5d8cb118d0a8e3b2",
+      "revision": "26dcb8835f69cfa29e929f5d932c47c3e5363dd6"
+    },
+    {
+      "path": "docs/curriculum/blueprint.md",
+      "sha256": "aea7df8887d3f89d93597f54d064280206d6cc489701929603f3ba43f1a429e8",
+      "revision": "26dcb8835f69cfa29e929f5d932c47c3e5363dd6"
+    },
+    {
+      "path": "artifacts/CONTENT-OPS-06/catalog.json",
+      "sha256": "31554faae55820795d031c23957214a9e25fa7d8dcc55e5d2070c5931e643ffb",
+      "revision": "26dcb8835f69cfa29e929f5d932c47c3e5363dd6"
+    },
+    {
+      "path": "scripts/schema-validate-bounded-v1.mjs",
+      "sha256": "3c65c49dfc8d24d419086dc6d32ce10f077c8b80db2f24539ffd59b154a6af69",
+      "revision": "26dcb8835f69cfa29e929f5d932c47c3e5363dd6"
+    },
+    {
+      "path": "scripts/word-challenge-descriptors.mjs",
+      "sha256": "e554f953b61c2655f73c698df24d9584829e2f0b493ba1f5467b5645551440f8",
+      "revision": "26dcb8835f69cfa29e929f5d932c47c3e5363dd6"
+    }
+  ],
+  "artifactPaths": [
+    "content/public-drafts/content-02c/pack.json",
+    "content/public-drafts/content-02c/lessons.json",
+    "content/public-drafts/content-02c/stories.json",
+    "content/public-drafts/content-02c/transfer-models.json",
+    "content/public-drafts/content-02c/source-locators.json",
+    "content/public-drafts/content-02c/source-registry.json",
+    "content/public-drafts/content-02c/word-challenges.json",
+    "artifacts/CONTENT-02C/author-handoff.json"
+  ],
+  "lenses": [
+    {
+      "lensId": "language-source-evidence",
+      "result": "pass",
+      "evidence": [
+        "Rechecked fixed revision. Pinned Wikidata L475584 revision 2483287993 JSON SHA-256 f99a4d14321c276e669c5a19fe81f5a53373fbd9da63305ae9b7545594bdedee has ms datuk, S1 English grandfather; CC0. Context remains provisional. Downloaded Aziz and Makhsin PDF hash 299fdd334b3aec64873367b4f37178f71f77efc580b8e59f95caa8238c3be1a9; p.79 uses tidak pernah in temporal negation; first page CC BY 4.0. Mat Hussin et al. p.523 uses terus belajar for continued learning. Replaced reading target and both models; CC BY 4.0 article. L26 contrasts basuh/membasuh/dibasuh, kerja/bekerja, ajar/belajar, pakaian/berpakaian with related distractors. L27 contrasts mula/mula-mula/memulakan. Remaining steps are contextual practice. Five focused tests include choice identities and descriptors."
+      ],
+      "findingIds": [
+        "C01",
+        "C02",
+        "C03"
+      ]
+    },
+    {
+      "lensId": "static-graph-answer-integrity",
+      "result": "pass",
+      "evidence": [
+        "Rechecked revision 5220caa and prior lens evidence; bounded check, five focused tests and pinned corpus verifier passed. Original limits remain applicable."
+      ],
+      "findingIds": []
+    },
+    {
+      "lensId": "temporal-release-review-state",
+      "result": "pass",
+      "evidence": [
+        "Rechecked revision 5220caa and prior lens evidence; bounded check, five focused tests and pinned corpus verifier passed. Original limits remain applicable."
+      ],
+      "findingIds": []
+    },
+    {
+      "lensId": "learner-journey-transfer-recovery",
+      "result": "pass",
+      "evidence": [
+        "Rechecked revision 5220caa and prior lens evidence; bounded check, five focused tests and pinned corpus verifier passed. Related-form comparisons now cover multiple steps in both lessons."
+      ],
+      "findingIds": [
+        "C04"
+      ]
+    },
+    {
+      "lensId": "process-portable-handoff",
+      "result": "pass",
+      "evidence": [
+        "Rechecked revision 5220caa and prior lens evidence; bounded check, five focused tests and pinned corpus verifier passed. Original limits remain applicable."
+      ],
+      "findingIds": []
+    }
+  ],
+  "findings": [
+    {
+      "id": "C01",
+      "severity": "S2",
+      "lensId": "language-source-evidence",
+      "evidence": "L23-T07 datuk is glossed grandfather, but corpus 3277 translates it as an old man. Use an eligible source supporting the grandfather sense or replace with a supported grandparent term such as nenek (3278).",
+      "disposition": "resolved",
+      "fixReference": "5220caaab854b132f1af803ab7cb23a458ed4fd1",
+      "recheck": {
+        "actorId": "/root/story_discovery_author",
+        "roleId": "content-review",
+        "result": "pass",
+        "evidence": "Pinned Wikidata L475584 revision 2483287993 JSON SHA-256 f99a4d14321c276e669c5a19fe81f5a53373fbd9da63305ae9b7545594bdedee has ms datuk, S1 English grandfather; CC0. Context remains provisional.",
+        "contentSha256": "597e7a8f364ee8f2088c5d2566890fb65db6cdb74271ae71123411125d8203db"
+      }
+    },
+    {
+      "id": "C02",
+      "severity": "S2",
+      "lensId": "language-source-evidence",
+      "evidence": "L28-T05 tidak pernah is glossed never, but locator 1233 attests only tidak and contains no pernah. Bind evidence for the temporal never sense and original composition.",
+      "disposition": "resolved",
+      "fixReference": "5220caaab854b132f1af803ab7cb23a458ed4fd1",
+      "recheck": {
+        "actorId": "/root/story_discovery_author",
+        "roleId": "content-review",
+        "result": "pass",
+        "evidence": "Downloaded Aziz and Makhsin PDF hash 299fdd334b3aec64873367b4f37178f71f77efc580b8e59f95caa8238c3be1a9; p.79 uses tidak pernah in temporal negation; first page CC BY 4.0.",
+        "contentSha256": "597e7a8f364ee8f2088c5d2566890fb65db6cdb74271ae71123411125d8203db"
+      }
+    },
+    {
+      "id": "C03",
+      "severity": "S2",
+      "lensId": "language-source-evidence",
+      "evidence": "L27-T07 terus membaca is glossed keep reading; corpus 2899 uses terus for quickly/immediately in terus tidur. Supply evidence for the continuation sense or replace the target.",
+      "disposition": "resolved",
+      "fixReference": "5220caaab854b132f1af803ab7cb23a458ed4fd1",
+      "recheck": {
+        "actorId": "/root/story_discovery_author",
+        "roleId": "content-review",
+        "result": "pass",
+        "evidence": "Mat Hussin et al. p.523 uses terus belajar for continued learning. Replaced reading target and both models; CC BY 4.0 article.",
+        "contentSha256": "597e7a8f364ee8f2088c5d2566890fb65db6cdb74271ae71123411125d8203db"
+      }
+    },
+    {
+      "id": "C04",
+      "severity": "S2",
+      "lensId": "learner-journey-transfer-recovery",
+      "evidence": "L26 and L27 each have one explicit comparison; the remaining steps are lexical and the comparison distractors are unrelated meanings. Runtime challenge wrappers only bind the same player. Add meaningful base/derived and base/repeated comparisons and supported choices while retaining routine and event-order coverage.",
+      "disposition": "resolved",
+      "fixReference": "5220caaab854b132f1af803ab7cb23a458ed4fd1",
+      "recheck": {
+        "actorId": "/root/story_discovery_author",
+        "roleId": "content-review",
+        "result": "pass",
+        "evidence": "L26 contrasts basuh/membasuh/dibasuh, kerja/bekerja, ajar/belajar, pakaian/berpakaian with related distractors. L27 contrasts mula/mula-mula/memulakan. Remaining steps are contextual practice. Five focused tests include choice identities and descriptors.",
+        "contentSha256": "597e7a8f364ee8f2088c5d2566890fb65db6cdb74271ae71123411125d8203db"
+      }
+    }
+  ],
+  "verdict": "agent-review-passed",
+  "nextOwner": "/root",
+  "limits": [
+    "Internal agent assessment only. No qualified Malay-editor approval, rights clearance, learner validation or public release is claimed.",
+    "Source occurrence and deterministic checks cannot prove semantic truth or naturalness. Recheck the new exact hash after fixes."
+  ]
+}
