@@ -91,3 +91,9 @@ Reviewed `aa53ae4a8b8fa7d1838a3b5d484bd60e3087e02b`, pack SHA-256 `884864e04fd68
 - C08 — resolved by the replacement with *mengulang* and revised repeat-request models. The article attests the verb in education. The precise classroom wording remains provisional.
 
 Builder, bounded checker, pinned bilingual corpus verifier, three focused tests and ESLint passed. The source gate and full release authorization remain open. No qualified Malay approval or learner validation is claimed.
+
+## Courteous affirmative recheck
+
+Reviewed `cae0aa32289fdee7e70189e4d5de47e925f544b9`, pack SHA-256 `58088d4fa29c03807500eb7960d6d2dca1cb791085bf99aa6ba77be21fa2b840`. C07 is resolved for the blueprint meaning. L04-T08 now uses *sudah tentu* for an affirmative response. The cited [journal article](https://jfatwa.usim.edu.my/index.php/jfatwa/article/view/115) explicitly states CC BY 4.0 and attests the certainty expression in prose. The two reply models are original contextual extensions, which still need qualified language review. L04-T07 remains an apology used in an interruption context, a reasonable contextual fit subject to that review.
+
+C03's two draft descriptors and exact bindings pass the focused tests. Their lessons combine form contrasts with lexical practice. The production registry remains unchanged pending an authorized assembled pack. C01's contextual sense and release evidence remain open. The builder, bounded checker, bilingual corpus check, three focused tests and ESLint passed. No qualified approval or release is claimed.
