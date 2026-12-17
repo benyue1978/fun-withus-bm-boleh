@@ -1,0 +1,373 @@
+[
+  {
+    "title": "Peta di kaunter maklumat",
+    "rows": [
+      [
+        "di mana",
+        "where",
+        "Ask where the parcel counter is in a new building.",
+        "Ask where a visitor’s meeting room is."
+      ],
+      [
+        "di sini",
+        "here",
+        "Tell a visitor where to sign a form beside you.",
+        "Tell a friend where to leave an umbrella near you."
+      ],
+      [
+        "di sana",
+        "over there",
+        "Point out a water fountain across a courtyard.",
+        "Point to a waiting area across a lobby."
+      ],
+      [
+        "dekat",
+        "near",
+        "Explain that the library is near the hall.",
+        "Tell a rider the stop is near the entrance."
+      ],
+      [
+        "jauh",
+        "far",
+        "Explain why you need a ride to a distant hall.",
+        "Tell a visitor the hotel is far from the station."
+      ],
+      [
+        "kedai",
+        "shop",
+        "Direct a friend to a shop selling envelopes.",
+        "Tell a visitor there is a shop near the gate."
+      ],
+      [
+        "stesen",
+        "station",
+        "Tell someone to meet at the rail station.",
+        "Tell a visitor where the bus station is."
+      ],
+      [
+        "hospital",
+        "hospital",
+        "Point out the hospital on a town map.",
+        "Tell a driver which hospital you mean."
+      ]
+    ]
+  },
+  {
+    "title": "Belok di hujung koridor",
+    "rows": [
+      [
+        "kiri",
+        "left",
+        "Tell a visitor which side of the lift to take.",
+        "Give the direction after a bridge."
+      ],
+      [
+        "kanan",
+        "right",
+        "Point to the right side of a counter.",
+        "Give a turn at a bank."
+      ],
+      [
+        "jalan terus",
+        "go straight",
+        "Tell someone not to turn at a junction.",
+        "Guide someone along a corridor."
+      ],
+      [
+        "belok",
+        "turn",
+        "Tell a walker to turn at a bakery.",
+        "Guide a visitor to turn left at a gate."
+      ],
+      [
+        "selekoh",
+        "bend or corner",
+        "Warn someone about a bend on the road.",
+        "Identify the corner before a bridge."
+      ],
+      [
+        "lintas",
+        "cross",
+        "Tell a walker to cross at the lights.",
+        "Guide a friend across a bridge."
+      ],
+      [
+        "pintu masuk",
+        "entrance",
+        "Identify the entrance to a museum.",
+        "Tell a visitor where the entrance is."
+      ],
+      [
+        "pintu keluar",
+        "exit",
+        "Point out the exit of a hall.",
+        "Tell someone to use the east exit."
+      ]
+    ]
+  },
+  {
+    "title": "Pilihan untuk ke pekan",
+    "rows": [
+      [
+        "bas",
+        "bus",
+        "Name the vehicle you will take to a market.",
+        "Tell a friend which vehicle stops nearby."
+      ],
+      [
+        "kereta api",
+        "train",
+        "Choose the train for a trip to another town.",
+        "Tell a visitor when the train arrives."
+      ],
+      [
+        "kereta",
+        "car",
+        "Offer a lift in your car to a colleague.",
+        "Explain why the car is parked outside."
+      ],
+      [
+        "teksi",
+        "taxi",
+        "Ask for a taxi after a late event.",
+        "Tell a friend you will take a taxi home."
+      ],
+      [
+        "berjalan kaki",
+        "walk on foot",
+        "Choose to walk from the nearby shop.",
+        "Suggest walking to the library."
+      ],
+      [
+        "naik",
+        "ride or get on",
+        "Tell someone to get on the bus at the station.",
+        "Explain your choice to ride the train."
+      ],
+      [
+        "tiket",
+        "ticket",
+        "Ask a friend to keep the train ticket.",
+        "Tell the attendant you have a ticket."
+      ],
+      [
+        "tempat menunggu",
+        "waiting area",
+        "Ask where to wait before boarding a train.",
+        "Point out a waiting area at a bus terminal."
+      ]
+    ]
+  },
+  {
+    "title": "Semak laluan sebelum bertolak",
+    "rows": [
+      [
+        "jalan",
+        "road or way",
+        "Match a note about the road to a map.",
+        "Tell a visitor which way leads to a museum."
+      ],
+      [
+        "berhenti",
+        "stop",
+        "Explain that a bus stops by a hospital.",
+        "Tell a driver to stop in front of a gate."
+      ],
+      [
+        "seterusnya",
+        "next",
+        "Identify the next station on a route.",
+        "Tell a friend to turn at the next corner."
+      ],
+      [
+        "bas lain",
+        "another bus",
+        "Explain that passengers change to another bus.",
+        "Tell a visitor to transfer to another bus."
+      ],
+      [
+        "tiba",
+        "arrive",
+        "Tell a friend when the train arrives.",
+        "Confirm you have arrived at a terminal."
+      ],
+      [
+        "keluar",
+        "go out",
+        "Tell a visitor to leave a station through the east exit.",
+        "Tell a friend when you will leave a building."
+      ],
+      [
+        "pulang",
+        "return home",
+        "Explain how you return home after class.",
+        "Tell a colleague when you will go home."
+      ],
+      [
+        "arah",
+        "direction",
+        "Name the direction of a trip to the coast.",
+        "Tell a rider the direction of the town centre."
+      ]
+    ]
+  },
+  {
+    "title": "Jam di ruang menunggu",
+    "rows": [
+      [
+        "pukul",
+        "o’clock or at a clock time",
+        "State the departure time as six o’clock.",
+        "State when a class starts at nine."
+      ],
+      [
+        "setengah",
+        "half past in a clock expression",
+        "Read a timetable showing 7:30.",
+        "Tell a friend a train leaves at 4:30."
+      ],
+      [
+        "suku jam",
+        "a quarter of an hour",
+        "Describe a short wait of fifteen minutes.",
+        "Tell a student how long a short break lasts."
+      ],
+      [
+        "tiga suku jam",
+        "three quarters of an hour",
+        "Describe a forty-five-minute bus trip.",
+        "Explain a forty-five-minute wait at a desk."
+      ],
+      [
+        "tengah hari",
+        "noon or midday",
+        "Say when the counter closes at noon.",
+        "Tell a friend to meet at midday."
+      ],
+      [
+        "tengah malam",
+        "midnight",
+        "Tell a visitor the last service ends at midnight.",
+        "Explain a clock showing midnight."
+      ],
+      [
+        "tunggu",
+        "wait (base form)",
+        "Ask a group to wait until eight.",
+        "Ask a friend to wait at the station."
+      ],
+      [
+        "menunggu",
+        "to wait (prefixed form)",
+        "Explain that you are waiting for the eight o’clock bus.",
+        "Tell a visitor you are waiting for the tour."
+      ]
+    ]
+  },
+  {
+    "title": "Tarikh untuk kelab buku",
+    "rows": [
+      [
+        "hari ini",
+        "today",
+        "Tell a friend the appointment is today.",
+        "Say the class is today, not tomorrow."
+      ],
+      [
+        "esok",
+        "tomorrow",
+        "Tell a colleague the meeting is tomorrow.",
+        "Arrange to visit the club tomorrow."
+      ],
+      [
+        "semalam",
+        "yesterday",
+        "Say when you checked the calendar yesterday.",
+        "Tell a friend you met yesterday."
+      ],
+      [
+        "minggu",
+        "week",
+        "Describe a booking lasting one week.",
+        "Say how long a course lasts."
+      ],
+      [
+        "minggu-minggu",
+        "weeks",
+        "Refer to the last few weeks of a course.",
+        "Describe several early weeks of a project."
+      ],
+      [
+        "Isnin",
+        "Monday",
+        "Name Monday as the meeting day.",
+        "Tell a friend the club opens on Monday."
+      ],
+      [
+        "hujung minggu",
+        "weekend",
+        "Suggest meeting at the weekend.",
+        "Say when a family visit takes place."
+      ],
+      [
+        "minggu depan",
+        "next week",
+        "Move a study meeting to next week.",
+        "Tell a visitor the tour is next week."
+      ]
+    ]
+  },
+  {
+    "title": "Janji temu yang berubah",
+    "rows": [
+      [
+        "temu janji",
+        "appointment",
+        "Ask to make an appointment at a service desk.",
+        "Tell a friend you have a clinic appointment."
+      ],
+      [
+        "masa lapang",
+        "free time",
+        "Ask a classmate when they have free time.",
+        "Tell a tutor you are free in the afternoon."
+      ],
+      [
+        "sibuk",
+        "busy",
+        "Explain that you are busy at the proposed time.",
+        "Tell a colleague why you cannot meet today."
+      ],
+      [
+        "sebelum",
+        "before",
+        "Ask for a slot before lunch.",
+        "Tell a friend to call before the meeting."
+      ],
+      [
+        "selepas",
+        "after",
+        "Offer a time after class.",
+        "Ask for a meeting after the break."
+      ],
+      [
+        "hari lain",
+        "another day",
+        "Ask to move a booking to another day.",
+        "Suggest another day for a study meeting."
+      ],
+      [
+        "tidak dapat datang",
+        "cannot come",
+        "Cancel your attendance at a booking.",
+        "Tell a classmate you cannot come to the meeting."
+      ],
+      [
+        "pukul berapa",
+        "what time",
+        "Confirm the clock time of an appointment.",
+        "Ask what time the study meeting is confirmed for."
+      ]
+    ]
+  }
+]

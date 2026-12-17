@@ -1,0 +1,471 @@
+[
+  {
+    "form": "di mana",
+    "sentenceId": "1305",
+    "matchedText": "di mana",
+    "support": "Aligned corpus lexical occurrence; contextual fit and register require independent review",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "where"
+  },
+  {
+    "form": "di sini",
+    "sentenceId": "1474",
+    "matchedText": "di sini",
+    "support": "Aligned corpus lexical occurrence; contextual fit and register require independent review",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "here"
+  },
+  {
+    "form": "di sana",
+    "sentenceId": "1297",
+    "matchedText": "di sana",
+    "support": "Aligned corpus lexical occurrence; contextual fit and register require independent review",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "there"
+  },
+  {
+    "form": "dekat",
+    "sentenceId": "1531",
+    "matchedText": "dekat",
+    "support": "Aligned corpus lexical occurrence; contextual fit and register require independent review",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "near"
+  },
+  {
+    "form": "jauh",
+    "sentenceId": "2781",
+    "matchedText": "jauh",
+    "support": "Aligned corpus lexical occurrence; contextual fit and register require independent review",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "far"
+  },
+  {
+    "form": "kedai",
+    "sentenceId": "1433",
+    "matchedText": "kedai",
+    "support": "Aligned corpus lexical occurrence; contextual fit and register require independent review",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "store"
+  },
+  {
+    "form": "stesen",
+    "sentenceId": "1551",
+    "matchedText": "stesen",
+    "support": "Aligned corpus lexical occurrence; contextual fit and register require independent review",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "station"
+  },
+  {
+    "form": "hospital",
+    "sentenceId": "2764",
+    "matchedText": "hospital",
+    "support": "Aligned corpus lexical occurrence; contextual fit and register require independent review",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "hospital"
+  },
+  {
+    "form": "kiri",
+    "sentenceId": "2884",
+    "matchedText": "kiri",
+    "support": "Aligned corpus lexical occurrence; contextual fit and register require independent review",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "left"
+  },
+  {
+    "form": "kanan",
+    "sentenceId": "2867",
+    "matchedText": "kanan",
+    "support": "Aligned corpus lexical occurrence; contextual fit and register require independent review",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "right"
+  },
+  {
+    "form": "jalan terus",
+    "sentenceId": "3725",
+    "matchedText": "jalan terus",
+    "support": "Aligned corpus lexical occurrence; contextual fit and register require independent review",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "straight"
+  },
+  {
+    "form": "belok",
+    "sentenceId": "2907",
+    "matchedText": "belok",
+    "support": "Aligned corpus lexical occurrence; contextual fit and register require independent review",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "left"
+  },
+  {
+    "form": "selekoh",
+    "sentenceId": "2867",
+    "matchedText": "selekoh",
+    "support": "Aligned corpus lexical occurrence; contextual fit and register require independent review",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "corner"
+  },
+  {
+    "form": "lintas",
+    "sentenceId": "2921",
+    "matchedText": "lintas",
+    "support": "Aligned corpus lexical occurrence; contextual fit and register require independent review",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "cross"
+  },
+  {
+    "form": "pintu masuk",
+    "sentenceId": "2785",
+    "matchedText": "pintu masuk",
+    "support": "Aligned corpus lexical occurrence; contextual fit and register require independent review",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "entrance"
+  },
+  {
+    "form": "pintu keluar",
+    "sentenceId": "2837",
+    "matchedText": "pintu keluar",
+    "support": "Aligned corpus lexical occurrence; contextual fit and register require independent review",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "exit"
+  },
+  {
+    "form": "bas",
+    "sentenceId": "2800",
+    "matchedText": "bas",
+    "support": "Aligned corpus lexical occurrence; contextual fit and register require independent review",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "bus"
+  },
+  {
+    "form": "kereta api",
+    "sentenceId": "2758",
+    "matchedText": "kereta api",
+    "support": "Aligned corpus lexical occurrence; contextual fit and register require independent review",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "train"
+  },
+  {
+    "form": "kereta",
+    "sentenceId": "1250",
+    "matchedText": "kereta",
+    "support": "Aligned corpus lexical occurrence; contextual fit and register require independent review",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "car"
+  },
+  {
+    "form": "teksi",
+    "sentenceId": "2912",
+    "matchedText": "teksi",
+    "support": "Aligned corpus lexical occurrence; contextual fit and register require independent review",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "taxi"
+  },
+  {
+    "form": "berjalan kaki",
+    "sentenceId": "1557",
+    "matchedText": "berjalan kaki",
+    "support": "Aligned corpus lexical occurrence; contextual fit and register require independent review",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "walk"
+  },
+  {
+    "form": "naik",
+    "sentenceId": "2839",
+    "matchedText": "naik",
+    "support": "Aligned corpus lexical occurrence; contextual fit and register require independent review",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "ride"
+  },
+  {
+    "form": "tiket",
+    "sentenceId": "2836",
+    "matchedText": "tiket",
+    "support": "Aligned corpus lexical occurrence; contextual fit and register require independent review",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "ticket"
+  },
+  {
+    "form": "tempat menunggu",
+    "sentenceId": "2881",
+    "matchedText": "tempat",
+    "englishKeywordPattern": "near",
+    "senseStatus": "component-only",
+    "support": "Place component only; original waiting-area composition",
+    "components": [
+      {
+        "sentenceId": "3390",
+        "matchedText": "menunggu",
+        "englishKeywordPattern": "waiting"
+      }
+    ]
+  },
+  {
+    "form": "jalan",
+    "sentenceId": "1478",
+    "matchedText": "jalan",
+    "support": "Aligned corpus lexical occurrence; contextual fit and register require independent review",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "way"
+  },
+  {
+    "form": "berhenti",
+    "sentenceId": "3381",
+    "matchedText": "berhenti",
+    "support": "Aligned corpus lexical occurrence; contextual fit and register require independent review",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "stopped"
+  },
+  {
+    "form": "seterusnya",
+    "sentenceId": "2838",
+    "matchedText": "seterusnya",
+    "support": "Aligned corpus lexical occurrence; contextual fit and register require independent review",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "next"
+  },
+  {
+    "form": "bas lain",
+    "sentenceId": "2800",
+    "matchedText": "bas",
+    "englishKeywordPattern": "bus",
+    "senseStatus": "component-only",
+    "support": "Bus and other components; original transfer context",
+    "components": [
+      {
+        "sentenceId": "3849",
+        "matchedText": "lain",
+        "englishKeywordPattern": "other"
+      }
+    ]
+  },
+  {
+    "form": "tiba",
+    "sentenceId": "2758",
+    "matchedText": "tiba",
+    "support": "Aligned corpus lexical occurrence; contextual fit and register require independent review",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "arrive"
+  },
+  {
+    "form": "keluar",
+    "sentenceId": "1637",
+    "matchedText": "keluar",
+    "support": "Aligned corpus lexical occurrence; contextual fit and register require independent review",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "leave"
+  },
+  {
+    "form": "pulang",
+    "sentenceId": "2912",
+    "matchedText": "pulang",
+    "support": "Aligned corpus lexical occurrence; contextual fit and register require independent review",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "home"
+  },
+  {
+    "form": "arah",
+    "sentenceId": "1645",
+    "matchedText": "arah",
+    "support": "Aligned corpus lexical occurrence; contextual fit and register require independent review",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "south"
+  },
+  {
+    "form": "pukul",
+    "sentenceId": "1330",
+    "matchedText": "pukul",
+    "support": "Aligned corpus lexical occurrence; contextual fit and register require independent review",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "five o'clock"
+  },
+  {
+    "form": "setengah",
+    "sentenceId": "1388",
+    "matchedText": "setengah",
+    "support": "Aligned corpus lexical occurrence; contextual fit and register require independent review",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "7.30"
+  },
+  {
+    "form": "suku jam",
+    "sourceId": "source-time",
+    "locator": "Mohamad (2017), Waktu, p. 2",
+    "matchedText": "suku jam",
+    "senseStatus": "external",
+    "support": "Time unit lookup only; examples original"
+  },
+  {
+    "form": "tiga suku jam",
+    "sourceId": "source-time",
+    "locator": "Mohamad (2017), Waktu, p. 2",
+    "matchedText": "tiga suku jam",
+    "senseStatus": "external",
+    "support": "Time unit lookup only; examples original"
+  },
+  {
+    "form": "tengah hari",
+    "sentenceId": "3091",
+    "matchedText": "tengah hari",
+    "support": "Aligned corpus lexical occurrence; contextual fit and register require independent review",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "lunch"
+  },
+  {
+    "form": "tengah malam",
+    "sentenceId": "3453",
+    "matchedText": "tengah malam",
+    "support": "Aligned corpus lexical occurrence; contextual fit and register require independent review",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "midnight"
+  },
+  {
+    "form": "tunggu",
+    "sentenceId": "1720",
+    "matchedText": "tunggu",
+    "support": "Aligned corpus lexical occurrence; contextual fit and register require independent review",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "wait"
+  },
+  {
+    "form": "menunggu",
+    "sentenceId": "3390",
+    "matchedText": "menunggu",
+    "support": "Aligned corpus lexical occurrence; contextual fit and register require independent review",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "waiting"
+  },
+  {
+    "form": "hari ini",
+    "sentenceId": "1403",
+    "matchedText": "hari ini",
+    "support": "Aligned corpus lexical occurrence; contextual fit and register require independent review",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "today"
+  },
+  {
+    "form": "esok",
+    "sentenceId": "1348",
+    "matchedText": "esok",
+    "support": "Aligned corpus lexical occurrence; contextual fit and register require independent review",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "tomorrow"
+  },
+  {
+    "form": "semalam",
+    "sentenceId": "1356",
+    "matchedText": "semalam",
+    "support": "Aligned corpus lexical occurrence; contextual fit and register require independent review",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "yesterday"
+  },
+  {
+    "form": "minggu",
+    "sentenceId": "2846",
+    "matchedText": "minggu",
+    "support": "Aligned corpus lexical occurrence; contextual fit and register require independent review",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "week"
+  },
+  {
+    "form": "minggu-minggu",
+    "sentenceId": "2846",
+    "matchedText": "minggu",
+    "englishKeywordPattern": "week",
+    "senseStatus": "constructed",
+    "support": "Base week attested; original plural context, optional count-noun reduplication"
+  },
+  {
+    "form": "Isnin",
+    "sentenceId": "1528",
+    "matchedText": "Isnin",
+    "support": "Aligned corpus lexical occurrence; contextual fit and register require independent review",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "Mondays"
+  },
+  {
+    "form": "hujung minggu",
+    "sentenceId": "3395",
+    "matchedText": "hujung minggu",
+    "support": "Aligned corpus lexical occurrence; contextual fit and register require independent review",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "weekend"
+  },
+  {
+    "form": "minggu depan",
+    "sentenceId": "2120",
+    "matchedText": "minggu depan",
+    "support": "Aligned corpus lexical occurrence; contextual fit and register require independent review",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "next week"
+  },
+  {
+    "form": "temu janji",
+    "sourceId": "source-mjssh",
+    "locator": "Kamaruddin, Hassan and Md Noor (2025), p. 6, hospital appointment context",
+    "matchedText": "temu janji",
+    "senseStatus": "external",
+    "support": "Appointment term occurrence only; service interaction original"
+  },
+  {
+    "form": "masa lapang",
+    "sentenceId": "3610",
+    "matchedText": "masa lapang",
+    "support": "Aligned corpus lexical occurrence; contextual fit and register require independent review",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "free"
+  },
+  {
+    "form": "sibuk",
+    "sentenceId": "2846",
+    "matchedText": "sibuk",
+    "support": "Aligned corpus lexical occurrence; contextual fit and register require independent review",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "busy"
+  },
+  {
+    "form": "sebelum",
+    "sentenceId": "3021",
+    "matchedText": "sebelum",
+    "support": "Aligned corpus lexical occurrence; contextual fit and register require independent review",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "before"
+  },
+  {
+    "form": "selepas",
+    "sentenceId": "1484",
+    "matchedText": "selepas",
+    "support": "Aligned corpus lexical occurrence; contextual fit and register require independent review",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "after"
+  },
+  {
+    "form": "hari lain",
+    "sentenceId": "1349",
+    "matchedText": "hari",
+    "englishKeywordPattern": "day",
+    "senseStatus": "component-only",
+    "support": "Day and other components only; original another-day composition",
+    "components": [
+      {
+        "sentenceId": "3849",
+        "matchedText": "lain",
+        "englishKeywordPattern": "other"
+      }
+    ]
+  },
+  {
+    "form": "tidak dapat datang",
+    "sentenceId": "3334",
+    "matchedText": "tidak dapat datang",
+    "support": "Aligned corpus lexical occurrence; contextual fit and register require independent review",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "cannot come"
+  },
+  {
+    "form": "pukul berapa",
+    "sentenceId": "1333",
+    "matchedText": "pukul berapa",
+    "support": "Aligned corpus lexical occurrence; contextual fit and register require independent review",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "what time"
+  }
+]

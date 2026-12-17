@@ -1,0 +1,168 @@
+{
+  "formatVersion": "1.0.0",
+  "backlogId": "CONTENT-02B",
+  "sourceIssue": "https://github.com/benyue1978/fun-withus-bm-boleh/issues/250",
+  "issueSnapshot": {
+    "path": "artifacts/CONTENT-02B/source-issue.json",
+    "sha256": "7b85125ab7c3257fd6ecc678f96d701f2bda1513e6a81b6f5a2f8fb18793e24f"
+  },
+  "scope": "L15–L21, 56 targets, 112 transfer prompts, seven original Sparks",
+  "author": {
+    "actorId": "/root/story_discovery_author",
+    "roleId": "content-author",
+    "runId": null,
+    "runIdAvailability": "unavailable"
+  },
+  "status": "agent-review-pending",
+  "review": {
+    "roleId": "content-review",
+    "actorId": null,
+    "runId": null,
+    "status": "independent review requested at handoff"
+  },
+  "dependencies": [
+    {
+      "path": "content/schema/content.schema.v1.3.0.json",
+      "sha256": "22d2383598c68d1fca552fa86e1b74c1c4f03a17822194e26d66c6675fc86d89",
+      "revision": "26dcb8835f69cfa29e929f5d932c47c3e5363dd6"
+    },
+    {
+      "path": "content/schema/bounded-batch.v1.0.0.schema.json",
+      "sha256": "dc277339fd46927f3e836e17b08f02e22d5d9a7930c4f20d5d8cb118d0a8e3b2",
+      "revision": "26dcb8835f69cfa29e929f5d932c47c3e5363dd6"
+    },
+    {
+      "path": "skills/bm-boleh-content-author/SKILL.md",
+      "sha256": "76146556c651727b04780774620691bed79c7261b4e08c056346216e8fde522f",
+      "revision": "26dcb8835f69cfa29e929f5d932c47c3e5363dd6"
+    },
+    {
+      "path": "skills/bm-boleh-content-review/SKILL.md",
+      "sha256": "e61d92f9bed3578ca7c10027de9720046eb18d3c8a6e7c2e1fa3ce7b104b27a2",
+      "revision": "26dcb8835f69cfa29e929f5d932c47c3e5363dd6"
+    },
+    {
+      "path": "docs/curriculum/blueprint.md",
+      "sha256": "aea7df8887d3f89d93597f54d064280206d6cc489701929603f3ba43f1a429e8",
+      "revision": "26dcb8835f69cfa29e929f5d932c47c3e5363dd6"
+    },
+    {
+      "path": "artifacts/CONTENT-OPS-06/catalog.json",
+      "sha256": "31554faae55820795d031c23957214a9e25fa7d8dcc55e5d2070c5931e643ffb",
+      "revision": "26dcb8835f69cfa29e929f5d932c47c3e5363dd6"
+    },
+    {
+      "path": "scripts/schema-validate-bounded-v1.mjs",
+      "sha256": "3c65c49dfc8d24d419086dc6d32ce10f077c8b80db2f24539ffd59b154a6af69",
+      "revision": "26dcb8835f69cfa29e929f5d932c47c3e5363dd6"
+    },
+    {
+      "path": "scripts/word-challenge-descriptors.mjs",
+      "sha256": "e554f953b61c2655f73c698df24d9584829e2f0b493ba1f5467b5645551440f8",
+      "revision": "26dcb8835f69cfa29e929f5d932c47c3e5363dd6"
+    },
+    {
+      "path": "scripts/public-contract-v1.3.mjs",
+      "sha256": "15ef6b0dfb222db7bf2cbd207b706786a30356eafae219e2f1bff378cf312da9",
+      "revision": "26dcb8835f69cfa29e929f5d932c47c3e5363dd6"
+    },
+    {
+      "path": "content/public-drafts/content-01/pack.json",
+      "sha256": "58088d4fa29c03807500eb7960d6d2dca1cb791085bf99aa6ba77be21fa2b840",
+      "revision": "26dcb8835f69cfa29e929f5d932c47c3e5363dd6"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "content/public-drafts/content-02b/lessons.json",
+      "sha256": "c4e310b777e6309364f4f1509f875b944943917ba20637f862651feabed2b626"
+    },
+    {
+      "path": "content/public-drafts/content-02b/pack.json",
+      "sha256": "3d7656f5f7d999ecb7781ed25346600ebd22fa4236f67904f96da2aafde624de"
+    },
+    {
+      "path": "content/public-drafts/content-02b/source-locators.json",
+      "sha256": "05c47b12ce419e2977ffd07151afc926cd6fbfff297410d67f4c787b6e13a80d"
+    },
+    {
+      "path": "content/public-drafts/content-02b/stories.json",
+      "sha256": "bde16242b83b292284813c4bcb97ed92ccb8566cd5c95a380f41a77346b57930"
+    },
+    {
+      "path": "content/public-drafts/content-02b/transfer-models.json",
+      "sha256": "404e9028e844d67a3ef63d92acc6d44226b01187729dc0a881cea9f969cf0eff"
+    },
+    {
+      "path": "content/public-drafts/content-02b/word-challenges.json",
+      "sha256": "ceb7d54fe813fef83e7c1b78d4ebd5fab2910a3cb51eadd07925d970befda7cb"
+    },
+    {
+      "path": "artifacts/CONTENT-02B/scope-ledger.md",
+      "sha256": "cc48dee2c826f0d759e88819bf05510bb910ffa257450aee6e20d706a68a80ea"
+    }
+  ],
+  "verificationTools": [
+    {
+      "path": "scripts/build-content-02b.mjs",
+      "sha256": "d2e32b3959c21692a10bd95508867191c1170bf356230f6720b673c257b7e639"
+    },
+    {
+      "path": "scripts/check-content-02b.mjs",
+      "sha256": "79b5d1a59c36cade7b32e1d8abf58c8f9fe5b85c0f18d3bc5fe6e5e6e0305e73"
+    },
+    {
+      "path": "scripts/verify-content-02b-source.mjs",
+      "sha256": "de54f2ac9bfd92a77c7ed5c3fa00b7d28aaaaaba8bd38678a4aa562bb58b6ca4"
+    },
+    {
+      "path": "tests/content-02b.test.mjs",
+      "sha256": "fe815319a5e1c44eb6aa896e9b5c06af50c4bb1537363a2c31b22c9f937dd1c9"
+    }
+  ],
+  "source": {
+    "catalogId": "talpco-2018",
+    "revision": "eb4746249830e2c0a8b192a464a74616da3e0453",
+    "url": "https://github.com/matbahasa/TALPCo/blob/eb4746249830e2c0a8b192a464a74616da3e0453/zsm/data_zsm.txt",
+    "sha256": "1a9a73a6d5c4f50b3e8487685d4853f9ba896bc11cff2c67331b16731f8b63b2",
+    "accessed": "2026-12-18",
+    "rights": "Catalog records CC BY 4.0 for Malay text; attribution retained. No audio or external assets used.",
+    "alignedEnglish": {
+      "url": "https://raw.githubusercontent.com/matbahasa/TALPCo/eb4746249830e2c0a8b192a464a74616da3e0453/eng/data_eng.txt",
+      "sha256": "11b6d7820b7a1fa36c19578a0f4bc3ab3baa46392c6c2d5b2e0488e81a1cd5cc",
+      "use": "Lookup only"
+    }
+  },
+  "supplementalSources": [
+    {
+      "id": "source-time",
+      "url": "https://ocw.ump.edu.my/pluginfile.php/3858/mod_resource/content/2/NOMBOR%20%28waktu%29%20%28FP%29.pdf",
+      "license": "CC BY-SA 4.0",
+      "scope": "Mohamad 2017, p. 2, duration terms only"
+    },
+    {
+      "id": "source-mjssh",
+      "url": "https://doi.org/10.47405/mjssh.v10i9.3592",
+      "license": "CC BY 4.0",
+      "scope": "Kamaruddin et al. 2025, p. 6, appointment term in hospital context"
+    },
+    {
+      "id": "source-reduplication",
+      "url": "https://doi.org/10.3390/languages11030038",
+      "license": "CC BY 4.0",
+      "scope": "Franco and Lorusso 2026, §4.1, optional count-noun reduplication"
+    },
+    {
+      "id": "source-nomoto",
+      "url": "https://doi.org/10.15026/117156",
+      "license": "CC BY 4.0",
+      "scope": "Nomoto 2022, p. 45, meN- prefix and initial consonant deletion"
+    }
+  ],
+  "limits": [
+    "See scope-ledger.md for substitutions and claim limits.",
+    "All contextual sense, language, register and feedback decisions require independent review.",
+    "No qualified Malay-editor approval, rights clearance, learner validation or public release is claimed.",
+    "Draft-only challenge descriptors require rebinding to the assembled pack."
+  ]
+}
