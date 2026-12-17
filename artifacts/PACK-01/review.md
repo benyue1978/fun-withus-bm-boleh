@@ -24,3 +24,11 @@ Process and portability: the CLI takes coordinator pins and produces an internal
 ## Verification
 
 Passed `node --test tests/public-candidate-assembly.test.mjs` (2 tests). Inspected actual L02/L07/L09/L21/L35/L49 conversions using the normalizer against available draft packs. Full real-batch assembly awaits all accepted inputs. Findings remain open.
+
+## Independent recheck of f1cff007744247291effe7cb9683aaf0dd312c8e
+
+PACK-F1 verified. Ordering hints now use the selected sentence's first word and refer to the three segments. An independent check covered 32 available converted steps, including L07 and L21.
+
+PACK-F2 verified. The converter selects the complete prompt/model record and uses its transfer context. The new fallback regression passed.
+
+Passed the three assembly tests and focused ESLint. The full real-batch candidate remains subject to independent semantic review and public gates.
