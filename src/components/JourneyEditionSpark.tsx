@@ -1,8 +1,11 @@
 import { useCallback, useEffect, useState } from "react";
 import { IndexedDBProgressRepository } from "../adapters/indexeddb-progress";
 import { EditionOpenStore } from "../learner/edition-open";
-import type { JourneyBundleLoader } from "../learner/journey-overview";
+import { loadJourneyOverview, type JourneyBundleLoader } from "../learner/journey-overview";
 import type { EditionOpen } from "../domain/edition-progress";
+import { localResearch } from "../adapters/local-research";
+import { researchFact } from "../learner/research-instrumentation";
+import { studyPlanCurrent } from "../learner/research-study";
 import { SparkReading } from "./SparkReading";
 
 type Projection = { editions: { id: string; puzzleInstanceId: string; sparkId: string }[];
@@ -31,12 +34,25 @@ export function JourneyEditionSpark({ editionId, targetId, loadBundle, onExit, o
     }).catch(() => { if (!cancelled) setFailed(true); });
     return () => { cancelled = true; void repo.close(); };
   }, [editionId, targetId, loadBundle, repo]);
-  const opened = useCallback((ref: Pick<EditionOpen, "editionId" | "sparkId" | "contentVersionId" | "packChecksum">) =>
-    store.open(ref), [store]);
+  const opened = useCallback(async (ref: Pick<EditionOpen, "editionId" | "sparkId" | "contentVersionId" | "packChecksum">) => {
+    await store.open(ref);
+    if (!studyPlanCurrent()) return;
+    const epoch = localResearch.captureEpoch();
+    if (!epoch) return;
+    // Research must never hold the reading controls open.
+    void (async () => {
+      try {
+        const { journey } = await loadJourneyOverview(loadBundle);
+        if (journey.stops.some(s => s.id === ref.editionId && s.status === "complete"))
+          researchFact({ type: "edition-complete", editionId: ref.editionId }, epoch);
+      } catch { /* Research must not block reading. */ }
+      researchFact({ type: "spark-open", editionId: ref.editionId }, epoch);
+    })();
+  }, [store, loadBundle]);
   if (failed) return <section><h1>Story unavailable</h1><p role="alert">The linked story could not be loaded.</p>
     <button onClick={onExit}>Return to route</button></section>;
   if (!data) return <p role="status">Loading story…</p>;
   return <SparkReading projection={data.projection} editionId={editionId} targetId={data.targetId}
     profileId="local-profile" repository={repo} createId={() => crypto.randomUUID()} nowUtc={() => new Date().toISOString()}
-    onOpened={opened} onPendingChange={onPendingChange} onFinish={onExit} onExit={onExit} />;
+    onOpened={opened} onSaved={target => researchFact({ type: "save", targetId: target })} onPendingChange={onPendingChange} onFinish={onExit} onExit={onExit} />;
 }
