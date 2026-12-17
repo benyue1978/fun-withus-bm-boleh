@@ -142,7 +142,7 @@ for (const [n, lesson] of lessons.entries()) {
     startOffset, endOffset, bodyChecksum: hash(body) });
   pack.reviewPrompts.push(...prompts);
   pack.editionIds.push(id);
-  pack.editions.push({ id, releaseLocalDate: '2027-03-' + String(n + 1).padStart(2, '0'), editionType: 'daily',
+  pack.editions.push({ id, releaseLocalDate: '2027-03-' + String(n + 22).padStart(2, '0'), editionType: 'daily',
     arcId: 'arc-08', puzzleInstanceId: puzzleId, sparkId, newTargetIds: rows.map((_, i) => tid(n, i)),
     reviewPromptIds: prompts.map(p => p.id) });
   pack.puzzleInstances.push({ id: puzzleId, editionId: id, templateRef: { id: templateId, version: 1 },
