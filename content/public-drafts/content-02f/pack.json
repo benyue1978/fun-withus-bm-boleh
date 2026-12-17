@@ -1169,7 +1169,7 @@
       "id": "l47-t07",
       "kind": "phrase",
       "forms": [
-        "pintu masuk mudah diakses"
+        "pintu masuk yang mudah diakses"
       ],
       "glosses": [
         {
@@ -2424,7 +2424,7 @@
       "targetId": "l47-t07",
       "kind": "example",
       "locale": "ms-MY",
-      "text": "pintu masuk mudah diakses",
+      "text": "pintu masuk yang mudah diakses",
       "context": "Headword in the original lesson.",
       "evidenceLinkIds": [
         "l47-t07-ling-1-evidence"
@@ -6006,13 +6006,13 @@
           "id": "l47-step-7",
           "sequence": 7,
           "targetId": "l47-t07",
-          "prompt": "Ask about an accessible entrance. Choose the meaning of pintu masuk mudah diakses.",
+          "prompt": "Ask about an accessible entrance. Choose the meaning of pintu masuk yang mudah diakses.",
           "interaction": {
             "kind": "word-form-meaning",
             "forms": [
               {
                 "id": "l47-step-7-form",
-                "text": "pintu masuk mudah diakses"
+                "text": "pintu masuk yang mudah diakses"
               }
             ],
             "meanings": [
@@ -6061,7 +6061,7 @@
               "id": "l47-step-7-hint-2",
               "level": 2,
               "locale": "ms-MY",
-              "text": "Bentuk yang dicari mempunyai 4 perkataan."
+              "text": "Bentuk yang dicari mempunyai 5 perkataan."
             }
           ],
           "feedbackMessages": [
@@ -6714,7 +6714,7 @@
           "id": "l48-step-8",
           "sequence": 8,
           "targetId": "l48-t08",
-          "prompt": "Thank a worker for helping. Compare banyak and banyak-banyak. Choose the meaning in this context.",
+          "prompt": "Thank a worker for helping. Compare terima kasih and terima kasih banyak-banyak. Choose the meaning in this context.",
           "interaction": {
             "kind": "word-form-meaning",
             "forms": [
@@ -6730,7 +6730,7 @@
               },
               {
                 "id": "l48-step-8-meaning-b",
-                "text": "thank you"
+                "text": "thank you without added emphasis"
               }
             ]
           },
@@ -8062,14 +8062,14 @@
       "targetId": "l47-t07",
       "introducedByEditionId": "l47",
       "transferContext": "Ask about an accessible entrance.",
-      "answerModel": "Di manakah pintu masuk mudah diakses?"
+      "answerModel": "Di manakah pintu masuk yang mudah diakses?"
     },
     {
       "id": "l47-transfer-14",
       "targetId": "l47-t07",
       "introducedByEditionId": "l47",
       "transferContext": "Tell a visitor where the accessible entrance is.",
-      "answerModel": "Pintu masuk mudah diakses itu di sebelah kiri."
+      "answerModel": "Pintu masuk yang mudah diakses itu di sebelah kiri."
     },
     {
       "id": "l47-transfer-15",
@@ -8883,6 +8883,34 @@
       "usageMode": "Bounded lexical and grammar lookup; original contexts require review.",
       "rightsRecordIds": [
         "rights-aye"
+      ]
+    },
+    {
+      "id": "source-wikidata-tempat-noun",
+      "title": "L465112",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/wiki/Special:EntityData/L465112.json?revision=2447378891",
+      "publishedAt": null,
+      "accessDate": "2026-12-18",
+      "attributionText": "Wikidata contributors, L465112, CC0",
+      "usageMode": "Bounded lexical and grammar lookup; original contexts require review.",
+      "rightsRecordIds": [
+        "rights-wikidata-tempat-noun"
+      ]
+    },
+    {
+      "id": "source-wikidata-arah-noun",
+      "title": "L664899",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/wiki/Special:EntityData/L664899.json?revision=2424320941",
+      "publishedAt": null,
+      "accessDate": "2026-12-18",
+      "attributionText": "Wikidata contributors, L664899, CC0",
+      "usageMode": "Bounded lexical and grammar lookup; original contexts require review.",
+      "rightsRecordIds": [
+        "rights-wikidata-arah-noun"
       ]
     }
   ],
@@ -9854,7 +9882,7 @@
       "subjectId": "l47-t07",
       "sourceId": "source-wikidata-akses",
       "locator": "L1381244 revision 2336038023, L1381244-S1",
-      "claim": "Lookup for pintu masuk mudah diakses; proposed gloss: accessible entrance (Malay lexeme sense: access; derivation and phrase context require review; matched component: akses; source sense status lemma-only; semantic fit, register and naturalness require review.)"
+      "claim": "Lookup for pintu masuk yang mudah diakses; proposed gloss: accessible entrance (Malay access noun; original passive relative clause uses yang to describe the entrance; matched component: akses; source sense status lemma-only; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l47-t07-ling-1-evidence",
@@ -9862,7 +9890,7 @@
       "subjectId": "l47-t07-ling-1",
       "sourceId": "source-wikidata-akses",
       "locator": "L1381244 revision 2336038023, L1381244-S1",
-      "claim": "Lexical lookup for pintu masuk mudah diakses (Malay lexeme sense: access; derivation and phrase context require review; matched component: akses; source sense status lemma-only; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for pintu masuk yang mudah diakses (Malay access noun; original passive relative clause uses yang to describe the entrance; matched component: akses; source sense status lemma-only; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l47-t07-ling-2-evidence",
@@ -9870,7 +9898,7 @@
       "subjectId": "l47-t07-ling-2",
       "sourceId": "source-wikidata-akses",
       "locator": "L1381244 revision 2336038023, L1381244-S1",
-      "claim": "Lexical lookup for pintu masuk mudah diakses (Malay lexeme sense: access; derivation and phrase context require review; matched component: akses; source sense status lemma-only; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for pintu masuk yang mudah diakses (Malay access noun; original passive relative clause uses yang to describe the entrance; matched component: akses; source sense status lemma-only; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l47-t08-evidence",
@@ -10036,25 +10064,25 @@
       "id": "l48-t06-evidence",
       "subjectType": "target",
       "subjectId": "l48-t06",
-      "sourceId": "source-wikidata-arah",
-      "locator": "L675888 revision 2424321008, L675888-S1",
-      "claim": "Lookup for minta arah; proposed gloss: ask for directions (Malay lexeme sense: to direct; derivation and phrase context require review; matched component: arah; source sense status lemma-only; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-wikidata-arah-noun",
+      "locator": "L664899 revision 2424320941, L664899-S1",
+      "claim": "Lookup for minta arah; proposed gloss: ask for directions (Malay noun sense: direction; original phrase composition requires review; matched component: arah; source sense status lemma-only; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l48-t06-ling-1-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l48-t06-ling-1",
-      "sourceId": "source-wikidata-arah",
-      "locator": "L675888 revision 2424321008, L675888-S1",
-      "claim": "Lexical lookup for minta arah (Malay lexeme sense: to direct; derivation and phrase context require review; matched component: arah; source sense status lemma-only; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-wikidata-arah-noun",
+      "locator": "L664899 revision 2424320941, L664899-S1",
+      "claim": "Lexical lookup for minta arah (Malay noun sense: direction; original phrase composition requires review; matched component: arah; source sense status lemma-only; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l48-t06-ling-2-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l48-t06-ling-2",
-      "sourceId": "source-wikidata-arah",
-      "locator": "L675888 revision 2424321008, L675888-S1",
-      "claim": "Lexical lookup for minta arah (Malay lexeme sense: to direct; derivation and phrase context require review; matched component: arah; source sense status lemma-only; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-wikidata-arah-noun",
+      "locator": "L664899 revision 2424320941, L664899-S1",
+      "claim": "Lexical lookup for minta arah (Malay noun sense: direction; original phrase composition requires review; matched component: arah; source sense status lemma-only; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l48-t07-evidence",
@@ -10196,25 +10224,25 @@
       "id": "l49-t04-evidence",
       "subjectType": "target",
       "subjectId": "l49-t04",
-      "sourceId": "source-wikidata-tempat",
-      "locator": "L1321379 revision 2306414500, L1321379-S1",
-      "claim": "Lookup for tempat berkumpul; proposed gloss: meeting point (Malay lexeme sense: to place; derivation and phrase context require review; matched component: tempat; source sense status lemma-only; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-wikidata-tempat-noun",
+      "locator": "L465112 revision 2447378891, L465112-S1",
+      "claim": "Lookup for tempat berkumpul; proposed gloss: meeting point (Malay noun sense: place; original phrase composition requires review; matched component: tempat; source sense status lemma-only; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l49-t04-ling-1-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l49-t04-ling-1",
-      "sourceId": "source-wikidata-tempat",
-      "locator": "L1321379 revision 2306414500, L1321379-S1",
-      "claim": "Lexical lookup for tempat berkumpul (Malay lexeme sense: to place; derivation and phrase context require review; matched component: tempat; source sense status lemma-only; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-wikidata-tempat-noun",
+      "locator": "L465112 revision 2447378891, L465112-S1",
+      "claim": "Lexical lookup for tempat berkumpul (Malay noun sense: place; original phrase composition requires review; matched component: tempat; source sense status lemma-only; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l49-t04-ling-2-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l49-t04-ling-2",
-      "sourceId": "source-wikidata-tempat",
-      "locator": "L1321379 revision 2306414500, L1321379-S1",
-      "claim": "Lexical lookup for tempat berkumpul (Malay lexeme sense: to place; derivation and phrase context require review; matched component: tempat; source sense status lemma-only; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-wikidata-tempat-noun",
+      "locator": "L465112 revision 2447378891, L465112-S1",
+      "claim": "Lexical lookup for tempat berkumpul (Malay noun sense: place; original phrase composition requires review; matched component: tempat; source sense status lemma-only; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l49-t05-evidence",
@@ -10772,6 +10800,28 @@
         "learner-projection"
       ],
       "status": "eligible"
+    },
+    {
+      "id": "rights-wikidata-tempat-noun",
+      "subjectType": "sourceRecord",
+      "subjectId": "source-wikidata-tempat-noun",
+      "licenseOrConsent": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors, L465112, CC0",
+      "permittedUses": [
+        "learner-projection"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "rights-wikidata-arah-noun",
+      "subjectType": "sourceRecord",
+      "subjectId": "source-wikidata-arah-noun",
+      "licenseOrConsent": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors, L664899, CC0",
+      "permittedUses": [
+        "learner-projection"
+      ],
+      "status": "eligible"
     }
   ],
   "editorialReviews": [],
@@ -10782,7 +10832,7 @@
       "entityType": "pack",
       "entityId": "content-02f-draft",
       "entityVersion": "1.3.0",
-      "checksum": "da91dc61dc12afde2013cad80ba9d56d9b16c780f148aa9b344458a1a609e97c",
+      "checksum": "fdbc9b7a0e46af30bda8a080fafe55178bf56d09906d39ce90831d664dded33f",
       "status": "immutable"
     },
     {
@@ -10827,7 +10877,7 @@
       "entityType": "puzzle",
       "entityId": "l47-puzzle",
       "entityVersion": "1.3.0",
-      "checksum": "c92940dd9d3ac277c3002d865121fad4b947c9a647f7204aa1373ca82c0e5180",
+      "checksum": "b4529fcdd5add5941e5a9e2413fddd6b027bf97054b05c7014983de3f05be00b",
       "status": "immutable"
     },
     {
@@ -10836,7 +10886,7 @@
       "entityType": "puzzle",
       "entityId": "l48-puzzle",
       "entityVersion": "1.3.0",
-      "checksum": "35ea1eb3b71ab465b9ab4984d38d2dcbf55558a1f5739c3d10e236e9849d1580",
+      "checksum": "7f30f5fe2a16fa78c968a6249a326c7d5dd0e504767b7ca15630ffc9c5973210",
       "status": "immutable"
     },
     {

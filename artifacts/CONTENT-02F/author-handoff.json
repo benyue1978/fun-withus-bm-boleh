@@ -90,19 +90,19 @@
   "outputs": [
     {
       "path": "content/public-drafts/content-02f/lessons.json",
-      "sha256": "fb453a588d2be1dbe988efb1e3080f94ea78750e3241505ff929aeaa41d6a197"
+      "sha256": "b6822f49f70b8e35f73c7689f3d11036153044fe2d866d04172395fdd156296d"
     },
     {
       "path": "content/public-drafts/content-02f/pack.json",
-      "sha256": "1eab73d65cd4fc616d8f45b0c9d40fc894f1973964a0c04c615de5ebd6372b92"
+      "sha256": "4b1cd398cb94de8c637460b2a4605d33f7c16e1afc69d67737e14d74f3a704a4"
     },
     {
       "path": "content/public-drafts/content-02f/source-locators.json",
-      "sha256": "346fb1afc9a6335c21ac62ed4a53fc5d31954fe3a17a6683e8d2140a240b69f8"
+      "sha256": "0d1bbdece1e1aa885a8cdf24755a53b1b6202313b9b105875231cc96af2fad26"
     },
     {
       "path": "content/public-drafts/content-02f/sources.json",
-      "sha256": "b4ec2c1950275260c0f91d36450b35686f1d857134b888340c38b03d19071243"
+      "sha256": "186443b01b3c16782fbdf897a3acaeff031e716d7715713f0c577b981d4b5e37"
     },
     {
       "path": "content/public-drafts/content-02f/stories.json",
@@ -110,21 +110,25 @@
     },
     {
       "path": "content/public-drafts/content-02f/transfer-models.json",
-      "sha256": "004683a766e6e5da4459b229b3b19ff70902e5a14ca63702ca9fa61f4f15e676"
+      "sha256": "499f69ff3163da626c13d353526e09f12b2aa7a763e26dd09b6c657eeb9c1faf"
     },
     {
       "path": "content/public-drafts/content-02f/word-challenges.json",
-      "sha256": "e37b10167163507739bb88f3977c52e4ee6d98fcf15ba74efa18a9227884af18"
+      "sha256": "f525e6152464ded439efabf78105d281cec53f60e7258d1b5a1da5fede93bd28"
     },
     {
       "path": "artifacts/CONTENT-02F/README.md",
       "sha256": "f4ba053bcd93fea8c8a825a98286448fd32efd0ced622d8683f100a3996d02e7"
+    },
+    {
+      "path": "artifacts/CONTENT-02F/fix-handoff.md",
+      "sha256": "b0f76114a66333a258c85326d7ac26c1e43dee655b7af8950e5f2b769e44d6fa"
     }
   ],
   "verificationTools": [
     {
       "path": "scripts/build-content-02f.mjs",
-      "sha256": "1d3007e9a97d817a85b5fcd55764c11f8c062a77739ba2362b38ba3098114efc"
+      "sha256": "840d2d8e95475e2ffd2cb80025458d439f0348920ebc44049a6bd5fc1779a604"
     },
     {
       "path": "scripts/check-content-02f.mjs",
@@ -136,7 +140,7 @@
     },
     {
       "path": "tests/content-02f.test.mjs",
-      "sha256": "15260a25712fb24b6a0957d75a445efdd9bb6abb59461fbaf9758e86406ff08a"
+      "sha256": "16789edb13ff5058ff2d50328f0f4b94d4f20a006ee96c93b1bb47f87aea12c7"
     }
   ],
   "schemaVersion": "1.3.0",
@@ -145,8 +149,14 @@
   "verification": {
     "boundedGraph": "passed",
     "corpusLocatorHashes": "passed",
-    "focusedTests": "5 passed",
+    "focusedTests": "6 passed",
     "eslint": "passed",
     "publicRelease": "blocked"
+  },
+  "fixAuthor": {
+    "actorId": "/root/story_discovery_author",
+    "roleId": "content-fix-author",
+    "runId": null,
+    "runIdAvailability": "unavailable"
   }
 }

@@ -412,5 +412,25 @@
     "terms": "https://creativecommons.org/licenses/by/4.0/",
     "sha256": "ef4a57c0a808cf01f1d5f02c7c0c5c1306ad35cfeb66d10e66e445682e88bfb4",
     "scope": "Section 9 describes reduplication in Singapore Bazaar Malay; cross-variety evidence only."
+  },
+  {
+    "id": "source-wikidata-tempat-noun",
+    "title": "L465112",
+    "creator": "Wikidata contributors",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://www.wikidata.org/wiki/Special:EntityData/L465112.json?revision=2447378891",
+    "license": "CC0",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sha256": "345369db73c8a8d86d1e228d2dbf30e2476f0d05c6fdcef8cdd86dec61993567"
+  },
+  {
+    "id": "source-wikidata-arah-noun",
+    "title": "L664899",
+    "creator": "Wikidata contributors",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://www.wikidata.org/wiki/Special:EntityData/L664899.json?revision=2424320941",
+    "license": "CC0",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sha256": "89bb991325551ff8f7e0376320fa8ba0fcf30f7d5489ba7fb8857b1a93577bb5"
   }
 ]

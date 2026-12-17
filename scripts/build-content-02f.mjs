@@ -86,7 +86,7 @@ for (const [n, lesson] of lessons.entries()) {
       interaction = { kind: 'word-form-meaning', forms: [{ id: formId, text: form }],
         meanings: [{ id: one, text: gloss }, { id: two, text: next[1] }] };
       const alternatives = n === 4 ? { 1: 'a rest', 5: 'necessary' } :
-        n === 5 ? { 0: 'goods, with number unspecified', 7: 'thank you' } : {};
+        n === 5 ? { 0: 'goods, with number unspecified', 7: 'thank you without added emphasis' } : {};
       if (alternatives[i]) interaction.meanings[1].text = alternatives[i];
       responses = [one, two].map(meaningId => ({ kind: interaction.kind, formId, meaningId }));
     } else if (kind === 2) {
@@ -114,7 +114,7 @@ for (const [n, lesson] of lessons.entries()) {
     }
     if (kind === 3 && flip) interaction.rightItems.reverse();
     const contrasts = n === 4 ? { 1: 'rehat and berehat', 5: 'perlu and memerlukan' } :
-      n === 5 ? { 0: 'barang and barang-barang', 7: 'banyak and banyak-banyak' } : {};
+      n === 5 ? { 0: 'barang and barang-barang', 7: 'terima kasih and terima kasih banyak-banyak' } : {};
     const prompt = kind === 0 ? a :
       kind === 1 && contrasts[i] ? a + ' Compare ' + contrasts[i] + '. Choose the meaning in this context.' :
       kind === 1 ? a + ' Choose the meaning of ' + form + '.' :

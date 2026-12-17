@@ -326,11 +326,11 @@
     "senseStatus": "lemma-only"
   },
   {
-    "form": "pintu masuk mudah diakses",
+    "form": "pintu masuk yang mudah diakses",
     "sourceId": "source-wikidata-akses",
     "locator": "L1381244 revision 2336038023, L1381244-S1",
     "matchedText": "akses",
-    "support": "Malay lexeme sense: access; derivation and phrase context require review",
+    "support": "Malay access noun; original passive relative clause uses yang to describe the entrance",
     "senseStatus": "lemma-only"
   },
   {
@@ -387,10 +387,10 @@
   },
   {
     "form": "minta arah",
-    "sourceId": "source-wikidata-arah",
-    "locator": "L675888 revision 2424321008, L675888-S1",
+    "sourceId": "source-wikidata-arah-noun",
+    "locator": "L664899 revision 2424320941, L664899-S1",
     "matchedText": "arah",
-    "support": "Malay lexeme sense: to direct; derivation and phrase context require review",
+    "support": "Malay noun sense: direction; original phrase composition requires review",
     "senseStatus": "lemma-only"
   },
   {
@@ -437,10 +437,10 @@
   },
   {
     "form": "tempat berkumpul",
-    "sourceId": "source-wikidata-tempat",
-    "locator": "L1321379 revision 2306414500, L1321379-S1",
+    "sourceId": "source-wikidata-tempat-noun",
+    "locator": "L465112 revision 2447378891, L465112-S1",
     "matchedText": "tempat",
-    "support": "Malay lexeme sense: to place; derivation and phrase context require review",
+    "support": "Malay noun sense: place; original phrase composition requires review",
     "senseStatus": "lemma-only"
   },
   {

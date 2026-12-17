@@ -43,7 +43,7 @@ test('draft challenge descriptors bind the exact projection', () => {
 
 test('root and repeated forms have meaningful comparisons and source links', () => {
   const examples = [['l47-step-2', /rehat and berehat/], ['l47-step-6', /perlu and memerlukan/],
-    ['l48-step-1', /barang and barang-barang/], ['l48-step-8', /banyak and banyak-banyak/]];
+    ['l48-step-1', /barang and barang-barang/], ['l48-step-8', /terima kasih and terima kasih banyak-banyak/]];
   for (const [id, pattern] of examples) {
     const step = pack.puzzleInstances.flatMap(p => p.steps).find(s => s.id === id);
     assert.match(step.prompt, pattern);
@@ -61,4 +61,18 @@ test('each target evidence resolves to a licensed source and rights record', () 
     assert.ok(source.rightsRecordIds.some(rid => pack.rightsRecords.some(r =>
       r.id === rid && r.subjectId === source.id && r.status === 'eligible')));
   }
+});
+
+
+test('review fixes bind grammatical phrases, distinct emphasis and noun senses', () => {
+  const target = id => pack.targets.find(t => t.id === id);
+  const source = id => pack.evidenceLinks.find(e => e.id === target(id).evidenceLinkIds[0]).sourceId;
+  assert.equal(target('l47-t07').forms[0], 'pintu masuk yang mudah diakses');
+  assert.ok(pack.reviewPrompts.filter(p => p.targetId === 'l47-t07')
+    .every(p => p.answerModel.toLowerCase().includes('pintu masuk yang mudah diakses')));
+  assert.equal(source('l48-t06'), 'source-wikidata-arah-noun');
+  assert.equal(source('l49-t04'), 'source-wikidata-tempat-noun');
+  const step = pack.puzzleInstances.find(p => p.editionId === 'l48').steps[7];
+  assert.deepEqual(new Set(step.interaction.meanings.map(m => m.text)),
+    new Set(['thank you very much', 'thank you without added emphasis']));
 });
