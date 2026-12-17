@@ -21,7 +21,7 @@ export function SourceCredits({ binding, onExit }: { binding?: CreditsBinding; o
   return <section className="source-credits">
     <h1 tabIndex={-1}>Source credits</h1>
     <p>These sources informed vocabulary and grammar. Lesson situations and stories are original. Exercise prompts and choices were adapted to teaching formats.</p>
-    <p>Links show recorded source licenses where available. A recorded license does not establish permission to distribute this course publicly. Some licenses cover only specified parts of a source. Citations without a verified source link remain available here.</p>
+    <p>Licenses apply to the cited source material. Some sources have specific exclusions. Citations without a verified source link remain available here.</p>
     <details className="credit-changes">
       <summary>Exercise format changes</summary>
       <p>These lessons use a different exercise format from the original plan.</p>
