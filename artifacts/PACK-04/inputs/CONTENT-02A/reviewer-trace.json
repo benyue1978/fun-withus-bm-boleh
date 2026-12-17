@@ -1,0 +1,18 @@
+{
+  "formatVersion": 1,
+  "kind": "reviewer",
+  "actorId": "/root/story_discovery_author",
+  "roleId": "content-review",
+  "scopeId": "CONTENT-02A",
+  "sourceIssue": "https://github.com/benyue1978/fun-withus-bm-boleh/issues/249",
+  "contentSha256": "3a9cf541dc6e9bb85e412c4a86ba224050cc49353958e3cce5fa27bb431733d3",
+  "runId": null,
+  "runIdAvailability": "unavailable",
+  "observedBy": "/root/handoff_reviewer",
+  "observation": "Root identified the author and reviewer in the coordinator message. I checked the merged handoff and independent pass report, including verified A01–A03. This records root's attestation and my file inspection; I did not directly observe dispatch.",
+  "artifact": {
+    "path": "artifacts/PACK-04/inputs/CONTENT-02A/reviewer-artifact.json",
+    "sha256": "e05d4d3fd626cbf58c52101e73ddb6952ebc2e954e2f294f9335cc29abcd0630",
+    "revision": "74034e48214ce58c6bb91634a42ce4b5122dfe82"
+  }
+}

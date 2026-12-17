@@ -1,0 +1,18 @@
+{
+  "formatVersion": 1,
+  "kind": "author",
+  "actorId": "/root/game_synthesis_author",
+  "roleId": "content-author",
+  "scopeId": "CONTENT-02A",
+  "sourceIssue": "https://github.com/benyue1978/fun-withus-bm-boleh/issues/249",
+  "contentSha256": "3a9cf541dc6e9bb85e412c4a86ba224050cc49353958e3cce5fa27bb431733d3",
+  "runId": null,
+  "runIdAvailability": "unavailable",
+  "observedBy": "/root/handoff_reviewer",
+  "observation": "Root identified the author and reviewer in the coordinator message. I checked the merged handoff and independent pass report, including verified A01–A03. This records root's attestation and my file inspection; I did not directly observe dispatch.",
+  "artifact": {
+    "path": "artifacts/PACK-04/inputs/CONTENT-02A/author-artifact.json",
+    "sha256": "7a198c4eaa7c8d51ff7feba6922aa2cbe38843824a099d4ba46d964d6a8e2a1b",
+    "revision": "74034e48214ce58c6bb91634a42ce4b5122dfe82"
+  }
+}
