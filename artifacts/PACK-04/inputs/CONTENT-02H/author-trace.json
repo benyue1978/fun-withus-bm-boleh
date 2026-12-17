@@ -1,0 +1,18 @@
+{
+  "formatVersion": 1,
+  "kind": "author",
+  "actorId": "/root",
+  "roleId": "content-author",
+  "scopeId": "CONTENT-02H",
+  "sourceIssue": "https://github.com/benyue1978/fun-withus-bm-boleh/issues/256",
+  "contentSha256": "63c4a15eaf94806412ed2fae2d419a42b05fb1bf4f81d1a1ec21a4bcf7dbe03c",
+  "runId": null,
+  "runIdAvailability": "unavailable",
+  "observedBy": "/root/handoff_reviewer",
+  "observation": "Root reported authoring initial a10e829, receiving independent blocked review, fixing a09905e and dispatching /root/story_discovery_author for passing recheck a2dd615. I checked root's message and the pinned handoff and recheck; I did not observe dispatch firsthand.",
+  "artifact": {
+    "path": "artifacts/PACK-04/inputs/CONTENT-02H/author-artifact.json",
+    "sha256": "187f6dd61eae2d8e510409331ac4030c982375b8551b66a9859855d569f501ce",
+    "revision": "2d18cbc85c3aebb4b8a5b77999bb68ff998e264e"
+  }
+}
