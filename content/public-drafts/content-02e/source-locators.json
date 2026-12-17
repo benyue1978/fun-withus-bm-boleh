@@ -1,0 +1,560 @@
+[
+  {
+    "form": "pejabat",
+    "sourceId": "source-wd-l676847",
+    "locator": "L676847-S1, revision 2315270307",
+    "matchedText": "pejabat",
+    "support": "Malay lexeme sense: office",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "rakan kerja",
+    "sourceId": "source-wd-l641201",
+    "locator": "L641201-S1, revision 2343263170",
+    "matchedText": "rakan",
+    "support": "Component attestations only; composition and any affixes are original proposals requiring review",
+    "senseStatus": "component-only",
+    "components": [
+      {
+        "sourceId": "source-wd-l474848",
+        "locator": "L474848-S1, revision 2305269213",
+        "matchedText": "kerja",
+        "support": "Malay lexeme sense: work",
+        "senseStatus": "candidate"
+      }
+    ]
+  },
+  {
+    "form": "tugasan",
+    "sourceId": "source-hussin",
+    "locator": "Article p. 519",
+    "matchedText": "tugasan",
+    "support": "Article occurrence; contextual sense requires review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "mesyuarat",
+    "sourceId": "source-wd-l617857",
+    "locator": "L617857-S1, revision 2483374642",
+    "matchedText": "mesyuarat",
+    "support": "Malay lexeme sense: meeting",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "e-mel",
+    "sourceId": "source-wd-l1339262",
+    "locator": "L1339262-S1, revision 2223348964",
+    "matchedText": "e-mel",
+    "support": "Malay lexeme sense: email",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "tarikh akhir",
+    "sourceId": "source-wd-l480592",
+    "locator": "L480592-S1, revision 2452492182",
+    "matchedText": "tarikh",
+    "support": "Component attestations only; composition and any affixes are original proposals requiring review",
+    "senseStatus": "component-only",
+    "components": [
+      {
+        "sourceId": "source-wd-l476588",
+        "locator": "L476588-S1, revision 2424388469",
+        "matchedText": "akhir",
+        "support": "Malay lexeme sense: final",
+        "senseStatus": "candidate"
+      }
+    ]
+  },
+  {
+    "form": "membantu",
+    "sourceId": "source-zakaria",
+    "locator": "Article p. 154",
+    "matchedText": "membantu",
+    "support": "Article occurrence; contextual sense requires review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "selesai",
+    "sourceId": "source-roslan",
+    "locator": "Article p. 198",
+    "matchedText": "selesai",
+    "support": "Article occurrence; contextual sense requires review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "pelajaran",
+    "sourceId": "source-wd-l675920",
+    "locator": "L675920-S1, revision 2305994150",
+    "matchedText": "pelajaran",
+    "support": "Malay lexeme sense: lesson",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "kerja rumah",
+    "sentenceId": "1473",
+    "matchedText": "kerja rumah",
+    "support": "Aligned lexical candidate; contextual sense requires review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "peperiksaan",
+    "sourceId": "source-wd-l625054",
+    "locator": "L625054-S1, revision 2296855183",
+    "matchedText": "peperiksaan",
+    "support": "Malay lexeme sense: examination",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "soalan",
+    "sentenceId": "1515",
+    "matchedText": "soalan",
+    "support": "Aligned lexical candidate; contextual sense requires review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "jawapan",
+    "sourceId": "source-wd-l697775",
+    "locator": "L697775-S1, revision 2351041408",
+    "matchedText": "jawapan",
+    "support": "Malay lexeme sense: answer",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "membaca",
+    "sentenceId": "1491",
+    "matchedText": "membaca",
+    "support": "Aligned lexical candidate; contextual sense requires review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "menulis",
+    "sentenceId": "1667",
+    "matchedText": "menulis",
+    "support": "Aligned lexical candidate; contextual sense requires review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "buat latihan",
+    "sentenceId": "1492",
+    "matchedText": "buat",
+    "support": "Component attestations only; composition and any affixes are original proposals requiring review",
+    "senseStatus": "component-only",
+    "components": [
+      {
+        "sourceId": "source-hussin",
+        "locator": "Article p. 515",
+        "matchedText": "latihan",
+        "support": "Article occurrence; contextual sense requires review",
+        "senseStatus": "candidate"
+      }
+    ]
+  },
+  {
+    "form": "waktu bertugas",
+    "sourceId": "source-wd-l465096",
+    "locator": "L465096-S1, revision 2452206027",
+    "matchedText": "waktu",
+    "support": "Component attestations only; composition and any affixes are original proposals requiring review",
+    "senseStatus": "component-only",
+    "components": [
+      {
+        "sourceId": "source-wd-l480969",
+        "locator": "L480969-S1, revision 2297493699",
+        "matchedText": "tugas",
+        "support": "Malay lexeme sense: task",
+        "senseStatus": "candidate"
+      }
+    ]
+  },
+  {
+    "form": "rehat",
+    "sentenceId": "2651",
+    "matchedText": "rehat",
+    "support": "Aligned lexical candidate; contextual sense requires review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "sesi",
+    "sourceId": "source-wd-l688134",
+    "locator": "L688134-S1, revision 2336028367",
+    "matchedText": "sesi",
+    "support": "Malay lexeme sense: session",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "waktu bertugas pagi",
+    "sourceId": "source-wd-l465096",
+    "locator": "L465096-S1, revision 2452206027",
+    "matchedText": "waktu",
+    "support": "Component attestations only; composition and any affixes are original proposals requiring review",
+    "senseStatus": "component-only",
+    "components": [
+      {
+        "sourceId": "source-wd-l480969",
+        "locator": "L480969-S1, revision 2297493699",
+        "matchedText": "tugas",
+        "support": "Malay lexeme sense: task",
+        "senseStatus": "candidate"
+      },
+      {
+        "sourceId": "source-wd-l476788",
+        "locator": "L476788-S1, revision 2347547496",
+        "matchedText": "pagi",
+        "support": "Malay lexeme sense: morning",
+        "senseStatus": "candidate"
+      }
+    ]
+  },
+  {
+    "form": "waktu bertugas petang",
+    "sourceId": "source-wd-l465096",
+    "locator": "L465096-S1, revision 2452206027",
+    "matchedText": "waktu",
+    "support": "Component attestations only; composition and any affixes are original proposals requiring review",
+    "senseStatus": "component-only",
+    "components": [
+      {
+        "sourceId": "source-wd-l480969",
+        "locator": "L480969-S1, revision 2297493699",
+        "matchedText": "tugas",
+        "support": "Malay lexeme sense: task",
+        "senseStatus": "candidate"
+      },
+      {
+        "sourceId": "source-wd-l476790",
+        "locator": "L476790-S1, revision 2297133004",
+        "matchedText": "petang",
+        "support": "Malay lexeme sense: evening",
+        "senseStatus": "candidate"
+      }
+    ]
+  },
+  {
+    "form": "sekali seminggu",
+    "sentenceId": "3559",
+    "matchedText": "sekali",
+    "support": "Component attestations only; composition and any affixes are original proposals requiring review",
+    "senseStatus": "component-only",
+    "components": [
+      {
+        "sentenceId": "2120",
+        "matchedText": "minggu",
+        "support": "Aligned lexical candidate; contextual sense requires review",
+        "senseStatus": "candidate"
+      }
+    ]
+  },
+  {
+    "form": "tempoh",
+    "sourceId": "source-wd-l618674",
+    "locator": "L618674-S1, revision 2297488667",
+    "matchedText": "tempoh",
+    "support": "Malay lexeme sense: duration",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "pada masa yang sama",
+    "sourceId": "source-zakaria",
+    "locator": "Article p. 151",
+    "matchedText": "pada masa yang sama",
+    "support": "Article occurrence; contextual sense requires review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "rancangan",
+    "sourceId": "source-wd-l476782",
+    "locator": "L476782-S1, revision 2483415718",
+    "matchedText": "rancangan",
+    "support": "Malay lexeme sense: plan",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "akan",
+    "sentenceId": "1348",
+    "matchedText": "akan",
+    "support": "Aligned lexical candidate; contextual sense requires review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "berniat",
+    "sourceId": "source-noorashid",
+    "locator": "Article p. 164",
+    "matchedText": "niat",
+    "support": "Component attestations only; composition and any affixes are original proposals requiring review",
+    "senseStatus": "component-only",
+    "components": []
+  },
+  {
+    "form": "nanti",
+    "sentenceId": "3469",
+    "matchedText": "nanti",
+    "support": "Aligned lexical candidate; contextual sense requires review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "segera",
+    "sourceId": "source-wd-l1196087",
+    "locator": "L1196087-S1, revision 2351919348",
+    "matchedText": "segera",
+    "support": "Malay lexeme sense: quickly",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "bulan depan",
+    "sentenceId": "1942",
+    "matchedText": "bulan depan",
+    "support": "Aligned lexical candidate; contextual sense requires review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "siap sedia",
+    "sourceId": "source-wd-l1327848",
+    "locator": "L1327848-S1, revision 2287358943",
+    "matchedText": "siap",
+    "support": "Component attestations only; composition and any affixes are original proposals requiring review",
+    "senseStatus": "component-only",
+    "components": [
+      {
+        "sourceId": "source-hussin",
+        "locator": "Article p. 519",
+        "matchedText": "sedia",
+        "support": "Article occurrence; contextual sense requires review",
+        "senseStatus": "candidate"
+      }
+    ]
+  },
+  {
+    "form": "berharap",
+    "sourceId": "source-noorashid",
+    "locator": "Article p. 179",
+    "matchedText": "berharap",
+    "support": "Article occurrence; contextual sense requires review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "kerana",
+    "sourceId": "source-wd-l465071",
+    "locator": "L465071-S1, revision 2302479481",
+    "matchedText": "kerana",
+    "support": "Malay lexeme sense: because",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "oleh itu",
+    "sourceId": "source-zakaria",
+    "locator": "Article p. 151",
+    "matchedText": "oleh itu",
+    "support": "Article occurrence; contextual sense requires review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "sebab",
+    "sourceId": "source-wd-l481456",
+    "locator": "L481456-S1, revision 2450302838",
+    "matchedText": "sebab",
+    "support": "Malay lexeme sense: reason",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "supaya",
+    "sourceId": "source-wd-l643291",
+    "locator": "L643291-S1, revision 2388916340",
+    "matchedText": "supaya",
+    "support": "Malay lexeme sense: so that",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "penting",
+    "sourceId": "source-wd-l475592",
+    "locator": "L475592-S1, revision 2447367477",
+    "matchedText": "penting",
+    "support": "Malay lexeme sense: important",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "perlu",
+    "sourceId": "source-wd-l617874",
+    "locator": "L617874-S1, revision 2297084885",
+    "matchedText": "perlu",
+    "support": "Malay lexeme sense: need",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "mungkin",
+    "sourceId": "source-wd-l475841",
+    "locator": "L475841-S1, revision 2297137568",
+    "matchedText": "mungkin",
+    "support": "Malay lexeme sense: maybe",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "sukar",
+    "sourceId": "source-wd-l480581",
+    "locator": "L480581-S1, revision 2287945498",
+    "matchedText": "sukar",
+    "support": "Malay lexeme sense: difficult",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "memberi tugas",
+    "sourceId": "source-zakaria",
+    "locator": "Article p. 149",
+    "matchedText": "memberi",
+    "support": "Component attestations only; composition and any affixes are original proposals requiring review",
+    "senseStatus": "component-only",
+    "components": [
+      {
+        "sourceId": "source-wd-l480969",
+        "locator": "L480969-S1, revision 2297493699",
+        "matchedText": "tugas",
+        "support": "Malay lexeme sense: task",
+        "senseStatus": "candidate"
+      }
+    ]
+  },
+  {
+    "form": "masing-masing bertanggungjawab",
+    "sourceId": "source-hadigunawan",
+    "locator": "Article p. 91",
+    "matchedText": "masing-masing",
+    "support": "Component attestations only; composition and any affixes are original proposals requiring review",
+    "senseStatus": "component-only",
+    "components": [
+      {
+        "sourceId": "source-noorashid",
+        "locator": "Article p. 163",
+        "matchedText": "bertanggungjawab",
+        "support": "Article occurrence; contextual sense requires review",
+        "senseStatus": "candidate"
+      }
+    ]
+  },
+  {
+    "form": "semak",
+    "sourceId": "source-wd-l1453910",
+    "locator": "L1453910-S1, revision 2347219099",
+    "matchedText": "semak",
+    "support": "Malay lexeme sense: check",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "kemas kini",
+    "sourceId": "source-wd-l1415300",
+    "locator": "L1415300-S1, revision 2314910847",
+    "matchedText": "kemas kini",
+    "support": "Malay lexeme sense: update",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "kemajuan",
+    "sourceId": "source-wd-l1454333",
+    "locator": "L1454333-S1, revision 2345813291",
+    "matchedText": "kemajuan",
+    "support": "Malay lexeme sense: progress",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "tepat masa",
+    "sourceId": "source-wd-l1347923",
+    "locator": "L1347923-S1, revision 2424309880",
+    "matchedText": "tepat",
+    "support": "Component attestations only; composition and any affixes are original proposals requiring review",
+    "senseStatus": "component-only",
+    "components": [
+      {
+        "sentenceId": "3352",
+        "matchedText": "masa",
+        "support": "Aligned lexical candidate; contextual sense requires review",
+        "senseStatus": "candidate"
+      }
+    ]
+  },
+  {
+    "form": "tugasan lewat",
+    "sourceId": "source-hussin",
+    "locator": "Article p. 519",
+    "matchedText": "tugasan",
+    "support": "Component attestations only; composition and any affixes are original proposals requiring review",
+    "senseStatus": "component-only",
+    "components": [
+      {
+        "sourceId": "source-wd-l1420650",
+        "locator": "L1420650-S1, revision 2329381050",
+        "matchedText": "lewat",
+        "support": "Malay lexeme sense: late",
+        "senseStatus": "candidate"
+      }
+    ]
+  },
+  {
+    "form": "sokongan",
+    "sourceId": "source-wd-l483806",
+    "locator": "L483806-S1, revision 2310656973",
+    "matchedText": "sokongan",
+    "support": "Malay lexeme sense: support",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "sudah",
+    "sourceId": "source-wd-l660765",
+    "locator": "L660765-S1, revision 2447364964",
+    "matchedText": "sudah",
+    "support": "Malay lexeme sense: already",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "belum",
+    "sourceId": "source-wd-l479847",
+    "locator": "L479847-S1, revision 2297078734",
+    "matchedText": "belum",
+    "support": "Malay lexeme sense: not yet",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "siap",
+    "sourceId": "source-wd-l1327848",
+    "locator": "L1327848-S1, revision 2287358943",
+    "matchedText": "siap",
+    "support": "Malay lexeme sense: finish",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "mula",
+    "sentenceId": "3837",
+    "matchedText": "mula",
+    "support": "Aligned lexical candidate; contextual sense requires review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "masih",
+    "sourceId": "source-wd-l480007",
+    "locator": "L480007-S1, revision 2287356814",
+    "matchedText": "masih",
+    "support": "Malay lexeme sense: still",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "hampir",
+    "sourceId": "source-wd-l618676",
+    "locator": "L618676-S1, revision 2310900837",
+    "matchedText": "hampir",
+    "support": "Malay lexeme sense: nearly",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "hasil",
+    "sourceId": "source-wd-l618668",
+    "locator": "L618668-S1, revision 2452456809",
+    "matchedText": "hasil",
+    "support": "Malay lexeme sense: product",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "laporan",
+    "sourceId": "source-wd-l412691",
+    "locator": "L412691-S1, revision 2382019504",
+    "matchedText": "laporan",
+    "support": "Malay lexeme sense: report",
+    "senseStatus": "candidate"
+  }
+]
