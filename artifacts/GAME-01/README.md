@@ -13,3 +13,5 @@ Issue #224. Root/affix examples use the shared word-form interaction and a reusa
 - `pnpm lint`, `pnpm typecheck`, `pnpm unit`, `pnpm content-audit`, `pnpm build` passed.
 - `pnpm browser-smoke` passed 151 tests on a clean rerun. An earlier run had an intermittent keyboard selection failure in the existing internal-candidate test. Three repetitions of the focused suite passed.
 - Root/affix browser coverage includes keyboard, hints, retry, reload, offline, and widths 320, 390, 768 and 1440.
+
+The individual findings, fix references and independent recheck are recorded in [review.md](review.md).
