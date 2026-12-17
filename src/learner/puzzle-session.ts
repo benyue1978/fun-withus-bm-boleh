@@ -1,7 +1,7 @@
 import { IndexedDBProgressRepository } from "../adapters/indexeddb-progress";
 import { ActionConflict, canonicalProgressValue, type Attempt, type LocalAction } from "../domain/progress";
 import { puzzleSessionId, validatePuzzleSession, type PuzzleSession } from "../domain/puzzle-progress";
-import type { AttemptRef, AttemptState } from "../domain/puzzle-attempt";
+import type { AttemptRef, AttemptState } from "../domain/runtime-puzzle-attempt";
 
 export const puzzleProfileId = "local-profile";
 type PuzzleWrite = Extract<LocalAction, { kind: "save-puzzle-session" }>;

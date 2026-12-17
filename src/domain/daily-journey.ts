@@ -4,6 +4,7 @@ import type { Attempt } from "./progress";
 import type { PuzzleSession } from "./puzzle-progress";
 
 export interface JourneyProjection {
+  schemaVersion?: string;
   contentVersionRef: { id: string; checksum: string };
   editionTimezone: string;
   editions: { id: string; releaseLocalDate: string; puzzleInstanceId: string; sparkId: string }[];
@@ -66,7 +67,7 @@ export function deriveDailyJourney(projection: JourneyProjection, progress: Jour
       storyTitle: projection.sparks?.find(spark => spark.id === edition.sparkId)?.title, totalSteps: steps.length, earlierVersions: 0 };
     if (progression === "calendar" && edition.releaseLocalDate > localDate)
       return { ...base, status: "upcoming", completedSteps: 0 };
-    if (!puzzle || steps.length !== 5 || new Set(steps.map(s => s.id)).size !== 5)
+    if (!puzzle || !(projection.schemaVersion === "1.3.0" ? steps.length >= 7 && steps.length <= 9 : (projection.schemaVersion === undefined || projection.schemaVersion === "1.2.0") && steps.length === 5) || new Set(steps.map(s => s.id)).size !== steps.length)
       return { ...base, status: "unavailable", completedSteps: 0 };
     const related = progress.sessions.filter(s => s.profileId === progress.profileId && s.state.ref.puzzle.id === puzzle.id);
     const bound = related.some(s => s.state.ref.pack.contentVersionId === version.id
@@ -84,7 +85,7 @@ export function deriveDailyJourney(projection: JourneyProjection, progress: Jour
     const completedSteps = steps.filter(s => correct.has(s.id)).length;
     const opened = progress.opens.some(o => o.profileId === progress.profileId && o.editionId === edition.id
       && o.sparkId === edition.sparkId && o.contentVersionId === version.id && o.packChecksum === version.checksum);
-    const status = ambiguous ? "unavailable" : completedSteps === 5 && opened ? "complete"
+    const status = ambiguous ? "unavailable" : completedSteps === steps.length && opened ? "complete"
       : !bound && (related.length || unboundHistory) ? "revised"
       : completedSteps || bound || opened ? "in-progress" : "not-started";
     return { ...base, status, completedSteps, earlierVersions };

@@ -1,4 +1,4 @@
-import { bindEvaluationManifest } from "../domain/response-evaluator";
+import { bindEvaluationManifest } from "../domain/runtime-evaluation";
 import type { JourneyBundleMetadata } from "../../scripts/production-pack.mjs";
 
 export type { JourneyBundleMetadata };
