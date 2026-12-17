@@ -1,0 +1,96 @@
+{
+  "formatVersion": "1.0.0",
+  "backlogId": "CONTENT-02E",
+  "sourceIssue": "https://github.com/benyue1978/fun-withus-bm-boleh/issues/253",
+  "issueSnapshot": {
+    "path": "artifacts/CONTENT-02E/source-issue.json",
+    "sha256": "c6c6a052745f7f7147c801484b29ea1c32c9faeb878c4df99b037c0281066e11"
+  },
+  "scope": "L36–L42, 56 targets, 112 transfer prompts and seven original Sparks",
+  "author": {
+    "actorId": "/root",
+    "roleId": "content-author",
+    "runId": null,
+    "runIdAvailability": "unavailable"
+  },
+  "status": "agent-review-pending",
+  "review": {
+    "roleId": "content-review",
+    "actorId": null,
+    "runId": null,
+    "status": "not performed"
+  },
+  "dependencyRevision": "5161ea4471460971897bca19daeaac68244e5ac3",
+  "dependencies": [
+    {
+      "path": "content/schema/content.schema.v1.3.0.json",
+      "sha256": "22d2383598c68d1fca552fa86e1b74c1c4f03a17822194e26d66c6675fc86d89",
+      "revision": "5161ea4471460971897bca19daeaac68244e5ac3"
+    },
+    {
+      "path": "content/schema/fixtures/v1.2.0/valid-complete-pack.json",
+      "sha256": "69eff23c308a56525e4fd12974f0988148a58f80002ff6e299f6fc5179763165",
+      "revision": "5161ea4471460971897bca19daeaac68244e5ac3"
+    },
+    {
+      "path": "skills/bm-boleh-content-author/SKILL.md",
+      "sha256": "76146556c651727b04780774620691bed79c7261b4e08c056346216e8fde522f",
+      "revision": "5161ea4471460971897bca19daeaac68244e5ac3"
+    },
+    {
+      "path": "skills/bm-boleh-content-review/SKILL.md",
+      "sha256": "e61d92f9bed3578ca7c10027de9720046eb18d3c8a6e7c2e1fa3ce7b104b27a2",
+      "revision": "5161ea4471460971897bca19daeaac68244e5ac3"
+    },
+    {
+      "path": "docs/curriculum/blueprint.md",
+      "sha256": "aea7df8887d3f89d93597f54d064280206d6cc489701929603f3ba43f1a429e8",
+      "revision": "5161ea4471460971897bca19daeaac68244e5ac3"
+    },
+    {
+      "path": "artifacts/CONTENT-OPS-06/catalog.json",
+      "sha256": "31554faae55820795d031c23957214a9e25fa7d8dcc55e5d2070c5931e643ffb",
+      "revision": "5161ea4471460971897bca19daeaac68244e5ac3"
+    },
+    {
+      "path": "scripts/schema-validate-bounded-v1.mjs",
+      "sha256": "3c65c49dfc8d24d419086dc6d32ce10f077c8b80db2f24539ffd59b154a6af69",
+      "revision": "5161ea4471460971897bca19daeaac68244e5ac3"
+    },
+    {
+      "path": "scripts/word-challenge-descriptors.mjs",
+      "sha256": "e554f953b61c2655f73c698df24d9584829e2f0b493ba1f5467b5645551440f8",
+      "revision": "5161ea4471460971897bca19daeaac68244e5ac3"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "content/public-drafts/content-02e/lessons.json",
+      "sha256": "75f3c806f741ffa66ed9ba8be03ed59701f2671a4a0b49ef096bb7ab3a83f6de"
+    },
+    {
+      "path": "content/public-drafts/content-02e/pack.json",
+      "sha256": "f5b6f829aee27d99bf153469e4b265ccd68051516db23f111a64985c305d72eb"
+    },
+    {
+      "path": "content/public-drafts/content-02e/source-locators.json",
+      "sha256": "69725644d185c2f38ab94de3fd4fc277d19c752e49a6de35aec94ae8ecc6bf3a"
+    },
+    {
+      "path": "content/public-drafts/content-02e/source-registry.json",
+      "sha256": "20eca74561317dd5411cbd7c001d3fad40a2cdc234fae3795d93fdf990cd8bd8"
+    },
+    {
+      "path": "content/public-drafts/content-02e/stories.json",
+      "sha256": "37163bd41efd85dbdd4ae6623a485d698f760d526ddaa2188d65c0bcb9207aeb"
+    },
+    {
+      "path": "content/public-drafts/content-02e/transfer-models.json",
+      "sha256": "39665e249959f01c29f652807b6efa84cf2a28530378523e5dafd08b26cbf381"
+    },
+    {
+      "path": "content/public-drafts/content-02e/word-challenges.json",
+      "sha256": "3d993a4c3a9a492326f543b70205bd076416ec307e51a8b3128a19c716452a4c"
+    }
+  ]
+}

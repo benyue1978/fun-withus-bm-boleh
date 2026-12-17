@@ -1,0 +1,62 @@
+[
+  {
+    "lemma": "baju",
+    "lexeme": "L700384",
+    "revision": 2313996385,
+    "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/L700384.json?revision=2313996385",
+    "license": "CC0-1.0",
+    "senses": [
+      {
+        "id": "L700384-S1",
+        "englishGloss": "clothes that cover the body; shirt"
+      }
+    ],
+    "scope": "Lemma sense only; contextual expression and translation require independent review",
+    "entityJsonSha256": "c2a3b45b996e2300313d1858db4c86827c881ca312e68e07a6d9610980bc2bd4"
+  },
+  {
+    "lemma": "kasut",
+    "lexeme": "L310673",
+    "revision": 2298055952,
+    "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/L310673.json?revision=2298055952",
+    "license": "CC0-1.0",
+    "senses": [
+      {
+        "id": "L310673-S1",
+        "englishGloss": "shoes"
+      }
+    ],
+    "scope": "Lemma sense only; contextual expression and translation require independent review",
+    "entityJsonSha256": "85d710809ee467f3ae3c571310d1fb8e9bf4697ff11edbf043e292b37a5da578"
+  },
+  {
+    "lemma": "cuba",
+    "lexeme": "L474858",
+    "revision": 2307814978,
+    "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/L474858.json?revision=2307814978",
+    "license": "CC0-1.0",
+    "senses": [
+      {
+        "id": "L474858-S1",
+        "englishGloss": "to try"
+      }
+    ],
+    "scope": "Lemma sense only; contextual expression and translation require independent review",
+    "entityJsonSha256": "cf2cf9310a93aa2403c84beb2ecac95afa64223fb66653a531f5930d4ff75f3e"
+  },
+  {
+    "lemma": "buku",
+    "lexeme": "L202837",
+    "revision": 2379056375,
+    "sourceUrl": "https://www.wikidata.org/wiki/Special:EntityData/L202837.json?revision=2379056375",
+    "license": "CC0-1.0",
+    "senses": [
+      {
+        "id": "L202837-S1",
+        "englishGloss": "book"
+      }
+    ],
+    "scope": "Lemma sense only; contextual expression and translation require independent review",
+    "entityJsonSha256": "6f99a45023238e548fa2ca36be4a2fad20c532baae3bda20ea3d0318fae26f61"
+  }
+]

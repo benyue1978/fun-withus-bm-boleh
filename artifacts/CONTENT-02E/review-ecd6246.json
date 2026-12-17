@@ -1,0 +1,194 @@
+{
+  "reportVersion": "1.0.0",
+  "sourceIssue": "https://github.com/benyue1978/fun-withus-bm-boleh/issues/253",
+  "reviewIssue": "https://github.com/benyue1978/fun-withus-bm-boleh/issues/253",
+  "scope": "CONTENT-02E L36–L42; reviewed revision ecd62463e2f0f0d4db60c3d0f913b08d13f93522",
+  "content": {
+    "path": "content/public-drafts/content-02e/pack.json",
+    "sha256": "f5b6f829aee27d99bf153469e4b265ccd68051516db23f111a64985c305d72eb",
+    "schemaVersion": "1.3.0",
+    "contentVersion": "content-02e-version"
+  },
+  "author": {
+    "actorId": "/root",
+    "roleId": "content-author",
+    "runId": "unavailable"
+  },
+  "reviewer": {
+    "actorId": "/root/handoff_reviewer",
+    "roleId": "content-review",
+    "runId": "unavailable"
+  },
+  "schema": {
+    "path": "content/schema/content.schema.v1.3.0.json",
+    "sha256": "22d2383598c68d1fca552fa86e1b74c1c4f03a17822194e26d66c6675fc86d89",
+    "revision": "5161ea4471460971897bca19daeaac68244e5ac3"
+  },
+  "authorSkill": {
+    "path": "skills/bm-boleh-content-author/SKILL.md",
+    "sha256": "76146556c651727b04780774620691bed79c7261b4e08c056346216e8fde522f",
+    "version": "1.0.0"
+  },
+  "reviewerSkill": {
+    "path": "skills/bm-boleh-content-review/SKILL.md",
+    "sha256": "e61d92f9bed3578ca7c10027de9720046eb18d3c8a6e7c2e1fa3ce7b104b27a2",
+    "version": "1.0.0"
+  },
+  "dependencies": [
+    {
+      "path": "content/schema/content.schema.v1.3.0.json",
+      "sha256": "22d2383598c68d1fca552fa86e1b74c1c4f03a17822194e26d66c6675fc86d89",
+      "revision": "5161ea4471460971897bca19daeaac68244e5ac3"
+    },
+    {
+      "path": "content/schema/fixtures/v1.2.0/valid-complete-pack.json",
+      "sha256": "69eff23c308a56525e4fd12974f0988148a58f80002ff6e299f6fc5179763165",
+      "revision": "5161ea4471460971897bca19daeaac68244e5ac3"
+    },
+    {
+      "path": "skills/bm-boleh-content-author/SKILL.md",
+      "sha256": "76146556c651727b04780774620691bed79c7261b4e08c056346216e8fde522f",
+      "revision": "5161ea4471460971897bca19daeaac68244e5ac3"
+    },
+    {
+      "path": "skills/bm-boleh-content-review/SKILL.md",
+      "sha256": "e61d92f9bed3578ca7c10027de9720046eb18d3c8a6e7c2e1fa3ce7b104b27a2",
+      "revision": "5161ea4471460971897bca19daeaac68244e5ac3"
+    },
+    {
+      "path": "docs/curriculum/blueprint.md",
+      "sha256": "aea7df8887d3f89d93597f54d064280206d6cc489701929603f3ba43f1a429e8",
+      "revision": "5161ea4471460971897bca19daeaac68244e5ac3"
+    },
+    {
+      "path": "artifacts/CONTENT-OPS-06/catalog.json",
+      "sha256": "31554faae55820795d031c23957214a9e25fa7d8dcc55e5d2070c5931e643ffb",
+      "revision": "5161ea4471460971897bca19daeaac68244e5ac3"
+    },
+    {
+      "path": "scripts/schema-validate-bounded-v1.mjs",
+      "sha256": "3c65c49dfc8d24d419086dc6d32ce10f077c8b80db2f24539ffd59b154a6af69",
+      "revision": "5161ea4471460971897bca19daeaac68244e5ac3"
+    },
+    {
+      "path": "scripts/word-challenge-descriptors.mjs",
+      "sha256": "e554f953b61c2655f73c698df24d9584829e2f0b493ba1f5467b5645551440f8",
+      "revision": "5161ea4471460971897bca19daeaac68244e5ac3"
+    }
+  ],
+  "artifactPaths": [
+    "content/public-drafts/content-02e/lessons.json",
+    "content/public-drafts/content-02e/pack.json",
+    "content/public-drafts/content-02e/source-locators.json",
+    "content/public-drafts/content-02e/source-registry.json",
+    "content/public-drafts/content-02e/stories.json",
+    "content/public-drafts/content-02e/transfer-models.json",
+    "content/public-drafts/content-02e/word-challenges.json",
+    "artifacts/CONTENT-02E/author-handoff.json",
+    "artifacts/CONTENT-02E/review-ecd6246.json"
+  ],
+  "lenses": [
+    {
+      "lensId": "language-source-evidence",
+      "result": "blocked",
+      "evidence": [
+        "Compared all 56 forms and 112 models against the target glosses and source locators. Fetched the pinned Wikidata JSON and five article PDFs and checked their SHA-256 values. Read the relevant article pages and sense glosses. E01–E03 remain open.",
+        "Register and region remain unreviewed. Source occurrence and agent assessment cannot establish fluency or contextual truth."
+      ],
+      "findingIds": [
+        "E01",
+        "E02",
+        "E03"
+      ]
+    },
+    {
+      "lensId": "static-graph-answer-integrity",
+      "result": "pass",
+      "evidence": [
+        "The bounded checker, five focused tests and corpus verifier passed. Inspected typed answers, feedback and the distinct transfer model bindings. Checked Unicode highlight offsets and checksums, projection allowlist and separate evaluation manifest.",
+        "L40 steps 5/8 contrast adjective and nominal forms with meaningful alternatives; L41 step 2 contrasts distributive masing-masing with one. The source grammar links resolve."
+      ],
+      "findingIds": []
+    },
+    {
+      "lensId": "temporal-release-review-state",
+      "result": "pass",
+      "evidence": [
+        "L36–L42 release dates are 2027-03-08 through 2027-03-14 at 00:00 Asia/Kuala_Lumpur. Pack/puzzle version checksums and prompt origin IDs bind the bounded records.",
+        "Inspected date and version bindings. Runtime boundary, withdrawal, delayed completion and offline behavior require the separate accepted runtime tests. This bounded review does not establish live clock behavior."
+      ],
+      "findingIds": []
+    },
+    {
+      "lensId": "learner-journey-transfer-recovery",
+      "result": "pass",
+      "evidence": [
+        "Reviewed both transfer contexts and answer models for each target, including work handover and study settings. Walked typed choices, ordering, two hints and feedback references. E01–E03 limit the assessed meanings.",
+        "Save/revisit, retry, catch-up and offline recovery are runtime contracts. No real learner validation or live offline session is claimed."
+      ],
+      "findingIds": []
+    },
+    {
+      "lensId": "process-portable-handoff",
+      "result": "pass",
+      "evidence": [
+        "Verified issue snapshot and output SHA-256 values and dependency git-show bytes at their recorded revisions, including both skill files. Author /root and reviewer /root/handoff_reviewer are distinct; run IDs unavailable.",
+        "Ran bounded checker, five tests, pinned corpus verifier and focused ESLint successfully. Source revisions, CC0/CC BY rights and claim limits remain internal. Public approval is not supplied."
+      ],
+      "findingIds": []
+    }
+  ],
+  "findings": [
+    {
+      "id": "E01",
+      "severity": "S2",
+      "lensId": "language-source-evidence",
+      "evidence": "L38 t01/t04/t05: The targets gloss waktu bertugas as shift and its morning/afternoon variants as shifts. The bound evidence covers waktu (time), tugas (task), pagi (morning) and petang (evening). It does not substantiate a scheduled shift or the afternoon sense. The examples describe duty times. Supply eligible evidence for the intended shift and afternoon senses or revise the targets and models to an accurately supported scheduling function.",
+      "disposition": "open",
+      "fixReference": "Awaiting author revision",
+      "recheck": {
+        "actorId": "/root/handoff_reviewer",
+        "roleId": "content-review",
+        "result": "pending",
+        "evidence": "Independent recheck required on the revised exact pack hash.",
+        "contentSha256": "f5b6f829aee27d99bf153469e4b265ccd68051516db23f111a64985c305d72eb"
+      }
+    },
+    {
+      "id": "E02",
+      "severity": "S2",
+      "lensId": "language-source-evidence",
+      "evidence": "L41 t06: tepat masa is glossed on time, and both models use punctuality. L1347923-S1 supplies accurate and the component supplies time. Neither establishes the punctuality expression. Bind eligible evidence for the on-time sense or revise the target and both models.",
+      "disposition": "open",
+      "fixReference": "Awaiting author revision",
+      "recheck": {
+        "actorId": "/root/handoff_reviewer",
+        "roleId": "content-review",
+        "result": "pending",
+        "evidence": "Independent recheck required on the revised exact pack hash.",
+        "contentSha256": "f5b6f829aee27d99bf153469e4b265ccd68051516db23f111a64985c305d72eb"
+      }
+    },
+    {
+      "id": "E03",
+      "severity": "S2",
+      "lensId": "language-source-evidence",
+      "evidence": "L42 t07: hasil is glossed result in project/training contexts, but L618668-S1 is product. The pinned Mat Hussin article uses hasil pembelajaran on p. 524 and can support a result/outcome sense in a related context. Bind suitable sense evidence and mark the project/training adaptation as original.",
+      "disposition": "open",
+      "fixReference": "Awaiting author revision",
+      "recheck": {
+        "actorId": "/root/handoff_reviewer",
+        "roleId": "content-review",
+        "result": "pending",
+        "evidence": "Independent recheck required on the revised exact pack hash.",
+        "contentSha256": "f5b6f829aee27d99bf153469e4b265ccd68051516db23f111a64985c305d72eb"
+      }
+    }
+  ],
+  "verdict": "blocked",
+  "nextOwner": "/root",
+  "limits": [
+    "Internal agent review only. Qualified Malay-editor approval, rights clearance and real learner validation remain separate public gates.",
+    "Deterministic checks do not prove semantic truth, naturalness or legal rights."
+  ]
+}
