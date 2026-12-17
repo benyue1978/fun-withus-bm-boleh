@@ -125,7 +125,7 @@ for (const width of [390, 1440]) {
 test("completed puzzle opens the linked Spark in the development journey", async ({ page }) => {
   await page.clock.setFixedTime(new Date("2027-01-31T16:00:00Z"));
   await page.goto("http://127.0.0.1:4174/learn");
-  await page.getByRole("button", { name: "Start today’s route" }).click();
+  await page.getByRole("button", { name: "Start lesson" }).click();
   for (let step = 1; step <= 5; step++) {
     await page.getByRole("radio", { name: /Synthetic correct choice/ }).check();
     await page.getByRole("button", { name: "Check answer" }).click();
@@ -139,7 +139,7 @@ test("completed puzzle opens the linked Spark in the development journey", async
   await page.getByRole("button", { name: "Undo save" }).click();
   await expect(page.getByRole("status")).toHaveText("Not saved to Pocket.");
   await page.getByRole("button", { name: "Finish edition" }).click();
-  await expect(page.getByRole("heading", { name: "Your first stop" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Your learning path" })).toBeVisible();
 });
 
 test("a pending Spark change restores on an offline reload of the learner route", async ({ page, context }) => {
@@ -163,7 +163,7 @@ test("a pending Spark change restores on an offline reload of the learner route"
   });
   await page.clock.setFixedTime(new Date("2027-01-31T16:00:00Z"));
   await page.goto("http://127.0.0.1:4174/learn");
-  await page.getByRole("button", { name: "Start today’s route" }).click();
+  await page.getByRole("button", { name: "Start lesson" }).click();
   for (let step = 1; step <= 5; step++) {
     await page.getByRole("radio", { name: /Synthetic correct choice/ }).check();
     await page.getByRole("button", { name: "Check answer" }).click();

@@ -5,6 +5,15 @@ import { firstStop, firstStopAvailable } from "../src/learner/first-stop";
 import { LearnerJourney } from "../src/App";
 import { localDateTimeAt, TIME_ZONE_RULES_VERSION } from "../src/domain/calendar";
 
+vi.mock("../src/learner/journey-overview", () => ({
+  loadJourneyOverview: async () => {
+    const first = { id: "edition-01", ordinal: 1, releaseLocalDate: "2026-12-01", puzzleId: "puzzle-01",
+      sparkId: "spark-01", status: "not-started", completedSteps: 0, totalSteps: 5, earlierVersions: 0 };
+    return { journey: { current: first, stops: [first], catchUp: null, packComplete: false, dueCount: 0,
+      localDate: "2026-12-01", timeZone: "Asia/Kuala_Lumpur", clockMovedBackward: false } };
+  },
+}));
+
 afterEach(() => {
   cleanup();
   vi.useRealTimers();
@@ -23,12 +32,13 @@ describe("first stop release boundary", () => {
     expect(firstStopAvailable(NaN)).toBe(false);
   });
 
-  it("blocks direct puzzle and feedback access before release", () => {
+  it("opens the personal first lesson before the historical release date", async () => {
     vi.useFakeTimers();
     vi.setSystemTime(new Date("2027-01-31T15:59:59Z"));
-    window.history.replaceState({}, "", "/learn/puzzle");
+    window.history.replaceState({}, "", "/learn");
     render(<LearnerJourney />);
-    expect(screen.getByRole("heading", { name: "The route opens 1 Feb 2027" })).toBeVisible();
+    vi.useRealTimers();
+    expect(await screen.findByRole("heading", { name: "Lesson 01" })).toBeVisible();
     expect(screen.queryByRole("radio")).not.toBeInTheDocument();
     expect(window.location.pathname).toBe("/learn");
   });
@@ -38,9 +48,9 @@ describe("first stop release boundary", () => {
     vi.setSystemTime(new Date(firstStop.releaseAtUtc));
     window.history.replaceState({}, "", "/learn");
     render(<LearnerJourney />);
-    fireEvent.click(screen.getByRole("button", { name: "Start today’s route" }));
-    expect(window.location.pathname).toBe("/learn/puzzle");
     vi.useRealTimers();
+    fireEvent.click(await screen.findByRole("button", { name: "Start lesson" }));
+    expect(window.location.pathname).toBe("/learn/puzzle");
     // The development fixture fetch is unavailable in this unit environment.
     expect(await screen.findByRole("alert")).toHaveTextContent("This puzzle is unavailable");
     fireEvent.click(screen.getByRole("button", { name: "Return to route" }));

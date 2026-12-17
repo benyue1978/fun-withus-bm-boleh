@@ -20,6 +20,6 @@ export async function loadJourneyOverview(loadBundle: JourneyBundleLoader): Prom
     const dueCount = listDueReviews(heads.map(h => h.schedule), clock, puzzleProfileId).length;
     const pack = projection as JourneyProjection;
     return { projection: pack, journey: deriveDailyJourney(pack,
-      { profileId: puzzleProfileId, attempts, sessions, opens, dueCount }, clock.nowUtc, clock.lastObservedNowUtc) };
+      { profileId: puzzleProfileId, attempts, sessions, opens, dueCount }, clock.nowUtc, clock.lastObservedNowUtc, "personal") };
   } finally { await repo.close(); }
 }

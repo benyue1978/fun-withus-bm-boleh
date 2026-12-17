@@ -24,7 +24,7 @@ async function restoreTransactions(page: Page) {
 async function openPuzzle(page: Page, fromToday = false) {
   await page.clock.setFixedTime(boundary);
   await page.goto(base + (fromToday ? "/learn" : "/learn/puzzle"));
-  if (fromToday) await page.getByRole("button", { name: "Start today’s route" }).click();
+  if (fromToday) await page.getByRole("button", { name: "Start lesson" }).click();
   await expect(page.getByRole("radio").first()).toBeVisible();
 }
 
@@ -155,10 +155,10 @@ test("an already loaded route opens the puzzle offline and restores its checkpoi
   await openPuzzle(page, true);
   await chooseFirst(page);
   await page.getByRole("button", { name: "Today" }).click();
-  await expect(page.getByRole("button", { name: "Start today’s route" })).toBeVisible();
+  await expect(page.getByRole("button", { name: "Resume lesson" })).toBeVisible();
   await context.setOffline(true);
   try {
-    await page.getByRole("button", { name: "Start today’s route" }).click();
+    await page.getByRole("button", { name: "Resume lesson" }).click();
     await expect(page.getByRole("radio").first()).toBeChecked();
     await page.getByRole("button", { name: "Check answer" }).click();
     await expect(page.getByRole("heading", { name: "That fits the situation" })).toBeVisible();

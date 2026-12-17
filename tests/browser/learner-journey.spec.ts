@@ -5,13 +5,12 @@ const boundary = new Date("2027-01-31T16:00:00.000Z");
 const dev = "http://127.0.0.1:4174";
 
 for (const width of [390, 1440]) {
-  test(`first stop boundary and keyboard journey at ${width}px`, async ({ page }) => {
+  test(`first lesson and keyboard journey at ${width}px`, async ({ page }) => {
     await page.setViewportSize({ width, height: width === 390 ? 844 : 900 });
     await page.clock.setFixedTime(new Date(boundary.getTime() - 1));
-    await page.goto(dev + "/learn/puzzle");
-    await expect(page.getByRole("heading", { name: "The route opens 1 Feb 2027" })).toBeVisible();
-    await expect(page.getByRole("radio")).toHaveCount(0);
-    await expect(page.getByRole("button", { name: "Start today’s route" })).toHaveCount(0);
+    await page.goto(dev + "/learn");
+    await expect(page.getByRole("heading", { name: "Your learning path" })).toBeVisible();
+    await expect(page.getByRole("button", { name: "Start lesson" })).toBeVisible();
     const capture = async (name: string) => {
       if (process.env.VS02_CAPTURE !== "1") return;
       await mkdir("artifacts/VS-02/journey", { recursive: true });
@@ -21,9 +20,9 @@ for (const width of [390, 1440]) {
     await capture("before-release");
     await page.clock.setFixedTime(boundary);
     await page.evaluate(() => window.dispatchEvent(new Event("focus")));
-    await expect(page.getByRole("heading", { name: "Your first stop" })).toBeVisible();
+    await expect(page.getByRole("heading", { name: "Your learning path" })).toBeVisible();
     await capture("at-release");
-    await page.getByRole("button", { name: "Start today’s route" }).click();
+    await page.getByRole("button", { name: "Start lesson" }).click();
     await expect(page.getByRole("heading", { name: "Situation and register" })).toBeFocused();
     await expect(page.getByRole("button", { name: "Check answer" })).toBeDisabled();
     await capture("puzzle");
@@ -47,17 +46,17 @@ for (const width of [390, 1440]) {
     await expect(page).toHaveURL(/\/learn\/puzzle$/);
     await expect(page.getByText("Step 2 of 5")).toBeVisible();
     await page.getByRole("button", { name: "Return to route" }).click();
-    await expect(page.getByRole("heading", { name: "Your first stop" })).toBeVisible();
+    await expect(page.getByRole("heading", { name: "Your learning path" })).toBeVisible();
   });
 }
 
-test("the route unlocks at pack midnight while the page stays open", async ({ page }) => {
+test("the personal route remains available across midnight", async ({ page }) => {
   await page.clock.install({ time: new Date(boundary.getTime() - 2_000) });
   await page.goto(dev + "/learn");
-  await expect(page.getByRole("heading", { name: "The route opens 1 Feb 2027" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Your learning path" })).toBeVisible();
   await page.clock.fastForward(2_000);
-  await expect(page.getByRole("heading", { name: "Your first stop" })).toBeVisible();
-  await expect(page.getByRole("button", { name: "Start today’s route" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Your learning path" })).toBeVisible();
+  await expect(page.getByRole("button", { name: "Start lesson" })).toBeVisible();
 });
 
 test("unavailable development data offers a safe exit", async ({ page }) => {
@@ -66,7 +65,8 @@ test("unavailable development data offers a safe exit", async ({ page }) => {
   await page.goto(dev + "/learn/puzzle");
   await expect(page.getByRole("alert")).toContainText("This puzzle is unavailable");
   await page.getByRole("button", { name: "Return to route" }).click();
-  await expect(page.getByRole("heading", { name: "Your first stop" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Route unavailable" })).toBeVisible();
+  await expect(page.getByRole("button", { name: "Try again" })).toBeVisible();
 });
 
 test("production keeps the synthetic puzzle unavailable", async ({ page }) => {
@@ -75,5 +75,5 @@ test("production keeps the synthetic puzzle unavailable", async ({ page }) => {
   await expect(page.getByRole("alert")).toContainText("The learning content is unavailable");
   await expect(page.getByRole("radio")).toHaveCount(0);
   await expect(page.getByRole("button", { name: "Try again" })).toBeVisible();
-  await expect(page.getByRole("button", { name: "Start today’s route" })).toHaveCount(0);
+  await expect(page.getByRole("button", { name: "Start lesson" })).toHaveCount(0);
 });

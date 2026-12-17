@@ -6,7 +6,7 @@ const dev = process.env.VS08_DEV_URL ?? "http://127.0.0.1:4174";
 test("opens the first review offline after a verified puzzle step", async ({ page, context }) => {
   await page.clock.setFixedTime(new Date("2027-02-01T00:00:00.000Z"));
   await page.goto(dev + "/learn");
-  await page.getByRole("button", { name: "Start today’s route" }).click();
+  await page.getByRole("button", { name: "Start lesson" }).click();
   await page.locator('input[value="edition-01-step-1-option-a"]').check();
   await page.getByRole("button", { name: "Check answer" }).click();
   await expect(page.getByRole("heading", { name: "That fits the situation" })).toBeVisible();
@@ -23,7 +23,7 @@ test("opens the first review offline after a verified puzzle step", async ({ pag
 test("accepted primary target reaches persisted review through defer, reload, rollback and offline answer", async ({ page, context }) => {
   await page.clock.setFixedTime(new Date("2027-02-01T00:00:00.000Z"));
   await page.goto(dev + "/learn");
-  await page.getByRole("button", { name: "Start today’s route" }).click();
+  await page.getByRole("button", { name: "Start lesson" }).click();
   await page.locator('input[value="edition-01-step-1-option-a"]').check();
   await page.getByRole("button", { name: "Check answer" }).click();
   await expect(page.getByRole("heading", { name: "That fits the situation" })).toBeVisible();
@@ -102,7 +102,7 @@ test("accepted primary target reaches persisted review through defer, reload, ro
 test("review recovers unavailable pinned content without exposing workflow metadata", async ({ page }) => {
   await page.clock.setFixedTime(new Date("2027-02-01T00:00:00.000Z"));
   await page.goto(dev + "/learn");
-  await page.getByRole("button", { name: "Start today’s route" }).click();
+  await page.getByRole("button", { name: "Start lesson" }).click();
   await page.locator('input[value="edition-01-step-1-option-a"]').check();
   await page.getByRole("button", { name: "Check answer" }).click();
   await expect(page.getByRole("heading", { name: "That fits the situation" })).toBeVisible();
@@ -113,7 +113,6 @@ test("review recovers unavailable pinned content without exposing workflow metad
   await page.goto(dev + "/learn/review");
   await expect(page.getByRole("heading", { name: "Review unavailable" })).toBeVisible();
   await page.getByRole("button", { name: "Back to today" }).click();
-  await expect(page.getByRole("heading", { name: "Your daily route" })).toBeVisible();
-  await expect(page.getByRole("heading", { name: "Day 02" })).toBeVisible();
-  await expect(page.getByRole("heading", { name: "Catch up · Day 01" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Your learning path" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Lesson 01" })).toBeVisible();
 });

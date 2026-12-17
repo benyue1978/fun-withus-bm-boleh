@@ -26,6 +26,40 @@ function completedProgress(ordinals: number[], opened = ordinals): JourneyProgre
 }
 
 describe("daily journey", () => {
+  it("starts personal learning at lesson one regardless of calendar date", () => {
+    const instant = "2026-12-17T00:00:00Z";
+    const journey = deriveDailyJourney(projection, empty(), instant, instant, "personal");
+    expect(journey.current?.ordinal).toBe(1);
+    expect(journey.stops.every(stop => stop.status === "not-started")).toBe(true);
+    expect(journey.catchUp).toBeNull();
+  });
+  it("advances immediately after completion and preserves imported progress across clock changes", () => {
+    const progress = completedProgress([1, 2, 4]);
+    const journey = deriveDailyJourney(projection, progress, "2026-12-17T00:00:00Z", "2027-03-01T00:00:00Z", "personal");
+    expect(journey.current?.ordinal).toBe(3);
+    expect(journey.stops[3].status).toBe("complete");
+    expect(journey.clockMovedBackward).toBe(true);
+    const complete = deriveDailyJourney(projection, completedProgress(Array.from({ length: 30 }, (_, i) => i + 1)),
+      "2026-12-17T00:00:00Z", "2026-12-17T00:00:00Z", "personal");
+    expect(complete.packComplete).toBe(true);
+    expect(complete.current).toBeNull();
+  });
+  it("preserves unbound legacy attempts without crediting unverified content", () => {
+    const progress = completedProgress([1], []);
+    progress.sessions = [];
+    const instant = "2026-12-17T00:00:00Z";
+    const journey = deriveDailyJourney(projection, progress, instant, instant, "personal");
+    expect(journey.current?.status).toBe("revised");
+    expect(journey.current?.completedSteps).toBe(0);
+    expect(progress.attempts).toHaveLength(5);
+  });
+  it("offers the story after five verified steps even when an older export lacks the open", () => {
+    const progress = completedProgress([1], []);
+    const instant = "2026-12-17T00:00:00Z";
+    const journey = deriveDailyJourney(projection, progress, instant, instant, "personal");
+    expect(journey.current?.completedSteps).toBe(5);
+    expect(journey.current?.status).toBe("in-progress");
+  });
   it("uses inclusive pack-zone midnight, independent of the device zone", () => {
     expect(at("2027-01-31T15:59:59.999Z").current).toBeNull();
     expect(at("2027-01-31T16:00:00Z").current?.ordinal).toBe(1);

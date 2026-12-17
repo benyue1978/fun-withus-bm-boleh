@@ -127,7 +127,7 @@ test("conflicts and invalid files do not overwrite, and cancel has no side effec
 test("explicit download includes only confirmed data and explains pending exclusions", async ({ page }) => {
   await page.clock.setFixedTime(new Date("2026-12-01T01:00:00Z"));
   await page.goto("/");
-  await expect(page.getByRole("button", { name: "Open current stop" })).toBeVisible();
+  await expect(page.getByRole("button", { name: "Start lesson" })).toBeVisible();
   await page.evaluate(async () => {
     const db = await new Promise<IDBDatabase>((resolve, reject) => {
       const request = indexedDB.open("bm-boleh-progress", 5);
@@ -165,7 +165,7 @@ for (const width of [320, 390, 768, 1440]) {
     await expect(choose).toBeFocused();
     await page.getByRole("button", { name: "Back to today" }).focus();
     await page.keyboard.press("Enter");
-    await expect(page.getByRole("heading", { name: "Your daily route" })).toBeVisible();
+    await expect(page.getByRole("heading", { name: "Your learning path" })).toBeVisible();
   });
 }
 

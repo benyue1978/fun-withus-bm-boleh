@@ -71,15 +71,15 @@ test("four templates: catch-up, hints, rejection, archive resume, acceptance and
   await page.goto(base + "/learn");
   if (process.env.QA03_PRODUCTION === "1")
     await page.waitForFunction(() => navigator.serviceWorker.controller !== null);
-  await expect(page.getByRole("heading", { name: "Day 10" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Lesson 01" })).toBeVisible();
   await inspect("today-day10");
   for (let day = 1; day <= 4; day++) {
     const id = "edition-" + String(day).padStart(2, "0");
     const puzzle = projection.puzzles.find((p) => p.id === id + "-puzzle");
     const routes = manifest.puzzles.find((p) => p.id === puzzle?.id);
     if (!puzzle || !routes) throw Error("Missing bound puzzle");
-    await expect(page.getByRole("heading", { name: "Catch up · Day " + String(day).padStart(2, "0") })).toBeVisible();
-    await page.getByRole("button", { name: "Open catch-up stop" }).click();
+    await expect(page.getByRole("heading", { name: "Lesson " + String(day).padStart(2, "0") })).toBeVisible();
+    await page.getByRole("button", { name: "Start lesson" }).click();
     for (let index = 0; index < 5; index++) {
       const step = puzzle.steps[index], route = routes.steps[index].responseRoutes;
       const accepted = route.find((r) => r.outcome === "accepted");
@@ -102,7 +102,7 @@ test("four templates: catch-up, hints, rejection, archive resume, acceptance and
         await page.getByRole("button", { name: "Archive" }).click();
         await expect(page.getByRole("heading", { name: "Archive" })).toBeVisible();
         await inspect(id + "-archive");
-        await page.getByRole("button", { name: "Resume Day " + String(day).padStart(2, "0") }).click();
+        await page.getByRole("button", { name: "Resume Lesson " + String(day).padStart(2, "0") }).click();
         await expect(page.getByText("Hint 2 of 2", { exact: true })).toBeVisible();
         await context.setOffline(true);
       }
@@ -115,11 +115,11 @@ test("four templates: catch-up, hints, rejection, archive resume, acceptance and
       if (index === 0) await context.setOffline(false);
     }
     await page.getByRole("button", { name: "Finish edition" }).click();
-    await expect(page.getByRole("heading", { name: "Catch up · Day " + String(day + 1).padStart(2, "0") })).toBeVisible();
+    await expect(page.getByRole("heading", { name: "Lesson " + String(day + 1).padStart(2, "0") })).toBeVisible();
     await inspect(id + "-finished");
   }
   await page.getByRole("button", { name: "Archive" }).click();
-  await page.getByRole("button", { name: "Read story Day 01" }).click();
+  await page.getByRole("button", { name: "Read story Lesson 01" }).click();
   const finishStory = page.getByRole("button", { name: "Finish edition" });
   await expect(finishStory).toBeEnabled();
   await expect(page.getByRole("status").filter({ hasText: "Not saved to Pocket." })).toBeVisible();
@@ -136,24 +136,13 @@ test("four templates: catch-up, hints, rejection, archive resume, acceptance and
   }
 });
 
-test("release midnight, final day, backlog and clock rollback preserve the route", async ({ page }) => {
+test("personal lessons remain available across calendar changes", async ({ page }) => {
   await page.clock.setFixedTime(new Date("2027-01-31T15:59:59.999Z"));
   await page.goto(base + "/learn");
-  const production = process.env.QA03_PRODUCTION === "1";
-  await expect(page.getByRole("heading", { name: production ? "The route has not opened yet" : "The route opens 1 Feb 2027" })).toBeVisible();
-  await expect(page.getByRole("button", { name: /Open current stop|Start today’s route/ })).toHaveCount(0);
-  await page.clock.setFixedTime(new Date("2027-01-31T16:00:00.000Z"));
-  await page.reload();
-  await expect(page.getByRole("heading", { name: production ? "Day 01" : "Day 01 is available" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Lesson 01" })).toBeVisible();
   await page.clock.setFixedTime(new Date("2027-03-02T16:00:00.000Z"));
   await page.reload();
-  await expect(page.getByRole("heading", { name: "Day 30" })).toBeVisible();
-  await expect(page.getByRole("heading", { name: "Catch up · Day 01" })).toBeVisible();
-  await expect(page.getByText("Day 31", { exact: true })).toHaveCount(0);
-  await page.clock.setFixedTime(new Date("2027-02-01T00:00:00.000Z"));
-  await page.reload();
-  await expect(page.getByRole("heading", { name: "Day 30" })).toBeVisible();
-  await expect(page.getByRole("status").filter({ hasText: "last observed date" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Lesson 01" })).toBeVisible();
   await page.getByRole("button", { name: "Archive" }).click();
   await expect(page.getByRole("listitem")).toHaveCount(30);
 });
