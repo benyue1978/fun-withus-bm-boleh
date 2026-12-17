@@ -544,15 +544,16 @@ export class IndexedDBProgressRepository implements ProgressRepository, Progress
       const ownOpens = opens.filter(x => x.profileId === profileId).sort((a, b) => a.id < b.id ? -1 : a.id > b.id ? 1 : 0);
       const ownSessions = sessions.filter(x => x.profileId === profileId).sort((a, b) => a.id < b.id ? -1 : a.id > b.id ? 1 : 0);
       const ownSaved = saved.filter(x => x.profileId === profileId).sort((a, b) => a.id < b.id ? -1 : a.id > b.id ? 1 : 0);
+      const publicSessions = ownSessions.some(x => x.state.ref.pack.schemaVersion === "1.3.0");
       const pinnedSaves = ownSaved.some(x => x.packChecksum !== undefined);
       const pending = await request<Entry[]>(tx.objectStore("pendingActions").getAll());
       const journaled = pending.filter(x => x.action.profileId === profileId);
       const memoryOnly = [...this.memory.values()].filter(x => x.action.profileId === profileId && !journaled.some(p => p.id === x.id));
       const file = validateProgressFile({
-        format: "bm-boleh-progress-export", formatVersion: pinnedSaves ? "1.4.0" : ownOpens.length ? "1.3.0" : ownSessions.length ? "1.2.0" : reviews.some(x => x.profileId === profileId) ? "1.1.0" : "1.0.0", exportedAt, profile,
-        ...(ownOpens.length || pinnedSaves ? { editionOpens: ownOpens } : {}),
-        ...(ownSessions.length || ownOpens.length || pinnedSaves ? { puzzleSessions: ownSessions } : {}),
-        ...(ownSessions.length || ownOpens.length || pinnedSaves || reviews.some(x => x.profileId === profileId) ? {
+        format: "bm-boleh-progress-export", formatVersion: publicSessions ? "1.5.0" : pinnedSaves ? "1.4.0" : ownOpens.length ? "1.3.0" : ownSessions.length ? "1.2.0" : reviews.some(x => x.profileId === profileId) ? "1.1.0" : "1.0.0", exportedAt, profile,
+        ...(ownOpens.length || pinnedSaves || publicSessions ? { editionOpens: ownOpens } : {}),
+        ...(ownSessions.length || ownOpens.length || pinnedSaves || publicSessions ? { puzzleSessions: ownSessions } : {}),
+        ...(ownSessions.length || ownOpens.length || pinnedSaves || publicSessions || reviews.some(x => x.profileId === profileId) ? {
           reviewRecords: reviews.filter(x => x.profileId === profileId).sort((a, b) => a.id < b.id ? -1 : a.id > b.id ? 1 : 0),
         } : {}),
         attempts: attempts.filter(x => x.profileId === profileId).sort((a, b) => a.id < b.id ? -1 : a.id > b.id ? 1 : 0),
