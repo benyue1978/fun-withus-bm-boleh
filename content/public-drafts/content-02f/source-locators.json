@@ -1,0 +1,480 @@
+[
+  {
+    "form": "komuniti",
+    "sourceId": "source-wikidata-komuniti",
+    "locator": "L474852 revision 2357403468, L474852-S1",
+    "matchedText": "komuniti",
+    "support": "Malay lexeme sense: community; derivation and phrase context require review",
+    "senseStatus": "lemma-only"
+  },
+  {
+    "form": "acara",
+    "sourceId": "source-wikidata-acara",
+    "locator": "L409055 revision 2351918600, L409055-S1",
+    "matchedText": "acara",
+    "support": "Malay lexeme sense: event; derivation and phrase context require review",
+    "senseStatus": "lemma-only"
+  },
+  {
+    "form": "pesta",
+    "sourceId": "source-wikidata-pesta",
+    "locator": "L1419588 revision 2327007422, L1419588-S1",
+    "matchedText": "pesta",
+    "support": "Malay lexeme sense: festival; derivation and phrase context require review",
+    "senseStatus": "lemma-only"
+  },
+  {
+    "form": "sukarelawan",
+    "sourceId": "source-wikidata-volunteer",
+    "locator": "Q24716636 revision 2582439889, Malay label",
+    "matchedText": "sukarelawan",
+    "support": "Malay concept label volunteer; context remains provisional",
+    "senseStatus": "concept-label"
+  },
+  {
+    "form": "penganjur",
+    "sourceId": "source-wikidata-anjur",
+    "locator": "L1568648 revision 2515493537, L1568648-S1",
+    "matchedText": "anjur",
+    "support": "Malay lexeme sense: to organise; derivation and phrase context require review",
+    "senseStatus": "lemma-only"
+  },
+  {
+    "form": "tempat acara",
+    "sourceId": "source-wikidata-acara",
+    "locator": "L409055 revision 2351918600, L409055-S1",
+    "matchedText": "acara",
+    "support": "Malay lexeme sense: event; derivation and phrase context require review",
+    "senseStatus": "lemma-only"
+  },
+  {
+    "form": "hadir",
+    "sourceId": "source-wikidata-hadir",
+    "locator": "L1196221 revision 2483411354, L1196221-S1",
+    "matchedText": "hadir",
+    "support": "Malay lexeme sense: to be present; to attend; derivation and phrase context require review",
+    "senseStatus": "lemma-only"
+  },
+  {
+    "form": "mengambil bahagian",
+    "sourceId": "source-hussin",
+    "locator": "Article p. 518",
+    "matchedText": "mengambil bahagian",
+    "support": "Attested expression or derived form; new context requires review",
+    "senseStatus": "article-lookup"
+  },
+  {
+    "form": "menjemput",
+    "sourceId": "source-wikidata-jemput",
+    "locator": "L680090 revision 2317778451, L680090-S1",
+    "matchedText": "jemput",
+    "support": "Malay lexeme sense: to invite; derivation and phrase context require review",
+    "senseStatus": "lemma-only"
+  },
+  {
+    "form": "datang",
+    "sourceId": "source-wikidata-datang",
+    "locator": "L483781 revision 2297076380, L483781-S1",
+    "matchedText": "datang",
+    "support": "Malay lexeme sense: to come; derivation and phrase context require review",
+    "senseStatus": "lemma-only"
+  },
+  {
+    "form": "menerima jemputan",
+    "sourceId": "source-wikidata-jemputan",
+    "locator": "L680091 revision 2351041499, L680091-S1",
+    "matchedText": "jemputan",
+    "support": "Malay lexeme sense: invitation; derivation and phrase context require review",
+    "senseStatus": "lemma-only"
+  },
+  {
+    "form": "menolak jemputan",
+    "sourceId": "source-roslan",
+    "locator": "Article p. 195",
+    "matchedText": "menolak",
+    "support": "Attested expression or derived form; new context requires review",
+    "senseStatus": "article-lookup"
+  },
+  {
+    "form": "mungkin boleh",
+    "sourceId": "source-wikidata-mungkin",
+    "locator": "L475841 revision 2297137568, L475841-S1",
+    "matchedText": "mungkin",
+    "support": "Malay lexeme sense: maybe; combination with boleh is an original contextual inference",
+    "senseStatus": "lemma-only"
+  },
+  {
+    "form": "datang bersama kami",
+    "sourceId": "source-wikidata-datang",
+    "locator": "L483781 revision 2297076380, L483781-S1",
+    "matchedText": "datang",
+    "support": "Malay lexeme sense: to come; derivation and phrase context require review",
+    "senseStatus": "lemma-only"
+  },
+  {
+    "form": "waktu lapang",
+    "sourceId": "source-talpco",
+    "locator": "TALPCo Malay sentence 3610",
+    "sentenceId": "3610",
+    "matchedText": "lapang",
+    "englishKeywordPattern": "free",
+    "support": "Corpus attests masa lapang meaning free time; waktu lapang is an original equivalent requiring review",
+    "senseStatus": "corpus-lookup"
+  },
+  {
+    "form": "maaf sekali",
+    "sourceId": "source-talpco",
+    "locator": "TALPCo Malay sentence 3718",
+    "sentenceId": "3718",
+    "matchedText": "maaf",
+    "englishKeywordPattern": "sorry",
+    "support": "Aligned lexical or phrase occurrence; original context requires review",
+    "senseStatus": "corpus-lookup"
+  },
+  {
+    "form": "hujan",
+    "sourceId": "source-wikidata-hujan",
+    "locator": "L1101140 revision 2298228693, L1101140-S1",
+    "matchedText": "hujan",
+    "support": "Malay lexeme sense: to rain; derivation and phrase context require review",
+    "senseStatus": "lemma-only"
+  },
+  {
+    "form": "cerah",
+    "sourceId": "source-talpco",
+    "locator": "TALPCo Malay sentence 3025",
+    "sentenceId": "3025",
+    "matchedText": "cerah",
+    "englishKeywordPattern": "sunny",
+    "support": "Aligned lexical or phrase occurrence; original context requires review",
+    "senseStatus": "corpus-lookup"
+  },
+  {
+    "form": "mendung",
+    "sourceId": "source-talpco",
+    "locator": "TALPCo Malay sentence 3026",
+    "sentenceId": "3026",
+    "matchedText": "mendung",
+    "englishKeywordPattern": "cloudy",
+    "support": "Aligned lexical or phrase occurrence; original context requires review",
+    "senseStatus": "corpus-lookup"
+  },
+  {
+    "form": "berangin",
+    "sourceId": "source-wikidata-angin",
+    "locator": "L131697 revision 2313992790, L131697-S1",
+    "matchedText": "angin",
+    "support": "Malay lexeme sense: wind; derivation and phrase context require review",
+    "senseStatus": "lemma-only"
+  },
+  {
+    "form": "cuaca panas",
+    "sourceId": "source-talpco",
+    "locator": "TALPCo Malay sentence 3037",
+    "sentenceId": "3037",
+    "matchedText": "cuaca panas",
+    "englishKeywordPattern": "hot|warm",
+    "support": "Aligned lexical or phrase occurrence; original context requires review",
+    "senseStatus": "corpus-lookup"
+  },
+  {
+    "form": "cuaca sejuk",
+    "sourceId": "source-talpco",
+    "locator": "TALPCo Malay sentence 1403",
+    "sentenceId": "1403",
+    "matchedText": "sejuk",
+    "englishKeywordPattern": "cold",
+    "support": "Aligned lexical or phrase occurrence; original context requires review",
+    "senseStatus": "corpus-lookup"
+  },
+  {
+    "form": "ramalan cuaca",
+    "sourceId": "source-wikidata-ramalan",
+    "locator": "L1101499 revision 2447366577, L1101499-S1",
+    "matchedText": "ramalan",
+    "support": "Malay lexeme sense: prediction; derivation and phrase context require review",
+    "senseStatus": "lemma-only"
+  },
+  {
+    "form": "payung",
+    "sourceId": "source-wikidata-payung",
+    "locator": "L1011261 revision 2315030593, L1011261-S1",
+    "matchedText": "payung",
+    "support": "Malay lexeme sense: umbrella; derivation and phrase context require review",
+    "senseStatus": "lemma-only"
+  },
+  {
+    "form": "menangguhkan",
+    "sourceId": "source-delay",
+    "locator": "Article p. 823",
+    "matchedText": "menangguhkan",
+    "support": "Attested expression or derived form; new context requires review",
+    "senseStatus": "article-lookup"
+  },
+  {
+    "form": "di dalam dewan",
+    "sourceId": "source-wikidata-dewan",
+    "locator": "L408865 revision 2305993673, L408865-S1",
+    "matchedText": "dewan",
+    "support": "Malay lexeme sense: hall; derivation and phrase context require review",
+    "senseStatus": "lemma-only"
+  },
+  {
+    "form": "di luar",
+    "sourceId": "source-talpco",
+    "locator": "TALPCo Malay sentence 1410",
+    "sentenceId": "1410",
+    "matchedText": "di luar",
+    "englishKeywordPattern": "outside",
+    "support": "Aligned lexical or phrase occurrence; original context requires review",
+    "senseStatus": "corpus-lookup"
+  },
+  {
+    "form": "kerana cuaca",
+    "sourceId": "source-wikidata-kerana",
+    "locator": "L465071 revision 2302479481, L465071-S1",
+    "matchedText": "kerana",
+    "support": "Malay lexeme sense: because; derivation and phrase context require review",
+    "senseStatus": "lemma-only"
+  },
+  {
+    "form": "tempat baharu",
+    "sourceId": "source-wikidata-baharu",
+    "locator": "L465083 revision 2439144894, L465083-S1",
+    "matchedText": "baharu",
+    "support": "Malay lexeme sense: new; derivation and phrase context require review",
+    "senseStatus": "lemma-only"
+  },
+  {
+    "form": "pilihan lain",
+    "sourceId": "source-wikidata-pilihan",
+    "locator": "L475843 revision 2297470156, L475843-S1",
+    "matchedText": "pilihan",
+    "support": "Malay lexeme sense: selection; derivation and phrase context require review",
+    "senseStatus": "lemma-only"
+  },
+  {
+    "form": "maklumkan",
+    "sourceId": "source-wikidata-maklum",
+    "locator": "L561895 revision 2483410147, L561895-S1",
+    "matchedText": "maklum",
+    "support": "Malay lexeme sense: to inform; derivation and phrase context require review",
+    "senseStatus": "lemma-only"
+  },
+  {
+    "form": "sudah disahkan",
+    "sourceId": "source-wikidata-sah",
+    "locator": "L689299 revision 2452868717, L689299-S1",
+    "matchedText": "sah",
+    "support": "Malay lexeme sense: to validate; derivation and phrase context require review",
+    "senseStatus": "lemma-only"
+  },
+  {
+    "form": "letih",
+    "sourceId": "source-talpco",
+    "locator": "TALPCo Malay sentence 1427",
+    "sentenceId": "1427",
+    "matchedText": "letih",
+    "englishKeywordPattern": "tired",
+    "support": "Aligned lexical or phrase occurrence; original context requires review",
+    "senseStatus": "corpus-lookup"
+  },
+  {
+    "form": "berehat",
+    "sourceId": "source-talpco",
+    "locator": "TALPCo Malay sentence 2874",
+    "sentenceId": "2874",
+    "matchedText": "berehat",
+    "englishKeywordPattern": "rest",
+    "support": "Aligned lexical or phrase occurrence; original context requires review",
+    "senseStatus": "corpus-lookup"
+  },
+  {
+    "form": "rehat minum air",
+    "sourceId": "source-talpco",
+    "locator": "TALPCo Malay sentence 2651",
+    "sentenceId": "2651",
+    "matchedText": "rehat",
+    "englishKeywordPattern": "break",
+    "support": "Aligned lexical or phrase occurrence; original context requires review",
+    "senseStatus": "corpus-lookup"
+  },
+  {
+    "form": "kurang sihat",
+    "sourceId": "source-talpco",
+    "locator": "TALPCo Malay sentence 3593",
+    "sentenceId": "3593",
+    "matchedText": "tidak sihat",
+    "englishKeywordPattern": "healthy",
+    "support": "Aligned lexical or phrase occurrence; original context requires review",
+    "senseStatus": "corpus-lookup"
+  },
+  {
+    "form": "minta janji temu",
+    "sourceId": "source-wikidata-minta",
+    "locator": "L664908 revision 2544853859, L664908-S1",
+    "matchedText": "minta",
+    "support": "Malay lexeme sense: to ask for; derivation and phrase context require review",
+    "senseStatus": "lemma-only"
+  },
+  {
+    "form": "memerlukan bantuan",
+    "sourceId": "source-wikidata-perlu",
+    "locator": "L617874 revision 2297084885, L617874-S1",
+    "matchedText": "perlu",
+    "support": "Malay lexeme sense: to need; derivation and phrase context require review",
+    "senseStatus": "lemma-only"
+  },
+  {
+    "form": "pintu masuk mudah diakses",
+    "sourceId": "source-wikidata-akses",
+    "locator": "L1381244 revision 2336038023, L1381244-S1",
+    "matchedText": "akses",
+    "support": "Malay lexeme sense: access; derivation and phrase context require review",
+    "senseStatus": "lemma-only"
+  },
+  {
+    "form": "ruang senyap",
+    "sourceId": "source-talpco",
+    "locator": "TALPCo Malay sentence 1434",
+    "sentenceId": "1434",
+    "matchedText": "senyap",
+    "englishKeywordPattern": "quiet",
+    "support": "Aligned lexical or phrase occurrence; original context requires review",
+    "senseStatus": "corpus-lookup"
+  },
+  {
+    "form": "barang-barang hilang",
+    "sourceId": "source-wikidata-barang",
+    "locator": "L457403 revision 2447365817, L457403-S1",
+    "matchedText": "barang",
+    "support": "Malay lexeme sense: stuff; derivation and phrase context require review",
+    "senseStatus": "lemma-only"
+  },
+  {
+    "form": "hubungi",
+    "sourceId": "source-talpco",
+    "locator": "TALPCo Malay sentence 3080",
+    "sentenceId": "3080",
+    "matchedText": "hubungi",
+    "englishKeywordPattern": "contact",
+    "support": "Aligned lexical or phrase occurrence; original context requires review",
+    "senseStatus": "corpus-lookup"
+  },
+  {
+    "form": "lokasi",
+    "sourceId": "source-wikidata-lokasi",
+    "locator": "L474854 revision 2331650821, L474854-S1",
+    "matchedText": "lokasi",
+    "support": "Malay lexeme sense: location; derivation and phrase context require review",
+    "senseStatus": "lemma-only"
+  },
+  {
+    "form": "penerangan",
+    "sourceId": "source-wikidata-penerangan",
+    "locator": "L1406305 revision 2306981839, L1406305-S1",
+    "matchedText": "penerangan",
+    "support": "Malay lexeme sense: explanation; derivation and phrase context require review",
+    "senseStatus": "lemma-only"
+  },
+  {
+    "form": "boleh bantu",
+    "sourceId": "source-wikidata-bantu",
+    "locator": "L480423 revision 2315059837, L480423-S1",
+    "matchedText": "bantu",
+    "support": "Malay lexeme sense: to help; derivation and phrase context require review",
+    "senseStatus": "lemma-only"
+  },
+  {
+    "form": "minta arah",
+    "sourceId": "source-wikidata-arah",
+    "locator": "L675888 revision 2424321008, L675888-S1",
+    "matchedText": "arah",
+    "support": "Malay lexeme sense: to direct; derivation and phrase context require review",
+    "senseStatus": "lemma-only"
+  },
+  {
+    "form": "tunggu di sini",
+    "sourceId": "source-wikidata-tunggu",
+    "locator": "L691922 revision 2287730240, L691922-S1",
+    "matchedText": "tunggu",
+    "support": "Malay lexeme sense: to wait; derivation and phrase context require review",
+    "senseStatus": "lemma-only"
+  },
+  {
+    "form": "terima kasih banyak-banyak",
+    "sourceId": "source-talpco",
+    "locator": "TALPCo Malay sentence 3775",
+    "sentenceId": "3775",
+    "matchedText": "terima kasih banyak-banyak",
+    "englishKeywordPattern": "thank",
+    "support": "Aligned lexical or phrase occurrence; original context requires review",
+    "senseStatus": "corpus-lookup"
+  },
+  {
+    "form": "daftar",
+    "sourceId": "source-wikidata-daftar",
+    "locator": "L673727 revision 2297076548, L673727-S1",
+    "matchedText": "daftar",
+    "support": "Malay lexeme sense: to register; derivation and phrase context require review",
+    "senseStatus": "lemma-only"
+  },
+  {
+    "form": "peserta",
+    "sourceId": "source-wikidata-peserta",
+    "locator": "L700596 revision 2287375069, L700596-S1",
+    "matchedText": "peserta",
+    "support": "Malay lexeme sense: participant; derivation and phrase context require review",
+    "senseStatus": "lemma-only"
+  },
+  {
+    "form": "bawa bersama",
+    "sourceId": "source-wikidata-bawa",
+    "locator": "L480981 revision 2297082413, L480981-S1",
+    "matchedText": "bawa",
+    "support": "Malay lexeme sense: to bring; derivation and phrase context require review",
+    "senseStatus": "lemma-only"
+  },
+  {
+    "form": "tempat berkumpul",
+    "sourceId": "source-wikidata-tempat",
+    "locator": "L1321379 revision 2306414500, L1321379-S1",
+    "matchedText": "tempat",
+    "support": "Malay lexeme sense: to place; derivation and phrase context require review",
+    "senseStatus": "lemma-only"
+  },
+  {
+    "form": "masa mula",
+    "sourceId": "source-wikidata-mula",
+    "locator": "L410411 revision 2315070023, L410411-S1",
+    "matchedText": "mula",
+    "support": "Malay lexeme sense: to start; derivation and phrase context require review",
+    "senseStatus": "lemma-only"
+  },
+  {
+    "form": "masa tamat",
+    "sourceId": "source-talpco",
+    "locator": "TALPCo Malay sentence 3712",
+    "sentenceId": "3712",
+    "matchedText": "tamat",
+    "englishKeywordPattern": "graduat",
+    "support": "Aligned lexical or phrase occurrence; original context requires review",
+    "senseStatus": "corpus-lookup"
+  },
+  {
+    "form": "kumpulan",
+    "sourceId": "source-wikidata-kumpulan",
+    "locator": "L479857 revision 2301217935, L479857-S1",
+    "matchedText": "kumpulan",
+    "support": "Malay lexeme sense: group; derivation and phrase context require review",
+    "senseStatus": "lemma-only"
+  },
+  {
+    "form": "peringatan",
+    "sourceId": "source-wikidata-peringatan",
+    "locator": "L700274 revision 2355355420, L700274-S1",
+    "matchedText": "peringatan",
+    "support": "Malay lexeme sense: reminder; derivation and phrase context require review",
+    "senseStatus": "lemma-only"
+  }
+]

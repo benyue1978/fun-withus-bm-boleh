@@ -1,0 +1,373 @@
+[
+  {
+    "title": "Buku untuk jiran",
+    "rows": [
+      [
+        "komuniti",
+        "community",
+        "Describe the group at the hall.",
+        "Tell a visitor about the local group."
+      ],
+      [
+        "acara",
+        "event",
+        "Name the Saturday event.",
+        "Ask about an event at the hall."
+      ],
+      [
+        "pesta",
+        "festival",
+        "Tell a neighbor about the festival.",
+        "Ask when the festival starts."
+      ],
+      [
+        "sukarelawan",
+        "volunteer",
+        "Describe someone helping at the gate.",
+        "Tell a friend you will be a volunteer."
+      ],
+      [
+        "penganjur",
+        "organizer",
+        "Ask who organized the event.",
+        "Identify the club organizer."
+      ],
+      [
+        "tempat acara",
+        "event venue",
+        "Tell a visitor where the event is.",
+        "Ask where to find the venue."
+      ],
+      [
+        "hadir",
+        "attend",
+        "Invite someone to attend the cleanup.",
+        "Tell a friend to attend the club meeting."
+      ],
+      [
+        "mengambil bahagian",
+        "participate",
+        "Describe participation in a workshop.",
+        "Tell a neighbor about joining a contest."
+      ]
+    ]
+  },
+  {
+    "title": "Jemputan kelab kebun",
+    "rows": [
+      [
+        "menjemput",
+        "invite",
+        "Tell a neighbor you invite them to dinner.",
+        "Tell a friend about inviting a colleague."
+      ],
+      [
+        "datang",
+        "come",
+        "Invite a friend to the club.",
+        "Ask a neighbor to come to the gathering."
+      ],
+      [
+        "menerima jemputan",
+        "accept an invitation",
+        "Accept a club invitation.",
+        "Accept a neighbor's invitation."
+      ],
+      [
+        "menolak jemputan",
+        "decline an invitation",
+        "Politely decline a club invitation.",
+        "Decline a gathering politely."
+      ],
+      [
+        "mungkin boleh",
+        "might be able",
+        "Express uncertainty about attending.",
+        "Tell a friend attendance is uncertain."
+      ],
+      [
+        "datang bersama kami",
+        "come with us",
+        "Invite a neighbor to come with your group.",
+        "Invite a friend to come to the club."
+      ],
+      [
+        "waktu lapang",
+        "free time",
+        "Ask when a friend is free.",
+        "Describe your free time."
+      ],
+      [
+        "maaf sekali",
+        "sorry",
+        "Decline a club invitation politely.",
+        "Respond politely to a neighbor’s invitation."
+      ]
+    ]
+  },
+  {
+    "title": "Hujan sebelum acara",
+    "rows": [
+      [
+        "hujan",
+        "rain",
+        "Describe the weather at an outdoor event.",
+        "Tell a friend why you carry a bag cover."
+      ],
+      [
+        "cerah",
+        "sunny",
+        "Describe a clear afternoon.",
+        "Plan a walk in clear weather."
+      ],
+      [
+        "mendung",
+        "cloudy",
+        "Describe a cloudy morning.",
+        "Tell a friend about clouds before a game."
+      ],
+      [
+        "berangin",
+        "windy",
+        "Describe the wind at the field.",
+        "Tell a friend about a windy station."
+      ],
+      [
+        "cuaca panas",
+        "hot weather",
+        "Describe heat at the festival.",
+        "Tell a friend why you choose shade."
+      ],
+      [
+        "cuaca sejuk",
+        "cool weather",
+        "Describe cool weather on a walk.",
+        "Tell a friend about a cool evening."
+      ],
+      [
+        "ramalan cuaca",
+        "weather forecast",
+        "Ask about the event forecast.",
+        "Check the forecast before leaving."
+      ],
+      [
+        "payung",
+        "umbrella",
+        "Ask a friend to bring an umbrella.",
+        "Tell a neighbor where your umbrella is."
+      ]
+    ]
+  },
+  {
+    "title": "Dewan untuk pesta",
+    "rows": [
+      [
+        "menangguhkan",
+        "postpone",
+        "Suggest postponing the festival.",
+        "Tell a club about postponing a game."
+      ],
+      [
+        "di dalam dewan",
+        "indoors",
+        "Move the festival indoors.",
+        "Move a club meeting indoors."
+      ],
+      [
+        "di luar",
+        "outdoors",
+        "Describe the original outdoor plan.",
+        "Tell a friend where the team will meet."
+      ],
+      [
+        "kerana cuaca",
+        "due to weather",
+        "Explain a change to the festival.",
+        "Explain a changed game plan."
+      ],
+      [
+        "tempat baharu",
+        "new venue",
+        "Tell guests about a new venue.",
+        "Tell a club where the new venue is."
+      ],
+      [
+        "pilihan lain",
+        "alternative",
+        "Suggest another venue.",
+        "Suggest an alternative to outdoor practice."
+      ],
+      [
+        "maklumkan",
+        "notify",
+        "Ask someone to notify guests.",
+        "Ask a club leader to notify players."
+      ],
+      [
+        "sudah disahkan",
+        "confirmed",
+        "Confirm the festival plan.",
+        "Tell a club the time is confirmed."
+      ]
+    ]
+  },
+  {
+    "title": "Ruang rehat di pusat komuniti",
+    "rows": [
+      [
+        "letih",
+        "tired",
+        "Tell a colleague you are tired.",
+        "Tell a host a friend is tired."
+      ],
+      [
+        "berehat",
+        "rest",
+        "Ask to rest during a break.",
+        "Suggest resting at the center."
+      ],
+      [
+        "rehat minum air",
+        "water break",
+        "Request a water break at work.",
+        "Suggest a water break at the center."
+      ],
+      [
+        "kurang sihat",
+        "unwell",
+        "Tell a colleague you feel unwell.",
+        "Tell a host a guest feels unwell."
+      ],
+      [
+        "minta janji temu",
+        "request an appointment",
+        "Ask for an appointment at reception.",
+        "Request an appointment by phone."
+      ],
+      [
+        "memerlukan bantuan",
+        "require help",
+        "Ask for help at work.",
+        "Tell a center worker you need help."
+      ],
+      [
+        "pintu masuk mudah diakses",
+        "accessible entrance",
+        "Ask about an accessible entrance.",
+        "Tell a visitor where the accessible entrance is."
+      ],
+      [
+        "ruang senyap",
+        "quiet space",
+        "Ask for a quiet space at work.",
+        "Ask for a quiet space at the center."
+      ]
+    ]
+  },
+  {
+    "title": "Beg di kaunter",
+    "rows": [
+      [
+        "barang-barang hilang",
+        "lost property",
+        "Ask about lost property at the desk.",
+        "Ask about lost property at a station."
+      ],
+      [
+        "hubungi",
+        "contact",
+        "Ask whom to contact at the desk.",
+        "Tell a visitor whom to contact."
+      ],
+      [
+        "lokasi",
+        "location",
+        "Give the location of a lost bag.",
+        "Ask for the office location."
+      ],
+      [
+        "penerangan",
+        "description",
+        "Offer a description of a lost item.",
+        "Ask for a description at the transport desk."
+      ],
+      [
+        "boleh bantu",
+        "could you help",
+        "Ask for help at the community desk.",
+        "Ask for help at the transport office."
+      ],
+      [
+        "minta arah",
+        "ask for directions",
+        "Ask for directions to the hall.",
+        "Ask for directions to the office."
+      ],
+      [
+        "tunggu di sini",
+        "wait here",
+        "Ask a visitor to wait at the desk.",
+        "Tell a passenger to wait at the office."
+      ],
+      [
+        "terima kasih banyak-banyak",
+        "thank you very much",
+        "Thank a worker for helping.",
+        "Thank a transport worker for helping."
+      ]
+    ]
+  },
+  {
+    "title": "Bersama dalam acara membaca",
+    "rows": [
+      [
+        "daftar",
+        "register",
+        "Ask how to register for volunteering.",
+        "Tell a neighbor to register for a meeting."
+      ],
+      [
+        "peserta",
+        "participant",
+        "Identify a volunteer event participant.",
+        "Ask how many meeting participants attend."
+      ],
+      [
+        "bawa bersama",
+        "bring along",
+        "Ask volunteers to bring water.",
+        "Ask a neighbor to bring a friend."
+      ],
+      [
+        "tempat berkumpul",
+        "meeting point",
+        "Name the volunteer meeting point.",
+        "Ask about the meeting point."
+      ],
+      [
+        "masa mula",
+        "start time",
+        "Ask the start time of the event.",
+        "Tell a neighbor the start time."
+      ],
+      [
+        "masa tamat",
+        "finish time",
+        "Ask when volunteering finishes.",
+        "Tell a neighbor when the meeting ends."
+      ],
+      [
+        "kumpulan",
+        "group",
+        "Describe the volunteer group.",
+        "Ask which meeting group to join."
+      ],
+      [
+        "peringatan",
+        "reminder",
+        "Send a reminder about the event.",
+        "Ask for a meeting reminder."
+      ]
+    ]
+  }
+]
