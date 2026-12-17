@@ -35,3 +35,11 @@ test('all transfer models contain their proposed form', () => {
     assert.ok(prompt.answerModel.toLocaleLowerCase('ms').includes(target.forms[0].toLocaleLowerCase('ms')), prompt.id);
   }
 });
+
+test('classroom object glosses are English and match the intended senses', () => {
+  const lessons = JSON.parse(readFileSync('content/public-drafts/content-01/lessons.json', 'utf8'));
+  assert.deepEqual(lessons[5].rows.map(([form, gloss]) => [form, gloss]), [
+    ['ini', 'this'], ['itu', 'that'], ['buku', 'book'], ['pen', 'pen'],
+    ['beg', 'bag'], ['kerusi', 'chair'], ['meja', 'table'], ['benda', 'thing'],
+  ]);
+});

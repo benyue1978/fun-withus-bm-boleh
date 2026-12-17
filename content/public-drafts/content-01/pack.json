@@ -1264,7 +1264,7 @@
       "glosses": [
         {
           "locale": "en",
-          "text": "buku"
+          "text": "book"
         }
       ],
       "register": [
@@ -1310,7 +1310,7 @@
       "glosses": [
         {
           "locale": "en",
-          "text": "beg"
+          "text": "bag"
         }
       ],
       "register": [
@@ -1333,7 +1333,7 @@
       "glosses": [
         {
           "locale": "en",
-          "text": "kerusi"
+          "text": "chair"
         }
       ],
       "register": [
@@ -1356,7 +1356,7 @@
       "glosses": [
         {
           "locale": "en",
-          "text": "meja"
+          "text": "table"
         }
       ],
       "register": [
@@ -2519,7 +2519,7 @@
       "targetId": "l06-t03",
       "kind": "usage-note",
       "locale": "en",
-      "text": "Proposed meaning: buku. Check register in the two transfer settings.",
+      "text": "Proposed meaning: book. Check register in the two transfer settings.",
       "context": "Original draft; usage requires independent review.",
       "evidenceLinkIds": [
         "l06-t03-ling-2-evidence"
@@ -2563,7 +2563,7 @@
       "targetId": "l06-t05",
       "kind": "usage-note",
       "locale": "en",
-      "text": "Proposed meaning: beg. Check register in the two transfer settings.",
+      "text": "Proposed meaning: bag. Check register in the two transfer settings.",
       "context": "Original draft; usage requires independent review.",
       "evidenceLinkIds": [
         "l06-t05-ling-2-evidence"
@@ -2585,7 +2585,7 @@
       "targetId": "l06-t06",
       "kind": "usage-note",
       "locale": "en",
-      "text": "Proposed meaning: kerusi. Check register in the two transfer settings.",
+      "text": "Proposed meaning: chair. Check register in the two transfer settings.",
       "context": "Original draft; usage requires independent review.",
       "evidenceLinkIds": [
         "l06-t06-ling-2-evidence"
@@ -2607,7 +2607,7 @@
       "targetId": "l06-t07",
       "kind": "usage-note",
       "locale": "en",
-      "text": "Proposed meaning: meja. Check register in the two transfer settings.",
+      "text": "Proposed meaning: table. Check register in the two transfer settings.",
       "context": "Original draft; usage requires independent review.",
       "evidenceLinkIds": [
         "l06-t07-ling-2-evidence"
@@ -6278,7 +6278,7 @@
             "meanings": [
               {
                 "id": "l06-step-2-meaning-b",
-                "text": "buku"
+                "text": "book"
               },
               {
                 "id": "l06-step-2-meaning-a",
@@ -6353,7 +6353,7 @@
             "meanings": [
               {
                 "id": "l06-step-3-meaning-a",
-                "text": "buku"
+                "text": "book"
               },
               {
                 "id": "l06-step-3-meaning-b",
@@ -6370,7 +6370,7 @@
                 "meaningId": "l06-step-3-meaning-a"
               },
               "decision": "accept",
-              "rationale": "The proposed response expresses buku; independent language review pending.",
+              "rationale": "The proposed response expresses book; independent language review pending.",
               "feedbackRefId": "l06-step-3-feedback-accept"
             },
             {
@@ -6428,7 +6428,7 @@
             "meanings": [
               {
                 "id": "l06-step-4-meaning-b",
-                "text": "beg"
+                "text": "bag"
               },
               {
                 "id": "l06-step-4-meaning-a",
@@ -6503,11 +6503,11 @@
             "meanings": [
               {
                 "id": "l06-step-5-meaning-a",
-                "text": "beg"
+                "text": "bag"
               },
               {
                 "id": "l06-step-5-meaning-b",
-                "text": "kerusi"
+                "text": "chair"
               }
             ]
           },
@@ -6520,7 +6520,7 @@
                 "meaningId": "l06-step-5-meaning-a"
               },
               "decision": "accept",
-              "rationale": "The proposed response expresses beg; independent language review pending.",
+              "rationale": "The proposed response expresses bag; independent language review pending.",
               "feedbackRefId": "l06-step-5-feedback-accept"
             },
             {
@@ -6578,11 +6578,11 @@
             "meanings": [
               {
                 "id": "l06-step-6-meaning-b",
-                "text": "meja"
+                "text": "table"
               },
               {
                 "id": "l06-step-6-meaning-a",
-                "text": "kerusi"
+                "text": "chair"
               }
             ]
           },
@@ -6595,7 +6595,7 @@
                 "meaningId": "l06-step-6-meaning-a"
               },
               "decision": "accept",
-              "rationale": "The proposed response expresses kerusi; independent language review pending.",
+              "rationale": "The proposed response expresses chair; independent language review pending.",
               "feedbackRefId": "l06-step-6-feedback-accept"
             },
             {
@@ -6657,7 +6657,7 @@
               },
               {
                 "id": "l06-step-7-meaning-a",
-                "text": "meja"
+                "text": "table"
               }
             ]
           },
@@ -6670,7 +6670,7 @@
                 "meaningId": "l06-step-7-meaning-a"
               },
               "decision": "accept",
-              "rationale": "The proposed response expresses meja; independent language review pending.",
+              "rationale": "The proposed response expresses table; independent language review pending.",
               "feedbackRefId": "l06-step-7-feedback-accept"
             },
             {
@@ -9398,7 +9398,7 @@
       "subjectId": "l06-t03",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1244",
-      "claim": "Lookup for buku; proposed gloss: buku (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lookup for buku; proposed gloss: book (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l06-t03-ling-1-evidence",
@@ -9446,7 +9446,7 @@
       "subjectId": "l06-t05",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1245",
-      "claim": "Lookup for beg; proposed gloss: beg (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lookup for beg; proposed gloss: bag (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l06-t05-ling-1-evidence",
@@ -9470,7 +9470,7 @@
       "subjectId": "l06-t06",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 2767",
-      "claim": "Lookup for kerusi; proposed gloss: kerusi (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lookup for kerusi; proposed gloss: chair (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l06-t06-ling-1-evidence",
@@ -9494,7 +9494,7 @@
       "subjectId": "l06-t07",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 3075",
-      "claim": "Lookup for meja; proposed gloss: meja (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "claim": "Lookup for meja; proposed gloss: table (Exact form with plausible aligned sense; review required; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l06-t07-ling-1-evidence",
@@ -9775,7 +9775,7 @@
       "entityType": "pack",
       "entityId": "content-01-draft",
       "entityVersion": "1.3.0",
-      "checksum": "33dec3ee788c39cdf434fd09966cedd39e68ec70779f6fd31aaa498a10ac355c",
+      "checksum": "78ab0e873de0511063285a8e504d7c3184c093e26eab58e3ede637842d9894a7",
       "status": "immutable"
     },
     {
@@ -9829,7 +9829,7 @@
       "entityType": "puzzle",
       "entityId": "l06-puzzle",
       "entityVersion": "1.3.0",
-      "checksum": "519bf31050eddfb73b3247197bd2cc4d273cb34f7e00bbf573a87fcc6f879212",
+      "checksum": "36b4c0472a5f8e2a7eee4d8969a41e3b73787f01a8a907189bbb737f446bea92",
       "status": "immutable"
     },
     {

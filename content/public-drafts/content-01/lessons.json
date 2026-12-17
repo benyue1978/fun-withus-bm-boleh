@@ -281,7 +281,7 @@
       ],
       [
         "buku",
-        "buku",
+        "book",
         "Name the book laid out on the class desk.",
         "Tell the librarian you are returning a book."
       ],
@@ -293,19 +293,19 @@
       ],
       [
         "beg",
-        "beg",
+        "bag",
         "Tell a teacher where the bag is stored.",
         "Ask someone to move the bag away from the door."
       ],
       [
         "kerusi",
-        "kerusi",
+        "chair",
         "Ask for the chair needed at the class table.",
         "Identify the chair beside the wall."
       ],
       [
         "meja",
-        "meja",
+        "table",
         "Ask where the table should go after class.",
         "Identify the table beside the window."
       ],

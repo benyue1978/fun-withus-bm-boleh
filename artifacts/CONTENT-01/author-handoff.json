@@ -65,7 +65,7 @@
   "outputs": [
     {
       "path": "content/public-drafts/content-01/lessons.json",
-      "sha256": "35f167945d16a06af1996452819013e95d50d8c5c9d927d172b40afd69983627"
+      "sha256": "9df9c0bf28d9167550bb80c76279162f333c2a3e11fbe3579fd81761d6bcd3f1"
     },
     {
       "path": "content/public-drafts/content-01/stories.json",
@@ -81,7 +81,7 @@
     },
     {
       "path": "content/public-drafts/content-01/pack.json",
-      "sha256": "2cf58b9dd2f662feed486952c8ea157fbf86e435989385356886da194b1728c4"
+      "sha256": "233ed265af604e14743638e732ec61df75901a44d82cacea106a6554c0f004fe"
     },
     {
       "path": "content/public-drafts/content-01/word-challenges.json",
@@ -141,7 +141,7 @@
     },
     {
       "path": "tests/content-01.test.mjs",
-      "sha256": "ab3702dda326836e82841003b3a088e5d66b8ed1efc070cc85d01a2e493f3917"
+      "sha256": "ff26966f9a2eda345d71a12769ea9a538e199dd58fc915a93481eb39452cbcd5"
     }
   ]
 }
