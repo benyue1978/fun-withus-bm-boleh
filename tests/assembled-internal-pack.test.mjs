@@ -25,14 +25,18 @@ test('internal assembled bundle binds projection and evaluator without workflow 
 });
 
 test('assembled mode is prohibited on Vercel', async () => {
-  const previous = process.env.VERCEL_ENV;
+  const markers = ['VERCEL_ENV', 'VERCEL', 'VERCEL_TARGET_ENV'];
+  const previous = Object.fromEntries(markers.map(k => [k, process.env[k]]));
   try {
-    process.env.VERCEL_ENV = 'production';
-    await assert.rejects(prepareProductionPack(process.cwd(), 'assembled-internal'), /not authorized/);
-    process.env.VERCEL_ENV = 'preview';
-    await assert.rejects(prepareProductionPack(process.cwd(), 'assembled-internal'), /not authorized/);
+    for (const marker of markers) {
+      for (const key of markers) delete process.env[key];
+      process.env[marker] = marker === 'VERCEL' ? '1' : 'production';
+      await assert.rejects(prepareProductionPack(process.cwd(), 'assembled-internal'), /not authorized/);
+    }
   } finally {
-    if (previous === undefined) delete process.env.VERCEL_ENV;
-    else process.env.VERCEL_ENV = previous;
+    for (const key of markers) {
+      if (previous[key] === undefined) delete process.env[key];
+      else process.env[key] = previous[key];
+    }
   }
 });

@@ -61,7 +61,8 @@ export async function prepareProductionPack(root, mode = 'configured') {
   // the unconfigured shell. The default always resolves the checked-in candidate.
   if (mode === 'unconfigured-test') return null;
   if (mode === 'assembled-internal') {
-    if (process.env.VERCEL_ENV) throw new Error('Internal candidate is not authorized for Vercel');
+    if (process.env.VERCEL_ENV || process.env.VERCEL || process.env.VERCEL_TARGET_ENV)
+      throw new Error('Internal candidate is not authorized for Vercel');
     const manifest = readWithin(root, process.env.BM_CANDIDATE_MANIFEST);
     return prepareAssembledInternalPack(manifest, process.env.BM_CANDIDATE_MANIFEST_SHA256,
       relative => readWithin(root, relative));
