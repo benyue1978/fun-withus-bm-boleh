@@ -7,7 +7,7 @@ import { typedResponseIdentity } from "../domain/response-evaluator";
 import type { SituationPuzzleProps } from "./RuntimeSituationPuzzle";
 import "./SituationPuzzle.css";
 
-export type WordFormMeaningProps = SituationPuzzleProps & { wordChallenge?: WordChallengeKind };
+export type WordFormMeaningProps = SituationPuzzleProps & { wordChallenge?: WordChallengeKind; challengeEditionId?: string };
 type Message = { id: string; text: string; locale: string };
 type View = { prompt: string; question: string; form: { id: string; text: string }; meanings: { id: string; text: string }[];
   hints: Message[]; feedback: Message[]; locale: string; authoringLocale: string; step: number; total: number };
@@ -147,7 +147,7 @@ function WordFormSession(props: WordFormMeaningProps) {
     <div className="situation-puzzle__scene" lang={view.authoringLocale}><h2>Situation</h2><p>{view.prompt}</p></div>
     <h2 id={id + "-question"} lang={view.authoringLocale}>{view.question}</h2>
     <p id={id + "-form"}>Word form · <strong lang={view.locale}>{view.form.text}</strong></p>
-    {!feedback && props.wordChallenge && <WordFormPractice kind={props.wordChallenge} form={view.form.text} />}
+    {!feedback && view.step === 1 && props.wordChallenge && props.challengeEditionId && <WordFormPractice kind={props.wordChallenge} editionId={props.challengeEditionId} checksum={context.ref.pack.checksum} />}
     {!feedback && <>
       <fieldset className="situation-puzzle__choices" aria-labelledby={id + "-question"} aria-describedby={id + "-form"}
         aria-busy={busy} disabled={!!retryAction}>
