@@ -1,0 +1,26 @@
+{
+  "sourceIssue": "https://github.com/benyue1978/fun-withus-bm-boleh/issues/256",
+  "trigger": "FIX-09 corrected final daily batch dates, leaving target and source content unchanged.",
+  "author": "/root",
+  "previousReviewedRevision": "a09905ebbd1ea1a995164e2240d604bc85116a44",
+  "priorSource": {
+    "path": "content/public-drafts/content-02g/pack.json",
+    "sha256": "2e291c029016b751f5bc0025c9696c90139d731edd5a118699a62374e8b83f09",
+    "revision": "385cfac52d66610bdfa31c4907ee5bb166c1009d"
+  },
+  "correctedSource": {
+    "path": "content/public-drafts/content-02g/pack.json",
+    "sha256": "67da96239d4bb2b95e5776d69707ac6743cc7e63d0909b757d6a47732ba3f120",
+    "revision": "a7973e26943b08d7d68efba8a79b81acbb2ad5c1"
+  },
+  "unchangedSynthesisPack": {
+    "path": "content/public-drafts/content-02h/pack.json",
+    "sha256": "7c6a790f8c86a8561fc6dbbbf6858f36fa34abba344ffe2f8feeab8e9d55e2a1"
+  },
+  "verification": [
+    "node scripts/build-content-02h.mjs",
+    "node scripts/check-content-02h.mjs",
+    "node --test tests/content-02h.test.mjs"
+  ],
+  "independentRecheck": "pending"
+}
