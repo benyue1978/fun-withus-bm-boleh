@@ -1,3 +1,4 @@
+import { assemblePublicCandidate } from '../tools/content-operations/assemble-public-candidate.mjs';
 import { bindWordChallenges } from './word-challenge-descriptors.mjs';
 import { Buffer } from 'node:buffer';
 import { createHash } from 'node:crypto';
@@ -20,6 +21,37 @@ function readWithin(root, relative) {
   return readFileSync(full);
 }
 
+// Internal evaluation uses the same validated projection and evaluator as the
+// release path, but is explicitly prohibited on hosted Vercel builds.
+export function prepareAssembledInternalPack(manifestBytes, expectedSha256, read) {
+  if (!/^[a-f0-9]{64}$/.test(expectedSha256 ?? '') || hash(manifestBytes) !== expectedSha256)
+    throw new Error('Internal candidate manifest pin mismatch');
+  const { entries } = JSON.parse(manifestBytes);
+  const candidate = assemblePublicCandidate(entries, read);
+  if (candidate.status !== 'internal-candidate-only') throw new Error('Invalid internal candidate');
+  assertCleanProjection(candidate.learnerProjection);
+  return bundle(candidate.pack, candidate.learnerProjection, candidate.evaluationManifest,
+    candidate.wordChallenges);
+}
+
+function bundle(pack, projectionData, manifest, wordChallenges) {
+  const projectionBytes = jsonBytes(projectionData), manifestBytes = jsonBytes(manifest);
+  const asset = (kind, bytes) => {
+    const sha256 = hash(bytes);
+    return { path: 'content/learner/' + kind + '-' + sha256 + '.json', sha256, bytes };
+  };
+  const projection = asset('projection', projectionBytes), evaluator = asset('evaluator', manifestBytes);
+  const metadata = {
+    storyTopics: Object.fromEntries((pack.arcs ?? []).filter(a => typeof a.title === 'string').map(a => [a.id, a.title])),
+    wordChallenges,
+    formatVersion: 1, packId: pack.packId, packVersion: pack.packVersion,
+    contentVersionId: projectionData.contentVersionRef.id, contentChecksum: projectionData.contentVersionRef.checksum,
+    projection: { path: projection.path, sha256: projection.sha256 },
+    evaluator: { path: evaluator.path, sha256: evaluator.sha256 },
+  };
+  return { metadata, assets: [projection, evaluator] };
+}
+
 /** Build only from a successful gate. The synthetic mode is an explicit test
  * fixture and is never selected by the default build configuration. */
 export async function prepareProductionPack(root, mode = 'configured') {
@@ -28,6 +60,13 @@ export async function prepareProductionPack(root, mode = 'configured') {
   // The legacy development and smoke conformance suites explicitly select
   // the unconfigured shell. The default always resolves the checked-in candidate.
   if (mode === 'unconfigured-test') return null;
+  if (mode === 'assembled-internal') {
+    if (process.env.VERCEL_ENV || process.env.VERCEL || process.env.VERCEL_TARGET_ENV)
+      throw new Error('Internal candidate is not authorized for Vercel');
+    const manifest = readWithin(root, process.env.BM_CANDIDATE_MANIFEST);
+    return prepareAssembledInternalPack(manifest, process.env.BM_CANDIDATE_MANIFEST_SHA256,
+      relative => readWithin(root, relative));
+  }
   let request;
   if (mode === 'synthetic-test') {
     const { makeReleaseFixture } = await import('../tools/content-release/fixtures.mjs');
@@ -58,23 +97,7 @@ export async function prepareProductionPack(root, mode = 'configured') {
   const pack = JSON.parse(source.bytes);
   if (!['1.2.0', '1.3.0'].includes(pack.schemaVersion)) throw new Error('Unsupported runtime content schema');
   const manifest = (expanded ? buildPublicManifest : buildLegacyManifest)(pack);
-  const projectionBytes = jsonBytes(result.projection), manifestBytes = jsonBytes(manifest);
-  const asset = (kind, bytes) => {
-    const sha256 = hash(bytes);
-    return { path: 'content/learner/' + kind + '-' + sha256 + '.json', sha256, bytes };
-  };
-  const projection = asset('projection', projectionBytes), evaluator = asset('evaluator', manifestBytes);
-  // Explicit author declarations, bound to the gated projection. An empty
-  // registry leaves existing daily templates unchanged.
   const wordChallenges = bindWordChallenges(
     JSON.parse(readWithin(root, 'content/runtime-word-challenges.json')), result.projection);
-  const metadata = {
-    storyTopics: Object.fromEntries((pack.arcs ?? []).filter(a => typeof a.title === "string").map(a => [a.id, a.title])),
-    wordChallenges,
-    formatVersion: 1, packId: pack.packId, packVersion: pack.packVersion,
-    contentVersionId: result.projection.contentVersionRef.id, contentChecksum: result.projection.contentVersionRef.checksum,
-    projection: { path: projection.path, sha256: projection.sha256 },
-    evaluator: { path: evaluator.path, sha256: evaluator.sha256 },
-  };
-  return { metadata, assets: [projection, evaluator] };
+  return bundle(pack, result.projection, manifest, wordChallenges);
 }

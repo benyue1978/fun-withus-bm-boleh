@@ -1,0 +1,55 @@
+[
+  {
+    "kind": "reduplication",
+    "pack": {
+      "schemaVersion": "1.3.0",
+      "packId": "content-02g-draft",
+      "packVersion": "1.3.0",
+      "checksum": "f8cbfd09f75dc124f58bb0f780fb4bc9f0c0f9a31701585c73054a23807a8c74"
+    },
+    "editionId": "l55",
+    "puzzleId": "l55-puzzle",
+    "targets": [
+      {
+        "form": "siapa sebenarnya",
+        "stepId": "l55-step-1",
+        "targetId": "l55-t01"
+      },
+      {
+        "form": "bila sebenarnya",
+        "stepId": "l55-step-2",
+        "targetId": "l55-t02"
+      },
+      {
+        "form": "di mana sebenarnya",
+        "stepId": "l55-step-3",
+        "targetId": "l55-t03"
+      },
+      {
+        "form": "apa yang berlaku seterusnya",
+        "stepId": "l55-step-4",
+        "targetId": "l55-t04"
+      },
+      {
+        "form": "maksud awak",
+        "stepId": "l55-step-5",
+        "targetId": "l55-t05"
+      },
+      {
+        "form": "dengan kata lain",
+        "stepId": "l55-step-6",
+        "targetId": "l55-t06"
+      },
+      {
+        "form": "betul-betul begitu",
+        "stepId": "l55-step-7",
+        "targetId": "l55-t07"
+      },
+      {
+        "form": "biar saya jelaskan satu-satu",
+        "stepId": "l55-step-8",
+        "targetId": "l55-t08"
+      }
+    ]
+  }
+]
