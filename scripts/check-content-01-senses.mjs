@@ -1,13 +1,22 @@
 import { readFileSync } from 'node:fs';
-import process from 'node:process';
 import console from 'node:console';
+import process from 'node:process';
+import { checkContent01Senses } from './content-01-sense-contract.mjs';
 
-// This is a handoff gate, not a semantic validator. Only independently recorded
-// sense decisions can resolve these provisional source matches.
-const locators = JSON.parse(readFileSync('content/public-drafts/content-01/source-locators.json', 'utf8'));
-const unresolved = locators.filter(loc => loc.senseStatus !== 'independently-supported' || !loc.reviewEvidence?.trim());
-if (unresolved.length) {
-  console.error('Source sense review remains open for ' + unresolved.length + ' targets:');
-  for (const loc of unresolved) console.error('  ' + loc.form + ' (' + loc.senseStatus + ')');
+const draft = 'content/public-drafts/content-01/';
+const evidence = 'artifacts/CONTENT-01/';
+const read = path => readFileSync(path);
+try {
+  const result = checkContent01Senses({
+    packBytes: read(draft + 'pack.json'),
+    locatorBytes: read(draft + 'source-locators.json'),
+    reviewBytes: read(evidence + 'sense-review-cae0aa3.json'),
+    authorHandoff: JSON.parse(read(evidence + 'author-handoff.json')),
+    disposition: JSON.parse(read(evidence + 'coordinator-sense-disposition.json')),
+  });
+  console.log('CONTENT-01 scoped independent sense decisions bound:', result.decisions);
+  console.log(result.scope);
+} catch (error) {
+  console.error('CONTENT-01 sense gate blocked:', error.message);
   process.exitCode = 1;
-} else console.log('All source sense decisions have recorded independent evidence.');
+}
