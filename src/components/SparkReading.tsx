@@ -2,6 +2,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import type { LocalAction, ProgressRepository, SavedTarget, WriteOutcome } from "../domain/progress";
 import { EditionOpenPending, type EditionOpen } from "../domain/edition-progress";
 import "./SparkReading.css";
+import { LessonProductivePractice } from "./LessonProductivePractice";
 
 type SaveAction = Extract<LocalAction, { kind: "save-target" | "unsave-target" }>;
 type SavePort = Pick<ProgressRepository, "saveTarget" | "unsaveTarget" | "retryAction" | "readSavedTargets" | "recoverPendingActions">;
@@ -108,8 +109,12 @@ function StoryExplorer(props: SparkReadingProps) {
   if (marks === undefined) return <p role="status">Loading Spark…</p>;
   if (!marks) return <section className="spark-reading"><h1 tabIndex={-1}>Spark unavailable</h1>
     <p role="alert">The linked story could not be verified.</p><button onClick={props.onExit}>Back to today</button></section>;
-  return <SparkSession key={JSON.stringify([selected, selectedRef])} selectedRef={selectedRef} {...props} targetId={selected} onPendingChange={switching}
-    marks={marks} locked={locked} onSelect={select} explored={explored.current} />;
+  return <>
+    <SparkSession key={JSON.stringify([selected, selectedRef])} selectedRef={selectedRef} {...props} targetId={selected} onPendingChange={switching}
+      marks={marks} locked={locked} onSelect={select} explored={explored.current} />
+    <LessonProductivePractice projection={projection} editionId={editionId} versionId={marks[0].view.versionId}
+      checksum={marks[0].view.packChecksum} preferredTargetId={targetId} />
+  </>;
 }
 
 function SparkSession({ projection, editionId, targetId, profileId, repository, createId, nowUtc, onPendingChange, onOpened, onSaved, onFinish, onExit, marks, locked, onSelect, explored, selectedRef }: SparkReadingProps & {

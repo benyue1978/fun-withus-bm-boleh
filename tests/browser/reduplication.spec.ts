@@ -19,6 +19,8 @@ test("reduplication journey persists hints, rejection and retry across reload an
   }
   await page.setViewportSize({ width: 390, height: 844 });
   await page.keyboard.press("Tab");
+  await expect(page.getByText("Optional warm-up", { exact: true })).toBeFocused();
+  await page.keyboard.press("Tab");
   await expect(radios.first()).toBeFocused();
   await page.keyboard.press("ArrowRight");
   await expect(radios.nth(1)).toBeChecked();
