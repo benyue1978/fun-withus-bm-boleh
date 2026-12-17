@@ -1,0 +1,57 @@
+{
+  "formatVersion": "1.0.0",
+  "sourceIssue": "https://github.com/benyue1978/fun-withus-bm-boleh/issues/253",
+  "priorRevision": "ecd62463e2f0f0d4db60c3d0f913b08d13f93522",
+  "reviewReference": "artifacts/CONTENT-02E/review-ecd6246.json",
+  "author": {
+    "actorId": "/root",
+    "roleId": "content-author",
+    "runId": null,
+    "runIdAvailability": "unavailable"
+  },
+  "status": "independent-recheck-pending",
+  "fixes": [
+    {
+      "findingId": "E01",
+      "change": "Use kerja syif, kerja syif pagi and kerja syif petang. Bind Mustaffa p38 and morning/afternoon evidence; compositions remain original."
+    },
+    {
+      "findingId": "E02",
+      "change": "Use tepat pada masanya in both models and bind Goy and Johnes p13."
+    },
+    {
+      "findingId": "E03",
+      "change": "Use hasil pembelajaran and bind Mat Hussin p524; adapt both contexts to learning outcomes."
+    }
+  ],
+  "outputs": [
+    {
+      "path": "content/public-drafts/content-02e/lessons.json",
+      "sha256": "215d9d88530f7707c96cc2bad74bfb2c672677cb446ce3d236dbe250101e6a01"
+    },
+    {
+      "path": "content/public-drafts/content-02e/pack.json",
+      "sha256": "4ea6e9d647129ef56c5a91f784c3fe2152a62d15f2e5b0d312fac45cf2a65761"
+    },
+    {
+      "path": "content/public-drafts/content-02e/source-locators.json",
+      "sha256": "48e22ab1a8a7e5ff5fe008fefc68c4fdc714a4a0999d7bc2c101e7d206bdaaf5"
+    },
+    {
+      "path": "content/public-drafts/content-02e/source-registry.json",
+      "sha256": "08b754560f032d9c6e7f0531d097ea12174777d7eff05ff4715a6858e4bbf290"
+    },
+    {
+      "path": "content/public-drafts/content-02e/stories.json",
+      "sha256": "37163bd41efd85dbdd4ae6623a485d698f760d526ddaa2188d65c0bcb9207aeb"
+    },
+    {
+      "path": "content/public-drafts/content-02e/transfer-models.json",
+      "sha256": "08088745185dcc54e3f0a9b35317b9279135d9910eafa19594f293cb9536d9c4"
+    },
+    {
+      "path": "content/public-drafts/content-02e/word-challenges.json",
+      "sha256": "01f8cad2270b0cb9bfe6bfd2142f30792c7e777a554f6b9e5968dedd3f393c88"
+    }
+  ]
+}
