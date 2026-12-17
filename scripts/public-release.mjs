@@ -42,8 +42,9 @@ export function validatePublicAuthorization({ authorization, resolveArtifact, bu
   for (const kind of kinds) {
     const pin = authorization.evidence?.[kind];
     if (!pin || !nonempty(pin.path) || !validHash(pin.sha256)) fail('missing ' + kind);
+    const bytes = readPin(pin.path, pin.sha256);
     let record;
-    try { record = JSON.parse(readPin(pin.path, pin.sha256)); } catch { fail('invalid ' + kind); }
+    try { record = JSON.parse(bytes); } catch { fail('invalid ' + kind); }
     if (record.formatVersion !== 1 || record.kind !== kind || record.subjectSha256 !== subjectSha256 ||
         record.decision !== 'approved' || !nonempty(record.authority) ||
         (kind === 'editorial' && record.qualification !== 'qualified-malay-editor') ||
@@ -68,6 +69,7 @@ export function evaluatePublicAuthorization(request) {
 }
 
 export async function preparePublicPack(root) {
+  if (process.env.VERCEL_ENV === 'production') throw new Error('Public build requires separate launch authorization');
   const base = realpathSync(root);
   const resolveArtifact = file => {
     if (!nonempty(file) || path.isAbsolute(file) || file.split(/[\\/]/).includes('..')) throw new Error('Unsafe path');

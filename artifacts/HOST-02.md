@@ -1,6 +1,6 @@
 # HOST-02 public static candidate
 
-Issue [#257](https://github.com/benyue1978/fun-withus-bm-boleh/issues/257) adds an opt-in `BM_PACK_MODE=public-v1 pnpm build` path. The checked-in public configuration has no authorization. This command currently fails closed. The ordinary build retains the internal candidate behavior and its Vercel Production guard. No deployment or launch is authorized. Automatic Git deployments remain disabled.
+Issue [#257](https://github.com/benyue1978/fun-withus-bm-boleh/issues/257) adds an opt-in `BM_PACK_MODE=public-v1 pnpm build` path. The checked-in public configuration has no authorization. This command currently fails closed. The ordinary build retains the internal candidate behavior and its Vercel Production guard. Vercel Production rejects even an approved public candidate pending a separate launch authorization. No deployment or launch is authorized. Automatic Git deployments remain disabled.
 
 ## Authorization contract
 
@@ -15,3 +15,7 @@ These records are assertions. The gate cannot authenticate authorities, establis
 Run `node --test tests/public-release.test.mjs` for synthetic envelope and failure tests. Run the standard repository checks and build in a clean checkout. The test envelope alone does not exercise a successful full public content build. The public gate also requires the existing structural and integrity checks to pass. No public content is currently available through this path.
 
 For a separately authorized deployment, configure the host to run the explicit public command with the pinned toolchain and publish dist. Verify the deployed revision, manifest and asset hashes, bounded learner routes, missing-path 404s, cache headers, service-worker update and offline recovery against the approved candidate. HOST-01 describes local routing checks; hosted behavior remains unverified. Keep automatic deployments disabled. Roll back only to the independently approved rollback target, verify the same checks and record the decision. If no approved target exists, disable serving the candidate and escalate to the release owner.
+
+## Review findings
+
+The independent review identified two S2 findings. The fix adds the full synthetic build and mutation test and rejects Vercel Production unconditionally. Independent recheck is pending.
