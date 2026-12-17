@@ -15,7 +15,7 @@ const kinds = ['editorial', 'rights', 'pilot', 'privacy', 'qa', 'rollback'];
 
 // Hash working bytes, including uncommitted changes, of tracked build inputs.
 export function buildFingerprint(root) {
-  const files = execFileSync('git', ['ls-files', '--cached', '--others', '--exclude-standard', '-z', '--', 'content/packs/smoke-pack.v1.json', 'content/runtime-word-challenges.json', 'src', 'public', 'scripts', 'tools', 'content/schema', 'vite.config.ts', 'package.json', 'pnpm-lock.yaml', 'tsconfig*.json', 'index.html', 'vercel.json'], { cwd: root }).toString().split('\0').filter(Boolean).sort();
+  const files = execFileSync('git', ['ls-files', '--cached', '--others', '--exclude-standard', '-z', '--', 'content/packs/smoke-pack.v1.json', 'content/runtime-word-challenges.json', 'src', 'public', 'scripts', 'tools', 'content/schema', 'content/reviews/review-report.v2.schema.json', 'vite.config.ts', 'package.json', 'pnpm-lock.yaml', 'tsconfig*.json', 'index.html', 'vercel.json'], { cwd: root }).toString().split('\0').filter(Boolean).sort();
   if (!files.includes('vite.config.ts') || !files.includes('pnpm-lock.yaml')) throw new Error('Build inputs unavailable');
   return hash(JSON.stringify(files.map(file => [file, hash(readFileSync(path.join(root, file)))])));
 }

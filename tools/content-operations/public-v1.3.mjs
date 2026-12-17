@@ -5,7 +5,8 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import process from 'node:process';
 import { isDeepStrictEqual } from 'node:util';
-import { evaluateRelease, REQUIRED_LENSES, assertCleanProjection } from '../content-release/public-v1.3-gate.mjs';
+import { evaluateRelease as evaluateLegacy, REQUIRED_LENSES, assertCleanProjection } from '../content-release/public-v1.3-gate.mjs';
+import { evaluateRelease as evaluateObserved } from '../content-release/public-v2-gate.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const hash = bytes => createHash('sha256').update(bytes).digest('hex');
@@ -18,11 +19,18 @@ export function readArtifact(p) {
   return readFileSync(full);
 }
 
+const validateObservedReport = new Ajv2020({ allErrors: true }).compile(
+  JSON.parse(readArtifact('content/reviews/review-report.v2.schema.json')));
 const validateReport = new Ajv2020({ allErrors: true }).compile(
   JSON.parse(readArtifact('content/reviews/review-report.schema.json')));
 
 // Recorded actor and dispatch assertions require external verification by the coordinator.
 export function validatePublicRun(record, read = readArtifact) {
+  return validatePublicRunVersion(record, read, false);
+}
+
+export function validatePublicRunVersion(record, read, observed) {
+  const evaluateRelease = observed ? evaluateObserved : evaluateLegacy;
   const pin = p => {
     requireThat(p && nonempty(p.path) && /^[a-f0-9]{64}$/.test(p.sha256), 'PIN-MISSING');
     const bytes = read(p.path);
@@ -30,7 +38,7 @@ export function validatePublicRun(record, read = readArtifact) {
     return bytes;
   };
   const json = p => JSON.parse(pin(p));
-  requireThat(record.version === '1.3.0', 'VERSION');
+  requireThat(record.version === (observed ? '2.0.0' : '1.3.0'), 'VERSION');
   const issue = json(record.issue);
   requireThat(/^https:\/\/github\.com\/[^/]+\/[^/]+\/issues\/[1-9]\d*$/.test(issue.url) &&
     nonempty(record.backlogId) && issue.body?.split(/\s+/).includes(record.backlogId), 'ISSUE');
@@ -38,9 +46,11 @@ export function validatePublicRun(record, read = readArtifact) {
     pin(d); return nonempty(d.revision);
   }), 'DEPENDENCIES');
   const contract = JSON.parse(read('tools/content-operations/public-v1.3-contract.json'));
-  requireThat(contract.version === record.version && contract.dependencies.every(d =>
+  requireThat(contract.version === '1.3.0' && contract.dependencies.every(d =>
     record.dependencies.some(p => p.path === d.path && p.sha256 === d.sha256 && p.revision === d.revision)),
   'DEPENDENCY-REVISION');
+  if (observed) requireThat(['content/reviews/review-report.v2.schema.json',
+    'tools/content-release/public-v2-gate.mjs'].every(p => record.dependencies.some(d => d.path === p)), 'DEPENDENCIES');
   const requiredPaths = ['content/schema/content.schema.v1.3.0.json',
     'skills/bm-boleh-content-author/SKILL.md', 'skills/bm-boleh-content-review/SKILL.md'];
   requireThat(requiredPaths.every(p => record.dependencies.some(d => d.path === p)), 'DEPENDENCIES');
@@ -49,13 +59,14 @@ export function validatePublicRun(record, read = readArtifact) {
   const stages = events.length === 2 ? ['author', 'review'] : ['author', 'review', 'fix', 'recheck'];
   for (const [i, e] of events.entries()) {
     requireThat(e.stage === stages[i] && nonempty(e.actorId) && nonempty(e.dispatchId) &&
-      e.dispatchEvidence && nonempty(e.runId) &&
+      e.dispatchEvidence && (observed ? e.runId === null && e.runIdAvailability === 'unavailable' : nonempty(e.runId)) &&
       e.roleId === (i % 2 === 0 ? 'content-author' : 'content-review'), 'ACTOR-EVIDENCE');
     requireThat(e.scope === record.scope && e.inputs?.length && e.outputs?.length, 'HANDOFF');
     [...e.inputs, ...e.outputs].forEach(pin);
     const dispatch = json(e.dispatchEvidence);
     requireThat(dispatch.actorId === e.actorId && dispatch.dispatchId === e.dispatchId &&
-      dispatch.roleId === e.roleId && dispatch.runId === e.runId && dispatch.scope === record.scope &&
+      dispatch.roleId === e.roleId && dispatch.runId === e.runId &&
+      (!observed || dispatch.runIdAvailability === 'unavailable') && dispatch.scope === record.scope &&
       nonempty(dispatch.evidenceSource), 'DISPATCH-BINDING');
   }
   const [author, review, fix, recheck] = events;
@@ -68,7 +79,7 @@ export function validatePublicRun(record, read = readArtifact) {
     requireThat(includes(e.inputs, subject) && e.reviewedHash === subject.sha256, 'REVIEW-BINDING');
     const report = json(e.outputs[0]);
     requireThat(report.content?.path === subject.path && report.content.sha256 === subject.sha256 &&
-      validateReport(report) && report.scope === record.scope && report.sourceIssue === issue.url && report.author?.actorId === author.actorId &&
+      (observed ? validateObservedReport(report) : validateReport(report)) && report.scope === record.scope && report.sourceIssue === issue.url && report.author?.actorId === author.actorId &&
       report.author.roleId === author.roleId && report.author.runId === author.runId &&
       report.reviewer?.actorId === e.actorId && report.reviewer.roleId === e.roleId &&
       report.reviewer.runId === e.runId && report.content.schemaVersion === '1.3.0', 'REPORT-BINDING');
@@ -123,6 +134,7 @@ export function validatePublicRun(record, read = readArtifact) {
     return { bytes: pin(d), revision: d.revision };
   };
   const result = evaluateRelease({ report, sourceIssue: issue.url, resolveArtifact,
+    ...(observed ? { observedHandoff: record.observedHandoff } : {}),
     editorEvidence: record.editorEvidence ?? null });
   const language = json(record.languageEvidence);
   requireThat(language.contentSha256 === content.sha256 && nonempty(language.evidenceReference) &&
@@ -143,7 +155,8 @@ export function validatePublicRun(record, read = readArtifact) {
 }
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   try {
-    const result = validatePublicRun(JSON.parse(readArtifact(process.argv[2])));
+    const record = JSON.parse(readArtifact(process.argv[2]));
+    const result = record.version === '2.0.0' ? validatePublicRunVersion(record, readArtifact, true) : validatePublicRun(record);
     process.stdout.write(JSON.stringify({ status: result.status, codes: result.codes }) + '\n');
     if (result.status === 'blocked') process.exitCode = 2;
   } catch (error) { process.stderr.write('public-content-operations: blocked ' + error.message + '\n'); process.exitCode = 1; }

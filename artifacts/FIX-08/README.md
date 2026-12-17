@@ -15,3 +15,7 @@ Public authorization still requires the build fingerprint, content, report and b
 ## Verification
 
 The synthetic full-pack test exercises public authorization and rejects stale, substituted, self-review and invented run-ID records. Run `node --test tests/public-observed-review.test.mjs tests/public-release.test.mjs tests/public-release-build.test.mjs`. Synthetic approvals are fixtures only.
+
+## Coordinator validation
+
+Use `validateObservedPublicRun` from `tools/content-operations/public-v2.mjs` with a version 2.0.0 coordinator record. The CLI in `public-v1.3.mjs` dispatches by record version. Version 2 events retain observed dispatch IDs and evidence while model run IDs are null with unavailable status. The record includes the observed handoff and pins the v2 schema, gate, traces, artifacts and evidence in its dependencies. The existing version 1.3.0 path remains available. The v2 report and gate are included in the build fingerprint.
