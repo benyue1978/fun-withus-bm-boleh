@@ -275,7 +275,7 @@ function SparkSession({ projection, editionId, targetId, profileId, repository, 
         ? pending.outcome?.kind === "journaled-pending" ? "Change pending in the local journal. Retry to confirm."
           : pending.outcome?.kind === "memory-only-pending" ? "Change is only in this session. Reloading or closing may lose it."
             : "Change not confirmed."
-        : otherSaved ? "A saved record belongs to another version. Manage it in Pocket."
+        : otherSaved ? "A saved record belongs to another context or version. Manage it in Pocket."
           : saved ? "Saved to Pocket." : ready ? "Not saved to Pocket." : ""}</p>
       {error && <p role="alert">{error}</p>}
       <button type="button" disabled={busy || !!pending || (!!onOpened && openStatus !== "saved")} onClick={onFinish}>Finish edition</button>

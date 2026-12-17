@@ -32,7 +32,7 @@ describe("Spark reading", () => {
       contentVersionId: "pack-test", packChecksum: "b".repeat(64), createdAt: "2027-02-01T00:00:00Z",
     }]);
     render(<SparkReading {...props} />);
-    await screen.findByText(/saved record belongs to another version/);
+    await screen.findByText(/saved record belongs to another context or version/);
     expect(screen.getByRole("button", { name: "Save to Pocket" })).toBeDisabled();
     expect(screen.queryByRole("button", { name: "Undo save" })).toBeNull();
   });
@@ -122,6 +122,7 @@ describe("Spark reading", () => {
       savedTarget: expect.objectContaining({ targetId: "target-02", contextRef: "highlight-02",
         contentVersionId: "pack-test", packChecksum: "a".repeat(64) }),
     }));
+    await waitFor(() => expect(screen.getByRole("button", { name: "dibungkus" })).toBeEnabled());
     fireEvent.click(screen.getByRole("button", { name: "dibungkus" }));
     await screen.findByText("to be wrapped for takeaway");
     await screen.findByText("Not saved to Pocket.");
@@ -147,6 +148,15 @@ describe("Spark reading", () => {
     expect(props.repository.saveTarget).toHaveBeenCalledWith(expect.objectContaining({
       savedTarget: expect.objectContaining({ targetId: "target-01", contextRef: "highlight-03" }),
     }));
+    await waitFor(() => expect(screen.getByRole("button", { name: "dibungkus" })).toBeEnabled());
+    fireEvent.click(screen.getByRole("button", { name: "dibungkus" }));
+    await screen.findByText(/saved record belongs to another context or version/);
+    expect(screen.getByRole("button", { name: "Save to Pocket" })).toBeDisabled();
+    expect(screen.queryByRole("button", { name: "Undo save" })).toBeNull();
+    expect(props.repository.saveTarget).toHaveBeenCalledOnce();
+    await waitFor(() => expect(screen.getByRole("button", { name: "itu", exact: true })).toBeEnabled());
+    fireEvent.click(screen.getByRole("button", { name: "itu", exact: true }));
+    await screen.findByText("Saved to Pocket.");
   });
   it("rejects a mismatched target or altered body", async () => {
     const props = setup();

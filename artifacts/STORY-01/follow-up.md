@@ -19,3 +19,9 @@ The existing focus effect waits for an unlocked story before focusing the active
 S2 independently rechecked and covered by the loaded-page offline browser test at d2a8cf909d79b4341604c24a96130572a5079f42. Production offline reload remains a separate validation.
 
 S3 remains open as UX-03 #248. Independent inspection found that disabling a focused native save or highlight button during an asynchronous write can move focus to the document body. The initial heading normally retains focus. A later accessibility task will verify restored focus with delayed and failed writes.
+
+## Repeated target and CI follow-up
+
+CI run 50046100488 failed the highlight exploration test because it clicked a highlight while save completion was still unlocking the controls. The test now waits for the control to be enabled. Full `pnpm unit` passed locally.
+
+The existing IndexedDB unique profile/target index and commit logic preserve one saved context per target. The reader now explains when a different context or version is saved and disables saving until that record is managed in Pocket. A regression checks switching between two highlights for the same target and returning to the saved context. Supporting multiple saved contexts would require a storage and transfer contract change. Independent recheck remains pending.
