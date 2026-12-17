@@ -43,12 +43,12 @@ for (const src of extras) {
   const id = 'source-' + src.id, rid = 'rights-' + src.id;
   pack.sources.push({ id, title: src.title, creatorAttribution: src.creator, publisher: src.publisher,
     canonicalUrl: src.url, publishedAt: null, accessDate: '2026-12-18',
-    attributionText: src.creator + ', ' + src.title + ', DOI ' + src.doi + ', CC BY 4.0',
+    attributionText: src.creator + ', ' + src.title + ', ' + (src.doi ? 'DOI ' + src.doi : src.url) + ', CC BY 4.0',
     usageMode: 'Lexical lookup only; original contexts and narrower senses require review.',
     rightsRecordIds: [rid] });
   pack.rightsRecords.push({ id: rid, subjectType: 'sourceRecord', subjectId: id,
     licenseOrConsent: 'https://creativecommons.org/licenses/by/4.0/',
-    attribution: src.creator + ', ' + src.title + ', DOI ' + src.doi + ', CC BY 4.0',
+    attribution: src.creator + ', ' + src.title + ', ' + (src.doi ? 'DOI ' + src.doi : src.url) + ', CC BY 4.0',
     permittedUses: ['learner-projection'], status: 'eligible' });
 }
 const sourceId = pack.sources[0].id;

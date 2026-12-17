@@ -80,11 +80,11 @@
     },
     {
       "path": "content/public-drafts/content-02a/pack.json",
-      "sha256": "b9effe27841c16f11612b9b38d440abc19ac5df12fe0817ff9dba8bc0eaafd25"
+      "sha256": "6f81cceffeebe7723c0021169ce4c0da7f3e2248016a812bba8ba50d18a27c0d"
     },
     {
       "path": "content/public-drafts/content-02a/source-locators.json",
-      "sha256": "7b318fab30cd2e86135d803c1d9415becd8bc7fbd5da7270c5951af5257bbfd9"
+      "sha256": "c8c8d5824e1a0739856996f0e826834b1d0ed16a15ad11e0b1aa367315c875af"
     },
     {
       "path": "content/public-drafts/content-02a/stories.json",
@@ -96,11 +96,11 @@
     },
     {
       "path": "content/public-drafts/content-02a/word-challenges.json",
-      "sha256": "9e62ac3a9607948840f5c7763df800340c874685f898e230792e89b8d46217ee"
+      "sha256": "1d0482dc7f18ccf5633aee369bfb52e753d8b6c2868a96389a619fe90726b3c9"
     },
     {
       "path": "artifacts/CONTENT-02A/blueprint-scope.json",
-      "sha256": "3065be3b96afbbfb76ef32c6864e192b0d88ea36ac71bfff7e6ddb11c66f3ea8"
+      "sha256": "1b712a5c4dc93e7d742b0188179fa520caba9065ea7835dbd842048471e51ffc"
     },
     {
       "path": "artifacts/CONTENT-02A/source-issue.json",
@@ -108,7 +108,7 @@
     },
     {
       "path": "scripts/build-content-02a.mjs",
-      "sha256": "3d93ea41ba5a24307d3bd5216ae65402a64f200e5e4c9114407a0ff82e835466"
+      "sha256": "ae00efcc0a93442465da8ef85ee934e6874b1c2282d64cf94ec35ee7e17358ff"
     },
     {
       "path": "scripts/check-content-02a.mjs",
@@ -116,7 +116,7 @@
     },
     {
       "path": "scripts/verify-content-02a-source.mjs",
-      "sha256": "65515648a686e217e5616669d82a45c6d404ecadb06b700d6c77d96680737b05"
+      "sha256": "47d4efcb67997404d308af808157f8e5ee1c7c1031d53d8b883d474646caa8f4"
     },
     {
       "path": "tests/content-02a.test.mjs",
@@ -124,7 +124,7 @@
     },
     {
       "path": "content/public-drafts/content-02a/additional-sources.json",
-      "sha256": "f7efe4dbb43f6107a524dd19b2126a007f049aa07129f1e268941e0564ef3fa1"
+      "sha256": "7496089b590c4b0474d8097a4197ab5e4c2f6a3be14b0c7655df0d2f1afb8261"
     }
   ],
   "schemaVersion": "1.3.0",
@@ -141,7 +141,7 @@
       "scope": "CC BY 4.0 article p. 45, general voice and optional nominal reduplication only. Exact derivations and contexts are proposed analyses."
     }
   ],
-  "uncertainty": "Register and region unreviewed. All answers and transfer models are provisional. L13 replacement and L14 cash change use contextual inferences. Independent review and public gates remain pending.",
+  "uncertainty": "Register and region unreviewed. All answers and transfer models are provisional. L13 replacement is a contextual rendering of the planned instead function. Independent review and public gates remain pending.",
   "verification": [
     {
       "command": "node scripts/build-content-02a.mjs",

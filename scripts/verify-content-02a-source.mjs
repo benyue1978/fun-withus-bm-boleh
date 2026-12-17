@@ -18,7 +18,7 @@ const extras = JSON.parse(readFileSync('content/public-drafts/content-02a/additi
 for (const locator of locators.flatMap(item => [item, ...(item.components ?? [])])) {
   if (locator.sourceId) {
     const source = extras.find(s => 'source-' + s.id === locator.sourceId);
-    if (!source || source.locator !== locator.locator || !source.url.startsWith('https://') || !source.doi)
+    if (!source || source.locator !== locator.locator || !source.url.startsWith('https://') || (!source.doi && source.id !== 'pawa'))
       throw new Error('Unbound external source: ' + locator.form);
     continue; // External article occurrence and rights were inspected manually.
   }

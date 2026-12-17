@@ -88,5 +88,15 @@
     "doi": "10.35631/IJEPC.748030",
     "locator": "p. 404 discussion of payment",
     "matchedText": "resit pembayaran"
+  },
+  {
+    "id": "pawa",
+    "title": "Soalan Akhir Tahun Matematik Tahun 2",
+    "creator": "Pawa",
+    "publisher": "Pawa",
+    "url": "https://pawa.world/latihan/matematik-tahun-2/soalan-akhir-tahun/",
+    "doi": null,
+    "locator": "Sample paper, question 14 and answer 14",
+    "matchedText": "baki wangnya"
   }
 ]

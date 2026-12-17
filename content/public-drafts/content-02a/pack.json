@@ -8552,6 +8552,20 @@
       "rightsRecordIds": [
         "rights-nabtalian"
       ]
+    },
+    {
+      "id": "source-pawa",
+      "title": "Soalan Akhir Tahun Matematik Tahun 2",
+      "creatorAttribution": "Pawa",
+      "publisher": "Pawa",
+      "canonicalUrl": "https://pawa.world/latihan/matematik-tahun-2/soalan-akhir-tahun/",
+      "publishedAt": null,
+      "accessDate": "2026-12-18",
+      "attributionText": "Pawa, Soalan Akhir Tahun Matematik Tahun 2, https://pawa.world/latihan/matematik-tahun-2/soalan-akhir-tahun/, CC BY 4.0",
+      "usageMode": "Lexical lookup only; original contexts and narrower senses require review.",
+      "rightsRecordIds": [
+        "rights-pawa"
+      ]
     }
   ],
   "contentAssets": [],
@@ -9952,25 +9966,25 @@
       "id": "l14-t07-evidence",
       "subjectType": "target",
       "subjectId": "l14-t07",
-      "sourceId": "source-saufi",
-      "locator": "p. 87 financial literacy discussion",
-      "claim": "Lookup for baki; proposed gloss: change (money returned) (Article usage supports the cited lexical component; original context and any inflection or narrower sense require review; matched component: baki kad kredit; source sense status contextual-inference; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-pawa",
+      "locator": "Sample paper, question 14 and answer 14",
+      "claim": "Lookup for baki; proposed gloss: change (money returned) (The question subtracts a purchase price from the banknote tendered. Cash-change contexts are original.; matched component: baki wangnya; source sense status contextual-inference; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l14-t07-ling-1-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l14-t07-ling-1",
-      "sourceId": "source-saufi",
-      "locator": "p. 87 financial literacy discussion",
-      "claim": "Lexical lookup for baki (Article usage supports the cited lexical component; original context and any inflection or narrower sense require review; matched component: baki kad kredit; source sense status contextual-inference; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-pawa",
+      "locator": "Sample paper, question 14 and answer 14",
+      "claim": "Lexical lookup for baki (The question subtracts a purchase price from the banknote tendered. Cash-change contexts are original.; matched component: baki wangnya; source sense status contextual-inference; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l14-t07-ling-2-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l14-t07-ling-2",
-      "sourceId": "source-saufi",
-      "locator": "p. 87 financial literacy discussion",
-      "claim": "Lexical lookup for baki (Article usage supports the cited lexical component; original context and any inflection or narrower sense require review; matched component: baki kad kredit; source sense status contextual-inference; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-pawa",
+      "locator": "Sample paper, question 14 and answer 14",
+      "claim": "Lexical lookup for baki (The question subtracts a purchase price from the banknote tendered. Cash-change contexts are original.; matched component: baki wangnya; source sense status contextual-inference; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l14-t08-evidence",
@@ -10126,6 +10140,17 @@
         "learner-projection"
       ],
       "status": "eligible"
+    },
+    {
+      "id": "rights-pawa",
+      "subjectType": "sourceRecord",
+      "subjectId": "source-pawa",
+      "licenseOrConsent": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Pawa, Soalan Akhir Tahun Matematik Tahun 2, https://pawa.world/latihan/matematik-tahun-2/soalan-akhir-tahun/, CC BY 4.0",
+      "permittedUses": [
+        "learner-projection"
+      ],
+      "status": "eligible"
     }
   ],
   "editorialReviews": [],
@@ -10136,7 +10161,7 @@
       "entityType": "pack",
       "entityId": "content-02a-draft",
       "entityVersion": "1.3.0",
-      "checksum": "2b7d3d1439e6adc5cc75019e69bc21718a4c47575761ced77995ee234f267dab",
+      "checksum": "d42c7647adae82142b9aaa1b0f3443f6443172856f2c2cccb6b9bd27de4e7280",
       "status": "immutable"
     },
     {

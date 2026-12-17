@@ -402,10 +402,10 @@
   },
   {
     "form": "baki",
-    "sourceId": "source-saufi",
-    "locator": "p. 87 financial literacy discussion",
-    "matchedText": "baki kad kredit",
-    "support": "Article usage supports the cited lexical component; original context and any inflection or narrower sense require review",
+    "sourceId": "source-pawa",
+    "locator": "Sample paper, question 14 and answer 14",
+    "matchedText": "baki wangnya",
+    "support": "The question subtracts a purchase price from the banknote tendered. Cash-change contexts are original.",
     "senseStatus": "contextual-inference"
   },
   {
