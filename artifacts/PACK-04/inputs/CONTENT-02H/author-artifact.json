@@ -9,11 +9,11 @@
   "content": {
     "path": "content/public-drafts/content-02h/pack.json",
     "sha256": "7c6a790f8c86a8561fc6dbbbf6858f36fa34abba344ffe2f8feeab8e9d55e2a1",
-    "revision": "a2dd61593304827006d976104dcdca98169025ef"
+    "revision": "bfc6a9b19c4f483e03d50e7b28118bd026f4fe64"
   },
   "evidence": {
-    "path": "artifacts/CONTENT-02H/fix-handoff.json",
-    "sha256": "2e8b5b0ddd5dbd1af86242d306d1f700f1c9b77cf285f765bc805bea1be11b36",
-    "revision": "a2dd61593304827006d976104dcdca98169025ef"
+    "path": "artifacts/CONTENT-02H/rebind-handoff.json",
+    "sha256": "ec362b237db365ab9d1784e1dbb1988cc0de86e38bd8a4c49880be07916b45de",
+    "revision": "bfc6a9b19c4f483e03d50e7b28118bd026f4fe64"
   }
 }

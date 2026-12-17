@@ -6,25 +6,25 @@
   "author": {
     "actorId": "/root",
     "evidence": {
-      "path": "artifacts/CONTENT-02H/fix-handoff.json",
-      "sha256": "2e8b5b0ddd5dbd1af86242d306d1f700f1c9b77cf285f765bc805bea1be11b36",
-      "revision": "a2dd61593304827006d976104dcdca98169025ef"
+      "path": "artifacts/CONTENT-02H/rebind-handoff.json",
+      "sha256": "ec362b237db365ab9d1784e1dbb1988cc0de86e38bd8a4c49880be07916b45de",
+      "revision": "bfc6a9b19c4f483e03d50e7b28118bd026f4fe64"
     },
-    "observation": "Root reported authoring initial a10e829, receiving independent blocked review, fixing a09905e and dispatching /root/story_discovery_author for passing recheck a2dd615. I checked root's message and the pinned handoff and recheck; I did not observe dispatch firsthand."
+    "observation": "Root reported authoring the source rebind and dispatching /root/story_discovery_author for the passing independent recheck. I inspected rebind-handoff.json and recheck-ebebc31.md at the merged revision. The original reviewed synthesis pack is unchanged."
   },
   "reviewer": {
     "actorId": "/root/story_discovery_author",
     "evidence": {
-      "path": "artifacts/CONTENT-02H/recheck-a09905e.md",
-      "sha256": "56594ed4064d26dc753cf5a88ac57daf659cca6be97f3dff9ac48c71571351df",
-      "revision": "a2dd61593304827006d976104dcdca98169025ef"
+      "path": "artifacts/CONTENT-02H/recheck-ebebc31.md",
+      "sha256": "e531776afa3eed67f7ab245219ddb5de4708dfa6f33154e71af935face407e74",
+      "revision": "bfc6a9b19c4f483e03d50e7b28118bd026f4fe64"
     },
-    "observation": "Root reported authoring initial a10e829, receiving independent blocked review, fixing a09905e and dispatching /root/story_discovery_author for passing recheck a2dd615. I checked root's message and the pinned handoff and recheck; I did not observe dispatch firsthand."
+    "observation": "Root reported authoring the source rebind and dispatching /root/story_discovery_author for the passing independent recheck. I inspected rebind-handoff.json and recheck-ebebc31.md at the merged revision. The original reviewed synthesis pack is unchanged."
   },
   "pack": {
     "path": "content/public-drafts/content-02h/pack.json",
     "sha256": "7c6a790f8c86a8561fc6dbbbf6858f36fa34abba344ffe2f8feeab8e9d55e2a1",
-    "revision": "a2dd61593304827006d976104dcdca98169025ef"
+    "revision": "bfc6a9b19c4f483e03d50e7b28118bd026f4fe64"
   },
   "dependencies": [
     {
@@ -135,12 +135,12 @@
     },
     {
       "path": "artifacts/PACK-04/inputs/CONTENT-02G/batch.v1.1.json",
-      "sha256": "c052d0b5b56f36f08bd42dd0646c627638bb9429edccdd757b8dbec344109c6c",
-      "revision": "155ef9b98999b5d1259f5ae09f9eb0e12f215d99",
+      "sha256": "ada2b701802225db7dc9a74c211ad70abeabf34a85f1fabc3629f2069a5c22cd",
+      "revision": "178efda1e9d30bf7a1c172e6009cea570e750f8b",
       "reviewReceipt": {
         "path": "artifacts/PACK-04/inputs/CONTENT-02G/review-receipt.json",
-        "sha256": "3209d1698711ffb66c2beca62b02dff1aa97afef8fbdf7e1019ae547070cad72",
-        "revision": "155ef9b98999b5d1259f5ae09f9eb0e12f215d99"
+        "sha256": "6dcbc9c281a407e0c07a7125c967f6c91a69b047bba146edb39ab2a16ab7ce45",
+        "revision": "178efda1e9d30bf7a1c172e6009cea570e750f8b"
       }
     }
   ]
