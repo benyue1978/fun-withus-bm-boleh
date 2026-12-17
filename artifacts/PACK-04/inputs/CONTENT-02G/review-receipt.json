@@ -1,9 +1,9 @@
 {
   "scopeId": "CONTENT-02G",
-  "batchSha256": "c052d0b5b56f36f08bd42dd0646c627638bb9429edccdd757b8dbec344109c6c",
+  "batchSha256": "ada2b701802225db7dc9a74c211ad70abeabf34a85f1fabc3629f2069a5c22cd",
   "reviewerId": "/root/story_discovery_author",
   "reviewerRunId": null,
-  "reviewerTraceSha256": "a564ff10f113c3b6af22fd10267c1fb4b9acf67c37d277ab9962450a7a52c168",
+  "reviewerTraceSha256": "7f319250ef6698f03470fcd3402098ce9b7aebb865c328cfbd8a560408fc75ca",
   "disposition": "accepted",
   "verdict": "pass",
   "lenses": [
@@ -18,7 +18,12 @@
       "id": "G01",
       "severity": "S2",
       "disposition": "verified"
+    },
+    {
+      "id": "G-DATE-RECHECK",
+      "severity": "S2",
+      "disposition": "verified"
     }
   ],
-  "evidenceReference": "artifacts/CONTENT-02G/recheck-385cfac.md"
+  "evidenceReference": "artifacts/FIX-09/review-a7973e2.md"
 }
