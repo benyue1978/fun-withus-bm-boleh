@@ -1,0 +1,372 @@
+{
+  "formatVersion": "1.0.0",
+  "backlogId": "CONTENT-02B",
+  "sourceIssue": "https://github.com/benyue1978/fun-withus-bm-boleh/issues/250",
+  "issueSnapshot": {
+    "path": "artifacts/CONTENT-02B/source-issue.json",
+    "sha256": "7b85125ab7c3257fd6ecc678f96d701f2bda1513e6a81b6f5a2f8fb18793e24f"
+  },
+  "scope": "L15–L21, 56 targets, 112 transfer prompts, seven original Sparks",
+  "author": {
+    "actorId": "/root/story_discovery_author",
+    "roleId": "content-author",
+    "runId": null,
+    "runIdAvailability": "unavailable"
+  },
+  "status": "agent-review-pending",
+  "review": {
+    "roleId": "content-review",
+    "actorId": null,
+    "runId": null,
+    "status": "independent review requested at handoff"
+  },
+  "dependencies": [
+    {
+      "path": "content/schema/content.schema.v1.3.0.json",
+      "sha256": "22d2383598c68d1fca552fa86e1b74c1c4f03a17822194e26d66c6675fc86d89",
+      "revision": "26dcb8835f69cfa29e929f5d932c47c3e5363dd6"
+    },
+    {
+      "path": "content/schema/bounded-batch.v1.0.0.schema.json",
+      "sha256": "dc277339fd46927f3e836e17b08f02e22d5d9a7930c4f20d5d8cb118d0a8e3b2",
+      "revision": "26dcb8835f69cfa29e929f5d932c47c3e5363dd6"
+    },
+    {
+      "path": "skills/bm-boleh-content-author/SKILL.md",
+      "sha256": "76146556c651727b04780774620691bed79c7261b4e08c056346216e8fde522f",
+      "revision": "26dcb8835f69cfa29e929f5d932c47c3e5363dd6"
+    },
+    {
+      "path": "skills/bm-boleh-content-review/SKILL.md",
+      "sha256": "e61d92f9bed3578ca7c10027de9720046eb18d3c8a6e7c2e1fa3ce7b104b27a2",
+      "revision": "26dcb8835f69cfa29e929f5d932c47c3e5363dd6"
+    },
+    {
+      "path": "docs/curriculum/blueprint.md",
+      "sha256": "aea7df8887d3f89d93597f54d064280206d6cc489701929603f3ba43f1a429e8",
+      "revision": "26dcb8835f69cfa29e929f5d932c47c3e5363dd6"
+    },
+    {
+      "path": "artifacts/CONTENT-OPS-06/catalog.json",
+      "sha256": "31554faae55820795d031c23957214a9e25fa7d8dcc55e5d2070c5931e643ffb",
+      "revision": "26dcb8835f69cfa29e929f5d932c47c3e5363dd6"
+    },
+    {
+      "path": "scripts/schema-validate-bounded-v1.mjs",
+      "sha256": "3c65c49dfc8d24d419086dc6d32ce10f077c8b80db2f24539ffd59b154a6af69",
+      "revision": "26dcb8835f69cfa29e929f5d932c47c3e5363dd6"
+    },
+    {
+      "path": "scripts/word-challenge-descriptors.mjs",
+      "sha256": "e554f953b61c2655f73c698df24d9584829e2f0b493ba1f5467b5645551440f8",
+      "revision": "26dcb8835f69cfa29e929f5d932c47c3e5363dd6"
+    },
+    {
+      "path": "scripts/public-contract-v1.3.mjs",
+      "sha256": "15ef6b0dfb222db7bf2cbd207b706786a30356eafae219e2f1bff378cf312da9",
+      "revision": "26dcb8835f69cfa29e929f5d932c47c3e5363dd6"
+    },
+    {
+      "path": "content/public-drafts/content-01/pack.json",
+      "sha256": "58088d4fa29c03807500eb7960d6d2dca1cb791085bf99aa6ba77be21fa2b840",
+      "revision": "26dcb8835f69cfa29e929f5d932c47c3e5363dd6"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "content/public-drafts/content-02b/lessons.json",
+      "sha256": "1a6bf6fb6ff6a5195795ebb8ef64b2dd3e6150ddd97a5870fd5160ad1c72fd3d"
+    },
+    {
+      "path": "content/public-drafts/content-02b/pack.json",
+      "sha256": "adc6803cd39a8c68e8befe48e1cb96ba77a521de1c25e82a8dbb854d95a2b117"
+    },
+    {
+      "path": "content/public-drafts/content-02b/source-locators.json",
+      "sha256": "cb109f6a3e5a1175a60f5d977137518156411fc9012ec1fc044906b104e5b25d"
+    },
+    {
+      "path": "content/public-drafts/content-02b/source-registry.json",
+      "sha256": "24b9f3eed36403fe6992fddef4b86cb2d23474913b802ffed7ba1123b5a8a475"
+    },
+    {
+      "path": "content/public-drafts/content-02b/stories.json",
+      "sha256": "ba16d2b36791a618f69f529064733793147c67ac9057861c724069d3539bda4e"
+    },
+    {
+      "path": "content/public-drafts/content-02b/transfer-models.json",
+      "sha256": "6913bcfabd2a0222ac1e78941c22d459f24bd57c238ba7f294f75db4e98ff900"
+    },
+    {
+      "path": "content/public-drafts/content-02b/word-challenges.json",
+      "sha256": "69cab47420726aa38171d39ce42bd8f2bd5f432da665f034d3e82c6d5db933e0"
+    },
+    {
+      "path": "artifacts/CONTENT-02B/scope-ledger.md",
+      "sha256": "a569d08e8ff6a8a8876cab28f4ad0a96daa33e64bdbaaa345983e9e4d0a622eb"
+    }
+  ],
+  "verificationTools": [
+    {
+      "path": "scripts/build-content-02b.mjs",
+      "sha256": "6f455c4bc1bd28f4efba7920f893746a13906e59f11ada7f9824d784ccae3924"
+    },
+    {
+      "path": "scripts/check-content-02b.mjs",
+      "sha256": "79b5d1a59c36cade7b32e1d8abf58c8f9fe5b85c0f18d3bc5fe6e5e6e0305e73"
+    },
+    {
+      "path": "scripts/verify-content-02b-source.mjs",
+      "sha256": "de54f2ac9bfd92a77c7ed5c3fa00b7d28aaaaaba8bd38678a4aa562bb58b6ca4"
+    },
+    {
+      "path": "scripts/verify-content-02b-external.mjs",
+      "sha256": "88114cfd5866d49aca39805b3d2bcf7a3d8873cf0487e81256ab6a3b1103cd67"
+    },
+    {
+      "path": "tests/content-02b.test.mjs",
+      "sha256": "147f5554911c313330e119d0f1d90c92d45a7dbc192d39a899dd9b937c4e8a18"
+    }
+  ],
+  "source": {
+    "catalogId": "talpco-2018",
+    "revision": "eb4746249830e2c0a8b192a464a74616da3e0453",
+    "url": "https://github.com/matbahasa/TALPCo/blob/eb4746249830e2c0a8b192a464a74616da3e0453/zsm/data_zsm.txt",
+    "sha256": "1a9a73a6d5c4f50b3e8487685d4853f9ba896bc11cff2c67331b16731f8b63b2",
+    "accessed": "2026-12-18",
+    "rights": "Catalog records CC BY 4.0 for Malay text; attribution retained. No audio or external assets used.",
+    "alignedEnglish": {
+      "url": "https://raw.githubusercontent.com/matbahasa/TALPCo/eb4746249830e2c0a8b192a464a74616da3e0453/eng/data_eng.txt",
+      "sha256": "11b6d7820b7a1fa36c19578a0f4bc3ab3baa46392c6c2d5b2e0488e81a1cd5cc",
+      "use": "Lookup only"
+    }
+  },
+  "supplementalSources": [
+    {
+      "id": "source-mjssh",
+      "url": "https://doi.org/10.47405/mjssh.v10i9.3592",
+      "license": "CC BY 4.0",
+      "scope": "Kamaruddin et al. 2025, p. 6, appointment term in hospital context"
+    },
+    {
+      "id": "source-reduplication",
+      "url": "https://doi.org/10.3390/languages11030038",
+      "license": "CC BY 4.0",
+      "scope": "Franco and Lorusso 2026, §4.1, optional count-noun reduplication"
+    },
+    {
+      "id": "source-shellabear",
+      "url": "https://commons.wikimedia.org/wiki/File:A_practical_Malay_grammar_(IA_practicalmalaygr00sheliala).pdf",
+      "license": "Public domain, Commons PD-1923",
+      "scope": "Shellabear 1912 third edition §§37–39, clock construction; modernized original examples"
+    },
+    {
+      "id": "source-wd-klinik",
+      "title": "Wikidata Lexeme L483510",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/w/index.php?title=Lexeme:L483510&oldid=2330767321",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2330767321,
+      "verificationUrl": "https://www.wikidata.org/wiki/Special:EntityData/L483510.json?revision=2330767321",
+      "sha256": "060f60bc66541c134efb2d966216ceb9968d4233a3879136e68eab4a685e964b",
+      "hashScope": "response-bytes",
+      "scope": "medical clinic",
+      "evidenceTokens": [
+        "klinik",
+        "clinic (medical treatment facility)"
+      ]
+    },
+    {
+      "id": "source-wd-platform",
+      "title": "Wikidata Lexeme L908499",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/w/index.php?title=Lexeme:L908499&oldid=2306018644",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2306018644,
+      "verificationUrl": "https://www.wikidata.org/wiki/Special:EntityData/L908499.json?revision=2306018644",
+      "sha256": "59a903b017abd42f3f274bcf40bafa439babccb53c442bb2eb4becb520c6b6a3",
+      "hashScope": "response-bytes",
+      "scope": "Malay platform; sense P5137 links to the public transport boarding structure",
+      "evidenceTokens": [
+        "platform"
+      ],
+      "concept": {
+        "id": "Q64896574",
+        "revision": 2557336379,
+        "sha256": "5c364d75353a7c877cea4b31d44a6ba1ad93e0b152e01d89108d1ecd474b9345",
+        "verificationUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q64896574.json?revision=2557336379",
+        "description": "fixed structure to allow people to board public transportation (buses, trains, airplanes etc)"
+      }
+    },
+    {
+      "id": "source-wd-destinasi",
+      "title": "Wikidata Lexeme L1413861",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/w/index.php?title=Lexeme:L1413861&oldid=2311887391",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2311887391,
+      "verificationUrl": "https://www.wikidata.org/wiki/Special:EntityData/L1413861.json?revision=2311887391",
+      "sha256": "6459109f25dd9b58d53dc1d059fca65ea2fab110d33d1f50597199808806309e",
+      "hashScope": "response-bytes",
+      "scope": "destination",
+      "evidenceTokens": [
+        "destination"
+      ]
+    },
+    {
+      "id": "source-wd-batal",
+      "title": "Wikidata Lexeme L1196555",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/w/index.php?title=Lexeme:L1196555&oldid=2452791240",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2452791240,
+      "verificationUrl": "https://www.wikidata.org/wiki/Special:EntityData/L1196555.json?revision=2452791240",
+      "sha256": "66dc68f4e2dc72a2c8aeeb5d170041fa34c0a0609bdb7bbeeced1fb83de4ad2e",
+      "hashScope": "response-bytes",
+      "scope": "cancel; membatalkan is an inflected form",
+      "evidenceTokens": [
+        "membatalkan",
+        "to cancel"
+      ]
+    },
+    {
+      "id": "source-wd-seterusnya",
+      "title": "Wikidata Lexeme L733057",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/w/index.php?title=Lexeme:L733057&oldid=2306006005",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2306006005,
+      "verificationUrl": "https://www.wikidata.org/wiki/Special:EntityData/L733057.json?revision=2306006005",
+      "sha256": "ac9f5953d17e7e6e3a3b811103e39be513dcf4b7e875bde77f3ad26080fd0fe6",
+      "hashScope": "response-bytes",
+      "scope": "next",
+      "evidenceTokens": [
+        "next"
+      ]
+    },
+    {
+      "id": "source-wt-laluan",
+      "title": "Wiktionary: laluan",
+      "creatorAttribution": "Wiktionary contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://en.wiktionary.org/w/index.php?oldid=85137933",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 85137933,
+      "verificationUrl": "https://api.wikimedia.org/core/v1/wiktionary/en/revision/85137933",
+      "sha256": "306eb66661a57d8171823965bc2f1e75787a565d042ea5b2676369ee45f0bf8e",
+      "hashScope": "wikitext-utf8",
+      "scope": "Malay noun route",
+      "evidenceTokens": [
+        "[[route]]"
+      ]
+    },
+    {
+      "id": "source-wt-perhentian",
+      "title": "Wiktionary: perhentian",
+      "creatorAttribution": "Wiktionary contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://en.wiktionary.org/w/index.php?oldid=87309542",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 87309542,
+      "verificationUrl": "https://api.wikimedia.org/core/v1/wiktionary/en/revision/87309542",
+      "sha256": "87a5d866e9fc797a203a079b534d3d30497a981ba77bcc6a2542e00c63f58746",
+      "hashScope": "wikitext-utf8",
+      "scope": "Malay noun stopping place",
+      "evidenceTokens": [
+        "[[stop]]"
+      ]
+    },
+    {
+      "id": "source-wt-berangkat",
+      "title": "Wiktionary: berangkat",
+      "creatorAttribution": "Wiktionary contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://en.wiktionary.org/w/index.php?oldid=91977649",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 91977649,
+      "verificationUrl": "https://api.wikimedia.org/core/v1/wiktionary/en/revision/91977649",
+      "sha256": "0208936385d3c06df25a7a85312450ee30be4165c0e3377490e36caa47a0eb5f",
+      "hashScope": "wikitext-utf8",
+      "scope": "Malay verb depart",
+      "evidenceTokens": [
+        "to [[depart]]"
+      ]
+    },
+    {
+      "id": "source-wt-tukar",
+      "title": "Wiktionary: tukar",
+      "creatorAttribution": "Wiktionary contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://en.wiktionary.org/w/index.php?oldid=93747954",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 93747954,
+      "verificationUrl": "https://api.wikimedia.org/core/v1/wiktionary/en/revision/93747954",
+      "sha256": "761d4c68d3bedb0807caed160745e72dc8e4b57828e2bda0312d2e37ccd74205",
+      "hashScope": "wikitext-utf8",
+      "scope": "Malay menukar change; bus and appointment contexts original",
+      "evidenceTokens": [
+        "menukar",
+        "[[change]]"
+      ]
+    },
+    {
+      "id": "source-wt-suku",
+      "title": "Wiktionary: suku",
+      "creatorAttribution": "Wiktionary contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://en.wiktionary.org/w/index.php?oldid=96184610",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 96184610,
+      "verificationUrl": "https://api.wikimedia.org/core/v1/wiktionary/en/revision/96184610",
+      "sha256": "d6b0d7a65577bc34d583d7763fa1e0ea9f4e075ada80e37b06d3e5881b8e0b76",
+      "hashScope": "wikitext-utf8",
+      "scope": "Malay quarter; clock construction separately supported by Shellabear",
+      "evidenceTokens": [
+        "[[quarter]]"
+      ]
+    },
+    {
+      "id": "source-wt-awal",
+      "title": "Wiktionary: awal",
+      "creatorAttribution": "Wiktionary contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://en.wiktionary.org/w/index.php?oldid=95527174",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 95527174,
+      "verificationUrl": "https://api.wikimedia.org/core/v1/wiktionary/en/revision/95527174",
+      "sha256": "c3de582aecc2a182df624000253064c208532eea55c45b099bd291cec38abbe4",
+      "hashScope": "wikitext-utf8",
+      "scope": "Malay early and derived terawal earliest",
+      "evidenceTokens": [
+        "terawal<t:earliest>"
+      ]
+    },
+    {
+      "id": "source-wt-mengesahkan",
+      "title": "Wiktionary: mengesahkan",
+      "creatorAttribution": "Wiktionary contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://en.wiktionary.org/w/index.php?oldid=89980437",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 89980437,
+      "verificationUrl": "https://api.wikimedia.org/core/v1/wiktionary/en/revision/89980437",
+      "sha256": "471e2772dd535325accf0e6014c2eb791766b0414c406f3008a140948c90d7ab",
+      "hashScope": "wikitext-utf8",
+      "scope": "Malay verify or confirm; time context original",
+      "evidenceTokens": [
+        "to verify; to confirm"
+      ]
+    }
+  ],
+  "limits": [
+    "See scope-ledger.md for substitutions and claim limits.",
+    "All contextual sense, language, register and feedback decisions require independent review.",
+    "No qualified Malay-editor approval, rights clearance, learner validation or public release is claimed.",
+    "Draft-only challenge descriptors require rebinding to the assembled pack."
+  ]
+}

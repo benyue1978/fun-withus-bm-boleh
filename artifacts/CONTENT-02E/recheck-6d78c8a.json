@@ -1,0 +1,195 @@
+{
+  "reportVersion": "1.0.0",
+  "sourceIssue": "https://github.com/benyue1978/fun-withus-bm-boleh/issues/253",
+  "reviewIssue": "https://github.com/benyue1978/fun-withus-bm-boleh/issues/253",
+  "scope": "CONTENT-02E L36–L42; independently rechecked revision 6d78c8a36422f8fe1f0de14aa3d876614f2abb90",
+  "content": {
+    "path": "content/public-drafts/content-02e/pack.json",
+    "sha256": "4ea6e9d647129ef56c5a91f784c3fe2152a62d15f2e5b0d312fac45cf2a65761",
+    "schemaVersion": "1.3.0",
+    "contentVersion": "content-02e-version"
+  },
+  "author": {
+    "actorId": "/root",
+    "roleId": "content-author",
+    "runId": "unavailable"
+  },
+  "reviewer": {
+    "actorId": "/root/handoff_reviewer",
+    "roleId": "content-review",
+    "runId": "unavailable"
+  },
+  "schema": {
+    "path": "content/schema/content.schema.v1.3.0.json",
+    "sha256": "22d2383598c68d1fca552fa86e1b74c1c4f03a17822194e26d66c6675fc86d89",
+    "revision": "5161ea4471460971897bca19daeaac68244e5ac3"
+  },
+  "authorSkill": {
+    "path": "skills/bm-boleh-content-author/SKILL.md",
+    "sha256": "76146556c651727b04780774620691bed79c7261b4e08c056346216e8fde522f",
+    "version": "1.0.0"
+  },
+  "reviewerSkill": {
+    "path": "skills/bm-boleh-content-review/SKILL.md",
+    "sha256": "e61d92f9bed3578ca7c10027de9720046eb18d3c8a6e7c2e1fa3ce7b104b27a2",
+    "version": "1.0.0"
+  },
+  "dependencies": [
+    {
+      "path": "content/schema/content.schema.v1.3.0.json",
+      "sha256": "22d2383598c68d1fca552fa86e1b74c1c4f03a17822194e26d66c6675fc86d89",
+      "revision": "5161ea4471460971897bca19daeaac68244e5ac3"
+    },
+    {
+      "path": "content/schema/fixtures/v1.2.0/valid-complete-pack.json",
+      "sha256": "69eff23c308a56525e4fd12974f0988148a58f80002ff6e299f6fc5179763165",
+      "revision": "5161ea4471460971897bca19daeaac68244e5ac3"
+    },
+    {
+      "path": "skills/bm-boleh-content-author/SKILL.md",
+      "sha256": "76146556c651727b04780774620691bed79c7261b4e08c056346216e8fde522f",
+      "revision": "5161ea4471460971897bca19daeaac68244e5ac3"
+    },
+    {
+      "path": "skills/bm-boleh-content-review/SKILL.md",
+      "sha256": "e61d92f9bed3578ca7c10027de9720046eb18d3c8a6e7c2e1fa3ce7b104b27a2",
+      "revision": "5161ea4471460971897bca19daeaac68244e5ac3"
+    },
+    {
+      "path": "docs/curriculum/blueprint.md",
+      "sha256": "aea7df8887d3f89d93597f54d064280206d6cc489701929603f3ba43f1a429e8",
+      "revision": "5161ea4471460971897bca19daeaac68244e5ac3"
+    },
+    {
+      "path": "artifacts/CONTENT-OPS-06/catalog.json",
+      "sha256": "31554faae55820795d031c23957214a9e25fa7d8dcc55e5d2070c5931e643ffb",
+      "revision": "5161ea4471460971897bca19daeaac68244e5ac3"
+    },
+    {
+      "path": "scripts/schema-validate-bounded-v1.mjs",
+      "sha256": "3c65c49dfc8d24d419086dc6d32ce10f077c8b80db2f24539ffd59b154a6af69",
+      "revision": "5161ea4471460971897bca19daeaac68244e5ac3"
+    },
+    {
+      "path": "scripts/word-challenge-descriptors.mjs",
+      "sha256": "e554f953b61c2655f73c698df24d9584829e2f0b493ba1f5467b5645551440f8",
+      "revision": "5161ea4471460971897bca19daeaac68244e5ac3"
+    }
+  ],
+  "artifactPaths": [
+    "content/public-drafts/content-02e/lessons.json",
+    "content/public-drafts/content-02e/pack.json",
+    "content/public-drafts/content-02e/source-locators.json",
+    "content/public-drafts/content-02e/source-registry.json",
+    "content/public-drafts/content-02e/stories.json",
+    "content/public-drafts/content-02e/transfer-models.json",
+    "content/public-drafts/content-02e/word-challenges.json",
+    "artifacts/CONTENT-02E/author-handoff.json",
+    "artifacts/CONTENT-02E/review-ecd6246.json",
+    "artifacts/CONTENT-02E/fix-handoff.json",
+    "artifacts/CONTENT-02E/recheck-6d78c8a.json"
+  ],
+  "lenses": [
+    {
+      "lensId": "language-source-evidence",
+      "result": "pass",
+      "evidence": [
+        "Downloaded Mustaffa et al. PDF and verified SHA-256 89439598c3121e33dac83b392e2e2de77bfbfec13fa855370b1311cbedba4d0c; printed p. 38 uses kerja syif for shift work. L38 t01/t04/t05 and both models now use kerja syif, kerja syif pagi and kerja syif petang. The pagi lexeme sense and aligned sentence 2795 support morning and afternoon respectively. The qualified phrases remain original compositions requiring editorial review.",
+        "Downloaded Goy and Johnes PDF and verified SHA-256 c8d82e6e711410b635bed46271631e07a74b0ee4fb97c06b4fb862b3ae9e5bfb. Printed p. 13 uses tepat pada masanya for timely intervention. L41 t06 and both models now use the attested punctuality expression.",
+        "Downloaded Mat Hussin et al. PDF and verified SHA-256 a2504c607294e3803c5d005248074b711a57b044fed95f75861ef1aa7f10788a. Printed p. 524 uses hasil pembelajaran in the learning context. L42 t07 and both models now explicitly use hasil pembelajaran in class/training contexts.",
+        "Rechecked the altered target and model bindings and reviewed the remaining forms and contexts for regressions. These source checks do not establish qualified editorial approval."
+      ],
+      "findingIds": [
+        "E01",
+        "E02",
+        "E03"
+      ]
+    },
+    {
+      "lensId": "static-graph-answer-integrity",
+      "result": "pass",
+      "evidence": [
+        "Rebuilt the pack and ran the bounded checker and five focused tests. Checked the changed targets, transfer models, word challenge and pack checksum bindings. The morphology comparisons and typed response identities remain intact."
+      ],
+      "findingIds": []
+    },
+    {
+      "lensId": "temporal-release-review-state",
+      "result": "pass",
+      "evidence": [
+        "L36–L42 release dates are 2027-03-08 through 2027-03-14 at 00:00 Asia/Kuala_Lumpur. Pack/puzzle version checksums and prompt origin IDs bind the bounded records.",
+        "Inspected date and version bindings. Runtime boundary, withdrawal, delayed completion and offline behavior require the separate accepted runtime tests. This bounded review does not establish live clock behavior."
+      ],
+      "findingIds": []
+    },
+    {
+      "lensId": "learner-journey-transfer-recovery",
+      "result": "pass",
+      "evidence": [
+        "Reviewed both changed transfer models for each target in work, study and training contexts. Existing hints, feedback, choices and ordering remain bound. Runtime recovery and real learner validation are separate checks."
+      ],
+      "findingIds": []
+    },
+    {
+      "lensId": "process-portable-handoff",
+      "result": "pass",
+      "evidence": [
+        "Verified every fix-handoff output SHA-256 against revision 6d78c8a36422f8fe1f0de14aa3d876614f2abb90 and source PDF hashes against registry. Existing dependency and skill pins were retained. Ran the pinned corpus verifier and focused ESLint successfully. Author and reviewer are distinct; run IDs unavailable. No public approval is supplied."
+      ],
+      "findingIds": []
+    }
+  ],
+  "findings": [
+    {
+      "id": "E01",
+      "severity": "S2",
+      "lensId": "language-source-evidence",
+      "evidence": "L38 t01/t04/t05: The targets gloss waktu bertugas as shift and its morning/afternoon variants as shifts. The bound evidence covers waktu (time), tugas (task), pagi (morning) and petang (evening). It does not substantiate a scheduled shift or the afternoon sense. The examples describe duty times. Supply eligible evidence for the intended shift and afternoon senses or revise the targets and models to an accurately supported scheduling function.",
+      "disposition": "fixed",
+      "fixReference": "6d78c8a36422f8fe1f0de14aa3d876614f2abb90",
+      "recheck": {
+        "actorId": "/root/handoff_reviewer",
+        "roleId": "content-review",
+        "result": "verified",
+        "evidence": "Downloaded Mustaffa et al. PDF and verified SHA-256 89439598c3121e33dac83b392e2e2de77bfbfec13fa855370b1311cbedba4d0c; printed p. 38 uses kerja syif for shift work. L38 t01/t04/t05 and both models now use kerja syif, kerja syif pagi and kerja syif petang. The pagi lexeme sense and aligned sentence 2795 support morning and afternoon respectively. The qualified phrases remain original compositions requiring editorial review.",
+        "contentSha256": "4ea6e9d647129ef56c5a91f784c3fe2152a62d15f2e5b0d312fac45cf2a65761"
+      }
+    },
+    {
+      "id": "E02",
+      "severity": "S2",
+      "lensId": "language-source-evidence",
+      "evidence": "L41 t06: tepat masa is glossed on time, and both models use punctuality. L1347923-S1 supplies accurate and the component supplies time. Neither establishes the punctuality expression. Bind eligible evidence for the on-time sense or revise the target and both models.",
+      "disposition": "fixed",
+      "fixReference": "6d78c8a36422f8fe1f0de14aa3d876614f2abb90",
+      "recheck": {
+        "actorId": "/root/handoff_reviewer",
+        "roleId": "content-review",
+        "result": "verified",
+        "evidence": "Downloaded Goy and Johnes PDF and verified SHA-256 c8d82e6e711410b635bed46271631e07a74b0ee4fb97c06b4fb862b3ae9e5bfb. Printed p. 13 uses tepat pada masanya for timely intervention. L41 t06 and both models now use the attested punctuality expression.",
+        "contentSha256": "4ea6e9d647129ef56c5a91f784c3fe2152a62d15f2e5b0d312fac45cf2a65761"
+      }
+    },
+    {
+      "id": "E03",
+      "severity": "S2",
+      "lensId": "language-source-evidence",
+      "evidence": "L42 t07: hasil is glossed result in project/training contexts, but L618668-S1 is product. The pinned Mat Hussin article uses hasil pembelajaran on p. 524 and can support a result/outcome sense in a related context. Bind suitable sense evidence and mark the project/training adaptation as original.",
+      "disposition": "fixed",
+      "fixReference": "6d78c8a36422f8fe1f0de14aa3d876614f2abb90",
+      "recheck": {
+        "actorId": "/root/handoff_reviewer",
+        "roleId": "content-review",
+        "result": "verified",
+        "evidence": "Downloaded Mat Hussin et al. PDF and verified SHA-256 a2504c607294e3803c5d005248074b711a57b044fed95f75861ef1aa7f10788a. Printed p. 524 uses hasil pembelajaran in the learning context. L42 t07 and both models now explicitly use hasil pembelajaran in class/training contexts.",
+        "contentSha256": "4ea6e9d647129ef56c5a91f784c3fe2152a62d15f2e5b0d312fac45cf2a65761"
+      }
+    }
+  ],
+  "verdict": "pass",
+  "nextOwner": "/root",
+  "limits": [
+    "Internal agent review only. Qualified Malay-editor approval, rights clearance and real learner validation remain separate public gates.",
+    "Deterministic checks do not prove semantic truth, naturalness or legal rights."
+  ]
+}
