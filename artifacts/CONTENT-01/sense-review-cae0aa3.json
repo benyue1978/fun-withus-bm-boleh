@@ -1,0 +1,598 @@
+{
+  "formatVersion": 1,
+  "sourceRevision": "cae0aa32289fdee7e70189e4d5de47e925f544b9",
+  "packSha256": "58088d4fa29c03807500eb7960d6d2dca1cb791085bf99aa6ba77be21fa2b840",
+  "reviewerActorId": "/root/game_synthesis_author",
+  "reviewerRoleId": "content-review",
+  "reviewerRunId": null,
+  "runIdAvailability": "unavailable",
+  "scope": "Independent agent lexical and contextual assessment. Decisions concern the cited sense and proposed contexts only. They do not establish qualified Malay approval, legal clearance or learner validation.",
+  "sources": {
+    "talpco": "Pinned Malay and English sentence IDs in author-handoff.json",
+    "usim": "https://doi.org/10.33102/jcicom.vol2no1.45",
+    "jised": "https://doi.org/10.55573/JISED.107109",
+    "fatwa": "https://doi.org/10.33102/jfatwa.vol2no1.115",
+    "nomoto": "https://doi.org/10.15026/117156",
+    "reduplication": "https://doi.org/10.3390/languages11030038"
+  },
+  "decisions": [
+    {
+      "targetId": "l01-t01",
+      "form": "helo",
+      "gloss": "hello",
+      "sourceId": "talpco",
+      "locator": "2548",
+      "components": [],
+      "decision": "lexical",
+      "reason": "Corpus 2548 is a greeting; the call and team-message models both open with a greeting."
+    },
+    {
+      "targetId": "l01-t02",
+      "form": "jumpa lagi",
+      "gloss": "see you again",
+      "sourceId": "talpco",
+      "locator": "2562",
+      "components": [],
+      "decision": "lexical",
+      "reason": "Corpus 2562 is a farewell anticipating another meeting; the departure and moving-away models retain that possibility."
+    },
+    {
+      "targetId": "l01-t03",
+      "form": "selamat pagi",
+      "gloss": "morning greeting",
+      "sourceId": "talpco",
+      "locator": "1694",
+      "components": [],
+      "decision": "lexical",
+      "reason": "Corpus 1694 explicitly names the morning greeting; both models address morning audiences."
+    },
+    {
+      "targetId": "l01-t04",
+      "form": "selamat malam",
+      "gloss": "evening greeting",
+      "sourceId": "talpco",
+      "locator": "3766",
+      "components": [],
+      "decision": "lexical",
+      "reason": "Corpus 3766 pairs the expression with good evening. The meeting and visitor contexts use it as an evening greeting. Time boundaries and regional preferences remain unverified."
+    },
+    {
+      "targetId": "l01-t05",
+      "form": "selamat datang",
+      "gloss": "welcome",
+      "sourceId": "source-usim",
+      "locator": "Abu Hasan et al. (2022), article title",
+      "components": [],
+      "decision": "contextual-inference",
+      "reason": "The USIM article title pairs the Malay welcome with hello in tourism. The club and exhibition welcome uses are original contextual extensions."
+    },
+    {
+      "targetId": "l01-t06",
+      "form": "terima kasih",
+      "gloss": "thank you",
+      "sourceId": "talpco",
+      "locator": "2391",
+      "components": [],
+      "decision": "lexical",
+      "reason": "Corpus 2391 expresses thanks; both models give a reason for thanks."
+    },
+    {
+      "targetId": "l01-t07",
+      "form": "maaf",
+      "gloss": "sorry",
+      "sourceId": "talpco",
+      "locator": "3718",
+      "components": [],
+      "decision": "lexical",
+      "reason": "Corpus 3718 expresses apology; both models apologise for a specific action."
+    },
+    {
+      "targetId": "l01-t08",
+      "form": "tumpang tanya",
+      "gloss": "excuse me, may I ask",
+      "sourceId": "talpco",
+      "locator": "1305",
+      "components": [],
+      "decision": "lexical",
+      "reason": "Corpus 1305 uses the phrase to introduce a question. Both models similarly preface questions."
+    },
+    {
+      "targetId": "l02-t01",
+      "form": "saya",
+      "gloss": "I",
+      "sourceId": "talpco",
+      "locator": "1233",
+      "components": [],
+      "decision": "lexical",
+      "reason": "Corpus 1233 uses saya as subject I. Both models identify the speaker as the actor."
+    },
+    {
+      "targetId": "l02-t02",
+      "form": "awak",
+      "gloss": "you",
+      "sourceId": "talpco",
+      "locator": "1286",
+      "components": [],
+      "decision": "lexical",
+      "reason": "Corpus 1286 addresses the listener as you. The peer contexts are plausible; social register remains unverified."
+    },
+    {
+      "targetId": "l02-t03",
+      "form": "nama",
+      "gloss": "name",
+      "sourceId": "talpco",
+      "locator": "1714",
+      "components": [],
+      "decision": "lexical",
+      "reason": "Corpus 1714 asks for a name. The models refer to a name and its form field."
+    },
+    {
+      "targetId": "l02-t04",
+      "form": "nama saya",
+      "gloss": "my name",
+      "sourceId": "talpco",
+      "locator": "2878",
+      "components": [],
+      "decision": "lexical",
+      "reason": "Corpus 2878 translates nama saya as my name. Both models introduce the speaker with that phrase."
+    },
+    {
+      "targetId": "l02-t05",
+      "form": "nama awak",
+      "gloss": "your name",
+      "sourceId": "talpco",
+      "locator": "1714",
+      "components": [
+        {
+          "matchedText": "awak",
+          "sentenceId": "1286",
+          "englishKeywordPattern": "you"
+        }
+      ],
+      "decision": "contextual-inference",
+      "reason": "Corpus 1714 supplies name and second-person meaning in English; the Malay phrase is an original noun-plus-possessor construction analogous to nama saya. Both models ask for the listener’s name. Register remains open."
+    },
+    {
+      "targetId": "l02-t06",
+      "form": "dari",
+      "gloss": "from",
+      "sourceId": "talpco",
+      "locator": "1586",
+      "components": [],
+      "decision": "lexical",
+      "reason": "Corpus 1586 marks the origin of movement. Both models give a place of origin."
+    },
+    {
+      "targetId": "l02-t07",
+      "form": "negara",
+      "gloss": "country",
+      "sourceId": "talpco",
+      "locator": "2943",
+      "components": [],
+      "decision": "lexical",
+      "reason": "Corpus 2943 identifies a country. Both models refer to country of origin."
+    },
+    {
+      "targetId": "l02-t08",
+      "form": "seronok berjumpa",
+      "gloss": "pleased to meet",
+      "sourceId": "talpco",
+      "locator": "1551",
+      "components": [
+        {
+          "matchedText": "seronok",
+          "sentenceId": "1862",
+          "englishKeywordPattern": "fun"
+        }
+      ],
+      "decision": "contextual-inference",
+      "reason": "Corpus 1551 supports meeting a friend, and the separate locator supports enjoyment. The combined pleased-to-meet greeting is an original extension. Both models address the newly met person; idiomatic preference remains open."
+    },
+    {
+      "targetId": "l03-t01",
+      "form": "dia",
+      "gloss": "he or she",
+      "sourceId": "talpco",
+      "locator": "2925",
+      "components": [],
+      "decision": "lexical",
+      "reason": "Corpus 2925 uses dia for a third-person referent. The models refer to a person without specifying gender."
+    },
+    {
+      "targetId": "l03-t02",
+      "form": "kawan",
+      "gloss": "friend",
+      "sourceId": "talpco",
+      "locator": "1548",
+      "components": [],
+      "decision": "lexical",
+      "reason": "Corpus 1548 uses kawan for a friend. Both models identify a friend."
+    },
+    {
+      "targetId": "l03-t03",
+      "form": "guru",
+      "gloss": "teacher",
+      "sourceId": "talpco",
+      "locator": "1178",
+      "components": [],
+      "decision": "lexical",
+      "reason": "Corpus 1178 predicates teacher of a person. Both models identify a teacher."
+    },
+    {
+      "targetId": "l03-t04",
+      "form": "pelajar",
+      "gloss": "student",
+      "sourceId": "talpco",
+      "locator": "1176",
+      "components": [],
+      "decision": "lexical",
+      "reason": "Corpus 1176 uses pelajar for student even under negation. Both models identify a student."
+    },
+    {
+      "targetId": "l03-t05",
+      "form": "orang",
+      "gloss": "person",
+      "sourceId": "talpco",
+      "locator": "1476",
+      "components": [],
+      "decision": "lexical",
+      "reason": "Corpus 1476 uses orang for person. The models identify a person by location or clothing."
+    },
+    {
+      "targetId": "l03-t06",
+      "form": "ramai orang",
+      "gloss": "many people",
+      "sourceId": "talpco",
+      "locator": "3808",
+      "components": [],
+      "decision": "lexical",
+      "reason": "Corpus 3808 describes many people. The models describe many people in a picture or at an event."
+    },
+    {
+      "targetId": "l03-t07",
+      "form": "orang ini",
+      "gloss": "this person",
+      "sourceId": "talpco",
+      "locator": "1476",
+      "components": [
+        {
+          "matchedText": "ini",
+          "sentenceId": "1259",
+          "englishKeywordPattern": "this"
+        }
+      ],
+      "decision": "contextual-inference",
+      "reason": "Corpus 1476 shows the noun and postnominal demonstrative with itu. The separately linked ini supports this. The models use the analogous proximal construction; the full phrase is original."
+    },
+    {
+      "targetId": "l03-t08",
+      "form": "orang itu",
+      "gloss": "that person",
+      "sourceId": "talpco",
+      "locator": "1476",
+      "components": [],
+      "decision": "lexical",
+      "reason": "Corpus 1476 aligns orang itu with that person. Both models identify a person using the distal expression."
+    },
+    {
+      "targetId": "l04-t01",
+      "form": "sila",
+      "gloss": "please, invitation",
+      "sourceId": "talpco",
+      "locator": "1478",
+      "components": [],
+      "decision": "lexical",
+      "reason": "Corpus 1478 uses sila to introduce a polite request. The models use it to invite someone to sit or enter."
+    },
+    {
+      "targetId": "l04-t02",
+      "form": "tolong",
+      "gloss": "please help",
+      "sourceId": "talpco",
+      "locator": "1748",
+      "components": [],
+      "decision": "lexical",
+      "reason": "Corpus 1748 uses tolong in a polite request. The models add bantu to request help; the corpus example alone supports the request sense."
+    },
+    {
+      "targetId": "l04-t03",
+      "form": "boleh",
+      "gloss": "can or may",
+      "sourceId": "talpco",
+      "locator": "1474",
+      "components": [],
+      "decision": "lexical",
+      "reason": "Corpus 1474 illustrates ability with boleh. The models use it for permission, a related use requiring contextual review."
+    },
+    {
+      "targetId": "l04-t04",
+      "form": "ya",
+      "gloss": "yes",
+      "sourceId": "talpco",
+      "locator": "1715",
+      "components": [],
+      "decision": "lexical",
+      "reason": "Corpus 1715 uses ya in an affirmative reply. Both models confirm something."
+    },
+    {
+      "targetId": "l04-t05",
+      "form": "tidak",
+      "gloss": "no",
+      "sourceId": "talpco",
+      "locator": "1369",
+      "components": [],
+      "decision": "lexical",
+      "reason": "Corpus 1369 uses tidak as a negative reply. Both models decline or deny."
+    },
+    {
+      "targetId": "l04-t06",
+      "form": "tunggu sekejap",
+      "gloss": "wait a moment",
+      "sourceId": "talpco",
+      "locator": "1720",
+      "components": [],
+      "decision": "lexical",
+      "reason": "Corpus 1720 asks someone to wait briefly. Both models make a short wait request."
+    },
+    {
+      "targetId": "l04-t07",
+      "form": "minta maaf",
+      "gloss": "sorry",
+      "sourceId": "talpco",
+      "locator": "3774",
+      "components": [],
+      "decision": "contextual-inference",
+      "reason": "Corpus 3774 attests the apology expression. The models use it before a question and for disturbing mealtime. The interruption function is supported by the authored context, not by this corpus sentence."
+    },
+    {
+      "targetId": "l04-t08",
+      "form": "sudah tentu",
+      "gloss": "of course",
+      "sourceId": "source-fatwa",
+      "locator": "Ab Rahman (2018 online), Malay abstract",
+      "components": [],
+      "decision": "contextual-inference",
+      "reason": "The Fatwa journal abstract uses sudah tentu for certainty. The two authored models extend it to affirmative replies about checking a booking or bringing a menu. The source does not attest this dialogue use."
+    },
+    {
+      "targetId": "l05-t01",
+      "form": "memahami",
+      "gloss": "understand",
+      "sourceId": "source-jised",
+      "locator": "Abdullah et al. (2025), pp. 100–104",
+      "components": [],
+      "decision": "lexical",
+      "reason": "JISED pp. 100–104 uses memahami for understanding educational content. Both models apply it to directions or rules. Nomoto p. 45 describes the active prefix generally."
+    },
+    {
+      "targetId": "l05-t02",
+      "form": "tidak memahami",
+      "gloss": "do not understand",
+      "sourceId": "source-jised",
+      "locator": "Abdullah et al. (2025), pp. 100–104",
+      "components": [],
+      "decision": "contextual-inference",
+      "reason": "JISED attests memahami. The negative phrase is an original combination with tidak, as in the corpus negative examples. Both models signal non-understanding."
+    },
+    {
+      "targetId": "l05-t03",
+      "form": "mengulang",
+      "gloss": "repeat",
+      "sourceId": "source-jised",
+      "locator": "Abdullah et al. (2025), pp. 100–104",
+      "components": [],
+      "decision": "lexical",
+      "reason": "JISED uses mengulang for repeating teaching content. The models request repetition of a room number or instruction, an original conversational extension."
+    },
+    {
+      "targetId": "l05-t04",
+      "form": "perlahan-lahan",
+      "gloss": "slowly",
+      "sourceId": "talpco",
+      "locator": "3736",
+      "components": [],
+      "decision": "lexical",
+      "reason": "Corpus 3736 expresses speaking more slowly. Both models request slow speech or reading."
+    },
+    {
+      "targetId": "l05-t05",
+      "form": "apa",
+      "gloss": "what",
+      "sourceId": "talpco",
+      "locator": "1492",
+      "components": [],
+      "decision": "lexical",
+      "reason": "Corpus 1492 asks what a person is doing. Both models ask what information or task is intended."
+    },
+    {
+      "targetId": "l05-t06",
+      "form": "maksud",
+      "gloss": "meaning",
+      "sourceId": "talpco",
+      "locator": "3177",
+      "components": [],
+      "decision": "lexical",
+      "reason": "Corpus 3177 uses maksud for meaning. Both models ask what a word or phrase means."
+    },
+    {
+      "targetId": "l05-t07",
+      "form": "lagi",
+      "gloss": "again",
+      "sourceId": "talpco",
+      "locator": "2562",
+      "components": [],
+      "decision": "lexical",
+      "reason": "Corpus 2562 uses lagi for again in a farewell. Both models request repetition of an announcement or action."
+    },
+    {
+      "targetId": "l05-t08",
+      "form": "betul",
+      "gloss": "correct",
+      "sourceId": "talpco",
+      "locator": "3777",
+      "components": [],
+      "decision": "lexical",
+      "reason": "Corpus 3777 uses betul for true or correct. Both models check written information for correctness."
+    },
+    {
+      "targetId": "l06-t01",
+      "form": "ini",
+      "gloss": "this",
+      "sourceId": "talpco",
+      "locator": "1259",
+      "components": [],
+      "decision": "lexical",
+      "reason": "Corpus 1259 uses ini for this. Both models point to a nearby object."
+    },
+    {
+      "targetId": "l06-t02",
+      "form": "itu",
+      "gloss": "that",
+      "sourceId": "talpco",
+      "locator": "1268",
+      "components": [],
+      "decision": "lexical",
+      "reason": "Corpus 1268 uses itu for that. Both models point to a more distant object."
+    },
+    {
+      "targetId": "l06-t03",
+      "form": "buku-buku",
+      "gloss": "books",
+      "sourceId": "talpco",
+      "locator": "1244",
+      "components": [],
+      "decision": "constructed",
+      "reason": "Corpus 1244 attests buku. Franco and Lorusso §4.1 describe optional plural noun repetition. Both models use the original repeated form for multiple books."
+    },
+    {
+      "targetId": "l06-t04",
+      "form": "pen-pen",
+      "gloss": "pens",
+      "sourceId": "talpco",
+      "locator": "1259",
+      "components": [],
+      "decision": "constructed",
+      "reason": "Corpus 1259 attests pen. The grammar account supports optional noun repetition. Both models use the repeated form for multiple pens."
+    },
+    {
+      "targetId": "l06-t05",
+      "form": "beg-beg",
+      "gloss": "bags",
+      "sourceId": "talpco",
+      "locator": "1245",
+      "components": [],
+      "decision": "constructed",
+      "reason": "Corpus 1245 attests beg. The grammar account supports optional noun repetition. Both models use the repeated form for multiple bags."
+    },
+    {
+      "targetId": "l06-t06",
+      "form": "kerusi-kerusi",
+      "gloss": "chairs",
+      "sourceId": "talpco",
+      "locator": "2767",
+      "components": [],
+      "decision": "constructed",
+      "reason": "Corpus 2767 attests kerusi. The grammar account supports optional noun repetition. Both models use the repeated form for multiple chairs."
+    },
+    {
+      "targetId": "l06-t07",
+      "form": "meja-meja",
+      "gloss": "tables",
+      "sourceId": "talpco",
+      "locator": "3075",
+      "components": [],
+      "decision": "constructed",
+      "reason": "Corpus 3075 attests meja. The grammar account supports optional noun repetition. Both models use the repeated form for multiple tables."
+    },
+    {
+      "targetId": "l06-t08",
+      "form": "benda-benda",
+      "gloss": "things",
+      "sourceId": "talpco",
+      "locator": "3347",
+      "components": [],
+      "decision": "constructed",
+      "reason": "Corpus 3347 uses benda for things. The grammar account supports optional noun repetition. Both models use the repeated form for multiple things."
+    },
+    {
+      "targetId": "l07-t01",
+      "form": "satu",
+      "gloss": "one",
+      "sourceId": "talpco",
+      "locator": "1647",
+      "components": [],
+      "decision": "lexical",
+      "reason": "Corpus 1647 names number one. Both models request one item."
+    },
+    {
+      "targetId": "l07-t02",
+      "form": "dua",
+      "gloss": "two",
+      "sourceId": "talpco",
+      "locator": "1323",
+      "components": [],
+      "decision": "lexical",
+      "reason": "Corpus 1323 counts two dictionaries. Both models request two items."
+    },
+    {
+      "targetId": "l07-t03",
+      "form": "tiga",
+      "gloss": "three",
+      "sourceId": "talpco",
+      "locator": "1322",
+      "components": [],
+      "decision": "lexical",
+      "reason": "Corpus 1322 counts three postcards. Both models count or request three items."
+    },
+    {
+      "targetId": "l07-t04",
+      "form": "empat",
+      "gloss": "four",
+      "sourceId": "talpco",
+      "locator": "2871",
+      "components": [],
+      "decision": "lexical",
+      "reason": "Corpus 2871 counts four pieces. Both models count or request four items."
+    },
+    {
+      "targetId": "l07-t05",
+      "form": "lima",
+      "gloss": "five",
+      "sourceId": "talpco",
+      "locator": "1330",
+      "components": [],
+      "decision": "lexical",
+      "reason": "Corpus 1330 names five o’clock. Both models count five items, a different counting context."
+    },
+    {
+      "targetId": "l07-t06",
+      "form": "enam",
+      "gloss": "six",
+      "sourceId": "talpco",
+      "locator": "3537",
+      "components": [],
+      "decision": "lexical",
+      "reason": "Corpus 3537 counts six boxes. Both models count or request six items."
+    },
+    {
+      "targetId": "l07-t07",
+      "form": "tujuh",
+      "gloss": "seven",
+      "sourceId": "talpco",
+      "locator": "1319",
+      "components": [],
+      "decision": "lexical",
+      "reason": "Corpus 1319 counts seven pieces. Both models request or count seven items."
+    },
+    {
+      "targetId": "l07-t08",
+      "form": "lapan",
+      "gloss": "eight",
+      "sourceId": "talpco",
+      "locator": "2993",
+      "components": [],
+      "decision": "lexical",
+      "reason": "Corpus 2993 counts eight hours. Both models count or request eight items."
+    }
+  ]
+}
