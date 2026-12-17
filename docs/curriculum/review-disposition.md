@@ -1,0 +1,3 @@
+# CURR-01 review disposition
+
+The independent review identified overlap risks in the English planning labels. The author removed the stray L03 text and replaced L13 demonstratives, L26 frequency, L31 polite desire and L50 journey with order number/item count, getting dressed, fitting room and luggage respectively. L06 retains demonstrative identification, L10 retains desire for food, L28 retains frequency, and L50 retains trip. Story settings now name locations or events without repeating the outcome. Independent recheck is required at the fix revision. These changes do not establish Malay lexical distinctness.
