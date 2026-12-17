@@ -21,10 +21,10 @@
         "Begin a morning announcement at the club."
       ],
       [
-        "selamat petang",
-        "afternoon greeting",
-        "Greet a visitor arriving at three in the afternoon.",
-        "Open an afternoon meeting with a greeting."
+        "selamat malam",
+        "evening greeting",
+        "Greet a visitor arriving at eight in the evening.",
+        "Open an evening meeting with a greeting."
       ],
       [
         "selamat datang",

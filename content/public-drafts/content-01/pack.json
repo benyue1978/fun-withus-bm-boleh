@@ -362,12 +362,12 @@
       "id": "l01-t04",
       "kind": "phrase",
       "forms": [
-        "selamat petang"
+        "selamat malam"
       ],
       "glosses": [
         {
           "locale": "en",
-          "text": "afternoon greeting"
+          "text": "evening greeting"
         }
       ],
       "register": [
@@ -1650,7 +1650,7 @@
       "targetId": "l01-t04",
       "kind": "example",
       "locale": "ms-MY",
-      "text": "selamat petang",
+      "text": "selamat malam",
       "context": "Headword in the original lesson.",
       "evidenceLinkIds": [
         "l01-t04-ling-1-evidence"
@@ -1661,7 +1661,7 @@
       "targetId": "l01-t04",
       "kind": "usage-note",
       "locale": "en",
-      "text": "Proposed meaning: afternoon greeting. Check register in the two transfer settings.",
+      "text": "Proposed meaning: evening greeting. Check register in the two transfer settings.",
       "context": "Original draft; usage requires independent review.",
       "evidenceLinkIds": [
         "l01-t04-ling-2-evidence"
@@ -3026,7 +3026,7 @@
             "options": [
               {
                 "id": "l01-step-3-option-b",
-                "label": "selamat petang",
+                "label": "selamat malam",
                 "register": "neutral"
               },
               {
@@ -3089,7 +3089,7 @@
           "id": "l01-step-4",
           "sequence": 4,
           "targetId": "l01-t04",
-          "prompt": "Greet a visitor arriving at three in the afternoon.",
+          "prompt": "Greet a visitor arriving at eight in the evening.",
           "interaction": {
             "kind": "situation-register-choice",
             "options": [
@@ -3100,7 +3100,7 @@
               },
               {
                 "id": "l01-step-4-option-a",
-                "label": "selamat petang",
+                "label": "selamat malam",
                 "register": "neutral"
               }
             ]
@@ -3113,7 +3113,7 @@
                 "optionId": "l01-step-4-option-a"
               },
               "decision": "accept",
-              "rationale": "The proposed response expresses afternoon greeting; independent language review pending.",
+              "rationale": "The proposed response expresses evening greeting; independent language review pending.",
               "feedbackRefId": "l01-step-4-feedback-accept"
             },
             {
@@ -7380,7 +7380,7 @@
       "id": "l01-spark",
       "editionId": "l01",
       "title": "Jiran baharu di hujung jalan",
-      "body": "Pada petang itu, Lina sedang menyiram pokok di halaman rumah apabila sebuah kereta berhenti di rumah sebelah. Seorang perempuan turun sambil membawa beg kain. Lina meletakkan penyiram di tepi pasu lalu berjalan ke pagar. “Selamat petang. Saya Lina,” katanya. Perempuan itu tersenyum dan memperkenalkan dirinya sebagai Mariam. Dia baru berpindah bersama adiknya. Mereka masih mencari kotak yang berisi cawan dan pinggan. Lina menawarkan air kosong kerana cuaca agak panas. Mariam mengucapkan terima kasih dan menerima segelas air. Ketika mereka berbual, adik Mariam datang membawa kotak kecil. Dia tersalah membawa kotak yang penuh dengan buku. Dia ketawa lalu berkata bahawa kotak cawan mungkin masih di dalam kereta. Lina menunjukkan tempat mereka boleh meletakkan barang sementara pintu dibuka. Selepas membantu mengangkat satu beg, Lina meminta diri kerana pokoknya belum habis disiram. Mariam melambai dari pintu dan mengucapkan selamat tinggal. Keesokan paginya, Lina menemui sekeping nota kecil di pagar. Mariam menulis namanya dan mengajak Lina singgah apabila mereka sudah selesai mengemas. Lina menyimpan nota itu di dalam rumah supaya tidak basah jika hujan turun. Pada hujung minggu, Lina membawa satu pasu kecil ke rumah Mariam. Mereka berbual tentang pokok yang sesuai diletakkan di tepi tingkap. Adik Mariam sudah menemui kotak cawan itu.",
+      "body": "Pada malam itu, Lina sedang menyiram pokok di halaman rumah apabila sebuah kereta berhenti di rumah sebelah. Seorang perempuan turun sambil membawa beg kain. Lina meletakkan penyiram di tepi pasu lalu berjalan ke pagar. “Selamat malam. Saya Lina,” katanya. Perempuan itu tersenyum dan memperkenalkan dirinya sebagai Mariam. Dia baru berpindah bersama adiknya. Mereka masih mencari kotak yang berisi cawan dan pinggan. Lina menawarkan air kosong kerana cuaca agak panas. Mariam mengucapkan terima kasih dan menerima segelas air. Ketika mereka berbual, adik Mariam datang membawa kotak kecil. Dia tersalah membawa kotak yang penuh dengan buku. Dia ketawa lalu berkata bahawa kotak cawan mungkin masih di dalam kereta. Lina menunjukkan tempat mereka boleh meletakkan barang sementara pintu dibuka. Selepas membantu mengangkat satu beg, Lina meminta diri kerana pokoknya belum habis disiram. Mariam melambai dari pintu dan mengucapkan selamat tinggal. Keesokan paginya, Lina menemui sekeping nota kecil di pagar. Mariam menulis namanya dan mengajak Lina singgah apabila mereka sudah selesai mengemas. Lina menyimpan nota itu di dalam rumah supaya tidak basah jika hujan turun. Pada hujung minggu, Lina membawa satu pasu kecil ke rumah Mariam. Mereka berbual tentang pokok yang sesuai diletakkan di tepi tingkap. Adik Mariam sudah menemui kotak cawan itu.",
       "highlightRefIds": [
         "l01-highlight-1"
       ],
@@ -7467,9 +7467,9 @@
       "sparkId": "l01-spark",
       "targetId": "l01-t02",
       "locale": "ms-MY",
-      "startOffset": 933,
-      "endOffset": 948,
-      "bodyChecksum": "f54d7377c696bcc6117f88d73995c655b039ec7505a8b8ca37f5fa59bac717c7"
+      "startOffset": 931,
+      "endOffset": 946,
+      "bodyChecksum": "97296fd8b4220b420c89ae8bfb2110f37572fcba3865c3d5972dc7762662a2d0"
     },
     {
       "id": "l02-highlight-1",
@@ -7573,15 +7573,15 @@
       "id": "l01-transfer-7",
       "targetId": "l01-t04",
       "introducedByEditionId": "l01",
-      "transferContext": "Greet a visitor arriving at three in the afternoon.",
-      "answerModel": "Selamat petang, sila masuk."
+      "transferContext": "Greet a visitor arriving at eight in the evening.",
+      "answerModel": "Selamat malam, sila masuk."
     },
     {
       "id": "l01-transfer-8",
       "targetId": "l01-t04",
       "introducedByEditionId": "l01",
-      "transferContext": "Open an afternoon meeting with a greeting.",
-      "answerModel": "Selamat petang, kita mulakan mesyuarat."
+      "transferContext": "Open an evening meeting with a greeting.",
+      "answerModel": "Selamat malam, kita mulakan mesyuarat."
     },
     {
       "id": "l01-transfer-9",
@@ -8408,7 +8408,7 @@
       "subjectId": "l01-t04",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 3766",
-      "claim": "Lookup for selamat petang; proposed gloss: afternoon greeting (Related component with aligned sense; full expression unverified; source sense status component-only; semantic fit, register and naturalness require review.)"
+      "claim": "Lookup for selamat malam; proposed gloss: evening greeting (Exact form in corpus; aligned English is not a reliable time-of-day gloss; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l01-t04-ling-1-evidence",
@@ -8416,7 +8416,7 @@
       "subjectId": "l01-t04-ling-1",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 3766",
-      "claim": "Lexical lookup for selamat petang (Related component with aligned sense; full expression unverified; source sense status component-only; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for selamat malam (Exact form in corpus; aligned English is not a reliable time-of-day gloss; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l01-t04-ling-2-evidence",
@@ -8424,7 +8424,7 @@
       "subjectId": "l01-t04-ling-2",
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 3766",
-      "claim": "Lexical lookup for selamat petang (Related component with aligned sense; full expression unverified; source sense status component-only; semantic fit, register and naturalness require review.)"
+      "claim": "Lexical lookup for selamat malam (Exact form in corpus; aligned English is not a reliable time-of-day gloss; source sense status candidate; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l01-t05-evidence",
@@ -9752,7 +9752,7 @@
       "entityType": "pack",
       "entityId": "content-01-draft",
       "entityVersion": "1.3.0",
-      "checksum": "443730c7ee2bd3bfabbfb1adea0125b0a1adb6a4787451f25dda7f7f139a87f9",
+      "checksum": "8706e34ab8b0ef560b9700c1dee63bec416c5563f1cd2759f35291fd8797e906",
       "status": "immutable"
     },
     {
@@ -9761,7 +9761,7 @@
       "entityType": "puzzle",
       "entityId": "l01-puzzle",
       "entityVersion": "1.3.0",
-      "checksum": "defdf34746c429fec6af71ac5bfad622fb8ee404ace750282aaeea1b5509c635",
+      "checksum": "0ecd706e5bfaf05b328ab6bbf2ba5549f3831b61b243ca71a16acb860a52a7e3",
       "status": "immutable"
     },
     {

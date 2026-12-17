@@ -24,12 +24,12 @@
     "englishKeywordPattern": "good morning"
   },
   {
-    "form": "selamat petang",
+    "form": "selamat malam",
     "sentenceId": "3766",
-    "matchedText": "selamat",
-    "support": "Related component with aligned sense; full expression unverified",
-    "senseStatus": "component-only",
-    "englishKeywordPattern": "good afternoon|good evening"
+    "matchedText": "selamat malam",
+    "support": "Exact form in corpus; aligned English is not a reliable time-of-day gloss",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "evening|night"
   },
   {
     "form": "selamat datang",

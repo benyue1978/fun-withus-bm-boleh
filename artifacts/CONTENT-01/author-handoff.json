@@ -65,27 +65,31 @@
   "outputs": [
     {
       "path": "content/public-drafts/content-01/lessons.json",
-      "sha256": "b7207fa8b22b5b2b4dfe9f4ebfdeaa61f3eb45eb27177ec04f3c69f3d84c5841"
+      "sha256": "52abf677fd21a3c26f20fc4ae852a128a364642387e959ba1ea85708eb66568e"
     },
     {
       "path": "content/public-drafts/content-01/stories.json",
-      "sha256": "5d523a8a4fac9022985576c9fe14b6bda047a53864ec5c79627e3a5c048a9e5a"
+      "sha256": "99bf9030a7eabb6b8d79e9fc12f37e2555f7cf8fbf031af77ab8af197336b011"
     },
     {
       "path": "content/public-drafts/content-01/transfer-models.json",
-      "sha256": "ba5bf99b352085efe42281fdb715e67d3b71cee7dc989291bc8cd2b378581884"
+      "sha256": "6b493b9b79fa74a64ca1b972cd45a7e0879e2ed92f0eb3fbbe886df693dae507"
     },
     {
       "path": "content/public-drafts/content-01/source-locators.json",
-      "sha256": "16d9c70bf3b4ede23d3cbe73f21ebc4bfcd1d14e45d1ef48e23df206ff515e7f"
+      "sha256": "04fd4ad3f1777347b9259b21484c1537729a021389c19c02cf931a77ef9770a6"
     },
     {
       "path": "content/public-drafts/content-01/pack.json",
-      "sha256": "fc3c458e54856471cc3ae829843775695d03f402c3148a81fb77c3741d614bff"
+      "sha256": "710ca923c03bfd26facf3695fd348d906f92e96f1f89c45dfcfba165350214a9"
     },
     {
       "path": "content/public-drafts/content-01/word-challenges.json",
       "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "content/public-drafts/content-01/morphology-lookup.json",
+      "sha256": "67b69b3e64bdafb36fba95c0306e24835a47ba57ad6a9843694ca6bda38762e2"
     }
   ],
   "buildTool": {
@@ -110,7 +114,7 @@
     "All Malay wording, morphology, feedback and transfer models remain provisional.",
     "No qualified Malay editor, rights clearance, learner validation or public release is claimed.",
     "Independent reviewer must inspect exact output hashes and record all five lenses, findings and rechecks.",
-    "No GAME-03 morphology declarations are enabled. The beginner lesson includes foundational items without supported morphology analysis. Source-specific morphology evidence and a dedicated challenge are required before binding."
+    "No GAME-03 morphology declarations are enabled. Supplementary lookup records a general account of count-noun reduplication. Dedicated source-specific challenge evidence and independent review remain required before binding."
   ],
   "sourceSupport": {
     "status": "blocked-source-support",
