@@ -1,0 +1,373 @@
+[
+  {
+    "title": "Rumah di hujung jalan",
+    "rows": [
+      [
+        "rumah",
+        "house",
+        "Name the house in a listing.",
+        "Tell a friend where you are going."
+      ],
+      [
+        "bilik",
+        "room",
+        "Identify the room in the plan.",
+        "Ask where the spare room is."
+      ],
+      [
+        "dapur",
+        "kitchen",
+        "Point out the kitchen to a visitor.",
+        "Tell a guest where to put a cup."
+      ],
+      [
+        "bilik tidur",
+        "bedroom",
+        "Name the bedroom in a plan.",
+        "Ask where you will sleep."
+      ],
+      [
+        "bilik mandi",
+        "bathroom",
+        "Ask a host for the bathroom.",
+        "Tell a guest which door leads to it."
+      ],
+      [
+        "pintu",
+        "door",
+        "Identify the door by the stairs.",
+        "Ask a guest to close the door."
+      ],
+      [
+        "tingkap",
+        "window",
+        "Name the window in the room.",
+        "Ask someone to open a window."
+      ],
+      [
+        "lantai",
+        "floor",
+        "Describe the floor in the hall.",
+        "Tell a host about water on the floor."
+      ]
+    ]
+  },
+  {
+    "title": "Gambar keluarga",
+    "rows": [
+      [
+        "ibu",
+        "mother",
+        "Introduce your mother at a gathering.",
+        "Ask who is calling your mother."
+      ],
+      [
+        "bapa",
+        "father",
+        "Identify your father in a photo.",
+        "Tell a cousin who will come."
+      ],
+      [
+        "kakak",
+        "older sister",
+        "Introduce your older sister.",
+        "Tell a cousin who took the photo."
+      ],
+      [
+        "adik lelaki",
+        "younger brother",
+        "Identify your younger brother.",
+        "Tell a guest who is waiting."
+      ],
+      [
+        "anak",
+        "child",
+        "Identify a child in a family photo.",
+        "Tell a host your child is ready."
+      ],
+      [
+        "ibu bapa",
+        "parents",
+        "Say who is joining the gathering.",
+        "Ask who is in the photo."
+      ],
+      [
+        "datuk",
+        "grandfather",
+        "Introduce your grandfather.",
+        "Tell a cousin who is sitting outside."
+      ],
+      [
+        "pasangan",
+        "spouse or partner",
+        "Introduce your spouse to a relative.",
+        "Tell a guest your partner is arriving."
+      ]
+    ]
+  },
+  {
+    "title": "Ahli baharu kelab",
+    "rows": [
+      [
+        "tinggi",
+        "tall",
+        "Describe the tall person in a photo.",
+        "Identify a tall club member politely."
+      ],
+      [
+        "pendek",
+        "short in height",
+        "Describe the shorter person in a comparison.",
+        "Explain the height difference in the photo."
+      ],
+      [
+        "muda",
+        "young",
+        "Describe the younger relative.",
+        "Introduce a young club member."
+      ],
+      [
+        "lebih berusia",
+        "older",
+        "Compare the ages of two relatives.",
+        "Describe an older member respectfully."
+      ],
+      [
+        "ramah",
+        "friendly",
+        "Describe a welcoming host.",
+        "Introduce a friendly club member."
+      ],
+      [
+        "pendiam",
+        "quiet person",
+        "Describe a quiet relative kindly.",
+        "Explain that a new member is quiet."
+      ],
+      [
+        "rambut",
+        "hair",
+        "Describe hair in a family photo.",
+        "Identify someone by their hair."
+      ],
+      [
+        "memakai",
+        "wear",
+        "Identify a person wearing a hat.",
+        "Describe the person wearing glasses."
+      ]
+    ]
+  },
+  {
+    "title": "Barang di dapur bersama",
+    "rows": [
+      [
+        "milik saya",
+        "mine",
+        "Identify your cup in a shared kitchen.",
+        "Tell a clerk the bag is yours."
+      ],
+      [
+        "milik awak",
+        "yours",
+        "Tell a friend the cup is theirs.",
+        "Ask a friend about a found bag."
+      ],
+      [
+        "miliknya",
+        "his or hers",
+        "Identify a cup belonging to a third person.",
+        "Tell a clerk the coat belongs to her."
+      ],
+      [
+        "milik kami",
+        "ours",
+        "Identify your group's container.",
+        "Tell a clerk the keys belong to your group."
+      ],
+      [
+        "milik mereka",
+        "theirs",
+        "Identify another group's bag.",
+        "Tell a host whose plates these are."
+      ],
+      [
+        "punya",
+        "have or belong to (informal)",
+        "Identify a book in casual conversation.",
+        "Tell a friend whose bag it is."
+      ],
+      [
+        "mempunyai",
+        "have",
+        "Describe a kitchen with two doors.",
+        "Tell a host your room has a window."
+      ],
+      [
+        "milik siapa",
+        "whose",
+        "Ask whose keys are on the table.",
+        "Ask who owns the umbrella."
+      ]
+    ]
+  },
+  {
+    "title": "Rutin sebelum bekerja",
+    "rows": [
+      [
+        "bangun",
+        "wake up",
+        "Tell a friend when you wake up.",
+        "Ask when a child wakes up."
+      ],
+      [
+        "membasuh",
+        "wash",
+        "Describe washing your face.",
+        "Tell a friend you wash clothes."
+      ],
+      [
+        "makan",
+        "eat",
+        "Describe breakfast at home.",
+        "Ask a friend whether they have eaten."
+      ],
+      [
+        "bekerja",
+        "work",
+        "Tell a relative where you work.",
+        "Describe a weekday routine."
+      ],
+      [
+        "belajar",
+        "study",
+        "Describe evening study.",
+        "Tell a friend you study at home."
+      ],
+      [
+        "tidur",
+        "sleep",
+        "Tell a child it is time to sleep.",
+        "Describe when you sleep."
+      ],
+      [
+        "berpakaian",
+        "get dressed",
+        "Describe getting dressed in the morning.",
+        "Tell a friend you are getting dressed."
+      ],
+      [
+        "rutin pagi",
+        "morning routine",
+        "Name your morning routine in your diary.",
+        "Ask about a friend’s morning routine."
+      ]
+    ]
+  },
+  {
+    "title": "Hujung minggu di rumah",
+    "rows": [
+      [
+        "mula-mula",
+        "first of all",
+        "Introduce the first morning task.",
+        "Start describing weekend chores."
+      ],
+      [
+        "kemudian",
+        "then",
+        "Connect two diary events.",
+        "Describe the next chore."
+      ],
+      [
+        "sebelum makan tengah hari",
+        "before lunch",
+        "Say when you finish a task.",
+        "Tell a friend when to visit."
+      ],
+      [
+        "akhirnya",
+        "finally",
+        "Describe the last part of a routine.",
+        "Finish a list of chores."
+      ],
+      [
+        "memulakan",
+        "begin something",
+        "Say when you begin your routine.",
+        "Tell a friend when a class starts."
+      ],
+      [
+        "berakhir",
+        "end",
+        "Describe when the morning ends.",
+        "Tell a friend when a meeting ends."
+      ],
+      [
+        "terus membaca",
+        "keep reading",
+        "Describe continuing to read.",
+        "Ask a friend to keep reading."
+      ],
+      [
+        "terlebih dahulu",
+        "first or beforehand",
+        "Describe a task done beforehand.",
+        "Tell a friend to check first."
+      ]
+    ]
+  },
+  {
+    "title": "Tabiat yang berbeza",
+    "rows": [
+      [
+        "sentiasa",
+        "always",
+        "Describe a habit you always keep.",
+        "Tell a relative you always lock the door."
+      ],
+      [
+        "sering",
+        "often",
+        "Describe frequent evening study.",
+        "Tell a friend you often cook."
+      ],
+      [
+        "kadang-kadang",
+        "sometimes",
+        "Describe occasional family meals.",
+        "Tell a friend you sometimes study late."
+      ],
+      [
+        "jarang",
+        "rarely",
+        "Describe a rare habit.",
+        "Tell a relative you rarely work on Sunday."
+      ],
+      [
+        "tidak pernah",
+        "never",
+        "Describe a habit you never do.",
+        "Tell a friend you never study in the kitchen."
+      ],
+      [
+        "setiap hari",
+        "every day",
+        "Describe a daily habit.",
+        "Tell a friend you walk daily."
+      ],
+      [
+        "setiap minggu",
+        "every week",
+        "Describe a weekly family visit.",
+        "Tell a friend about weekly study."
+      ],
+      [
+        "biasanya",
+        "usually",
+        "Describe what you usually do after work.",
+        "Tell a relative what you usually do in the morning."
+      ]
+    ]
+  }
+]
