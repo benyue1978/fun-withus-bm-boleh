@@ -1,3 +1,4 @@
+import { bindWordChallenges } from './word-challenge-descriptors.mjs';
 import { Buffer } from 'node:buffer';
 import { createHash } from 'node:crypto';
 import { readFileSync, realpathSync } from 'node:fs';
@@ -63,7 +64,12 @@ export async function prepareProductionPack(root, mode = 'configured') {
     return { path: 'content/learner/' + kind + '-' + sha256 + '.json', sha256, bytes };
   };
   const projection = asset('projection', projectionBytes), evaluator = asset('evaluator', manifestBytes);
+  // Explicit author declarations, bound to the gated projection. An empty
+  // registry leaves existing daily templates unchanged.
+  const wordChallenges = bindWordChallenges(
+    JSON.parse(readWithin(root, 'content/runtime-word-challenges.json')), result.projection);
   const metadata = {
+    wordChallenges,
     formatVersion: 1, packId: pack.packId, packVersion: pack.packVersion,
     contentVersionId: result.projection.contentVersionRef.id, contentChecksum: result.projection.contentVersionRef.checksum,
     projection: { path: projection.path, sha256: projection.sha256 },

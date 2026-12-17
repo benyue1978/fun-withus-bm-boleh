@@ -9,7 +9,7 @@ import { WordFormMeaning } from "./RuntimeWordFormMeaning";
 import { SentenceOrderingPuzzle } from "./RuntimeSentenceOrderingPuzzle";
 import { ContextExpressionPuzzle } from "./RuntimeContextExpressionPuzzle";
 
-type Projection = { schemaVersion?: string; editions: { id: string; puzzleInstanceId: string }[];
+type Projection = { schemaVersion?: string; editions: { id: string; puzzleInstanceId: string; editionType?: string; releaseLocalDate: string }[];
   puzzles: { id: string; editionId: string; templateRef: { id: string }; steps: { id: string }[] }[] };
 
 /** Selected-edition controller. All writes use the same pinned attempt and review stores. */
@@ -18,7 +18,7 @@ export function JourneyEditionPlayer({ editionId, loadBundle, onFeedback, onResu
   onExit: () => void; onPendingChange: (pending: boolean) => void;
 }) {
   const [store] = useState(() => new PuzzleSessionStore());
-  const [data, setData] = useState<{ projection: unknown; manifest: unknown; puzzleId: string; steps: string[]; template: string } | null>(null);
+  const [data, setData] = useState<{ projection: unknown; manifest: unknown; puzzleId: string; steps: string[]; template: string; synthesis: boolean } | null>(null);
   const [session, setSession] = useState<PuzzleSession | null>(null);
   const [step, setStep] = useState(0);
   const [failed, setFailed] = useState(false);
@@ -30,6 +30,14 @@ export function JourneyEditionPlayer({ editionId, loadBundle, onFeedback, onResu
       const pair = await loadBundle();
       const p = pair.projection as Projection;
       const edition = p.editions.find(e => e.id === editionId);
+      if (edition?.editionType === "synthesis") {
+        const candidate = p.puzzles.find(x => x.id === edition.puzzleInstanceId && x.editionId === editionId);
+        const prior = new Set(p.editions.filter(e => e.editionType === "daily" && e.releaseLocalDate < edition.releaseLocalDate)
+          .flatMap(e => p.puzzles.filter(x => x.id === e.puzzleInstanceId && x.editionId === e.id)
+            .flatMap(x => x.steps.map(s => (s as { id: string; targetId?: string }).targetId))));
+        if (!candidate || candidate.steps.length < 2 || candidate.steps.some(s =>
+          !prior.has((s as { id: string; targetId?: string }).targetId))) throw new Error("Unbound synthesis targets");
+      }
       const puzzle = p.puzzles.find(x => x.id === edition?.puzzleInstanceId && x.editionId === editionId);
       if (!puzzle || !(p.schemaVersion === "1.3.0" ? puzzle.steps.length >= 7 && puzzle.steps.length <= 9 : (p.schemaVersion === undefined || p.schemaVersion === "1.2.0") && puzzle.steps.length === 5)) throw new Error("Unavailable puzzle");
       const context = openAttemptContext(pair.manifest, pair.projection, puzzle.id, puzzle.steps[0].id);
@@ -44,7 +52,7 @@ export function JourneyEditionPlayer({ editionId, loadBundle, onFeedback, onResu
           progress.session.state.ref.stepId, progress.session);
       if (cancelled) return;
       setSession(progress.session); setStep(index); setRevised(progress.previousVersion);
-      setData({ ...pair, puzzleId: puzzle.id, steps: puzzle.steps.map(s => s.id), template: puzzle.templateRef.id });
+      setData({ ...pair, puzzleId: puzzle.id, steps: puzzle.steps.map(s => s.id), template: puzzle.templateRef.id, synthesis: edition?.editionType === "synthesis" });
     };
     void load().catch(() => { if (!cancelled) setFailed(true); });
     return () => { cancelled = true; };
@@ -78,7 +86,7 @@ export function JourneyEditionPlayer({ editionId, loadBundle, onFeedback, onResu
       data.puzzleId, effect.snapshot.ref.stepId, store.get(effect.snapshot.ref)); }
     finally { onPendingChange(store.hasPending() || reviewSessionStore.hasPending()); }
   };
-  if (ordering) return <SentenceOrderingPuzzle context={context} projection={data.projection}
+  if (ordering) return <>{data.synthesis && <p className="eyebrow">Synthesis · Practise earlier targets</p>}<SentenceOrderingPuzzle context={context} projection={data.projection}
     savedAttempt={session?.state.ref.stepId === context?.ref.stepId ? session?.state : undefined}
     createSubmission={() => ({ id: "attempt-" + crypto.randomUUID(), submittedAtUtc: new Date().toISOString() })}
     onCheckpoint={async (state, effect) => {
@@ -108,9 +116,9 @@ export function JourneyEditionPlayer({ editionId, loadBundle, onFeedback, onResu
     onContinue={() => {
       if (step === data.steps.length - 1) onContinue();
       else { setSession(null); setStep(step + 1); onResume(); }
-    }} onExit={onExit} />;
+    }} onExit={onExit} /></>;
   if (!Component) return null;
-  return <Component context={context} projection={data.projection} profileId={puzzleProfileId}
+  return <>{data.synthesis && <p className="eyebrow">Synthesis · Practise earlier targets</p>}<Component context={context} projection={data.projection} profileId={puzzleProfileId}
     savedAttempt={session?.state.ref.stepId === context?.ref.stepId ? session?.state : undefined}
     createSubmission={() => ({ id: "attempt-" + crypto.randomUUID(), submittedAtUtc: new Date().toISOString() })}
     onCheckpoint={checkpoint} onReload={() => { setData(null); setFailed(false); setSession(null); setStep(0); setReload(n => n + 1); }}
@@ -122,5 +130,5 @@ export function JourneyEditionPlayer({ editionId, loadBundle, onFeedback, onResu
       if (!next) throw new Error("Next step unavailable");
       await checkpoint(initialAttempt(next), null);
       setSession(null); setStep(step + 1); onResume();
-    }} onExit={onExit} />;
+    }} onExit={onExit} /></>;
 }
