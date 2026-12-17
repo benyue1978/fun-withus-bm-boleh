@@ -45,7 +45,7 @@ export interface DailyJourney {
 
 /** Resolve dates in the pack zone and count only progress bound to this pack and puzzle. */
 export function deriveDailyJourney(projection: JourneyProjection, progress: JourneyProgress,
-  deviceNowUtc: string, lastObservedNowUtc: string): DailyJourney {
+  deviceNowUtc: string, lastObservedNowUtc: string, progression: "calendar" | "personal" = "calendar"): DailyJourney {
   const device = Date.parse(deviceNowUtc), observed = Date.parse(lastObservedNowUtc);
   if (!Number.isFinite(device) || !Number.isFinite(observed)) throw new RangeError("invalid-journey-clock");
   const effectiveNowUtc = new Date(Math.max(device, observed)).toISOString();
@@ -61,7 +61,8 @@ export function deriveDailyJourney(projection: JourneyProjection, progress: Jour
     const steps = puzzle?.steps ?? [];
     const base = { id: edition.id, ordinal: index + 1, releaseLocalDate: edition.releaseLocalDate,
       puzzleId: edition.puzzleInstanceId, sparkId: edition.sparkId, totalSteps: steps.length, earlierVersions: 0 };
-    if (edition.releaseLocalDate > localDate) return { ...base, status: "upcoming", completedSteps: 0 };
+    if (progression === "calendar" && edition.releaseLocalDate > localDate)
+      return { ...base, status: "upcoming", completedSteps: 0 };
     if (!puzzle || steps.length !== 5 || new Set(steps.map(s => s.id)).size !== 5)
       return { ...base, status: "unavailable", completedSteps: 0 };
     const related = progress.sessions.filter(s => s.profileId === progress.profileId && s.state.ref.puzzle.id === puzzle.id);
@@ -75,18 +76,23 @@ export function deriveDailyJourney(projection: JourneyProjection, progress: Jour
       && s.state.ref.pack.checksum !== version.checksum);
     const correct = new Set(progress.attempts.filter(a => bound && !ambiguous && a.profileId === progress.profileId
       && a.contentVersionId === version.id && a.outcome === "correct").map(a => a.stepId));
+    const unboundHistory = !bound && progress.attempts.some(a => a.profileId === progress.profileId
+      && a.contentVersionId === version.id && steps.some(s => s.id === a.stepId));
     const completedSteps = steps.filter(s => correct.has(s.id)).length;
     const opened = progress.opens.some(o => o.profileId === progress.profileId && o.editionId === edition.id
       && o.sparkId === edition.sparkId && o.contentVersionId === version.id && o.packChecksum === version.checksum);
     const status = ambiguous ? "unavailable" : completedSteps === 5 && opened ? "complete"
-      : !bound && related.length ? "revised"
+      : !bound && (related.length || unboundHistory) ? "revised"
       : completedSteps || bound || opened ? "in-progress" : "not-started";
     return { ...base, status, completedSteps, earlierVersions };
   });
   const released = stops.filter(s => s.status !== "upcoming");
-  const current = released.at(-1) ?? null;
-  const packComplete = stops.length === 30 && stops.every(s => s.status === "complete");
-  const catchUp = released.find(s => s.id !== current?.id && s.status !== "complete") ?? null;
+  const current = progression === "personal"
+    ? released.find(s => s.status !== "complete") ?? null
+    : released.at(-1) ?? null;
+  const packComplete = stops.length > 0 && stops.every(s => s.status === "complete");
+  const catchUp = progression === "personal" ? null
+    : released.find(s => s.id !== current?.id && s.status !== "complete") ?? null;
   return { localDate, deviceLocalDate, clockMovedBackward: device < observed,
     timeZone: projection.editionTimezone, effectiveNowUtc, stops, current, catchUp, packComplete,
     dueCount: Math.max(0, Math.floor(progress.dueCount)) };

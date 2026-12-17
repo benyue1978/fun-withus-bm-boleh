@@ -50,7 +50,7 @@ test("real candidate: save, Pocket, revisit, offline reload and undo", async ({ 
   await openPocket(page);
   await expect(page.getByRole("status").filter({ hasText: "Your Pocket is empty" })).toBeVisible();
   await page.getByRole("button", { name: "Back to today" }).click();
-  await page.getByRole("button", { name: "Open current stop" }).click();
+  await page.getByRole("button", { name: "Start lesson" }).click();
   const puzzle = pack.puzzleInstances.find(p => p.editionId === "edition-01")!;
   for (const step of puzzle.steps) {
     const accepted = step.answerVariants.find(v => v.decision === "accept")!;
@@ -89,7 +89,7 @@ test("real candidate: save, Pocket, revisit, offline reload and undo", async ({ 
 test("historical saved record stays unavailable and can be removed", async ({ page }) => {
   await page.clock.setFixedTime(new Date("2026-12-01T01:00:00Z"));
   await page.goto("/");
-  await expect(page.getByRole("button", { name: "Open current stop" })).toBeVisible();
+  await expect(page.getByRole("button", { name: "Start lesson" })).toBeVisible();
   await insertSaved(page, [
     { id: "legacy-save", profileId: "local-profile", targetId: "lex-bm-pagi-001", contextRef: "spark-01-highlight-1",
       contentVersionId: "pack-version-1", createdAt: "2026-11-01T00:00:00.000Z" },
@@ -111,7 +111,7 @@ test("unavailable bundle does not block Pocket or undo", async ({ browser }) => 
   const page = await context.newPage();
   await page.clock.setFixedTime(new Date("2026-12-01T01:00:00Z"));
   await page.goto("/");
-  await expect(page.getByRole("button", { name: "Open current stop" })).toBeVisible();
+  await expect(page.getByRole("button", { name: "Start lesson" })).toBeVisible();
   await insertSaved(page, [{ id: "saved-offline", profileId: "local-profile", targetId: "lex-bm-pagi-001",
     contextRef: "spark-01-highlight-1", contentVersionId: "pack-version-1", packChecksum: "a".repeat(64),
     createdAt: "2026-12-01T01:00:00.000Z" }]);
@@ -132,7 +132,7 @@ test("unavailable bundle does not block Pocket or undo", async ({ browser }) => 
 test("storage failure offers an accessible retry", async ({ page }) => {
   await page.clock.setFixedTime(new Date("2026-12-01T01:00:00Z"));
   await page.goto("/");
-  await expect(page.getByRole("button", { name: "Open current stop" })).toBeVisible();
+  await expect(page.getByRole("button", { name: "Start lesson" })).toBeVisible();
   await page.evaluate(() => {
     const original = indexedDB.open.bind(indexedDB);
     Object.defineProperty(indexedDB, "open", { configurable: true, value: () => { throw new Error("Test storage failure"); } });
@@ -189,6 +189,6 @@ for (const width of [320, 390, 768, 1440]) {
     const back = page.getByRole("button", { name: "Back to today" });
     await back.focus();
     await page.keyboard.press("Enter");
-    await expect(page.getByRole("heading", { name: "Your daily route" })).toBeVisible();
+    await expect(page.getByRole("heading", { name: "Your learning path" })).toBeVisible();
   });
 }

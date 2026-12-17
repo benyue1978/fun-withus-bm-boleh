@@ -131,7 +131,7 @@ export function LearnerJourney({ journeySource, offlineStatus }: { journeySource
   requestedRef.current = requested;
   const headingContainer = useRef<HTMLElement>(null);
   const previousScreen = useRef<Screen | null>(null);
-  const available = journey ? !!journey.current : firstStopAvailable(now);
+  const available = journey ? journey.stops.some(stop => stop.status !== "upcoming") : !!loadBundle || firstStopAvailable(now);
   const selectedStop = journey?.stops.find(s => s.id === selected);
   const blockedSelection = (!!selected && !!journey && (!selectedStop || selectedStop.status === "upcoming" || selectedStop.status === "unavailable"))
     || (!!journeySource && !selected && ["puzzle", "feedback", "spark"].includes(requested));
@@ -241,7 +241,8 @@ export function LearnerJourney({ journeySource, offlineStatus }: { journeySource
   const showFeedback = () => { setHasFeedback(true); navigate("feedback", true); };
   const resumePuzzle = () => { setHasFeedback(false); navigate("puzzle", true); };
 
-  if (journeySource && !journey && requested !== "pocket" && requested !== "progress") return <div className="learner-app"><main className="learner-main">
+  if (loadBundle && !journey && (journeySource || requested === "today")
+    && requested !== "pocket" && requested !== "progress") return <div className="learner-app"><main className="learner-main">
     <OfflineRecoveryStatus message={offlineStatus} />
     {journeyFailed ? <><h1>Route unavailable</h1><p role="alert">The route could not be loaded. Your local progress is preserved.</p>
       <button onClick={() => { setJourneyFailed(false); setJourneyRetry(n => n + 1); }}>Try again</button>
@@ -268,9 +269,12 @@ export function LearnerJourney({ journeySource, offlineStatus }: { journeySource
     <main className="learner-main" ref={headingContainer}>
       <OfflineRecoveryStatus message={offlineStatus} />
       {restoringSpark && <p role="status">Checking for a pending Spark change…</p>}
-      {!restoringSpark && screen === "today" && (journey && (journeySource || (journey.current && (journey.current.ordinal > 1 || journey.packComplete
-        || journey.current.status === "complete" || journey.current.status === "revised" || journey.current.status === "unavailable")))
-        ? <JourneyTodayDetails journey={journey} onSelect={selectEdition} onReadStory={readStory} onReview={() => navigate("review")} />
+      {!restoringSpark && screen === "today" && (journeyFailed && !journey ? <section><h1>Route unavailable</h1>
+        <p role="alert">The route could not be loaded. Your local progress is preserved.</p>
+        <button onClick={() => { setJourneyFailed(false); setJourneyRetry(n => n + 1); }}>Try again</button></section> : journey
+        ? <JourneyTodayDetails journey={journey} onSelect={selectEdition} onReadStory={readStory} onReview={() => navigate("review")}
+            onArchive={() => navigate("archive")} />
+        : loadBundle ? <p role="status">Loading learning path…</p>
         : <Today available={available} onStart={() => { setHasFeedback(false); navigate("puzzle", false, null); }} onReview={() => navigate("review")} />)}
       {screen === "archive" && (journey ? <JourneyArchive journey={journey} onSelect={selectEdition} onReadStory={readStory} onToday={goToday} />
         : journeyFailed || !import.meta.env.DEV ? <section><h1>Archive unavailable</h1>

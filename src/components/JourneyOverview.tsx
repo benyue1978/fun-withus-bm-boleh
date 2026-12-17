@@ -1,6 +1,6 @@
 import type { DailyJourney, JourneyStop } from "../domain/daily-journey";
 
-const day = (n: number) => "Day " + String(n).padStart(2, "0");
+const day = (n: number) => "Lesson " + String(n).padStart(2, "0");
 const labels: Record<JourneyStop["status"], string> = {
   upcoming: "Unavailable", "not-started": "Not started", "in-progress": "In progress",
   complete: "Complete", revised: "Earlier version available in history", unavailable: "Content unavailable",
@@ -12,10 +12,10 @@ export function JourneyArchive({ journey, onSelect, onReadStory, onToday }: {
   return <section className="journey-archive">
     <p className="eyebrow">Learning history</p>
     <h1 tabIndex={-1}>Archive</h1>
-    <p>Choose any released stop. Your progress stays with its content version.</p>
+    <p>Choose any lesson to start or revisit. Your progress stays with its content version.</p>
     <ol className="archive-list">
       {journey.stops.filter(s => s.status !== "upcoming").map(stop => <li key={stop.id}>
-        <div><strong>{day(stop.ordinal)}</strong> {stop.releaseLocalDate}
+        <div><strong>{day(stop.ordinal)}</strong>
           <span className="archive-status">{labels[stop.status]} · {stop.completedSteps} / {stop.totalSteps} steps</span>
           {stop.earlierVersions > 0 && <span className="archive-status">{stop.earlierVersions} earlier version(s) retained</span>}</div>
         <button disabled={stop.status === "unavailable"} onClick={() => stop.status === "complete" ? onReadStory(stop.id) : onSelect(stop.id)}>
@@ -28,27 +28,28 @@ export function JourneyArchive({ journey, onSelect, onReadStory, onToday }: {
   </section>;
 }
 
-export function JourneyTodayDetails({ journey, onSelect, onReadStory, onReview }: {
-  journey: DailyJourney; onSelect: (id: string) => void; onReadStory: (id: string) => void; onReview: () => void;
+export function JourneyTodayDetails({ journey, onSelect, onReadStory, onReview, onArchive }: {
+  journey: DailyJourney; onSelect: (id: string) => void; onReadStory: (id: string) => void; onReview: () => void; onArchive: () => void;
 }) {
   const { current, catchUp } = journey;
   const start = Math.max(0, Math.min((current?.ordinal ?? 1) - 2, journey.stops.length - 3));
   const nearby = journey.stops.slice(start, start + 3);
   return <>
-    <p className="eyebrow">Today · {current ? day(current.ordinal) + " / 30" : "Route preview"}</p>
-    <h1 tabIndex={-1}>{journey.packComplete ? "Route complete" : current ? "Your daily route" : "The route has not opened yet"}</h1>
-    <p className="page-intro">Pack date {journey.localDate} · {journey.timeZone}</p>
+    <p className="eyebrow">Learn · {current ? day(current.ordinal) + " / " + journey.stops.length : "Learning path"}</p>
+    <h1 tabIndex={-1}>{journey.packComplete ? "Route complete" : current ? "Your learning path" : "No lessons available"}</h1>
+    <p className="page-intro">Start at your own pace. Continue whenever you are ready.</p>
     {journey.clockMovedBackward && <p role="status">Device date {journey.deviceLocalDate}. The route keeps the last observed date.</p>}
-    {!current && <div className="today-grid">
+    {!current && !journey.packComplete && <div className="today-grid">
       <section className="route-track" aria-label="Route stops"><div className="route-line">
         {nearby.map(stop => <div className="route-stop" key={stop.id}><span className="stop-dot" aria-hidden="true" />
           <span>{day(stop.ordinal)} · Unavailable</span></div>)}
       </div></section>
       <section className="mission"><p className="eyebrow">Route preview</p><h2>First stop</h2>
-        <p>{journey.stops[0] ? "Available from " + journey.stops[0].releaseLocalDate + " at 00:00 " + journey.timeZone + "." : "No stops are available."}</p>
+        <p>No lessons are available.</p>
       </section>
     </div>}
-    {journey.packComplete && <p role="status">All 30 editions are complete. Revisit any stop in Archive.</p>}
+    {journey.packComplete && <section className="route-note"><p role="status">All lessons are complete.</p>
+      <button className="primary-action" onClick={onArchive}>Revisit lessons</button></section>}
     {current && <div className="today-grid">
       <section className="route-track" aria-label="Route stops">
         <div className="route-line">{nearby.map(stop => <div key={stop.id}
@@ -58,12 +59,14 @@ export function JourneyTodayDetails({ journey, onSelect, onReadStory, onReview }
         </div>)}</div>
       </section>
       <section className="mission">
-        <p className="eyebrow">Current stop</p><h2>{day(current.ordinal)}</h2>
+        <p className="eyebrow">Current lesson</p><h2>{day(current.ordinal)}</h2>
         <p>{labels[current.status]} · {current.completedSteps} / {current.totalSteps} steps</p>
         <p>Complete the language steps and open the linked story.</p>
-        {current.status === "revised" && <p role="status">This stop has a new version. Earlier progress is preserved.</p>}
-        <button className="primary-action" disabled={current.status === "unavailable"} onClick={() => current.status === "complete" ? onReadStory(current.id) : onSelect(current.id)}>
-          {current.status === "complete" ? "Read current story" : current.status === "in-progress" ? "Resume current stop" : "Open current stop"}
+        {current.status === "revised" && <p role="status">Earlier progress is preserved. Start this version to continue.</p>}
+        <button className="primary-action" disabled={current.status === "unavailable"} onClick={() => current.completedSteps === current.totalSteps
+          ? onReadStory(current.id) : onSelect(current.id)}>
+          {current.completedSteps === current.totalSteps ? "Open lesson story" : current.status === "in-progress" ? "Resume lesson"
+            : current.status === "revised" ? "Start current version" : "Start lesson"}
         </button>
       </section>
     </div>}

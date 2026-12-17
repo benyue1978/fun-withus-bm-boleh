@@ -13,10 +13,10 @@ async function observedClock(page: import("@playwright/test").Page) {
 test("vertical slice preserves accepted work, save and review across reload and clock rollback", async ({ page }) => {
   await page.clock.setFixedTime(new Date("2027-01-31T15:59:59.999Z"));
   await page.goto("http://127.0.0.1:4174/learn");
-  await expect(page.getByRole("heading", { name: "The route opens 1 Feb 2027" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Your learning path" })).toBeVisible();
   await page.clock.setFixedTime(new Date("2027-01-31T16:00:00.000Z"));
   await page.reload();
-  await page.getByRole("button", { name: "Start today’s route" }).click();
+  await page.getByRole("button", { name: "Start lesson" }).click();
   await page.getByRole("button", { name: "Show hint" }).click();
   await page.getByRole("radio").nth(1).check();
   await page.getByRole("button", { name: "Check answer" }).click();

@@ -83,7 +83,7 @@ test("real candidate: four templates complete, resume, recover offline and revie
   test.setTimeout(240_000);
   await page.clock.setFixedTime(new Date("2026-12-07T16:00:00Z"));
   await page.goto("/");
-  await expect(page.getByRole("heading", { name: "Day 08" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Lesson 01" })).toBeVisible();
   await page.waitForFunction(() => navigator.serviceWorker.controller !== null);
   const offline = await page.evaluate(async () => (await fetch("/offline-manifest.json")).json());
   expect(offline.packFormat).toBe("learner-projection");
@@ -96,7 +96,7 @@ test("real candidate: four templates complete, resume, recover offline and revie
     [1, "That fits the situation"], [2, "That meaning fits"],
     [3, "That fits the sentence"], [7, "That fits the contexts"],
   ] as const) {
-    const dayLabel = `Day ${String(day).padStart(2, "0")}`;
+    const dayLabel = `Lesson ${String(day).padStart(2, "0")}`;
     const editionId = `edition-${String(day).padStart(2, "0")}`;
     const puzzle = pack.puzzleInstances.find(p => p.editionId === editionId)!;
     const edition = pack.editions.find(e => e.id === editionId)!;
@@ -210,12 +210,12 @@ for (const width of [320, 390, 768, 1440]) {
     await page.setViewportSize({ width, height: 900 });
     await page.clock.setFixedTime(new Date("2026-12-01T01:00:00Z"));
     await page.goto("/");
-    await expect(page.getByRole("heading", { name: "Your daily route" })).toBeVisible();
+    await expect(page.getByRole("heading", { name: "Your learning path" })).toBeVisible();
     await expect(page.getByRole("navigation")).toBeVisible();
     await inspect(page);
     expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
     await capture(page, `today-${width}`);
-    const open = page.getByRole("button", { name: "Open current stop" });
+    const open = page.getByRole("button", { name: "Start lesson" });
     await open.focus();
     await page.keyboard.press("Enter");
     await expect(page.getByText("Step 1 of 5")).toBeVisible();
@@ -238,13 +238,13 @@ for (const [path, startWidth] of [["/", 320], ["/learn", 390]] as const) {
     await page.setViewportSize({ width: startWidth, height: 900 });
     await page.clock.setFixedTime(new Date("2026-12-01T01:00:00Z"));
     await page.goto(path);
-    await expect(page.getByRole("heading", { name: "Your daily route" })).toBeVisible();
+    await expect(page.getByRole("heading", { name: "Your learning path" })).toBeVisible();
     await expect(page.getByRole("status").filter({ hasText: "Offline content is ready." })).toBeVisible();
     await page.waitForFunction(() => navigator.serviceWorker.controller !== null);
 
     const first = pack.puzzleInstances.find(puzzle => puzzle.editionId === "edition-01")!.steps[0];
     const accepted = first.answerVariants.find(answer => answer.decision === "accept")!;
-    await page.getByRole("button", { name: "Open current stop" }).click();
+    await page.getByRole("button", { name: "Start lesson" }).click();
     await selectResponse(page, first, accepted.response);
     await page.getByRole("button", { name: "Check answer" }).click();
     await expect(page.getByRole("button", { name: "Continue", exact: true })).toBeVisible();
@@ -291,7 +291,7 @@ for (const [path, startWidth] of [["/", 320], ["/learn", 390]] as const) {
     await expect(page.getByRole("heading", { name: "Archive" })).toBeVisible();
     await page.getByRole("button", { name: "Back to today" }).click();
     await expect(page.getByText("1 / 5 steps")).toBeVisible();
-    await page.getByRole("button", { name: "Resume current stop" }).click();
+    await page.getByRole("button", { name: "Resume lesson" }).click();
     await expect(page.getByText("Step 1 of 5")).toBeVisible();
     await page.getByRole("button", { name: "Today" }).click();
     await expect(page.getByText("1 / 5 steps")).toBeVisible();
