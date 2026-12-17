@@ -39,7 +39,7 @@ for (const [index, ids] of refs.entries()) {
   });
   const steps = targets.map((target, i) => {
     const next = targets[(i + 1) % targets.length], id = editionId + '-step-' + (i + 1);
-    const leftItems = [contexts[index][i], contexts[index][(i + 1) % targets.length]]
+    const leftItems = [contexts[index][i][0], contexts[index][(i + 1) % targets.length][1]]
       .map((text, j) => ({ id: id + '-left-' + (j + 1), text }));
     const rightItems = [target.forms[0], next.forms[0]]
       .map((text, j) => ({ id: id + '-right-' + (j + 1), text }));
@@ -79,7 +79,7 @@ for (const [index, ids] of refs.entries()) {
   pack.rightsRecords.push(...rights.map(r => ({ ...r, id: prefix + r.id, subjectId: sourceId })));
   const evidenceId = sparkId + '-evidence', highlightId = editionId + '-highlight';
   pack.evidenceLinks.push({ id: evidenceId, subjectType: 'spark', subjectId: sparkId, sourceId,
-    locator: link.locator, claim: 'Lexical background for ' + form + ' only. Original fictional context requires review.' });
+    locator: link.locator, claim: 'Prior target evidence for ' + targets[0].id + ': ' + link.claim + ' The fictional context is original and requires review.' });
   pack.editions.push({ id: editionId, releaseLocalDate: '2027-04-0' + (index + 1),
     editionType: 'synthesis', arcId: null, puzzleInstanceId: puzzleId, sparkId,
     newTargetIds: [], reviewPromptIds: [] });

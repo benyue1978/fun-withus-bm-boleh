@@ -35,3 +35,34 @@ test('story highlights bind Unicode offsets and original body hashes', () => {
       target.forms[0].toLocaleLowerCase('ms'));
   }
 });
+
+test('synthesis story evidence retains the original claim limitations', () => {
+  const prior = read(dir + 'source-packs.json').map(p => read(p.path));
+  for (const spark of pack.sparks) {
+    const mark = pack.highlightRefs.find(h => h.sparkId === spark.id);
+    const sourcePack = prior.find(p => p.targets.some(t => t.id === mark.targetId));
+    const target = sourcePack.targets.find(t => t.id === mark.targetId);
+    const original = sourcePack.evidenceLinks.find(e => e.id === target.evidenceLinkIds[0]);
+    const evidence = pack.evidenceLinks.find(e => e.id === spark.evidenceLinkIds[0]);
+    assert.ok(evidence.claim.includes(original.claim));
+    assert.equal(evidence.locator, original.locator);
+  }
+});
+
+test('each reused target is matched in two distinct situations', () => {
+  const contexts = read(dir + 'contexts.json');
+  for (const [index, puzzle] of pack.puzzleInstances.entries()) {
+    const seen = new Map();
+    for (const step of puzzle.steps) {
+      const accepted = step.answerVariants.find(a => a.decision === 'accept').response;
+      for (const pair of accepted.pairs) {
+        const left = step.interaction.leftItems.find(i => i.id === pair.leftItemId).text;
+        const right = step.interaction.rightItems.find(i => i.id === pair.rightItemId).text;
+        const key = right;
+        seen.set(key, [...(seen.get(key) ?? []), left]);
+      }
+    }
+    assert.equal(seen.size, contexts[index].length);
+    for (const uses of seen.values()) assert.equal(new Set(uses).size, 2);
+  }
+});

@@ -1,42 +1,138 @@
 [
   [
-    "Greet a visitor when they arrive.",
-    "Address one familiar visitor directly as you.",
-    "Ask whether a visitor may bring a friend.",
-    "Ask a guide to speak slowly.",
-    "Point out several bags to store safely.",
-    "Identify the small shop beside the hall.",
-    "Show the entrance on the map.",
-    "Invite the visitors to return next week."
+    [
+      "Greet a visitor when they arrive.",
+      "Say hello when a new neighbor answers the door."
+    ],
+    [
+      "Address one familiar visitor directly as you.",
+      "Use the familiar word for you when asking a friend."
+    ],
+    [
+      "Ask whether a visitor may bring a friend.",
+      "Ask permission to borrow a pen."
+    ],
+    [
+      "Ask a guide to speak slowly.",
+      "Ask a reader to pronounce a word slowly."
+    ],
+    [
+      "Point out several bags to store safely.",
+      "Identify the bags left beside the chairs."
+    ],
+    [
+      "Identify the small shop beside the hall.",
+      "Name the shop across from the library."
+    ],
+    [
+      "Show the entrance on the map.",
+      "Point to the entrance to a meeting room."
+    ],
+    [
+      "Invite the visitors to return next week.",
+      "Say when the next club meeting will happen."
+    ]
   ],
   [
-    "Order rice at the food stall.",
-    "State that you are ordering something.",
-    "Say you prefer fruit from home.",
-    "Ask whether the stall accepts cash.",
-    "Suggest walking to the meeting point.",
-    "Explain that a friend works until midnight.",
-    "Discuss cancelling an appointment.",
-    "Identify the written report for the group leader."
+    [
+      "Order rice at the food stall.",
+      "Name the cooked rice served with lunch."
+    ],
+    [
+      "State that you are ordering something.",
+      "Tell a server what you are ordering."
+    ],
+    [
+      "Say you prefer fruit from home.",
+      "State a preference for fruit over cake."
+    ],
+    [
+      "Ask whether the stall accepts cash.",
+      "Ask how to pay using cash."
+    ],
+    [
+      "Suggest walking to the meeting point.",
+      "Describe going to the park on foot."
+    ],
+    [
+      "Explain that a friend works until midnight.",
+      "Say when a night shift ends at midnight."
+    ],
+    [
+      "Discuss cancelling an appointment.",
+      "Explain that an appointment must be cancelled."
+    ],
+    [
+      "Identify the written report for the group leader.",
+      "Name the report sent after a meeting."
+    ]
   ],
   [
-    "Identify one shirt brought for repair.",
-    "Choose the smaller of two receipts.",
-    "Say you are looking for the purchase receipt.",
-    "Read the amount of fifty sen.",
-    "Confirm agreement with the repair price.",
-    "Ask whether the old machine still works.",
-    "Ask which payment method is accepted.",
-    "Identify the written report about the repair."
+    [
+      "Identify one shirt brought for repair.",
+      "Describe the single shirt needing a new seam."
+    ],
+    [
+      "Choose the smaller of two receipts.",
+      "Select a smaller replacement part."
+    ],
+    [
+      "Say you are looking for the purchase receipt.",
+      "Say you are looking for the receipt."
+    ],
+    [
+      "Read the amount of fifty sen.",
+      "Read a price ending in fifty sen."
+    ],
+    [
+      "Confirm agreement with the repair price.",
+      "Confirm that you agree with a quoted price."
+    ],
+    [
+      "Ask whether the old machine still works.",
+      "Ask whether an old sewing machine still works."
+    ],
+    [
+      "Ask which payment method is accepted.",
+      "Ask which payment method the counter accepts."
+    ],
+    [
+      "Identify the written report about the repair.",
+      "Name a written report about a repair."
+    ]
   ],
   [
-    "Identify the luggage at the hotel desk.",
-    "Explain that a traveler arrived late.",
-    "Suggest meeting earlier tomorrow.",
-    "Describe how the group used to plan things.",
-    "Explain the result of reading the wrong room number.",
-    "Introduce a restatement in other words.",
-    "Disagree politely with the proposed meeting time.",
-    "Describe why choosing a meeting place was difficult."
+    [
+      "Identify the luggage at the hotel desk.",
+      "Name the luggage placed in a hotel room."
+    ],
+    [
+      "Explain that a traveler arrived late.",
+      "Say that a colleague is late for the meeting."
+    ],
+    [
+      "Suggest meeting earlier tomorrow.",
+      "Suggest an earlier time for departure."
+    ],
+    [
+      "Describe how the group used to plan things.",
+      "Describe a habit from the past."
+    ],
+    [
+      "Explain the result of reading the wrong room number.",
+      "Explain the result of missing the bus."
+    ],
+    [
+      "Introduce a restatement in other words.",
+      "Restate a complicated instruction in other words."
+    ],
+    [
+      "Disagree politely with the proposed meeting time.",
+      "Politely disagree with a proposed route."
+    ],
+    [
+      "Describe why choosing a meeting place was difficult.",
+      "Explain why reading the map was difficult."
+    ]
   ]
 ]
