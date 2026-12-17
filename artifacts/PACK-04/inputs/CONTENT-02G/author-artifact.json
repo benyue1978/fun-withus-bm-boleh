@@ -1,0 +1,19 @@
+{
+  "formatVersion": 1,
+  "kind": "author",
+  "actorId": "/root/game_synthesis_author",
+  "roleId": "content-author",
+  "scopeId": "CONTENT-02G",
+  "sourceIssue": "https://github.com/benyue1978/fun-withus-bm-boleh/issues/255",
+  "contentSha256": "962d725ed822aa6fbc8431f8582d417d2fdfc304e1e641d89f2b3ec204c8760f",
+  "content": {
+    "path": "content/public-drafts/content-02g/pack.json",
+    "sha256": "67da96239d4bb2b95e5776d69707ac6743cc7e63d0909b757d6a47732ba3f120",
+    "revision": "bfc6a9b19c4f483e03d50e7b28118bd026f4fe64"
+  },
+  "evidence": {
+    "path": "artifacts/FIX-09/correction.json",
+    "sha256": "40be5bf0e31c7ca09d68fb08be0c97bcfca0c0cefb1b55e11d38b18f30900ea7",
+    "revision": "bfc6a9b19c4f483e03d50e7b28118bd026f4fe64"
+  }
+}

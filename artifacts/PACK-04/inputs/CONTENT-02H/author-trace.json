@@ -1,0 +1,18 @@
+{
+  "formatVersion": 1,
+  "kind": "author",
+  "actorId": "/root",
+  "roleId": "content-author",
+  "scopeId": "CONTENT-02H",
+  "sourceIssue": "https://github.com/benyue1978/fun-withus-bm-boleh/issues/256",
+  "contentSha256": "63c4a15eaf94806412ed2fae2d419a42b05fb1bf4f81d1a1ec21a4bcf7dbe03c",
+  "runId": null,
+  "runIdAvailability": "unavailable",
+  "observedBy": "/root/handoff_reviewer",
+  "observation": "Root reported authoring the source rebind and dispatching /root/story_discovery_author for the passing independent recheck. I inspected rebind-handoff.json and recheck-ebebc31.md at the merged revision. The original reviewed synthesis pack is unchanged.",
+  "artifact": {
+    "path": "artifacts/PACK-04/inputs/CONTENT-02H/author-artifact.json",
+    "sha256": "c7094e996881d0ff0287879f9190efe9b907fcb7436db3b585ea7dc7ab5727a9",
+    "revision": "c9a40091bd3c08382b8a43e8d760d070513fe26d"
+  }
+}

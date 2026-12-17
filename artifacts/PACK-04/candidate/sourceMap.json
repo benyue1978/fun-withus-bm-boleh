@@ -1,0 +1,977 @@
+[
+  {
+    "scopeId": "CONTENT-01",
+    "oldId": "source-talpco",
+    "newId": "b01-source-talpco"
+  },
+  {
+    "scopeId": "CONTENT-01",
+    "oldId": "source-reduplication",
+    "newId": "b01-source-reduplication"
+  },
+  {
+    "scopeId": "CONTENT-01",
+    "oldId": "source-fatwa",
+    "newId": "b01-source-fatwa"
+  },
+  {
+    "scopeId": "CONTENT-01",
+    "oldId": "source-nomoto",
+    "newId": "b01-source-nomoto"
+  },
+  {
+    "scopeId": "CONTENT-01",
+    "oldId": "source-jised",
+    "newId": "b01-source-jised"
+  },
+  {
+    "scopeId": "CONTENT-01",
+    "oldId": "source-usim",
+    "newId": "b01-source-usim"
+  },
+  {
+    "scopeId": "CONTENT-02A",
+    "oldId": "source-talpco",
+    "newId": "b02-source-talpco"
+  },
+  {
+    "scopeId": "CONTENT-02A",
+    "oldId": "source-nomoto",
+    "newId": "b02-source-nomoto"
+  },
+  {
+    "scopeId": "CONTENT-02A",
+    "oldId": "source-hamdan",
+    "newId": "b02-source-hamdan"
+  },
+  {
+    "scopeId": "CONTENT-02A",
+    "oldId": "source-asad",
+    "newId": "b02-source-asad"
+  },
+  {
+    "scopeId": "CONTENT-02A",
+    "oldId": "source-ramli",
+    "newId": "b02-source-ramli"
+  },
+  {
+    "scopeId": "CONTENT-02A",
+    "oldId": "source-aziz",
+    "newId": "b02-source-aziz"
+  },
+  {
+    "scopeId": "CONTENT-02A",
+    "oldId": "source-ambon",
+    "newId": "b02-source-ambon"
+  },
+  {
+    "scopeId": "CONTENT-02A",
+    "oldId": "source-nasri",
+    "newId": "b02-source-nasri"
+  },
+  {
+    "scopeId": "CONTENT-02A",
+    "oldId": "source-rashid",
+    "newId": "b02-source-rashid"
+  },
+  {
+    "scopeId": "CONTENT-02A",
+    "oldId": "source-saufi",
+    "newId": "b02-source-saufi"
+  },
+  {
+    "scopeId": "CONTENT-02A",
+    "oldId": "source-nabtalian",
+    "newId": "b02-source-nabtalian"
+  },
+  {
+    "scopeId": "CONTENT-02A",
+    "oldId": "source-pawa",
+    "newId": "b02-source-pawa"
+  },
+  {
+    "scopeId": "CONTENT-02B",
+    "oldId": "source-talpco",
+    "newId": "b03-source-talpco"
+  },
+  {
+    "scopeId": "CONTENT-02B",
+    "oldId": "source-mjssh",
+    "newId": "b03-source-mjssh"
+  },
+  {
+    "scopeId": "CONTENT-02B",
+    "oldId": "source-reduplication",
+    "newId": "b03-source-reduplication"
+  },
+  {
+    "scopeId": "CONTENT-02B",
+    "oldId": "source-wd-klinik",
+    "newId": "b03-source-wd-klinik"
+  },
+  {
+    "scopeId": "CONTENT-02B",
+    "oldId": "source-wd-platform",
+    "newId": "b03-source-wd-platform"
+  },
+  {
+    "scopeId": "CONTENT-02B",
+    "oldId": "source-wd-destinasi",
+    "newId": "b03-source-wd-destinasi"
+  },
+  {
+    "scopeId": "CONTENT-02B",
+    "oldId": "source-wd-batal",
+    "newId": "b03-source-wd-batal"
+  },
+  {
+    "scopeId": "CONTENT-02B",
+    "oldId": "source-wd-seterusnya",
+    "newId": "b03-source-wd-seterusnya"
+  },
+  {
+    "scopeId": "CONTENT-02B",
+    "oldId": "source-wt-laluan",
+    "newId": "b03-source-wt-laluan"
+  },
+  {
+    "scopeId": "CONTENT-02B",
+    "oldId": "source-wt-perhentian",
+    "newId": "b03-source-wt-perhentian"
+  },
+  {
+    "scopeId": "CONTENT-02B",
+    "oldId": "source-wt-berangkat",
+    "newId": "b03-source-wt-berangkat"
+  },
+  {
+    "scopeId": "CONTENT-02B",
+    "oldId": "source-wt-tukar",
+    "newId": "b03-source-wt-tukar"
+  },
+  {
+    "scopeId": "CONTENT-02B",
+    "oldId": "source-wt-suku",
+    "newId": "b03-source-wt-suku"
+  },
+  {
+    "scopeId": "CONTENT-02B",
+    "oldId": "source-wt-awal",
+    "newId": "b03-source-wt-awal"
+  },
+  {
+    "scopeId": "CONTENT-02B",
+    "oldId": "source-wt-mengesahkan",
+    "newId": "b03-source-wt-mengesahkan"
+  },
+  {
+    "scopeId": "CONTENT-02B",
+    "oldId": "source-shellabear",
+    "newId": "b03-source-shellabear"
+  },
+  {
+    "scopeId": "CONTENT-02C",
+    "oldId": "source-talpco",
+    "newId": "b04-source-talpco"
+  },
+  {
+    "scopeId": "CONTENT-02C",
+    "oldId": "source-nomoto",
+    "newId": "b04-source-nomoto"
+  },
+  {
+    "scopeId": "CONTENT-02C",
+    "oldId": "source-roslan",
+    "newId": "b04-source-roslan"
+  },
+  {
+    "scopeId": "CONTENT-02C",
+    "oldId": "source-hadigunawan",
+    "newId": "b04-source-hadigunawan"
+  },
+  {
+    "scopeId": "CONTENT-02C",
+    "oldId": "source-hussin",
+    "newId": "b04-source-hussin"
+  },
+  {
+    "scopeId": "CONTENT-02C",
+    "oldId": "source-noorashid",
+    "newId": "b04-source-noorashid"
+  },
+  {
+    "scopeId": "CONTENT-02C",
+    "oldId": "source-aziz",
+    "newId": "b04-source-aziz"
+  },
+  {
+    "scopeId": "CONTENT-02C",
+    "oldId": "source-wikidata-datuk",
+    "newId": "b04-source-wikidata-datuk"
+  },
+  {
+    "scopeId": "CONTENT-02D",
+    "oldId": "source-talpco",
+    "newId": "b05-source-talpco"
+  },
+  {
+    "scopeId": "CONTENT-02D",
+    "oldId": "source-roslan",
+    "newId": "b05-source-roslan"
+  },
+  {
+    "scopeId": "CONTENT-02D",
+    "oldId": "source-hussin",
+    "newId": "b05-source-hussin"
+  },
+  {
+    "scopeId": "CONTENT-02D",
+    "oldId": "source-aye",
+    "newId": "b05-source-aye"
+  },
+  {
+    "scopeId": "CONTENT-02D",
+    "oldId": "source-wikidata-baju",
+    "newId": "b05-source-wikidata-baju"
+  },
+  {
+    "scopeId": "CONTENT-02D",
+    "oldId": "source-wikidata-kasut",
+    "newId": "b05-source-wikidata-kasut"
+  },
+  {
+    "scopeId": "CONTENT-02D",
+    "oldId": "source-wikidata-cuba",
+    "newId": "b05-source-wikidata-cuba"
+  },
+  {
+    "scopeId": "CONTENT-02D",
+    "oldId": "source-wikidata-buku",
+    "newId": "b05-source-wikidata-buku"
+  },
+  {
+    "scopeId": "CONTENT-02E",
+    "oldId": "source-talpco",
+    "newId": "b06-source-talpco"
+  },
+  {
+    "scopeId": "CONTENT-02E",
+    "oldId": "source-nomoto",
+    "newId": "b06-source-nomoto"
+  },
+  {
+    "scopeId": "CONTENT-02E",
+    "oldId": "source-wd-l676847",
+    "newId": "b06-source-wd-l676847"
+  },
+  {
+    "scopeId": "CONTENT-02E",
+    "oldId": "source-wd-l641201",
+    "newId": "b06-source-wd-l641201"
+  },
+  {
+    "scopeId": "CONTENT-02E",
+    "oldId": "source-wd-l474848",
+    "newId": "b06-source-wd-l474848"
+  },
+  {
+    "scopeId": "CONTENT-02E",
+    "oldId": "source-hussin",
+    "newId": "b06-source-hussin"
+  },
+  {
+    "scopeId": "CONTENT-02E",
+    "oldId": "source-wd-l617857",
+    "newId": "b06-source-wd-l617857"
+  },
+  {
+    "scopeId": "CONTENT-02E",
+    "oldId": "source-wd-l1339262",
+    "newId": "b06-source-wd-l1339262"
+  },
+  {
+    "scopeId": "CONTENT-02E",
+    "oldId": "source-wd-l480592",
+    "newId": "b06-source-wd-l480592"
+  },
+  {
+    "scopeId": "CONTENT-02E",
+    "oldId": "source-wd-l476588",
+    "newId": "b06-source-wd-l476588"
+  },
+  {
+    "scopeId": "CONTENT-02E",
+    "oldId": "source-zakaria",
+    "newId": "b06-source-zakaria"
+  },
+  {
+    "scopeId": "CONTENT-02E",
+    "oldId": "source-roslan",
+    "newId": "b06-source-roslan"
+  },
+  {
+    "scopeId": "CONTENT-02E",
+    "oldId": "source-wd-l675920",
+    "newId": "b06-source-wd-l675920"
+  },
+  {
+    "scopeId": "CONTENT-02E",
+    "oldId": "source-wd-l625054",
+    "newId": "b06-source-wd-l625054"
+  },
+  {
+    "scopeId": "CONTENT-02E",
+    "oldId": "source-wd-l697775",
+    "newId": "b06-source-wd-l697775"
+  },
+  {
+    "scopeId": "CONTENT-02E",
+    "oldId": "source-wd-l465096",
+    "newId": "b06-source-wd-l465096"
+  },
+  {
+    "scopeId": "CONTENT-02E",
+    "oldId": "source-wd-l480969",
+    "newId": "b06-source-wd-l480969"
+  },
+  {
+    "scopeId": "CONTENT-02E",
+    "oldId": "source-wd-l688134",
+    "newId": "b06-source-wd-l688134"
+  },
+  {
+    "scopeId": "CONTENT-02E",
+    "oldId": "source-wd-l476788",
+    "newId": "b06-source-wd-l476788"
+  },
+  {
+    "scopeId": "CONTENT-02E",
+    "oldId": "source-wd-l476790",
+    "newId": "b06-source-wd-l476790"
+  },
+  {
+    "scopeId": "CONTENT-02E",
+    "oldId": "source-wd-l618674",
+    "newId": "b06-source-wd-l618674"
+  },
+  {
+    "scopeId": "CONTENT-02E",
+    "oldId": "source-wd-l476782",
+    "newId": "b06-source-wd-l476782"
+  },
+  {
+    "scopeId": "CONTENT-02E",
+    "oldId": "source-noorashid",
+    "newId": "b06-source-noorashid"
+  },
+  {
+    "scopeId": "CONTENT-02E",
+    "oldId": "source-wd-l1196087",
+    "newId": "b06-source-wd-l1196087"
+  },
+  {
+    "scopeId": "CONTENT-02E",
+    "oldId": "source-wd-l1327848",
+    "newId": "b06-source-wd-l1327848"
+  },
+  {
+    "scopeId": "CONTENT-02E",
+    "oldId": "source-wd-l465071",
+    "newId": "b06-source-wd-l465071"
+  },
+  {
+    "scopeId": "CONTENT-02E",
+    "oldId": "source-wd-l481456",
+    "newId": "b06-source-wd-l481456"
+  },
+  {
+    "scopeId": "CONTENT-02E",
+    "oldId": "source-wd-l643291",
+    "newId": "b06-source-wd-l643291"
+  },
+  {
+    "scopeId": "CONTENT-02E",
+    "oldId": "source-wd-l475592",
+    "newId": "b06-source-wd-l475592"
+  },
+  {
+    "scopeId": "CONTENT-02E",
+    "oldId": "source-wd-l617874",
+    "newId": "b06-source-wd-l617874"
+  },
+  {
+    "scopeId": "CONTENT-02E",
+    "oldId": "source-wd-l475841",
+    "newId": "b06-source-wd-l475841"
+  },
+  {
+    "scopeId": "CONTENT-02E",
+    "oldId": "source-wd-l480581",
+    "newId": "b06-source-wd-l480581"
+  },
+  {
+    "scopeId": "CONTENT-02E",
+    "oldId": "source-hadigunawan",
+    "newId": "b06-source-hadigunawan"
+  },
+  {
+    "scopeId": "CONTENT-02E",
+    "oldId": "source-wd-l1453910",
+    "newId": "b06-source-wd-l1453910"
+  },
+  {
+    "scopeId": "CONTENT-02E",
+    "oldId": "source-wd-l1415300",
+    "newId": "b06-source-wd-l1415300"
+  },
+  {
+    "scopeId": "CONTENT-02E",
+    "oldId": "source-wd-l1454333",
+    "newId": "b06-source-wd-l1454333"
+  },
+  {
+    "scopeId": "CONTENT-02E",
+    "oldId": "source-wd-l1347923",
+    "newId": "b06-source-wd-l1347923"
+  },
+  {
+    "scopeId": "CONTENT-02E",
+    "oldId": "source-wd-l1420650",
+    "newId": "b06-source-wd-l1420650"
+  },
+  {
+    "scopeId": "CONTENT-02E",
+    "oldId": "source-wd-l483806",
+    "newId": "b06-source-wd-l483806"
+  },
+  {
+    "scopeId": "CONTENT-02E",
+    "oldId": "source-wd-l660765",
+    "newId": "b06-source-wd-l660765"
+  },
+  {
+    "scopeId": "CONTENT-02E",
+    "oldId": "source-wd-l479847",
+    "newId": "b06-source-wd-l479847"
+  },
+  {
+    "scopeId": "CONTENT-02E",
+    "oldId": "source-wd-l480007",
+    "newId": "b06-source-wd-l480007"
+  },
+  {
+    "scopeId": "CONTENT-02E",
+    "oldId": "source-wd-l618676",
+    "newId": "b06-source-wd-l618676"
+  },
+  {
+    "scopeId": "CONTENT-02E",
+    "oldId": "source-wd-l618668",
+    "newId": "b06-source-wd-l618668"
+  },
+  {
+    "scopeId": "CONTENT-02E",
+    "oldId": "source-wd-l412691",
+    "newId": "b06-source-wd-l412691"
+  },
+  {
+    "scopeId": "CONTENT-02E",
+    "oldId": "source-mustaffa",
+    "newId": "b06-source-mustaffa"
+  },
+  {
+    "scopeId": "CONTENT-02E",
+    "oldId": "source-goy",
+    "newId": "b06-source-goy"
+  },
+  {
+    "scopeId": "CONTENT-02F",
+    "oldId": "source-hussin",
+    "newId": "b07-source-hussin"
+  },
+  {
+    "scopeId": "CONTENT-02F",
+    "oldId": "source-roslan",
+    "newId": "b07-source-roslan"
+  },
+  {
+    "scopeId": "CONTENT-02F",
+    "oldId": "source-delay",
+    "newId": "b07-source-delay"
+  },
+  {
+    "scopeId": "CONTENT-02F",
+    "oldId": "source-talpco",
+    "newId": "b07-source-talpco"
+  },
+  {
+    "scopeId": "CONTENT-02F",
+    "oldId": "source-wikidata-komuniti",
+    "newId": "b07-source-wikidata-komuniti"
+  },
+  {
+    "scopeId": "CONTENT-02F",
+    "oldId": "source-wikidata-acara",
+    "newId": "b07-source-wikidata-acara"
+  },
+  {
+    "scopeId": "CONTENT-02F",
+    "oldId": "source-wikidata-pesta",
+    "newId": "b07-source-wikidata-pesta"
+  },
+  {
+    "scopeId": "CONTENT-02F",
+    "oldId": "source-wikidata-volunteer",
+    "newId": "b07-source-wikidata-volunteer"
+  },
+  {
+    "scopeId": "CONTENT-02F",
+    "oldId": "source-wikidata-anjur",
+    "newId": "b07-source-wikidata-anjur"
+  },
+  {
+    "scopeId": "CONTENT-02F",
+    "oldId": "source-wikidata-hadir",
+    "newId": "b07-source-wikidata-hadir"
+  },
+  {
+    "scopeId": "CONTENT-02F",
+    "oldId": "source-wikidata-jemput",
+    "newId": "b07-source-wikidata-jemput"
+  },
+  {
+    "scopeId": "CONTENT-02F",
+    "oldId": "source-wikidata-datang",
+    "newId": "b07-source-wikidata-datang"
+  },
+  {
+    "scopeId": "CONTENT-02F",
+    "oldId": "source-wikidata-jemputan",
+    "newId": "b07-source-wikidata-jemputan"
+  },
+  {
+    "scopeId": "CONTENT-02F",
+    "oldId": "source-wikidata-mungkin",
+    "newId": "b07-source-wikidata-mungkin"
+  },
+  {
+    "scopeId": "CONTENT-02F",
+    "oldId": "source-wikidata-hujan",
+    "newId": "b07-source-wikidata-hujan"
+  },
+  {
+    "scopeId": "CONTENT-02F",
+    "oldId": "source-wikidata-angin",
+    "newId": "b07-source-wikidata-angin"
+  },
+  {
+    "scopeId": "CONTENT-02F",
+    "oldId": "source-wikidata-ramalan",
+    "newId": "b07-source-wikidata-ramalan"
+  },
+  {
+    "scopeId": "CONTENT-02F",
+    "oldId": "source-wikidata-payung",
+    "newId": "b07-source-wikidata-payung"
+  },
+  {
+    "scopeId": "CONTENT-02F",
+    "oldId": "source-wikidata-dewan",
+    "newId": "b07-source-wikidata-dewan"
+  },
+  {
+    "scopeId": "CONTENT-02F",
+    "oldId": "source-wikidata-kerana",
+    "newId": "b07-source-wikidata-kerana"
+  },
+  {
+    "scopeId": "CONTENT-02F",
+    "oldId": "source-wikidata-baharu",
+    "newId": "b07-source-wikidata-baharu"
+  },
+  {
+    "scopeId": "CONTENT-02F",
+    "oldId": "source-wikidata-pilihan",
+    "newId": "b07-source-wikidata-pilihan"
+  },
+  {
+    "scopeId": "CONTENT-02F",
+    "oldId": "source-wikidata-maklum",
+    "newId": "b07-source-wikidata-maklum"
+  },
+  {
+    "scopeId": "CONTENT-02F",
+    "oldId": "source-wikidata-sah",
+    "newId": "b07-source-wikidata-sah"
+  },
+  {
+    "scopeId": "CONTENT-02F",
+    "oldId": "source-wikidata-minta",
+    "newId": "b07-source-wikidata-minta"
+  },
+  {
+    "scopeId": "CONTENT-02F",
+    "oldId": "source-wikidata-perlu",
+    "newId": "b07-source-wikidata-perlu"
+  },
+  {
+    "scopeId": "CONTENT-02F",
+    "oldId": "source-wikidata-akses",
+    "newId": "b07-source-wikidata-akses"
+  },
+  {
+    "scopeId": "CONTENT-02F",
+    "oldId": "source-wikidata-barang",
+    "newId": "b07-source-wikidata-barang"
+  },
+  {
+    "scopeId": "CONTENT-02F",
+    "oldId": "source-wikidata-lokasi",
+    "newId": "b07-source-wikidata-lokasi"
+  },
+  {
+    "scopeId": "CONTENT-02F",
+    "oldId": "source-wikidata-penerangan",
+    "newId": "b07-source-wikidata-penerangan"
+  },
+  {
+    "scopeId": "CONTENT-02F",
+    "oldId": "source-wikidata-bantu",
+    "newId": "b07-source-wikidata-bantu"
+  },
+  {
+    "scopeId": "CONTENT-02F",
+    "oldId": "source-wikidata-arah",
+    "newId": "b07-source-wikidata-arah"
+  },
+  {
+    "scopeId": "CONTENT-02F",
+    "oldId": "source-wikidata-tunggu",
+    "newId": "b07-source-wikidata-tunggu"
+  },
+  {
+    "scopeId": "CONTENT-02F",
+    "oldId": "source-wikidata-daftar",
+    "newId": "b07-source-wikidata-daftar"
+  },
+  {
+    "scopeId": "CONTENT-02F",
+    "oldId": "source-wikidata-peserta",
+    "newId": "b07-source-wikidata-peserta"
+  },
+  {
+    "scopeId": "CONTENT-02F",
+    "oldId": "source-wikidata-bawa",
+    "newId": "b07-source-wikidata-bawa"
+  },
+  {
+    "scopeId": "CONTENT-02F",
+    "oldId": "source-wikidata-tempat",
+    "newId": "b07-source-wikidata-tempat"
+  },
+  {
+    "scopeId": "CONTENT-02F",
+    "oldId": "source-wikidata-mula",
+    "newId": "b07-source-wikidata-mula"
+  },
+  {
+    "scopeId": "CONTENT-02F",
+    "oldId": "source-wikidata-kumpulan",
+    "newId": "b07-source-wikidata-kumpulan"
+  },
+  {
+    "scopeId": "CONTENT-02F",
+    "oldId": "source-wikidata-peringatan",
+    "newId": "b07-source-wikidata-peringatan"
+  },
+  {
+    "scopeId": "CONTENT-02F",
+    "oldId": "source-aye",
+    "newId": "b07-source-aye"
+  },
+  {
+    "scopeId": "CONTENT-02F",
+    "oldId": "source-wikidata-tempat-noun",
+    "newId": "b07-source-wikidata-tempat-noun"
+  },
+  {
+    "scopeId": "CONTENT-02F",
+    "oldId": "source-wikidata-arah-noun",
+    "newId": "b07-source-wikidata-arah-noun"
+  },
+  {
+    "scopeId": "CONTENT-02G",
+    "oldId": "source-talpco",
+    "newId": "b08-source-talpco"
+  },
+  {
+    "scopeId": "CONTENT-02G",
+    "oldId": "source-wd-perjalanan",
+    "newId": "b08-source-wd-perjalanan"
+  },
+  {
+    "scopeId": "CONTENT-02G",
+    "oldId": "source-tour2",
+    "newId": "b08-source-tour2"
+  },
+  {
+    "scopeId": "CONTENT-02G",
+    "oldId": "source-kelupis",
+    "newId": "b08-source-kelupis"
+  },
+  {
+    "scopeId": "CONTENT-02G",
+    "oldId": "source-wd-kunci",
+    "newId": "b08-source-wd-kunci"
+  },
+  {
+    "scopeId": "CONTENT-02G",
+    "oldId": "source-wd-bilik",
+    "newId": "b08-source-wd-bilik"
+  },
+  {
+    "scopeId": "CONTENT-02G",
+    "oldId": "source-wd-daftar",
+    "newId": "b08-source-wd-daftar"
+  },
+  {
+    "scopeId": "CONTENT-02G",
+    "oldId": "source-wd-masuk",
+    "newId": "b08-source-wd-masuk"
+  },
+  {
+    "scopeId": "CONTENT-02G",
+    "oldId": "source-wd-keluar",
+    "newId": "b08-source-wd-keluar"
+  },
+  {
+    "scopeId": "CONTENT-02G",
+    "oldId": "source-wd-hilang",
+    "newId": "b08-source-wd-hilang"
+  },
+  {
+    "scopeId": "CONTENT-02G",
+    "oldId": "source-wd-perkhidmatan",
+    "newId": "b08-source-wd-perkhidmatan"
+  },
+  {
+    "scopeId": "CONTENT-02G",
+    "oldId": "source-wd-batal",
+    "newId": "b08-source-wd-batal"
+  },
+  {
+    "scopeId": "CONTENT-02G",
+    "oldId": "source-wd-beg",
+    "newId": "b08-source-wd-beg"
+  },
+  {
+    "scopeId": "CONTENT-02G",
+    "oldId": "source-wd-salah",
+    "newId": "b08-source-wd-salah"
+  },
+  {
+    "scopeId": "CONTENT-02G",
+    "oldId": "source-replacement",
+    "newId": "b08-source-replacement"
+  },
+  {
+    "scopeId": "CONTENT-02G",
+    "oldId": "source-wd-kaunter",
+    "newId": "b08-source-wd-kaunter"
+  },
+  {
+    "scopeId": "CONTENT-02G",
+    "oldId": "source-wd-bantuan",
+    "newId": "b08-source-wd-bantuan"
+  },
+  {
+    "scopeId": "CONTENT-02G",
+    "oldId": "source-wd-nombor",
+    "newId": "b08-source-wd-nombor"
+  },
+  {
+    "scopeId": "CONTENT-02G",
+    "oldId": "source-wd-rujukan",
+    "newId": "b08-source-wd-rujukan"
+  },
+  {
+    "scopeId": "CONTENT-02G",
+    "oldId": "source-wd-awal",
+    "newId": "b08-source-wd-awal"
+  },
+  {
+    "scopeId": "CONTENT-02G",
+    "oldId": "source-semantik",
+    "newId": "b08-source-semantik"
+  },
+  {
+    "scopeId": "CONTENT-02G",
+    "oldId": "source-wd-kembali",
+    "newId": "b08-source-wd-kembali"
+  },
+  {
+    "scopeId": "CONTENT-02G",
+    "oldId": "source-wd-sedang",
+    "newId": "b08-source-wd-sedang"
+  },
+  {
+    "scopeId": "CONTENT-02G",
+    "oldId": "source-noorashid",
+    "newId": "b08-source-noorashid"
+  },
+  {
+    "scopeId": "CONTENT-02G",
+    "oldId": "source-wd-baru",
+    "newId": "b08-source-wd-baru"
+  },
+  {
+    "scopeId": "CONTENT-02G",
+    "oldId": "source-wd-sejak",
+    "newId": "b08-source-wd-sejak"
+  },
+  {
+    "scopeId": "CONTENT-02G",
+    "oldId": "source-aziz",
+    "newId": "b08-source-aziz"
+  },
+  {
+    "scopeId": "CONTENT-02G",
+    "oldId": "source-pay",
+    "newId": "b08-source-pay"
+  },
+  {
+    "scopeId": "CONTENT-02G",
+    "oldId": "source-pamaya",
+    "newId": "b08-source-pamaya"
+  },
+  {
+    "scopeId": "CONTENT-02G",
+    "oldId": "source-wd-ketika",
+    "newId": "b08-source-wd-ketika"
+  },
+  {
+    "scopeId": "CONTENT-02G",
+    "oldId": "source-immediate",
+    "newId": "b08-source-immediate"
+  },
+  {
+    "scopeId": "CONTENT-02G",
+    "oldId": "source-wd-akhirnya",
+    "newId": "b08-source-wd-akhirnya"
+  },
+  {
+    "scopeId": "CONTENT-02G",
+    "oldId": "source-wd-siapa",
+    "newId": "b08-source-wd-siapa"
+  },
+  {
+    "scopeId": "CONTENT-02G",
+    "oldId": "source-wd-sebenarnya",
+    "newId": "b08-source-wd-sebenarnya"
+  },
+  {
+    "scopeId": "CONTENT-02G",
+    "oldId": "source-wd-bila",
+    "newId": "b08-source-wd-bila"
+  },
+  {
+    "scopeId": "CONTENT-02G",
+    "oldId": "source-wd-mana",
+    "newId": "b08-source-wd-mana"
+  },
+  {
+    "scopeId": "CONTENT-02G",
+    "oldId": "source-wd-seterusnya",
+    "newId": "b08-source-wd-seterusnya"
+  },
+  {
+    "scopeId": "CONTENT-02G",
+    "oldId": "source-wd-maksud",
+    "newId": "b08-source-wd-maksud"
+  },
+  {
+    "scopeId": "CONTENT-02G",
+    "oldId": "source-wd-awak",
+    "newId": "b08-source-wd-awak"
+  },
+  {
+    "scopeId": "CONTENT-02G",
+    "oldId": "source-wd-begitu",
+    "newId": "b08-source-wd-begitu"
+  },
+  {
+    "scopeId": "CONTENT-02G",
+    "oldId": "source-wd-jelas",
+    "newId": "b08-source-wd-jelas"
+  },
+  {
+    "scopeId": "CONTENT-02G",
+    "oldId": "source-wd-ya",
+    "newId": "b08-source-wd-ya"
+  },
+  {
+    "scopeId": "CONTENT-02G",
+    "oldId": "source-wd-saya",
+    "newId": "b08-source-wd-saya"
+  },
+  {
+    "scopeId": "CONTENT-02G",
+    "oldId": "source-wd-bagaimana",
+    "newId": "b08-source-wd-bagaimana"
+  },
+  {
+    "scopeId": "CONTENT-02G",
+    "oldId": "source-wd-pula",
+    "newId": "b08-source-wd-pula"
+  },
+  {
+    "scopeId": "CONTENT-02G",
+    "oldId": "source-wd-boleh",
+    "newId": "b08-source-wd-boleh"
+  },
+  {
+    "scopeId": "CONTENT-02G",
+    "oldId": "source-wd-setuju",
+    "newId": "b08-source-wd-setuju"
+  },
+  {
+    "scopeId": "CONTENT-02G",
+    "oldId": "source-wd-kurang",
+    "newId": "b08-source-wd-kurang"
+  },
+  {
+    "scopeId": "CONTENT-02G",
+    "oldId": "source-wd-mari",
+    "newId": "b08-source-wd-mari"
+  },
+  {
+    "scopeId": "CONTENT-02G",
+    "oldId": "source-wd-kita",
+    "newId": "b08-source-wd-kita"
+  },
+  {
+    "scopeId": "CONTENT-02G",
+    "oldId": "source-wd-ringkas",
+    "newId": "b08-source-wd-ringkas"
+  },
+  {
+    "scopeId": "CONTENT-02H",
+    "oldId": "prior-1-source-talpco",
+    "newId": "b09-prior-1-source-talpco"
+  },
+  {
+    "scopeId": "CONTENT-02H",
+    "oldId": "prior-2-source-talpco",
+    "newId": "b09-prior-2-source-talpco"
+  },
+  {
+    "scopeId": "CONTENT-02H",
+    "oldId": "prior-3-source-talpco",
+    "newId": "b09-prior-3-source-talpco"
+  },
+  {
+    "scopeId": "CONTENT-02H",
+    "oldId": "prior-4-source-talpco",
+    "newId": "b09-prior-4-source-talpco"
+  }
+]

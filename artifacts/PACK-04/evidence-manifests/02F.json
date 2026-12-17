@@ -1,0 +1,83 @@
+{
+  "scopeId": "CONTENT-02F",
+  "kind": "daily",
+  "sourceIssue": "https://github.com/benyue1978/fun-withus-bm-boleh/issues/254",
+  "observedBy": "/root",
+  "author": {
+    "actorId": "/root/story_discovery_author",
+    "evidence": {
+      "path": "artifacts/CONTENT-02F/fix-handoff.md",
+      "sha256": "b0f76114a66333a258c85326d7ac26c1e43dee655b7af8950e5f2b769e44d6fa",
+      "revision": "46af073919572d06ec5869a897641bad1b8ecedc"
+    },
+    "observation": "Root reports observing original author /root/handoff_reviewer hand off the draft, dispatching /root/story_discovery_author for initial review 21e0f06 and subsequent fix ce622f0, then /root/game_synthesis_author for passing recheck b70d5c1. /root/handoff_reviewer checked the pinned handoff and recheck against root's supplied observation."
+  },
+  "reviewer": {
+    "actorId": "/root/game_synthesis_author",
+    "evidence": {
+      "path": "artifacts/CONTENT-02F/recheck-ce622f0.md",
+      "sha256": "ea61966f6fa8abf01b80e63b07d43e3891905296277f8c024641126a9e36cd29",
+      "revision": "46af073919572d06ec5869a897641bad1b8ecedc"
+    },
+    "observation": "Root reports observing original author /root/handoff_reviewer hand off the draft, dispatching /root/story_discovery_author for initial review 21e0f06 and subsequent fix ce622f0, then /root/game_synthesis_author for passing recheck b70d5c1. /root/handoff_reviewer checked the pinned handoff and recheck against root's supplied observation."
+  },
+  "pack": {
+    "path": "content/public-drafts/content-02f/pack.json",
+    "sha256": "4b1cd398cb94de8c637460b2a4605d33f7c16e1afc69d67737e14d74f3a704a4",
+    "revision": "46af073919572d06ec5869a897641bad1b8ecedc"
+  },
+  "dependencies": [
+    {
+      "path": "content/schema/content.schema.v1.3.0.json",
+      "sha256": "22d2383598c68d1fca552fa86e1b74c1c4f03a17822194e26d66c6675fc86d89",
+      "revision": "3d50a2daf11905a52d6f1443f6355470231cde62"
+    },
+    {
+      "path": "skills/bm-boleh-content-author/SKILL.md",
+      "sha256": "76146556c651727b04780774620691bed79c7261b4e08c056346216e8fde522f",
+      "revision": "3d50a2daf11905a52d6f1443f6355470231cde62"
+    },
+    {
+      "path": "skills/bm-boleh-content-review/SKILL.md",
+      "sha256": "e61d92f9bed3578ca7c10027de9720046eb18d3c8a6e7c2e1fa3ce7b104b27a2",
+      "revision": "3d50a2daf11905a52d6f1443f6355470231cde62"
+    },
+    {
+      "path": "docs/curriculum/blueprint.md",
+      "sha256": "aea7df8887d3f89d93597f54d064280206d6cc489701929603f3ba43f1a429e8",
+      "revision": "3d50a2daf11905a52d6f1443f6355470231cde62"
+    }
+  ],
+  "disposition": "accepted",
+  "verdict": "pass",
+  "findings": [
+    {
+      "id": "F01",
+      "severity": "S2",
+      "disposition": "verified"
+    },
+    {
+      "id": "F02",
+      "severity": "S2",
+      "disposition": "verified"
+    },
+    {
+      "id": "F03",
+      "severity": "S2",
+      "disposition": "verified"
+    },
+    {
+      "id": "F04",
+      "severity": "S2",
+      "disposition": "verified"
+    }
+  ],
+  "originalAuthor": {
+    "actorId": "/root/handoff_reviewer",
+    "evidence": {
+      "path": "artifacts/CONTENT-02F/author-handoff.json",
+      "sha256": "9a4362d29d2bc64d792ed2cb90000b5ab45913387994586435056cfdc558e3e9",
+      "revision": "46af073919572d06ec5869a897641bad1b8ecedc"
+    }
+  }
+}

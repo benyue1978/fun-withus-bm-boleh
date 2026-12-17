@@ -1,0 +1,18 @@
+{
+  "formatVersion": 1,
+  "kind": "author",
+  "actorId": "/root",
+  "roleId": "content-author",
+  "scopeId": "CONTENT-02C",
+  "sourceIssue": "https://github.com/benyue1978/fun-withus-bm-boleh/issues/251",
+  "contentSha256": "d766ebf658b59366221e7c179ba9abf2825e8be443f0624208d2b640c1f16948",
+  "runId": null,
+  "runIdAvailability": "unavailable",
+  "observedBy": "/root/handoff_reviewer",
+  "observation": "Root reported dispatch of story_discovery_author after draft 5f7aa85 and again after fix 5220caa. I checked the handoff, blocked report and passing recheck in decd489. Dispatch is attested by root; I did not directly observe it.",
+  "artifact": {
+    "path": "artifacts/PACK-04/inputs/CONTENT-02C/author-artifact.json",
+    "sha256": "eb39caa2bf30a4c7c6fda86f461d6ea79f586ad708109c49a608c6b5c382e87f",
+    "revision": "74034e48214ce58c6bb91634a42ce4b5122dfe82"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "formatVersion": 1,
+  "kind": "reviewer",
+  "actorId": "/root/story_discovery_author",
+  "roleId": "content-review",
+  "scopeId": "CONTENT-02G",
+  "sourceIssue": "https://github.com/benyue1978/fun-withus-bm-boleh/issues/255",
+  "contentSha256": "962d725ed822aa6fbc8431f8582d417d2fdfc304e1e641d89f2b3ec204c8760f",
+  "content": {
+    "path": "content/public-drafts/content-02g/pack.json",
+    "sha256": "67da96239d4bb2b95e5776d69707ac6743cc7e63d0909b757d6a47732ba3f120",
+    "revision": "bfc6a9b19c4f483e03d50e7b28118bd026f4fe64"
+  },
+  "evidence": {
+    "path": "artifacts/FIX-09/review-a7973e2.md",
+    "sha256": "53caed26e663c3538885c85938a4ed806c340e9b6a016d4220342268e8d56e52",
+    "revision": "bfc6a9b19c4f483e03d50e7b28118bd026f4fe64"
+  },
+  "verdict": "pass",
+  "lenses": [
+    "language-source-evidence",
+    "static-graph-answer-integrity",
+    "temporal-release-review-state",
+    "learner-journey-transfer-recovery",
+    "process-portable-handoff"
+  ],
+  "findings": [
+    {
+      "id": "G01",
+      "severity": "S2",
+      "disposition": "verified"
+    },
+    {
+      "id": "G-DATE-RECHECK",
+      "severity": "S2",
+      "disposition": "verified"
+    }
+  ]
+}

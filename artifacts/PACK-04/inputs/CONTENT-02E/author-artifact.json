@@ -1,0 +1,19 @@
+{
+  "formatVersion": 1,
+  "kind": "author",
+  "actorId": "/root",
+  "roleId": "content-author",
+  "scopeId": "CONTENT-02E",
+  "sourceIssue": "https://github.com/benyue1978/fun-withus-bm-boleh/issues/253",
+  "contentSha256": "2a09c860b24c4db7bb4c40d948a0dbdc53d3888b1ddddfa6e84a6cacedbd5a64",
+  "content": {
+    "path": "content/public-drafts/content-02e/pack.json",
+    "sha256": "4ea6e9d647129ef56c5a91f784c3fe2152a62d15f2e5b0d312fac45cf2a65761",
+    "revision": "6d78c8a36422f8fe1f0de14aa3d876614f2abb90"
+  },
+  "evidence": {
+    "path": "artifacts/CONTENT-02E/fix-handoff.json",
+    "sha256": "430ddfd98f357e145bbfddbe13d587a8c33bea61a9df3065587524299c22f57e",
+    "revision": "6d78c8a36422f8fe1f0de14aa3d876614f2abb90"
+  }
+}

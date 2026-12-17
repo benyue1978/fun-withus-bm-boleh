@@ -1,0 +1,18 @@
+{
+  "formatVersion": 1,
+  "kind": "author",
+  "actorId": "/root",
+  "roleId": "content-author",
+  "scopeId": "CONTENT-02E",
+  "sourceIssue": "https://github.com/benyue1978/fun-withus-bm-boleh/issues/253",
+  "contentSha256": "2a09c860b24c4db7bb4c40d948a0dbdc53d3888b1ddddfa6e84a6cacedbd5a64",
+  "runId": null,
+  "runIdAvailability": "unavailable",
+  "observedBy": "/root/story_discovery_author",
+  "observation": "Root supplied the session observation that /root authored ecd6246, received independent review 4eb0f4b, and authored fix 6d78c8a. I inspected the pinned author handoff, fix handoff and Git revisions. I did not personally observe dispatch.",
+  "artifact": {
+    "path": "artifacts/PACK-04/inputs/CONTENT-02E/author-artifact.json",
+    "sha256": "f2ba3ce7da11c22ce8e67eb034fa92d26c3a4d3d8934fd92d8bf668545df88d3",
+    "revision": "62d5260e0c7bfc2355b112588c3b3a5d6c871f6e"
+  }
+}

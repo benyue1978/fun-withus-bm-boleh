@@ -1,0 +1,18 @@
+{
+  "formatVersion": 1,
+  "kind": "author",
+  "actorId": "/root/game_synthesis_author",
+  "roleId": "content-author",
+  "scopeId": "CONTENT-02G",
+  "sourceIssue": "https://github.com/benyue1978/fun-withus-bm-boleh/issues/255",
+  "contentSha256": "962d725ed822aa6fbc8431f8582d417d2fdfc304e1e641d89f2b3ec204c8760f",
+  "runId": null,
+  "runIdAvailability": "unavailable",
+  "observedBy": "/root/handoff_reviewer",
+  "observation": "Root reported arranging the date correction and independent recheck after the assembly finding. FIX-09 records author /root/game_synthesis_author and reviewer /root/story_discovery_author. I checked the correction and recheck against the pinned Git bytes; dispatch was reported by root.",
+  "artifact": {
+    "path": "artifacts/PACK-04/inputs/CONTENT-02G/author-artifact.json",
+    "sha256": "43b0eca707b85542deacc15d2a546c206d19eb4b4ddff4400e2ee1e6d8b259d1",
+    "revision": "e4aa8d837f8ea4f738e968c4a45baa2391137ecf"
+  }
+}

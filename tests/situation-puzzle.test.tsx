@@ -16,6 +16,16 @@ const props = (): SituationPuzzleProps => ({
 afterEach(cleanup);
 
 describe("situation puzzle", () => {
+  it("keeps provisional option register metadata out of the learner view", () => {
+    const changed = structuredClone(projection);
+    const puzzle = changed.puzzles.find((p: { id: string }) => p.id === context.ref.puzzle.id);
+    const step = puzzle.steps.find((s: { id: string }) => s.id === context.ref.stepId);
+    step.interaction.options.forEach((o: { register: string }) => { o.register = "formal"; });
+    const view = situationView(context, changed);
+    expect(view).not.toBeNull();
+    expect(view?.options.every(option => Object.keys(option).sort().join(",") === "id,label")).toBe(true);
+  });
+
   it("exposes the shared attempt phases as reusable presentation states", () => {
     const ready = initialAttempt(context);
     expect(situationPresentation(ready)).toMatchObject({ editable: true, feedback: false, canRevealHint: true, hintsShown: 0 });

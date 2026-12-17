@@ -1,0 +1,39 @@
+{
+  "scopeId": "CONTENT-02F",
+  "batchSha256": "beec293f0f06eb8ebf8d23d4329bfdc19bab6b465dc5bff15fe764621a1a24d5",
+  "reviewerId": "/root/game_synthesis_author",
+  "reviewerRunId": null,
+  "reviewerTraceSha256": "1188600ef0a16207f4b324128d9c8b4c73fb4f719fd5fd2e832afccf837060d3",
+  "disposition": "accepted",
+  "verdict": "pass",
+  "lenses": [
+    "language-source-evidence",
+    "static-graph-answer-integrity",
+    "temporal-release-review-state",
+    "learner-journey-transfer-recovery",
+    "process-portable-handoff"
+  ],
+  "findings": [
+    {
+      "id": "F01",
+      "severity": "S2",
+      "disposition": "verified"
+    },
+    {
+      "id": "F02",
+      "severity": "S2",
+      "disposition": "verified"
+    },
+    {
+      "id": "F03",
+      "severity": "S2",
+      "disposition": "verified"
+    },
+    {
+      "id": "F04",
+      "severity": "S2",
+      "disposition": "verified"
+    }
+  ],
+  "evidenceReference": "artifacts/CONTENT-02F/recheck-ce622f0.md"
+}
