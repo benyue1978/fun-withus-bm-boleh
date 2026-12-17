@@ -1,0 +1,197 @@
+{
+  "version": "1.0.0",
+  "issue": 241,
+  "backlog": "CONTENT-OPS-06",
+  "scope": "60-lesson public candidate research only",
+  "sources": [
+    {
+      "id": "nomoto-2022",
+      "title": "A ‘Family Problems’ Narrative Text for SCOPIC of Standard Malay",
+      "creator": "Hiroki Nomoto",
+      "publisher": "Asian and African Languages and Linguistics 16, 45–59",
+      "url": "https://doi.org/10.15026/117156",
+      "evidenceUrl": "https://tufs.repo.nii.ac.jp/record/1598/files/aall016003.pdf",
+      "rights": {
+        "status": "eligible",
+        "license": "CC-BY-4.0",
+        "termsUrl": "https://creativecommons.org/licenses/by/4.0/legalcode",
+        "basis": "Article p. 45 explicitly licenses the work CC BY 4.0.",
+        "scope": "Article text only; exclude stimulus images, audio and separately hosted supplements pending verification.",
+        "attribution": "Hiroki Nomoto (2022), A ‘Family Problems’ Narrative Text for SCOPIC of Standard Malay, Asian and African Languages and Linguistics 16, 45–59, https://doi.org/10.15026/117156, CC BY 4.0. Indicate changes."
+      },
+      "accessed": "2026-12-17"
+    },
+    {
+      "id": "talpco-2018",
+      "title": "TUFS Asian Language Parallel Corpus",
+      "creator": "Hiroki Nomoto, Kenji Okano, David Moeljadi and Hideo Sawada",
+      "publisher": "TUFS / TALPCo",
+      "url": "https://github.com/matbahasa/TALPCo/blob/master/zsm/data_zsm.txt",
+      "evidenceUrl": "https://github.com/matbahasa/TALPCo",
+      "rights": {
+        "status": "eligible",
+        "license": "CC-BY-4.0",
+        "termsUrl": "https://creativecommons.org/licenses/by/4.0/legalcode",
+        "basis": "Repository introduction explicitly licenses TALPCo CC BY 4.0.",
+        "scope": "Malay text corpus; exclude external sound files and third-party assets.",
+        "attribution": "Nomoto, Okano, Moeljadi and Sawada (2018), TUFS Asian Language Parallel Corpus, https://github.com/matbahasa/TALPCo, CC BY 4.0. Indicate changes."
+      },
+      "accessed": "2026-12-17"
+    },
+    {
+      "id": "dbp-prpm",
+      "title": "Pusat Rujukan Persuratan Melayu",
+      "creator": "Dewan Bahasa dan Pustaka",
+      "publisher": "Dewan Bahasa dan Pustaka",
+      "url": "https://prpm.dbp.gov.my/",
+      "evidenceUrl": "https://dbp.gov.my/direktori-sistem-aplikasi-tmk/",
+      "rights": {
+        "status": "unknown",
+        "license": null,
+        "termsUrl": null,
+        "basis": "Official directory identifies portal; no reuse grant established in bounded search.",
+        "scope": "Lookup only. No copied definitions, examples, or bulk extraction. Verify entry-specific rights before reuse.",
+        "attribution": "Dewan Bahasa dan Pustaka, PRPM; cite individual entry and access date for lookup."
+      },
+      "accessed": "2026-12-17"
+    },
+    {
+      "id": "wikibooks-malay",
+      "title": "Malay",
+      "creator": "Wikibooks contributors",
+      "publisher": "Wikibooks",
+      "url": "https://en.wikibooks.org/wiki/Malay",
+      "evidenceUrl": "https://en.wikibooks.org/wiki/Malay/Beginner/Lesson_1",
+      "rights": {
+        "status": "unknown",
+        "license": "CC-BY-SA",
+        "termsUrl": "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use",
+        "basis": "Page footer identifies CC Attribution-ShareAlike; exact page revision, exceptions and imported material require per-item checks.",
+        "scope": "Supplementary discovery only. No text approved for inclusion. Check page history, license version and share-alike obligations before reuse.",
+        "attribution": "Wikibooks contributors, Malay, page revision and history link required if reused."
+      },
+      "accessed": "2026-12-17"
+    }
+  ],
+  "claims": [
+    {
+      "id": "narrative-word-order",
+      "source": "nomoto-2022",
+      "domains": [
+        "family",
+        "daily routines"
+      ],
+      "kind": "grammar",
+      "locator": "p. 45, introduction",
+      "support": "Describes basic SVO order and noun modifiers following nouns, with quantity exceptions.",
+      "limit": "A short overview does not establish every construction or conversational preference."
+    },
+    {
+      "id": "narrative-voice",
+      "source": "nomoto-2022",
+      "domains": [
+        "family",
+        "daily routines"
+      ],
+      "kind": "grammar",
+      "locator": "p. 45, introduction",
+      "support": "Describes active and passive voice prefixes and some nasal alternations.",
+      "limit": "Elicited narrative from two Malaysian speakers; no frequency or universal register claim."
+    },
+    {
+      "id": "narrative-perspective",
+      "source": "nomoto-2022",
+      "domains": [
+        "family"
+      ],
+      "kind": "pragmatics",
+      "locator": "pp. 46–47, sections 2–3",
+      "support": "Documents first- and third-person narration in a controlled picture task.",
+      "limit": "Task speech does not establish spontaneous conversational norms."
+    },
+    {
+      "id": "parallel-address",
+      "source": "talpco-2018",
+      "domains": [
+        "introductions",
+        "family",
+        "shopping"
+      ],
+      "kind": "pragmatics",
+      "locator": "README interpersonal meaning annotation and zsm/data_zsm-IPAddr.csv",
+      "support": "Annotations provide contextual features for investigating addressee and formality choices.",
+      "limit": "Annotations are not prescriptive or proof of naturalness; no universal politeness ranking."
+    },
+    {
+      "id": "dbp-lookup",
+      "source": "dbp-prpm",
+      "domains": [
+        "introductions",
+        "food",
+        "shopping",
+        "travel",
+        "family",
+        "daily routines"
+      ],
+      "kind": "lexical",
+      "locator": "PRPM individual dictionary entry lookup",
+      "support": "Official portal provides dictionary and terminology searches for checking individual senses.",
+      "limit": "No specific entry verified here; dictionary senses do not establish conversational suitability."
+    },
+    {
+      "id": "parallel-price",
+      "source": "talpco-2018",
+      "domains": [
+        "shopping"
+      ],
+      "kind": "lexical",
+      "locator": "Malay and English sentence 1320",
+      "support": "Paired sentence illustrates a price question.",
+      "limit": "Translated sentence; verify individual senses and alignment. Does not establish naturalness or frequency."
+    },
+    {
+      "id": "parallel-food",
+      "source": "talpco-2018",
+      "domains": [
+        "food"
+      ],
+      "kind": "lexical",
+      "locator": "Malay and English sentence 1408",
+      "support": "Paired sentence illustrates a question about food and spiciness.",
+      "limit": "Translated sentence; verify individual senses and alignment. Does not establish naturalness or frequency."
+    },
+    {
+      "id": "parallel-location",
+      "source": "talpco-2018",
+      "domains": [
+        "travel"
+      ],
+      "kind": "lexical",
+      "locator": "Malay and English sentence 1305",
+      "support": "Paired sentence illustrates asking where a facility is.",
+      "limit": "Translated sentence; verify individual senses and alignment. Does not establish naturalness or frequency."
+    },
+    {
+      "id": "parallel-routine",
+      "source": "talpco-2018",
+      "domains": [
+        "daily routines"
+      ],
+      "kind": "lexical",
+      "locator": "Malay and English sentence 1349",
+      "support": "Paired sentence illustrates a recurring daily activity.",
+      "limit": "Translated sentence; verify individual senses and alignment. Does not establish naturalness or frequency."
+    },
+    {
+      "id": "parallel-introduction",
+      "source": "talpco-2018",
+      "domains": [
+        "introductions"
+      ],
+      "kind": "lexical",
+      "locator": "Malay and English sentence 1178",
+      "support": "Paired sentence illustrates a family and occupation description, useful for introducing people.",
+      "limit": "Translated sentence; verify individual senses and alignment. Does not establish naturalness or frequency."
+    }
+  ]
+}

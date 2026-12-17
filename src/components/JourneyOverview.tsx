@@ -81,7 +81,7 @@ export function JourneyTodayDetails({ journey, onSelect, onReadStory, onReview, 
     </section>}
     {current && <details className="entry-guide">
       <summary>How a lesson works</summary>
-      <ol><li>Practice five language steps with hints and feedback.</li>
+      <ol><li>Practice the language steps with hints and feedback.</li>
         <li>Open the linked story and select highlighted words for their meanings.</li>
         <li>Save words to Pocket and return to them in review.</li></ol>
     </details>}

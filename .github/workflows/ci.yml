@@ -59,6 +59,7 @@ jobs:
       - run: pnpm install --frozen-lockfile
       - run: pnpm unit
       - run: node --test tests/content-schema/public-v1.3.test.mjs
+      - run: node --test artifacts/CONTENT-OPS-06/check.test.mjs
 
   content-audit:
     name: content-audit
