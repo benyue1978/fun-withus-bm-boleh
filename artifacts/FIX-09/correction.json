@@ -1,0 +1,49 @@
+{
+  "formatVersion": "1.0.0",
+  "backlogId": "FIX-09",
+  "issue": "https://github.com/benyue1978/fun-withus-bm-boleh/issues/298",
+  "baseRevision": "2f311aadfcaaea40d54d1c2b65e41ab004048d73",
+  "originalAuthorRevision": "385cfac52d66610bdfa31c4907ee5bb166c1009d",
+  "finding": "L50–L56 used March 01–07, overlapping L29–L35. Corrected to March 22–28.",
+  "files": [
+    {
+      "path": "content/public-drafts/content-02g/pack.json",
+      "previousSha256": "2e291c029016b751f5bc0025c9696c90139d731edd5a118699a62374e8b83f09",
+      "correctedSha256": "67da96239d4bb2b95e5776d69707ac6743cc7e63d0909b757d6a47732ba3f120"
+    },
+    {
+      "path": "content/public-drafts/content-02g/word-challenges.json",
+      "previousSha256": "fe78a63b586607896174fd674100941babc1550dc8ffab87d586930b45aa1477",
+      "correctedSha256": "b79d367808ff74c2a7f5828be9bfab6cba67f8c5cb3e0832294c74e0d48e7a3e"
+    },
+    {
+      "path": "scripts/build-content-02g.mjs",
+      "previousSha256": "682a27f990fd919f5bb7834e035efb3c4bdf87e3ae52d59e20d685750c8e4c5a",
+      "correctedSha256": "f623caf24dcc9ae2ef5dd98403aca53d6b2d1eb844d4009064d3ced8ae8afad7"
+    },
+    {
+      "path": "tests/content-02g.test.mjs",
+      "previousSha256": "c72d33ec30431d645f2a0c5086fedca8e52ca23cc9b20b5e8ff28c8469d4a483",
+      "correctedSha256": "22ba1ae98d8890fac3a59949279611199ed8e6a922c5f23dfaef48a6e73e6037"
+    }
+  ],
+  "previousContentChecksum": "f5c464113140923ae6e91ca0ef82abb9255173430e20c57059f5a3d977dd1d0b",
+  "correctedContentChecksum": "f8cbfd09f75dc124f58bb0f780fb4bc9f0c0f9a31701585c73054a23807a8c74",
+  "author": {
+    "actorId": "/root/game_synthesis_author",
+    "runId": null,
+    "runIdAvailability": "unavailable"
+  },
+  "review": {
+    "status": "independent recheck pending",
+    "actorId": null
+  },
+  "verification": {
+    "bounded": "passed",
+    "focusedTests": "7 passed",
+    "eslint": "passed",
+    "corpus": "passed",
+    "external": "passed"
+  },
+  "limits": "Historical CONTENT-02G handoff and review pins remain unchanged. A new coordinator receipt and synthesis dependency binding are required for the corrected bytes."
+}
