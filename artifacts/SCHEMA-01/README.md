@@ -1,0 +1,20 @@
+# SCHEMA-01 evidence
+
+Issue #234. The v1.3 contract supports 60 editions, 400–500 targets, 7–9 steps per lesson and two distinct normalized transfer contexts per target. The generated fixture contains 448 targets and 896 prompts. It remains synthetic and release-blocked.
+
+## Review
+
+- Independent reviewer  inspected the initial and final trees. Final tree  is commit .
+- Initial tree  is archived as commit .
+- No S1/S2 findings remain after the versioned-module change and negative gate test.
+
+| ID | Severity | Evidence | Disposition | Fix and recheck |
+|---|---|---|---|---|
+| SCHEMA-01-F1 | S2 | Initial full unit run failed QA-04 and PACK-02 with STALE-DEPENDENCY after pinned legacy projection and manifest tools changed. | Resolved | Restored pinned modules byte-for-byte; added versioned public modules. Independent reviewer confirmed legacy checks and pins. |
+| SCHEMA-01-F2 | S3 | Public gate lacked a dedicated negative integration test. | Resolved | Added malformed request and synthetic-rights rejection test; reviewer confirmed at final tree. Positive real-release integration remains unverified. |
+
+## Verification
+
+- Local lint, typecheck, unit, content-audit, schema validation, ARC-03 conformance and build passed.
+- Browser smoke passed 149 tests. Dedicated QA-04/PACK-02 and production-pack checks passed in independent review.
+- Synthetic strings do not establish semantic transfer diversity, Malay accuracy or rights. Variable-length learner runtime is tracked separately in #236.
