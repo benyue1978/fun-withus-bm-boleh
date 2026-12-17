@@ -1,0 +1,68 @@
+import assert from 'node:assert/strict';
+import { createHash } from 'node:crypto';
+import test from 'node:test';
+import { validatePublicAuthorization, preparePublicPack, evaluatePublicAuthorization } from '../scripts/public-release.mjs';
+
+const hash = value => createHash('sha256').update(value).digest('hex');
+function fixture() {
+  const files = new Map();
+  const put = (path, value) => {
+    const bytes = Buffer.from(JSON.stringify(value));
+    files.set(path, bytes);
+    return hash(bytes);
+  };
+  const subject = {
+    contentPath: 'content', contentSha256: put('content', { synthetic: true }),
+    reportPath: 'report', reportSha256: put('report', {}),
+    bindingsPath: 'bindings', bindingsSha256: put('bindings', {}),
+    buildSha256: 'a'.repeat(64),
+  };
+  const subjectSha256 = hash(JSON.stringify([subject.contentPath, subject.contentSha256,
+    subject.reportPath, subject.reportSha256, subject.bindingsPath, subject.bindingsSha256, subject.buildSha256]));
+  const evidence = {};
+  for (const kind of ['editorial', 'rights', 'pilot', 'privacy', 'qa', 'rollback']) {
+    const record = { formatVersion: 1, kind, subjectSha256, decision: 'approved', authority: 'synthetic-test',
+      qualification: 'qualified-malay-editor', scope: 'public-distribution', rollbackTarget: 'synthetic-previous' };
+    evidence[kind] = { path: kind, sha256: put(kind, record) };
+  }
+  return { authorization: { formatVersion: 1, decision: 'approved', authority: 'synthetic-test',
+    releaseId: 'synthetic-test', subject, evidence }, buildSha256: subject.buildSha256,
+    resolveArtifact: path => files.has(path) ? { bytes: files.get(path) } : null, files, put };
+}
+
+test('synthetic authorization envelope binds all evidence and inputs', () => {
+  assert.ok(validatePublicAuthorization(fixture()).content);
+  // An envelope alone cannot bypass the content integrity gate.
+  assert.throws(() => evaluatePublicAuthorization(fixture()), /content binding/);
+});
+test('unapproved, stale and incomplete evidence fail closed', () => {
+  for (const mutate of [
+    f => { f.authorization = null; },
+    f => { f.authorization.decision = 'pending'; },
+    f => { f.buildSha256 = 'b'.repeat(64); },
+    f => { f.files.delete('content'); },
+    f => { f.files.set('report', Buffer.from('changed')); },
+    f => { delete f.authorization.evidence.pilot; },
+    f => { f.files.delete('privacy'); },
+    f => { f.authorization.evidence.qa.sha256 = 'invalid'; },
+    f => {
+      const pin = f.authorization.evidence.editorial;
+      const record = JSON.parse(f.files.get(pin.path));
+      record.qualification = 'unqualified';
+      pin.sha256 = f.put(pin.path, record);
+    },
+    f => {
+      const pin = f.authorization.evidence.rollback;
+      const record = JSON.parse(f.files.get(pin.path));
+      record.subjectSha256 = 'b'.repeat(64);
+      pin.sha256 = f.put(pin.path, record);
+    },
+  ]) {
+    const f = fixture();
+    mutate(f);
+    assert.throws(() => validatePublicAuthorization(f), /Public release blocked/);
+  }
+});
+test('checked-in public build is disabled', async () => {
+  await assert.rejects(preparePublicPack(process.cwd()), /Public release disabled/);
+});
