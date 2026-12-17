@@ -19,5 +19,5 @@ const projection = {
 const journey = { stops: [{ id: "edition-01", status: "complete" }] } as unknown as DailyJourney;
 createRoot(document.getElementById("root")!).render(<div className="learner-app"><header className="learner-header"><span className="wordmark"><span className="brand-mark" aria-hidden="true"><i /><i /><i /></span>BM Boleh</span></header><main className="learner-main">
   <TopicPractice projection={projection} journey={journey} titles={{ food: "Food and markets" }}
-    loadBundle={async () => ({ projection, manifest: {} })} onExit={() => {}} onReview={() => {}} />
+    loadBundle={async () => ({ projection, manifest: {} })} onExit={() => {}} onReview={() => {}} recordPracticeError={async () => {}} />
 </main></div>);

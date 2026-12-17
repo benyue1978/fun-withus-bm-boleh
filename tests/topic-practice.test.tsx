@@ -33,10 +33,10 @@ describe("topic practice", () => {
     expect(topicPracticeLessons(p, journey, titles)).toEqual([]);
     expect(samePracticeLesson(lessons[0], { ...lessons[0], checksum: "other" })).toBe(false);
   });
-  it("checks a new context, supports self-check and finishes without changing review", async () => {
-    const onReview = vi.fn(), onExit = vi.fn(), p = projection();
+  it("checks a new context, supports self-check and leaves correct practice unchanged", async () => {
+    const onReview = vi.fn(), onExit = vi.fn(), recordPracticeError = vi.fn(), p = projection();
     render(<TopicPractice projection={p} journey={journey} titles={titles}
-      loadBundle={async () => ({ projection: p, manifest: {} })} onReview={onReview} onExit={onExit} />);
+      loadBundle={async () => ({ projection: p, manifest: {} })} onReview={onReview} onExit={onExit} recordPracticeError={recordPracticeError} />);
     fireEvent.click(screen.getByRole("button", { name: "Start challenge" }));
     expect(screen.getByText("Order tea")).toBeVisible();
     fireEvent.change(screen.getByLabelText("Your reply"), { target: { value: "Teh please" } });
@@ -49,6 +49,23 @@ describe("topic practice", () => {
     fireEvent.click(screen.getByRole("button", { name: "Review due words" }));
     expect(onReview).toHaveBeenCalledOnce();
     expect(onExit).not.toHaveBeenCalled();
+    expect(recordPracticeError).not.toHaveBeenCalled();
+  });
+  it("records only an error outcome and retries a failed review change", async () => {
+    const p = projection(), recordPracticeError = vi.fn().mockRejectedValueOnce(new Error("offline")).mockResolvedValueOnce(undefined);
+    render(<TopicPractice projection={p} journey={journey} titles={titles}
+      loadBundle={async () => ({ projection: p, manifest: {} })} onReview={vi.fn()} onExit={vi.fn()}
+      recordPracticeError={recordPracticeError} />);
+    fireEvent.click(screen.getByRole("button", { name: "Start challenge" }));
+    fireEvent.change(screen.getByLabelText("Your reply"), { target: { value: "wrong reply" } });
+    fireEvent.click(screen.getByRole("button", { name: "Check answer" }));
+    await screen.findByRole("heading", { name: "Compare your reply" });
+    fireEvent.click(screen.getByRole("button", { name: "Needs practice" }));
+    await screen.findByRole("alert");
+    fireEvent.click(screen.getByRole("button", { name: "Needs practice" }));
+    await screen.findByRole("heading", { name: "Practice feedback" });
+    expect(recordPracticeError).toHaveBeenLastCalledWith(p, "t1", "r2");
+    expect(recordPracticeError).toHaveBeenCalledTimes(2);
   });
   it("rejects a changed pack and preserves the ability to retry after offline failure", async () => {
     const p = projection(), load = vi.fn().mockRejectedValueOnce(new Error("offline"))

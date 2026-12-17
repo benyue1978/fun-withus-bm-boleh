@@ -319,7 +319,7 @@ export function LearnerJourney({ journeySource, offlineStatus }: { journeySource
       {screen === "explore" && journey && <button onClick={() => navigate("practice")}>Practice by topic</button>}
       {screen === "practice" && (journey && loadBundle ? <Suspense fallback={<p role="status">Loading practice…</p>}>
         <TopicPractice projection={discoveryProjection} journey={journey} titles={source?.storyTopics} loadBundle={loadBundle}
-          onExit={goToday} onReview={() => navigate("review")} />
+          onExit={goToday} onReview={() => navigate("review")} onPendingChange={setPending} />
       </Suspense> : <section><h1>Practice unavailable</h1><p role="status">Reconnect to load your learning path.</p>
         <button onClick={() => { setJourneyFailed(false); setJourneyRetry(n => n + 1); }}>Try again</button>
         <button onClick={goToday}>Back to today</button></section>)}

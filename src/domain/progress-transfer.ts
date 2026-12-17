@@ -1,4 +1,5 @@
 import schema from "./progress-export.v1.schema.json";
+import schema16 from "./progress-export.v1.6.schema.json";
 import schema15 from "./progress-export.v1.5.schema.json";
 import schema14 from "./progress-export.v1.4.schema.json";
 import { canonicalProgressValue } from "./progress";
@@ -15,7 +16,7 @@ export interface ProgressProfile {
 }
 export interface PortableProgressFile {
   format: "bm-boleh-progress-export";
-  formatVersion: "1.0.0" | "1.1.0" | "1.2.0" | "1.3.0" | "1.4.0" | "1.5.0";
+  formatVersion: "1.0.0" | "1.1.0" | "1.2.0" | "1.3.0" | "1.4.0" | "1.5.0" | "1.6.0";
   exportedAt: string;
   profile: ProgressProfile;
   attempts: Attempt[];
@@ -150,24 +151,26 @@ export function validateProgressFile(input: unknown): PortableProgressFile {
   }
   const issues: string[] = [];
   const candidate = value as Partial<PortableProgressFile> | null;
+  if (candidate?.formatVersion === "1.6.0") checkSchema14(schema16 as unknown as typeof schema14Rule, value, "", issues, schema16 as unknown as typeof schema14Rule);
   if (candidate?.formatVersion === "1.5.0") checkSchema14(schema15 as unknown as typeof schema14Rule, value, "", issues, schema15 as unknown as typeof schema14Rule);
   if (candidate?.formatVersion === "1.4.0") checkSchema14(schema14Rule, value, "", issues);
-  if (candidate && (candidate.formatVersion === "1.1.0" || candidate.formatVersion === "1.2.0" || candidate.formatVersion === "1.3.0" || candidate.formatVersion === "1.4.0" || candidate.formatVersion === "1.5.0")) {
+  if (candidate && (candidate.formatVersion === "1.1.0" || candidate.formatVersion === "1.2.0" || candidate.formatVersion === "1.3.0" || candidate.formatVersion === "1.4.0" || candidate.formatVersion === "1.5.0" || candidate.formatVersion === "1.6.0")) {
     const { reviewRecords, puzzleSessions, editionOpens, ...base } = candidate;
-    if (candidate.formatVersion === "1.2.0" || candidate.formatVersion === "1.3.0" || candidate.formatVersion === "1.4.0" || candidate.formatVersion === "1.5.0") {
+    if (candidate.formatVersion === "1.2.0" || candidate.formatVersion === "1.3.0" || candidate.formatVersion === "1.4.0" || candidate.formatVersion === "1.5.0" || candidate.formatVersion === "1.6.0") {
       if (!Array.isArray(puzzleSessions)) issues.push("/puzzleSessions");
       else try { puzzleSessions.forEach(validatePuzzleSession); } catch { issues.push("/puzzleSessions"); }
     } else if (puzzleSessions !== undefined) issues.push("/puzzleSessions");
-    if (candidate.formatVersion === "1.3.0" || candidate.formatVersion === "1.4.0" || candidate.formatVersion === "1.5.0") {
+    if (candidate.formatVersion === "1.3.0" || candidate.formatVersion === "1.4.0" || candidate.formatVersion === "1.5.0" || candidate.formatVersion === "1.6.0") {
       if (!Array.isArray(editionOpens)) issues.push("/editionOpens");
       else try { editionOpens.forEach(validateEditionOpen); } catch { issues.push("/editionOpens"); }
     } else if (editionOpens !== undefined) issues.push("/editionOpens");
     if (!Array.isArray(reviewRecords)) issues.push("/reviewRecords");
     else {
+      if (candidate.formatVersion !== "1.6.0" && reviewRecords.some(r => r.event?.kind === "practice-error")) issues.push("/reviewRecords/version");
       try { replayReviewRecords(reviewRecords, candidate.profile?.id ?? ""); }
       catch { issues.push("/reviewRecords"); }
     }
-    if (candidate.formatVersion !== "1.4.0" && candidate.formatVersion !== "1.5.0") check(schema as Rule, { ...base, formatVersion: "1.0.0" }, "", issues);
+    if (candidate.formatVersion !== "1.4.0" && candidate.formatVersion !== "1.5.0" && candidate.formatVersion !== "1.6.0") check(schema as Rule, { ...base, formatVersion: "1.0.0" }, "", issues);
   } else check(schema as Rule, value, "", issues);
   if (issues.length) throw new ProgressFileError(issues);
   const file = value as PortableProgressFile;
@@ -183,6 +186,14 @@ export function validateProgressFile(input: unknown): PortableProgressFile {
   }
   if (new Set(file.savedTargets.map(x => x.targetId)).size !== file.savedTargets.length)
     issues.push("/savedTargets/duplicate-target");
+  for (const record of file.reviewRecords ?? []) {
+    if (record.event.kind !== "practice-error") continue;
+    const matching = (file.puzzleSessions ?? []).filter(s => s.profileId === record.profileId
+      && s.state.ref.pack.contentVersionId === record.schedule.promptContentVersionId);
+    const checksum = record.event.contentChecksum;
+    if (!matching.length || matching.some(s => s.state.ref.pack.checksum !== checksum))
+      issues.push("/reviewRecords/practice-content");
+  }
   if (file.reviewRecords?.some(record => Date.parse(record.event.effectiveNowUtc) > Date.parse(file.profile.lastObservedNowUtc)))
     issues.push("/profile/lastObservedNowUtc");
   if (file.reviewRecords?.some(record => record.clock.profileTimezone !== file.profile.reviewTimezone))
@@ -192,7 +203,7 @@ export function validateProgressFile(input: unknown): PortableProgressFile {
   if (file.editionOpens && (new Set(file.editionOpens.map(x => x.id)).size !== file.editionOpens.length
     || file.editionOpens.some(x => x.profileId !== file.profile.id))) issues.push("/editionOpens/identity");
   for (const session of file.puzzleSessions ?? []) {
-    if (file.formatVersion !== "1.5.0" && session.state.ref.pack.schemaVersion !== "1.2.0") issues.push("/puzzleSessions/version");
+    if (file.formatVersion !== "1.5.0" && file.formatVersion !== "1.6.0" && session.state.ref.pack.schemaVersion !== "1.2.0") issues.push("/puzzleSessions/version");
     if (session.scheduleAnchorUtc && Date.parse(session.scheduleAnchorUtc) > Date.parse(file.profile.lastObservedNowUtc))
       issues.push("/profile/lastObservedNowUtc");
     const last = session.state.lastSubmission;

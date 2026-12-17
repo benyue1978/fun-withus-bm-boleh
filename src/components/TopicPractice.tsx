@@ -2,11 +2,16 @@ import { useEffect, useRef, useState } from "react";
 import type { DailyJourney } from "../domain/daily-journey";
 import { matchesReviewModel } from "../domain/review-response";
 import { samePracticeLesson, topicPracticeLessons, type TopicPracticeLesson } from "../domain/topic-practice";
+import { reviewSessionStore, type ReviewSourceProjection } from "../learner/review-session";
 import type { JourneyBundleLoader } from "../learner/journey-overview";
 
-export function TopicPractice({ projection, journey, titles, loadBundle, onExit, onReview }: {
+type PracticeProjection = ReviewSourceProjection & { contentVersionRef: { id: string; checksum: string } };
+
+export function TopicPractice({ projection, journey, titles, loadBundle, onExit, onReview, onPendingChange,
+  recordPracticeError = (p, target, prompt) => reviewSessionStore.practiceError(p, target, prompt) }: {
   projection: unknown; journey: DailyJourney; titles?: Record<string, string>; loadBundle: JourneyBundleLoader;
-  onExit: () => void; onReview: () => void;
+  onExit: () => void; onReview: () => void; onPendingChange?: (pending: boolean) => void;
+  recordPracticeError?: (projection: PracticeProjection, targetId: string, promptId: string) => Promise<void>;
 }) {
   const lessons = topicPracticeLessons(projection, journey, titles);
   const [topic, setTopic] = useState("");
@@ -17,6 +22,7 @@ export function TopicPractice({ projection, journey, titles, loadBundle, onExit,
   const [result, setResult] = useState("");
   const [error, setError] = useState("");
   const [busy, setBusy] = useState(false);
+  const [pending, setPending] = useState(false);
   const lock = useRef(false);
   const heading = useRef<HTMLHeadingElement>(null);
   const mounted = useRef(true);
@@ -45,9 +51,37 @@ export function TopicPractice({ projection, journey, titles, loadBundle, onExit,
     } catch { if (mounted.current) setError("Practice could not be checked. Your progress is unchanged. Try again."); }
     finally { lock.current = false; if (mounted.current) setBusy(false); }
   };
-  const assess = (fits: boolean) => {
-    setResult(fits ? "You marked your reply as fitting the model." : "You marked this for more practice.");
-    setPhase("feedback");
+  useEffect(() => {
+    if (!busy && !pending) return;
+    const warn = (event: BeforeUnloadEvent) => { event.preventDefault(); event.returnValue = ""; };
+    window.addEventListener("beforeunload", warn);
+    return () => window.removeEventListener("beforeunload", warn);
+  }, [busy, pending]);
+  const assess = async (fits: boolean) => {
+    if (!active || !prompt || lock.current || (pending && fits)) return;
+    if (fits) {
+      setResult("You marked your reply as fitting the model."); setPhase("feedback"); return;
+    }
+    lock.current = true; setBusy(true); setError(""); onPendingChange?.(true);
+    try {
+      const latest = await loadBundle();
+      if (!mounted.current) return;
+      const matching = topicPracticeLessons(latest.projection, journey, titles).find(l => l.editionId === active.editionId);
+      if (!samePracticeLesson(active, matching)) {
+        if (reviewSessionStore.hasPending()) throw new Error("A review change is awaiting confirmation");
+        reset(); setError("This content version changed. Choose a lesson again."); return;
+      }
+      await recordPracticeError(latest.projection as PracticeProjection, prompt.targetId, prompt.id);
+      if (!mounted.current) return;
+      setResult("You marked this for more practice. Review is scheduled for the next local day."); setPhase("feedback");
+      setPending(false); onPendingChange?.(false);
+    } catch {
+      if (mounted.current) {
+        const unresolved = reviewSessionStore.hasPending();
+        setPending(unresolved); onPendingChange?.(unresolved);
+        setError("The review change could not be confirmed. Try again.");
+      }
+    } finally { lock.current = false; if (mounted.current) { setBusy(false); onPendingChange?.(reviewSessionStore.hasPending()); } }
   };
   const next = () => {
     setReply(""); setError(""); setResult("");
@@ -58,7 +92,7 @@ export function TopicPractice({ projection, journey, titles, loadBundle, onExit,
     <p className="eyebrow">Extra practice</p>
     {!active ? <>
       <div className="practice-intro"><h1 ref={heading} tabIndex={-1}>Practice by topic</h1>
-        <p>Try a new situation from a completed lesson. This practice leaves your scheduled reviews unchanged.</p></div>
+        <p>Try a new situation from a completed lesson. Errors schedule a review for the next local day.</p></div>
       {topics.length ? <>
         <label>Topic<select value={selectedTopic} onChange={e => setTopic(e.target.value)}>
           {topics.map(([id, title]) => <option key={id} value={id}>{title}</option>)}
@@ -70,7 +104,7 @@ export function TopicPractice({ projection, journey, titles, loadBundle, onExit,
       {error && <p role="alert">{error}</p>}
     </> : phase === "complete" ? <>
       <h1 ref={heading} tabIndex={-1}>Challenge complete</h1>
-      <p role="status">You practiced {active.prompts.length} situations. Scheduled reviews are unchanged.</p>
+      <p role="status">You practiced {active.prompts.length} situations. Errors have been scheduled for review.</p>
       <button className="primary-action" onClick={reset}>Choose another challenge</button>
     </> : prompt && <>
       <h1 ref={heading} tabIndex={-1}>{phase === "compare" ? "Compare your reply" : phase === "feedback" ? "Practice feedback" : "A new situation"}</h1>
@@ -85,8 +119,8 @@ export function TopicPractice({ projection, journey, titles, loadBundle, onExit,
       {phase === "compare" && <>
         <p>Your reply</p><p>{reply}</p><p>Model reply</p><p lang="ms">{prompt.model}</p>
         <p>Does your reply fit the situation?</p>
-        <button onClick={() => assess(true)}>It fits</button> <button onClick={() => assess(false)}>Needs practice</button>
-        <button onClick={() => setPhase("answer")}>Edit reply</button>
+        <button disabled={busy || pending} onClick={() => void assess(true)}>It fits</button> <button disabled={busy} onClick={() => void assess(false)}>{pending ? "Retry review change" : "Needs practice"}</button>
+        <button disabled={busy || pending} onClick={() => setPhase("answer")}>Edit reply</button>
       </>}
       {phase === "feedback" && <>
         <p role="status">{result}</p><p lang="ms">{prompt.model}</p>
@@ -94,11 +128,11 @@ export function TopicPractice({ projection, journey, titles, loadBundle, onExit,
       </>}
       </div>
       {error && <p role="alert">{error}</p>}
-      <button className="practice-secondary" disabled={busy} onClick={reset}>Choose another challenge</button>
+      <button className="practice-secondary" disabled={busy || pending} onClick={reset}>Choose another challenge</button>
     </>}
     <div className="practice-actions">
-      <button className="practice-secondary" disabled={busy} onClick={onReview}>Review due words</button>
-      <button className="practice-secondary" disabled={busy} onClick={onExit}>Back to today</button>
+      <button className="practice-secondary" disabled={busy || pending} onClick={onReview}>Review due words</button>
+      <button className="practice-secondary" disabled={busy || pending} onClick={onExit}>Back to today</button>
     </div>
   </section>;
 }
