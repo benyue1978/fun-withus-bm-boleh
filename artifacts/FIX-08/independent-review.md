@@ -38,3 +38,16 @@ validation remains available independently. The build fingerprint includes the
 complete content/reviews input directory. A fully rebound legacy authorization
 fixture is rejected by the public entry. Focused public tests passed.
 Independent recheck pending.
+
+## F08-R1 recheck
+
+Reviewed ecb0df4daaaf9b5dd42968f5dcaf730164254f6e independently.
+F08-R1 is verified. Public authorization rejects all non-v2 reports before
+calling the observed gate; the historical coordinator remains available.
+The fingerprint includes the entire content/reviews directory alongside
+content/schema, scripts, tools, application inputs and build configuration.
+
+The focused suite passed 15 tests, including the rebound legacy-report rejection.
+In a temporary clone, I independently changed and restored each legacy/v2
+review schema, the content schema, public-release script, v2 gate and app entry.
+Each change altered the fingerprint. The checked-in public default remains disabled.
