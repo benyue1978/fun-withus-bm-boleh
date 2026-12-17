@@ -47,6 +47,8 @@ it("reuses referenced daily targets for synthesis", () => {
 it("fails closed for stale or mismatched versions, editions and later steps", () => {
   const { puzzle, context } = bound("l02");
   expect(resolveLessonWarmup(projection, null, "l02")).toBeNull();
+  expect(resolveLessonWarmup(projection, { ref: {} } as never, "l02")).toBeNull();
+  expect(resolveLessonWarmup(projection, { ref: { pack: {} } } as never, "l02")).toBeNull();
   expect(resolveLessonWarmup(projection, context, "l03")).toBeNull();
   expect(resolveLessonWarmup({ ...projection, contentVersionRef: { ...projection.contentVersionRef, checksum: "0".repeat(64) } }, context, "l02")).toBeNull();
   expect(resolveLessonWarmup({ ...projection, targets: [] }, context, "l02")).toBeNull();

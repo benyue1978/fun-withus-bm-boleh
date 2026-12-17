@@ -12,7 +12,8 @@ const ordinalLabel = (n: number) => "Lesson " + String(n).padStart(2, "0");
 /** Resolve preparation from the same verified pack as the selected first step.
  * A synthesis draws its preparation from the daily lessons that introduced its targets. */
 export function resolveLessonWarmup(projection: unknown, context: AttemptContext | null, editionId: string): Warmup | null {
-  if (!context || !record(projection) || projection.schemaVersion !== context.ref.pack.schemaVersion
+  if (!context || !record(context.ref) || !record(context.ref.pack) || !record(context.ref.puzzle)
+    || !record(context.ref.template) || !record(projection) || projection.schemaVersion !== context.ref.pack.schemaVersion
     || projection.packId !== context.ref.pack.packId || projection.packVersion !== context.ref.pack.packVersion
     || !record(projection.contentVersionRef) || projection.contentVersionRef.id !== context.ref.pack.contentVersionId
     || projection.contentVersionRef.checksum !== context.ref.pack.checksum
