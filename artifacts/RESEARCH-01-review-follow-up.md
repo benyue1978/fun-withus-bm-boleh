@@ -49,3 +49,7 @@ The listed follow-up findings are resolved within the documented local-storage l
 | RESEARCH-F10 | S3 | PR #266 read-only foreground returns could miss a session start | Observe focus and visibility changes under the existing approved-plan and consent guards; test cleanup |
 
 Focused tests, typecheck and lint passed. Independent recheck pending.
+
+## Independent clock and foreground recheck
+
+Reviewer /root/game_synthesis_author reviewed `db64cf7a3ab5e90689f87a079493be144a8c80b7` and follow-up `b9b7daba358337a2312ca0727f8100dcc1eda822`. F9 required a further fix because the interaction high-water still compared UTC strings. The follow-up compares parsed instants and regression-tests a fractional-second update. F10 adds focus and visibility listeners, retains the approved-plan and hidden-document guards and removes listeners on cleanup. Both findings are resolved within the existing consent and local-storage limits. The focused clock and foreground tests passed (4 tests); typecheck and lint passed on the preceding revision.
