@@ -45,3 +45,11 @@ The builder, bounded checker, pinned Malay/English locator check, ESLint and two
 ## Evening and morphology lookup recheck
 
 Reviewed `9add88c9c242e5a51d4b8ef3780cc3ebdade7a8c`, pack SHA-256 `710ca923c03bfd26facf3695fd348d906f92e96f1f89c45dfcfba165350214a9`. L01-T04 now uses *selamat malam* in evening contexts. The new lookup correctly cites Nomoto and Soh, §2.4, pp. 486–487, for explicit noun plurality and notes that bare nouns can be number-neutral. The source gives *buku-buku* directly and a general account applicable to the proposed noun examples. It does not establish each sentence's naturalness or reuse rights. C03 is partially addressed and remains open for independent use-specific evidence. C01 remains open for the other unsupported claims and the independent sense gate. The rebuilt pack, bounded check, bilingual locator check and two focused tests passed. No challenge declarations were enabled.
+
+## Lexical replacement recheck
+
+Reviewed `8771e79f47b10d2cdf3e69175f1e0fd774e0e1ec`, pack SHA-256 `2cf58b9dd2f662feed486952c8ea157fbf86e435989385356886da194b1728c4`. The updated evening and farewell contexts and lexical replacements avoid the earlier unsupported morphology routing. C03 remains open for the blueprint's primary morphology focus and dedicated challenge evidence. The 44 corpus candidates, 9 DBP lookups, 2 component-only and 1 unsupported locator remain provisional. DBP rights are unknown and excluded from permitted uses. Several PRPM search URLs could not be retrieved independently; direct results or another usable source are needed. Source-sense gate remains blocked.
+
+C06 (S2) — L06-T03/T05/T06/T07 have Malay words as English glosses (*buku, beg, kerusi, meja*). These drive accepted meaning choices. Replace with book, bag, chair, table and add a regression check. Routed to the author.
+
+Builder, bounded checker, pinned bilingual corpus checker and two focused tests passed. These checks do not establish gloss accuracy or rights. No public or internal candidate eligibility is asserted.
