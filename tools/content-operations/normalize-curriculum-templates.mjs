@@ -94,7 +94,7 @@ export function normalizeCurriculumTemplates(pack) {
           orderedItemIds: a.decision === 'accept' ? ordered : [...ordered].reverse() };
       }
       steps.push({ stepId: step.id, targetId: step.targetId, prompt: step.prompt,
-        interaction: globalThis.globalThis.structuredClone(step.interaction), responses: globalThis.globalThis.structuredClone(answer.map(a => a.response)) });
+        interaction: globalThis.structuredClone(step.interaction), responses: globalThis.structuredClone(answer.map(a => a.response)) });
     }
     puzzle.templateRef = { id: plan.templateId, version: 1 };
     adaptations.push({ editionId: puzzle.editionId, puzzleId: puzzle.id, from, to: plan.templateId,
