@@ -468,6 +468,13 @@ export class IndexedDBProgressRepository implements ProgressRepository, Progress
         || Date.parse(record.event.effectiveNowUtc) !== Date.parse(source.scheduleAnchorUtc)) throw new ActionConflict(record.id);
     } else if (staging && (!record.event || Date.parse(record.event.effectiveNowUtc) < Date.parse(profile.lastObservedNowUtc)))
       throw new ActionConflict(record.id);
+    if (record.event.kind === "practice-error") {
+      const checksum = record.event.contentChecksum;
+      const sessions = (await request<PuzzleSession[]>(tx.objectStore("puzzleSessions").getAll()))
+        .filter(s => s.profileId === record.profileId && s.state.ref.pack.contentVersionId === record.schedule.promptContentVersionId);
+      if (!sessions.length || sessions.some(s => s.state.ref.pack.checksum !== checksum))
+        throw new ActionConflict(record.id);
+    }
     const schedules = tx.objectStore("reviewSchedules");
     const prior = await request<ReviewHead | undefined>(schedules.index("profileTarget").get([record.profileId, record.schedule.targetId]));
     try {
@@ -550,9 +557,9 @@ export class IndexedDBProgressRepository implements ProgressRepository, Progress
       const journaled = pending.filter(x => x.action.profileId === profileId);
       const memoryOnly = [...this.memory.values()].filter(x => x.action.profileId === profileId && !journaled.some(p => p.id === x.id));
       const file = validateProgressFile({
-        format: "bm-boleh-progress-export", formatVersion: publicSessions ? "1.5.0" : pinnedSaves ? "1.4.0" : ownOpens.length ? "1.3.0" : ownSessions.length ? "1.2.0" : reviews.some(x => x.profileId === profileId) ? "1.1.0" : "1.0.0", exportedAt, profile,
-        ...(ownOpens.length || pinnedSaves || publicSessions ? { editionOpens: ownOpens } : {}),
-        ...(ownSessions.length || ownOpens.length || pinnedSaves || publicSessions ? { puzzleSessions: ownSessions } : {}),
+        format: "bm-boleh-progress-export", formatVersion: reviews.some(x => x.profileId === profileId && x.event.kind === "practice-error") ? "1.6.0" : publicSessions ? "1.5.0" : pinnedSaves ? "1.4.0" : ownOpens.length ? "1.3.0" : ownSessions.length ? "1.2.0" : reviews.some(x => x.profileId === profileId) ? "1.1.0" : "1.0.0", exportedAt, profile,
+        ...(ownOpens.length || pinnedSaves || publicSessions || reviews.some(x => x.profileId === profileId && x.event.kind === "practice-error") ? { editionOpens: ownOpens } : {}),
+        ...(ownSessions.length || ownOpens.length || pinnedSaves || publicSessions || reviews.some(x => x.profileId === profileId && x.event.kind === "practice-error") ? { puzzleSessions: ownSessions } : {}),
         ...(ownSessions.length || ownOpens.length || pinnedSaves || publicSessions || reviews.some(x => x.profileId === profileId) ? {
           reviewRecords: reviews.filter(x => x.profileId === profileId).sort((a, b) => a.id < b.id ? -1 : a.id > b.id ? 1 : 0),
         } : {}),
