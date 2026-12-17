@@ -11,10 +11,11 @@ const nonempty = value => typeof value === 'string' && value.trim().length > 0;
 const reviewPin = 'aa9b7ee92ec308e164d908745404192b7a3bf5b81ef5ccd1c6faf43d4e149cdf';
 const locatorPin = 'd612138adba74bcd740a92c582ccfd79b9b905d5cd5df92a6460558b17b1689c';
 const revision = 'cae0aa32289fdee7e70189e4d5de47e925f544b9';
+const recheckPin = 'fd3df9a2f708ea6d54c151d37774207962b5321f5f4e27970aa29e75acc973b3';
 const findingIds = ['C01', 'C02', 'C03', 'C04', 'C05', 'C07', 'C08'];
 
 /** Checks recorded agent decisions and coordinator dispositions for this draft only. */
-export function checkContent01Senses({ packBytes, locatorBytes, reviewBytes, authorHandoff, disposition }) {
+export function checkContent01Senses({ packBytes, locatorBytes, reviewBytes, recheckBytes, authorHandoff, disposition }) {
   check(sha256(reviewBytes) === reviewPin, 'Independent review report pin mismatch');
   check(sha256(locatorBytes) === locatorPin, 'Source locator pin mismatch');
   const packHash = sha256(packBytes);
@@ -59,11 +60,25 @@ export function checkContent01Senses({ packBytes, locatorBytes, reviewBytes, aut
   }
   check(disposition?.packSha256 === packHash && disposition.reviewSha256 === reviewPin
     && Array.isArray(disposition.findings), 'Coordinator disposition does not bind review and pack');
+  check(recheckBytes && sha256(recheckBytes) === recheckPin, 'Independent recheck report pin mismatch');
+  const recheck = recheckBytes.toString().split('## Bounded internal draft dispositions')[1];
+  check(nonempty(recheck) && recheck.includes(review.reviewerActorId)
+    && recheck.includes(revision) && recheck.includes(packHash), 'Recheck scope mismatch');
   const seen = new Set();
   for (const finding of disposition.findings) {
     check(nonempty(finding.id) && !seen.has(finding.id) && ['S1', 'S2', 'S3'].includes(finding.severity)
       && (finding.disposition === 'verified' || (finding.severity === 'S3' && finding.disposition === 'deferred')),
     'Unresolved or invalid finding: ' + finding.id);
+    check(findingIds.includes(finding.id) || finding.severity === 'S3',
+      'Unbound blocking finding: ' + finding.id);
+    if (findingIds.includes(finding.id)) {
+      check(finding.severity === 'S2' && finding.disposition === 'verified'
+        && finding.reviewerActorId === review.reviewerActorId && finding.fixRevision === revision
+        && same(finding.evidenceReference, { path: 'content/public-drafts/content-01/pack.json', sha256: packHash })
+        && same(finding.recheckReference, { path: 'artifacts/CONTENT-01/review.md', sha256: recheckPin })
+        && recheck.includes('| ' + finding.id + ' | S2 | Verified'),
+      'Missing bound independent recheck: ' + finding.id);
+    }
     seen.add(finding.id);
   }
   check(findingIds.every(id => seen.has(id)), 'Missing historical finding disposition');

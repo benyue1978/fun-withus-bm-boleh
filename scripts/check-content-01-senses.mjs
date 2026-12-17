@@ -11,6 +11,7 @@ try {
     packBytes: read(draft + 'pack.json'),
     locatorBytes: read(draft + 'source-locators.json'),
     reviewBytes: read(evidence + 'sense-review-cae0aa3.json'),
+    recheckBytes: read(evidence + 'review.md'),
     authorHandoff: JSON.parse(read(evidence + 'author-handoff.json')),
     disposition: JSON.parse(read(evidence + 'coordinator-sense-disposition.json')),
   });

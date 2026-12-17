@@ -13,12 +13,16 @@ const reviewBytes = read(evidence + 'sense-review-cae0aa3.json');
 const packSha256 = createHash('sha256').update(packBytes).digest('hex');
 const reviewSha256 = createHash('sha256').update(reviewBytes).digest('hex');
 const fixture = () => ({
-  packBytes, reviewBytes, locatorBytes: read(draft + 'source-locators.json'),
+  packBytes, reviewBytes, recheckBytes: read(evidence + 'review.md'), locatorBytes: read(draft + 'source-locators.json'),
   authorHandoff: JSON.parse(read(evidence + 'author-handoff.json')),
   // Synthetic dispositions exercise the checker without claiming an actual coordinator decision.
   disposition: { packSha256, reviewSha256,
     findings: ['C01', 'C02', 'C03', 'C04', 'C05', 'C07', 'C08']
-      .map(id => ({ id, severity: 'S2', disposition: 'verified' })) },
+      .map(id => ({ id, severity: 'S2', disposition: 'verified',
+        reviewerActorId: '/root/game_synthesis_author', fixRevision: 'cae0aa32289fdee7e70189e4d5de47e925f544b9',
+        evidenceReference: { path: 'content/public-drafts/content-01/pack.json', sha256: packSha256 },
+        recheckReference: { path: 'artifacts/CONTENT-01/review.md',
+          sha256: 'fd3df9a2f708ea6d54c151d37774207962b5321f5f4e27970aa29e75acc973b3' } })) },
 });
 
 test('binds all independently assessed targets with scoped decisions', () => {
@@ -48,9 +52,20 @@ test('rejects stale, incomplete, duplicate and blocking coordinator dispositions
     d => { d.findings.push(d.findings[0]); },
     d => { d.findings[0].disposition = 'open'; },
     d => { d.findings[0].disposition = 'deferred'; },
+    d => { delete d.findings[0].evidenceReference; },
+    d => { d.findings[0].recheckReference.sha256 = '0'.repeat(64); },
+    d => { d.findings[0].reviewerActorId = '/root/story_discovery_author'; },
+    d => { d.findings[0].fixRevision = 'stale'; },
+    d => { d.findings[0].severity = 'S3'; d.findings[0].disposition = 'deferred'; },
   ]) {
     const f = fixture();
     mutate(f.disposition);
-    assert.throws(() => checkContent01Senses(f), /Coordinator|finding/);
+    assert.throws(() => checkContent01Senses(f), /Coordinator|finding|independent recheck/);
   }
+});
+
+test('rejects altered independent recheck evidence', () => {
+  const f = fixture();
+  f.recheckBytes = Buffer.concat([f.recheckBytes, Buffer.from(' ')]);
+  assert.throws(() => checkContent01Senses(f), /recheck report pin mismatch/);
 });
