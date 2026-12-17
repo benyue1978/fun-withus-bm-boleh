@@ -27,10 +27,13 @@ The record contains `version` (1.3.0), `issue` (pin to JSON with URL and body),
 JSON), `content`, `report`, `authorHandoff`, `languageEvidence`, `gate`,
 `status` and an optional `projection`. A pin contains a repository-relative
 `path` and SHA-256 `sha256`; dependency pins also carry the accepted Git
-`revision`. Events contain `stage`, `actorId`, `roleId`, `dispatchId`, `runId`,
+`revision`. Events contain `stage`, `scope`, `actorId`, `roleId`, `dispatchId`, `runId`,
 `dispatchEvidence` (pin to JSON with those four identity fields and
 `evidenceSource`), and pinned `inputs` and `outputs`. Review events also carry
-`reviewedHash`. Fix events carry `findingIds`. Use author/review or
+`reviewedHash`. Fix events carry `findingIds`. The author or fix outputs must include the final author handoff, the review or
+recheck inputs must include it, and the reviewer or rechecker outputs must include
+the language evidence. All event scopes and the handoff scope must match the
+record scope. Use author/review or
 author/review/fix/recheck in order. The reviewer report follows the existing
 review-report schema and all five required lenses. Findings preserve severity,
 evidence, disposition and independent recheck references.

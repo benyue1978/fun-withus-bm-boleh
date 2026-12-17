@@ -57,21 +57,24 @@ function fixture() {
   function event(stage, who, inputs, outputs, extra = {}) {
     const dispatchId = stage + '-synthetic';
     const dispatchEvidence = put(stage + '-dispatch.json', { ...who, dispatchId, evidenceSource: 'Synthetic test' });
-    return put(stage + '.json', { stage, ...who, dispatchId, dispatchEvidence, inputs, outputs, ...extra });
+    return put(stage + '.json', { stage, scope: 'Synthetic only', ...who, dispatchId, dispatchEvidence, inputs, outputs, ...extra });
   }
-  const events = [event('author', actor, [issue], [content]),
-    event('review', reviewer, [content], [reportPin], { reviewedHash: content.sha256 })];
+
   const resolveArtifact = p => ({ bytes: read(p), revision: dependencies[0].revision });
   const result = evaluateRelease({ report, sourceIssue: report.sourceIssue, resolveArtifact });
-  return { files, put, read, event, actor, reviewer, report, result, record: {
-    version: '1.3.0', issue, backlogId: 'CONTENT-01', scope: 'Synthetic only', dependencies, events,
-    authorHandoff: put('author-handoff.json', { contentSha256: content.sha256, actorId: actor.actorId,
+  const authorHandoff = put('author-handoff.json', { contentSha256: content.sha256, actorId: actor.actorId,
       sourceIssue: report.sourceIssue, schemaVersion: '1.3.0', scope: 'Synthetic only',
       sources: pack.sources.map(s => ({ sourceId: s.id, rightsRecordIds: s.rightsRecordIds,
         attribution: s.attributionText, claimLimits: 'Synthetic structural test only',
-        evidenceLinkIds: pack.evidenceLinks.filter(l => l.sourceId === s.id).map(l => l.id) })) }),
+        evidenceLinkIds: pack.evidenceLinks.filter(l => l.sourceId === s.id).map(l => l.id) })) });
+  const languageEvidence = put('language.json', { contentSha256: content.sha256, status: 'supported', evidenceReference: 'Synthetic only' });
+  const events = [event('author', actor, [issue], [content, authorHandoff]),
+    event('review', reviewer, [content, authorHandoff], [reportPin, languageEvidence], { reviewedHash: content.sha256 })];
+  return { files, put, read, event, actor, reviewer, report, result, record: {
+    version: '1.3.0', issue, backlogId: 'CONTENT-01', scope: 'Synthetic only', dependencies, events,
+    authorHandoff,
     content, report: reportPin, status: result.status, gate: put('gate.json', { status: result.status, codes: result.codes }),
-    languageEvidence: put('language.json', { contentSha256: content.sha256, status: 'supported', evidenceReference: 'Synthetic only' }),
+    languageEvidence,
     projection: result.projection ? put('projection.json', result.projection) : null,
   } };
 }
@@ -95,6 +98,9 @@ test('unverified language cannot produce a candidate projection', () => {
   const f = fixture();
   f.record.languageEvidence = f.put('language.json', { contentSha256: f.record.content.sha256,
     status: 'unverified', evidenceReference: 'Synthetic uncertainty' });
+  const review = JSON.parse(f.read('review.json'));
+  review.outputs[1] = f.record.languageEvidence;
+  f.record.events[1] = f.put('review.json', review);
   assert.throws(() => validatePublicRun(f.record, f.read), /BLOCKED-PROJECTION/);
   f.record.projection = null;
   f.record.status = 'blocked';
@@ -110,4 +116,18 @@ test('missing rights clearance blocks the public gate', () => {
     resolveArtifact: p => ({ bytes: p === 'content.json' ? Buffer.from(JSON.stringify(pack)) : f.read(p), revision: 'a'.repeat(40) }) });
   assert.equal(result.status, 'blocked');
   assert.ok(result.codes.includes('RIGHTS-UNKNOWN'));
+});
+
+test('substituted handoffs and mismatched scope cannot pass', () => {
+  const f = fixture();
+  const handoff = JSON.parse(f.read('author-handoff.json'));
+  f.record.authorHandoff = f.put('replacement.json', { ...handoff, scope: 'Different scope' });
+  assert.throws(() => validatePublicRun(f.record, f.read), /EVIDENCE-HANDOFF/);
+  f.record.authorHandoff = { path: 'author-handoff.json', sha256: hash(f.read('author-handoff.json')) };
+  f.record.scope = 'Different scope';
+  assert.throws(() => validatePublicRun(f.record, f.read), /HANDOFF/);
+  f.record.scope = 'Synthetic only';
+  f.record.languageEvidence = f.put('replacement-language.json', { contentSha256: f.record.content.sha256,
+    status: 'supported', evidenceReference: 'Substituted synthetic evidence' });
+  assert.throws(() => validatePublicRun(f.record, f.read), /EVIDENCE-HANDOFF/);
 });

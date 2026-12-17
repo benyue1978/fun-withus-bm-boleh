@@ -47,7 +47,7 @@ export function validatePublicRun(record, read = readArtifact) {
     requireThat(e.stage === stages[i] && nonempty(e.actorId) && nonempty(e.dispatchId) &&
       e.dispatchEvidence && nonempty(e.runId) &&
       e.roleId === (i % 2 === 0 ? 'content-author' : 'content-review'), 'ACTOR-EVIDENCE');
-    requireThat(e.inputs?.length && e.outputs?.length, 'HANDOFF');
+    requireThat(e.scope === record.scope && e.inputs?.length && e.outputs?.length, 'HANDOFF');
     [...e.inputs, ...e.outputs].forEach(pin);
     const dispatch = json(e.dispatchEvidence);
     requireThat(dispatch.actorId === e.actorId && dispatch.dispatchId === e.dispatchId &&
@@ -95,10 +95,13 @@ export function validatePublicRun(record, read = readArtifact) {
     record.report.sha256 === (recheck ?? review).outputs[0].sha256, 'FINAL-BINDING');
   const pack = json(content);
   requireThat(pack.schemaVersion === '1.3.0', 'CONTENT-VERSION');
+  requireThat(includes((fix ?? author).outputs, record.authorHandoff) &&
+    includes((recheck ?? review).inputs, record.authorHandoff) &&
+    includes((recheck ?? review).outputs, record.languageEvidence), 'EVIDENCE-HANDOFF');
   const handoff = json(record.authorHandoff);
   requireThat(handoff.contentSha256 === content.sha256 && handoff.actorId === author.actorId &&
     handoff.sourceIssue === issue.url && handoff.schemaVersion === '1.3.0' &&
-    nonempty(handoff.scope) && Array.isArray(handoff.sources) &&
+    handoff.scope === record.scope && Array.isArray(handoff.sources) &&
     handoff.sources.length === pack.sources.length, 'AUTHOR-HANDOFF');
   requireThat(new Set(handoff.sources.map(s => s.sourceId)).size === pack.sources.length &&
     pack.sources.every(source => {
