@@ -9,3 +9,9 @@ Reviewer /root/game_synthesis_author reviewed `1b9fd054cd17b55ea75769e04c9857763
 The trace envelope checks role, actor, issue, scope, content hash, distinct coordinator/actor identity and separate trace/artifact paths. It cannot establish that a model actually performed the recorded work. The v1.0 validator is unchanged and the CLI selects the legacy validator for v1.0. The v1.1 rights checks retain the legacy status, reference and permitted-use checks. Synthesis rejects nested synthesis and requires a validated daily batch and matching accepted receipt, including the reviewer trace hash for v1.1. Full public release and coordinator contracts remain separately versioned work.
 
 The legacy and observed focused suites passed 8 tests, and targeted ESLint and diff whitespace checks passed. These tests do not resolve TRACE-01. No source changes were made.
+
+## Independent recheck
+
+Reviewed `3704eac3bef57c054713daee8df0e818753caa0c` (including `e01f806`). FIX07-TRACE-01 is verified for the structural contract. The validator now parses the pinned index, checks kind, actor, role, issue, scope and content hash, and recomputes the canonical pack hash from the pinned content. Reviewer verdict, required lenses and blocking finding dispositions are checked. Author and reviewer evidence paths must differ. The negative test rejects mismatched actor, scope, hash, verdict, lenses and open S2 findings. Evidence bytes remain coordinator observations and cannot prove actual independent execution.
+
+The legacy validator remains separate, rights checks remain fail-closed and synthesis checks the accepted daily receipt and reviewer trace binding. Both focused suites passed 9 tests, targeted ESLint passed and the revision diff passed whitespace checks. No implementation changes were made. This verification covers internal structural eligibility only.
