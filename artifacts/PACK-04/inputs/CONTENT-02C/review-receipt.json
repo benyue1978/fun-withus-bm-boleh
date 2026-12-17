@@ -1,0 +1,39 @@
+{
+  "scopeId": "CONTENT-02C",
+  "batchSha256": "7275fc69f53dac25be7b5b526cbd2bd9cf7d9ad33b61fffd2a45baa06507953b",
+  "reviewerId": "/root/story_discovery_author",
+  "reviewerRunId": null,
+  "reviewerTraceSha256": "5db413cef032035235205f1410ddab2dff0448dc1381ab3e0769bb16d10a2a87",
+  "disposition": "accepted",
+  "verdict": "pass",
+  "lenses": [
+    "language-source-evidence",
+    "static-graph-answer-integrity",
+    "temporal-release-review-state",
+    "learner-journey-transfer-recovery",
+    "process-portable-handoff"
+  ],
+  "findings": [
+    {
+      "id": "C01",
+      "severity": "S2",
+      "disposition": "verified"
+    },
+    {
+      "id": "C02",
+      "severity": "S2",
+      "disposition": "verified"
+    },
+    {
+      "id": "C03",
+      "severity": "S2",
+      "disposition": "verified"
+    },
+    {
+      "id": "C04",
+      "severity": "S2",
+      "disposition": "verified"
+    }
+  ],
+  "evidenceReference": "artifacts/CONTENT-02C/review-5220caa.json"
+}
