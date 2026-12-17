@@ -1,0 +1,108 @@
+[
+  {
+    "kind": "root-affix",
+    "pack": {
+      "schemaVersion": "1.3.0",
+      "packId": "content-02f-draft",
+      "packVersion": "1.3.0",
+      "checksum": "fdbc9b7a0e46af30bda8a080fafe55178bf56d09906d39ce90831d664dded33f"
+    },
+    "editionId": "l47",
+    "puzzleId": "l47-puzzle",
+    "targets": [
+      {
+        "form": "letih",
+        "stepId": "l47-step-1",
+        "targetId": "l47-t01"
+      },
+      {
+        "form": "berehat",
+        "stepId": "l47-step-2",
+        "targetId": "l47-t02"
+      },
+      {
+        "form": "rehat minum air",
+        "stepId": "l47-step-3",
+        "targetId": "l47-t03"
+      },
+      {
+        "form": "kurang sihat",
+        "stepId": "l47-step-4",
+        "targetId": "l47-t04"
+      },
+      {
+        "form": "minta janji temu",
+        "stepId": "l47-step-5",
+        "targetId": "l47-t05"
+      },
+      {
+        "form": "memerlukan bantuan",
+        "stepId": "l47-step-6",
+        "targetId": "l47-t06"
+      },
+      {
+        "form": "pintu masuk yang mudah diakses",
+        "stepId": "l47-step-7",
+        "targetId": "l47-t07"
+      },
+      {
+        "form": "ruang senyap",
+        "stepId": "l47-step-8",
+        "targetId": "l47-t08"
+      }
+    ]
+  },
+  {
+    "kind": "reduplication",
+    "pack": {
+      "schemaVersion": "1.3.0",
+      "packId": "content-02f-draft",
+      "packVersion": "1.3.0",
+      "checksum": "fdbc9b7a0e46af30bda8a080fafe55178bf56d09906d39ce90831d664dded33f"
+    },
+    "editionId": "l48",
+    "puzzleId": "l48-puzzle",
+    "targets": [
+      {
+        "form": "barang-barang hilang",
+        "stepId": "l48-step-1",
+        "targetId": "l48-t01"
+      },
+      {
+        "form": "hubungi",
+        "stepId": "l48-step-2",
+        "targetId": "l48-t02"
+      },
+      {
+        "form": "lokasi",
+        "stepId": "l48-step-3",
+        "targetId": "l48-t03"
+      },
+      {
+        "form": "penerangan",
+        "stepId": "l48-step-4",
+        "targetId": "l48-t04"
+      },
+      {
+        "form": "boleh bantu",
+        "stepId": "l48-step-5",
+        "targetId": "l48-t05"
+      },
+      {
+        "form": "minta arah",
+        "stepId": "l48-step-6",
+        "targetId": "l48-t06"
+      },
+      {
+        "form": "tunggu di sini",
+        "stepId": "l48-step-7",
+        "targetId": "l48-t07"
+      },
+      {
+        "form": "terima kasih banyak-banyak",
+        "stepId": "l48-step-8",
+        "targetId": "l48-t08"
+      }
+    ]
+  }
+]
