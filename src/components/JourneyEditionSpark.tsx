@@ -8,13 +8,13 @@ import { researchFact } from "../learner/research-instrumentation";
 import { studyPlanCurrent } from "../learner/research-study";
 import { SparkReading } from "./SparkReading";
 
-type Projection = { editions: { id: string; puzzleInstanceId: string; sparkId: string }[];
+type Projection = { contentVersionRef: { id: string; checksum: string }; editions: { id: string; puzzleInstanceId: string; sparkId: string }[];
   puzzles: { id: string; editionId: string; steps: { targetId: string }[] }[];
   sparks: { id: string; editionId: string; highlightRefIds: string[] }[]; highlightRefs: { id: string; targetId: string; sparkId: string }[] };
 
 /** Connect the selected edition's linked story to the verified opening store. */
-export function JourneyEditionSpark({ editionId, targetId, loadBundle, onExit, onPendingChange }: {
-  editionId: string; targetId?: string; loadBundle: JourneyBundleLoader; onExit: () => void; onPendingChange: (pending: boolean) => void;
+export function JourneyEditionSpark({ editionId, targetId, expectedVersion, expectedChecksum, loadBundle, onExit, onPendingChange }: {
+  editionId: string; targetId?: string; expectedVersion?: string | null; expectedChecksum?: string | null; loadBundle: JourneyBundleLoader; onExit: () => void; onPendingChange: (pending: boolean) => void;
 }) {
   const [repo] = useState(() => new IndexedDBProgressRepository());
   const [store] = useState(() => new EditionOpenStore(repo));
@@ -24,6 +24,8 @@ export function JourneyEditionSpark({ editionId, targetId, loadBundle, onExit, o
     let cancelled = false;
     void loadBundle().then(({ projection }) => {
       const p = projection as Projection;
+      if ((expectedVersion && p.contentVersionRef.id !== expectedVersion)
+        || (expectedChecksum && p.contentVersionRef.checksum !== expectedChecksum)) throw new Error("Story version changed");
       const edition = p.editions.find(e => e.id === editionId);
       const puzzles = p.puzzles.filter(x => x.id === edition?.puzzleInstanceId && x.editionId === editionId);
       const spark = p.sparks.find(x => x.id === edition?.sparkId && x.editionId === editionId);
@@ -33,7 +35,7 @@ export function JourneyEditionSpark({ editionId, targetId, loadBundle, onExit, o
       if (!cancelled) setData({ projection, targetId: ref.targetId });
     }).catch(() => { if (!cancelled) setFailed(true); });
     return () => { cancelled = true; void repo.close(); };
-  }, [editionId, targetId, loadBundle, repo]);
+  }, [editionId, targetId, expectedVersion, expectedChecksum, loadBundle, repo]);
   const opened = useCallback(async (ref: Pick<EditionOpen, "editionId" | "sparkId" | "contentVersionId" | "packChecksum">) => {
     await store.open(ref);
     if (!studyPlanCurrent()) return;

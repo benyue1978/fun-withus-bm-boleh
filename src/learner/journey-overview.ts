@@ -7,6 +7,7 @@ import { reviewSessionStore } from "./review-session";
 /** The caller supplies a validated matching projection and evaluator manifest. */
 export type JourneyBundleLoader = () => Promise<{ projection: unknown; manifest: unknown }>;
 export interface JourneySource {
+  storyTopics?: Record<string, string>;
   loadBundle: JourneyBundleLoader;
   /** Trusted build-authored descriptors supplied alongside the verified bundle. */
   wordChallenges?: readonly import("./word-challenge-binding").WordChallengeDescriptor[];
