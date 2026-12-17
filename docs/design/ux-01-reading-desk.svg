@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" role="img" aria-labelledby="title desc">
+  <title id="title">Reading desk learning entry proposal</title>
+  <desc id="desc">A two-column desktop layout with a lesson index on the left and the current story and start action on the right.</desc>
+  <rect width="960" height="560" fill="#eff7f4"/>
+  <path d="M0 56H960" stroke="#b7ccc8"/>
+  <g fill="#112f37" font-family="Arial,sans-serif">
+    <text x="44" y="35" font-size="22" font-weight="bold">BM Boleh</text>
+    <text x="650" y="34" font-size="15" font-weight="bold">Today     Archive     Pocket     Progress</text>
+    <text x="44" y="111" font-family="Georgia,serif" font-size="38">Your learning path</text>
+    <text x="44" y="141" font-size="16">Practice Malay through situations and stories.</text>
+    <rect x="44" y="170" width="270" height="310" rx="8" fill="#fffdf3" stroke="#b7ccc8"/>
+    <text x="64" y="204" font-size="19" font-weight="bold">Lesson index</text>
+    <path d="M64 220H294 M64 280H294 M64 335H294 M64 390H294" stroke="#b7ccc8"/>
+    <rect x="58" y="229" width="5" height="42" fill="#246c79"/>
+    <text x="76" y="248" font-size="16" font-weight="bold">Lesson 01</text>
+    <text x="76" y="267" font-size="13" fill="#246c79">Current</text>
+    <text x="76" y="313" font-size="16">Lesson 02</text>
+    <text x="76" y="368" font-size="16">Lesson 03</text>
+    <text x="76" y="427" font-size="14" fill="#246c79">View all lessons</text>
+    <rect x="334" y="170" width="582" height="310" rx="8" fill="#fffdf3" stroke="#b7ccc8"/>
+    <text x="362" y="209" font-size="15" fill="#246c79">Current lesson</text>
+    <text x="362" y="255" font-size="37" font-family="Georgia,serif">Meja di ruang baca</text>
+    <path d="M362 275H878" stroke="#246c79"/>
+    <text x="362" y="310" font-size="16">Lesson 01 · 0 / 5 steps</text>
+    <rect x="362" y="352" width="152" height="46" rx="8" fill="#f3c94d" stroke="#112f37" stroke-width="2"/>
+    <text x="389" y="381" font-size="16" font-weight="bold">Start lesson</text>
+    <text x="44" y="521" font-size="16" fill="#246c79">Word review · 0 due</text>
+  </g>
+</svg>
