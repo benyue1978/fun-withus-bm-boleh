@@ -1,0 +1,327 @@
+{
+  "formatVersion": 1,
+  "packChecksum": "2ee1db3dbc13fec38894d739bc4d6cf3756f66917e375e727bfebc5069ded34c",
+  "observations": [
+    {
+      "sourceIds": [
+        "b05-source-aye",
+        "b07-source-aye"
+      ],
+      "recordedUrl": "https://apics-online.info/surveys/67",
+      "evidenceUrl": "https://apics-online.info/surveys/67",
+      "method": "primary-page",
+      "observation": "APiCS Online page footer identifies CC BY 4.0; third-party examples may have separate rights."
+    },
+    {
+      "sourceIds": [
+        "b01-source-nomoto",
+        "b02-source-nomoto",
+        "b04-source-nomoto",
+        "b06-source-nomoto"
+      ],
+      "recordedUrl": "https://doi.org/10.15026/117156",
+      "evidenceUrl": "https://tufs.repo.nii.ac.jp/record/1598/files/aall016003.pdf",
+      "method": "indexed-primary-pdf",
+      "observation": "Indexed pages 45–46 state CC BY 4.0."
+    },
+    {
+      "sourceIds": [
+        "b04-source-noorashid",
+        "b06-source-noorashid",
+        "b08-source-noorashid"
+      ],
+      "recordedUrl": "https://doi.org/10.21315/kajh2021.28.2.7",
+      "evidenceUrl": "https://ejournal.usm.my/kajh/article/view/kajh_vol28-no-2-2021_7",
+      "method": "primary-page",
+      "observation": "Article page identifies CC BY 4.0."
+    },
+    {
+      "sourceIds": [
+        "b06-source-mustaffa"
+      ],
+      "recordedUrl": "https://doi.org/10.32890/jps.22.2019.12680",
+      "evidenceUrl": "https://e-journal.uum.edu.my/index.php/jps/article/view/jps.22.2019.12680",
+      "method": "primary-page",
+      "observation": "Journal article page identifies CC BY 4.0."
+    },
+    {
+      "sourceIds": [
+        "b01-source-usim"
+      ],
+      "recordedUrl": "https://doi.org/10.33102/jcicom.vol2no1.45",
+      "evidenceUrl": "https://jcicom.usim.edu.my/index.php/journal/article/view/45",
+      "method": "primary-page",
+      "observation": "Article page identifies CC BY 4.0."
+    },
+    {
+      "sourceIds": [
+        "b01-source-fatwa"
+      ],
+      "recordedUrl": "https://doi.org/10.33102/jfatwa.vol2no1.115",
+      "evidenceUrl": "https://jfatwa.usim.edu.my/index.php/jfatwa/article/view/115",
+      "method": "primary-page",
+      "observation": "Article page identifies CC BY 4.0."
+    },
+    {
+      "sourceIds": [
+        "b01-source-reduplication",
+        "b03-source-reduplication"
+      ],
+      "recordedUrl": "https://doi.org/10.3390/languages11030038",
+      "evidenceUrl": "https://www.mdpi.com/2226-471X/11/3/38",
+      "method": "primary-page",
+      "observation": "Article page identifies CC BY 4.0."
+    },
+    {
+      "sourceIds": [
+        "b08-source-pamaya"
+      ],
+      "recordedUrl": "https://doi.org/10.35631/IJEPC.1060028",
+      "evidenceUrl": "https://gaexcellence.com/index.php/ijepc/article/download/6270/5727",
+      "method": "primary-pdf",
+      "observation": "Article-level CC BY 4.0 statement observed. Publisher copyright notices may also appear."
+    },
+    {
+      "sourceIds": [
+        "b06-source-zakaria"
+      ],
+      "recordedUrl": "https://doi.org/10.35631/IJEPC.1061011",
+      "evidenceUrl": "https://gaexcellence.com/ijepc/article/download/6433/5842/21319",
+      "method": "primary-pdf",
+      "observation": "Article-level CC BY 4.0 statement observed. Publisher copyright notices may also appear."
+    },
+    {
+      "sourceIds": [
+        "b04-source-aziz",
+        "b08-source-aziz"
+      ],
+      "recordedUrl": "https://doi.org/10.35631/IJEPC.642007",
+      "evidenceUrl": "https://gaexcellence.com/index.php/ijepc/article/download/3316/2983/11621",
+      "method": "primary-pdf",
+      "observation": "Article-level CC BY 4.0 statement observed. Publisher copyright notices may also appear."
+    },
+    {
+      "sourceIds": [
+        "b08-source-pay"
+      ],
+      "recordedUrl": "https://doi.org/10.35631/IJEPC.748030",
+      "evidenceUrl": "https://gaexcellence.com/ijepc/article/download/3586/3253/12701",
+      "method": "primary-pdf",
+      "observation": "Article-level CC BY 4.0 statement observed. Publisher copyright notices may also appear."
+    },
+    {
+      "sourceIds": [
+        "b04-source-hussin",
+        "b05-source-hussin",
+        "b06-source-hussin",
+        "b07-source-hussin"
+      ],
+      "recordedUrl": "https://doi.org/10.35631/IJEPC.956032",
+      "evidenceUrl": "https://gaexcellence.com/ijepc/article/download/4604/4233/16268",
+      "method": "primary-pdf",
+      "observation": "Article-level CC BY 4.0 statement observed. Publisher copyright notices may also appear."
+    },
+    {
+      "sourceIds": [
+        "b08-source-semantik"
+      ],
+      "recordedUrl": "https://doi.org/10.35631/IJHPL.414003",
+      "evidenceUrl": "https://www.gaexcellence.com/index.php/ijhpl/article/download/538/626/2439",
+      "method": "primary-pdf",
+      "observation": "Article-level CC BY 4.0 statement observed. Publisher copyright notices may also appear."
+    },
+    {
+      "sourceIds": [
+        "b04-source-hadigunawan",
+        "b06-source-hadigunawan"
+      ],
+      "recordedUrl": "https://doi.org/10.35631/IJLGC.832008",
+      "evidenceUrl": "https://gaexcellence.com/ijlgc/article/download/2303/1970/7569",
+      "method": "primary-pdf",
+      "observation": "Article-level CC BY 4.0 statement observed. Publisher copyright notices may also appear."
+    },
+    {
+      "sourceIds": [
+        "b08-source-tour2"
+      ],
+      "recordedUrl": "https://doi.org/10.35631/JTHEM.624007",
+      "evidenceUrl": "https://gaexcellence.com/index.php/jthem/article/download/2390/2057",
+      "method": "primary-pdf",
+      "observation": "Article-level CC BY 4.0 statement observed. Publisher copyright notices may also appear."
+    },
+    {
+      "sourceIds": [
+        "b08-source-kelupis"
+      ],
+      "recordedUrl": "https://doi.org/10.35631/JTHEM.729019",
+      "evidenceUrl": "https://gaexcellence.com/jthem/article/download/2500/2167/8357",
+      "method": "primary-pdf",
+      "observation": "Article-level CC BY 4.0 statement observed. Publisher copyright notices may also appear."
+    },
+    {
+      "sourceIds": [
+        "b03-source-mjssh"
+      ],
+      "recordedUrl": "https://doi.org/10.47405/mjssh.v10i9.3592",
+      "evidenceUrl": "https://psasir.upm.edu.my/id/eprint/125585/1/125585.pdf",
+      "method": "indexed-primary-pdf",
+      "observation": "Indexed first page states CC BY 4.0."
+    },
+    {
+      "sourceIds": [
+        "b08-source-immediate"
+      ],
+      "recordedUrl": "https://doi.org/10.55573/JISED.106910",
+      "evidenceUrl": "https://academicinspired.com/jised/article/download/2721/2754/17704",
+      "method": "primary-pdf",
+      "observation": "Article-level CC BY 4.0 statement observed. Publisher copyright notices may also appear."
+    },
+    {
+      "sourceIds": [
+        "b01-source-jised"
+      ],
+      "recordedUrl": "https://doi.org/10.55573/JISED.107109",
+      "evidenceUrl": "https://academicinspired.com/jised/article/download/2840/2834/18016",
+      "method": "primary-pdf",
+      "observation": "Article-level CC BY 4.0 statement observed. Publisher copyright notices may also appear."
+    },
+    {
+      "sourceIds": [
+        "b04-source-roslan",
+        "b05-source-roslan",
+        "b06-source-roslan",
+        "b07-source-roslan"
+      ],
+      "recordedUrl": "https://doi.org/10.55573/JISED.107116",
+      "evidenceUrl": "https://academicinspired.com/jised/article/download/2847/2841/18044",
+      "method": "primary-pdf",
+      "observation": "Article-level CC BY 4.0 statement observed. Publisher copyright notices may also appear."
+    },
+    {
+      "sourceIds": [
+        "b07-source-delay"
+      ],
+      "recordedUrl": "https://doi.org/10.55573/JISED.107365",
+      "evidenceUrl": "https://academicinspired.com/jised/article/download/3158/3185/19300",
+      "method": "primary-pdf",
+      "observation": "Article-level CC BY 4.0 statement observed. Publisher copyright notices may also appear."
+    },
+    {
+      "sourceIds": [
+        "b08-source-replacement"
+      ],
+      "recordedUrl": "https://doi.org/10.55573/JOSSR.082605",
+      "evidenceUrl": "https://academicinspired.com/jossr/article/download/2883/2889/18202",
+      "method": "primary-pdf",
+      "observation": "Article-level CC BY 4.0 statement observed. Publisher copyright notices may also appear."
+    },
+    {
+      "sourceIds": [
+        "b02-source-hamdan"
+      ],
+      "recordedUrl": "https://gaexcellence.com/ijcrei/article/download/121/101/349",
+      "evidenceUrl": "https://gaexcellence.com/ijcrei/article/download/121/101/349",
+      "method": "primary-pdf",
+      "observation": "Article-level CC BY 4.0 statement observed. Publisher copyright notices may also appear."
+    },
+    {
+      "sourceIds": [
+        "b02-source-nabtalian"
+      ],
+      "recordedUrl": "https://gaexcellence.com/ijepc/article/download/3586/3253/12701",
+      "evidenceUrl": "https://gaexcellence.com/ijepc/article/download/3586/3253/12701",
+      "method": "primary-pdf",
+      "observation": "Article-level CC BY 4.0 statement observed. Publisher copyright notices may also appear."
+    },
+    {
+      "sourceIds": [
+        "b02-source-ambon"
+      ],
+      "recordedUrl": "https://gaexcellence.com/ijepc/article/download/4267/3928/15328",
+      "evidenceUrl": "https://gaexcellence.com/ijepc/article/download/4267/3928/15328",
+      "method": "primary-pdf",
+      "observation": "Article-level CC BY 4.0 statement observed. Publisher copyright notices may also appear."
+    },
+    {
+      "sourceIds": [
+        "b02-source-saufi"
+      ],
+      "recordedUrl": "https://gaexcellence.com/ijhpl/article/download/5147/4778/17851",
+      "evidenceUrl": "https://gaexcellence.com/ijhpl/article/download/5147/4778/17851",
+      "method": "primary-pdf",
+      "observation": "Article-level CC BY 4.0 statement observed. Publisher copyright notices may also appear."
+    },
+    {
+      "sourceIds": [
+        "b02-source-nasri"
+      ],
+      "recordedUrl": "https://gaexcellence.com/ijlgc/article/download/4438/4067/15768",
+      "evidenceUrl": "https://gaexcellence.com/ijlgc/article/download/4438/4067/15768",
+      "method": "primary-pdf",
+      "observation": "Article-level CC BY 4.0 statement observed. Publisher copyright notices may also appear."
+    },
+    {
+      "sourceIds": [
+        "b02-source-aziz"
+      ],
+      "recordedUrl": "https://gaexcellence.com/ijmoe/article/download/1744/1411/5333",
+      "evidenceUrl": "https://gaexcellence.com/ijmoe/article/download/1744/1411/5333",
+      "method": "primary-pdf",
+      "observation": "Article-level CC BY 4.0 statement observed. Publisher copyright notices may also appear."
+    },
+    {
+      "sourceIds": [
+        "b02-source-rashid"
+      ],
+      "recordedUrl": "https://gaexcellence.com/index.php/ijlgc/article/download/2292/1959/7525",
+      "evidenceUrl": "https://gaexcellence.com/index.php/ijlgc/article/download/2292/1959/7525",
+      "method": "primary-pdf",
+      "observation": "Article-level CC BY 4.0 statement observed. Publisher copyright notices may also appear."
+    },
+    {
+      "sourceIds": [
+        "b02-source-ramli"
+      ],
+      "recordedUrl": "https://magiex.my/wp-content/uploads/2023/11/APSVol8.pdf",
+      "evidenceUrl": "https://magiex.my/wp-content/uploads/2023/11/APSVol8.pdf",
+      "method": "indexed-primary-pdf",
+      "observation": "Indexed article page 122 states CC BY 4.0. Direct retrieval was unavailable locally."
+    },
+    {
+      "sourceIds": [
+        "b02-source-pawa"
+      ],
+      "recordedUrl": "https://pawa.world/latihan/matematik-tahun-2/soalan-akhir-tahun/",
+      "evidenceUrl": "https://pawa.world/latihan/matematik-tahun-2/soalan-akhir-tahun/",
+      "method": "primary-page",
+      "observation": "FAQ identifies CC BY 4.0 for paper questions, answer key and images; brand, logo, pet and characters excluded."
+    },
+    {
+      "sourceIds": [
+        "b02-source-asad"
+      ],
+      "recordedUrl": "https://ptsldigital.ukm.edu.my/bitstream/123456789/576835/1/ukmvital_115741%2BSource01%2BSource010.PDF",
+      "evidenceUrl": "https://ptsldigital.ukm.edu.my/bitstream/123456789/576835/1/ukmvital_115741%2BSource01%2BSource010.PDF",
+      "method": "indexed-primary-pdf",
+      "observation": "Indexed first page states CC BY 4.0. Direct retrieval was unavailable locally."
+    },
+    {
+      "sourceIds": [
+        "b03-source-shellabear"
+      ],
+      "recordedUrl": "https://upload.wikimedia.org/wikipedia/commons/6/62/A_practical_Malay_grammar_%28IA_practicalmalaygr00sheliala%29.pdf",
+      "evidenceUrl": "https://commons.wikimedia.org/wiki/File:A_practical_Malay_grammar_(IA_practicalmalaygr00sheliala).pdf",
+      "method": "jurisdiction-policy",
+      "observation": "Commons identifies the 1912 edition as public domain in the United States. Other jurisdictions require separate assessment."
+    },
+    {
+      "sourceIds": [
+        "b06-source-goy"
+      ],
+      "recordedUrl": "https://www.ukm.my/jem/wp-content/uploads/2021/06/jeko_461-2.pdf",
+      "evidenceUrl": "https://www.ukm.my/jem/wp-content/uploads/2021/06/jeko_461-2.pdf",
+      "method": "primary-pdf",
+      "observation": "Article PDF identifies CC BY 4.0."
+    }
+  ]
+}
