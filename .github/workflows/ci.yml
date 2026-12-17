@@ -28,6 +28,7 @@ jobs:
       - run: corepack prepare pnpm@12.9.1 --activate
       - run: pnpm install --frozen-lockfile
       - run: pnpm lint
+      - run: pnpm exec eslint tools/content-operations/prepare-bounded-evidence.mjs tests/pack-04-evidence.test.mjs
       - run: pnpm exec eslint tools/content-operations/assemble-public-candidate.mjs tools/content-operations/assemble-public-candidate-cli.mjs tools/content-operations/curriculum-template-plan.mjs tools/content-operations/normalize-curriculum-templates.mjs tests/public-candidate-assembly.test.mjs
       - run: pnpm exec eslint scripts/*content-02*.mjs tests/content-02*.test.mjs
       - run: pnpm exec eslint tools/content-operations/bounded-batch-v1.1.mjs tools/content-operations/validate-bounded-batch.mjs tests/content-operations/observed-batch.test.mjs
@@ -86,6 +87,7 @@ jobs:
       - run: corepack prepare pnpm@12.9.1 --activate
       - run: pnpm install --frozen-lockfile
       - run: pnpm content-audit
+      - run: node --test tests/pack-04-evidence.test.mjs
       - run: node --test tests/public-candidate-assembly.test.mjs
       - run: for check in scripts/check-content-02*.mjs; do node "$check" || exit 1; done
       - run: node --test tests/content-release/gate.test.mjs
