@@ -1,5 +1,5 @@
 import { IndexedDBProgressRepository } from "../adapters/indexeddb-progress";
-import { answerReview, deferReview, firstReviewSchedule, type ReviewClockV1, type ReviewScheduleV1 } from "../domain/review-scheduling";
+import { answerReview, deferReview, firstReviewSchedule, requeuePracticeError, type ReviewClockV1, type ReviewScheduleV1 } from "../domain/review-scheduling";
 import { reviewRecord, type ReviewHead, type ReviewRecord } from "../domain/review-progress";
 import { ActionConflict, canonicalProgressValue, type LocalAction } from "../domain/progress";
 import type { PuzzleSession } from "../domain/puzzle-progress";
@@ -8,7 +8,7 @@ export { matchesReviewModel } from "../domain/review-response";
 
 type ReviewAction = Extract<LocalAction, { kind: "record-review" }>;
 type ReviewRepository = Pick<IndexedDBProgressRepository, "readProfile" | "initializeProfile" | "recoverPendingActions"
-  | "recoveryConflicts" | "retryAction" | "observeReviewClock" | "readReviewHeads" | "recordReview">;
+  | "recoveryConflicts" | "retryAction" | "observeReviewClock" | "readReviewHeads" | "readPuzzleSessions" | "recordReview">;
 type Projection = {
   contentVersionRef: { id: string };
   editions: { id: string; puzzleInstanceId: string }[];
@@ -132,6 +132,41 @@ export class ReviewSessionStore {
       profileId: localReviewProfile, targetId: step.targetId, reviewPromptId: primary.id,
       promptContentVersionId: projection.contentVersionRef.id, editionOrdinal: ordinal });
     await this.commit(reviewRecord(clock, transition, null), source?.id);
+  }
+
+  /** Record only the error outcome. The caller supplies the verified current projection
+   * and the alternate prompt identity, never the learner's reply. */
+  async practiceError(projection: Projection & { contentVersionRef: { id: string; checksum: string } },
+    targetId: string, practicePromptId: string): Promise<void> {
+    const version = projection.contentVersionRef;
+    const prompts = projection.reviewPrompts.filter(p => p.targetId === targetId && p.id === practicePromptId);
+    const edition = projection.editions.find(e => e.id === prompts[0]?.introducedByEditionId);
+    if (prompts.length !== 1 || !edition || !projection.puzzles.some(p => p.id === edition.puzzleInstanceId
+      && p.steps.some(step => step.targetId === targetId)))
+      throw new Error("Practice content unavailable");
+    const sessions = await this.repository.readPuzzleSessions(localReviewProfile);
+    const sameVersion = sessions.filter(s => s.state.ref.pack.contentVersionId === version.id);
+    if (!sameVersion.some(s => s.state.ref.puzzle.id === edition.puzzleInstanceId)
+      || sameVersion.some(s => s.state.ref.pack.checksum !== version.checksum))
+      throw new Error("Practice content version changed");
+    const pending = this.pending.get(targetId)?.review;
+    if (pending) {
+      if (pending.event.kind !== "practice-error" || pending.event.contentChecksum !== version.checksum
+        || pending.event.practicePromptId !== practicePromptId || pending.schedule.promptContentVersionId !== version.id)
+        throw new Error("A different review change is awaiting confirmation");
+      await this.retryPending(targetId, "practice-error");
+      return;
+    }
+    const { clock, heads } = await this.load();
+    const matches = heads.filter(h => h.targetId === targetId);
+    const head = matches[0];
+    if (matches.length !== 1 || head.schedule.promptContentVersionId !== version.id
+      || projection.reviewPrompts.filter(p => p.id === head.schedule.reviewPromptId && p.targetId === targetId).length !== 1)
+      throw new Error("Practice review is unavailable for this version");
+    const transition = requeuePracticeError({ clock, eventId: this.createId(), schedule: head.schedule,
+      contentChecksum: version.checksum, practicePromptId });
+    this.pendingSchedules.set(targetId, canonicalProgressValue(head.schedule));
+    await this.commit(reviewRecord(clock, transition, head.lastEventId));
   }
 
   async answer(schedule: ReviewScheduleV1, response: string, model: string, assessment?: "correct" | "wrong"): Promise<{ feedback: string }> {

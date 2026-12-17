@@ -70,14 +70,24 @@ function ReviewSession({ schedules, clock, profileId, projection, onAnswer, onDe
   const inFlight = useRef(false);
   const heading = useRef<HTMLHeadingElement>(null);
   const comparisonHeading = useRef<HTMLHeadingElement>(null);
-  let due: ReviewScheduleV1[];
+  let allDue: ReviewScheduleV1[];
   try {
-    due = listDueReviews(schedules, clock, profileId).filter(item => !completed.includes(item.scheduleId));
+    allDue = listDueReviews(schedules, clock, profileId).filter(item => !completed.includes(item.scheduleId));
   } catch {
     return <section className="due-review"><h1>Review unavailable</h1>
       <p role="status">The review schedule could not be loaded. Return to today and try again.</p>
       <button type="button" onClick={onExit}>Back to today</button></section>;
   }
+  // Keep old schedules intact. An unavailable older version must not block
+  // other reviews whose exact content is present in the current pack.
+  const available = (item: ReviewScheduleV1) => {
+    const matches = projection.reviewPrompts.filter(p => p.id === item.reviewPromptId && p.targetId === item.targetId);
+    return item.promptContentVersionId === projection.contentVersionRef.id && matches.length === 1
+      && projection.editions.filter(e => e.id === matches[0].introducedByEditionId).length === 1
+      && (!selfCheck || !!matches[0].answerModel);
+  };
+  const due = allDue.filter(available);
+  const unavailableCount = allDue.length - due.length;
   const item = due[0];
   const matches = item && projection.reviewPrompts.filter(prompt =>
     prompt.id === item.reviewPromptId && prompt.targetId === item.targetId);
@@ -138,6 +148,10 @@ function ReviewSession({ schedules, clock, profileId, projection, onAnswer, onDe
       <p>Position {receipt.position} of {receipt.total}</p>
       <p role="status">{receipt.kind === "answered" ? receipt.feedback : `Available again at ${receipt.until}. Your review stage stays the same.`}</p>
       <button type="button" onClick={next}>Continue</button>
+    </> : !item && unavailableCount ? <>
+      <h1 ref={heading} tabIndex={-1}>Review unavailable</h1>
+      <p role="status">These reviews belong to content versions unavailable on this device. Your history is preserved.</p>
+      <button type="button" onClick={onExit}>Back to today</button>
     </> : !item ? <>
       <h1 ref={heading} tabIndex={-1}>No reviews due</h1>
       <p role="status">There are no reviews due right now.</p>
@@ -150,6 +164,7 @@ function ReviewSession({ schedules, clock, profileId, projection, onAnswer, onDe
       <Offered key={item.scheduleId} schedule={item} onOffered={onOffered} />
       <h1 ref={heading} tabIndex={-1}>A word in a new setting</h1>
       <p className="due-review__position">Position {position} of {total} · {due.length} due</p>
+      {unavailableCount > 0 && <p role="status">{unavailableCount} older review(s) are unavailable in this content version.</p>}
       <div className="due-review__layout">
       <div className="due-review__card">
         {comparing ? <>

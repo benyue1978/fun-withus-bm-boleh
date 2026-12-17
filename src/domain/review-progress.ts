@@ -1,7 +1,7 @@
 import { canonicalProgressValue } from "./progress";
 import {
-  answerReview, deferReview, firstReviewSchedule, type ReviewClockV1,
-  type ReviewEventV1, type ReviewScheduleV1, type ReviewTransitionV1,
+  answerReview, deferReview, firstReviewSchedule, requeuePracticeError, type ReviewClockV1,
+  type ReviewEventV1, type PracticeErrorEventV2, type ReviewScheduleV1, type ReviewTransitionV1, type ReviewTransitionV2,
 } from "./review-scheduling";
 
 /** Immutable, portable record of one review transition. Schedules are replayable. */
@@ -11,7 +11,7 @@ export interface ReviewRecord {
   previousEventId: string | null;
   clock: ReviewClockV1;
   schedule: ReviewScheduleV1;
-  event: ReviewEventV1;
+  event: ReviewEventV1 | PracticeErrorEventV2;
 }
 
 export interface ReviewHead {
@@ -23,7 +23,7 @@ export interface ReviewHead {
   schedule: ReviewScheduleV1;
 }
 
-export function reviewRecord(clock: ReviewClockV1, transition: ReviewTransitionV1, previousEventId: string | null): ReviewRecord {
+export function reviewRecord(clock: ReviewClockV1, transition: ReviewTransitionV1 | ReviewTransitionV2, previousEventId: string | null): ReviewRecord {
   return { id: transition.event.eventId, profileId: transition.schedule.profileId,
     previousEventId, clock, schedule: transition.schedule, event: transition.event };
 }
@@ -36,13 +36,15 @@ export function validateReviewRecord(value: ReviewRecord, prior: ReviewHead | nu
     const { clock, schedule, event } = value;
     if (prior && Date.parse(event.effectiveNowUtc) < Date.parse(prior.lastEffectiveNowUtc)) throw new Error();
     const input = { clock, eventId: value.id };
-    let expected: ReviewTransitionV1;
+    let expected: ReviewTransitionV1 | ReviewTransitionV2;
     if (!prior) {
       expected = firstReviewSchedule({ ...input, scheduleId: schedule.scheduleId,
         profileId: schedule.profileId, targetId: schedule.targetId, reviewPromptId: schedule.reviewPromptId,
         promptContentVersionId: schedule.promptContentVersionId, editionOrdinal: schedule.editionOrdinal });
     } else if (event.kind === "answered") {
       expected = answerReview({ ...input, schedule: prior.schedule, answer: event.answer!, hintUsed: event.hintUsed! });
+    } else if (event.kind === "practice-error") {
+      expected = requeuePracticeError({ ...input, schedule: prior.schedule, contentChecksum: event.contentChecksum, practicePromptId: event.practicePromptId });
     } else if (event.kind === "deferred") {
       expected = deferReview({ ...input, schedule: prior.schedule });
     } else throw new Error();

@@ -84,3 +84,9 @@ describe("due review", () => {
     expect(screen.queryByLabelText("Your reply")).toBeNull();
   });
 });
+
+it("does not let an unavailable older version block a current due review", () => {
+  render(<DueReview {...props({ schedules: [{ ...schedules[0], promptContentVersionId: "old-pack" }, schedules[1]] })} />);
+  expect(screen.getByText("New situation 2")).toBeVisible();
+  expect(screen.getByText(/older review\(s\) are unavailable/)).toBeVisible();
+});
