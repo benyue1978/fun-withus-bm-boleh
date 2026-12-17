@@ -3,7 +3,7 @@ import missionStreet from "../assets/mission-street.svg";
 
 const day = (n: number) => "Lesson " + String(n).padStart(2, "0");
 const labels: Record<JourneyStop["status"], string> = {
-  upcoming: "Unavailable", "not-started": "Not started", "in-progress": "In progress",
+  upcoming: "Not yet available", "not-started": "Not started", "in-progress": "In progress",
   complete: "Complete", revised: "Earlier version available in history", unavailable: "Content unavailable",
 };
 
@@ -56,7 +56,7 @@ export function JourneyTodayDetails({ journey, onSelect, onReadStory, onReview, 
         {current.status === "revised" && <p role="status">Earlier progress is preserved. Start this version to continue.</p>}
         <button className="primary-action" disabled={current.status === "unavailable"} onClick={() => current.completedSteps === current.totalSteps
           ? onReadStory(current.id) : onSelect(current.id)}>
-          {current.completedSteps === current.totalSteps ? "Open lesson story" : current.status === "in-progress" ? "Resume lesson"
+          {current.status === "unavailable" ? "Content unavailable" : current.completedSteps === current.totalSteps ? "Open lesson story" : current.status === "in-progress" ? "Resume lesson"
             : current.status === "revised" ? "Start current version" : "Start lesson"}
         </button>
       </div>
@@ -78,7 +78,7 @@ export function JourneyTodayDetails({ journey, onSelect, onReadStory, onReview, 
           className={stop.id === current.id ? "route-stop current-stop" : stop.status === "complete" ? "route-stop completed-stop" : "route-stop"}
           aria-current={stop.id === current.id ? "step" : undefined}>
           <span className="stop-dot" aria-hidden="true">{stop.status === "complete" ? "✓" : String(stop.ordinal).padStart(2, "0")}</span>
-          <span>{day(stop.ordinal)}{stop.id === current.id ? " · Current" : stop.status === "complete" ? " · Complete" : ""}</span>
+          <span>{day(stop.ordinal)}{stop.id === current.id ? " · Current · " : " · "}{labels[stop.status]}</span>
         </div>)}</div>
         <button className="entry-link" onClick={onArchive}>View all lessons</button>
       </section>
