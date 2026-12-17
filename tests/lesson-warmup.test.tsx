@@ -16,7 +16,14 @@ function bound(id: string) {
 }
 
 it("uses the preceding lesson at daily and arc boundaries, with an introductory fallback", () => {
-  expect(resolveLessonWarmup(projection, bound("l01").context, "l01")).toEqual({ kind: "intro" });
+  const intro = bound("l01");
+  const introStep = intro.puzzle.steps[0];
+  const introPrompt = projection.reviewPrompts.find((p: { targetId: string; introducedByEditionId: string; transferContext: string }) =>
+    p.targetId === introStep.targetId && p.introducedByEditionId === "l01" && p.transferContext !== introStep.prompt);
+  expect(resolveLessonWarmup(projection, intro.context, "l01")).toEqual({
+    kind: "intro", context: introPrompt.transferContext, contextLocale: intro.puzzle.authoringLocale,
+  });
+  expect(resolveLessonWarmup({ ...projection, reviewPrompts: [] }, intro.context, "l01")).toBeNull();
   for (const [id, prior, ordinals] of [
     ["l02", "l01", [1]], ["l08", "l07", [1, 2, 3, 4, 5, 6, 7]], ["l50", "l49", [43, 44, 45, 46, 47, 48, 49]],
   ] as const) {

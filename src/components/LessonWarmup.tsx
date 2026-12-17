@@ -1,7 +1,7 @@
 import "./LessonWarmup.css";
 import type { AttemptContext } from "../domain/runtime-puzzle-attempt";
 
-type Warmup = { kind: "intro" } | {
+type Warmup = { kind: "intro"; context: string; contextLocale: string } | {
   kind: "prerequisite"; form: string; gloss: string; context: string;
   learningLocale: string; glossLocale: string; contextLocale: string; lessons: number[]; exampleLesson: number;
 };
@@ -35,7 +35,16 @@ export function resolveLessonWarmup(projection: unknown, context: AttemptContext
     || puzzle.contentVersionRef.checksum !== context.ref.puzzle.checksum || !record(puzzle.templateRef)
     || puzzle.templateRef.id !== context.ref.template.id || puzzle.templateRef.version !== context.ref.template.version
     || !Array.isArray(puzzle.steps) || !puzzle.steps.every(record) || puzzle.steps[0]?.id !== context.ref.stepId) return null;
-  if (index === 0 && current.editionType !== "synthesis") return { kind: "intro" };
+  if (index === 0 && current.editionType !== "synthesis") {
+    const step = puzzle.steps[0];
+    if (!text(step.targetId) || !text(puzzle.authoringLocale)
+      || projection.targets.filter(t => record(t) && t.id === step.targetId).length !== 1) return null;
+    // Use an alternate situation for this target without exposing the puzzle answer.
+    const prompt = projection.reviewPrompts.filter(record).find(p => p.targetId === step.targetId
+      && p.introducedByEditionId === current.id && text(p.transferContext) && p.transferContext !== step.prompt);
+    return prompt && text(prompt.transferContext)
+      ? { kind: "intro", context: prompt.transferContext, contextLocale: puzzle.authoringLocale } : null;
+  }
 
   let source: Record<string, unknown> | null = null;
   let sourceEdition: Record<string, unknown> | null = null;
@@ -92,7 +101,10 @@ export function LessonWarmup({ value, onReturn }: { value: Warmup | null; onRetu
   return <details className="lesson-warmup">
     <summary>Optional warm-up</summary>
     <div>{value.kind === "intro"
-      ? <p>Read the situation, choose or arrange a response, and use hints if you need them.</p>
+      ? <>
+        <p>Read the situation, choose or arrange a response, and use hints if you need them.</p>
+        <p lang={value.contextLocale}>{value.context}</p>
+      </>
       : <>
         <p>Revisit {value.lessons.map(ordinalLabel).join(", ")} before you begin.</p>
         {value.lessons.length > 1 && <p>Example from {ordinalLabel(value.exampleLesson)}</p>}

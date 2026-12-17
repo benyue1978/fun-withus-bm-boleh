@@ -27,6 +27,10 @@ test("optional warm-up supports keyboard skip and offline resume at 320px", asyn
   await summary.focus();
   await page.keyboard.press("Enter");
   await expect(page.getByText(/Read the situation, choose or arrange/)).toBeVisible();
+  const intro = firstStep("l01");
+  const introPrompt = projection.reviewPrompts.find(p => p.targetId === intro.target.id
+    && p.introducedByEditionId === "l01" && p.transferContext !== intro.step.prompt)!;
+  await expect(page.getByText(introPrompt.transferContext, { exact: true })).toBeVisible();
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(320);
   await page.keyboard.press("Space");
   await expect(summary.locator("..")).not.toHaveAttribute("open", "");
