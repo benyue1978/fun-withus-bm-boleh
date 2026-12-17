@@ -147,3 +147,48 @@ test('coordinated scope substitution cannot rewrite dispatch scope', () => {
   f.record.events[1] = f.put('review.json', review);
   assert.throws(() => validatePublicRun(f.record, f.read), /DISPATCH-BINDING/);
 });
+
+test('review scope cannot narrow the dispatched scope', () => {
+  const f = fixture();
+  const report = { ...f.report, scope: 'Only the first lesson' };
+  const pin = f.put('report.json', report);
+  const review = JSON.parse(f.read('review.json'));
+  review.outputs[0] = pin;
+  f.record.report = pin;
+  f.record.events[1] = f.put('review.json', review);
+  assert.throws(() => validatePublicRun(f.record, f.read), /REPORT-BINDING/);
+});
+
+test('initial reports must be complete and blocking severity cannot be downgraded', () => {
+  const f = fixture();
+  const bad = { ...f.report };
+  delete bad.verdict;
+  const badPin = f.put('report.json', bad);
+  const review = JSON.parse(f.read('review.json'));
+  review.outputs[0] = badPin;
+  f.record.events[1] = f.put('review.json', review);
+  const dummy = f.put('dummy.json', { synthetic: true });
+  f.record.events.push(f.event('fix', f.actor, [f.record.content, badPin], [dummy], { findingIds: [] }),
+    f.event('recheck', f.reviewer, [dummy], [badPin], { reviewedHash: dummy.sha256 }));
+  assert.throws(() => validatePublicRun(f.record, f.read), /REPORT-BINDING/);
+
+  const g = fixture();
+  const finding = { id: 'F1', severity: 'S2', lensId: REQUIRED_LENSES[0], evidence: 'Synthetic issue',
+    disposition: 'open', fixReference: 'pending', recheck: { actorId: g.reviewer.actorId,
+      roleId: g.reviewer.roleId, result: 'pending', evidence: 'Synthetic', contentSha256: g.record.content.sha256 } };
+  const initial = JSON.parse(JSON.stringify(g.report));
+  initial.findings = [finding]; initial.lenses[0].findingIds = ['F1']; initial.lenses[0].result = 'blocked'; initial.verdict = 'blocked';
+  const initialPin = g.put('report.json', initial);
+  const firstReview = JSON.parse(g.read('review.json')); firstReview.outputs[0] = initialPin;
+  g.record.events[1] = g.put('review.json', firstReview);
+  const fixed = g.put('fixed.json', { ...JSON.parse(g.read('content.json')), packVersion: '1.3.1' });
+  const final = JSON.parse(JSON.stringify(initial));
+  final.content = { ...final.content, path: fixed.path, sha256: fixed.sha256 };
+  final.findings[0] = { ...finding, severity: 'S3', disposition: 'fixed', fixReference: 'fix',
+    recheck: { ...finding.recheck, result: 'verified', contentSha256: fixed.sha256 } };
+  final.lenses[0].result = 'pass'; final.verdict = 'pass';
+  const finalPin = g.put('final.json', final);
+  g.record.events.push(g.event('fix', g.actor, [g.record.content, initialPin], [fixed], { findingIds: ['F1'] }),
+    g.event('recheck', g.reviewer, [fixed], [finalPin], { reviewedHash: fixed.sha256 }));
+  assert.throws(() => validatePublicRun(g.record, g.read), /RECHECK-BINDING/);
+});

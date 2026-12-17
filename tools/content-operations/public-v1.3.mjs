@@ -1,4 +1,5 @@
 import { createHash } from 'node:crypto';
+import Ajv2020 from 'ajv/dist/2020.js';
 import { readFileSync, realpathSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -16,6 +17,9 @@ export function readArtifact(p) {
   requireThat(full.startsWith(realpathSync(root) + path.sep), 'UNSAFE-PATH');
   return readFileSync(full);
 }
+
+const validateReport = new Ajv2020({ allErrors: true }).compile(
+  JSON.parse(readArtifact('content/reviews/review-report.schema.json')));
 
 // Recorded actor and dispatch assertions require external verification by the coordinator.
 export function validatePublicRun(record, read = readArtifact) {
@@ -64,7 +68,7 @@ export function validatePublicRun(record, read = readArtifact) {
     requireThat(includes(e.inputs, subject) && e.reviewedHash === subject.sha256, 'REVIEW-BINDING');
     const report = json(e.outputs[0]);
     requireThat(report.content?.path === subject.path && report.content.sha256 === subject.sha256 &&
-      report.sourceIssue === issue.url && report.author?.actorId === author.actorId &&
+      validateReport(report) && report.scope === record.scope && report.sourceIssue === issue.url && report.author?.actorId === author.actorId &&
       report.author.roleId === author.roleId && report.author.runId === author.runId &&
       report.reviewer?.actorId === e.actorId && report.reviewer.roleId === e.roleId &&
       report.reviewer.runId === e.runId && report.content.schemaVersion === '1.3.0', 'REPORT-BINDING');
@@ -85,7 +89,8 @@ export function validatePublicRun(record, read = readArtifact) {
     report = checkReview(recheck, content);
     for (const f of initial.findings) {
       const resolved = report.findings.find(x => x.id === f.id);
-      requireThat(resolved && (resolved.recheck?.result !== 'verified' ||
+      const severity = { S1: 1, S2: 2, S3: 3 };
+      requireThat(resolved && severity[resolved.severity] <= severity[f.severity] && (resolved.recheck?.result !== 'verified' ||
         (resolved.recheck.actorId === recheck.actorId && resolved.recheck.contentSha256 === content.sha256 &&
          nonempty(resolved.fixReference) && fix.findingIds?.includes(f.id))), 'RECHECK-BINDING');
     }

@@ -61,3 +61,13 @@ rights clearance and real learner validation remain separate public-beta gates.
 Internal eligibility and merge never authorize release. Keep handoffs, workflow
 states and answer routes outside learner assets, storage, DOM and accessibility
 trees.
+
+## Producing a candidate projection
+
+After the complete review and language/rights gate has passed, use
+`projectLearnerPack` from `scripts/public-contract-v1.3.mjs` on the exact
+pinned content bytes and write its JSON result to the candidate projection
+path. Pin that file in the run record and run the validator again. The
+validator recomputes and compares the projection. A blocked run must omit the
+projection. A projection is an internal candidate artifact and grants no
+public release authorization.
