@@ -1,0 +1,18 @@
+{
+  "formatVersion": 1,
+  "kind": "reviewer",
+  "actorId": "/root/game_synthesis_author",
+  "roleId": "content-review",
+  "scopeId": "CONTENT-01",
+  "sourceIssue": "https://github.com/benyue1978/fun-withus-bm-boleh/issues/226",
+  "contentSha256": "8e662c7398ad2304f40d36271b5d47f245c8c949287d5f9c01687ea0b41d4851",
+  "runId": null,
+  "runIdAvailability": "unavailable",
+  "observedBy": "/root",
+  "observation": "Coordinator observed the distinct reviewer assess the pack, record all 56 per-target decisions, and verify the bounded S2 dispositions. Qualified public approval remains open.",
+  "artifact": {
+    "path": "artifacts/CONTENT-01/reviewer-observed-artifact.json",
+    "sha256": "98be1e66d0c3c36c8b05bd0ad81faadda1e38945705ea9b536172383373e2df6",
+    "revision": "859b5ec77bbf27207b73e72e55b4bc92e026e49a"
+  }
+}

@@ -1,0 +1,373 @@
+[
+  {
+    "title": "Jiran baharu di hujung jalan",
+    "rows": [
+      [
+        "helo",
+        "hello",
+        "Greet a friend who joins your video call.",
+        "Open a message to a new teammate with a casual greeting."
+      ],
+      [
+        "jumpa lagi",
+        "see you again",
+        "Say goodbye as you leave a neighbour’s home.",
+        "Say goodbye to teammates as you move to another town."
+      ],
+      [
+        "selamat pagi",
+        "morning greeting",
+        "Greet the receptionist at nine in the morning.",
+        "Begin a morning announcement at the club."
+      ],
+      [
+        "selamat malam",
+        "evening greeting",
+        "Greet a visitor arriving at eight in the evening.",
+        "Open an evening meeting with a greeting."
+      ],
+      [
+        "selamat datang",
+        "welcome",
+        "Welcome a new member at the reading club door.",
+        "Welcome guests arriving for your class exhibition."
+      ],
+      [
+        "terima kasih",
+        "thank you",
+        "Thank a neighbour for returning your keys.",
+        "Thank a colleague for checking your appointment."
+      ],
+      [
+        "maaf",
+        "sorry",
+        "Apologise to a passenger after brushing their bag.",
+        "Apologise for missing a promised call."
+      ],
+      [
+        "tumpang tanya",
+        "excuse me, may I ask",
+        "Get a passenger’s attention to ask a question.",
+        "Ask a colleague for help after getting their attention."
+      ]
+    ]
+  },
+  {
+    "title": "Nama pada kad kecil",
+    "rows": [
+      [
+        "saya",
+        "I",
+        "Identify yourself as the person carrying the box.",
+        "Say who will collect the parcel using the first person."
+      ],
+      [
+        "awak",
+        "you",
+        "Ask a peer whether they are ready.",
+        "Refer to a friend who is taking the next turn."
+      ],
+      [
+        "nama",
+        "name",
+        "Ask for the name on a registration form.",
+        "Identify the name field on a visitor card."
+      ],
+      [
+        "nama saya",
+        "my name",
+        "Introduce yourself before a class activity.",
+        "Tell a librarian the name on your card."
+      ],
+      [
+        "nama awak",
+        "your name",
+        "Ask a peer for their name at a club meeting.",
+        "Ask a partner what name to write on a badge."
+      ],
+      [
+        "dari",
+        "from",
+        "Say which town you travelled from.",
+        "Tell a host where the visiting group came from."
+      ],
+      [
+        "negara",
+        "country",
+        "Name the type of place requested on a country field.",
+        "Ask which country a visiting student comes from."
+      ],
+      [
+        "seronok berjumpa",
+        "pleased to meet",
+        "Respond warmly after a classmate introduces herself.",
+        "Greet a newly introduced member of a volunteer team."
+      ]
+    ]
+  },
+  {
+    "title": "Gambar di papan kelab",
+    "rows": [
+      [
+        "dia",
+        "he or she",
+        "Point out one absent person in a group photo.",
+        "Refer to a colleague who is waiting outside."
+      ],
+      [
+        "kawan",
+        "friend",
+        "Identify the friend standing beside you in a photo.",
+        "Tell a host that the person accompanying you is a friend."
+      ],
+      [
+        "guru",
+        "teacher",
+        "Identify the teacher in a class picture.",
+        "Tell a visitor who teaches the evening class."
+      ],
+      [
+        "pelajar",
+        "student",
+        "Identify a student in the club photograph.",
+        "Tell the office who is studying in the course."
+      ],
+      [
+        "orang",
+        "person",
+        "Refer to one person at the gate.",
+        "Ask who the person in a blue shirt is."
+      ],
+      [
+        "ramai orang",
+        "many people",
+        "Describe the people in a crowded group photo.",
+        "Describe a crowd at a family gathering."
+      ],
+      [
+        "orang ini",
+        "this person",
+        "Identify someone close to you in a photo.",
+        "Point to the person beside you on a visitor list."
+      ],
+      [
+        "orang itu",
+        "that person",
+        "Identify someone across the room.",
+        "Point out a person near the distant entrance."
+      ]
+    ]
+  },
+  {
+    "title": "Di meja pinjaman",
+    "rows": [
+      [
+        "sila",
+        "please, invitation",
+        "Invite a visitor to sit at the library desk.",
+        "Invite guests to enter the meeting room."
+      ],
+      [
+        "tolong",
+        "please help",
+        "Ask a librarian to lift a box of books.",
+        "Ask a colleague to help carry a parcel."
+      ],
+      [
+        "boleh",
+        "can or may",
+        "Ask permission to borrow a pen.",
+        "Ask whether you may leave a bag at reception."
+      ],
+      [
+        "ya",
+        "yes",
+        "Confirm that you have a library card.",
+        "Answer affirmatively when asked if you are ready."
+      ],
+      [
+        "tidak",
+        "no",
+        "Decline a question about needing a receipt.",
+        "Say that the room is not available."
+      ],
+      [
+        "tunggu sekejap",
+        "wait a moment",
+        "Ask a library visitor to wait briefly.",
+        "Ask a customer to wait while you check a table."
+      ],
+      [
+        "minta maaf",
+        "sorry",
+        "Apologise for interrupting a library visitor.",
+        "Apologise for disturbing a customer at the cafe."
+      ],
+      [
+        "sudah tentu",
+        "of course",
+        "Confirm you will check a library booking.",
+        "Agree to bring a customer a menu."
+      ]
+    ]
+  },
+  {
+    "title": "Taklimat di bilik mesyuarat",
+    "rows": [
+      [
+        "memahami",
+        "understand",
+        "Tell a guide that you understand the directions.",
+        "Confirm understanding of a new club rule."
+      ],
+      [
+        "tidak memahami",
+        "do not understand",
+        "Tell a speaker you do not understand a rule.",
+        "Signal that a written instruction is unclear to you."
+      ],
+      [
+        "mengulang",
+        "repeat",
+        "Ask the guide to repeat the room number.",
+        "Ask a partner to repeat the last instruction."
+      ],
+      [
+        "perlahan-lahan",
+        "slowly",
+        "Ask a presenter to speak slowly.",
+        "Ask a guide to read the directions slowly."
+      ],
+      [
+        "apa",
+        "what",
+        "Ask what an unfamiliar sign says.",
+        "Ask what the next task is."
+      ],
+      [
+        "maksud",
+        "meaning",
+        "Ask the meaning of a word on a notice.",
+        "Ask what a colleague means by a phrase."
+      ],
+      [
+        "lagi",
+        "again",
+        "Ask to hear the announcement again.",
+        "Ask a partner to demonstrate the movement again."
+      ],
+      [
+        "betul",
+        "correct",
+        "Check whether the room number is correct.",
+        "Confirm that a written name is correct."
+      ]
+    ]
+  },
+  {
+    "title": "Meja untuk kelas petang",
+    "rows": [
+      [
+        "ini",
+        "this",
+        "Identify a book held in your hand.",
+        "Point to the form directly in front of you."
+      ],
+      [
+        "itu",
+        "that",
+        "Identify a bag across the room.",
+        "Point to a sign at the far end of a corridor."
+      ],
+      [
+        "buku-buku",
+        "books",
+        "Identify several books on the classroom desk.",
+        "Refer to several books in a shared office."
+      ],
+      [
+        "pen-pen",
+        "pens",
+        "Identify several pens on the classroom desk.",
+        "Refer to several pens in a shared office."
+      ],
+      [
+        "beg-beg",
+        "bags",
+        "Identify several bags on the classroom desk.",
+        "Refer to several bags in a shared office."
+      ],
+      [
+        "kerusi-kerusi",
+        "chairs",
+        "Identify several chairs on the classroom desk.",
+        "Refer to several chairs in a shared office."
+      ],
+      [
+        "meja-meja",
+        "tables",
+        "Identify several tables on the classroom desk.",
+        "Refer to several tables in a shared office."
+      ],
+      [
+        "benda-benda",
+        "things",
+        "Identify several things on the classroom desk.",
+        "Refer to several things in a shared office."
+      ]
+    ]
+  },
+  {
+    "title": "Lapan tiket untuk bengkel",
+    "rows": [
+      [
+        "satu",
+        "one",
+        "Request one ticket at the desk.",
+        "Ask for one copy of the workshop list."
+      ],
+      [
+        "dua",
+        "two",
+        "Request two seats together.",
+        "Ask for two sheets of craft paper."
+      ],
+      [
+        "tiga",
+        "three",
+        "Count three tickets handed to you.",
+        "Request three small labels for a display."
+      ],
+      [
+        "empat",
+        "four",
+        "Count four chairs at a desk.",
+        "Ask for four pieces of card."
+      ],
+      [
+        "lima",
+        "five",
+        "Request five tickets for your group.",
+        "Count five pencils in a workshop box."
+      ],
+      [
+        "enam",
+        "six",
+        "Count six people waiting for tickets.",
+        "Ask for six labels for a craft display."
+      ],
+      [
+        "tujuh",
+        "seven",
+        "Request seven tickets for a class.",
+        "Count seven paper flowers on a table."
+      ],
+      [
+        "lapan",
+        "eight",
+        "Count eight tickets in a stack.",
+        "Ask for eight sheets for a group activity."
+      ]
+    ]
+  }
+]

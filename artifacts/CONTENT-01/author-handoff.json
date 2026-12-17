@@ -1,0 +1,151 @@
+{
+  "formatVersion": "1.0.0",
+  "backlogId": "CONTENT-01",
+  "sourceIssue": "https://github.com/benyue1978/fun-withus-bm-boleh/issues/226",
+  "issueSnapshot": {
+    "path": "artifacts/CONTENT-01/source-issue.json",
+    "sha256": "22effc6095bb0ecc73a58d6af352ec81b7dbb60e686d62a292f55a3f2c494891"
+  },
+  "scope": "L01–L07, 56 targets, 112 transfer prompts, seven original Sparks",
+  "author": {
+    "actorId": "/root/story_discovery_author",
+    "roleId": "content-author",
+    "runId": null,
+    "runIdAvailability": "unavailable"
+  },
+  "status": "agent-review-pending",
+  "review": {
+    "roleId": "content-review",
+    "actorId": null,
+    "runId": null,
+    "status": "not performed"
+  },
+  "dependencies": [
+    {
+      "path": "content/schema/content.schema.v1.3.0.json",
+      "sha256": "22d2383598c68d1fca552fa86e1b74c1c4f03a17822194e26d66c6675fc86d89",
+      "revision": "77a375061e99d040ee86dd55693f2aab068c6c71"
+    },
+    {
+      "path": "content/schema/bounded-batch.v1.0.0.schema.json",
+      "sha256": "dc277339fd46927f3e836e17b08f02e22d5d9a7930c4f20d5d8cb118d0a8e3b2",
+      "revision": "77a375061e99d040ee86dd55693f2aab068c6c71"
+    },
+    {
+      "path": "skills/bm-boleh-content-author/SKILL.md",
+      "sha256": "76146556c651727b04780774620691bed79c7261b4e08c056346216e8fde522f",
+      "revision": "77a375061e99d040ee86dd55693f2aab068c6c71"
+    },
+    {
+      "path": "skills/bm-boleh-content-review/SKILL.md",
+      "sha256": "e61d92f9bed3578ca7c10027de9720046eb18d3c8a6e7c2e1fa3ce7b104b27a2",
+      "revision": "77a375061e99d040ee86dd55693f2aab068c6c71"
+    },
+    {
+      "path": "docs/curriculum/blueprint.md",
+      "sha256": "aea7df8887d3f89d93597f54d064280206d6cc489701929603f3ba43f1a429e8",
+      "revision": "77a375061e99d040ee86dd55693f2aab068c6c71"
+    },
+    {
+      "path": "artifacts/CONTENT-OPS-06/catalog.json",
+      "sha256": "31554faae55820795d031c23957214a9e25fa7d8dcc55e5d2070c5931e643ffb",
+      "revision": "77a375061e99d040ee86dd55693f2aab068c6c71"
+    },
+    {
+      "path": "scripts/schema-validate-bounded-v1.mjs",
+      "sha256": "3c65c49dfc8d24d419086dc6d32ce10f077c8b80db2f24539ffd59b154a6af69",
+      "revision": "77a375061e99d040ee86dd55693f2aab068c6c71"
+    },
+    {
+      "path": "scripts/word-challenge-descriptors.mjs",
+      "sha256": "0381226dbd49720fe43ece221fee89b075f612309abf13f2d828451fa85c9dfa",
+      "revision": "77a375061e99d040ee86dd55693f2aab068c6c71"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "content/public-drafts/content-01/lessons.json",
+      "sha256": "70a5940fe338277ced9059bc5eeeed591f13b63aaa3e76c5b0978675c6d8aef8"
+    },
+    {
+      "path": "content/public-drafts/content-01/stories.json",
+      "sha256": "4682aa9a8c52d12ac56c69dec1668fd48ee04d23bad2f9f436d859ba46850f93"
+    },
+    {
+      "path": "content/public-drafts/content-01/transfer-models.json",
+      "sha256": "036afb839f009bb270cce8d1d66f024f4b3b0e0fe5b5a7a0413ff079a232c668"
+    },
+    {
+      "path": "content/public-drafts/content-01/source-locators.json",
+      "sha256": "d612138adba74bcd740a92c582ccfd79b9b905d5cd5df92a6460558b17b1689c"
+    },
+    {
+      "path": "content/public-drafts/content-01/pack.json",
+      "sha256": "58088d4fa29c03807500eb7960d6d2dca1cb791085bf99aa6ba77be21fa2b840"
+    },
+    {
+      "path": "content/public-drafts/content-01/word-challenges.json",
+      "sha256": "bc82519c138f4822b137a7ec7be17e6c8b56f307dc4f922456a162a88fb6e5bf"
+    },
+    {
+      "path": "content/public-drafts/content-01/dbp-lookup.json",
+      "sha256": "7e50f6cfa1553b0a3a777e3fc082bf87596d2e9f89a8875ba0897d7e2a63bb82"
+    }
+  ],
+  "buildTool": {
+    "path": "scripts/build-content-01.mjs",
+    "sha256": "ea2e06b9e5c20b9d57db42a2e36b59e38c3a5db28d61389a635772f27f4e562b"
+  },
+  "source": {
+    "catalogId": "talpco-2018",
+    "revision": "eb4746249830e2c0a8b192a464a74616da3e0453",
+    "url": "https://github.com/matbahasa/TALPCo/blob/eb4746249830e2c0a8b192a464a74616da3e0453/zsm/data_zsm.txt",
+    "sha256": "1a9a73a6d5c4f50b3e8487685d4853f9ba896bc11cff2c67331b16731f8b63b2",
+    "accessed": "2026-12-17",
+    "rights": "Catalog records CC BY 4.0 for Malay text; attribution retained. No audio or external assets used. Original draft text remains subject to independent rights clearance.",
+    "alignedEnglish": {
+      "url": "https://raw.githubusercontent.com/matbahasa/TALPCo/eb4746249830e2c0a8b192a464a74616da3e0453/eng/data_eng.txt",
+      "sha256": "11b6d7820b7a1fa36c19578a0f4bc3ab3baa46392c6d5b2e0488e81a1cd5cc",
+      "use": "Lookup only, no corpus sentences reproduced."
+    }
+  },
+  "limits": [
+    "Corpus keyword matches and article locators do not establish contextual naturalness. Constructed plural and negative forms require independent review.",
+    "All Malay wording, morphology, feedback and transfer models remain provisional.",
+    "No qualified Malay editor, rights clearance, learner validation or public release is claimed.",
+    "Independent reviewer must inspect exact output hashes and record all five lenses, findings and rechecks.",
+    "Two draft-only GAME-03 descriptors bind L05 and L06. The morphology-focused steps and lexical steps require independent blueprint acceptance. Rebind to the assembled pack before integration."
+  ],
+  "sourceSupport": {
+    "status": "blocked-independent-sense-review",
+    "corpus": "51 lexical locators and base forms",
+    "external": [
+      "JISED 2025, pp. 100–104, CC BY 4.0, https://doi.org/10.55573/JISED.107109",
+      "Abu Hasan et al. 2022, CC BY 4.0, https://doi.org/10.33102/jcicom.vol2no1.45",
+      "Nomoto 2022 p. 45, CC BY 4.0, https://doi.org/10.15026/117156",
+      "Franco and Lorusso 2026 §4.1, CC BY 4.0, https://doi.org/10.3390/languages11030038",
+      "Ab Rahman 2018 online, Malay abstract, CC BY 4.0, https://doi.org/10.33102/jfatwa.vol2no1.115"
+    ],
+    "dbpLookup": "Historical only, unknown rights, excluded from pack",
+    "gate": "scripts/check-content-01-senses.mjs",
+    "gateResult": "expected exit 1; independent sense decisions required"
+  },
+  "verificationTools": [
+    {
+      "path": "scripts/check-content-01.mjs",
+      "sha256": "b6afdac902bfa09bd4d74972aa12776e75aa3fb1fb5a0ec406c7fc8ff2581235"
+    },
+    {
+      "path": "scripts/check-content-01-senses.mjs",
+      "sha256": "71cc8d9173b4225090a51172dab4d4ba023b1f5ea4d12a83c1c8c959faf3ae8a"
+    },
+    {
+      "path": "scripts/verify-content-01-source.mjs",
+      "sha256": "47c5d44060239bfb20528ca653d660bda6aafe1f3039d3637e8a3336d286d811"
+    },
+    {
+      "path": "tests/content-01.test.mjs",
+      "sha256": "3a18f6c3f60f927ead256a37cd1f0d9884139f110cc406ca7db007cf288cebc0"
+    }
+  ]
+}

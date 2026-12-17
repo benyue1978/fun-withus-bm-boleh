@@ -1,0 +1,471 @@
+[
+  {
+    "form": "helo",
+    "sentenceId": "2548",
+    "matchedText": "helo",
+    "support": "Exact form with plausible aligned sense; review required",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "hello"
+  },
+  {
+    "form": "jumpa lagi",
+    "sentenceId": "2562",
+    "matchedText": "jumpa lagi",
+    "senseStatus": "candidate",
+    "support": "Aligned corpus attests the matched form",
+    "englishKeywordPattern": "see you again"
+  },
+  {
+    "form": "selamat pagi",
+    "sentenceId": "1694",
+    "matchedText": "selamat pagi",
+    "support": "Exact form with plausible aligned sense; review required",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "good morning"
+  },
+  {
+    "form": "selamat malam",
+    "sentenceId": "3766",
+    "matchedText": "selamat malam",
+    "senseStatus": "candidate",
+    "support": "Exact form with plausible aligned sense; review required",
+    "englishKeywordPattern": "good evening"
+  },
+  {
+    "form": "selamat datang",
+    "sourceId": "source-usim",
+    "locator": "Abu Hasan et al. (2022), article title",
+    "matchedText": "selamat datang",
+    "senseStatus": "external",
+    "support": "Title uses the greeting in a tourism communication setting; the authored club contexts require review"
+  },
+  {
+    "form": "terima kasih",
+    "sentenceId": "2391",
+    "matchedText": "terima kasih",
+    "support": "Exact form with plausible aligned sense; review required",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "thank"
+  },
+  {
+    "form": "minta maaf",
+    "sentenceId": "3774",
+    "matchedText": "Minta maaf",
+    "support": "Aligned corpus attests the apology expression; contextual use requires review",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "sorry"
+  },
+  {
+    "form": "tumpang tanya",
+    "sentenceId": "1305",
+    "matchedText": "tumpang tanya",
+    "senseStatus": "candidate",
+    "support": "Aligned corpus attests the matched form",
+    "englishKeywordPattern": "excuse me"
+  },
+  {
+    "form": "saya",
+    "sentenceId": "1233",
+    "matchedText": "saya",
+    "support": "Exact form with plausible aligned sense; review required",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "I do not"
+  },
+  {
+    "form": "awak",
+    "sentenceId": "1286",
+    "matchedText": "awak",
+    "support": "Exact form with plausible aligned sense; review required",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "\\byou\\b"
+  },
+  {
+    "form": "nama",
+    "sentenceId": "1714",
+    "matchedText": "nama",
+    "support": "Exact form with plausible aligned sense; review required",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "name"
+  },
+  {
+    "form": "nama saya",
+    "sentenceId": "2878",
+    "matchedText": "nama saya",
+    "support": "Exact form with plausible aligned sense; review required",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "my name"
+  },
+  {
+    "form": "nama awak",
+    "sentenceId": "1714",
+    "matchedText": "nama",
+    "support": "Aligned corpus attests the named component only; the phrase is an original composition requiring independent contextual review",
+    "senseStatus": "component-only",
+    "englishKeywordPattern": "your name",
+    "components": [
+      {
+        "matchedText": "awak",
+        "sentenceId": "1286",
+        "englishKeywordPattern": "you"
+      }
+    ]
+  },
+  {
+    "form": "dari",
+    "sentenceId": "1586",
+    "matchedText": "dari",
+    "support": "Exact form with plausible aligned sense; review required",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "from"
+  },
+  {
+    "form": "negara",
+    "sentenceId": "2943",
+    "matchedText": "negara",
+    "support": "Exact form with plausible aligned sense; review required",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "country"
+  },
+  {
+    "form": "seronok berjumpa",
+    "sentenceId": "1551",
+    "matchedText": "berjumpa",
+    "senseStatus": "component-only",
+    "support": "Aligned corpus attests the named component only; the phrase is an original composition requiring independent contextual review",
+    "englishKeywordPattern": "meet",
+    "components": [
+      {
+        "matchedText": "seronok",
+        "sentenceId": "1862",
+        "englishKeywordPattern": "fun"
+      }
+    ]
+  },
+  {
+    "form": "dia",
+    "sentenceId": "2925",
+    "matchedText": "dia",
+    "support": "Exact form with plausible aligned sense; review required",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "\\bhe\\b|\\bshe\\b"
+  },
+  {
+    "form": "kawan",
+    "sentenceId": "1548",
+    "matchedText": "kawan",
+    "support": "Exact form with plausible aligned sense; review required",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "friend"
+  },
+  {
+    "form": "guru",
+    "sentenceId": "1178",
+    "matchedText": "guru",
+    "support": "Exact form with plausible aligned sense; review required",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "teacher"
+  },
+  {
+    "form": "pelajar",
+    "sentenceId": "1176",
+    "matchedText": "pelajar",
+    "support": "Exact form with plausible aligned sense; review required",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "student"
+  },
+  {
+    "form": "orang",
+    "sentenceId": "1476",
+    "matchedText": "orang",
+    "support": "Exact form with plausible aligned sense; review required",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "person|people"
+  },
+  {
+    "form": "ramai orang",
+    "sentenceId": "3808",
+    "matchedText": "ramai orang",
+    "senseStatus": "candidate",
+    "support": "Aligned corpus attests the matched form",
+    "englishKeywordPattern": "many people"
+  },
+  {
+    "form": "orang ini",
+    "sentenceId": "1476",
+    "matchedText": "orang",
+    "support": "Aligned corpus attests the named component only; the phrase is an original composition requiring independent contextual review",
+    "senseStatus": "unsupported",
+    "englishKeywordPattern": "this person",
+    "components": [
+      {
+        "matchedText": "ini",
+        "sentenceId": "1259",
+        "englishKeywordPattern": "this"
+      }
+    ]
+  },
+  {
+    "form": "orang itu",
+    "sentenceId": "1476",
+    "matchedText": "orang itu",
+    "support": "Exact form with plausible aligned sense; review required",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "that person"
+  },
+  {
+    "form": "sila",
+    "sentenceId": "1478",
+    "matchedText": "sila",
+    "support": "Exact form with plausible aligned sense; review required",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "please"
+  },
+  {
+    "form": "tolong",
+    "sentenceId": "1748",
+    "matchedText": "tolong",
+    "support": "Exact form with plausible aligned sense; review required",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "help|please"
+  },
+  {
+    "form": "boleh",
+    "sentenceId": "1474",
+    "matchedText": "boleh",
+    "support": "Exact form with plausible aligned sense; review required",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "can|may"
+  },
+  {
+    "form": "ya",
+    "sentenceId": "1715",
+    "matchedText": "ya",
+    "support": "Exact form with plausible aligned sense; review required",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "yes|okay|ok"
+  },
+  {
+    "form": "tidak",
+    "sentenceId": "1369",
+    "matchedText": "tidak",
+    "support": "Exact form with plausible aligned sense; review required",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "No,"
+  },
+  {
+    "form": "tunggu sekejap",
+    "sentenceId": "1720",
+    "matchedText": "tunggu sekejap",
+    "senseStatus": "candidate",
+    "support": "Aligned corpus attests the matched form",
+    "englishKeywordPattern": "wait a second"
+  },
+  {
+    "form": "maaf",
+    "sentenceId": "3718",
+    "matchedText": "maaf",
+    "senseStatus": "candidate",
+    "support": "Aligned corpus attests the matched form",
+    "englishKeywordPattern": "i'm sorry"
+  },
+  {
+    "form": "sudah tentu",
+    "sourceId": "source-fatwa",
+    "locator": "Ab Rahman (2018 online), Malay abstract",
+    "matchedText": "sudah tentu",
+    "senseStatus": "external",
+    "support": "The Malay abstract uses the expression to mark certainty. The standalone affirmative response is an original contextual inference requiring review."
+  },
+  {
+    "form": "satu",
+    "sentenceId": "1647",
+    "matchedText": "satu",
+    "support": "Exact form with plausible aligned sense; review required",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "one"
+  },
+  {
+    "form": "dua",
+    "sentenceId": "1323",
+    "matchedText": "dua",
+    "support": "Exact form with plausible aligned sense; review required",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "two"
+  },
+  {
+    "form": "tiga",
+    "sentenceId": "1322",
+    "matchedText": "tiga",
+    "support": "Exact form with plausible aligned sense; review required",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "three"
+  },
+  {
+    "form": "empat",
+    "sentenceId": "2871",
+    "matchedText": "empat",
+    "support": "Exact form with plausible aligned sense; review required",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "four"
+  },
+  {
+    "form": "lima",
+    "sentenceId": "1330",
+    "matchedText": "lima",
+    "support": "Exact form with plausible aligned sense; review required",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "five"
+  },
+  {
+    "form": "enam",
+    "sentenceId": "3537",
+    "matchedText": "enam",
+    "support": "Exact form with plausible aligned sense; review required",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "six"
+  },
+  {
+    "form": "tujuh",
+    "sentenceId": "1319",
+    "matchedText": "tujuh",
+    "support": "Exact form with plausible aligned sense; review required",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "seven"
+  },
+  {
+    "form": "lapan",
+    "sentenceId": "2993",
+    "matchedText": "lapan",
+    "support": "Exact form with plausible aligned sense; review required",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "eight"
+  },
+  {
+    "form": "memahami",
+    "sourceId": "source-jised",
+    "locator": "Abdullah et al. (2025), pp. 100–104",
+    "matchedText": "memahami",
+    "senseStatus": "external",
+    "support": "Article attests the derived verb in an educational context; negation is an original composition where used"
+  },
+  {
+    "form": "tidak memahami",
+    "sourceId": "source-jised",
+    "locator": "Abdullah et al. (2025), pp. 100–104",
+    "matchedText": "memahami",
+    "senseStatus": "constructed",
+    "support": "Article attests the derived verb in an educational context; negation is an original composition where used"
+  },
+  {
+    "form": "mengulang",
+    "sourceId": "source-jised",
+    "locator": "Abdullah et al. (2025), pp. 100–104",
+    "matchedText": "mengulang",
+    "senseStatus": "external",
+    "support": "Article attests the derived verb in an educational context; negation is an original composition where used"
+  },
+  {
+    "form": "perlahan-lahan",
+    "sentenceId": "3736",
+    "matchedText": "perlahan-lahan",
+    "support": "Exact form with plausible aligned sense; review required",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "slowly"
+  },
+  {
+    "form": "apa",
+    "sentenceId": "1492",
+    "matchedText": "apa",
+    "support": "Exact form with plausible aligned sense; review required",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "what"
+  },
+  {
+    "form": "maksud",
+    "sentenceId": "3177",
+    "matchedText": "maksud",
+    "support": "Exact form with plausible aligned sense; review required",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "meaning|mean"
+  },
+  {
+    "form": "lagi",
+    "sentenceId": "2562",
+    "matchedText": "lagi",
+    "support": "Exact form with plausible aligned sense; review required",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "again"
+  },
+  {
+    "form": "betul",
+    "sentenceId": "3777",
+    "matchedText": "betul",
+    "support": "Exact form with plausible aligned sense; review required",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "correct|true|right"
+  },
+  {
+    "form": "ini",
+    "sentenceId": "1259",
+    "matchedText": "ini",
+    "support": "Exact form with plausible aligned sense; review required",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "this"
+  },
+  {
+    "form": "itu",
+    "sentenceId": "1268",
+    "matchedText": "itu",
+    "support": "Exact form with plausible aligned sense; review required",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "that"
+  },
+  {
+    "form": "buku-buku",
+    "sentenceId": "1244",
+    "matchedText": "buku",
+    "senseStatus": "constructed",
+    "support": "Corpus attests the noun base; repeated form is an original context-dependent construction supported by the grammar source",
+    "englishKeywordPattern": "book"
+  },
+  {
+    "form": "pen-pen",
+    "sentenceId": "1259",
+    "matchedText": "pen",
+    "senseStatus": "constructed",
+    "support": "Corpus attests the noun base; repeated form is an original context-dependent construction supported by the grammar source",
+    "englishKeywordPattern": "pen"
+  },
+  {
+    "form": "beg-beg",
+    "sentenceId": "1245",
+    "matchedText": "beg",
+    "senseStatus": "constructed",
+    "support": "Corpus attests the noun base; repeated form is an original context-dependent construction supported by the grammar source",
+    "englishKeywordPattern": "bag"
+  },
+  {
+    "form": "kerusi-kerusi",
+    "sentenceId": "2767",
+    "matchedText": "kerusi",
+    "senseStatus": "constructed",
+    "support": "Corpus attests the noun base; repeated form is an original context-dependent construction supported by the grammar source",
+    "englishKeywordPattern": "chair"
+  },
+  {
+    "form": "meja-meja",
+    "sentenceId": "3075",
+    "matchedText": "meja",
+    "senseStatus": "constructed",
+    "support": "Corpus attests the noun base; repeated form is an original context-dependent construction supported by the grammar source",
+    "englishKeywordPattern": "table"
+  },
+  {
+    "form": "benda-benda",
+    "sentenceId": "3347",
+    "matchedText": "benda",
+    "senseStatus": "constructed",
+    "support": "Corpus attests the noun base; repeated form is an original context-dependent construction supported by the grammar source",
+    "englishKeywordPattern": "things"
+  }
+]
