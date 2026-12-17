@@ -24,7 +24,7 @@ function replaceStrings(value, pairs) {
   return value;
 }
 
-export function createPublicSchemaFixture() {
+export function createPublicSchemaFixture({ templateIds = null } = {}) {
   const source = JSON.parse(readFileSync(new URL('../content/schema/fixtures/v1.2.0/valid-complete-pack.json', import.meta.url))).pack;
   const pack = { ...source, schemaVersion: '1.3.0', packVersion: '1.3.0',
     arcIds: [], editionIds: [], arcs: [], editions: [], targets: [], linguisticRecords: [],
@@ -38,7 +38,10 @@ export function createPublicSchemaFixture() {
   let nextTarget = 1;
   for (let n = 1; n <= 60; n++) {
     const eid = editionId(n), daily = n <= 56;
-    const seedPuzzle = source.puzzleInstances[(n - 1) % 4];
+    const seedPuzzle = templateIds
+      ? source.puzzleInstances.find(p => p.templateRef.id === templateIds[n - 1])
+      : source.puzzleInstances[(n - 1) % 4];
+    if (!seedPuzzle) throw new Error('Unknown synthetic template');
     const seedEditionId = seedPuzzle.editionId;
     const targetIds = [], steps = [], promptIds = [];
     for (let i = 0; i < 8; i++) {
