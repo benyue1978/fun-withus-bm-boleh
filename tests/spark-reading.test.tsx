@@ -2,6 +2,7 @@ import { webcrypto } from "node:crypto";
 import { cleanup, fireEvent, render, screen, waitFor } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { SparkReading, type SparkReadingProps } from "../src/components/SparkReading";
+import { storyHighlights } from "./fixtures/story-highlights";
 import { sparkFixture } from "./fixtures/spark-reading";
 import type { SavedTarget } from "../src/domain/progress";
 import { EditionOpenPending } from "../src/domain/edition-progress";
@@ -104,6 +105,28 @@ describe("Spark reading", () => {
     expect(screen.queryByText("Not saved to Pocket.")).toBeNull();
     expect(screen.getByRole("button", { name: "Retry undo" })).toBeEnabled();
     expect(screen.getByRole("button", { name: "Back to today" })).toBeDisabled();
+  });
+  it("explores and revisits independent highlights with version-bound saves", async () => {
+    const props = setup();
+    const projection = storyHighlights();
+    projection.highlightRefs.push({ ...projection.highlightRefs[0], id: "undeclared", targetId: "missing" });
+    render(<SparkReading {...props} projection={projection} />);
+    await screen.findByRole("button", { name: "dibungkus" });
+    const second = screen.getByRole("button", { name: "Penjual" });
+    fireEvent.click(second);
+    await screen.findByText("seller");
+    await waitFor(() => expect(screen.getByRole("button", { name: "Save to Pocket" })).toBeEnabled());
+    fireEvent.click(screen.getByRole("button", { name: "Save to Pocket" }));
+    await screen.findByText("Saved to Pocket.");
+    expect(props.repository.saveTarget).toHaveBeenCalledWith(expect.objectContaining({
+      savedTarget: expect.objectContaining({ targetId: "target-02", contextRef: "highlight-02",
+        contentVersionId: "pack-test", packChecksum: "a".repeat(64) }),
+    }));
+    fireEvent.click(screen.getByRole("button", { name: "dibungkus" }));
+    await screen.findByText("to be wrapped for takeaway");
+    await screen.findByText("Not saved to Pocket.");
+    fireEvent.click(screen.getByRole("button", { name: "Penjual" }));
+    await screen.findByText("Saved to Pocket.");
   });
   it("rejects a mismatched target or altered body", async () => {
     const props = setup();
