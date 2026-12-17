@@ -5,15 +5,15 @@
   "roleId": "content-author",
   "scopeId": "CONTENT-02G",
   "sourceIssue": "https://github.com/benyue1978/fun-withus-bm-boleh/issues/255",
-  "contentSha256": "45c32e95c1d0e8d05b766865231bbb7dc20ab3368f2976e55c516b3e18662c8d",
+  "contentSha256": "962d725ed822aa6fbc8431f8582d417d2fdfc304e1e641d89f2b3ec204c8760f",
   "content": {
     "path": "content/public-drafts/content-02g/pack.json",
-    "sha256": "2e291c029016b751f5bc0025c9696c90139d731edd5a118699a62374e8b83f09",
-    "revision": "2f311aadfcaaea40d54d1c2b65e41ab004048d73"
+    "sha256": "67da96239d4bb2b95e5776d69707ac6743cc7e63d0909b757d6a47732ba3f120",
+    "revision": "bfc6a9b19c4f483e03d50e7b28118bd026f4fe64"
   },
   "evidence": {
-    "path": "artifacts/CONTENT-02G/author-handoff.json",
-    "sha256": "dfdb8f79eea95f8e55cfff99bae46a4160912ce678911f8c5a9cee3d087449ca",
-    "revision": "2f311aadfcaaea40d54d1c2b65e41ab004048d73"
+    "path": "artifacts/FIX-09/correction.json",
+    "sha256": "40be5bf0e31c7ca09d68fb08be0c97bcfca0c0cefb1b55e11d38b18f30900ea7",
+    "revision": "bfc6a9b19c4f483e03d50e7b28118bd026f4fe64"
   }
 }
