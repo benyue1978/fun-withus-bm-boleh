@@ -48,8 +48,9 @@ function WovenRoute() {
   </svg>;
 }
 
-export function JourneyTodayDetails({ journey, onSelect, onReadStory, onReview, onArchive }: {
+export function JourneyTodayDetails({ journey, onSelect, onReadStory, onReview, onArchive, onPractice }: {
   journey: DailyJourney; onSelect: (id: string) => void; onReadStory: (id: string) => void; onReview: () => void; onArchive: () => void;
+  onPractice?: () => void;
 }) {
   const { current, catchUp } = journey;
   const completed = journey.stops.filter(stop => stop.status === "complete").length;
@@ -64,7 +65,8 @@ export function JourneyTodayDetails({ journey, onSelect, onReadStory, onReview, 
       <h2>No lessons available</h2><p>No lessons are available in this content pack.</p>
     </section>}
     {journey.packComplete && <section className="entry-complete"><p role="status">All lessons are complete.</p>
-      <button className="primary-action" onClick={onArchive}>Revisit lessons</button></section>}
+      <button className="primary-action" onClick={onArchive}>Revisit lessons</button>
+      {onPractice && <button onClick={onPractice}>Practice by topic</button>}</section>}
     {current && <section className="entry-hero" aria-label="Current lesson">
       <div className="entry-hero-copy">
         <p className="entry-label">Current lesson</p><h2>{day(current.ordinal)}</h2>
