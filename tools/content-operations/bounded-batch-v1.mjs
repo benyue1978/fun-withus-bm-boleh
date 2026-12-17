@@ -111,6 +111,18 @@ export function validateBoundedBatch(batch, read, seen = new Set()) {
     const words = countWords(spark.body);
     if (words < 180 || words > 250) fail('BATCH-STORY-LENGTH', spark.id);
   }
+  for (const source of pack.sources) {
+    if (![source.attributionText, source.creatorAttribution, source.usageMode].every(nonempty))
+      fail('BATCH-PROVENANCE', source.id);
+  }
+  const rightsRefs = [...pack.sources.map(s => ({ type: 'sourceRecord', ...s })),
+    ...pack.contentAssets.map(s => ({ type: 'contentAsset', ...s }))]
+    .flatMap(s => s.rightsRecordIds.map(id => ({ id, subjectId: s.id, type: s.type })));
+  for (const rights of pack.rightsRecords) {
+    const refs = rightsRefs.filter(r => r.id === rights.id);
+    if (refs.length !== 1 || refs[0].subjectId !== rights.subjectId || refs[0].type !== rights.subjectType)
+      fail('BATCH-RIGHTS-REFERENCE', rights.id);
+  }
   for (const rights of pack.rightsRecords) if (rights.status !== 'eligible' || rights.revokedAt
     || rights.expiresAt || !rights.permittedUses.includes('learner-projection')) fail('BATCH-RIGHTS', rights.id);
   if (!pack.sources.length || !pack.evidenceLinks.length || !pack.rightsRecords.length) fail('BATCH-PROVENANCE');

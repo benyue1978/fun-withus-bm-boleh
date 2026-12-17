@@ -17,6 +17,9 @@ test('daily rejects reference, scope, checksum, span, transfer and rights defect
     ['checksum', p => { p.highlightRefs[0].bodyChecksum = '0'.repeat(64); }],
     ['offset', p => { p.highlightRefs[0].endOffset = 999999; }],
     ['transfer', p => { p.reviewPrompts[1].transferContext = p.reviewPrompts[0].transferContext; }],
+    ['attribution', p => { p.sources[0].attributionText = ' '; }],
+    ['creator', p => { p.sources[0].creatorAttribution = ' '; }],
+    ['usage', p => { p.sources[0].usageMode = ' '; }],
     ['rights', p => { p.rightsRecords[0].status = 'revoked'; }],
     ['story', p => { p.sparks[0].body = 'Short.'; }]
   ];
