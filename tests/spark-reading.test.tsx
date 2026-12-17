@@ -33,7 +33,8 @@ describe("Spark reading", () => {
     }]);
     render(<SparkReading {...props} />);
     await screen.findByText(/saved record belongs to another context or version/);
-    expect(screen.getByRole("button", { name: "Save to Pocket" })).toBeDisabled();
+    expect(screen.getByRole("button", { name: "Save to Pocket" })).toHaveAttribute("aria-disabled", "true");
+    fireEvent.click(screen.getByRole("button", { name: "Save to Pocket" }));
     expect(screen.queryByRole("button", { name: "Undo save" })).toBeNull();
   });
   it("records only a verified opening and retries an unconfirmed opening before finishing", async () => {
@@ -151,7 +152,8 @@ describe("Spark reading", () => {
     await waitFor(() => expect(screen.getByRole("button", { name: "dibungkus" })).toBeEnabled());
     fireEvent.click(screen.getByRole("button", { name: "dibungkus" }));
     await screen.findByText(/saved record belongs to another context or version/);
-    expect(screen.getByRole("button", { name: "Save to Pocket" })).toBeDisabled();
+    expect(screen.getByRole("button", { name: "Save to Pocket" })).toHaveAttribute("aria-disabled", "true");
+    fireEvent.click(screen.getByRole("button", { name: "Save to Pocket" }));
     expect(screen.queryByRole("button", { name: "Undo save" })).toBeNull();
     expect(props.repository.saveTarget).toHaveBeenCalledOnce();
     await waitFor(() => expect(screen.getByRole("button", { name: "itu", exact: true })).toBeEnabled());
