@@ -11,3 +11,15 @@ Reviewer: /root/research_event_review. Reviewed commit `d89c600631bdde25097a6d95
 Verified source behavior: separate IndexedDB, allowlisted event fields and local date validation, explicit local export, no research network destination, epoch checks in read/write transactions, durable revocation before cleanup, and quarantine on cold start. The approved study plan is unset, so production collection is disabled. Existing browser tests exercise the adapter directly and do not establish the configured learner journey or assistive-technology behavior. No actual study approval is inferred.
 
 Checks independently run using the existing matching dependency installation: `vitest run tests/research-events.test.ts` passed (2 tests), `tsc -b --pretty false` passed. Browser checks were not independently run to avoid shared ports. Recheck findings against the exact fix revision before acceptance.
+
+## Independent recheck of fixes
+
+Reviewer: /root/game_synthesis_author. Reviewed revision `22c877dd996eb6f68a6269debe4cadcc7554dd31`.
+
+| ID | Severity | Recheck and disposition |
+| --- | --- | --- |
+| R01-E1 | S2 | Resolved. SparkReading calls onOpened only with a resolved view; the callback records after store.open succeeds. The transition test checks failure produces no event. |
+| R01-E2 | S2 | Resolved. Edition entry follows bundle and progress loading, including resumed sessions. Final continuation records completion. The entry tests cover failed, direct and resumed loads. |
+| R01-E3 | S2 | Resolved. Mount checks the authorized interaction boundary and consent/reauthorization calls interaction after grant. The browser test checks initial and subsequent sessions across an idle interval. First-open anchoring remains separately restricted. |
+
+Independently ran the two new Vitest files (2 tests), TypeScript, and both research browser tests with an isolated temporary Vite configuration on port 4294. All passed. The configured study journey and manual assistive-technology review remain outstanding. No study approval is inferred.
