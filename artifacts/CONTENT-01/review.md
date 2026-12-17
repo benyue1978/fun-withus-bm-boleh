@@ -57,3 +57,15 @@ Builder, bounded checker, pinned bilingual corpus checker and two focused tests 
 ## English gloss fix recheck
 
 Reviewed `c44c6eae424177c1d7c7d3d908423b7f09cf7a4f`, pack SHA-256 `233ed265af604e14743638e732ec61df75901a44d82cacea106a6554c0f004fe`. C06 is resolved. L06 now maps the four forms to book, bag, chair and table, with a focused exact-gloss regression test. The builder, bounded checker, pinned bilingual locator check, three focused tests and ESLint passed. C01 and C03 remain open as described above, with updated lexical and lookup limitations in the handoff. No public or internal candidate eligibility is asserted.
+
+## Independent lexical and morphology recheck
+
+Reviewed `5bf117c80ec5f34bd71a2b98382bd44158d3cac8`, pack SHA-256 `df882b3c2dc6f7c1f3ecf0360b880ff2baa1e09950377848cd433a325735767b`. [Per-target decisions](sense-review.json) record the lexical source assessment for all 56 targets, including the four compositional cases and scope mismatches. Decisions apply to the pinned corpus context only. They do not certify the authored models or regional/register claims. The reviewer run ID was unavailable.
+
+C01 remains open for independent sense and contextual support. C03 remains open for the planned primary morphology focus. The current registry is empty and both L05 and L06 use lexical meaning choice. GAME-03 requires a descriptor for every step of a word-form puzzle, with exact ordered step IDs, target IDs, forms and pack checksum. The adapters check bindings and use the shared player. They do not establish a morphological relationship. Forcing unrelated forms such as *ini* and *itu* into a reduplication declaration would misrepresent the content.
+
+A minimal meaningful solution is to permit an explicitly authored subset of supported steps in the descriptor contract, retaining ordinary word-meaning steps for the rest. Author root/derived and base/repeated contrasts with evidence and explicit prompts, bind each selected step to its exact form and pack checksum, and test mismatched, missing and duplicate bindings at build time and runtime. If the all-step contract remains, redesign the complete lessons around evidenced forms and independently verify all target meanings. Both approaches require a dedicated content revision and review.
+
+Further findings C07 (S2) — L04-T07 repeats L01-T07 *maaf*, losing the distinct interruption target. L04-T08 *baiklah* supports all right, while the blueprint asks for of course. L01-T05 *sila masuk* supports an invitation inside and narrows the welcome function. Replace or explicitly reconcile these changes with the blueprint. C08 (S2) — L05-T03 *cakap lagi* is only compositionally supported and its repeat-request models need revision. The source supports speaking and again separately. L02-T01 and L04-T05 have stronger directly aligned corpus locators at 1233 and 1369 respectively. Route fixes to the author and recheck the changed hash.
+
+The prior DBP references are historical and excluded from the pack. The source checker verifies the 52 corpus matches and separately linked components. The source-sense gate remains blocked. No candidate or public release is approved.
