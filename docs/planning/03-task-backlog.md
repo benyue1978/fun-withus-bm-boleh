@@ -227,3 +227,5 @@
 | ID | Role | Depends | Size | Output and acceptance evidence | Independent reviewer |
 |---|---|---|---|---|---|
 | PACK-03 | Content engineering | BATCH-01, CURR-01 | M | Issue [#281](https://github.com/benyue1978/fun-withus-bm-boleh/issues/281). Implement deterministic assembly of eight accepted daily batches and one synthesis batch, with pinned receipts, source and rights mapping, explicit curriculum adaptations, sidecar rebinding and full audit. Record tests and review in `artifacts/PACK-03/`. Real candidate assembly additionally depends on CONTENT-01 and CONTENT-02A–H acceptance. Assembly grants no public release. | Independent content-contract reviewer |
+
+| PACK-05 | Client + build | PACK-03 | S | Issue [#288](https://github.com/benyue1978/fun-withus-bm-boleh/issues/288). Add explicit local-only assembled candidate build mode with pinned manifest, projection/evaluator identity and Vercel rejection. Record synthetic conformance and review in `artifacts/PACK-05/`. Real candidate verification belongs to PACK-06. | Independent client and release reviewer |
