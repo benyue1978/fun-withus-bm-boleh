@@ -1,5 +1,5 @@
 import { execFileSync, spawn } from 'node:child_process';
-import { copyFileSync, mkdtempSync, rmSync, symlinkSync } from 'node:fs';
+import { copyFileSync, existsSync, mkdirSync, mkdtempSync, rmSync, symlinkSync } from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { writeSyntheticPublicAuthorization } from './synthetic-public-authorization.mjs';
@@ -13,9 +13,16 @@ const cleanup = () => {
 process.on('exit', cleanup);
 for (const signal of ['SIGTERM', 'SIGINT']) process.on(signal, () => { cleanup(); process.exit(0); });
 execFileSync('git', ['clone', '--quiet', '--shared', process.cwd(), root]);
-for (const file of ['scripts/public-release.mjs', 'scripts/word-challenge-descriptors.mjs',
-  'src/learner/RootAffixChallenge.tsx', 'src/learner/ReduplicationChallenge.tsx']) {
-  copyFileSync(path.join(process.cwd(), file), path.join(root, file));
+// Overlay all working-tree changes before creating the synthetic authorization.
+// A clean clone alone would silently test stale routing and build inputs.
+const names = args => execFileSync('git', args, { encoding: 'utf8' }).split('\0').filter(Boolean);
+const changed = new Set([...names(['diff', '--no-renames', '--name-only', '-z', 'HEAD']),
+  ...names(['ls-files', '--others', '--exclude-standard', '-z'])]);
+for (const file of changed) {
+  const from = path.join(process.cwd(), file), to = path.join(root, file);
+  if (!existsSync(from)) { rmSync(to, { force: true }); continue; }
+  mkdirSync(path.dirname(to), { recursive: true });
+  copyFileSync(from, to);
 }
 symlinkSync(path.join(process.cwd(), 'node_modules'), path.join(root, 'node_modules'), 'dir');
 writeSyntheticPublicAuthorization(root);

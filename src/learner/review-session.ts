@@ -112,7 +112,11 @@ export class ReviewSessionStore {
       && projection.editions.some((e, index) => e.id === p.introducedByEditionId && index < ordinal));
     const current = prompts.filter(p => p.introducedByEditionId === edition.id);
     const matches = current.length ? current : prompts;
-    if (matches.length !== 1) throw new Error("Review content unavailable");
+    // A target can have multiple transfer contexts. Bind the first stable ID
+    // for this schedule; never depend on the array order of a new projection.
+    if (!matches.length || new Set(matches.map(p => p.id)).size !== matches.length)
+      throw new Error("Review content unavailable");
+    const primary = [...matches].sort((a, b) => a.id < b.id ? -1 : a.id > b.id ? 1 : 0)[0];
     if (source) {
       const state = source.state;
       const phase = state.phase === "exited" ? state.exitedFrom : state.phase;
@@ -125,7 +129,7 @@ export class ReviewSessionStore {
       clock = { ...clock, nowUtc: state.lastSubmission.submittedAtUtc, lastObservedNowUtc: source.scheduleAnchorUtc };
     }
     const transition = firstReviewSchedule({ clock, eventId: this.createId(), scheduleId: this.createId(),
-      profileId: localReviewProfile, targetId: step.targetId, reviewPromptId: matches[0].id,
+      profileId: localReviewProfile, targetId: step.targetId, reviewPromptId: primary.id,
       promptContentVersionId: projection.contentVersionRef.id, editionOrdinal: ordinal });
     await this.commit(reviewRecord(clock, transition, null), source?.id);
   }

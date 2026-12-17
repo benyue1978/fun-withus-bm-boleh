@@ -29,6 +29,6 @@ for (const [lesson, label] of [["02", "Root and affix practice"], ["06", "Redupl
     await expect(page.getByRole("region", { name: label })).toBeVisible();
     await page.getByRole("radio").first().check();
     await page.getByRole("button", { name: "Check answer" }).click();
-    await expect(page.getByRole("button", { name: /Continue|Retry/ })).toBeVisible();
+    await expect(page.getByRole("button", { name: /^(Continue|Retry)$/ })).toBeVisible();
   });
 }
