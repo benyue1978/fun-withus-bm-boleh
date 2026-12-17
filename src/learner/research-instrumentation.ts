@@ -3,9 +3,9 @@ import { localResearch } from "../adapters/local-research";
 import type { ResearchFact } from "../domain/research-events";
 let queue: Promise<void> = Promise.resolve();
 /** Research failures must never block the learning path. */
-export function researchFact(fact: Exclude<ResearchFact, { type: "session-start" | "activation" }>) {
-  if (!studyPlanCurrent()) return;
-  queue = queue.then(() => localResearch.record(fact)).catch(() => undefined);
+export function researchFact(fact: Exclude<ResearchFact, { type: "session-start" | "activation" }>, epoch = localResearch.captureEpoch()) {
+  if (!studyPlanCurrent() || !epoch) return;
+  queue = queue.then(() => localResearch.record(fact, epoch)).catch(() => undefined);
 }
 export function observeResearchInteractions() {
   if (!studyPlanCurrent()) return () => undefined;

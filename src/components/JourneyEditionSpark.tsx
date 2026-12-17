@@ -3,6 +3,7 @@ import { IndexedDBProgressRepository } from "../adapters/indexeddb-progress";
 import { EditionOpenStore } from "../learner/edition-open";
 import { loadJourneyOverview, type JourneyBundleLoader } from "../learner/journey-overview";
 import type { EditionOpen } from "../domain/edition-progress";
+import { localResearch } from "../adapters/local-research";
 import { researchFact } from "../learner/research-instrumentation";
 import { studyPlanCurrent } from "../learner/research-study";
 import { SparkReading } from "./SparkReading";
@@ -36,12 +37,17 @@ export function JourneyEditionSpark({ editionId, targetId, loadBundle, onExit, o
   const opened = useCallback(async (ref: Pick<EditionOpen, "editionId" | "sparkId" | "contentVersionId" | "packChecksum">) => {
     await store.open(ref);
     if (!studyPlanCurrent()) return;
-    try {
-      const { journey } = await loadJourneyOverview(loadBundle);
-      if (journey.stops.some(s => s.id === ref.editionId && s.status === "complete"))
-        researchFact({ type: "edition-complete", editionId: ref.editionId });
-    } catch { /* Research must not block reading. */ }
-    researchFact({ type: "spark-open", editionId: ref.editionId });
+    const epoch = localResearch.captureEpoch();
+    if (!epoch) return;
+    // Research must never hold the reading controls open.
+    void (async () => {
+      try {
+        const { journey } = await loadJourneyOverview(loadBundle);
+        if (journey.stops.some(s => s.id === ref.editionId && s.status === "complete"))
+          researchFact({ type: "edition-complete", editionId: ref.editionId }, epoch);
+      } catch { /* Research must not block reading. */ }
+      researchFact({ type: "spark-open", editionId: ref.editionId }, epoch);
+    })();
   }, [store, loadBundle]);
   if (failed) return <section><h1>Story unavailable</h1><p role="alert">The linked story could not be loaded.</p>
     <button onClick={onExit}>Return to route</button></section>;

@@ -78,8 +78,9 @@ export class LocalResearch {
     });
     this.epoch = epoch;
   }
-  private active(s: State | undefined): s is State {
-    return !!s && !this.locked && s.status === "active" && s.epoch === this.epoch;
+  captureEpoch() { return this.locked ? undefined : this.epoch; }
+  private active(s: State | undefined, epoch = this.epoch): s is State {
+    return !!s && !this.locked && s.status === "active" && s.epoch === this.epoch && s.epoch === epoch;
   }
   private append(s: State, fact: ResearchFact, at: string) {
     const timezone = s.timezone ?? defaultZone;
@@ -108,16 +109,19 @@ export class LocalResearch {
     if (!s.lastInteraction || at > s.lastInteraction) s.lastInteraction = at;
   }
   async interaction() {
+    const epoch = this.captureEpoch();
+    if (!epoch) return;
     const profile = await this.profile();
     return this.transaction((s, put) => {
-      if (!this.active(s)) return;
+      if (!this.active(s, epoch)) return;
       this.interact(s, this.effective(s, profile)); put(s);
     });
   }
-  async record(fact: Exclude<ResearchFact, { type: "session-start" | "activation" }>) {
+  async record(fact: Exclude<ResearchFact, { type: "session-start" | "activation" }>, epoch = this.captureEpoch()) {
+    if (!epoch) return;
     const profile = await this.profile();
     return this.transaction((s, put) => {
-      if (!this.active(s)) return;
+      if (!this.active(s, epoch)) return;
       const at = this.effective(s, profile);
       this.interact(s, at);
       this.append(s, fact, at);

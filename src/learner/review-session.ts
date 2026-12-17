@@ -80,8 +80,17 @@ export class ReviewSessionStore {
   private async retryPending(targetId: string, kind: ReviewRecord["event"]["kind"], answer?: "correct" | "wrong", schedule?: ReviewScheduleV1) {
     const pending = this.pending.get(targetId);
     if (!pending) return null;
-    if (pending.review.event.kind !== kind || (answer && pending.review.event.answer !== answer)
-      || (schedule && this.pendingSchedules.get(targetId) !== canonicalProgressValue(schedule)))
+    if (schedule && this.pendingSchedules.get(targetId) !== canonicalProgressValue(schedule)) {
+      const heads = await this.repository.readReviewHeads(localReviewProfile);
+      const head = heads.find(h => h.targetId === targetId);
+      if (head && head.lastEventId !== pending.review.previousEventId) {
+        this.pending.delete(targetId);
+        this.pendingSchedules.delete(targetId);
+        throw new Error("Review has changed. Reload the queue.");
+      }
+      throw new Error("A different review change is awaiting confirmation");
+    }
+    if (pending.review.event.kind !== kind || (answer && pending.review.event.answer !== answer))
       throw new Error("A different review change is awaiting confirmation");
     await this.commit(pending.review);
     return pending.review;

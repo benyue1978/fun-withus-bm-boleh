@@ -13,7 +13,7 @@
 
 The storage probe fails closed when storage is unavailable or full. A browser that loses all durable storage cannot preserve a historical marker across a complete storage reset. No timing evidence should be inferred after such a reset.
 
-Verification includes focused research clock, anchor, transition and review-session unit tests, research browser tests including open failure and retry, typecheck and lint. Independent recheck is pending.
+Verification includes focused research clock, anchor, transition and review-session unit tests, research browser tests including open failure and retry, typecheck and lint. Independent recheck of the current revision remains pending.
 
 ## Independent recheck
 
@@ -24,3 +24,13 @@ The eight listed findings are resolved on source inspection. Effective time and 
 The Spark save callback emits only after a persisted save is read back with matching content version, checksum and highlight. Undo does not emit a save event.
 
 Five focused Vitest files passed (10 tests), as did typecheck, lint and three research browser tests using an isolated Vite server. Actual study approval and configured full-study journey validation remain separate.
+
+## Further CodeRabbit findings
+
+| Comment | Disposition |
+| --- | --- |
+| 4964021876 | Resolve the story opening after the progress write. Check research completion in a detached task. |
+| 4964021926 | Capture the consent epoch at enqueue and preserve it across profile reads and detached overview work. Stale epochs are rejected. |
+| 4964021938 | Read the current review head on a mismatched pending schedule and discard superseded memory-only actions. |
+| 4963486823 | Preserve a failed marker in session storage where available. The writability probe still fails closed while local storage is unavailable. |
+| 4964021866 | This record distinguishes earlier fixes from the pending independent recheck of the new revision. |
