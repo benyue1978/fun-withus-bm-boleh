@@ -116,9 +116,9 @@ function checkHintsAndFeedback(puzzle, step, errors) {
   }
 }
 
-export function checkPack(pack, errors) {
+export function checkPack(pack, errors, scope = null) {
   const byId = (items) => new Map((items ?? []).map((item) => [item.id, item]));
-  const arcs = byId(pack.arcs); const editions = byId(pack.editions); const targets = byId(pack.targets);
+  const arcs = byId(pack.arcs); const editions = byId(pack.editions); const targets = byId([...(scope?.acceptedTargets ?? []), ...pack.targets]);
   const records = byId(pack.linguisticRecords); const templates = byId(pack.templates);
   const puzzles = byId(pack.puzzleInstances); const sparks = byId(pack.sparks);
   const prompts = byId(pack.reviewPrompts); const sources = byId(pack.sources);
@@ -130,13 +130,13 @@ export function checkPack(pack, errors) {
   if (JSON.stringify(pack.arcIds) !== JSON.stringify((pack.arcs ?? []).map((arc) => arc.id))) issue(errors, 'GRAPH-PACK-REF-001', 'Pack arcIds must exactly match ordered Arc records.');
   if (JSON.stringify(pack.editionIds) !== JSON.stringify((pack.editions ?? []).map((edition) => edition.id))) issue(errors, 'GRAPH-PACK-REF-001', 'Pack editionIds must exactly match ordered Edition records.');
   const expanded = pack.schemaVersion === '1.3.0';
-  if (pack.arcs?.length !== (expanded ? 8 : 4)) issue(errors, 'GRAPH-ARC-001', expanded ? 'Pack must contain exactly eight Arcs.' : 'Pack must contain exactly four Arcs.');
-  if (pack.editions?.length !== (expanded ? 60 : 30)) issue(errors, 'GRAPH-EDITION-001', expanded ? 'Pack must contain exactly 60 editions.' : 'Pack must contain exactly 30 editions.');
-  if ((expanded ? pack.targets?.length < 400 || pack.targets?.length > 500 : pack.targets?.length !== 140)) issue(errors, 'GRAPH-TARGET-001', expanded ? 'Pack must contain 400–500 primary targets.' : 'Pack must contain exactly 140 primary targets.');
+  if (!scope && pack.arcs?.length !== (expanded ? 8 : 4)) issue(errors, 'GRAPH-ARC-001', expanded ? 'Pack must contain exactly eight Arcs.' : 'Pack must contain exactly four Arcs.');
+  if (!scope && pack.editions?.length !== (expanded ? 60 : 30)) issue(errors, 'GRAPH-EDITION-001', expanded ? 'Pack must contain exactly 60 editions.' : 'Pack must contain exactly 30 editions.');
+  if (!scope && (expanded ? pack.targets?.length < 400 || pack.targets?.length > 500 : pack.targets?.length !== 140)) issue(errors, 'GRAPH-TARGET-001', expanded ? 'Pack must contain 400–500 primary targets.' : 'Pack must contain exactly 140 primary targets.');
   const totalSteps = (pack.puzzleInstances ?? []).reduce((total, puzzle) => total + puzzle.steps.length, 0);
-  if (pack.puzzleInstances?.length !== (expanded ? 60 : 30) || (!expanded && totalSteps !== 150)) issue(errors, 'GRAPH-PUZZLE-CARDINALITY-001', expanded ? 'Pack must contain exactly 60 puzzles.' : 'Pack must contain exactly 30 puzzles and 150 steps.');
-  if (pack.sparks?.length !== (expanded ? 60 : 30)) issue(errors, 'GRAPH-SPARK-CARDINALITY-001', expanded ? 'Pack must contain exactly 60 Sparks.' : 'Pack must contain exactly 30 Sparks.');
-  if (pack.templates?.length !== 4) issue(errors, 'GRAPH-TEMPLATE-COUNT-001', 'Pack must contain four supported templates.');
+  if (!scope && (pack.puzzleInstances?.length !== (expanded ? 60 : 30) || (!expanded && totalSteps !== 150))) issue(errors, 'GRAPH-PUZZLE-CARDINALITY-001', expanded ? 'Pack must contain exactly 60 puzzles.' : 'Pack must contain exactly 30 puzzles and 150 steps.');
+  if (!scope && pack.sparks?.length !== (expanded ? 60 : 30)) issue(errors, 'GRAPH-SPARK-CARDINALITY-001', expanded ? 'Pack must contain exactly 60 Sparks.' : 'Pack must contain exactly 30 Sparks.');
+  if (!scope && pack.templates?.length !== 4) issue(errors, 'GRAPH-TEMPLATE-COUNT-001', 'Pack must contain four supported templates.');
 
   if (expanded) {
     const dates = (pack.editions ?? []).map((edition) => edition.releaseLocalDate);
@@ -146,17 +146,17 @@ export function checkPack(pack, errors) {
         issue(errors, 'GRAPH-EDITION-ORDER-001', `Edition at index ${index} must have a valid, strictly increasing local date.`);
       }
     }
-    for (const [index, arc] of (pack.arcs ?? []).entries()) {
+    if (!scope) for (const [index, arc] of (pack.arcs ?? []).entries()) {
       const expected = (pack.editions ?? []).slice(index * 7, index * 7 + 7).map(({ id }) => id);
       if (!isDeepStrictEqual(arc.editionIds, expected)) issue(errors, 'GRAPH-ARC-ORDER-001', `Arc ${arc.id} must list its seven consecutive daily editions in order.`);
     }
   }
   const templateCounts = new Map([...templates.keys()].map((id) => [id, 0]));
   for (const [index, arc] of (pack.arcs ?? []).entries()) {
-    if (arc.sequence !== index + 1 || arc.editionIds.some((id) => !editions.has(id))) issue(errors, 'GRAPH-ARC-REF-001', `Arc ${arc.id} sequence or edition references are invalid.`);
+    if ((!scope && arc.sequence !== index + 1) || arc.editionIds.some((id) => !editions.has(id))) issue(errors, 'GRAPH-ARC-REF-001', `Arc ${arc.id} sequence or edition references are invalid.`);
   }
   for (const [index, edition] of (pack.editions ?? []).entries()) {
-    const daily = index < (expanded ? 56 : 28);
+    const daily = scope ? scope.kind === "daily" : index < (expanded ? 56 : 28);
     if ((daily && (edition.editionType !== 'daily' || !edition.arcId || !arcs.has(edition.arcId))) || (!daily && (edition.editionType !== 'synthesis' || edition.arcId !== null))) {
       issue(errors, 'GRAPH-EDITION-ARC-001', `Edition ${edition.id} has an invalid type/Arc relationship.`);
     }
@@ -166,7 +166,7 @@ export function checkPack(pack, errors) {
     if (!daily && (edition.newTargetIds.length !== 0 || edition.reviewPromptIds.length !== 0)) issue(errors, 'GRAPH-SYNTHESIS-001', `Synthesis edition ${edition.id} must not introduce targets or prompts.`);
     for (const targetId of edition.newTargetIds) if (!targets.has(targetId)) issue(errors, 'GRAPH-EDITION-REF-001', `Edition ${edition.id} references missing target ${targetId}.`);
     for (const promptId of edition.reviewPromptIds) if (!prompts.has(promptId) || prompts.get(promptId).introducedByEditionId !== edition.id) issue(errors, 'GRAPH-EDITION-REF-001', `Edition ${edition.id} references invalid transfer prompt ${promptId}.`);
-    if (expanded && daily && edition.arcId !== pack.arcs[Math.floor(index / 7)]?.id) issue(errors, 'GRAPH-ARC-ORDER-001', `Edition ${edition.id} belongs to the wrong Arc.`);
+    if (!scope && expanded && daily && edition.arcId !== pack.arcs[Math.floor(index / 7)]?.id) issue(errors, 'GRAPH-ARC-ORDER-001', `Edition ${edition.id} belongs to the wrong Arc.`);
     const arc = arcs.get(edition.arcId);
     if (arc && !arc.editionIds.includes(edition.id)) issue(errors, 'GRAPH-ARC-REF-001', `Arc ${arc.id} does not list ${edition.id}.`);
     if (daily) {
@@ -195,7 +195,7 @@ export function checkPack(pack, errors) {
       if (step.answerVariants.some((answer) => !answer.rationale.trim())) issue(errors, 'GRAPH-ANSWER-001', `Step ${step.id} has an answer without a rationale.`);
     }
   }
-  for (const [id, count] of templateCounts) if (expanded ? count !== 15 : count < 7 || count > 8) issue(errors, 'GRAPH-TEMPLATE-DISTRIBUTION-001', `Template ${id} is assigned ${count} times; expected ${expanded ? '15' : '7–8'}.`);
+  for (const [id, count] of templateCounts) if (!scope && (expanded ? count !== 15 : count < 7 || count > 8)) issue(errors, 'GRAPH-TEMPLATE-DISTRIBUTION-001', `Template ${id} is assigned ${count} times; expected ${expanded ? '15' : '7–8'}.`);
   for (const target of pack.targets ?? []) {
     const introduction = steps.get(target.introducedByStepId);
     const introductionPuzzle = (pack.puzzleInstances ?? []).find((puzzle) => puzzle.steps.some((step) => step.id === target.introducedByStepId));
@@ -207,7 +207,7 @@ export function checkPack(pack, errors) {
   }
   for (const record of pack.linguisticRecords ?? []) if (!targets.has(record.targetId)) issue(errors, 'GRAPH-LINGUISTIC-REF-001', `Linguistic record ${record.id} references missing target ${record.targetId}.`);
   if (pack.linguisticRecords?.length < (expanded ? pack.targets.length * 2 : 280) || pack.linguisticRecords?.length > (expanded ? pack.targets.length * 3 : 420)) issue(errors, 'GRAPH-LINGUISTIC-TOTAL-001', expanded ? 'Each target needs 2–3 linguistic records.' : 'Pack needs 280–420 linguistic records.');
-  if (pack.reviewPrompts?.length !== (expanded ? pack.targets.length * 2 : 140)) issue(errors, 'GRAPH-TRANSFER-001', expanded ? 'Pack must contain exactly two transfer prompts per target.' : 'Pack must contain exactly one first-transfer prompt per target.');
+  if (!scope && pack.reviewPrompts?.length !== (expanded ? pack.targets.length * 2 : 140)) issue(errors, 'GRAPH-TRANSFER-001', expanded ? 'Pack must contain exactly two transfer prompts per target.' : 'Pack must contain exactly one first-transfer prompt per target.');
   for (const target of pack.targets ?? []) {
     const prompts = (pack.reviewPrompts ?? []).filter((prompt) => prompt.targetId === target.id);
     const contexts = new Set(prompts.map(({ transferContext }) => transferContext.normalize('NFC').trim().replace(/\s+/gu, ' ').toLocaleLowerCase('en')));
