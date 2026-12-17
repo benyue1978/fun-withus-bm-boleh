@@ -28,6 +28,7 @@ jobs:
       - run: corepack prepare pnpm@12.9.1 --activate
       - run: pnpm install --frozen-lockfile
       - run: pnpm lint
+      - run: pnpm exec eslint tools/content-operations/public-v1.3.mjs tests/content-operations/public-v1.3.test.mjs
       - run: pnpm exec eslint scripts/build-public-schema-fixture.mjs tests/content-schema/public-v1.3.test.mjs scripts/public-contract-v1.3.mjs scripts/schema-validate-v1.3.mjs tools/content-audit/public-v1.3.mjs tools/content-release/public-v1.3-gate.mjs
 
   typecheck:
@@ -73,7 +74,7 @@ jobs:
       - run: pnpm install --frozen-lockfile
       - run: pnpm content-audit
       - run: node --test tests/content-release/gate.test.mjs
-      - run: node --test tests/content-operations/coordinator.test.mjs
+      - run: node --test tests/content-operations/coordinator.test.mjs tests/content-operations/public-v1.3.test.mjs
 
   build:
     name: build
