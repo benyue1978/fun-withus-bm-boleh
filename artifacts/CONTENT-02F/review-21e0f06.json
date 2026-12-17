@@ -1,0 +1,236 @@
+{
+  "reportVersion": "1.0.0",
+  "sourceIssue": "https://github.com/benyue1978/fun-withus-bm-boleh/issues/254",
+  "reviewIssue": "https://github.com/benyue1978/fun-withus-bm-boleh/issues/254",
+  "scope": "Independent CONTENT-02F L43–L49 review at 21e0f06d126434d582da8ec46517b7d61c041022",
+  "content": {
+    "path": "content/public-drafts/content-02f/pack.json",
+    "sha256": "1eab73d65cd4fc616d8f45b0c9d40fc894f1973964a0c04c615de5ebd6372b92",
+    "schemaVersion": "1.3.0",
+    "contentVersion": "1.3.0"
+  },
+  "author": {
+    "actorId": "/root/handoff_reviewer",
+    "roleId": "content-author",
+    "runId": null,
+    "runIdAvailability": "unavailable"
+  },
+  "reviewer": {
+    "actorId": "/root/story_discovery_author",
+    "roleId": "content-review",
+    "runId": "unavailable"
+  },
+  "schema": {
+    "path": "content/schema/content.schema.v1.3.0.json",
+    "sha256": "22d2383598c68d1fca552fa86e1b74c1c4f03a17822194e26d66c6675fc86d89",
+    "revision": "7b31f63d679d76b22d523e6c971e5241567d4126"
+  },
+  "authorSkill": {
+    "path": "skills/bm-boleh-content-author/SKILL.md",
+    "sha256": "76146556c651727b04780774620691bed79c7261b4e08c056346216e8fde522f",
+    "revision": "7b31f63d679d76b22d523e6c971e5241567d4126"
+  },
+  "reviewerSkill": {
+    "path": "skills/bm-boleh-content-review/SKILL.md",
+    "sha256": "e61d92f9bed3578ca7c10027de9720046eb18d3c8a6e7c2e1fa3ce7b104b27a2",
+    "revision": "7b31f63d679d76b22d523e6c971e5241567d4126"
+  },
+  "dependencies": [
+    {
+      "path": "content/schema/content.schema.v1.3.0.json",
+      "sha256": "22d2383598c68d1fca552fa86e1b74c1c4f03a17822194e26d66c6675fc86d89",
+      "revision": "7b31f63d679d76b22d523e6c971e5241567d4126"
+    },
+    {
+      "path": "content/schema/bounded-batch.v1.1.0.schema.json",
+      "sha256": "619548232ecfd4047bb8a56ee4689a1d556f7c34eb013d0d079a2e19ca0e9e7f",
+      "revision": "7b31f63d679d76b22d523e6c971e5241567d4126"
+    },
+    {
+      "path": "skills/bm-boleh-content-author/SKILL.md",
+      "sha256": "76146556c651727b04780774620691bed79c7261b4e08c056346216e8fde522f",
+      "revision": "7b31f63d679d76b22d523e6c971e5241567d4126"
+    },
+    {
+      "path": "skills/bm-boleh-content-review/SKILL.md",
+      "sha256": "e61d92f9bed3578ca7c10027de9720046eb18d3c8a6e7c2e1fa3ce7b104b27a2",
+      "revision": "7b31f63d679d76b22d523e6c971e5241567d4126"
+    },
+    {
+      "path": "docs/curriculum/blueprint.md",
+      "sha256": "aea7df8887d3f89d93597f54d064280206d6cc489701929603f3ba43f1a429e8",
+      "revision": "7b31f63d679d76b22d523e6c971e5241567d4126"
+    },
+    {
+      "path": "artifacts/CONTENT-OPS-06/catalog.json",
+      "sha256": "31554faae55820795d031c23957214a9e25fa7d8dcc55e5d2070c5931e643ffb",
+      "revision": "7b31f63d679d76b22d523e6c971e5241567d4126"
+    },
+    {
+      "path": "tools/content-operations/public-v1.3-contract.json",
+      "sha256": "58d1bc5d9826094244f9eb4e8e0c5ccc62f148df299861b821b33b325a34fb0d",
+      "revision": "7b31f63d679d76b22d523e6c971e5241567d4126"
+    },
+    {
+      "path": "scripts/schema-validate-bounded-v1.mjs",
+      "sha256": "3c65c49dfc8d24d419086dc6d32ce10f077c8b80db2f24539ffd59b154a6af69",
+      "revision": "7b31f63d679d76b22d523e6c971e5241567d4126"
+    },
+    {
+      "path": "scripts/word-challenge-descriptors.mjs",
+      "sha256": "e554f953b61c2655f73c698df24d9584829e2f0b493ba1f5467b5645551440f8",
+      "revision": "7b31f63d679d76b22d523e6c971e5241567d4126"
+    },
+    {
+      "path": "scripts/public-contract-v1.3.mjs",
+      "sha256": "15ef6b0dfb222db7bf2cbd207b706786a30356eafae219e2f1bff378cf312da9",
+      "revision": "7b31f63d679d76b22d523e6c971e5241567d4126"
+    },
+    {
+      "path": "content/schema/fixtures/v1.2.0/valid-complete-pack.json",
+      "sha256": "69eff23c308a56525e4fd12974f0988148a58f80002ff6e299f6fc5179763165",
+      "revision": "7b31f63d679d76b22d523e6c971e5241567d4126"
+    },
+    {
+      "path": "content/public-drafts/content-01/pack.json",
+      "sha256": "58088d4fa29c03807500eb7960d6d2dca1cb791085bf99aa6ba77be21fa2b840",
+      "revision": "7b31f63d679d76b22d523e6c971e5241567d4126"
+    },
+    {
+      "path": "src/domain/response-evaluator-v13.ts",
+      "sha256": "3184d82e96b372fccfb75a00d32d2dfdf22d5ad331ff7fb85328bb1c11ae1889",
+      "revision": "7b31f63d679d76b22d523e6c971e5241567d4126"
+    }
+  ],
+  "artifactPaths": [
+    "content/public-drafts/content-02f/lessons.json",
+    "content/public-drafts/content-02f/pack.json",
+    "content/public-drafts/content-02f/source-locators.json",
+    "content/public-drafts/content-02f/sources.json",
+    "content/public-drafts/content-02f/stories.json",
+    "content/public-drafts/content-02f/transfer-models.json",
+    "content/public-drafts/content-02f/word-challenges.json",
+    "artifacts/CONTENT-02F/README.md"
+  ],
+  "lenses": [
+    {
+      "lensId": "language-source-evidence",
+      "result": "blocked",
+      "evidence": [
+        "Reviewed 56 forms, 112 models and source locators. L47-T07, L49-T04 and L48-T06 require corrections. Pinned article PDFs for Hussin and delay match hashes; Roslan hash checked against the previously downloaded PDF. Printed article locators and CC BY notices inspected. Wikidata cached source hash and sense records match the declared revisions, with the volunteer concept separately recorded. Corpus verifier passes."
+      ],
+      "findingIds": [
+        "F01",
+        "F03",
+        "F04"
+      ]
+    },
+    {
+      "lensId": "static-graph-answer-integrity",
+      "result": "pass",
+      "evidence": [
+        "Bounded schema/graph and projection checks pass. Four templates preserve typed response identities, Unicode highlights and version bindings. Structural integrity cannot establish semantic correctness."
+      ],
+      "findingIds": []
+    },
+    {
+      "lensId": "temporal-release-review-state",
+      "result": "pass",
+      "evidence": [
+        "Seven dated daily editions L43–L49; 112 review prompts bind originating targets. Full-calendar and public release are outside this bounded review."
+      ],
+      "findingIds": []
+    },
+    {
+      "lensId": "learner-journey-transfer-recovery",
+      "result": "blocked",
+      "evidence": [
+        "Inspected two original settings and models per target, hints, feedback and draft descriptor bindings. L48 step 8 has overlapping meaning choices. L47 and L48 have meaningful comparison prompts in selected steps; remaining steps are contextual practice."
+      ],
+      "findingIds": [
+        "F02"
+      ]
+    },
+    {
+      "lensId": "process-portable-handoff",
+      "result": "pass",
+      "evidence": [
+        "Source issue, handoff, dependency and skill pins inspected. Author and reviewer are distinct. Source records and rights are linked; CC BY article notices and CC0 lexical records inspected. External rate limiting prevented fresh retrieval of every Wikidata response; cached hashes and senses were compared. Run IDs unavailable."
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "F01",
+      "severity": "S2",
+      "lensId": "language-source-evidence",
+      "evidence": "L47-T07 target and both models use pintu masuk mudah diakses. The passive relative clause modifying pintu masuk needs yang in the proposed noun phrase. The source access noun alone does not establish the construction. Revise to pintu masuk yang mudah diakses and check all contexts.",
+      "disposition": "open",
+      "fixReference": "Awaiting author revision",
+      "recheck": {
+        "actorId": "/root/story_discovery_author",
+        "roleId": "content-review",
+        "result": "pending",
+        "evidence": "Independent recheck required after fix.",
+        "contentSha256": "1eab73d65cd4fc616d8f45b0c9d40fc894f1973964a0c04c615de5ebd6372b92"
+      }
+    },
+    {
+      "id": "F02",
+      "severity": "S2",
+      "lensId": "learner-journey-transfer-recovery",
+      "evidence": "L48 step 8 accepts thank you very much but rejects thank you. Both describe terima kasih banyak-banyak, so the choice does not reliably assess the intended emphasis. Use explicit mutually exclusive meanings and test the distinction.",
+      "disposition": "open",
+      "fixReference": "Awaiting author revision",
+      "recheck": {
+        "actorId": "/root/story_discovery_author",
+        "roleId": "content-review",
+        "result": "pending",
+        "evidence": "Independent recheck required after fix.",
+        "contentSha256": "1eab73d65cd4fc616d8f45b0c9d40fc894f1973964a0c04c615de5ebd6372b92"
+      }
+    },
+    {
+      "id": "F03",
+      "severity": "S2",
+      "lensId": "language-source-evidence",
+      "evidence": "L49-T04 tempat berkumpul is a meeting place. Its source L1321379-S1 glosses the verb to place. Bind a Malay noun sense for place and document the original meeting-point composition.",
+      "disposition": "open",
+      "fixReference": "Awaiting author revision",
+      "recheck": {
+        "actorId": "/root/story_discovery_author",
+        "roleId": "content-review",
+        "result": "pending",
+        "evidence": "Independent recheck required after fix.",
+        "contentSha256": "1eab73d65cd4fc616d8f45b0c9d40fc894f1973964a0c04c615de5ebd6372b92"
+      }
+    },
+    {
+      "id": "F04",
+      "severity": "S2",
+      "lensId": "language-source-evidence",
+      "evidence": "L48-T06 minta arah uses direction as a noun. L675888-S1 supplies to direct, a verb. Bind a noun direction sense or a relevant aligned occurrence; retain context as original.",
+      "disposition": "open",
+      "fixReference": "Awaiting author revision",
+      "recheck": {
+        "actorId": "/root/story_discovery_author",
+        "roleId": "content-review",
+        "result": "pending",
+        "evidence": "Independent recheck required after fix.",
+        "contentSha256": "1eab73d65cd4fc616d8f45b0c9d40fc894f1973964a0c04c615de5ebd6372b92"
+      }
+    }
+  ],
+  "verdict": "blocked",
+  "nextOwner": "/root",
+  "limits": [
+    "Agent review for internal draft only. No qualified Malay approval, public rights clearance, learner validation or release is claimed.",
+    "Structural tests cannot prove naturalness, source interpretation or actual rights."
+  ],
+  "verification": [
+    "node scripts/check-content-02f.mjs passed",
+    "node --test tests/content-02f.test.mjs passed (5 tests)",
+    "node scripts/verify-content-02f-source.mjs /tmp/talpco-data_zsm.txt /tmp/talpco-data_eng.txt passed",
+    "Focused ESLint passed"
+  ]
+}
