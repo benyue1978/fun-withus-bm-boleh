@@ -149,3 +149,26 @@ test('rejects missing, reordered, stale and unaccepted inputs', () => {
   f.files.set(f.entries[0].receipt.path, Buffer.from('{}'));
   assert.throws(() => assemblePublicCandidate(f.entries, f.read), /STALE-PIN|RECORD/);
 });
+
+test('ordering fallback binds the selected model to its own situation', async () => {
+  const { normalizeCurriculumTemplates } = await import('../tools/content-operations/normalize-curriculum-templates.mjs');
+  const templateIds = curriculumTemplatePlan.map(p => p.templateId);
+  templateIds[6] = 'situation-register.v1';
+  const pack = createPublicSchemaFixture({ templateIds }).pack;
+  const puzzle = pack.puzzleInstances.find(p => p.editionId === 'edition-07');
+  for (const step of puzzle.steps) {
+    const target = pack.targets.find(t => t.id === step.targetId);
+    for (const prompt of pack.reviewPrompts.filter(p => p.targetId === step.targetId))
+      prompt.answerModel = 'Saya ' + target.forms[0] + ' di sini.';
+  }
+  const targetId = puzzle.steps[0].targetId;
+  const prompts = pack.reviewPrompts.filter(p => p.targetId === targetId);
+  const target = pack.targets.find(t => t.id === targetId);
+  prompts[0].answerModel = 'No';
+  prompts[0].transferContext = 'First situation';
+  prompts[1].answerModel = 'Saya ' + target.forms[0] + ' di sini.';
+  prompts[1].transferContext = 'Second situation';
+  const adapted = { ...pack, puzzleInstances: [{ ...puzzle, editionId: 'l07' }] };
+  normalizeCurriculumTemplates(adapted);
+  assert.match(adapted.puzzleInstances[0].steps[0].prompt, /Second situation/);
+});
