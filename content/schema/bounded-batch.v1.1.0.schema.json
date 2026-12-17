@@ -1,0 +1,157 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/bm-boleh/bounded-batch/v1.1.0",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "contractVersion",
+    "scopeId",
+    "kind",
+    "pack",
+    "dependencies",
+    "handoff"
+  ],
+  "properties": {
+    "contractVersion": {
+      "const": "1.1.0"
+    },
+    "scopeId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "kind": {
+      "enum": [
+        "daily",
+        "synthesis"
+      ]
+    },
+    "pack": {
+      "type": "object"
+    },
+    "dependencies": {
+      "type": "array",
+      "minItems": 4,
+      "items": {
+        "$ref": "#/$defs/pin"
+      }
+    },
+    "acceptedBatches": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "path",
+          "sha256",
+          "revision",
+          "reviewReceipt"
+        ],
+        "properties": {
+          "path": {
+            "type": "string",
+            "minLength": 1
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "revision": {
+            "type": "string",
+            "minLength": 1
+          },
+          "reviewReceipt": {
+            "$ref": "#/$defs/pin"
+          }
+        }
+      }
+    },
+    "handoff": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "scopeId",
+        "contentSha256",
+        "authorId",
+        "reviewerId",
+        "authorRunId",
+        "reviewerRunId",
+        "sourceIssue",
+        "lenses",
+        "runIdAvailability",
+        "authorTrace",
+        "reviewerTrace"
+      ],
+      "properties": {
+        "scopeId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "contentSha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "authorId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "reviewerId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "authorRunId": {
+          "type": "null"
+        },
+        "reviewerRunId": {
+          "type": "null"
+        },
+        "sourceIssue": {
+          "type": "string",
+          "pattern": "^https://github[.]com/[^/]+/[^/]+/issues/[1-9][0-9]*$"
+        },
+        "lenses": {
+          "type": "array",
+          "minItems": 5,
+          "maxItems": 5,
+          "uniqueItems": true,
+          "items": {
+            "type": "string"
+          }
+        },
+        "runIdAvailability": {
+          "const": "unavailable"
+        },
+        "authorTrace": {
+          "$ref": "#/$defs/pin"
+        },
+        "reviewerTrace": {
+          "$ref": "#/$defs/pin"
+        }
+      }
+    }
+  },
+  "$defs": {
+    "pin": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "path",
+        "sha256",
+        "revision"
+      ],
+      "properties": {
+        "path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "revision": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    }
+  }
+}
