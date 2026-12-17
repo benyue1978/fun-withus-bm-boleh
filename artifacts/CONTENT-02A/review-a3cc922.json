@@ -1,0 +1,193 @@
+{
+  "reportVersion": "1.0.0",
+  "sourceIssue": "https://github.com/benyue1978/fun-withus-bm-boleh/issues/249",
+  "reviewIssue": "https://github.com/benyue1978/fun-withus-bm-boleh/issues/249",
+  "scope": "CONTENT-02A L08–L14; reviewed revision a3cc922f49da1ac07e87ea3e3afaa08289d2df1c",
+  "content": {
+    "path": "content/public-drafts/content-02a/pack.json",
+    "sha256": "6ed92bbe2baceffa765de19d89c9aa88e68c954018d4a1754b845015611f625e",
+    "schemaVersion": "1.3.0",
+    "contentVersion": "content-02a-version"
+  },
+  "author": {
+    "actorId": "/root/game_synthesis_author",
+    "roleId": "content-author",
+    "runId": "unavailable"
+  },
+  "reviewer": {
+    "actorId": "/root/story_discovery_author",
+    "roleId": "content-review",
+    "runId": "unavailable"
+  },
+  "schema": {
+    "path": "content/schema/content.schema.v1.3.0.json",
+    "sha256": "22d2383598c68d1fca552fa86e1b74c1c4f03a17822194e26d66c6675fc86d89",
+    "revision": "26dcb8835f69cfa29e929f5d932c47c3e5363dd6"
+  },
+  "authorSkill": {
+    "path": "skills/bm-boleh-content-author/SKILL.md",
+    "sha256": "76146556c651727b04780774620691bed79c7261b4e08c056346216e8fde522f",
+    "version": "1.0.0"
+  },
+  "reviewerSkill": {
+    "path": "skills/bm-boleh-content-review/SKILL.md",
+    "sha256": "e61d92f9bed3578ca7c10027de9720046eb18d3c8a6e7c2e1fa3ce7b104b27a2",
+    "version": "1.0.0"
+  },
+  "dependencies": [
+    {
+      "path": "content/schema/bounded-batch.v1.0.0.schema.json",
+      "sha256": "dc277339fd46927f3e836e17b08f02e22d5d9a7930c4f20d5d8cb118d0a8e3b2",
+      "revision": "26dcb8835f69cfa29e929f5d932c47c3e5363dd6"
+    },
+    {
+      "path": "docs/curriculum/blueprint.md",
+      "sha256": "aea7df8887d3f89d93597f54d064280206d6cc489701929603f3ba43f1a429e8",
+      "revision": "26dcb8835f69cfa29e929f5d932c47c3e5363dd6"
+    },
+    {
+      "path": "artifacts/CONTENT-OPS-06/catalog.json",
+      "sha256": "31554faae55820795d031c23957214a9e25fa7d8dcc55e5d2070c5931e643ffb",
+      "revision": "26dcb8835f69cfa29e929f5d932c47c3e5363dd6"
+    },
+    {
+      "path": "scripts/schema-validate-bounded-v1.mjs",
+      "sha256": "3c65c49dfc8d24d419086dc6d32ce10f077c8b80db2f24539ffd59b154a6af69",
+      "revision": "26dcb8835f69cfa29e929f5d932c47c3e5363dd6"
+    },
+    {
+      "path": "scripts/word-challenge-descriptors.mjs",
+      "sha256": "e554f953b61c2655f73c698df24d9584829e2f0b493ba1f5467b5645551440f8",
+      "revision": "26dcb8835f69cfa29e929f5d932c47c3e5363dd6"
+    },
+    {
+      "path": "artifacts/CONTENT-01/batch.v1.1.json",
+      "sha256": "566c05d0329dffa7bff1554b4381dc3c2a97009035266cd1e6d81d4e22bf876f",
+      "revision": "26dcb8835f69cfa29e929f5d932c47c3e5363dd6"
+    },
+    {
+      "path": "artifacts/CONTENT-01/review-receipt.json",
+      "sha256": "fc54b8f5100e88d59e8b67092230096a24463072aedd7f8cd23acc020fffedd5",
+      "revision": "26dcb8835f69cfa29e929f5d932c47c3e5363dd6"
+    }
+  ],
+  "artifactPaths": [
+    "content/public-drafts/content-02a/pack.json",
+    "content/public-drafts/content-02a/lessons.json",
+    "content/public-drafts/content-02a/stories.json",
+    "content/public-drafts/content-02a/transfer-models.json",
+    "content/public-drafts/content-02a/source-locators.json",
+    "content/public-drafts/content-02a/word-challenges.json",
+    "artifacts/CONTENT-02A/author-handoff.json",
+    "artifacts/CONTENT-02A/blueprint-scope.json"
+  ],
+  "lenses": [
+    {
+      "lensId": "language-source-evidence",
+      "result": "blocked",
+      "evidence": [
+        "Reviewed 56 target forms, 112 contexts/models and source-locators.json against pinned Malay/English files. Most basic lexical senses align; source occurrence does not establish register or naturalness. Attribution and Malay-text scope are recorded.",
+        "L12-T06/T07: sentence 3378 attests disukai, not menyukai or suffix -i. Nomoto p. 45 describes voice prefixes. L13-T06: 2007/3093 attest number and order verb separately, not the derived noun or full phrase.",
+        "Blueprint L12 omits salty, bland and favorite. L14 omits bill, pay, cash, receipt, change money and total as distinct targets. See blueprint-scope.json."
+      ],
+      "findingIds": [
+        "A01",
+        "A02",
+        "A03"
+      ]
+    },
+    {
+      "lensId": "static-graph-answer-integrity",
+      "result": "pass",
+      "evidence": [
+        "Bounded checker validates seven editions, 56 targets, 112 prompts, graph and references. Four tests cover typed answers, Unicode highlights and stale descriptor rejection. Inspected projected fields and separate evaluator.",
+        "L12/L13 descriptors bind exact draft forms and checksum. Two comparative steps each, with remaining lexical steps. This checks binding only."
+      ],
+      "findingIds": []
+    },
+    {
+      "lensId": "temporal-release-review-state",
+      "result": "pass",
+      "evidence": [
+        "pack.json L08–L14 bind 2027-02-08 through 2027-02-14, Asia/Kuala_Lumpur 00:00 and immutable version checksums. Review prompts link originating editions and targets. No live clock or full 60-day release is established by this sample.",
+        "Internal workflow state remains outside the projection; catch-up, withdrawal and boundary behavior require runtime evidence."
+      ],
+      "findingIds": []
+    },
+    {
+      "lensId": "learner-journey-transfer-recovery",
+      "result": "blocked",
+      "evidence": [
+        "Reviewed two settings and models per target, hint levels, feedback references and save/revisit bindings. L13 does not exercise instead, confirm or change; L14 story mentions the bill, payment, receipt and change but target practice does not teach those meanings.",
+        "L12 preference practice substitutes two derived liking forms for planned taste senses. Offline recovery and learner comprehension require separate validation."
+      ],
+      "findingIds": [
+        "A01",
+        "A02",
+        "A03"
+      ]
+    },
+    {
+      "lensId": "process-portable-handoff",
+      "result": "pass",
+      "evidence": [
+        "Verified source issue #249, distinct author/reviewer, all handoff output hashes and dependency bytes at 26dcb8835f69cfa29e929f5d932c47c3e5363dd6. Both skills and schema pinned. Run IDs unavailable.",
+        "Ran builder, bounded checker, four tests, ESLint and pinned bilingual source verifier successfully. Handoff records the blueprint substitutions and unresolved public gates. The scope decision requires author follow-up and independent recheck."
+      ],
+      "findingIds": []
+    }
+  ],
+  "findings": [
+    {
+      "id": "A01",
+      "severity": "S2",
+      "lensId": "language-source-evidence",
+      "evidence": "L14-T02–T08 replace planned bill/pay/cash/card/receipt/change/total with expensive/cheap/credit card/money/wallet/buy/money. These do not supply settlement vocabulary. Restore planned meanings using eligible evidence or obtain explicit curriculum disposition.",
+      "disposition": "open",
+      "fixReference": "Awaiting author revision",
+      "recheck": {
+        "actorId": "/root/story_discovery_author",
+        "roleId": "content-review",
+        "result": "pending",
+        "evidence": "Independent recheck required after author fixes; this report covers only a3cc922f49da1ac07e87ea3e3afaa08289d2df1c",
+        "contentSha256": "6ed92bbe2baceffa765de19d89c9aa88e68c954018d4a1754b845015611f625e"
+      }
+    },
+    {
+      "id": "A02",
+      "severity": "S2",
+      "lensId": "learner-journey-transfer-recovery",
+      "evidence": "L13-T06–T08 use nombor pesanan, bukan, sekali lagi in place of instead/confirm/change. Story context alone does not cover the intended actions. Review the remaining order-number and item-count targets against blueprint.",
+      "disposition": "open",
+      "fixReference": "Awaiting author revision",
+      "recheck": {
+        "actorId": "/root/story_discovery_author",
+        "roleId": "content-review",
+        "result": "pending",
+        "evidence": "Independent recheck required after author fixes; this report covers only a3cc922f49da1ac07e87ea3e3afaa08289d2df1c",
+        "contentSha256": "6ed92bbe2baceffa765de19d89c9aa88e68c954018d4a1754b845015611f625e"
+      }
+    },
+    {
+      "id": "A03",
+      "severity": "S2",
+      "lensId": "language-source-evidence",
+      "evidence": "L12-T05–T08 omit salty, bland and favorite and introduce menyukai/disukai. Source 3378 only attests disukai; the cited general voice account does not establish suffix -i. Only two steps compare morphology. Restore planned senses with suitable evidence or document and independently reconcile the scope.",
+      "disposition": "open",
+      "fixReference": "Awaiting author revision",
+      "recheck": {
+        "actorId": "/root/story_discovery_author",
+        "roleId": "content-review",
+        "result": "pending",
+        "evidence": "Independent recheck required after author fixes; this report covers only a3cc922f49da1ac07e87ea3e3afaa08289d2df1c",
+        "contentSha256": "6ed92bbe2baceffa765de19d89c9aa88e68c954018d4a1754b845015611f625e"
+      }
+    }
+  ],
+  "verdict": "blocked",
+  "nextOwner": "/root/game_synthesis_author",
+  "limits": [
+    "Internal agent assessment only. No qualified Malay-editor approval, rights clearance, learner validation or public release is claimed.",
+    "Source occurrence and deterministic checks cannot prove semantic truth or naturalness. Recheck the new exact hash after fixes."
+  ]
+}
