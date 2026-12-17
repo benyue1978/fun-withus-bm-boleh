@@ -65,6 +65,18 @@ test('rejects unrelated evidence and unresolved reviewer findings', () => {
     assert.equal(validateBoundedBatch(f.batch, f.read).status, 'blocked');
   }
 });
+test('rejects evidence aliases with identical bytes', () => {
+  const f = observed();
+  const author = JSON.parse(f.read(JSON.parse(f.read(f.batch.handoff.authorTrace.path)).artifact.path));
+  const ref = f.batch.handoff.reviewerTrace;
+  const trace = JSON.parse(f.read(ref.path));
+  const reviewer = JSON.parse(f.read(trace.artifact.path));
+  f.files.set('./author-evidence', f.read(author.evidence.path));
+  reviewer.evidence = { ...author.evidence, path: './author-evidence' };
+  trace.artifact = f.put(trace.artifact.path, reviewer);
+  f.batch.handoff.reviewerTrace = f.put(ref.path, trace);
+  assert.equal(validateBoundedBatch(f.batch, f.read).status, 'blocked');
+});
 test('synthesis binds the accepted observed batch and reviewer trace', () => {
   const f = observed(), s = observed('synthesis');
   const bytes = Buffer.from(JSON.stringify(f.batch));

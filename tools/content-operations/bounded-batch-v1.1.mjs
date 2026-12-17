@@ -72,7 +72,8 @@ export function validateBoundedBatch(batch, read, seen = new Set()) {
       if (!artifact || artifact.formatVersion !== 1 || artifact.kind !== kind || artifact.actorId !== actorId
         || artifact.roleId !== roleId || artifact.scopeId !== batch.scopeId || artifact.sourceIssue !== h.sourceIssue
         || artifact.contentSha256 !== h.contentSha256 || !pin(artifact.evidence)
-        || artifact.evidence.path === artifact.content?.path) throw new Error();
+        || artifact.evidence.path === artifact.content?.path
+        || artifact.evidence.sha256 === artifact.content?.sha256) throw new Error();
       const contentBytes = pin(artifact.content);
       if (!contentBytes || hash(Buffer.from(JSON.stringify(JSON.parse(contentBytes)))) !== h.contentSha256) throw new Error();
       if (kind === 'reviewer' && (artifact.verdict !== 'pass' || !Array.isArray(artifact.lenses)
@@ -86,6 +87,7 @@ export function validateBoundedBatch(batch, read, seen = new Set()) {
   if (traces.length !== 2 || h?.authorTrace?.path === h?.reviewerTrace?.path
     || traces[0]?.artifact?.path === traces[1]?.artifact?.path
     || traces[0]?.boundArtifact?.evidence?.path === traces[1]?.boundArtifact?.evidence?.path
+    || traces[0]?.boundArtifact?.evidence?.sha256 === traces[1]?.boundArtifact?.evidence?.sha256
     || traces[0]?.observedBy !== traces[1]?.observedBy) fail('BATCH-TRACE-SEPARATION');
   const pack = batch.pack;
   if (h?.contentSha256 !== hash(Buffer.from(JSON.stringify(pack)))) fail('BATCH-HANDOFF-HASH');
