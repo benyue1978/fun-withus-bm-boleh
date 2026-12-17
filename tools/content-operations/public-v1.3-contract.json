@@ -43,13 +43,13 @@
     },
     {
       "path": "scripts/schema-validate-v1.3.mjs",
-      "sha256": "c8b7800bb6d3ee3ded9eeb84b9ea27243e5c57267723146c746d9828b900ee0f",
-      "revision": "0161220e11aac9c647e0f67e68476bb17cfaaeba"
+      "sha256": "d604f7335efa584ff4af3ce47e47feca40d23377d68f6be547e3f63d0fa7bf91",
+      "revision": "8db3e71c4f1993e8c1023c68e2701d4d06646bd1"
     },
     {
       "path": "tools/content-audit/public-v1.3.mjs",
-      "sha256": "be8631b97dc34bb492fc104f01f62a81dc06a574fe3f1fd71c8882ca9a631197",
-      "revision": "0161220e11aac9c647e0f67e68476bb17cfaaeba"
+      "sha256": "f28458af2ce3ac2201efbbb21a17c824f95f1434b6565255d050b3daeb4e7fab",
+      "revision": "8db3e71c4f1993e8c1023c68e2701d4d06646bd1"
     },
     {
       "path": "tools/content-release/public-v1.3-gate.mjs",

@@ -1,7 +1,9 @@
 import { Buffer } from 'node:buffer';
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { spawnSync } from 'node:child_process';
+import process from 'node:process';
 import { validateBoundedBatch } from '../../tools/content-operations/bounded-batch-v1.mjs';
 import { createBoundedFixture, refreshHash, hash } from '../bounded-batch-fixture.mjs';
 
@@ -51,4 +53,35 @@ test('rejects stale pins and self-review', () => {
   assert.equal(validateBoundedBatch(batch, readFileSync).status, 'blocked');
   const self = createBoundedFixture(); self.handoff.reviewerId = self.handoff.authorId;
   assert.equal(validateBoundedBatch(self, readFileSync).status, 'blocked');
+});
+
+test('CLI validates a real synthetic fixture and rejects missing input cleanly', () => {
+  const dir = mkdtempSync('.bounded-test-');
+  try {
+    const file = dir + '/batch.json';
+    writeFileSync(file, JSON.stringify(createBoundedFixture()));
+    const cli = 'tools/content-operations/validate-bounded-batch.mjs';
+    const result = spawnSync(process.execPath, [cli, file], { encoding: 'utf8' });
+    assert.equal(result.status, 0, result.stderr);
+    assert.equal(JSON.parse(result.stdout).status, 'valid-internal-batch');
+    const missing = spawnSync(process.execPath, [cli, '../invalid'], { encoding: 'utf8' });
+    assert.equal(missing.status, 1);
+    assert.match(missing.stderr, /Unsafe path/);
+  } finally { rmSync(dir, { recursive: true, force: true }); }
+});
+test('assets require rights and nested synthesis is rejected before recursion', () => {
+  const daily = createBoundedFixture();
+  daily.pack.contentAssets.push({ id: 'asset-one', kind: 'illustration', mimeType: 'image/png',
+    checksum: 'a'.repeat(64), attribution: 'Synthetic only', rightsRecordIds: [] });
+  refreshHash(daily);
+  assert.ok(validateBoundedBatch(daily, readFileSync).errors.some(e => e.id === 'BATCH-RIGHTS-REFERENCE'));
+  const outer = createBoundedFixture('synthesis');
+  const inner = createBoundedFixture('synthesis');
+  const bytes = Buffer.from(JSON.stringify(inner));
+  outer.acceptedBatches = [{ path: 'inner', sha256: hash(bytes), revision: 'synthetic',
+    reviewReceipt: { path: 'receipt', sha256: 'a'.repeat(64), revision: 'synthetic' } }];
+  const reads = [];
+  const read = p => { reads.push(p); return p === 'inner' ? bytes : readFileSync(p); };
+  assert.equal(validateBoundedBatch(outer, read).status, 'blocked');
+  assert.ok(!reads.includes('receipt'));
 });

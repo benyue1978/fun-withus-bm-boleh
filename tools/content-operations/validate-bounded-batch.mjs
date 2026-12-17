@@ -1,5 +1,5 @@
 import process from 'node:process';
-import { console } from 'node:console';
+import console from 'node:console';
 import { readFileSync, realpathSync } from 'node:fs';
 import path from 'node:path';
 import { validateBoundedBatch } from './bounded-batch-v1.mjs';

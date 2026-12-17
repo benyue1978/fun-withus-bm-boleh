@@ -14,3 +14,5 @@ The handoff binds the SHA-256 of UTF-8 `JSON.stringify(pack)`, scope, source Iss
 The result `valid-internal-batch` permits internal assembly work only. It carries no projection or release authority. Assemble the eight daily arcs and four synthesis lessons into the complete v1.3 pack, resolve all references, remove duplicate shared entities, recompute immutable version checksums, and run the unchanged full schema, audit, independent review and release gate. A partial batch cannot pass the full gate. Qualified language review, rights clearance and learner validation remain separate public-beta decisions.
 
 Synthetic fixture rights and reviewer IDs are test data only. Unknown, expired or revoked rights block the bounded result. The validator cannot establish semantic transfer distinctness, language accuracy, legal clearance or whether an agent actually reviewed content.
+
+The bounded graph validator is versioned separately in scripts/schema-validate-bounded-v1.mjs. The full v1.3 validator and historical release evidence remain byte-pinned. Changes to either contract require independent review.

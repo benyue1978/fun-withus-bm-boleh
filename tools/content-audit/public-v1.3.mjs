@@ -123,7 +123,7 @@ function addFinding(findings, id, severity, location, metadata = {}) {
   findings.push({ id, severity, location, ...metadata });
 }
 
-export function countWords(value) {
+function countWords(value) {
   return [...value.matchAll(/[\p{L}\p{M}\p{N}]+(?:['’‐‑‒–—-][\p{L}\p{M}\p{N}]+)*/gu)].length;
 }
 

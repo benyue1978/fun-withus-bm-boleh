@@ -3,9 +3,9 @@ import { URL } from 'node:url';
 import Ajv2020 from 'ajv/dist/2020.js';
 import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
-import { checkPack, checkUniqueIds } from '../../scripts/schema-validate-v1.3.mjs';
+import { checkPack, checkUniqueIds } from '../../scripts/schema-validate-bounded-v1.mjs';
 import { containsIllFormedUnicode } from '../../scripts/canonical-content.mjs';
-import { countWords } from '../content-audit/public-v1.3.mjs';
+const countWords = value => [...value.matchAll(/[\p{L}\p{M}\p{N}]+(?:['’‐‑‒–—-][\p{L}\p{M}\p{N}]+)*/gu)].length;
 
 const hash = bytes => createHash('sha256').update(bytes).digest('hex');
 const schema = JSON.parse(readFileSync(new URL('../../content/schema/content.schema.v1.3.0.json', import.meta.url)));
@@ -72,6 +72,7 @@ export function validateBoundedBatch(batch, read, seen = new Set()) {
       if (!bytes) continue;
       try {
         const prior = JSON.parse(bytes);
+        if (prior.kind !== 'daily') { fail('BATCH-CROSS-REF'); continue; }
         const result = validateBoundedBatch(prior, read, nextSeen);
         const receiptBytes = pin(ref.reviewReceipt);
         const receipt = receiptBytes && JSON.parse(receiptBytes);
@@ -115,6 +116,7 @@ export function validateBoundedBatch(batch, read, seen = new Set()) {
     if (![source.attributionText, source.creatorAttribution, source.usageMode].every(nonempty))
       fail('BATCH-PROVENANCE', source.id);
   }
+  for (const asset of pack.contentAssets) if (!asset.rightsRecordIds?.length) fail('BATCH-RIGHTS-REFERENCE', asset.id);
   const rightsRefs = [...pack.sources.map(s => ({ type: 'sourceRecord', ...s })),
     ...pack.contentAssets.map(s => ({ type: 'contentAsset', ...s }))]
     .flatMap(s => s.rightsRecordIds.map(id => ({ id, subjectId: s.id, type: s.type })));
