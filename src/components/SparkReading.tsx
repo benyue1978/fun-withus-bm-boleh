@@ -25,7 +25,7 @@ const record = (v: unknown): v is Record<string, unknown> => typeof v === "objec
 const text = (v: unknown): v is string => typeof v === "string" && v.trim().length > 0;
 type SparkView = { title: string; body: string[]; start: number; end: number; gloss: string; versionId: string; packChecksum: string; sparkId: string; highlightId: string; locale: string };
 
-async function sparkView(projection: unknown, editionId: string, targetId: string): Promise<SparkView | null> {
+async function sparkView(projection: unknown, editionId: string, targetId: string, highlightId?: string): Promise<SparkView | null> {
   if (!record(projection) || !record(projection.contentVersionRef) || !text(projection.contentVersionRef.id)
     || typeof projection.contentVersionRef.checksum !== "string" || !/^[a-f0-9]{64}$/.test(projection.contentVersionRef.checksum)
     || !Array.isArray(projection.editions) || !Array.isArray(projection.sparks)
@@ -34,7 +34,7 @@ async function sparkView(projection: unknown, editionId: string, targetId: strin
   if (editions.length !== 1 || !record(editions[0])) return null;
   const puzzles = projection.puzzles.filter(p => record(p) && p.id === editions[0].puzzleInstanceId && p.editionId === editionId);
   if (puzzles.length !== 1 || !record(puzzles[0]) || !Array.isArray(puzzles[0].steps)
-    || !puzzles[0].steps.some(step => record(step) && step.targetId === targetId)) return null;
+    || (!highlightId && !puzzles[0].steps.some(step => record(step) && step.targetId === targetId))) return null;
   const sparks = projection.sparks.filter(s => record(s) && s.id === editions[0].sparkId && s.editionId === editionId);
   const targets = projection.targets.filter(t => record(t) && t.id === targetId);
   if (sparks.length !== 1 || targets.length !== 1 || !record(sparks[0]) || !record(targets[0])) return null;
@@ -43,8 +43,8 @@ async function sparkView(projection: unknown, editionId: string, targetId: strin
     || !Array.isArray(target.glosses)) return null;
   const highlightRefIds = spark.highlightRefIds;
   const refs = projection.highlightRefs.filter(r => record(r) && r.sparkId === spark.id
-    && r.targetId === targetId && highlightRefIds.includes(r.id));
-  if (refs.length !== 1 || !record(refs[0])) return null;
+    && r.targetId === targetId && (!highlightId || r.id === highlightId) && highlightRefIds.includes(r.id));
+  if ((highlightId ? refs.length !== 1 : refs.length === 0) || !record(refs[0])) return null;
   const ref = refs[0];
   if (!text(ref.id) || !text(ref.locale) || !text(ref.bodyChecksum) || !Number.isSafeInteger(ref.startOffset)
     || !Number.isSafeInteger(ref.endOffset) || spark.body.normalize("NFC") !== spark.body) return null;
@@ -75,9 +75,10 @@ function StoryExplorer(props: SparkReadingProps) {
   const { projection, editionId, targetId, onPendingChange } = props;
   const [marks, setMarks] = useState<StoryMark[] | null | undefined>(undefined);
   const [selected, setSelected] = useState(targetId);
+  const [selectedRef, setSelectedRef] = useState<string | undefined>(undefined);
   const [locked, setLocked] = useState(false);
   const explored = useRef(false);
-  const select = (id: string) => { explored.current = true; setSelected(id); };
+  const select = (id: string, ref: string) => { explored.current = true; setSelected(id); setSelectedRef(ref); };
   const switching = useCallback((pending: boolean) => {
     setLocked(pending);
     onPendingChange?.(pending);
@@ -94,8 +95,7 @@ function StoryExplorer(props: SparkReadingProps) {
       const declared = spark.highlightRefIds;
       const refs = projection.highlightRefs.filter(r => record(r) && r.sparkId === first.sparkId
         && declared.includes(r.id) && text(r.targetId));
-      const ids = [...new Set(refs.map(r => r.targetId as string))];
-      const resolved = await Promise.all(ids.map(async id => ({ targetId: id, view: await sparkView(projection, editionId, id) })));
+      const resolved = await Promise.all(refs.map(async ref => ({ targetId: ref.targetId as string, view: await sparkView(projection, editionId, ref.targetId as string, ref.id as string) })));
       if (resolved.some(mark => !mark.view)) throw new Error("Invalid story highlight");
       const ordered = resolved as StoryMark[];
       ordered.sort((a, b) => a.view.start - b.view.start);
@@ -108,12 +108,12 @@ function StoryExplorer(props: SparkReadingProps) {
   if (marks === undefined) return <p role="status">Loading Spark…</p>;
   if (!marks) return <section className="spark-reading"><h1 tabIndex={-1}>Spark unavailable</h1>
     <p role="alert">The linked story could not be verified.</p><button onClick={props.onExit}>Back to today</button></section>;
-  return <SparkSession key={selected} {...props} targetId={selected} onPendingChange={switching}
+  return <SparkSession key={JSON.stringify([selected, selectedRef])} selectedRef={selectedRef} {...props} targetId={selected} onPendingChange={switching}
     marks={marks} locked={locked} onSelect={select} explored={explored.current} />;
 }
 
-function SparkSession({ projection, editionId, targetId, profileId, repository, createId, nowUtc, onPendingChange, onOpened, onFinish, onExit, marks, locked, onSelect, explored }: SparkReadingProps & {
-  marks: StoryMark[]; locked: boolean; explored: boolean; onSelect: (id: string) => void;
+function SparkSession({ projection, editionId, targetId, profileId, repository, createId, nowUtc, onPendingChange, onOpened, onFinish, onExit, marks, locked, onSelect, explored, selectedRef }: SparkReadingProps & {
+  marks: StoryMark[]; locked: boolean; explored: boolean; selectedRef?: string; onSelect: (id: string, ref: string) => void;
 }) {
   const [view, setView] = useState<SparkView | null | undefined>(undefined);
   const [saved, setSaved] = useState<SavedTarget | null>(null);
@@ -137,7 +137,7 @@ function SparkSession({ projection, editionId, targetId, profileId, repository, 
     let cancelled = false;
     const load = async () => {
       try {
-        const resolved = await sparkView(projection, editionId, targetId);
+        const resolved = await sparkView(projection, editionId, targetId, selectedRef);
         if (cancelled) return;
         setView(resolved);
         if (!resolved) return;
@@ -164,7 +164,7 @@ function SparkSession({ projection, editionId, targetId, profileId, repository, 
     };
     void load();
     return () => { cancelled = true; mounted.current = false; };
-  }, [projection, editionId, targetId, profileId, repository]);
+  }, [projection, editionId, targetId, selectedRef, profileId, repository]);
   useEffect(() => {
     if (!view || focused.current || (explored && locked)) return;
     if (explored) activeHighlight.current?.focus();
@@ -239,9 +239,9 @@ function SparkSession({ projection, editionId, targetId, profileId, repository, 
       kind: saved ? "unsave-target" : "save-target", savedTarget: item };
     void perform(action, false);
   };
-  const selectMark = (id: string) => {
-    if (id === targetId) setGloss(!gloss);
-    else { setGloss(true); onSelect(id); }
+  const selectMark = (mark: StoryMark) => {
+    if (mark.view.highlightId === view?.highlightId) setGloss(!gloss);
+    else { setGloss(true); onSelect(mark.targetId, mark.view.highlightId); }
   };
   if (view === undefined) return <p role="status">Loading Spark…</p>;
   if (!view) return <section className="spark-reading"><h1 tabIndex={-1}>Spark unavailable</h1>
@@ -250,19 +250,19 @@ function SparkSession({ projection, editionId, targetId, profileId, repository, 
     <p className="spark-reading__eyebrow">Spark · Reading</p>
     <h1 ref={heading} tabIndex={-1}>{view.title}</h1>
     <article className="spark-reading__story">
-      <p>{marks.map((mark, index) => <span key={mark.targetId}>
+      <p>{marks.map((mark, index) => <span key={mark.view.highlightId}>
         {view.body.slice(index === 0 ? 0 : marks[index - 1].view.end, mark.view.start).join("")}
-        <button ref={mark.targetId === targetId ? activeHighlight : undefined} type="button" className="spark-reading__highlight" lang={mark.view.locale}
-          aria-expanded={mark.targetId === targetId && gloss} aria-controls="spark-gloss"
+        <button ref={mark.view.highlightId === view.highlightId ? activeHighlight : undefined} type="button" className="spark-reading__highlight" lang={mark.view.locale}
+          aria-expanded={mark.view.highlightId === view.highlightId && gloss} aria-controls="spark-gloss"
           disabled={locked || busy || !!pending}
-          onClick={() => selectMark(mark.targetId)}>
+          onClick={() => selectMark(mark)}>
           {view.body.slice(mark.view.start, mark.view.end).join("")}</button>
       </span>)}{view.body.slice(marks[marks.length - 1].view.end).join("")}</p>
       <details className="spark-reading__words" onToggle={event => setWordListOpen(event.currentTarget.open)}>
         <summary>Highlighted word list</summary>
-        <div hidden={!wordListOpen}>{marks.map(mark => <button key={mark.targetId} type="button" disabled={locked || busy || !!pending}
-          aria-expanded={mark.targetId === targetId && gloss} aria-controls="spark-gloss"
-          onClick={() => selectMark(mark.targetId)}>{mark.view.body.slice(mark.view.start, mark.view.end).join("")}</button>)}</div>
+        <div hidden={!wordListOpen}>{marks.map(mark => <button key={mark.view.highlightId} type="button" disabled={locked || busy || !!pending}
+          aria-expanded={mark.view.highlightId === view.highlightId && gloss} aria-controls="spark-gloss"
+          onClick={() => selectMark(mark)}>{mark.view.body.slice(mark.view.start, mark.view.end).join("")}</button>)}</div>
       </details>
       <div id="spark-gloss" hidden={!gloss}><p><strong>In this story</strong></p><p>{view.gloss}</p></div>
     </article>

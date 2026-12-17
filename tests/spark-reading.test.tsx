@@ -128,6 +128,26 @@ describe("Spark reading", () => {
     fireEvent.click(screen.getByRole("button", { name: "Penjual" }));
     await screen.findByText("Saved to Pocket.");
   });
+  it("resolves repeated targets and earlier-edition highlights by reference", async () => {
+    const props = setup();
+    const projection = storyHighlights();
+    projection.puzzles[0].steps = projection.puzzles[0].steps.filter(step => step.targetId !== "target-02");
+    projection.sparks[0].highlightRefIds.push("highlight-03");
+    projection.highlightRefs.push({ ...projection.highlightRefs[1], id: "highlight-03", targetId: "target-01",
+      startOffset: projection.highlightRefs[1].endOffset + 1, endOffset: projection.highlightRefs[1].endOffset + 5 });
+    render(<SparkReading {...props} projection={projection} />);
+    await screen.findByRole("button", { name: "dibungkus" });
+    fireEvent.click(screen.getByRole("button", { name: "Penjual" }));
+    await screen.findByText("seller");
+    fireEvent.click(screen.getByRole("button", { name: "itu", exact: true }));
+    await screen.findByText("to be wrapped for takeaway");
+    await waitFor(() => expect(screen.getByRole("button", { name: "Save to Pocket" })).toBeEnabled());
+    fireEvent.click(screen.getByRole("button", { name: "Save to Pocket" }));
+    await screen.findByText("Saved to Pocket.");
+    expect(props.repository.saveTarget).toHaveBeenCalledWith(expect.objectContaining({
+      savedTarget: expect.objectContaining({ targetId: "target-01", contextRef: "highlight-03" }),
+    }));
+  });
   it("rejects a mismatched target or altered body", async () => {
     const props = setup();
     const { rerender } = render(<SparkReading {...props} targetId="other" />);
