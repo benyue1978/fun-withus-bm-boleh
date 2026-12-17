@@ -3,6 +3,7 @@ import { researchFact } from "../learner/research-instrumentation";
 import { matchesReviewModel } from "../domain/review-response";
 import { DueReview, type ReviewProjection } from "./DueReview";
 import { localReviewProfile, reviewSessionStore } from "../learner/review-session";
+import { IndexedDBProgressRepository } from "../adapters/indexeddb-progress";
 import type { JourneyBundleLoader } from "../learner/journey-overview";
 import type { ReviewClockV1, ReviewScheduleV1 } from "../domain/review-scheduling";
 
@@ -17,6 +18,7 @@ export function JourneyDueReview({ loadBundle, onExit, onPendingChange }: {
 }) {
   const [session, setSession] = useState<Session | null>(null);
   const [failed, setFailed] = useState(false);
+  const [versionConflict, setVersionConflict] = useState(false);
   const [pending, setPending] = useState(false);
   const generation = useRef(0);
   const mounted = useRef(true);
@@ -33,7 +35,16 @@ export function JourneyDueReview({ loadBundle, onExit, onPendingChange }: {
           && typeof r.transferContext === "string" && typeof r.answerModel === "string" && r.answerModel.trim()))
         throw new Error("Invalid review content");
       const { clock, heads } = await reviewSessionStore.load();
+      const repository = new IndexedDBProgressRepository();
+      let conflict: boolean;
+      try {
+        const sessions = await repository.readPuzzleSessions(localReviewProfile);
+        const version = (projection as { contentVersionRef: { id: string; checksum?: string } }).contentVersionRef;
+        conflict = sessions.some(s => s.state.ref.pack.contentVersionId === version.id
+          && s.state.ref.pack.checksum !== version.checksum);
+      } finally { await repository.close(); }
       if (mounted.current && current === generation.current) {
+        setVersionConflict(conflict);
         setSession({ projection: p, clock, schedules: heads.map(h => h.schedule) }); setFailed(false);
       }
     } catch { if (mounted.current && current === generation.current) setFailed(true); }
@@ -68,6 +79,9 @@ export function JourneyDueReview({ loadBundle, onExit, onPendingChange }: {
     catch (error) { if (!reviewSessionStore.hasPending()) void refresh(); throw error; }
     finally { const unresolved = reviewSessionStore.hasPending(); if (mounted.current) setPending(unresolved); onPendingChange(unresolved); }
   };
+  if (versionConflict) return <section className="due-review"><h1 tabIndex={-1}>Review unavailable</h1>
+    <p role="alert">This content version has conflicting checksums. Your history is preserved.</p>
+    <button onClick={() => void refresh()}>Try again</button><button onClick={onExit}>Back to today</button></section>;
   if (failed) return <section className="due-review"><h1 tabIndex={-1}>Review unavailable</h1>
     <p role="alert">Local review progress could not be loaded.</p><button onClick={() => void refresh()}>Try again</button>
     <button disabled={pending} onClick={onExit}>Back to today</button></section>;

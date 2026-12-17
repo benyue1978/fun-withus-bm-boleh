@@ -86,6 +86,21 @@ export interface ReviewEventV1 {
   wallTime: ResolvedWallTime;
 }
 
+/** A topic-practice error resets an existing schedule without recording reply text. */
+export interface PracticeErrorEventV2 extends Omit<ReviewEventV1, "version" | "kind"> {
+  version: "2.0.0";
+  kind: "practice-error";
+  contentChecksum: string;
+  practicePromptId: string;
+}
+
+export interface ReviewTransitionV2 {
+  version: "2.0.0";
+  clock: EffectiveClockV1;
+  schedule: ReviewScheduleV1;
+  event: PracticeErrorEventV2;
+}
+
 export interface ReviewTransitionV1 {
   version: typeof REVIEW_TRANSITION_VERSION;
   clock: EffectiveClockV1;
@@ -193,6 +208,21 @@ export function answerReview(input: ReviewAnswerActionV1): ReviewTransitionV1 {
   const schedule = { ...input.schedule, stage, dueAtUtc: wallTime.instantUtc, deferUntilUtc: null };
   return { version: REVIEW_TRANSITION_VERSION, clock, schedule,
     event: eventFor(input, clock, schedule, "answered", wallTime, input.schedule.stage, input.answer, input.hintUsed) };
+}
+
+/** Requeue an existing target after an error in an alternate practice context.
+ * This may occur before the scheduled due time. */
+export function requeuePracticeError(input: ReviewActionV1 & { contentChecksum: string; practicePromptId: string }): ReviewTransitionV2 {
+  const clock = effectiveReviewClock(input.clock);
+  requireId(input.eventId);
+  validateSchedule(input.schedule, input.clock);
+  requireId(input.practicePromptId);
+  if (!/^[a-f0-9]{64}$/.test(input.contentChecksum)) throw new RangeError("invalid-practice-checksum");
+  const wallTime = slot(input.clock, clock, 1, "05:00");
+  const schedule: ReviewScheduleV1 = { ...input.schedule, stage: 1, dueAtUtc: wallTime.instantUtc, deferUntilUtc: null };
+  const event: PracticeErrorEventV2 = { ...eventFor(input, clock, schedule, "answered", wallTime, input.schedule.stage, "wrong", false),
+    version: "2.0.0", kind: "practice-error", contentChecksum: input.contentChecksum, practicePromptId: input.practicePromptId };
+  return { version: "2.0.0", clock, schedule, event };
 }
 
 /** Deferral leaves the original due instant and stage unchanged. */

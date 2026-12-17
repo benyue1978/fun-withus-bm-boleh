@@ -17,6 +17,8 @@ const LearnerPocket = lazy(() => import("./components/LearnerPocket")
   .then(module => ({ default: module.LearnerPocket })));
 const LearnerProgressTransfer = lazy(() => import("./components/LearnerProgressTransfer")
   .then(module => ({ default: module.LearnerProgressTransfer })));
+const TopicPractice = lazy(() => import("./components/TopicPractice")
+  .then(module => ({ default: module.TopicPractice })));
 const developmentSource: JourneySource | null = import.meta.env.DEV ? { loadBundle: loadDevPuzzleBundle } : null;
 
 const DevSituationPuzzle = import.meta.env.DEV
@@ -41,7 +43,7 @@ type AppProps = {
   journeySource?: JourneySource;
 };
 
-type Screen = "today" | "explore" | "archive" | "pocket" | "progress" | "puzzle" | "feedback" | "spark" | "review";
+type Screen = "today" | "explore" | "archive" | "pocket" | "progress" | "puzzle" | "feedback" | "spark" | "review" | "practice";
 
 const basePath = new URL(import.meta.env.BASE_URL, window.location.origin).pathname;
 const learnPath = basePath + "learn";
@@ -55,6 +57,7 @@ function screenAtPath(): Screen {
   if (window.location.pathname === learnPath + "/feedback") return "feedback";
   if (window.location.pathname === learnPath + "/spark") return "spark";
   if (window.location.pathname === learnPath + "/review") return "review";
+  if (window.location.pathname === learnPath + "/practice") return "practice";
   return "today";
 }
 
@@ -154,13 +157,13 @@ export function LearnerJourney({ journeySource, offlineStatus }: { journeySource
   const selectedStop = journey?.stops.find(s => s.id === selected);
   const blockedSelection = (!!selected && !!journey && (!selectedStop || selectedStop.status === "upcoming" || selectedStop.status === "unavailable"))
     || (!!journeySource && !selected && ["puzzle", "feedback", "spark"].includes(requested));
-  const screen = requested === "explore" || requested === "archive" || requested === "pocket" || requested === "progress" ? requested
+  const screen = requested === "explore" || requested === "archive" || requested === "pocket" || requested === "progress" || requested === "practice" ? requested
     : !available || blockedSelection ? "today"
     : requested === "spark" && !sparkUnlocked ? "today"
     : requested === "feedback" && !hasFeedback ? "puzzle" : requested;
 
   const navigate = useCallback((next: Screen, replace = false, editionId?: string | null, targetId?: string) => {
-    const id = next === "today" || next === "explore" || next === "archive" || next === "pocket" || next === "progress" || next === "review" ? null
+    const id = next === "today" || next === "explore" || next === "archive" || next === "pocket" || next === "progress" || next === "review" || next === "practice" ? null
       : editionId === undefined ? selectedRef.current : editionId;
     selectedRef.current = id;
     targetRef.current = id ? targetId : undefined;
@@ -283,7 +286,7 @@ export function LearnerJourney({ journeySource, offlineStatus }: { journeySource
           aria-current={screen === "pocket" ? "page" : undefined} onClick={() => navigate("pocket")}>Pocket</button>
         <button disabled={progressPending} className={screen === "progress" ? "current-nav" : ""}
           aria-current={screen === "progress" ? "page" : undefined} onClick={() => navigate("progress")}>Progress</button>
-        {screen !== "today" && screen !== "explore" && screen !== "archive" && screen !== "pocket" && screen !== "progress" && <span className="nav-context">{screen === "puzzle" ? "Puzzle" : screen === "spark" ? "Spark" : screen === "review" ? "Review" : "Feedback"}</span>}
+        {screen !== "today" && screen !== "explore" && screen !== "archive" && screen !== "pocket" && screen !== "progress" && <span className="nav-context">{screen === "puzzle" ? "Puzzle" : screen === "spark" ? "Spark" : screen === "review" ? "Review" : screen === "practice" ? "Practice" : "Feedback"}</span>}
       </nav>
     </header>
     <main className="learner-main" ref={headingContainer}>
@@ -296,7 +299,7 @@ export function LearnerJourney({ journeySource, offlineStatus }: { journeySource
         <p role="alert">The route could not be loaded. Your local progress is preserved.</p>
         <button onClick={() => { setJourneyFailed(false); setJourneyRetry(n => n + 1); }}>Try again</button></section> : journey
         ? <JourneyTodayDetails journey={journey} onSelect={selectEdition} onReadStory={readStory} onReview={() => navigate("review")}
-            onArchive={() => navigate("archive")} />
+            onArchive={() => navigate("archive")} onPractice={() => navigate("practice")} />
         : loadBundle ? <p role="status">Loading learning path…</p>
         : <Today available={available} onStart={() => { setHasFeedback(false); navigate("puzzle", false, null); }} onReview={() => navigate("review")} />)}
       {screen === "archive" && (journey ? <JourneyArchive journey={journey} onSelect={selectEdition} onReadStory={readStory} onToday={goToday} />
@@ -313,6 +316,13 @@ export function LearnerJourney({ journeySource, offlineStatus }: { journeySource
           url.searchParams.set("checksum", story.checksum);
           window.history.replaceState({}, "", url);
         }} />}
+      {screen === "explore" && journey && <button onClick={() => navigate("practice")}>Practice by topic</button>}
+      {screen === "practice" && (journey && loadBundle ? <Suspense fallback={<p role="status">Loading practice…</p>}>
+        <TopicPractice projection={discoveryProjection} journey={journey} titles={source?.storyTopics} loadBundle={loadBundle}
+          onExit={goToday} onReview={() => navigate("review")} onPendingChange={setPending} />
+      </Suspense> : <section><h1>Practice unavailable</h1><p role="status">Reconnect to load your learning path.</p>
+        <button onClick={() => { setJourneyFailed(false); setJourneyRetry(n => n + 1); }}>Try again</button>
+        <button onClick={goToday}>Back to today</button></section>)}
       {screen === "pocket" && (loadBundle ? <Suspense fallback={<p role="status">Loading Pocket…</p>}>
         <LearnerPocket loadBundle={loadBundle} onExit={goToday} onPendingChange={setPending}
           onRevisit={(editionId, targetId) => { if (!pendingRef.current) {
