@@ -61,3 +61,11 @@ test('each target evidence resolves to a licensed source and rights record', () 
       r.id === rid && r.subjectId === source.id && r.status === 'eligible')));
   }
 });
+
+test('clarification reduplication choices distinguish emphasis and distribution', () => {
+  const steps = pack.puzzleInstances.find(p => p.editionId === 'l55').steps;
+  assert.deepEqual(steps[6].interaction.meanings.map(m => m.text).sort(),
+    ['is that really right', 'is that right (without emphasis)'].sort());
+  assert.deepEqual(steps[7].interaction.meanings.map(m => m.text).sort(),
+    ['let me clarify one by one', 'let me clarify one item only'].sort());
+});

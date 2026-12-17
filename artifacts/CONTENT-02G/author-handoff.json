@@ -94,7 +94,7 @@
     },
     {
       "path": "content/public-drafts/content-02g/pack.json",
-      "sha256": "f4f2ab66006353a079e95f158ba8f15f501d4746a1994c6013ed6c4f2805dff0"
+      "sha256": "2e291c029016b751f5bc0025c9696c90139d731edd5a118699a62374e8b83f09"
     },
     {
       "path": "content/public-drafts/content-02g/source-locators.json",
@@ -110,11 +110,11 @@
     },
     {
       "path": "content/public-drafts/content-02g/transfer-models.json",
-      "sha256": "734f5017a7086611d5d668ef16d39ef55490406e2ecd2a3a942ec27639796ac9"
+      "sha256": "a33aab23266575e861e0288ad3ee7db1ec040773ce5cd3168c5a16f044d5bfeb"
     },
     {
       "path": "content/public-drafts/content-02g/word-challenges.json",
-      "sha256": "795f9f61f11deae1e804c597537a852d7f2b9c0894468d143f0a839411b7de97"
+      "sha256": "fe78a63b586607896174fd674100941babc1550dc8ffab87d586930b45aa1477"
     },
     {
       "path": "artifacts/CONTENT-02G/README.md",
@@ -128,7 +128,7 @@
   "verificationTools": [
     {
       "path": "scripts/build-content-02g.mjs",
-      "sha256": "7f58beaa18489e38302f0cf9c85951d3ea72da4cb220415d65ce25eb99228e52"
+      "sha256": "682a27f990fd919f5bb7834e035efb3c4bdf87e3ae52d59e20d685750c8e4c5a"
     },
     {
       "path": "scripts/check-content-02g.mjs",
@@ -144,7 +144,7 @@
     },
     {
       "path": "tests/content-02g.test.mjs",
-      "sha256": "bb0be897cb66b47f88d7fe08a7dcc3d4137e1e04c31ef4bfa924c11f65ab2425"
+      "sha256": "c72d33ec30431d645f2a0c5086fedca8e52ca23cc9b20b5e8ff28c8469d4a483"
     }
   ],
   "sourceFiles": [
@@ -164,8 +164,17 @@
     "boundedGraph": "passed",
     "corpusLocatorHashes": "passed",
     "externalResponseHashes": "passed",
-    "focusedTests": "5 passed",
+    "focusedTests": "6 passed",
     "eslint": "passed",
     "publicRelease": "blocked"
+  },
+  "authorResponse": {
+    "reviewedRevision": "818cc6bb27544b1efbc1bfa3d34e31767e7506ca",
+    "findings": [
+      "G01"
+    ],
+    "evidence": "artifacts/CONTENT-02G/review-818cc6b.json",
+    "evidenceSha256": "cc1a36a04f9b89cedd455a55cc386e3b07ade25bb117a2a05b96ff3e4399c7a7",
+    "fix": "L55 steps 7–8 now contrast emphasis and distributive scope. Transfer models revised. Independent recheck pending."
   }
 }

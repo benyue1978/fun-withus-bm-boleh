@@ -85,7 +85,8 @@ for (const [n, lesson] of lessons.entries()) {
     } else if (kind === 1) {
       const formId = stepId + '-form', one = stepId + '-meaning-a', two = stepId + '-meaning-b';
       interaction = { kind: 'word-form-meaning', forms: [{ id: formId, text: form }],
-        meanings: [{ id: one, text: gloss }, { id: two, text: next[1] }] };
+        meanings: [{ id: one, text: gloss }, { id: two, text: n === 5 && i === 6 ? 'is that right (without emphasis)' :
+          n === 5 && i === 7 ? 'let me clarify one item only' : next[1] }] };
       responses = [one, two].map(meaningId => ({ kind: interaction.kind, formId, meaningId }));
     } else if (kind === 2) {
       const words = models[n][i][0].split(' ');

@@ -7001,7 +7001,7 @@
             "meanings": [
               {
                 "id": "l55-step-7-meaning-b",
-                "text": "let me clarify one by one"
+                "text": "is that right (without emphasis)"
               },
               {
                 "id": "l55-step-7-meaning-a",
@@ -7080,7 +7080,7 @@
               },
               {
                 "id": "l55-step-8-meaning-b",
-                "text": "who exactly"
+                "text": "let me clarify one item only"
               }
             ]
           },
@@ -8732,28 +8732,28 @@
       "targetId": "l55-t07",
       "introducedByEditionId": "l55",
       "transferContext": "Check whether the visit really happened as described.",
-      "answerModel": "Betul-betul begitu ceritanya tentang lawatan itu?"
+      "answerModel": "Betul-betul begitu yang berlaku semasa lawatan itu?"
     },
     {
       "id": "l55-transfer-14",
       "targetId": "l55-t07",
       "introducedByEditionId": "l55",
       "transferContext": "Check whether the booking really happened as described.",
-      "answerModel": "Betul-betul begitu tempahan yang dibuat?"
+      "answerModel": "Betul-betul begitu cara tempahan itu dibuat?"
     },
     {
       "id": "l55-transfer-15",
       "targetId": "l55-t08",
       "introducedByEditionId": "l55",
       "transferContext": "Offer to clarify the stops one by one.",
-      "answerModel": "Biar saya jelaskan satu-satu tempat yang kita lawati."
+      "answerModel": "Biar saya jelaskan satu-satu supaya tempat yang kita lawati itu jelas."
     },
     {
       "id": "l55-transfer-16",
       "targetId": "l55-t08",
       "introducedByEditionId": "l55",
       "transferContext": "Offer to clarify the club events one by one.",
-      "answerModel": "Biar saya jelaskan satu-satu peristiwa dalam cerita itu."
+      "answerModel": "Biar saya jelaskan satu-satu supaya urutan peristiwa itu jelas."
     },
     {
       "id": "l56-transfer-1",
@@ -11782,7 +11782,7 @@
       "entityType": "pack",
       "entityId": "content-02g-draft",
       "entityVersion": "1.3.0",
-      "checksum": "eba6a031656e57104264905631ba1c11f79fae1fc68b268cd9733de7c6c9f976",
+      "checksum": "f5c464113140923ae6e91ca0ef82abb9255173430e20c57059f5a3d977dd1d0b",
       "status": "immutable"
     },
     {
@@ -11836,7 +11836,7 @@
       "entityType": "puzzle",
       "entityId": "l55-puzzle",
       "entityVersion": "1.3.0",
-      "checksum": "376040a8a7f2e02a5457681e8af1291fa812c2951cfff998960cb3a7095b9c4d",
+      "checksum": "e6c35d962d0bd094733d21e949eb6361ac39c0fdac67d02e818bb2873338811d",
       "status": "immutable"
     },
     {
