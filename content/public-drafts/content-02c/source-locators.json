@@ -1,0 +1,487 @@
+[
+  {
+    "form": "rumah",
+    "sentenceId": "1249",
+    "matchedText": "rumah",
+    "support": "Aligned corpus occurrence; proposed sense and original usage require review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "bilik",
+    "sentenceId": "1254",
+    "matchedText": "bilik",
+    "support": "Aligned corpus occurrence; proposed sense and original usage require review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "dapur",
+    "sentenceId": "2778",
+    "matchedText": "dapur",
+    "support": "Aligned corpus occurrence; proposed sense and original usage require review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "bilik tidur",
+    "sentenceId": "1254",
+    "matchedText": "bilik",
+    "support": "Attested components; composition and any suffix are original inferences requiring review",
+    "senseStatus": "candidate",
+    "components": [
+      {
+        "sentenceId": "1389",
+        "matchedText": "tidur",
+        "support": "Aligned corpus occurrence; proposed sense and original usage require review",
+        "senseStatus": "candidate"
+      }
+    ]
+  },
+  {
+    "form": "bilik mandi",
+    "sentenceId": "3232",
+    "matchedText": "bilik mandi",
+    "support": "Aligned corpus occurrence; proposed sense and original usage require review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "pintu",
+    "sentenceId": "2043",
+    "matchedText": "pintu",
+    "support": "Aligned corpus occurrence; proposed sense and original usage require review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "tingkap",
+    "sentenceId": "1501",
+    "matchedText": "tingkap",
+    "support": "Aligned corpus occurrence; proposed sense and original usage require review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "lantai",
+    "sourceId": "source-roslan",
+    "locator": "Article p. 198",
+    "matchedText": "lantai",
+    "support": "Attested Malay expression in article; original contextual use requires review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "ibu",
+    "sentenceId": "1935",
+    "matchedText": "ibu",
+    "support": "Aligned corpus occurrence; proposed sense and original usage require review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "bapa",
+    "sentenceId": "2086",
+    "matchedText": "bapa",
+    "support": "Aligned corpus occurrence; proposed sense and original usage require review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "kakak",
+    "sentenceId": "3261",
+    "matchedText": "kakak",
+    "support": "Aligned corpus occurrence; proposed sense and original usage require review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "adik lelaki",
+    "sentenceId": "1547",
+    "matchedText": "adik lelaki",
+    "support": "Aligned corpus occurrence; proposed sense and original usage require review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "anak",
+    "sentenceId": "3362",
+    "matchedText": "anak",
+    "support": "Aligned corpus occurrence; proposed sense and original usage require review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "ibu bapa",
+    "sentenceId": "3262",
+    "matchedText": "ibu bapa",
+    "support": "Aligned corpus occurrence; proposed sense and original usage require review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "datuk",
+    "sourceId": "source-wikidata-datuk",
+    "locator": "Lexeme L475584 revision 2483287993, sense L475584-S1",
+    "matchedText": "datuk",
+    "support": "Wikidata English gloss grandfather; contextual usage remains provisional",
+    "senseStatus": "sense-gloss"
+  },
+  {
+    "form": "pasangan",
+    "sourceId": "source-hadigunawan",
+    "locator": "Article p. 89",
+    "matchedText": "pasangan",
+    "support": "Attested Malay expression in article; original contextual use requires review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "tinggi",
+    "sentenceId": "1431",
+    "matchedText": "tinggi",
+    "support": "Aligned corpus occurrence; proposed sense and original usage require review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "pendek",
+    "sentenceId": "2870",
+    "matchedText": "pendek",
+    "support": "Aligned corpus occurrence; proposed sense and original usage require review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "muda",
+    "sentenceId": "2189",
+    "matchedText": "muda",
+    "support": "Aligned corpus occurrence; proposed sense and original usage require review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "lebih berusia",
+    "sentenceId": "2041",
+    "matchedText": "lebih",
+    "support": "Attested components; composition and any suffix are original inferences requiring review",
+    "senseStatus": "candidate",
+    "components": [
+      {
+        "sentenceId": "3898",
+        "matchedText": "berusia",
+        "support": "Aligned corpus occurrence; proposed sense and original usage require review",
+        "senseStatus": "candidate"
+      }
+    ]
+  },
+  {
+    "form": "ramah",
+    "sourceId": "source-noorashid",
+    "locator": "Article p. 162",
+    "matchedText": "ramah",
+    "support": "Attested Malay expression in article; original contextual use requires review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "pendiam",
+    "sourceId": "source-hadigunawan",
+    "locator": "Article p. 95",
+    "matchedText": "pendiam",
+    "support": "Attested Malay expression in article; original contextual use requires review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "rambut",
+    "sentenceId": "2865",
+    "matchedText": "rambut",
+    "support": "Aligned corpus occurrence; proposed sense and original usage require review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "memakai",
+    "sentenceId": "3163",
+    "matchedText": "memakai",
+    "support": "Aligned corpus occurrence; proposed sense and original usage require review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "milik saya",
+    "sentenceId": "1308",
+    "matchedText": "milik",
+    "support": "Attested components; composition and any suffix are original inferences requiring review",
+    "senseStatus": "candidate",
+    "components": [
+      {
+        "sentenceId": "1178",
+        "matchedText": "saya",
+        "support": "Aligned corpus occurrence; proposed sense and original usage require review",
+        "senseStatus": "candidate"
+      }
+    ]
+  },
+  {
+    "form": "milik awak",
+    "sentenceId": "1308",
+    "matchedText": "milik",
+    "support": "Attested components; composition and any suffix are original inferences requiring review",
+    "senseStatus": "candidate",
+    "components": [
+      {
+        "sentenceId": "1286",
+        "matchedText": "awak",
+        "support": "Aligned corpus occurrence; proposed sense and original usage require review",
+        "senseStatus": "candidate"
+      }
+    ]
+  },
+  {
+    "form": "miliknya",
+    "sentenceId": "1308",
+    "matchedText": "milik",
+    "support": "Attested components; composition and any suffix are original inferences requiring review",
+    "senseStatus": "candidate",
+    "components": []
+  },
+  {
+    "form": "milik kami",
+    "sentenceId": "1308",
+    "matchedText": "milik",
+    "support": "Attested components; composition and any suffix are original inferences requiring review",
+    "senseStatus": "candidate",
+    "components": [
+      {
+        "sentenceId": "1398",
+        "matchedText": "kami",
+        "support": "Aligned corpus occurrence; proposed sense and original usage require review",
+        "senseStatus": "candidate"
+      }
+    ]
+  },
+  {
+    "form": "milik mereka",
+    "sentenceId": "1308",
+    "matchedText": "milik",
+    "support": "Attested components; composition and any suffix are original inferences requiring review",
+    "senseStatus": "candidate",
+    "components": [
+      {
+        "sourceId": "source-hadigunawan",
+        "locator": "Article p. 89",
+        "matchedText": "mereka",
+        "support": "Article pronoun occurrence; composition requires review",
+        "senseStatus": "candidate"
+      }
+    ]
+  },
+  {
+    "form": "punya",
+    "sentenceId": "1299",
+    "matchedText": "punya",
+    "support": "Aligned corpus occurrence; proposed sense and original usage require review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "mempunyai",
+    "sentenceId": "3748",
+    "matchedText": "mempunyai",
+    "support": "Aligned corpus occurrence; proposed sense and original usage require review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "milik siapa",
+    "sentenceId": "1308",
+    "matchedText": "milik",
+    "support": "Attested components; composition and any suffix are original inferences requiring review",
+    "senseStatus": "candidate",
+    "components": [
+      {
+        "sentenceId": "3746",
+        "matchedText": "siapa",
+        "support": "Aligned corpus occurrence; proposed sense and original usage require review",
+        "senseStatus": "candidate"
+      }
+    ]
+  },
+  {
+    "form": "bangun",
+    "sentenceId": "1388",
+    "matchedText": "bangun",
+    "support": "Aligned corpus occurrence; proposed sense and original usage require review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "membasuh",
+    "sentenceId": "2835",
+    "matchedText": "membasuh",
+    "support": "Aligned corpus occurrence; proposed sense and original usage require review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "makan",
+    "sentenceId": "1484",
+    "matchedText": "makan",
+    "support": "Aligned corpus occurrence; proposed sense and original usage require review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "bekerja",
+    "sentenceId": "1459",
+    "matchedText": "bekerja",
+    "support": "Aligned corpus occurrence; proposed sense and original usage require review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "belajar",
+    "sentenceId": "1350",
+    "matchedText": "belajar",
+    "support": "Aligned corpus occurrence; proposed sense and original usage require review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "tidur",
+    "sentenceId": "1389",
+    "matchedText": "tidur",
+    "support": "Aligned corpus occurrence; proposed sense and original usage require review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "berpakaian",
+    "sourceId": "source-roslan",
+    "locator": "Article p. 193",
+    "matchedText": "berpakaian",
+    "support": "Attested Malay expression in article; original contextual use requires review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "mula-mula",
+    "sourceId": "source-hussin",
+    "locator": "Article p. 519",
+    "matchedText": "mula-mula",
+    "support": "Attested Malay expression in article; original contextual use requires review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "kemudian",
+    "sentenceId": "3467",
+    "matchedText": "kemudian",
+    "support": "Aligned corpus occurrence; proposed sense and original usage require review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "sebelum makan tengah hari",
+    "sentenceId": "1679",
+    "matchedText": "sebelum",
+    "support": "Attested components; composition and any suffix are original inferences requiring review",
+    "senseStatus": "candidate",
+    "components": [
+      {
+        "sentenceId": "1484",
+        "matchedText": "makan",
+        "support": "Aligned corpus occurrence; proposed sense and original usage require review",
+        "senseStatus": "candidate"
+      },
+      {
+        "sentenceId": "2651",
+        "matchedText": "tengah hari",
+        "support": "Aligned corpus occurrence; proposed sense and original usage require review",
+        "senseStatus": "candidate"
+      }
+    ]
+  },
+  {
+    "form": "akhirnya",
+    "sourceId": "source-hadigunawan",
+    "locator": "Article p. 89",
+    "matchedText": "akhirnya",
+    "support": "Attested Malay expression in article; original contextual use requires review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "memulakan",
+    "sourceId": "source-hussin",
+    "locator": "Article p. 520",
+    "matchedText": "memulakan",
+    "support": "Attested Malay expression in article; original contextual use requires review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "berakhir",
+    "sentenceId": "3680",
+    "matchedText": "berakhir",
+    "support": "Aligned corpus occurrence; proposed sense and original usage require review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "terus belajar",
+    "sourceId": "source-hussin",
+    "locator": "Article p. 523",
+    "matchedText": "terus belajar",
+    "support": "Continuation of learning in article; original routine contexts require review",
+    "senseStatus": "context-attested"
+  },
+  {
+    "form": "terlebih dahulu",
+    "sentenceId": "3744",
+    "matchedText": "terlebih dahulu",
+    "support": "Aligned corpus occurrence; proposed sense and original usage require review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "sentiasa",
+    "sentenceId": "3018",
+    "matchedText": "sentiasa",
+    "support": "Aligned corpus occurrence; proposed sense and original usage require review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "sering",
+    "sentenceId": "1548",
+    "matchedText": "sering",
+    "support": "Aligned corpus occurrence; proposed sense and original usage require review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "kadang-kadang",
+    "sentenceId": "3720",
+    "matchedText": "kadang-kadang",
+    "support": "Aligned corpus occurrence; proposed sense and original usage require review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "jarang",
+    "sentenceId": "2822",
+    "matchedText": "jarang",
+    "support": "Aligned corpus occurrence; proposed sense and original usage require review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "tidak pernah",
+    "sourceId": "source-aziz",
+    "locator": "Article p. 79",
+    "matchedText": "tidak pernah",
+    "support": "Temporal negation in article; original habit contexts require review",
+    "senseStatus": "context-attested"
+  },
+  {
+    "form": "setiap hari",
+    "sentenceId": "1349",
+    "matchedText": "setiap hari",
+    "support": "Aligned corpus occurrence; proposed sense and original usage require review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "setiap minggu",
+    "sentenceId": "3863",
+    "matchedText": "setiap minggu",
+    "support": "Aligned corpus occurrence; proposed sense and original usage require review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "biasanya",
+    "sourceId": "source-roslan",
+    "locator": "Article p. 192",
+    "matchedText": "biasanya",
+    "support": "Attested Malay expression in article; original contextual use requires review",
+    "senseStatus": "candidate"
+  },
+  {
+    "form": "rutin pagi",
+    "sourceId": "source-hussin",
+    "locator": "Article p. 514",
+    "matchedText": "rutin",
+    "support": "Attested component and original phrase requiring contextual review",
+    "senseStatus": "component-only",
+    "components": [
+      {
+        "sentenceId": "1348",
+        "matchedText": "pagi",
+        "support": "Corpus component",
+        "senseStatus": "candidate"
+      }
+    ]
+  }
+]
