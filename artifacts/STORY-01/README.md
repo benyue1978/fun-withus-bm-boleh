@@ -14,3 +14,5 @@ Issue #220. Stories expose each declared, verified highlight and an accessible w
 - `CI=1 pnpm browser-smoke --workers=2` passed 151 tests.
 - [Captures](captures/) show the word list and selected gloss at 390 and 1440 pixels using synthetic story data.
 - The build retains the existing large-chunk warning.
+
+See [review.md](review.md) for individual findings and rechecks.
