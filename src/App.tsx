@@ -172,13 +172,13 @@ export function LearnerJourney({ journeySource, offlineStatus }: { journeySource
       let recoverable = false;
       if (loadBundle && selectedRef.current && (journeySource || selectedRef.current !== "edition-01")) {
         const { journey: restored } = await loadJourneyOverview(loadBundle);
-        recoverable = restored.stops.some(s => s.id === selectedRef.current && s.completedSteps === 5);
+        recoverable = restored.stops.some(s => s.id === selectedRef.current && s.totalSteps > 0 && s.completedSteps === s.totalSteps);
       } else if (import.meta.env.DEV) {
         const { hasRecoverableDevSpark } = await import("./components/DevSparkReading");
         recoverable = await hasRecoverableDevSpark();
         if (!recoverable) {
           const { journey: restored } = await loadJourneyOverview(loadBundle!);
-          recoverable = restored.stops.some(s => s.id === "edition-01" && s.completedSteps === 5);
+          recoverable = restored.stops.some(s => s.id === "edition-01" && s.totalSteps > 0 && s.completedSteps === s.totalSteps);
         }
       }
       if (!cancelled) { setSparkUnlocked(recoverable); setRestoringSpark(false); }
