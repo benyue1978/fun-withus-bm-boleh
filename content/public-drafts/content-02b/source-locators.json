@@ -56,14 +56,6 @@
     "englishKeywordPattern": "station"
   },
   {
-    "form": "hospital",
-    "sentenceId": "2764",
-    "matchedText": "hospital",
-    "support": "Aligned corpus lexical occurrence; contextual fit and register require independent review",
-    "senseStatus": "candidate",
-    "englishKeywordPattern": "hospital"
-  },
-  {
     "form": "kiri",
     "sentenceId": "2884",
     "matchedText": "kiri",
@@ -184,45 +176,6 @@
     "englishKeywordPattern": "ticket"
   },
   {
-    "form": "tempat menunggu",
-    "sentenceId": "2881",
-    "matchedText": "tempat",
-    "englishKeywordPattern": "near",
-    "senseStatus": "component-only",
-    "support": "Place component only; original waiting-area composition",
-    "components": [
-      {
-        "sentenceId": "3390",
-        "matchedText": "menunggu",
-        "englishKeywordPattern": "waiting"
-      }
-    ]
-  },
-  {
-    "form": "jalan",
-    "sentenceId": "1478",
-    "matchedText": "jalan",
-    "support": "Aligned corpus lexical occurrence; contextual fit and register require independent review",
-    "senseStatus": "candidate",
-    "englishKeywordPattern": "way"
-  },
-  {
-    "form": "berhenti",
-    "sentenceId": "3381",
-    "matchedText": "berhenti",
-    "support": "Aligned corpus lexical occurrence; contextual fit and register require independent review",
-    "senseStatus": "candidate",
-    "englishKeywordPattern": "stopped"
-  },
-  {
-    "form": "seterusnya",
-    "sentenceId": "2838",
-    "matchedText": "seterusnya",
-    "support": "Aligned corpus lexical occurrence; contextual fit and register require independent review",
-    "senseStatus": "candidate",
-    "englishKeywordPattern": "next"
-  },
-  {
     "form": "bas lain",
     "sentenceId": "2800",
     "matchedText": "bas",
@@ -238,14 +191,6 @@
     ]
   },
   {
-    "form": "tiba",
-    "sentenceId": "2758",
-    "matchedText": "tiba",
-    "support": "Aligned corpus lexical occurrence; contextual fit and register require independent review",
-    "senseStatus": "candidate",
-    "englishKeywordPattern": "arrive"
-  },
-  {
     "form": "keluar",
     "sentenceId": "1637",
     "matchedText": "keluar",
@@ -254,52 +199,12 @@
     "englishKeywordPattern": "leave"
   },
   {
-    "form": "pulang",
-    "sentenceId": "2912",
-    "matchedText": "pulang",
-    "support": "Aligned corpus lexical occurrence; contextual fit and register require independent review",
-    "senseStatus": "candidate",
-    "englishKeywordPattern": "home"
-  },
-  {
     "form": "arah",
     "sentenceId": "1645",
     "matchedText": "arah",
     "support": "Aligned corpus lexical occurrence; contextual fit and register require independent review",
     "senseStatus": "candidate",
     "englishKeywordPattern": "south"
-  },
-  {
-    "form": "pukul",
-    "sentenceId": "1330",
-    "matchedText": "pukul",
-    "support": "Aligned corpus lexical occurrence; contextual fit and register require independent review",
-    "senseStatus": "candidate",
-    "englishKeywordPattern": "five o'clock"
-  },
-  {
-    "form": "setengah",
-    "sentenceId": "1388",
-    "matchedText": "setengah",
-    "support": "Aligned corpus lexical occurrence; contextual fit and register require independent review",
-    "senseStatus": "candidate",
-    "englishKeywordPattern": "7.30"
-  },
-  {
-    "form": "suku jam",
-    "sourceId": "source-time",
-    "locator": "Mohamad (2017), Waktu, p. 2",
-    "matchedText": "suku jam",
-    "senseStatus": "external",
-    "support": "Time unit lookup only; examples original"
-  },
-  {
-    "form": "tiga suku jam",
-    "sourceId": "source-time",
-    "locator": "Mohamad (2017), Waktu, p. 2",
-    "matchedText": "tiga suku jam",
-    "senseStatus": "external",
-    "support": "Time unit lookup only; examples original"
   },
   {
     "form": "tengah hari",
@@ -316,22 +221,6 @@
     "support": "Aligned corpus lexical occurrence; contextual fit and register require independent review",
     "senseStatus": "candidate",
     "englishKeywordPattern": "midnight"
-  },
-  {
-    "form": "tunggu",
-    "sentenceId": "1720",
-    "matchedText": "tunggu",
-    "support": "Aligned corpus lexical occurrence; contextual fit and register require independent review",
-    "senseStatus": "candidate",
-    "englishKeywordPattern": "wait"
-  },
-  {
-    "form": "menunggu",
-    "sentenceId": "3390",
-    "matchedText": "menunggu",
-    "support": "Aligned corpus lexical occurrence; contextual fit and register require independent review",
-    "senseStatus": "candidate",
-    "englishKeywordPattern": "waiting"
   },
   {
     "form": "hari ini",
@@ -438,34 +327,154 @@
     "englishKeywordPattern": "after"
   },
   {
-    "form": "hari lain",
-    "sentenceId": "1349",
-    "matchedText": "hari",
-    "englishKeywordPattern": "day",
-    "senseStatus": "component-only",
-    "support": "Day and other components only; original another-day composition",
+    "form": "klinik",
+    "sourceId": "source-wd-klinik",
+    "locator": "Lexeme L483510-S1 medical clinic; original map contexts",
+    "matchedText": "klinik",
+    "senseStatus": "lexical-lookup",
+    "support": "Lexeme L483510-S1 medical clinic; original map contexts"
+  },
+  {
+    "form": "platform",
+    "sourceId": "source-wd-platform",
+    "locator": "Lexeme L908499-S1, P5137 Q64896574 public transport platform",
+    "matchedText": "platform",
+    "senseStatus": "lexical-lookup",
+    "support": "Malay platform linked to public transport boarding structure; original station contexts"
+  },
+  {
+    "form": "laluan",
+    "sourceId": "source-wt-laluan",
+    "locator": "Malay entry route or passage",
+    "matchedText": "laluan",
+    "senseStatus": "lexical-lookup",
+    "support": "Malay entry route or passage"
+  },
+  {
+    "form": "perhentian seterusnya",
+    "sourceId": "source-wt-perhentian",
+    "locator": "Malay entry stopping place; next-stop composition is original",
+    "matchedText": "perhentian",
+    "senseStatus": "contextual-inference",
+    "support": "Malay entry stopping place; next-stop composition is original",
     "components": [
       {
-        "sentenceId": "3849",
-        "matchedText": "lain",
-        "englishKeywordPattern": "other"
+        "sourceId": "source-wd-seterusnya",
+        "locator": "Lexeme L733057-S1 next",
+        "matchedText": "seterusnya"
       }
     ]
   },
   {
-    "form": "tidak dapat datang",
-    "sentenceId": "3334",
-    "matchedText": "tidak dapat datang",
-    "support": "Aligned corpus lexical occurrence; contextual fit and register require independent review",
-    "senseStatus": "candidate",
-    "englishKeywordPattern": "cannot come"
+    "form": "menukar bas",
+    "sourceId": "source-wt-tukar",
+    "locator": "Malay entry change; bus-transfer composition is original",
+    "matchedText": "menukar",
+    "senseStatus": "lexical-lookup",
+    "support": "Malay entry change; bus-transfer composition is original"
   },
   {
-    "form": "pukul berapa",
-    "sentenceId": "1333",
-    "matchedText": "pukul berapa",
+    "form": "berangkat",
+    "sourceId": "source-wt-berangkat",
+    "locator": "Malay entry departure at start of journey",
+    "matchedText": "berangkat",
+    "senseStatus": "lexical-lookup",
+    "support": "Malay entry departure at start of journey"
+  },
+  {
+    "form": "destinasi",
+    "sourceId": "source-wd-destinasi",
+    "locator": "Lexeme L1413861-S1 destination",
+    "matchedText": "destinasi",
+    "senseStatus": "lexical-lookup",
+    "support": "Lexeme L1413861-S1 destination"
+  },
+  {
+    "form": "minit",
+    "sentenceId": "3284",
+    "matchedText": "minit",
+    "support": "Aligned corpus minutes; original contexts",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "minutes"
+  },
+  {
+    "form": "pukul tujuh setengah",
+    "sentenceId": "1388",
+    "matchedText": "pukul tujuh setengah",
+    "support": "Aligned corpus clock time 7:30",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "7.30"
+  },
+  {
+    "form": "pukul tujuh suku",
+    "sourceId": "source-wt-suku",
+    "locator": "Malay quarter; original clock expression, see Shellabear §37",
+    "matchedText": "suku",
+    "senseStatus": "lexical-lookup",
+    "support": "Malay quarter; original clock expression, see Shellabear §37"
+  },
+  {
+    "form": "kurang suku pukul lapan",
+    "sourceId": "source-wt-suku",
+    "locator": "Malay quarter; original clock expression, see Shellabear §39",
+    "matchedText": "suku",
+    "senseStatus": "lexical-lookup",
+    "support": "Malay quarter; original clock expression, see Shellabear §39"
+  },
+  {
+    "form": "awal",
+    "sourceId": "source-wt-awal",
+    "locator": "Malay adjective early",
+    "matchedText": "awal",
+    "senseStatus": "lexical-lookup",
+    "support": "Malay adjective early"
+  },
+  {
+    "form": "terawal",
+    "sourceId": "source-wt-awal",
+    "locator": "Malay derived term earliest; original comparison",
+    "matchedText": "terawal",
+    "senseStatus": "lexical-lookup",
+    "support": "Malay derived term earliest; original comparison"
+  },
+  {
+    "form": "menukar masa",
+    "sourceId": "source-wt-tukar",
+    "locator": "Malay change; appointment rescheduling composition is original",
+    "matchedText": "menukar",
+    "senseStatus": "lexical-lookup",
+    "support": "Malay change; appointment rescheduling composition is original"
+  },
+  {
+    "form": "membatalkan temu janji",
+    "sourceId": "source-wd-batal",
+    "locator": "Lexeme L1196555-S1 cancel; form membatalkan, original appointment context",
+    "matchedText": "membatalkan",
+    "senseStatus": "lexical-lookup",
+    "support": "Lexeme L1196555-S1 cancel; form membatalkan, original appointment context"
+  },
+  {
+    "form": "mengesahkan masa",
+    "sourceId": "source-wt-mengesahkan",
+    "locator": "Malay entry verify or confirm; original time context",
+    "matchedText": "mengesahkan",
+    "senseStatus": "lexical-lookup",
+    "support": "Malay entry verify or confirm; original time context"
+  },
+  {
+    "form": "tiba",
+    "sentenceId": "2758",
+    "matchedText": "tiba",
     "support": "Aligned corpus lexical occurrence; contextual fit and register require independent review",
     "senseStatus": "candidate",
-    "englishKeywordPattern": "what time"
+    "englishKeywordPattern": "arrive"
+  },
+  {
+    "form": "pulang",
+    "sentenceId": "2912",
+    "matchedText": "pulang",
+    "support": "Aligned corpus lexical occurrence; contextual fit and register require independent review",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "home"
   }
 ]

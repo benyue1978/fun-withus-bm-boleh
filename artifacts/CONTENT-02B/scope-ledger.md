@@ -1,31 +1,40 @@
 # CONTENT-02B scope and evidence limits
 
-This internal draft covers L15–L21 with eight targets and sixteen distinct
-transfer settings per lesson. All stories, scenarios, models and feedback are
-original drafts. The independent reviewer must assess each sense and context,
-the five content lenses, and the portable handoff.
+L15–L21 contain seven original Sparks, 56 targets and 112 distinct transfer
+settings. Original fiction, models, prompts and feedback are provisional.
 
-The blueprint is followed through these narrow substitutions.
+## Review response
 
-| Lesson | Substitution and reason |
+| Finding | Author changes |
 | --- | --- |
-| L15 | Hospital replaces clinic. The corpus supports the location noun, while the model distinguishes a hospital from a clinic. |
-| L16 | Straight is practised as the instruction *jalan terus*. |
-| L17 | A waiting area replaces platform. Its components are attested separately, and the compound and contexts are original. |
-| L18 | *bas lain* expresses a change of bus in context. *keluar* describes leaving a building and *arah* describes direction. These are narrower than generic transfer, departure and destination terminology. |
-| L19 | Quarter-hour and three-quarter-hour durations replace quarter past/to. The course material supports duration terminology. The paired *tunggu/menunggu* comparison adds a specific meN- contrast to timetable practice. The other six steps practise time expressions. |
-| L20 | The generic day target is replaced by the meaningful *minggu/minggu-minggu* contrast. The latter is an original contextual plural, and reduplication is optional. Other steps practise date expressions. |
-| L21 | Choosing another day, being unable to attend, and asking the time express rescheduling, cancellation of attendance, and confirmation in context. These are not claimed as dictionary equivalents of the corresponding administrative verbs. |
+| B01 | L18 assesses route, next stop, changing buses, arrival, departure, return, destination and direction. *Menukar bas* is an original contextual composition of the attested change verb. |
+| B02 | L19 assesses minutes, half past, quarter past, quarter to, noon, midnight and early/earliest. Clock hours are part of the three clock expressions. The *awal/terawal* pair supplies an explicit root/derived comparison. |
+| B03 | L21 now asks learners to change an appointment time, cancel an appointment and confirm the time. The verbs are attested and the appointment contexts are original compositions. |
+| B04 | L15 uses *klinik* in medical-clinic contexts. L17 uses *platform* in railway boarding contexts. The latter Wikidata sense links to the public-transport boarding structure. |
 
-The pinned parallel corpus establishes occurrence and a candidate aligned
-sense only. Component locators establish component occurrence only. The
-additional sources support the specified lexical or grammatical lookup, and
-do not certify register, regional use, naturalness or the authored examples.
-The time course is CC BY-SA 4.0, attributed in the source record. The lesson
-examples are original and are not adaptations of course prose. No course
-slides are distributed. Rights and qualified language review remain separate
-public-release gates. No learner validation or release is claimed.
+L16 practises straight as *jalan terus*. L20 compares *minggu* and
+*minggu-minggu* in a context with multiple weeks. Reduplication is optional.
+The remaining steps in L19 and L20 are contextual lexical practice.
 
-Draft-only GAME-03 descriptors bind L19 and L20 to this exact projection.
-Rebind them to the assembled pack before integration. The portable validator
-checks structure and recorded evidence, not fluency or actual permission.
+## Sources
+
+The pinned TALPCo corpus provides lexical occurrence and candidate English
+alignment only. The source registry pins Wikidata CC0 lexemes and
+Wiktionary CC BY-SA 4.0 revisions. The external verifier checks their response
+hashes, lexical tokens and the linked platform concept. Wiktionary attribution
+and license links are retained in the pack. The lexical lookups are not
+copied example sentences. The independently authored contexts require
+language review.
+
+Shellabear's 1912 grammar, §§37–39, describes quarter-hour clock constructions.
+The [Commons file record](https://commons.wikimedia.org/wiki/File:A_practical_Malay_grammar_(IA_practicalmalaygr00sheliala).pdf)
+marks the scan public domain. The historical spelling is modernized in the
+original examples. This source does not establish contemporary register.
+Franco and Lorusso §4.1 supports the general optional count-noun analysis;
+Kamaruddin et al. p. 6 supplies appointment-term occurrence only. Neither
+establishes the naturalness of original examples.
+
+Draft GAME-03 descriptors bind the exact draft projection and must be rebound
+to the assembled pack. The deterministic checks establish structure and
+recorded evidence, not semantic truth, qualified Malay approval, legal
+clearance or learner validation. Independent agent review remains pending.

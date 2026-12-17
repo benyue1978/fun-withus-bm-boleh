@@ -29,8 +29,8 @@
       "Stesen bas itu di belakang pasar."
     ],
     [
-      "Hospital itu di sebelah taman.",
-      "Saya hendak ke hospital itu, bukan ke klinik."
+      "Klinik itu di sebelah taman.",
+      "Saya hendak ke klinik itu, bukan ke hospital."
     ]
   ],
   [
@@ -97,38 +97,38 @@
       "Saya ada tiket untuk perjalanan ini."
     ],
     [
-      "Di mana tempat menunggu untuk penumpang?",
-      "Tempat menunggu itu di sebelah kaunter."
+      "Kereta api itu di platform dua.",
+      "Tunggu di platform nombor dua."
     ]
   ],
   [
     [
-      "Jalan ke bandar itu sempit.",
-      "Jalan ini menuju ke muzium."
+      "Laluan bas ini ke muzium.",
+      "Laluan mana yang menuju ke pasar?"
     ],
     [
-      "Bas itu berhenti di hospital.",
-      "Sila berhenti di depan pintu pagar."
+      "Perhentian seterusnya ialah pasar.",
+      "Turun di perhentian seterusnya."
     ],
     [
-      "Stesen seterusnya ialah stesen bandar.",
-      "Belok di selekoh seterusnya."
-    ],
-    [
-      "Kita perlu naik bas lain di sini.",
-      "Awak perlu tukar ke bas lain di stesen."
+      "Kita perlu menukar bas di stesen ini.",
+      "Awak perlu menukar bas di pasar."
     ],
     [
       "Kereta api akan tiba pada pukul enam.",
       "Saya sudah tiba di terminal."
     ],
     [
-      "Keluar melalui pintu sebelah timur.",
-      "Saya akan keluar dari bangunan itu sebentar lagi."
+      "Bas akan berangkat pada pukul enam.",
+      "Kereta api itu berangkat pada waktu pagi."
     ],
     [
       "Saya pulang dengan bas selepas kelas.",
       "Saya akan pulang selepas mesyuarat."
+    ],
+    [
+      "Destinasi bas ini ialah muzium.",
+      "Bandar itu destinasi terakhir kami."
     ],
     [
       "Kita menuju ke arah pantai.",
@@ -137,20 +137,20 @@
   ],
   [
     [
-      "Bas bertolak pada pukul enam.",
-      "Kelas bermula pada pukul sembilan."
+      "Kita perlu tunggu sepuluh minit.",
+      "Waktu rehat lima minit."
     ],
     [
       "Sekarang pukul tujuh setengah.",
-      "Kereta api itu bertolak pada pukul empat setengah."
+      "Kereta api itu bertolak pada pukul tujuh setengah."
     ],
     [
-      "Kita perlu tunggu suku jam.",
-      "Waktu rehat itu suku jam."
+      "Sekarang pukul tujuh suku.",
+      "Kelas bermula pada pukul tujuh suku."
     ],
     [
-      "Perjalanan bas itu mengambil masa tiga suku jam.",
-      "Saya menunggu selama tiga suku jam."
+      "Sekarang kurang suku pukul lapan.",
+      "Bas tiba kurang suku pukul lapan."
     ],
     [
       "Kaunter tutup pada tengah hari.",
@@ -161,12 +161,12 @@
       "Sekarang sudah tengah malam."
     ],
     [
-      "Sila tunggu hingga pukul lapan.",
-      "Sila tunggu di stesen itu."
+      "Saya tiba awal untuk perjalanan itu.",
+      "Saya akan keluar awal esok."
     ],
     [
-      "Saya sedang menunggu bas pukul lapan.",
-      "Saya sedang menunggu lawatan itu bermula."
+      "Antara tiga bas itu, bas ini yang terawal tiba.",
+      "Bas yang terawal dalam jadual ini tiba pada pukul enam."
     ]
   ],
   [
@@ -225,16 +225,16 @@
       "Boleh kita berjumpa selepas waktu rehat?"
     ],
     [
-      "Boleh kita pilih hari lain untuk temu janji itu?",
-      "Mari kita jumpa pada hari lain."
+      "Boleh kita menukar masa temu janji itu?",
+      "Mari kita menukar masa mesyuarat itu."
     ],
     [
-      "Maaf, saya tidak dapat datang hari ini.",
-      "Saya tidak dapat datang ke mesyuarat itu."
+      "Saya perlu membatalkan temu janji itu.",
+      "Kami akan membatalkan temu janji esok."
     ],
     [
-      "Janji temu itu pukul berapa?",
-      "Kita jumpa pukul berapa esok?"
+      "Saya mahu mengesahkan masa temu janji itu.",
+      "Boleh awak mengesahkan masa mesyuarat itu?"
     ]
   ]
 ]

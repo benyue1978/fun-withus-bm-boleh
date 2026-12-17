@@ -40,3 +40,36 @@ test('draft challenge descriptors bind the exact projection', () => {
   assert.deepEqual(bindWordChallenges(descriptors, projection), descriptors);
   assert.throws(() => bindWordChallenges([{ ...descriptors[0], pack: { ...descriptors[0].pack, checksum: 'stale' } }], projection));
 });
+
+test('reviewed travel, clock, appointment and location senses are assessed', () => {
+  const expected = {
+    l15: ['klinik'],
+    l17: ['platform'],
+    l18: ['laluan', 'perhentian seterusnya', 'menukar bas', 'tiba', 'berangkat', 'pulang', 'destinasi', 'arah'],
+    l19: ['minit', 'pukul tujuh setengah', 'pukul tujuh suku', 'kurang suku pukul lapan', 'tengah hari', 'tengah malam', 'awal', 'terawal'],
+    l21: ['menukar masa', 'membatalkan temu janji', 'mengesahkan masa']
+  };
+  for (const [edition, forms] of Object.entries(expected)) {
+    const targets = pack.targets.filter(t => t.introducedByStepId.startsWith(edition + '-'));
+    for (const form of forms) {
+      const target = targets.find(t => t.forms[0] === form);
+      assert.ok(target, edition + ': ' + form);
+      const models = pack.reviewPrompts.filter(p => p.targetId === target.id);
+      assert.equal(models.length, 2);
+      assert.ok(models.every(p => p.answerModel.toLocaleLowerCase('ms').includes(form)));
+    }
+  }
+  const clock = pack.puzzleInstances.find(p => p.editionId === 'l19').steps;
+  assert.match(clock[6].prompt, /awal and terawal/);
+  assert.match(clock[7].prompt, /awal and terawal/);
+  for (const step of clock.slice(6)) {
+    assert.deepEqual(new Set(step.interaction.meanings.map(m => m.text)), new Set(['early', 'earliest']));
+  }
+  const registry = read('source-registry.json');
+  for (const source of registry) {
+    assert.ok(Number.isInteger(source.revision));
+    assert.match(source.sha256, /^[a-f0-9]{64}$/);
+    const record = pack.rightsRecords.find(r => r.subjectId === source.id);
+    assert.equal(record.licenseOrConsent, source.license);
+  }
+});

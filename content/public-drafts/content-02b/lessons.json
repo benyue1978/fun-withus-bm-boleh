@@ -45,10 +45,10 @@
         "Tell a visitor where the bus station is."
       ],
       [
-        "hospital",
-        "hospital",
-        "Point out the hospital on a town map.",
-        "Tell a driver which hospital you mean."
+        "klinik",
+        "clinic",
+        "Point out the clinic on a town map.",
+        "Tell a driver which clinic you mean."
       ]
     ]
   },
@@ -151,10 +151,10 @@
         "Tell the attendant you have a ticket."
       ],
       [
-        "tempat menunggu",
-        "waiting area",
-        "Ask where to wait before boarding a train.",
-        "Point out a waiting area at a bus terminal."
+        "platform",
+        "platform (at a station)",
+        "Ask which platform to use before boarding a train.",
+        "Point out the second platform at a station."
       ]
     ]
   },
@@ -162,28 +162,22 @@
     "title": "Semak laluan sebelum bertolak",
     "rows": [
       [
-        "jalan",
-        "road or way",
-        "Match a note about the road to a map.",
-        "Tell a visitor which way leads to a museum."
+        "laluan",
+        "route",
+        "Identify the bus route on a map.",
+        "Ask which route goes to the museum."
       ],
       [
-        "berhenti",
-        "stop",
-        "Explain that a bus stops by a hospital.",
-        "Tell a driver to stop in front of a gate."
+        "perhentian seterusnya",
+        "next stop",
+        "Name the next stop on a bus route.",
+        "Tell a passenger where to get off at the next stop."
       ],
       [
-        "seterusnya",
-        "next",
-        "Identify the next station on a route.",
-        "Tell a friend to turn at the next corner."
-      ],
-      [
-        "bas lain",
-        "another bus",
-        "Explain that passengers change to another bus.",
-        "Tell a visitor to transfer to another bus."
+        "menukar bas",
+        "change buses",
+        "Explain where passengers transfer to a second bus.",
+        "Tell a friend to change buses at the station."
       ],
       [
         "tiba",
@@ -192,16 +186,22 @@
         "Confirm you have arrived at a terminal."
       ],
       [
-        "keluar",
-        "go out",
-        "Tell a visitor to leave a station through the east exit.",
-        "Tell a friend when you will leave a building."
+        "berangkat",
+        "depart",
+        "Tell a passenger when the bus departs.",
+        "Tell a friend when the train leaves."
       ],
       [
         "pulang",
         "return home",
         "Explain how you return home after class.",
         "Tell a colleague when you will go home."
+      ],
+      [
+        "destinasi",
+        "destination",
+        "Name the destination of a bus journey.",
+        "Tell a rider where the journey ends."
       ],
       [
         "arah",
@@ -215,32 +215,32 @@
     "title": "Jam di ruang menunggu",
     "rows": [
       [
-        "pukul",
-        "o’clock or at a clock time",
-        "State the departure time as six o’clock.",
-        "State when a class starts at nine."
+        "minit",
+        "minute",
+        "State that a wait lasts ten minutes.",
+        "Tell a friend a break lasts five minutes."
       ],
       [
-        "setengah",
-        "half past in a clock expression",
+        "pukul tujuh setengah",
+        "half past seven",
         "Read a timetable showing 7:30.",
-        "Tell a friend a train leaves at 4:30."
+        "Tell a friend a train leaves at 7:30."
       ],
       [
-        "suku jam",
-        "a quarter of an hour",
-        "Describe a short wait of fifteen minutes.",
-        "Tell a student how long a short break lasts."
+        "pukul tujuh suku",
+        "quarter past seven",
+        "Read a timetable showing 7:15.",
+        "Tell a friend class begins at 7:15."
       ],
       [
-        "tiga suku jam",
-        "three quarters of an hour",
-        "Describe a forty-five-minute bus trip.",
-        "Explain a forty-five-minute wait at a desk."
+        "kurang suku pukul lapan",
+        "quarter to eight",
+        "Read a clock showing 7:45.",
+        "Tell a friend it is 7:45."
       ],
       [
         "tengah hari",
-        "noon or midday",
+        "noon",
         "Say when the counter closes at noon.",
         "Tell a friend to meet at midday."
       ],
@@ -251,16 +251,16 @@
         "Explain a clock showing midnight."
       ],
       [
-        "tunggu",
-        "wait (base form)",
-        "Ask a group to wait until eight.",
-        "Ask a friend to wait at the station."
+        "awal",
+        "early",
+        "Say you arrived early for a trip.",
+        "Tell a friend you will leave early."
       ],
       [
-        "menunggu",
-        "to wait (prefixed form)",
-        "Explain that you are waiting for the eight o’clock bus.",
-        "Tell a visitor you are waiting for the tour."
+        "terawal",
+        "earliest",
+        "Identify the earliest of three departures.",
+        "Name the earliest bus in a timetable."
       ]
     ]
   },
@@ -351,22 +351,22 @@
         "Ask for a meeting after the break."
       ],
       [
-        "hari lain",
-        "another day",
-        "Ask to move a booking to another day.",
-        "Suggest another day for a study meeting."
+        "menukar masa",
+        "change the time",
+        "Ask to reschedule an appointment for a different time.",
+        "Suggest changing the time of a study meeting."
       ],
       [
-        "tidak dapat datang",
-        "cannot come",
-        "Cancel your attendance at a booking.",
-        "Tell a classmate you cannot come to the meeting."
+        "membatalkan temu janji",
+        "cancel an appointment",
+        "Tell a service desk you need to cancel an appointment.",
+        "Tell a friend the appointment must be cancelled."
       ],
       [
-        "pukul berapa",
-        "what time",
-        "Confirm the clock time of an appointment.",
-        "Ask what time the study meeting is confirmed for."
+        "mengesahkan masa",
+        "confirm the time",
+        "Confirm the time of an appointment with the desk.",
+        "Confirm the time of a study meeting with a friend."
       ]
     ]
   }

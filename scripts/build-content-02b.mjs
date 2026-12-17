@@ -39,19 +39,28 @@ function addLicensedSource(id, title, authors, publisher, url, date, attribution
   pack.rightsRecords.push({ id: 'rights-' + id, subjectType: 'sourceRecord', subjectId: 'source-' + id,
     licenseOrConsent: license, attribution, permittedUses: ['learner-projection'], status: 'eligible' });
 }
-addLicensedSource('time', 'NOMBOR (waktu)', 'Jamilah Bebe Binti Mohamad', 'Universiti Malaysia Pahang OpenCourseWare',
-  'https://ocw.ump.edu.my/pluginfile.php/3858/mod_resource/content/2/NOMBOR%20%28waktu%29%20%28FP%29.pdf',
-  '2017-08-27', 'Mohamad (2017), NOMBOR (waktu), p. 2, CC BY-SA 4.0',
-  'https://creativecommons.org/licenses/by-sa/4.0/');
 addLicensedSource('mjssh', 'Kesan dan Cabaran Pelaksanaan Saringan Kanser Kolorektal dalam Komuniti PPR Kuala Lumpur: Perspektif Pembangunan Komuniti',
   'Mohd Arman Kamaruddin, Mohammad Mujaheed Hassan and Amna Md Noor', 'Malaysian Journal of Social Sciences and Humanities',
   'https://doi.org/10.47405/mjssh.v10i9.3592', '2025-09-26', 'Kamaruddin, Hassan and Md Noor (2025), https://doi.org/10.47405/mjssh.v10i9.3592, CC BY 4.0');
 addLicensedSource('reduplication', 'A Unified Morphosyntactic Analysis of Reduplication as Inclusion',
   'Ludovico Franco and Paolo Lorusso', 'Languages, MDPI', 'https://doi.org/10.3390/languages11030038',
   '2026-02-27', 'Franco and Lorusso (2026), https://doi.org/10.3390/languages11030038, CC BY 4.0');
-addLicensedSource('nomoto', 'A Family Problems Narrative Text for SCOPIC of Standard Malay',
-  'Hiroki Nomoto', 'Asian and African Languages and Linguistics 16, 45–59', 'https://doi.org/10.15026/117156',
-  '2022-01-01', 'Nomoto (2022), https://doi.org/10.15026/117156, CC BY 4.0');
+for (const source of read(dir + 'source-registry.json')) {
+  const rightsId = source.id.replace('source-', 'rights-');
+  const attribution = source.creatorAttribution + ', ' + source.title + ', revision ' + source.revision +
+    ', ' + (source.license.includes('/zero/') ? 'CC0' : 'CC BY-SA 4.0');
+  pack.sources.push({ id: source.id, title: source.title, creatorAttribution: source.creatorAttribution,
+    publisher: source.publisher, canonicalUrl: source.canonicalUrl, publishedAt: null, accessDate: '2026-12-18',
+    attributionText: attribution, usageMode: 'Lexical lookup only; contexts and examples are original.',
+    rightsRecordIds: [rightsId] });
+  pack.rightsRecords.push({ id: rightsId, subjectType: 'sourceRecord', subjectId: source.id,
+    licenseOrConsent: source.license, attribution, permittedUses: ['learner-projection'], status: 'eligible' });
+}
+addLicensedSource('shellabear', 'A Practical Malay Grammar, third edition',
+  'Rev. W. G. Shellabear', 'Methodist Publishing House, Singapore',
+  'https://upload.wikimedia.org/wikipedia/commons/6/62/A_practical_Malay_grammar_%28IA_practicalmalaygr00sheliala%29.pdf',
+  '1912-01-01', 'Shellabear (1912), A Practical Malay Grammar, 3rd ed., §§37–39, public domain',
+  'https://creativecommons.org/publicdomain/mark/1.0/');
 const sourceId = pack.sources[0].id;
 const eid = n => 'l' + String(n + 15).padStart(2, '0');
 const tid = (n, i) => eid(n) + '-t' + String(i + 1).padStart(2, '0');
@@ -64,7 +73,7 @@ const ordering = [
   ['Saya akan', 'naik bas', 'ke pasar.'], ['Kami akan', 'naik kereta api', 'ke Ipoh.'],
   ['Kereta saya', 'ada', 'di luar.'], ['Boleh panggil', 'teksi', 'untuk saya?'],
   ['Mari kita', 'berjalan kaki', 'ke perpustakaan.'], ['Saya mahu', 'naik kereta api', 'ke bandar.'],
-  ['Saya ada', 'tiket', 'untuk perjalanan ini.'], ['Tempat menunggu', 'itu', 'di sebelah kaunter.']
+  ['Saya ada', 'tiket', 'untuk perjalanan ini.'], ['Tunggu di', 'platform', 'nombor dua.']
 ];
 for (const [n, lesson] of lessons.entries()) {
   const id = eid(n), rows = lesson.rows, puzzleId = id + '-puzzle', sparkId = id + '-spark';
@@ -80,15 +89,19 @@ for (const [n, lesson] of lessons.entries()) {
         support: 'General optional count-noun reduplication; the plural context is original', senseStatus: 'grammar-lookup' },
       'General count-noun account for ' + form)] : [];
     const rootEvs = n === 4 && i >= 6 ? [evidence(targetId + '-root-contrast', 'target', targetId,
-      { sourceId: 'source-nomoto', locator: 'p. 45', matchedText: form,
-        support: 'General Malay voice-prefix context; the specific contrast is an original teaching analysis', senseStatus: 'grammar-lookup' },
-      'Compare tunggu and menunggu in this context')] : [];
+      { sourceId: 'source-wt-awal', locator: 'Malay adjective and derived term, revision 95527174', matchedText: form,
+        support: 'Malay early/earliest comparison; the specific contrast is an original teaching analysis', senseStatus: 'grammar-lookup' },
+      'Compare awal and terawal in this context')] : [];
+    const clockEvs = n === 4 && [2, 3].includes(i) ? [evidence(targetId + '-clock', 'target', targetId,
+      { sourceId: 'source-shellabear', locator: '1912 third edition, §§37–39, pp. 15–16',
+        matchedText: 'suku', support: 'Historical quarter-hour clock construction; spelling modernized, new hour', senseStatus: 'grammar-lookup' },
+      'Clock construction for ' + form)] : [];
     const componentEvs = (loc.components ?? []).map((component, j) => evidence(targetId + '-component-' + (j + 1),
       'target', targetId, { ...component, senseStatus: 'component-only', support: 'Attested component only; original composition requires review' },
       'Component lookup for ' + component.matchedText + ' in ' + form));
     pack.targets.push({ id: targetId, kind: form.includes(' ') ? 'phrase' : 'word', forms: [form],
       glosses: [{ locale: 'en', text: gloss }], register: ['unreviewed'], region: ['unspecified'],
-      introducedByStepId: stepId, evidenceLinkIds: [targetEv, ...componentEvs, ...grammarEvs, ...rootEvs] });
+      introducedByStepId: stepId, evidenceLinkIds: [targetEv, ...componentEvs, ...grammarEvs, ...rootEvs, ...clockEvs] });
     for (const [j, recordKind] of ['example', 'usage-note'].entries()) {
       const rid = targetId + '-ling-' + (j + 1);
       const ev = evidence(rid + '-evidence', 'linguisticRecord', rid, loc, 'Lexical lookup for ' + form);
@@ -109,6 +122,7 @@ for (const [n, lesson] of lessons.entries()) {
       const formId = stepId + '-form', one = stepId + '-meaning-a', two = stepId + '-meaning-b';
       interaction = { kind: 'word-form-meaning', forms: [{ id: formId, text: form }],
         meanings: [{ id: one, text: gloss }, { id: two, text: next[1] }] };
+      if (n === 4 && i >= 6) interaction.meanings[1].text = i === 6 ? 'earliest' : 'early';
       responses = [one, two].map(meaningId => ({ kind: interaction.kind, formId, meaningId }));
     } else if (kind === 2) {
       const items = ordering[i].map((text, j) => ({ id: stepId + '-part-' + (j + 1), text }));
@@ -132,7 +146,7 @@ for (const [n, lesson] of lessons.entries()) {
     }
     if (kind === 3 && flip) interaction.rightItems.reverse();
     const prompt = kind === 0 ? a :
-      kind === 1 && n === 4 && i >= 6 ? a + ' Compare tunggu and menunggu. Choose the meaning of ' + form + '.' :
+      kind === 1 && n === 4 && i >= 6 ? a + ' Compare awal and terawal. Choose the meaning of ' + form + '.' :
       kind === 1 && n === 5 && i === 4 ? a + ' Compare minggu and minggu-minggu. Choose the meaning of the repeated form.' :
       kind === 1 && n === 5 && i === 3 ? a + ' Compare minggu and minggu-minggu. Choose the meaning of minggu.' :
       kind === 1 ? a + ' Choose the meaning of ' + form + '.' :
