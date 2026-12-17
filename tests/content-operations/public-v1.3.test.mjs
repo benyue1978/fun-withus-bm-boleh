@@ -4,12 +4,14 @@ import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import test from 'node:test';
 import { createPublicSchemaFixture } from '../../scripts/build-public-schema-fixture.mjs';
+import { validateObservedPublicRun } from '../../tools/content-operations/public-v2.mjs';
+import { evaluateRelease as evaluateObserved } from '../../tools/content-release/public-v2-gate.mjs';
 import { validatePublicRun } from '../../tools/content-operations/public-v1.3.mjs';
 import { evaluateRelease, REQUIRED_LENSES } from '../../tools/content-release/public-v1.3-gate.mjs';
 import { canonicalChecksum, packContentChecksum } from '../../scripts/canonical-content.mjs';
 
 const hash = b => createHash('sha256').update(b).digest('hex');
-function fixture() {
+function fixture({ observed = false } = {}) {
   const files = new Map();
   const put = (path, value, revision = 'a'.repeat(40)) => {
     const bytes = Buffer.isBuffer(value) ? value : Buffer.from(JSON.stringify(value));
@@ -53,15 +55,44 @@ function fixture() {
     reviewerSkill: skill(reviewerSkill), dependencies, artifactPaths: ['content.json', ...dependencies.map(d => d.path)],
     lenses: REQUIRED_LENSES.map(lensId => ({ lensId, result: 'pass', evidence: ['Synthetic test only'], findingIds: [] })),
     findings: [], verdict: 'pass', nextOwner: 'test', limits: ['Synthetic only'] };
+  if (observed) {
+    report.reportVersion = '2.0.0';
+    for (const actor of [report.author, report.reviewer]) {
+      actor.runId = null;
+      actor.runIdAvailability = 'unavailable';
+    }
+  }
   const reportPin = put('report.json', report);
+  const runDependencies = [...dependencies];
+  let observedHandoff;
+  if (observed) {
+    const revision = 'a'.repeat(40);
+    for (const p of ['content/reviews/review-report.v2.schema.json', 'tools/content-release/public-v2-gate.mjs'])
+      runDependencies.push({ path: p, sha256: hash(read(p)), revision });
+    const reportSha256 = hash(JSON.stringify(report));
+    observedHandoff = { reportSha256 };
+    for (const kind of ['author', 'reviewer']) {
+      const actor = report[kind];
+      const binding = { formatVersion: 1, kind, actorId: actor.actorId, roleId: actor.roleId,
+        sourceIssue: report.sourceIssue, contentSha256: content.sha256, reportSha256 };
+      const evidence = put(kind + '-evidence.json', { ...binding, description: 'Synthetic only',
+        ...(kind === 'reviewer' ? { verdict: report.verdict, lenses: report.lenses.map(l => l.lensId), findings: [] } : {}) });
+      const artifact = put(kind + '-artifact.json', { ...binding, evidence });
+      const trace = put(kind + '-trace.json', { ...binding, artifact, runId: null,
+        runIdAvailability: 'unavailable', observedBy: 'synthetic-coordinator', observation: 'Synthetic dispatch' });
+      runDependencies.push(evidence, artifact, trace);
+      observedHandoff[kind] = trace;
+    }
+  }
   function event(stage, who, inputs, outputs, extra = {}) {
     const dispatchId = stage + '-synthetic';
     const dispatchEvidence = put(stage + '-dispatch.json', { ...who, dispatchId, scope: 'Synthetic only', evidenceSource: 'Synthetic test' });
     return put(stage + '.json', { stage, scope: 'Synthetic only', ...who, dispatchId, dispatchEvidence, inputs, outputs, ...extra });
   }
 
-  const resolveArtifact = p => ({ bytes: read(p), revision: dependencies[0].revision });
-  const result = evaluateRelease({ report, sourceIssue: report.sourceIssue, resolveArtifact });
+  const resolveArtifact = p => ({ bytes: read(p), revision: observed
+    ? runDependencies.find(d => d.path === p)?.revision : dependencies[0].revision });
+  const result = (observed ? evaluateObserved : evaluateRelease)({ report, sourceIssue: report.sourceIssue, resolveArtifact, observedHandoff });
   const authorHandoff = put('author-handoff.json', { contentSha256: content.sha256, actorId: actor.actorId,
       sourceIssue: report.sourceIssue, schemaVersion: '1.3.0', scope: 'Synthetic only',
       sources: pack.sources.map(s => ({ sourceId: s.id, rightsRecordIds: s.rightsRecordIds,
@@ -71,7 +102,8 @@ function fixture() {
   const events = [event('author', actor, [issue], [content, authorHandoff]),
     event('review', reviewer, [content, authorHandoff], [reportPin, languageEvidence], { reviewedHash: content.sha256 })];
   return { files, put, read, event, actor, reviewer, report, result, record: {
-    version: '1.3.0', issue, backlogId: 'CONTENT-01', scope: 'Synthetic only', dependencies, events,
+    version: observed ? '2.0.0' : '1.3.0', issue, backlogId: 'CONTENT-01', scope: 'Synthetic only', dependencies: runDependencies, events,
+    ...(observed ? { observedHandoff } : {}),
     authorHandoff,
     content, report: reportPin, status: result.status, gate: put('gate.json', { status: result.status, codes: result.codes }),
     languageEvidence,
@@ -191,4 +223,17 @@ test('initial reports must be complete and blocking severity cannot be downgrade
   g.record.events.push(g.event('fix', g.actor, [g.record.content, initialPin], [fixed], { findingIds: ['F1'] }),
     g.event('recheck', g.reviewer, [fixed], [finalPin], { reviewedHash: fixed.sha256 }));
   assert.throws(() => validatePublicRun(g.record, g.read), /RECHECK-BINDING/);
+});
+
+test('observed coordinator binds full-pack review and rejects invented run IDs and stale traces', () => {
+  const f = fixture({ observed: true });
+  assert.equal(f.result.status, 'release-eligible', JSON.stringify(f.result.codes));
+  assert.equal(validateObservedPublicRun(f.record, f.read).status, 'release-eligible');
+  const event = JSON.parse(f.read('review.json'));
+  event.runId = 'invented';
+  f.record.events[1] = f.put('review.json', event);
+  assert.throws(() => validateObservedPublicRun(f.record, f.read), /ACTOR-EVIDENCE/);
+  const g = fixture({ observed: true });
+  g.files.set('reviewer-trace.json', Buffer.from('{}'));
+  assert.throws(() => validateObservedPublicRun(g.record, g.read), /STALE-ARTIFACT/);
 });
