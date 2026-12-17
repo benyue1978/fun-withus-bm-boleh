@@ -26,6 +26,13 @@ describe("Pocket pinned context", () => {
       form: "buku", gloss: "book", title: "Di meja", context: "Ini buku saya.", editionId: "edition-1",
     });
   });
+  it("revisits declared earlier-edition highlights without requiring current puzzle membership", async () => {
+    vi.stubGlobal("crypto", webcrypto);
+    const later = { ...projection, puzzles: [{ ...projection.puzzles[0], steps: [{ targetId: "later-target" }] }] };
+    expect(await resolvePocketEntry(saved, later)).toMatchObject({ editionId: "edition-1", form: "buku" });
+    const forged = { ...later, sparks: [{ ...later.sparks[0], highlightRefIds: [] }] };
+    expect(await resolvePocketEntry(saved, forged)).toEqual({ saved });
+  });
   it("retains the record when version, highlight, checksum or graph differs", async () => {
     vi.stubGlobal("crypto", webcrypto);
     const stale = { ...saved, contentVersionId: "version-0" };
@@ -38,7 +45,7 @@ describe("Pocket pinned context", () => {
     expect(await resolvePocketEntry(legacy, projection)).toEqual({ saved: legacy });
     const badHash = { ...projection, highlightRefs: [{ ...projection.highlightRefs[0], bodyChecksum: "wrong" }] };
     expect(await resolvePocketEntry(saved, badHash)).toEqual({ saved });
-    const badGraph = { ...projection, puzzles: [{ ...projection.puzzles[0], steps: [] }] };
+    const badGraph = { ...projection, puzzles: [{ ...projection.puzzles[0], editionId: "other" }] };
     expect(await resolvePocketEntry(saved, badGraph)).toEqual({ saved });
   });
 });
