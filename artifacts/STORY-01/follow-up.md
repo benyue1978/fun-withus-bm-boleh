@@ -25,3 +25,11 @@ S3 remains open as UX-03 #248. Independent inspection found that disabling a foc
 CI run 50046100488 failed the highlight exploration test because it clicked a highlight while save completion was still unlocking the controls. The test now waits for the control to be enabled. Full `pnpm unit` passed locally.
 
 The existing IndexedDB unique profile/target index and commit logic preserve one saved context per target. The reader now explains when a different context or version is saved and disables saving until that record is managed in Pocket. A regression checks switching between two highlights for the same target and returning to the saved context. Supporting multiple saved contexts would require a storage and transfer contract change. Independent recheck remains pending.
+
+## Independent final recheck
+
+Reviewed revision 48bf0e1dc5a3db132bab9c9aa2aa3a849d76ef60. Reviewer role: independent story final recheck.
+
+The highlight test now waits for enabled controls after the asynchronous save. The repeated-target regression checks the other context is explained and cannot be saved, then returns to the original saved context. The IndexedDB profileTarget index is unique and the commit path preserves the original context. Pocket resolution checks the saved version and checksum, declared highlight, linked edition and puzzle, and body checksum without requiring current puzzle-step membership.
+
+CodeRabbit thread PRRT_kwDOWIviuM7FimxD is nonblocking within the existing one-save-per-profile/target contract. Multiple contexts would require a storage and transfer contract change. Existing S3 focus work remains tracked as UX-03 #248. Full pnpm unit passed locally. Hosted checks remain subject to current PR status.
