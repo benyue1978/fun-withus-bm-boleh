@@ -5,7 +5,7 @@
       "schemaVersion": "1.3.0",
       "packId": "content-02c-draft",
       "packVersion": "1.3.0",
-      "checksum": "50011b08144170dfa8f86d6f234b0d8054866225a6fbb6e338ae76bb1c5f3dea"
+      "checksum": "f58ec651fed827ae30f0093af4f90f3cea8a064472e1f56c0a2daf0f86185d90"
     },
     "editionId": "l26",
     "puzzleId": "l26-puzzle",
@@ -58,7 +58,7 @@
       "schemaVersion": "1.3.0",
       "packId": "content-02c-draft",
       "packVersion": "1.3.0",
-      "checksum": "50011b08144170dfa8f86d6f234b0d8054866225a6fbb6e338ae76bb1c5f3dea"
+      "checksum": "f58ec651fed827ae30f0093af4f90f3cea8a064472e1f56c0a2daf0f86185d90"
     },
     "editionId": "l27",
     "puzzleId": "l27-puzzle",
@@ -94,7 +94,7 @@
         "targetId": "l27-t06"
       },
       {
-        "form": "terus membaca",
+        "form": "terus belajar",
         "stepId": "l27-step-7",
         "targetId": "l27-t07"
       },

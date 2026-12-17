@@ -1363,12 +1363,12 @@
       "id": "l27-t07",
       "kind": "phrase",
       "forms": [
-        "terus membaca"
+        "terus belajar"
       ],
       "glosses": [
         {
           "locale": "en",
-          "text": "keep reading"
+          "text": "keep studying"
         }
       ],
       "register": [
@@ -1379,8 +1379,7 @@
       ],
       "introducedByStepId": "l27-step-7",
       "evidenceLinkIds": [
-        "l27-t07-evidence",
-        "l27-t07-component-1"
+        "l27-t07-evidence"
       ]
     },
     {
@@ -1518,8 +1517,7 @@
       ],
       "introducedByStepId": "l28-step-5",
       "evidenceLinkIds": [
-        "l28-t05-evidence",
-        "l28-t05-component-1"
+        "l28-t05-evidence"
       ]
     },
     {
@@ -2610,7 +2608,7 @@
       "targetId": "l27-t07",
       "kind": "example",
       "locale": "ms-MY",
-      "text": "terus membaca",
+      "text": "terus belajar",
       "context": "Headword in the original lesson.",
       "evidenceLinkIds": [
         "l27-t07-ling-1-evidence"
@@ -2621,7 +2619,7 @@
       "targetId": "l27-t07",
       "kind": "usage-note",
       "locale": "en",
-      "text": "Proposed meaning: keep reading. Check register in the two transfer settings.",
+      "text": "Proposed meaning: keep studying. Check register in the two transfer settings.",
       "context": "Original draft; usage requires independent review.",
       "evidenceLinkIds": [
         "l27-t07-ling-2-evidence"
@@ -5647,7 +5645,7 @@
           "id": "l26-step-2",
           "sequence": 2,
           "targetId": "l26-t02",
-          "prompt": "Describe washing your face. Compare basuh and membasuh. Choose the meaning of the active form.",
+          "prompt": "Describe washing your face. Compare basuh, membasuh and dibasuh. Choose the meaning of membasuh.",
           "interaction": {
             "kind": "word-form-meaning",
             "forms": [
@@ -5663,7 +5661,7 @@
               },
               {
                 "id": "l26-step-2-meaning-b",
-                "text": "eat"
+                "text": "be washed"
               }
             ]
           },
@@ -5813,7 +5811,7 @@
               },
               {
                 "id": "l26-step-4-meaning-b",
-                "text": "study"
+                "text": "a worker"
               }
             ]
           },
@@ -5884,7 +5882,7 @@
             "meanings": [
               {
                 "id": "l26-step-5-meaning-b",
-                "text": "sleep"
+                "text": "teach someone"
               },
               {
                 "id": "l26-step-5-meaning-a",
@@ -6034,7 +6032,7 @@
             "meanings": [
               {
                 "id": "l26-step-7-meaning-b",
-                "text": "morning routine"
+                "text": "clothing"
               },
               {
                 "id": "l26-step-7-meaning-a",
@@ -6221,7 +6219,7 @@
               },
               {
                 "id": "l27-step-1-meaning-b",
-                "text": "then"
+                "text": "begin"
               }
             ]
           },
@@ -6505,7 +6503,7 @@
           "id": "l27-step-5",
           "sequence": 5,
           "targetId": "l27-t05",
-          "prompt": "Choose the meaning of the expression.",
+          "prompt": "Say when you begin your routine. Compare mula, mula-mula and memulakan. Choose the meaning of memulakan.",
           "interaction": {
             "kind": "word-form-meaning",
             "forms": [
@@ -6521,7 +6519,7 @@
               },
               {
                 "id": "l27-step-5-meaning-b",
-                "text": "end"
+                "text": "at first"
               }
             ]
           },
@@ -6592,7 +6590,7 @@
             "meanings": [
               {
                 "id": "l27-step-6-meaning-b",
-                "text": "keep reading"
+                "text": "keep studying"
               },
               {
                 "id": "l27-step-6-meaning-a",
@@ -6661,7 +6659,7 @@
             "forms": [
               {
                 "id": "l27-step-7-form",
-                "text": "terus membaca"
+                "text": "terus belajar"
               }
             ],
             "meanings": [
@@ -6671,7 +6669,7 @@
               },
               {
                 "id": "l27-step-7-meaning-a",
-                "text": "keep reading"
+                "text": "keep studying"
               }
             ]
           },
@@ -6684,7 +6682,7 @@
                 "meaningId": "l27-step-7-meaning-a"
               },
               "decision": "accept",
-              "rationale": "The proposed response expresses keep reading; independent language review pending.",
+              "rationale": "The proposed response expresses keep studying; independent language review pending.",
               "feedbackRefId": "l27-step-7-feedback-accept"
             },
             {
@@ -8269,15 +8267,15 @@
       "id": "l27-transfer-13",
       "targetId": "l27-t07",
       "introducedByEditionId": "l27",
-      "transferContext": "Describe continuing to read.",
-      "answerModel": "Saya terus membaca selepas makan."
+      "transferContext": "Describe continuing to study.",
+      "answerModel": "Saya terus belajar selepas makan."
     },
     {
       "id": "l27-transfer-14",
       "targetId": "l27-t07",
       "introducedByEditionId": "l27",
-      "transferContext": "Ask a friend to keep reading.",
-      "answerModel": "Awak boleh terus membaca di sini."
+      "transferContext": "Ask a friend to keep studying.",
+      "answerModel": "Awak boleh terus belajar di sini."
     },
     {
       "id": "l27-transfer-15",
@@ -8489,6 +8487,34 @@
       "usageMode": "Lexical attestation only; original examples and fiction require review.",
       "rightsRecordIds": [
         "rights-noorashid"
+      ]
+    },
+    {
+      "id": "source-aziz",
+      "title": "Pengaruh Media Sosial Terhadap Penampilan Akhlak",
+      "creatorAttribution": "Mohd Fadhil Aziz and Mardzelah Makhsin",
+      "publisher": "International Journal of Education, Psychology and Counseling, 6(42), 74–82",
+      "canonicalUrl": "https://doi.org/10.35631/IJEPC.642007",
+      "publishedAt": null,
+      "accessDate": "2026-12-18",
+      "attributionText": "Mohd Fadhil Aziz and Mardzelah Makhsin, Pengaruh Media Sosial Terhadap Penampilan Akhlak, CC BY 4.0",
+      "usageMode": "Lexical attestation only; original examples and fiction require review.",
+      "rightsRecordIds": [
+        "rights-aziz"
+      ]
+    },
+    {
+      "id": "source-wikidata-datuk",
+      "title": "Wikidata Lexeme L475584",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/w/index.php?title=Lexeme:L475584&oldid=2483287993",
+      "publishedAt": null,
+      "accessDate": "2026-12-18",
+      "attributionText": "Wikidata contributors, Wikidata Lexeme L475584, CC0",
+      "usageMode": "Lexical attestation only; original examples and fiction require review.",
+      "rightsRecordIds": [
+        "rights-wikidata-datuk"
       ]
     }
   ],
@@ -8850,25 +8876,25 @@
       "id": "l23-t07-evidence",
       "subjectType": "target",
       "subjectId": "l23-t07",
-      "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 3277",
-      "claim": "Lookup for datuk; proposed gloss: grandfather (Aligned corpus occurrence; proposed sense and original usage require review; matched component: datuk; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-wikidata-datuk",
+      "locator": "Lexeme L475584 revision 2483287993, sense L475584-S1",
+      "claim": "Lookup for datuk; proposed gloss: grandfather (Wikidata English gloss grandfather; contextual usage remains provisional; matched component: datuk; source sense status sense-gloss; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l23-t07-ling-1-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l23-t07-ling-1",
-      "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 3277",
-      "claim": "Lexical lookup for datuk (Aligned corpus occurrence; proposed sense and original usage require review; matched component: datuk; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-wikidata-datuk",
+      "locator": "Lexeme L475584 revision 2483287993, sense L475584-S1",
+      "claim": "Lexical lookup for datuk (Wikidata English gloss grandfather; contextual usage remains provisional; matched component: datuk; source sense status sense-gloss; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l23-t07-ling-2-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l23-t07-ling-2",
-      "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 3277",
-      "claim": "Lexical lookup for datuk (Aligned corpus occurrence; proposed sense and original usage require review; matched component: datuk; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-wikidata-datuk",
+      "locator": "Lexeme L475584 revision 2483287993, sense L475584-S1",
+      "claim": "Lexical lookup for datuk (Wikidata English gloss grandfather; contextual usage remains provisional; matched component: datuk; source sense status sense-gloss; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l23-t08-evidence",
@@ -9738,33 +9764,25 @@
       "id": "l27-t07-evidence",
       "subjectType": "target",
       "subjectId": "l27-t07",
-      "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 2899",
-      "claim": "Lookup for terus membaca; proposed gloss: keep reading (Attested components; composition and any suffix are original inferences requiring review; matched component: terus; source sense status candidate; semantic fit, register and naturalness require review.)"
-    },
-    {
-      "id": "l27-t07-component-1",
-      "subjectType": "target",
-      "subjectId": "l27-t07",
-      "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 1491",
-      "claim": "Component lookup for membaca in terus membaca (Attested component only; original composition requires review; matched component: membaca; source sense status component-only; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-hussin",
+      "locator": "Article p. 523",
+      "claim": "Lookup for terus belajar; proposed gloss: keep studying (Continuation of learning in article; original routine contexts require review; matched component: terus belajar; source sense status context-attested; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l27-t07-ling-1-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l27-t07-ling-1",
-      "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 2899",
-      "claim": "Lexical lookup for terus membaca (Attested components; composition and any suffix are original inferences requiring review; matched component: terus; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-hussin",
+      "locator": "Article p. 523",
+      "claim": "Lexical lookup for terus belajar (Continuation of learning in article; original routine contexts require review; matched component: terus belajar; source sense status context-attested; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l27-t07-ling-2-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l27-t07-ling-2",
-      "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 2899",
-      "claim": "Lexical lookup for terus membaca (Attested components; composition and any suffix are original inferences requiring review; matched component: terus; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-hussin",
+      "locator": "Article p. 523",
+      "claim": "Lexical lookup for terus belajar (Continuation of learning in article; original routine contexts require review; matched component: terus belajar; source sense status context-attested; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l27-t08-evidence",
@@ -9898,33 +9916,25 @@
       "id": "l28-t05-evidence",
       "subjectType": "target",
       "subjectId": "l28-t05",
-      "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 1233",
-      "claim": "Lookup for tidak pernah; proposed gloss: never (Attested components; composition and any suffix are original inferences requiring review; matched component: tidak; source sense status candidate; semantic fit, register and naturalness require review.)"
-    },
-    {
-      "id": "l28-t05-component-1",
-      "subjectType": "target",
-      "subjectId": "l28-t05",
-      "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 3394",
-      "claim": "Component lookup for pernah in tidak pernah (Attested component only; original composition requires review; matched component: pernah; source sense status component-only; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-aziz",
+      "locator": "Article p. 79",
+      "claim": "Lookup for tidak pernah; proposed gloss: never (Temporal negation in article; original habit contexts require review; matched component: tidak pernah; source sense status context-attested; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l28-t05-ling-1-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l28-t05-ling-1",
-      "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 1233",
-      "claim": "Lexical lookup for tidak pernah (Attested components; composition and any suffix are original inferences requiring review; matched component: tidak; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-aziz",
+      "locator": "Article p. 79",
+      "claim": "Lexical lookup for tidak pernah (Temporal negation in article; original habit contexts require review; matched component: tidak pernah; source sense status context-attested; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l28-t05-ling-2-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l28-t05-ling-2",
-      "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 1233",
-      "claim": "Lexical lookup for tidak pernah (Attested components; composition and any suffix are original inferences requiring review; matched component: tidak; source sense status candidate; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-aziz",
+      "locator": "Article p. 79",
+      "claim": "Lexical lookup for tidak pernah (Temporal negation in article; original habit contexts require review; matched component: tidak pernah; source sense status context-attested; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l28-t06-evidence",
@@ -10073,6 +10083,28 @@
         "learner-projection"
       ],
       "status": "eligible"
+    },
+    {
+      "id": "rights-aziz",
+      "subjectType": "sourceRecord",
+      "subjectId": "source-aziz",
+      "licenseOrConsent": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Mohd Fadhil Aziz and Mardzelah Makhsin, Pengaruh Media Sosial Terhadap Penampilan Akhlak, CC BY 4.0",
+      "permittedUses": [
+        "learner-projection"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "rights-wikidata-datuk",
+      "subjectType": "sourceRecord",
+      "subjectId": "source-wikidata-datuk",
+      "licenseOrConsent": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors, Wikidata Lexeme L475584, CC0",
+      "permittedUses": [
+        "learner-projection"
+      ],
+      "status": "eligible"
     }
   ],
   "editorialReviews": [],
@@ -10083,7 +10115,7 @@
       "entityType": "pack",
       "entityId": "content-02c-draft",
       "entityVersion": "1.3.0",
-      "checksum": "50011b08144170dfa8f86d6f234b0d8054866225a6fbb6e338ae76bb1c5f3dea",
+      "checksum": "f58ec651fed827ae30f0093af4f90f3cea8a064472e1f56c0a2daf0f86185d90",
       "status": "immutable"
     },
     {
@@ -10128,7 +10160,7 @@
       "entityType": "puzzle",
       "entityId": "l26-puzzle",
       "entityVersion": "1.3.0",
-      "checksum": "9c3152a1134970d8cdd3200d079b147578f67416f2293b40ccc1b048abe14831",
+      "checksum": "648db115510067f4fa16cfbfb1339ddb77a7d03d71423deed763b7fe899a9e6c",
       "status": "immutable"
     },
     {
@@ -10137,7 +10169,7 @@
       "entityType": "puzzle",
       "entityId": "l27-puzzle",
       "entityVersion": "1.3.0",
-      "checksum": "f7b0693480cebfe3cdab74535052f1c174e7f738bf517d1923d9beaa84412e77",
+      "checksum": "7d4423b8f41000322f573e03afd755a77edd67fbae4df4b6f221dc50c0b480ee",
       "status": "immutable"
     },
     {

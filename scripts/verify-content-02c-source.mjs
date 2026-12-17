@@ -18,6 +18,11 @@ const sources = JSON.parse(readFileSync('content/public-drafts/content-02c/sourc
 for (const locator of locators.flatMap(item => [item, ...(item.components ?? [])])) {
   if (locator.sourceId) {
     const source = sources.find(s => s.id === locator.sourceId);
+    if (source?.entityUrl) {
+      if (!source.entityUrl.includes('revision=') || !/^[a-f0-9]{64}$/.test(source.entitySha256)
+        || !locator.locator.includes('sense ')) throw new Error('Unbound lexeme sense: ' + locator.matchedText);
+      continue;
+    }
     if (!source || !/^Article p\. \d+$/.test(locator.locator) || !source.canonicalUrl.startsWith('https://') ||
       !/^[a-f0-9]{64}$/.test(source.pdfSha256)) throw new Error('Unbound external source: ' + locator.matchedText);
     continue; // Article bytes and occurrences are verified separately.

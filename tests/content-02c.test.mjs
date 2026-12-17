@@ -49,3 +49,26 @@ test('draft morphology descriptors bind and reject stale checksums', () => {
   assert.deepEqual(bindWordChallenges(descriptors, projection), descriptors);
   assert.throws(() => bindWordChallenges([{ ...descriptors[0], pack: { ...descriptors[0].pack, checksum: 'stale' } }], projection));
 });
+
+test('word-form comparisons distinguish related forms and preserve evidence bindings', () => {
+  const step = (edition, number) => pack.puzzleInstances.find(p => p.editionId === edition).steps[number - 1];
+  for (const [edition, number, prompt, alternative] of [
+    ['l26', 2, /basuh, membasuh and dibasuh/, 'be washed'],
+    ['l26', 4, /kerja and bekerja/, 'a worker'],
+    ['l26', 5, /ajar and belajar/, 'teach someone'],
+    ['l26', 7, /pakaian and berpakaian/, 'clothing'],
+    ['l27', 1, /mula and mula-mula/, 'begin'],
+    ['l27', 5, /mula, mula-mula and memulakan/, 'at first']
+  ]) {
+    const s = step(edition, number);
+    assert.match(s.prompt, prompt);
+    assert.ok(s.interaction.meanings.some(m => m.text === alternative));
+    const answer = s.answerVariants.find(a => a.decision === 'accept').response;
+    assert.notEqual(s.interaction.meanings.find(m => m.id === answer.meaningId).text, alternative);
+  }
+  const locators = read('source-locators.json');
+  for (const [form, source] of [['datuk', 'source-wikidata-datuk'],
+    ['tidak pernah', 'source-aziz'], ['terus belajar', 'source-hussin']]) {
+    assert.equal(locators.find(l => l.form === form).sourceId, source);
+  }
+});

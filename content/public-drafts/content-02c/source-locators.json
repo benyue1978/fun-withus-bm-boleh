@@ -108,10 +108,11 @@
   },
   {
     "form": "datuk",
-    "sentenceId": "3277",
+    "sourceId": "source-wikidata-datuk",
+    "locator": "Lexeme L475584 revision 2483287993, sense L475584-S1",
     "matchedText": "datuk",
-    "support": "Aligned corpus occurrence; proposed sense and original usage require review",
-    "senseStatus": "candidate"
+    "support": "Wikidata English gloss grandfather; contextual usage remains provisional",
+    "senseStatus": "sense-gloss"
   },
   {
     "form": "pasangan",
@@ -395,19 +396,12 @@
     "senseStatus": "candidate"
   },
   {
-    "form": "terus membaca",
-    "sentenceId": "2899",
-    "matchedText": "terus",
-    "support": "Attested components; composition and any suffix are original inferences requiring review",
-    "senseStatus": "candidate",
-    "components": [
-      {
-        "sentenceId": "1491",
-        "matchedText": "membaca",
-        "support": "Aligned corpus occurrence; proposed sense and original usage require review",
-        "senseStatus": "candidate"
-      }
-    ]
+    "form": "terus belajar",
+    "sourceId": "source-hussin",
+    "locator": "Article p. 523",
+    "matchedText": "terus belajar",
+    "support": "Continuation of learning in article; original routine contexts require review",
+    "senseStatus": "context-attested"
   },
   {
     "form": "terlebih dahulu",
@@ -446,18 +440,11 @@
   },
   {
     "form": "tidak pernah",
-    "sentenceId": "1233",
-    "matchedText": "tidak",
-    "support": "Attested components; composition and any suffix are original inferences requiring review",
-    "senseStatus": "candidate",
-    "components": [
-      {
-        "sentenceId": "3394",
-        "matchedText": "pernah",
-        "support": "Aligned corpus occurrence; proposed sense and original usage require review",
-        "senseStatus": "candidate"
-      }
-    ]
+    "sourceId": "source-aziz",
+    "locator": "Article p. 79",
+    "matchedText": "tidak pernah",
+    "support": "Temporal negation in article; original habit contexts require review",
+    "senseStatus": "context-attested"
   },
   {
     "form": "setiap hari",

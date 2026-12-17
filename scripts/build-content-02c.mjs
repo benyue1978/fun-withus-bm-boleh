@@ -40,13 +40,13 @@ pack.rightsRecords.push({ id: 'rights-nomoto', subjectType: 'sourceRecord', subj
   permittedUses: ['learner-projection'], status: 'eligible' });
 for (const source of read(dir + 'source-registry.json')) {
   const rightsId = source.id.replace('source-', 'rights-');
-  const attribution = source.creatorAttribution + ', ' + source.title + ', CC BY 4.0';
+  const attribution = source.creatorAttribution + ', ' + source.title + (source.license ? ', CC0' : ', CC BY 4.0');
   pack.sources.push({ id: source.id, title: source.title, creatorAttribution: source.creatorAttribution,
     publisher: source.publisher, canonicalUrl: source.canonicalUrl, publishedAt: null, accessDate: '2026-12-18',
     attributionText: attribution, usageMode: 'Lexical attestation only; original examples and fiction require review.',
     rightsRecordIds: [rightsId] });
   pack.rightsRecords.push({ id: rightsId, subjectType: 'sourceRecord', subjectId: source.id,
-    licenseOrConsent: 'https://creativecommons.org/licenses/by/4.0/', attribution,
+    licenseOrConsent: source.license ?? 'https://creativecommons.org/licenses/by/4.0/', attribution,
     permittedUses: ['learner-projection'], status: 'eligible' });
 }
 const sourceId = pack.sources[0].id;
@@ -101,6 +101,16 @@ for (const [n, lesson] of lessons.entries()) {
       const formId = stepId + '-form', one = stepId + '-meaning-a', two = stepId + '-meaning-b';
       interaction = { kind: 'word-form-meaning', forms: [{ id: formId, text: form }],
         meanings: [{ id: one, text: gloss }, { id: two, text: next[1] }] };
+      const contrasts = n === 4 ? {
+        1: ['be washed', 'the act of washing'],
+        3: ['a worker', 'a workplace'],
+        4: ['teach someone', 'a lesson'],
+        6: ['clothing', 'a clothing shop']
+      } : n === 5 ? {
+        0: ['begin', 'a beginning'],
+        4: ['at first', 'a beginning']
+      } : {};
+      if (contrasts[i]) interaction.meanings[1].text = contrasts[i][0];
       responses = [one, two].map(meaningId => ({ kind: interaction.kind, formId, meaningId }));
     } else if (kind === 2) {
       const words = models[n][i][0].replace(/[.!?]$/, '').split(' ');
@@ -127,12 +137,14 @@ for (const [n, lesson] of lessons.entries()) {
     }
     if (kind === 3 && flip) interaction.rightItems.reverse();
     const prompt = kind === 0 ? a : kind === 1 && n === 4 && i === 1 ?
-      a + ' Compare basuh and membasuh. Choose the meaning of the active form.' :
+      a + ' Compare basuh, membasuh and dibasuh. Choose the meaning of membasuh.' :
       kind === 1 && n === 4 && [3, 4, 6].includes(i) ?
       a + ' Compare ' + ({ 3: 'kerja and bekerja', 4: 'ajar and belajar', 6: 'pakaian and berpakaian' })[i] +
         '. Choose the meaning of the form used here.' :
       kind === 1 && n === 5 && i === 0 ?
       a + ' Compare mula and mula-mula. Choose the meaning of the repeated form.' :
+      kind === 1 && n === 5 && i === 4 ?
+      a + ' Compare mula, mula-mula and memulakan. Choose the meaning of memulakan.' :
       kind === 1 ? 'Choose the meaning of the expression.' :
       kind === 2 ? 'Arrange the parts to make a sentence about ' + gloss + '.' : 'Match each situation to its expression.';
     steps.push({ id: stepId, sequence: i + 1, targetId, prompt, interaction,

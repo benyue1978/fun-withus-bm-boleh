@@ -18,7 +18,7 @@
     "roleId": "content-review",
     "actorId": null,
     "runId": null,
-    "status": "not performed"
+    "status": "Independent recheck pending for C01–C04 author fixes"
   },
   "dependencyRevision": "26dcb8835f69cfa29e929f5d932c47c3e5363dd6",
   "dependencies": [
@@ -66,19 +66,19 @@
   "outputs": [
     {
       "path": "content/public-drafts/content-02c/lessons.json",
-      "sha256": "44d24f74af08b1d6bdb98d2b39f9e4ccd2e49719d5951ed333603de6c3d60473"
+      "sha256": "16504e5f06715e86906f46108b08ef1953bd4e5ae00a6460f975999136a50895"
     },
     {
       "path": "content/public-drafts/content-02c/pack.json",
-      "sha256": "1e42fd8a66d8f3183efca565734506ff7c49719ce1ed616da8bfa27c0bcb2ad7"
+      "sha256": "597e7a8f364ee8f2088c5d2566890fb65db6cdb74271ae71123411125d8203db"
     },
     {
       "path": "content/public-drafts/content-02c/source-locators.json",
-      "sha256": "f42c3006f98f5b258768e3fd06017140a450ed98a245efb2d73778ef05502119"
+      "sha256": "ed1bcb6ed9d9ea573daae643d5989db09fc07cda95145c943059ff61ccb54726"
     },
     {
       "path": "content/public-drafts/content-02c/source-registry.json",
-      "sha256": "f26f1b5e96ccbfdf2316a57bf165e41030bb479e24c98012f8662fc4022309c2"
+      "sha256": "666bd4fa847cf866a09f6ba9296e12c87f4d50a99369922f6e1a6497bd443f3b"
     },
     {
       "path": "content/public-drafts/content-02c/stories.json",
@@ -86,11 +86,22 @@
     },
     {
       "path": "content/public-drafts/content-02c/transfer-models.json",
-      "sha256": "cf5ef280a5f679ab82243a607db27fe8a17eb9d7e26b5125399c65e5abb422c8"
+      "sha256": "5d84ccde966457c3f7cfd06250f067e040d557d077992b70518ea5ec3a88beb7"
     },
     {
       "path": "content/public-drafts/content-02c/word-challenges.json",
-      "sha256": "893092b9c29f126683245699d5f19035f5c935d15ef64f586e62d8d8d419f901"
+      "sha256": "87506130729e4726b7893b450647527aa5fa6b28da02d34c977b3f693ab878bc"
     }
-  ]
+  ],
+  "authorResponse": {
+    "reviewedRevision": "5f7aa8522399773e1def8c5f110b52893e7dc385",
+    "findings": [
+      "C01",
+      "C02",
+      "C03",
+      "C04"
+    ],
+    "evidence": "artifacts/CONTENT-02C/README.md",
+    "disposition": "Author fixes submitted for independent recheck"
+  }
 }
