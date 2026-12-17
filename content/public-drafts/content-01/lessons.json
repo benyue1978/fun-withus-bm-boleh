@@ -45,10 +45,10 @@
         "Apologise for missing a promised call."
       ],
       [
-        "tumpang lalu",
-        "excuse me to pass",
-        "Ask people to let you pass in a narrow corridor.",
-        "Ask to pass between chairs at a crowded event."
+        "maafkan saya",
+        "excuse me",
+        "Get a passenger’s attention to ask a question.",
+        "Excuse yourself before asking a colleague for help."
       ]
     ]
   },
@@ -215,19 +215,19 @@
     "title": "Taklimat di bilik mesyuarat",
     "rows": [
       [
-        "memahami",
+        "faham",
         "understand",
         "Tell a guide that you understand the directions.",
         "Confirm understanding of a new club rule."
       ],
       [
-        "tidak memahami",
+        "tidak faham",
         "do not understand",
         "Tell a speaker you do not understand a rule.",
         "Signal that a written instruction is unclear to you."
       ],
       [
-        "cakap sekali lagi",
+        "ulang",
         "repeat",
         "Ask a guide to repeat the room number.",
         "Ask a partner to repeat the last instruction."
@@ -280,40 +280,40 @@
         "Point to a sign at the far end of a corridor."
       ],
       [
-        "buku-buku",
-        "books",
-        "Name the books laid out on the class desk.",
-        "Tell the librarian you are returning several books."
+        "buku",
+        "buku",
+        "Name the book laid out on the class desk.",
+        "Tell the librarian you are returning a book."
       ],
       [
-        "pen-pen",
-        "pens",
-        "Identify the pens in the classroom box.",
-        "Ask a classmate to gather the pens from the desk."
+        "pen",
+        "pen",
+        "Identify the pen in the classroom box.",
+        "Ask a classmate to gather the pen from the desk."
       ],
       [
-        "beg-beg",
-        "bags",
-        "Tell a teacher where the bags are stored.",
-        "Ask someone to move the bags away from the door."
+        "beg",
+        "beg",
+        "Tell a teacher where the bag is stored.",
+        "Ask someone to move the bag away from the door."
       ],
       [
-        "kerusi-kerusi",
-        "chairs",
-        "Ask for the chairs needed at the class table.",
-        "Identify the chairs stacked beside the wall."
+        "kerusi",
+        "kerusi",
+        "Ask for the chair needed at the class table.",
+        "Identify the chair beside the wall."
       ],
       [
-        "meja-meja",
-        "tables",
-        "Ask where the tables should go after class.",
-        "Identify the tables beside the windows."
+        "meja",
+        "meja",
+        "Ask where the table should go after class.",
+        "Identify the table beside the window."
       ],
       [
-        "benda-benda",
-        "things",
-        "Ask what the unfamiliar things on the desk are.",
-        "Refer to unidentified objects found in a bag."
+        "benda",
+        "thing",
+        "Ask what the unfamiliar object on the desk is.",
+        "Refer to an unidentified object found in a bag."
       ]
     ]
   },

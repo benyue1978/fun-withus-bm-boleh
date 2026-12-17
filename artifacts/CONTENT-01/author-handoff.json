@@ -65,7 +65,7 @@
   "outputs": [
     {
       "path": "content/public-drafts/content-01/lessons.json",
-      "sha256": "ffb39f4382584f48bfe41779be108e3ea8b29488d7eb330dd0d33acc81696fd5"
+      "sha256": "35f167945d16a06af1996452819013e95d50d8c5c9d927d172b40afd69983627"
     },
     {
       "path": "content/public-drafts/content-01/stories.json",
@@ -73,28 +73,28 @@
     },
     {
       "path": "content/public-drafts/content-01/transfer-models.json",
-      "sha256": "a65bc8d334ede6bd82688a88ab581233130ef04ef20c67423dbf3269e823fa4f"
+      "sha256": "0a4541b4cd1b613d65e6267602d9ef4fb24301e7def4776fa820d3c25d1dda01"
     },
     {
       "path": "content/public-drafts/content-01/source-locators.json",
-      "sha256": "04fd4ad3f1777347b9259b21484c1537729a021389c19c02cf931a77ef9770a6"
+      "sha256": "a2a98b5d6156344525671019e510bf9613917313f3ad73d65bc0251fec8e8fcf"
     },
     {
       "path": "content/public-drafts/content-01/pack.json",
-      "sha256": "0925f89441fb9ea7d102307dd24ec860851999f6c67ef5f87f36e3b2ce8df7a8"
+      "sha256": "2cf58b9dd2f662feed486952c8ea157fbf86e435989385356886da194b1728c4"
     },
     {
       "path": "content/public-drafts/content-01/word-challenges.json",
       "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
     },
     {
-      "path": "content/public-drafts/content-01/morphology-lookup.json",
-      "sha256": "67b69b3e64bdafb36fba95c0306e24835a47ba57ad6a9843694ca6bda38762e2"
+      "path": "content/public-drafts/content-01/dbp-lookup.json",
+      "sha256": "2972a34ee7423f4977023b8aae22d593c196d2c81655e33bc65134382d6567bd"
     }
   ],
   "buildTool": {
     "path": "scripts/build-content-01.mjs",
-    "sha256": "9770a5d8555ac88de7ce9e55504c4195570ef44099e0b8e896ec3acbb0d10a6f"
+    "sha256": "7ad922c9351b093bb79e2ee56d8bc39f2643f90e07d34de75f9d4e1bca424d2b"
   },
   "source": {
     "catalogId": "talpco-2018",
@@ -114,20 +114,22 @@
     "All Malay wording, morphology, feedback and transfer models remain provisional.",
     "No qualified Malay editor, rights clearance, learner validation or public release is claimed.",
     "Independent reviewer must inspect exact output hashes and record all five lenses, findings and rechecks.",
-    "No GAME-03 morphology declarations are enabled. Supplementary lookup records a general account of count-noun reduplication. Dedicated source-specific challenge evidence and independent review remain required before binding."
+    "No GAME-03 morphology declarations are enabled. L05 and L06 use lexical targets without mandatory morphology claims. Dedicated source-specific challenges remain open."
   ],
   "sourceSupport": {
-    "status": "blocked-source-support",
-    "candidate": 36,
-    "component-only": 16,
-    "unsupported": 4,
+    "status": "blocked-source-support-and-rights",
+    "corpusCandidates": 44,
+    "dbpLookupOnly": 9,
+    "component-only": 2,
+    "unsupported": 1,
     "gate": "scripts/check-content-01-senses.mjs",
-    "gateResult": "expected exit 1; independent sense decisions required"
+    "gateResult": "expected exit 1; independent sense decisions required",
+    "rights": "DBP unknown; no permitted uses"
   },
   "verificationTools": [
     {
       "path": "scripts/check-content-01.mjs",
-      "sha256": "b6afdac902bfa09bd4d74972aa12776e75aa3fb1fb5a0ec406c7fc8ff2581235"
+      "sha256": "ec777137eef640920917f3d15569d7a99a9bd88c42a51d8b544c6686f8077efa"
     },
     {
       "path": "scripts/check-content-01-senses.mjs",
@@ -135,7 +137,7 @@
     },
     {
       "path": "scripts/verify-content-01-source.mjs",
-      "sha256": "008c45302b64e855915c45be18c52cf439752e2f6d215ac68dad1d553f1524b0"
+      "sha256": "80ada13954a6d508a6bd9cbe851c20908454768f5a4be29e6ce21cc1a7164e60"
     },
     {
       "path": "tests/content-01.test.mjs",

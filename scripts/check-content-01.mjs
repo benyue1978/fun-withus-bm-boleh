@@ -25,7 +25,7 @@ if (pack.editions.length !== 7 || pack.targets.length !== 56 || pack.reviewPromp
   || new Set(pack.reviewPrompts.map(p => p.transferContext)).size !== 112
   || pack.editions.some(e => e.newTargetIds.length !== 8 || e.reviewPromptIds.length !== 16)
   || pack.sparks.some(s => countWords(s.body) < 180 || countWords(s.body) > 250)
-  || pack.rightsRecords.some(r => r.status !== 'eligible' || !r.permittedUses.includes('learner-projection')))
+  || pack.rightsRecords.some(r => r.id === 'rights-dbp-prpm' ? r.status !== 'unknown' || r.permittedUses.length !== 0 : r.status !== 'eligible' || !r.permittedUses.includes('learner-projection')))
   errors.push('Bounded coverage or rights mismatch');
 const projection = projectLearnerPack(pack);
 assertCleanProjection(projection);

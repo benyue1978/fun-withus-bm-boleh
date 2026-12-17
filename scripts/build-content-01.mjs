@@ -30,11 +30,21 @@ const pack = {
     permittedUses: ['learner-projection'], status: 'eligible' }],
   editorialReviews: [], contentVersions: []
 };
+// DBP entries are lookup-only. No reuse grant or candidate rights are asserted.
+pack.sources.push({ id: 'source-dbp-prpm', title: 'Pusat Rujukan Persuratan Melayu',
+  creatorAttribution: 'Dewan Bahasa dan Pustaka', publisher: 'Dewan Bahasa dan Pustaka',
+  canonicalUrl: 'https://prpm.dbp.gov.my/', publishedAt: null, accessDate: '2026-12-18',
+  attributionText: 'Dewan Bahasa dan Pustaka, PRPM; lookup only.',
+  usageMode: 'Lexical lookup only; no source definitions or examples reproduced.',
+  rightsRecordIds: ['rights-dbp-prpm'] });
+pack.rightsRecords.push({ id: 'rights-dbp-prpm', subjectType: 'sourceRecord', subjectId: 'source-dbp-prpm',
+  licenseOrConsent: 'Unknown. Lookup only; reuse permission has not been established.',
+  attribution: 'Dewan Bahasa dan Pustaka, PRPM', permittedUses: [], status: 'unknown' });
 const sourceId = pack.sources[0].id;
 const eid = n => 'l' + String(n + 1).padStart(2, '0');
 const tid = (n, i) => eid(n) + '-t' + String(i + 1).padStart(2, '0');
 const evidence = (id, type, subjectId, loc, claim) => {
-  pack.evidenceLinks.push({ id, subjectType: type, subjectId, sourceId, locator: 'TALPCo Malay sentence ' + loc.sentenceId,
+  pack.evidenceLinks.push({ id, subjectType: type, subjectId, sourceId: loc.sourceId ?? sourceId, locator: loc.locator ?? 'TALPCo Malay sentence ' + loc.sentenceId,
     claim: claim + ' (' + loc.support + '; source sense status ' + loc.senseStatus + '; semantic fit, register and naturalness require review.)' });
   return id;
 };
@@ -97,10 +107,7 @@ for (const [n, lesson] of lessons.entries()) {
       interaction.items = [...interaction.items.slice(shift), ...interaction.items.slice(0, shift)];
     }
     if (kind === 3 && flip) interaction.rightItems.reverse();
-    const prompt = kind === 0 ? a : kind === 1 && n === 4 && i < 2
-      ? 'Compare faham with memahami. Choose the meaning of the expression.'
-      : kind === 1 && n === 5 && i >= 2 ? 'Compare the singular form with the repeated form. Choose its meaning.'
-      : kind === 1 ? 'Choose the meaning of the expression.' :
+    const prompt = kind === 0 ? a : kind === 1 ? 'Choose the meaning of the expression.' :
       kind === 2 ? 'Arrange the parts to make a sentence about ' + gloss + '.' : 'Match each situation to its expression.';
     steps.push({ id: stepId, sequence: i + 1, targetId, prompt, interaction,
       answerVariants: responses.map((response, j) => ({ id: stepId + '-answer-' + (j + 1), response,

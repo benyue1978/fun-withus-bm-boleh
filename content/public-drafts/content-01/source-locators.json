@@ -9,11 +9,12 @@
   },
   {
     "form": "selamat tinggal",
-    "sentenceId": "1694",
-    "matchedText": "selamat",
-    "support": "Occurrence only; aligned sentence does not establish the proposed sense",
-    "senseStatus": "unsupported",
-    "englishKeywordPattern": "goodbye|good bye"
+    "sentenceId": null,
+    "matchedText": null,
+    "support": "DBP lexical lookup only; contextual use and rights require independent review",
+    "senseStatus": "lookup-only",
+    "sourceId": "source-dbp-prpm",
+    "locator": "https://prpmv1.dbp.gov.my/Search.aspx?k=goodbye"
   },
   {
     "form": "selamat pagi",
@@ -25,19 +26,21 @@
   },
   {
     "form": "selamat malam",
-    "sentenceId": "3766",
-    "matchedText": "selamat malam",
-    "support": "Exact form in corpus; aligned English is not a reliable time-of-day gloss",
-    "senseStatus": "candidate",
-    "englishKeywordPattern": "evening|night"
+    "sentenceId": null,
+    "matchedText": null,
+    "support": "DBP lexical lookup only; contextual use and rights require independent review",
+    "senseStatus": "lookup-only",
+    "sourceId": "source-dbp-prpm",
+    "locator": "https://prpm.dbp.gov.my/Cari1?d=175768&keyword=selamat+malam"
   },
   {
     "form": "selamat datang",
-    "sentenceId": "1694",
-    "matchedText": "selamat",
-    "support": "Occurrence only; aligned sentence does not establish the proposed sense",
-    "senseStatus": "unsupported",
-    "englishKeywordPattern": "welcome"
+    "sentenceId": null,
+    "matchedText": null,
+    "support": "DBP lexical lookup only; contextual use and rights require independent review",
+    "senseStatus": "lookup-only",
+    "sourceId": "source-dbp-prpm",
+    "locator": "https://prpmv1.dbp.gov.my/Search.aspx?k=welcome"
   },
   {
     "form": "terima kasih",
@@ -56,12 +59,13 @@
     "englishKeywordPattern": "sorry"
   },
   {
-    "form": "tumpang lalu",
-    "sentenceId": "1305",
-    "matchedText": "tumpang",
-    "support": "Related component with aligned sense; full expression unverified",
-    "senseStatus": "component-only",
-    "englishKeywordPattern": "excuse"
+    "form": "maafkan saya",
+    "sentenceId": null,
+    "matchedText": null,
+    "support": "DBP lexical lookup only; contextual use and rights require independent review",
+    "senseStatus": "lookup-only",
+    "sourceId": "source-dbp-prpm",
+    "locator": "https://prpmv1.dbp.gov.my/Search.aspx?k=excuse%20me"
   },
   {
     "form": "saya",
@@ -169,11 +173,12 @@
   },
   {
     "form": "orang ramai",
-    "sentenceId": "1647",
-    "matchedText": "orang",
-    "support": "Related component with aligned sense; full expression unverified",
-    "senseStatus": "component-only",
-    "englishKeywordPattern": "people|crowd"
+    "sentenceId": null,
+    "matchedText": null,
+    "support": "DBP lexical lookup only; contextual use and rights require independent review",
+    "senseStatus": "lookup-only",
+    "sourceId": "source-dbp-prpm",
+    "locator": "https://prpmv1.dbp.gov.my/Search.aspx?k=crowd"
   },
   {
     "form": "orang ini",
@@ -233,51 +238,55 @@
   },
   {
     "form": "tunggu sebentar",
-    "sentenceId": "3839",
-    "matchedText": "sebentar",
-    "support": "Related component with aligned sense; full expression unverified",
-    "senseStatus": "component-only",
-    "englishKeywordPattern": "wait|moment"
+    "sentenceId": null,
+    "matchedText": null,
+    "support": "DBP lexical lookup only; contextual use and rights require independent review",
+    "senseStatus": "lookup-only",
+    "sourceId": "source-dbp-prpm",
+    "locator": "https://prpmv1.dbp.gov.my/Search.aspx?k=wait%20a%20moment"
   },
   {
     "form": "maaf mengganggu",
-    "sentenceId": "3718",
-    "matchedText": "maaf",
-    "support": "Related component with aligned sense; full expression unverified",
-    "senseStatus": "component-only",
-    "englishKeywordPattern": "sorry|excuse"
+    "sentenceId": null,
+    "matchedText": null,
+    "support": "DBP lexical lookup only; contextual use and rights require independent review",
+    "senseStatus": "lookup-only",
+    "sourceId": "source-dbp-prpm",
+    "locator": "https://prpmv1.dbp.gov.my/Search.aspx?k=sorry%20to%20bother"
   },
   {
     "form": "sudah tentu",
-    "sentenceId": "1513",
-    "matchedText": "sudah",
-    "support": "Occurrence only; aligned sentence does not establish the proposed sense",
-    "senseStatus": "unsupported",
-    "englishKeywordPattern": "of course|certainly"
+    "sentenceId": null,
+    "matchedText": null,
+    "support": "DBP lexical lookup only; contextual use and rights require independent review",
+    "senseStatus": "lookup-only",
+    "sourceId": "source-dbp-prpm",
+    "locator": "https://prpm.dbp.gov.my/Cari1?d=72508&keyword=sudah+tentu"
   },
   {
-    "form": "memahami",
-    "sentenceId": "3177",
+    "form": "faham",
+    "sentenceId": "3385",
     "matchedText": "faham",
-    "support": "Related component with aligned sense; full expression unverified",
-    "senseStatus": "component-only",
-    "englishKeywordPattern": "understand"
+    "support": "Exact form with plausible aligned sense; review required",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "understands"
   },
   {
-    "form": "tidak memahami",
+    "form": "tidak faham",
     "sentenceId": "3177",
     "matchedText": "tidak faham",
-    "support": "Related component with aligned sense; full expression unverified",
-    "senseStatus": "component-only",
-    "englishKeywordPattern": "understand"
+    "support": "Exact form with plausible aligned sense; review required",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "did not understand"
   },
   {
-    "form": "cakap sekali lagi",
-    "sentenceId": "2562",
-    "matchedText": "lagi",
-    "support": "Related component with aligned sense; full expression unverified",
-    "senseStatus": "component-only",
-    "englishKeywordPattern": "again|repeat"
+    "form": "ulang",
+    "sentenceId": null,
+    "matchedText": null,
+    "support": "DBP lexical lookup only; contextual use and rights require independent review",
+    "senseStatus": "lookup-only",
+    "sourceId": "source-dbp-prpm",
+    "locator": "https://prpm.dbp.gov.my/Cari1?d=72508&keyword=mengulang+1+"
   },
   {
     "form": "perlahan-lahan",
@@ -336,52 +345,52 @@
     "englishKeywordPattern": "that"
   },
   {
-    "form": "buku-buku",
+    "form": "buku",
     "sentenceId": "1244",
     "matchedText": "buku",
-    "support": "Related component with aligned sense; full expression unverified",
-    "senseStatus": "component-only",
+    "support": "Exact form with plausible aligned sense; review required",
+    "senseStatus": "candidate",
     "englishKeywordPattern": "book"
   },
   {
-    "form": "pen-pen",
+    "form": "pen",
     "sentenceId": "1259",
     "matchedText": "pen",
-    "support": "Related component with aligned sense; full expression unverified",
-    "senseStatus": "component-only",
+    "support": "Exact form with plausible aligned sense; review required",
+    "senseStatus": "candidate",
     "englishKeywordPattern": "pen"
   },
   {
-    "form": "beg-beg",
+    "form": "beg",
     "sentenceId": "1245",
     "matchedText": "beg",
-    "support": "Related component with aligned sense; full expression unverified",
-    "senseStatus": "component-only",
+    "support": "Exact form with plausible aligned sense; review required",
+    "senseStatus": "candidate",
     "englishKeywordPattern": "bag"
   },
   {
-    "form": "kerusi-kerusi",
+    "form": "kerusi",
     "sentenceId": "2767",
     "matchedText": "kerusi",
-    "support": "Related component with aligned sense; full expression unverified",
-    "senseStatus": "component-only",
+    "support": "Exact form with plausible aligned sense; review required",
+    "senseStatus": "candidate",
     "englishKeywordPattern": "chair"
   },
   {
-    "form": "meja-meja",
+    "form": "meja",
     "sentenceId": "3075",
     "matchedText": "meja",
-    "support": "Related component with aligned sense; full expression unverified",
-    "senseStatus": "component-only",
+    "support": "Exact form with plausible aligned sense; review required",
+    "senseStatus": "candidate",
     "englishKeywordPattern": "table"
   },
   {
-    "form": "benda-benda",
+    "form": "benda",
     "sentenceId": "3347",
     "matchedText": "benda",
-    "support": "Related component with aligned sense; full expression unverified",
-    "senseStatus": "component-only",
-    "englishKeywordPattern": "thing"
+    "support": "Exact form with plausible aligned sense; review required",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "things"
   },
   {
     "form": "satu",

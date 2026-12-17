@@ -16,6 +16,7 @@ const malay = readPinned(process.argv[2], '1a9a73a6d5c4f50b3e8487685d4853f9ba896
 const english = process.argv[3] ? readPinned(process.argv[3], '11b6d7820b7a1fa36c19578a0f4bc3ab3baa46392c6c2d5b2e0488e81a1cd5cc') : null;
 const locators = JSON.parse(readFileSync(dir + 'source-locators.json', 'utf8'));
 for (const loc of locators) {
+  if (loc.sourceId === 'source-dbp-prpm' && loc.senseStatus === 'lookup-only' && /^https:\/\/prpm(?:v1)?\.dbp\.gov\.my\//.test(loc.locator ?? '')) continue;
   const text = malay.get(loc.sentenceId);
   const escaped = loc.matchedText.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
   if (!text || !new RegExp('(?<![\\p{L}\\p{M}])' + escaped + '(?![\\p{L}\\p{M}])', 'iu').test(text))
@@ -24,4 +25,4 @@ for (const loc of locators) {
     && !new RegExp(loc.englishKeywordPattern, 'iu').test(english.get(loc.sentenceId) ?? ''))
     throw new Error('Aligned English keyword missing for ' + loc.form);
 }
-console.log('Verified ' + locators.length + ' lexical locators' + (english ? ' and aligned keyword matches' : '') + ' against pinned files. Semantic review remains open.');
+console.log('Verified ' + (locators.length - locators.filter(l => l.sourceId === 'source-dbp-prpm').length) + ' corpus locators' + (english ? ' and aligned keyword matches' : '') + ' against pinned files. Semantic review remains open.');
