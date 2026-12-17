@@ -1,0 +1,204 @@
+[
+  {
+    "id": "source-wd-klinik",
+    "title": "Wikidata Lexeme L483510",
+    "creatorAttribution": "Wikidata contributors",
+    "publisher": "Wikimedia Foundation",
+    "canonicalUrl": "https://www.wikidata.org/w/index.php?title=Lexeme:L483510&oldid=2330767321",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "revision": 2330767321,
+    "verificationUrl": "https://www.wikidata.org/wiki/Special:EntityData/L483510.json?revision=2330767321",
+    "sha256": "060f60bc66541c134efb2d966216ceb9968d4233a3879136e68eab4a685e964b",
+    "hashScope": "response-bytes",
+    "scope": "medical clinic",
+    "evidenceTokens": [
+      "klinik",
+      "clinic (medical treatment facility)"
+    ]
+  },
+  {
+    "id": "source-wd-platform",
+    "title": "Wikidata Lexeme L908499",
+    "creatorAttribution": "Wikidata contributors",
+    "publisher": "Wikimedia Foundation",
+    "canonicalUrl": "https://www.wikidata.org/w/index.php?title=Lexeme:L908499&oldid=2306018644",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "revision": 2306018644,
+    "verificationUrl": "https://www.wikidata.org/wiki/Special:EntityData/L908499.json?revision=2306018644",
+    "sha256": "59a903b017abd42f3f274bcf40bafa439babccb53c442bb2eb4becb520c6b6a3",
+    "hashScope": "response-bytes",
+    "scope": "Malay platform; sense P5137 links to the public transport boarding structure",
+    "evidenceTokens": [
+      "platform"
+    ],
+    "concept": {
+      "id": "Q64896574",
+      "revision": 2557336379,
+      "sha256": "5c364d75353a7c877cea4b31d44a6ba1ad93e0b152e01d89108d1ecd474b9345",
+      "verificationUrl": "https://www.wikidata.org/wiki/Special:EntityData/Q64896574.json?revision=2557336379",
+      "description": "fixed structure to allow people to board public transportation (buses, trains, airplanes etc)"
+    }
+  },
+  {
+    "id": "source-wd-destinasi",
+    "title": "Wikidata Lexeme L1413861",
+    "creatorAttribution": "Wikidata contributors",
+    "publisher": "Wikimedia Foundation",
+    "canonicalUrl": "https://www.wikidata.org/w/index.php?title=Lexeme:L1413861&oldid=2311887391",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "revision": 2311887391,
+    "verificationUrl": "https://www.wikidata.org/wiki/Special:EntityData/L1413861.json?revision=2311887391",
+    "sha256": "6459109f25dd9b58d53dc1d059fca65ea2fab110d33d1f50597199808806309e",
+    "hashScope": "response-bytes",
+    "scope": "destination",
+    "evidenceTokens": [
+      "destination"
+    ]
+  },
+  {
+    "id": "source-wd-batal",
+    "title": "Wikidata Lexeme L1196555",
+    "creatorAttribution": "Wikidata contributors",
+    "publisher": "Wikimedia Foundation",
+    "canonicalUrl": "https://www.wikidata.org/w/index.php?title=Lexeme:L1196555&oldid=2452791240",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "revision": 2452791240,
+    "verificationUrl": "https://www.wikidata.org/wiki/Special:EntityData/L1196555.json?revision=2452791240",
+    "sha256": "66dc68f4e2dc72a2c8aeeb5d170041fa34c0a0609bdb7bbeeced1fb83de4ad2e",
+    "hashScope": "response-bytes",
+    "scope": "cancel; membatalkan is an inflected form",
+    "evidenceTokens": [
+      "membatalkan",
+      "to cancel"
+    ]
+  },
+  {
+    "id": "source-wd-seterusnya",
+    "title": "Wikidata Lexeme L733057",
+    "creatorAttribution": "Wikidata contributors",
+    "publisher": "Wikimedia Foundation",
+    "canonicalUrl": "https://www.wikidata.org/w/index.php?title=Lexeme:L733057&oldid=2306006005",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "revision": 2306006005,
+    "verificationUrl": "https://www.wikidata.org/wiki/Special:EntityData/L733057.json?revision=2306006005",
+    "sha256": "ac9f5953d17e7e6e3a3b811103e39be513dcf4b7e875bde77f3ad26080fd0fe6",
+    "hashScope": "response-bytes",
+    "scope": "next",
+    "evidenceTokens": [
+      "next"
+    ]
+  },
+  {
+    "id": "source-wt-laluan",
+    "title": "Wiktionary: laluan",
+    "creatorAttribution": "Wiktionary contributors",
+    "publisher": "Wikimedia Foundation",
+    "canonicalUrl": "https://en.wiktionary.org/w/index.php?oldid=85137933",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "revision": 85137933,
+    "verificationUrl": "https://api.wikimedia.org/core/v1/wiktionary/en/revision/85137933",
+    "sha256": "306eb66661a57d8171823965bc2f1e75787a565d042ea5b2676369ee45f0bf8e",
+    "hashScope": "wikitext-utf8",
+    "scope": "Malay noun route",
+    "evidenceTokens": [
+      "[[route]]"
+    ]
+  },
+  {
+    "id": "source-wt-perhentian",
+    "title": "Wiktionary: perhentian",
+    "creatorAttribution": "Wiktionary contributors",
+    "publisher": "Wikimedia Foundation",
+    "canonicalUrl": "https://en.wiktionary.org/w/index.php?oldid=87309542",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "revision": 87309542,
+    "verificationUrl": "https://api.wikimedia.org/core/v1/wiktionary/en/revision/87309542",
+    "sha256": "87a5d866e9fc797a203a079b534d3d30497a981ba77bcc6a2542e00c63f58746",
+    "hashScope": "wikitext-utf8",
+    "scope": "Malay noun stopping place",
+    "evidenceTokens": [
+      "[[stop]]"
+    ]
+  },
+  {
+    "id": "source-wt-berangkat",
+    "title": "Wiktionary: berangkat",
+    "creatorAttribution": "Wiktionary contributors",
+    "publisher": "Wikimedia Foundation",
+    "canonicalUrl": "https://en.wiktionary.org/w/index.php?oldid=91977649",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "revision": 91977649,
+    "verificationUrl": "https://api.wikimedia.org/core/v1/wiktionary/en/revision/91977649",
+    "sha256": "0208936385d3c06df25a7a85312450ee30be4165c0e3377490e36caa47a0eb5f",
+    "hashScope": "wikitext-utf8",
+    "scope": "Malay verb depart",
+    "evidenceTokens": [
+      "to [[depart]]"
+    ]
+  },
+  {
+    "id": "source-wt-tukar",
+    "title": "Wiktionary: tukar",
+    "creatorAttribution": "Wiktionary contributors",
+    "publisher": "Wikimedia Foundation",
+    "canonicalUrl": "https://en.wiktionary.org/w/index.php?oldid=93747954",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "revision": 93747954,
+    "verificationUrl": "https://api.wikimedia.org/core/v1/wiktionary/en/revision/93747954",
+    "sha256": "761d4c68d3bedb0807caed160745e72dc8e4b57828e2bda0312d2e37ccd74205",
+    "hashScope": "wikitext-utf8",
+    "scope": "Malay menukar change; bus and appointment contexts original",
+    "evidenceTokens": [
+      "menukar",
+      "[[change]]"
+    ]
+  },
+  {
+    "id": "source-wt-suku",
+    "title": "Wiktionary: suku",
+    "creatorAttribution": "Wiktionary contributors",
+    "publisher": "Wikimedia Foundation",
+    "canonicalUrl": "https://en.wiktionary.org/w/index.php?oldid=96184610",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "revision": 96184610,
+    "verificationUrl": "https://api.wikimedia.org/core/v1/wiktionary/en/revision/96184610",
+    "sha256": "d6b0d7a65577bc34d583d7763fa1e0ea9f4e075ada80e37b06d3e5881b8e0b76",
+    "hashScope": "wikitext-utf8",
+    "scope": "Malay quarter; clock construction separately supported by Shellabear",
+    "evidenceTokens": [
+      "[[quarter]]"
+    ]
+  },
+  {
+    "id": "source-wt-awal",
+    "title": "Wiktionary: awal",
+    "creatorAttribution": "Wiktionary contributors",
+    "publisher": "Wikimedia Foundation",
+    "canonicalUrl": "https://en.wiktionary.org/w/index.php?oldid=95527174",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "revision": 95527174,
+    "verificationUrl": "https://api.wikimedia.org/core/v1/wiktionary/en/revision/95527174",
+    "sha256": "c3de582aecc2a182df624000253064c208532eea55c45b099bd291cec38abbe4",
+    "hashScope": "wikitext-utf8",
+    "scope": "Malay early and derived terawal earliest",
+    "evidenceTokens": [
+      "terawal<t:earliest>"
+    ]
+  },
+  {
+    "id": "source-wt-mengesahkan",
+    "title": "Wiktionary: mengesahkan",
+    "creatorAttribution": "Wiktionary contributors",
+    "publisher": "Wikimedia Foundation",
+    "canonicalUrl": "https://en.wiktionary.org/w/index.php?oldid=89980437",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "revision": 89980437,
+    "verificationUrl": "https://api.wikimedia.org/core/v1/wiktionary/en/revision/89980437",
+    "sha256": "471e2772dd535325accf0e6014c2eb791766b0414c406f3008a140948c90d7ab",
+    "hashScope": "wikitext-utf8",
+    "scope": "Malay verify or confirm; time context original",
+    "evidenceTokens": [
+      "to verify; to confirm"
+    ]
+  }
+]
