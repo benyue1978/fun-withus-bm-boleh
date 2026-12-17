@@ -311,9 +311,13 @@ body { margin: 0; }
 .journey-archive button, .journey-app .route-note button { min-height: 44px; }
 
 @media (max-width: 480px) {
-  .learner-header { padding-left: 8px; padding-right: 8px; gap: 4px; flex-wrap: wrap; }
-  .learner-header nav { gap: 2px; width: 100%; justify-content: flex-end; flex-wrap: wrap; }
-  .learner-header nav button, .learner-header .nav-context { padding-left: 6px; padding-right: 6px; }
+  .learner-header { position: relative; padding-left: 8px; padding-right: 8px; gap: 4px; flex-wrap: wrap; }
+  .learner-header nav { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 2px; width: 100%; }
+  .learner-header nav button { justify-content: center; padding: 4px 2px; font-size: .875rem; }
+  .learner-header .nav-context {
+    position: absolute; top: 12px; right: 12px; min-height: 30px; padding: 4px 10px;
+    border: 1px solid #b7ccc8; border-radius: 20px; font-size: .875rem; color: var(--route);
+  }
   .wordmark { gap: 5px; font-size: 1.5rem; }
   .brand-mark { width: 26px; }
 }
@@ -421,6 +425,10 @@ body { margin: 0; }
 .entry-section-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
 .entry-section-heading span, .entry-review p { color: var(--route); font-weight: 700; }
 .entry-sequence .route-line { margin: 14px 0 12px; }
+.entry-sequence .route-stop { min-width: 0; padding-inline: 5px; align-content: start; }
+.entry-sequence .route-stop > span:last-child { overflow-wrap: anywhere; }
+.route-stop-label > span { display: block; }
+.route-stop-label > span:last-child { font-size: .8rem; font-weight: 600; }
 .entry-link { padding: 6px 0; background: none; border: 0; color: var(--route); font-weight: 700 !important; text-decoration: underline; min-height: 44px; }
 .entry-review button {
   min-height: 44px; border: 2px solid var(--route); border-radius: 10px;

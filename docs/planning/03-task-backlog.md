@@ -227,8 +227,10 @@
 | ID | Role | Depends | Size | Output and acceptance evidence | Independent reviewer |
 |---|---|---|---|---|---|
 | PACK-03 | Content engineering | BATCH-01, CURR-01 | M | Issue [#281](https://github.com/benyue1978/fun-withus-bm-boleh/issues/281). Implement deterministic assembly of eight accepted daily batches and one synthesis batch, with pinned receipts, source and rights mapping, explicit curriculum adaptations, sidecar rebinding and full audit. Record tests and review in `artifacts/PACK-03/`. Real candidate assembly additionally depends on CONTENT-01 and CONTENT-02A–H acceptance. Assembly grants no public release. | Independent content-contract reviewer |
+| PACK-04 | Content coordination | PACK-03, CONTENT-01, CONTENT-02A–H, FIX-09 | M | Issue [#286](https://github.com/benyue1978/fun-withus-bm-boleh/issues/286). Assemble the nine accepted inputs, review the actual adaptations and record reproducible candidate hashes and blockers in `artifacts/PACK-04/`. | Independent content and engineering reviewers |
 
 | PACK-05 | Client + build | PACK-03 | S | Issue [#288](https://github.com/benyue1978/fun-withus-bm-boleh/issues/288). Add explicit local-only assembled candidate build mode with pinned manifest, projection/evaluator identity and Vercel rejection. Record synthetic conformance and review in `artifacts/PACK-05/`. Real candidate verification belongs to PACK-06. | Independent client and release reviewer |
+| PACK-06 | Client + verification | PACK-04, PACK-05, VIS-01, TEST-01 | M | Issue [#289](https://github.com/benyue1978/fun-withus-bm-boleh/issues/289). Select the pinned 60-lesson local candidate and verify responsive entry, all templates, offline resume, review and progression. Record evidence in `artifacts/PACK-06/`. | Independent client and portability reviewer |
 
 ## Illustrated learner entry
 

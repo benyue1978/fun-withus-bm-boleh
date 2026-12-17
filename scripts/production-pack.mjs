@@ -55,16 +55,22 @@ function bundle(pack, projectionData, manifest, wordChallenges) {
 /** Build only from a successful gate. The synthetic mode is an explicit test
  * fixture and is never selected by the default build configuration. */
 export async function prepareProductionPack(root, mode = 'configured') {
-  if (mode !== 'configured' && process.env.VERCEL_ENV === 'production')
-    throw new Error('Test candidates are not authorized for Vercel Production');
+  const hosted = process.env.VERCEL_ENV || process.env.VERCEL || process.env.VERCEL_TARGET_ENV;
+  if (process.env.VERCEL_ENV === 'production')
+    throw new Error('Internal candidate is not authorized for Vercel Production');
+  if (hosted && mode !== 'configured')
+    throw new Error('Internal candidate is not authorized for Vercel');
   // The legacy development and smoke conformance suites explicitly select
-  // the unconfigured shell. The default always resolves the checked-in candidate.
+  // the unconfigured shell or the previous internal candidate.
   if (mode === 'unconfigured-test') return null;
-  if (mode === 'assembled-internal') {
-    if (process.env.VERCEL_ENV || process.env.VERCEL || process.env.VERCEL_TARGET_ENV)
-      throw new Error('Internal candidate is not authorized for Vercel');
-    const manifest = readWithin(root, process.env.BM_CANDIDATE_MANIFEST);
-    return prepareAssembledInternalPack(manifest, process.env.BM_CANDIDATE_MANIFEST_SHA256,
+  if (mode === 'assembled-internal' || mode === 'local-assembled') {
+    const config = mode === 'local-assembled'
+      ? JSON.parse(readWithin(root, 'content/local-assembled-candidate.json'))
+      : { manifest: process.env.BM_CANDIDATE_MANIFEST, sha256: process.env.BM_CANDIDATE_MANIFEST_SHA256 };
+    if (mode === 'local-assembled' && (config.formatVersion !== 1 || config.purpose !== 'local-internal-evaluation'))
+      throw new Error('Unsupported local candidate configuration');
+    const manifest = readWithin(root, config.manifest);
+    return prepareAssembledInternalPack(manifest, config.sha256,
       relative => readWithin(root, relative));
   }
   let request;
@@ -79,8 +85,7 @@ export async function prepareProductionPack(root, mode = 'configured') {
     if (config.releaseReport === null && config.releaseBindings === null) return null;
     if (config.purpose !== 'local-internal-draft-evaluation')
       throw new Error('Unsupported runtime candidate purpose');
-    if (process.env.VERCEL_ENV === 'production')
-      throw new Error('Internal candidate is not authorized for Vercel Production');
+    if (hosted) throw new Error('Internal candidate is not authorized for Vercel');
     const report = JSON.parse(readWithin(root, config.releaseReport));
     const bindings = JSON.parse(readWithin(root, config.releaseBindings));
     request = { report, sourceIssue: bindings.sourceIssue, editorEvidence: bindings.editorEvidence ?? null,

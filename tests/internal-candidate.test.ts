@@ -8,7 +8,7 @@ import { describe, expect, it } from "vitest";
 describe("Internal candidate build", () => {
   it("verifies the real candidate gate and every offline build asset", () => {
     const directory = mkdtempSync(join(tmpdir(), "bm-internal-candidate-"));
-    const environment = { ...process.env, BM_BUILD_DIR: directory };
+    const environment = { ...process.env, BM_BUILD_DIR: directory, BM_PACK_MODE: "configured" };
     try {
       execFileSync(process.execPath, ["node_modules/vite/bin/vite.js", "build"], {
         env: environment, stdio: "pipe", maxBuffer: 8 * 1024 * 1024,

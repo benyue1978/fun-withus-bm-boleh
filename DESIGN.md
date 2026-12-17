@@ -1,6 +1,6 @@
 # BM Boleh — Jalan Kata Design System
 
-> **Status:** Proposed visual and interaction baseline for the repository design handoff. Production implementation requires the independent DES-11 and FONT-01 gates. The product is an adult-friendly, story-rich Malay learning game for English-reading learners. The proposed UI copy is provisional until a qualified Malay editor reviews it.
+> **Status:** Implemented visual and interaction baseline. DES-11 and FONT-01 were independently accepted. The illustrated entry and responsive evidence are recorded in [VIS-01](docs/design/VIS-01.md). The product is an adult-friendly, story-rich Malay learning game for English-reading learners. The proposed UI copy is provisional until a qualified Malay editor reviews it.
 
 ## 1. Visual mood
 

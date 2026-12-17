@@ -25,7 +25,7 @@ if (process.env.BM_PACK_MODE === "public-v1" && process.env.VITE_BASE_PATH !== u
 const buildDir = process.env.BM_BUILD_DIR ?? "dist";
 const candidate = process.env.BM_PACK_MODE === "public-v1"
   ? await preparePublicPack(process.cwd())
-  : await prepareProductionPack(process.cwd(), process.env.BM_PACK_MODE ?? "configured");
+  : await prepareProductionPack(process.cwd(), process.env.BM_PACK_MODE ?? "local-assembled");
 const buildId = process.env.BM_PACK_MODE === "public-v1" && candidate
   ? publicBuildId(process.cwd(), candidate.metadata) : currentBuildId();
 if (![runtimePack.id, runtimePack.version].every(value => /^[A-Za-z0-9._-]+$/.test(value)))
