@@ -15,10 +15,10 @@
         "Request a pair of shoes for a school event."
       ],
       [
-        "berapa besar",
-        "how big",
-        "Ask how big a shirt is.",
-        "Ask how big a bag is."
+        "saiz",
+        "size",
+        "Ask what size the shirt is.",
+        "Ask what size the shoes are."
       ],
       [
         "warna pilihan",
@@ -151,10 +151,10 @@
         "Tell a worker the information is enough."
       ],
       [
-        "nombor yang betul",
-        "the correct number",
-        "Ask for the correct number on a shirt label.",
-        "Ask for the correct part number."
+        "tepatnya",
+        "exactly",
+        "Ask the exact price of the shirt.",
+        "Ask the exact price of the spare part."
       ]
     ]
   },

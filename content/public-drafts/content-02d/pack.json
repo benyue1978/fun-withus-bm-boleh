@@ -309,7 +309,8 @@
       ],
       "introducedByStepId": "l29-step-1",
       "evidenceLinkIds": [
-        "l29-t01-evidence"
+        "l29-t01-evidence",
+        "l29-t01-lexeme-baju"
       ]
     },
     {
@@ -332,19 +333,20 @@
       ],
       "introducedByStepId": "l29-step-2",
       "evidenceLinkIds": [
-        "l29-t02-evidence"
+        "l29-t02-evidence",
+        "l29-t02-lexeme-kasut"
       ]
     },
     {
       "id": "l29-t03",
-      "kind": "phrase",
+      "kind": "word",
       "forms": [
-        "berapa besar"
+        "saiz"
       ],
       "glosses": [
         {
           "locale": "en",
-          "text": "how big"
+          "text": "size"
         }
       ],
       "register": [
@@ -447,7 +449,8 @@
       ],
       "introducedByStepId": "l29-step-7",
       "evidenceLinkIds": [
-        "l29-t07-evidence"
+        "l29-t07-evidence",
+        "l29-t07-lexeme-cuba"
       ]
     },
     {
@@ -820,14 +823,14 @@
     },
     {
       "id": "l31-t08",
-      "kind": "phrase",
+      "kind": "word",
       "forms": [
-        "nombor yang betul"
+        "tepatnya"
       ],
       "glosses": [
         {
           "locale": "en",
-          "text": "the correct number"
+          "text": "exactly"
         }
       ],
       "register": [
@@ -1045,7 +1048,8 @@
       ],
       "introducedByStepId": "l33-step-1",
       "evidenceLinkIds": [
-        "l33-t01-evidence"
+        "l33-t01-evidence",
+        "l33-t01-grammar"
       ]
     },
     {
@@ -1252,7 +1256,8 @@
       ],
       "introducedByStepId": "l34-step-2",
       "evidenceLinkIds": [
-        "l34-t02-evidence"
+        "l34-t02-evidence",
+        "l34-t02-grammar"
       ]
     },
     {
@@ -1459,7 +1464,8 @@
       ],
       "introducedByStepId": "l35-step-3",
       "evidenceLinkIds": [
-        "l35-t03-evidence"
+        "l35-t03-evidence",
+        "l35-t03-lexeme-buku"
       ]
     },
     {
@@ -1628,7 +1634,7 @@
       "targetId": "l29-t03",
       "kind": "example",
       "locale": "ms-MY",
-      "text": "berapa besar",
+      "text": "saiz",
       "context": "Headword in the original lesson.",
       "evidenceLinkIds": [
         "l29-t03-ling-1-evidence"
@@ -1639,7 +1645,7 @@
       "targetId": "l29-t03",
       "kind": "usage-note",
       "locale": "en",
-      "text": "Proposed meaning: how big. Check register in the two transfer settings.",
+      "text": "Proposed meaning: size. Check register in the two transfer settings.",
       "context": "Original draft; usage requires independent review.",
       "evidenceLinkIds": [
         "l29-t03-ling-2-evidence"
@@ -2090,7 +2096,7 @@
       "targetId": "l31-t08",
       "kind": "example",
       "locale": "ms-MY",
-      "text": "nombor yang betul",
+      "text": "tepatnya",
       "context": "Headword in the original lesson.",
       "evidenceLinkIds": [
         "l31-t08-ling-1-evidence"
@@ -2101,7 +2107,7 @@
       "targetId": "l31-t08",
       "kind": "usage-note",
       "locale": "en",
-      "text": "Proposed meaning: the correct number. Check register in the two transfer settings.",
+      "text": "Proposed meaning: exactly. Check register in the two transfer settings.",
       "context": "Original draft; usage requires independent review.",
       "evidenceLinkIds": [
         "l31-t08-ling-2-evidence"
@@ -2962,7 +2968,7 @@
               },
               {
                 "id": "l29-step-2-option-b",
-                "label": "berapa besar",
+                "label": "saiz",
                 "register": "neutral"
               }
             ]
@@ -3020,7 +3026,7 @@
           "id": "l29-step-3",
           "sequence": 3,
           "targetId": "l29-t03",
-          "prompt": "Ask how big a shirt is.",
+          "prompt": "Ask what size the shirt is.",
           "interaction": {
             "kind": "situation-register-choice",
             "options": [
@@ -3031,7 +3037,7 @@
               },
               {
                 "id": "l29-step-3-option-a",
-                "label": "berapa besar",
+                "label": "saiz",
                 "register": "neutral"
               }
             ]
@@ -3044,7 +3050,7 @@
                 "optionId": "l29-step-3-option-a"
               },
               "decision": "accept",
-              "rationale": "The proposed response expresses how big; independent language review pending.",
+              "rationale": "The proposed response expresses size; independent language review pending.",
               "feedbackRefId": "l29-step-3-feedback-accept"
             },
             {
@@ -3063,13 +3069,13 @@
               "id": "l29-step-3-hint-1",
               "level": 1,
               "locale": "ms-MY",
-              "text": "Perhatikan huruf pertama: B."
+              "text": "Perhatikan huruf pertama: S."
             },
             {
               "id": "l29-step-3-hint-2",
               "level": 2,
               "locale": "ms-MY",
-              "text": "Bentuk yang dicari mempunyai 2 perkataan."
+              "text": "Bentuk yang dicari mempunyai 1 perkataan."
             }
           ],
           "feedbackMessages": [
@@ -4641,21 +4647,21 @@
           "id": "l31-step-8",
           "sequence": 8,
           "targetId": "l31-t08",
-          "prompt": "Arrange the parts to make the reply. Ask for the correct number on a shirt label.",
+          "prompt": "Arrange the parts to make the reply. Ask the exact price of the shirt.",
           "interaction": {
             "kind": "sentence-ordering",
             "items": [
               {
                 "id": "l31-step-8-part-3",
-                "text": "baju ini?"
+                "text": "tepatnya?"
               },
               {
                 "id": "l31-step-8-part-1",
-                "text": "Apakah nombor yang"
+                "text": "Berapakah harga"
               },
               {
                 "id": "l31-step-8-part-2",
-                "text": "betul untuk saiz"
+                "text": "baju ini"
               }
             ]
           },
@@ -4671,7 +4677,7 @@
                 ]
               },
               "decision": "accept",
-              "rationale": "The proposed response expresses the correct number; independent language review pending.",
+              "rationale": "The proposed response expresses exactly; independent language review pending.",
               "feedbackRefId": "l31-step-8-feedback-accept"
             },
             {
@@ -4694,13 +4700,13 @@
               "id": "l31-step-8-hint-1",
               "level": 1,
               "locale": "ms-MY",
-              "text": "Perhatikan huruf pertama: N."
+              "text": "Perhatikan huruf pertama: T."
             },
             {
               "id": "l31-step-8-hint-2",
               "level": 2,
               "locale": "ms-MY",
-              "text": "Bentuk yang dicari mempunyai 3 perkataan."
+              "text": "Bentuk yang dicari mempunyai 1 perkataan."
             }
           ],
           "feedbackMessages": [
@@ -7547,15 +7553,15 @@
       "id": "l29-transfer-5",
       "targetId": "l29-t03",
       "introducedByEditionId": "l29",
-      "transferContext": "Ask how big a shirt is.",
-      "answerModel": "Berapa besar baju ini?"
+      "transferContext": "Ask what size the shirt is.",
+      "answerModel": "Apakah saiz baju ini?"
     },
     {
       "id": "l29-transfer-6",
       "targetId": "l29-t03",
       "introducedByEditionId": "l29",
-      "transferContext": "Ask how big a bag is.",
-      "answerModel": "Saya mahu tahu berapa besar beg itu."
+      "transferContext": "Ask what size the shoes are.",
+      "answerModel": "Apakah saiz kasut itu?"
     },
     {
       "id": "l29-transfer-7",
@@ -7841,15 +7847,15 @@
       "id": "l31-transfer-15",
       "targetId": "l31-t08",
       "introducedByEditionId": "l31",
-      "transferContext": "Ask for the correct number on a shirt label.",
-      "answerModel": "Apakah nombor yang betul untuk saiz baju ini?"
+      "transferContext": "Ask the exact price of the shirt.",
+      "answerModel": "Berapakah harga baju ini tepatnya?"
     },
     {
       "id": "l31-transfer-16",
       "targetId": "l31-t08",
       "introducedByEditionId": "l31",
-      "transferContext": "Ask for the correct part number.",
-      "answerModel": "Saya mahu nombor yang betul untuk alat ganti itu."
+      "transferContext": "Ask the exact price of the spare part.",
+      "answerModel": "Saya mahu tahu harga alat ganti itu tepatnya."
     },
     {
       "id": "l32-transfer-1",
@@ -8314,6 +8320,104 @@
       "rightsRecordIds": [
         "rights-talpco"
       ]
+    },
+    {
+      "id": "source-roslan",
+      "title": "Isu-isu Syariah dalam Penjagaan Pantang Wanita Melayu",
+      "creatorAttribution": "Nur Azlina Roslan, Muhammad Yusri Yusof @ Salleh and Muhd Imran Abd Razak",
+      "publisher": "Journal of Islamic, Social, Economics and Development, 10(71), 186–200",
+      "canonicalUrl": "https://doi.org/10.55573/JISED.107116",
+      "publishedAt": null,
+      "accessDate": "2026-12-18",
+      "attributionText": "Nur Azlina Roslan, Muhammad Yusri Yusof @ Salleh and Muhd Imran Abd Razak, Isu-isu Syariah dalam Penjagaan Pantang Wanita Melayu",
+      "usageMode": "Grammar evidence only; contextual application remains provisional.",
+      "rightsRecordIds": [
+        "rights-roslan"
+      ]
+    },
+    {
+      "id": "source-hussin",
+      "title": "Pembelajaran Berasaskan Permainan (PBP): Konsep dan Implikasi dalam Pembelajaran dan Pengajaran (PdP) Pendidikan Islam",
+      "creatorAttribution": "Rozlin Mat Hussin, Hahmarulazil Hassan and Norhisham Muhamad",
+      "publisher": "International Journal of Education, Psychology and Counseling, 9(56), 512–529",
+      "canonicalUrl": "https://doi.org/10.35631/IJEPC.956032",
+      "publishedAt": null,
+      "accessDate": "2026-12-18",
+      "attributionText": "Rozlin Mat Hussin, Hahmarulazil Hassan and Norhisham Muhamad, Pembelajaran Berasaskan Permainan (PBP): Konsep dan Implikasi dalam Pembelajaran dan Pengajaran (PdP) Pendidikan Islam",
+      "usageMode": "Grammar evidence only; contextual application remains provisional.",
+      "rightsRecordIds": [
+        "rights-hussin"
+      ]
+    },
+    {
+      "id": "source-aye",
+      "title": "Singapore Bazaar Malay",
+      "creatorAttribution": "Khin Khin Aye",
+      "publisher": "Atlas of Pidgin and Creole Language Structures Online",
+      "canonicalUrl": "https://apics-online.info/surveys/67",
+      "publishedAt": null,
+      "accessDate": "2026-12-18",
+      "attributionText": "Khin Khin Aye, Singapore Bazaar Malay",
+      "usageMode": "Grammar evidence only; contextual application remains provisional.",
+      "rightsRecordIds": [
+        "rights-aye"
+      ]
+    },
+    {
+      "id": "source-wikidata-baju",
+      "title": "L700384",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/wiki/Special:EntityData/L700384.json?revision=2313996385",
+      "publishedAt": null,
+      "accessDate": "2026-12-18",
+      "attributionText": "Wikidata contributors, L700384",
+      "usageMode": "Lemma sense lookup only.",
+      "rightsRecordIds": [
+        "rights-wikidata-baju"
+      ]
+    },
+    {
+      "id": "source-wikidata-kasut",
+      "title": "L310673",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/wiki/Special:EntityData/L310673.json?revision=2298055952",
+      "publishedAt": null,
+      "accessDate": "2026-12-18",
+      "attributionText": "Wikidata contributors, L310673",
+      "usageMode": "Lemma sense lookup only.",
+      "rightsRecordIds": [
+        "rights-wikidata-kasut"
+      ]
+    },
+    {
+      "id": "source-wikidata-cuba",
+      "title": "L474858",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/wiki/Special:EntityData/L474858.json?revision=2307814978",
+      "publishedAt": null,
+      "accessDate": "2026-12-18",
+      "attributionText": "Wikidata contributors, L474858",
+      "usageMode": "Lemma sense lookup only.",
+      "rightsRecordIds": [
+        "rights-wikidata-cuba"
+      ]
+    },
+    {
+      "id": "source-wikidata-buku",
+      "title": "L202837",
+      "creatorAttribution": "Wikidata contributors",
+      "publisher": "Wikimedia Foundation",
+      "canonicalUrl": "https://www.wikidata.org/wiki/Special:EntityData/L202837.json?revision=2379056375",
+      "publishedAt": null,
+      "accessDate": "2026-12-18",
+      "attributionText": "Wikidata contributors, L202837",
+      "usageMode": "Lemma sense lookup only.",
+      "rightsRecordIds": [
+        "rights-wikidata-buku"
+      ]
     }
   ],
   "contentAssets": [],
@@ -8325,6 +8429,14 @@
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1435",
       "claim": "Lookup for sehelai baju; proposed gloss: a shirt (Aligned component occurrence only; full expression and contextual sense are original proposals requiring review; matched component: baju; source sense status component-only; semantic fit, register and naturalness require review.)"
+    },
+    {
+      "id": "l29-t01-lexeme-baju",
+      "subjectType": "target",
+      "subjectId": "l29-t01",
+      "sourceId": "source-wikidata-baju",
+      "locator": "L700384 revision 2313996385, L700384-S1",
+      "claim": "Lemma lookup for baju (Wikidata gloss clothes that cover the body; shirt; matched component: baju; source sense status lemma-only; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l29-t01-ling-1-evidence",
@@ -8351,6 +8463,14 @@
       "claim": "Lookup for sepasang kasut; proposed gloss: a pair of shoes (Aligned component occurrence only; full expression and contextual sense are original proposals requiring review; matched component: kasut; source sense status component-only; semantic fit, register and naturalness require review.)"
     },
     {
+      "id": "l29-t02-lexeme-kasut",
+      "subjectType": "target",
+      "subjectId": "l29-t02",
+      "sourceId": "source-wikidata-kasut",
+      "locator": "L310673 revision 2298055952, L310673-S1",
+      "claim": "Lemma lookup for kasut (Wikidata gloss shoes; matched component: kasut; source sense status lemma-only; semantic fit, register and naturalness require review.)"
+    },
+    {
       "id": "l29-t02-ling-1-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l29-t02-ling-1",
@@ -8371,24 +8491,24 @@
       "subjectType": "target",
       "subjectId": "l29-t03",
       "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 1302",
-      "claim": "Lookup for berapa besar; proposed gloss: how big (Aligned component occurrence only; full expression and contextual sense are original proposals requiring review; matched component: besar; source sense status component-only; semantic fit, register and naturalness require review.)"
+      "locator": "TALPCo Malay sentence 3190",
+      "claim": "Lookup for saiz; proposed gloss: size (Corpus attests inflected saiznya as size; clothing context is original; matched component: saiznya; source sense status component-only; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l29-t03-ling-1-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l29-t03-ling-1",
       "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 1302",
-      "claim": "Lexical lookup for berapa besar (Aligned component occurrence only; full expression and contextual sense are original proposals requiring review; matched component: besar; source sense status component-only; semantic fit, register and naturalness require review.)"
+      "locator": "TALPCo Malay sentence 3190",
+      "claim": "Lexical lookup for saiz (Corpus attests inflected saiznya as size; clothing context is original; matched component: saiznya; source sense status component-only; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l29-t03-ling-2-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l29-t03-ling-2",
       "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 1302",
-      "claim": "Lexical lookup for berapa besar (Aligned component occurrence only; full expression and contextual sense are original proposals requiring review; matched component: besar; source sense status component-only; semantic fit, register and naturalness require review.)"
+      "locator": "TALPCo Malay sentence 3190",
+      "claim": "Lexical lookup for saiz (Corpus attests inflected saiznya as size; clothing context is original; matched component: saiznya; source sense status component-only; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l29-t04-evidence",
@@ -8469,6 +8589,14 @@
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 2130",
       "claim": "Lookup for cuba dahulu; proposed gloss: try first (Aligned component occurrence only; full expression and contextual sense are original proposals requiring review; matched component: cuba; source sense status component-only; semantic fit, register and naturalness require review.)"
+    },
+    {
+      "id": "l29-t07-lexeme-cuba",
+      "subjectType": "target",
+      "subjectId": "l29-t07",
+      "sourceId": "source-wikidata-cuba",
+      "locator": "L474858 revision 2307814978, L474858-S1",
+      "claim": "Lemma lookup for cuba (Wikidata gloss to try; matched component: cuba; source sense status lemma-only; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l29-t07-ling-1-evidence",
@@ -8890,25 +9018,25 @@
       "id": "l31-t08-evidence",
       "subjectType": "target",
       "subjectId": "l31-t08",
-      "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 3777",
-      "claim": "Lookup for nombor yang betul; proposed gloss: the correct number (Aligned component occurrence only; full expression and contextual sense are original proposals requiring review; matched component: betul; source sense status component-only; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-hussin",
+      "locator": "Article p. 519",
+      "claim": "Lookup for tepatnya; proposed gloss: exactly (Article attests tepat meaning accurate; suffix and exact-price context are original inferences; matched component: tepat; source sense status component-only; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l31-t08-ling-1-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l31-t08-ling-1",
-      "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 3777",
-      "claim": "Lexical lookup for nombor yang betul (Aligned component occurrence only; full expression and contextual sense are original proposals requiring review; matched component: betul; source sense status component-only; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-hussin",
+      "locator": "Article p. 519",
+      "claim": "Lexical lookup for tepatnya (Article attests tepat meaning accurate; suffix and exact-price context are original inferences; matched component: tepat; source sense status component-only; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l31-t08-ling-2-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l31-t08-ling-2",
-      "sourceId": "source-talpco",
-      "locator": "TALPCo Malay sentence 3777",
-      "claim": "Lexical lookup for nombor yang betul (Aligned component occurrence only; full expression and contextual sense are original proposals requiring review; matched component: betul; source sense status component-only; semantic fit, register and naturalness require review.)"
+      "sourceId": "source-hussin",
+      "locator": "Article p. 519",
+      "claim": "Lexical lookup for tepatnya (Article attests tepat meaning accurate; suffix and exact-price context are original inferences; matched component: tepat; source sense status component-only; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l31-spark-evidence",
@@ -9125,6 +9253,14 @@
       "sourceId": "source-talpco",
       "locator": "TALPCo Malay sentence 1320",
       "claim": "Lookup for kurangkan harga; proposed gloss: reduce the price (Aligned component occurrence only; full expression and contextual sense are original proposals requiring review; matched component: harga; source sense status component-only; semantic fit, register and naturalness require review.)"
+    },
+    {
+      "id": "l33-t01-grammar",
+      "subjectType": "target",
+      "subjectId": "l33-t01",
+      "sourceId": "source-roslan",
+      "locator": "Article p. 193",
+      "claim": "Form comparison for kurangkan harga (Attested reduce verb with -kan; imperative and price context are original adaptations; matched component: mengurangkan; source sense status grammar-lookup; semantic fit, register and naturalness require review.)"
     },
     {
       "id": "l33-t01-ling-1-evidence",
@@ -9351,6 +9487,14 @@
       "claim": "Lookup for barang-barang rosak; proposed gloss: damaged goods (Aligned component occurrence only; full expression and contextual sense are original proposals requiring review; matched component: barang; source sense status component-only; semantic fit, register and naturalness require review.)"
     },
     {
+      "id": "l34-t02-grammar",
+      "subjectType": "target",
+      "subjectId": "l34-t02",
+      "sourceId": "source-aye",
+      "locator": "Section 9, item i",
+      "claim": "Form comparison for barang-barang rosak (Singapore Bazaar Malay illustrates variety of goods; Malaysian usage remains provisional; matched component: barang-barang; source sense status cross-variety; semantic fit, register and naturalness require review.)"
+    },
+    {
       "id": "l34-t02-ling-1-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l34-t02-ling-1",
@@ -9575,6 +9719,14 @@
       "claim": "Lookup for tempah buku; proposed gloss: order or reserve a book (Aligned component occurrence only; full expression and contextual sense are original proposals requiring review; matched component: buku; source sense status component-only; semantic fit, register and naturalness require review.)"
     },
     {
+      "id": "l35-t03-lexeme-buku",
+      "subjectType": "target",
+      "subjectId": "l35-t03",
+      "sourceId": "source-wikidata-buku",
+      "locator": "L202837 revision 2379056375, L202837-S1",
+      "claim": "Lemma lookup for buku (Wikidata gloss book; matched component: buku; source sense status lemma-only; semantic fit, register and naturalness require review.)"
+    },
+    {
       "id": "l35-t03-ling-1-evidence",
       "subjectType": "linguisticRecord",
       "subjectId": "l35-t03-ling-1",
@@ -9730,6 +9882,83 @@
         "learner-projection"
       ],
       "status": "eligible"
+    },
+    {
+      "id": "rights-roslan",
+      "subjectType": "sourceRecord",
+      "subjectId": "source-roslan",
+      "licenseOrConsent": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Nur Azlina Roslan, Muhammad Yusri Yusof @ Salleh and Muhd Imran Abd Razak, Isu-isu Syariah dalam Penjagaan Pantang Wanita Melayu",
+      "permittedUses": [
+        "learner-projection"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "rights-hussin",
+      "subjectType": "sourceRecord",
+      "subjectId": "source-hussin",
+      "licenseOrConsent": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Rozlin Mat Hussin, Hahmarulazil Hassan and Norhisham Muhamad, Pembelajaran Berasaskan Permainan (PBP): Konsep dan Implikasi dalam Pembelajaran dan Pengajaran (PdP) Pendidikan Islam",
+      "permittedUses": [
+        "learner-projection"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "rights-aye",
+      "subjectType": "sourceRecord",
+      "subjectId": "source-aye",
+      "licenseOrConsent": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Khin Khin Aye, Singapore Bazaar Malay",
+      "permittedUses": [
+        "learner-projection"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "rights-wikidata-baju",
+      "subjectType": "sourceRecord",
+      "subjectId": "source-wikidata-baju",
+      "licenseOrConsent": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors, L700384",
+      "permittedUses": [
+        "learner-projection"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "rights-wikidata-kasut",
+      "subjectType": "sourceRecord",
+      "subjectId": "source-wikidata-kasut",
+      "licenseOrConsent": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors, L310673",
+      "permittedUses": [
+        "learner-projection"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "rights-wikidata-cuba",
+      "subjectType": "sourceRecord",
+      "subjectId": "source-wikidata-cuba",
+      "licenseOrConsent": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors, L474858",
+      "permittedUses": [
+        "learner-projection"
+      ],
+      "status": "eligible"
+    },
+    {
+      "id": "rights-wikidata-buku",
+      "subjectType": "sourceRecord",
+      "subjectId": "source-wikidata-buku",
+      "licenseOrConsent": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Wikidata contributors, L202837",
+      "permittedUses": [
+        "learner-projection"
+      ],
+      "status": "eligible"
     }
   ],
   "editorialReviews": [],
@@ -9740,7 +9969,7 @@
       "entityType": "pack",
       "entityId": "content-02d-draft",
       "entityVersion": "1.3.0",
-      "checksum": "cbbfe6f6453f9da5565f018a60aa89d68776f1b04605008564b60c7ddfaccc79",
+      "checksum": "1f4fbdaafb31997565ca1142a3cccdd60119500f35ce41b393831c76bff7e0e6",
       "status": "immutable"
     },
     {
@@ -9749,7 +9978,7 @@
       "entityType": "puzzle",
       "entityId": "l29-puzzle",
       "entityVersion": "1.3.0",
-      "checksum": "b15228531c8cb15bea51a272c89829d45f237b43a528115e2be5f910f5b7a134",
+      "checksum": "b616f50b6e627ac738ab8123e4086bd3340b0e32d3cfeb0a83c4b9d2117fbeb0",
       "status": "immutable"
     },
     {
@@ -9767,7 +9996,7 @@
       "entityType": "puzzle",
       "entityId": "l31-puzzle",
       "entityVersion": "1.3.0",
-      "checksum": "20521152d68fc415977c4c3d5a766a25f5bffd0a6db0c528bcf90ee5290e4691",
+      "checksum": "e28d6e6ea05778f423e82043ad5136491c7f461f60df02bab451df7f0de1b25e",
       "status": "immutable"
     },
     {

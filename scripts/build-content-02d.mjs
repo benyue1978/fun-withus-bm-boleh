@@ -31,6 +31,22 @@ const pack = {
   editorialReviews: [], contentVersions: []
 };
 const sourceId = pack.sources[0].id;
+const grammarSources = read(dir + 'grammar-sources.json');
+const lexemes = read('artifacts/CONTENT-02D/lexeme-evidence.json');
+function addSource(id, title, creatorAttribution, publisher, canonicalUrl, license, usageMode) {
+  const rightsId = id.replace('source-', 'rights-');
+  const attribution = creatorAttribution + ', ' + title;
+  pack.sources.push({ id, title, creatorAttribution, publisher, canonicalUrl, publishedAt: null,
+    accessDate: '2026-12-18', attributionText: attribution, usageMode, rightsRecordIds: [rightsId] });
+  pack.rightsRecords.push({ id: rightsId, subjectType: 'sourceRecord', subjectId: id,
+    licenseOrConsent: license, attribution, permittedUses: ['learner-projection'], status: 'eligible' });
+}
+for (const source of grammarSources) addSource(source.id, source.title, source.creatorAttribution,
+  source.publisher, source.canonicalUrl, 'https://creativecommons.org/licenses/by/4.0/',
+  'Grammar evidence only; contextual application remains provisional.');
+for (const lexeme of lexemes) addSource('source-wikidata-' + lexeme.lemma, lexeme.lexeme,
+  'Wikidata contributors', 'Wikimedia Foundation', lexeme.sourceUrl,
+  'https://creativecommons.org/publicdomain/zero/1.0/', 'Lemma sense lookup only.');
 const eid = n => 'l' + String(n + 29).padStart(2, '0');
 const tid = (n, i) => eid(n) + '-t' + String(i + 1).padStart(2, '0');
 const evidence = (id, type, subjectId, loc, claim) => {
@@ -47,8 +63,16 @@ for (const [n, lesson] of lessons.entries()) {
     const targetId = tid(n, i), stepId = id + '-step-' + (i + 1), loc = locators.find(l => l.form === form);
     if (!loc) throw new Error('Missing source locator for ' + form);
     const targetEv = evidence(targetId + '-evidence', 'target', targetId, loc, 'Lookup for ' + form + '; proposed gloss: ' + gloss);
-    const grammarEvs = [];
-    const rootEvs = [];
+    const grammar = n === 4 && i === 0 ? { sourceId: 'source-roslan', locator: 'Article p. 193',
+      matchedText: 'mengurangkan', support: 'Attested reduce verb with -kan; imperative and price context are original adaptations', senseStatus: 'grammar-lookup' } :
+      n === 5 && i === 1 ? { sourceId: 'source-aye', locator: 'Section 9, item i',
+        matchedText: 'barang-barang', support: 'Singapore Bazaar Malay illustrates variety of goods; Malaysian usage remains provisional', senseStatus: 'cross-variety' } : null;
+    const grammarEvs = grammar ? [evidence(targetId + '-grammar', 'target', targetId, grammar, 'Form comparison for ' + form)] : [];
+    const rootEvs = lexemes.filter(l => new RegExp('(?<![\\p{L}])' + l.lemma + '(?![\\p{L}])', 'iu').test(form))
+      .map(l => evidence(targetId + '-lexeme-' + l.lemma, 'target', targetId,
+        { sourceId: 'source-wikidata-' + l.lemma, locator: l.lexeme + ' revision ' + l.revision + ', ' + l.senses[0].id,
+          matchedText: l.lemma, support: 'Wikidata gloss ' + l.senses[0].englishGloss, senseStatus: 'lemma-only' },
+        'Lemma lookup for ' + l.lemma));
     const componentEvs = (loc.components ?? []).map((component, j) => evidence(targetId + '-component-' + (j + 1),
       'target', targetId, { ...component, senseStatus: 'component-only', support: 'Attested component only; original composition requires review' },
       'Component lookup for ' + component.matchedText + ' in ' + form));

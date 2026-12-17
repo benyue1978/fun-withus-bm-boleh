@@ -16,12 +16,12 @@
     "englishKeywordPattern": "\\b(?:shoes?|boots?)\\b"
   },
   {
-    "form": "berapa besar",
-    "sentenceId": "1302",
-    "matchedText": "besar",
-    "support": "Aligned component occurrence only; full expression and contextual sense are original proposals requiring review",
+    "form": "saiz",
+    "sentenceId": "3190",
+    "matchedText": "saiznya",
+    "support": "Corpus attests inflected saiznya as size; clothing context is original",
     "senseStatus": "component-only",
-    "englishKeywordPattern": "\\b(?:big|large)\\b"
+    "englishKeywordPattern": "\\b(?:trousers|pants)\\b"
   },
   {
     "form": "warna pilihan",
@@ -184,12 +184,12 @@
     "englishKeywordPattern": "\\b(?:enough)\\b"
   },
   {
-    "form": "nombor yang betul",
-    "sentenceId": "3777",
-    "matchedText": "betul",
-    "support": "Aligned component occurrence only; full expression and contextual sense are original proposals requiring review",
-    "senseStatus": "component-only",
-    "englishKeywordPattern": "\\b(?:right|correct|true)\\b"
+    "form": "tepatnya",
+    "sourceId": "source-hussin",
+    "locator": "Article p. 519",
+    "matchedText": "tepat",
+    "support": "Article attests tepat meaning accurate; suffix and exact-price context are original inferences",
+    "senseStatus": "component-only"
   },
   {
     "form": "seratus",

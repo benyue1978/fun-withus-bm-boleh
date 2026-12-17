@@ -22,3 +22,9 @@ specific sense, entity revision, retrieval URL and SHA-256 of the retrieved
 JSON. These glosses support the listed lemmas only. They do not establish
 the full phrases or the appropriateness of either transfer model. Other
 lemmas retain the corpus evidence limits above.
+
+The pack also carries CC BY grammar sources recorded in
+[grammar-sources.json](../../content/public-drafts/content-02d/grammar-sources.json)
+and CC0 Wikidata sense links. Roslan supports the derived reduce verb;
+Aye documents the repeated noun in Singapore Bazaar Malay. Neither source
+establishes the naturalness of the proposed Malaysian retail requests.

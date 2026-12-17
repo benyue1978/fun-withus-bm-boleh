@@ -40,3 +40,27 @@ test('draft challenge descriptors bind the exact projection', () => {
   assert.deepEqual(bindWordChallenges(descriptors, projection), descriptors);
   assert.throws(() => bindWordChallenges([{ ...descriptors[0], pack: { ...descriptors[0].pack, checksum: 'stale' } }], projection));
 });
+
+test('size and exact requests retain their intended functions', () => {
+  const targets = ['l29-t03', 'l31-t08'].map(id => pack.targets.find(t => t.id === id));
+  assert.deepEqual(targets.map(t => [t.forms[0], t.glosses[0].text]), [['saiz', 'size'], ['tepatnya', 'exactly']]);
+  for (const target of targets) {
+    const models = pack.reviewPrompts.filter(p => p.targetId === target.id).map(p => p.answerModel);
+    assert.equal(models.length, 2);
+    assert.ok(models.every(m => m.includes(target.forms[0])));
+  }
+});
+
+test('grammar and lexeme evidence resolve through source and rights records', () => {
+  const sourceIds = ['source-roslan', 'source-aye', ...['baju','kasut','cuba','buku'].map(l => 'source-wikidata-' + l)];
+  for (const id of sourceIds) {
+    const source = pack.sources.find(s => s.id === id);
+    assert.ok(source, id);
+    assert.ok(pack.evidenceLinks.some(e => e.sourceId === id && pack.targets.some(t =>
+      t.id === e.subjectId && t.evidenceLinkIds.includes(e.id))), id);
+    assert.ok(source.rightsRecordIds.some(rid => pack.rightsRecords.some(r =>
+      r.id === rid && r.subjectId === id && r.status === 'eligible')), id);
+  }
+  for (const [targetId, sourceId] of [['l33-t01','source-roslan'], ['l34-t02','source-aye']])
+    assert.ok(pack.evidenceLinks.some(e => e.subjectId === targetId && e.sourceId === sourceId));
+});
