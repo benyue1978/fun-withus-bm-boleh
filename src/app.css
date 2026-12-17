@@ -423,3 +423,7 @@ body { margin: 0; }
 }
 .entry-guide ol { margin: 0 0 12px; padding-left: 24px; max-width: 48rem; }
 .entry-guide li { padding: 2px 0; }
+
+.story-discovery label { display: grid; gap: .4rem; margin: 1rem 0; max-width: 32rem; font-weight: 600; }
+.story-discovery input, .story-discovery select { min-height: 44px; padding: .6rem; font: inherit; border: 1px solid #67817d; border-radius: .4rem; background: white; color: #173b42; width: 100%; box-sizing: border-box; }
+.story-discovery button { min-height: 44px; }
