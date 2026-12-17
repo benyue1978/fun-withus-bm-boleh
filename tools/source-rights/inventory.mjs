@@ -1,4 +1,5 @@
 import { createHash } from 'node:crypto';
+import { URL } from 'node:url';
 
 export const packSha256 = '2198ea5ded29040efb809015e73b541fea950df1a621964fec32f3cd08cb0a4e';
 const sha256 = bytes => createHash('sha256').update(bytes).digest('hex');

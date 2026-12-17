@@ -1,4 +1,7 @@
 import { readFileSync, writeFileSync } from 'node:fs';
+import { URL } from 'node:url';
+import process from 'node:process';
+import console from 'node:console';
 import { sourceInventory } from '../tools/source-rights/inventory.mjs';
 
 const read = path => readFileSync(new URL('../' + path, import.meta.url));
