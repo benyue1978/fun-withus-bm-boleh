@@ -44,6 +44,8 @@ function prepareOfflineBundle(): Plugin {
   return {
     name: "prepare-versioned-offline-bundle",
     configResolved(config) {
+      if (process.env.BM_PACK_MODE === "public-v1" && !config.isProduction)
+        throw new Error("Public build requires production runtime");
       if (process.env.BM_PACK_MODE === "public-v1" && config.base !== "/")
         throw new Error("Public build requires root base path");
     },

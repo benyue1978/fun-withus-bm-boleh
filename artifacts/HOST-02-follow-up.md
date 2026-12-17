@@ -6,7 +6,9 @@
 | HOST-F2 | S2 | Identical application sources could produce the same cache identity for different approved content | Bind build ID to source fingerprint and learner asset metadata, test distinct projection digest |
 | HOST-F3 | S2 | Empty base or CLI override could bypass the root-path condition | Check explicit environment value and resolved Vite base; exercise both in synthetic builds |
 
-Independent recheck pending for the fix revision. Synthetic tests do not establish a public release.
+| HOST-F4 | S2 | PR #261 NODE_ENV=development disables PWA runtime checks | Reject nonproduction resolved Vite configurations and test the build |
+
+Independent recheck pending for HOST-F4. Synthetic tests do not establish a public release.
 
 ## Independent recheck
 

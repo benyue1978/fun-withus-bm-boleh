@@ -106,6 +106,11 @@ test('synthetic public candidate builds with verified offline assets', async () 
     assert.notEqual(emptyBase.status, 0);
     assert.match(emptyBase.stderr, /root base path/);
     delete env.VITE_BASE_PATH;
+    env.NODE_ENV = 'development';
+    const development = build();
+    assert.notEqual(development.status, 0);
+    assert.match(development.stderr, /production runtime/);
+    delete env.NODE_ENV;
     env.VERCEL_ENV = 'production';
     const production = build();
     assert.notEqual(production.status, 0);
