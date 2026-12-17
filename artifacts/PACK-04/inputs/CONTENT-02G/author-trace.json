@@ -5,14 +5,14 @@
   "roleId": "content-author",
   "scopeId": "CONTENT-02G",
   "sourceIssue": "https://github.com/benyue1978/fun-withus-bm-boleh/issues/255",
-  "contentSha256": "45c32e95c1d0e8d05b766865231bbb7dc20ab3368f2976e55c516b3e18662c8d",
+  "contentSha256": "962d725ed822aa6fbc8431f8582d417d2fdfc304e1e641d89f2b3ec204c8760f",
   "runId": null,
   "runIdAvailability": "unavailable",
-  "observedBy": "/root",
-  "observation": "Root reports observing author draft 818cc6b, dispatching /root/story_discovery_author for blocked review 2a19c37, and receiving fix 385cfac and passing recheck 21f58ed. /root/handoff_reviewer checked the pinned records against root's supplied observation.",
+  "observedBy": "/root/handoff_reviewer",
+  "observation": "Root reported arranging the date correction and independent recheck after the assembly finding. FIX-09 records author /root/game_synthesis_author and reviewer /root/story_discovery_author. I checked the correction and recheck against the pinned Git bytes; dispatch was reported by root.",
   "artifact": {
     "path": "artifacts/PACK-04/inputs/CONTENT-02G/author-artifact.json",
-    "sha256": "ea4bea85da033ace1c0c7d4ce7e66e655bf801b886bd07ea347c767d0c429d30",
-    "revision": "1f655fbd1409022e25d6cfd0e60d67e06b45700a"
+    "sha256": "43b0eca707b85542deacc15d2a546c206d19eb4b4ddff4400e2ee1e6d8b259d1",
+    "revision": "e4aa8d837f8ea4f738e968c4a45baa2391137ecf"
   }
 }
