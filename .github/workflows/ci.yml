@@ -59,6 +59,7 @@ jobs:
       - run: corepack prepare pnpm@12.9.1 --activate
       - run: pnpm install --frozen-lockfile
       - run: pnpm unit
+      - run: node --test tests/pwa-identity.test.mjs
       - run: node --test tests/content-schema/public-v1.3.test.mjs
       - run: node --test artifacts/CONTENT-OPS-06/check.test.mjs
       - run: node --test tests/pilot-metrics/metrics.test.mjs
@@ -95,6 +96,7 @@ jobs:
       - run: corepack prepare pnpm@12.9.1 --activate
       - run: pnpm install --frozen-lockfile
       - run: pnpm build
+      - run: PWA_ASSET_DIR=dist node --test tests/pwa-identity.test.mjs
 
   browser-smoke:
     name: browser-smoke
