@@ -4,7 +4,9 @@ import { readFileSync, realpathSync } from 'node:fs';
 import path from 'node:path';
 import process from 'node:process';
 import { evaluateRelease, repositoryResolver, assertCleanProjection } from '../tools/content-release/gate.mjs';
-import { buildEvaluationManifest } from './evaluation-manifest.mjs';
+import { buildEvaluationManifest as buildLegacyManifest } from './evaluation-manifest.mjs';
+import { buildEvaluationManifest as buildPublicManifest } from './public-contract-v1.3.mjs';
+import { evaluateRelease as evaluatePublicRelease } from '../tools/content-release/public-v1.3-gate.mjs';
 
 const hash = bytes => createHash('sha256').update(bytes).digest('hex');
 const jsonBytes = value => Buffer.from(JSON.stringify(value) + '\n');
@@ -45,15 +47,16 @@ export async function prepareProductionPack(root, mode = 'configured') {
       resolveArtifact: repositoryResolver(bindings.revisions, root) };
   } else throw new Error('Unsupported runtime candidate mode');
 
-  const result = evaluateRelease(request);
+  const expanded = request.report?.content?.schemaVersion === '1.3.0';
+  const result = (expanded ? evaluatePublicRelease : evaluateRelease)(request);
   if (result.status !== 'release-eligible' || !result.projection)
     throw new Error('Runtime candidate blocked: ' + result.codes.join(', '));
   assertCleanProjection(result.projection);
   const source = request.resolveArtifact(request.report.content.path);
   if (!source || hash(source.bytes) !== request.report.content.sha256) throw new Error('Candidate content changed');
   const pack = JSON.parse(source.bytes);
-  if (pack.schemaVersion !== '1.2.0') throw new Error('Unsupported runtime content schema');
-  const manifest = buildEvaluationManifest(pack);
+  if (!['1.2.0', '1.3.0'].includes(pack.schemaVersion)) throw new Error('Unsupported runtime content schema');
+  const manifest = (expanded ? buildPublicManifest : buildLegacyManifest)(pack);
   const projectionBytes = jsonBytes(result.projection), manifestBytes = jsonBytes(manifest);
   const asset = (kind, bytes) => {
     const sha256 = hash(bytes);
