@@ -1,0 +1,188 @@
+{
+  "reportVersion": "1.0.0",
+  "sourceIssue": "https://github.com/benyue1978/fun-withus-bm-boleh/issues/255",
+  "reviewIssue": "https://github.com/benyue1978/fun-withus-bm-boleh/issues/255",
+  "scope": "Independent CONTENT-02G L50–L56 review at 818cc6bb27544b1efbc1bfa3d34e31767e7506ca",
+  "content": {
+    "path": "content/public-drafts/content-02g/pack.json",
+    "sha256": "f4f2ab66006353a079e95f158ba8f15f501d4746a1994c6013ed6c4f2805dff0",
+    "schemaVersion": "1.3.0",
+    "contentVersion": "1.3.0"
+  },
+  "author": {
+    "actorId": "/root/game_synthesis_author",
+    "roleId": "content-author",
+    "runId": null,
+    "runIdAvailability": "unavailable"
+  },
+  "reviewer": {
+    "actorId": "/root/story_discovery_author",
+    "roleId": "content-review",
+    "runId": "unavailable"
+  },
+  "schema": {
+    "path": "content/schema/content.schema.v1.3.0.json",
+    "sha256": "22d2383598c68d1fca552fa86e1b74c1c4f03a17822194e26d66c6675fc86d89",
+    "revision": "d1a0d2459c0f1a33679fe76a1a00ab922cda1709"
+  },
+  "authorSkill": {
+    "path": "skills/bm-boleh-content-author/SKILL.md",
+    "sha256": "76146556c651727b04780774620691bed79c7261b4e08c056346216e8fde522f",
+    "revision": "d1a0d2459c0f1a33679fe76a1a00ab922cda1709"
+  },
+  "reviewerSkill": {
+    "path": "skills/bm-boleh-content-review/SKILL.md",
+    "sha256": "e61d92f9bed3578ca7c10027de9720046eb18d3c8a6e7c2e1fa3ce7b104b27a2",
+    "revision": "d1a0d2459c0f1a33679fe76a1a00ab922cda1709"
+  },
+  "dependencies": [
+    {
+      "path": "content/schema/content.schema.v1.3.0.json",
+      "sha256": "22d2383598c68d1fca552fa86e1b74c1c4f03a17822194e26d66c6675fc86d89",
+      "revision": "d1a0d2459c0f1a33679fe76a1a00ab922cda1709"
+    },
+    {
+      "path": "content/schema/bounded-batch.v1.1.0.schema.json",
+      "sha256": "619548232ecfd4047bb8a56ee4689a1d556f7c34eb013d0d079a2e19ca0e9e7f",
+      "revision": "d1a0d2459c0f1a33679fe76a1a00ab922cda1709"
+    },
+    {
+      "path": "skills/bm-boleh-content-author/SKILL.md",
+      "sha256": "76146556c651727b04780774620691bed79c7261b4e08c056346216e8fde522f",
+      "revision": "d1a0d2459c0f1a33679fe76a1a00ab922cda1709"
+    },
+    {
+      "path": "skills/bm-boleh-content-review/SKILL.md",
+      "sha256": "e61d92f9bed3578ca7c10027de9720046eb18d3c8a6e7c2e1fa3ce7b104b27a2",
+      "revision": "d1a0d2459c0f1a33679fe76a1a00ab922cda1709"
+    },
+    {
+      "path": "docs/curriculum/blueprint.md",
+      "sha256": "aea7df8887d3f89d93597f54d064280206d6cc489701929603f3ba43f1a429e8",
+      "revision": "d1a0d2459c0f1a33679fe76a1a00ab922cda1709"
+    },
+    {
+      "path": "artifacts/CONTENT-OPS-06/catalog.json",
+      "sha256": "31554faae55820795d031c23957214a9e25fa7d8dcc55e5d2070c5931e643ffb",
+      "revision": "d1a0d2459c0f1a33679fe76a1a00ab922cda1709"
+    },
+    {
+      "path": "tools/content-operations/public-v1.3-contract.json",
+      "sha256": "58d1bc5d9826094244f9eb4e8e0c5ccc62f148df299861b821b33b325a34fb0d",
+      "revision": "d1a0d2459c0f1a33679fe76a1a00ab922cda1709"
+    },
+    {
+      "path": "scripts/schema-validate-bounded-v1.mjs",
+      "sha256": "3c65c49dfc8d24d419086dc6d32ce10f077c8b80db2f24539ffd59b154a6af69",
+      "revision": "d1a0d2459c0f1a33679fe76a1a00ab922cda1709"
+    },
+    {
+      "path": "scripts/word-challenge-descriptors.mjs",
+      "sha256": "e554f953b61c2655f73c698df24d9584829e2f0b493ba1f5467b5645551440f8",
+      "revision": "d1a0d2459c0f1a33679fe76a1a00ab922cda1709"
+    },
+    {
+      "path": "scripts/public-contract-v1.3.mjs",
+      "sha256": "15ef6b0dfb222db7bf2cbd207b706786a30356eafae219e2f1bff378cf312da9",
+      "revision": "d1a0d2459c0f1a33679fe76a1a00ab922cda1709"
+    },
+    {
+      "path": "content/schema/fixtures/v1.2.0/valid-complete-pack.json",
+      "sha256": "69eff23c308a56525e4fd12974f0988148a58f80002ff6e299f6fc5179763165",
+      "revision": "d1a0d2459c0f1a33679fe76a1a00ab922cda1709"
+    },
+    {
+      "path": "content/public-drafts/content-01/pack.json",
+      "sha256": "58088d4fa29c03807500eb7960d6d2dca1cb791085bf99aa6ba77be21fa2b840",
+      "revision": "d1a0d2459c0f1a33679fe76a1a00ab922cda1709"
+    },
+    {
+      "path": "src/domain/response-evaluator-v13.ts",
+      "sha256": "3184d82e96b372fccfb75a00d32d2dfdf22d5ad331ff7fb85328bb1c11ae1889",
+      "revision": "d1a0d2459c0f1a33679fe76a1a00ab922cda1709"
+    }
+  ],
+  "artifactPaths": [
+    "content/public-drafts/content-02g/lessons.json",
+    "content/public-drafts/content-02g/source-locators.json",
+    "content/public-drafts/content-02g/pack.json",
+    "content/public-drafts/content-02g/word-challenges.json",
+    "content/public-drafts/content-02g/stories.json",
+    "content/public-drafts/content-02g/transfer-models.json",
+    "content/public-drafts/content-02g/source-registry.json"
+  ],
+  "lenses": [
+    {
+      "lensId": "language-source-evidence",
+      "result": "pass",
+      "evidence": [
+        "Inspected target forms, models, source locators and rights records. Article PDF hashes and CC BY notices checked; pinned lexeme senses checked from available responses. Several fresh Wikidata requests returned HTTP 429, so those were assessed from cached responses. Occurrence and component senses do not establish full pragmatic readings."
+      ],
+      "findingIds": []
+    },
+    {
+      "lensId": "static-graph-answer-integrity",
+      "result": "pass",
+      "evidence": [
+        "Bounded schema, graph, projection, answer identity and descriptor checks pass. Typed responses remain bound to their IDs. Structural checks do not establish semantic correctness."
+      ],
+      "findingIds": []
+    },
+    {
+      "lensId": "temporal-release-review-state",
+      "result": "pass",
+      "evidence": [
+        "Seven dated editions and 112 originating-target transfer prompts inspected. Draft status remains internal, and public release and qualified review are blocked."
+      ],
+      "findingIds": []
+    },
+    {
+      "lensId": "learner-journey-transfer-recovery",
+      "result": "blocked",
+      "evidence": [
+        "Reviewed the seven Sparks, 112 transfer contexts, hints and feedback. L55 steps 7–8 name form contrasts but offer unrelated meanings; see G01. Review naturalness of corresponding transfer models while fixing."
+      ],
+      "findingIds": [
+        "G01"
+      ]
+    },
+    {
+      "lensId": "process-portable-handoff",
+      "result": "pass",
+      "evidence": [
+        "Issue, author handoff, source rights and dependency pins inspected. Author and reviewer are distinct. Run IDs unavailable. Rebuild and source verification instructions are documented."
+      ],
+      "findingIds": []
+    }
+  ],
+  "findings": [
+    {
+      "id": "G01",
+      "severity": "S2",
+      "lensId": "learner-journey-transfer-recovery",
+      "evidence": "L55 step 7 compares betul/betul-betul but alternatives are is that really right and let me clarify one by one. Step 8 compares satu/satu-satu but alternatives are let me clarify one by one and who exactly. Neither choice requires distinguishing the forms. Use contextual, contrastive alternatives and inspect the naturalness of T07/T08 models, including the booking question and placement of satu-satu.",
+      "disposition": "open",
+      "fixReference": "Awaiting author revision",
+      "recheck": {
+        "actorId": "/root/story_discovery_author",
+        "roleId": "content-review",
+        "result": "pending",
+        "evidence": "Independent recheck required after fix.",
+        "contentSha256": "f4f2ab66006353a079e95f158ba8f15f501d4746a1994c6013ed6c4f2805dff0"
+      }
+    }
+  ],
+  "verdict": "blocked",
+  "nextOwner": "/root",
+  "limits": [
+    "Agent review for internal draft only. No qualified Malay approval, public rights clearance, learner validation or release is claimed.",
+    "Structural tests cannot prove naturalness, source interpretation or actual rights."
+  ],
+  "verification": [
+    "node scripts/check-content-02g.mjs passed",
+    "node --test tests/content-02g.test.mjs passed (5 tests)",
+    "node scripts/verify-content-02g-source.mjs /tmp/talpco-data_zsm.txt /tmp/talpco-data_eng.txt passed",
+    "Focused ESLint passed",
+    "External PDF hashes and license notices checked; fresh Wikidata retrieval rate-limited for some records."
+  ]
+}

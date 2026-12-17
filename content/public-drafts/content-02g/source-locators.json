@@ -1,0 +1,676 @@
+[
+  {
+    "sentenceId": "1794",
+    "matchedText": "bagasi",
+    "senseStatus": "corpus-alignment",
+    "support": "Aligned lexical occurrence; English cue baggage",
+    "englishKeywordPattern": "baggage",
+    "form": "bagasi"
+  },
+  {
+    "sourceId": "source-wd-perjalanan",
+    "locator": "L739148-S1 revision 2315029853",
+    "matchedText": "perjalanan",
+    "senseStatus": "lemma-only",
+    "support": "Malay lemma sense: journey",
+    "form": "perjalanan"
+  },
+  {
+    "sourceId": "source-tour2",
+    "locator": "PDF page 5",
+    "matchedText": "menginap",
+    "senseStatus": "article-occurrence",
+    "support": "Malay article occurrence only; contextual sense and register remain provisional",
+    "form": "menginap"
+  },
+  {
+    "sourceId": "source-tour2",
+    "locator": "PDF page 2",
+    "matchedText": "tempahan",
+    "senseStatus": "article-occurrence",
+    "support": "Malay article occurrence only; contextual sense and register remain provisional",
+    "form": "tempahan"
+  },
+  {
+    "sourceId": "source-kelupis",
+    "locator": "PDF page 11",
+    "matchedText": "tetamu",
+    "senseStatus": "article-occurrence",
+    "support": "Malay article occurrence only; contextual sense and register remain provisional",
+    "form": "tetamu"
+  },
+  {
+    "sourceId": "source-wd-kunci",
+    "locator": "L457406-S1 revision 2290553115",
+    "matchedText": "kunci",
+    "senseStatus": "contextual-composition",
+    "support": "Only the linked components are attested; the full expression and context are original proposals",
+    "form": "kunci bilik",
+    "components": [
+      {
+        "sourceId": "source-wd-bilik",
+        "locator": "L408863-S1 revision 2300425985",
+        "matchedText": "bilik",
+        "senseStatus": "lemma-only",
+        "support": "Malay lemma sense: room"
+      }
+    ]
+  },
+  {
+    "sourceId": "source-wd-daftar",
+    "locator": "L673727-S1 revision 2297076548",
+    "matchedText": "daftar",
+    "senseStatus": "contextual-composition",
+    "support": "Only the linked components are attested; the full expression and context are original proposals",
+    "form": "daftar masuk",
+    "components": [
+      {
+        "sourceId": "source-wd-masuk",
+        "locator": "L479832-S1 revision 2483288099",
+        "matchedText": "masuk",
+        "senseStatus": "lemma-only",
+        "support": "Malay lemma sense: to enter"
+      }
+    ]
+  },
+  {
+    "sourceId": "source-wd-daftar",
+    "locator": "L673727-S1 revision 2297076548",
+    "matchedText": "daftar",
+    "senseStatus": "contextual-composition",
+    "support": "Only the linked components are attested; the full expression and context are original proposals",
+    "form": "daftar keluar",
+    "components": [
+      {
+        "sourceId": "source-wd-keluar",
+        "locator": "L31549-S1 revision 2296814930",
+        "matchedText": "keluar",
+        "senseStatus": "lemma-only",
+        "support": "Malay lemma sense: to exit"
+      }
+    ]
+  },
+  {
+    "sourceId": "source-wd-hilang",
+    "locator": "L617962-S1 revision 2306980225",
+    "matchedText": "hilang",
+    "senseStatus": "lemma-only",
+    "support": "Malay lemma sense: to be missing",
+    "form": "hilang"
+  },
+  {
+    "sentenceId": "1672",
+    "matchedText": "lewat",
+    "senseStatus": "corpus-alignment",
+    "support": "Aligned lexical occurrence; English cue delayed",
+    "englishKeywordPattern": "delayed",
+    "form": "lewat"
+  },
+  {
+    "sourceId": "source-wd-perkhidmatan",
+    "locator": "L618662-S1 revision 2296733642",
+    "matchedText": "perkhidmatan",
+    "senseStatus": "contextual-composition",
+    "support": "Only the linked components are attested; the full expression and context are original proposals",
+    "form": "perkhidmatan dibatalkan",
+    "components": [
+      {
+        "sourceId": "source-wd-batal",
+        "locator": "L1196555-S1 revision 2452791240",
+        "matchedText": "batal",
+        "senseStatus": "lemma-only",
+        "support": "Malay lemma sense: to cancel"
+      }
+    ]
+  },
+  {
+    "sourceId": "source-wd-beg",
+    "locator": "L1135573-S1 revision 2296723852",
+    "matchedText": "beg",
+    "senseStatus": "contextual-composition",
+    "support": "Only the linked components are attested; the full expression and context are original proposals",
+    "form": "beg hilang",
+    "components": [
+      {
+        "sourceId": "source-wd-hilang",
+        "locator": "L617962-S1 revision 2306980225",
+        "matchedText": "hilang",
+        "senseStatus": "lemma-only",
+        "support": "Malay lemma sense: to be missing"
+      }
+    ]
+  },
+  {
+    "sourceId": "source-wd-bilik",
+    "locator": "L408863-S1 revision 2300425985",
+    "matchedText": "bilik",
+    "senseStatus": "contextual-composition",
+    "support": "Only the linked components are attested; the full expression and context are original proposals",
+    "form": "bilik yang salah",
+    "components": [
+      {
+        "sourceId": "source-wd-salah",
+        "locator": "L476580-S1 revision 2388923334",
+        "matchedText": "salah",
+        "senseStatus": "lemma-only",
+        "support": "Malay lemma sense: wrong"
+      }
+    ]
+  },
+  {
+    "sourceId": "source-replacement",
+    "locator": "PDF page 5",
+    "matchedText": "pengganti",
+    "senseStatus": "article-occurrence",
+    "support": "Malay article occurrence only; contextual sense and register remain provisional",
+    "form": "pengganti"
+  },
+  {
+    "sourceId": "source-wd-kaunter",
+    "locator": "L940940-S1 revision 2306021808",
+    "matchedText": "kaunter",
+    "senseStatus": "contextual-composition",
+    "support": "Only the linked components are attested; the full expression and context are original proposals",
+    "form": "kaunter bantuan",
+    "components": [
+      {
+        "sourceId": "source-wd-bantuan",
+        "locator": "L480426-S1 revision 2315059794",
+        "matchedText": "bantuan",
+        "senseStatus": "lemma-only",
+        "support": "Malay lemma sense: aid"
+      }
+    ]
+  },
+  {
+    "sourceId": "source-wd-nombor",
+    "locator": "L482192-S1 revision 2336342805",
+    "matchedText": "nombor",
+    "senseStatus": "contextual-composition",
+    "support": "Only the linked components are attested; the full expression and context are original proposals",
+    "form": "nombor rujukan",
+    "components": [
+      {
+        "sourceId": "source-wd-rujukan",
+        "locator": "L414240-S1 revision 2296855741",
+        "matchedText": "rujukan",
+        "senseStatus": "lemma-only",
+        "support": "Malay lemma sense: reference"
+      }
+    ]
+  },
+  {
+    "sentenceId": "3431",
+    "matchedText": "malam tadi",
+    "senseStatus": "corpus-alignment",
+    "support": "Aligned lexical occurrence; English cue last night",
+    "englishKeywordPattern": "last night",
+    "form": "malam tadi"
+  },
+  {
+    "sentenceId": "2846",
+    "matchedText": "minggu lepas",
+    "senseStatus": "corpus-alignment",
+    "support": "Aligned lexical occurrence; English cue last week",
+    "englishKeywordPattern": "last week",
+    "form": "minggu lepas"
+  },
+  {
+    "sourceId": "source-wd-awal",
+    "locator": "L476587-S1 revision 2520268832",
+    "matchedText": "awal",
+    "senseStatus": "contextual-composition",
+    "support": "Only the linked components are attested; the full expression and context are original proposals",
+    "form": "lebih awal"
+  },
+  {
+    "sourceId": "source-semantik",
+    "locator": "PDF page 8",
+    "matchedText": "berlaku",
+    "senseStatus": "article-occurrence",
+    "support": "Malay article occurrence only; contextual sense and register remain provisional",
+    "form": "berlaku"
+  },
+  {
+    "sentenceId": "3549",
+    "matchedText": "melawat",
+    "senseStatus": "corpus-alignment",
+    "support": "Aligned lexical occurrence; English cue come to my house",
+    "englishKeywordPattern": "come to my house",
+    "form": "melawat"
+  },
+  {
+    "sentenceId": "1551",
+    "matchedText": "berjumpa",
+    "senseStatus": "corpus-alignment",
+    "support": "Aligned lexical occurrence; English cue meet my",
+    "englishKeywordPattern": "meet my",
+    "form": "berjumpa"
+  },
+  {
+    "sentenceId": "2974",
+    "matchedText": "melihat",
+    "senseStatus": "corpus-alignment",
+    "support": "Aligned lexical occurrence; English cue looking",
+    "englishKeywordPattern": "looking",
+    "form": "melihat"
+  },
+  {
+    "sourceId": "source-wd-kembali",
+    "locator": "L480980-S1 revision 2483263676",
+    "matchedText": "kembali",
+    "senseStatus": "lemma-only",
+    "support": "Malay lemma sense: to return",
+    "form": "kembali"
+  },
+  {
+    "sentenceId": "3394",
+    "matchedText": "pernah",
+    "senseStatus": "corpus-alignment",
+    "support": "Aligned lexical occurrence; English cue have climbed",
+    "englishKeywordPattern": "have climbed",
+    "form": "pernah"
+  },
+  {
+    "sentenceId": "2220",
+    "matchedText": "belum",
+    "senseStatus": "contextual-composition",
+    "support": "Only the linked components are attested; the full expression and context are original proposals",
+    "englishKeywordPattern": "yet",
+    "form": "belum lagi"
+  },
+  {
+    "sourceId": "source-wd-sedang",
+    "locator": "L1771-S1 revision 2347218044",
+    "matchedText": "sedang",
+    "senseStatus": "lemma-only",
+    "support": "Malay lemma sense: currently doing",
+    "form": "sedang"
+  },
+  {
+    "sourceId": "source-noorashid",
+    "locator": "PDF page 15",
+    "matchedText": "dulu",
+    "senseStatus": "article-occurrence",
+    "support": "Malay article occurrence only; contextual sense and register remain provisional",
+    "form": "dulu"
+  },
+  {
+    "sourceId": "source-wd-baru",
+    "locator": "L465082-S1 revision 2298452054",
+    "matchedText": "baru",
+    "senseStatus": "contextual-composition",
+    "support": "Only the linked components are attested; the full expression and context are original proposals",
+    "form": "baru sahaja",
+    "components": [
+      {
+        "sourceId": "source-noorashid",
+        "locator": "PDF page 23",
+        "matchedText": "sahaja",
+        "senseStatus": "article-occurrence",
+        "support": "Malay article occurrence only; contextual sense and register remain provisional"
+      }
+    ]
+  },
+  {
+    "sourceId": "source-wd-sejak",
+    "locator": "L480016-S1 revision 2298191399",
+    "matchedText": "sejak",
+    "senseStatus": "lemma-only",
+    "support": "Malay lemma sense: since",
+    "form": "sejak"
+  },
+  {
+    "sentenceId": "2946",
+    "matchedText": "selama",
+    "senseStatus": "corpus-alignment",
+    "support": "Aligned lexical occurrence; English cue three years",
+    "englishKeywordPattern": "three years",
+    "form": "selama"
+  },
+  {
+    "sourceId": "source-aziz",
+    "locator": "PDF page 5",
+    "matchedText": "sehingga",
+    "senseStatus": "article-occurrence",
+    "support": "Malay article occurrence only; contextual sense and register remain provisional",
+    "form": "sehingga"
+  },
+  {
+    "sentenceId": "2914",
+    "matchedText": "walaupun",
+    "senseStatus": "corpus-alignment",
+    "support": "Aligned lexical occurrence; English cue even if",
+    "englishKeywordPattern": "even if",
+    "form": "walaupun"
+  },
+  {
+    "sourceId": "source-aziz",
+    "locator": "PDF page 2",
+    "matchedText": "namun begitu",
+    "senseStatus": "article-occurrence",
+    "support": "Malay article occurrence only; contextual sense and register remain provisional",
+    "form": "namun begitu"
+  },
+  {
+    "sourceId": "source-noorashid",
+    "locator": "PDF page 19",
+    "matchedText": "sementara itu",
+    "senseStatus": "article-occurrence",
+    "support": "Malay article occurrence only; contextual sense and register remain provisional",
+    "form": "sementara itu"
+  },
+  {
+    "sourceId": "source-pay",
+    "locator": "PDF page 2",
+    "matchedText": "selepas",
+    "senseStatus": "contextual-composition",
+    "support": "Only the linked components are attested; the full expression and context are original proposals",
+    "form": "selepas itu"
+  },
+  {
+    "sourceId": "source-pamaya",
+    "locator": "PDF page 3",
+    "matchedText": "akibatnya",
+    "senseStatus": "article-occurrence",
+    "support": "Malay article occurrence only; contextual sense and register remain provisional",
+    "form": "akibatnya"
+  },
+  {
+    "sourceId": "source-wd-ketika",
+    "locator": "L477358-S1 revision 2298056171",
+    "matchedText": "ketika",
+    "senseStatus": "lemma-only",
+    "support": "Malay lemma sense: when; during",
+    "form": "ketika"
+  },
+  {
+    "sourceId": "source-immediate",
+    "locator": "PDF page 15",
+    "matchedText": "serta-merta",
+    "senseStatus": "article-occurrence",
+    "support": "Malay article occurrence only; contextual sense and register remain provisional",
+    "form": "serta-merta"
+  },
+  {
+    "sourceId": "source-wd-akhirnya",
+    "locator": "L476591-S1 revision 2306005643",
+    "matchedText": "akhirnya",
+    "senseStatus": "contextual-composition",
+    "support": "Only the linked components are attested; the full expression and context are original proposals",
+    "form": "pada akhirnya"
+  },
+  {
+    "sourceId": "source-wd-siapa",
+    "locator": "L679456-S1 revision 2315348352",
+    "matchedText": "siapa",
+    "senseStatus": "contextual-composition",
+    "support": "Only the linked components are attested; the full expression and context are original proposals",
+    "form": "siapa sebenarnya",
+    "components": [
+      {
+        "sourceId": "source-wd-sebenarnya",
+        "locator": "L739147-S1 revision 2447362820",
+        "matchedText": "sebenarnya",
+        "senseStatus": "lemma-only",
+        "support": "Malay lemma sense: actually"
+      }
+    ]
+  },
+  {
+    "sourceId": "source-wd-bila",
+    "locator": "L477978-S1 revision 2347220714",
+    "matchedText": "bila",
+    "senseStatus": "contextual-composition",
+    "support": "Only the linked components are attested; the full expression and context are original proposals",
+    "form": "bila sebenarnya",
+    "components": [
+      {
+        "sourceId": "source-wd-sebenarnya",
+        "locator": "L739147-S1 revision 2447362820",
+        "matchedText": "sebenarnya",
+        "senseStatus": "lemma-only",
+        "support": "Malay lemma sense: actually"
+      }
+    ]
+  },
+  {
+    "sourceId": "source-wd-mana",
+    "locator": "L479828-S1 revision 2310163771",
+    "matchedText": "mana",
+    "senseStatus": "contextual-composition",
+    "support": "Only the linked components are attested; the full expression and context are original proposals",
+    "form": "di mana sebenarnya",
+    "components": [
+      {
+        "sourceId": "source-wd-sebenarnya",
+        "locator": "L739147-S1 revision 2447362820",
+        "matchedText": "sebenarnya",
+        "senseStatus": "lemma-only",
+        "support": "Malay lemma sense: actually"
+      }
+    ]
+  },
+  {
+    "sourceId": "source-semantik",
+    "locator": "PDF page 8",
+    "matchedText": "berlaku",
+    "senseStatus": "contextual-composition",
+    "support": "Only the linked components are attested; the full expression and context are original proposals",
+    "form": "apa yang berlaku seterusnya",
+    "components": [
+      {
+        "sourceId": "source-wd-seterusnya",
+        "locator": "L733057-S1 revision 2306006005",
+        "matchedText": "seterusnya",
+        "senseStatus": "lemma-only",
+        "support": "Malay lemma sense: next"
+      }
+    ]
+  },
+  {
+    "sourceId": "source-wd-maksud",
+    "locator": "L690829-S1 revision 2424342570",
+    "matchedText": "maksud",
+    "senseStatus": "contextual-composition",
+    "support": "Only the linked components are attested; the full expression and context are original proposals",
+    "form": "maksud awak",
+    "components": [
+      {
+        "sourceId": "source-wd-awak",
+        "locator": "L1546750-S1 revision 2435642278",
+        "matchedText": "awak",
+        "senseStatus": "lemma-only",
+        "support": "Malay lemma sense: you"
+      }
+    ]
+  },
+  {
+    "sourceId": "source-aziz",
+    "locator": "PDF page 8",
+    "matchedText": "dengan kata lain",
+    "senseStatus": "article-occurrence",
+    "support": "Malay article occurrence only; contextual sense and register remain provisional",
+    "form": "dengan kata lain"
+  },
+  {
+    "sourceId": "source-pay",
+    "locator": "PDF page 14",
+    "matchedText": "betul-betul",
+    "senseStatus": "contextual-composition",
+    "support": "Only the linked components are attested; the full expression and context are original proposals",
+    "form": "betul-betul begitu",
+    "components": [
+      {
+        "sourceId": "source-wd-begitu",
+        "locator": "L733046-S1 revision 2296732056",
+        "matchedText": "begitu",
+        "senseStatus": "lemma-only",
+        "support": "Malay lemma sense: like that"
+      }
+    ]
+  },
+  {
+    "sourceId": "source-semantik",
+    "locator": "PDF page 1",
+    "matchedText": "satu-satu",
+    "senseStatus": "contextual-composition",
+    "support": "Only the linked components are attested; the full expression and context are original proposals",
+    "form": "biar saya jelaskan satu-satu",
+    "components": [
+      {
+        "sourceId": "source-wd-jelas",
+        "locator": "L1407462-S1 revision 2424327103",
+        "matchedText": "jelas",
+        "senseStatus": "lemma-only",
+        "support": "Malay lemma sense: to clarify; to explain"
+      }
+    ]
+  },
+  {
+    "sourceId": "source-wd-ya",
+    "locator": "L1325626-S1 revision 2306965726",
+    "matchedText": "ya",
+    "senseStatus": "contextual-composition",
+    "support": "Only the linked components are attested; the full expression and context are original proposals",
+    "form": "oh ya"
+  },
+  {
+    "sourceId": "source-pamaya",
+    "locator": "PDF page 3",
+    "matchedText": "contohnya",
+    "senseStatus": "article-occurrence",
+    "support": "Malay article occurrence only; contextual sense and register remain provisional",
+    "form": "contohnya"
+  },
+  {
+    "sourceId": "source-pay",
+    "locator": "PDF page 3",
+    "matchedText": "berdasarkan",
+    "senseStatus": "contextual-composition",
+    "support": "Only the linked components are attested; the full expression and context are original proposals",
+    "form": "berdasarkan pengalaman saya",
+    "components": [
+      {
+        "sourceId": "source-noorashid",
+        "locator": "PDF page 15",
+        "matchedText": "pengalaman",
+        "senseStatus": "article-occurrence",
+        "support": "Malay article occurrence only; contextual sense and register remain provisional"
+      },
+      {
+        "sourceId": "source-wd-saya",
+        "locator": "L690-S1 revision 2424391533",
+        "matchedText": "saya",
+        "senseStatus": "lemma-only",
+        "support": "Malay lemma sense: I"
+      }
+    ]
+  },
+  {
+    "sourceId": "source-wd-bagaimana",
+    "locator": "L480462-S1 revision 2333470001",
+    "matchedText": "bagaimana",
+    "senseStatus": "contextual-composition",
+    "support": "Only the linked components are attested; the full expression and context are original proposals",
+    "form": "bagaimana pula dengan awak",
+    "components": [
+      {
+        "sourceId": "source-wd-pula",
+        "locator": "L480440-S1 revision 2351916495",
+        "matchedText": "pula",
+        "senseStatus": "lemma-only",
+        "support": "Malay lemma sense: again; in turn"
+      },
+      {
+        "sourceId": "source-wd-awak",
+        "locator": "L1546750-S1 revision 2435642278",
+        "matchedText": "awak",
+        "senseStatus": "lemma-only",
+        "support": "Malay lemma sense: you"
+      }
+    ]
+  },
+  {
+    "sourceId": "source-wd-boleh",
+    "locator": "L477330-S1 revision 2306411275",
+    "matchedText": "boleh",
+    "senseStatus": "contextual-composition",
+    "support": "Only the linked components are attested; the full expression and context are original proposals",
+    "form": "boleh jelaskan",
+    "components": [
+      {
+        "sourceId": "source-wd-jelas",
+        "locator": "L1407462-S1 revision 2424327103",
+        "matchedText": "jelas",
+        "senseStatus": "lemma-only",
+        "support": "Malay lemma sense: to clarify; to explain"
+      }
+    ]
+  },
+  {
+    "sourceId": "source-wd-saya",
+    "locator": "L690-S1 revision 2424391533",
+    "matchedText": "saya",
+    "senseStatus": "contextual-composition",
+    "support": "Only the linked components are attested; the full expression and context are original proposals",
+    "form": "saya setuju",
+    "components": [
+      {
+        "sourceId": "source-wd-setuju",
+        "locator": "L733927-S1 revision 2285202635",
+        "matchedText": "setuju",
+        "senseStatus": "lemma-only",
+        "support": "Malay lemma sense: to agree"
+      }
+    ]
+  },
+  {
+    "sourceId": "source-wd-saya",
+    "locator": "L690-S1 revision 2424391533",
+    "matchedText": "saya",
+    "senseStatus": "contextual-composition",
+    "support": "Only the linked components are attested; the full expression and context are original proposals",
+    "form": "saya kurang bersetuju",
+    "components": [
+      {
+        "sourceId": "source-wd-kurang",
+        "locator": "L481723-S1 revision 2533242994",
+        "matchedText": "kurang",
+        "senseStatus": "lemma-only",
+        "support": "Malay lemma sense: less"
+      },
+      {
+        "sourceId": "source-noorashid",
+        "locator": "PDF page 11",
+        "matchedText": "bersetuju",
+        "senseStatus": "article-occurrence",
+        "support": "Malay article occurrence only; contextual sense and register remain provisional"
+      }
+    ]
+  },
+  {
+    "sourceId": "source-wd-mari",
+    "locator": "L1415547-S1 revision 2323785955",
+    "matchedText": "mari",
+    "senseStatus": "contextual-composition",
+    "support": "Only the linked components are attested; the full expression and context are original proposals",
+    "form": "mari kita ringkaskan",
+    "components": [
+      {
+        "sourceId": "source-wd-kita",
+        "locator": "L15620-S1 revision 2306979814",
+        "matchedText": "kita",
+        "senseStatus": "lemma-only",
+        "support": "Malay lemma sense: we (inclusive)"
+      },
+      {
+        "sourceId": "source-wd-ringkas",
+        "locator": "L1398274-S1 revision 2533234763",
+        "matchedText": "ringkas",
+        "senseStatus": "lemma-only",
+        "support": "Malay lemma sense: simple; shortened"
+      }
+    ]
+  }
+]
