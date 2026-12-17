@@ -7,8 +7,8 @@ import { loadDevPuzzleBundle } from "./learner/dev-projection-cache";
 import { resolveWallTime, TIME_ZONE_RULES_VERSION } from "./domain/calendar";
 import type { DailyJourney } from "./domain/daily-journey";
 
-const JourneyEditionPlayer = lazy(() => import("./components/JourneyEditionPlayer")
-  .then(module => ({ default: module.JourneyEditionPlayer })));
+const JourneyEditionPlayer = lazy(() => import("./learner/ChallengeRoute")
+  .then(module => ({ default: module.ChallengeRoute })));
 const JourneyEditionSpark = lazy(() => import("./components/JourneyEditionSpark")
   .then(module => ({ default: module.JourneyEditionSpark })));
 const JourneyDueReview = lazy(() => import("./components/JourneyDueReview")
@@ -293,7 +293,7 @@ export function LearnerJourney({ journeySource, offlineStatus }: { journeySource
       {(screen === "puzzle" || screen === "feedback") && (
         selected && loadBundle ? <Suspense fallback={<p role="status">Loading puzzle…</p>}>
           {!journey ? journeyFailed ? <section><h1>Content unavailable</h1><p role="alert">Reconnect to load this stop.</p>
-            <button onClick={goToday}>Return to route</button></section> : <p role="status">Checking stop availability…</p> : <JourneyEditionPlayer key={selected} editionId={selected} loadBundle={loadBundle}
+            <button onClick={goToday}>Return to route</button></section> : <p role="status">Checking stop availability…</p> : <JourneyEditionPlayer key={selected} editionId={selected} loadBundle={loadBundle} descriptors={source?.wordChallenges}
             onFeedback={showFeedback} onResume={resumePuzzle} onPendingChange={setPending} onExit={goToday}
             onContinue={() => { setHasFeedback(false); setSparkUnlocked(true); navigate("spark", true); }} />}
         </Suspense> : DevSituationPuzzle ? <Suspense fallback={<p role="status">Loading puzzle…</p>}>

@@ -63,7 +63,20 @@ export async function prepareProductionPack(root, mode = 'configured') {
     return { path: 'content/learner/' + kind + '-' + sha256 + '.json', sha256, bytes };
   };
   const projection = asset('projection', projectionBytes), evaluator = asset('evaluator', manifestBytes);
+  // Explicit author declarations, bound to the gated projection. An empty
+  // registry leaves existing daily templates unchanged.
+  const wordChallenges = JSON.parse(readWithin(root, 'content/runtime-word-challenges.json'));
+  if (!Array.isArray(wordChallenges) || new Set(wordChallenges.map(d => d.editionId)).size !== wordChallenges.length
+    || wordChallenges.some(d => !['root-affix', 'reduplication'].includes(d.kind)
+      || d.pack?.schemaVersion !== pack.schemaVersion || d.pack?.packId !== pack.packId
+      || d.pack?.packVersion !== pack.packVersion || d.pack?.checksum !== result.projection.contentVersionRef.checksum
+      || !result.projection.editions.some(e => e.id === d.editionId && e.puzzleInstanceId === d.puzzleId)
+      || !Array.isArray(d.targets) || !result.projection.puzzles.some(p => p.id === d.puzzleId
+        && p.steps.length === d.targets.length && p.steps.every((s, i) =>
+          s.id === d.targets[i]?.stepId && s.targetId === d.targets[i]?.targetId))))
+    throw new Error('Invalid authored word challenge binding');
   const metadata = {
+    wordChallenges,
     formatVersion: 1, packId: pack.packId, packVersion: pack.packVersion,
     contentVersionId: result.projection.contentVersionRef.id, contentChecksum: result.projection.contentVersionRef.checksum,
     projection: { path: projection.path, sha256: projection.sha256 },
