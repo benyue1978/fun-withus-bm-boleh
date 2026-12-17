@@ -11,3 +11,9 @@ Reviewed search and filter behavior, version/checksum handoff to Spark, offline 
 ## Keyboard evidence follow-up
 
 Reviewed `b1313790d5983448cfc865c824b7ee73c6d628c3`. UX02-F2 (S3) resolved. The width assertion now executes on Explore before navigation to Pocket. Four focused browser tests passed at 320, 390, 768 and 1440px.
+
+## Merge integration recheck
+
+Reviewed merge `d8f7c3d7f0f4310d5bc1165294f9ef590e87d1de`. The four conflict resolutions retain both authored story topics and word challenge descriptors in the build metadata, types, journey source and app entry. The configured production pack returned four topic labels and an empty descriptor registry as expected for the existing content.
+
+Typecheck and the two targeted Vitest files passed (4 tests).
