@@ -21,7 +21,11 @@ function observed(kind = 'daily') {
   h.runIdAvailability = 'unavailable';
   for (const [kind, actorId, roleId] of [['author', h.authorId, 'content-author'], ['reviewer', h.reviewerId, 'content-review']]) {
     const prefix = batch.scopeId + '-' + kind;
-    const artifact = put(prefix + '-artifact', { synthetic: kind });
+    const content = put(batch.scopeId + '-content', batch.pack);
+    const evidence = put(prefix + '-evidence', { synthetic: kind });
+    const artifact = put(prefix + '-artifact', { formatVersion: 1, kind, actorId, roleId,
+      scopeId: batch.scopeId, sourceIssue: h.sourceIssue, contentSha256: h.contentSha256, content, evidence,
+      ...(kind === 'reviewer' ? { verdict: 'pass', lenses: h.lenses, findings: [] } : {}) });
     h[kind + 'Trace'] = put(prefix + '-trace', { formatVersion: 1, kind, actorId, roleId,
       scopeId: batch.scopeId, sourceIssue: h.sourceIssue, contentSha256: h.contentSha256,
       runId: null, runIdAvailability: 'unavailable', observedBy: 'synthetic-coordinator',
@@ -48,6 +52,17 @@ test('explicitly unavailable run IDs require bound independent coordinator obser
     const trace = JSON.parse(x.read(ref.path));
     x.batch.handoff.reviewerTrace = x.put(ref.path, { ...trace, ...change });
     assert.equal(validateBoundedBatch(x.batch, x.read).status, 'blocked');
+  }
+});
+test('rejects unrelated evidence and unresolved reviewer findings', () => {
+  for (const change of [{ actorId: 'other' }, { scopeId: 'other' }, { contentSha256: '0'.repeat(64) },
+    { verdict: 'blocked' }, { lenses: [] }, { findings: [{ severity: 'S2', disposition: 'open' }] }]) {
+    const f = observed(), traceRef = f.batch.handoff.reviewerTrace;
+    const trace = JSON.parse(f.read(traceRef.path));
+    const artifact = JSON.parse(f.read(trace.artifact.path));
+    trace.artifact = f.put(trace.artifact.path, { ...artifact, ...change });
+    f.batch.handoff.reviewerTrace = f.put(traceRef.path, trace);
+    assert.equal(validateBoundedBatch(f.batch, f.read).status, 'blocked');
   }
 });
 test('synthesis binds the accepted observed batch and reviewer trace', () => {

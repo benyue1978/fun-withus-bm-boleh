@@ -66,12 +66,23 @@ export function validateBoundedBatch(batch, read, seen = new Set()) {
         || trace.roleId !== roleId || trace.scopeId !== batch.scopeId || trace.sourceIssue !== h.sourceIssue
         || trace.contentSha256 !== h.contentSha256 || trace.runId !== null || trace.runIdAvailability !== 'unavailable'
         || !nonempty(trace.observedBy) || [h.authorId, h.reviewerId].some(id => id.trim() === trace.observedBy.trim())
-        || !nonempty(trace.observation) || !pin(trace.artifact)) throw new Error();
-      traces.push(trace);
+        || !nonempty(trace.observation)) throw new Error();
+      const artifactBytes = pin(trace.artifact);
+      const artifact = artifactBytes && JSON.parse(artifactBytes);
+      if (!artifact || artifact.formatVersion !== 1 || artifact.kind !== kind || artifact.actorId !== actorId
+        || artifact.roleId !== roleId || artifact.scopeId !== batch.scopeId || artifact.sourceIssue !== h.sourceIssue
+        || artifact.contentSha256 !== h.contentSha256 || !pin(artifact.evidence)) throw new Error();
+      const contentBytes = pin(artifact.content);
+      if (!contentBytes || hash(Buffer.from(JSON.stringify(JSON.parse(contentBytes)))) !== h.contentSha256) throw new Error();
+      if (kind === 'reviewer' && (artifact.verdict !== 'pass' || !Array.isArray(artifact.lenses)
+        || !h.lenses.every(l => artifact.lenses.includes(l)) || !Array.isArray(artifact.findings)
+        || artifact.findings.some(f => ['S1', 'S2'].includes(f.severity) && f.disposition !== 'verified'))) throw new Error();
+      traces.push({ ...trace, boundArtifact: artifact });
     } catch { fail('BATCH-TRACE', kind); }
   }
   if (traces.length !== 2 || h?.authorTrace?.path === h?.reviewerTrace?.path
     || traces[0]?.artifact?.path === traces[1]?.artifact?.path
+    || traces[0]?.boundArtifact?.evidence?.path === traces[1]?.boundArtifact?.evidence?.path
     || traces[0]?.observedBy !== traces[1]?.observedBy) fail('BATCH-TRACE-SEPARATION');
   const pack = batch.pack;
   if (h?.contentSha256 !== hash(Buffer.from(JSON.stringify(pack)))) fail('BATCH-HANDOFF-HASH');
