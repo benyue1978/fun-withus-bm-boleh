@@ -61,6 +61,7 @@ jobs:
       - run: node --test artifacts/CONTENT-OPS-06/check.test.mjs
       - run: node --test tests/pilot-metrics/metrics.test.mjs
       - run: node --test tests/public-release.test.mjs tests/public-release-build.test.mjs
+      - run: node --test docs/curriculum/blueprint.test.mjs
 
   content-audit:
     name: content-audit
