@@ -3,7 +3,6 @@ import { createHash } from 'node:crypto';
 import { execFileSync } from 'node:child_process';
 import { readFileSync, realpathSync } from 'node:fs';
 import path from 'node:path';
-import { evaluateRelease } from '../tools/content-release/public-v1.3-gate.mjs';
 import { evaluateRelease as evaluateObservedRelease } from '../tools/content-release/public-v2-gate.mjs';
 import { buildEvaluationManifest } from './public-contract-v1.3.mjs';
 import { bindWordChallenges } from './word-challenge-descriptors.mjs';
@@ -15,7 +14,7 @@ const kinds = ['editorial', 'rights', 'pilot', 'privacy', 'qa', 'rollback'];
 
 // Hash working bytes, including uncommitted changes, of tracked build inputs.
 export function buildFingerprint(root) {
-  const files = execFileSync('git', ['ls-files', '--cached', '--others', '--exclude-standard', '-z', '--', 'content/packs/smoke-pack.v1.json', 'content/runtime-word-challenges.json', 'src', 'public', 'scripts', 'tools', 'content/schema', 'content/reviews/review-report.v2.schema.json', 'vite.config.ts', 'package.json', 'pnpm-lock.yaml', 'tsconfig*.json', 'index.html', 'vercel.json'], { cwd: root }).toString().split('\0').filter(Boolean).sort();
+  const files = execFileSync('git', ['ls-files', '--cached', '--others', '--exclude-standard', '-z', '--', 'content/packs/smoke-pack.v1.json', 'content/runtime-word-challenges.json', 'src', 'public', 'scripts', 'tools', 'content/schema', 'content/reviews', 'vite.config.ts', 'package.json', 'pnpm-lock.yaml', 'tsconfig*.json', 'index.html', 'vercel.json'], { cwd: root }).toString().split('\0').filter(Boolean).sort();
   if (!files.includes('vite.config.ts') || !files.includes('pnpm-lock.yaml')) throw new Error('Build inputs unavailable');
   return hash(JSON.stringify(files.map(file => [file, hash(readFileSync(path.join(root, file)))])));
 }
@@ -71,8 +70,8 @@ export function evaluatePublicAuthorization(request) {
   try { parsedReport = JSON.parse(report); parsedBindings = JSON.parse(bindings); } catch { fail('release records'); }
   if (parsedReport.content?.path !== subject.contentPath || parsedReport.content?.sha256 !== subject.contentSha256 ||
       parsedReport.content?.schemaVersion !== '1.3.0') fail('content binding');
-  const evaluate = parsedReport.reportVersion === '2.0.0' ? evaluateObservedRelease : evaluateRelease;
-  const result = evaluate({ report: parsedReport, sourceIssue: parsedBindings.sourceIssue,
+  if (parsedReport.reportVersion !== '2.0.0') fail('observed report required');
+  const result = evaluateObservedRelease({ report: parsedReport, sourceIssue: parsedBindings.sourceIssue,
     observedHandoff: parsedBindings.observedHandoff,
     resolveArtifact: file => ({ ...resolveArtifact(file), revision: parsedBindings.revisions?.[file] }) });
   if (result.status !== 'release-eligible' || !result.projection) fail('internal integrity ' + result.codes.join(','));

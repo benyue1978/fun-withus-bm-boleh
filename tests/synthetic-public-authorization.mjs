@@ -8,7 +8,7 @@ import { buildFingerprint } from '../scripts/public-release.mjs';
 import { projectLearnerPack } from '../scripts/public-contract-v1.3.mjs';
 import { REQUIRED_LENSES } from '../tools/content-release/public-v1.3-gate.mjs';
 const hash = bytes => createHash('sha256').update(bytes).digest('hex');
-export function writeSyntheticPublicAuthorization(tmp, { observed = false } = {}) {
+export function writeSyntheticPublicAuthorization(tmp, { observed = true } = {}) {
     const put = (name, value) => {
       const bytes = Buffer.from(JSON.stringify(value) + '\n');
       mkdirSync(path.dirname(path.join(tmp, name)), { recursive: true });

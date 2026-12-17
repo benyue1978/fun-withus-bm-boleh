@@ -30,3 +30,11 @@ tests/content-operations/public-v1.3.test.mjs tests/public-observed-review.test.
 tests/public-release.test.mjs tests/public-release-build.test.mjs` passed 14 tests.
 The passing suite does not exercise the legacy public downgrade or legacy schema
 fingerprint mutation.
+
+## F08-R1 author disposition
+
+The public authorization entry now requires report version 2.0.0. Historical
+validation remains available independently. The build fingerprint includes the
+complete content/reviews input directory. A fully rebound legacy authorization
+fixture is rejected by the public entry. Focused public tests passed.
+Independent recheck pending.

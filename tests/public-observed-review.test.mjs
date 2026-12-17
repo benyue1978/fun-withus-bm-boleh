@@ -75,3 +75,15 @@ test('observed full-pack review is bound to public authorization and rejects sta
     assert.ok(evaluateRelease(bad).codes.includes('OBSERVATION-STALE'));
   } finally { rmSync(root, { recursive: true, force: true }); }
 });
+
+test('public authorization rejects legacy reports even when the envelope is fully rebound', () => {
+  const root = mkdtempSync(path.join(os.tmpdir(), 'legacy-review-'));
+  try {
+    execFileSync('git', ['clone', '--quiet', '--shared', process.cwd(), root]);
+    writeSyntheticPublicAuthorization(root, { observed: false });
+    const read = p => readFileSync(path.join(root, p));
+    const auth = JSON.parse(read('synthetic/authorization.json'));
+    assert.throws(() => evaluatePublicAuthorization({ authorization: auth,
+      resolveArtifact: p => ({ bytes: read(p) }), buildSha256: buildFingerprint(root) }), /observed report required/);
+  } finally { rmSync(root, { recursive: true, force: true }); }
+});
