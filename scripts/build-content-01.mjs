@@ -35,7 +35,7 @@ const eid = n => 'l' + String(n + 1).padStart(2, '0');
 const tid = (n, i) => eid(n) + '-t' + String(i + 1).padStart(2, '0');
 const evidence = (id, type, subjectId, loc, claim) => {
   pack.evidenceLinks.push({ id, subjectType: type, subjectId, sourceId, locator: 'TALPCo Malay sentence ' + loc.sentenceId,
-    claim: claim + ' (' + loc.support + '; translated corpus, register and naturalness unverified.)' });
+    claim: claim + ' (' + loc.support + '; source sense status ' + loc.senseStatus + '; semantic fit, register and naturalness require review.)' });
   return id;
 };
 const ordering = [
@@ -53,7 +53,7 @@ for (const [n, lesson] of lessons.entries()) {
     if (!loc) throw new Error('Missing source locator for ' + form);
     const targetEv = evidence(targetId + '-evidence', 'target', targetId, loc, 'Lookup for ' + form + '; proposed gloss: ' + gloss);
     pack.targets.push({ id: targetId, kind: form.includes(' ') ? 'phrase' : 'word', forms: [form],
-      glosses: [{ locale: 'en', text: gloss }], register: ['neutral'], region: ['ms-MY'],
+      glosses: [{ locale: 'en', text: gloss }], register: ['unreviewed'], region: ['unspecified'],
       introducedByStepId: stepId, evidenceLinkIds: [targetEv] });
     for (const [j, recordKind] of ['example', 'usage-note'].entries()) {
       const rid = targetId + '-ling-' + (j + 1);

@@ -10,7 +10,7 @@ From the repository root with the pinned Node and pnpm versions installed, run
 pnpm install --frozen-lockfile
 node scripts/build-content-01.mjs
 node scripts/check-content-01.mjs
-pnpm exec eslint scripts/build-content-01.mjs scripts/check-content-01.mjs scripts/verify-content-01-source.mjs
+pnpm exec eslint scripts/build-content-01.mjs scripts/check-content-01.mjs scripts/check-content-01-senses.mjs scripts/verify-content-01-source.mjs
 ```
 
 The builder uses the lesson, story, transfer-model and locator data in the draft directory. It writes the pack and an empty word-challenge declaration list. Each future batch should retain its own inputs and stable lesson IDs. Rebind the declarations to the assembled pack's version and checksum and validate them with `bindWordChallenges` before appending to the runtime registry. Do not enable these draft declarations in the production registry.
@@ -21,10 +21,12 @@ To reproduce the source occurrence checks, download the [pinned Malay corpus](ht
 node scripts/verify-content-01-source.mjs /path/to/data_zsm.txt
 ```
 
-The source check verifies the file hash and all 56 sentence locators. It checks occurrences of the form or a related component. It does not establish the proposed gloss, pragmatic fit or morphological interpretation. The catalog records CC BY 4.0 for the Malay corpus text and requires attribution. No audio, source sentences or external assets are reproduced in the draft. The pack retains source attribution and usage scope.
+For aligned keyword checks, also supply the [pinned English corpus](https://raw.githubusercontent.com/matbahasa/TALPCo/eb4746249830e2c0a8b192a464a74616da3e0453/eng/data_eng.txt) as the second argument. The check verifies file hashes, Malay occurrences and the selected English keywords. Keyword matches are heuristic and do not establish the intended sense, pragmatic fit or morphology.
+
+Run `node scripts/check-content-01-senses.mjs` for the source-support handoff gate. It currently exits 1. Of 56 locators, 36 are plausible candidates, 16 establish only a related component and 4 are unsupported. All require independent sense decisions with evidence before acceptance. The gate records decisions and cannot establish semantic truth. Reviewers must resolve unsupported uses with appropriate evidence or replace them and rerun the checks. The catalog records CC BY 4.0 for the Malay corpus text and requires attribution. No audio, source sentences or external assets are reproduced in the draft. The pack retains source attribution and usage scope.
 
 ## Review and limits
 
-Review the exact pack hash in the handoff using the five content-review lenses. Check each prompt and model against its target, story highlights and scalar offsets, time and version bindings, the two morphology declarations, provenance and the portable handoff. Pay particular attention to register of *awak*, greetings by time of day, and plural reduplication. The initial morphology declarations were removed because the lessons include foundational items without sufficient source-specific morphology support. Add declarations only for a dedicated, independently supported challenge. The source does not establish all these uses. Record findings, fixes and an independent recheck against the changed hash.
+Review the exact pack hash in the handoff using the five content-review lenses. Check each prompt and model against its target, story highlights and scalar offsets, time and version bindings, the absence of morphology declarations, provenance and the portable handoff. Pay particular attention to register of *awak*, greetings by time of day, and plural reduplication. The initial morphology declarations were removed because the lessons include foundational items without sufficient source-specific morphology support. Add declarations only for a dedicated, independently supported challenge. The source does not establish all these uses. Record findings, fixes and an independent recheck against the changed hash.
 
 The bounded schema and graph preflight, coverage, projection cleanliness and descriptor binding checks passed. The independent review receipt remains pending, so the BATCH-01 reviewed envelope has not been asserted. This draft cannot pass the full 60-lesson release gate. Qualified Malay-editor review, legal rights clearance and real learner validation remain outstanding. No public release or human approval is claimed.

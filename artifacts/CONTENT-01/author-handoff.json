@@ -73,15 +73,15 @@
     },
     {
       "path": "content/public-drafts/content-01/transfer-models.json",
-      "sha256": "955b47c45bc9be61f0150e9ece515cd9584b6ca00737bd0700d1af141046da2d"
+      "sha256": "ba5bf99b352085efe42281fdb715e67d3b71cee7dc989291bc8cd2b378581884"
     },
     {
       "path": "content/public-drafts/content-01/source-locators.json",
-      "sha256": "5b98edc47da267fdb18ac477eb149e0f55b2eee935813e83ce591c7d518b992e"
+      "sha256": "16d9c70bf3b4ede23d3cbe73f21ebc4bfcd1d14e45d1ef48e23df206ff515e7f"
     },
     {
       "path": "content/public-drafts/content-01/pack.json",
-      "sha256": "deb3b7bb2eca75f6a555c99688c163125fe3e40ba84e562e4e30ba4308bf020d"
+      "sha256": "fc3c458e54856471cc3ae829843775695d03f402c3148a81fb77c3741d614bff"
     },
     {
       "path": "content/public-drafts/content-01/word-challenges.json",
@@ -90,7 +90,7 @@
   ],
   "buildTool": {
     "path": "scripts/build-content-01.mjs",
-    "sha256": "fbdf6afdbaeb0183d98b1ee525bbf042fbb3838b2c1729f88e96607d0938d600"
+    "sha256": "9770a5d8555ac88de7ce9e55504c4195570ef44099e0b8e896ec3acbb0d10a6f"
   },
   "source": {
     "catalogId": "talpco-2018",
@@ -98,13 +98,44 @@
     "url": "https://github.com/matbahasa/TALPCo/blob/eb4746249830e2c0a8b192a464a74616da3e0453/zsm/data_zsm.txt",
     "sha256": "1a9a73a6d5c4f50b3e8487685d4853f9ba896bc11cff2c67331b16731f8b63b2",
     "accessed": "2026-12-17",
-    "rights": "Catalog records CC BY 4.0 for Malay text; attribution retained. No audio or external assets used. Original draft text remains subject to independent rights clearance."
+    "rights": "Catalog records CC BY 4.0 for Malay text; attribution retained. No audio or external assets used. Original draft text remains subject to independent rights clearance.",
+    "alignedEnglish": {
+      "url": "https://raw.githubusercontent.com/matbahasa/TALPCo/eb4746249830e2c0a8b192a464a74616da3e0453/eng/data_eng.txt",
+      "sha256": "11b6d7820b7a1fa36c19578a0f4bc3ab3baa46392c6d5b2e0488e81a1cd5cc",
+      "use": "Lookup only, no corpus sentences reproduced."
+    }
   },
   "limits": [
-    "Lexical occurrence and component lookups only; translations do not establish naturalness or regional frequency.",
+    "Source locators include heuristic aligned English keyword matches for candidates and components. No sense is independently confirmed. Unsupported and component-only matches require additional evidence or replacement.",
     "All Malay wording, morphology, feedback and transfer models remain provisional.",
     "No qualified Malay editor, rights clearance, learner validation or public release is claimed.",
     "Independent reviewer must inspect exact output hashes and record all five lenses, findings and rechecks.",
     "No GAME-03 morphology declarations are enabled. The beginner lesson includes foundational items without supported morphology analysis. Source-specific morphology evidence and a dedicated challenge are required before binding."
+  ],
+  "sourceSupport": {
+    "status": "blocked-source-support",
+    "candidate": 36,
+    "component-only": 16,
+    "unsupported": 4,
+    "gate": "scripts/check-content-01-senses.mjs",
+    "gateResult": "expected exit 1; independent sense decisions required"
+  },
+  "verificationTools": [
+    {
+      "path": "scripts/check-content-01.mjs",
+      "sha256": "b6afdac902bfa09bd4d74972aa12776e75aa3fb1fb5a0ec406c7fc8ff2581235"
+    },
+    {
+      "path": "scripts/check-content-01-senses.mjs",
+      "sha256": "71cc8d9173b4225090a51172dab4d4ba023b1f5ea4d12a83c1c8c959faf3ae8a"
+    },
+    {
+      "path": "scripts/verify-content-01-source.mjs",
+      "sha256": "008c45302b64e855915c45be18c52cf439752e2f6d215ac68dad1d553f1524b0"
+    },
+    {
+      "path": "tests/content-01.test.mjs",
+      "sha256": "ab3702dda326836e82841003b3a088e5d66b8ed1efc070cc85d01a2e493f3917"
+    }
   ]
 }

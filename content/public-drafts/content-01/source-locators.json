@@ -3,336 +3,448 @@
     "form": "helo",
     "sentenceId": "2548",
     "matchedText": "helo",
-    "support": "exact form occurrence"
+    "support": "Exact form with plausible aligned sense; review required",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "hello"
   },
   {
     "form": "selamat tinggal",
     "sentenceId": "1694",
     "matchedText": "selamat",
-    "support": "component only; phrase use unverified"
+    "support": "Occurrence only; aligned sentence does not establish the proposed sense",
+    "senseStatus": "unsupported",
+    "englishKeywordPattern": "goodbye|good bye"
   },
   {
     "form": "selamat pagi",
     "sentenceId": "1694",
     "matchedText": "selamat pagi",
-    "support": "exact form occurrence"
+    "support": "Exact form with plausible aligned sense; review required",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "good morning"
   },
   {
     "form": "selamat petang",
-    "sentenceId": "1694",
+    "sentenceId": "3766",
     "matchedText": "selamat",
-    "support": "component only; phrase use unverified"
+    "support": "Related component with aligned sense; full expression unverified",
+    "senseStatus": "component-only",
+    "englishKeywordPattern": "good afternoon|good evening"
   },
   {
     "form": "selamat datang",
     "sentenceId": "1694",
     "matchedText": "selamat",
-    "support": "component only; phrase use unverified"
+    "support": "Occurrence only; aligned sentence does not establish the proposed sense",
+    "senseStatus": "unsupported",
+    "englishKeywordPattern": "welcome"
   },
   {
     "form": "terima kasih",
     "sentenceId": "2391",
     "matchedText": "terima kasih",
-    "support": "exact form occurrence"
+    "support": "Exact form with plausible aligned sense; review required",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "thank"
   },
   {
     "form": "maaf",
     "sentenceId": "3718",
     "matchedText": "maaf",
-    "support": "exact form occurrence"
+    "support": "Exact form with plausible aligned sense; review required",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "sorry"
   },
   {
     "form": "tumpang lalu",
     "sentenceId": "1305",
     "matchedText": "tumpang",
-    "support": "component only; phrase use unverified"
+    "support": "Related component with aligned sense; full expression unverified",
+    "senseStatus": "component-only",
+    "englishKeywordPattern": "excuse"
   },
   {
     "form": "saya",
     "sentenceId": "1178",
     "matchedText": "saya",
-    "support": "exact form occurrence"
+    "support": "Exact form with plausible aligned sense; review required",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "\\bI\\b|\\bmy\\b"
   },
   {
     "form": "awak",
     "sentenceId": "1286",
     "matchedText": "awak",
-    "support": "exact form occurrence"
+    "support": "Exact form with plausible aligned sense; review required",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "\\byou\\b"
   },
   {
     "form": "nama",
     "sentenceId": "1714",
     "matchedText": "nama",
-    "support": "exact form occurrence"
+    "support": "Exact form with plausible aligned sense; review required",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "name"
   },
   {
     "form": "nama saya",
     "sentenceId": "2878",
     "matchedText": "nama saya",
-    "support": "exact form occurrence"
+    "support": "Exact form with plausible aligned sense; review required",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "my name"
   },
   {
     "form": "nama awak",
     "sentenceId": "1714",
     "matchedText": "nama",
-    "support": "component only; phrase use unverified"
+    "support": "Related component with aligned sense; full expression unverified",
+    "senseStatus": "component-only",
+    "englishKeywordPattern": "your name"
   },
   {
     "form": "dari",
-    "sentenceId": "1553",
+    "sentenceId": "1586",
     "matchedText": "dari",
-    "support": "exact form occurrence"
+    "support": "Exact form with plausible aligned sense; review required",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "from"
   },
   {
     "form": "negara",
-    "sentenceId": "1883",
+    "sentenceId": "2943",
     "matchedText": "negara",
-    "support": "exact form occurrence"
+    "support": "Exact form with plausible aligned sense; review required",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "country"
   },
   {
     "form": "gembira berjumpa",
     "sentenceId": "1551",
     "matchedText": "berjumpa",
-    "support": "component only; phrase use unverified"
+    "support": "Related component with aligned sense; full expression unverified",
+    "senseStatus": "component-only",
+    "englishKeywordPattern": "meet|meeting"
   },
   {
     "form": "dia",
     "sentenceId": "2925",
     "matchedText": "dia",
-    "support": "exact form occurrence"
+    "support": "Exact form with plausible aligned sense; review required",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "\\bhe\\b|\\bshe\\b"
   },
   {
     "form": "kawan",
     "sentenceId": "1548",
     "matchedText": "kawan",
-    "support": "exact form occurrence"
+    "support": "Exact form with plausible aligned sense; review required",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "friend"
   },
   {
     "form": "guru",
     "sentenceId": "1178",
     "matchedText": "guru",
-    "support": "exact form occurrence"
+    "support": "Exact form with plausible aligned sense; review required",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "teacher"
   },
   {
     "form": "pelajar",
     "sentenceId": "1176",
     "matchedText": "pelajar",
-    "support": "exact form occurrence"
+    "support": "Exact form with plausible aligned sense; review required",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "student"
   },
   {
     "form": "orang",
     "sentenceId": "1476",
     "matchedText": "orang",
-    "support": "exact form occurrence"
+    "support": "Exact form with plausible aligned sense; review required",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "person|people"
   },
   {
     "form": "orang ramai",
-    "sentenceId": "1476",
+    "sentenceId": "1647",
     "matchedText": "orang",
-    "support": "component only; phrase use unverified"
+    "support": "Related component with aligned sense; full expression unverified",
+    "senseStatus": "component-only",
+    "englishKeywordPattern": "people|crowd"
   },
   {
     "form": "orang ini",
     "sentenceId": "1476",
     "matchedText": "orang",
-    "support": "component only; phrase use unverified"
+    "support": "Occurrence only; aligned sentence does not establish the proposed sense",
+    "senseStatus": "unsupported",
+    "englishKeywordPattern": "this person"
   },
   {
     "form": "orang itu",
     "sentenceId": "1476",
     "matchedText": "orang itu",
-    "support": "exact form occurrence"
+    "support": "Exact form with plausible aligned sense; review required",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "that person"
   },
   {
     "form": "sila",
     "sentenceId": "1478",
     "matchedText": "sila",
-    "support": "exact form occurrence"
+    "support": "Exact form with plausible aligned sense; review required",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "please"
   },
   {
     "form": "tolong",
     "sentenceId": "1748",
     "matchedText": "tolong",
-    "support": "exact form occurrence"
+    "support": "Exact form with plausible aligned sense; review required",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "help|please"
   },
   {
     "form": "boleh",
     "sentenceId": "1474",
     "matchedText": "boleh",
-    "support": "exact form occurrence"
+    "support": "Exact form with plausible aligned sense; review required",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "can|may"
   },
   {
     "form": "ya",
-    "sentenceId": "1435",
+    "sentenceId": "1715",
     "matchedText": "ya",
-    "support": "exact form occurrence"
+    "support": "Exact form with plausible aligned sense; review required",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "yes|okay|ok"
   },
   {
     "form": "tidak",
     "sentenceId": "1233",
     "matchedText": "tidak",
-    "support": "exact form occurrence"
+    "support": "Exact form with plausible aligned sense; review required",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "not|no"
   },
   {
     "form": "tunggu sebentar",
     "sentenceId": "3839",
     "matchedText": "sebentar",
-    "support": "component only; phrase use unverified"
+    "support": "Related component with aligned sense; full expression unverified",
+    "senseStatus": "component-only",
+    "englishKeywordPattern": "wait|moment"
   },
   {
     "form": "maaf mengganggu",
     "sentenceId": "3718",
     "matchedText": "maaf",
-    "support": "component only; phrase use unverified"
+    "support": "Related component with aligned sense; full expression unverified",
+    "senseStatus": "component-only",
+    "englishKeywordPattern": "sorry|excuse"
   },
   {
     "form": "sudah tentu",
     "sentenceId": "1513",
     "matchedText": "sudah",
-    "support": "component only; phrase use unverified"
+    "support": "Occurrence only; aligned sentence does not establish the proposed sense",
+    "senseStatus": "unsupported",
+    "englishKeywordPattern": "of course|certainly"
   },
   {
     "form": "memahami",
     "sentenceId": "3177",
     "matchedText": "faham",
-    "support": "Related base form only; morphological interpretation and usage unverified"
+    "support": "Related component with aligned sense; full expression unverified",
+    "senseStatus": "component-only",
+    "englishKeywordPattern": "understand"
   },
   {
     "form": "tidak memahami",
     "sentenceId": "3177",
     "matchedText": "tidak faham",
-    "support": "Related base form only; morphological interpretation and usage unverified"
+    "support": "Related component with aligned sense; full expression unverified",
+    "senseStatus": "component-only",
+    "englishKeywordPattern": "understand"
   },
   {
     "form": "cakap sekali lagi",
-    "sentenceId": "3559",
-    "matchedText": "sekali",
-    "support": "component only; phrase use unverified"
+    "sentenceId": "2562",
+    "matchedText": "lagi",
+    "support": "Related component with aligned sense; full expression unverified",
+    "senseStatus": "component-only",
+    "englishKeywordPattern": "again|repeat"
   },
   {
     "form": "perlahan-lahan",
     "sentenceId": "3736",
     "matchedText": "perlahan-lahan",
-    "support": "exact form occurrence"
+    "support": "Exact form with plausible aligned sense; review required",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "slowly"
   },
   {
     "form": "apa",
     "sentenceId": "1492",
     "matchedText": "apa",
-    "support": "exact form occurrence"
+    "support": "Exact form with plausible aligned sense; review required",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "what"
   },
   {
     "form": "maksud",
     "sentenceId": "3177",
     "matchedText": "maksud",
-    "support": "exact form occurrence"
+    "support": "Exact form with plausible aligned sense; review required",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "meaning|mean"
   },
   {
     "form": "lagi",
-    "sentenceId": "1532",
+    "sentenceId": "2562",
     "matchedText": "lagi",
-    "support": "exact form occurrence"
+    "support": "Exact form with plausible aligned sense; review required",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "again"
   },
   {
     "form": "betul",
     "sentenceId": "3777",
     "matchedText": "betul",
-    "support": "exact form occurrence"
+    "support": "Exact form with plausible aligned sense; review required",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "correct|true|right"
   },
   {
     "form": "ini",
     "sentenceId": "1259",
     "matchedText": "ini",
-    "support": "exact form occurrence"
+    "support": "Exact form with plausible aligned sense; review required",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "this"
   },
   {
     "form": "itu",
     "sentenceId": "1268",
     "matchedText": "itu",
-    "support": "exact form occurrence"
+    "support": "Exact form with plausible aligned sense; review required",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "that"
   },
   {
     "form": "buku-buku",
     "sentenceId": "1244",
     "matchedText": "buku",
-    "support": "Related base form only; morphological interpretation and usage unverified"
+    "support": "Related component with aligned sense; full expression unverified",
+    "senseStatus": "component-only",
+    "englishKeywordPattern": "book"
   },
   {
     "form": "pen-pen",
     "sentenceId": "1259",
     "matchedText": "pen",
-    "support": "Related base form only; morphological interpretation and usage unverified"
+    "support": "Related component with aligned sense; full expression unverified",
+    "senseStatus": "component-only",
+    "englishKeywordPattern": "pen"
   },
   {
     "form": "beg-beg",
     "sentenceId": "1245",
     "matchedText": "beg",
-    "support": "Related base form only; morphological interpretation and usage unverified"
+    "support": "Related component with aligned sense; full expression unverified",
+    "senseStatus": "component-only",
+    "englishKeywordPattern": "bag"
   },
   {
     "form": "kerusi-kerusi",
     "sentenceId": "2767",
     "matchedText": "kerusi",
-    "support": "Related base form only; morphological interpretation and usage unverified"
+    "support": "Related component with aligned sense; full expression unverified",
+    "senseStatus": "component-only",
+    "englishKeywordPattern": "chair"
   },
   {
     "form": "meja-meja",
-    "sentenceId": "1244",
+    "sentenceId": "3075",
     "matchedText": "meja",
-    "support": "Related base form only; morphological interpretation and usage unverified"
+    "support": "Related component with aligned sense; full expression unverified",
+    "senseStatus": "component-only",
+    "englishKeywordPattern": "table"
   },
   {
     "form": "benda-benda",
     "sentenceId": "3347",
     "matchedText": "benda",
-    "support": "Related base form only; morphological interpretation and usage unverified"
+    "support": "Related component with aligned sense; full expression unverified",
+    "senseStatus": "component-only",
+    "englishKeywordPattern": "thing"
   },
   {
     "form": "satu",
-    "sentenceId": "1334",
+    "sentenceId": "1647",
     "matchedText": "satu",
-    "support": "exact form occurrence"
+    "support": "Exact form with plausible aligned sense; review required",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "one"
   },
   {
     "form": "dua",
     "sentenceId": "1323",
     "matchedText": "dua",
-    "support": "exact form occurrence"
+    "support": "Exact form with plausible aligned sense; review required",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "two"
   },
   {
     "form": "tiga",
     "sentenceId": "1322",
     "matchedText": "tiga",
-    "support": "exact form occurrence"
+    "support": "Exact form with plausible aligned sense; review required",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "three"
   },
   {
     "form": "empat",
     "sentenceId": "2871",
     "matchedText": "empat",
-    "support": "exact form occurrence"
+    "support": "Exact form with plausible aligned sense; review required",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "four"
   },
   {
     "form": "lima",
     "sentenceId": "1330",
     "matchedText": "lima",
-    "support": "exact form occurrence"
+    "support": "Exact form with plausible aligned sense; review required",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "five"
   },
   {
     "form": "enam",
-    "sentenceId": "3435",
+    "sentenceId": "3537",
     "matchedText": "enam",
-    "support": "exact form occurrence"
+    "support": "Exact form with plausible aligned sense; review required",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "six"
   },
   {
     "form": "tujuh",
     "sentenceId": "1319",
     "matchedText": "tujuh",
-    "support": "exact form occurrence"
+    "support": "Exact form with plausible aligned sense; review required",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "seven"
   },
   {
     "form": "lapan",
-    "sentenceId": "1553",
+    "sentenceId": "2993",
     "matchedText": "lapan",
-    "support": "exact form occurrence"
+    "support": "Exact form with plausible aligned sense; review required",
+    "senseStatus": "candidate",
+    "englishKeywordPattern": "eight"
   }
 ]
