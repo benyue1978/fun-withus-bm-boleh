@@ -9,10 +9,10 @@
   "runId": null,
   "runIdAvailability": "unavailable",
   "observedBy": "/root/handoff_reviewer",
-  "observation": "Root reported authoring initial a10e829, receiving independent blocked review, fixing a09905e and dispatching /root/story_discovery_author for passing recheck a2dd615. I checked root's message and the pinned handoff and recheck; I did not observe dispatch firsthand.",
+  "observation": "Root reported authoring the source rebind and dispatching /root/story_discovery_author for the passing independent recheck. I inspected rebind-handoff.json and recheck-ebebc31.md at the merged revision. The original reviewed synthesis pack is unchanged.",
   "artifact": {
     "path": "artifacts/PACK-04/inputs/CONTENT-02H/reviewer-artifact.json",
-    "sha256": "329337329ab13976f337b1efc51fa1c3a85474de902013cba75abc9c2548ed9b",
-    "revision": "e4aa8d837f8ea4f738e968c4a45baa2391137ecf"
+    "sha256": "49524fa4387369535ac4b679b0a46dc2d441cf35dd31bd39817c90772e10bd56",
+    "revision": "c9a40091bd3c08382b8a43e8d760d070513fe26d"
   }
 }
