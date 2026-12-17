@@ -60,3 +60,23 @@ it("provides optional first-use guidance without blocking the start action", () 
   fireEvent.click(screen.getByRole("button", { name: "Start lesson" }));
   expect(onSelect).toHaveBeenCalledWith("edition-01");
 });
+
+it("marks the active and completed route stops without implying progress from the illustration", () => {
+  const first = { id: "edition-01", ordinal: 1, releaseLocalDate: "2026-12-01", puzzleId: "puzzle-01",
+    sparkId: "spark-01", status: "complete" as const, completedSteps: 5, totalSteps: 5, earlierVersions: 0 };
+  const second = { ...first, id: "edition-02", ordinal: 2, status: "in-progress" as const, completedSteps: 2 };
+  const third = { ...first, id: "edition-03", ordinal: 3, status: "not-started" as const, completedSteps: 0 };
+  const journey: DailyJourney = { localDate: "2026-12-17", deviceLocalDate: "2026-12-17", clockMovedBackward: false,
+    timeZone: "Asia/Kuala_Lumpur", effectiveNowUtc: "2026-12-17T00:00:00Z",
+    stops: [first, second, third], current: second, catchUp: null, packComplete: false, dueCount: 0 };
+  const { container, rerender } = render(<JourneyTodayDetails journey={journey}
+    onSelect={() => {}} onReview={() => {}} onArchive={() => {}} onReadStory={() => {}} />);
+  expect(container.querySelector('[aria-current="step"]')).toHaveTextContent("Lesson 02");
+  expect(screen.getByText("Lesson 01 · Complete")).toBeVisible();
+  expect(screen.getByText("1 / 3 complete")).toBeVisible();
+  expect(container.querySelector(".mission-scene")).toHaveAttribute("aria-hidden", "true");
+  rerender(<JourneyTodayDetails journey={{ ...journey, current: null, packComplete: true }}
+    onSelect={() => {}} onReview={() => {}} onArchive={() => {}} onReadStory={() => {}} />);
+  expect(container.querySelector(".mission-scene")).toBeNull();
+  expect(screen.getByRole("button", { name: "Revisit lessons" })).toBeVisible();
+});

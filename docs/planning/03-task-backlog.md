@@ -221,3 +221,9 @@
 | ID | Role | Depends | Size | Output and acceptance evidence | Independent reviewer |
 |---|---|---|---|---|---|
 | HOST-01 | Static hosting + release engineering | REPO-03, OFF-01, PACK-02 | S | Issue [#203](https://github.com/benyue1978/fun-withus-bm-boleh/issues/203). `vercel.json` configures Vite static output, explicit learner and smoke deep links, revalidation and immutable hashed assets. `artifacts/HOST-01/` records local routing, asset, offline identity and production-guard checks against official Vercel semantics. No deployment or project creation; Production requires separate launch authorization. | Independent static-host / portability reviewer |
+
+## Illustrated learner entry
+
+| ID | Role | Depends | Size | Output and acceptance evidence | Independent reviewer |
+|---|---|---|---|---|---|
+| VIS-01 | Design + client | DES-11, FONT-01, VS-03 | M | Issue [#293](https://github.com/benyue1978/fun-withus-bm-boleh/issues/293). Compare three original SVG directions and implement the responsive illustrated mission and live route status. Record keyboard and four-width screenshots in `artifacts/VIS-01/`. | Independent design and accessibility reviewer |

@@ -1,4 +1,5 @@
 import type { DailyJourney, JourneyStop } from "../domain/daily-journey";
+import missionStreet from "../assets/mission-street.svg";
 
 const day = (n: number) => "Lesson " + String(n).padStart(2, "0");
 const labels: Record<JourneyStop["status"], string> = {
@@ -26,26 +27,6 @@ export function JourneyArchive({ journey, onSelect, onReadStory, onToday }: {
     {!journey.stops.some(s => s.status !== "upcoming") && <p role="status">No editions have opened yet.</p>}
     <button onClick={onToday}>Back to today</button>
   </section>;
-}
-
-function WovenRoute() {
-  return <svg className="woven-route" viewBox="0 0 280 240" preserveAspectRatio="xMidYMid slice"
-    aria-hidden="true" focusable="false">
-    <defs>
-      <pattern id="weave-grid" width="8" height="8" patternUnits="userSpaceOnUse">
-        <path d="M0 0H8 M0 4H8" stroke="#77a5a0" strokeWidth="0.7" opacity=".25" />
-      </pattern>
-      <pattern id="weave-diamonds" width="112" height="112" patternUnits="userSpaceOnUse" patternTransform="rotate(-12)">
-        <path d="M56 0L112 56 56 112 0 56Z" fill="none" stroke="#e8b84a" strokeWidth="8" />
-        <path d="M56 18L94 56 56 94 18 56Z" fill="none" stroke="#82b4a8" strokeWidth="4" />
-        <path d="M56 34L78 56 56 78 34 56Z" fill="#e8b84a" />
-        <path d="M0 0L20 20 M92 92L112 112 M112 0L92 20 M20 92L0 112" stroke="#82b4a8" strokeWidth="5" />
-      </pattern>
-    </defs>
-    <rect width="280" height="240" fill="#164852" />
-    <rect width="280" height="240" fill="url(#weave-diamonds)" />
-    <rect width="280" height="240" fill="url(#weave-grid)" />
-  </svg>;
 }
 
 export function JourneyTodayDetails({ journey, onSelect, onReadStory, onReview, onArchive, onPractice }: {
@@ -79,7 +60,10 @@ export function JourneyTodayDetails({ journey, onSelect, onReadStory, onReview, 
             : current.status === "revised" ? "Start current version" : "Start lesson"}
         </button>
       </div>
-      <WovenRoute />
+      <div className="mission-scene" aria-hidden="true">
+        <img src={missionStreet} alt="" />
+        <span className="mission-scene-index">{String(current.ordinal).padStart(2, "0")}</span>
+      </div>
     </section>}
     {current && <details className="entry-guide">
       <summary>How a lesson works</summary>
@@ -91,8 +75,9 @@ export function JourneyTodayDetails({ journey, onSelect, onReadStory, onReview, 
       <section className="entry-sequence" aria-label="Route stops">
         <div className="entry-section-heading"><h2>Learning route</h2><span>{completed} / {journey.stops.length} complete</span></div>
         <div className="route-line">{nearby.map(stop => <div key={stop.id}
-          className={stop.id === current.id ? "route-stop current-stop" : "route-stop"}>
-          <span className="stop-dot" aria-hidden="true" />
+          className={stop.id === current.id ? "route-stop current-stop" : stop.status === "complete" ? "route-stop completed-stop" : "route-stop"}
+          aria-current={stop.id === current.id ? "step" : undefined}>
+          <span className="stop-dot" aria-hidden="true">{stop.status === "complete" ? "✓" : String(stop.ordinal).padStart(2, "0")}</span>
           <span>{day(stop.ordinal)}{stop.id === current.id ? " · Current" : stop.status === "complete" ? " · Complete" : ""}</span>
         </div>)}</div>
         <button className="entry-link" onClick={onArchive}>View all lessons</button>
