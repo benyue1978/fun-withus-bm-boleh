@@ -17,3 +17,9 @@ Reviewed `b1313790d5983448cfc865c824b7ee73c6d628c3`. UX02-F2 (S3) resolved. The 
 Reviewed merge `d8f7c3d7f0f4310d5bc1165294f9ef590e87d1de`. The four conflict resolutions retain both authored story topics and word challenge descriptors in the build metadata, types, journey source and app entry. The configured production pack returned four topic labels and an empty descriptor registry as expected for the existing content.
 
 Typecheck and the two targeted Vitest files passed (4 tests).
+
+## Impact and accessibility status
+
+UX02-F1 (S2) previously left learners searching structural labels instead of meaningful authored topics. UX02-F2 (S3) measured the Pocket page after navigation, leaving Explore overflow untested. Both fixes are recorded above.
+
+Keyboard navigation, named controls, visible empty-search feedback and focus were checked in Chromium at 320, 390, 768 and 1440px. A manual screen-reader session has not been performed. Screen-reader speech and announcement timing remain an accessibility validation item.
