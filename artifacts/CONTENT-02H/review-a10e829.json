@@ -1,0 +1,162 @@
+{
+  "reportVersion": "1.0.0",
+  "sourceIssue": "https://github.com/benyue1978/fun-withus-bm-boleh/issues/256",
+  "reviewIssue": "https://github.com/benyue1978/fun-withus-bm-boleh/issues/256",
+  "scope": "Independent CONTENT-02H L57–L60 review at a10e829da07670406f8d54cce4ac6a17e1c1666a",
+  "content": {
+    "path": "content/public-drafts/content-02h/pack.json",
+    "sha256": "355597d39e134ff4a85ce909aeef5e5b16dff82ddfcc7b0e951b01050d738f9b",
+    "schemaVersion": "1.3.0",
+    "contentVersion": "1.3.0"
+  },
+  "author": {
+    "actorId": "/root",
+    "roleId": "content-author",
+    "runId": null,
+    "runIdAvailability": "unavailable"
+  },
+  "reviewer": {
+    "actorId": "/root/story_discovery_author",
+    "roleId": "content-review",
+    "runId": "unavailable"
+  },
+  "schema": {
+    "path": "content/schema/content.schema.v1.3.0.json",
+    "sha256": "22d2383598c68d1fca552fa86e1b74c1c4f03a17822194e26d66c6675fc86d89",
+    "revision": "044435d485d5f8381972441a27dc74a2aa677ac7"
+  },
+  "authorSkill": {
+    "path": "skills/bm-boleh-content-author/SKILL.md",
+    "sha256": "76146556c651727b04780774620691bed79c7261b4e08c056346216e8fde522f",
+    "revision": "4f7ee8f99e849da7dc67d79e5b1a8bdf7837cde4"
+  },
+  "reviewerSkill": {
+    "path": "skills/bm-boleh-content-review/SKILL.md",
+    "sha256": "e61d92f9bed3578ca7c10027de9720046eb18d3c8a6e7c2e1fa3ce7b104b27a2",
+    "revision": "de45ff8b85d3578a89bc408ada390c6ea6553b95"
+  },
+  "dependencies": [
+    {
+      "path": "content/schema/content.schema.v1.3.0.json",
+      "sha256": "22d2383598c68d1fca552fa86e1b74c1c4f03a17822194e26d66c6675fc86d89",
+      "revision": "044435d485d5f8381972441a27dc74a2aa677ac7"
+    },
+    {
+      "path": "skills/bm-boleh-content-author/SKILL.md",
+      "sha256": "76146556c651727b04780774620691bed79c7261b4e08c056346216e8fde522f",
+      "revision": "4f7ee8f99e849da7dc67d79e5b1a8bdf7837cde4"
+    },
+    {
+      "path": "skills/bm-boleh-content-review/SKILL.md",
+      "sha256": "e61d92f9bed3578ca7c10027de9720046eb18d3c8a6e7c2e1fa3ce7b104b27a2",
+      "revision": "de45ff8b85d3578a89bc408ada390c6ea6553b95"
+    },
+    {
+      "path": "docs/curriculum/blueprint.md",
+      "sha256": "aea7df8887d3f89d93597f54d064280206d6cc489701929603f3ba43f1a429e8",
+      "revision": "d999f8d0c22651bbe7ae97c3064c41bf96b165f7"
+    },
+    {
+      "path": "artifacts/CONTENT-OPS-06/catalog.json",
+      "sha256": "31554faae55820795d031c23957214a9e25fa7d8dcc55e5d2070c5931e643ffb",
+      "revision": "b900a7c7963242bd20494f20f4e1212b14001c1f"
+    }
+  ],
+  "artifactPaths": [
+    "content/public-drafts/content-02h/pack.json",
+    "content/public-drafts/content-02h/word-challenges.json",
+    "content/public-drafts/content-02h/source-packs.json",
+    "content/public-drafts/content-02h/stories.json",
+    "content/public-drafts/content-02h/contexts.json"
+  ],
+  "lenses": [
+    {
+      "lensId": "language-source-evidence",
+      "result": "blocked",
+      "evidence": [
+        "Compared eight Git revision pack hashes and inspected lexical source locators and rights. L59 incorrectly expands a component-only baju locator to sehelai baju; see H01. Four original stories and 32 matching steps inspected."
+      ],
+      "findingIds": [
+        "H01"
+      ]
+    },
+    {
+      "lensId": "static-graph-answer-integrity",
+      "result": "pass",
+      "evidence": [
+        "Bounded schema, graph, answer identities, projection, source hashes and highlights pass. Rejected and accepted match pairs differ. Structural checks do not prove semantics."
+      ],
+      "findingIds": []
+    },
+    {
+      "lensId": "temporal-release-review-state",
+      "result": "pass",
+      "evidence": [
+        "Four dated synthesis editions bind previously authored target IDs with no new targets or review prompts. Public release and qualified review remain blocked."
+      ],
+      "findingIds": []
+    },
+    {
+      "lensId": "learner-journey-transfer-recovery",
+      "result": "blocked",
+      "evidence": [
+        "Inspected four original Sparks and 32 matching steps. Each target repeats its same context in adjacent steps instead of receiving two distinct contexts; see H02."
+      ],
+      "findingIds": [
+        "H02"
+      ]
+    },
+    {
+      "lensId": "process-portable-handoff",
+      "result": "pass",
+      "evidence": [
+        "Inspected issue, source pins, author handoff, reproducible build and source/rights bindings. Author and reviewer distinct, run IDs unavailable. Source files were temporarily supplied for verification and are not committed on this branch."
+      ],
+      "findingIds": []
+    }
+  ],
+  "findings": [
+    {
+      "id": "H01",
+      "severity": "S2",
+      "lensId": "language-source-evidence",
+      "evidence": "L59 spark evidence claims lexical background for sehelai baju, but TALPCo 1435 is Cantiknya baju ini, ya. L29-T01 explicitly limits this locator to baju. Preserve the component-only scope and mark sehelai as original composition.",
+      "disposition": "open",
+      "fixReference": "Awaiting author revision",
+      "recheck": {
+        "actorId": "/root/story_discovery_author",
+        "roleId": "content-review",
+        "result": "pending",
+        "evidence": "Independent recheck required after fix.",
+        "contentSha256": "355597d39e134ff4a85ce909aeef5e5b16dff82ddfcc7b0e951b01050d738f9b"
+      }
+    },
+    {
+      "id": "H02",
+      "severity": "S2",
+      "lensId": "learner-journey-transfer-recovery",
+      "evidence": "Each lesson has eight contexts, reused by the ring builder in adjacent steps. L57 helo maps to the identical Greet a visitor when they arrive in steps 1 and 8. Give each target two distinct contexts across its appearances, with tests for uniqueness and accurate matching.",
+      "disposition": "open",
+      "fixReference": "Awaiting author revision",
+      "recheck": {
+        "actorId": "/root/story_discovery_author",
+        "roleId": "content-review",
+        "result": "pending",
+        "evidence": "Independent recheck required after fix.",
+        "contentSha256": "355597d39e134ff4a85ce909aeef5e5b16dff82ddfcc7b0e951b01050d738f9b"
+      }
+    }
+  ],
+  "verdict": "blocked",
+  "nextOwner": "/root",
+  "limits": [
+    "Agent review for internal draft only. No qualified Malay approval, public rights clearance, learner validation or release is claimed.",
+    "Structural tests cannot prove naturalness, source interpretation or actual rights."
+  ],
+  "verification": [
+    "node scripts/check-content-02h.mjs passed",
+    "node --test tests/content-02h.test.mjs passed (2 tests)",
+    "Focused ESLint passed",
+    "All eight pinned pack bytes checked against Git revisions; TALPCo highlight locators inspected."
+  ]
+}
