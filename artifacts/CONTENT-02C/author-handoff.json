@@ -1,0 +1,107 @@
+{
+  "formatVersion": "1.0.0",
+  "backlogId": "CONTENT-02C",
+  "sourceIssue": "https://github.com/benyue1978/fun-withus-bm-boleh/issues/251",
+  "issueSnapshot": {
+    "path": "artifacts/CONTENT-02C/source-issue.json",
+    "sha256": "89891980d0c605a106e39ab1334f530802c0fb0b4bcd7d9970804013969ac899"
+  },
+  "scope": "L22–L28, 56 targets, 112 transfer prompts and seven original Sparks",
+  "author": {
+    "actorId": "/root",
+    "roleId": "content-author",
+    "runId": null,
+    "runIdAvailability": "unavailable"
+  },
+  "status": "agent-review-pending",
+  "review": {
+    "roleId": "content-review",
+    "actorId": null,
+    "runId": null,
+    "status": "Independent recheck pending for C01–C04 author fixes"
+  },
+  "dependencyRevision": "26dcb8835f69cfa29e929f5d932c47c3e5363dd6",
+  "dependencies": [
+    {
+      "path": "content/schema/content.schema.v1.3.0.json",
+      "sha256": "22d2383598c68d1fca552fa86e1b74c1c4f03a17822194e26d66c6675fc86d89",
+      "revision": "26dcb8835f69cfa29e929f5d932c47c3e5363dd6"
+    },
+    {
+      "path": "content/schema/fixtures/v1.2.0/valid-complete-pack.json",
+      "sha256": "69eff23c308a56525e4fd12974f0988148a58f80002ff6e299f6fc5179763165",
+      "revision": "26dcb8835f69cfa29e929f5d932c47c3e5363dd6"
+    },
+    {
+      "path": "skills/bm-boleh-content-author/SKILL.md",
+      "sha256": "76146556c651727b04780774620691bed79c7261b4e08c056346216e8fde522f",
+      "revision": "26dcb8835f69cfa29e929f5d932c47c3e5363dd6"
+    },
+    {
+      "path": "skills/bm-boleh-content-review/SKILL.md",
+      "sha256": "e61d92f9bed3578ca7c10027de9720046eb18d3c8a6e7c2e1fa3ce7b104b27a2",
+      "revision": "26dcb8835f69cfa29e929f5d932c47c3e5363dd6"
+    },
+    {
+      "path": "docs/curriculum/blueprint.md",
+      "sha256": "aea7df8887d3f89d93597f54d064280206d6cc489701929603f3ba43f1a429e8",
+      "revision": "26dcb8835f69cfa29e929f5d932c47c3e5363dd6"
+    },
+    {
+      "path": "artifacts/CONTENT-OPS-06/catalog.json",
+      "sha256": "31554faae55820795d031c23957214a9e25fa7d8dcc55e5d2070c5931e643ffb",
+      "revision": "26dcb8835f69cfa29e929f5d932c47c3e5363dd6"
+    },
+    {
+      "path": "scripts/schema-validate-bounded-v1.mjs",
+      "sha256": "3c65c49dfc8d24d419086dc6d32ce10f077c8b80db2f24539ffd59b154a6af69",
+      "revision": "26dcb8835f69cfa29e929f5d932c47c3e5363dd6"
+    },
+    {
+      "path": "scripts/word-challenge-descriptors.mjs",
+      "sha256": "e554f953b61c2655f73c698df24d9584829e2f0b493ba1f5467b5645551440f8",
+      "revision": "26dcb8835f69cfa29e929f5d932c47c3e5363dd6"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "content/public-drafts/content-02c/lessons.json",
+      "sha256": "16504e5f06715e86906f46108b08ef1953bd4e5ae00a6460f975999136a50895"
+    },
+    {
+      "path": "content/public-drafts/content-02c/pack.json",
+      "sha256": "597e7a8f364ee8f2088c5d2566890fb65db6cdb74271ae71123411125d8203db"
+    },
+    {
+      "path": "content/public-drafts/content-02c/source-locators.json",
+      "sha256": "ed1bcb6ed9d9ea573daae643d5989db09fc07cda95145c943059ff61ccb54726"
+    },
+    {
+      "path": "content/public-drafts/content-02c/source-registry.json",
+      "sha256": "666bd4fa847cf866a09f6ba9296e12c87f4d50a99369922f6e1a6497bd443f3b"
+    },
+    {
+      "path": "content/public-drafts/content-02c/stories.json",
+      "sha256": "69addee9733c164f7821230286a8629ac02a5da88cc1ff641b97fa74d4f9e2e3"
+    },
+    {
+      "path": "content/public-drafts/content-02c/transfer-models.json",
+      "sha256": "5d84ccde966457c3f7cfd06250f067e040d557d077992b70518ea5ec3a88beb7"
+    },
+    {
+      "path": "content/public-drafts/content-02c/word-challenges.json",
+      "sha256": "87506130729e4726b7893b450647527aa5fa6b28da02d34c977b3f693ab878bc"
+    }
+  ],
+  "authorResponse": {
+    "reviewedRevision": "5f7aa8522399773e1def8c5f110b52893e7dc385",
+    "findings": [
+      "C01",
+      "C02",
+      "C03",
+      "C04"
+    ],
+    "evidence": "artifacts/CONTENT-02C/README.md",
+    "disposition": "Author fixes submitted for independent recheck"
+  }
+}
