@@ -10088,42 +10088,42 @@
     {
       "path": "content/schema/content.schema.v1.3.0.json",
       "sha256": "22d2383598c68d1fca552fa86e1b74c1c4f03a17822194e26d66c6675fc86d89",
-      "revision": "77a375061e99d040ee86dd55693f2aab068c6c71"
+      "revision": "044435d485d5f8381972441a27dc74a2aa677ac7"
     },
     {
       "path": "content/schema/bounded-batch.v1.0.0.schema.json",
       "sha256": "dc277339fd46927f3e836e17b08f02e22d5d9a7930c4f20d5d8cb118d0a8e3b2",
-      "revision": "77a375061e99d040ee86dd55693f2aab068c6c71"
+      "revision": "0161220e11aac9c647e0f67e68476bb17cfaaeba"
     },
     {
       "path": "skills/bm-boleh-content-author/SKILL.md",
       "sha256": "76146556c651727b04780774620691bed79c7261b4e08c056346216e8fde522f",
-      "revision": "77a375061e99d040ee86dd55693f2aab068c6c71"
+      "revision": "4f7ee8f99e849da7dc67d79e5b1a8bdf7837cde4"
     },
     {
       "path": "skills/bm-boleh-content-review/SKILL.md",
       "sha256": "e61d92f9bed3578ca7c10027de9720046eb18d3c8a6e7c2e1fa3ce7b104b27a2",
-      "revision": "77a375061e99d040ee86dd55693f2aab068c6c71"
+      "revision": "de45ff8b85d3578a89bc408ada390c6ea6553b95"
     },
     {
       "path": "docs/curriculum/blueprint.md",
       "sha256": "aea7df8887d3f89d93597f54d064280206d6cc489701929603f3ba43f1a429e8",
-      "revision": "77a375061e99d040ee86dd55693f2aab068c6c71"
+      "revision": "d999f8d0c22651bbe7ae97c3064c41bf96b165f7"
     },
     {
       "path": "artifacts/CONTENT-OPS-06/catalog.json",
       "sha256": "31554faae55820795d031c23957214a9e25fa7d8dcc55e5d2070c5931e643ffb",
-      "revision": "77a375061e99d040ee86dd55693f2aab068c6c71"
+      "revision": "b900a7c7963242bd20494f20f4e1212b14001c1f"
     },
     {
       "path": "scripts/schema-validate-bounded-v1.mjs",
       "sha256": "3c65c49dfc8d24d419086dc6d32ce10f077c8b80db2f24539ffd59b154a6af69",
-      "revision": "77a375061e99d040ee86dd55693f2aab068c6c71"
+      "revision": "ef7fd0062098ce59b2fbbb6fcecd9dc6d3808c4f"
     },
     {
       "path": "scripts/word-challenge-descriptors.mjs",
-      "sha256": "0381226dbd49720fe43ece221fee89b075f612309abf13f2d828451fa85c9dfa",
-      "revision": "77a375061e99d040ee86dd55693f2aab068c6c71"
+      "sha256": "e554f953b61c2655f73c698df24d9584829e2f0b493ba1f5467b5645551440f8",
+      "revision": "f88367fb52f2af0038afeba39a37b1f62d5b578e"
     }
   ],
   "handoff": {
