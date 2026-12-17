@@ -34,3 +34,9 @@ Five focused Vitest files passed (10 tests), as did typecheck, lint and three re
 | 4964021938 | Read the current review head on a mismatched pending schedule and discard superseded memory-only actions. |
 | 4963486823 | Preserve a failed marker in session storage where available. The writability probe still fails closed while local storage is unavailable. |
 | 4964021866 | This record distinguishes earlier fixes from the pending independent recheck of the new revision. |
+
+## Independent follow-up recheck
+
+Reviewer /root/game_synthesis_author reviewed `7182f3737b6b1e1fc506f8cbee32bcdab1e0f4c2`. The consent epoch is captured at enqueue and checked after asynchronous reads, including detached Spark completion work. Story opening returns after the progress write without waiting on research. Superseded pending review actions are discarded when the current head has advanced. The storage failure marker persists in session storage where available.
+
+The listed follow-up findings are resolved within the documented local-storage limitations. Five focused Vitest files passed (12 tests), as did typecheck, lint and three isolated research browser tests.
