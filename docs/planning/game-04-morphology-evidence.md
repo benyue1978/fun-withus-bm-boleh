@@ -4,7 +4,7 @@ The source file is `content/morphology-practice.v1.json`. Its edition IDs and pa
 
 ## Evidence and limitations
 
-The source records link each form to a Dewan Bahasa dan Pustaka PRPM lookup and a reference for Malay morphology. The PRPM lookups include dictionary and corpus results. Some repeated forms appear as corpus search results rather than independent dictionary entries. The examples and English glosses are original instructional selections. Their contextual suitability, roots, affix analyses, and Malay usage require qualified editorial verification. The abstract affix notation uses N and R for variants and does not imply that the visible spelling is a simple concatenation of the root and affix.
+The source records link each form to a Dewan Bahasa dan Pustaka PRPM lookup and a reference for Malay morphology. The PRPM lookups include dictionary and corpus results. Some repeated forms appear as corpus search results rather than independent dictionary entries. The examples, Malay context sentences, and English glosses are original instructional selections. Their contextual suitability, roots, affix analyses, and Malay usage require qualified editorial verification. The abstract affix notation uses N and R for variants and does not imply that the visible spelling is a simple concatenation of the root and affix.
 
 Nomoto and Soh, *Malay*, provides the discussion of whole reduplication and its varied interpretations. Quah, *Table 4.2: Classification of Native Malay Affixes*, provides the affix inventory. Source URLs are in the data. Repetition can express different meanings and the examples do not establish a universal plural rule.
 

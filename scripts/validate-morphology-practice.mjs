@@ -27,7 +27,7 @@ export function validateMorphologyPractice(data, descriptors) {
       || !Array.isArray(lesson.examples) || lesson.examples.length < 2 || lesson.examples.length > 4) fail();
     const forms = new Set();
     for (const example of lesson.examples) {
-      if (!keys(example, ['form', 'base', 'affix', 'meaning', 'distractor', 'sourceIds'])
+      if (!keys(example, ['form', 'base', 'affix', 'meaning', 'distractor', 'sourceIds', 'context'])
         || !text(example.form) || !text(example.base) || !text(example.meaning) || forms.has(example.form)
         || !Array.isArray(example.sourceIds) || example.sourceIds.length < 2
         || new Set(example.sourceIds).size !== example.sourceIds.length
@@ -35,8 +35,10 @@ export function validateMorphologyPractice(data, descriptors) {
       forms.add(example.form);
       if (lesson.kind === 'root-affix') {
         if (!['meN-…-i', 'meN-', 'ke-…-an', 'ter-', 'beR-', '-kan', 'beR-…-an', 'meN-…-kan'].includes(example.affix)
-          || example.distractor !== undefined) fail();
-      } else if (example.form !== example.base + '-' + example.base || !text(example.distractor)
+          || example.distractor !== undefined || example.context !== undefined) fail();
+      } else if (example.form !== example.base + '-' + example.base || !text(example.context)
+        || !example.context.toLocaleLowerCase('ms').includes(example.form.toLocaleLowerCase('ms'))
+        || !text(example.distractor)
         || example.distractor === example.meaning || example.affix !== undefined) fail();
     }
     if (new Set(lesson.examples.map(e => e.base)).size !== lesson.examples.length) fail();

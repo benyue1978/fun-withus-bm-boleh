@@ -193,7 +193,8 @@
             "dbp-buku-buku",
             "nomoto-soh-2019"
           ],
-          "distractor": "one book only"
+          "distractor": "one book only",
+          "context": "Buku-buku itu disusun di atas rak."
         },
         {
           "form": "pen-pen",
@@ -203,7 +204,8 @@
             "dbp-pen-pen",
             "nomoto-soh-2019"
           ],
-          "distractor": "one pen only"
+          "distractor": "one pen only",
+          "context": "Pen-pen itu ada di dalam kotak."
         }
       ]
     },
@@ -247,7 +249,8 @@
             "dbp-nombor-nombor",
             "nomoto-soh-2019"
           ],
-          "distractor": "one number only"
+          "distractor": "one number only",
+          "context": "Dia menulis nombor-nombor itu pada papan."
         },
         {
           "form": "barang-barang",
@@ -257,7 +260,8 @@
             "dbp-barang-barang",
             "nomoto-soh-2019"
           ],
-          "distractor": "one item only"
+          "distractor": "one item only",
+          "context": "Barang-barang itu perlu diperiksa."
         }
       ]
     },
@@ -301,7 +305,8 @@
             "dbp-minggu-minggu",
             "nomoto-soh-2019"
           ],
-          "distractor": "one week only"
+          "distractor": "one week only",
+          "context": "Minggu-minggu terakhir sebelum ujian terasa panjang."
         },
         {
           "form": "hari-hari",
@@ -311,7 +316,8 @@
             "dbp-hari-hari",
             "nomoto-soh-2019"
           ],
-          "distractor": "one day only"
+          "distractor": "one day only",
+          "context": "Dia berjalan kaki ke tempat kerja hari-hari."
         }
       ]
     },
@@ -355,7 +361,8 @@
             "dbp-mula-mula",
             "nomoto-soh-2019"
           ],
-          "distractor": "at the end"
+          "distractor": "at the end",
+          "context": "Mula-mula, basuh tangan sebelum makan."
         },
         {
           "form": "awal-awal",
@@ -365,7 +372,8 @@
             "dbp-awal-awal",
             "nomoto-soh-2019"
           ],
-          "distractor": "very late"
+          "distractor": "very late",
+          "context": "Kami tiba awal-awal pagi tadi."
         }
       ]
     },
@@ -409,7 +417,8 @@
             "dbp-barang-barang",
             "nomoto-soh-2019"
           ],
-          "distractor": "one item only"
+          "distractor": "one item only",
+          "context": "Barang-barang itu perlu diperiksa."
         },
         {
           "form": "resit-resit",
@@ -419,7 +428,8 @@
             "dbp-resit-resit",
             "nomoto-soh-2019"
           ],
-          "distractor": "one receipt only"
+          "distractor": "one receipt only",
+          "context": "Simpan resit-resit pembelian ini."
         }
       ]
     },
@@ -463,7 +473,8 @@
             "dbp-tugas-tugas",
             "nomoto-soh-2019"
           ],
-          "distractor": "one task only"
+          "distractor": "one task only",
+          "context": "Kami menyemak tugas-tugas yang belum selesai."
         },
         {
           "form": "ahli-ahli",
@@ -473,7 +484,8 @@
             "dbp-ahli-ahli",
             "nomoto-soh-2019"
           ],
-          "distractor": "one member only"
+          "distractor": "one member only",
+          "context": "Ahli-ahli kumpulan sedang berbincang."
         }
       ]
     },
@@ -517,7 +529,8 @@
             "dbp-barang-barang",
             "nomoto-soh-2019"
           ],
-          "distractor": "one item only"
+          "distractor": "one item only",
+          "context": "Barang-barang itu perlu diperiksa."
         },
         {
           "form": "orang-orang",
@@ -527,7 +540,8 @@
             "dbp-orang-orang",
             "nomoto-soh-2019"
           ],
-          "distractor": "one person only"
+          "distractor": "one person only",
+          "context": "Orang-orang di situ menawarkan bantuan."
         }
       ]
     },
@@ -544,7 +558,8 @@
             "dbp-betul-betul",
             "nomoto-soh-2019"
           ],
-          "distractor": "one at a time"
+          "distractor": "one at a time",
+          "context": "Saya betul-betul tidak faham penjelasan itu."
         },
         {
           "form": "satu-satu",
@@ -554,7 +569,8 @@
             "dbp-satu-satu",
             "nomoto-soh-2019"
           ],
-          "distractor": "all at once"
+          "distractor": "all at once",
+          "context": "Sila terangkan langkah-langkah itu satu-satu."
         }
       ]
     }

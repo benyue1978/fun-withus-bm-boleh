@@ -17,7 +17,7 @@ export default function MorphologyPractice({ kind, editionId, checksum }: Props)
 }
 
 type Lesson = typeof data.lessons[number];
-type ExampleData = { form: string; base: string; affix?: string; meaning: string; distractor?: string };
+type ExampleData = { form: string; base: string; affix?: string; meaning: string; distractor?: string; context?: string };
 function PracticeSession({ lesson }: { lesson: Lesson }) {
   const [index, setIndex] = useState(0);
   const [done, setDone] = useState(false);
@@ -54,6 +54,7 @@ function Example({ lesson, index, example, onNext }: {
   const choose = (set: (value: string) => void, value: string) => { set(value); setChecked(false); };
   return <div>
     <p><strong lang="ms">{example.form}</strong></p>
+    {!root && <p lang="ms">{example.context}</p>}
     <fieldset className="situation-puzzle__choices"><legend>{root ? "Choose the root word" : "Which base is repeated?"}</legend>
       {bases.map(value => <label key={value} className="situation-puzzle__choice">
         <input type="radio" name={id + "-base"} checked={base === value} onChange={() => choose(setBase, value)} />

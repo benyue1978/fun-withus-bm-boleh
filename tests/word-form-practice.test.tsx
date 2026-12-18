@@ -15,6 +15,12 @@ describe("supplemental morphology practice", () => {
     const broken = structuredClone(data);
     broken.lessons[0].examples[0].base = "";
     expect(() => validateMorphologyPractice(broken, descriptors)).toThrow();
+    const missingContext = structuredClone(data);
+    const repeated = missingContext.lessons.find(l => l.kind === "reduplication")!;
+    repeated.examples[0].context = "";
+    expect(() => validateMorphologyPractice(missingContext, descriptors)).toThrow();
+    repeated.examples[0].context = "A sentence without the form.";
+    expect(() => validateMorphologyPractice(missingContext, descriptors)).toThrow();
   });
   it("does not open a mismatched edition, kind or pack", () => {
     const { container, rerender } = render(<MorphologyPractice kind="root-affix" editionId="l05" checksum="wrong" />);
@@ -38,6 +44,7 @@ describe("supplemental morphology practice", () => {
   it("checks the repeated base and contextual meaning", () => {
     render(<MorphologyPractice kind="reduplication" editionId="l06" checksum={data.packChecksum} />);
     fireEvent.click(screen.getByText("Optional reduplication practice"));
+    expect(screen.getByText("Buku-buku itu disusun di atas rak.")).toBeInTheDocument();
     fireEvent.click(screen.getByLabelText("buku"));
     fireEvent.click(screen.getByLabelText("one book only"));
     fireEvent.click(screen.getByText("Check practice"));
