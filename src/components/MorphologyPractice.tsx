@@ -1,12 +1,13 @@
 import { useEffect, useId, useRef, useState } from "react";
-import data from "../../content/morphology-practice.v1.json";
+import type { MorphologyLesson as Lesson, MorphologyExample as ExampleData } from "../domain/morphology-practice";
 import type { WordChallengeKind } from "../learner/word-challenge-binding";
 
 type Props = { kind: WordChallengeKind; editionId: string; checksum: string };
 const affixOptions = ["meN-…-i", "meN-", "ke-…-an", "ter-", "beR-", "-kan", "beR-…-an", "meN-…-kan"];
 
 export default function MorphologyPractice({ kind, editionId, checksum }: Props) {
-  const lesson = data.packChecksum === checksum
+  const data = __MORPHOLOGY_DATA__;
+  const lesson = data?.packChecksum === checksum
     ? data.lessons.find(item => item.editionId === editionId && item.kind === kind) : undefined;
   if (!lesson) return null;
   return <details className="situation-puzzle__scene">
@@ -16,8 +17,6 @@ export default function MorphologyPractice({ kind, editionId, checksum }: Props)
   </details>;
 }
 
-type Lesson = typeof data.lessons[number];
-type ExampleData = { form: string; base: string; affix?: string; meaning: string; distractor?: string; context?: string };
 function PracticeSession({ lesson }: { lesson: Lesson }) {
   const [index, setIndex] = useState(0);
   const [done, setDone] = useState(false);
@@ -69,5 +68,8 @@ function Example({ lesson, index, example, onNext }: {
     {checked && correct ? <button onClick={onNext}>{index + 1 < lesson.examples.length ? "Next example" : "Finish practice"}</button>
       : <button disabled={!base || !detail} onClick={() => setChecked(true)}>Check practice</button>}
     <p role="status">{checked ? correct ? "That fits. " + example.meaning + "." : root ? "Try the root and affix again." : "Try the repeated base and meaning again." : ""}</p>
+    <p>References: {example.references.map((reference, i) => <span key={reference.url}>
+      {i > 0 && " · "}<a href={reference.url} target="_blank" rel="noopener noreferrer">{reference.label}</a>
+    </span>)}</p>
   </div>;
 }

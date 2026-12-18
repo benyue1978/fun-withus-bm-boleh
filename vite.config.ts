@@ -4,6 +4,7 @@ import { copyFileSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSy
 import { join, relative, resolve, sep } from "node:path";
 import { prepareProductionPack } from "./scripts/production-pack.mjs";
 import { publicBuildId, preparePublicPack } from "./scripts/public-release.mjs";
+import { projectMorphologyPractice } from "./scripts/morphology-practice-bundle.mjs";
 import react from "@vitejs/plugin-react";
 import { defineConfig, type Plugin } from "vite";
 
@@ -26,6 +27,9 @@ const buildDir = process.env.BM_BUILD_DIR ?? "dist";
 const candidate = process.env.BM_PACK_MODE === "public-v1"
   ? await preparePublicPack(process.cwd())
   : await prepareProductionPack(process.cwd(), process.env.BM_PACK_MODE ?? "local-assembled");
+const morphology = candidate?.metadata.wordChallenges?.length
+  ? projectMorphologyPractice(JSON.parse(readFileSync("content/morphology-practice.v1.json", "utf8")), candidate.metadata.wordChallenges)
+  : null;
 const buildId = process.env.BM_PACK_MODE === "public-v1" && candidate
   ? publicBuildId(process.cwd(), candidate.metadata) : currentBuildId();
 if (![runtimePack.id, runtimePack.version].every(value => /^[A-Za-z0-9._-]+$/.test(value)))
@@ -108,6 +112,8 @@ export default defineConfig({
   optimizeDeps: { include: ["moment-timezone"] },
   define: {
     "import.meta.env.VITE_JOURNEY_BUNDLE": JSON.stringify(candidate?.metadata ?? null),
+    "__MORPHOLOGY_ENABLED__": JSON.stringify(Boolean(morphology)),
+    "__MORPHOLOGY_DATA__": JSON.stringify(morphology),
     "import.meta.env.VITE_BUILD_ID": JSON.stringify(buildId),
     "import.meta.env.VITE_CONTENT_PACK_VERSION": JSON.stringify(runtimePack.version),
   },

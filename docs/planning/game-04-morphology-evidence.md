@@ -9,3 +9,9 @@ The source records link each form to a Dewan Bahasa dan Pustaka PRPM lookup and 
 Nomoto and Soh, *Malay*, provides the discussion of whole reduplication and its varied interpretations. Quah, *Table 4.2: Classification of Native Malay Affixes*, provides the affix inventory. Source URLs are in the data. Repetition can express different meanings and the examples do not establish a universal plural rule.
 
 The data is internal-review-pending. No dictionary definitions or example sentences are reproduced. The source links and the structural validator do not establish legal clearance or linguistic accuracy. Public use requires separate qualified Malay editorial and rights approval covering the exact supplemental data revision. The build gate must exclude the supplemental module when it is disabled.
+
+## Build and release boundary
+
+The local candidate validates the supplemental data against the exact word-challenge descriptors. The browser receives only learner-facing examples, themes and public reference links. Source IDs and review-status records remain in the repository. The optional activity resets on reload and never changes scored lesson progress.
+
+Public authorization requires separate `morphology-editorial` and `morphology-rights` evidence, each bound to the SHA-256 of this data file and the release subject. The editorial record requires qualified Malay-editor status and the rights record requires public-distribution scope. The build fingerprint includes the file. These records are currently absent; no public approval is asserted.

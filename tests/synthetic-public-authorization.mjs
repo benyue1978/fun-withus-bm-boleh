@@ -101,15 +101,22 @@ export function writeSyntheticPublicAuthorization(tmp, { observed = true } = {})
           form: step.interaction.forms[0].text, internalNote: 'never ship' })) };
     });
     put('content/runtime-word-challenges.json', descriptors);
+    const morphology = JSON.parse(readFileSync(path.join(tmp, 'content/morphology-practice.v1.json')));
+    morphology.packChecksum = projection.contentVersionRef.checksum;
+    morphology.lessons = descriptors.map(descriptor => ({
+      ...morphology.lessons.find(lesson => lesson.kind === descriptor.kind),
+      editionId: descriptor.editionId,
+    }));
+    const morphologySha256 = put('content/morphology-practice.v1.json', morphology);
     const subject = { contentPath, contentSha256, reportPath, reportSha256, bindingsPath, bindingsSha256,
       buildSha256: buildFingerprint(tmp) };
     const subjectSha256 = hash(JSON.stringify([contentPath, contentSha256, reportPath, reportSha256,
       bindingsPath, bindingsSha256, subject.buildSha256]));
     const evidence = {};
-    for (const kind of ['editorial', 'rights', 'pilot', 'privacy', 'qa', 'rollback']) {
+    for (const kind of ['editorial', 'rights', 'pilot', 'privacy', 'qa', 'rollback', 'morphology-editorial', 'morphology-rights']) {
       const file = 'synthetic/' + kind + '.json';
       evidence[kind] = { path: file, sha256: put(file, { formatVersion: 1, kind, subjectSha256,
-        decision: 'approved', authority: 'synthetic', qualification: 'qualified-malay-editor',
+        decision: 'approved', authority: 'synthetic', contentSha256: morphologySha256, qualification: 'qualified-malay-editor',
         scope: 'public-distribution', rollbackTarget: 'synthetic' }) };
     }
     const authorization = { formatVersion: 1, decision: 'approved', authority: 'synthetic',

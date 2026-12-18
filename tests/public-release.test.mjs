@@ -1,4 +1,6 @@
 import assert from 'node:assert/strict';
+import { Buffer } from 'node:buffer';
+import process from 'node:process';
 import { createHash } from 'node:crypto';
 import test from 'node:test';
 import { validatePublicAuthorization, preparePublicPack, evaluatePublicAuthorization } from '../scripts/public-release.mjs';
@@ -11,6 +13,7 @@ function fixture() {
     files.set(path, bytes);
     return hash(bytes);
   };
+  const morphologySha256 = put('content/morphology-practice.v1.json', { synthetic: true });
   const subject = {
     contentPath: 'content', contentSha256: put('content', { synthetic: true }),
     reportPath: 'report', reportSha256: put('report', {}),
@@ -20,9 +23,9 @@ function fixture() {
   const subjectSha256 = hash(JSON.stringify([subject.contentPath, subject.contentSha256,
     subject.reportPath, subject.reportSha256, subject.bindingsPath, subject.bindingsSha256, subject.buildSha256]));
   const evidence = {};
-  for (const kind of ['editorial', 'rights', 'pilot', 'privacy', 'qa', 'rollback']) {
+  for (const kind of ['editorial', 'rights', 'pilot', 'privacy', 'qa', 'rollback', 'morphology-editorial', 'morphology-rights']) {
     const record = { formatVersion: 1, kind, subjectSha256, decision: 'approved', authority: 'synthetic-test',
-      qualification: 'qualified-malay-editor', scope: 'public-distribution', rollbackTarget: 'synthetic-previous' };
+      contentSha256: morphologySha256, qualification: 'qualified-malay-editor', scope: 'public-distribution', rollbackTarget: 'synthetic-previous' };
     evidence[kind] = { path: kind, sha256: put(kind, record) };
   }
   return { authorization: { formatVersion: 1, decision: 'approved', authority: 'synthetic-test',
@@ -43,6 +46,8 @@ test('unapproved, stale and incomplete evidence fail closed', () => {
     f => { f.files.delete('content'); },
     f => { f.files.set('report', Buffer.from('changed')); },
     f => { delete f.authorization.evidence.pilot; },
+    f => { f.files.set('content/morphology-practice.v1.json', Buffer.from('changed')); },
+    f => { delete f.authorization.evidence['morphology-rights']; },
     f => { f.files.delete('privacy'); },
     f => { f.authorization.evidence.qa.sha256 = 'invalid'; },
     f => {

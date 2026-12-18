@@ -1,7 +1,7 @@
 import { lazy, Suspense } from "react";
 import type { WordChallengeKind } from "../learner/word-challenge-binding";
 
-const Practice = import.meta.env.VITE_MORPHOLOGY_ENABLED === true
+const Practice = __MORPHOLOGY_ENABLED__ === true
   ? lazy(() => import("./MorphologyPractice")) : null;
 
 /** The build gate excludes supplemental content from unapproved public builds. */
