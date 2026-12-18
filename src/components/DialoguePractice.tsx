@@ -21,10 +21,14 @@ function DialogueSession({ lesson }: { lesson: DialogueLesson }) {
   const [selected, setSelected] = useState<number | null>(null);
   const [checked, setChecked] = useState(false);
   const heading = useRef<HTMLHeadingElement>(null);
+  const continueButton = useRef<HTMLButtonElement>(null);
   const moveFocus = useRef(false);
   useEffect(() => {
     if (moveFocus.current) { heading.current?.focus(); moveFocus.current = false; }
   }, [nodeId]);
+  useEffect(() => {
+    if (checked) continueButton.current?.focus();
+  }, [checked]);
   const node = lesson.nodes.find(n => n.id === nodeId);
   const advance = (next: string | null) => {
     moveFocus.current = true;
@@ -47,7 +51,7 @@ function DialogueSession({ lesson }: { lesson: DialogueLesson }) {
       </label>)}
     </fieldset>
     {checked && choice?.accepted
-      ? <button className="situation-puzzle__primary" type="button" onClick={() => advance(choice.next)}>Continue dialogue</button>
+      ? <button ref={continueButton} className="situation-puzzle__primary" type="button" onClick={() => advance(choice.next)}>Continue dialogue</button>
       : <button className="situation-puzzle__primary" type="button" disabled={!choice} onClick={() => setChecked(true)}>Check response</button>}
     <p role="status">{checked && choice ? choice.feedback : ""}</p>
   </div>;
