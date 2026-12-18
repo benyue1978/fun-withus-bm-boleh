@@ -1,3 +1,4 @@
+import process from 'node:process';
 import { createHash } from 'node:crypto';
 import { readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
@@ -39,6 +40,7 @@ export function buildHandoff(read = path => readFileSync(path)) {
         id: 'morphology/' + lesson.editionId + '/' + key(example.form),
         kind: 'morphology', editionId: lesson.editionId, theme: lesson.theme,
         content: example,
+        alternatives: { status: 'unresolved', candidates: [], notes: 'Check contextual variants and allomorphs.' },
         sources: example.sourceIds.map(id => morphology.sources.find(s => s.id === id)),
         decisions: pending(),
       });
@@ -51,6 +53,8 @@ export function buildHandoff(read = path => readFileSync(path)) {
           id: 'dialogue/' + lesson.editionId + '/' + node.id + '/' + key(choice.text),
           kind: 'dialogue-choice', editionId: lesson.editionId, theme: lesson.theme,
           nodeId: node.id, scene: node.scene, content: choice,
+          alternatives: { status: 'unresolved', candidates: node.choices.filter(c => c.accepted && c.text !== choice.text).map(c => c.text),
+            notes: 'Other accepted responses in this scene are candidates for review, not equivalent translations.' },
           sources: dialogue.sources, decisions: pending(),
         });
       }
@@ -60,7 +64,7 @@ export function buildHandoff(read = path => readFileSync(path)) {
   assert(new Set(items.map(i => i.id)).size === items.length, 'Duplicate item ID');
   assert(items.every(i => i.sources.length && i.sources.every(s => s?.id && s.url && s.scope)), 'Missing source scope');
   return {
-    formatVersion: 1, purpose: 'restricted-editorial-rights-review',
+    formatVersion: 1, purpose: 'editorial-rights-review-template',
     status: 'unapproved', packChecksum: morphology.packChecksum,
     inputs, rightsNotices: documents.map(d => d.rights.notice),
     coverage: { morphologyExamples: 30, dialogueGraphs: dialogue.lessons.length,

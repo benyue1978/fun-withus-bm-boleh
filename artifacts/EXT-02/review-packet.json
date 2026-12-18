@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "purpose": "restricted-editorial-rights-review",
+  "purpose": "editorial-rights-review-template",
   "status": "unapproved",
   "packChecksum": "2ee1db3dbc13fec38894d739bc4d6cf3756f66917e375e727bfebc5069ded34c",
   "inputs": [
@@ -37,6 +37,11 @@
           "quah-1997"
         ],
         "affix": "meN-…-i"
+      },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [],
+        "notes": "Check contextual variants and allomorphs."
       },
       "sources": [
         {
@@ -80,6 +85,11 @@
           "quah-1997"
         ],
         "affix": "meN-"
+      },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [],
+        "notes": "Check contextual variants and allomorphs."
       },
       "sources": [
         {
@@ -125,6 +135,11 @@
         "distractor": "one book only",
         "context": "Buku-buku itu disusun di atas rak."
       },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [],
+        "notes": "Check contextual variants and allomorphs."
+      },
       "sources": [
         {
           "id": "dbp-buku-buku",
@@ -169,6 +184,11 @@
         "distractor": "one pen only",
         "context": "Pen-pen itu ada di dalam kotak."
       },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [],
+        "notes": "Check contextual variants and allomorphs."
+      },
       "sources": [
         {
           "id": "dbp-pen-pen",
@@ -212,6 +232,11 @@
         ],
         "affix": "meN-…-i"
       },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [],
+        "notes": "Check contextual variants and allomorphs."
+      },
       "sources": [
         {
           "id": "dbp-menyukai",
@@ -254,6 +279,11 @@
           "quah-1997"
         ],
         "affix": "ke-…-an"
+      },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [],
+        "notes": "Check contextual variants and allomorphs."
       },
       "sources": [
         {
@@ -299,6 +329,11 @@
         "distractor": "one number only",
         "context": "Dia menulis nombor-nombor itu pada papan."
       },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [],
+        "notes": "Check contextual variants and allomorphs."
+      },
       "sources": [
         {
           "id": "dbp-nombor-nombor",
@@ -343,6 +378,11 @@
         "distractor": "one item only",
         "context": "Barang-barang itu perlu diperiksa."
       },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [],
+        "notes": "Check contextual variants and allomorphs."
+      },
       "sources": [
         {
           "id": "dbp-barang-barang",
@@ -386,6 +426,11 @@
         ],
         "affix": "ter-"
       },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [],
+        "notes": "Check contextual variants and allomorphs."
+      },
       "sources": [
         {
           "id": "dbp-terawal",
@@ -428,6 +473,11 @@
           "quah-1997"
         ],
         "affix": "ter-"
+      },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [],
+        "notes": "Check contextual variants and allomorphs."
       },
       "sources": [
         {
@@ -473,6 +523,11 @@
         "distractor": "one week only",
         "context": "Minggu-minggu terakhir sebelum ujian terasa panjang."
       },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [],
+        "notes": "Check contextual variants and allomorphs."
+      },
       "sources": [
         {
           "id": "dbp-minggu-minggu",
@@ -517,6 +572,11 @@
         "distractor": "one day only",
         "context": "Dia berjalan kaki ke tempat kerja hari-hari."
       },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [],
+        "notes": "Check contextual variants and allomorphs."
+      },
       "sources": [
         {
           "id": "dbp-hari-hari",
@@ -560,6 +620,11 @@
         ],
         "affix": "meN-"
       },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [],
+        "notes": "Check contextual variants and allomorphs."
+      },
       "sources": [
         {
           "id": "dbp-membasuh",
@@ -602,6 +667,11 @@
           "quah-1997"
         ],
         "affix": "beR-"
+      },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [],
+        "notes": "Check contextual variants and allomorphs."
       },
       "sources": [
         {
@@ -647,6 +717,11 @@
         "distractor": "at the end",
         "context": "Mula-mula, basuh tangan sebelum makan."
       },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [],
+        "notes": "Check contextual variants and allomorphs."
+      },
       "sources": [
         {
           "id": "dbp-mula-mula",
@@ -691,6 +766,11 @@
         "distractor": "very late",
         "context": "Kami tiba awal-awal pagi tadi."
       },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [],
+        "notes": "Check contextual variants and allomorphs."
+      },
       "sources": [
         {
           "id": "dbp-awal-awal",
@@ -734,6 +814,11 @@
         ],
         "affix": "-kan"
       },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [],
+        "notes": "Check contextual variants and allomorphs."
+      },
       "sources": [
         {
           "id": "dbp-kurangkan",
@@ -776,6 +861,11 @@
           "quah-1997"
         ],
         "affix": "beR-…-an"
+      },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [],
+        "notes": "Check contextual variants and allomorphs."
       },
       "sources": [
         {
@@ -821,6 +911,11 @@
         "distractor": "one item only",
         "context": "Barang-barang itu perlu diperiksa."
       },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [],
+        "notes": "Check contextual variants and allomorphs."
+      },
       "sources": [
         {
           "id": "dbp-barang-barang",
@@ -865,6 +960,11 @@
         "distractor": "one receipt only",
         "context": "Simpan resit-resit pembelian ini."
       },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [],
+        "notes": "Check contextual variants and allomorphs."
+      },
       "sources": [
         {
           "id": "dbp-resit-resit",
@@ -908,6 +1008,11 @@
         ],
         "affix": "meN-…-kan"
       },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [],
+        "notes": "Check contextual variants and allomorphs."
+      },
       "sources": [
         {
           "id": "dbp-memerlukan",
@@ -950,6 +1055,11 @@
           "quah-1997"
         ],
         "affix": "ke-…-an"
+      },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [],
+        "notes": "Check contextual variants and allomorphs."
       },
       "sources": [
         {
@@ -995,6 +1105,11 @@
         "distractor": "one task only",
         "context": "Kami menyemak tugas-tugas yang belum selesai."
       },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [],
+        "notes": "Check contextual variants and allomorphs."
+      },
       "sources": [
         {
           "id": "dbp-tugas-tugas",
@@ -1039,6 +1154,11 @@
         "distractor": "one member only",
         "context": "Ahli-ahli kumpulan sedang berbincang."
       },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [],
+        "notes": "Check contextual variants and allomorphs."
+      },
       "sources": [
         {
           "id": "dbp-ahli-ahli",
@@ -1082,6 +1202,11 @@
         ],
         "affix": "beR-"
       },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [],
+        "notes": "Check contextual variants and allomorphs."
+      },
       "sources": [
         {
           "id": "dbp-berehat",
@@ -1124,6 +1249,11 @@
           "quah-1997"
         ],
         "affix": "meN-…-kan"
+      },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [],
+        "notes": "Check contextual variants and allomorphs."
       },
       "sources": [
         {
@@ -1169,6 +1299,11 @@
         "distractor": "one item only",
         "context": "Barang-barang itu perlu diperiksa."
       },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [],
+        "notes": "Check contextual variants and allomorphs."
+      },
       "sources": [
         {
           "id": "dbp-barang-barang",
@@ -1212,6 +1347,11 @@
         ],
         "distractor": "one person only",
         "context": "Orang-orang di situ menawarkan bantuan."
+      },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [],
+        "notes": "Check contextual variants and allomorphs."
       },
       "sources": [
         {
@@ -1257,6 +1397,11 @@
         "distractor": "one at a time",
         "context": "Saya betul-betul tidak faham penjelasan itu."
       },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [],
+        "notes": "Check contextual variants and allomorphs."
+      },
       "sources": [
         {
           "id": "dbp-betul-betul",
@@ -1301,6 +1446,11 @@
         "distractor": "all at once",
         "context": "Sila terangkan langkah-langkah itu satu-satu."
       },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [],
+        "notes": "Check contextual variants and allomorphs."
+      },
       "sources": [
         {
           "id": "dbp-satu-satu",
@@ -1342,6 +1492,13 @@
         "next": "route-1",
         "accepted": true
       },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [
+          "Selamat pagi! Saya kurang sihat hari ini."
+        ],
+        "notes": "Other accepted responses in this scene are candidates for review, not equivalent translations."
+      },
       "sources": [
         {
           "id": "nomoto-soh-2019",
@@ -1377,6 +1534,13 @@
         "feedback": "This reply fits the situation.",
         "next": "route-2",
         "accepted": true
+      },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [
+          "Selamat pagi! Saya sihat, terima kasih."
+        ],
+        "notes": "Other accepted responses in this scene are candidates for review, not equivalent translations."
       },
       "sources": [
         {
@@ -1414,6 +1578,14 @@
         "next": null,
         "accepted": false
       },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [
+          "Selamat pagi! Saya sihat, terima kasih.",
+          "Selamat pagi! Saya kurang sihat hari ini."
+        ],
+        "notes": "Other accepted responses in this scene are candidates for review, not equivalent translations."
+      },
       "sources": [
         {
           "id": "nomoto-soh-2019",
@@ -1449,6 +1621,13 @@
         "feedback": "This tells your neighbour where you are headed.",
         "next": null,
         "accepted": true
+      },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [
+          "Saya ada mesyuarat pagi ini."
+        ],
+        "notes": "Other accepted responses in this scene are candidates for review, not equivalent translations."
       },
       "sources": [
         {
@@ -1486,6 +1665,13 @@
         "next": null,
         "accepted": true
       },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [
+          "Saya hendak ke pejabat."
+        ],
+        "notes": "Other accepted responses in this scene are candidates for review, not equivalent translations."
+      },
       "sources": [
         {
           "id": "nomoto-soh-2019",
@@ -1521,6 +1707,14 @@
         "feedback": "This asks for clarification. Try answering the question directly.",
         "next": null,
         "accepted": false
+      },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [
+          "Saya hendak ke pejabat.",
+          "Saya ada mesyuarat pagi ini."
+        ],
+        "notes": "Other accepted responses in this scene are candidates for review, not equivalent translations."
       },
       "sources": [
         {
@@ -1558,6 +1752,13 @@
         "next": null,
         "accepted": true
       },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [
+          "Saya akan berehat di rumah."
+        ],
+        "notes": "Other accepted responses in this scene are candidates for review, not equivalent translations."
+      },
       "sources": [
         {
           "id": "nomoto-soh-2019",
@@ -1593,6 +1794,13 @@
         "feedback": "This says you will stay home.",
         "next": null,
         "accepted": true
+      },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [
+          "Saya hendak ke klinik."
+        ],
+        "notes": "Other accepted responses in this scene are candidates for review, not equivalent translations."
       },
       "sources": [
         {
@@ -1630,6 +1838,14 @@
         "next": null,
         "accepted": false
       },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [
+          "Saya hendak ke klinik.",
+          "Saya akan berehat di rumah."
+        ],
+        "notes": "Other accepted responses in this scene are candidates for review, not equivalent translations."
+      },
       "sources": [
         {
           "id": "nomoto-soh-2019",
@@ -1665,6 +1881,13 @@
         "feedback": "This reply fits the situation.",
         "next": "route-1",
         "accepted": true
+      },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [
+          "Saya mahu sekilo mangga."
+        ],
+        "notes": "Other accepted responses in this scene are candidates for review, not equivalent translations."
       },
       "sources": [
         {
@@ -1702,6 +1925,13 @@
         "next": "route-2",
         "accepted": true
       },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [
+          "Saya mahu dua biji mangga."
+        ],
+        "notes": "Other accepted responses in this scene are candidates for review, not equivalent translations."
+      },
       "sources": [
         {
           "id": "nomoto-soh-2019",
@@ -1737,6 +1967,14 @@
         "feedback": "This describes transport. The seller asks for a quantity.",
         "next": null,
         "accepted": false
+      },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [
+          "Saya mahu dua biji mangga.",
+          "Saya mahu sekilo mangga."
+        ],
+        "notes": "Other accepted responses in this scene are candidates for review, not equivalent translations."
       },
       "sources": [
         {
@@ -1774,6 +2012,13 @@
         "next": null,
         "accepted": true
       },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [
+          "Tak perlu, saya ada beg sendiri."
+        ],
+        "notes": "Other accepted responses in this scene are candidates for review, not equivalent translations."
+      },
       "sources": [
         {
           "id": "nomoto-soh-2019",
@@ -1809,6 +2054,13 @@
         "feedback": "This politely declines the bag.",
         "next": null,
         "accepted": true
+      },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [
+          "Ya, boleh beri saya beg?"
+        ],
+        "notes": "Other accepted responses in this scene are candidates for review, not equivalent translations."
       },
       "sources": [
         {
@@ -1846,6 +2098,14 @@
         "next": null,
         "accepted": false
       },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [
+          "Ya, boleh beri saya beg?",
+          "Tak perlu, saya ada beg sendiri."
+        ],
+        "notes": "Other accepted responses in this scene are candidates for review, not equivalent translations."
+      },
       "sources": [
         {
           "id": "nomoto-soh-2019",
@@ -1881,6 +2141,13 @@
         "feedback": "This gives your intended day.",
         "next": null,
         "accepted": true
+      },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [
+          "Saya mahu simpan untuk esok."
+        ],
+        "notes": "Other accepted responses in this scene are candidates for review, not equivalent translations."
       },
       "sources": [
         {
@@ -1918,6 +2185,13 @@
         "next": null,
         "accepted": true
       },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [
+          "Saya mahu makan hari ini."
+        ],
+        "notes": "Other accepted responses in this scene are candidates for review, not equivalent translations."
+      },
       "sources": [
         {
           "id": "nomoto-soh-2019",
@@ -1953,6 +2227,14 @@
         "feedback": "This asks for clarification. Try answering the question directly.",
         "next": null,
         "accepted": false
+      },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [
+          "Saya mahu makan hari ini.",
+          "Saya mahu simpan untuk esok."
+        ],
+        "notes": "Other accepted responses in this scene are candidates for review, not equivalent translations."
       },
       "sources": [
         {
@@ -1990,6 +2272,13 @@
         "next": "route-1",
         "accepted": true
       },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [
+          "Saya hendak ke stesen kereta api."
+        ],
+        "notes": "Other accepted responses in this scene are candidates for review, not equivalent translations."
+      },
       "sources": [
         {
           "id": "nomoto-soh-2019",
@@ -2025,6 +2314,13 @@
         "feedback": "This reply fits the situation.",
         "next": "route-2",
         "accepted": true
+      },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [
+          "Saya hendak ke perpustakaan."
+        ],
+        "notes": "Other accepted responses in this scene are candidates for review, not equivalent translations."
       },
       "sources": [
         {
@@ -2062,6 +2358,14 @@
         "next": null,
         "accepted": false
       },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [
+          "Saya hendak ke perpustakaan.",
+          "Saya hendak ke stesen kereta api."
+        ],
+        "notes": "Other accepted responses in this scene are candidates for review, not equivalent translations."
+      },
       "sources": [
         {
           "id": "nomoto-soh-2019",
@@ -2097,6 +2401,13 @@
         "feedback": "This offers a possible route.",
         "next": null,
         "accepted": true
+      },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [
+          "Saya belum pasti. Boleh tolong semak?"
+        ],
+        "notes": "Other accepted responses in this scene are candidates for review, not equivalent translations."
       },
       "sources": [
         {
@@ -2134,6 +2445,13 @@
         "next": null,
         "accepted": true
       },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [
+          "Saya rasa bas nombor lima."
+        ],
+        "notes": "Other accepted responses in this scene are candidates for review, not equivalent translations."
+      },
       "sources": [
         {
           "id": "nomoto-soh-2019",
@@ -2169,6 +2487,14 @@
         "feedback": "This asks for clarification. Try answering the question directly.",
         "next": null,
         "accepted": false
+      },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [
+          "Saya rasa bas nombor lima.",
+          "Saya belum pasti. Boleh tolong semak?"
+        ],
+        "notes": "Other accepted responses in this scene are candidates for review, not equivalent translations."
       },
       "sources": [
         {
@@ -2206,6 +2532,13 @@
         "next": null,
         "accepted": true
       },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [
+          "Belum. Di mana saya boleh beli tiket?"
+        ],
+        "notes": "Other accepted responses in this scene are candidates for review, not equivalent translations."
+      },
       "sources": [
         {
           "id": "nomoto-soh-2019",
@@ -2241,6 +2574,13 @@
         "feedback": "This asks where to buy one.",
         "next": null,
         "accepted": true
+      },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [
+          "Ya, saya sudah beli tiket."
+        ],
+        "notes": "Other accepted responses in this scene are candidates for review, not equivalent translations."
       },
       "sources": [
         {
@@ -2278,6 +2618,14 @@
         "next": null,
         "accepted": false
       },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [
+          "Ya, saya sudah beli tiket.",
+          "Belum. Di mana saya boleh beli tiket?"
+        ],
+        "notes": "Other accepted responses in this scene are candidates for review, not equivalent translations."
+      },
       "sources": [
         {
           "id": "nomoto-soh-2019",
@@ -2313,6 +2661,13 @@
         "feedback": "This reply fits the situation.",
         "next": "route-1",
         "accepted": true
+      },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [
+          "Saya hendak membersihkan bilik."
+        ],
+        "notes": "Other accepted responses in this scene are candidates for review, not equivalent translations."
       },
       "sources": [
         {
@@ -2350,6 +2705,13 @@
         "next": "route-2",
         "accepted": true
       },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [
+          "Saya hendak membasuh pakaian."
+        ],
+        "notes": "Other accepted responses in this scene are candidates for review, not equivalent translations."
+      },
       "sources": [
         {
           "id": "nomoto-soh-2019",
@@ -2385,6 +2747,14 @@
         "feedback": "This describes getting off a train. The question asks about your plans.",
         "next": null,
         "accepted": false
+      },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [
+          "Saya hendak membasuh pakaian.",
+          "Saya hendak membersihkan bilik."
+        ],
+        "notes": "Other accepted responses in this scene are candidates for review, not equivalent translations."
       },
       "sources": [
         {
@@ -2422,6 +2792,13 @@
         "next": null,
         "accepted": true
       },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [
+          "Belum, saya sedang tunggu giliran."
+        ],
+        "notes": "Other accepted responses in this scene are candidates for review, not equivalent translations."
+      },
       "sources": [
         {
           "id": "nomoto-soh-2019",
@@ -2457,6 +2834,13 @@
         "feedback": "This says you are waiting for a turn.",
         "next": null,
         "accepted": true
+      },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [
+          "Ya, mesin itu sudah kosong."
+        ],
+        "notes": "Other accepted responses in this scene are candidates for review, not equivalent translations."
       },
       "sources": [
         {
@@ -2494,6 +2878,14 @@
         "next": null,
         "accepted": false
       },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [
+          "Ya, mesin itu sudah kosong.",
+          "Belum, saya sedang tunggu giliran."
+        ],
+        "notes": "Other accepted responses in this scene are candidates for review, not equivalent translations."
+      },
       "sources": [
         {
           "id": "nomoto-soh-2019",
@@ -2529,6 +2921,13 @@
         "feedback": "This asks to borrow it.",
         "next": null,
         "accepted": true
+      },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [
+          "Tak perlu, saya ada penyapu."
+        ],
+        "notes": "Other accepted responses in this scene are candidates for review, not equivalent translations."
       },
       "sources": [
         {
@@ -2566,6 +2965,13 @@
         "next": null,
         "accepted": true
       },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [
+          "Ya, boleh saya pinjam?"
+        ],
+        "notes": "Other accepted responses in this scene are candidates for review, not equivalent translations."
+      },
       "sources": [
         {
           "id": "nomoto-soh-2019",
@@ -2601,6 +3007,14 @@
         "feedback": "This asks for clarification. Try answering the question directly.",
         "next": null,
         "accepted": false
+      },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [
+          "Ya, boleh saya pinjam?",
+          "Tak perlu, saya ada penyapu."
+        ],
+        "notes": "Other accepted responses in this scene are candidates for review, not equivalent translations."
       },
       "sources": [
         {
@@ -2638,6 +3052,13 @@
         "next": "route-1",
         "accepted": true
       },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [
+          "Saya sedang membaca nota."
+        ],
+        "notes": "Other accepted responses in this scene are candidates for review, not equivalent translations."
+      },
       "sources": [
         {
           "id": "nomoto-soh-2019",
@@ -2673,6 +3094,13 @@
         "feedback": "This reply fits the situation.",
         "next": "route-2",
         "accepted": true
+      },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [
+          "Saya sedang menulis laporan."
+        ],
+        "notes": "Other accepted responses in this scene are candidates for review, not equivalent translations."
       },
       "sources": [
         {
@@ -2710,6 +3138,14 @@
         "next": null,
         "accepted": false
       },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [
+          "Saya sedang menulis laporan.",
+          "Saya sedang membaca nota."
+        ],
+        "notes": "Other accepted responses in this scene are candidates for review, not equivalent translations."
+      },
       "sources": [
         {
           "id": "nomoto-soh-2019",
@@ -2745,6 +3181,13 @@
         "feedback": "This asks them to check a section.",
         "next": null,
         "accepted": true
+      },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [
+          "Terima kasih, saya boleh siapkan sendiri."
+        ],
+        "notes": "Other accepted responses in this scene are candidates for review, not equivalent translations."
       },
       "sources": [
         {
@@ -2782,6 +3225,13 @@
         "next": null,
         "accepted": true
       },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [
+          "Ya, boleh semak bahagian ini?"
+        ],
+        "notes": "Other accepted responses in this scene are candidates for review, not equivalent translations."
+      },
       "sources": [
         {
           "id": "nomoto-soh-2019",
@@ -2817,6 +3267,14 @@
         "feedback": "This asks for clarification. Try answering the question directly.",
         "next": null,
         "accepted": false
+      },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [
+          "Ya, boleh semak bahagian ini?",
+          "Terima kasih, saya boleh siapkan sendiri."
+        ],
+        "notes": "Other accepted responses in this scene are candidates for review, not equivalent translations."
       },
       "sources": [
         {
@@ -2854,6 +3312,13 @@
         "next": null,
         "accepted": true
       },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [
+          "Saya sedang baca nota sains."
+        ],
+        "notes": "Other accepted responses in this scene are candidates for review, not equivalent translations."
+      },
       "sources": [
         {
           "id": "nomoto-soh-2019",
@@ -2889,6 +3354,13 @@
         "feedback": "This identifies the notes as science notes.",
         "next": null,
         "accepted": true
+      },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [
+          "Saya sedang baca tentang sejarah."
+        ],
+        "notes": "Other accepted responses in this scene are candidates for review, not equivalent translations."
       },
       "sources": [
         {
@@ -2926,6 +3398,14 @@
         "next": null,
         "accepted": false
       },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [
+          "Saya sedang baca tentang sejarah.",
+          "Saya sedang baca nota sains."
+        ],
+        "notes": "Other accepted responses in this scene are candidates for review, not equivalent translations."
+      },
       "sources": [
         {
           "id": "nomoto-soh-2019",
@@ -2961,6 +3441,13 @@
         "feedback": "This reply fits the situation.",
         "next": "route-1",
         "accepted": true
+      },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [
+          "Saya mahu buat janji temu."
+        ],
+        "notes": "Other accepted responses in this scene are candidates for review, not equivalent translations."
       },
       "sources": [
         {
@@ -2998,6 +3485,13 @@
         "next": "route-2",
         "accepted": true
       },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [
+          "Saya ada janji temu dengan doktor."
+        ],
+        "notes": "Other accepted responses in this scene are candidates for review, not equivalent translations."
+      },
       "sources": [
         {
           "id": "nomoto-soh-2019",
@@ -3033,6 +3527,14 @@
         "feedback": "This asks about bus tickets. You are at the clinic.",
         "next": null,
         "accepted": false
+      },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [
+          "Saya ada janji temu dengan doktor.",
+          "Saya mahu buat janji temu."
+        ],
+        "notes": "Other accepted responses in this scene are candidates for review, not equivalent translations."
       },
       "sources": [
         {
@@ -3070,6 +3572,13 @@
         "next": null,
         "accepted": true
       },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [
+          "Saya dijadualkan pada pukul tiga."
+        ],
+        "notes": "Other accepted responses in this scene are candidates for review, not equivalent translations."
+      },
       "sources": [
         {
           "id": "nomoto-soh-2019",
@@ -3105,6 +3614,13 @@
         "feedback": "This also gives your scheduled time.",
         "next": null,
         "accepted": true
+      },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [
+          "Janji temu saya pukul dua."
+        ],
+        "notes": "Other accepted responses in this scene are candidates for review, not equivalent translations."
       },
       "sources": [
         {
@@ -3142,6 +3658,14 @@
         "next": null,
         "accepted": false
       },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [
+          "Janji temu saya pukul dua.",
+          "Saya dijadualkan pada pukul tiga."
+        ],
+        "notes": "Other accepted responses in this scene are candidates for review, not equivalent translations."
+      },
       "sources": [
         {
           "id": "nomoto-soh-2019",
@@ -3177,6 +3701,13 @@
         "feedback": "This suggests Tuesday.",
         "next": null,
         "accepted": true
+      },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [
+          "Boleh pada hari Khamis?"
+        ],
+        "notes": "Other accepted responses in this scene are candidates for review, not equivalent translations."
       },
       "sources": [
         {
@@ -3214,6 +3745,13 @@
         "next": null,
         "accepted": true
       },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [
+          "Hari Selasa sesuai untuk saya."
+        ],
+        "notes": "Other accepted responses in this scene are candidates for review, not equivalent translations."
+      },
       "sources": [
         {
           "id": "nomoto-soh-2019",
@@ -3249,6 +3787,14 @@
         "feedback": "This asks for clarification. Try answering the question directly.",
         "next": null,
         "accepted": false
+      },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [
+          "Hari Selasa sesuai untuk saya.",
+          "Boleh pada hari Khamis?"
+        ],
+        "notes": "Other accepted responses in this scene are candidates for review, not equivalent translations."
       },
       "sources": [
         {
@@ -3286,6 +3832,13 @@
         "next": "route-1",
         "accepted": true
       },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [
+          "Saya mahu pulangkan buku ini."
+        ],
+        "notes": "Other accepted responses in this scene are candidates for review, not equivalent translations."
+      },
       "sources": [
         {
           "id": "nomoto-soh-2019",
@@ -3321,6 +3874,13 @@
         "feedback": "This reply fits the situation.",
         "next": "route-2",
         "accepted": true
+      },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [
+          "Saya mahu pinjam buku ini."
+        ],
+        "notes": "Other accepted responses in this scene are candidates for review, not equivalent translations."
       },
       "sources": [
         {
@@ -3358,6 +3918,14 @@
         "next": null,
         "accepted": false
       },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [
+          "Saya mahu pinjam buku ini.",
+          "Saya mahu pulangkan buku ini."
+        ],
+        "notes": "Other accepted responses in this scene are candidates for review, not equivalent translations."
+      },
       "sources": [
         {
           "id": "nomoto-soh-2019",
@@ -3393,6 +3961,13 @@
         "feedback": "This presents your card.",
         "next": null,
         "accepted": true
+      },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [
+          "Kad saya tertinggal di rumah."
+        ],
+        "notes": "Other accepted responses in this scene are candidates for review, not equivalent translations."
       },
       "sources": [
         {
@@ -3430,6 +4005,13 @@
         "next": null,
         "accepted": true
       },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [
+          "Ini kad saya."
+        ],
+        "notes": "Other accepted responses in this scene are candidates for review, not equivalent translations."
+      },
       "sources": [
         {
           "id": "nomoto-soh-2019",
@@ -3465,6 +4047,14 @@
         "feedback": "This asks for clarification. Try answering the question directly.",
         "next": null,
         "accepted": false
+      },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [
+          "Ini kad saya.",
+          "Kad saya tertinggal di rumah."
+        ],
+        "notes": "Other accepted responses in this scene are candidates for review, not equivalent translations."
       },
       "sources": [
         {
@@ -3502,6 +4092,13 @@
         "next": null,
         "accepted": true
       },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [
+          "Tak perlu resit, terima kasih."
+        ],
+        "notes": "Other accepted responses in this scene are candidates for review, not equivalent translations."
+      },
       "sources": [
         {
           "id": "nomoto-soh-2019",
@@ -3537,6 +4134,13 @@
         "feedback": "This politely declines it.",
         "next": null,
         "accepted": true
+      },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [
+          "Ya, saya mahu resit."
+        ],
+        "notes": "Other accepted responses in this scene are candidates for review, not equivalent translations."
       },
       "sources": [
         {
@@ -3574,6 +4178,14 @@
         "next": null,
         "accepted": false
       },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [
+          "Ya, saya mahu resit.",
+          "Tak perlu resit, terima kasih."
+        ],
+        "notes": "Other accepted responses in this scene are candidates for review, not equivalent translations."
+      },
       "sources": [
         {
           "id": "nomoto-soh-2019",
@@ -3609,6 +4221,13 @@
         "feedback": "This reply fits the situation.",
         "next": "route-1",
         "accepted": true
+      },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [
+          "Saya mahu menonton filem."
+        ],
+        "notes": "Other accepted responses in this scene are candidates for review, not equivalent translations."
       },
       "sources": [
         {
@@ -3646,6 +4265,13 @@
         "next": "route-2",
         "accepted": true
       },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [
+          "Saya mahu pergi ke taman."
+        ],
+        "notes": "Other accepted responses in this scene are candidates for review, not equivalent translations."
+      },
       "sources": [
         {
           "id": "nomoto-soh-2019",
@@ -3681,6 +4307,14 @@
         "feedback": "This refers to paying a bill. Your friend asks about weekend plans.",
         "next": null,
         "accepted": false
+      },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [
+          "Saya mahu pergi ke taman.",
+          "Saya mahu menonton filem."
+        ],
+        "notes": "Other accepted responses in this scene are candidates for review, not equivalent translations."
       },
       "sources": [
         {
@@ -3718,6 +4352,13 @@
         "next": null,
         "accepted": true
       },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [
+          "Bagaimana kalau pukul empat petang?"
+        ],
+        "notes": "Other accepted responses in this scene are candidates for review, not equivalent translations."
+      },
       "sources": [
         {
           "id": "nomoto-soh-2019",
@@ -3753,6 +4394,13 @@
         "feedback": "This suggests an afternoon time.",
         "next": null,
         "accepted": true
+      },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [
+          "Kita jumpa pukul sembilan pagi?"
+        ],
+        "notes": "Other accepted responses in this scene are candidates for review, not equivalent translations."
       },
       "sources": [
         {
@@ -3790,6 +4438,14 @@
         "next": null,
         "accepted": false
       },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [
+          "Kita jumpa pukul sembilan pagi?",
+          "Bagaimana kalau pukul empat petang?"
+        ],
+        "notes": "Other accepted responses in this scene are candidates for review, not equivalent translations."
+      },
       "sources": [
         {
           "id": "nomoto-soh-2019",
@@ -3825,6 +4481,13 @@
         "feedback": "This suggests the cinema.",
         "next": null,
         "accepted": true
+      },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [
+          "Kita boleh tengok di rumah saya."
+        ],
+        "notes": "Other accepted responses in this scene are candidates for review, not equivalent translations."
       },
       "sources": [
         {
@@ -3862,6 +4525,13 @@
         "next": null,
         "accepted": true
       },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [
+          "Kita boleh pergi ke pawagam."
+        ],
+        "notes": "Other accepted responses in this scene are candidates for review, not equivalent translations."
+      },
       "sources": [
         {
           "id": "nomoto-soh-2019",
@@ -3897,6 +4567,14 @@
         "feedback": "This asks for clarification. Try answering the question directly.",
         "next": null,
         "accepted": false
+      },
+      "alternatives": {
+        "status": "unresolved",
+        "candidates": [
+          "Kita boleh pergi ke pawagam.",
+          "Kita boleh tengok di rumah saya."
+        ],
+        "notes": "Other accepted responses in this scene are candidates for review, not equivalent translations."
       },
       "sources": [
         {

@@ -2,7 +2,7 @@
 
 Issue [#327](https://github.com/benyue1978/fun-withus-bm-boleh/issues/327) supplies a portable draft packet for qualified Malay editorial and rights review. The packet covers 30 morphology examples and every choice in eight dialogue graphs. Each item retains its context, source scope and pending language, culture and rights fields. The packet records exact source file hashes and the pack checksum.
 
-Keep the packet and any completed copies within the authorized review workspace. Repository access controls govern access to this checked-in draft. Do not add names, contact details, private correspondence or confidential review notes to the repository. Store completed reviews in the approved restricted system and bind any eventual release evidence separately to exact content hashes.
+This checked-in template is public and contains no completed decisions. Transfer a copy to the authorized review workspace before recording decisions. Do not add names, contact details, private correspondence or confidential review notes to the repository. Store completed reviews in the approved restricted system and bind any eventual release evidence separately to exact content hashes.
 
 From the repository root, run:
 

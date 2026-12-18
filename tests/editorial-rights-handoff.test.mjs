@@ -1,4 +1,5 @@
 import test from 'node:test';
+import { Buffer } from 'node:buffer';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { buildHandoff, serializeHandoff } from '../scripts/editorial-rights-handoff.mjs';
@@ -13,6 +14,8 @@ test('packet is deterministic, complete, scoped and unapproved', () => {
   assert.equal(new Set(packet.items.map(i => i.id)).size, packet.items.length);
   for (const item of packet.items) {
     assert.ok(item.sources.every(s => s.id && s.url && s.scope));
+    assert.equal(item.alternatives.status, 'unresolved');
+    assert.ok(Array.isArray(item.alternatives.candidates));
     assert.equal(item.decisions.language.decision, 'pending');
     assert.equal(item.decisions.culture.decision, 'pending');
     assert.equal(item.decisions.rights.decision, 'pending');
