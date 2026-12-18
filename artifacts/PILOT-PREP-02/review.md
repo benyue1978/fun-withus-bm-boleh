@@ -12,3 +12,7 @@ Issue #331, source Issue #231. Reviewer role host_final_review, independent of a
 The existing protocol retains its 20–30-person, 14-day primary beta and separately consented optional day-30 reporting. The packet distinguishes complete, missing and censored windows, preserves metric denominators and version separation, and addresses withdrawal, restricted storage and deletion. Decision and result fields remain unapproved and empty. No recruitment, participant evidence or launch authorization is claimed.
 
 `node --test tests/pilot-prep-02.test.mjs tests/pilot-metrics/metrics.test.mjs` passed (8 tests). Automated checks verify pins and synthetic metrics, not consent or actual research. No remaining blocking findings in this preparation packet.
+
+## CI pin fix recheck
+
+S2, package.json modification broke the historical QA-01 byte pin. Resolved at 294dd1d. The restored package hash matches QA-01 SHA256SUMS and the baseline. The unit CI job now runs both pilot test files explicitly. `node --test tests/pilot-prep-02.test.mjs tests/pilot-metrics/metrics.test.mjs tests/content-audit-qa01.test.mjs` passed all 37 tests. Hosted CI remains subject to the required PR checks.
