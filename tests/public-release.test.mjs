@@ -14,6 +14,7 @@ function fixture() {
     return hash(bytes);
   };
   const morphologySha256 = put('content/morphology-practice.v1.json', { synthetic: true });
+  const dialogueSha256 = put('content/dialogue-practice.v1.json', { synthetic: true });
   const subject = {
     contentPath: 'content', contentSha256: put('content', { synthetic: true }),
     reportPath: 'report', reportSha256: put('report', {}),
@@ -23,9 +24,9 @@ function fixture() {
   const subjectSha256 = hash(JSON.stringify([subject.contentPath, subject.contentSha256,
     subject.reportPath, subject.reportSha256, subject.bindingsPath, subject.bindingsSha256, subject.buildSha256]));
   const evidence = {};
-  for (const kind of ['editorial', 'rights', 'pilot', 'privacy', 'qa', 'rollback', 'morphology-editorial', 'morphology-rights']) {
+  for (const kind of ['editorial', 'rights', 'pilot', 'privacy', 'qa', 'rollback', 'morphology-editorial', 'morphology-rights', 'dialogue-editorial', 'dialogue-rights']) {
     const record = { formatVersion: 1, kind, subjectSha256, decision: 'approved', authority: 'synthetic-test',
-      contentSha256: morphologySha256, qualification: 'qualified-malay-editor', scope: 'public-distribution', rollbackTarget: 'synthetic-previous' };
+      contentSha256: kind.startsWith('dialogue-') ? dialogueSha256 : morphologySha256, qualification: 'qualified-malay-editor', scope: 'public-distribution', rollbackTarget: 'synthetic-previous' };
     evidence[kind] = { path: kind, sha256: put(kind, record) };
   }
   return { authorization: { formatVersion: 1, decision: 'approved', authority: 'synthetic-test',
@@ -48,6 +49,8 @@ test('unapproved, stale and incomplete evidence fail closed', () => {
     f => { delete f.authorization.evidence.pilot; },
     f => { f.files.set('content/morphology-practice.v1.json', Buffer.from('changed')); },
     f => { delete f.authorization.evidence['morphology-rights']; },
+    f => { delete f.authorization.evidence['dialogue-rights']; },
+    f => { f.files.set('content/dialogue-practice.v1.json', Buffer.from('changed')); },
     f => { f.files.delete('privacy'); },
     f => { f.authorization.evidence.qa.sha256 = 'invalid'; },
     f => {
