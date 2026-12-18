@@ -11,7 +11,7 @@ for (const width of [320, 390, 768, 1440]) {
       await page.screenshot({ path: `artifacts/LONG-01/captures/topics-${width}.png`, fullPage: true });
     }
     expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
-    const start = page.getByRole("button", { name: "Start challenge" });
+    const start = page.getByRole("button", { name: /^Start challenge:/ });
     await start.focus(); await page.keyboard.press("Enter");
     await expect(page.getByRole("heading", { name: "A new situation" })).toBeFocused();
     await expect(page.getByText("Order tea at the stall.")).toBeVisible();
