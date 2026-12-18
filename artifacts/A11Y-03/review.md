@@ -10,3 +10,7 @@ Issue #335. Reviewer role host_final_review, independent of author. Reviewed d17
 ## Scope
 
 The isolated-profile attempt and local server are described in the artifact. The reviewed change contains documentation only. A process snapshot cannot establish all desktop preferences or prove the cause of the timeout. QA-01 remains open.
+
+## Restoration recheck
+
+S2 resolved in 4860df607e8ca5f2bc39d520142f3305807fdbfc. The author identified the separately launched Quickstart process by command and start time, terminated it and corrected the cleanup record. Independent process inspection after the fix found no VoiceOver, test Chrome or Vite on the test port. This confirms the observed process state only. Speech remains unverified and QA-01 remains open.
