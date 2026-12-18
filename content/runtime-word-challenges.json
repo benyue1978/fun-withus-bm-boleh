@@ -1,1 +1,797 @@
-[]
+[
+  {
+    "kind": "root-affix",
+    "pack": {
+      "schemaVersion": "1.3.0",
+      "packId": "bm-boleh-public-candidate-v1",
+      "packVersion": "1.3.0",
+      "checksum": "2ee1db3dbc13fec38894d739bc4d6cf3756f66917e375e727bfebc5069ded34c"
+    },
+    "editionId": "l05",
+    "puzzleId": "l05-puzzle",
+    "targets": [
+      {
+        "stepId": "l05-step-1",
+        "targetId": "l05-t01",
+        "form": "memahami"
+      },
+      {
+        "stepId": "l05-step-2",
+        "targetId": "l05-t02",
+        "form": "tidak memahami"
+      },
+      {
+        "stepId": "l05-step-3",
+        "targetId": "l05-t03",
+        "form": "mengulang"
+      },
+      {
+        "stepId": "l05-step-4",
+        "targetId": "l05-t04",
+        "form": "perlahan-lahan"
+      },
+      {
+        "stepId": "l05-step-5",
+        "targetId": "l05-t05",
+        "form": "apa"
+      },
+      {
+        "stepId": "l05-step-6",
+        "targetId": "l05-t06",
+        "form": "maksud"
+      },
+      {
+        "stepId": "l05-step-7",
+        "targetId": "l05-t07",
+        "form": "lagi"
+      },
+      {
+        "stepId": "l05-step-8",
+        "targetId": "l05-t08",
+        "form": "betul"
+      }
+    ]
+  },
+  {
+    "kind": "reduplication",
+    "pack": {
+      "schemaVersion": "1.3.0",
+      "packId": "bm-boleh-public-candidate-v1",
+      "packVersion": "1.3.0",
+      "checksum": "2ee1db3dbc13fec38894d739bc4d6cf3756f66917e375e727bfebc5069ded34c"
+    },
+    "editionId": "l06",
+    "puzzleId": "l06-puzzle",
+    "targets": [
+      {
+        "stepId": "l06-step-1",
+        "targetId": "l06-t01",
+        "form": "ini"
+      },
+      {
+        "stepId": "l06-step-2",
+        "targetId": "l06-t02",
+        "form": "itu"
+      },
+      {
+        "stepId": "l06-step-3",
+        "targetId": "l06-t03",
+        "form": "buku-buku"
+      },
+      {
+        "stepId": "l06-step-4",
+        "targetId": "l06-t04",
+        "form": "pen-pen"
+      },
+      {
+        "stepId": "l06-step-5",
+        "targetId": "l06-t05",
+        "form": "beg-beg"
+      },
+      {
+        "stepId": "l06-step-6",
+        "targetId": "l06-t06",
+        "form": "kerusi-kerusi"
+      },
+      {
+        "stepId": "l06-step-7",
+        "targetId": "l06-t07",
+        "form": "meja-meja"
+      },
+      {
+        "stepId": "l06-step-8",
+        "targetId": "l06-t08",
+        "form": "benda-benda"
+      }
+    ]
+  },
+  {
+    "kind": "root-affix",
+    "pack": {
+      "schemaVersion": "1.3.0",
+      "packId": "bm-boleh-public-candidate-v1",
+      "packVersion": "1.3.0",
+      "checksum": "2ee1db3dbc13fec38894d739bc4d6cf3756f66917e375e727bfebc5069ded34c"
+    },
+    "editionId": "l12",
+    "puzzleId": "l12-puzzle",
+    "targets": [
+      {
+        "stepId": "l12-step-1",
+        "targetId": "l12-t01",
+        "form": "menyukai"
+      },
+      {
+        "stepId": "l12-step-2",
+        "targetId": "l12-t02",
+        "form": "tidak menyukai"
+      },
+      {
+        "stepId": "l12-step-3",
+        "targetId": "l12-t03",
+        "form": "lebih suka"
+      },
+      {
+        "stepId": "l12-step-4",
+        "targetId": "l12-t04",
+        "form": "manis"
+      },
+      {
+        "stepId": "l12-step-5",
+        "targetId": "l12-t05",
+        "form": "masin"
+      },
+      {
+        "stepId": "l12-step-6",
+        "targetId": "l12-t06",
+        "form": "pedas"
+      },
+      {
+        "stepId": "l12-step-7",
+        "targetId": "l12-t07",
+        "form": "tawar"
+      },
+      {
+        "stepId": "l12-step-8",
+        "targetId": "l12-t08",
+        "form": "paling suka"
+      }
+    ]
+  },
+  {
+    "kind": "reduplication",
+    "pack": {
+      "schemaVersion": "1.3.0",
+      "packId": "bm-boleh-public-candidate-v1",
+      "packVersion": "1.3.0",
+      "checksum": "2ee1db3dbc13fec38894d739bc4d6cf3756f66917e375e727bfebc5069ded34c"
+    },
+    "editionId": "l13",
+    "puzzleId": "l13-puzzle",
+    "targets": [
+      {
+        "stepId": "l13-step-1",
+        "targetId": "l13-t01",
+        "form": "yang mana"
+      },
+      {
+        "stepId": "l13-step-2",
+        "targetId": "l13-t02",
+        "form": "berapa"
+      },
+      {
+        "stepId": "l13-step-3",
+        "targetId": "l13-t03",
+        "form": "banyak"
+      },
+      {
+        "stepId": "l13-step-4",
+        "targetId": "l13-t04",
+        "form": "nombor-nombor"
+      },
+      {
+        "stepId": "l13-step-5",
+        "targetId": "l13-t05",
+        "form": "barang-barang"
+      },
+      {
+        "stepId": "l13-step-6",
+        "targetId": "l13-t06",
+        "form": "menggantikan"
+      },
+      {
+        "stepId": "l13-step-7",
+        "targetId": "l13-t07",
+        "form": "mengesahkan"
+      },
+      {
+        "stepId": "l13-step-8",
+        "targetId": "l13-t08",
+        "form": "menukar"
+      }
+    ]
+  },
+  {
+    "kind": "root-affix",
+    "pack": {
+      "schemaVersion": "1.3.0",
+      "packId": "bm-boleh-public-candidate-v1",
+      "packVersion": "1.3.0",
+      "checksum": "2ee1db3dbc13fec38894d739bc4d6cf3756f66917e375e727bfebc5069ded34c"
+    },
+    "editionId": "l19",
+    "puzzleId": "l19-puzzle",
+    "targets": [
+      {
+        "stepId": "l19-step-1",
+        "targetId": "l19-t01",
+        "form": "minit"
+      },
+      {
+        "stepId": "l19-step-2",
+        "targetId": "l19-t02",
+        "form": "pukul tujuh setengah"
+      },
+      {
+        "stepId": "l19-step-3",
+        "targetId": "l19-t03",
+        "form": "pukul tujuh suku"
+      },
+      {
+        "stepId": "l19-step-4",
+        "targetId": "l19-t04",
+        "form": "kurang suku pukul lapan"
+      },
+      {
+        "stepId": "l19-step-5",
+        "targetId": "l19-t05",
+        "form": "tengah hari"
+      },
+      {
+        "stepId": "l19-step-6",
+        "targetId": "l19-t06",
+        "form": "tengah malam"
+      },
+      {
+        "stepId": "l19-step-7",
+        "targetId": "l19-t07",
+        "form": "awal"
+      },
+      {
+        "stepId": "l19-step-8",
+        "targetId": "l19-t08",
+        "form": "terawal"
+      }
+    ]
+  },
+  {
+    "kind": "reduplication",
+    "pack": {
+      "schemaVersion": "1.3.0",
+      "packId": "bm-boleh-public-candidate-v1",
+      "packVersion": "1.3.0",
+      "checksum": "2ee1db3dbc13fec38894d739bc4d6cf3756f66917e375e727bfebc5069ded34c"
+    },
+    "editionId": "l20",
+    "puzzleId": "l20-puzzle",
+    "targets": [
+      {
+        "stepId": "l20-step-1",
+        "targetId": "l20-t01",
+        "form": "hari ini"
+      },
+      {
+        "stepId": "l20-step-2",
+        "targetId": "l20-t02",
+        "form": "esok"
+      },
+      {
+        "stepId": "l20-step-3",
+        "targetId": "l20-t03",
+        "form": "semalam"
+      },
+      {
+        "stepId": "l20-step-4",
+        "targetId": "l20-t04",
+        "form": "minggu"
+      },
+      {
+        "stepId": "l20-step-5",
+        "targetId": "l20-t05",
+        "form": "minggu-minggu"
+      },
+      {
+        "stepId": "l20-step-6",
+        "targetId": "l20-t06",
+        "form": "Isnin"
+      },
+      {
+        "stepId": "l20-step-7",
+        "targetId": "l20-t07",
+        "form": "hujung minggu"
+      },
+      {
+        "stepId": "l20-step-8",
+        "targetId": "l20-t08",
+        "form": "minggu depan"
+      }
+    ]
+  },
+  {
+    "kind": "root-affix",
+    "pack": {
+      "schemaVersion": "1.3.0",
+      "packId": "bm-boleh-public-candidate-v1",
+      "packVersion": "1.3.0",
+      "checksum": "2ee1db3dbc13fec38894d739bc4d6cf3756f66917e375e727bfebc5069ded34c"
+    },
+    "editionId": "l26",
+    "puzzleId": "l26-puzzle",
+    "targets": [
+      {
+        "stepId": "l26-step-1",
+        "targetId": "l26-t01",
+        "form": "bangun"
+      },
+      {
+        "stepId": "l26-step-2",
+        "targetId": "l26-t02",
+        "form": "membasuh"
+      },
+      {
+        "stepId": "l26-step-3",
+        "targetId": "l26-t03",
+        "form": "makan"
+      },
+      {
+        "stepId": "l26-step-4",
+        "targetId": "l26-t04",
+        "form": "bekerja"
+      },
+      {
+        "stepId": "l26-step-5",
+        "targetId": "l26-t05",
+        "form": "belajar"
+      },
+      {
+        "stepId": "l26-step-6",
+        "targetId": "l26-t06",
+        "form": "tidur"
+      },
+      {
+        "stepId": "l26-step-7",
+        "targetId": "l26-t07",
+        "form": "berpakaian"
+      },
+      {
+        "stepId": "l26-step-8",
+        "targetId": "l26-t08",
+        "form": "rutin pagi"
+      }
+    ]
+  },
+  {
+    "kind": "reduplication",
+    "pack": {
+      "schemaVersion": "1.3.0",
+      "packId": "bm-boleh-public-candidate-v1",
+      "packVersion": "1.3.0",
+      "checksum": "2ee1db3dbc13fec38894d739bc4d6cf3756f66917e375e727bfebc5069ded34c"
+    },
+    "editionId": "l27",
+    "puzzleId": "l27-puzzle",
+    "targets": [
+      {
+        "stepId": "l27-step-1",
+        "targetId": "l27-t01",
+        "form": "mula-mula"
+      },
+      {
+        "stepId": "l27-step-2",
+        "targetId": "l27-t02",
+        "form": "kemudian"
+      },
+      {
+        "stepId": "l27-step-3",
+        "targetId": "l27-t03",
+        "form": "sebelum makan tengah hari"
+      },
+      {
+        "stepId": "l27-step-4",
+        "targetId": "l27-t04",
+        "form": "akhirnya"
+      },
+      {
+        "stepId": "l27-step-5",
+        "targetId": "l27-t05",
+        "form": "memulakan"
+      },
+      {
+        "stepId": "l27-step-6",
+        "targetId": "l27-t06",
+        "form": "berakhir"
+      },
+      {
+        "stepId": "l27-step-7",
+        "targetId": "l27-t07",
+        "form": "terus belajar"
+      },
+      {
+        "stepId": "l27-step-8",
+        "targetId": "l27-t08",
+        "form": "terlebih dahulu"
+      }
+    ]
+  },
+  {
+    "kind": "root-affix",
+    "pack": {
+      "schemaVersion": "1.3.0",
+      "packId": "bm-boleh-public-candidate-v1",
+      "packVersion": "1.3.0",
+      "checksum": "2ee1db3dbc13fec38894d739bc4d6cf3756f66917e375e727bfebc5069ded34c"
+    },
+    "editionId": "l33",
+    "puzzleId": "l33-puzzle",
+    "targets": [
+      {
+        "stepId": "l33-step-1",
+        "targetId": "l33-t01",
+        "form": "kurangkan harga"
+      },
+      {
+        "stepId": "l33-step-2",
+        "targetId": "l33-t02",
+        "form": "harga berpatutan"
+      },
+      {
+        "stepId": "l33-step-3",
+        "targetId": "l33-t03",
+        "form": "terlalu mahal"
+      },
+      {
+        "stepId": "l33-step-4",
+        "targetId": "l33-t04",
+        "form": "harga lebih rendah"
+      },
+      {
+        "stepId": "l33-step-5",
+        "targetId": "l33-t05",
+        "form": "bersetuju dengan harga"
+      },
+      {
+        "stepId": "l33-step-6",
+        "targetId": "l33-t06",
+        "form": "sepakat tentang harga"
+      },
+      {
+        "stepId": "l33-step-7",
+        "targetId": "l33-t07",
+        "form": "harga akhir"
+      },
+      {
+        "stepId": "l33-step-8",
+        "targetId": "l33-t08",
+        "form": "berunding tentang harga"
+      }
+    ]
+  },
+  {
+    "kind": "reduplication",
+    "pack": {
+      "schemaVersion": "1.3.0",
+      "packId": "bm-boleh-public-candidate-v1",
+      "packVersion": "1.3.0",
+      "checksum": "2ee1db3dbc13fec38894d739bc4d6cf3756f66917e375e727bfebc5069ded34c"
+    },
+    "editionId": "l34",
+    "puzzleId": "l34-puzzle",
+    "targets": [
+      {
+        "stepId": "l34-step-1",
+        "targetId": "l34-t01",
+        "form": "salinan resit"
+      },
+      {
+        "stepId": "l34-step-2",
+        "targetId": "l34-t02",
+        "form": "barang-barang rosak"
+      },
+      {
+        "stepId": "l34-step-3",
+        "targetId": "l34-t03",
+        "form": "barang yang salah"
+      },
+      {
+        "stepId": "l34-step-4",
+        "targetId": "l34-t04",
+        "form": "tukar barang"
+      },
+      {
+        "stepId": "l34-step-5",
+        "targetId": "l34-t05",
+        "form": "bayaran balik"
+      },
+      {
+        "stepId": "l34-step-6",
+        "targetId": "l34-t06",
+        "form": "masih berfungsi"
+      },
+      {
+        "stepId": "l34-step-7",
+        "targetId": "l34-t07",
+        "form": "cawan pecah"
+      },
+      {
+        "stepId": "l34-step-8",
+        "targetId": "l34-t08",
+        "form": "pulangkan barang"
+      }
+    ]
+  },
+  {
+    "kind": "root-affix",
+    "pack": {
+      "schemaVersion": "1.3.0",
+      "packId": "bm-boleh-public-candidate-v1",
+      "packVersion": "1.3.0",
+      "checksum": "2ee1db3dbc13fec38894d739bc4d6cf3756f66917e375e727bfebc5069ded34c"
+    },
+    "editionId": "l40",
+    "puzzleId": "l40-puzzle",
+    "targets": [
+      {
+        "stepId": "l40-step-1",
+        "targetId": "l40-t01",
+        "form": "kerana"
+      },
+      {
+        "stepId": "l40-step-2",
+        "targetId": "l40-t02",
+        "form": "oleh itu"
+      },
+      {
+        "stepId": "l40-step-3",
+        "targetId": "l40-t03",
+        "form": "sebab"
+      },
+      {
+        "stepId": "l40-step-4",
+        "targetId": "l40-t04",
+        "form": "supaya"
+      },
+      {
+        "stepId": "l40-step-5",
+        "targetId": "l40-t05",
+        "form": "penting"
+      },
+      {
+        "stepId": "l40-step-6",
+        "targetId": "l40-t06",
+        "form": "perlu"
+      },
+      {
+        "stepId": "l40-step-7",
+        "targetId": "l40-t07",
+        "form": "mungkin"
+      },
+      {
+        "stepId": "l40-step-8",
+        "targetId": "l40-t08",
+        "form": "sukar"
+      }
+    ]
+  },
+  {
+    "kind": "reduplication",
+    "pack": {
+      "schemaVersion": "1.3.0",
+      "packId": "bm-boleh-public-candidate-v1",
+      "packVersion": "1.3.0",
+      "checksum": "2ee1db3dbc13fec38894d739bc4d6cf3756f66917e375e727bfebc5069ded34c"
+    },
+    "editionId": "l41",
+    "puzzleId": "l41-puzzle",
+    "targets": [
+      {
+        "stepId": "l41-step-1",
+        "targetId": "l41-t01",
+        "form": "memberi tugas"
+      },
+      {
+        "stepId": "l41-step-2",
+        "targetId": "l41-t02",
+        "form": "masing-masing bertanggungjawab"
+      },
+      {
+        "stepId": "l41-step-3",
+        "targetId": "l41-t03",
+        "form": "semak"
+      },
+      {
+        "stepId": "l41-step-4",
+        "targetId": "l41-t04",
+        "form": "kemas kini"
+      },
+      {
+        "stepId": "l41-step-5",
+        "targetId": "l41-t05",
+        "form": "kemajuan"
+      },
+      {
+        "stepId": "l41-step-6",
+        "targetId": "l41-t06",
+        "form": "tepat pada masanya"
+      },
+      {
+        "stepId": "l41-step-7",
+        "targetId": "l41-t07",
+        "form": "tugasan lewat"
+      },
+      {
+        "stepId": "l41-step-8",
+        "targetId": "l41-t08",
+        "form": "sokongan"
+      }
+    ]
+  },
+  {
+    "kind": "root-affix",
+    "pack": {
+      "schemaVersion": "1.3.0",
+      "packId": "bm-boleh-public-candidate-v1",
+      "packVersion": "1.3.0",
+      "checksum": "2ee1db3dbc13fec38894d739bc4d6cf3756f66917e375e727bfebc5069ded34c"
+    },
+    "editionId": "l47",
+    "puzzleId": "l47-puzzle",
+    "targets": [
+      {
+        "stepId": "l47-step-1",
+        "targetId": "l47-t01",
+        "form": "letih"
+      },
+      {
+        "stepId": "l47-step-2",
+        "targetId": "l47-t02",
+        "form": "berehat"
+      },
+      {
+        "stepId": "l47-step-3",
+        "targetId": "l47-t03",
+        "form": "rehat minum air"
+      },
+      {
+        "stepId": "l47-step-4",
+        "targetId": "l47-t04",
+        "form": "kurang sihat"
+      },
+      {
+        "stepId": "l47-step-5",
+        "targetId": "l47-t05",
+        "form": "minta janji temu"
+      },
+      {
+        "stepId": "l47-step-6",
+        "targetId": "l47-t06",
+        "form": "memerlukan bantuan"
+      },
+      {
+        "stepId": "l47-step-7",
+        "targetId": "l47-t07",
+        "form": "pintu masuk yang mudah diakses"
+      },
+      {
+        "stepId": "l47-step-8",
+        "targetId": "l47-t08",
+        "form": "ruang senyap"
+      }
+    ]
+  },
+  {
+    "kind": "reduplication",
+    "pack": {
+      "schemaVersion": "1.3.0",
+      "packId": "bm-boleh-public-candidate-v1",
+      "packVersion": "1.3.0",
+      "checksum": "2ee1db3dbc13fec38894d739bc4d6cf3756f66917e375e727bfebc5069ded34c"
+    },
+    "editionId": "l48",
+    "puzzleId": "l48-puzzle",
+    "targets": [
+      {
+        "stepId": "l48-step-1",
+        "targetId": "l48-t01",
+        "form": "barang-barang hilang"
+      },
+      {
+        "stepId": "l48-step-2",
+        "targetId": "l48-t02",
+        "form": "hubungi"
+      },
+      {
+        "stepId": "l48-step-3",
+        "targetId": "l48-t03",
+        "form": "lokasi"
+      },
+      {
+        "stepId": "l48-step-4",
+        "targetId": "l48-t04",
+        "form": "penerangan"
+      },
+      {
+        "stepId": "l48-step-5",
+        "targetId": "l48-t05",
+        "form": "boleh bantu"
+      },
+      {
+        "stepId": "l48-step-6",
+        "targetId": "l48-t06",
+        "form": "minta arah"
+      },
+      {
+        "stepId": "l48-step-7",
+        "targetId": "l48-t07",
+        "form": "tunggu di sini"
+      },
+      {
+        "stepId": "l48-step-8",
+        "targetId": "l48-t08",
+        "form": "terima kasih banyak-banyak"
+      }
+    ]
+  },
+  {
+    "kind": "reduplication",
+    "pack": {
+      "schemaVersion": "1.3.0",
+      "packId": "bm-boleh-public-candidate-v1",
+      "packVersion": "1.3.0",
+      "checksum": "2ee1db3dbc13fec38894d739bc4d6cf3756f66917e375e727bfebc5069ded34c"
+    },
+    "editionId": "l55",
+    "puzzleId": "l55-puzzle",
+    "targets": [
+      {
+        "stepId": "l55-step-1",
+        "targetId": "l55-t01",
+        "form": "siapa sebenarnya"
+      },
+      {
+        "stepId": "l55-step-2",
+        "targetId": "l55-t02",
+        "form": "bila sebenarnya"
+      },
+      {
+        "stepId": "l55-step-3",
+        "targetId": "l55-t03",
+        "form": "di mana sebenarnya"
+      },
+      {
+        "stepId": "l55-step-4",
+        "targetId": "l55-t04",
+        "form": "apa yang berlaku seterusnya"
+      },
+      {
+        "stepId": "l55-step-5",
+        "targetId": "l55-t05",
+        "form": "maksud awak"
+      },
+      {
+        "stepId": "l55-step-6",
+        "targetId": "l55-t06",
+        "form": "dengan kata lain"
+      },
+      {
+        "stepId": "l55-step-7",
+        "targetId": "l55-t07",
+        "form": "betul-betul begitu"
+      },
+      {
+        "stepId": "l55-step-8",
+        "targetId": "l55-t08",
+        "form": "biar saya jelaskan satu-satu"
+      }
+    ]
+  }
+]

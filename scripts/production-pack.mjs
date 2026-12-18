@@ -102,7 +102,9 @@ export async function prepareProductionPack(root, mode = 'configured') {
   const pack = JSON.parse(source.bytes);
   if (!['1.2.0', '1.3.0'].includes(pack.schemaVersion)) throw new Error('Unsupported runtime content schema');
   const manifest = (expanded ? buildPublicManifest : buildLegacyManifest)(pack);
-  const wordChallenges = bindWordChallenges(
-    JSON.parse(readWithin(root, 'content/runtime-word-challenges.json')), result.projection);
+  // The historical v1.2 candidate predates the current v1.3 registry.
+  // Its legacy conformance path has no authored morphology descriptors.
+  const wordChallenges = expanded ? bindWordChallenges(
+    JSON.parse(readWithin(root, 'content/runtime-word-challenges.json')), result.projection) : [];
   return bundle(pack, result.projection, manifest, wordChallenges);
 }

@@ -26,7 +26,9 @@ for (const file of changed) {
 }
 symlinkSync(path.join(process.cwd(), 'node_modules'), path.join(root, 'node_modules'), 'dir');
 writeSyntheticPublicAuthorization(root);
-const env = { ...process.env, BM_PACK_MODE: 'public-v1', VERCEL_ENV: 'preview' };
+const env = { ...process.env, BM_PACK_MODE: 'public-v1' };
+// This local browser fixture does not represent a hosted preview deployment.
+delete env.VERCEL; delete env.VERCEL_ENV; delete env.VERCEL_TARGET_ENV; delete env.VERCEL_PROJECT_ID;
 const vite = path.join(root, 'node_modules/.bin/vite');
 execFileSync(vite, ['build'], { cwd: root, env, stdio: 'pipe' });
 server = spawn(vite, ['preview', '--host', '127.0.0.1', '--port', '4199', '--strictPort'], { cwd: root, env, stdio: 'inherit' });
