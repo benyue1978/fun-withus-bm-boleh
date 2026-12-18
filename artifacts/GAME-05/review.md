@@ -24,3 +24,7 @@ Commands independently run
 ## Integration recheck
 
 Reviewed 982a982a6aea07fce549a078bb838998fa80709a independently. GAME05-R4, S2, historical player hash pin changed by the initial integration. Fixed in 982a982 by moving the supplement to ChallengeRoute. Rechecked that JourneyEditionPlayer matches the original e5adff1 bytes (SHA-256 f041ee429c8f9cd4d169680d61016ce672dee9b387b465d740f3c4b3b0b9bec4), and that the wrapper retains all three challenge paths. The effect ignores results after cleanup and checks the current loader and edition before rendering. The production loader verifies projection assets and checksum and supports the existing offline cache. `pnpm typecheck` and `git diff --check` passed. Browser rerun is tracked separately by the implementation author. R4 closed.
+
+## Merge recheck
+
+Reviewed head 578df7f1d86af03527e17bc7ab54b889c851a464. Compared with 982a982, the merge leaves the reviewed dialogue route, supplement, player, projection and component unchanged. GAME-06 adds separate word-production functionality and the dialogue captures were refreshed. No new dialogue findings.
