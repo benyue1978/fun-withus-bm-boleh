@@ -37,7 +37,7 @@ describe("topic practice", () => {
     const onReview = vi.fn(), onExit = vi.fn(), recordPracticeError = vi.fn(), p = projection();
     render(<TopicPractice projection={p} journey={journey} titles={titles}
       loadBundle={async () => ({ projection: p, manifest: {} })} onReview={onReview} onExit={onExit} recordPracticeError={recordPracticeError} />);
-    fireEvent.click(screen.getByRole("button", { name: "Start challenge" }));
+    fireEvent.click(screen.getByRole("button", { name: /^Start challenge:/ }));
     expect(screen.getByText("Order tea")).toBeVisible();
     fireEvent.change(screen.getByLabelText("Your reply"), { target: { value: "Teh please" } });
     fireEvent.click(screen.getByRole("button", { name: "Check answer" }));
@@ -56,7 +56,7 @@ describe("topic practice", () => {
     render(<TopicPractice projection={p} journey={journey} titles={titles}
       loadBundle={async () => ({ projection: p, manifest: {} })} onReview={vi.fn()} onExit={vi.fn()}
       recordPracticeError={recordPracticeError} />);
-    fireEvent.click(screen.getByRole("button", { name: "Start challenge" }));
+    fireEvent.click(screen.getByRole("button", { name: /^Start challenge:/ }));
     fireEvent.change(screen.getByLabelText("Your reply"), { target: { value: "wrong reply" } });
     fireEvent.click(screen.getByRole("button", { name: "Check answer" }));
     await screen.findByRole("heading", { name: "Compare your reply" });
@@ -71,7 +71,7 @@ describe("topic practice", () => {
     const p = projection(), load = vi.fn().mockRejectedValueOnce(new Error("offline"))
       .mockResolvedValue({ projection: { ...p, contentVersionRef: { id: "v2", checksum: "hash-2" } }, manifest: {} });
     render(<TopicPractice projection={p} journey={journey} titles={titles} loadBundle={load} onReview={vi.fn()} onExit={vi.fn()} />);
-    fireEvent.click(screen.getByRole("button", { name: "Start challenge" }));
+    fireEvent.click(screen.getByRole("button", { name: /^Start challenge:/ }));
     fireEvent.change(screen.getByLabelText("Your reply"), { target: { value: "Teh, sila." } });
     fireEvent.click(screen.getByRole("button", { name: "Check answer" }));
     await screen.findByRole("alert");
@@ -100,7 +100,7 @@ describe("practice context rotation", () => {
     render(<TopicPractice projection={p} journey={journey} titles={titles}
       loadBundle={async () => ({ projection: p, manifest: {} })} onReview={vi.fn()} onExit={vi.fn()}
       recordPracticeError={recordPracticeError} />);
-    fireEvent.click(screen.getByRole("button", { name: "Start challenge" }));
+    fireEvent.click(screen.getByRole("button", { name: /^Start challenge:/ }));
     fireEvent.change(screen.getByLabelText("Your reply"), { target: { value: "Teh, sila." } });
     fireEvent.click(screen.getByRole("button", { name: "Check answer" }));
     await screen.findByRole("button", { name: "Continue" });

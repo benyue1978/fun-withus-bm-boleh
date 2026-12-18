@@ -108,7 +108,7 @@ export function TopicPractice({ projection, journey, titles, loadBundle, onExit,
           {topics.map(([id, title]) => <option key={id} value={id}>{title}</option>)}
         </select></label>
         <ul className="archive-list">{lessons.filter(l => l.topicId === selectedTopic).map(l => <li key={l.editionId}>
-          <strong lang="ms">{l.title}</strong><button className="practice-secondary" onClick={() => start(l)}>Start challenge</button>
+          <strong lang="ms">{l.title}</strong><button className="practice-secondary" aria-label={"Start challenge: " + l.title} onClick={() => start(l)}>Start challenge</button>
         </li>)}</ul>
       </> : <p role="status">Complete a lesson to unlock topic challenges.</p>}
       {error && <p role="alert">{error}</p>}
