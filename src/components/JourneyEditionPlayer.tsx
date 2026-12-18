@@ -7,7 +7,6 @@ import { PuzzleSessionStore, puzzleProfileId } from "../learner/puzzle-session";
 import { reviewSessionStore, type ReviewSourceProjection } from "../learner/review-session";
 import { SituationPuzzle } from "./RuntimeSituationPuzzle";
 import { LessonWarmup, resolveLessonWarmup } from "./LessonWarmup";
-import type { WordChallengeKind } from "../learner/word-challenge-binding";
 import { WordFormMeaning } from "./RuntimeWordFormMeaning";
 import { SentenceOrderingPuzzle } from "./RuntimeSentenceOrderingPuzzle";
 import { ContextExpressionPuzzle } from "./RuntimeContextExpressionPuzzle";
@@ -16,8 +15,7 @@ type Projection = { schemaVersion?: string; editions: { id: string; puzzleInstan
   puzzles: { id: string; editionId: string; templateRef: { id: string }; steps: { id: string }[] }[] };
 
 /** Selected-edition controller. All writes use the same pinned attempt and review stores. */
-export function JourneyEditionPlayer({ editionId, loadBundle, onFeedback, onResume, onContinue, onExit, onPendingChange, wordChallenge }: {
-  wordChallenge?: WordChallengeKind;
+export function JourneyEditionPlayer({ editionId, loadBundle, onFeedback, onResume, onContinue, onExit, onPendingChange }: {
   editionId: string; loadBundle: JourneyBundleLoader; onFeedback: () => void; onResume: () => void; onContinue: () => void;
   onExit: () => void; onPendingChange: (pending: boolean) => void;
 }) {
@@ -144,7 +142,7 @@ export function JourneyEditionPlayer({ editionId, loadBundle, onFeedback, onResu
       else { setSession(null); setStep(step + 1); onResume(); }
     }} onExit={onExit} /></>;
   if (!Component) return null;
-  return <><LessonWarmup value={warmup} onReturn={onExit} />{data.synthesis && <p className="eyebrow">Synthesis · Practise earlier targets</p>}<Component challengeEditionId={editionId} wordChallenge={wordChallenge} context={context} projection={data.projection} profileId={puzzleProfileId}
+  return <><LessonWarmup value={warmup} onReturn={onExit} />{data.synthesis && <p className="eyebrow">Synthesis · Practise earlier targets</p>}<Component context={context} projection={data.projection} profileId={puzzleProfileId}
     savedAttempt={session?.state.ref.stepId === context?.ref.stepId ? session?.state : undefined}
     createSubmission={() => ({ id: "attempt-" + crypto.randomUUID(), submittedAtUtc: new Date().toISOString() })}
     onCheckpoint={checkpoint} onReload={() => { setData(null); setFailed(false); setSession(null); setStep(0); setReload(n => n + 1); }}
