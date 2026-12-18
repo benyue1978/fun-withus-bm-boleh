@@ -6,8 +6,9 @@ const data = JSON.parse(readFileSync("content/dialogue-practice.v1.json", "utf8"
   lessons: { editionId: string; nodes: { id: string; choices: { text: string; feedback: string; next: string | null; accepted: boolean }[] }[] }[];
 };
 test.use({ baseURL: "http://127.0.0.1:4189" });
-for (const item of [{ id: "l01", width: 390, route: 0 }, { id: "l29", width: 1280, route: 1 }]) {
-  test(`branching dialogue ${item.id} works with keyboard offline`, async ({ page, context }) => {
+for (const item of [{ id: "l01", width: 320, route: 0 }, { id: "l01", width: 390, route: 0 },
+  { id: "l29", width: 768, route: 1 }, { id: "l29", width: 1280, route: 1 }, { id: "l29", width: 1440, route: 1 }]) {
+  test(`branching dialogue ${item.id} at ${item.width}px works with keyboard offline`, async ({ page, context }) => {
     const lesson = data.lessons.find(l => l.editionId === item.id)!;
     const start = lesson.nodes.find(n => n.id === "start")!;
     const valid = start.choices.filter(c => c.accepted);
