@@ -55,17 +55,8 @@
     "coverageSufficiencyRule": null
   },
   "results": {
-    "invited": null,
-    "consented": null,
-    "activated": null,
-    "withdrawn": null,
-    "primaryObserved": null,
-    "extendedConsented": null,
-    "extendedObserved30Days": null,
-    "metricReportReference": null,
-    "findingsAndRecheckReference": null,
-    "issue231Decision": null,
-    "extendedCensored": null,
-    "extendedWithdrawn": null
+    "restrictedEvidenceReference": null,
+    "operationalReceiptReference": null,
+    "decisionReference": null
   }
 }
