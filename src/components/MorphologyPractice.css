@@ -1,0 +1,17 @@
+.morphology-practice > summary {
+  color: #175c65;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.morphology-practice a {
+  color: #175c65;
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+.morphology-practice a:focus-visible,
+.morphology-practice > summary:focus-visible {
+  outline: 2px solid #175c65;
+  outline-offset: 3px;
+}

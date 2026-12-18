@@ -1,6 +1,7 @@
 import { useEffect, useId, useRef, useState } from "react";
 import type { MorphologyLesson as Lesson, MorphologyExample as ExampleData } from "../domain/morphology-practice";
 import type { WordChallengeKind } from "../learner/word-challenge-binding";
+import "./MorphologyPractice.css";
 
 type Props = { kind: WordChallengeKind; editionId: string; checksum: string };
 const affixOptions = ["meN-…-i", "meN-", "ke-…-an", "ter-", "beR-", "-kan", "beR-…-an", "meN-…-kan"];
@@ -10,9 +11,10 @@ export default function MorphologyPractice({ kind, editionId, checksum }: Props)
   const lesson = data?.packChecksum === checksum
     ? data.lessons.find(item => item.editionId === editionId && item.kind === kind) : undefined;
   if (!lesson) return null;
-  return <details className="situation-puzzle__scene">
+  return <details className="situation-puzzle__scene morphology-practice">
     <summary>Optional {kind === "root-affix" ? "root and affix" : "reduplication"} practice</summary>
     <p>{lesson.theme} · {lesson.examples.length} examples</p>
+    {kind === "root-affix" && <p>The root is the base word. In affix patterns, N and R represent sounds that can change with the root.</p>}
     <PracticeSession key={editionId} lesson={lesson} />
   </details>;
 }
@@ -67,7 +69,7 @@ function Example({ lesson, index, example, onNext }: {
     </fieldset>
     {checked && correct ? <button onClick={onNext}>{index + 1 < lesson.examples.length ? "Next example" : "Finish practice"}</button>
       : <button disabled={!base || !detail} onClick={() => setChecked(true)}>Check practice</button>}
-    <p role="status">{checked ? correct ? "That fits. " + example.meaning + "." : root ? "Try the root and affix again." : "Try the repeated base and meaning again." : ""}</p>
+    <p role="status">{checked ? correct ? "That fits. " + example.meaning + "." + (root ? " Root: " + example.base + " · Pattern: " + example.affix + "." : "") : root ? "Try the root and affix again." : "Try the repeated base and meaning again." : ""}</p>
     <p>References: {example.references.map((reference, i) => <span key={reference.url}>
       {i > 0 && " · "}<a href={reference.url} target="_blank" rel="noopener noreferrer">{reference.label}</a>
     </span>)}</p>
