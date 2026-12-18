@@ -1,0 +1,3925 @@
+{
+  "formatVersion": 1,
+  "purpose": "restricted-editorial-rights-review",
+  "status": "unapproved",
+  "packChecksum": "2ee1db3dbc13fec38894d739bc4d6cf3756f66917e375e727bfebc5069ded34c",
+  "inputs": [
+    {
+      "path": "content/morphology-practice.v1.json",
+      "sha256": "238a4449138195346fcbf0508b13e76d5e7d8fac8ced7fb91ef26d93835cf481"
+    },
+    {
+      "path": "content/dialogue-practice.v1.json",
+      "sha256": "788a51176c4592823761e2accdf079629d44da2ec46172365127ddb65db34b77"
+    }
+  ],
+  "rightsNotices": [
+    "Original instructional prompts and short glosses. Dictionary headwords and grammatical patterns are factual references. No dictionary definitions are reproduced. Qualified Malay editorial review and rights clearance remain pending.",
+    "Original dialogue and feedback. Qualified Malay editorial review and rights clearance remain pending. Sources inform language context only; no examples are reproduced."
+  ],
+  "coverage": {
+    "morphologyExamples": 30,
+    "dialogueGraphs": 8,
+    "dialogueChoices": 72
+  },
+  "items": [
+    {
+      "id": "morphology/l05/c314b732575fd758",
+      "kind": "morphology",
+      "editionId": "l05",
+      "theme": "Understanding and asking for repetition",
+      "content": {
+        "form": "memahami",
+        "base": "faham",
+        "meaning": "understand",
+        "sourceIds": [
+          "dbp-memahami",
+          "quah-1997"
+        ],
+        "affix": "meN-…-i"
+      },
+      "sources": [
+        {
+          "id": "dbp-memahami",
+          "url": "https://prpm.dbp.gov.my/Cari1?keyword=memahami",
+          "scope": "PRPM dictionary or corpus lookup for the form. Sense in the exercise remains subject to editorial review."
+        },
+        {
+          "id": "quah-1997",
+          "url": "https://s3.eu-central-1.amazonaws.com/eu-st01.ext.exlibrisgroup.com/44SUR_INST/upload/1793547308601/Quah_1997.pdf",
+          "scope": "Table 4.2 native Malay affix classes and allomorphs."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "morphology/l05/c95c1c13fa44b65c",
+      "kind": "morphology",
+      "editionId": "l05",
+      "theme": "Understanding and asking for repetition",
+      "content": {
+        "form": "mengulang",
+        "base": "ulang",
+        "meaning": "repeat",
+        "sourceIds": [
+          "dbp-mengulang",
+          "quah-1997"
+        ],
+        "affix": "meN-"
+      },
+      "sources": [
+        {
+          "id": "dbp-mengulang",
+          "url": "https://prpm.dbp.gov.my/Cari1?keyword=mengulang",
+          "scope": "PRPM dictionary or corpus lookup for the form. Sense in the exercise remains subject to editorial review."
+        },
+        {
+          "id": "quah-1997",
+          "url": "https://s3.eu-central-1.amazonaws.com/eu-st01.ext.exlibrisgroup.com/44SUR_INST/upload/1793547308601/Quah_1997.pdf",
+          "scope": "Table 4.2 native Malay affix classes and allomorphs."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "morphology/l06/e99f873b4cb6e9fc",
+      "kind": "morphology",
+      "editionId": "l06",
+      "theme": "Identifying belongings",
+      "content": {
+        "form": "buku-buku",
+        "base": "buku",
+        "meaning": "books in a group",
+        "sourceIds": [
+          "dbp-buku-buku",
+          "nomoto-soh-2019"
+        ],
+        "distractor": "one book only",
+        "context": "Buku-buku itu disusun di atas rak."
+      },
+      "sources": [
+        {
+          "id": "dbp-buku-buku",
+          "url": "https://prpm.dbp.gov.my/Cari1?keyword=buku-buku",
+          "scope": "PRPM dictionary or corpus lookup for the form. Sense in the exercise remains subject to editorial review."
+        },
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Malay morphology and reduplication patterns, especially sections on whole reduplication."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "morphology/l06/723c5404ee54c4e0",
+      "kind": "morphology",
+      "editionId": "l06",
+      "theme": "Identifying belongings",
+      "content": {
+        "form": "pen-pen",
+        "base": "pen",
+        "meaning": "pens in a group",
+        "sourceIds": [
+          "dbp-pen-pen",
+          "nomoto-soh-2019"
+        ],
+        "distractor": "one pen only",
+        "context": "Pen-pen itu ada di dalam kotak."
+      },
+      "sources": [
+        {
+          "id": "dbp-pen-pen",
+          "url": "https://prpm.dbp.gov.my/Cari1?keyword=pen-pen",
+          "scope": "PRPM dictionary or corpus lookup for the form. Sense in the exercise remains subject to editorial review."
+        },
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Malay morphology and reduplication patterns, especially sections on whole reduplication."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "morphology/l12/8055aa6c7e484a79",
+      "kind": "morphology",
+      "editionId": "l12",
+      "theme": "Expressing preferences",
+      "content": {
+        "form": "menyukai",
+        "base": "suka",
+        "meaning": "like",
+        "sourceIds": [
+          "dbp-menyukai",
+          "quah-1997"
+        ],
+        "affix": "meN-…-i"
+      },
+      "sources": [
+        {
+          "id": "dbp-menyukai",
+          "url": "https://prpm.dbp.gov.my/Cari1?keyword=menyukai",
+          "scope": "PRPM dictionary or corpus lookup for the form. Sense in the exercise remains subject to editorial review."
+        },
+        {
+          "id": "quah-1997",
+          "url": "https://s3.eu-central-1.amazonaws.com/eu-st01.ext.exlibrisgroup.com/44SUR_INST/upload/1793547308601/Quah_1997.pdf",
+          "scope": "Table 4.2 native Malay affix classes and allomorphs."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "morphology/l12/40a2794fddebb373",
+      "kind": "morphology",
+      "editionId": "l12",
+      "theme": "Expressing preferences",
+      "content": {
+        "form": "kegemaran",
+        "base": "gemar",
+        "meaning": "favourite or preference",
+        "sourceIds": [
+          "dbp-kegemaran",
+          "quah-1997"
+        ],
+        "affix": "ke-…-an"
+      },
+      "sources": [
+        {
+          "id": "dbp-kegemaran",
+          "url": "https://prpm.dbp.gov.my/Cari1?keyword=kegemaran",
+          "scope": "PRPM dictionary or corpus lookup for the form. Sense in the exercise remains subject to editorial review."
+        },
+        {
+          "id": "quah-1997",
+          "url": "https://s3.eu-central-1.amazonaws.com/eu-st01.ext.exlibrisgroup.com/44SUR_INST/upload/1793547308601/Quah_1997.pdf",
+          "scope": "Table 4.2 native Malay affix classes and allomorphs."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "morphology/l13/535e5f4dc0013b3c",
+      "kind": "morphology",
+      "editionId": "l13",
+      "theme": "Talking about quantities and items",
+      "content": {
+        "form": "nombor-nombor",
+        "base": "nombor",
+        "meaning": "numbers in a group",
+        "sourceIds": [
+          "dbp-nombor-nombor",
+          "nomoto-soh-2019"
+        ],
+        "distractor": "one number only",
+        "context": "Dia menulis nombor-nombor itu pada papan."
+      },
+      "sources": [
+        {
+          "id": "dbp-nombor-nombor",
+          "url": "https://prpm.dbp.gov.my/Cari1?keyword=nombor-nombor",
+          "scope": "PRPM dictionary or corpus lookup for the form. Sense in the exercise remains subject to editorial review."
+        },
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Malay morphology and reduplication patterns, especially sections on whole reduplication."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "morphology/l13/b0cf3a620e706b42",
+      "kind": "morphology",
+      "editionId": "l13",
+      "theme": "Talking about quantities and items",
+      "content": {
+        "form": "barang-barang",
+        "base": "barang",
+        "meaning": "items in a group",
+        "sourceIds": [
+          "dbp-barang-barang",
+          "nomoto-soh-2019"
+        ],
+        "distractor": "one item only",
+        "context": "Barang-barang itu perlu diperiksa."
+      },
+      "sources": [
+        {
+          "id": "dbp-barang-barang",
+          "url": "https://prpm.dbp.gov.my/Cari1?keyword=barang-barang",
+          "scope": "PRPM dictionary or corpus lookup for the form. Sense in the exercise remains subject to editorial review."
+        },
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Malay morphology and reduplication patterns, especially sections on whole reduplication."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "morphology/l19/d18af0475cdc784f",
+      "kind": "morphology",
+      "editionId": "l19",
+      "theme": "Talking about time",
+      "content": {
+        "form": "terawal",
+        "base": "awal",
+        "meaning": "earliest",
+        "sourceIds": [
+          "dbp-terawal",
+          "quah-1997"
+        ],
+        "affix": "ter-"
+      },
+      "sources": [
+        {
+          "id": "dbp-terawal",
+          "url": "https://prpm.dbp.gov.my/Cari1?keyword=terawal",
+          "scope": "PRPM dictionary or corpus lookup for the form. Sense in the exercise remains subject to editorial review."
+        },
+        {
+          "id": "quah-1997",
+          "url": "https://s3.eu-central-1.amazonaws.com/eu-st01.ext.exlibrisgroup.com/44SUR_INST/upload/1793547308601/Quah_1997.pdf",
+          "scope": "Table 4.2 native Malay affix classes and allomorphs."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "morphology/l19/fee9d586ec1c3f2e",
+      "kind": "morphology",
+      "editionId": "l19",
+      "theme": "Talking about time",
+      "content": {
+        "form": "terlambat",
+        "base": "lambat",
+        "meaning": "late or too late",
+        "sourceIds": [
+          "dbp-terlambat",
+          "quah-1997"
+        ],
+        "affix": "ter-"
+      },
+      "sources": [
+        {
+          "id": "dbp-terlambat",
+          "url": "https://prpm.dbp.gov.my/Cari1?keyword=terlambat",
+          "scope": "PRPM dictionary or corpus lookup for the form. Sense in the exercise remains subject to editorial review."
+        },
+        {
+          "id": "quah-1997",
+          "url": "https://s3.eu-central-1.amazonaws.com/eu-st01.ext.exlibrisgroup.com/44SUR_INST/upload/1793547308601/Quah_1997.pdf",
+          "scope": "Table 4.2 native Malay affix classes and allomorphs."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "morphology/l20/373dba1b5323fd07",
+      "kind": "morphology",
+      "editionId": "l20",
+      "theme": "Talking about days and weeks",
+      "content": {
+        "form": "minggu-minggu",
+        "base": "minggu",
+        "meaning": "weeks in a group",
+        "sourceIds": [
+          "dbp-minggu-minggu",
+          "nomoto-soh-2019"
+        ],
+        "distractor": "one week only",
+        "context": "Minggu-minggu terakhir sebelum ujian terasa panjang."
+      },
+      "sources": [
+        {
+          "id": "dbp-minggu-minggu",
+          "url": "https://prpm.dbp.gov.my/Cari1?keyword=minggu-minggu",
+          "scope": "PRPM dictionary or corpus lookup for the form. Sense in the exercise remains subject to editorial review."
+        },
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Malay morphology and reduplication patterns, especially sections on whole reduplication."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "morphology/l20/96e498e42a2b0568",
+      "kind": "morphology",
+      "editionId": "l20",
+      "theme": "Talking about days and weeks",
+      "content": {
+        "form": "hari-hari",
+        "base": "hari",
+        "meaning": "every day in a daily routine",
+        "sourceIds": [
+          "dbp-hari-hari",
+          "nomoto-soh-2019"
+        ],
+        "distractor": "one day only",
+        "context": "Dia berjalan kaki ke tempat kerja hari-hari."
+      },
+      "sources": [
+        {
+          "id": "dbp-hari-hari",
+          "url": "https://prpm.dbp.gov.my/Cari1?keyword=hari-hari",
+          "scope": "PRPM dictionary or corpus lookup for the form. Sense in the exercise remains subject to editorial review."
+        },
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Malay morphology and reduplication patterns, especially sections on whole reduplication."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "morphology/l26/19f4eb6242dc0299",
+      "kind": "morphology",
+      "editionId": "l26",
+      "theme": "Morning routines",
+      "content": {
+        "form": "membasuh",
+        "base": "basuh",
+        "meaning": "wash",
+        "sourceIds": [
+          "dbp-membasuh",
+          "quah-1997"
+        ],
+        "affix": "meN-"
+      },
+      "sources": [
+        {
+          "id": "dbp-membasuh",
+          "url": "https://prpm.dbp.gov.my/Cari1?keyword=membasuh",
+          "scope": "PRPM dictionary or corpus lookup for the form. Sense in the exercise remains subject to editorial review."
+        },
+        {
+          "id": "quah-1997",
+          "url": "https://s3.eu-central-1.amazonaws.com/eu-st01.ext.exlibrisgroup.com/44SUR_INST/upload/1793547308601/Quah_1997.pdf",
+          "scope": "Table 4.2 native Malay affix classes and allomorphs."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "morphology/l26/76e6300e97a89493",
+      "kind": "morphology",
+      "editionId": "l26",
+      "theme": "Morning routines",
+      "content": {
+        "form": "bekerja",
+        "base": "kerja",
+        "meaning": "work",
+        "sourceIds": [
+          "dbp-bekerja",
+          "quah-1997"
+        ],
+        "affix": "beR-"
+      },
+      "sources": [
+        {
+          "id": "dbp-bekerja",
+          "url": "https://prpm.dbp.gov.my/Cari1?keyword=bekerja",
+          "scope": "PRPM dictionary or corpus lookup for the form. Sense in the exercise remains subject to editorial review."
+        },
+        {
+          "id": "quah-1997",
+          "url": "https://s3.eu-central-1.amazonaws.com/eu-st01.ext.exlibrisgroup.com/44SUR_INST/upload/1793547308601/Quah_1997.pdf",
+          "scope": "Table 4.2 native Malay affix classes and allomorphs."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "morphology/l27/a0500397604bdd76",
+      "kind": "morphology",
+      "editionId": "l27",
+      "theme": "Ordering daily activities",
+      "content": {
+        "form": "mula-mula",
+        "base": "mula",
+        "meaning": "at first",
+        "sourceIds": [
+          "dbp-mula-mula",
+          "nomoto-soh-2019"
+        ],
+        "distractor": "at the end",
+        "context": "Mula-mula, basuh tangan sebelum makan."
+      },
+      "sources": [
+        {
+          "id": "dbp-mula-mula",
+          "url": "https://prpm.dbp.gov.my/Cari1?keyword=mula-mula",
+          "scope": "PRPM dictionary or corpus lookup for the form. Sense in the exercise remains subject to editorial review."
+        },
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Malay morphology and reduplication patterns, especially sections on whole reduplication."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "morphology/l27/b8ad2e7d0d50b496",
+      "kind": "morphology",
+      "editionId": "l27",
+      "theme": "Ordering daily activities",
+      "content": {
+        "form": "awal-awal",
+        "base": "awal",
+        "meaning": "early on",
+        "sourceIds": [
+          "dbp-awal-awal",
+          "nomoto-soh-2019"
+        ],
+        "distractor": "very late",
+        "context": "Kami tiba awal-awal pagi tadi."
+      },
+      "sources": [
+        {
+          "id": "dbp-awal-awal",
+          "url": "https://prpm.dbp.gov.my/Cari1?keyword=awal-awal",
+          "scope": "PRPM dictionary or corpus lookup for the form. Sense in the exercise remains subject to editorial review."
+        },
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Malay morphology and reduplication patterns, especially sections on whole reduplication."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "morphology/l33/9575b48743c71241",
+      "kind": "morphology",
+      "editionId": "l33",
+      "theme": "Discussing prices",
+      "content": {
+        "form": "kurangkan",
+        "base": "kurang",
+        "meaning": "reduce",
+        "sourceIds": [
+          "dbp-kurangkan",
+          "quah-1997"
+        ],
+        "affix": "-kan"
+      },
+      "sources": [
+        {
+          "id": "dbp-kurangkan",
+          "url": "https://prpm.dbp.gov.my/Cari1?keyword=kurangkan",
+          "scope": "PRPM dictionary or corpus lookup for the form. Sense in the exercise remains subject to editorial review."
+        },
+        {
+          "id": "quah-1997",
+          "url": "https://s3.eu-central-1.amazonaws.com/eu-st01.ext.exlibrisgroup.com/44SUR_INST/upload/1793547308601/Quah_1997.pdf",
+          "scope": "Table 4.2 native Malay affix classes and allomorphs."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "morphology/l33/91ae4c220a075eeb",
+      "kind": "morphology",
+      "editionId": "l33",
+      "theme": "Discussing prices",
+      "content": {
+        "form": "berpatutan",
+        "base": "patut",
+        "meaning": "reasonable",
+        "sourceIds": [
+          "dbp-berpatutan",
+          "quah-1997"
+        ],
+        "affix": "beR-…-an"
+      },
+      "sources": [
+        {
+          "id": "dbp-berpatutan",
+          "url": "https://prpm.dbp.gov.my/Cari1?keyword=berpatutan",
+          "scope": "PRPM dictionary or corpus lookup for the form. Sense in the exercise remains subject to editorial review."
+        },
+        {
+          "id": "quah-1997",
+          "url": "https://s3.eu-central-1.amazonaws.com/eu-st01.ext.exlibrisgroup.com/44SUR_INST/upload/1793547308601/Quah_1997.pdf",
+          "scope": "Table 4.2 native Malay affix classes and allomorphs."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "morphology/l34/b0cf3a620e706b42",
+      "kind": "morphology",
+      "editionId": "l34",
+      "theme": "Returning damaged items",
+      "content": {
+        "form": "barang-barang",
+        "base": "barang",
+        "meaning": "items in a group",
+        "sourceIds": [
+          "dbp-barang-barang",
+          "nomoto-soh-2019"
+        ],
+        "distractor": "one item only",
+        "context": "Barang-barang itu perlu diperiksa."
+      },
+      "sources": [
+        {
+          "id": "dbp-barang-barang",
+          "url": "https://prpm.dbp.gov.my/Cari1?keyword=barang-barang",
+          "scope": "PRPM dictionary or corpus lookup for the form. Sense in the exercise remains subject to editorial review."
+        },
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Malay morphology and reduplication patterns, especially sections on whole reduplication."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "morphology/l34/cb31c8048ebdf9e7",
+      "kind": "morphology",
+      "editionId": "l34",
+      "theme": "Returning damaged items",
+      "content": {
+        "form": "resit-resit",
+        "base": "resit",
+        "meaning": "receipts in a group",
+        "sourceIds": [
+          "dbp-resit-resit",
+          "nomoto-soh-2019"
+        ],
+        "distractor": "one receipt only",
+        "context": "Simpan resit-resit pembelian ini."
+      },
+      "sources": [
+        {
+          "id": "dbp-resit-resit",
+          "url": "https://prpm.dbp.gov.my/Cari1?keyword=resit-resit",
+          "scope": "PRPM dictionary or corpus lookup for the form. Sense in the exercise remains subject to editorial review."
+        },
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Malay morphology and reduplication patterns, especially sections on whole reduplication."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "morphology/l40/3363bdfab2eb4590",
+      "kind": "morphology",
+      "editionId": "l40",
+      "theme": "Explaining reasons and needs",
+      "content": {
+        "form": "memerlukan",
+        "base": "perlu",
+        "meaning": "need",
+        "sourceIds": [
+          "dbp-memerlukan",
+          "quah-1997"
+        ],
+        "affix": "meN-…-kan"
+      },
+      "sources": [
+        {
+          "id": "dbp-memerlukan",
+          "url": "https://prpm.dbp.gov.my/Cari1?keyword=memerlukan",
+          "scope": "PRPM dictionary or corpus lookup for the form. Sense in the exercise remains subject to editorial review."
+        },
+        {
+          "id": "quah-1997",
+          "url": "https://s3.eu-central-1.amazonaws.com/eu-st01.ext.exlibrisgroup.com/44SUR_INST/upload/1793547308601/Quah_1997.pdf",
+          "scope": "Table 4.2 native Malay affix classes and allomorphs."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "morphology/l40/60b2c936055e2673",
+      "kind": "morphology",
+      "editionId": "l40",
+      "theme": "Explaining reasons and needs",
+      "content": {
+        "form": "kepentingan",
+        "base": "penting",
+        "meaning": "importance or interest",
+        "sourceIds": [
+          "dbp-kepentingan",
+          "quah-1997"
+        ],
+        "affix": "ke-…-an"
+      },
+      "sources": [
+        {
+          "id": "dbp-kepentingan",
+          "url": "https://prpm.dbp.gov.my/Cari1?keyword=kepentingan",
+          "scope": "PRPM dictionary or corpus lookup for the form. Sense in the exercise remains subject to editorial review."
+        },
+        {
+          "id": "quah-1997",
+          "url": "https://s3.eu-central-1.amazonaws.com/eu-st01.ext.exlibrisgroup.com/44SUR_INST/upload/1793547308601/Quah_1997.pdf",
+          "scope": "Table 4.2 native Malay affix classes and allomorphs."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "morphology/l41/f35bcaef69b13065",
+      "kind": "morphology",
+      "editionId": "l41",
+      "theme": "Sharing and checking tasks",
+      "content": {
+        "form": "tugas-tugas",
+        "base": "tugas",
+        "meaning": "tasks in a group",
+        "sourceIds": [
+          "dbp-tugas-tugas",
+          "nomoto-soh-2019"
+        ],
+        "distractor": "one task only",
+        "context": "Kami menyemak tugas-tugas yang belum selesai."
+      },
+      "sources": [
+        {
+          "id": "dbp-tugas-tugas",
+          "url": "https://prpm.dbp.gov.my/Cari1?keyword=tugas-tugas",
+          "scope": "PRPM dictionary or corpus lookup for the form. Sense in the exercise remains subject to editorial review."
+        },
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Malay morphology and reduplication patterns, especially sections on whole reduplication."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "morphology/l41/97a9bdc832b1b2bf",
+      "kind": "morphology",
+      "editionId": "l41",
+      "theme": "Sharing and checking tasks",
+      "content": {
+        "form": "ahli-ahli",
+        "base": "ahli",
+        "meaning": "members in a group",
+        "sourceIds": [
+          "dbp-ahli-ahli",
+          "nomoto-soh-2019"
+        ],
+        "distractor": "one member only",
+        "context": "Ahli-ahli kumpulan sedang berbincang."
+      },
+      "sources": [
+        {
+          "id": "dbp-ahli-ahli",
+          "url": "https://prpm.dbp.gov.my/Cari1?keyword=ahli-ahli",
+          "scope": "PRPM dictionary or corpus lookup for the form. Sense in the exercise remains subject to editorial review."
+        },
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Malay morphology and reduplication patterns, especially sections on whole reduplication."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "morphology/l47/5c8120b37772f5f9",
+      "kind": "morphology",
+      "editionId": "l47",
+      "theme": "Asking for help and rest",
+      "content": {
+        "form": "berehat",
+        "base": "rehat",
+        "meaning": "rest",
+        "sourceIds": [
+          "dbp-berehat",
+          "quah-1997"
+        ],
+        "affix": "beR-"
+      },
+      "sources": [
+        {
+          "id": "dbp-berehat",
+          "url": "https://prpm.dbp.gov.my/Cari1?keyword=berehat",
+          "scope": "PRPM dictionary or corpus lookup for the form. Sense in the exercise remains subject to editorial review."
+        },
+        {
+          "id": "quah-1997",
+          "url": "https://s3.eu-central-1.amazonaws.com/eu-st01.ext.exlibrisgroup.com/44SUR_INST/upload/1793547308601/Quah_1997.pdf",
+          "scope": "Table 4.2 native Malay affix classes and allomorphs."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "morphology/l47/3363bdfab2eb4590",
+      "kind": "morphology",
+      "editionId": "l47",
+      "theme": "Asking for help and rest",
+      "content": {
+        "form": "memerlukan",
+        "base": "perlu",
+        "meaning": "need",
+        "sourceIds": [
+          "dbp-memerlukan",
+          "quah-1997"
+        ],
+        "affix": "meN-…-kan"
+      },
+      "sources": [
+        {
+          "id": "dbp-memerlukan",
+          "url": "https://prpm.dbp.gov.my/Cari1?keyword=memerlukan",
+          "scope": "PRPM dictionary or corpus lookup for the form. Sense in the exercise remains subject to editorial review."
+        },
+        {
+          "id": "quah-1997",
+          "url": "https://s3.eu-central-1.amazonaws.com/eu-st01.ext.exlibrisgroup.com/44SUR_INST/upload/1793547308601/Quah_1997.pdf",
+          "scope": "Table 4.2 native Malay affix classes and allomorphs."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "morphology/l48/b0cf3a620e706b42",
+      "kind": "morphology",
+      "editionId": "l48",
+      "theme": "Reporting missing belongings",
+      "content": {
+        "form": "barang-barang",
+        "base": "barang",
+        "meaning": "items in a group",
+        "sourceIds": [
+          "dbp-barang-barang",
+          "nomoto-soh-2019"
+        ],
+        "distractor": "one item only",
+        "context": "Barang-barang itu perlu diperiksa."
+      },
+      "sources": [
+        {
+          "id": "dbp-barang-barang",
+          "url": "https://prpm.dbp.gov.my/Cari1?keyword=barang-barang",
+          "scope": "PRPM dictionary or corpus lookup for the form. Sense in the exercise remains subject to editorial review."
+        },
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Malay morphology and reduplication patterns, especially sections on whole reduplication."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "morphology/l48/2514a06b57d79cad",
+      "kind": "morphology",
+      "editionId": "l48",
+      "theme": "Reporting missing belongings",
+      "content": {
+        "form": "orang-orang",
+        "base": "orang",
+        "meaning": "people in a group",
+        "sourceIds": [
+          "dbp-orang-orang",
+          "nomoto-soh-2019"
+        ],
+        "distractor": "one person only",
+        "context": "Orang-orang di situ menawarkan bantuan."
+      },
+      "sources": [
+        {
+          "id": "dbp-orang-orang",
+          "url": "https://prpm.dbp.gov.my/Cari1?keyword=orang-orang",
+          "scope": "PRPM dictionary or corpus lookup for the form. Sense in the exercise remains subject to editorial review."
+        },
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Malay morphology and reduplication patterns, especially sections on whole reduplication."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "morphology/l55/71c92e869ed81c29",
+      "kind": "morphology",
+      "editionId": "l55",
+      "theme": "Clarifying an explanation",
+      "content": {
+        "form": "betul-betul",
+        "base": "betul",
+        "meaning": "really or truly for emphasis",
+        "sourceIds": [
+          "dbp-betul-betul",
+          "nomoto-soh-2019"
+        ],
+        "distractor": "one at a time",
+        "context": "Saya betul-betul tidak faham penjelasan itu."
+      },
+      "sources": [
+        {
+          "id": "dbp-betul-betul",
+          "url": "https://prpm.dbp.gov.my/Cari1?keyword=betul-betul",
+          "scope": "PRPM dictionary or corpus lookup for the form. Sense in the exercise remains subject to editorial review."
+        },
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Malay morphology and reduplication patterns, especially sections on whole reduplication."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "morphology/l55/8e0b2b6ba25d425d",
+      "kind": "morphology",
+      "editionId": "l55",
+      "theme": "Clarifying an explanation",
+      "content": {
+        "form": "satu-satu",
+        "base": "satu",
+        "meaning": "one at a time",
+        "sourceIds": [
+          "dbp-satu-satu",
+          "nomoto-soh-2019"
+        ],
+        "distractor": "all at once",
+        "context": "Sila terangkan langkah-langkah itu satu-satu."
+      },
+      "sources": [
+        {
+          "id": "dbp-satu-satu",
+          "url": "https://prpm.dbp.gov.my/Cari1?keyword=satu-satu",
+          "scope": "PRPM dictionary or corpus lookup for the form. Sense in the exercise remains subject to editorial review."
+        },
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Malay morphology and reduplication patterns, especially sections on whole reduplication."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "dialogue/l01/start/84de9aa52e323d1b",
+      "kind": "dialogue-choice",
+      "editionId": "l01",
+      "theme": "Everyday encounters",
+      "nodeId": "start",
+      "scene": "A neighbour greets you in the morning and asks how you are.",
+      "content": {
+        "text": "Selamat pagi! Saya sihat, terima kasih.",
+        "feedback": "This reply fits the situation.",
+        "next": "route-1",
+        "accepted": true
+      },
+      "sources": [
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Introduction describes standard Malay and formal and colloquial registers; dialogue is original."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "dialogue/l01/start/d8c45c1cbb018e52",
+      "kind": "dialogue-choice",
+      "editionId": "l01",
+      "theme": "Everyday encounters",
+      "nodeId": "start",
+      "scene": "A neighbour greets you in the morning and asks how you are.",
+      "content": {
+        "text": "Selamat pagi! Saya kurang sihat hari ini.",
+        "feedback": "This reply fits the situation.",
+        "next": "route-2",
+        "accepted": true
+      },
+      "sources": [
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Introduction describes standard Malay and formal and colloquial registers; dialogue is original."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "dialogue/l01/start/ba0ff82abe4d6bd5",
+      "kind": "dialogue-choice",
+      "editionId": "l01",
+      "theme": "Everyday encounters",
+      "nodeId": "start",
+      "scene": "A neighbour greets you in the morning and asks how you are.",
+      "content": {
+        "text": "Selamat malam! Jumpa esok.",
+        "feedback": "This sounds like a nighttime farewell. It is morning.",
+        "next": null,
+        "accepted": false
+      },
+      "sources": [
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Introduction describes standard Malay and formal and colloquial registers; dialogue is original."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "dialogue/l01/route-1/fbae19bf920c011b",
+      "kind": "dialogue-choice",
+      "editionId": "l01",
+      "theme": "Everyday encounters",
+      "nodeId": "route-1",
+      "scene": "The neighbour asks what you are doing today.",
+      "content": {
+        "text": "Saya hendak ke pejabat.",
+        "feedback": "This tells your neighbour where you are headed.",
+        "next": null,
+        "accepted": true
+      },
+      "sources": [
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Introduction describes standard Malay and formal and colloquial registers; dialogue is original."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "dialogue/l01/route-1/7aa9c02ceac55c07",
+      "kind": "dialogue-choice",
+      "editionId": "l01",
+      "theme": "Everyday encounters",
+      "nodeId": "route-1",
+      "scene": "The neighbour asks what you are doing today.",
+      "content": {
+        "text": "Saya ada mesyuarat pagi ini.",
+        "feedback": "This explains your morning plans.",
+        "next": null,
+        "accepted": true
+      },
+      "sources": [
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Introduction describes standard Malay and formal and colloquial registers; dialogue is original."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "dialogue/l01/route-1/a04fd47c78f89817",
+      "kind": "dialogue-choice",
+      "editionId": "l01",
+      "theme": "Everyday encounters",
+      "nodeId": "route-1",
+      "scene": "The neighbour asks what you are doing today.",
+      "content": {
+        "text": "Saya kurang faham soalan itu.",
+        "feedback": "This asks for clarification. Try answering the question directly.",
+        "next": null,
+        "accepted": false
+      },
+      "sources": [
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Introduction describes standard Malay and formal and colloquial registers; dialogue is original."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "dialogue/l01/route-2/1bb0b18597c67bb4",
+      "kind": "dialogue-choice",
+      "editionId": "l01",
+      "theme": "Everyday encounters",
+      "nodeId": "route-2",
+      "scene": "The neighbour asks whether you are going out.",
+      "content": {
+        "text": "Saya hendak ke klinik.",
+        "feedback": "This names your destination.",
+        "next": null,
+        "accepted": true
+      },
+      "sources": [
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Introduction describes standard Malay and formal and colloquial registers; dialogue is original."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "dialogue/l01/route-2/b7e62e7242c389f6",
+      "kind": "dialogue-choice",
+      "editionId": "l01",
+      "theme": "Everyday encounters",
+      "nodeId": "route-2",
+      "scene": "The neighbour asks whether you are going out.",
+      "content": {
+        "text": "Saya akan berehat di rumah.",
+        "feedback": "This says you will stay home.",
+        "next": null,
+        "accepted": true
+      },
+      "sources": [
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Introduction describes standard Malay and formal and colloquial registers; dialogue is original."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "dialogue/l01/route-2/a04fd47c78f89817",
+      "kind": "dialogue-choice",
+      "editionId": "l01",
+      "theme": "Everyday encounters",
+      "nodeId": "route-2",
+      "scene": "The neighbour asks whether you are going out.",
+      "content": {
+        "text": "Saya kurang faham soalan itu.",
+        "feedback": "This asks for clarification. Try answering the question directly.",
+        "next": null,
+        "accepted": false
+      },
+      "sources": [
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Introduction describes standard Malay and formal and colloquial registers; dialogue is original."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "dialogue/l08/start/18c952bf5c085f3f",
+      "kind": "dialogue-choice",
+      "editionId": "l08",
+      "theme": "Food and markets",
+      "nodeId": "start",
+      "scene": "At a fruit stall, the seller asks how much mango you want.",
+      "content": {
+        "text": "Saya mahu dua biji mangga.",
+        "feedback": "This reply fits the situation.",
+        "next": "route-1",
+        "accepted": true
+      },
+      "sources": [
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Introduction describes standard Malay and formal and colloquial registers; dialogue is original."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "dialogue/l08/start/c50d5376b18b09ab",
+      "kind": "dialogue-choice",
+      "editionId": "l08",
+      "theme": "Food and markets",
+      "nodeId": "start",
+      "scene": "At a fruit stall, the seller asks how much mango you want.",
+      "content": {
+        "text": "Saya mahu sekilo mangga.",
+        "feedback": "This reply fits the situation.",
+        "next": "route-2",
+        "accepted": true
+      },
+      "sources": [
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Introduction describes standard Malay and formal and colloquial registers; dialogue is original."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "dialogue/l08/start/15f15486613ebfae",
+      "kind": "dialogue-choice",
+      "editionId": "l08",
+      "theme": "Food and markets",
+      "nodeId": "start",
+      "scene": "At a fruit stall, the seller asks how much mango you want.",
+      "content": {
+        "text": "Saya datang dengan bas.",
+        "feedback": "This describes transport. The seller asks for a quantity.",
+        "next": null,
+        "accepted": false
+      },
+      "sources": [
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Introduction describes standard Malay and formal and colloquial registers; dialogue is original."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "dialogue/l08/route-1/a7cea4d13651034a",
+      "kind": "dialogue-choice",
+      "editionId": "l08",
+      "theme": "Food and markets",
+      "nodeId": "route-1",
+      "scene": "The seller asks whether you need a bag.",
+      "content": {
+        "text": "Ya, boleh beri saya beg?",
+        "feedback": "This requests a bag.",
+        "next": null,
+        "accepted": true
+      },
+      "sources": [
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Introduction describes standard Malay and formal and colloquial registers; dialogue is original."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "dialogue/l08/route-1/60ced08767759053",
+      "kind": "dialogue-choice",
+      "editionId": "l08",
+      "theme": "Food and markets",
+      "nodeId": "route-1",
+      "scene": "The seller asks whether you need a bag.",
+      "content": {
+        "text": "Tak perlu, saya ada beg sendiri.",
+        "feedback": "This politely declines the bag.",
+        "next": null,
+        "accepted": true
+      },
+      "sources": [
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Introduction describes standard Malay and formal and colloquial registers; dialogue is original."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "dialogue/l08/route-1/a04fd47c78f89817",
+      "kind": "dialogue-choice",
+      "editionId": "l08",
+      "theme": "Food and markets",
+      "nodeId": "route-1",
+      "scene": "The seller asks whether you need a bag.",
+      "content": {
+        "text": "Saya kurang faham soalan itu.",
+        "feedback": "This asks for clarification. Try answering the question directly.",
+        "next": null,
+        "accepted": false
+      },
+      "sources": [
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Introduction describes standard Malay and formal and colloquial registers; dialogue is original."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "dialogue/l08/route-2/ba97a2f679205db2",
+      "kind": "dialogue-choice",
+      "editionId": "l08",
+      "theme": "Food and markets",
+      "nodeId": "route-2",
+      "scene": "The seller asks when you will eat the mangoes.",
+      "content": {
+        "text": "Saya mahu makan hari ini.",
+        "feedback": "This gives your intended day.",
+        "next": null,
+        "accepted": true
+      },
+      "sources": [
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Introduction describes standard Malay and formal and colloquial registers; dialogue is original."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "dialogue/l08/route-2/a00e578341b14b2b",
+      "kind": "dialogue-choice",
+      "editionId": "l08",
+      "theme": "Food and markets",
+      "nodeId": "route-2",
+      "scene": "The seller asks when you will eat the mangoes.",
+      "content": {
+        "text": "Saya mahu simpan untuk esok.",
+        "feedback": "This says you will keep them for tomorrow.",
+        "next": null,
+        "accepted": true
+      },
+      "sources": [
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Introduction describes standard Malay and formal and colloquial registers; dialogue is original."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "dialogue/l08/route-2/a04fd47c78f89817",
+      "kind": "dialogue-choice",
+      "editionId": "l08",
+      "theme": "Food and markets",
+      "nodeId": "route-2",
+      "scene": "The seller asks when you will eat the mangoes.",
+      "content": {
+        "text": "Saya kurang faham soalan itu.",
+        "feedback": "This asks for clarification. Try answering the question directly.",
+        "next": null,
+        "accepted": false
+      },
+      "sources": [
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Introduction describes standard Malay and formal and colloquial registers; dialogue is original."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "dialogue/l15/start/1cd900f0d5757f8d",
+      "kind": "dialogue-choice",
+      "editionId": "l15",
+      "theme": "Getting around",
+      "nodeId": "start",
+      "scene": "At a bus stop, a passenger asks where you want to go.",
+      "content": {
+        "text": "Saya hendak ke perpustakaan.",
+        "feedback": "This reply fits the situation.",
+        "next": "route-1",
+        "accepted": true
+      },
+      "sources": [
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Introduction describes standard Malay and formal and colloquial registers; dialogue is original."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "dialogue/l15/start/f9fb90c475f34c47",
+      "kind": "dialogue-choice",
+      "editionId": "l15",
+      "theme": "Getting around",
+      "nodeId": "start",
+      "scene": "At a bus stop, a passenger asks where you want to go.",
+      "content": {
+        "text": "Saya hendak ke stesen kereta api.",
+        "feedback": "This reply fits the situation.",
+        "next": "route-2",
+        "accepted": true
+      },
+      "sources": [
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Introduction describes standard Malay and formal and colloquial registers; dialogue is original."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "dialogue/l15/start/b86357c1f4be403c",
+      "kind": "dialogue-choice",
+      "editionId": "l15",
+      "theme": "Getting around",
+      "nodeId": "start",
+      "scene": "At a bus stop, a passenger asks where you want to go.",
+      "content": {
+        "text": "Saya mahu dua biji oren.",
+        "feedback": "This orders fruit and does not name a destination.",
+        "next": null,
+        "accepted": false
+      },
+      "sources": [
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Introduction describes standard Malay and formal and colloquial registers; dialogue is original."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "dialogue/l15/route-1/6450d3e240031d25",
+      "kind": "dialogue-choice",
+      "editionId": "l15",
+      "theme": "Getting around",
+      "nodeId": "route-1",
+      "scene": "The passenger asks if you know which bus to take.",
+      "content": {
+        "text": "Saya rasa bas nombor lima.",
+        "feedback": "This offers a possible route.",
+        "next": null,
+        "accepted": true
+      },
+      "sources": [
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Introduction describes standard Malay and formal and colloquial registers; dialogue is original."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "dialogue/l15/route-1/6b504cb468a357b4",
+      "kind": "dialogue-choice",
+      "editionId": "l15",
+      "theme": "Getting around",
+      "nodeId": "route-1",
+      "scene": "The passenger asks if you know which bus to take.",
+      "content": {
+        "text": "Saya belum pasti. Boleh tolong semak?",
+        "feedback": "This asks for help checking.",
+        "next": null,
+        "accepted": true
+      },
+      "sources": [
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Introduction describes standard Malay and formal and colloquial registers; dialogue is original."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "dialogue/l15/route-1/a04fd47c78f89817",
+      "kind": "dialogue-choice",
+      "editionId": "l15",
+      "theme": "Getting around",
+      "nodeId": "route-1",
+      "scene": "The passenger asks if you know which bus to take.",
+      "content": {
+        "text": "Saya kurang faham soalan itu.",
+        "feedback": "This asks for clarification. Try answering the question directly.",
+        "next": null,
+        "accepted": false
+      },
+      "sources": [
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Introduction describes standard Malay and formal and colloquial registers; dialogue is original."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "dialogue/l15/route-2/6f5bd4d8bd503194",
+      "kind": "dialogue-choice",
+      "editionId": "l15",
+      "theme": "Getting around",
+      "nodeId": "route-2",
+      "scene": "The passenger asks whether you have a ticket.",
+      "content": {
+        "text": "Ya, saya sudah beli tiket.",
+        "feedback": "This confirms you have a ticket.",
+        "next": null,
+        "accepted": true
+      },
+      "sources": [
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Introduction describes standard Malay and formal and colloquial registers; dialogue is original."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "dialogue/l15/route-2/e5d839ced3b728bb",
+      "kind": "dialogue-choice",
+      "editionId": "l15",
+      "theme": "Getting around",
+      "nodeId": "route-2",
+      "scene": "The passenger asks whether you have a ticket.",
+      "content": {
+        "text": "Belum. Di mana saya boleh beli tiket?",
+        "feedback": "This asks where to buy one.",
+        "next": null,
+        "accepted": true
+      },
+      "sources": [
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Introduction describes standard Malay and formal and colloquial registers; dialogue is original."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "dialogue/l15/route-2/a04fd47c78f89817",
+      "kind": "dialogue-choice",
+      "editionId": "l15",
+      "theme": "Getting around",
+      "nodeId": "route-2",
+      "scene": "The passenger asks whether you have a ticket.",
+      "content": {
+        "text": "Saya kurang faham soalan itu.",
+        "feedback": "This asks for clarification. Try answering the question directly.",
+        "next": null,
+        "accepted": false
+      },
+      "sources": [
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Introduction describes standard Malay and formal and colloquial registers; dialogue is original."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "dialogue/l22/start/c25f6a304a089fd5",
+      "kind": "dialogue-choice",
+      "editionId": "l22",
+      "theme": "Home and routines",
+      "nodeId": "start",
+      "scene": "A housemate asks what you are doing this afternoon.",
+      "content": {
+        "text": "Saya hendak membasuh pakaian.",
+        "feedback": "This reply fits the situation.",
+        "next": "route-1",
+        "accepted": true
+      },
+      "sources": [
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Introduction describes standard Malay and formal and colloquial registers; dialogue is original."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "dialogue/l22/start/d13c6c0ee6bdc998",
+      "kind": "dialogue-choice",
+      "editionId": "l22",
+      "theme": "Home and routines",
+      "nodeId": "start",
+      "scene": "A housemate asks what you are doing this afternoon.",
+      "content": {
+        "text": "Saya hendak membersihkan bilik.",
+        "feedback": "This reply fits the situation.",
+        "next": "route-2",
+        "accepted": true
+      },
+      "sources": [
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Introduction describes standard Malay and formal and colloquial registers; dialogue is original."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "dialogue/l22/start/8cea295bf1a3cf59",
+      "kind": "dialogue-choice",
+      "editionId": "l22",
+      "theme": "Home and routines",
+      "nodeId": "start",
+      "scene": "A housemate asks what you are doing this afternoon.",
+      "content": {
+        "text": "Saya turun di stesen ini.",
+        "feedback": "This describes getting off a train. The question asks about your plans.",
+        "next": null,
+        "accepted": false
+      },
+      "sources": [
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Introduction describes standard Malay and formal and colloquial registers; dialogue is original."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "dialogue/l22/route-1/e11b93ae71831311",
+      "kind": "dialogue-choice",
+      "editionId": "l22",
+      "theme": "Home and routines",
+      "nodeId": "route-1",
+      "scene": "Your housemate asks whether the washing machine is free.",
+      "content": {
+        "text": "Ya, mesin itu sudah kosong.",
+        "feedback": "This says the machine is free.",
+        "next": null,
+        "accepted": true
+      },
+      "sources": [
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Introduction describes standard Malay and formal and colloquial registers; dialogue is original."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "dialogue/l22/route-1/eb81a53fe8714bff",
+      "kind": "dialogue-choice",
+      "editionId": "l22",
+      "theme": "Home and routines",
+      "nodeId": "route-1",
+      "scene": "Your housemate asks whether the washing machine is free.",
+      "content": {
+        "text": "Belum, saya sedang tunggu giliran.",
+        "feedback": "This says you are waiting for a turn.",
+        "next": null,
+        "accepted": true
+      },
+      "sources": [
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Introduction describes standard Malay and formal and colloquial registers; dialogue is original."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "dialogue/l22/route-1/a04fd47c78f89817",
+      "kind": "dialogue-choice",
+      "editionId": "l22",
+      "theme": "Home and routines",
+      "nodeId": "route-1",
+      "scene": "Your housemate asks whether the washing machine is free.",
+      "content": {
+        "text": "Saya kurang faham soalan itu.",
+        "feedback": "This asks for clarification. Try answering the question directly.",
+        "next": null,
+        "accepted": false
+      },
+      "sources": [
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Introduction describes standard Malay and formal and colloquial registers; dialogue is original."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "dialogue/l22/route-2/524b756d20fd5fa9",
+      "kind": "dialogue-choice",
+      "editionId": "l22",
+      "theme": "Home and routines",
+      "nodeId": "route-2",
+      "scene": "Your housemate asks if you need a broom.",
+      "content": {
+        "text": "Ya, boleh saya pinjam?",
+        "feedback": "This asks to borrow it.",
+        "next": null,
+        "accepted": true
+      },
+      "sources": [
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Introduction describes standard Malay and formal and colloquial registers; dialogue is original."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "dialogue/l22/route-2/ef4ecb3216372654",
+      "kind": "dialogue-choice",
+      "editionId": "l22",
+      "theme": "Home and routines",
+      "nodeId": "route-2",
+      "scene": "Your housemate asks if you need a broom.",
+      "content": {
+        "text": "Tak perlu, saya ada penyapu.",
+        "feedback": "This says you already have one.",
+        "next": null,
+        "accepted": true
+      },
+      "sources": [
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Introduction describes standard Malay and formal and colloquial registers; dialogue is original."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "dialogue/l22/route-2/a04fd47c78f89817",
+      "kind": "dialogue-choice",
+      "editionId": "l22",
+      "theme": "Home and routines",
+      "nodeId": "route-2",
+      "scene": "Your housemate asks if you need a broom.",
+      "content": {
+        "text": "Saya kurang faham soalan itu.",
+        "feedback": "This asks for clarification. Try answering the question directly.",
+        "next": null,
+        "accepted": false
+      },
+      "sources": [
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Introduction describes standard Malay and formal and colloquial registers; dialogue is original."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "dialogue/l29/start/48dd5b3e0cbb9ad1",
+      "kind": "dialogue-choice",
+      "editionId": "l29",
+      "theme": "Work and study",
+      "nodeId": "start",
+      "scene": "A classmate asks what you are working on.",
+      "content": {
+        "text": "Saya sedang menulis laporan.",
+        "feedback": "This reply fits the situation.",
+        "next": "route-1",
+        "accepted": true
+      },
+      "sources": [
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Introduction describes standard Malay and formal and colloquial registers; dialogue is original."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "dialogue/l29/start/a33154d888340716",
+      "kind": "dialogue-choice",
+      "editionId": "l29",
+      "theme": "Work and study",
+      "nodeId": "start",
+      "scene": "A classmate asks what you are working on.",
+      "content": {
+        "text": "Saya sedang membaca nota.",
+        "feedback": "This reply fits the situation.",
+        "next": "route-2",
+        "accepted": true
+      },
+      "sources": [
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Introduction describes standard Malay and formal and colloquial registers; dialogue is original."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "dialogue/l29/start/b0111d1b2fae5933",
+      "kind": "dialogue-choice",
+      "editionId": "l29",
+      "theme": "Work and study",
+      "nodeId": "start",
+      "scene": "A classmate asks what you are working on.",
+      "content": {
+        "text": "Saya mahu makan di sini.",
+        "feedback": "This answers a dining question. Your classmate asks about your work.",
+        "next": null,
+        "accepted": false
+      },
+      "sources": [
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Introduction describes standard Malay and formal and colloquial registers; dialogue is original."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "dialogue/l29/route-1/bbc23a96d4f083e7",
+      "kind": "dialogue-choice",
+      "editionId": "l29",
+      "theme": "Work and study",
+      "nodeId": "route-1",
+      "scene": "Your classmate asks whether you need help.",
+      "content": {
+        "text": "Ya, boleh semak bahagian ini?",
+        "feedback": "This asks them to check a section.",
+        "next": null,
+        "accepted": true
+      },
+      "sources": [
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Introduction describes standard Malay and formal and colloquial registers; dialogue is original."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "dialogue/l29/route-1/81ce9bf019dc85e2",
+      "kind": "dialogue-choice",
+      "editionId": "l29",
+      "theme": "Work and study",
+      "nodeId": "route-1",
+      "scene": "Your classmate asks whether you need help.",
+      "content": {
+        "text": "Terima kasih, saya boleh siapkan sendiri.",
+        "feedback": "This politely declines help.",
+        "next": null,
+        "accepted": true
+      },
+      "sources": [
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Introduction describes standard Malay and formal and colloquial registers; dialogue is original."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "dialogue/l29/route-1/a04fd47c78f89817",
+      "kind": "dialogue-choice",
+      "editionId": "l29",
+      "theme": "Work and study",
+      "nodeId": "route-1",
+      "scene": "Your classmate asks whether you need help.",
+      "content": {
+        "text": "Saya kurang faham soalan itu.",
+        "feedback": "This asks for clarification. Try answering the question directly.",
+        "next": null,
+        "accepted": false
+      },
+      "sources": [
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Introduction describes standard Malay and formal and colloquial registers; dialogue is original."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "dialogue/l29/route-2/07809cc45f1149e5",
+      "kind": "dialogue-choice",
+      "editionId": "l29",
+      "theme": "Work and study",
+      "nodeId": "route-2",
+      "scene": "Your classmate asks which topic you are reading about.",
+      "content": {
+        "text": "Saya sedang baca tentang sejarah.",
+        "feedback": "This names the topic.",
+        "next": null,
+        "accepted": true
+      },
+      "sources": [
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Introduction describes standard Malay and formal and colloquial registers; dialogue is original."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "dialogue/l29/route-2/89f9ce4ee4fe29af",
+      "kind": "dialogue-choice",
+      "editionId": "l29",
+      "theme": "Work and study",
+      "nodeId": "route-2",
+      "scene": "Your classmate asks which topic you are reading about.",
+      "content": {
+        "text": "Saya sedang baca nota sains.",
+        "feedback": "This identifies the notes as science notes.",
+        "next": null,
+        "accepted": true
+      },
+      "sources": [
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Introduction describes standard Malay and formal and colloquial registers; dialogue is original."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "dialogue/l29/route-2/a04fd47c78f89817",
+      "kind": "dialogue-choice",
+      "editionId": "l29",
+      "theme": "Work and study",
+      "nodeId": "route-2",
+      "scene": "Your classmate asks which topic you are reading about.",
+      "content": {
+        "text": "Saya kurang faham soalan itu.",
+        "feedback": "This asks for clarification. Try answering the question directly.",
+        "next": null,
+        "accepted": false
+      },
+      "sources": [
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Introduction describes standard Malay and formal and colloquial registers; dialogue is original."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "dialogue/l36/start/deba1bbc8f7598cd",
+      "kind": "dialogue-choice",
+      "editionId": "l36",
+      "theme": "Health and appointments",
+      "nodeId": "start",
+      "scene": "At a clinic reception desk, the receptionist asks why you are there.",
+      "content": {
+        "text": "Saya ada janji temu dengan doktor.",
+        "feedback": "This reply fits the situation.",
+        "next": "route-1",
+        "accepted": true
+      },
+      "sources": [
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Introduction describes standard Malay and formal and colloquial registers; dialogue is original."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "dialogue/l36/start/ce8a09f3f2dac529",
+      "kind": "dialogue-choice",
+      "editionId": "l36",
+      "theme": "Health and appointments",
+      "nodeId": "start",
+      "scene": "At a clinic reception desk, the receptionist asks why you are there.",
+      "content": {
+        "text": "Saya mahu buat janji temu.",
+        "feedback": "This reply fits the situation.",
+        "next": "route-2",
+        "accepted": true
+      },
+      "sources": [
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Introduction describes standard Malay and formal and colloquial registers; dialogue is original."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "dialogue/l36/start/c65c2b1eb4197c97",
+      "kind": "dialogue-choice",
+      "editionId": "l36",
+      "theme": "Health and appointments",
+      "nodeId": "start",
+      "scene": "At a clinic reception desk, the receptionist asks why you are there.",
+      "content": {
+        "text": "Saya hendak beli tiket bas.",
+        "feedback": "This asks about bus tickets. You are at the clinic.",
+        "next": null,
+        "accepted": false
+      },
+      "sources": [
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Introduction describes standard Malay and formal and colloquial registers; dialogue is original."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "dialogue/l36/route-1/6f3e3265c496f22e",
+      "kind": "dialogue-choice",
+      "editionId": "l36",
+      "theme": "Health and appointments",
+      "nodeId": "route-1",
+      "scene": "The receptionist asks what time your appointment is.",
+      "content": {
+        "text": "Janji temu saya pukul dua.",
+        "feedback": "This gives the appointment time.",
+        "next": null,
+        "accepted": true
+      },
+      "sources": [
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Introduction describes standard Malay and formal and colloquial registers; dialogue is original."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "dialogue/l36/route-1/c840c9e91860f001",
+      "kind": "dialogue-choice",
+      "editionId": "l36",
+      "theme": "Health and appointments",
+      "nodeId": "route-1",
+      "scene": "The receptionist asks what time your appointment is.",
+      "content": {
+        "text": "Saya dijadualkan pada pukul tiga.",
+        "feedback": "This also gives your scheduled time.",
+        "next": null,
+        "accepted": true
+      },
+      "sources": [
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Introduction describes standard Malay and formal and colloquial registers; dialogue is original."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "dialogue/l36/route-1/a04fd47c78f89817",
+      "kind": "dialogue-choice",
+      "editionId": "l36",
+      "theme": "Health and appointments",
+      "nodeId": "route-1",
+      "scene": "The receptionist asks what time your appointment is.",
+      "content": {
+        "text": "Saya kurang faham soalan itu.",
+        "feedback": "This asks for clarification. Try answering the question directly.",
+        "next": null,
+        "accepted": false
+      },
+      "sources": [
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Introduction describes standard Malay and formal and colloquial registers; dialogue is original."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "dialogue/l36/route-2/623ab5f365aac041",
+      "kind": "dialogue-choice",
+      "editionId": "l36",
+      "theme": "Health and appointments",
+      "nodeId": "route-2",
+      "scene": "The receptionist asks which day suits you.",
+      "content": {
+        "text": "Hari Selasa sesuai untuk saya.",
+        "feedback": "This suggests Tuesday.",
+        "next": null,
+        "accepted": true
+      },
+      "sources": [
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Introduction describes standard Malay and formal and colloquial registers; dialogue is original."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "dialogue/l36/route-2/763eda5207f0d9da",
+      "kind": "dialogue-choice",
+      "editionId": "l36",
+      "theme": "Health and appointments",
+      "nodeId": "route-2",
+      "scene": "The receptionist asks which day suits you.",
+      "content": {
+        "text": "Boleh pada hari Khamis?",
+        "feedback": "This asks about Thursday.",
+        "next": null,
+        "accepted": true
+      },
+      "sources": [
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Introduction describes standard Malay and formal and colloquial registers; dialogue is original."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "dialogue/l36/route-2/a04fd47c78f89817",
+      "kind": "dialogue-choice",
+      "editionId": "l36",
+      "theme": "Health and appointments",
+      "nodeId": "route-2",
+      "scene": "The receptionist asks which day suits you.",
+      "content": {
+        "text": "Saya kurang faham soalan itu.",
+        "feedback": "This asks for clarification. Try answering the question directly.",
+        "next": null,
+        "accepted": false
+      },
+      "sources": [
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Introduction describes standard Malay and formal and colloquial registers; dialogue is original."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "dialogue/l43/start/a1f21631b2820508",
+      "kind": "dialogue-choice",
+      "editionId": "l43",
+      "theme": "Community and services",
+      "nodeId": "start",
+      "scene": "At a library counter, a staff member asks what you need.",
+      "content": {
+        "text": "Saya mahu pinjam buku ini.",
+        "feedback": "This reply fits the situation.",
+        "next": "route-1",
+        "accepted": true
+      },
+      "sources": [
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Introduction describes standard Malay and formal and colloquial registers; dialogue is original."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "dialogue/l43/start/568c1fc3ce783f07",
+      "kind": "dialogue-choice",
+      "editionId": "l43",
+      "theme": "Community and services",
+      "nodeId": "start",
+      "scene": "At a library counter, a staff member asks what you need.",
+      "content": {
+        "text": "Saya mahu pulangkan buku ini.",
+        "feedback": "This reply fits the situation.",
+        "next": "route-2",
+        "accepted": true
+      },
+      "sources": [
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Introduction describes standard Malay and formal and colloquial registers; dialogue is original."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "dialogue/l43/start/4d60ed6fb0725a28",
+      "kind": "dialogue-choice",
+      "editionId": "l43",
+      "theme": "Community and services",
+      "nodeId": "start",
+      "scene": "At a library counter, a staff member asks what you need.",
+      "content": {
+        "text": "Saya sedang masak nasi.",
+        "feedback": "This describes cooking rice. It does not answer the library question.",
+        "next": null,
+        "accepted": false
+      },
+      "sources": [
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Introduction describes standard Malay and formal and colloquial registers; dialogue is original."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "dialogue/l43/route-1/cdbaebef21c30e63",
+      "kind": "dialogue-choice",
+      "editionId": "l43",
+      "theme": "Community and services",
+      "nodeId": "route-1",
+      "scene": "The staff member asks for your library card.",
+      "content": {
+        "text": "Ini kad saya.",
+        "feedback": "This presents your card.",
+        "next": null,
+        "accepted": true
+      },
+      "sources": [
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Introduction describes standard Malay and formal and colloquial registers; dialogue is original."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "dialogue/l43/route-1/16a81574da8d884a",
+      "kind": "dialogue-choice",
+      "editionId": "l43",
+      "theme": "Community and services",
+      "nodeId": "route-1",
+      "scene": "The staff member asks for your library card.",
+      "content": {
+        "text": "Kad saya tertinggal di rumah.",
+        "feedback": "This explains why you cannot present it.",
+        "next": null,
+        "accepted": true
+      },
+      "sources": [
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Introduction describes standard Malay and formal and colloquial registers; dialogue is original."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "dialogue/l43/route-1/a04fd47c78f89817",
+      "kind": "dialogue-choice",
+      "editionId": "l43",
+      "theme": "Community and services",
+      "nodeId": "route-1",
+      "scene": "The staff member asks for your library card.",
+      "content": {
+        "text": "Saya kurang faham soalan itu.",
+        "feedback": "This asks for clarification. Try answering the question directly.",
+        "next": null,
+        "accepted": false
+      },
+      "sources": [
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Introduction describes standard Malay and formal and colloquial registers; dialogue is original."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "dialogue/l43/route-2/347ca8abff79003d",
+      "kind": "dialogue-choice",
+      "editionId": "l43",
+      "theme": "Community and services",
+      "nodeId": "route-2",
+      "scene": "The staff member asks if you want a receipt.",
+      "content": {
+        "text": "Ya, saya mahu resit.",
+        "feedback": "This requests a receipt.",
+        "next": null,
+        "accepted": true
+      },
+      "sources": [
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Introduction describes standard Malay and formal and colloquial registers; dialogue is original."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "dialogue/l43/route-2/96679d957235151f",
+      "kind": "dialogue-choice",
+      "editionId": "l43",
+      "theme": "Community and services",
+      "nodeId": "route-2",
+      "scene": "The staff member asks if you want a receipt.",
+      "content": {
+        "text": "Tak perlu resit, terima kasih.",
+        "feedback": "This politely declines it.",
+        "next": null,
+        "accepted": true
+      },
+      "sources": [
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Introduction describes standard Malay and formal and colloquial registers; dialogue is original."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "dialogue/l43/route-2/a04fd47c78f89817",
+      "kind": "dialogue-choice",
+      "editionId": "l43",
+      "theme": "Community and services",
+      "nodeId": "route-2",
+      "scene": "The staff member asks if you want a receipt.",
+      "content": {
+        "text": "Saya kurang faham soalan itu.",
+        "feedback": "This asks for clarification. Try answering the question directly.",
+        "next": null,
+        "accepted": false
+      },
+      "sources": [
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Introduction describes standard Malay and formal and colloquial registers; dialogue is original."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "dialogue/l50/start/15e920c9bbeb9208",
+      "kind": "dialogue-choice",
+      "editionId": "l50",
+      "theme": "Leisure and invitations",
+      "nodeId": "start",
+      "scene": "A friend asks what you would like to do this weekend.",
+      "content": {
+        "text": "Saya mahu pergi ke taman.",
+        "feedback": "This reply fits the situation.",
+        "next": "route-1",
+        "accepted": true
+      },
+      "sources": [
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Introduction describes standard Malay and formal and colloquial registers; dialogue is original."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "dialogue/l50/start/c66604ef89c690d2",
+      "kind": "dialogue-choice",
+      "editionId": "l50",
+      "theme": "Leisure and invitations",
+      "nodeId": "start",
+      "scene": "A friend asks what you would like to do this weekend.",
+      "content": {
+        "text": "Saya mahu menonton filem.",
+        "feedback": "This reply fits the situation.",
+        "next": "route-2",
+        "accepted": true
+      },
+      "sources": [
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Introduction describes standard Malay and formal and colloquial registers; dialogue is original."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "dialogue/l50/start/cee2c599709d0000",
+      "kind": "dialogue-choice",
+      "editionId": "l50",
+      "theme": "Leisure and invitations",
+      "nodeId": "start",
+      "scene": "A friend asks what you would like to do this weekend.",
+      "content": {
+        "text": "Saya perlu bayar bil ini.",
+        "feedback": "This refers to paying a bill. Your friend asks about weekend plans.",
+        "next": null,
+        "accepted": false
+      },
+      "sources": [
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Introduction describes standard Malay and formal and colloquial registers; dialogue is original."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "dialogue/l50/route-1/60a890bd3a964483",
+      "kind": "dialogue-choice",
+      "editionId": "l50",
+      "theme": "Leisure and invitations",
+      "nodeId": "route-1",
+      "scene": "Your friend asks when to meet.",
+      "content": {
+        "text": "Kita jumpa pukul sembilan pagi?",
+        "feedback": "This suggests a meeting time.",
+        "next": null,
+        "accepted": true
+      },
+      "sources": [
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Introduction describes standard Malay and formal and colloquial registers; dialogue is original."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "dialogue/l50/route-1/dd14b4355e34b884",
+      "kind": "dialogue-choice",
+      "editionId": "l50",
+      "theme": "Leisure and invitations",
+      "nodeId": "route-1",
+      "scene": "Your friend asks when to meet.",
+      "content": {
+        "text": "Bagaimana kalau pukul empat petang?",
+        "feedback": "This suggests an afternoon time.",
+        "next": null,
+        "accepted": true
+      },
+      "sources": [
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Introduction describes standard Malay and formal and colloquial registers; dialogue is original."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "dialogue/l50/route-1/a04fd47c78f89817",
+      "kind": "dialogue-choice",
+      "editionId": "l50",
+      "theme": "Leisure and invitations",
+      "nodeId": "route-1",
+      "scene": "Your friend asks when to meet.",
+      "content": {
+        "text": "Saya kurang faham soalan itu.",
+        "feedback": "This asks for clarification. Try answering the question directly.",
+        "next": null,
+        "accepted": false
+      },
+      "sources": [
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Introduction describes standard Malay and formal and colloquial registers; dialogue is original."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "dialogue/l50/route-2/950eb8057c168190",
+      "kind": "dialogue-choice",
+      "editionId": "l50",
+      "theme": "Leisure and invitations",
+      "nodeId": "route-2",
+      "scene": "Your friend asks where to watch it.",
+      "content": {
+        "text": "Kita boleh pergi ke pawagam.",
+        "feedback": "This suggests the cinema.",
+        "next": null,
+        "accepted": true
+      },
+      "sources": [
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Introduction describes standard Malay and formal and colloquial registers; dialogue is original."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "dialogue/l50/route-2/c1162f23d8bff275",
+      "kind": "dialogue-choice",
+      "editionId": "l50",
+      "theme": "Leisure and invitations",
+      "nodeId": "route-2",
+      "scene": "Your friend asks where to watch it.",
+      "content": {
+        "text": "Kita boleh tengok di rumah saya.",
+        "feedback": "This offers your home.",
+        "next": null,
+        "accepted": true
+      },
+      "sources": [
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Introduction describes standard Malay and formal and colloquial registers; dialogue is original."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "id": "dialogue/l50/route-2/a04fd47c78f89817",
+      "kind": "dialogue-choice",
+      "editionId": "l50",
+      "theme": "Leisure and invitations",
+      "nodeId": "route-2",
+      "scene": "Your friend asks where to watch it.",
+      "content": {
+        "text": "Saya kurang faham soalan itu.",
+        "feedback": "This asks for clarification. Try answering the question directly.",
+        "next": null,
+        "accepted": false
+      },
+      "sources": [
+        {
+          "id": "nomoto-soh-2019",
+          "url": "https://www.tufs.ac.jp/ts/personal/nomoto/SelfArchive/NomotoSoh2019_Malay.pdf",
+          "scope": "Introduction describes standard Malay and formal and colloquial registers; dialogue is original."
+        }
+      ],
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    }
+  ]
+}
