@@ -1,13 +1,17 @@
 .dialogue-practice {
-  margin-block: 1rem;
-  padding: clamp(.75rem, 3vw, 1.5rem);
-  border: 2px solid #47756d;
-  border-radius: 1rem;
+  max-width: 40rem;
+  margin: 1rem auto;
+  padding: clamp(.85rem, 3vw, 1.5rem);
+  border: 1px solid #47756d;
+  border-left: 4px solid #23716a;
+  border-radius: .85rem;
   background: #f1fbf6;
   color: #183a32;
   overflow-wrap: anywhere;
 }
 .dialogue-practice summary { cursor: pointer; font-weight: 700; }
-.dialogue-practice fieldset { min-width: 0; }
-.dialogue-practice label { display: flex; align-items: baseline; gap: .65rem; padding: .65rem; }
+.dialogue-practice fieldset { min-width: 0; padding: 0; border: 0; }
+.dialogue-practice legend { font-weight: 700; margin-bottom: .65rem; }
+.dialogue-practice label { display: flex; align-items: baseline; gap: .65rem; padding: .75rem; }
+.dialogue-practice a { color: #175c65; text-underline-offset: .15em; }
 .dialogue-practice :focus-visible { outline: 3px solid #155f9b; outline-offset: 3px; }

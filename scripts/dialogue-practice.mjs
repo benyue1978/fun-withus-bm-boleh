@@ -41,7 +41,7 @@ export function projectDialoguePractice(data, checksum) {
     walk('start');
     if (visited.size !== nodes.size) fail();
   }
-  return { packChecksum: checksum, references: data.sources.map(({url,scope}) => ({url, label: scope})),
+  return { packChecksum: checksum, references: data.sources.map(({url,id}) => ({url, label: id === 'nomoto-soh-2019' ? 'Nomoto and Soh · Malay' : 'Language reference'})),
     lessons: data.lessons.map(({editionId,theme,nodes}) => ({editionId,theme,
       nodes: nodes.map(({id,scene,choices}) => ({id,scene,choices: choices.map(({text,feedback,next,accepted}) =>
         ({text,feedback,next,accepted}))}))})) };

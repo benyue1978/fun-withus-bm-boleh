@@ -3,7 +3,7 @@ import type { DialogueLesson } from "../domain/dialogue-practice";
 import "./DialoguePractice.css";
 
 export function DialoguePractice({ editionId, checksum }: { editionId: string; checksum: string }) {
-  const data = __DIALOGUE_DATA__;
+  const data = typeof __DIALOGUE_DATA__ !== "undefined" ? __DIALOGUE_DATA__ : null;
   const lesson = data?.packChecksum === checksum ? data.lessons.find(l => l.editionId === editionId) : undefined;
   if (!lesson || !data) return null;
   return <details className="dialogue-practice">
@@ -38,16 +38,17 @@ function DialogueSession({ lesson }: { lesson: DialogueLesson }) {
   return <div>
     <h3 ref={heading} tabIndex={-1}>Conversation</h3>
     <p>{node.scene}</p>
+    <p>Choose a direct response for this exercise. Asking for clarification can also be useful in conversation.</p>
     <fieldset><legend>Choose a response</legend>
-      {node.choices.map((option, index) => <label key={option.text}>
+      {node.choices.map((option, index) => <label className="situation-puzzle__choice" key={option.text}>
         <input type="radio" name="dialogue-response" checked={selected === index}
           onChange={() => { setSelected(index); setChecked(false); }} />
         <span lang="ms">{option.text}</span>
       </label>)}
     </fieldset>
     {checked && choice?.accepted
-      ? <button type="button" onClick={() => advance(choice.next)}>Continue dialogue</button>
-      : <button type="button" disabled={!choice} onClick={() => setChecked(true)}>Check response</button>}
+      ? <button className="situation-puzzle__primary" type="button" onClick={() => advance(choice.next)}>Continue dialogue</button>
+      : <button className="situation-puzzle__primary" type="button" disabled={!choice} onClick={() => setChecked(true)}>Check response</button>}
     <p role="status">{checked && choice ? choice.feedback : ""}</p>
   </div>;
 }
