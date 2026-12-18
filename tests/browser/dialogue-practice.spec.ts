@@ -21,11 +21,14 @@ for (const item of [{ id: "l01", width: 390, route: 0 }, { id: "l29", width: 128
     const summary = page.getByText("Optional dialogue practice");
     await summary.focus(); await page.keyboard.press("Enter");
     await page.getByLabel(wrong.text, { exact: true }).focus(); await page.keyboard.press("Space");
-    await page.getByRole("button", { name: "Check response" }).click();
+    const check = page.getByRole("button", { name: "Check response" });
+    await check.focus(); await page.keyboard.press("Enter");
     await expect(page.getByRole("status").filter({ hasText: wrong.feedback })).toBeVisible();
+    await expect(check).toBeFocused();
     await page.getByLabel(valid[item.route].text, { exact: true }).check();
-    await page.getByRole("button", { name: "Check response" }).click();
+    await check.focus(); await page.keyboard.press("Enter");
     await expect(page.getByRole("status").filter({ hasText: valid[item.route].feedback })).toBeVisible();
+    await expect(page.getByRole("button", { name: "Continue dialogue" })).toBeFocused();
     if (process.env.GAME05_CAPTURE === "1") {
       await mkdir("artifacts/GAME-05/captures", { recursive: true });
       await page.screenshot({ path: `artifacts/GAME-05/captures/${item.id}.png`, fullPage: true, animations: "disabled" });
