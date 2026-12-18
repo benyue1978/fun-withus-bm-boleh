@@ -1,7 +1,7 @@
 import { lazy, Suspense } from "react";
 import type { WordChallengeKind } from "../learner/word-challenge-binding";
 
-const Practice = __MORPHOLOGY_ENABLED__ === true
+const Practice = typeof __MORPHOLOGY_ENABLED__ !== "undefined" && __MORPHOLOGY_ENABLED__ === true
   ? lazy(() => import("./MorphologyPractice")) : null;
 
 /** The build gate excludes supplemental content from unapproved public builds. */
