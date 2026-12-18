@@ -35,7 +35,8 @@
     "primaryDays": 14,
     "extendedDays": 30,
     "issue231MinimumRealLearners": 30,
-    "extendedConsentRequired": true
+    "extendedConsentRequired": true,
+    "issue231ObservationDays": 30
   },
   "ownerDecision": {
     "decision": null,
@@ -50,7 +51,8 @@
     "withdrawalChannel": null,
     "restrictedStorageReference": null,
     "exclusionRules": null,
-    "attritionPlan": null
+    "attritionPlan": null,
+    "coverageSufficiencyRule": null
   },
   "results": {
     "invited": null,
@@ -62,6 +64,8 @@
     "extendedObserved30Days": null,
     "metricReportReference": null,
     "findingsAndRecheckReference": null,
-    "issue231Decision": null
+    "issue231Decision": null,
+    "extendedCensored": null,
+    "extendedWithdrawn": null
   }
 }

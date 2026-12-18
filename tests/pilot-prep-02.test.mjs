@@ -19,7 +19,7 @@ test('proposal preserves both windows and original minimum without claiming appr
   assert.equal(packet.status, 'proposed-unapproved');
   assert.deepEqual(packet.proposal, {
     enrollmentTarget: 30, primaryDays: 14, extendedDays: 30,
-    issue231MinimumRealLearners: 30, extendedConsentRequired: true,
+    issue231MinimumRealLearners: 30, extendedConsentRequired: true, issue231ObservationDays: 30,
   });
   assert.ok(Object.values(packet.ownerDecision).every(value => value === null));
   assert.ok(Object.values(packet.results).every(value => value === null));
