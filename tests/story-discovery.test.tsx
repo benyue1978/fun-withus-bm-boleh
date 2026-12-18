@@ -41,3 +41,28 @@ it("uses authored arc titles for completed stories in the matching projection", 
   ]);
   expect(storyTopics(projection, journey)[0].topics).toEqual([]);
 });
+
+it("searches normalized story text and linked labels while preserving topic and offline state", () => {
+  const projection = {
+    contentVersionRef: { id: "v1", checksum: "hash" },
+    editions: [{ id: "one", arcId: "arc", sparkId: "s", puzzleInstanceId: "p" }],
+    sparks: [{ id: "s", editionId: "one", title: "A story", body: "Mereka berjalan ke café.", highlightRefIds: ["h"] }],
+    puzzles: [{ id: "p", editionId: "one", steps: [] }],
+    highlightRefs: [{ id: "h", sparkId: "s", targetId: "t" }],
+    targets: [{ id: "t", forms: ["berjalan"], glosses: [{ text: "walk" }], editorialNote: "privateword" }]
+  };
+  const journey = { stops: [{ id: "one", status: "complete" }] } as unknown as import("../src/domain/daily-journey").DailyJourney;
+  const results = storyTopics(projection, journey, { arc: "Travel" });
+  const onRead = vi.fn();
+  render(<StoryDiscovery stories={results} onRead={onRead} onPocket={vi.fn()} offline failed={false} onRetry={vi.fn()} />);
+  const search = screen.getByLabelText("Search stories");
+  fireEvent.change(search, { target: { value: "CAFE\u0301 walk" } });
+  expect(screen.getByText("1 story found")).toBeTruthy();
+  fireEvent.change(screen.getByLabelText("Topic"), { target: { value: "Travel" } });
+  fireEvent.click(screen.getByText("Read story"));
+  expect(onRead).toHaveBeenCalledWith(results[0]);
+  fireEvent.change(search, { target: { value: "privateword" } });
+  expect(screen.getByText("0 stories found")).toBeTruthy();
+  projection.highlightRefs[0].sparkId = "other";
+  expect(storyTopics(projection, journey)).toEqual([]);
+});
