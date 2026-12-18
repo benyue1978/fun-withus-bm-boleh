@@ -88,7 +88,7 @@ export function StoryDiscovery({ stories, onRead, onPocket, offline, failed, onR
       <p role="status">{matches.length} {matches.length === 1 ? "story" : "stories"} found</p>
       {matches.length ? <ul className="archive-list">{matches.map(s => <li key={s.editionId}>
         <div><strong lang="ms">{s.title}</strong>{s.topics.length > 0 && <span className="archive-status">{s.topics.join(" · ")}</span>}</div>
-        <button onClick={() => onRead(s)}>Read story</button>
+        <button aria-label={"Read story: " + s.title} onClick={() => onRead(s)}>Read story</button>
       </li>)}</ul> : <p>{stories.length ? "No stories match your search." : "Complete a lesson to unlock its story."}</p>}
       {(query || topic) && <button onClick={() => { setQuery(""); setTopic(""); }}>Clear filters</button>}
     </>}

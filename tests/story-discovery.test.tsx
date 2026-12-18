@@ -16,7 +16,7 @@ describe("story discovery", () => {
     fireEvent.change(screen.getByLabelText("Search stories"), { target: { value: "missing" } });
     expect(screen.getByText("No stories match your search.")).toBeTruthy();
     fireEvent.click(screen.getByText("Clear filters"));
-    fireEvent.click(screen.getAllByText("Read story")[0]);
+    fireEvent.click(screen.getByRole("button", { name: "Read story: First story" }));
     expect(onRead).toHaveBeenCalledWith(stories[0]);
   });
   it("preserves saved phrase access during offline failure", () => {
@@ -59,7 +59,7 @@ it("searches normalized story text and linked labels while preserving topic and 
   fireEvent.change(search, { target: { value: "CAFE\u0301 walk" } });
   expect(screen.getByText("1 story found")).toBeTruthy();
   fireEvent.change(screen.getByLabelText("Topic"), { target: { value: "Travel" } });
-  fireEvent.click(screen.getByText("Read story"));
+  fireEvent.click(screen.getByRole("button", { name: "Read story: A story" }));
   expect(onRead).toHaveBeenCalledWith(results[0]);
   fireEvent.change(search, { target: { value: "privateword" } });
   expect(screen.getByText("0 stories found")).toBeTruthy();
