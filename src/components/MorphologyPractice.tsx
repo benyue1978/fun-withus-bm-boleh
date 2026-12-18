@@ -2,6 +2,7 @@ import { useEffect, useId, useRef, useState } from "react";
 import type { MorphologyLesson as Lesson, MorphologyExample as ExampleData } from "../domain/morphology-practice";
 import type { WordChallengeKind } from "../learner/word-challenge-binding";
 import "./MorphologyPractice.css";
+import { WordProductionPractice } from "./WordProductionPractice";
 
 type Props = { kind: WordChallengeKind; editionId: string; checksum: string };
 const affixOptions = ["meN-…-i", "meN-", "ke-…-an", "ter-", "beR-", "-kan", "beR-…-an", "meN-…-kan"];
@@ -16,6 +17,7 @@ export default function MorphologyPractice({ kind, editionId, checksum }: Props)
     <p>{lesson.theme} · {lesson.examples.length} examples</p>
     {kind === "root-affix" && <p>The root is the base word. In affix patterns, N and R represent sounds that can change with the root.</p>}
     <PracticeSession key={editionId} lesson={lesson} />
+    <WordProductionPractice key={"production-" + editionId} lesson={lesson} />
   </details>;
 }
 
