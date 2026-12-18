@@ -1,0 +1,67 @@
+{
+  "formatVersion": 1,
+  "issue": 331,
+  "acceptanceIssue": 231,
+  "status": "proposed-unapproved",
+  "baseline": "0b92a580b7f79392475fc80b952346fc24080ba9",
+  "bindings": [
+    {
+      "path": "docs/research/public-pilot-protocol.md",
+      "sha256": "a7c40a256053cc9e603e0c2729efe73e4308f3ecd8150086cf5d3b80c2e0e1a6"
+    },
+    {
+      "path": "artifacts/PACK-04/candidate/pack.json",
+      "sha256": "2198ea5ded29040efb809015e73b541fea950df1a621964fec32f3cd08cb0a4e"
+    },
+    {
+      "path": "artifacts/PACK-04/candidate-manifest.json",
+      "sha256": "dd59ba3d23dccacf970c1ea29c8485e7d44d5ec6327a4620302b0de970339aff"
+    },
+    {
+      "path": "tools/pilot-metrics/metrics.mjs",
+      "sha256": "dc7604277c92a74a34b94de3cb4db6b570b6a197ca9848b43dd6dc707d35211a"
+    },
+    {
+      "path": "artifacts/REL-05/eligibility.json",
+      "sha256": "5bbf05764976d397bc83397946ad999b87db5735e6f7417b8ccbee9a1d853876"
+    },
+    {
+      "path": "artifacts/REL-05/build-files.json",
+      "sha256": "0157b709eedfd0041f67efbada54e2cd9751553b0b08a2eecef90ed4cbae8aff"
+    }
+  ],
+  "proposal": {
+    "enrollmentTarget": 30,
+    "primaryDays": 14,
+    "extendedDays": 30,
+    "issue231MinimumRealLearners": 30,
+    "extendedConsentRequired": true
+  },
+  "ownerDecision": {
+    "decision": null,
+    "ownerRole": null,
+    "decisionDate": null,
+    "approvalReference": null,
+    "approvedCandidateBuildSha256": null,
+    "taskAndScoringSha256": null,
+    "consentVersion": null,
+    "retentionDeadline": null,
+    "supportChannel": null,
+    "withdrawalChannel": null,
+    "restrictedStorageReference": null,
+    "exclusionRules": null,
+    "attritionPlan": null
+  },
+  "results": {
+    "invited": null,
+    "consented": null,
+    "activated": null,
+    "withdrawn": null,
+    "primaryObserved": null,
+    "extendedConsented": null,
+    "extendedObserved30Days": null,
+    "metricReportReference": null,
+    "findingsAndRecheckReference": null,
+    "issue231Decision": null
+  }
+}
