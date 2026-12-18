@@ -1,4 +1,4 @@
-import { projectDialoguePractice } from "./scripts/dialogue-practice.mjs";
+import { selectDialoguePractice } from "./scripts/dialogue-practice.mjs";
 import { execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
 import { copyFileSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
@@ -32,7 +32,7 @@ const morphology = candidate?.metadata.wordChallenges?.length
   ? projectMorphologyPractice(JSON.parse(readFileSync("content/morphology-practice.v1.json", "utf8")), candidate.metadata.wordChallenges)
   : null;
 const dialogue = candidate?.metadata.contentChecksum
-  ? projectDialoguePractice(JSON.parse(readFileSync("content/dialogue-practice.v1.json", "utf8")), candidate.metadata.contentChecksum)
+  ? selectDialoguePractice(JSON.parse(readFileSync("content/dialogue-practice.v1.json", "utf8")), candidate.metadata.contentChecksum, process.env.BM_PACK_MODE === "public-v1")
   : null;
 const buildId = process.env.BM_PACK_MODE === "public-v1" && candidate
   ? publicBuildId(process.cwd(), candidate.metadata) : currentBuildId();

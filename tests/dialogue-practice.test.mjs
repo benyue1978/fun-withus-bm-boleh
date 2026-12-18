@@ -21,3 +21,12 @@ test('dialogue rejects broken, cyclic and unreachable routes', () => {
   copy.lessons[0].nodes.push({ ...copy.lessons[0].nodes[0], id: 'unreachable' });
   assert.throws(() => projectDialoguePractice(copy, copy.packChecksum));
 });
+
+test('legacy local packs omit dialogue and public builds reject mismatches', async () => {
+  const { selectDialoguePractice } = await import('../scripts/dialogue-practice.mjs');
+  const legacy = '0'.repeat(64);
+  assert.equal(selectDialoguePractice(data, legacy), null);
+  assert.equal(selectDialoguePractice(data, legacy, false), null);
+  assert.throws(() => selectDialoguePractice(data, legacy, true), /Invalid dialogue practice/);
+  assert.equal(selectDialoguePractice(data, data.packChecksum, true).lessons.length, 8);
+});

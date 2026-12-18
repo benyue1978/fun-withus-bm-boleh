@@ -6,6 +6,7 @@ import path from 'node:path';
 import { evaluateRelease as evaluateObservedRelease } from '../tools/content-release/public-v2-gate.mjs';
 import { buildEvaluationManifest } from './public-contract-v1.3.mjs';
 import { bindWordChallenges } from './word-challenge-descriptors.mjs';
+import { projectDialoguePractice } from './dialogue-practice.mjs';
 import { validateMorphologyPractice } from './validate-morphology-practice.mjs';
 import process from 'node:process';
 
@@ -137,6 +138,7 @@ export async function preparePublicPack(root) {
   };
   const wordChallenges = bindWordChallenges(JSON.parse(resolveArtifact('content/runtime-word-challenges.json').bytes), projection);
   validateMorphologyPractice(JSON.parse(resolveArtifact('content/morphology-practice.v1.json').bytes), wordChallenges);
+  projectDialoguePractice(JSON.parse(resolveArtifact('content/dialogue-practice.v1.json').bytes), projection.contentVersionRef.checksum);
   const projectionAsset = asset('projection', projection);
   const evaluator = asset('evaluator', buildEvaluationManifest(pack));
   return { metadata: { storyTopics: Object.fromEntries((pack.arcs ?? []).filter(a => typeof a.title === 'string').map(a => [a.id, a.title])),

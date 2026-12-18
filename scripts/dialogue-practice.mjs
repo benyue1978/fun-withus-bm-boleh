@@ -46,3 +46,9 @@ export function projectDialoguePractice(data, checksum) {
       nodes: nodes.map(({id,scene,choices}) => ({id,scene,choices: choices.map(({text,feedback,next,accepted}) =>
         ({text,feedback,next,accepted}))}))})) };
 }
+
+// Legacy and synthetic local packs do not contain the PACK-04 anchor editions.
+export function selectDialoguePractice(data, checksum, publicBuild = false) {
+  if (data.packChecksum !== checksum && !publicBuild) return null;
+  return projectDialoguePractice(data, checksum);
+}
