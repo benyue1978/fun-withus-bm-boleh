@@ -6,15 +6,16 @@ import path from 'node:path';
 import { evaluateRelease as evaluateObservedRelease } from '../tools/content-release/public-v2-gate.mjs';
 import { buildEvaluationManifest } from './public-contract-v1.3.mjs';
 import { bindWordChallenges } from './word-challenge-descriptors.mjs';
+import { validateMorphologyPractice } from './validate-morphology-practice.mjs';
 import process from 'node:process';
 
 const hash = bytes => createHash('sha256').update(bytes).digest('hex');
 const nonempty = value => typeof value === 'string' && value.trim().length > 0;
-const kinds = ['editorial', 'rights', 'pilot', 'privacy', 'qa', 'rollback'];
+const kinds = ['editorial', 'rights', 'pilot', 'privacy', 'qa', 'rollback', 'morphology-editorial', 'morphology-rights'];
 
 // Hash working bytes, including uncommitted changes, of tracked build inputs.
 export function buildFingerprint(root) {
-  const files = execFileSync('git', ['ls-files', '--cached', '--others', '--exclude-standard', '-z', '--', 'content/packs/smoke-pack.v1.json', 'content/runtime-word-challenges.json', 'src', 'public', 'scripts', 'tools', 'content/schema', 'content/reviews', 'vite.config.ts', 'package.json', 'pnpm-lock.yaml', 'tsconfig*.json', 'index.html', 'vercel.json'], { cwd: root }).toString().split('\0').filter(Boolean).sort();
+  const files = execFileSync('git', ['ls-files', '--cached', '--others', '--exclude-standard', '-z', '--', 'content/packs/smoke-pack.v1.json', 'content/runtime-word-challenges.json', 'content/morphology-practice.v1.json', 'src', 'public', 'scripts', 'tools', 'content/schema', 'content/reviews', 'vite.config.ts', 'package.json', 'pnpm-lock.yaml', 'tsconfig*.json', 'index.html', 'vercel.json'], { cwd: root }).toString().split('\0').filter(Boolean).sort();
   if (!files.includes('vite.config.ts') || !files.includes('pnpm-lock.yaml')) throw new Error('Build inputs unavailable');
   return hash(JSON.stringify(files.map(file => [file, hash(readFileSync(path.join(root, file)))])));
 }
@@ -47,6 +48,9 @@ export function validatePublicAuthorization({ authorization, resolveArtifact, bu
   const bindings = readPin(subject.bindingsPath, subject.bindingsSha256);
   const subjectSha256 = hash(JSON.stringify([subject.contentPath, subject.contentSha256,
     subject.reportPath, subject.reportSha256, subject.bindingsPath, subject.bindingsSha256, subject.buildSha256]));
+  const morphology = resolveArtifact('content/morphology-practice.v1.json');
+  if (!morphology) fail('missing morphology');
+  const morphologySha256 = hash(morphology.bytes);
   for (const kind of kinds) {
     const pin = authorization.evidence?.[kind];
     if (!pin || !nonempty(pin.path) || !validHash(pin.sha256)) fail('missing ' + kind);
@@ -57,7 +61,10 @@ export function validatePublicAuthorization({ authorization, resolveArtifact, bu
         record.decision !== 'approved' || !nonempty(record.authority) ||
         (kind === 'editorial' && record.qualification !== 'qualified-malay-editor') ||
         (kind === 'rights' && record.scope !== 'public-distribution') ||
-        (kind === 'rollback' && !nonempty(record.rollbackTarget))) fail('invalid ' + kind);
+        (kind === 'rollback' && !nonempty(record.rollbackTarget)) ||
+        (kind.startsWith('morphology-') && record.contentSha256 !== morphologySha256) ||
+        (kind === 'morphology-editorial' && record.qualification !== 'qualified-malay-editor') ||
+        (kind === 'morphology-rights' && record.scope !== 'public-distribution')) fail('invalid ' + kind);
   }
   return { content, report, bindings, subject };
 }
@@ -123,6 +130,7 @@ export async function preparePublicPack(root) {
     return { path: 'content/learner/' + kind + '-' + sha256 + '.json', sha256, bytes };
   };
   const wordChallenges = bindWordChallenges(JSON.parse(resolveArtifact('content/runtime-word-challenges.json').bytes), projection);
+  validateMorphologyPractice(JSON.parse(resolveArtifact('content/morphology-practice.v1.json').bytes), wordChallenges);
   const projectionAsset = asset('projection', projection);
   const evaluator = asset('evaluator', buildEvaluationManifest(pack));
   return { metadata: { storyTopics: Object.fromEntries((pack.arcs ?? []).filter(a => typeof a.title === 'string').map(a => [a.id, a.title])),

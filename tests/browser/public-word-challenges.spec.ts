@@ -24,6 +24,23 @@ for (const [lesson, label] of [["02", "Root and affix practice"], ["06", "Redupl
     await page.getByRole("button", { name: `Open Lesson ${lesson}` }).click();
     await expect(page.getByRole("region", { name: label })).toBeVisible();
     await expect(page.getByRole("radio").first()).toBeVisible();
+    await page.setViewportSize({ width: lesson === "02" ? 390 : 1280, height: 900 });
+    const summary = page.getByText(lesson === "02" ? "Optional root and affix practice" : "Optional reduplication practice");
+    await summary.focus();
+    await page.keyboard.press("Enter");
+    await expect(page.getByText("Example 1 of 2")).toBeVisible();
+    if (lesson === "02") {
+      await page.getByLabel("faham", { exact: true }).check();
+      await page.getByLabel("meN-…-i", { exact: true }).check();
+    } else {
+      await expect(page.getByText("Buku-buku itu disusun di atas rak.")).toBeVisible();
+      await page.getByLabel("buku", { exact: true }).check();
+      await page.getByLabel("books in a group", { exact: true }).check();
+    }
+    await page.getByRole("button", { name: "Check practice" }).click();
+    await expect(page.getByRole("status").filter({ hasText: "That fits" })).toBeVisible();
+    await page.getByRole("button", { name: "Next example" }).click();
+    await expect(page.getByText("Example 2 of 2")).toBeVisible();
     await context.setOffline(true);
     await page.reload();
     await expect(page.getByRole("region", { name: label })).toBeVisible();

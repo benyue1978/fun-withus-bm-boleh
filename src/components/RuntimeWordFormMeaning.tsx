@@ -1,4 +1,6 @@
-import { useEffect, useId, useRef, useState } from "react";
+import { WordChallengeContext } from "../learner/word-challenge-context";
+import { WordFormPractice } from "./WordFormPractice";
+import { useContext, useEffect, useId, useRef, useState } from "react";
 import { initialAttempt, resumeAttempt, transitionAttempt, type AttemptContext, type AttemptEffect, type AttemptState } from "../domain/runtime-puzzle-attempt";
 import type { Attempt } from "../domain/progress";
 import { typedResponseIdentity } from "../domain/response-evaluator";
@@ -48,6 +50,7 @@ export function WordFormMeaning(props: WordFormMeaningProps) {
 }
 
 function WordFormSession(props: WordFormMeaningProps) {
+  const challenge = useContext(WordChallengeContext);
   const { context } = props;
   const view = wordFormView(context, props.projection);
   const [state, setState] = useState<AttemptState | null>(() => {
@@ -145,6 +148,7 @@ function WordFormSession(props: WordFormMeaningProps) {
     <div className="situation-puzzle__scene" lang={view.authoringLocale}><h2>Situation</h2><p>{view.prompt}</p></div>
     <h2 id={id + "-question"} lang={view.authoringLocale}>{view.question}</h2>
     <p id={id + "-form"}>Word form · <strong lang={view.locale}>{view.form.text}</strong></p>
+    {!feedback && view.step === 1 && challenge && <WordFormPractice kind={challenge.kind} editionId={challenge.editionId} checksum={context.ref.pack.checksum} />}
     {!feedback && <>
       <fieldset className="situation-puzzle__choices" aria-labelledby={id + "-question"} aria-describedby={id + "-form"}
         aria-busy={busy} disabled={!!retryAction}>

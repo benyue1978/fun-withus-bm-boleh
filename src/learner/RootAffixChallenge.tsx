@@ -1,4 +1,5 @@
 import { useCallback, type ComponentProps } from "react";
+import { WordChallengeContext } from "./word-challenge-context";
 import { JourneyEditionPlayer } from "../components/JourneyEditionPlayer";
 import type { JourneyBundleLoader } from "./journey-overview";
 import { matchesWordChallenge, type WordChallengeDescriptor } from "./word-challenge-binding";
@@ -14,5 +15,5 @@ export function RootAffixChallenge({ loadBundle, editionId, descriptor, ...props
       throw new Error("Challenge is unavailable");
     return bundle;
   }, [loadBundle, editionId, descriptor]);
-  return <section aria-label="Root and affix practice"><JourneyEditionPlayer {...props} editionId={editionId} loadBundle={checkedLoader} /></section>;
+  return <WordChallengeContext.Provider value={{ kind: "root-affix", editionId }}><section aria-label="Root and affix practice"><JourneyEditionPlayer {...props} editionId={editionId} loadBundle={checkedLoader} /></section></WordChallengeContext.Provider>;
 }
