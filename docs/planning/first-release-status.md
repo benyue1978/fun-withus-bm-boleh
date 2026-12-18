@@ -16,3 +16,14 @@
 3. 对获授权的确切版本验证 Vercel 路由、缓存、离线更新及回滚。发布资格和正式上线各需独立决定。
 
 当前没有真实参与者结果或公开上线授权。自动化测试和代理评审不能证明学习效果或授予使用权。
+
+## 2026-12-18 候选增补
+
+在上述 60 课基线上，新增以下可选练习与发现能力。主线的四种计分模板和原有进度契约保持不变。
+
+- [GAME-05](https://github.com/benyue1978/fun-withus-bm-boleh/pull/322) 为八个课程主题提供双路径对话，包含反馈、重试及离线继续。对话内容绑定候选校验值，公开使用需独立语言与权利决定。
+- [GAME-06](https://github.com/benyue1978/fun-withus-bm-boleh/pull/323) 在 15 个词形课提供 30 个主动构词模型，支持输入、比较和重试。回复只留在当前会话内存。
+- [LONG-02](https://github.com/benyue1978/fun-withus-bm-boleh/pull/324) 按本地日期和本次访问的重播次数轮换已有迁移情境，并让综合课使用原目标。重新打开应用会重置本次访问次数。
+- [UX-04](https://github.com/benyue1978/fun-withus-bm-boleh/issues/325) 将已完成故事的正文及明确关联的词形和释义纳入搜索。搜索词仅保留在当前页面。
+
+[对话](../../artifacts/GAME-05/README.md)、[构词](../../artifacts/GAME-06/README.md)、[长期练习](../../artifacts/LONG-02/README.md)和[阅读搜索](../../artifacts/UX-04/README.md)分别记录验证与限制。新增活动的自动测试和代理评审仍不能代替合格编辑、权利确认、真实学习者及辅助技术验证。公开 beta 与正式上线授权继续处于待完成状态。
