@@ -15,3 +15,20 @@
 .dialogue-practice label { display: flex; align-items: baseline; gap: .65rem; padding: .75rem; }
 .dialogue-practice a { color: #175c65; text-underline-offset: .15em; }
 .dialogue-practice :focus-visible { outline: 3px solid #155f9b; outline-offset: 3px; }
+.dialogue-practice .situation-puzzle__choice { margin-block: .45rem; }
+.dialogue-practice button {
+  font: inherit;
+  font-weight: 700;
+  padding: .7rem 1rem;
+  border: 2px solid #175c65;
+  border-radius: .7rem;
+  color: #fff;
+  background: #175c65;
+  cursor: pointer;
+}
+.dialogue-practice button:disabled {
+  color: #455b5c;
+  background: #d4dfdd;
+  border-color: #9eafad;
+  cursor: not-allowed;
+}
