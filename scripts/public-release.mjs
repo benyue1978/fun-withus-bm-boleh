@@ -11,11 +11,11 @@ import process from 'node:process';
 
 const hash = bytes => createHash('sha256').update(bytes).digest('hex');
 const nonempty = value => typeof value === 'string' && value.trim().length > 0;
-const kinds = ['editorial', 'rights', 'pilot', 'privacy', 'qa', 'rollback', 'morphology-editorial', 'morphology-rights'];
+const kinds = ['editorial', 'rights', 'pilot', 'privacy', 'qa', 'rollback', 'morphology-editorial', 'morphology-rights', 'dialogue-editorial', 'dialogue-rights'];
 
 // Hash working bytes, including uncommitted changes, of tracked build inputs.
 export function buildFingerprint(root) {
-  const files = execFileSync('git', ['ls-files', '--cached', '--others', '--exclude-standard', '-z', '--', 'content/packs/smoke-pack.v1.json', 'content/runtime-word-challenges.json', 'content/morphology-practice.v1.json', 'src', 'public', 'scripts', 'tools', 'content/schema', 'content/reviews', 'vite.config.ts', 'package.json', 'pnpm-lock.yaml', 'tsconfig*.json', 'index.html', 'vercel.json'], { cwd: root }).toString().split('\0').filter(Boolean).sort();
+  const files = execFileSync('git', ['ls-files', '--cached', '--others', '--exclude-standard', '-z', '--', 'content/packs/smoke-pack.v1.json', 'content/runtime-word-challenges.json', 'content/morphology-practice.v1.json', 'content/dialogue-practice.v1.json', 'src', 'public', 'scripts', 'tools', 'content/schema', 'content/reviews', 'vite.config.ts', 'package.json', 'pnpm-lock.yaml', 'tsconfig*.json', 'index.html', 'vercel.json'], { cwd: root }).toString().split('\0').filter(Boolean).sort();
   if (!files.includes('vite.config.ts') || !files.includes('pnpm-lock.yaml')) throw new Error('Build inputs unavailable');
   return hash(JSON.stringify(files.map(file => [file, hash(readFileSync(path.join(root, file)))])));
 }
@@ -51,6 +51,9 @@ export function validatePublicAuthorization({ authorization, resolveArtifact, bu
   const morphology = resolveArtifact('content/morphology-practice.v1.json');
   if (!morphology) fail('missing morphology');
   const morphologySha256 = hash(morphology.bytes);
+  const dialogue = resolveArtifact('content/dialogue-practice.v1.json');
+  if (!dialogue) fail('missing dialogue');
+  const dialogueSha256 = hash(dialogue.bytes);
   for (const kind of kinds) {
     const pin = authorization.evidence?.[kind];
     if (!pin || !nonempty(pin.path) || !validHash(pin.sha256)) fail('missing ' + kind);
@@ -62,6 +65,9 @@ export function validatePublicAuthorization({ authorization, resolveArtifact, bu
         (kind === 'editorial' && record.qualification !== 'qualified-malay-editor') ||
         (kind === 'rights' && record.scope !== 'public-distribution') ||
         (kind === 'rollback' && !nonempty(record.rollbackTarget)) ||
+        (kind.startsWith('dialogue-') && record.contentSha256 !== dialogueSha256) ||
+        (kind === 'dialogue-editorial' && record.qualification !== 'qualified-malay-editor') ||
+        (kind === 'dialogue-rights' && record.scope !== 'public-distribution') ||
         (kind.startsWith('morphology-') && record.contentSha256 !== morphologySha256) ||
         (kind === 'morphology-editorial' && record.qualification !== 'qualified-malay-editor') ||
         (kind === 'morphology-rights' && record.scope !== 'public-distribution')) fail('invalid ' + kind);

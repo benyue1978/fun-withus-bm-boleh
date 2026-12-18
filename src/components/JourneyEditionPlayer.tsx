@@ -1,3 +1,4 @@
+import { DialoguePractice } from "./DialoguePractice";
 import { useEffect, useRef, useState } from "react";
 import { initialAttempt, openAttemptContext, resumeAttempt, type AttemptEffect, type AttemptState } from "../domain/runtime-puzzle-attempt";
 import type { PuzzleSession } from "../domain/puzzle-progress";
@@ -110,7 +111,7 @@ export function JourneyEditionPlayer({ editionId, loadBundle, onFeedback, onResu
   };
   // A saved session resumes directly, including a first-step hint or draft.
   const warmup = step === 0 && !session ? resolveLessonWarmup(data.projection, context, editionId) : null;
-  if (ordering) return <><LessonWarmup value={warmup} onReturn={onExit} />{data.synthesis && <p className="eyebrow">Synthesis · Practise earlier targets</p>}<SentenceOrderingPuzzle context={context} projection={data.projection}
+  if (ordering) return <><LessonWarmup value={warmup} onReturn={onExit} /><DialoguePractice editionId={editionId} checksum={context?.ref.pack.checksum ?? ""} />{data.synthesis && <p className="eyebrow">Synthesis · Practise earlier targets</p>}<SentenceOrderingPuzzle context={context} projection={data.projection}
     savedAttempt={session?.state.ref.stepId === context?.ref.stepId ? session?.state : undefined}
     createSubmission={() => ({ id: "attempt-" + crypto.randomUUID(), submittedAtUtc: new Date().toISOString() })}
     onCheckpoint={async (state, effect) => {
@@ -142,7 +143,7 @@ export function JourneyEditionPlayer({ editionId, loadBundle, onFeedback, onResu
       else { setSession(null); setStep(step + 1); onResume(); }
     }} onExit={onExit} /></>;
   if (!Component) return null;
-  return <><LessonWarmup value={warmup} onReturn={onExit} />{data.synthesis && <p className="eyebrow">Synthesis · Practise earlier targets</p>}<Component context={context} projection={data.projection} profileId={puzzleProfileId}
+  return <><LessonWarmup value={warmup} onReturn={onExit} /><DialoguePractice editionId={editionId} checksum={context?.ref.pack.checksum ?? ""} />{data.synthesis && <p className="eyebrow">Synthesis · Practise earlier targets</p>}<Component context={context} projection={data.projection} profileId={puzzleProfileId}
     savedAttempt={session?.state.ref.stepId === context?.ref.stepId ? session?.state : undefined}
     createSubmission={() => ({ id: "attempt-" + crypto.randomUUID(), submittedAtUtc: new Date().toISOString() })}
     onCheckpoint={checkpoint} onReload={() => { setData(null); setFailed(false); setSession(null); setStep(0); setReload(n => n + 1); }}

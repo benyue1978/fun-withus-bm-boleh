@@ -8,3 +8,5 @@ interface ImportMetaEnv {
 
 declare const __MORPHOLOGY_ENABLED__: boolean;
 declare const __MORPHOLOGY_DATA__: import("./domain/morphology-practice").MorphologyPracticeData | null;
+
+declare const __DIALOGUE_DATA__: import("./domain/dialogue-practice").DialoguePracticeData | null;
