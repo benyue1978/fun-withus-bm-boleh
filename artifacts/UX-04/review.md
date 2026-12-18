@@ -1,0 +1,18 @@
+# UX-04 independent review
+
+Issue #UX-04. Reviewed revision 7960d7117f7a6a97ed1de34218a7f5135d131476 independently of the author.
+
+## Evidence
+
+- Search indexes story body, title, topic and explicitly linked target forms and glosses. Completed stops and unique edition, spark, puzzle and highlight links are checked against the supplied projection. Version and checksum accompany the selected story.
+- The candidate test verifies all 60 stories, linked labels and exclusion of an incomplete stop. Synthetic tests cover normalization, combined terms, topic filtering, private editorial fields, broken links and offline messaging.
+- `pnpm exec vitest run tests/story-discovery.test.tsx tests/story-search-candidate.test.ts` passed 5 tests in 2 files after frozen lockfile installation.
+- Search input remains component state. No query persistence is introduced by this change. Native labelled search and select controls and status announcements are present.
+
+## Finding
+
+UX-04-R1, S3, accessibility. Story list buttons all have the accessible name “Read story” (StoryDiscovery.tsx), making screen-reader button navigation ambiguous. Recommend including the story title in the accessible name. Open pending author disposition and independent recheck.
+
+## Limitations
+
+Browser and screen-reader interaction were inspected in source only in this review. Unit tests simulate offline state and do not prove cached network recovery. Candidate completion is synthetic. No linguistic or rights validation was performed.
