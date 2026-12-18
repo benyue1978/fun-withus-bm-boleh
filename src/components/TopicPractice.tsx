@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import type { DailyJourney } from "../domain/daily-journey";
 import { matchesReviewModel } from "../domain/review-response";
-import { samePracticeLesson, topicPracticeLessons, type TopicPracticeLesson } from "../domain/topic-practice";
+import { samePracticeLesson, topicPracticeLessons, type TopicPracticeLesson, type PracticeRotation } from "../domain/topic-practice";
 import { reviewSessionStore, type ReviewSourceProjection } from "../learner/review-session";
 import type { JourneyBundleLoader } from "../learner/journey-overview";
 
@@ -24,6 +24,9 @@ export function TopicPractice({ projection, journey, titles, loadBundle, onExit,
   const [busy, setBusy] = useState(false);
   const [pending, setPending] = useState(false);
   const lock = useRef(false);
+  // Replays rotate during this visit. Calendar rotation also works after reload.
+  const replays = useRef(new Map<string, number>());
+  const rotation = useRef<PracticeRotation | undefined>(undefined);
   const heading = useRef<HTMLHeadingElement>(null);
   const mounted = useRef(true);
   useEffect(() => { mounted.current = true; return () => { mounted.current = false; }; }, []);
@@ -33,7 +36,14 @@ export function TopicPractice({ projection, journey, titles, loadBundle, onExit,
   const prompt = active?.prompts[index];
   const reset = () => { setActive(null); setIndex(0); setReply(""); setPhase("answer"); setResult(""); setError(""); };
   const start = (lesson: TopicPracticeLesson) => {
-    setActive(lesson); setIndex(0); setReply(""); setPhase("answer"); setResult(""); setError("");
+    const key = JSON.stringify([journey.localDate, lesson.editionId]);
+    const replay = replays.current.get(key) ?? 0;
+    const selection = { localDate: journey.localDate, replay };
+    const selected = topicPracticeLessons(projection, journey, titles, selection).find(l => l.editionId === lesson.editionId);
+    if (!selected) { setError("This lesson is unavailable."); return; }
+    replays.current.set(key, replay + 1);
+    rotation.current = selection;
+    setActive(selected); setIndex(0); setReply(""); setPhase("answer"); setResult(""); setError("");
   };
   const check = async () => {
     if (!active || !prompt || !reply.trim() || lock.current) return;
@@ -41,7 +51,7 @@ export function TopicPractice({ projection, journey, titles, loadBundle, onExit,
     try {
       const latest = await loadBundle();
       if (!mounted.current) return;
-      const matching = topicPracticeLessons(latest.projection, journey, titles).find(l => l.editionId === active.editionId);
+      const matching = topicPracticeLessons(latest.projection, journey, titles, rotation.current).find(l => l.editionId === active.editionId);
       if (!samePracticeLesson(active, matching)) {
         reset(); setError("This content version changed. Choose a lesson again."); return;
       }
@@ -66,7 +76,7 @@ export function TopicPractice({ projection, journey, titles, loadBundle, onExit,
     try {
       const latest = await loadBundle();
       if (!mounted.current) return;
-      const matching = topicPracticeLessons(latest.projection, journey, titles).find(l => l.editionId === active.editionId);
+      const matching = topicPracticeLessons(latest.projection, journey, titles, rotation.current).find(l => l.editionId === active.editionId);
       if (!samePracticeLesson(active, matching)) {
         if (reviewSessionStore.hasPending()) throw new Error("A review change is awaiting confirmation");
         reset(); setError("This content version changed. Choose a lesson again."); return;
@@ -98,14 +108,15 @@ export function TopicPractice({ projection, journey, titles, loadBundle, onExit,
           {topics.map(([id, title]) => <option key={id} value={id}>{title}</option>)}
         </select></label>
         <ul className="archive-list">{lessons.filter(l => l.topicId === selectedTopic).map(l => <li key={l.editionId}>
-          <strong lang="ms">{l.title}</strong><button className="practice-secondary" onClick={() => start(l)}>Start challenge</button>
+          <strong lang="ms">{l.title}</strong><button className="practice-secondary" aria-label={"Start challenge: " + l.title} onClick={() => start(l)}>Start challenge</button>
         </li>)}</ul>
       </> : <p role="status">Complete a lesson to unlock topic challenges.</p>}
       {error && <p role="alert">{error}</p>}
     </> : phase === "complete" ? <>
       <h1 ref={heading} tabIndex={-1}>Challenge complete</h1>
       <p role="status">You practiced {active.prompts.length} situations. Errors have been scheduled for review.</p>
-      <button className="primary-action" onClick={reset}>Choose another challenge</button>
+      <button className="primary-action" onClick={() => start(active)}>Replay challenge</button>
+      <button onClick={reset}>Choose another challenge</button>
     </> : prompt && <>
       <h1 ref={heading} tabIndex={-1}>{phase === "compare" ? "Compare your reply" : phase === "feedback" ? "Practice feedback" : "A new situation"}</h1>
       <p>{active.topic} · {index + 1} / {active.prompts.length}</p>
@@ -113,11 +124,11 @@ export function TopicPractice({ projection, journey, titles, loadBundle, onExit,
         <span key={p.id} className={i <= index ? "is-filled" : ""} />)}</div>
       <div className="practice-card"><p className="practice-context">{prompt.context}</p>
       {phase === "answer" && <form onSubmit={e => { e.preventDefault(); void check(); }}>
-        <label>Your reply<textarea value={reply} onChange={e => setReply(e.target.value)} disabled={busy} /></label>
+        <label>Your reply<textarea lang="ms" value={reply} onChange={e => setReply(e.target.value)} disabled={busy} /></label>
         <button className="primary-action" disabled={busy || !reply.trim()}>Check answer</button>
       </form>}
       {phase === "compare" && <>
-        <p>Your reply</p><p>{reply}</p><p>Model reply</p><p lang="ms">{prompt.model}</p>
+        <p>Your reply</p><p lang="ms">{reply}</p><p>Model reply</p><p lang="ms">{prompt.model}</p>
         <p>Does your reply fit the situation?</p>
         <button disabled={busy || pending} onClick={() => void assess(true)}>It fits</button> <button disabled={busy} onClick={() => void assess(false)}>{pending ? "Retry review change" : "Needs practice"}</button>
         <button disabled={busy || pending} onClick={() => setPhase("answer")}>Edit reply</button>
