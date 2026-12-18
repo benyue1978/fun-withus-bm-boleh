@@ -70,6 +70,7 @@ jobs:
       - run: corepack prepare pnpm@12.9.1 --activate
       - run: pnpm install --frozen-lockfile
       - run: pnpm unit
+      - run: node --test tests/dialogue-practice.test.mjs
       - run: node --test tests/assembled-internal-pack.test.mjs
       - run: node --test tests/local-assembled-pack.test.mjs
       - run: node --test tests/content-02*.test.mjs

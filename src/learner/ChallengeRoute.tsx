@@ -1,3 +1,4 @@
+import { DialogueRouteSupplement } from "./DialogueRouteSupplement";
 import type { ComponentProps } from "react";
 import { JourneyEditionPlayer } from "../components/JourneyEditionPlayer";
 import { RootAffixChallenge } from "./RootAffixChallenge";
@@ -13,7 +14,7 @@ export function ChallengeRoute({ descriptors = [], ...props }: ComponentProps<ty
     return <section><h1>Content unavailable</h1><p role="alert">This challenge cannot be opened.</p>
       <button onClick={props.onExit}>Return to route</button></section>;
   const descriptor = matches[0];
-  if (descriptor?.kind === "root-affix") return <RootAffixChallenge {...props} descriptor={descriptor} />;
-  if (descriptor?.kind === "reduplication") return <ReduplicationChallenge {...props} descriptor={descriptor} />;
-  return <JourneyEditionPlayer {...props} />;
+  if (descriptor?.kind === "root-affix") return <DialogueRouteSupplement editionId={props.editionId} loadBundle={props.loadBundle}><RootAffixChallenge {...props} descriptor={descriptor} /></DialogueRouteSupplement>;
+  if (descriptor?.kind === "reduplication") return <DialogueRouteSupplement editionId={props.editionId} loadBundle={props.loadBundle}><ReduplicationChallenge {...props} descriptor={descriptor} /></DialogueRouteSupplement>;
+  return <DialogueRouteSupplement editionId={props.editionId} loadBundle={props.loadBundle}><JourneyEditionPlayer {...props} /></DialogueRouteSupplement>;
 }
