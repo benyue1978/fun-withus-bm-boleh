@@ -18,7 +18,7 @@ const projection = () => ({
     { id: "r4", targetId: "t2", introducedByEditionId: "e2", transferContext: "Ask price", answerModel: "Berapa harganya?" }
   ]
 });
-const journey = { stops: [{ id: "e1", status: "complete" }, { id: "e2", status: "not-started" }] } as unknown as DailyJourney;
+const journey = { localDate: "1970-01-01", stops: [{ id: "e1", status: "complete" }, { id: "e2", status: "not-started" }] } as unknown as DailyJourney;
 const titles = { food: "Food and markets" };
 afterEach(cleanup);
 describe("topic practice", () => {
@@ -79,5 +79,40 @@ describe("topic practice", () => {
     fireEvent.click(screen.getByRole("button", { name: "Check answer" }));
     await waitFor(() => expect(screen.getByRole("alert")).toHaveTextContent("content version changed"));
     expect(screen.queryByLabelText("Your reply")).toBeNull();
+  });
+});
+
+describe("practice context rotation", () => {
+  it("rotates across local dates and explicit replays independent of input ordering", () => {
+    const p = projection();
+    const select = (localDate: string, replay: number) =>
+      topicPracticeLessons(p, journey, titles, { localDate, replay })[0];
+    expect(select("1970-01-01", 0).prompts[0].id).toBe("r2");
+    expect(select("1970-01-01", 1).prompts[0].id).toBe("r1");
+    expect(select("1970-01-02", 0).prompts[0].id).toBe("r1");
+    expect(select("1970-01-01", 2).prompts[0].id).toBe("r2");
+    p.reviewPrompts.reverse();
+    expect(select("1970-01-01", 1).prompts[0].id).toBe("r1");
+    expect(() => select("invalid", 0)).toThrow();
+  });
+  it("replays with a new prompt and binds the error to that prompt", async () => {
+    const p = projection(), recordPracticeError = vi.fn().mockResolvedValue(undefined);
+    render(<TopicPractice projection={p} journey={journey} titles={titles}
+      loadBundle={async () => ({ projection: p, manifest: {} })} onReview={vi.fn()} onExit={vi.fn()}
+      recordPracticeError={recordPracticeError} />);
+    fireEvent.click(screen.getByRole("button", { name: "Start challenge" }));
+    fireEvent.change(screen.getByLabelText("Your reply"), { target: { value: "Teh, sila." } });
+    fireEvent.click(screen.getByRole("button", { name: "Check answer" }));
+    await screen.findByRole("button", { name: "Continue" });
+    fireEvent.click(screen.getByRole("button", { name: "Continue" }));
+    fireEvent.click(screen.getByRole("button", { name: "Replay challenge" }));
+    expect(screen.getByText("Order water")).toBeVisible();
+    expect(screen.getByLabelText("Your reply")).toHaveAttribute("lang", "ms");
+    fireEvent.change(screen.getByLabelText("Your reply"), { target: { value: "wrong" } });
+    fireEvent.click(screen.getByRole("button", { name: "Check answer" }));
+    await screen.findByRole("button", { name: "Needs practice" });
+    expect(screen.getByText("wrong")).toHaveAttribute("lang", "ms");
+    fireEvent.click(screen.getByRole("button", { name: "Needs practice" }));
+    await waitFor(() => expect(recordPracticeError).toHaveBeenCalledWith(p, "t1", "r1"));
   });
 });
