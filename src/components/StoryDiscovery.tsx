@@ -8,6 +8,7 @@ export interface StoryTopic {
   versionId: string;
   checksum: string;
   searchText?: string;
+  searchParts?: string[];
 }
 
 /** Topics use the linked lesson's target labels within the current projection. */
@@ -53,14 +54,73 @@ export function storyTopics(projection: unknown, journey: DailyJourney, topicTit
     }
     const searchText = [typeof spark.body === "string" ? spark.body : "", ...labels].join(" ");
     return [{ editionId: edition.id, title: spark.title, topics,
-      ...(searchText.trim() ? { searchText } : {}),
+      ...(searchText.trim() ? { searchText, searchParts: [typeof spark.body === "string" ? spark.body : "", ...labels].filter(Boolean) } : {}),
       versionId: p.contentVersionRef.id, checksum: p.contentVersionRef.checksum }];
   });
 }
 
 /** Fold accents and compatibility forms consistently across input and content. */
 export function normalizeStorySearch(value: string): string {
-  return value.normalize("NFKD").replace(/\p{M}/gu, "").toLowerCase().replace(/\s+/gu, " ").trim();
+  return value.normalize("NFKD").replace(/\p{M}/gu, "").toLowerCase().replace(/ς/gu, "σ").replace(/\s+/gu, " ").trim();
+}
+
+/** Map folded search offsets back to whole original characters for safe highlighting. */
+export function storyMatchSnippets(parts: string[], terms: string[]): { text: string; marked: boolean }[][] {
+  if (!terms.length) return [];
+  const snippets: { text: string; marked: boolean }[][] = [];
+  const covered = new Set<string>();
+  for (const part of parts) {
+    const units = [...part.matchAll(/\P{M}\p{M}*|\p{M}+/gu)];
+    let folded = "";
+    const offsets: { start: number; end: number }[] = [];
+    for (const unit of units) {
+      const normalized = unit[0].normalize("NFKD").replace(/\p{M}/gu, "").toLowerCase().replace(/ς/gu, "σ");
+      for (const char of normalized.split("")) {
+        if (/\s/u.test(char) && folded.endsWith(" ")) continue;
+        folded += /\s/u.test(char) ? " " : char;
+        offsets.push({ start: unit.index, end: unit.index + unit[0].length });
+      }
+    }
+    const ranges: { start: number; end: number; term: string }[] = [];
+    for (const term of terms.filter(Boolean)) {
+      let index = folded.indexOf(term);
+      while (index >= 0) {
+        ranges.push({ start: offsets[index].start, end: offsets[index + term.length - 1].end, term });
+        index = folded.indexOf(term, index + term.length);
+      }
+    }
+    ranges.sort((a, b) => a.start - b.start || a.end - b.end);
+    let first = ranges.find(r => !covered.has(r.term));
+    while (first && snippets.length < 3) {
+      const start = Math.max(0, first.start - 36);
+      const end = Math.min(part.length, first.end + 60);
+      // Expand boundaries to avoid splitting combining sequences or surrogate pairs.
+      const left = units.find(u => u.index + u[0].length > start)?.index ?? 0;
+      const rightUnit = units.find(u => u.index + u[0].length >= end);
+      const right = rightUnit ? rightUnit.index + rightUnit[0].length : part.length;
+      const merged: { start: number; end: number }[] = [];
+      for (const range of ranges.filter(r => r.start < right && r.end > left)) {
+        if (range.start >= left && range.end <= right) covered.add(range.term);
+        const last = merged[merged.length - 1];
+        if (last && range.start <= last.end) last.end = Math.max(last.end, Math.min(right, range.end));
+        else merged.push({ start: Math.max(left, range.start), end: Math.min(right, range.end) });
+      }
+      const segments: { text: string; marked: boolean }[] = [];
+      if (left) segments.push({ text: "…", marked: false });
+      let cursor = left;
+      for (const range of merged) {
+        if (range.start > cursor) segments.push({ text: part.slice(cursor, range.start), marked: false });
+        segments.push({ text: part.slice(range.start, range.end), marked: true });
+        cursor = range.end;
+      }
+      if (cursor < right) segments.push({ text: part.slice(cursor, right), marked: false });
+      if (right < part.length) segments.push({ text: "…", marked: false });
+      snippets.push(segments);
+      first = ranges.find(r => !covered.has(r.term));
+    }
+    if (snippets.length >= 3 || covered.size === terms.length) break;
+  }
+  return snippets;
 }
 
 export function StoryDiscovery({ stories, onRead, onPocket, offline, failed, onRetry }: {
@@ -87,7 +147,11 @@ export function StoryDiscovery({ stories, onRead, onPocket, offline, failed, onR
       </select></label>
       <p role="status">{matches.length} {matches.length === 1 ? "story" : "stories"} found</p>
       {matches.length ? <ul className="archive-list">{matches.map(s => <li key={s.editionId}>
-        <div><strong lang="ms">{s.title}</strong>{s.topics.length > 0 && <span className="archive-status">{s.topics.join(" · ")}</span>}</div>
+        <div><strong lang="ms">{s.title}</strong>{s.topics.length > 0 && <span className="archive-status">{s.topics.join(" · ")}</span>}
+          {storyMatchSnippets([s.title, ...(s.searchParts ?? [s.searchText ?? ""]), ...s.topics], terms).map((segments, i) =>
+            <p className="story-match-snippet" key={i}>{segments.map((segment, j) =>
+              segment.marked ? <mark key={j}>{segment.text}</mark> : <span key={j}>{segment.text}</span>)}</p>)}
+        </div>
         <button aria-label={"Read story: " + s.title} onClick={() => onRead(s)}>Read story</button>
       </li>)}</ul> : <p>{stories.length ? "No stories match your search." : "Complete a lesson to unlock its story."}</p>}
       {(query || topic) && <button onClick={() => { setQuery(""); setTopic(""); }}>Clear filters</button>}
