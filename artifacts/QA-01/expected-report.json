@@ -261,7 +261,7 @@
   "dependencies": [
     {
       "path": "package.json",
-      "sha256": "514f282f14b82ad83141e4a6eafa56a916b8a1ffdc4c4ff47a2d0a2807116659"
+      "sha256": "46e4bda525f422dd98d8666116430b60249573e80d3cfff07ad7fe20c1b20757"
     },
     {
       "path": "pnpm-lock.yaml",
@@ -269,11 +269,11 @@
     },
     {
       "path": "docs/architecture/content-entity-graph.md",
-      "sha256": "c6ad3e04bc82093c5f63ca0bac121c7248f1e9b3ab5197ce10a44ea2ecff9f8e"
+      "sha256": "09f77b68fb807fbb95001daef55595e1f204b4badabef3986d2ab4a7103fc13d"
     },
     {
       "path": "docs/architecture/content-versioning-and-interactions.md",
-      "sha256": "7fec1ff2dfa897848df15090a4c741616ec8a3988c85600336ebc2f6b75b9d27"
+      "sha256": "6e4164f7578f132da3a1ab9b4b1b243091f5fbeeb81ff9706d4077fd7cc2e22f"
     },
     {
       "path": "docs/architecture/learner-feedback-and-hints-v1.2.md",

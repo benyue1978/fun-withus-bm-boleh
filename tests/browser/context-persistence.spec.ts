@@ -1,18 +1,18 @@
 import { readFileSync } from "node:fs";
 import { expect, test } from "@playwright/test";
-import { initialAttempt, openAttemptContext, transitionAttempt } from "../../src/domain/puzzle-attempt";
+import { initialAttempt, openAttemptContext, transitionAttempt } from "../../src/domain/runtime-puzzle-attempt";
 import { attemptVariantId, puzzleSessionId } from "../../src/domain/puzzle-progress";
 import type { LocalAction } from "../../src/domain/progress";
 import type {} from "./progress-harness";
 
 const read = (path: string) => JSON.parse(readFileSync(path, "utf8"));
-const context = openAttemptContext(read("content/schema/fixtures/v1.2.0/evaluator-manifest.v1.2.0.json"),
-  read("public/content/offline-example-v1.json"), "edition-04-puzzle", "edition-04-step-1")!;
+const context = openAttemptContext(read("artifacts/LANG-FIX-02-BUILD/candidate/evaluator.json"),
+  read("artifacts/LANG-FIX-02-BUILD/candidate/reviewed-projection.json"), "l04-puzzle", "l04-step-1")!;
 const time = "2027-02-01T00:00:00.000Z";
 const profile = { id: "local-profile", reviewTimezone: "Asia/Kuala_Lumpur", createdAt: time, lastObservedNowUtc: time };
 const response = { kind: "context-expression-matching", pairs: [
-  { leftItemId: "edition-04-step-1-context-1", rightItemId: "edition-04-step-1-expression-1" },
-  { leftItemId: "edition-04-step-1-context-2", rightItemId: "edition-04-step-1-expression-2" },
+  { leftItemId: "l04-step-1-context-1", rightItemId: "l04-step-1-expression-1" },
+  { leftItemId: "l04-step-1-context-2", rightItemId: "l04-step-1-expression-2" },
 ] };
 const draft = transitionAttempt(context, initialAttempt(context), { kind: "edit", draft: response }).state;
 const state = transitionAttempt(context, draft, { kind: "submit", id: "attempt-matching", submittedAtUtc: time }).state;

@@ -1,13 +1,13 @@
 import { readFileSync } from "node:fs";
 import { expect, test } from "@playwright/test";
-import { initialAttempt, openAttemptContext, transitionAttempt, type AttemptState } from "../../src/domain/puzzle-attempt";
+import { initialAttempt, openAttemptContext, transitionAttempt, type AttemptState } from "../../src/domain/runtime-puzzle-attempt";
 import { puzzleSessionId } from "../../src/domain/puzzle-progress";
 import type { LocalAction } from "../../src/domain/progress";
 import type {} from "./progress-harness";
 
 const read = (path: string) => JSON.parse(readFileSync(path, "utf8"));
-const ctx = openAttemptContext(read("content/schema/fixtures/v1.2.0/evaluator-manifest.v1.2.0.json"),
-  read("public/content/offline-example-v1.json"), "edition-01-puzzle", "edition-01-step-1")!;
+const ctx = openAttemptContext(read("artifacts/LANG-FIX-02-BUILD/candidate/evaluator.json"),
+  read("artifacts/LANG-FIX-02-BUILD/candidate/reviewed-projection.json"), "l01-puzzle", "l01-step-1")!;
 const time = "2026-12-15T10:00:00.000Z";
 const profile = { id: "local-profile", reviewTimezone: "Asia/Kuala_Lumpur", createdAt: time, lastObservedNowUtc: time };
 const url = "http://127.0.0.1:4174/tests/browser/progress-harness.html";
@@ -15,11 +15,11 @@ function action(state: AttemptState, revision: number): Extract<LocalAction, { k
   return { id: "write-" + revision, profileId: profile.id, occurredAt: time, kind: "save-puzzle-session",
     session: { id: puzzleSessionId(profile.id, state.ref), profileId: profile.id, revision, scheduleAnchorUtc: state.lastSubmission ? time : null, state },
     attempt: state.lastSubmission ? { id: state.lastSubmission.id, profileId: profile.id, stepId: state.ref.stepId,
-      contentVersionId: state.ref.pack.contentVersionId, answerVariantId: "edition-01-step-1-option-b",
+      contentVersionId: state.ref.pack.contentVersionId, answerVariantId: "l01-step-1-option-b",
       outcome: "incorrect", answeredAt: time, snapshot: { prompt: "Synthetic question", options: ["A", "B"], feedback: "Synthetic feedback" } } : null };
 }
 const draft = transitionAttempt(ctx, initialAttempt(ctx), { kind: "edit",
-  draft: { kind: "situation-register-choice", optionId: "edition-01-step-1-option-b" } }).state;
+  draft: { kind: "situation-register-choice", optionId: "l01-step-1-option-b" } }).state;
 const rejected = transitionAttempt(ctx, draft, { kind: "submit", id: "attempt-wrong", submittedAtUtc: time }).state;
 
 test("checkpoint and attempt commit atomically after interruption and survive export/import", async ({ page }) => {
@@ -132,9 +132,10 @@ test("private or incomplete attempt fields are rejected before journaling", asyn
 });
 
 test("puzzle resumes hints, rejected feedback and the next step after reload", async ({ page }) => {
-  await page.clock.setFixedTime(new Date("2027-01-31T16:00:00.000Z"));
-  await page.goto("http://127.0.0.1:4174/learn/puzzle");
-  const wrong = page.getByRole("radio", { name: /Synthetic distractor/ });
+  await page.clock.setFixedTime(new Date("2027-02-01T00:00:00.000Z"));
+  await page.goto("http://127.0.0.1:4189/learn");
+  await page.getByRole("button", { name: "Start lesson" }).click();
+  const wrong = page.locator('input[value="l01-step-1-option-b"]');
   await wrong.check();
   await page.getByRole("button", { name: "Show hint" }).click();
   await expect(page.getByText("Hint 1 of 2", { exact: true })).toBeVisible();
@@ -146,14 +147,14 @@ test("puzzle resumes hints, rejected feedback and the next step after reload", a
   await page.reload();
   await expect(page.getByRole("heading", { name: "Try again" })).toBeVisible();
   await page.getByRole("button", { name: "Retry" }).click();
-  await page.getByRole("radio", { name: /Synthetic correct choice/ }).check();
+  await page.locator('input[value="l01-step-1-option-a"]').check();
   await page.getByRole("button", { name: "Check answer" }).click();
   await page.getByRole("button", { name: "Continue" }).click();
-  await expect(page.getByText("Step 2 of 5")).toBeVisible();
+  await expect(page.getByText("Step 2 of 8")).toBeVisible();
   await page.getByRole("button", { name: "Show hint" }).click();
   await expect(page.getByText("Hint 1 of 2", { exact: true })).toBeVisible();
   await page.getByRole("button", { name: "Return to route" }).click();
   await page.getByRole("button", { name: "Resume lesson" }).click();
-  await expect(page.getByText("Step 2 of 5")).toBeVisible();
+  await expect(page.getByText("Step 2 of 8")).toBeVisible();
   await expect(page.getByText("Hint 1 of 2", { exact: true })).toBeVisible();
 });

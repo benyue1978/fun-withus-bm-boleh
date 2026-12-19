@@ -1,3 +1,4 @@
+import { currentBasicProgressFixture } from "../current-progress-fixture";
 import { expect, test } from "@playwright/test";
 import { createServer, type Server } from "node:http";
 import { createHash } from "node:crypto";
@@ -261,7 +262,7 @@ test("disabled IndexedDB reports memory-only and permits an online shell", async
 });
 
 test("portable export imports into a clean profile after content cache eviction", async ({ page, context }) => {
-  const file = JSON.parse(readFileSync("artifacts/EXP-01/synthetic-progress.v1.json", "utf8"));
+  const file = currentBasicProgressFixture();
   await page.goto("/smoke");
   await page.waitForFunction(() => navigator.serviceWorker.controller !== null);
   const exported = await page.evaluate(async ({ adapterUrl, file }) => {
