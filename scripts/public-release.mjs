@@ -12,7 +12,7 @@ import process from 'node:process';
 
 const hash = bytes => createHash('sha256').update(bytes).digest('hex');
 const nonempty = value => typeof value === 'string' && value.trim().length > 0;
-const kinds = ['editorial', 'rights', 'pilot', 'privacy', 'qa', 'rollback', 'morphology-editorial', 'morphology-rights', 'dialogue-editorial', 'dialogue-rights'];
+const kinds = ['editorial', 'rights', 'pilot', 'privacy', 'qa', 'rollback', 'morphology-editorial', 'morphology-rights', 'dialogue-editorial', 'dialogue-rights', 'scaffold-editorial', 'scaffold-rights'];
 
 // Hash working bytes, including uncommitted changes, of tracked build inputs.
 export function buildFingerprint(root) {
@@ -55,6 +55,9 @@ export function validatePublicAuthorization({ authorization, resolveArtifact, bu
   const dialogue = resolveArtifact('content/dialogue-practice.v1.json');
   if (!dialogue) fail('missing dialogue');
   const dialogueSha256 = hash(dialogue.bytes);
+  const scaffold = resolveArtifact('src/learner/beginner-scaffolds.ts');
+  if (!scaffold) fail('missing scaffold');
+  const scaffoldSha256 = hash(scaffold.bytes);
   for (const kind of kinds) {
     const pin = authorization.evidence?.[kind];
     if (!pin || !nonempty(pin.path) || !validHash(pin.sha256)) fail('missing ' + kind);
@@ -66,6 +69,9 @@ export function validatePublicAuthorization({ authorization, resolveArtifact, bu
         (kind === 'editorial' && record.qualification !== 'qualified-malay-editor') ||
         (kind === 'rights' && record.scope !== 'public-distribution') ||
         (kind === 'rollback' && !nonempty(record.rollbackTarget)) ||
+        (kind.startsWith('scaffold-') && record.contentSha256 !== scaffoldSha256) ||
+        (kind === 'scaffold-editorial' && record.qualification !== 'qualified-malay-editor') ||
+        (kind === 'scaffold-rights' && record.scope !== 'public-distribution') ||
         (kind.startsWith('dialogue-') && record.contentSha256 !== dialogueSha256) ||
         (kind === 'dialogue-editorial' && record.qualification !== 'qualified-malay-editor') ||
         (kind === 'dialogue-rights' && record.scope !== 'public-distribution') ||
