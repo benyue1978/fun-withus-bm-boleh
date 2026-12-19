@@ -108,6 +108,7 @@ export function writeSyntheticPublicAuthorization(tmp, { observed = true } = {})
       editionId: descriptor.editionId,
     }));
     const morphologySha256 = put('content/morphology-practice.v1.json', morphology);
+    const scaffoldSha256 = hash(readFileSync(path.join(tmp, 'src/learner/beginner-scaffolds.ts')));
     const dialogue = JSON.parse(readFileSync(path.join(tmp, 'content/dialogue-practice.v1.json')));
     dialogue.packChecksum = projection.contentVersionRef.checksum;
     const dialogueSha256 = put('content/dialogue-practice.v1.json', dialogue);
@@ -116,10 +117,10 @@ export function writeSyntheticPublicAuthorization(tmp, { observed = true } = {})
     const subjectSha256 = hash(JSON.stringify([contentPath, contentSha256, reportPath, reportSha256,
       bindingsPath, bindingsSha256, subject.buildSha256]));
     const evidence = {};
-    for (const kind of ['editorial', 'rights', 'pilot', 'privacy', 'qa', 'rollback', 'morphology-editorial', 'morphology-rights', 'dialogue-editorial', 'dialogue-rights']) {
+    for (const kind of ['editorial', 'rights', 'pilot', 'privacy', 'qa', 'rollback', 'morphology-editorial', 'morphology-rights', 'dialogue-editorial', 'dialogue-rights', 'scaffold-editorial', 'scaffold-rights']) {
       const file = 'synthetic/' + kind + '.json';
       evidence[kind] = { path: file, sha256: put(file, { formatVersion: 1, kind, subjectSha256,
-        decision: 'approved', authority: 'synthetic', contentSha256: kind.startsWith('dialogue-') ? dialogueSha256 : morphologySha256, qualification: 'qualified-malay-editor',
+        decision: 'approved', authority: 'synthetic', contentSha256: kind.startsWith('scaffold-') ? scaffoldSha256 : kind.startsWith('dialogue-') ? dialogueSha256 : morphologySha256, qualification: 'qualified-malay-editor',
         scope: 'public-distribution', rollbackTarget: 'synthetic' }) };
     }
     const authorization = { formatVersion: 1, decision: 'approved', authority: 'synthetic',

@@ -1,4 +1,5 @@
 import type { Attempt } from "../domain/progress";
+import { resolveBeginnerScaffold } from "../learner/beginner-scaffolds";
 import { useEffect, useId, useRef, useState } from "react";
 import {
   initialAttempt, resumeAttempt, transitionAttempt,
@@ -128,6 +129,7 @@ function SituationPuzzleSession(props: SituationPuzzleProps) {
     </section>
   );
   const feedback = view.feedback.find(m => m.id === state.feedbackRefId);
+  const scaffold = resolveBeginnerScaffold(context.ref.pack.checksum, context.ref.puzzle.id, context.ref.stepId);
   const presentation = situationPresentation(state);
   const showingFeedback = presentation.feedback;
   const selected = optimisticOption ?? (record(state.draft) && state.draft.kind === "situation-register-choice" ? state.draft.optionId : null);
@@ -271,7 +273,8 @@ function SituationPuzzleSession(props: SituationPuzzleProps) {
           </fieldset>
             <div className="situation-puzzle__hints" aria-live="polite" aria-relevant="additions">
               {view.hints.slice(0, state.hintLevel).map((message, index) => (
-                <div key={message.id}><strong>Hint {index + 1} of 2</strong><p lang={message.locale}>{message.text}</p></div>
+                <div key={message.id}><strong>Hint {index + 1} of 2</strong><p lang={message.locale}>{message.text}</p>
+                  {scaffold && <p lang="en">{index === 0 ? scaffold.clue : `Look for a phrase with ${scaffold.words} ${scaffold.words === 1 ? "word" : "words"}. ${scaffold.clue}`}</p>}</div>
               ))}
             </div>
           <div className="situation-puzzle__actions">
@@ -287,6 +290,7 @@ function SituationPuzzleSession(props: SituationPuzzleProps) {
           {state.phase !== "unmatched" && feedback
             ? <p lang={feedback.locale}>{feedback.text}</p>
             : <p>We couldn’t check this answer. Try again or return to the route.</p>}
+          {scaffold && presentation.outcome === "rejected" && <p lang="en">{scaffold.clue} {scaffold.example}</p>}
           {state.hintLevel > 0 && <p>Hint used.</p>}
           {presentation.outcome === "accepted"
             ? <button type="button" disabled={pending || failedCheckpoint} className="situation-puzzle__primary" onClick={next}>Continue</button>
