@@ -1,9 +1,10 @@
+import { storyTitleLocale } from "./content-locale";
 import type { DailyJourney } from "./daily-journey";
 
 type PracticeProjection = {
   contentVersionRef: { id: string; checksum: string };
   editions: { id: string; editionType?: string; arcId?: string | null; puzzleInstanceId: string; sparkId: string }[];
-  puzzles: { id: string; editionId: string; steps: { id: string; targetId: string; sequence: number }[] }[];
+  puzzles: { id: string; editionId: string; learningLocale?: string; authoringLocale?: string; steps: { id: string; targetId: string; sequence: number }[] }[];
   sparks: { id: string; editionId: string; title: string }[];
   reviewPrompts: { id: string; targetId: string; introducedByEditionId: string; transferContext: string; answerModel: string }[];
 };
@@ -12,7 +13,11 @@ export interface TopicPracticeLesson {
   editionId: string;
   topicId: string;
   topic: string;
+  topicLocale?: string;
   title: string;
+  titleLocale?: string;
+  learningLocale?: string;
+  authoringLocale?: string;
   versionId: string;
   checksum: string;
   prompts: { id: string; targetId: string; context: string; model: string }[];
@@ -65,7 +70,11 @@ export function topicPracticeLessons(value: unknown, journey: DailyJourney, titl
       prompts.push({ id: alternate.id, targetId: step.targetId, context: alternate.transferContext, model: alternate.answerModel });
     }
     const topicId = e.arcId && Object.hasOwn(titles, e.arcId) ? e.arcId : e.id;
-    return [{ editionId: e.id, topicId, topic: Object.hasOwn(titles, topicId) ? titles[topicId] : sparks[0].title, title: sparks[0].title,
+    const titleLocale = storyTitleLocale(p.contentVersionRef.checksum, e.id);
+    const hasTopicTitle = Object.hasOwn(titles, topicId);
+    return [{ editionId: e.id, topicId, topic: hasTopicTitle ? titles[topicId] : sparks[0].title,
+      topicLocale: hasTopicTitle ? "en" : titleLocale, title: sparks[0].title,
+      titleLocale, learningLocale: puzzles[0].learningLocale, authoringLocale: puzzles[0].authoringLocale,
       versionId: p.contentVersionRef.id, checksum: p.contentVersionRef.checksum, prompts }];
   });
 }

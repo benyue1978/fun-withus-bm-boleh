@@ -2,6 +2,12 @@
 
 > **Status:** Implemented visual and interaction baseline. DES-11 and FONT-01 were independently accepted. The illustrated entry and responsive evidence are recorded in [VIS-01](docs/design/VIS-01.md). The product is an adult-friendly, story-rich Malay learning game for English-reading learners. The proposed UI copy is provisional until a qualified Malay editor reviews it.
 
+## Language roles
+
+The interface uses English for navigation, actions, status, instructions and explanations. Learning material uses the language specified by its content metadata. A hint can include a learning-language example when the example is supplied by versioned content and tagged separately. Mark each passage, choice and gloss with its actual language for assistive technology. Titles can have a different language from the story body.
+
+Keep instructional copy in the authoring language and learning examples in content. Never embed Malay phrases in interface components. Bind supplemental copy and title annotations to the exact content revision, and review them when the content changes. Unknown revisions must not reuse annotations from another pack.
+
 ## 1. Visual mood
 
 Make language feel like a place the learner can move through. Use the grammar of local wayfinding: connected stops, short route labels, useful signs, and a folded field map. The screen should feel like a lively travel game for adults, with confident color and editorial care. It should never depend on a mascot, novelty emoji, points, streak pressure, or cultural shorthand to feel playful.

@@ -79,6 +79,23 @@ it("renders original Unicode and safe highlights for multiple terms and labels",
   expect(document.querySelectorAll("mark")).toHaveLength(0);
 });
 
+it("labels matching snippets with the language of each source part", () => {
+  const projection = {
+    contentVersionRef: { id: "v1", checksum: "hash" },
+    editions: [{ id: "one", sparkId: "s", puzzleInstanceId: "p" }],
+    sparks: [{ id: "s", editionId: "one", title: "A story", body: "Mereka pulang.", highlightRefIds: ["h"] }],
+    puzzles: [{ id: "p", editionId: "one", learningLocale: "ms-MY", steps: [] }],
+    highlightRefs: [{ id: "h", sparkId: "s", targetId: "t" }],
+    targets: [{ id: "t", forms: ["berjalan"], glosses: [{ text: "walk", locale: "en-MY" }] }]
+  };
+  const journey = { stops: [{ id: "one", status: "complete" }] } as unknown as import("../src/domain/daily-journey").DailyJourney;
+  render(<StoryDiscovery stories={storyTopics(projection, journey)} onRead={vi.fn()} onPocket={vi.fn()}
+    offline={false} failed={false} onRetry={vi.fn()} />);
+  fireEvent.change(screen.getByRole("searchbox"), { target: { value: "berjalan walk" } });
+  expect(screen.getByText("berjalan").closest("p")).toHaveAttribute("lang", "ms-MY");
+  expect(screen.getByText("walk").closest("p")).toHaveAttribute("lang", "en-MY");
+});
+
 it("highlights Greek final sigma consistently with search folding", () => {
   render(<StoryDiscovery stories={[{ ...stories[0], title: "ΟΣ" }]} onRead={vi.fn()} onPocket={vi.fn()} offline={false} failed={false} onRetry={vi.fn()} />);
   fireEvent.change(screen.getByRole("searchbox"), { target: { value: "ΟΣ" } });

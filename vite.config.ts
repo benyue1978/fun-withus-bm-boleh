@@ -6,6 +6,7 @@ import { join, relative, resolve, sep } from "node:path";
 import { prepareProductionPack } from "./scripts/production-pack.mjs";
 import { publicBuildId, preparePublicPack } from "./scripts/public-release.mjs";
 import { projectMorphologyPractice } from "./scripts/morphology-practice-bundle.mjs";
+import { validateLessonSupport } from "./scripts/validate-lesson-support";
 import react from "@vitejs/plugin-react";
 import { defineConfig, type Plugin } from "vite";
 
@@ -28,6 +29,14 @@ const buildDir = process.env.BM_BUILD_DIR ?? "dist";
 const candidate = process.env.BM_PACK_MODE === "public-v1"
   ? await preparePublicPack(process.cwd())
   : await prepareProductionPack(process.cwd(), process.env.BM_PACK_MODE ?? "local-assembled");
+// This authored support copy is limited to the local candidate until separately approved.
+const supportCopy = process.env.BM_PACK_MODE !== "public-v1" && candidate ? JSON.parse(readFileSync("content/learner-copy/lesson-support.v1.json", "utf8")) as {
+  packId: string; packVersion: string; contentChecksum: string;
+} : null;
+if (supportCopy) validateLessonSupport(supportCopy);
+const lessonSupport = supportCopy && candidate
+  && candidate.metadata.packId === supportCopy.packId && candidate.metadata.packVersion === supportCopy.packVersion
+  && candidate.metadata.contentChecksum === supportCopy.contentChecksum ? supportCopy : null;
 const localPractice = candidate && "localPractice" in candidate
   ? candidate.localPractice as { morphology: unknown; dialogue: unknown } : null;
 const morphology = candidate?.metadata.wordChallenges?.length
@@ -122,6 +131,7 @@ export default defineConfig({
     "__SOURCE_CREDITS__": JSON.stringify(candidate && "sourceCredits" in candidate ? candidate.sourceCredits : null),
     "__MORPHOLOGY_ENABLED__": JSON.stringify(Boolean(morphology)),
     "__MORPHOLOGY_DATA__": JSON.stringify(morphology),
+    "__LESSON_SUPPORT_DATA__": JSON.stringify(lessonSupport),
     "import.meta.env.VITE_BUILD_ID": JSON.stringify(buildId),
     "import.meta.env.VITE_CONTENT_PACK_VERSION": JSON.stringify(runtimePack.version),
   },

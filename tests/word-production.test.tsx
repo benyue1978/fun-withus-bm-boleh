@@ -27,16 +27,16 @@ describe("productive word formation", () => {
 
   it("offers comparison, retry, model reveal and completion without saving replies", () => {
     const lesson = lessons[0];
-    render(<WordProductionPractice lesson={{ ...lesson, examples: lesson.examples.map(example => ({ ...example, references: [] })) }} />);
+    render(<WordProductionPractice locale="ms-MY" lesson={{ ...lesson, examples: lesson.examples.map(example => ({ ...example, references: [] })) }} />);
     const summary = screen.getByText("Build the word");
     fireEvent.click(summary);
-    const input = screen.getByLabelText("Malay word");
+    const input = screen.getByLabelText("Your word");
     fireEvent.change(input, { target: { value: "wrong" } });
     fireEvent.click(screen.getByText("Check word"));
     expect(screen.getByRole("status")).toHaveTextContent("Compare the prefix and suffix");
     fireEvent.click(screen.getByText("Try again"));
-    expect(screen.getByLabelText("Malay word")).toHaveFocus();
-    fireEvent.change(screen.getByLabelText("Malay word"), { target: { value: lesson.examples[0].form } });
+    expect(screen.getByLabelText("Your word")).toHaveFocus();
+    fireEvent.change(screen.getByLabelText("Your word"), { target: { value: lesson.examples[0].form } });
     fireEvent.click(screen.getByText("Check word"));
     expect(screen.getByRole("status")).toHaveTextContent("matches the model");
     fireEvent.click(screen.getByText("Next word"));
@@ -51,9 +51,9 @@ describe("productive word formation", () => {
       [lessons[0], lessons[0].examples[0].base, "Apply the affix pattern"],
       [lessons[1], "bukubuku", "Check the hyphen"],
     ] as const) {
-      const view = render(<WordProductionPractice lesson={{ ...lesson, examples: lesson.examples.map(example => ({ ...example, references: [] })) }} />);
+      const view = render(<WordProductionPractice locale="ms-MY" lesson={{ ...lesson, examples: lesson.examples.map(example => ({ ...example, references: [] })) }} />);
       fireEvent.click(screen.getByText("Build the word"));
-      fireEvent.change(screen.getByLabelText("Malay word"), { target: { value: reply } });
+      fireEvent.change(screen.getByLabelText("Your word"), { target: { value: reply } });
       fireEvent.click(screen.getByText("Check word"));
       expect(screen.getByRole("status")).toHaveTextContent(feedback);
       view.unmount();

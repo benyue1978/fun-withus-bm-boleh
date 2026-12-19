@@ -1,9 +1,10 @@
+import { LessonHint } from "./LessonHint";
 import { RuntimeFeedback } from "./RuntimeFeedback";
 import { LessonBackButton } from "./LessonBackButton";
 import type { ReactNode } from "react";
 import { PuzzleScene } from "./PuzzleScene";
 import type { Attempt } from "../domain/progress";
-import { resolveCurrentBeginnerScaffold } from "../learner/current-beginner-scaffolds";
+import { resolveLessonSupport } from "../learner/lesson-support";
 import { useEffect, useId, useRef, useState } from "react";
 import {
   initialAttempt, resumeAttempt, transitionAttempt,
@@ -134,7 +135,7 @@ function SituationPuzzleSession(props: SituationPuzzleProps) {
     </section>
   );
   const feedback = view.feedback.find(m => m.id === state.feedbackRefId);
-  const scaffold = resolveCurrentBeginnerScaffold(context.ref.pack.checksum, context.ref.puzzle.id, context.ref.stepId);
+  const scaffold = resolveLessonSupport(context.ref.pack)?.scaffold(context.ref.puzzle.id, context.ref.stepId);
   const presentation = situationPresentation(state);
   const showingFeedback = presentation.feedback;
   const selected = optimisticOption ?? (record(state.draft) && state.draft.kind === "situation-register-choice" ? state.draft.optionId : null);
@@ -293,7 +294,7 @@ function SituationPuzzleSession(props: SituationPuzzleProps) {
           </fieldset>
             <div className="situation-puzzle__hints" aria-live="polite" aria-relevant="additions">
               {view.hints.slice(0, state.hintLevel).map((message, index) => (
-                <div key={message.id}><strong>Hint {index + 1} of 2</strong><p lang={message.locale}>{message.text}</p>
+                <div key={message.id}><strong>Hint {index + 1} of 2</strong><p><LessonHint message={message} binding={context.ref.pack} /></p>
                   {scaffold && <p lang="en">{index === 0 ? scaffold.clue : `Look for a phrase with ${scaffold.words} ${scaffold.words === 1 ? "word" : "words"}. ${scaffold.clue}`}</p>}</div>
               ))}
             </div>
@@ -308,9 +309,9 @@ function SituationPuzzleSession(props: SituationPuzzleProps) {
         <div className="situation-puzzle__feedback">
           <h1 ref={feedbackHeading} tabIndex={-1}>{presentation.outcome === "accepted" ? "That fits the situation" : presentation.outcome === "rejected" ? "Try again" : "Check your answer"}</h1>
           {state.phase !== "unmatched" && feedback
-            ? <RuntimeFeedback message={feedback} accepted={presentation.outcome === "accepted"} guidance="Consider the setting and the level of formality before choosing a response." example={example} />
+            ? <RuntimeFeedback binding={context.ref.pack} message={feedback} accepted={presentation.outcome === "accepted"} guidance="Consider the setting and the level of formality before choosing a response." example={example} />
             : <p>We couldn’t check this answer. Try again or return to the route.</p>}
-          {scaffold && presentation.outcome === "rejected" && <p lang="en">{scaffold.clue} {scaffold.example}</p>}
+          {scaffold && presentation.outcome === "rejected" && <><p lang="en">{scaffold.clue}</p><p><span lang={scaffold.formLocale}>{scaffold.form}</span> <span lang={scaffold.meaningLocale}>means {scaffold.meaning}.</span></p></>}
           {state.hintLevel > 0 && <p>Hint used.</p>}
           {presentation.outcome === "accepted"
             ? <button type="button" disabled={pending || failedCheckpoint} className="situation-puzzle__primary" onClick={next}>Continue</button>

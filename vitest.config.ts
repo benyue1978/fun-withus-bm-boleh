@@ -14,6 +14,7 @@ export default defineConfig({
     "__SOURCE_CREDITS__": JSON.stringify(JSON.parse(readFileSync("artifacts/LANG-FIX-04-BUILD/candidate/credits.json", "utf8"))),
     "__MORPHOLOGY_ENABLED__": "true",
     "__MORPHOLOGY_DATA__": JSON.stringify(morphology),
+    "__LESSON_SUPPORT_DATA__": readFileSync("content/learner-copy/lesson-support.v1.json", "utf8"),
   },
   test: {
     include: ["tests/**/*.test.{ts,tsx}"],

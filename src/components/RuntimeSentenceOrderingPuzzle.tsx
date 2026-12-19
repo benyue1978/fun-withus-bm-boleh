@@ -1,3 +1,4 @@
+import { LessonHint } from "./LessonHint";
 import { LessonBackButton } from "./LessonBackButton";
 import type { ReactNode } from "react";
 import { RuntimeFeedback } from "./RuntimeFeedback";
@@ -147,13 +148,13 @@ function OrderingSession({ leadingContent, context, projection, savedAttempt, cr
         </div></li>;
       })}</ol>
       {state.hintLevel > 0 && <div className="ordering-scene">{view.hints.slice(0, state.hintLevel).map((hint, i) =>
-        <p key={hint.id}><strong>Hint {i + 1} of 2</strong> <span lang={hint.locale}>{hint.text}</span></p>)}</div>}
+        <p key={hint.id}><strong>Hint {i + 1} of 2</strong> <LessonHint message={hint} binding={context.ref.pack} /></p>)}</div>}
       <button disabled={pending || failed} onClick={submit}>Check answer</button>
       {state.hintLevel < 2 && <button disabled={pending || failed} onClick={() => void persist(transitionAttempt(context, state, { kind: "hint" }).state,
         undefined, () => setNotice("Hint " + (state.hintLevel + 1) + " of 2 shown."))}>Show hint</button>}
     </>}
     {feedback && <div className="ordering-scene"><h2 tabIndex={-1} ref={feedbackHeading}>{accepted ? "That fits the sentence" : "Try again"}</h2>
-      <RuntimeFeedback message={view.feedback.find(m => m.id === state.feedbackRefId)} accepted={accepted} guidance="Read the sentence in order and reconsider how the words fit together." />
+      <RuntimeFeedback binding={context.ref.pack} message={view.feedback.find(m => m.id === state.feedbackRefId)} accepted={accepted} guidance="Read the sentence in order and reconsider how the words fit together." />
       <button disabled={pending || failed} onClick={() => accepted
         ? void persist(transitionAttempt(context, state, { kind: "continue" }).state, undefined, () => onContinue(transitionAttempt(context, state, { kind: "continue" }).state))
         : void persist(transitionAttempt(context, state, { kind: "retry" }).state, undefined, () => {

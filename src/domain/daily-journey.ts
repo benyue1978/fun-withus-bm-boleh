@@ -1,3 +1,4 @@
+import { storyTitleLocale } from "./content-locale";
 import { localDateTimeAt, TIME_ZONE_RULES_VERSION } from "./calendar";
 import type { EditionOpen } from "./edition-progress";
 import type { Attempt } from "./progress";
@@ -9,7 +10,7 @@ export interface JourneyProjection {
   editionTimezone: string;
   editions: { id: string; releaseLocalDate: string; puzzleInstanceId: string; sparkId: string; arcId?: string | null; editionType?: string }[];
   sparks?: { id: string; title: string }[];
-  puzzles: { id: string; editionId: string; steps: { id: string; sequence: number; targetId: string }[] }[];
+  puzzles: { id: string; editionId: string; learningLocale?: string; authoringLocale?: string; steps: { id: string; sequence: number; targetId: string }[] }[];
 }
 
 export interface JourneyProgress {
@@ -27,6 +28,7 @@ export interface JourneyStop {
   puzzleId: string;
   sparkId: string;
   storyTitle?: string;
+  storyLocale?: string;
   arcId?: string | null;
   editionType?: string;
   status: "upcoming" | "not-started" | "in-progress" | "complete" | "revised" | "unavailable";
@@ -66,7 +68,7 @@ export function deriveDailyJourney(projection: JourneyProjection, progress: Jour
     const steps = puzzle?.steps ?? [];
     const base = { id: edition.id, ordinal: index + 1, releaseLocalDate: edition.releaseLocalDate,
       puzzleId: edition.puzzleInstanceId, sparkId: edition.sparkId, arcId: edition.arcId, editionType: edition.editionType,
-      storyTitle: projection.sparks?.find(spark => spark.id === edition.sparkId)?.title, totalSteps: steps.length, earlierVersions: 0 };
+      storyTitle: projection.sparks?.find(spark => spark.id === edition.sparkId)?.title, storyLocale: storyTitleLocale(projection.contentVersionRef.checksum, edition.id), totalSteps: steps.length, earlierVersions: 0 };
     if (progression === "calendar" && edition.releaseLocalDate > localDate)
       return { ...base, status: "upcoming", completedSteps: 0 };
     if (!puzzle || (projection.schemaVersion !== "1.3.0" || steps.length < 7 || steps.length > 9) || new Set(steps.map(s => s.id)).size !== steps.length)

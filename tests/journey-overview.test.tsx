@@ -23,7 +23,7 @@ it("offers a path to revisit a completed single lesson", () => {
 
 it("shows the bound story and resumes the current lesson with an accessible action", () => {
   const stop = { id: "edition-02", ordinal: 2, releaseLocalDate: "2026-12-02", puzzleId: "puzzle-02",
-    sparkId: "spark-02", storyTitle: "Di pasar", status: "in-progress" as const,
+    sparkId: "spark-02", storyTitle: "Di pasar", storyLocale: "ms-MY", status: "in-progress" as const,
     completedSteps: 2, totalSteps: 5, earlierVersions: 0 };
   const journey: DailyJourney = { localDate: "2026-12-17", deviceLocalDate: "2026-12-17", clockMovedBackward: false,
     timeZone: "Asia/Kuala_Lumpur", effectiveNowUtc: "2026-12-17T00:00:00Z", stops: [stop], current: stop,
@@ -31,7 +31,7 @@ it("shows the bound story and resumes the current lesson with an accessible acti
   const onSelect = vi.fn(), onReview = vi.fn(), onArchive = vi.fn(), onReadStory = vi.fn();
   const props = { onSelect, onReview, onArchive, onReadStory };
   const { rerender } = render(<JourneyTodayDetails journey={journey} {...props} />);
-  expect(screen.getByText("Di pasar")).toHaveAttribute("lang", "ms");
+  expect(screen.getByText("Di pasar")).toHaveAttribute("lang", "ms-MY");
   expect(screen.getByRole("status")).toHaveTextContent("3 due");
   fireEvent.click(screen.getByRole("button", { name: "Resume lesson" }));
   expect(onSelect).toHaveBeenCalledWith("edition-02");

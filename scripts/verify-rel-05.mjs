@@ -24,6 +24,7 @@ function verifyPins(value) {
     const currentPins = new Set([
       'content/local-assembled-candidate.json', 'src/components/JourneyEditionPlayer.tsx',
       'src/components/LessonWarmup.tsx',
+      'src/components/LessonProductivePractice.tsx',
       'docs/planning/public-launch.md', 'docs/planning/launch-readiness.md', 'docs/planning/00-mvp-charter.md',
     ]);
     if (currentPins.has(value.path)) {

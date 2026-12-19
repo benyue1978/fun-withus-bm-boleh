@@ -41,6 +41,11 @@ Reject unsupported versions before changing local progress. Keep same-version
 export/import, conflict preview, offline recovery and local persistence working.
 Do not add cross-version progress or schedule migration.
 
+## Language boundaries
+
+- Keep interface navigation, actions, status and instructional guidance in English. Put learning-language examples in versioned content and tag them with their actual locale.
+- Mark story titles, bodies, answer choices and glosses with the language of each field. Bind supplemental hints and title annotations to the exact content revision and verify coverage when the pack changes. See [DESIGN.md](DESIGN.md#language-roles).
+
 ## Security and data handling
 
 - Never commit credentials, access tokens, personal learner records, raw answers, notes, or private research data. Use fixtures with synthetic data.

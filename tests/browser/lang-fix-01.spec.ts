@@ -17,9 +17,9 @@ test("ordering hints and duration question render in the local candidate", async
     if (index === 0) {
       await expect(page.getByRole("heading", { name: /target expression for/ })).toBeVisible();
       await page.getByRole("button", { name: "Show hint" }).click();
-      await expect(page.getByText(/Perhatikan huruf pertama ungkapan sasaran/)).toBeVisible();
+      await expect(page.getByText(/Look at the first letter of the target expression/)).toBeVisible();
       await page.getByRole("button", { name: "Show hint" }).click();
-      await expect(page.getByText(/Ungkapan sasaran mempunyai/)).toBeVisible();
+      await expect(page.getByText(/Look for an expression with/)).toBeVisible();
     }
     const ids = step.answerVariants.find(a => a.decision === "accept")!.response.orderedItemIds;
     const labels = ids.map(id => id === "l38-step-7-part-3" ? "syif ini?" : step.interaction.items.find(i => i.id === id)!.text);

@@ -1,17 +1,18 @@
+import { storyTitleLocale } from "../domain/content-locale";
 import { useEffect, useRef, useState } from "react";
 import { IndexedDBProgressRepository } from "../adapters/indexeddb-progress";
 import type { LocalAction, SavedTarget, WriteOutcome } from "../domain/progress";
 import type { JourneyBundleLoader } from "../learner/journey-overview";
 
 type SaveAction = Extract<LocalAction, { kind: "save-target" | "unsave-target" }>;
-type Entry = { saved: SavedTarget; form: string; gloss: string; editionId: string; title: string; context: string } | { saved: SavedTarget };
+type Entry = { saved: SavedTarget; form: string; gloss: string; editionId: string; title: string; context: string; locale?: string; titleLocale?: string; glossLocale?: string } | { saved: SavedTarget };
 type Projection = {
   contentVersionRef: { id: string; checksum: string };
-  targets: { id: string; forms: string[]; glosses: { text: string }[] }[];
+  targets: { id: string; forms: string[]; glosses: { text: string; locale?: string }[] }[];
   highlightRefs: { id: string; targetId: string; sparkId: string; startOffset: number; endOffset: number; bodyChecksum: string }[];
   sparks: { id: string; editionId: string; title: string; body: string; highlightRefIds: string[] }[];
-  editions: { id: string; sparkId: string; puzzleInstanceId: string }[];
-  puzzles: { id: string; editionId: string; steps: { targetId: string }[] }[];
+  editions: { id: string; sparkId: string; puzzleInstanceId: string; editionType?: string }[];
+  puzzles: { id: string; editionId: string; learningLocale?: string; authoringLocale?: string; steps: { targetId: string }[] }[];
 };
 const profileId = "local-profile";
 
@@ -40,7 +41,7 @@ export async function resolvePocketEntry(saved: SavedTarget, p: Projection): Pro
   const after = body.slice(ref.endOffset).join("");
   const context = before.replace(/^.*[.!?]\s+/s, "") + body.slice(ref.startOffset, ref.endOffset).join("")
     + (after.match(/^.*?[.!?](?:\s|$)/s)?.[0].trimEnd() ?? after);
-  return { saved, form, gloss, editionId: editions[0].id, title: spark.title, context };
+  return { saved, form, gloss, editionId: editions[0].id, title: spark.title, context, locale: puzzles[0].learningLocale, titleLocale: storyTitleLocale(p.contentVersionRef.checksum, editions[0].id), glossLocale: target.glosses[0]?.locale };
 }
 
 export function LearnerPocket({ loadBundle, onRevisit, onExit, onPendingChange }: {
@@ -123,8 +124,8 @@ export function LearnerPocket({ loadBundle, onRevisit, onExit, onPendingChange }
       : !entries ? <p role="status">Loading Pocket…</p>
       : entries.length === 0 ? <p role="status">Your Pocket is empty. Save a phrase from a story to find it here.</p>
       : <ul className="pocket-list">{entries.map(entry => <li key={entry.saved.id}>
-        {"form" in entry ? <><h2 lang="ms">{entry.form}</h2><p>{entry.gloss}</p>
-          <p className="pocket-context">{entry.title} · <span lang="ms">{entry.context}</span></p>
+        {"form" in entry ? <><h2 lang={entry.locale}>{entry.form}</h2><p lang={entry.glossLocale}>{entry.gloss}</p>
+          <p className="pocket-context"><span lang={entry.titleLocale}>{entry.title}</span> · <span lang={entry.locale}>{entry.context}</span></p>
           <button disabled={!!pending || busy} onClick={() => onRevisit(entry.editionId, entry.saved.targetId)}>Revisit story</button></>
           : <><h2>Saved phrase unavailable</h2><p>The original story version is unavailable. This saved record is retained.</p></>}
         <button disabled={!!pending || busy} onClick={() => undo(entry.saved)}>Undo save</button>

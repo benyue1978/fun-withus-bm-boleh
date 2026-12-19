@@ -1,24 +1,27 @@
+import { storyTitleLocale } from "../domain/content-locale";
 import { useState } from "react";
 import type { DailyJourney } from "../domain/daily-journey";
 
 export interface StoryTopic {
   editionId: string;
   title: string;
+  locale?: string;
   topics: string[];
   versionId: string;
   checksum: string;
   searchText?: string;
   searchParts?: string[];
+  searchPartLocales?: (string | undefined)[];
 }
 
 /** Topics use the linked lesson's target labels within the current projection. */
 export function storyTopics(projection: unknown, journey: DailyJourney, topicTitles: Record<string, string> = {}): StoryTopic[] {
   const p = projection as {
     contentVersionRef: { id: string; checksum: string };
-    editions: { id: string; sparkId: string; puzzleInstanceId: string; arcId?: string | null }[];
+    editions: { id: string; sparkId: string; puzzleInstanceId: string; editionType?: string; arcId?: string | null }[];
     sparks: { id: string; editionId: string; title: string; body?: string; highlightRefIds?: string[] }[];
-    puzzles: { id: string; editionId: string; steps: { targetId: string }[] }[];
-    targets: { id: string; forms?: string[]; glosses?: { text: string }[] }[];
+    puzzles: { id: string; editionId: string; learningLocale?: string; authoringLocale?: string; steps: { targetId: string }[] }[];
+    targets: { id: string; forms?: string[]; glosses?: { text: string; locale?: string }[] }[];
     highlightRefs?: { id: string; sparkId: string; targetId: string }[];
   };
   if (!p?.contentVersionRef || !Array.isArray(p.editions) || !Array.isArray(p.sparks)
@@ -35,7 +38,7 @@ export function storyTopics(projection: unknown, journey: DailyJourney, topicTit
     const title = edition.arcId && Object.hasOwn(topicTitles, edition.arcId) ? topicTitles[edition.arcId] : undefined;
     const topics = title ? [title] : [];
     const spark = sparks[0];
-    const labels: string[] = [];
+    const labels: { text: string; locale?: string }[] = [];
     // Only index labels explicitly linked to this story in the learner projection.
     if (spark.highlightRefIds !== undefined) {
       if (!Array.isArray(spark.highlightRefIds) || !Array.isArray(p.highlightRefs)
@@ -48,13 +51,16 @@ export function storyTopics(projection: unknown, journey: DailyJourney, topicTit
         const target = targets[0];
         if (target.forms !== undefined && !Array.isArray(target.forms)
           || target.glosses !== undefined && !Array.isArray(target.glosses)) return [];
-        labels.push(...(target.forms ?? []).filter((v): v is string => typeof v === "string"),
-          ...(target.glosses ?? []).flatMap(g => g && typeof g.text === "string" ? [g.text] : []));
+        labels.push(...(target.forms ?? []).filter((v): v is string => typeof v === "string")
+          .map(text => ({ text, locale: puzzles[0].learningLocale })),
+          ...(target.glosses ?? []).flatMap(g => g && typeof g.text === "string" ? [{ text: g.text, locale: g.locale }] : []));
       }
     }
-    const searchText = [typeof spark.body === "string" ? spark.body : "", ...labels].join(" ");
-    return [{ editionId: edition.id, title: spark.title, topics,
-      ...(searchText.trim() ? { searchText, searchParts: [typeof spark.body === "string" ? spark.body : "", ...labels].filter(Boolean) } : {}),
+    const parts = [{ text: typeof spark.body === "string" ? spark.body : "", locale: puzzles[0].learningLocale }, ...labels];
+    const searchText = parts.map(part => part.text).join(" ");
+    return [{ editionId: edition.id, title: spark.title, ...(storyTitleLocale(p.contentVersionRef.checksum, edition.id) ? { locale: storyTitleLocale(p.contentVersionRef.checksum, edition.id) } : {}), topics,
+      ...(searchText.trim() ? { searchText, searchParts: parts.filter(part => Boolean(part.text)).map(part => part.text),
+        searchPartLocales: parts.filter(part => Boolean(part.text)).map(part => part.locale) } : {}),
       versionId: p.contentVersionRef.id, checksum: p.contentVersionRef.checksum }];
   });
 }
@@ -65,11 +71,11 @@ export function normalizeStorySearch(value: string): string {
 }
 
 /** Map folded search offsets back to whole original characters for safe highlighting. */
-export function storyMatchSnippets(parts: string[], terms: string[]): { text: string; marked: boolean }[][] {
+function localizedStorySnippets(parts: string[], terms: string[]): { segments: { text: string; marked: boolean }[]; partIndex: number }[] {
   if (!terms.length) return [];
-  const snippets: { text: string; marked: boolean }[][] = [];
+  const snippets: { segments: { text: string; marked: boolean }[]; partIndex: number }[] = [];
   const covered = new Set<string>();
-  for (const part of parts) {
+  for (const [partIndex, part] of parts.entries()) {
     const units = [...part.matchAll(/\P{M}\p{M}*|\p{M}+/gu)];
     let folded = "";
     const offsets: { start: number; end: number }[] = [];
@@ -115,12 +121,16 @@ export function storyMatchSnippets(parts: string[], terms: string[]): { text: st
       }
       if (cursor < right) segments.push({ text: part.slice(cursor, right), marked: false });
       if (right < part.length) segments.push({ text: "…", marked: false });
-      snippets.push(segments);
+      snippets.push({ segments, partIndex });
       first = ranges.find(r => !covered.has(r.term));
     }
     if (snippets.length >= 3 || covered.size === terms.length) break;
   }
   return snippets;
+}
+
+export function storyMatchSnippets(parts: string[], terms: string[]): { text: string; marked: boolean }[][] {
+  return localizedStorySnippets(parts, terms).map(snippet => snippet.segments);
 }
 
 export function StoryDiscovery({ stories, onRead, onPocket, offline, failed, onRetry }: {
@@ -147,9 +157,10 @@ export function StoryDiscovery({ stories, onRead, onPocket, offline, failed, onR
       </select></label>
       <p role="status">{matches.length} {matches.length === 1 ? "story" : "stories"} found</p>
       {matches.length ? <ul className="archive-list">{matches.map(s => <li key={s.editionId}>
-        <div><strong lang="ms">{s.title}</strong>{s.topics.length > 0 && <span className="archive-status">{s.topics.join(" · ")}</span>}
-          {storyMatchSnippets([s.title, ...(s.searchParts ?? [s.searchText ?? ""]), ...s.topics], terms).map((segments, i) =>
-            <p className="story-match-snippet" key={i}>{segments.map((segment, j) =>
+        <div><strong lang={s.locale}>{s.title}</strong>{s.topics.length > 0 && <span className="archive-status">{s.topics.join(" · ")}</span>}
+          {localizedStorySnippets([s.title, ...(s.searchParts ?? [s.searchText ?? ""]), ...s.topics], terms).map(({ segments, partIndex }, i) =>
+            <p className="story-match-snippet" key={i} lang={partIndex === 0 ? s.locale
+              : partIndex <= (s.searchParts?.length ?? 1) ? s.searchPartLocales?.[partIndex - 1] : undefined}>{segments.map((segment, j) =>
               segment.marked ? <mark key={j}>{segment.text}</mark> : <span key={j}>{segment.text}</span>)}</p>)}
         </div>
         <button aria-label={"Read story: " + s.title} onClick={() => onRead(s)}>Read story</button>
