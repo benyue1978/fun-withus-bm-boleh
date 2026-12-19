@@ -78,3 +78,11 @@ it("renders original Unicode and safe highlights for multiple terms and labels",
   expect(screen.getByText("No stories match your search.")).toBeTruthy();
   expect(document.querySelectorAll("mark")).toHaveLength(0);
 });
+
+it("highlights Greek final sigma consistently with search folding", () => {
+  render(<StoryDiscovery stories={[{ ...stories[0], title: "ΟΣ" }]} onRead={vi.fn()} onPocket={vi.fn()} offline={false} failed={false} onRetry={vi.fn()} />);
+  fireEvent.change(screen.getByRole("searchbox"), { target: { value: "ΟΣ" } });
+  expect(document.querySelector("mark")?.textContent).toBe("ΟΣ");
+  fireEvent.change(screen.getByRole("searchbox"), { target: { value: "ος" } });
+  expect(document.querySelector("mark")?.textContent).toBe("ΟΣ");
+});

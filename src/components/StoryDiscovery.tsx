@@ -61,7 +61,7 @@ export function storyTopics(projection: unknown, journey: DailyJourney, topicTit
 
 /** Fold accents and compatibility forms consistently across input and content. */
 export function normalizeStorySearch(value: string): string {
-  return value.normalize("NFKD").replace(/\p{M}/gu, "").toLowerCase().replace(/\s+/gu, " ").trim();
+  return value.normalize("NFKD").replace(/\p{M}/gu, "").toLowerCase().replace(/ς/gu, "σ").replace(/\s+/gu, " ").trim();
 }
 
 /** Map folded search offsets back to whole original characters for safe highlighting. */
@@ -74,7 +74,7 @@ export function storyMatchSnippets(parts: string[], terms: string[]): { text: st
     let folded = "";
     const offsets: { start: number; end: number }[] = [];
     for (const unit of units) {
-      const normalized = unit[0].normalize("NFKD").replace(/\p{M}/gu, "").toLowerCase();
+      const normalized = unit[0].normalize("NFKD").replace(/\p{M}/gu, "").toLowerCase().replace(/ς/gu, "σ");
       for (const char of normalized.split("")) {
         if (/\s/u.test(char) && folded.endsWith(" ")) continue;
         folded += /\s/u.test(char) ? " " : char;
