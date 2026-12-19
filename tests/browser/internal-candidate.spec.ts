@@ -1,3 +1,4 @@
+import { openArchiveLesson } from "./archive-helpers";
 import { mkdir, readFile } from "node:fs/promises";
 import { expect, test, type Page } from "@playwright/test";
 
@@ -103,7 +104,7 @@ test("real candidate: four templates complete, resume, recover offline and revie
     const spark = pack.sparks.find(s => s.id === edition.sparkId)!;
     expect(puzzle.steps).toHaveLength(5);
     await page.getByRole("button", { name: "Archive" }).click();
-    await page.getByRole("button", { name: `Open ${dayLabel}` }).click();
+    await openArchiveLesson(page, `Open ${dayLabel}`);
     for (const [index, step] of puzzle.steps.entries()) {
       await expect(page.getByText(`Step ${index + 1} of 5`)).toBeVisible();
       const accepted = step.answerVariants.find(v => v.decision === "accept")!;
@@ -122,7 +123,7 @@ test("real candidate: four templates complete, resume, recover offline and revie
         await selectResponse(page, step, accepted.response);
         await page.getByRole("button", { name: "Return to route" }).click();
         await page.getByRole("button", { name: "Archive" }).click();
-        await page.getByRole("button", { name: `Resume ${dayLabel}` }).click();
+        await openArchiveLesson(page, `Resume ${dayLabel}`);
         await expect(page.getByText("Hint 2 of 2", { exact: true })).toBeVisible();
         await context.setOffline(true);
         expect(await page.evaluate(() => navigator.onLine)).toBe(false);
@@ -141,7 +142,7 @@ test("real candidate: four templates complete, resume, recover offline and revie
     await expect(page.getByText("Saved to Pocket.", { exact: true })).toBeVisible();
     await page.getByRole("button", { name: "Finish edition" }).click();
     await page.getByRole("button", { name: "Archive" }).click();
-    await page.getByRole("button", { name: `Read story ${dayLabel}` }).click();
+    await openArchiveLesson(page, `Read story ${dayLabel}`);
     await expect(page.getByRole("button", { name: "Undo save" })).toBeVisible();
     await page.reload();
     await expect(page.getByRole("heading", { name: spark.title })).toBeVisible();

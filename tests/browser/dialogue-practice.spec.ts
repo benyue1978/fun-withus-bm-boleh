@@ -1,3 +1,4 @@
+import { openArchiveLesson } from "./archive-helpers";
 import { mkdir } from "node:fs/promises";
 import { readFileSync } from "node:fs";
 import { expect, test } from "@playwright/test";
@@ -18,7 +19,7 @@ for (const item of [{ id: "l01", width: 320, route: 0 }, { id: "l01", width: 390
     await page.goto("/");
     await page.waitForFunction(() => navigator.serviceWorker.controller !== null);
     await page.getByRole("button", { name: "Archive", exact: true }).click();
-    await page.getByRole("button", { name: `Open Lesson ${item.id.slice(1)}` }).click();
+    await openArchiveLesson(page, `Open Lesson ${item.id.slice(1)}`);
     const summary = page.getByText("Optional dialogue practice");
     await summary.focus(); await page.keyboard.press("Enter");
     await page.getByLabel(wrong.text, { exact: true }).focus(); await page.keyboard.press("Space");

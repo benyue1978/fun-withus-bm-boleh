@@ -1,3 +1,4 @@
+import { openArchiveLesson } from "./archive-helpers";
 import { expect, test } from "@playwright/test";
 
 const base = process.env.JOUR01_BASE_URL ?? "http://127.0.0.1:4174";
@@ -13,13 +14,13 @@ for (const width of [320, 390, 768, 1440]) {
     await page.getByRole("button", { name: "Archive" }).focus();
     await page.keyboard.press("Enter");
     await expect(page.getByRole("heading", { name: "Archive" })).toBeFocused();
-    await expect(page.getByRole("listitem")).toHaveCount(30);
-    await page.getByRole("button", { name: "Open Lesson 02" }).click();
+    await expect(page.getByRole("listitem", { includeHidden: true })).toHaveCount(30);
+    await openArchiveLesson(page, "Open Lesson 02");
     await expect(page.getByRole("heading", { name: "Word form and meaning" })).toBeVisible();
     await page.getByRole("button", { name: "Show hint" }).click();
     await page.getByRole("button", { name: "Return to route" }).click();
     await page.getByRole("button", { name: "Archive" }).click();
-    await page.getByRole("button", { name: "Resume Lesson 02" }).click();
+    await openArchiveLesson(page, "Resume Lesson 02");
     await expect(page.getByText("Hint 1 of 2")).toBeVisible();
   });
 }
@@ -71,12 +72,12 @@ test("the learner root stays independent of the smoke route and calendar", async
 
 test("matching lesson persists selected pairs and resumes", async ({ page }) => {
   await page.goto(base + "/learn/archive");
-  await page.getByRole("button", { name: "Open Lesson 04" }).click();
+  await openArchiveLesson(page, "Open Lesson 04");
   await expect(page.getByRole("heading", { name: "Match context and expression" })).toBeVisible();
   const choices = page.getByRole("combobox");
   await choices.nth(0).selectOption("edition-04-step-1-expression-1");
   await page.getByRole("button", { name: "Return to route" }).click();
   await page.getByRole("button", { name: "Archive" }).click();
-  await page.getByRole("button", { name: "Resume Lesson 04" }).click();
+  await openArchiveLesson(page, "Resume Lesson 04");
   await expect(page.getByRole("combobox").nth(0)).toHaveValue("edition-04-step-1-expression-1");
 });

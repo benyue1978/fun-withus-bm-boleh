@@ -1,3 +1,4 @@
+import { openArchiveLesson } from "./archive-helpers";
 import { mkdir } from "node:fs/promises";
 import { expect, test } from "@playwright/test";
 
@@ -12,7 +13,7 @@ for (const lesson of [
     await page.goto("/");
     await page.waitForFunction(() => navigator.serviceWorker.controller !== null);
     await page.getByRole("button", { name: "Archive", exact: true }).click();
-    await page.getByRole("button", { name: `Open Lesson ${lesson.id}` }).click();
+    await openArchiveLesson(page, `Open Lesson ${lesson.id}`);
     const summary = page.getByText(`Optional ${lesson.kind} practice`);
     await summary.focus();
     await page.keyboard.press("Enter");

@@ -1,3 +1,4 @@
+import { openArchiveLesson } from "./archive-helpers";
 import { expect, test } from "@playwright/test";
 import { spawn, type ChildProcess } from "node:child_process";
 
@@ -21,7 +22,7 @@ for (const [lesson, label] of [["02", "Root and affix practice"], ["06", "Redupl
     await page.goto("http://127.0.0.1:4199/");
     await page.waitForFunction(() => navigator.serviceWorker.controller !== null);
     await page.getByRole("button", { name: "Archive" }).click();
-    await page.getByRole("button", { name: `Open Lesson ${lesson}` }).click();
+    await openArchiveLesson(page, `Open Lesson ${lesson}`);
     await expect(page.getByRole("region", { name: label })).toBeVisible();
     await expect(page.getByRole("radio").first()).toBeVisible();
     await page.setViewportSize({ width: lesson === "02" ? 390 : 1280, height: 900 });
