@@ -1,5 +1,5 @@
 import { createHash } from 'node:crypto';
-import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { mkdirSync, readFileSync, writeFileSync, realpathSync } from 'node:fs';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { applyLangFix, bindLangFixPractice } from './lang-fix-01.mjs';
@@ -8,6 +8,7 @@ import { auditContentPack } from '../tools/content-audit/public-v1.3.mjs';
 import { canonicalChecksum, packContentChecksum } from './canonical-content.mjs';
 import { buildEvaluationManifest, projectLearnerPack } from './public-contract-v1.3.mjs';
 import { bindWordChallenges } from './word-challenge-descriptors.mjs';
+import { prepareRightsHistory } from './rights-provenance.mjs';
 
 const hash = bytes => createHash('sha256').update(bytes).digest('hex');
 export function langFixDraft(root) {
@@ -32,17 +33,28 @@ export function langFixDraft(root) {
 
 // A separately reviewed copy may add editorial and rights records. Rebuild every
 // affected identity before requesting a fresh public authorization.
-export function finalizeLangFixDraft(root, reviewedPack) {
+export function finalizeLangFixDraft(root, reviewedPack, rightsReview) {
   const draft = langFixDraft(root);
   const contentOnly = value => {
     if (Array.isArray(value)) return value.map(contentOnly);
     if (!value || typeof value !== 'object') return value;
     return Object.fromEntries(Object.entries(value)
-      .filter(([key]) => !['editorialReviewIds', 'editorialReviews', 'contentVersions'].includes(key))
+      .filter(([key]) => !['editorialReviewIds', 'editorialReviews', 'contentVersions', 'sources', 'rightsRecords'].includes(key))
       .map(([key, child]) => [key, contentOnly(child)]));
   };
   if (canonicalChecksum(contentOnly(reviewedPack)) !== canonicalChecksum(contentOnly(draft.pack)))
     throw new Error('LANG-FIX-01 reviewed content differs from draft');
+  const base = realpathSync(root);
+  const resolveEvidence = file => {
+    if (typeof file !== 'string' || path.isAbsolute(file) || file.split(/[\\/]/).includes('..')) throw new Error('Unsafe evidence path');
+    const full = realpathSync(path.join(base, file));
+    if (!full.startsWith(base + path.sep)) throw new Error('Unsafe evidence path');
+    return readFileSync(full);
+  };
+  const rightsHistory = prepareRightsHistory(draft.pack, reviewedPack, rightsReview, resolveEvidence);
+  const versionIdentity = versions => versions.map(({ checksum: _checksum, ...identity }) => identity);
+  if (canonicalChecksum(versionIdentity(reviewedPack.contentVersions)) !== canonicalChecksum(versionIdentity(draft.pack.contentVersions)))
+    throw new Error('LANG-FIX-01 version identity differs from draft');
   const pack = structuredClone(reviewedPack);
   const entities = { arc: pack.arcs, edition: pack.editions, target: pack.targets,
     puzzle: pack.puzzleInstances, spark: pack.sparks, reviewPrompt: pack.reviewPrompts };
@@ -65,14 +77,15 @@ export function finalizeLangFixDraft(root, reviewedPack) {
     throw new Error('LANG-FIX-01 reviewed candidate remains blocked');
   const gloss = planReadingGlosses(pack, projection, checksum);
   applyReadingGlosses(pack, projection, checksum, gloss, draft.decisions);
-  return { pack, projection, evaluationManifest, wordChallenges, gloss, decisions: draft.decisions, decisionParts: draft.decisionParts, audit,
+  rightsHistory.contentSha256 = hash(Buffer.from(JSON.stringify(pack) + '\n'));
+  return { pack, projection, evaluationManifest, wordChallenges, rightsHistory, gloss, decisions: draft.decisions, decisionParts: draft.decisionParts, audit,
     metadata: { packId: pack.packId, packVersion: pack.packVersion, contentChecksum: checksum },
     morphology: { ...draft.morphology, packChecksum: checksum }, dialogue: { ...draft.dialogue, packChecksum: checksum } };
 }
 
 // Export a draft only. The destination must be new and no authorization is produced.
-export function exportLangFix(root, destination, reviewedPack = null) {
-  const draft = reviewedPack ? finalizeLangFixDraft(root, reviewedPack) : langFixDraft(root);
+export function exportLangFix(root, destination, reviewedPack = null, rightsReview = null) {
+  const draft = reviewedPack ? finalizeLangFixDraft(root, reviewedPack, rightsReview) : langFixDraft(root);
   mkdirSync(destination);
   const outputs = {
     'pack.json': draft.pack, 'projection.json': draft.projection, 'evaluator.json': draft.evaluationManifest,
@@ -80,8 +93,10 @@ export function exportLangFix(root, destination, reviewedPack = null) {
     'gloss-decisions-01.json': draft.decisionParts[0], 'gloss-decisions-02.json': draft.decisionParts[1],
     'morphology-practice.json': draft.morphology,
     'dialogue-practice.json': draft.dialogue, 'audit.json': draft.audit,
-    'lang-fix-binding.json': { ...JSON.parse(readFileSync(path.join(root, 'src/assets/credits/lang-fix-binding.json'), 'utf8')),
-      packVersion: draft.metadata.packVersion, contentChecksum: draft.metadata.contentChecksum },
+    ...(draft.rightsHistory ? { 'rights-history.json': draft.rightsHistory } : {}),
+    ...(!draft.rightsHistory ? { 'lang-fix-binding.json': {
+      ...JSON.parse(readFileSync(path.join(root, 'src/assets/credits/lang-fix-binding.json'), 'utf8')),
+      packVersion: draft.metadata.packVersion, contentChecksum: draft.metadata.contentChecksum } } : {}),
   };
   const files = [];
   for (const [name, value] of Object.entries(outputs)) {
@@ -95,5 +110,6 @@ export function exportLangFix(root, destination, reviewedPack = null) {
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   if (!process.argv[2]) throw new Error('Provide a new draft output directory');
   const reviewed = process.argv[3] ? JSON.parse(readFileSync(process.argv[3], 'utf8')) : null;
-  exportLangFix(process.cwd(), path.resolve(process.argv[2]), reviewed);
+  const rightsReview = process.argv[4] ? JSON.parse(readFileSync(process.argv[4], 'utf8')) : null;
+  exportLangFix(process.cwd(), path.resolve(process.argv[2]), reviewed, rightsReview);
 }

@@ -91,15 +91,45 @@ test('public gate requires fresh candidate-bound synthetic authorization for the
     await assert.rejects(preparePublicPack(dir), /stale artifact/);
     writeSyntheticPublicAuthorization(dir, { langFixed: true });
     const reviewed = JSON.parse(readFileSync(path.join(dir, 'synthetic/content.json')));
-    const finalized = finalizeLangFixDraft(process.cwd(), reviewed);
+    const rightsReview = JSON.parse(readFileSync(path.join(dir, 'synthetic/rights-review.json')));
+    const { canonicalChecksum } = await import('../scripts/canonical-content.mjs');
+    const finalized = finalizeLangFixDraft(process.cwd(), reviewed, rightsReview);
+    const missingScope = structuredClone(reviewed);
+    missingScope.rightsRecords[0].permittedUses = ['learner-projection'];
+    const missingScopeReview = structuredClone(rightsReview);
+    missingScopeReview.records.find(r => r.kind === 'rightsRecord' && r.id === missingScope.rightsRecords[0].id)
+      .afterSha256 = canonicalChecksum(missingScope.rightsRecords[0]);
+    assert.throws(() => finalizeLangFixDraft(process.cwd(), missingScope, missingScopeReview), /rights provenance/);
+    const changedSource = structuredClone(reviewed);
+    changedSource.sources[0].title = 'Unrelated source';
+    assert.throws(() => finalizeLangFixDraft(process.cwd(), changedSource, rightsReview), /rights provenance/);
+    const staleEvidence = structuredClone(rightsReview);
+    staleEvidence.records[0].evidenceSha256 = '0'.repeat(64);
+    assert.throws(() => finalizeLangFixDraft(process.cwd(), reviewed, staleEvidence), /rights provenance/);
+    const correctedAttribution = structuredClone(reviewed);
+    correctedAttribution.sources[0].attributionText += ' Synthetic test correction.';
+    const attributionReview = structuredClone(rightsReview);
+    attributionReview.records.find(r => r.kind === 'sourceRecord' && r.id === correctedAttribution.sources[0].id)
+      .afterSha256 = canonicalChecksum(correctedAttribution.sources[0]);
+    assert.doesNotThrow(() => finalizeLangFixDraft(process.cwd(), correctedAttribution, attributionReview));
     assert.equal(finalized.audit.candidateStatus, 'recorded-fields-clear');
-    assert.throws(() => finalizeLangFixDraft(process.cwd(), { ...reviewed, packVersion: '9.9.9' }), /differs from draft/);
+    assert.throws(() => finalizeLangFixDraft(process.cwd(), { ...reviewed, packVersion: '9.9.9' }, rightsReview), /differs from draft/);
     const fresh = await preparePublicPack(dir);
     assert.equal(fresh.metadata.packVersion, '1.3.1');
     assert.notEqual(fresh.metadata.contentChecksum, old.metadata.contentChecksum);
     const projected = JSON.parse(fresh.assets[0].bytes);
     assert.equal(projected.puzzles.find(p => p.id === 'l38-puzzle').steps[6].interaction.items
       .find(i => i.id === 'l38-step-7-part-3').text, 'syif ini?');
+    const creditsPath = path.join(dir, 'src/assets/credits/public-credits.json');
+    const originalCredits = readFileSync(creditsPath);
+    writeFileSync(creditsPath, '{}');
+    await assert.rejects(preparePublicPack(dir), /subject|public credits/);
+    writeFileSync(creditsPath, originalCredits);
+    const historyPath = path.join(dir, 'synthetic/rights-history.json');
+    const originalHistory = readFileSync(historyPath);
+    writeFileSync(historyPath, '{}');
+    await assert.rejects(preparePublicPack(dir), /stale artifact/);
+    writeFileSync(historyPath, originalHistory);
     const env = { ...process.env, NODE_ENV: 'production', BM_PACK_MODE: 'public-v1', BM_BUILD_DIR: 'synthetic-dist' };
     for (const key of ['VERCEL', 'VERCEL_ENV', 'VERCEL_TARGET_ENV', 'VERCEL_PROJECT_ID']) delete env[key];
     const build = spawnSync(path.join(dir, 'node_modules/.bin/vite'), ['build'], { cwd: dir, env, encoding: 'utf8' });

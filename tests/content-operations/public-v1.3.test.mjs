@@ -26,7 +26,7 @@ function fixture({ observed = false } = {}) {
   const schema = dependencies[0], authorSkill = dependencies.find(d => d.path.includes('content-author/SKILL')),
     reviewerSkill = dependencies.find(d => d.path.includes('content-review/SKILL'));
   const { pack } = createPublicSchemaFixture();
-  for (const r of pack.rightsRecords) { r.status = 'eligible'; r.permittedUses = ['learner-projection']; }
+  for (const r of pack.rightsRecords) { r.status = 'eligible'; r.permittedUses = ['learner-projection', 'public-distribution']; }
   for (const r of pack.editorialReviews) r.decision = 'approve';
   const reviewGroups = [['target', pack.targets], ['linguisticRecord', pack.linguisticRecords],
     ['spark', pack.sparks], ['reviewPrompt', pack.reviewPrompts],
@@ -148,6 +148,15 @@ test('missing rights clearance blocks the public gate', () => {
     resolveArtifact: p => ({ bytes: p === 'content.json' ? Buffer.from(JSON.stringify(pack)) : f.read(p), revision: 'a'.repeat(40) }) });
   assert.equal(result.status, 'blocked');
   assert.ok(result.codes.includes('RIGHTS-UNKNOWN'));
+  const observed = fixture({ observed: true });
+  const internalPack = JSON.parse(observed.read('content.json'));
+  internalPack.rightsRecords[0].permittedUses = ['learner-projection'];
+  const bytes = Buffer.from(JSON.stringify(internalPack));
+  const internalOnly = evaluateObserved({ report: { ...observed.report, content: {
+    ...observed.report.content, sha256: hash(bytes) } }, sourceIssue: observed.report.sourceIssue,
+    observedHandoff: observed.record.observedHandoff,
+    resolveArtifact: p => ({ bytes: p === 'content.json' ? bytes : observed.read(p), revision: 'a'.repeat(40) }) });
+  assert.ok(internalOnly.codes.includes('RIGHTS-UNKNOWN'));
 });
 
 test('substituted handoffs and mismatched scope cannot pass', () => {

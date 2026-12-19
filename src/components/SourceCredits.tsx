@@ -1,5 +1,6 @@
 import { useState } from "react";
-import credits from "../assets/credits/source-credits.json";
+import originalCredits from "../assets/credits/source-credits.json";
+import publicCredits from "../assets/credits/public-credits.json";
 import languageBinding from "../assets/credits/lang-fix-binding.json";
 import "./SourceCredits.css";
 
@@ -8,6 +9,9 @@ export type CreditsBinding = { packId: string; packVersion: string; contentCheck
 export function SourceCredits({ binding, onExit }: { binding?: CreditsBinding; onExit: () => void }) {
   const [query, setQuery] = useState("");
   const [limit, setLimit] = useState(20);
+  const credits = publicCredits.packId === binding?.packId && publicCredits.packVersion === binding.packVersion
+    && publicCredits.contentChecksum === binding.contentChecksum
+    ? publicCredits as unknown as typeof originalCredits : originalCredits;
   const original = credits.packId === binding?.packId && credits.packVersion === binding.packVersion
     && credits.contentChecksum === binding.contentChecksum;
   const corrected = credits.packId === languageBinding.sourcePackId && credits.packVersion === languageBinding.sourceVersion

@@ -1,3 +1,4 @@
+import { prepareRightsHistory } from '../scripts/rights-provenance.mjs';
 import { langFixDraft } from '../scripts/export-lang-fix-01.mjs';
 import { Buffer } from 'node:buffer';
 import { createHash } from 'node:crypto';
@@ -22,6 +23,23 @@ export function writeSyntheticPublicAuthorization(tmp, { observed = true, langFi
     for (const r of pack.rightsRecords.filter(() => !langFixed)) {
       r.status = 'eligible'; r.permittedUses = ['learner-projection']; r.licenseOrConsent = 'synthetic only';
     }
+    const beforeRights = structuredClone(pack);
+    for (const r of pack.rightsRecords) r.permittedUses = [...new Set([...r.permittedUses, 'public-distribution'])];
+    const evidencePath = 'tests/fixtures/synthetic-rights-grant.json';
+    const evidenceBytes = readFileSync(path.join(process.cwd(), evidencePath));
+    mkdirSync(path.dirname(path.join(tmp, evidencePath)), { recursive: true });
+    writeFileSync(path.join(tmp, evidencePath), evidenceBytes);
+    const reviewRecords = (kind, originals, updated) => originals.map(r => ({
+      kind, id: r.id, beforeSha256: canonicalChecksum(r), afterSha256: canonicalChecksum(updated.find(n => n.id === r.id)),
+      decision: 'approved', evidenceReference: evidencePath, evidenceSha256: hash(evidenceBytes),
+    }));
+    const rightsReview = { formatVersion: 1, sourceChecksum: packContentChecksum(beforeRights),
+      intendedUse: 'public-distribution', reviewer: { id: 'synthetic-rights-reviewer', role: 'rights-reviewer',
+        qualification: 'qualified-rights-reviewer' }, records: [
+        ...reviewRecords('rightsRecord', beforeRights.rightsRecords, pack.rightsRecords),
+        ...reviewRecords('sourceRecord', beforeRights.sources, pack.sources),
+      ] };
+    put('synthetic/rights-review.json', rightsReview);
     // Synthetic word-template forms must be explicitly present on their targets.
     for (const puzzle of pack.puzzleInstances.filter(p => !langFixed && ['edition-02', 'edition-06'].includes(p.editionId))) {
       for (const step of puzzle.steps) {
@@ -44,6 +62,15 @@ export function writeSyntheticPublicAuthorization(tmp, { observed = true, langFi
       : canonicalChecksum(entities[v.entityType].find(e => e.id === v.entityId));
     const contentPath = 'synthetic/content.json';
     const contentSha256 = put(contentPath, pack);
+    const history = prepareRightsHistory(beforeRights, pack, rightsReview, file => readFileSync(path.join(tmp, file)));
+    history.contentSha256 = contentSha256;
+    const provenance = { path: 'synthetic/rights-history.json', sha256: put('synthetic/rights-history.json', history) };
+    const creditsSha256 = put('src/assets/credits/public-credits.json', {
+      packId: pack.packId, packVersion: pack.packVersion, contentChecksum: packContentChecksum(pack),
+      entries: pack.sources.map(s => ({ title: s.title, creator: s.creatorAttribution,
+        publisher: s.publisher ?? 'Synthetic publisher', license: 'Synthetic test only',
+        attribution: 'Synthetic test only', sourceUrl: null, licenseUrl: null, sourceIds: [s.id] })), formatChanges: [],
+    });
     const schema = 'content/schema/content.schema.v1.3.0.json';
     const author = 'skills/bm-boleh-content-author/SKILL.md';
     const reviewer = 'skills/bm-boleh-content-review/SKILL.md';
@@ -135,10 +162,10 @@ export function writeSyntheticPublicAuthorization(tmp, { observed = true, langFi
       const file = 'synthetic/' + kind + '.json';
       evidence[kind] = { path: file, sha256: put(file, { formatVersion: 1, kind, subjectSha256,
         decision: 'approved', authority: 'synthetic', contentSha256: kind.startsWith('reading-gloss-') ? glossSha256 : kind.startsWith('scaffold-') ? scaffoldSha256 : kind.startsWith('dialogue-') ? dialogueSha256 : morphologySha256, qualification: 'qualified-malay-editor',
-        scope: 'public-distribution', rollbackTarget: 'synthetic' }) };
+        scope: 'public-distribution', provenanceSha256: provenance.sha256, creditsSha256, rollbackTarget: 'synthetic' }) };
     }
     const authorization = { formatVersion: 1, decision: 'approved', authority: 'synthetic',
-      releaseId: 'synthetic', subject, evidence };
+      releaseId: 'synthetic', subject, evidence, provenance };
     put('synthetic/authorization.json', authorization);
     put('content/public-release.json', { formatVersion: 1, authorization: 'synthetic/authorization.json' });
 }

@@ -31,18 +31,34 @@ decision. Supply the resulting reviewed pack as the third argument to
 The finalizer permits editorial records and references to change, requires the
 original rights records to remain unchanged, rejects other content changes,
 recomputes version checksums and regenerates all bound outputs. It refuses
-unresolved audit blockers. Changed rights or further text changes require a
-new reviewed source and adaptation plan.
+unresolved audit blockers. Further text changes require a new reviewed source
+and adaptation plan.
 
-For a public reissue, install the finalized word challenges and practice files
-at their corresponding `content/` paths, the gloss coverage and two decision
-files at their `artifacts/FB-02/` paths, and the credits binding at
-`src/assets/credits/lang-fix-binding.json`. These changes must precede the
-build fingerprint. The credits alias is valid only for unchanged source and
-rights records. Place the finalized pack at a new candidate path. Obtain a
-fresh observed review report and bindings for that exact file, then a new
-public authorization with evidence bound to its subject and the installed
-sidecars. `public-v1` verifies those records before building. The export
-command never creates approval or launch records. The synthetic test exercises
-a freshly authorized reissue through the public build and rejects replacement
-of an old authorized pack.
+The finalizer also requires a fourth argument containing the rights review
+record. It accepts bounded source metadata and rights updates while keeping
+source and rights IDs, subject links and other content fixed. The review binds
+before/after hashes for every source and rights record, the intended
+`public-distribution` use, reviewer identity and qualification, and a
+repository-local redacted evidence file and hash for each record. The
+`rights-history.json` output retains the original and revised records and
+binds them to the finalized pack. The code verifies recorded evidence and
+hashes. A qualified rights reviewer must establish the actual permissions.
+
+Run `node scripts/export-lang-fix-01.mjs /path/new-reviewed /path/reviewed-pack.json /path/rights-review.json`.
+The reviewed pack must retain the draft version identities. The tool rebuilds
+checksums and refuses unresolved audit blockers. Changed rights require
+separate public credits prepared and reviewed against the revised sources and
+grants. Install those credits at `src/assets/credits/public-credits.json`,
+including source IDs on each entry, and bind them in the rights approval.
+The exporter does not reuse the old credits alias for a rights revision.
+
+Install the finalized word challenges and practice files at their corresponding
+`content/` paths, and the gloss coverage and two decision files at their
+`artifacts/FB-02/` paths. These changes and the credits must precede the build
+fingerprint. Place the finalized pack at a new candidate path. Obtain a fresh
+observed review report and bindings for that exact file, then a new public
+authorization with evidence bound to its subject, installed sidecars,
+rights history and credits. `public-v1` verifies those records before building.
+The exporter never creates approval or launch records. Synthetic tests exercise
+a freshly authorized reissue through the public build and reject replacement
+of an old authorized pack. No real public rights or launch are established.
