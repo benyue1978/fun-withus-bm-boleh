@@ -182,11 +182,11 @@
         "answerModel"
       ],
       "before": "Saya akan menelefon nanti.",
-      "after": "Saya akan menelefon selepas mesyuarat.",
+      "after": "Saya akan menelefon nanti, selepas mesyuarat.",
       "findings": [
         "QA05-B08"
       ],
-      "reason": "Give a specific time after the meeting, following the independent review suggestion. This is a proposed example, not a factual schedule."
+      "reason": "Give a specific later time after the meeting while retaining the target nanti."
     }
   ],
   "deferred": [
