@@ -59,6 +59,7 @@ export interface ReviewActionV1 {
 export interface ReviewAnswerActionV1 extends ReviewActionV1 {
   answer: ReviewAnswer;
   hintUsed: boolean;
+  nextReviewPromptId?: string;
 }
 
 /** A local domain fact for a future persistence adapter. No answer text is retained. */
@@ -71,6 +72,7 @@ export interface ReviewEventV1 {
   profileId: string;
   targetId: string;
   reviewPromptId: string;
+  nextReviewPromptId?: string;
   promptContentVersionId: string;
   occurredAtUtc: string;
   effectiveNowUtc: string;
@@ -202,12 +204,21 @@ export function answerReview(input: ReviewAnswerActionV1): ReviewTransitionV1 {
   if ((input.answer !== "correct" && input.answer !== "wrong") || typeof input.hintUsed !== "boolean")
     throw new RangeError("invalid-review-answer");
   const advance = input.answer === "correct" && !input.hintUsed;
+  if (input.nextReviewPromptId !== undefined) {
+    requireId(input.nextReviewPromptId);
+    if (!advance && input.schedule.stage === 1 && input.nextReviewPromptId !== input.schedule.reviewPromptId)
+      throw new RangeError("review-prompt-reset-requires-later-stage");
+  }
   const stage: ReviewStage = advance ? input.schedule.stage === 1 ? 2 : 3 : 1;
   const days = advance ? input.schedule.stage === 1 ? 3 : 7 : 1;
   const wallTime = slot(input.clock, clock, days, "05:00");
-  const schedule = { ...input.schedule, stage, dueAtUtc: wallTime.instantUtc, deferUntilUtc: null };
+  const schedule = { ...input.schedule, reviewPromptId: input.nextReviewPromptId ?? input.schedule.reviewPromptId,
+    stage, dueAtUtc: wallTime.instantUtc, deferUntilUtc: null };
+  const event = eventFor(input, clock, schedule, "answered", wallTime, input.schedule.stage, input.answer, input.hintUsed);
+  event.reviewPromptId = input.schedule.reviewPromptId;
+  if (schedule.reviewPromptId !== input.schedule.reviewPromptId) event.nextReviewPromptId = schedule.reviewPromptId;
   return { version: REVIEW_TRANSITION_VERSION, clock, schedule,
-    event: eventFor(input, clock, schedule, "answered", wallTime, input.schedule.stage, input.answer, input.hintUsed) };
+    event };
 }
 
 /** Requeue an existing target after an error in an alternate practice context.

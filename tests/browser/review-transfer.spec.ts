@@ -1,0 +1,41 @@
+import { readFileSync } from "node:fs";
+import { expect, test } from "@playwright/test";
+import { selectResponse, stepsFor } from "./current-pack";
+
+test.use({ baseURL: "http://127.0.0.1:4189" });
+const projection = JSON.parse(readFileSync("artifacts/LANG-FIX-03-BUILD/candidate/projection.json", "utf8"));
+
+test("delayed review offers a different context and resets after a failed transfer", async ({ page, context }) => {
+  const step = projection.puzzles[0].steps[0];
+  const prompts = projection.reviewPrompts.filter((p: { targetId: string }) => p.targetId === step.targetId);
+  const baseline = prompts.find((p: { transferContext: string }) => p.transferContext === step.prompt) ?? prompts[0];
+  const alternate = prompts.find((p: { id: string }) => p.id !== baseline.id);
+  expect(prompts.length).toBe(2);
+  await page.clock.setFixedTime(new Date("2027-02-01T00:00:00.000Z"));
+  await page.goto("/learn");
+  await page.waitForFunction(() => navigator.serviceWorker.controller !== null);
+  await page.getByRole("button", { name: "Start lesson" }).click();
+  await selectResponse(page, stepsFor(1)[0]);
+  await page.getByRole("button", { name: "Check answer" }).click();
+  await expect(page.getByRole("heading", { name: "That fits the situation" })).toBeVisible();
+  await page.getByRole("button", { name: "Today", exact: true }).click();
+  await page.clock.setFixedTime(new Date("2027-02-01T21:00:00.000Z"));
+  await page.getByRole("button", { name: "Review due words" }).click();
+  await expect(page.getByText(baseline.transferContext, { exact: true })).toBeVisible();
+  await page.getByLabel("Your reply").fill(baseline.answerModel);
+  await page.getByRole("button", { name: "Check answer" }).click();
+  await expect(page.getByRole("heading", { name: "Review feedback" })).toBeVisible();
+  await page.getByRole("button", { name: "Continue" }).click();
+  await context.setOffline(true);
+  await page.clock.setFixedTime(new Date("2027-02-04T21:00:00.000Z"));
+  await page.reload();
+  await expect(page.getByText(alternate.transferContext, { exact: true })).toBeVisible();
+  await page.getByLabel("Your reply").fill("Synthetic different reply");
+  await page.getByRole("button", { name: "Check answer" }).click();
+  await page.getByRole("button", { name: "Needs practice" }).click();
+  await expect(page.getByRole("heading", { name: "Review feedback" })).toBeVisible();
+  await page.getByRole("button", { name: "Continue" }).click();
+  await page.clock.setFixedTime(new Date("2027-02-05T21:00:00.000Z"));
+  await page.reload();
+  await expect(page.getByText(baseline.transferContext, { exact: true })).toBeVisible();
+});

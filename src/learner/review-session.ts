@@ -11,10 +11,45 @@ type ReviewRepository = Pick<IndexedDBProgressRepository, "readProfile" | "initi
   | "recoveryConflicts" | "retryAction" | "observeReviewClock" | "readReviewHeads" | "readPuzzleSessions" | "recordReview">;
 type Projection = {
   contentVersionRef: { id: string };
-  editions: { id: string; puzzleInstanceId: string }[];
-  puzzles: { id: string; steps: { id: string; targetId: string }[] }[];
-  reviewPrompts: { id: string; targetId: string; introducedByEditionId: string; answerModel: string }[];
+  editions: readonly { id: string; puzzleInstanceId: string }[];
+  puzzles: readonly { id: string; steps: readonly { id: string; targetId: string; prompt: string }[] }[];
+  reviewPrompts: readonly { id: string; targetId: string; introducedByEditionId: string; answerModel: string; transferContext: string }[];
 };
+
+const contextKey = (value: string) => value.trim().replace(/\s+/g, " ").toLowerCase();
+
+export function primaryReviewPrompt(projection: Projection, puzzleId: string, stepId: string) {
+  const puzzle = projection.puzzles.find(p => p.id === puzzleId);
+  const step = puzzle?.steps.find(s => s.id === stepId);
+  const edition = projection.editions.find(e => e.puzzleInstanceId === puzzleId);
+  if (!step || !edition) throw new Error("Review content unavailable");
+  const ordinal = projection.editions.findIndex(e => e.id === edition.id) + 1;
+  const prompts = projection.reviewPrompts.filter(p => p.targetId === step.targetId
+    && projection.editions.some((e, index) => e.id === p.introducedByEditionId && index < ordinal));
+  const current = prompts.filter(p => p.introducedByEditionId === edition.id);
+  const matches = current.length ? current : prompts;
+  if (!matches.length || new Set(matches.map(p => p.id)).size !== matches.length)
+    throw new Error("Review content unavailable");
+  const ordered = [...matches].sort((a, b) => a.id < b.id ? -1 : a.id > b.id ? 1 : 0);
+  const primary = ordered.find(p => p.transferContext && step.prompt
+    && contextKey(p.transferContext) === contextKey(step.prompt)) ?? ordered[0];
+  return { step, ordinal, primary };
+}
+
+/** Resolve a different context from the same immutable content version. */
+type ReviewPromptProjection = Pick<Projection, "contentVersionRef" | "editions" | "reviewPrompts">;
+export function nextReviewPrompt(projection: ReviewPromptProjection, schedule: ReviewScheduleV1): string | undefined {
+  if (schedule.promptContentVersionId !== projection.contentVersionRef.id) return undefined;
+  const current = projection.reviewPrompts.filter(p => p.id === schedule.reviewPromptId && p.targetId === schedule.targetId);
+  if (current.length !== 1 || !current[0].transferContext?.trim()) return undefined;
+  const ordinal = schedule.editionOrdinal;
+  const eligible = projection.reviewPrompts.filter(p => p.targetId === schedule.targetId
+    && projection.editions.some((e, index) => e.id === p.introducedByEditionId && index < ordinal));
+  if (new Set(eligible.map(p => p.id)).size !== eligible.length) return undefined;
+  return eligible.filter(p => p.transferContext?.trim() && p.answerModel?.trim()
+    && contextKey(p.transferContext) !== contextKey(current[0].transferContext))
+    .sort((a, b) => a.id < b.id ? -1 : a.id > b.id ? 1 : 0)[0]?.id;
+}
 
 export const localReviewProfile = "local-profile";
 
@@ -98,25 +133,12 @@ export class ReviewSessionStore {
 
   /** Schedule the primary target only after the puzzle accepts the step. */
   async schedulePrimary(projection: Projection, puzzleId: string, stepId: string, source?: PuzzleSession): Promise<void> {
-    const puzzle = projection.puzzles.find(p => p.id === puzzleId);
-    const step = puzzle?.steps.find(s => s.id === stepId);
-    const edition = projection.editions.find(e => e.puzzleInstanceId === puzzleId);
-    if (!step || !edition) throw new Error("Review content unavailable");
+    const { step, ordinal, primary } = primaryReviewPrompt(projection, puzzleId, stepId);
     if (await this.retryPending(step.targetId, "scheduled")) return;
     const loaded = await this.load();
     let clock = loaded.clock;
     const { heads } = loaded;
     if (heads.some(head => head.targetId === step.targetId)) return;
-    const ordinal = projection.editions.findIndex(e => e.id === edition.id) + 1;
-    const prompts = projection.reviewPrompts.filter(p => p.targetId === step.targetId
-      && projection.editions.some((e, index) => e.id === p.introducedByEditionId && index < ordinal));
-    const current = prompts.filter(p => p.introducedByEditionId === edition.id);
-    const matches = current.length ? current : prompts;
-    // A target can have multiple transfer contexts. Bind the first stable ID
-    // for this schedule; never depend on the array order of a new projection.
-    if (!matches.length || new Set(matches.map(p => p.id)).size !== matches.length)
-      throw new Error("Review content unavailable");
-    const primary = [...matches].sort((a, b) => a.id < b.id ? -1 : a.id > b.id ? 1 : 0)[0];
     if (source) {
       const state = source.state;
       const phase = state.phase === "exited" ? state.exitedFrom : state.phase;
@@ -173,7 +195,8 @@ export class ReviewSessionStore {
     await this.commit(reviewRecord(clock, transition, head.lastEventId));
   }
 
-  async answer(schedule: ReviewScheduleV1, response: string, model: string, assessment?: "correct" | "wrong"): Promise<{ feedback: string }> {
+  async answer(schedule: ReviewScheduleV1, response: string, model: string, assessment?: "correct" | "wrong",
+    projection?: Projection): Promise<{ feedback: string }> {
     if (!response.trim() || (!assessment && !matchesReviewModel(response, model)))
       throw new Error("A learner self-check is required for a different reply");
     const correct = assessment ? assessment === "correct" : matchesReviewModel(response, model);
@@ -186,8 +209,19 @@ export class ReviewSessionStore {
     const head = heads.find(h => h.id === schedule.scheduleId);
     if (!head || canonicalProgressValue(head.schedule) !== canonicalProgressValue(schedule))
       throw new Error("Review has changed. Reload the queue.");
+    let nextReviewPromptId = projection && correct ? nextReviewPrompt(projection, schedule) : undefined;
+    if (projection && correct && !nextReviewPromptId) throw new Error("A different review context is unavailable");
+    if (projection && !correct && schedule.stage > 1) {
+      if (projection.contentVersionRef.id !== schedule.promptContentVersionId) throw new Error("Review content unavailable");
+      const edition = projection.editions[schedule.editionOrdinal - 1];
+      const puzzle = projection.puzzles.find(p => p.id === edition?.puzzleInstanceId);
+      const step = puzzle?.steps.find(s => s.targetId === schedule.targetId);
+      if (!puzzle || !step) throw new Error("Review content unavailable");
+      const baseline = primaryReviewPrompt(projection, puzzle.id, step.id).primary;
+      if (baseline.id !== schedule.reviewPromptId) nextReviewPromptId = baseline.id;
+    }
     const transition = answerReview({ clock, eventId: this.createId(), schedule: head.schedule,
-      answer: correct ? "correct" : "wrong", hintUsed: false });
+      answer: correct ? "correct" : "wrong", hintUsed: false, ...(nextReviewPromptId ? { nextReviewPromptId } : {}) });
     this.pendingSchedules.set(schedule.targetId, canonicalProgressValue(schedule));
     await this.commit(reviewRecord(clock, transition, head.lastEventId));
     return { feedback };

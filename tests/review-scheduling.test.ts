@@ -20,6 +20,24 @@ const answer = (now: string, prior: ReviewScheduleV1, correct: "correct" | "wron
   answerReview({ clock: clock(now), eventId: "event-answer", schedule: prior, answer: correct, hintUsed });
 
 describe("review-v1 independent ARC-05 vectors", () => {
+  it("records the answered prompt and the next prompt on advancement or reset", () => {
+    const input = { clock: clock("2026-01-03T21:10:00Z"), eventId: "answer", schedule: schedule(),
+      answer: "correct" as const, hintUsed: false, nextReviewPromptId: "prompt-2" };
+    const result = answerReview(input);
+    expect(result.schedule.reviewPromptId).toBe("prompt-2");
+    expect(result.event).toMatchObject({ reviewPromptId: "prompt-1", nextReviewPromptId: "prompt-2" });
+    for (const reset of [{ answer: "wrong" as const }, { hintUsed: true }]) {
+      const result = answerReview({ ...input, ...reset, schedule: schedule({ stage: 2, reviewPromptId: "alternate" }),
+        nextReviewPromptId: "prompt-1" });
+      expect(result.schedule).toMatchObject({ stage: 1, reviewPromptId: "prompt-1" });
+      expect(result.event).toMatchObject({ reviewPromptId: "alternate", nextReviewPromptId: "prompt-1" });
+    }
+    expect(() => answerReview({ ...input, nextReviewPromptId: "" })).toThrow("invalid-review-id");
+    expect(() => answerReview({ ...input, answer: "wrong", nextReviewPromptId: "prompt-2" }))
+      .toThrow("review-prompt-reset-requires-later-stage");
+    const unchanged = answerReview({ ...input, nextReviewPromptId: "prompt-1" });
+    expect(unchanged.event).not.toHaveProperty("nextReviewPromptId");
+  });
   it("R04–R06: includes the exact due boundary", () => {
     const item = schedule();
     expect(listDueReviews([item], clock("2026-01-03T20:59:59Z"), "profile-1")).toEqual([]);

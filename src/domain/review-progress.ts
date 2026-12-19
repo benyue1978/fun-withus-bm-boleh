@@ -42,7 +42,8 @@ export function validateReviewRecord(value: ReviewRecord, prior: ReviewHead | nu
         profileId: schedule.profileId, targetId: schedule.targetId, reviewPromptId: schedule.reviewPromptId,
         promptContentVersionId: schedule.promptContentVersionId, editionOrdinal: schedule.editionOrdinal });
     } else if (event.kind === "answered") {
-      expected = answerReview({ ...input, schedule: prior.schedule, answer: event.answer!, hintUsed: event.hintUsed! });
+      expected = answerReview({ ...input, schedule: prior.schedule, answer: event.answer!, hintUsed: event.hintUsed!,
+        nextReviewPromptId: event.nextReviewPromptId });
     } else if (event.kind === "practice-error") {
       expected = requeuePracticeError({ ...input, schedule: prior.schedule, contentChecksum: event.contentChecksum, practicePromptId: event.practicePromptId });
     } else if (event.kind === "deferred") {
