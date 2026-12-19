@@ -14,3 +14,7 @@ S3, synthesis group label. The pinned 60-lesson pack has 56 arc-bound lessons an
 - `pnpm exec playwright test tests/browser/archive-groups.spec.ts` passed at 320, 390, 768 and 1440px. Tests cover keyboard disclosure, current group, offline refresh and resumed hint state.
 
 Native details/summary provides expanded semantics. Archive route and existing version-bound progress actions are preserved. Screen-reader speech was not verified. Full CI remains required.
+
+## S3 recheck
+
+Resolved at ab5cb6fbbb79942db284492438d1abb4aa9f6630. The journey carries editionType from the projection. Explicit synthesis editions without an arc now use Synthesis, while missing or unknown theme metadata continues to use Other lessons. Arc groups keep separate keys. The added tests cover synthesis and missing-theme fallback. `pnpm exec vitest run tests/daily-journey.test.ts tests/journey-overview.test.tsx` passed 18 tests. No new blocking findings.
