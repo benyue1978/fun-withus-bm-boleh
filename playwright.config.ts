@@ -1,3 +1,4 @@
+import { smokeBuildDirectory } from "./tests/browser/smoke-build-path";
 import { defineConfig, devices } from "@playwright/test";
 
 export default defineConfig({
@@ -10,7 +11,7 @@ export default defineConfig({
     headless: true,
   },
   webServer: [{
-    command: "BM_PACK_MODE=unconfigured-test pnpm build && BM_PACK_MODE=unconfigured-test pnpm preview --host 127.0.0.1 --port 4173 --strictPort",
+    command: `BM_PACK_MODE=unconfigured-test BM_BUILD_DIR=${smokeBuildDirectory} pnpm build && BM_PACK_MODE=unconfigured-test BM_BUILD_DIR=${smokeBuildDirectory} pnpm preview --host 127.0.0.1 --port 4173 --strictPort`,
     url: "http://127.0.0.1:4173",
     reuseExistingServer: !process.env.CI,
     timeout: 120_000,

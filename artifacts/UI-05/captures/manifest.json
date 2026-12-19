@@ -1,0 +1,176 @@
+{
+  "baseRevision": "795c0d5649f7fb74ac7823411df687782ee904c7",
+  "candidateManifestSha256": "639401f51f1dbf4374bac5e6bdab0ce07948acfea3e9fef17396720c420d8781",
+  "browser": "Playwright Chromium, desktop emulation",
+  "platform": "macOS",
+  "height": 900,
+  "command": "SCENE_CAPTURE=1 pnpm exec playwright test tests/browser/puzzle-scene-language.spec.ts --workers=4",
+  "sources": [
+    {
+      "path": "src/components/PuzzleScene.tsx",
+      "sha256": "578802dfd2f8b26b60fbb9e531890dc03057bba376da43273b79b2374f7dec42"
+    },
+    {
+      "path": "src/components/RuntimeSituationPuzzle.tsx",
+      "sha256": "8faeec7eecc2afd5f8ae46bc17e9926c80c271ece18e243c8f52be5aa60256a2"
+    },
+    {
+      "path": "src/components/RuntimeWordFormMeaning.tsx",
+      "sha256": "9b785fac0f0c88b1bdf0debaa97fc997129a27b87ebd327e161d0ea7cb026cbd"
+    },
+    {
+      "path": "src/components/RuntimeSentenceOrderingPuzzle.tsx",
+      "sha256": "0dbfef07614d363ed4631300cf05923af8a5d4ef094ae0a026245c4cba908ecd"
+    },
+    {
+      "path": "src/components/RuntimeContextExpressionPuzzle.tsx",
+      "sha256": "9555b9e24243c4a6ae76218e9887f69eb1dda9c800cbaa7d20c0cd717cbb6ca4"
+    },
+    {
+      "path": "src/learner/puzzle-scene.ts",
+      "sha256": "5395008ce23afa55e54f8af0a395eabde43cbdd3aa9cef0cba0806f336a90a9c"
+    },
+    {
+      "path": "src/learner/puzzle-scene-data.ts",
+      "sha256": "d6476cc29d047b7b4dda19f4fb9b59a0040e4789e2934f3f1e10257f3e71391b"
+    },
+    {
+      "path": "tests/browser/puzzle-scene-language.spec.ts",
+      "sha256": "d9932ae1d0563392c395e6494eb480d0501eba15a42f8efedf3e6ca363cfa394"
+    },
+    {
+      "path": "src/app.css",
+      "sha256": "5965f84c75ccd2b43b6682446aaeb2cada6c8b325236ed2df5e24dc5e36b5c4a"
+    },
+    {
+      "path": "src/components/ContextExpressionPuzzle.css",
+      "sha256": "87de2550335cc1d065e53e21071aa669ca86043c05bafd3f2c56478bac2491b5"
+    },
+    {
+      "path": "src/components/DialoguePractice.css",
+      "sha256": "2ec6e003ccfcda5a0797f1f1e71b8075317bcc16c3236fed4e2e1328b79c9938"
+    },
+    {
+      "path": "src/components/DueReview.css",
+      "sha256": "9e73ccf63fd4f442c9912a5b68d07b833f4eab61a87f41e2754826fe7021da82"
+    },
+    {
+      "path": "src/components/LessonWarmup.css",
+      "sha256": "eeab83db3e246e7701d20530a67d4ae7e15fc82e164d9d8fd9128552a7e3f2f3"
+    },
+    {
+      "path": "src/components/MorphologyPractice.css",
+      "sha256": "aa9840f7de1aa413ee3174ad647d59cc32107ccf427d654f3e92b9f52b1d1854"
+    },
+    {
+      "path": "src/components/ResearchControls.css",
+      "sha256": "d57d63ba1140a4b5f0b3239df29132efb93f7ce8b7e5e9bb1a83af0fd652e6f1"
+    },
+    {
+      "path": "src/components/SentenceOrderingPuzzle.css",
+      "sha256": "7dc953d8688faab9be11b47a16502bb45b7c8825c0e1b0631a014d08877e1b1a"
+    },
+    {
+      "path": "src/components/SituationPuzzle.css",
+      "sha256": "edf46636749bb9fa47deae9ef7857c8824d7119d776a54ae9c775343311756db"
+    },
+    {
+      "path": "src/components/SourceCredits.css",
+      "sha256": "f6082f8d6aee7bd6a0510e67e2859e00c19465f4804e35c3c648531b952f2071"
+    },
+    {
+      "path": "src/components/SparkReading.css",
+      "sha256": "3169f4a2e39d396e8e456b497a3ee8ef74b28bef353fa4e8078d041bc19c0d0f"
+    },
+    {
+      "path": "public/fonts/karla/Karla[wght].ttf",
+      "sha256": "ed3ca4cd9bdd899c543927c30bf5ff50706b24b3f2b7328e64b25f7d2a9d23dc"
+    },
+    {
+      "path": "public/fonts/barlowcondensed/BarlowCondensed-Bold.ttf",
+      "sha256": "e476562ec9c1e16cf16475895b511f08c804f438cc9a9f80a44ea50a0eeb5b65"
+    }
+  ],
+  "files": [
+    {
+      "path": "l1-1440.png",
+      "sha256": "59e1b18c488a6a79415452227b6a423d2bd77631fd66c25fe0b6df8ea1f3f13b"
+    },
+    {
+      "path": "l1-320.png",
+      "sha256": "2b75729a09d8457d7febd110cac90a6ec74465095d1043ffad0663ef638c890b"
+    },
+    {
+      "path": "l1-390.png",
+      "sha256": "5154390f51502f22543bbf0d7a23638d4968ef28d2e2cbc9a24236fda688f844"
+    },
+    {
+      "path": "l1-768.png",
+      "sha256": "d6ceb6216f1c3cf2c23ba6a33da22a3dd2ed2cee7e526d7501c1c8c3a903c804"
+    },
+    {
+      "path": "l3-1440.png",
+      "sha256": "2172d267b9496806a0faf75031e29f9bdafbfc66c5518c19809cd08f9825e0c2"
+    },
+    {
+      "path": "l3-320.png",
+      "sha256": "0dd147242af6a69b3c8ed141cfe62e76074895124adec1ac75055fe20e877bd9"
+    },
+    {
+      "path": "l3-390.png",
+      "sha256": "1ec28f3ab8b9396655868a48edbd0cb01960b54ebd3f4b0d921184f7c0b69575"
+    },
+    {
+      "path": "l3-768.png",
+      "sha256": "6429188a4945a8477cdd387d7d93bea72710bf78a1cb8d112d9c981296fc7398"
+    },
+    {
+      "path": "l4-1440.png",
+      "sha256": "efc888cb51522c65a480a1e59b898e1f3df7b06bfbb8bed9205b0e72fdd0dfe1"
+    },
+    {
+      "path": "l4-320.png",
+      "sha256": "5b184488f293b986d35617edddffa44fa609a5eac742ebb6d8570f7e428cea1a"
+    },
+    {
+      "path": "l4-390.png",
+      "sha256": "a79dd6fde7d211f149c20037f690f82f47a055f1a72c7cfe0a9f2f8dddc1dc7e"
+    },
+    {
+      "path": "l4-768.png",
+      "sha256": "dfcbc0360b72e3a4b4ebf0141321d9332d936770d218d6cbc02f9c94d0761473"
+    },
+    {
+      "path": "l5-1440.png",
+      "sha256": "afcb58be8d34e4e7586d617e3131593a48ba013c4a368c6c429e3dc81f465197"
+    },
+    {
+      "path": "l5-320.png",
+      "sha256": "0c52a33dca4d89f799cd246504c5a7fb613e110b8407c7cb307f552fdbc87cdd"
+    },
+    {
+      "path": "l5-390.png",
+      "sha256": "7a1b7299805ce7fb72d81035dde48583754563da5f9e70699b05d6e655a0ea5a"
+    },
+    {
+      "path": "l5-768.png",
+      "sha256": "01ee0caf6f5f2da4338ba7ad4dc3ee481f09bdd75cf72a32729b474a39738326"
+    },
+    {
+      "path": "l57-1440.png",
+      "sha256": "8f441dde0695d6140d6749f6ffb4112406d9cf4195a364bc26df4140949d715d"
+    },
+    {
+      "path": "l57-320.png",
+      "sha256": "d0eecd2dcea54625ed60887736a566b7d08a97cb487a32f69c25abf993617fd0"
+    },
+    {
+      "path": "l57-390.png",
+      "sha256": "c73b1f16e69587043fdb12a5ef6721b9e51f5b1c8786bfd0ca2882787e0b3188"
+    },
+    {
+      "path": "l57-768.png",
+      "sha256": "070141df1a1b32a740453aad35003ca9b7bdb26bfc69c051887ee46b4bfd9541"
+    }
+  ]
+}

@@ -1,3 +1,4 @@
+import { smokeBuildDirectory } from "./smoke-build-path";
 import { currentBasicProgressFixture } from "../current-progress-fixture";
 import { expect, test } from "@playwright/test";
 import { createServer, type Server } from "node:http";
@@ -38,7 +39,7 @@ const harnessUrl = browserModule("tests/browser/offline-harness.ts", {
 });
 
 async function serveBundle() {
-  const dist = resolve("dist");
+  const dist = resolve(smokeBuildDirectory);
   const originalManifest = JSON.parse(readFileSync(resolve(dist, "offline-manifest.json"), "utf8"));
   const originalWorker = readFileSync(resolve(dist, "sw.js"), "utf8");
   const state: { failure: Failure } = { failure: "none" };

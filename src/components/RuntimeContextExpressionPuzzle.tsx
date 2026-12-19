@@ -1,3 +1,4 @@
+import { PuzzleScene } from "./PuzzleScene";
 import { useEffect, useId, useRef, useState } from "react";
 import { initialAttempt, resumeAttempt, transitionAttempt, type AttemptEffect, type AttemptState } from "../domain/runtime-puzzle-attempt";
 import { attemptVariantId } from "../domain/puzzle-progress";
@@ -158,7 +159,7 @@ function Session(props: Props) {
       <span className="context-puzzle__track" aria-hidden="true">{Array.from({ length: view.total }, (_, i) =>
         <i key={i} data-state={i + 1 === view.step ? "current" : i + 1 < view.step ? "done" : "upcoming"} />)}</span></div>
     {!presentation.feedback && <h1 tabIndex={-1}>Match context and expression</h1>}
-    <div className="context-puzzle__panel context-puzzle__scene" lang={view.authoringLocale}><h2>Situation</h2><p>{view.scene}</p></div>
+    <PuzzleScene context={context} prompt={view.scene} className="context-puzzle__panel context-puzzle__scene" />
     <h2 id={id + "-question"} lang={view.authoringLocale}>{view.question}</h2>
     {presentation.editable && <>
       <fieldset aria-labelledby={id + "-question"} disabled={busy || failed} className="context-puzzle__matches">

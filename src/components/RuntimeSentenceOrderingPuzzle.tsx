@@ -1,3 +1,4 @@
+import { PuzzleScene } from "./PuzzleScene";
 import { useId, useRef, useState } from "react";
 import { initialAttempt, resumeAttempt, transitionAttempt, type AttemptContext, type AttemptEffect, type AttemptState } from "../domain/runtime-puzzle-attempt";
 import { typedResponseIdentity } from "../domain/response-evaluator-v13";
@@ -123,7 +124,7 @@ function OrderingSession({ context, projection, savedAttempt, createSubmission, 
   return <section className="ordering-puzzle" aria-label="Sentence ordering puzzle">
     <p>Step {view.step} of {view.total}</p>
     <h1>Arrange the sentence</h1>
-    <div className="ordering-scene" lang={view.authoringLocale}><h2>Situation</h2><p>{view.prompt}</p></div>
+    <PuzzleScene context={context} prompt={view.prompt} className="ordering-scene" />
     <h2 id={label} lang={view.authoringLocale}>{view.question}</h2>
     {!feedback && <>
       <p>Move each segment up or down to put the sentence in order.</p>

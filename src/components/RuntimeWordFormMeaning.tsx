@@ -1,3 +1,4 @@
+import { PuzzleScene } from "./PuzzleScene";
 import { WordChallengeContext } from "../learner/word-challenge-context";
 import { WordFormPractice } from "./WordFormPractice";
 import { useContext, useEffect, useId, useRef, useState } from "react";
@@ -145,7 +146,7 @@ function WordFormSession(props: WordFormMeaningProps) {
   return <section className="situation-puzzle word-form-meaning" aria-label="Word form and meaning">
     <p className="situation-puzzle__step">Step {view.step} of {view.total}</p>
     {!feedback && <h1 tabIndex={-1}>Word form and meaning</h1>}
-    <div className="situation-puzzle__scene" lang={view.authoringLocale}><h2>Situation</h2><p>{view.prompt}</p></div>
+    <PuzzleScene context={context} prompt={view.prompt} className="situation-puzzle__scene" />
     <h2 id={id + "-question"} lang={view.authoringLocale}>{view.question}</h2>
     <p id={id + "-form"}>Word form · <strong lang={view.locale}>{view.form.text}</strong></p>
     {!feedback && view.step === 1 && challenge && <WordFormPractice kind={challenge.kind} editionId={challenge.editionId} checksum={context.ref.pack.checksum} />}
