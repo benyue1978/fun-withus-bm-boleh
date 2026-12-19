@@ -1,3 +1,4 @@
+import { openArchiveLesson } from "./archive-helpers";
 import { mkdir, readFile } from "node:fs/promises";
 import { expect, test, type Page } from "@playwright/test";
 
@@ -113,7 +114,7 @@ test("60-lesson candidate supports first use, four templates, later lessons, off
     expect(puzzle.steps).toHaveLength(8);
     if (ordinal !== 1) {
       await page.getByRole("button", { name: "Archive" }).click();
-      await page.getByRole("button", { name: `Open ${label}` }).click();
+      await openArchiveLesson(page, `Open ${label}`);
     }
     for (const [index, step] of puzzle.steps.entries()) {
       await expect(page.getByText(`Step ${index + 1} of 8`)).toBeVisible();

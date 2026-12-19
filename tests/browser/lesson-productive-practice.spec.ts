@@ -1,3 +1,4 @@
+import { openArchiveLesson } from "./archive-helpers";
 import { expect, test, type Page } from "@playwright/test";
 import { mkdir, readFile } from "node:fs/promises";
 
@@ -77,7 +78,7 @@ test("optional lesson writing stays local and works by keyboard offline", async 
     if (ordinal === 1) await page.getByRole("button", { name: "Start lesson" }).click();
     else {
       await page.getByRole("button", { name: "Archive" }).click();
-      await page.getByRole("button", { name: `Open ${label}` }).click();
+      await openArchiveLesson(page, `Open ${label}`);
     }
     for (const step of puzzle.steps) {
       await selectResponse(page, step, step.answerVariants.find(a => a.decision === "accept")!.response);
