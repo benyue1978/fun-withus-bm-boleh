@@ -1,3 +1,4 @@
+import { PuzzleScene } from "./PuzzleScene";
 import type { Attempt } from "../domain/progress";
 import { resolveCurrentBeginnerScaffold } from "../learner/current-beginner-scaffolds";
 import { useEffect, useId, useRef, useState } from "react";
@@ -253,10 +254,7 @@ function SituationPuzzleSession(props: SituationPuzzleProps) {
     <section className="situation-puzzle" aria-label="Situation puzzle">
       <p className="situation-puzzle__step">Step {view.step} of {view.total}</p>
       {!showingFeedback && <h1 tabIndex={-1}>Situation and register</h1>}
-      <div className="situation-puzzle__scene" lang={view.authoringLocale}>
-        <h2>Situation</h2>
-        <p>{view.situation}</p>
-      </div>
+      <PuzzleScene context={context} prompt={view.situation} className="situation-puzzle__scene" />
       <h2 id={id + "-question"} lang={view.authoringLocale}>{view.question}</h2>
       {editable && (
         <>
