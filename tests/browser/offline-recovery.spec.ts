@@ -165,9 +165,10 @@ test("successful update activates a complete bundle and retains confirmed progre
     });
     expect(result).toBe("activated");
     const cachesAfter = await page.evaluate(() => caches.keys());
-    expect(cachesAfter.filter(name => name.startsWith("bm-boleh-shell-"))).toHaveLength(1);
+    // The open window may still be running the old shell.
+    expect(cachesAfter.filter(name => name.startsWith("bm-boleh-shell-"))).toHaveLength(2);
     for (const name of oldCaches.filter(name => name.startsWith("bm-boleh-shell-")))
-      expect(cachesAfter).not.toContain(name);
+      expect(cachesAfter).toContain(name);
     await context.setOffline(true);
     await page.reload();
     await expect(page.getByRole("heading", { name: "BM Boleh PWA scaffold" })).toBeVisible();
