@@ -15,11 +15,11 @@ const pins = Object.freeze({
   },
   'docs/planning/public-launch.md': {
     historical: 'ea5784157cc1cb63d00a16cc18441702b534fcf650914f879ce7376461857144',
-    current: 'aa81a20e9ea3e6e93cdd8b7f05b3cdcd561f934f6e5a163e64fb448a8858b47c',
+    current: '546294ff07f380459763fca9e47d90621b1daad8eb822a74035c76248e07c2e7',
   },
   'docs/planning/launch-readiness.md': {
     historical: 'abe82e39500e20d89e415a47cf50f11b65cb23b8773ecc01e38b54a25f7e751d',
-    current: '809407f843ed62ddd6b999e21132a5a096087b746310e6a1ff6d2e722001ca2c',
+    current: '1546742b85f414354e72b3c78038b3302df54f9d6ba3e239a092e4802cfed18b',
   },
   'docs/planning/00-mvp-charter.md': {
     historical: '457ac29a38a286cfda8851c121180a31a20f1bb833dbb654dc58b7cd68955b98',
