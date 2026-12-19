@@ -57,10 +57,9 @@ async function selectResponse(page: Page, step: Step, response: Response) {
       let current = (await spans.allTextContents()).indexOf(labels[target]);
       if (current < target) throw Error("Invalid segment order");
       while (current > target) {
-        const up = page.locator("ol li").nth(current).getByRole("button", { name: /up/ });
+        const up = page.getByRole("button", { name: `Move ${labels[target]} up`, exact: true });
         await expect(up).toBeEnabled();
-        await up.focus();
-        await page.keyboard.press("Enter");
+        await up.click();
         current--;
         await expect(spans.nth(current)).toHaveText(labels[target]);
       }
