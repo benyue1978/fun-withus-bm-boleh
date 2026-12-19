@@ -26,6 +26,7 @@ test('current files require exact bytes and the historical ledger pin', () => {
   const pins = findPins(ledger);
   for (const path of [
     'content/local-assembled-candidate.json', 'src/components/JourneyEditionPlayer.tsx',
+    'src/components/LessonWarmup.tsx',
     'docs/planning/public-launch.md', 'docs/planning/launch-readiness.md', 'docs/planning/00-mvp-charter.md',
   ]) {
     const pin = pins.get(path);

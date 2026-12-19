@@ -26,7 +26,7 @@ for (const [lesson, label] of [["02", "Root and affix practice"], ["06", "Redupl
     await expect(page.getByRole("region", { name: label })).toBeVisible();
     await expect(page.getByRole("radio").first()).toBeVisible();
     await page.setViewportSize({ width: lesson === "02" ? 390 : 1280, height: 900 });
-    const summary = page.getByText(lesson === "02" ? "Optional root and affix practice" : "Optional reduplication practice");
+    const summary = page.getByText(lesson === "02" ? "Extra practice with word roots and affixes" : "Extra practice with repeated words");
     await summary.focus();
     await page.keyboard.press("Enter");
     await expect(page.getByText("Example 1 of 2")).toBeVisible();

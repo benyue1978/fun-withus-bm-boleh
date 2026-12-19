@@ -13,7 +13,7 @@ for (const item of [
     await page.waitForFunction(() => navigator.serviceWorker.controller !== null);
     await page.getByRole("button", { name: "Archive", exact: true }).click();
     await openArchiveLesson(page, `Open Lesson ${item.lesson}`);
-    const outer = page.getByText(`Optional ${item.kind} practice`);
+    const outer = page.getByText(item.kind === "root and affix" ? "Extra practice with word roots and affixes" : "Extra practice with repeated words");
     await outer.focus(); await page.keyboard.press("Enter");
     const summary = page.getByText("Build the word");
     await summary.focus(); await page.keyboard.press("Enter");

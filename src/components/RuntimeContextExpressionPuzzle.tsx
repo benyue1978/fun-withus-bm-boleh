@@ -1,3 +1,5 @@
+import { LessonBackButton } from "./LessonBackButton";
+import { RuntimeFeedback } from "./RuntimeFeedback";
 import { PuzzleScene } from "./PuzzleScene";
 import { useEffect, useId, useRef, useState } from "react";
 import { initialAttempt, resumeAttempt, transitionAttempt, type AttemptEffect, type AttemptState } from "../domain/runtime-puzzle-attempt";
@@ -92,7 +94,7 @@ function Session(props: Props) {
     finally { running.current = false; setBusy(false); }
   };
   if (!context || !view || !state) return <section className="context-puzzle"><p role="alert">This puzzle is unavailable. Return to the route to continue.</p>
-    <button type="button" onClick={() => props.onExit(null)}>Return to route</button></section>;
+    <LessonBackButton onClick={() => props.onExit(null)} /></section>;
   const presentation = situationPresentation(state);
   const pairs = draft ?? (record(state.draft) && state.draft.kind === "context-expression-matching" && Array.isArray(state.draft.pairs)
     ? state.draft.pairs as Pair[] : []);
@@ -155,6 +157,8 @@ function Session(props: Props) {
   };
   const feedback = view.feedback.find(m => m.id === state.feedbackRefId);
   return <section className="context-puzzle" aria-label="Context matching puzzle">
+    <LessonBackButton disabled={busy || failed} onClick={exit} />
+    {props.leadingContent}
     <div className="context-puzzle__progress"><p className="context-puzzle__step">Step {view.step} of {view.total}</p>
       <span className="context-puzzle__track" aria-hidden="true">{Array.from({ length: view.total }, (_, i) =>
         <i key={i} data-state={i + 1 === view.step ? "current" : i + 1 < view.step ? "done" : "upcoming"} />)}</span></div>
@@ -185,13 +189,12 @@ function Session(props: Props) {
     </>}
     {presentation.feedback && <div className="context-puzzle__panel">
       <h1 ref={feedbackHeading} tabIndex={-1}>{presentation.outcome === "accepted" ? "That fits the contexts" : presentation.outcome === "rejected" ? "Try again" : "Check your answer"}</h1>
-      {feedback && state.phase !== "unmatched" ? <p lang={feedback.locale}>{feedback.text}</p> : <p>We couldn’t check this answer. Try again.</p>}
+      {feedback && state.phase !== "unmatched" ? <RuntimeFeedback message={feedback} accepted={presentation.outcome === "accepted"} guidance="Check each context and reconsider which expression fits it." /> : <p>We couldn’t check this answer. Try again.</p>}
       {state.hintLevel > 0 && <p>Hint used.</p>}
       <button type="button" className="context-puzzle__primary" disabled={busy || failed} onClick={presentation.outcome === "accepted" ? next : retry}>
         {presentation.outcome === "accepted" ? "Continue" : "Retry"}</button>
     </div>}
     <p role="status" aria-live="polite" aria-atomic="true">{busy ? "Saving progress." : notice}</p>
     {failed && <button ref={retryControl} type="button" onClick={() => { if (operation.current) void run(operation.current); }}>Retry saving progress</button>}
-    <button type="button" disabled={busy || failed} onClick={exit}>Return to route</button>
   </section>;
 }

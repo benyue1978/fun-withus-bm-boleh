@@ -46,7 +46,7 @@ test("four current templates support hints, rejection, archive resume, offline a
     await expect(page.getByRole("heading", { name: "Try again" })).toBeVisible();
     await page.getByRole("button", { name: "Retry", exact: true }).click();
     await selectResponse(page, steps[0]);
-    await page.getByRole("button", { name: "Return to route" }).click();
+    await page.getByRole("button", { name: "Back to learning path" }).click();
     await page.getByRole("button", { name: "Archive", exact: true }).click();
     await openArchiveLesson(page, "Resume " + label);
     await expect(page.getByText("Hint 2 of 2", { exact: true })).toBeVisible();

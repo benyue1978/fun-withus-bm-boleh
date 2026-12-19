@@ -1,3 +1,6 @@
+import { LessonBackButton } from "./LessonBackButton";
+import type { ReactNode } from "react";
+import { RuntimeFeedback } from "./RuntimeFeedback";
 import { PuzzleScene } from "./PuzzleScene";
 import { useId, useRef, useState } from "react";
 import { initialAttempt, resumeAttempt, transitionAttempt, type AttemptContext, type AttemptEffect, type AttemptState } from "../domain/runtime-puzzle-attempt";
@@ -6,6 +9,7 @@ import "./SentenceOrderingPuzzle.css";
 
 type RecordEffect = Extract<AttemptEffect, { kind: "record-attempt" }> & { answerVariantId: string };
 type Props = {
+  leadingContent?: ReactNode;
   context: AttemptContext | null;
   projection: unknown;
   savedAttempt?: unknown;
@@ -54,7 +58,7 @@ export function SentenceOrderingPuzzle(props: Props) {
   return <OrderingSession key={JSON.stringify(props.context?.ref ?? null)} {...props} />;
 }
 
-function OrderingSession({ context, projection, savedAttempt, createSubmission, onCheckpoint, onContinue, onExit }: Props) {
+function OrderingSession({ leadingContent, context, projection, savedAttempt, createSubmission, onCheckpoint, onContinue, onExit }: Props) {
   const view = orderingView(context, projection);
   const [state, setState] = useState<AttemptState | null>(() => {
     if (!context || !view) return null;
@@ -71,7 +75,7 @@ function OrderingSession({ context, projection, savedAttempt, createSubmission, 
   const feedbackHeading = useRef<HTMLHeadingElement>(null);
   const label = useId();
   if (!context || !view || !state) return <section className="ordering-puzzle"><p role="alert">This puzzle is unavailable.</p>
-    <button onClick={() => onExit(null)}>Return to route</button></section>;
+    <LessonBackButton onClick={() => onExit(null)} /></section>;
   const draft = state.draft as { kind?: string; orderedItemIds?: string[] } | null;
   const original = view.items.map(i => i.id);
   // Present a deterministic starting order different from the source sequence.
@@ -122,6 +126,11 @@ function OrderingSession({ context, projection, savedAttempt, createSubmission, 
     });
   };
   return <section className="ordering-puzzle" aria-label="Sentence ordering puzzle">
+    <LessonBackButton disabled={pending || failed} onClick={() => {
+      const next = transitionAttempt(context, state, { kind: "exit" }).state;
+      void persist(next, undefined, () => onExit(next));
+    }} />
+    {leadingContent}
     <p>Step {view.step} of {view.total}</p>
     <h1>Arrange the sentence</h1>
     <PuzzleScene context={context} prompt={view.prompt} className="ordering-scene" />
@@ -144,7 +153,7 @@ function OrderingSession({ context, projection, savedAttempt, createSubmission, 
         undefined, () => setNotice("Hint " + (state.hintLevel + 1) + " of 2 shown."))}>Show hint</button>}
     </>}
     {feedback && <div className="ordering-scene"><h2 tabIndex={-1} ref={feedbackHeading}>{accepted ? "That fits the sentence" : "Try again"}</h2>
-      <p lang={view.locale}>{view.feedback.find(m => m.id === state.feedbackRefId)?.text ?? "We couldn’t check this order."}</p>
+      <RuntimeFeedback message={view.feedback.find(m => m.id === state.feedbackRefId)} accepted={accepted} guidance="Read the sentence in order and reconsider how the words fit together." />
       <button disabled={pending || failed} onClick={() => accepted
         ? void persist(transitionAttempt(context, state, { kind: "continue" }).state, undefined, () => onContinue(transitionAttempt(context, state, { kind: "continue" }).state))
         : void persist(transitionAttempt(context, state, { kind: "retry" }).state, undefined, () => {
@@ -152,9 +161,5 @@ function OrderingSession({ context, projection, savedAttempt, createSubmission, 
           })}> {accepted ? "Continue" : "Retry"}</button></div>}
     <p role="status" aria-live="polite">{notice}</p>
     {failed && <button onClick={() => void retryAction.current?.()}>Retry saving progress</button>}
-    <button disabled={pending || failed} onClick={() => {
-      const next = transitionAttempt(context, state, { kind: "exit" }).state;
-      void persist(next, undefined, () => onExit(next));
-    }}>Return to route</button>
   </section>;
 }

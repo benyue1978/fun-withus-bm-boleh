@@ -1,3 +1,5 @@
+import { LessonBackButton } from "./LessonBackButton";
+import { RuntimeFeedback } from "./RuntimeFeedback";
 import { PuzzleScene } from "./PuzzleScene";
 import { WordChallengeContext } from "../learner/word-challenge-context";
 import { WordFormPractice } from "./WordFormPractice";
@@ -11,7 +13,7 @@ import "./SituationPuzzle.css";
 export type WordFormMeaningProps = SituationPuzzleProps;
 type Message = { id: string; text: string; locale: string };
 type View = { prompt: string; question: string; form: { id: string; text: string }; meanings: { id: string; text: string }[];
-  hints: Message[]; feedback: Message[]; locale: string; authoringLocale: string; step: number; total: number };
+  gloss?: string; hints: Message[]; feedback: Message[]; locale: string; authoringLocale: string; step: number; total: number };
 const record = (v: unknown): v is Record<string, unknown> => !!v && typeof v === "object" && !Array.isArray(v);
 const text = (v: unknown): v is string => typeof v === "string" && !!v.trim();
 
@@ -40,7 +42,12 @@ export function wordFormView(context: AttemptContext | null, projection: unknown
   const { forms, meanings } = step.interaction;
   if (!items(forms, 1, 1) || !items(meanings, 2, 6) || !messages(step.hints) || step.hints.length !== 2
     || !step.hints.every((h, i) => "level" in h && h.level === i + 1) || !messages(step.feedbackMessages)) return null;
-  return { prompt: puzzle.prompt, question: step.prompt, form: { id: forms[0].id, text: forms[0].text },
+  const targets = Array.isArray(projection.targets) ? projection.targets : [];
+  const matchingTargets = targets.filter(t => record(t) && t.id === step.targetId);
+  const target = matchingTargets.length === 1 && record(matchingTargets[0]) ? matchingTargets[0] : null;
+  const gloss = target && Array.isArray(target.glosses) ? target.glosses.find(
+    g => record(g) && g.locale === "en" && text(g.text)) : null;
+  return { gloss: record(gloss) && text(gloss.text) ? gloss.text : undefined, prompt: puzzle.prompt, question: step.prompt, form: { id: forms[0].id, text: forms[0].text },
     meanings: meanings.map(({ id, text: label }) => ({ id, text: label })), hints: step.hints,
     feedback: step.feedbackMessages, locale: puzzle.learningLocale, authoringLocale: puzzle.authoringLocale,
     step: step.sequence as number, total: puzzle.steps.length };
@@ -76,7 +83,7 @@ function WordFormSession(props: WordFormMeaningProps) {
   }, [busy, state?.phase]);
   const id = useId();
   if (!context || !view || !state) return <section className="situation-puzzle" aria-label="Word form">
-    <p role="alert">This word exercise is unavailable.</p><button onClick={() => props.onExit(null)}>Return to route</button>
+    <p role="alert">This word exercise is unavailable.</p><LessonBackButton onClick={() => props.onExit(null)} />
   </section>;
   const feedback = ["accepted", "rejected", "unmatched", "debrief-or-exit"].includes(state.phase);
   const selected = optimisticMeaning ?? (record(state.draft) && state.draft.kind === "word-form-meaning" ? state.draft.meaningId : null);
@@ -144,6 +151,8 @@ function WordFormSession(props: WordFormMeaningProps) {
     void run(() => checkpoint(next, () => props.onExit(next)));
   };
   return <section className="situation-puzzle word-form-meaning" aria-label="Word form and meaning">
+    <LessonBackButton disabled={busy || !!retryAction} onClick={exit} />
+    {props.leadingContent}
     <p className="situation-puzzle__step">Step {view.step} of {view.total}</p>
     {!feedback && <h1 tabIndex={-1}>Word form and meaning</h1>}
     <PuzzleScene context={context} prompt={view.prompt} className="situation-puzzle__scene" />
@@ -168,11 +177,10 @@ function WordFormSession(props: WordFormMeaningProps) {
     </>}
     {feedback && <div className="situation-puzzle__feedback">
       <h1 ref={feedbackHeading} tabIndex={-1}>{accepted ? "That meaning fits" : state.phase === "rejected" ? "Try again" : "Check your answer"}</h1>
-      {message ? <p lang={message.locale}>{message.text}</p> : <p>We couldn’t check this answer. Try again or return to the route.</p>}
+      {message ? <RuntimeFeedback message={message} accepted={accepted} guidance="Think about the word in the situation and compare the meanings." example={{ form: view.form.text, locale: view.locale, meaning: view.gloss, meaningLocale: "en" }} /> : <p>We couldn’t check this answer. Try again or return to the route.</p>}
       <button disabled={busy || !!retryAction} onClick={accepted ? proceed : retry}>{accepted ? "Continue" : "Retry"}</button>
     </div>}
     <p role="status" aria-live="polite">{busy ? "Saving progress." : notice}</p>
     {retryAction && <button disabled={busy} onClick={() => void run(retryAction)}>Retry saving progress</button>}
-    <button disabled={busy || !!retryAction} onClick={exit}>Return to route</button>
   </section>;
 }

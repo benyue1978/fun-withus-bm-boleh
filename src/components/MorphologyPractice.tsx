@@ -3,6 +3,7 @@ import type { MorphologyLesson as Lesson, MorphologyExample as ExampleData } fro
 import type { WordChallengeKind } from "../learner/word-challenge-binding";
 import "./MorphologyPractice.css";
 import { WordProductionPractice } from "./WordProductionPractice";
+import { PracticeSources } from "./PracticeSources";
 
 type Props = { kind: WordChallengeKind; editionId: string; checksum: string };
 const affixOptions = ["meN-…-i", "meN-", "ke-…-an", "ter-", "beR-", "-kan", "beR-…-an", "meN-…-kan"];
@@ -13,7 +14,7 @@ export default function MorphologyPractice({ kind, editionId, checksum }: Props)
     ? data.lessons.find(item => item.editionId === editionId && item.kind === kind) : undefined;
   if (!lesson) return null;
   return <details className="situation-puzzle__scene morphology-practice">
-    <summary>Optional {kind === "root-affix" ? "root and affix" : "reduplication"} practice</summary>
+    <summary>Extra practice with {kind === "root-affix" ? "word roots and affixes" : "repeated words"}</summary>
     <p>{lesson.theme} · {lesson.examples.length} examples</p>
     {kind === "root-affix" && <p>The root is the base word. In affix patterns, N and R represent sounds that can change with the root.</p>}
     <PracticeSession key={editionId} lesson={lesson} />
@@ -72,8 +73,6 @@ function Example({ lesson, index, example, onNext }: {
     {checked && correct ? <button onClick={onNext}>{index + 1 < lesson.examples.length ? "Next example" : "Finish practice"}</button>
       : <button disabled={!base || !detail} onClick={() => setChecked(true)}>Check practice</button>}
     <p role="status">{checked ? correct ? "That fits. " + example.meaning + "." + (root ? " Root: " + example.base + " · Pattern: " + example.affix + "." : "") : root ? "Try the root and affix again." : "Try the repeated base and meaning again." : ""}</p>
-    <p>References: {example.references.map((reference, i) => <span key={reference.url}>
-      {i > 0 && " · "}<a href={reference.url} target="_blank" rel="noopener noreferrer">{reference.label}</a>
-    </span>)}</p>
+    <PracticeSources references={example.references} />
   </div>;
 }

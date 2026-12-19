@@ -11,7 +11,7 @@ test("root-affix lesson persists hints, rejection and retry across reload and of
   await page.waitForFunction(() => navigator.serviceWorker.controller !== null);
   await page.getByRole("button", { name: "Archive", exact: true }).click();
   await openArchiveLesson(page, "Open Lesson 05");
-  const practice = page.getByText("Optional root and affix practice", { exact: true });
+  const practice = page.getByText("Extra practice with word roots and affixes", { exact: true });
   await expect(practice).toBeVisible();
   await expect(page.getByText("memahami", { exact: true }).first()).toBeVisible();
   const radios = page.getByRole("radio");
@@ -40,7 +40,7 @@ test("root-affix lesson persists hints, rejection and retry across reload and of
   await page.getByRole("button", { name: "Retry", exact: true }).click();
   await expect(radios.first()).toBeFocused();
   await selectResponse(page, stepsFor(5)[0]);
-  await page.getByRole("button", { name: "Return to route" }).click();
+  await page.getByRole("button", { name: "Back to learning path" }).click();
   await page.getByRole("button", { name: "Archive", exact: true }).click();
   await openArchiveLesson(page, "Resume Lesson 05");
   await expect(radios.first()).toBeChecked();

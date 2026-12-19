@@ -19,6 +19,6 @@ export function DialogueRouteSupplement({ editionId, loadBundle, children }: {
     }).catch(() => { /* The player handles unavailable content. */ });
     return () => { active = false; };
   }, [editionId, loadBundle]);
-  return <>{binding?.editionId === editionId && binding.loader === loadBundle
-    && <DialoguePractice key={editionId} editionId={editionId} checksum={binding.checksum} />}{children}</>;
+  return <>{children}{binding?.editionId === editionId && binding.loader === loadBundle
+    && <DialoguePractice key={editionId} editionId={editionId} checksum={binding.checksum} />}</>;
 }

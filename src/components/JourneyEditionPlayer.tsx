@@ -110,7 +110,8 @@ export function JourneyEditionPlayer({ editionId, loadBundle, onFeedback, onResu
   };
   // A saved session resumes directly, including a first-step hint or draft.
   const warmup = step === 0 && !session ? resolveLessonWarmup(data.projection, context, editionId) : null;
-  if (ordering) return <><LessonWarmup value={warmup} onReturn={onExit} />{data.synthesis && <p className="eyebrow">Synthesis · Practise earlier targets</p>}<SentenceOrderingPuzzle context={context} projection={data.projection}
+  const leadingContent = <><LessonWarmup value={warmup} />{data.synthesis && <p className="eyebrow">Practise what you’ve learned</p>}</>;
+  if (ordering) return <SentenceOrderingPuzzle leadingContent={leadingContent} context={context} projection={data.projection}
     savedAttempt={session?.state.ref.stepId === context?.ref.stepId ? session?.state : undefined}
     createSubmission={() => ({ id: "attempt-" + crypto.randomUUID(), submittedAtUtc: new Date().toISOString() })}
     onCheckpoint={async (state, effect) => {
@@ -140,9 +141,9 @@ export function JourneyEditionPlayer({ editionId, loadBundle, onFeedback, onResu
     onContinue={() => {
       if (step === data.steps.length - 1) complete();
       else { setSession(null); setStep(step + 1); onResume(); }
-    }} onExit={onExit} /></>;
+    }} onExit={onExit} />;
   if (!Component) return null;
-  return <><LessonWarmup value={warmup} onReturn={onExit} />{data.synthesis && <p className="eyebrow">Synthesis · Practise earlier targets</p>}<Component context={context} projection={data.projection} profileId={puzzleProfileId}
+  return <Component leadingContent={leadingContent} context={context} projection={data.projection} profileId={puzzleProfileId}
     savedAttempt={session?.state.ref.stepId === context?.ref.stepId ? session?.state : undefined}
     createSubmission={() => ({ id: "attempt-" + crypto.randomUUID(), submittedAtUtc: new Date().toISOString() })}
     onCheckpoint={checkpoint} onReload={() => { setData(null); setFailed(false); setSession(null); setStep(0); setReload(n => n + 1); }}
@@ -154,5 +155,5 @@ export function JourneyEditionPlayer({ editionId, loadBundle, onFeedback, onResu
       if (!next) throw new Error("Next step unavailable");
       await checkpoint(initialAttempt(next), null);
       setSession(null); setStep(step + 1); onResume();
-    }} onExit={onExit} /></>;
+    }} onExit={onExit} />;
 }

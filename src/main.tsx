@@ -121,7 +121,7 @@ async function start() {
         }
         if (stale && stale === build)
           report("The content update could not be saved. The previous cached version remains available if complete.");
-        else report(navigator.onLine ? "Offline content is ready." : "Offline. Cached content is available.");
+        else report(navigator.onLine ? "" : "Offline. Cached content is available.");
       }
     };
     navigator.serviceWorker.addEventListener("message", event => {

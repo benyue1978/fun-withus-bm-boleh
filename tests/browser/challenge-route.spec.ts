@@ -35,6 +35,6 @@ test("synthesis opens a multi-step route bound to earlier targets", async ({ pag
   await page.goto("/");
   await page.getByRole("button", { name: "Archive" }).click();
   await openArchiveLesson(page, "Open Lesson 57");
-  await expect(page.getByText("Synthesis · Practise earlier targets")).toBeVisible();
+  await expect(page.getByText("Practise what you’ve learned")).toBeVisible();
   await expect(page.getByText("Step 1 of 8")).toBeVisible();
 });
