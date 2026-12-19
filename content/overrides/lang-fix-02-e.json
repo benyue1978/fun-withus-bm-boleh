@@ -23,11 +23,11 @@
         "answerModel"
       ],
       "before": "Kita boleh berkumpul di dalam dewan.",
-      "after": "Kita pindahkan acara itu ke dalam dewan.",
+      "after": "Kita pindahkan acara itu supaya diadakan di dalam dewan.",
       "findings": [
         "QA06-A02"
       ],
-      "reason": "Move the event itself and retain the indoor venue expression."
+      "reason": "Move the event and retain the target di dalam dewan (l46-t02). Verify the full sentence and indoor context in editorial review; the existing lexical evidence does not establish the new sentence."
     },
     {
       "entityType": "reviewPrompt",
