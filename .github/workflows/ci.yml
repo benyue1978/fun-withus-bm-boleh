@@ -28,6 +28,7 @@ jobs:
       - run: corepack prepare pnpm@12.9.1 --activate
       - run: pnpm install --frozen-lockfile
       - run: pnpm lint
+      - run: pnpm exec eslint scripts/lang-fix-02-spans.mjs tests/lang-fix-02-spans.test.ts
       - run: pnpm exec eslint scripts/lang-fix-02-transition.mjs tests/lang-fix-02-transition.test.ts
       - run: pnpm exec eslint scripts/review-qa-02-sample.mjs
       - run: pnpm exec eslint scripts/editorial-rights-handoff.mjs tests/editorial-rights-handoff.test.mjs
