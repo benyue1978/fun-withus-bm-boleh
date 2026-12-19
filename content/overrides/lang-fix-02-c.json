@@ -1,0 +1,91 @@
+{
+  "formatVersion": 1,
+  "sourceCommit": "13be8b5cef9746e448b656c66e0a754375e96246",
+  "sourceChecksum": "de5cf35963e4735f66882d011298bd97b50d0635baf9f14ddccd8a31ef06e565",
+  "changes": [
+    {
+      "entityType": "reviewPrompt",
+      "id": "l16-transfer-3",
+      "path": [
+        "answerModel"
+      ],
+      "before": "Kaunter di sebelah kanan pintu.",
+      "after": "Di bahagian kanan kaunter itu.",
+      "findings": [
+        "QA04-B01"
+      ],
+      "reason": "Locate the right-hand portion of the counter, preserving kanan. This is a pointing phrase; recheck the spatial interpretation during editorial review."
+    },
+    {
+      "entityType": "reviewPrompt",
+      "id": "l17-transfer-15",
+      "path": [
+        "answerModel"
+      ],
+      "before": "Kereta api itu di platform dua.",
+      "after": "Saya perlu ke platform mana?",
+      "findings": [
+        "QA04-B02"
+      ],
+      "reason": "Ask which platform to go to and retain the platform target."
+    },
+    {
+      "entityType": "step",
+      "id": "l22-step-8",
+      "path": [
+        "prompt"
+      ],
+      "before": "Describe the floor in the hall.",
+      "after": "Choose the Malay word for floor in the hall.",
+      "findings": [
+        "QA04-B03"
+      ],
+      "reason": "Make the task word recognition, preserving lantai, distractor, L/one-word hints and feedback."
+    },
+    {
+      "entityType": "reviewPrompt",
+      "id": "l23-transfer-12",
+      "path": [
+        "answerModel"
+      ],
+      "before": "Itu ibu bapa saya.",
+      "after": "Siapa dalam gambar itu? Adakah itu ibu bapa awak?",
+      "findings": [
+        "QA04-B04"
+      ],
+      "reason": "Ask who is pictured and retain ibu bapa as a follow-up possibility, without asserting identity. Recheck the added question during editorial review."
+    },
+    {
+      "entityType": "reviewPrompt",
+      "id": "l29-transfer-3",
+      "path": [
+        "answerModel"
+      ],
+      "before": "Boleh saya cuba sepasang kasut di tingkap itu?",
+      "after": "Boleh saya lihat sepasang kasut di tingkap itu?",
+      "findings": [
+        "QA04-B05"
+      ],
+      "reason": "Request to see the pair instead of trying it on; preserve the target phrase."
+    },
+    {
+      "entityType": "reviewPrompt",
+      "id": "l19-transfer-8",
+      "path": [
+        "answerModel"
+      ],
+      "before": "Bas tiba kurang suku pukul lapan.",
+      "after": "Sekarang pukul lapan kurang suku.",
+      "findings": [
+        "QA04-B07"
+      ],
+      "reason": "State the current time rather than a bus arrival. Proposed time order follows the independent recheck; verify local idiom and the linked target kurang suku pukul lapan before applying."
+    }
+  ],
+  "deferred": [
+    {
+      "id": "QA04-B06",
+      "reason": "S4 punctuation token is separate in the source. Visible spacing depends on presentation. Defer to rendering review before changing ordered parts or hints."
+    }
+  ]
+}
