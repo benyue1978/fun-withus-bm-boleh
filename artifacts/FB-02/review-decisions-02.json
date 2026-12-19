@@ -1,0 +1,1586 @@
+[
+  {
+    "id": "l31-spark-gloss-46",
+    "bodyChecksum": "02063046b519cbc0b5d1a19b3b4ee44eb3ab190f636b58152835e9a1a47d53af",
+    "decision": "accept",
+    "rationale": "In “Aina datang ke kaunter kedai alat rumah untuk mencari lampu meja”, “mencari” functions as “look for” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l31-spark-gloss-493",
+    "bodyChecksum": "02063046b519cbc0b5d1a19b3b4ee44eb3ab190f636b58152835e9a1a47d53af",
+    "decision": "accept",
+    "rationale": "In “Selepas melihat kedua-duanya, Aina mahu mencari lampu yang mempunyai tapak lebih kecil”, “mencari” functions as “look for” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l31-spark-gloss-708",
+    "bodyChecksum": "02063046b519cbc0b5d1a19b3b4ee44eb3ab190f636b58152835e9a1a47d53af",
+    "decision": "accept",
+    "rationale": "In “Aina bertanya sama ada ada bilik persalinan untuk pelanggan yang membeli pakaian di bahagian sebelah”, “bilik persalinan” functions as “fitting room” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l31-spark-gloss-880",
+    "bodyChecksum": "02063046b519cbc0b5d1a19b3b4ee44eb3ab190f636b58152835e9a1a47d53af",
+    "decision": "accept",
+    "rationale": "In “Aina meminta pekerja mencari satu lagi contoh dengan suis yang mudah dicapai”, “mencari” functions as “look for” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l31-spark-gloss-888",
+    "bodyChecksum": "02063046b519cbc0b5d1a19b3b4ee44eb3ab190f636b58152835e9a1a47d53af",
+    "decision": "accept",
+    "rationale": "In “Aina meminta pekerja mencari satu lagi contoh dengan suis yang mudah dicapai”, “satu lagi” functions as “one more” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l31-spark-gloss-1035",
+    "bodyChecksum": "02063046b519cbc0b5d1a19b3b4ee44eb3ab190f636b58152835e9a1a47d53af",
+    "decision": "accept",
+    "rationale": "In “Apabila maklumat itu sudah cukup, dia mengucapkan terima kasih”, “cukup” functions as “enough” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l31-spark-gloss-1297",
+    "bodyChecksum": "02063046b519cbc0b5d1a19b3b4ee44eb3ab190f636b58152835e9a1a47d53af",
+    "decision": "accept",
+    "rationale": "In “Aina kemudian berjalan ke bahagian pakaian untuk melihat bilik persalinan sebelum kembali ke kaunter alat rumah”, “bilik persalinan” functions as “fitting room” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l32-spark-gloss-150",
+    "bodyChecksum": "285ada1a12d73d55ddd05b27471a7b1eda96f1dbd215b66d92fb51b5356e1f94",
+    "decision": "accept",
+    "rationale": "In “Penjual menerangkan harga jualan bagi setiap kad dan menunjukkan tanda harga pada rak”, “harga jualan” functions as “selling price” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l32-spark-gloss-355",
+    "bodyChecksum": "285ada1a12d73d55ddd05b27471a7b1eda96f1dbd215b66d92fb51b5356e1f94",
+    "decision": "accept",
+    "rationale": "In “Penjual menjelaskan bahawa satu set mengandungi beberapa kad dan mempunyai harga tetap”, “harga tetap” functions as “fixed price” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l32-spark-gloss-644",
+    "bodyChecksum": "285ada1a12d73d55ddd05b27471a7b1eda96f1dbd215b66d92fb51b5356e1f94",
+    "decision": "accept",
+    "rationale": "In “Di sebelah gerai, sebuah poster menawarkan potongan harga untuk buku kecil”, “potongan harga” functions as “price reduction” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l32-spark-gloss-715",
+    "bodyChecksum": "285ada1a12d73d55ddd05b27471a7b1eda96f1dbd215b66d92fb51b5356e1f94",
+    "decision": "accept",
+    "rationale": "In “Rina bertanya apa yang termasuk dalam tawaran harga itu dan sampai bila tawaran tersebut sah”, “tawaran harga” functions as “price offer” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l32-spark-gloss-935",
+    "bodyChecksum": "285ada1a12d73d55ddd05b27471a7b1eda96f1dbd215b66d92fb51b5356e1f94",
+    "decision": "accept",
+    "rationale": "In “Mereka tidak perlu membeli seribu keping kad kerana hanya beberapa orang akan menerima kiriman”, “seribu” functions as “one thousand” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l33-spark-gloss-197",
+    "bodyChecksum": "7522b589f29ef775472c0663dad5b87e12358945dde3c58e3515e6a0f27832c3",
+    "decision": "accept",
+    "rationale": "In “Hakim menyukai coraknya tetapi harga yang disebut terlalu mahal untuk kumpulan mereka”, “terlalu mahal” functions as “too expensive” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l33-spark-gloss-461",
+    "bodyChecksum": "7522b589f29ef775472c0663dad5b87e12358945dde3c58e3515e6a0f27832c3",
+    "decision": "accept",
+    "rationale": "In “Hakim mendengar penerangan itu sebelum mencadangkan harga lebih rendah”, “harga lebih rendah” functions as “lower price” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l33-spark-gloss-831",
+    "bodyChecksum": "7522b589f29ef775472c0663dad5b87e12358945dde3c58e3515e6a0f27832c3",
+    "decision": "accept",
+    "rationale": "In “Hakim kembali ke kaunter dan bertanya sama ada mereka boleh berunding tentang harga tempahan itu”, “berunding tentang harga” functions as “negotiate about price” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l33-spark-gloss-888",
+    "bodyChecksum": "7522b589f29ef775472c0663dad5b87e12358945dde3c58e3515e6a0f27832c3",
+    "decision": "accept",
+    "rationale": "In “Penjual menyatakan harga akhir termasuk pembalut”, “harga akhir” functions as “final price” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l33-spark-gloss-980",
+    "bodyChecksum": "7522b589f29ef775472c0663dad5b87e12358945dde3c58e3515e6a0f27832c3",
+    "decision": "accept",
+    "rationale": "In “Ketiga-tiga rakan menyemak jumlah wang yang ada dan akhirnya sepakat tentang harga”, “sepakat tentang harga” functions as “in agreement about the price” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l34-spark-gloss-355",
+    "bodyChecksum": "0ff934692a1b78ce567072e8b2770631702d93e155c1ee73fef16fe68da9fd82",
+    "decision": "accept",
+    "rationale": "In “Dia juga menyebut bahawa bungkusan mengandungi barang yang salah kerana warna lampu berbeza daripada warna dalam tempahan”, “barang yang salah” functions as “the wrong item” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l34-spark-gloss-544",
+    "bodyChecksum": "0ff934692a1b78ce567072e8b2770631702d93e155c1ee73fef16fe68da9fd82",
+    "decision": "accept",
+    "rationale": "In “Mira bertanya sama ada dia boleh tukar barang itu dengan lampu yang berfungsi”, “tukar barang” functions as “exchange an item” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l34-spark-gloss-633",
+    "bodyChecksum": "0ff934692a1b78ce567072e8b2770631702d93e155c1ee73fef16fe68da9fd82",
+    "decision": "accept",
+    "rationale": "In “Pekerja menerangkan pilihan pertukaran dan bayaran balik mengikut keadaan barang”, “bayaran balik” functions as “refund” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l34-spark-gloss-869",
+    "bodyChecksum": "0ff934692a1b78ce567072e8b2770631702d93e155c1ee73fef16fe68da9fd82",
+    "decision": "accept",
+    "rationale": "In “Mira meminta pekerja menyemak kotak supaya tiada cawan pecah atau barang rosak lain tertinggal daripada penghantaran”, “cawan pecah” functions as “broken cup” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l34-spark-gloss-970",
+    "bodyChecksum": "0ff934692a1b78ce567072e8b2770631702d93e155c1ee73fef16fe68da9fd82",
+    "decision": "accept",
+    "rationale": "In “Mereka membincangkan cara untuk pulangkan barang lama jika masalah muncul lagi”, “pulangkan barang” functions as “return an item” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l34-spark-gloss-1056",
+    "bodyChecksum": "0ff934692a1b78ce567072e8b2770631702d93e155c1ee73fef16fe68da9fd82",
+    "decision": "accept",
+    "rationale": "In “Mira memilih pertukaran dan menyimpan salinan resit baharu bersama resit asal”, “salinan resit” functions as “copy of the receipt” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l35-spark-gloss-218",
+    "bodyChecksum": "d85b74ba9078679de05a628cbbc86e0bc72267303cae8952bb1b7f8774950f05",
+    "decision": "accept",
+    "rationale": "In “Pekerja menyemak rak dan mengatakan bahawa warna hijau tiada stok hari itu”, “tiada stok” functions as “out of stock” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l35-spark-gloss-370",
+    "bodyChecksum": "d85b74ba9078679de05a628cbbc86e0bc72267303cae8952bb1b7f8774950f05",
+    "decision": "accept",
+    "rationale": "In “Dia bertanya sama ada dia boleh tempah buku hijau melalui telefon”, “tempah buku” functions as “order or reserve a book” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l35-spark-gloss-534",
+    "bodyChecksum": "d85b74ba9078679de05a628cbbc86e0bc72267303cae8952bb1b7f8774950f05",
+    "decision": "accept",
+    "rationale": "In “Lina bertanya tentang cara bayaran serta pilihan penghantaran barang”, “cara bayaran” functions as “payment method” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l35-spark-gloss-561",
+    "bodyChecksum": "d85b74ba9078679de05a628cbbc86e0bc72267303cae8952bb1b7f8774950f05",
+    "decision": "accept",
+    "rationale": "In “Lina bertanya tentang cara bayaran serta pilihan penghantaran barang”, “penghantaran barang” functions as “goods delivery” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l35-spark-gloss-964",
+    "bodyChecksum": "d85b74ba9078679de05a628cbbc86e0bc72267303cae8952bb1b7f8774950f05",
+    "decision": "accept",
+    "rationale": "In “Lina memeriksa halaman dan meminta resit sebelum membuat pembelian”, “membuat pembelian” functions as “make a purchase” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l35-spark-gloss-1063",
+    "bodyChecksum": "d85b74ba9078679de05a628cbbc86e0bc72267303cae8952bb1b7f8774950f05",
+    "decision": "accept",
+    "rationale": "In “Selepas membuat pembelian, dia menghantar mesej kepada kelab tentang buku yang sudah dibeli”, “membuat pembelian” functions as “make a purchase” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l36-spark-gloss-57",
+    "bodyChecksum": "8fa97ac6a2626c7e36133081e73f9b3d2bf6c1653f2d66cff5bf17c2264b3220",
+    "decision": "accept",
+    "rationale": "In “Pada hari pertama di pejabat baharu, Nabila tiba sebelum mesyuarat pagi”, “mesyuarat” functions as “meeting” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l36-spark-gloss-262",
+    "bodyChecksum": "8fa97ac6a2626c7e36133081e73f9b3d2bf6c1653f2d66cff5bf17c2264b3220",
+    "decision": "accept",
+    "rationale": "In “Di meja hadapan, seorang petugas menunjukkan tempat menyimpan fail dan menerangkan cara menempah bilik mesyuarat”, “mesyuarat” functions as “meeting” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l36-spark-gloss-395",
+    "bodyChecksum": "8fa97ac6a2626c7e36133081e73f9b3d2bf6c1653f2d66cff5bf17c2264b3220",
+    "decision": "accept",
+    "rationale": "In “Selepas memperkenalkan diri, dia menerima tugasan pertama untuk menyemak senarai jemputan”, “tugasan” functions as “task” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l36-spark-gloss-587",
+    "bodyChecksum": "8fa97ac6a2626c7e36133081e73f9b3d2bf6c1653f2d66cff5bf17c2264b3220",
+    "decision": "accept",
+    "rationale": "In “Dia menghantar e-mel ringkas kepada penyelaras dan menandakan perkara itu dalam senarai”, “e-mel” functions as “email” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l36-spark-gloss-668",
+    "bodyChecksum": "8fa97ac6a2626c7e36133081e73f9b3d2bf6c1653f2d66cff5bf17c2264b3220",
+    "decision": "accept",
+    "rationale": "In “Ketika mesyuarat bermula, penyelaras menjelaskan tarikh akhir dan membahagikan tugas kepada beberapa orang”, “mesyuarat” functions as “meeting” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l36-spark-gloss-710",
+    "bodyChecksum": "8fa97ac6a2626c7e36133081e73f9b3d2bf6c1653f2d66cff5bf17c2264b3220",
+    "decision": "accept",
+    "rationale": "In “Ketika mesyuarat bermula, penyelaras menjelaskan tarikh akhir dan membahagikan tugas kepada beberapa orang”, “tarikh akhir” functions as “deadline” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l36-spark-gloss-798",
+    "bodyChecksum": "8fa97ac6a2626c7e36133081e73f9b3d2bf6c1653f2d66cff5bf17c2264b3220",
+    "decision": "accept",
+    "rationale": "In “Nabila menawarkan diri untuk membantu menyusun fail selepas mesyuarat”, “membantu” functions as “help” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l36-spark-gloss-829",
+    "bodyChecksum": "8fa97ac6a2626c7e36133081e73f9b3d2bf6c1653f2d66cff5bf17c2264b3220",
+    "decision": "accept",
+    "rationale": "In “Nabila menawarkan diri untuk membantu menyusun fail selepas mesyuarat”, “mesyuarat” functions as “meeting” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l36-spark-gloss-878",
+    "bodyChecksum": "8fa97ac6a2626c7e36133081e73f9b3d2bf6c1653f2d66cff5bf17c2264b3220",
+    "decision": "accept",
+    "rationale": "In “Pada tengah hari dia menyemak jawapan e-mel yang diterima”, “e-mel” functions as “email” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l36-spark-gloss-1075",
+    "bodyChecksum": "8fa97ac6a2626c7e36133081e73f9b3d2bf6c1653f2d66cff5bf17c2264b3220",
+    "decision": "accept",
+    "rationale": "In “Sebelum pulang, dia mencatat perkara yang sudah selesai dan perkara yang masih menunggu jawapan”, “selesai” functions as “finished” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l37-spark-gloss-112",
+    "bodyChecksum": "d08cbef0190a02bb0ce5768c8d04d9484ee5266078c59901f4a57413028ce8a2",
+    "decision": "accept",
+    "rationale": "In “Dia dan dua orang rakan mahu mengulang kaji pelajaran sebelum peperiksaan minggu depan”, “peperiksaan” functions as “exam” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l37-spark-gloss-204",
+    "bodyChecksum": "d08cbef0190a02bb0ce5768c8d04d9484ee5266078c59901f4a57413028ce8a2",
+    "decision": "accept",
+    "rationale": "In “Mereka memilih meja yang jauh sedikit daripada pintu supaya boleh membaca dengan tenang”, “membaca” functions as “read” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l37-spark-gloss-241",
+    "bodyChecksum": "d08cbef0190a02bb0ce5768c8d04d9484ee5266078c59901f4a57413028ce8a2",
+    "decision": "accept",
+    "rationale": "In “Farid membuka kerja rumah yang belum siap dan menulis dua soalan pada kertas”, “kerja rumah” functions as “homework” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l37-spark-gloss-273",
+    "bodyChecksum": "d08cbef0190a02bb0ce5768c8d04d9484ee5266078c59901f4a57413028ce8a2",
+    "decision": "accept",
+    "rationale": "In “Farid membuka kerja rumah yang belum siap dan menulis dua soalan pada kertas”, “menulis” functions as “write” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l37-spark-gloss-285",
+    "bodyChecksum": "d08cbef0190a02bb0ce5768c8d04d9484ee5266078c59901f4a57413028ce8a2",
+    "decision": "accept",
+    "rationale": "In “Farid membuka kerja rumah yang belum siap dan menulis dua soalan pada kertas”, “soalan” functions as “question” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l37-spark-gloss-338",
+    "bodyChecksum": "d08cbef0190a02bb0ce5768c8d04d9484ee5266078c59901f4a57413028ce8a2",
+    "decision": "accept",
+    "rationale": "In “Seorang rakannya sudah mempunyai jawapan bagi soalan pertama, tetapi mereka tidak pasti cara menerangkannya”, “jawapan” functions as “answer” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l37-spark-gloss-351",
+    "bodyChecksum": "d08cbef0190a02bb0ce5768c8d04d9484ee5266078c59901f4a57413028ce8a2",
+    "decision": "accept",
+    "rationale": "In “Seorang rakannya sudah mempunyai jawapan bagi soalan pertama, tetapi mereka tidak pasti cara menerangkannya”, “soalan” functions as “question” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l37-spark-gloss-421",
+    "bodyChecksum": "d08cbef0190a02bb0ce5768c8d04d9484ee5266078c59901f4a57413028ce8a2",
+    "decision": "accept",
+    "rationale": "In “Mereka membaca petikan dalam buku teks sekali lagi dan mencari ayat yang membantu menjelaskan maksudnya”, “membaca” functions as “read” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l37-spark-gloss-525",
+    "bodyChecksum": "d08cbef0190a02bb0ce5768c8d04d9484ee5266078c59901f4a57413028ce8a2",
+    "decision": "accept",
+    "rationale": "In “Untuk soalan kedua, mereka membandingkan nota masing-masing”, “soalan” functions as “question” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l37-spark-gloss-724",
+    "bodyChecksum": "d08cbef0190a02bb0ce5768c8d04d9484ee5266078c59901f4a57413028ce8a2",
+    "decision": "accept",
+    "rationale": "In “Dia menambah langkah itu dan meminta rakannya menyemak semula jawapan”, “jawapan” functions as “answer” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l37-spark-gloss-787",
+    "bodyChecksum": "d08cbef0190a02bb0ce5768c8d04d9484ee5266078c59901f4a57413028ce8a2",
+    "decision": "accept",
+    "rationale": "In “Selepas berehat sebentar, mereka berlatih menerangkan jawapan dengan kata-kata sendiri”, “jawapan” functions as “answer” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l37-spark-gloss-948",
+    "bodyChecksum": "d08cbef0190a02bb0ce5768c8d04d9484ee5266078c59901f4a57413028ce8a2",
+    "decision": "accept",
+    "rationale": "In “Sebelum meninggalkan perpustakaan, setiap orang menulis satu perkara yang sudah difahami dan satu perkara yang masih perlu dipelajari”, “menulis” functions as “write” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l37-spark-gloss-1154",
+    "bodyChecksum": "d08cbef0190a02bb0ce5768c8d04d9484ee5266078c59901f4a57413028ce8a2",
+    "decision": "accept",
+    "rationale": "In “Di rumah, Farid cuba menjawab soalan kedua tanpa melihat nota”, “soalan” functions as “question” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l37-spark-gloss-1220",
+    "bodyChecksum": "d08cbef0190a02bb0ce5768c8d04d9484ee5266078c59901f4a57413028ce8a2",
+    "decision": "accept",
+    "rationale": "In “Dia dapat menerangkan sebahagian jawapan tetapi terlupa satu istilah”, “jawapan” functions as “answer” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l38-spark-gloss-235",
+    "bodyChecksum": "7698af4aaf99ed5461f30b1163cc630390366faa80eac57dbc2637cf8726be57",
+    "decision": "accept",
+    "rationale": "In “Ravi menyemak tempoh setiap syif dan mencatat masa rehat di antara kedua-duanya”, “tempoh” functions as “duration” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l38-spark-gloss-379",
+    "bodyChecksum": "7698af4aaf99ed5461f30b1163cc630390366faa80eac57dbc2637cf8726be57",
+    "decision": "accept",
+    "rationale": "In “Apabila dia membandingkan jadual dengan kalendar belajar, dia mendapati satu sesi perbincangan kelas bertindih dengan syif petang”, “sesi” functions as “session” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l39-spark-gloss-57",
+    "bodyChecksum": "12240d16acf30731c4010a0c347d119f53359c27f222478a98795a7b715d538b",
+    "decision": "accept",
+    "rationale": "In “Maya dan rakan sepasukannya sedang merancang kerja untuk bulan depan”, “bulan depan” functions as “next month” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l39-spark-gloss-363",
+    "bodyChecksum": "12240d16acf30731c4010a0c347d119f53359c27f222478a98795a7b715d538b",
+    "decision": "accept",
+    "rationale": "In “Kemudian mereka berbincang tentang bahan yang perlu ditulis serta siapa yang akan menyemak draf”, “akan” functions as “will” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l39-spark-gloss-496",
+    "bodyChecksum": "12240d16acf30731c4010a0c347d119f53359c27f222478a98795a7b715d538b",
+    "decision": "accept",
+    "rationale": "In “Seorang rakan berniat menyediakan contoh latihan, tetapi dia hanya boleh mula selepas peperiksaan”, “berniat” functions as “intend” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l39-spark-gloss-702",
+    "bodyChecksum": "12240d16acf30731c4010a0c347d119f53359c27f222478a98795a7b715d538b",
+    "decision": "accept",
+    "rationale": "In “Jika bilik belum disahkan, mereka akan menyediakan pilihan tempat yang lain”, “akan” functions as “will” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l39-spark-gloss-750",
+    "bodyChecksum": "12240d16acf30731c4010a0c347d119f53359c27f222478a98795a7b715d538b",
+    "decision": "accept",
+    "rationale": "In “Maya berharap semua orang dapat memberi maklum balas dengan segera apabila menerima jadual”, “berharap” functions as “hope” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l39-spark-gloss-805",
+    "bodyChecksum": "12240d16acf30731c4010a0c347d119f53359c27f222478a98795a7b715d538b",
+    "decision": "accept",
+    "rationale": "In “Maya berharap semua orang dapat memberi maklum balas dengan segera apabila menerima jadual”, “segera” functions as “soon or promptly” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l40-spark-gloss-240",
+    "bodyChecksum": "44f989f3a7a9d4440ccbf034926e2d094aa9526189bde423aa4bf69325dfa6e0",
+    "decision": "accept",
+    "rationale": "In “Hana mahu menyemak konteks setiap contoh supaya penerangan mereka lebih jelas”, “supaya” functions as “so that” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l40-spark-gloss-381",
+    "bodyChecksum": "44f989f3a7a9d4440ccbf034926e2d094aa9526189bde423aa4bf69325dfa6e0",
+    "decision": "accept",
+    "rationale": "In “Hana menjelaskan bahawa langkah itu mungkin menyebabkan mereka perlu membetulkan banyak ayat kemudian”, “mungkin” functions as “possible or perhaps” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l40-spark-gloss-408",
+    "bodyChecksum": "44f989f3a7a9d4440ccbf034926e2d094aa9526189bde423aa4bf69325dfa6e0",
+    "decision": "accept",
+    "rationale": "In “Hana menjelaskan bahawa langkah itu mungkin menyebabkan mereka perlu membetulkan banyak ayat kemudian”, “perlu” functions as “need” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l40-spark-gloss-683",
+    "bodyChecksum": "44f989f3a7a9d4440ccbf034926e2d094aa9526189bde423aa4bf69325dfa6e0",
+    "decision": "accept",
+    "rationale": "In “Guru mengingatkan bahawa setiap kesimpulan perlu disertakan sebab yang boleh diterangkan kepada pembaca”, “perlu” functions as “need” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l40-spark-gloss-700",
+    "bodyChecksum": "44f989f3a7a9d4440ccbf034926e2d094aa9526189bde423aa4bf69325dfa6e0",
+    "decision": "accept",
+    "rationale": "In “Guru mengingatkan bahawa setiap kesimpulan perlu disertakan sebab yang boleh diterangkan kepada pembaca”, “sebab” functions as “reason” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l40-spark-gloss-780",
+    "bodyChecksum": "44f989f3a7a9d4440ccbf034926e2d094aa9526189bde423aa4bf69325dfa6e0",
+    "decision": "accept",
+    "rationale": "In “Kumpulan itu mencatat perkara yang penting dan membezakan maklumat yang sudah pasti daripada andaian mereka sendiri”, “penting” functions as “important” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l40-spark-gloss-876",
+    "bodyChecksum": "44f989f3a7a9d4440ccbf034926e2d094aa9526189bde423aa4bf69325dfa6e0",
+    "decision": "accept",
+    "rationale": "In “Bahagian yang sukar ditulis sebagai soalan untuk dibincangkan semula”, “sukar” functions as “difficult” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l40-spark-gloss-1077",
+    "bodyChecksum": "44f989f3a7a9d4440ccbf034926e2d094aa9526189bde423aa4bf69325dfa6e0",
+    "decision": "accept",
+    "rationale": "In “Hana menulis ringkasan keputusan dalam buku nota dan menghantarnya kepada kumpulan supaya setiap orang tahu apa yang perlu disiapkan sebelum pertemuan seterusnya”, “supaya” functions as “so that” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l40-spark-gloss-1111",
+    "bodyChecksum": "44f989f3a7a9d4440ccbf034926e2d094aa9526189bde423aa4bf69325dfa6e0",
+    "decision": "accept",
+    "rationale": "In “Hana menulis ringkasan keputusan dalam buku nota dan menghantarnya kepada kumpulan supaya setiap orang tahu apa yang perlu disiapkan sebelum pertemuan seterusnya”, “perlu” functions as “need” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l41-spark-gloss-911",
+    "bodyChecksum": "ffd6530ad51ee43b415c78e005456020c5c01b44481d4ff67ab6867df6c98bce",
+    "decision": "accept",
+    "rationale": "In “Selepas semua peserta mendaftar, Azlan mengucapkan terima kasih atas sokongan pasukan”, “sokongan” functions as “support” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l42-spark-gloss-18",
+    "bodyChecksum": "0c628adb12c0cda6f1c2a7ba5cb23ae477843ea07ef18f17bc79d479ba51fcf6",
+    "decision": "accept",
+    "rationale": "In “Aisha menyediakan laporan ringkas sebelum menyerahkan kerja kepada pasukan petang”, “laporan” functions as “report” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l42-spark-gloss-135",
+    "bodyChecksum": "0c628adb12c0cda6f1c2a7ba5cb23ae477843ea07ef18f17bc79d479ba51fcf6",
+    "decision": "accept",
+    "rationale": "In “Dia membuka jadual dan memeriksa perkara yang sudah siap sejak pagi”, “siap” functions as “finished” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l42-spark-gloss-193",
+    "bodyChecksum": "0c628adb12c0cda6f1c2a7ba5cb23ae477843ea07ef18f17bc79d479ba51fcf6",
+    "decision": "accept",
+    "rationale": "In “Dua senarai telah disemak dan satu e-mel sudah dihantar kepada penyelaras”, “sudah” functions as “already” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l42-spark-gloss-266",
+    "bodyChecksum": "0c628adb12c0cda6f1c2a7ba5cb23ae477843ea07ef18f17bc79d479ba51fcf6",
+    "decision": "accept",
+    "rationale": "In “Namun jawapan tentang penggunaan bilik masih belum diterima”, “masih” functions as “still” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l42-spark-gloss-272",
+    "bodyChecksum": "0c628adb12c0cda6f1c2a7ba5cb23ae477843ea07ef18f17bc79d479ba51fcf6",
+    "decision": "accept",
+    "rationale": "In “Namun jawapan tentang penggunaan bilik masih belum diterima”, “belum” functions as “not yet” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l42-spark-gloss-325",
+    "bodyChecksum": "0c628adb12c0cda6f1c2a7ba5cb23ae477843ea07ef18f17bc79d479ba51fcf6",
+    "decision": "accept",
+    "rationale": "In “Aisha menandakan perkara itu sebagai belum selesai supaya pasukan seterusnya tahu apa yang perlu disusuli”, “belum” functions as “not yet” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l42-spark-gloss-539",
+    "bodyChecksum": "0c628adb12c0cda6f1c2a7ba5cb23ae477843ea07ef18f17bc79d479ba51fcf6",
+    "decision": "accept",
+    "rationale": "In “Seorang rakan bertanya sama ada kerja mencetak bahan sudah bermula”, “sudah” functions as “already” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l42-spark-gloss-584",
+    "bodyChecksum": "0c628adb12c0cda6f1c2a7ba5cb23ae477843ea07ef18f17bc79d479ba51fcf6",
+    "decision": "accept",
+    "rationale": "In “Aisha menjelaskan bahawa draf hampir siap, tetapi nama dua peserta masih perlu disahkan”, “hampir” functions as “nearly” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l42-spark-gloss-591",
+    "bodyChecksum": "0c628adb12c0cda6f1c2a7ba5cb23ae477843ea07ef18f17bc79d479ba51fcf6",
+    "decision": "accept",
+    "rationale": "In “Aisha menjelaskan bahawa draf hampir siap, tetapi nama dua peserta masih perlu disahkan”, “siap” functions as “finished” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l42-spark-gloss-621",
+    "bodyChecksum": "0c628adb12c0cda6f1c2a7ba5cb23ae477843ea07ef18f17bc79d479ba51fcf6",
+    "decision": "accept",
+    "rationale": "In “Aisha menjelaskan bahawa draf hampir siap, tetapi nama dua peserta masih perlu disahkan”, “masih” functions as “still” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l42-spark-gloss-805",
+    "bodyChecksum": "0c628adb12c0cda6f1c2a7ba5cb23ae477843ea07ef18f17bc79d479ba51fcf6",
+    "decision": "accept",
+    "rationale": "In “Sementara itu, Aisha menyusun nota mengikut urutan kerja dan membuang salinan jadual yang sudah lapuk daripada folder kerja bersama”, “sudah” functions as “already” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l42-spark-gloss-886",
+    "bodyChecksum": "0c628adb12c0cda6f1c2a7ba5cb23ae477843ea07ef18f17bc79d479ba51fcf6",
+    "decision": "accept",
+    "rationale": "In “Pada akhir waktu bertugas dia membaca laporan sekali lagi bersama rakannya”, “laporan” functions as “report” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l42-spark-gloss-960",
+    "bodyChecksum": "0c628adb12c0cda6f1c2a7ba5cb23ae477843ea07ef18f17bc79d479ba51fcf6",
+    "decision": "accept",
+    "rationale": "In “Mereka memastikan setiap tugas yang belum selesai mempunyai orang yang akan menghubungi penyelaras”, “belum” functions as “not yet” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l42-spark-gloss-1051",
+    "bodyChecksum": "0c628adb12c0cda6f1c2a7ba5cb23ae477843ea07ef18f17bc79d479ba51fcf6",
+    "decision": "accept",
+    "rationale": "In “Aisha kemudian menyerahkan laporan dan menyimpan salinan catatan untuk perbincangan pasukan minggu depan”, “laporan” functions as “report” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l42-spark-gloss-1187",
+    "bodyChecksum": "0c628adb12c0cda6f1c2a7ba5cb23ae477843ea07ef18f17bc79d479ba51fcf6",
+    "decision": "accept",
+    "rationale": "In “Pasukan petang meminta penjelasan tentang satu nama yang belum disahkan”, “belum” functions as “not yet” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l42-spark-gloss-1334",
+    "bodyChecksum": "0c628adb12c0cda6f1c2a7ba5cb23ae477843ea07ef18f17bc79d479ba51fcf6",
+    "decision": "accept",
+    "rationale": "In “Mereka bersetuju untuk menghubungi penyelaras sekali lagi jika jawapan masih belum tiba sebelum waktu mencetak”, “masih” functions as “still” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l42-spark-gloss-1340",
+    "bodyChecksum": "0c628adb12c0cda6f1c2a7ba5cb23ae477843ea07ef18f17bc79d479ba51fcf6",
+    "decision": "accept",
+    "rationale": "In “Mereka bersetuju untuk menghubungi penyelaras sekali lagi jika jawapan masih belum tiba sebelum waktu mencetak”, “belum” functions as “not yet” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l43-spark-gloss-107",
+    "bodyChecksum": "17f8b730ea8aa8ed39490aa6db5c4ff40c518be70847522515250668162b93cf",
+    "decision": "accept",
+    "rationale": "In “Penganjur membawa senarai tugas dan meminta setiap orang memilih kerja yang sesuai”, “Penganjur” functions as “organizer” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l43-spark-gloss-195",
+    "bodyChecksum": "17f8b730ea8aa8ed39490aa6db5c4ff40c518be70847522515250668162b93cf",
+    "decision": "accept",
+    "rationale": "In “Ada sukarelawan yang menyusun kerusi, manakala yang lain menampal tanda arah di pintu masuk”, “sukarelawan” functions as “volunteer” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l43-spark-gloss-464",
+    "bodyChecksum": "17f8b730ea8aa8ed39490aa6db5c4ff40c518be70847522515250668162b93cf",
+    "decision": "accept",
+    "rationale": "In “Seorang petugas menunjukkan meja pendaftaran dan menerangkan tempat acara akan berlangsung”, “tempat acara” functions as “event venue” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l43-spark-gloss-944",
+    "bodyChecksum": "17f8b730ea8aa8ed39490aa6db5c4ff40c518be70847522515250668162b93cf",
+    "decision": "accept",
+    "rationale": "In “Selepas acara tamat, semua sukarelawan memeriksa dewan bersama”, “acara” functions as “event” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l43-spark-gloss-963",
+    "bodyChecksum": "17f8b730ea8aa8ed39490aa6db5c4ff40c518be70847522515250668162b93cf",
+    "decision": "accept",
+    "rationale": "In “Selepas acara tamat, semua sukarelawan memeriksa dewan bersama”, “sukarelawan” functions as “volunteer” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l43-spark-gloss-1290",
+    "bodyChecksum": "17f8b730ea8aa8ed39490aa6db5c4ff40c518be70847522515250668162b93cf",
+    "decision": "accept",
+    "rationale": "In “Sebelum keluar, dia menulis nama pada senarai sukarelawan dan bertanya sama ada buku yang dipinjam boleh dipulangkan pada hari biasa”, “sukarelawan” functions as “volunteer” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l44-spark-gloss-161",
+    "bodyChecksum": "143e9e6f24fdc5bc6abbae2d25a4ea6cb74018de65f9de062f9b8ed2b16f3915",
+    "decision": "accept",
+    "rationale": "In “Dia mahu datang, tetapi belum pasti sama ada adiknya boleh menjaga kedai pada waktu tersebut”, “datang” functions as “come” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l44-spark-gloss-349",
+    "bodyChecksum": "143e9e6f24fdc5bc6abbae2d25a4ea6cb74018de65f9de062f9b8ed2b16f3915",
+    "decision": "accept",
+    "rationale": "In “Ketua kelab membalas bahawa tetamu boleh datang apabila mempunyai masa lapang”, “datang” functions as “come” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l44-spark-gloss-489",
+    "bodyChecksum": "143e9e6f24fdc5bc6abbae2d25a4ea6cb74018de65f9de062f9b8ed2b16f3915",
+    "decision": "accept",
+    "rationale": "In “Dia menerima jemputan tersebut dan bertanya sama ada perlu membawa makanan”, “menerima jemputan” functions as “accept an invitation” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l44-spark-gloss-746",
+    "bodyChecksum": "143e9e6f24fdc5bc6abbae2d25a4ea6cb74018de65f9de062f9b8ed2b16f3915",
+    "decision": "accept",
+    "rationale": "In “Kawannya terpaksa menolak jemputan kerana perlu menemani keluarganya”, “menolak jemputan” functions as “decline an invitation” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l45-spark-gloss-212",
+    "bodyChecksum": "8ca5e5469bb355770340cc801464168f7e24a3d941dcbb7ac80cbd03b9cb8896",
+    "decision": "accept",
+    "rationale": "In “Ketika Farah keluar dari rumah, langit kelihatan mendung”, “mendung” functions as “cloudy” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l45-spark-gloss-234",
+    "bodyChecksum": "8ca5e5469bb355770340cc801464168f7e24a3d941dcbb7ac80cbd03b9cb8896",
+    "decision": "accept",
+    "rationale": "In “Dia menyemak ramalan cuaca pada telefon dan membawa payung di dalam beg”, “ramalan cuaca” functions as “weather forecast” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l45-spark-gloss-273",
+    "bodyChecksum": "8ca5e5469bb355770340cc801464168f7e24a3d941dcbb7ac80cbd03b9cb8896",
+    "decision": "accept",
+    "rationale": "In “Dia menyemak ramalan cuaca pada telefon dan membawa payung di dalam beg”, “payung” functions as “umbrella” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l45-spark-gloss-732",
+    "bodyChecksum": "8ca5e5469bb355770340cc801464168f7e24a3d941dcbb7ac80cbd03b9cb8896",
+    "decision": "accept",
+    "rationale": "In “Sementara itu, angin bertiup kuat dan beberapa titis hujan mula turun”, “hujan” functions as “rain” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l45-spark-gloss-1033",
+    "bodyChecksum": "8ca5e5469bb355770340cc801464168f7e24a3d941dcbb7ac80cbd03b9cb8896",
+    "decision": "accept",
+    "rationale": "In “Mereka mendengar cerita bersama sehingga hujan berhenti”, “hujan” functions as “rain” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l45-spark-gloss-1341",
+    "bodyChecksum": "8ca5e5469bb355770340cc801464168f7e24a3d941dcbb7ac80cbd03b9cb8896",
+    "decision": "accept",
+    "rationale": "In “Farah mahu memastikan buku kekal kering pada hari hujan yang lain”, “hujan” functions as “rain” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l46-spark-gloss-449",
+    "bodyChecksum": "02ea713fbbd6e0d98806b145a3d0e0416f3a0327d49a7e2b10af1192a8181344",
+    "decision": "accept",
+    "rationale": "In “Mereka berbincang dengan petugas sekolah tentang pilihan lain”, “pilihan lain” functions as “alternative” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l46-spark-gloss-667",
+    "bodyChecksum": "02ea713fbbd6e0d98806b145a3d0e0416f3a0327d49a7e2b10af1192a8181344",
+    "decision": "accept",
+    "rationale": "In “Selepas tempat baharu disahkan, dia menerangkan bahawa acara akan diadakan di dalam dewan kerana cuaca”, “tempat baharu” functions as “new venue” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l46-spark-gloss-749",
+    "bodyChecksum": "02ea713fbbd6e0d98806b145a3d0e0416f3a0327d49a7e2b10af1192a8181344",
+    "decision": "accept",
+    "rationale": "In “Selepas tempat baharu disahkan, dia menerangkan bahawa acara akan diadakan di dalam dewan kerana cuaca”, “kerana cuaca” functions as “due to weather” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l46-spark-gloss-1125",
+    "bodyChecksum": "02ea713fbbd6e0d98806b145a3d0e0416f3a0327d49a7e2b10af1192a8181344",
+    "decision": "accept",
+    "rationale": "In “Pada petang tersebut, pasukan menyusun meja di dewan dan meletakkan tanda arah di luar”, “di luar” functions as “outdoors” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l47-spark-gloss-155",
+    "bodyChecksum": "9d9dfa19adf8bc166aa6c032f2afa7e27bd165634b77876b65bcfa5c2424ebb0",
+    "decision": "accept",
+    "rationale": "In “Selepas beberapa lama dia berasa letih dan meminta izin untuk berehat sebentar”, “berehat” functions as “rest” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l47-spark-gloss-200",
+    "bodyChecksum": "9d9dfa19adf8bc166aa6c032f2afa7e27bd165634b77876b65bcfa5c2424ebb0",
+    "decision": "accept",
+    "rationale": "In “Ketua kumpulan menunjukkan ruang senyap di sebelah pejabat”, “ruang senyap” functions as “quiet space” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l47-spark-gloss-267",
+    "bodyChecksum": "9d9dfa19adf8bc166aa6c032f2afa7e27bd165634b77876b65bcfa5c2424ebb0",
+    "decision": "accept",
+    "rationale": "In “Nabil duduk di situ dan mengambil rehat minum air sebelum kembali kepada kumpulannya”, “rehat minum air” functions as “water break” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l47-spark-gloss-380",
+    "bodyChecksum": "9d9dfa19adf8bc166aa6c032f2afa7e27bd165634b77876b65bcfa5c2424ebb0",
+    "decision": "accept",
+    "rationale": "In “Seorang tetamu yang baru tiba memberitahu petugas bahawa dia kurang sihat dan mahu duduk”, “kurang sihat” functions as “unwell” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l47-spark-gloss-496",
+    "bodyChecksum": "9d9dfa19adf8bc166aa6c032f2afa7e27bd165634b77876b65bcfa5c2424ebb0",
+    "decision": "accept",
+    "rationale": "In “Petugas menunjukkan tempat yang sesuai untuk menunggu dan bertanya sama ada tetamu itu memerlukan bantuan”, “memerlukan bantuan” functions as “require help” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l47-spark-gloss-708",
+    "bodyChecksum": "9d9dfa19adf8bc166aa6c032f2afa7e27bd165634b77876b65bcfa5c2424ebb0",
+    "decision": "accept",
+    "rationale": "In “Kemudian seorang pengunjung bertanya tentang pintu masuk yang mudah diakses”, “pintu masuk yang mudah diakses” functions as “accessible entrance” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l48-spark-gloss-114",
+    "bodyChecksum": "8bbe45aed3dee44ac7c637a63001b9a90528a4c8afeb27aba86d5014851a3838",
+    "decision": "accept",
+    "rationale": "In “Petugas meminta penerangan tentang warna dan bentuk beg itu”, “penerangan” functions as “description” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l48-spark-gloss-268",
+    "bodyChecksum": "8bbe45aed3dee44ac7c637a63001b9a90528a4c8afeb27aba86d5014851a3838",
+    "decision": "accept",
+    "rationale": "In “Dia juga memberikan butiran lokasi tempat dia duduk ketika pertemuan berlangsung”, “lokasi” functions as “location” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l48-spark-gloss-1231",
+    "bodyChecksum": "8bbe45aed3dee44ac7c637a63001b9a90528a4c8afeb27aba86d5014851a3838",
+    "decision": "accept",
+    "rationale": "In “Dia menyimpan nombor itu bersama nota tentang lokasi pejabat supaya mudah menghubungi petugas jika ada barang yang tertinggal pada masa lain”, “lokasi” functions as “location” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l49-spark-gloss-31",
+    "bodyChecksum": "5b1ee6cbe61d73c3f8825a57eb888e4420cc3e05a54810256fc6b68853afdb8d",
+    "decision": "accept",
+    "rationale": "In “Ketua kelab membaca menghantar peringatan kepada ahli tentang acara sukarelawan pada pagi Sabtu”, “peringatan” functions as “reminder” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l49-spark-gloss-109",
+    "bodyChecksum": "5b1ee6cbe61d73c3f8825a57eb888e4420cc3e05a54810256fc6b68853afdb8d",
+    "decision": "accept",
+    "rationale": "In “Dia meminta peserta mendaftar sebelum hari Khamis supaya pasukan boleh menyediakan kerusi yang cukup”, “peserta” functions as “participant” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l49-spark-gloss-285",
+    "bodyChecksum": "5b1ee6cbe61d73c3f8825a57eb888e4420cc3e05a54810256fc6b68853afdb8d",
+    "decision": "accept",
+    "rationale": "In “Dalam mesej balasan, ketua menerangkan bahawa tempat berkumpul ialah di hadapan dewan sekolah”, “tempat berkumpul” functions as “meeting point” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l49-spark-gloss-334",
+    "bodyChecksum": "5b1ee6cbe61d73c3f8825a57eb888e4420cc3e05a54810256fc6b68853afdb8d",
+    "decision": "accept",
+    "rationale": "In “Masa mula ditetapkan pada pukul sembilan pagi dan aktiviti akan tamat sebelum tengah hari”, “Masa mula” functions as “start time” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l49-spark-gloss-432",
+    "bodyChecksum": "5b1ee6cbe61d73c3f8825a57eb888e4420cc3e05a54810256fc6b68853afdb8d",
+    "decision": "accept",
+    "rationale": "In “Setiap peserta diminta membawa botol air sendiri”, “peserta” functions as “participant” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l49-spark-gloss-654",
+    "bodyChecksum": "5b1ee6cbe61d73c3f8825a57eb888e4420cc3e05a54810256fc6b68853afdb8d",
+    "decision": "accept",
+    "rationale": "In “Petugas membahagikan peserta kepada beberapa kumpulan kecil”, “peserta” functions as “participant” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l49-spark-gloss-678",
+    "bodyChecksum": "5b1ee6cbe61d73c3f8825a57eb888e4420cc3e05a54810256fc6b68853afdb8d",
+    "decision": "accept",
+    "rationale": "In “Petugas membahagikan peserta kepada beberapa kumpulan kecil”, “kumpulan” functions as “group” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l49-spark-gloss-694",
+    "bodyChecksum": "5b1ee6cbe61d73c3f8825a57eb888e4420cc3e05a54810256fc6b68853afdb8d",
+    "decision": "accept",
+    "rationale": "In “Kumpulan Lina membantu menyusun buku untuk dibaca bersama kanak-kanak”, “Kumpulan” functions as “group” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l49-spark-gloss-765",
+    "bodyChecksum": "5b1ee6cbe61d73c3f8825a57eb888e4420cc3e05a54810256fc6b68853afdb8d",
+    "decision": "accept",
+    "rationale": "In “Kumpulan lain menyediakan tanda arah dan memeriksa laluan masuk”, “Kumpulan” functions as “group” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l49-spark-gloss-844",
+    "bodyChecksum": "5b1ee6cbe61d73c3f8825a57eb888e4420cc3e05a54810256fc6b68853afdb8d",
+    "decision": "accept",
+    "rationale": "In “Selepas semua peserta hadir, ketua mengulang rancangan supaya setiap kumpulan tahu tugas masing-masing”, “peserta” functions as “participant” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l49-spark-gloss-899",
+    "bodyChecksum": "5b1ee6cbe61d73c3f8825a57eb888e4420cc3e05a54810256fc6b68853afdb8d",
+    "decision": "accept",
+    "rationale": "In “Selepas semua peserta hadir, ketua mengulang rancangan supaya setiap kumpulan tahu tugas masing-masing”, “kumpulan” functions as “group” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l49-spark-gloss-1142",
+    "bodyChecksum": "5b1ee6cbe61d73c3f8825a57eb888e4420cc3e05a54810256fc6b68853afdb8d",
+    "decision": "accept",
+    "rationale": "In “Ketua mengucapkan terima kasih kepada semua peserta dan meminta mereka menyemak mesej jika mahu menyertai pertemuan seterusnya”, “peserta” functions as “participant” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l50-spark-gloss-134",
+    "bodyChecksum": "7e642ce70ecac7c43a5318f7e50d04ea44b5e4d56ab8f22440b05daf8d24c0e5",
+    "decision": "accept",
+    "rationale": "In “Dia baru tiba bersama adiknya selepas perjalanan dengan kereta api dari utara”, “perjalanan” functions as “trip” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l50-spark-gloss-226",
+    "bodyChecksum": "7e642ce70ecac7c43a5318f7e50d04ea44b5e4d56ab8f22440b05daf8d24c0e5",
+    "decision": "accept",
+    "rationale": "In “Petugas meminta nama yang digunakan semasa membuat tempahan”, “tempahan” functions as “booking” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l50-spark-gloss-316",
+    "bodyChecksum": "7e642ce70ecac7c43a5318f7e50d04ea44b5e4d56ab8f22440b05daf8d24c0e5",
+    "decision": "accept",
+    "rationale": "In “Lina menunjukkan mesej pengesahan di telefon dan menerangkan bahawa mereka akan menginap selama tiga malam”, “menginap” functions as “stay overnight” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l50-spark-gloss-544",
+    "bodyChecksum": "7e642ce70ecac7c43a5318f7e50d04ea44b5e4d56ab8f22440b05daf8d24c0e5",
+    "decision": "accept",
+    "rationale": "In “Katanya, tetamu boleh turun selepas pukul tujuh pagi”, “tetamu” functions as “guest” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l50-spark-gloss-626",
+    "bodyChecksum": "7e642ce70ecac7c43a5318f7e50d04ea44b5e4d56ab8f22440b05daf8d24c0e5",
+    "decision": "accept",
+    "rationale": "In “Lina kemudian bertanya tentang waktu daftar masuk kerana mereka masih awal”, “daftar masuk” functions as “check in” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l50-spark-gloss-977",
+    "bodyChecksum": "7e642ce70ecac7c43a5318f7e50d04ea44b5e4d56ab8f22440b05daf8d24c0e5",
+    "decision": "accept",
+    "rationale": "In “Apabila petugas memanggil namanya, dia kembali ke kaunter untuk menerima kunci bilik”, “kunci bilik” functions as “room key” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l50-spark-gloss-1028",
+    "bodyChecksum": "7e642ce70ecac7c43a5318f7e50d04ea44b5e4d56ab8f22440b05daf8d24c0e5",
+    "decision": "accept",
+    "rationale": "In “Sebelum naik, dia bertanya bila perlu daftar keluar pada hari terakhir”, “daftar keluar” functions as “check out” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l51-spark-gloss-100",
+    "bodyChecksum": "b7d39c4adf04b13e119d2df85370645e9ff38b02181b8845089ca3a7b9b83823",
+    "decision": "accept",
+    "rationale": "In “Dia menghampiri kaunter bantuan dan menunjukkan tiket kepada petugas”, “kaunter bantuan” functions as “help desk” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l51-spark-gloss-302",
+    "bodyChecksum": "b7d39c4adf04b13e119d2df85370645e9ff38b02181b8845089ca3a7b9b83823",
+    "decision": "accept",
+    "rationale": "In “Amir bertanya sama ada dia boleh mendapatkan tiket pengganti untuk perjalanan pada waktu malam”, “pengganti” functions as “replacement” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l51-spark-gloss-521",
+    "bodyChecksum": "b7d39c4adf04b13e119d2df85370645e9ff38b02181b8845089ca3a7b9b83823",
+    "decision": "accept",
+    "rationale": "In “Petugas meminta nombor rujukan laporan supaya dia boleh bertanya semula kemudian”, “nombor rujukan” functions as “reference number” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l51-spark-gloss-982",
+    "bodyChecksum": "b7d39c4adf04b13e119d2df85370645e9ff38b02181b8845089ca3a7b9b83823",
+    "decision": "accept",
+    "rationale": "In “Amir menghantar mesej kepada keluarganya untuk menerangkan sebab dia akan tiba lewat”, “lewat” functions as “late” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l52-spark-gloss-92",
+    "bodyChecksum": "c6521fdeb60af4f21e19d759c2bcdb4a92d61f61098078813f9c200547fa0ec1",
+    "decision": "accept",
+    "rationale": "In “Minggu lepas dia melawat sebuah muzium bersama sepupunya”, “Minggu lepas” functions as “last week” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l52-spark-gloss-109",
+    "bodyChecksum": "c6521fdeb60af4f21e19d759c2bcdb4a92d61f61098078813f9c200547fa0ec1",
+    "decision": "accept",
+    "rationale": "In “Minggu lepas dia melawat sebuah muzium bersama sepupunya”, “melawat” functions as “visited” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l52-spark-gloss-225",
+    "bodyChecksum": "c6521fdeb60af4f21e19d759c2bcdb4a92d61f61098078813f9c200547fa0ec1",
+    "decision": "accept",
+    "rationale": "In “Dalam catatan itu dia mula bercerita tentang cara mereka bertemu di stesen lebih awal daripada waktu yang dijanjikan”, “lebih awal” functions as “earlier” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l52-spark-gloss-387",
+    "bodyChecksum": "c6521fdeb60af4f21e19d759c2bcdb4a92d61f61098078813f9c200547fa0ec1",
+    "decision": "accept",
+    "rationale": "In “Sepanjang perjalanan Farah melihat gerai kecil yang menjual buah dan beberapa kedai yang baru dibuka”, “melihat” functions as “saw” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l52-spark-gloss-777",
+    "bodyChecksum": "c6521fdeb60af4f21e19d759c2bcdb4a92d61f61098078813f9c200547fa0ec1",
+    "decision": "accept",
+    "rationale": "In “Selepas makan tengah hari, mereka kembali ke stesen”, “kembali” functions as “returned” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l52-spark-gloss-828",
+    "bodyChecksum": "c6521fdeb60af4f21e19d759c2bcdb4a92d61f61098078813f9c200547fa0ec1",
+    "decision": "accept",
+    "rationale": "In “Di rumah, ibu bertanya apa yang berlaku semasa lawatan itu dan siapa yang bersama Farah”, “berlaku” functions as “happened” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l53-spark-gloss-87",
+    "bodyChecksum": "d401b63a4be4e30dc2789a88d1bb0df7b5deaf7c5ced510a84e820d735028aa2",
+    "decision": "uncertain",
+    "rationale": "In “Semasa berbual dengan kakaknya, Nisa menerangkan bagaimana perjalanan kerjanya berubah sejak beberapa bulan yang lalu”, the temporal or pragmatic nuance may need a more contextual English rendering than “since”; request language review.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l53-spark-gloss-119",
+    "bodyChecksum": "d401b63a4be4e30dc2789a88d1bb0df7b5deaf7c5ced510a84e820d735028aa2",
+    "decision": "accept",
+    "rationale": "In “Dulu dia selalu menaiki bas ke bandar kerana tempat pertemuan pasukan terletak berhampiran stesen”, “Dulu” functions as “formerly” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l53-spark-gloss-265",
+    "bodyChecksum": "d401b63a4be4e30dc2789a88d1bb0df7b5deaf7c5ced510a84e820d735028aa2",
+    "decision": "accept",
+    "rationale": "In “Kini pejabat berpindah ke kawasan lain dan dia sedang mencuba beberapa laluan”, “sedang” functions as “currently” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l53-spark-gloss-430",
+    "bodyChecksum": "d401b63a4be4e30dc2789a88d1bb0df7b5deaf7c5ced510a84e820d735028aa2",
+    "decision": "uncertain",
+    "rationale": "In “Pagi tadi dia baru sahaja tiba di stesen apabila menerima mesej bahawa pertemuan akan bermula lewat sedikit”, the temporal or pragmatic nuance may need a more contextual English rendering than “just now”; request language review.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l53-spark-gloss-668",
+    "bodyChecksum": "d401b63a4be4e30dc2789a88d1bb0df7b5deaf7c5ced510a84e820d735028aa2",
+    "decision": "accept",
+    "rationale": "In “Nisa menunggu selama dua puluh minit sebelum bas datang”, “selama” functions as “for a duration” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l53-spark-gloss-749",
+    "bodyChecksum": "d401b63a4be4e30dc2789a88d1bb0df7b5deaf7c5ced510a84e820d735028aa2",
+    "decision": "accept",
+    "rationale": "In “Dia bercadang untuk tinggal di bandar sehingga hari Ahad supaya boleh melawat seorang kawan selepas bengkel selesai”, “sehingga” functions as “until” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l53-spark-gloss-846",
+    "bodyChecksum": "d401b63a4be4e30dc2789a88d1bb0df7b5deaf7c5ced510a84e820d735028aa2",
+    "decision": "accept",
+    "rationale": "In “Kakaknya bertanya sejak bila jadual baharu itu digunakan”, “sejak” functions as “since” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l54-spark-gloss-12",
+    "bodyChecksum": "c1547b7c6009a7c0cf52c9b3972c5e71851bd31a96a483ad217613c23733739c",
+    "decision": "accept",
+    "rationale": "In “Hujan turun ketika kumpulan itu sedang menunggu bas untuk menghadiri acara di perpustakaan”, “ketika” functions as “while” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l54-spark-gloss-263",
+    "bodyChecksum": "c1547b7c6009a7c0cf52c9b3972c5e71851bd31a96a483ad217613c23733739c",
+    "decision": "accept",
+    "rationale": "In “Sementara itu, dua orang lagi menyemak laluan alternatif pada peta”, “Sementara itu” functions as “meanwhile” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l54-spark-gloss-413",
+    "bodyChecksum": "c1547b7c6009a7c0cf52c9b3972c5e71851bd31a96a483ad217613c23733739c",
+    "decision": "accept",
+    "rationale": "In “Namun begitu, mereka perlu berjalan sedikit jauh untuk sampai ke hentian yang sesuai”, “Namun begitu” functions as “however” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l54-spark-gloss-499",
+    "bodyChecksum": "c1547b7c6009a7c0cf52c9b3972c5e71851bd31a96a483ad217613c23733739c",
+    "decision": "accept",
+    "rationale": "In “Selepas itu, mereka berbincang tentang pilihan yang paling mudah bagi semua orang”, “Selepas itu” functions as “afterwards” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l54-spark-gloss-679",
+    "bodyChecksum": "c1547b7c6009a7c0cf52c9b3972c5e71851bd31a96a483ad217613c23733739c",
+    "decision": "accept",
+    "rationale": "In “Ketika mereka berjalan, penganjur menghantar mesej bahawa sesi pertama akan bermula dengan perbincangan ringkas”, “Ketika” functions as “while” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l54-spark-gloss-835",
+    "bodyChecksum": "c1547b7c6009a7c0cf52c9b3972c5e71851bd31a96a483ad217613c23733739c",
+    "decision": "accept",
+    "rationale": "In “Petugas di perpustakaan membuka pintu sisi serta-merta apabila melihat kumpulan itu tiba”, “serta-merta” functions as “immediately” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l54-spark-gloss-882",
+    "bodyChecksum": "c1547b7c6009a7c0cf52c9b3972c5e71851bd31a96a483ad217613c23733739c",
+    "decision": "accept",
+    "rationale": "In “Akibatnya, mereka dapat membawa kotak terus ke bilik mesyuarat tanpa melalui ruang yang sesak”, “Akibatnya” functions as “as a result” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l55-spark-gloss-423",
+    "bodyChecksum": "8390b5adb613651b81e4a980d210f3cb4dea21adaab122bea7cfcc256ebef1b2",
+    "decision": "accept",
+    "rationale": "In “Apabila Sara menyebut waktu ketibaan, ahli lain bertanya bila sebenarnya mereka sampai”, “bila sebenarnya” functions as “when exactly” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l55-spark-gloss-558",
+    "bodyChecksum": "8390b5adb613651b81e4a980d210f3cb4dea21adaab122bea7cfcc256ebef1b2",
+    "decision": "accept",
+    "rationale": "In “Hakim ingin tahu di mana sebenarnya mereka bertemu dengan pemandu”, “di mana sebenarnya” functions as “where exactly” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l55-spark-gloss-664",
+    "bodyChecksum": "8390b5adb613651b81e4a980d210f3cb4dea21adaab122bea7cfcc256ebef1b2",
+    "decision": "accept",
+    "rationale": "In “Sara menunjukkan lokasi pada peta, kemudian menerangkan apa yang berlaku seterusnya”, “apa yang berlaku seterusnya” functions as “what happened next” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l55-spark-gloss-873",
+    "bodyChecksum": "8390b5adb613651b81e4a980d210f3cb4dea21adaab122bea7cfcc256ebef1b2",
+    "decision": "accept",
+    "rationale": "In “Dengan kata lain, mereka perlu menyeberangi jambatan selepas turun dari bas”, “Dengan kata lain” functions as “in other words” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l56-spark-gloss-178",
+    "bodyChecksum": "26c2eca6c2aa400823293b2c9f22cdf867a119445da5f9b0e658807c7a98bda3",
+    "decision": "accept",
+    "rationale": "In “Berdasarkan pengalaman saya, katanya, perjalanan lebih lancar jika kita bertolak awal”, “Berdasarkan pengalaman saya” functions as “in my experience” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l56-spark-gloss-287",
+    "bodyChecksum": "26c2eca6c2aa400823293b2c9f22cdf867a119445da5f9b0e658807c7a98bda3",
+    "decision": "accept",
+    "rationale": "In “Kemudian dia bertanya bagaimana pula dengan awak kepada seorang jiran yang tinggal jauh dari hentian”, “bagaimana pula dengan awak” functions as “what about you” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l56-spark-gloss-886",
+    "bodyChecksum": "26c2eca6c2aa400823293b2c9f22cdf867a119445da5f9b0e658807c7a98bda3",
+    "decision": "accept",
+    "rationale": "In “Boleh jelaskan bagaimana peserta akan pulang selepas pertemuan, tanyanya”, “Boleh jelaskan” functions as “could you explain” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l57-spark-gloss-228",
+    "bodyChecksum": "35bfa476eb35137e272b48bfe8217816fdc32e49b1bbdcd5ab85c4b48cf28c8f",
+    "decision": "accept",
+    "rationale": "In “Di atas meja ada peta kecil, beberapa pen dan senarai ruang yang boleh digunakan”, “boleh” functions as “can or may” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l57-spark-gloss-337",
+    "bodyChecksum": "35bfa476eb35137e272b48bfe8217816fdc32e49b1bbdcd5ab85c4b48cf28c8f",
+    "decision": "accept",
+    "rationale": "In “Seorang pengunjung bertanya sama ada dia boleh membawa rakannya pada minggu depan”, “boleh” functions as “can or may” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l57-spark-gloss-365",
+    "bodyChecksum": "35bfa476eb35137e272b48bfe8217816fdc32e49b1bbdcd5ab85c4b48cf28c8f",
+    "decision": "accept",
+    "rationale": "In “Seorang pengunjung bertanya sama ada dia boleh membawa rakannya pada minggu depan”, “minggu depan” functions as “next week” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l57-spark-gloss-426",
+    "bodyChecksum": "35bfa476eb35137e272b48bfe8217816fdc32e49b1bbdcd5ab85c4b48cf28c8f",
+    "decision": "accept",
+    "rationale": "In “Nadia menerangkan bahawa pendaftaran dibuat di kedai kecil sebelah dewan untuk sesi petang itu”, “kedai” functions as “shop” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l57-spark-gloss-488",
+    "bodyChecksum": "35bfa476eb35137e272b48bfe8217816fdc32e49b1bbdcd5ab85c4b48cf28c8f",
+    "decision": "accept",
+    "rationale": "In “Dia bercakap perlahan-lahan sambil menunjukkan pintu masuk pada peta”, “perlahan-lahan” functions as “slowly” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l57-spark-gloss-522",
+    "bodyChecksum": "35bfa476eb35137e272b48bfe8217816fdc32e49b1bbdcd5ab85c4b48cf28c8f",
+    "decision": "accept",
+    "rationale": "In “Dia bercakap perlahan-lahan sambil menunjukkan pintu masuk pada peta”, “pintu masuk” functions as “entrance” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l57-spark-gloss-674",
+    "bodyChecksum": "35bfa476eb35137e272b48bfe8217816fdc32e49b1bbdcd5ab85c4b48cf28c8f",
+    "decision": "accept",
+    "rationale": "In “Nadia menunjukkan rak di tepi dinding dan meminta mereka menyimpan beg-beg di situ supaya laluan tidak sempit”, “beg-beg” functions as “bags” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l57-spark-gloss-1173",
+    "bodyChecksum": "35bfa476eb35137e272b48bfe8217816fdc32e49b1bbdcd5ab85c4b48cf28c8f",
+    "decision": "accept",
+    "rationale": "In “Di ruang itu terdapat papan maklumat dengan jadual aktiviti minggu depan”, “minggu depan” functions as “next week” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l58-spark-gloss-161",
+    "bodyChecksum": "616c7e532852ebf059fb234dcfa00c49268b7cefc5cc7a660c7cc976985dc1d5",
+    "decision": "accept",
+    "rationale": "In “Rina berkata, saya pesan nasi untuk dua orang, lalu bertanya siapa yang mahu makanan lain”, “saya pesan” functions as “I order” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l58-spark-gloss-252",
+    "bodyChecksum": "616c7e532852ebf059fb234dcfa00c49268b7cefc5cc7a660c7cc976985dc1d5",
+    "decision": "accept",
+    "rationale": "In “Seorang rakan lebih suka membawa buah dari rumah”, “lebih suka” functions as “prefer” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l58-spark-gloss-377",
+    "bodyChecksum": "616c7e532852ebf059fb234dcfa00c49268b7cefc5cc7a660c7cc976985dc1d5",
+    "decision": "accept",
+    "rationale": "In “Penjual menerangkan harga setiap bekas dan bertanya sama ada mereka mahu membayar secara tunai”, “tunai” functions as “cash” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l58-spark-gloss-420",
+    "bodyChecksum": "616c7e532852ebf059fb234dcfa00c49268b7cefc5cc7a660c7cc976985dc1d5",
+    "decision": "accept",
+    "rationale": "In “Mereka membahagikan bayaran sebelum berjalan kaki ke tempat pertemuan”, “berjalan kaki” functions as “walk on foot” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l58-spark-gloss-656",
+    "bodyChecksum": "616c7e532852ebf059fb234dcfa00c49268b7cefc5cc7a660c7cc976985dc1d5",
+    "decision": "accept",
+    "rationale": "In “Seorang rakan yang bekerja sehingga tengah malam meminta mereka menghubunginya selepas dia berehat”, “tengah malam” functions as “midnight” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l58-spark-gloss-736",
+    "bodyChecksum": "616c7e532852ebf059fb234dcfa00c49268b7cefc5cc7a660c7cc976985dc1d5",
+    "decision": "accept",
+    "rationale": "In “Rina tidak mahu membatalkan temu janji tanpa memberitahu semua orang”, “membatalkan temu janji” functions as “cancel an appointment” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l58-spark-gloss-828",
+    "bodyChecksum": "616c7e532852ebf059fb234dcfa00c49268b7cefc5cc7a660c7cc976985dc1d5",
+    "decision": "accept",
+    "rationale": "In “Dia menulis ringkasan keputusan untuk laporan ringkas kepada ketua kumpulan”, “laporan” functions as “report” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l58-spark-gloss-1122",
+    "bodyChecksum": "616c7e532852ebf059fb234dcfa00c49268b7cefc5cc7a660c7cc976985dc1d5",
+    "decision": "accept",
+    "rationale": "In “Mereka memilih tempat berteduh yang mudah dicapai dengan berjalan kaki”, “berjalan kaki” functions as “walk on foot” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l59-spark-gloss-127",
+    "bodyChecksum": "062da33f2ec5c6cd3e23058ca4269320c53cceb4e77d274fb950a60337417bf9",
+    "decision": "accept",
+    "rationale": "In “Farid datang untuk meminta pembaikan dan mencari resit pembelian dalam begnya”, “mencari” functions as “look for” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l59-spark-gloss-258",
+    "bodyChecksum": "062da33f2ec5c6cd3e23058ca4269320c53cceb4e77d274fb950a60337417bf9",
+    "decision": "accept",
+    "rationale": "In “Pekerja di kaunter meminta Farid memilih kertas yang lebih kecil dan membaca tarikh pada bahagian atas”, “lebih kecil” functions as “smaller” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l59-spark-gloss-356",
+    "bodyChecksum": "062da33f2ec5c6cd3e23058ca4269320c53cceb4e77d274fb950a60337417bf9",
+    "decision": "accept",
+    "rationale": "In “Harga pada resit itu tertera dalam ringgit dan lima puluh sen”, “lima puluh sen” functions as “fifty sen” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l59-spark-gloss-472",
+    "bodyChecksum": "062da33f2ec5c6cd3e23058ca4269320c53cceb4e77d274fb950a60337417bf9",
+    "decision": "accept",
+    "rationale": "In “Pekerja menerangkan kos jahitan tambahan sebelum Farid bersetuju dengan harga tersebut”, “bersetuju dengan harga” functions as “agree with the price” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l59-spark-gloss-566",
+    "bodyChecksum": "062da33f2ec5c6cd3e23058ca4269320c53cceb4e77d274fb950a60337417bf9",
+    "decision": "accept",
+    "rationale": "In “Farid juga bertanya sama ada mesin jahit lama di sudut kedai masih berfungsi”, “masih berfungsi” functions as “still works” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l59-spark-gloss-706",
+    "bodyChecksum": "062da33f2ec5c6cd3e23058ca4269320c53cceb4e77d274fb950a60337417bf9",
+    "decision": "accept",
+    "rationale": "In “Di kaunter bayaran, Farid meminta penjelasan tentang cara bayaran yang diterima”, “cara bayaran” functions as “payment method” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l59-spark-gloss-829",
+    "bodyChecksum": "062da33f2ec5c6cd3e23058ca4269320c53cceb4e77d274fb950a60337417bf9",
+    "decision": "accept",
+    "rationale": "In “Pekerja menulis laporan ringkas tentang bahagian yang perlu dijahit semula dan tarikh pengambilan”, “laporan” functions as “report” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l60-spark-gloss-105",
+    "bodyChecksum": "ca881ee9143e27365d5cd598dcacd1d40461bd675cc57c5cdcee56a37c8f427a",
+    "decision": "accept",
+    "rationale": "In “Dia tiba lewat kerana perlu menukar kereta di stesen sebelumnya”, “lewat” functions as “late” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l60-spark-gloss-199",
+    "bodyChecksum": "ca881ee9143e27365d5cd598dcacd1d40461bd675cc57c5cdcee56a37c8f427a",
+    "decision": "accept",
+    "rationale": "In “Saya mencadangkan supaya kami bertemu lebih awal pada hari berikutnya untuk melihat tempat yang belum sempat dilawati”, “lebih awal” functions as “earlier” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l60-spark-gloss-280",
+    "bodyChecksum": "ca881ee9143e27365d5cd598dcacd1d40461bd675cc57c5cdcee56a37c8f427a",
+    "decision": "accept",
+    "rationale": "In “Dulu kami selalu merancang perjalanan melalui panggilan telefon, tetapi kali ini kami menggunakan catatan bersama”, “Dulu” functions as “formerly” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l60-spark-gloss-448",
+    "bodyChecksum": "ca881ee9143e27365d5cd598dcacd1d40461bd675cc57c5cdcee56a37c8f427a",
+    "decision": "accept",
+    "rationale": "In “Akibatnya, dia menunggu di tingkat yang berbeza”, “Akibatnya” functions as “as a result” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l60-spark-gloss-511",
+    "bodyChecksum": "ca881ee9143e27365d5cd598dcacd1d40461bd675cc57c5cdcee56a37c8f427a",
+    "decision": "accept",
+    "rationale": "In “Saya berkata, dengan kata lain, kita perlu menyemak nombor pada kad sebelum naik ke bilik”, “dengan kata lain” functions as “in other words” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l60-spark-gloss-673",
+    "bodyChecksum": "ca881ee9143e27365d5cd598dcacd1d40461bd675cc57c5cdcee56a37c8f427a",
+    "decision": "uncertain",
+    "rationale": "In “Saya kurang bersetuju dengan masa itu kerana kaunter hanya dibuka kemudian”, the temporal or pragmatic nuance may need a more contextual English rendering than “I disagree politely”; request language review.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l60-spark-gloss-835",
+    "bodyChecksum": "ca881ee9143e27365d5cd598dcacd1d40461bd675cc57c5cdcee56a37c8f427a",
+    "decision": "accept",
+    "rationale": "In “Kami berbincang dengan tenang dan memilih masa yang membolehkan semua orang mengambil bagasi dahulu”, “bagasi” functions as “luggage” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l60-spark-gloss-1081",
+    "bodyChecksum": "ca881ee9143e27365d5cd598dcacd1d40461bd675cc57c5cdcee56a37c8f427a",
+    "decision": "accept",
+    "rationale": "In “Pada mulanya, sukar untuk menentukan tempat berkumpul kerana dua stesen mempunyai nama yang hampir sama”, “sukar” functions as “difficult” in this context.",
+    "reviewerRole": "context-review-02",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  }
+]
