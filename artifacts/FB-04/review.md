@@ -18,3 +18,7 @@ Native details/summary provides expanded semantics. Archive route and existing v
 ## S3 recheck
 
 Resolved at ab5cb6fbbb79942db284492438d1abb4aa9f6630. The journey carries editionType from the projection. Explicit synthesis editions without an arc now use Synthesis, while missing or unknown theme metadata continues to use Other lessons. Arc groups keep separate keys. The added tests cover synthesis and missing-theme fallback. `pnpm exec vitest run tests/daily-journey.test.ts tests/journey-overview.test.tsx` passed 18 tests. No new blocking findings.
+
+## Browser suite recheck
+
+Reviewed test-only fix 87994bcd1ec0638fcb8cbb5c0bf42c9f0621a2f6. The affected assembled, internal and productive-practice tests now expand the containing archive group before selecting a lesson. Existing assertions remain in place. No blocking findings. Local `pnpm lint && pnpm typecheck && pnpm unit && pnpm content-audit && pnpm build && pnpm browser-smoke` passed, including 212 browser tests. Hosted checks remain subject to PR CI.
