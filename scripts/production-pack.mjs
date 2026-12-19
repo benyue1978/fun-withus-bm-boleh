@@ -73,6 +73,9 @@ export async function prepareProductionPack(root, mode = 'configured') {
     if (mode === 'local-assembled' && (config.formatVersion !== 1 || config.purpose !== 'local-internal-evaluation'))
       throw new Error('Unsupported local candidate configuration');
     const manifest = readWithin(root, config.manifest);
+    // Reject an invalid candidate before attempting to load overlay evidence.
+    if (!/^[a-f0-9]{64}$/.test(config.sha256 ?? '') || hash(manifest) !== config.sha256)
+      throw new Error('Internal candidate manifest pin mismatch');
     return prepareAssembledInternalPack(manifest, config.sha256,
       relative => readWithin(root, relative), mode === 'local-assembled'
         ? JSON.parse(readWithin(root, 'artifacts/FB-02/coverage.json')) : null,
