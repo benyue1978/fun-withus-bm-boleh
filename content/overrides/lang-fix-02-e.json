@@ -291,6 +291,32 @@
         "QA06-A09"
       ],
       "reason": "Align the target gloss with the phrase; evidence and linguistic records require recheck when applying the proposal."
+    },
+    {
+      "entityType": "reviewPrompt",
+      "id": "l55-transfer-13",
+      "path": [
+        "answerModel"
+      ],
+      "before": "Betul-betul begitu yang berlaku semasa lawatan itu?",
+      "after": "Adakah lawatan itu berlaku betul-betul begitu?",
+      "findings": [
+        "375-R01"
+      ],
+      "reason": "Ask whether the event happened in exactly that way, retaining the target phrase."
+    },
+    {
+      "entityType": "reviewPrompt",
+      "id": "l55-transfer-14",
+      "path": [
+        "answerModel"
+      ],
+      "before": "Betul-betul begitu cara tempahan itu dibuat?",
+      "after": "Adakah tempahan itu dibuat betul-betul begitu?",
+      "findings": [
+        "375-R01"
+      ],
+      "reason": "Ask whether the event happened in exactly that way, retaining the target phrase."
     }
   ],
   "deferred": [
