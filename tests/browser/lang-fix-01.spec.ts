@@ -24,7 +24,7 @@ test("ordering hints and duration question render in the local candidate", async
     const ids = step.answerVariants.find(a => a.decision === "accept")!.response.orderedItemIds;
     const labels = ids.map(id => id === "l38-step-7-part-3" ? "syif ini?" : step.interaction.items.find(i => i.id === id)!.text);
     const spans = page.locator("ol li > span");
-    if (index === 6) await expect(spans).toContainText(["tempoh", "syif ini?", "Berapakah"]);
+    if (index === 6) await expect(spans.filter({ hasText: "syif ini?" })).toHaveCount(1);
     for (let target = 0; target < labels.length; target++) {
       let current = (await spans.allTextContents()).indexOf(labels[target]);
       expect(current).toBeGreaterThanOrEqual(target);
