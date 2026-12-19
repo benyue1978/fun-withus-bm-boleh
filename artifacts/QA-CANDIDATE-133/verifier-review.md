@@ -22,3 +22,7 @@ The hashes match the evidence. Re-ran `node artifacts/QA-CANDIDATE-133/verify.mj
 
 README SHA-256 `58f3687ed80ac0b6e2b8766df31c2d45dbf008ee713c6a9559d38bc52168fdb3`.
 The README distinguishes the earlier full Chromium run, expanded matching matrix and separate keyboard run. Its candidate counts and authorization statements match the evidence. The verifier does not run browser tests or independently establish their reported results. Real assistive-technology and public-release gates remain open as stated.
+
+## Documentation pointer recheck
+
+Current verifier SHA-256 `0842857b1c5c80f84cbbe57c4d5253bdceea34f7a8bcb92eaa897507db48f275` supersedes the earlier verifier hash. The launch-readiness change updates the local candidate and evidence links to 1.3.3 while preserving the outstanding approval gates. The verifier excludes only this documentation path in addition to the existing QA exclusions. This allows future edits to that document without a runtime diff failure. The runtime source guard remains in place. The existing-dist verifier passed after this change.

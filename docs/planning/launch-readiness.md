@@ -4,7 +4,7 @@
 
 ## 当前本地候选
 
-当前本地候选为 [LANG-FIX-02 1.3.2](../../artifacts/LANG-FIX-02-BUILD/README.md)。精确内容与文件哈希见[候选清单](../../artifacts/LANG-FIX-02-BUILD/manifest.json)。当前进度仅支持本版本保存和 1.6.0 格式导入导出。候选尚未获得公开编辑、权利、真实学习者或托管上线批准。
+当前本地候选为 [LANG-FIX-03 1.3.3](../../artifacts/LANG-FIX-03-BUILD/README.md)。精确内容与文件哈希见[候选清单](../../artifacts/LANG-FIX-03-BUILD/candidate/manifest.json)，当前工程验证见[QA 证据](../../artifacts/QA-CANDIDATE-133/README.md)。当前进度仅支持本版本保存和 1.6.0 格式导入导出。候选尚未获得公开编辑、权利、真实学习者或托管上线批准。
 
 ## 历史范围与能力基线
 
