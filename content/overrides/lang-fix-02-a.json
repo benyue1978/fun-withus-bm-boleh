@@ -1,0 +1,248 @@
+{
+  "formatVersion": 1,
+  "sourceCommit": "13be8b5cef9746e448b656c66e0a754375e96246",
+  "sourceChecksum": "de5cf35963e4735f66882d011298bd97b50d0635baf9f14ddccd8a31ef06e565",
+  "changes": [
+    {
+      "entityType": "step",
+      "id": "l03-step-6",
+      "path": [
+        "interaction",
+        "items",
+        1,
+        "text"
+      ],
+      "before": "Orang ramai",
+      "after": "Ramai orang",
+      "findings": [
+        "BA01"
+      ],
+      "reason": "Use the bound target ramai orang in the accepted order."
+    },
+    {
+      "entityType": "step",
+      "id": "l14-step-1",
+      "path": [
+        "interaction",
+        "items",
+        1,
+        "text"
+      ],
+      "before": "makanan ini.",
+      "after": "makanan ini?",
+      "findings": [
+        "BA02",
+        "BB-02"
+      ],
+      "reason": "Mark the accepted question with a question mark."
+    },
+    {
+      "entityType": "step",
+      "id": "l14-step-2",
+      "path": [
+        "interaction",
+        "items",
+        0,
+        "text"
+      ],
+      "before": "minta bil.",
+      "after": "minta bil?",
+      "findings": [
+        "BA02",
+        "BB-02"
+      ],
+      "reason": "Mark the accepted question with a question mark."
+    },
+    {
+      "entityType": "step",
+      "id": "l14-step-6",
+      "path": [
+        "interaction",
+        "items",
+        0,
+        "text"
+      ],
+      "before": "minta resit.",
+      "after": "minta resit?",
+      "findings": [
+        "BA02",
+        "BB-02"
+      ],
+      "reason": "Mark the accepted question with a question mark."
+    },
+    {
+      "entityType": "step",
+      "id": "l14-step-8",
+      "path": [
+        "interaction",
+        "items",
+        0,
+        "text"
+      ],
+      "before": "semuanya.",
+      "after": "semuanya?",
+      "findings": [
+        "BA02",
+        "BB-02"
+      ],
+      "reason": "Mark the accepted question with a question mark."
+    },
+    {
+      "entityType": "reviewPrompt",
+      "id": "l03-transfer-10",
+      "path": [
+        "answerModel"
+      ],
+      "before": "Orang yang berbaju biru itu ketua kumpulan.",
+      "after": "Siapakah orang yang berbaju biru itu?",
+      "findings": [
+        "BA03",
+        "BB-01"
+      ],
+      "reason": "Ask who the person is."
+    },
+    {
+      "entityType": "reviewPrompt",
+      "id": "l35-transfer-16",
+      "path": [
+        "answerModel"
+      ],
+      "before": "Selepas membuat pembelian, saya perlu menyimpan resit.",
+      "after": "Selepas membuat pembelian, saya perlukan resit.",
+      "findings": [
+        "BA04"
+      ],
+      "reason": "Express the need for a receipt."
+    },
+    {
+      "entityType": "reviewPrompt",
+      "id": "l21-transfer-7",
+      "path": [
+        "answerModel"
+      ],
+      "before": "Boleh kita jumpa sebelum makan tengah hari?",
+      "after": "Ada slot temu janji sebelum makan tengah hari?",
+      "findings": [
+        "BA05"
+      ],
+      "reason": "Ask for an appointment slot before lunch."
+    },
+    {
+      "entityType": "reviewPrompt",
+      "id": "l38-transfer-10",
+      "path": [
+        "answerModel"
+      ],
+      "before": "Siapa memilih kerja syif petang?",
+      "after": "Siapa yang buat kerja syif petang?",
+      "findings": [
+        "BA09",
+        "BB-05"
+      ],
+      "reason": "Ask who covers the afternoon shift."
+    },
+    {
+      "entityType": "reviewPrompt",
+      "id": "l03-transfer-1",
+      "path": [
+        "transferContext"
+      ],
+      "before": "Point out one absent person in a group photo.",
+      "after": "Point out the person standing next to the teacher in the group photo.",
+      "findings": [
+        "BA10"
+      ],
+      "reason": "Retain the model while clarifying the ambiguous prompt."
+    },
+    {
+      "entityType": "reviewPrompt",
+      "id": "l21-transfer-16",
+      "path": [
+        "answerModel"
+      ],
+      "before": "Boleh awak mengesahkan masa mesyuarat itu?",
+      "after": "Saya nak mengesahkan masa mesyuarat itu. Kita jumpa pukul tiga, betul?",
+      "findings": [
+        "BB-03"
+      ],
+      "reason": "Confirm the time with a friend."
+    },
+    {
+      "entityType": "reviewPrompt",
+      "id": "l35-transfer-11",
+      "path": [
+        "answerModel"
+      ],
+      "before": "Adakah tawaran ini untuk tidak lebih daripada dua buku?",
+      "after": "Adakah saya boleh membeli tidak lebih daripada dua buku dengan tawaran ini?",
+      "findings": [
+        "BB-04"
+      ],
+      "reason": "Ask about the offer allowance without adding a per-customer rule."
+    },
+    {
+      "entityType": "reviewPrompt",
+      "id": "l28-transfer-15",
+      "path": [
+        "answerModel"
+      ],
+      "before": "Biasanya saya pulang awal.",
+      "after": "Selepas kerja, biasanya saya pulang awal.",
+      "findings": [
+        "BB-06"
+      ],
+      "reason": "Restore the after-work context."
+    },
+    {
+      "entityType": "spark",
+      "id": "l56-spark",
+      "path": [
+        "body"
+      ],
+      "before": "Ketika jiran baharu menyertai pertemuan komuniti, mereka berbual tentang cara datang ke dewan pada hujung minggu. Mei menceritakan pengalaman menaiki bas dari kawasan perumahan. Berdasarkan pengalaman saya, katanya, perjalanan lebih lancar jika kita bertolak awal. Kemudian dia bertanya bagaimana pula dengan awak kepada seorang jiran yang tinggal jauh dari hentian. Jiran itu menerangkan bahawa dia biasanya berkongsi kereta dengan keluarganya. Seorang peserta meminta contoh tempat yang sesuai untuk berkumpul sebelum acara bermula. Contohnya, mereka boleh menunggu di pintu utama kerana ruang di situ lebih luas. Apabila cadangan waktu dikemukakan, seorang lagi berkata dia kurang bersetuju kerana ada keluarga yang masih bekerja. Dia mencadangkan supaya waktu itu dibincangkan semula. Mei bersetuju untuk mendengar cadangan lain dan meminta penjelasan tentang pilihan pengangkutan. Boleh jelaskan bagaimana peserta akan pulang selepas pertemuan, tanyanya. Selepas beberapa cadangan didengar, pengerusi mengajak semua orang meringkaskan rancangan yang dipersetujui. Mereka mencatat tempat berkumpul, waktu sementara dan perkara yang masih perlu disemak sebelum jemputan dihantar kepada jiran lain. Seorang jiran menawarkan diri untuk menunggu di pintu pada hari acara. Dia akan menunjukkan jalan ke dewan kepada tetamu yang belum pernah datang. Pengerusi mengucapkan terima kasih dan meminta nombor telefonnya supaya perubahan kecil boleh disampaikan dengan cepat.",
+      "after": "Ketika jiran baharu menyertai pertemuan komuniti, mereka berbual tentang cara datang ke dewan pada hujung minggu. Mei menceritakan pengalaman menaiki bas dari kawasan perumahan. Mei berkata, “Berdasarkan pengalaman saya, perjalanan lebih lancar jika kita bertolak awal.” Kemudian dia bertanya kepada seorang jiran yang tinggal jauh dari hentian, “Bagaimana pula dengan awak?” Jiran itu menerangkan bahawa dia biasanya berkongsi kereta dengan keluarganya. Seorang peserta meminta contoh tempat yang sesuai untuk berkumpul sebelum acara bermula. Contohnya, mereka boleh menunggu di pintu utama kerana ruang di situ lebih luas. Apabila cadangan waktu dikemukakan, seorang lagi berkata dia kurang bersetuju kerana ada keluarga yang masih bekerja. Dia mencadangkan supaya waktu itu dibincangkan semula. Mei bersetuju untuk mendengar cadangan lain dan meminta penjelasan tentang pilihan pengangkutan. “Boleh jelaskan bagaimana peserta akan pulang selepas pertemuan?” tanyanya. Selepas beberapa cadangan didengar, pengerusi mengajak semua orang meringkaskan rancangan yang dipersetujui. Mereka mencatat tempat berkumpul, waktu sementara dan perkara yang masih perlu disemak sebelum jemputan dihantar kepada jiran lain. Seorang jiran menawarkan diri untuk menunggu di pintu pada hari acara. Dia akan menunjukkan jalan ke dewan kepada tetamu yang belum pernah datang. Pengerusi mengucapkan terima kasih dan meminta nombor telefonnya supaya perubahan kecil boleh disampaikan dengan cepat.",
+      "findings": [
+        "BA06",
+        "BB-08"
+      ],
+      "reason": "Mark direct speech and preserve the speaker perspective. Rebind story spans and gloss evidence during integration."
+    },
+    {
+      "entityType": "spark",
+      "id": "l57-spark",
+      "path": [
+        "body"
+      ],
+      "before": "Helo, selamat datang ke meja sambutan kami, kata Nadia kepada dua orang pengunjung yang baru tiba. Mereka datang untuk mengenali kegiatan kelab di dewan komuniti. Di atas meja ada peta kecil, beberapa pen dan senarai ruang yang boleh digunakan. Nadia meminta mereka menulis nama pada kad kosong. Seorang pengunjung bertanya sama ada dia boleh membawa rakannya pada minggu depan. Nadia menerangkan bahawa pendaftaran dibuat di kedai kecil sebelah dewan untuk sesi petang itu. Dia bercakap perlahan-lahan sambil menunjukkan pintu masuk pada peta. Pengunjung yang seorang lagi mahu tahu tempat meletakkan beg. Nadia menunjukkan rak di tepi dinding dan meminta mereka menyimpan beg-beg di situ supaya laluan tidak sempit. Seorang ahli kelab datang membawa kerusi tambahan. Nadia memperkenalkannya kepada kedua-dua pengunjung. Mereka berbual tentang kegiatan membaca dan pertemuan seterusnya. Sebelum masuk ke dewan, seorang pengunjung menyemak semula waktu pertemuan pada kad. Nadia menulis nombor meja pada belakang kad itu. Mereka mengucapkan terima kasih dan berjalan ke arah ruang bacaan bersama ahli kelab tadi. Di ruang itu terdapat papan maklumat dengan jadual aktiviti minggu depan. Nadia meminta pengunjung memeriksa jadual tersebut sebelum memilih sesi. Mereka mendapati waktu bacaan petang sesuai dan menyimpan kad masing-masing untuk ditunjukkan semasa datang semula.",
+      "after": "“Helo, selamat datang ke meja sambutan kami,” kata Nadia kepada dua orang pengunjung yang baru tiba. Mereka datang untuk mengenali kegiatan kelab di dewan komuniti. Di atas meja ada peta kecil, beberapa pen dan senarai ruang yang boleh digunakan. Nadia meminta mereka menulis nama pada kad kosong. Seorang pengunjung bertanya sama ada dia boleh membawa rakannya pada minggu depan. Nadia menerangkan bahawa pendaftaran dibuat di kedai kecil sebelah dewan untuk sesi petang itu. Dia bercakap perlahan-lahan sambil menunjukkan pintu masuk pada peta. Pengunjung yang seorang lagi mahu tahu tempat meletakkan beg. Nadia menunjukkan rak di tepi dinding dan meminta mereka menyimpan beg-beg di situ supaya laluan tidak sempit. Seorang ahli kelab datang membawa kerusi tambahan. Nadia memperkenalkannya kepada kedua-dua pengunjung. Mereka berbual tentang kegiatan membaca dan pertemuan seterusnya. Sebelum masuk ke dewan, seorang pengunjung menyemak semula waktu pertemuan pada kad. Nadia menulis nombor meja pada belakang kad itu. Mereka mengucapkan terima kasih dan berjalan ke arah ruang bacaan bersama ahli kelab tadi. Di ruang itu terdapat papan maklumat dengan jadual aktiviti minggu depan. Nadia meminta pengunjung memeriksa jadual tersebut sebelum memilih sesi. Mereka mendapati waktu bacaan petang sesuai dan menyimpan kad masing-masing untuk ditunjukkan semasa datang semula.",
+      "findings": [
+        "BA07"
+      ],
+      "reason": "Mark Nadia’s direct speech. Rebind story spans during integration."
+    },
+    {
+      "entityType": "spark",
+      "id": "l60-spark",
+      "path": [
+        "body"
+      ],
+      "before": "Bagasi kami sudah diletakkan di tepi kaunter ketika saya menerima mesej daripada seorang rakan. Dia tiba lewat kerana perlu menukar kereta di stesen sebelumnya. Saya mencadangkan supaya kami bertemu lebih awal pada hari berikutnya untuk melihat tempat yang belum sempat dilawati. Dulu kami selalu merancang perjalanan melalui panggilan telefon, tetapi kali ini kami menggunakan catatan bersama. Seorang ahli kumpulan tersalah membaca nombor bilik. Akibatnya, dia menunggu di tingkat yang berbeza. Saya berkata, dengan kata lain, kita perlu menyemak nombor pada kad sebelum naik ke bilik. Rakan saya mencadangkan supaya semua orang berkumpul di ruang masuk selepas sarapan. Saya kurang bersetuju dengan masa itu kerana kaunter hanya dibuka kemudian. Kami berbincang dengan tenang dan memilih masa yang membolehkan semua orang mengambil bagasi dahulu. Sebelum pulang, kami menceritakan semula urutan perjalanan kepada ahli kelab yang tidak dapat ikut. Mereka bertanya tentang pertukaran kereta dan masa menunggu. Saya mencatat soalan mereka untuk perbualan seterusnya. Pada mulanya, sukar untuk menentukan tempat berkumpul kerana dua stesen mempunyai nama yang hampir sama. Mereka menyemak peta bersama dan menandakan stesen yang betul. Catatan itu membantu ahli lain memahami mengapa rancangan perjalanan berubah.",
+      "after": "Bagasi kami sudah diletakkan di tepi kaunter ketika saya menerima mesej daripada seorang rakan. Dia tiba lewat kerana perlu menukar kereta di stesen sebelumnya. Saya mencadangkan supaya kami bertemu lebih awal pada hari berikutnya untuk melihat tempat yang belum sempat dilawati. Dulu kami selalu merancang perjalanan melalui panggilan telefon, tetapi kali ini kami menggunakan catatan bersama. Seorang ahli kumpulan tersalah membaca nombor bilik. Akibatnya, dia menunggu di tingkat yang berbeza. Saya berkata, “Kita perlu memastikan nombor bilik pada kad betul. Dengan kata lain, kita perlu menyemak nombor pada kad sebelum naik ke bilik.” Rakan saya mencadangkan supaya semua orang berkumpul di ruang masuk selepas sarapan. Saya kurang bersetuju dengan masa itu kerana kaunter hanya dibuka kemudian. Kami berbincang dengan tenang dan memilih masa yang membolehkan semua orang mengambil bagasi dahulu. Sebelum pulang, kami menceritakan semula urutan perjalanan kepada ahli kelab yang tidak dapat ikut. Mereka bertanya tentang pertukaran kereta dan masa menunggu. Saya mencatat soalan mereka untuk perbualan seterusnya. Pada mulanya, sukar untuk menentukan tempat berkumpul kerana dua stesen mempunyai nama yang hampir sama. Mereka menyemak peta bersama dan menandakan stesen yang betul. Catatan itu membantu ahli lain memahami mengapa rancangan perjalanan berubah.",
+      "findings": [
+        "BA08",
+        "BB-09"
+      ],
+      "reason": "Supply the preceding equivalent instruction for the restatement and mark the speech."
+    }
+  ],
+  "deferred": [
+    {
+      "id": "BB-04-step",
+      "reason": "l35-step-6 is intelligible and matches the literal limit. Further wording requires an intent decision."
+    },
+    {
+      "id": "BB-07",
+      "reason": "l49 clock-time expressions are intelligible. Proposed idiom and target changes require qualified review."
+    }
+  ]
+}
