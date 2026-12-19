@@ -62,38 +62,6 @@
       "reason": "Request the worker’s help instead of describing the speaker’s search; retain mencari."
     },
     {
-      "entityType": "step",
-      "id": "l32-step-6",
-      "path": [
-        "interaction",
-        "leftItems",
-        1,
-        "text"
-      ],
-      "before": "Ask how long an offer lasts.",
-      "after": "Identify a price offer.",
-      "findings": [
-        "QA05-B02"
-      ],
-      "reason": "Match the existing sourced price-offer expression tawaran harga. Narrow this lexical cue to its meaning; duration is still tested in l32-transfer-13. Retain target, IDs, answer pairs and hints. Confirm scope with reviewer."
-    },
-    {
-      "entityType": "step",
-      "id": "l32-step-7",
-      "path": [
-        "interaction",
-        "leftItems",
-        0,
-        "text"
-      ],
-      "before": "Ask how long an offer lasts.",
-      "after": "Identify a price offer.",
-      "findings": [
-        "QA05-B02"
-      ],
-      "reason": "Match the existing sourced price-offer expression tawaran harga. Narrow this lexical cue to its meaning; duration is still tested in l32-transfer-13. Retain target, IDs, answer pairs and hints. Confirm scope with reviewer."
-    },
-    {
       "entityType": "reviewPrompt",
       "id": "l34-transfer-4",
       "path": [
@@ -144,6 +112,81 @@
         "QA05-R02"
       ],
       "reason": "Restore the weekend time reference while retaining rancangan."
+    },
+    {
+      "entityType": "step",
+      "id": "l32-step-6",
+      "path": [
+        "interaction",
+        "rightItems",
+        0,
+        "text"
+      ],
+      "before": "tawaran harga",
+      "after": "Tawaran harga ini sah hingga bila?",
+      "findings": [
+        "QA05-B02"
+      ],
+      "reason": "Ask about offer validity while retaining the target tawaran harga. Keep matching IDs and pairs; the target hint describes the first two words, not the whole question."
+    },
+    {
+      "entityType": "step",
+      "id": "l32-step-7",
+      "path": [
+        "interaction",
+        "rightItems",
+        0,
+        "text"
+      ],
+      "before": "tawaran harga",
+      "after": "Tawaran harga ini sah hingga bila?",
+      "findings": [
+        "QA05-B02"
+      ],
+      "reason": "Ask about offer validity while retaining the target tawaran harga. Keep matching IDs and pairs; the target hint describes the first two words, not the whole question."
+    },
+    {
+      "entityType": "step",
+      "id": "l32-step-7",
+      "path": [
+        "hints",
+        1,
+        "text"
+      ],
+      "before": "Bentuk yang dicari mempunyai 2 perkataan.",
+      "after": "Ungkapan sasaran ialah dua perkataan pertama dalam ayat pilihan.",
+      "findings": [
+        "QA05-B02"
+      ],
+      "reason": "Clarify that the two-word target begins the full question. The first-letter hint remains T."
+    },
+    {
+      "entityType": "step",
+      "id": "l32-step-7",
+      "path": [
+        "answerVariants",
+        0,
+        "rationale"
+      ],
+      "before": "The proposed response expresses price offer; independent language review pending.",
+      "after": "The proposed response asks how long the offer is valid; independent language review pending.",
+      "findings": [
+        "QA05-B02"
+      ],
+      "reason": "Align the accepted rationale with the duration question. Existing pairing and feedback remain valid."
+    },
+    {
+      "entityType": "reviewPrompt",
+      "id": "l39-transfer-7",
+      "path": [
+        "answerModel"
+      ],
+      "before": "Saya akan menelefon nanti.",
+      "after": "Saya akan menelefon selepas mesyuarat.",
+      "findings": [
+        "QA05-B08"
+      ],
+      "reason": "Give a specific time after the meeting, following the independent review suggestion. This is a proposed example, not a factual schedule."
     }
   ],
   "deferred": [
@@ -154,10 +197,6 @@
     {
       "id": "QA05-B07",
       "reason": "Independent review rejected the finding. The adjacent clothing section explains the detour; no correction required."
-    },
-    {
-      "id": "QA05-B08",
-      "reason": "S4 indefinite nanti remains valid for later. Content author can add a specific time if required in a follow-up review of l39-transfer-7 under #374."
     }
   ]
 }
