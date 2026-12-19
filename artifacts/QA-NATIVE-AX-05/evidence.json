@@ -1,0 +1,35 @@
+{
+  "tool": "qa-native-ax",
+  "platform": "macOS",
+  "browser": "isolated headed Chrome",
+  "candidate": {
+    "manifestSha256": "639401f51f1dbf4374bac5e6bdab0ce07948acfea3e9fef17396720c420d8781",
+    "packVersion": "1.3.4",
+    "contentChecksum": "c698520b69344b3d563dab89aae09e8dedd401f78ab15467990b278785c0bc88"
+  },
+  "source": {
+    "revision": "b540be48b756f5e70d0be197ce219cc638966d47",
+    "tree": "bf294359977681edd2f5231108c4c1ce16c9da74",
+    "buildId": "b540be48b756"
+  },
+  "toolHashes": {
+    "runner": "8f6b675c95ab9624b7011e33fe7192a35ff7db55744bfdb78aefcc4cc57bcc87",
+    "nativeHelper": "da6b8141c8c18bae29a6a8734d6a6178d5620eb7c94a4d36d8d198c7c596604e"
+  },
+  "checks": {
+    "checkButtonPress": true,
+    "continueButtonPress": true,
+    "feedbackHeadingFocused": true,
+    "lessonHeading": true,
+    "lessonThemeHeading": true,
+    "nextQuestionHeading": true,
+    "radioPress": true,
+    "situationHeading": true,
+    "startButtonPress": true
+  },
+  "limitations": [
+    "Native AX tree and actions in isolated headed Chrome only.",
+    "No VoiceOver speech, human screen-reader use, or full journey verification."
+  ],
+  "trusted": true
+}

@@ -36,6 +36,7 @@ jobs:
       - run: pnpm exec eslint scripts/lang-fix-02-spans.mjs tests/lang-fix-02-spans.test.ts
       - run: pnpm exec eslint scripts/editorial-candidate-133.mjs tests/editorial-candidate-133.test.mjs
       - run: pnpm exec eslint scripts/puzzle-scene-metadata.mjs tests/puzzle-scene-evidence.test.mjs tests/launch-readiness-current.test.mjs
+      - run: pnpm exec eslint scripts/qa-native-ax-05.mjs tests/native-ax-05-evidence.test.mjs
       - run: pnpm exec eslint scripts/qa-native-ax-134.mjs tests/native-ax-134-evidence.test.mjs
       - run: pnpm exec eslint scripts/qa-native-ax.mjs tests/native-ax-evidence.test.mjs
       - run: pnpm exec eslint scripts/build-lang-fix-04.mjs scripts/editorial-clarity-handoff.mjs scripts/editorial-scaffold-04.mjs tests/lang-fix-04.test.mjs tests/editorial-clarity-handoff.test.mjs tests/editorial-scaffold-04.test.mjs
@@ -97,7 +98,7 @@ jobs:
       - run: node --test tests/study-opportunities.test.mjs
       - run: node --test tests/validation-plan.test.mjs tests/pilot-metrics/reconcile.test.mjs
       - run: node --test tests/editorial-candidate-133.test.mjs
-      - run: node --test tests/native-ax-evidence.test.mjs tests/native-ax-134-evidence.test.mjs
+      - run: node --test tests/native-ax-evidence.test.mjs tests/native-ax-134-evidence.test.mjs tests/native-ax-05-evidence.test.mjs
       - run: node --test tests/lang-fix-03-build.test.mjs
       - run: node --test tests/lang-fix-02-build.test.mjs
       - run: node --test tests/review-quality.test.mjs

@@ -4,7 +4,7 @@
 
 ## 当前本地候选
 
-当前本地候选为 [LANG-FIX-04 1.3.4](../../artifacts/LANG-FIX-04-BUILD/README.md)。精确内容与文件哈希见[候选清单](../../artifacts/LANG-FIX-04-BUILD/candidate/manifest.json)，[候选工程与评审证据](../../artifacts/LANG-FIX-04-BUILD/review.md)、[原生 AX 检查](../../artifacts/QA-NATIVE-AX-04/README.md)及[主题语言与响应式证据](../../artifacts/UI-05/README.md)分别覆盖其记录的范围。[main CI](https://github.com/benyue1978/fun-withus-bm-boleh/actions/runs/50521583514)与 [QA Issue](https://github.com/benyue1978/fun-withus-bm-boleh/issues/229)提供后续检查入口。当前进度仅支持本版本保存和 1.6.0 格式导入导出。候选尚未获得公开编辑、权利、真实学习者或托管上线批准。
+当前本地候选为 [LANG-FIX-04 1.3.4](../../artifacts/LANG-FIX-04-BUILD/README.md)。精确内容与文件哈希见[候选清单](../../artifacts/LANG-FIX-04-BUILD/candidate/manifest.json)，[候选工程与评审证据](../../artifacts/LANG-FIX-04-BUILD/review.md)、[原生 AX 检查](../../artifacts/QA-NATIVE-AX-05/README.md)及[主题语言与响应式证据](../../artifacts/UI-05/README.md)分别覆盖其记录的范围。[main CI](https://github.com/benyue1978/fun-withus-bm-boleh/actions/runs/50521583514)与 [QA Issue](https://github.com/benyue1978/fun-withus-bm-boleh/issues/229)提供后续检查入口。当前进度仅支持本版本保存和 1.6.0 格式导入导出。候选尚未获得公开编辑、权利、真实学习者或托管上线批准。
 
 ## 历史范围与能力基线
 
