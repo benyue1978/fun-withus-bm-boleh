@@ -5,6 +5,8 @@ import process from 'node:process';
 
 export const sha256 = bytes => createHash('sha256').update(bytes).digest('hex');
 const nonempty = x => typeof x === 'string' && x.trim().length > 0;
+const role = x => typeof x === 'string' ? x.trim().toLowerCase() : '';
+const substantive = (x, min) => nonempty(x) && x.trim().length >= min && /[\p{L}\p{N}]/u.test(x);
 const severities = ['S1', 'S2', 'S3', 'S4'];
 
 // Evaluate recorded observations against a revealed key. This cannot establish
@@ -14,9 +16,9 @@ export function evaluateReview(challengeBytes, key, report) {
   const digest = sha256(challengeBytes);
   if (challenge.formatVersion !== 1 || !nonempty(challenge.authorRole) ||
       key?.challengeSha256 !== digest || report?.challengeSha256 !== digest ||
-      !nonempty(report.reviewerRole) || report.reviewerRole === challenge.authorRole ||
+      !nonempty(report.reviewerRole) || role(report.reviewerRole) === role(challenge.authorRole) ||
       !nonempty(report.runReference) || !Array.isArray(challenge.cases) ||
-      !Array.isArray(key.cases) || !Array.isArray(report.cases))
+      !challenge.cases.length || !Array.isArray(key.cases) || !Array.isArray(report.cases))
     throw new Error('Invalid review binding or roles');
   const cases = new Map();
   for (const item of challenge.cases) {
@@ -34,8 +36,8 @@ export function evaluateReview(challengeBytes, key, report) {
   for (const item of report.cases) {
     if (!cases.has(item.id) || observed.has(item.id) || !['finding', 'clean'].includes(item.verdict) ||
         (item.verdict === 'finding' ? !severities.includes(item.severity) : item.severity !== null) ||
-        !nonempty(item.evidence) || !cases.get(item.id).source.includes(item.evidence) ||
-        !nonempty(item.rationale)) throw new Error('Invalid observation');
+        !substantive(item.evidence, 12) || !cases.get(item.id).source.includes(item.evidence) ||
+        !substantive(item.rationale, 20)) throw new Error('Invalid observation');
     observed.set(item.id, item);
   }
   if (expected.size !== cases.size || observed.size !== cases.size) throw new Error('Incomplete review');
