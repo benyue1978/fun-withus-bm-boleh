@@ -11,3 +11,13 @@ LF-R2, S2, open for public handoff. scripts/public-release.mjs does not invoke a
 ## Verification
 
 node --test tests/lang-fix-01.test.mjs passed 2/2. Playwright lang-fix-01 and source-credits passed 2/2. Targeted stale plan and projection counterexamples passed. Inspected the bounded 88-step plan and unchanged answer variants, source, rights and editorial records. The standalone v1.3 audit additionally reports REVIEW-STATUS-001, also present in the baseline; public review remains outstanding. The generic content-audit CLI selected the legacy auditor and also exited 1; the v1.3 audit was invoked directly for the structural comparison. No qualified Malay review or rights clearance is established.
+
+## Independent recheck of 89fc0a723c6d6c1626b50bdf2034fa70b393e00d
+
+LF-R1, S2, closed. The v1.3 standalone audit passes structurally; all puzzle references match their pack content versions. The internal draft still has the expected review blocker.
+
+LF-R2, S2, rechecked. The export/finalization flow and normal public authorization path now have a synthetic end-to-end test. The old authorization rejects replaced content as stale, and a fresh synthetic authorization builds successfully with corrected punctuation. This establishes the technical path only. Public release remains blocked by LF-R3.
+
+LF-R3, S2, open. finalizeLangFixDraft excludes only editorial references, editorial records and content versions from its content-only comparison. Changing rightsRecords or sources is rejected as reviewed content differs from draft. All 195 original rights records are eligible with permittedUses containing only learner-projection. The langFixed synthetic fixture retains these records, and the release gate checks learner-projection without establishing public distribution rights. A separate signed rights evidence record does not itself allow updating the underlying provenance or permission terms in this flow. Permit bounded, independently reviewed rights and provenance updates with stable subject links, rebuild bindings, and test rejection of missing public scope and unauthorized content changes. No legal clearance is established here.
+
+Verification: node --test tests/lang-fix-01.test.mjs passed 4/4, including the synthetic Vite public build, stale authorization and altered pack version rejection. Independently attempted changes to rightsRecords and sources through finalization; both were rejected. Synthetic results do not establish actual approval or launch authority.
