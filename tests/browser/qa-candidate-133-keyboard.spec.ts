@@ -37,7 +37,8 @@ test("keyboard journey covers feedback, story saving, offline resume and matchin
     await expect(input).toBeChecked();
     await activate(page, page.getByRole("button", { name: "Check answer" }));
     await expect(page.getByRole("heading", { name: "That fits the situation" })).toBeFocused();
-    await expect(page.getByRole("status").first()).toBeVisible();
+    await expect(page.locator(".situation-puzzle__feedback")).toBeVisible();
+    await expect(page.getByText("Pilihan ini sepadan dengan maksud yang diminta.")).toHaveCount(0);
     await activate(page, page.getByRole("button", { name: "Continue", exact: true }));
   }
   await activate(page, page.getByRole("button", { name: "Save to Pocket" }));
@@ -54,7 +55,7 @@ test("keyboard journey covers feedback, story saving, offline resume and matchin
   await activate(page, lesson);
   await activate(page, page.getByRole("button", { name: "Show hint" }));
   await expect(page.getByText("Hint 1 of 2", { exact: true })).toBeVisible();
-  await activate(page, page.getByRole("button", { name: "Return to route" }));
+  await activate(page, page.getByRole("button", { name: "Back to learning path" }));
   await context.setOffline(true);
   await page.reload();
   await activate(page, page.getByRole("button", { name: "Archive" }));
@@ -90,5 +91,5 @@ test("keyboard journey covers feedback, story saving, offline resume and matchin
   }
   await activate(page, page.getByRole("button", { name: "Check answer" }));
   await expect(page.getByRole("heading", { name: "That fits the contexts" })).toBeFocused();
-  await expect(page.getByRole("status").first()).toBeVisible();
+  await expect(page.locator(".context-puzzle__panel").filter({ hasText: "That fits the contexts" })).toBeVisible();
 });

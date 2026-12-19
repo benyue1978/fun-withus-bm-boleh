@@ -12,7 +12,7 @@ test("personal lesson progress transfers and resumes offline", async ({ page, br
   await selectResponse(page, stepsFor(1)[0]);
   await page.getByRole("button", { name: "Check answer" }).click();
   await page.getByRole("button", { name: "Continue", exact: true }).click();
-  await page.getByRole("button", { name: "Return to route" }).click();
+  await page.getByRole("button", { name: "Back to learning path" }).click();
   await page.getByRole("button", { name: "Progress" }).click();
   const downloadPromise = page.waitForEvent("download");
   await page.getByRole("button", { name: "Download progress JSON" }).click();

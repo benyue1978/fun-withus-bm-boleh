@@ -20,9 +20,9 @@ afterEach(() => vi.unstubAllGlobals());
 test("dialogue binds the edition and checksum and supports retry and completion", () => {
   vi.stubGlobal("__DIALOGUE_DATA__", data);
   const { rerender } = render(<DialoguePractice editionId="l01" checksum="old" />);
-  expect(screen.queryByText("Optional dialogue practice")).toBeNull();
+  expect(screen.queryByText("Practice a conversation")).toBeNull();
   rerender(<DialoguePractice editionId="l01" checksum="checksum" />);
-  fireEvent.click(screen.getByText("Optional dialogue practice"));
+  fireEvent.click(screen.getByText("Practice a conversation"));
   fireEvent.click(screen.getByLabelText("Selamat malam"));
   fireEvent.click(screen.getByText("Check response"));
   expect(screen.getByRole("status").textContent).toBe("Try again");
@@ -36,5 +36,6 @@ test("dialogue binds the edition and checksum and supports retry and completion"
   expect(screen.getByText("Dialogue complete")).toBeTruthy();
   fireEvent.click(screen.getByText("Practice again"));
   expect(screen.getByText("Morning")).toBeTruthy();
+  fireEvent.click(screen.getByText("Sources and credits"));
   expect(screen.getByRole("link", { name: "Source" }).getAttribute("href")).toBe("https://example.com");
 });

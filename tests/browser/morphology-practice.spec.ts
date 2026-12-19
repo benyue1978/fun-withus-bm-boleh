@@ -14,7 +14,7 @@ for (const lesson of [
     await page.waitForFunction(() => navigator.serviceWorker.controller !== null);
     await page.getByRole("button", { name: "Archive", exact: true }).click();
     await openArchiveLesson(page, `Open Lesson ${lesson.id}`);
-    const summary = page.getByText(`Optional ${lesson.kind} practice`);
+    const summary = page.getByText(lesson.kind === "root and affix" ? "Extra practice with word roots and affixes" : "Extra practice with repeated words");
     await summary.focus();
     await page.keyboard.press("Enter");
     await expect(page.getByText("Example 1 of 2")).toBeVisible();
@@ -30,7 +30,7 @@ for (const lesson of [
     await context.setOffline(true);
     await page.getByRole("button", { name: "Next example" }).click();
     await expect(page.getByText("Example 2 of 2")).toBeVisible();
-    await page.getByText(`Optional ${lesson.kind} practice`).click();
+    await page.getByText(lesson.kind === "root and affix" ? "Extra practice with word roots and affixes" : "Extra practice with repeated words").click();
     await expect(page.getByRole("button", { name: "Check answer" })).toBeVisible();
   });
 }

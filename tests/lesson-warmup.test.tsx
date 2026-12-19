@@ -1,6 +1,6 @@
 import { readFileSync } from "node:fs";
 import { cleanup, fireEvent, render, screen } from "@testing-library/react";
-import { afterEach, expect, it, vi } from "vitest";
+import { afterEach, expect, it } from "vitest";
 import { LessonWarmup, resolveLessonWarmup } from "../src/components/LessonWarmup";
 import { openAttemptContext } from "../src/domain/runtime-puzzle-attempt";
 
@@ -56,11 +56,10 @@ it("fails closed for stale or mismatched versions, editions and later steps", ()
   expect(resolveLessonWarmup(projection, second, "l02")).toBeNull();
 });
 
-it("keeps preparation optional and provides a route back without submitting", () => {
+it("keeps preparation optional and explains how to revisit earlier lessons", () => {
   const value = resolveLessonWarmup(projection, bound("l02").context, "l02")!;
-  const onReturn = vi.fn();
-  render(<LessonWarmup value={value} onReturn={onReturn} />);
-  const summary = screen.getByText("Optional warm-up");
+  render(<LessonWarmup value={value} />);
+  const summary = screen.getByText("Review earlier words");
   const details = summary.closest("details")!;
   expect(details.open).toBe(false);
   fireEvent.click(summary);
@@ -68,8 +67,7 @@ it("keeps preparation optional and provides a route back without submitting", ()
   if (value.kind !== "prerequisite") throw Error("Expected prerequisite");
   expect(screen.getByText(value.form)).toHaveAttribute("lang", value.learningLocale);
   expect(screen.getByText(value.context)).toBeVisible();
-  fireEvent.click(screen.getByRole("button", { name: "Return to route" }));
-  expect(onReturn).toHaveBeenCalledOnce();
+  expect(screen.getByText(/open Archive from the learning path/)).toBeVisible();
 });
 
 it("resolves a version-bound warm-up for every real edition", () => {

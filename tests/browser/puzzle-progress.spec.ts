@@ -153,7 +153,7 @@ test("puzzle resumes hints, rejected feedback and the next step after reload", a
   await expect(page.getByText("Step 2 of 8")).toBeVisible();
   await page.getByRole("button", { name: "Show hint" }).click();
   await expect(page.getByText("Hint 1 of 2", { exact: true })).toBeVisible();
-  await page.getByRole("button", { name: "Return to route" }).click();
+  await page.getByRole("button", { name: "Back to learning path" }).click();
   await page.getByRole("button", { name: "Resume lesson" }).click();
   await expect(page.getByText("Step 2 of 8")).toBeVisible();
   await expect(page.getByText("Hint 1 of 2", { exact: true })).toBeVisible();

@@ -11,7 +11,7 @@ test("reduplication lesson persists hints, rejection and retry across reload and
   await page.waitForFunction(() => navigator.serviceWorker.controller !== null);
   await page.getByRole("button", { name: "Archive", exact: true }).click();
   await openArchiveLesson(page, "Open Lesson 06");
-  const practice = page.getByText("Optional reduplication practice", { exact: true });
+  const practice = page.getByText("Extra practice with repeated words", { exact: true });
   await expect(practice).toBeVisible();
   await expect(page.getByText("ini", { exact: true }).first()).toBeVisible();
   const radios = page.getByRole("radio");
@@ -40,7 +40,7 @@ test("reduplication lesson persists hints, rejection and retry across reload and
   await page.getByRole("button", { name: "Retry", exact: true }).click();
   await expect(radios.first()).toBeFocused();
   await selectResponse(page, stepsFor(6)[0]);
-  await page.getByRole("button", { name: "Return to route" }).click();
+  await page.getByRole("button", { name: "Back to learning path" }).click();
   await page.getByRole("button", { name: "Archive", exact: true }).click();
   await openArchiveLesson(page, "Resume Lesson 06");
   await expect(radios.first()).toBeChecked();

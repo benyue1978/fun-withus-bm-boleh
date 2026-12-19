@@ -97,10 +97,10 @@ export function resolveLessonWarmup(projection: unknown, context: AttemptContext
 }
 
 /** Optional reference material. Opening it performs no writes or attempt transitions. */
-export function LessonWarmup({ value, onReturn }: { value: Warmup | null; onReturn: () => void }) {
+export function LessonWarmup({ value }: { value: Warmup | null }) {
   if (!value) return null;
   return <details className="lesson-warmup">
-    <summary>Optional warm-up</summary>
+    <summary>{value.kind === "intro" ? "See a similar situation" : "Review earlier words"}</summary>
     <div>{value.kind === "intro"
       ? <>
         <p>Read the situation, choose or arrange a response, and use hints if you need them.</p>
@@ -111,8 +111,7 @@ export function LessonWarmup({ value, onReturn }: { value: Warmup | null; onRetu
         {value.lessons.length > 1 && <p>Example from {ordinalLabel(value.exampleLesson)}</p>}
         <p><strong lang={value.learningLocale}>{value.form}</strong> · <span lang={value.glossLocale}>{value.gloss}</span></p>
         <p lang={value.contextLocale}>{value.context}</p>
-        <p>To revisit these lessons, return to the route and open Archive.</p>
-        <button type="button" onClick={onReturn}>Return to route</button>
+        <p>For the full lessons, open Archive from the learning path.</p>
       </>}</div>
   </details>;
 }

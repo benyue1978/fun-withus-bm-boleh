@@ -95,7 +95,7 @@ test("60-lesson candidate supports first use, four templates, later lessons, off
   await page.getByRole("button", { name: "Start lesson" }).click();
   await page.getByRole("button", { name: "Show hint" }).click();
   await expect(page.getByText("Hint 1 of 2", { exact: true })).toBeVisible();
-  await page.getByRole("button", { name: "Return to route" }).click();
+  await page.getByRole("button", { name: "Back to learning path" }).click();
   await expect(page.getByRole("heading", { name: "Your learning path" })).toBeFocused();
   await context.setOffline(true);
   await page.reload();

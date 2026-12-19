@@ -23,7 +23,7 @@ test("optional warm-up supports keyboard skip and offline resume at 320px", asyn
   await page.goto("/learn");
   await page.waitForFunction(() => navigator.serviceWorker.controller !== null);
   await page.getByRole("button", { name: "Start lesson" }).click();
-  const summary = page.getByText("Optional warm-up", { exact: true });
+  const summary = page.getByText(/^(See a similar situation|Review earlier words)$/);
   await expect(summary).toBeVisible();
   await summary.focus();
   await page.keyboard.press("Enter");
@@ -36,27 +36,27 @@ test("optional warm-up supports keyboard skip and offline resume at 320px", asyn
   await page.keyboard.press("Space");
   await expect(summary.locator("..")).not.toHaveAttribute("open", "");
   await page.getByRole("button", { name: "Show hint" }).click();
-  await page.getByRole("button", { name: "Return to route" }).click();
+  await page.getByRole("button", { name: "Back to learning path" }).click();
   await expect(page.getByRole("heading", { name: "Your learning path" })).toBeVisible();
   await context.setOffline(true);
   await page.reload();
   await page.getByRole("button", { name: "Resume lesson" }).click({ noWaitAfter: true });
   await expect(page.getByText("Hint 1 of 2", { exact: true })).toBeVisible();
-  await expect(page.getByText("Optional warm-up", { exact: true })).toHaveCount(0);
+  await expect(page.getByText(/^(See a similar situation|Review earlier words)$/)).toHaveCount(0);
 });
 
 test("later synthesis previews its bound prerequisite and offers a route back", async ({ page }) => {
   await page.goto("/learn");
   await page.getByRole("button", { name: "Archive", exact: true }).click();
   await openArchiveLesson(page, "Open Lesson 60");
-  const summary = page.getByText("Optional warm-up", { exact: true });
+  const summary = page.getByText(/^(See a similar situation|Review earlier words)$/);
   await expect(summary).toBeVisible();
   await summary.click();
   const { target } = firstStep("l50");
   await expect(page.getByText(target.forms[0], { exact: true }).first()).toBeVisible();
   const prompt = projection.reviewPrompts.find(p => p.targetId === target.id && p.introducedByEditionId === "l50")!;
   await expect(page.getByText(prompt.transferContext, { exact: true }).first()).toBeVisible();
-  await page.locator(".lesson-warmup").getByRole("button", { name: "Return to route" }).click();
+  await page.getByRole("button", { name: "Back to learning path" }).click();
   await expect(page.getByRole("heading", { name: "Your learning path" })).toBeVisible();
 });
 
@@ -67,7 +67,7 @@ for (const width of [320, 390, 768, 1440]) {
     await page.goto("/learn");
     await page.getByRole("button", { name: "Archive", exact: true }).click();
     await openArchiveLesson(page, "Open Lesson 02");
-    const summary = page.getByText("Optional warm-up", { exact: true });
+    const summary = page.getByText(/^(See a similar situation|Review earlier words)$/);
     await summary.focus();
     await page.keyboard.press("Enter");
     const { target } = firstStep("l01");

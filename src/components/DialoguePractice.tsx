@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import type { DialogueLesson } from "../domain/dialogue-practice";
+import { PracticeSources } from "./PracticeSources";
 import "./DialoguePractice.css";
 
 export function DialoguePractice({ editionId, checksum }: { editionId: string; checksum: string }) {
@@ -7,12 +8,11 @@ export function DialoguePractice({ editionId, checksum }: { editionId: string; c
   const lesson = data?.packChecksum === checksum ? data.lessons.find(l => l.editionId === editionId) : undefined;
   if (!lesson || !data) return null;
   return <details className="dialogue-practice">
-    <summary>Optional dialogue practice</summary>
-    <p>{lesson.theme} · Unscored practice</p>
+    <summary>Practice a conversation</summary>
+    <p>Extra practice using this lesson’s phrases. It doesn’t affect your score.</p>
+    <p>{lesson.theme}</p>
     <DialogueSession key={editionId} lesson={lesson} />
-    <p>References: {data.references.map((ref, i) => <span key={ref.url}>
-      {i > 0 && " · "}<a href={ref.url} target="_blank" rel="noopener noreferrer">{ref.label}</a>
-    </span>)}</p>
+    <PracticeSources references={data.references} />
   </details>;
 }
 

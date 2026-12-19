@@ -7,7 +7,7 @@ for (const width of [320, 390, 768, 1440]) {
     await page.waitForFunction(() => navigator.serviceWorker.controller !== null);
     await page.getByRole("button", { name: "Start lesson" }).click();
     await page.getByRole("button", { name: "Show hint" }).click();
-    await page.getByRole("button", { name: "Return to route" }).click();
+    await page.getByRole("button", { name: "Back to learning path" }).click();
     await page.getByRole("button", { name: "Archive", exact: true }).click();
     const groups = page.locator("details.archive-group");
     await expect(groups.first()).toHaveAttribute("open", "");

@@ -20,7 +20,7 @@ for (const item of [{ id: "l01", width: 320, route: 0 }, { id: "l01", width: 390
     await page.waitForFunction(() => navigator.serviceWorker.controller !== null);
     await page.getByRole("button", { name: "Archive", exact: true }).click();
     await openArchiveLesson(page, `Open Lesson ${item.id.slice(1)}`);
-    const summary = page.getByText("Optional dialogue practice");
+    const summary = page.getByText("Practice a conversation");
     await summary.focus(); await page.keyboard.press("Enter");
     await page.getByLabel(wrong.text, { exact: true }).focus(); await page.keyboard.press("Space");
     const check = page.getByRole("button", { name: "Check response" });

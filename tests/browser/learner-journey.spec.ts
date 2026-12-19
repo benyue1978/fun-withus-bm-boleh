@@ -43,7 +43,7 @@ for (const width of [390, 1440]) {
     await page.getByRole("button", { name: "Continue" }).click();
     await expect(page).toHaveURL(/\/learn\/puzzle(?:\?|$)/);
     await expect(page.getByText("Step 2 of 8")).toBeVisible();
-    await page.getByRole("button", { name: "Return to route" }).click();
+    await page.getByRole("button", { name: "Back to learning path" }).click();
     await expect(page.getByRole("heading", { name: "Your learning path" })).toBeVisible();
   });
 }

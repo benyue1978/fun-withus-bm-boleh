@@ -30,7 +30,7 @@ describe("supplemental morphology practice", () => {
   });
   it("checks the root and affix separately and advances after correction", () => {
     render(<MorphologyPractice kind="root-affix" editionId="l05" checksum={data.packChecksum} />);
-    fireEvent.click(screen.getByText("Optional root and affix practice"));
+    fireEvent.click(screen.getByText("Extra practice with word roots and affixes"));
     fireEvent.click(screen.getByLabelText("ulang"));
     fireEvent.click(screen.getByLabelText("meN-…-i"));
     fireEvent.click(screen.getByText("Check practice"));
@@ -43,7 +43,7 @@ describe("supplemental morphology practice", () => {
   });
   it("checks the repeated base and contextual meaning", () => {
     render(<MorphologyPractice kind="reduplication" editionId="l06" checksum={data.packChecksum} />);
-    fireEvent.click(screen.getByText("Optional reduplication practice"));
+    fireEvent.click(screen.getByText("Extra practice with repeated words"));
     expect(screen.getByText("Buku-buku itu disusun di atas rak.")).toBeInTheDocument();
     fireEvent.click(screen.getByLabelText("buku"));
     fireEvent.click(screen.getByLabelText("one book only"));

@@ -8,6 +8,8 @@ Run `node scripts/puzzle-scene-metadata.mjs --check` and `pnpm exec vitest run t
 
 Native screen-reader speech and the suitability of individual themes for learners still require qualified human validation. The label does not certify that each theme is semantically related to each step.
 
+The capture source hashes are verified against historical merge revision `a7f7185`. The recorded images describe that revision, and later interface changes require their own evidence.
+
 ## Test isolation
 
 The smoke browser server builds into its own cache directory. This prevents a simultaneous normal `pnpm build` from replacing its neutral-shell assets with the local learner build. The isolation was added after a concurrent build produced six browser failures. A clean full browser rerun passed before the isolation change, and the affected tests are rerun with a concurrent normal build afterward.

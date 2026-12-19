@@ -120,7 +120,7 @@ test("real candidate: four templates complete, resume, recover offline and revie
         await inspect(page);
         await page.getByRole("button", { name: "Retry", exact: true }).click();
         await selectResponse(page, step, accepted.response);
-        await page.getByRole("button", { name: "Return to route" }).click();
+        await page.getByRole("button", { name: "Back to learning path" }).click();
         await page.getByRole("button", { name: "Archive" }).click();
         await openArchiveLesson(page, `Resume ${dayLabel}`);
         await expect(page.getByText("Hint 2 of 2", { exact: true })).toBeVisible();
@@ -239,7 +239,7 @@ for (const [path, startWidth] of [["/", 320], ["/learn", 390]] as const) {
     await page.clock.setFixedTime(new Date("2026-12-01T01:00:00Z"));
     await page.goto(path);
     await expect(page.getByRole("heading", { name: "Your learning path" })).toBeVisible();
-    await expect(page.getByRole("status").filter({ hasText: "Offline content is ready." })).toBeVisible();
+    await expect(page.getByRole("status").filter({ hasText: "Offline content is ready." })).toHaveCount(0);
     await page.waitForFunction(() => navigator.serviceWorker.controller !== null);
 
     const first = pack.puzzleInstances.find(puzzle => puzzle.editionId === "l01")!.steps[0];
@@ -303,7 +303,7 @@ for (const [path, startWidth] of [["/", 320], ["/learn", 390]] as const) {
     }, assetPath);
     expect(repaired.status).toBe(200);
     expect(repaired.bytes).toBeGreaterThan(0);
-    await expect(page.getByRole("status").filter({ hasText: "Offline content is ready." })).toBeVisible();
+    await expect(page.getByRole("status").filter({ hasText: "Offline content is ready." })).toHaveCount(0);
     await expect(page.getByText("1 / 8 steps")).toBeVisible();
     // Exercise the real learner listener for the existing stale-update event.
     await page.evaluate(() => navigator.serviceWorker.dispatchEvent(new MessageEvent("message", {

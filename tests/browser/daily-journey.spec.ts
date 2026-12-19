@@ -19,7 +19,7 @@ for (const width of [320, 390, 768, 1440]) {
     await openArchiveLesson(page, "Open Lesson 02");
     await expect(page.getByRole("heading", { name: "Situation and register" })).toBeVisible();
     await page.getByRole("button", { name: "Show hint" }).click();
-    await page.getByRole("button", { name: "Return to route" }).click();
+    await page.getByRole("button", { name: "Back to learning path" }).click();
     await page.getByRole("button", { name: "Archive" }).click();
     await openArchiveLesson(page, "Resume Lesson 02");
     await expect(page.getByText("Hint 1 of 2")).toBeVisible();
@@ -47,7 +47,7 @@ test("finishing a lesson advances without waiting for a date", async ({ page, co
     await page.getByRole("button", { name: "Check answer" }).click();
     await expect(page.getByRole("heading", { name: "That fits the situation" })).toBeVisible();
     await page.getByRole("button", { name: "Continue" }).click();
-    await page.getByRole("button", { name: "Return to route" }).click();
+    await page.getByRole("button", { name: "Back to learning path" }).click();
     await expect(page.getByRole("heading", { name: "Lesson 02" })).toBeVisible();
   } finally { await context.setOffline(false); }
 });
@@ -77,7 +77,7 @@ test("matching lesson persists selected pairs and resumes", async ({ page }) => 
   await expect(page.getByRole("heading", { name: "Match context and expression" })).toBeVisible();
   const choices = page.getByRole("combobox");
   await choices.nth(0).selectOption(stepsFor(4)[0].answerVariants.find(a => a.decision === "accept")!.response.pairs![0].rightItemId);
-  await page.getByRole("button", { name: "Return to route" }).click();
+  await page.getByRole("button", { name: "Back to learning path" }).click();
   await page.getByRole("button", { name: "Archive" }).click();
   await openArchiveLesson(page, "Resume Lesson 04");
   await expect(page.getByRole("combobox").nth(0)).toHaveValue(stepsFor(4)[0].answerVariants.find(a => a.decision === "accept")!.response.pairs![0].rightItemId);

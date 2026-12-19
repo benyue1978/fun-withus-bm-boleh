@@ -202,7 +202,7 @@ test("evicted content reports incomplete and repairs online without touching pro
   await context.setOffline(false);
   const repaired = await page.evaluate(async () => (await fetch("/content/smoke-pack/smoke-pack-1.json")).json());
   expect(repaired.version).toBe("smoke-pack-1");
-  await expect(page.getByText("Offline content is ready.")).toBeVisible();
+  await expect(page.getByText("Offline content is ready.")).toHaveCount(0);
   const count = await page.evaluate(async adapterUrl => {
     const { IndexedDBProgressRepository } = await import(adapterUrl);
     return (await new IndexedDBProgressRepository().readAttempts("profile-1")).length;
@@ -335,7 +335,7 @@ test("verified cached learner projection supports local selection and feedback o
 test("incomplete warnings survive reordered events until the latest verification succeeds", async ({ page }) => {
   await page.goto("/smoke");
   await page.waitForFunction(() => navigator.serviceWorker.controller !== null);
-  await expect(page.getByText("Offline content is ready.")).toBeVisible();
+  await expect(page.getByText("Offline content is ready.")).toHaveCount(0);
   const ids = await page.evaluate(() => {
     const controller = navigator.serviceWorker.controller!;
     const requests: number[] = [];
@@ -371,5 +371,5 @@ test("incomplete warnings survive reordered events until the latest verification
   await page.evaluate(id => navigator.serviceWorker.dispatchEvent(new MessageEvent("message", {
     data: { type: "OFFLINE_CACHE_READY", requestId: id },
   })), latest);
-  await expect(page.getByText("Offline content is ready.")).toBeVisible();
+  await expect(warning).toHaveCount(0);
 });

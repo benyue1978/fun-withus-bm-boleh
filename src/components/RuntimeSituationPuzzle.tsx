@@ -1,3 +1,6 @@
+import { RuntimeFeedback } from "./RuntimeFeedback";
+import { LessonBackButton } from "./LessonBackButton";
+import type { ReactNode } from "react";
 import { PuzzleScene } from "./PuzzleScene";
 import type { Attempt } from "../domain/progress";
 import { resolveCurrentBeginnerScaffold } from "../learner/current-beginner-scaffolds";
@@ -10,6 +13,7 @@ import "./SituationPuzzle.css";
 
 type RecordEffect = Extract<AttemptEffect, { kind: "record-attempt" }>;
 export type SituationPuzzleProps = {
+  leadingContent?: ReactNode;
   /** Bound with openAttemptContext after validation of the matching source pack. */
   context: AttemptContext | null;
   /** The matching, validated learner projection. */
@@ -126,7 +130,7 @@ function SituationPuzzleSession(props: SituationPuzzleProps) {
   if (!context || !view || !state) return (
     <section className="situation-puzzle" aria-label="Puzzle">
       <p role="alert">This puzzle is unavailable. Return to the route to continue.</p>
-      <button type="button" onClick={() => props.onExit(null)}>Return to route</button>
+      <LessonBackButton onClick={() => props.onExit(null)} />
     </section>
   );
   const feedback = view.feedback.find(m => m.id === state.feedbackRefId);
@@ -134,6 +138,22 @@ function SituationPuzzleSession(props: SituationPuzzleProps) {
   const presentation = situationPresentation(state);
   const showingFeedback = presentation.feedback;
   const selected = optimisticOption ?? (record(state.draft) && state.draft.kind === "situation-register-choice" ? state.draft.optionId : null);
+  const selectedLabel = view.options.find(option => option.id === selected)?.label;
+  // Only attach a gloss when the selected response is itself a form of this step's target.
+  const projection = props.projection;
+  const puzzle = record(projection) && Array.isArray(projection.puzzles)
+    ? projection.puzzles.find(p => record(p) && p.id === context.ref.puzzle.id) : null;
+  const sourceStep = record(puzzle) && Array.isArray(puzzle.steps)
+    ? puzzle.steps.find(s => record(s) && s.id === context.ref.stepId) : null;
+  const targets = record(projection) && Array.isArray(projection.targets) && record(sourceStep)
+    ? projection.targets.filter(t => record(t) && t.id === sourceStep.targetId) : [];
+  const target = targets.length === 1 && record(targets[0]) ? targets[0] : null;
+  const matchesForm = selectedLabel && target && Array.isArray(target.forms)
+    && target.forms.some(form => text(form) && form.trim().toLowerCase() === selectedLabel.trim().toLowerCase());
+  const gloss = matchesForm && Array.isArray(target?.glosses)
+    ? target.glosses.find(g => record(g) && g.locale === "en" && text(g.text)) : null;
+  const example = matchesForm && selectedLabel ? { form: selectedLabel, locale: view.locale,
+    meaning: record(gloss) && text(gloss.text) ? gloss.text : undefined, meaningLocale: "en" } : undefined;
   const editable = presentation.editable;
   const checkpoint = async (next: AttemptState, done?: () => void): Promise<boolean> => {
     if (submitting.current) return false;
@@ -252,6 +272,8 @@ function SituationPuzzleSession(props: SituationPuzzleProps) {
 
   return (
     <section className="situation-puzzle" aria-label="Situation puzzle">
+      <LessonBackButton disabled={pending || retryingSubmission || failedCheckpoint || failedContinuation} onClick={exit} />
+      {props.leadingContent}
       <p className="situation-puzzle__step">Step {view.step} of {view.total}</p>
       {!showingFeedback && <h1 tabIndex={-1}>Situation and register</h1>}
       <PuzzleScene context={context} prompt={view.situation} className="situation-puzzle__scene" />
@@ -286,7 +308,7 @@ function SituationPuzzleSession(props: SituationPuzzleProps) {
         <div className="situation-puzzle__feedback">
           <h1 ref={feedbackHeading} tabIndex={-1}>{presentation.outcome === "accepted" ? "That fits the situation" : presentation.outcome === "rejected" ? "Try again" : "Check your answer"}</h1>
           {state.phase !== "unmatched" && feedback
-            ? <p lang={feedback.locale}>{feedback.text}</p>
+            ? <RuntimeFeedback message={feedback} accepted={presentation.outcome === "accepted"} guidance="Consider the setting and the level of formality before choosing a response." example={example} />
             : <p>We couldn’t check this answer. Try again or return to the route.</p>}
           {scaffold && presentation.outcome === "rejected" && <p lang="en">{scaffold.clue} {scaffold.example}</p>}
           {state.hintLevel > 0 && <p>Hint used.</p>}
@@ -303,7 +325,6 @@ function SituationPuzzleSession(props: SituationPuzzleProps) {
         if (retry) void checkpoint(retry.state, retry.done);
       }}>Retry saving progress</button>}
       {notice.includes("another tab") && props.onReload && <button type="button" onClick={props.onReload}>Reload saved progress</button>}
-      <button type="button" disabled={pending || retryingSubmission || failedCheckpoint || failedContinuation} onClick={exit}>Return to route</button>
     </section>
   );
 }
