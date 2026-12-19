@@ -1,13 +1,17 @@
 import { IndexedDBProgressRepository } from "./indexeddb-progress";
-import { localDateTimeAt, TIME_ZONE_RULES_VERSION } from "../domain/calendar";
+import { addLocalDays, localDateTimeAt, resolveWallTime, TIME_ZONE_RULES_VERSION } from "../domain/calendar";
+import { approvedStudyPlan } from "../learner/research-study";
+import type { ApprovedStudyPlan } from "../components/ResearchControls";
 import { validateResearchEvent, type ResearchEvent, type ResearchFact } from "../domain/research-events";
 
 type State = {
   epoch: string; status: "active" | "revoked"; pseudonym?: string; version?: string; consentedAt?: string;
   revokedAt?: string; events: ResearchEvent[]; sessionId?: string; lastInteraction?: string;
+  studyBinding?: string; collectionEndsAt?: string; extendedConsentAt?: string;
   observedAt?: string; timezone?: string; firstOpen?: string; firstEdition?: string; completed?: boolean; activated?: boolean;
 };
 export const CONSENT_VERSION = "pilot-v1";
+export const STUDY_CODE_PATTERN = /^study-[a-z0-9-]{1,48}$/;
 const uuid = () => crypto.randomUUID();
 const now = () => new Date().toISOString();
 const defaultZone = "Asia/Kuala_Lumpur";
@@ -21,7 +25,33 @@ export function researchClock(deviceNow: string, observedAt?: string, lastIntera
   return { at: new Date(at).toISOString(), timezone: profile?.reviewTimezone ?? previousZone ?? defaultZone };
 }
 
+/** Consent date is day 1. End is the first instant of the following local day. */
+export function collectionEnd(at: string, timezone: string, extended: boolean, deadline: string) {
+  const date = localDateTimeAt(at, timezone, TIME_ZONE_RULES_VERSION).localDate;
+  const endDate = addLocalDays(date, extended ? 30 : 14);
+  const end = resolveWallTime(endDate, "00:00", timezone, TIME_ZONE_RULES_VERSION).instantUtc;
+  return new Date(Math.min(Date.parse(end), Date.parse(deadline))).toISOString();
+}
+
+function binding(plan: ApprovedStudyPlan | null) {
+  if (!plan || plan.consentVersion !== CONSENT_VERSION ||
+    !/^[a-f0-9]{64}$/.test(plan.candidateManifestSha256) ||
+    ![plan.approvalReference, plan.protocolVersion, plan.purpose, plan.recipient,
+      plan.supportContact, plan.withdrawalContact, plan.retentionDeadline].every(v => typeof v === "string" && v.trim()) ||
+    !Number.isFinite(Date.parse(plan.retentionDeadline))) return undefined;
+  return JSON.stringify([plan.approvalReference, plan.candidateManifestSha256, plan.protocolVersion,
+    plan.consentVersion, plan.purpose, plan.recipient, plan.retentionDeadline, plan.supportContact, plan.withdrawalContact]);
+}
+
 export class LocalResearch {
+  constructor(private readonly plan: () => ApprovedStudyPlan | null = () => approvedStudyPlan) {}
+  private permitted(s: State, at: string, collection: boolean) {
+    const plan = this.plan();
+    const key = binding(plan);
+    return !!key && !!plan && s.studyBinding === key && !!s.collectionEndsAt &&
+      Date.parse(at) < Date.parse(plan.retentionDeadline) &&
+      (!collection || Date.parse(at) < Date.parse(s.collectionEndsAt));
+  }
   private db?: Promise<IDBDatabase>;
   private epoch?: string;
   private locked = false;
@@ -52,13 +82,23 @@ export class LocalResearch {
     });
   }
   status() {
-    return this.transaction(s => !s ? "empty" : s.status === "revoked" ? "revoked" :
-      !this.locked && this.epoch === s.epoch ? "active" : "quarantined");
+    return this.transaction(s => {
+      if (!s) return "empty";
+      if (s.status === "revoked") return "revoked";
+      const plan = this.plan();
+      if (!plan || !binding(plan) || s.studyBinding !== binding(plan)) return "changed";
+      const at = this.effective(s);
+      if (Date.parse(at) >= Date.parse(plan.retentionDeadline)) return "expired";
+      return this.locked || this.epoch !== s.epoch ? "quarantined" : "active";
+    });
   }
-  async grantConsent(pseudonym: string, reauthorize = false, firstOpen = false) {
-    if (!/^[a-zA-Z0-9_-]{8,64}$/.test(pseudonym)) throw new Error("Invalid study code");
+  async grantConsent(pseudonym: string, reauthorize = false, firstOpen = false, extended = false) {
+    if (!STUDY_CODE_PATTERN.test(pseudonym)) throw new Error("Invalid study code");
     const profile = await this.profile();
     const epoch = await this.transaction((s, put) => {
+      const plan = this.plan();
+      const key = binding(plan);
+      if (!plan || !key) throw new Error("Approved study required");
       if (this.locked) throw new Error("Cleanup required");
       if (s?.status === "revoked") {
         if (s.events.length) throw new Error("Cleanup required");
@@ -66,10 +106,17 @@ export class LocalResearch {
       }
       if (s) {
         if (!reauthorize || s.version !== CONSENT_VERSION || s.pseudonym !== pseudonym) throw new Error("Explicit reauthorization required");
+        const at = this.effective(s, profile);
+        if (!this.permitted(s, at, false)) throw new Error("Study expired or changed");
+        put(s);
         return s.epoch;
       }
       const created: State = { epoch: uuid(), status: "active", pseudonym, version: CONSENT_VERSION, events: [] };
       created.consentedAt = this.effective(created, profile);
+      if (Date.parse(created.consentedAt) >= Date.parse(plan.retentionDeadline)) throw new Error("Study expired");
+      created.studyBinding = key;
+      created.collectionEndsAt = collectionEnd(created.consentedAt, created.timezone!, extended, plan.retentionDeadline);
+      if (extended) created.extendedConsentAt = created.consentedAt;
       if (firstOpen) {
         created.firstOpen = created.consentedAt;
         this.interact(created, created.consentedAt!);
@@ -91,7 +138,9 @@ export class LocalResearch {
     s.events.push(event);
   }
   private effective(s: State, profile?: { reviewTimezone: string; lastObservedNowUtc: string }) {
-    const { at, timezone } = researchClock(now(), s.observedAt, s.lastInteraction, profile, s.timezone);
+    const clock = researchClock(now(), s.observedAt, s.lastInteraction, profile, s.timezone);
+    const { at } = clock;
+    const timezone = s.timezone ?? clock.timezone;
     s.observedAt = at;
     s.timezone = timezone;
     return at;
@@ -115,7 +164,9 @@ export class LocalResearch {
     const profile = await this.profile();
     return this.transaction((s, put) => {
       if (!this.active(s, epoch)) return;
-      this.interact(s, this.effective(s, profile)); put(s);
+      const at = this.effective(s, profile);
+      if (!this.permitted(s, at, true)) { put(s); return; }
+      this.interact(s, at); put(s);
     });
   }
   async record(fact: Exclude<ResearchFact, { type: "session-start" | "activation" }>, epoch = this.captureEpoch()) {
@@ -124,6 +175,7 @@ export class LocalResearch {
     return this.transaction((s, put) => {
       if (!this.active(s, epoch)) return;
       const at = this.effective(s, profile);
+      if (!this.permitted(s, at, true)) { put(s); return; }
       this.interact(s, at);
       this.append(s, fact, at);
       if (fact.type === "edition-start" && !s.firstEdition) s.firstEdition = fact.editionId;
@@ -136,11 +188,19 @@ export class LocalResearch {
     });
   }
   async exportResearch() {
-    return this.transaction(s => {
-      if (!this.active(s)) throw new Error("Consent required");
+    const profile = await this.profile();
+    const result = await this.transaction((s, put) => {
+      if (!this.active(s)) return undefined;
+      const at = this.effective(s, profile);
+      put(s);
+      if (!this.permitted(s, at, false)) return undefined;
       return { format: "bm-boleh-research-events", formatVersion: "1.0.0", studyPseudonym: s.pseudonym,
-        consentVersion: s.version, consentedAt: s.consentedAt, exportedAt: now(), events: s.events };
+        consentVersion: s.version, consentedAt: s.consentedAt,
+        ...(s.extendedConsentAt ? { extendedConsent: { consentedAt: s.extendedConsentAt, throughDay: 30 } } : {}),
+        exportedAt: at, events: s.events };
     });
+    if (!result) throw new Error("Consent required or study expired");
+    return result;
   }
   async deleteResearch() {
     this.locked = true;

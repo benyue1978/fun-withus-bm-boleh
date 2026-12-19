@@ -1,9 +1,12 @@
 import { useEffect, useState } from "react";
 import { mayAnchorFirstOpen } from "../learner/research-study";
-import { CONSENT_VERSION, localResearch } from "../adapters/local-research";
+import { CONSENT_VERSION, localResearch, STUDY_CODE_PATTERN } from "../adapters/local-research";
 
 /** Supplied only after the study owner approves the retention and withdrawal plan. */
 export interface ApprovedStudyPlan {
+  candidateManifestSha256: string;
+  protocolVersion: string;
+  consentVersion: "pilot-v1";
   purpose: string;
   recipient: string;
   retentionDeadline: string;
@@ -16,6 +19,7 @@ export function ResearchControls({ plan, onContinue, beforeFirstOpen = false }: 
 }) {
   const [status, setStatus] = useState<string>("loading");
   const [code, setCode] = useState("");
+  const [extended, setExtended] = useState(false);
   const [confirm, setConfirm] = useState(false);
   const [message, setMessage] = useState("");
   const [busy, setBusy] = useState(false);
@@ -30,8 +34,9 @@ export function ResearchControls({ plan, onContinue, beforeFirstOpen = false }: 
     finally { setBusy(false); }
   };
   const grant = () => run(async () => {
-    await localResearch.grantConsent(code, status === "quarantined", beforeFirstOpen && status !== "quarantined" && mayAnchorFirstOpen());
+    await localResearch.grantConsent(code, status === "quarantined", beforeFirstOpen && status !== "quarantined" && mayAnchorFirstOpen(), extended);
     await localResearch.interaction();
+    setExtended(false);
     setMessage("Consent recorded locally.");
     onContinue();
   });
@@ -50,9 +55,12 @@ export function ResearchControls({ plan, onContinue, beforeFirstOpen = false }: 
     <p>Support: {plan.supportContact}. Request withdrawal or deletion of shared copies: {plan.withdrawalContact}.</p>
     <p>Participation is optional. A separate local log records activity types, content IDs and times. It excludes answers and notes. Nothing is sent automatically. Local deletion cannot recall shared copies. You can continue learning without participating.</p>
     {status === "quarantined" && <p role="alert">A previous log is locked. It may include data from an interrupted withdrawal. Discard is recommended. Reauthorize only if you explicitly agree to retain and use that existing log under {CONSENT_VERSION}.</p>}
+    {(status === "expired" || status === "changed") && <p role="alert">This study has expired or its approved plan has changed. Research export is unavailable. You can delete local research data and continue learning.</p>}
     {(status === "empty" || status === "revoked" || status === "quarantined") && validPlan && <>
       <label>Study code <input value={code} onChange={e => setCode(e.target.value)} autoComplete="off" /></label>
-      <button disabled={busy || !/^[a-zA-Z0-9_-]{8,64}$/.test(code)} onClick={() => void grant()}>
+      {status !== "quarantined" && <label><input type="checkbox" checked={extended} onChange={e => setExtended(e.target.checked)} /> I also agree to optional activity collection through day 30.</label>}
+      <p>Primary collection lasts 14 calendar days starting on the consent date. The optional extension continues through the end of day 30 in the consent timezone. Collection stops at the retention deadline if earlier.</p>
+      <button disabled={busy || !STUDY_CODE_PATTERN.test(code)} onClick={() => void grant()}>
         {status === "quarantined" ? "Reauthorize existing log" : "I agree to participate"}</button>
     </>}
     {status === "active" && validPlan && <button disabled={busy} onClick={() => setConfirm(true)}>Export research file</button>}

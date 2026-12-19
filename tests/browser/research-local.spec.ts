@@ -9,7 +9,7 @@ test("local research consent, quarantine, cross-tab withdrawal and offline separ
   const load = async (page: typeof a) => page.evaluate(async () => {
     const path = "/src/adapters/local-research.ts";
     const module = await import(/* @vite-ignore */ path);
-    (window as unknown as { research: InstanceType<typeof module.LocalResearch> }).research = new module.LocalResearch();
+    (window as unknown as { research: InstanceType<typeof module.LocalResearch> }).research = new module.LocalResearch(() => ({ approvalReference: "synthetic", candidateManifestSha256: "a".repeat(64), protocolVersion: "test", consentVersion: "pilot-v1", purpose: "test", recipient: "test", retentionDeadline: "2099-01-01T00:00:00.000Z", supportContact: "test", withdrawalContact: "test" }));
   });
   await Promise.all([load(a), load(b)]);
   await Promise.all([a.waitForLoadState("networkidle"), b.waitForLoadState("networkidle")]);
@@ -66,7 +66,7 @@ test("late consent and reauthorized opens start sessions at the boundary", async
   const load = async () => page.evaluate(async () => {
     const path = "/src/adapters/local-research.ts";
     const { LocalResearch } = await import(/* @vite-ignore */ path);
-    (window as unknown as { r: InstanceType<typeof LocalResearch> }).r = new LocalResearch();
+    (window as unknown as { r: InstanceType<typeof LocalResearch> }).r = new LocalResearch(() => ({ approvalReference: "synthetic", candidateManifestSha256: "a".repeat(64), protocolVersion: "test", consentVersion: "pilot-v1", purpose: "test", recipient: "test", retentionDeadline: "2099-01-01T00:00:00.000Z", supportContact: "test", withdrawalContact: "test" }));
   });
   await load();
   const operate = async (op: string) => page.evaluate(async action => {
@@ -101,7 +101,7 @@ test("research storage retries after an initial open failure", async ({ page }) 
   const result = await page.evaluate(async () => {
     const path = "/src/adapters/local-research.ts";
     const { LocalResearch } = await import(/* @vite-ignore */ path);
-    const research = new LocalResearch();
+    const research = new LocalResearch(() => ({ approvalReference: "synthetic", candidateManifestSha256: "a".repeat(64), protocolVersion: "test", consentVersion: "pilot-v1", purpose: "test", recipient: "test", retentionDeadline: "2099-01-01T00:00:00.000Z", supportContact: "test", withdrawalContact: "test" }));
     const original = indexedDB.open.bind(indexedDB);
     let calls = 0;
     indexedDB.open = (...args: Parameters<IDBFactory["open"]>) => {
@@ -115,4 +115,69 @@ test("research storage retries after an initial open failure", async ({ page }) 
     } finally { indexedDB.open = original; }
   });
   expect(result).toEqual({ failed: true, status: "empty", calls: 2 });
+});
+
+test("separate extension consent controls collection at local midnight", async ({ browser }) => {
+  for (const extended of [false, true]) {
+    const context = await browser.newContext();
+    const page = await context.newPage();
+    await page.clock.install({ time: new Date("2027-02-08T17:00:00.000Z") });
+    await page.goto((process.env.RESEARCH_TEST_ORIGIN ?? "http://127.0.0.1:4174") + "/learn");
+    await page.evaluate(async grantExtended => {
+      const path = "/src/adapters/local-research.ts";
+      const { LocalResearch } = await import(/* @vite-ignore */ path);
+      const r = new LocalResearch(() => ({ approvalReference: "synthetic", candidateManifestSha256: "a".repeat(64), protocolVersion: "test", consentVersion: "pilot-v1", purpose: "test", recipient: "test", retentionDeadline: "2099-01-01T00:00:00.000Z", supportContact: "test", withdrawalContact: "test" }));
+      (window as unknown as { r: typeof r }).r = r;
+      await r.grantConsent("study-123456", false, false, grantExtended);
+    }, extended);
+    const record = () => page.evaluate(async () => {
+      const r = (window as unknown as { r: { record: (f: object) => Promise<void> } }).r;
+      await r.record({ type: "edition-start", editionId: "edition-1" });
+    });
+    const exported = () => page.evaluate(async () => {
+      const r = (window as unknown as { r: { exportResearch: () => Promise<{ events: unknown[]; extendedConsent?: unknown }> } }).r;
+      return r.exportResearch();
+    });
+    const end = extended ? "2027-03-10T16:00:00.000Z" : "2027-02-22T16:00:00.000Z";
+    await page.clock.setFixedTime(new Date(Date.parse(end) - 1));
+    await record();
+    const before = await exported();
+    expect(!!before.extendedConsent).toBe(extended);
+    await page.clock.setFixedTime(new Date(end));
+    await record();
+    expect((await exported()).events).toHaveLength(before.events.length);
+    await context.close();
+  }
+});
+
+test("expired or changed plans prevent export while allowing deletion", async ({ page }) => {
+  await page.clock.install({ time: new Date("2027-02-08T06:00:00Z") });
+  await page.goto(process.env.RESEARCH_TEST_ORIGIN ?? "http://127.0.0.1:4174/learn");
+  const result = await page.evaluate(async () => {
+    const path = "/src/adapters/local-research.ts";
+    const { LocalResearch } = await import(/* @vite-ignore */ path);
+    const plan = { approvalReference: "synthetic", candidateManifestSha256: "a".repeat(64),
+      protocolVersion: "test", consentVersion: "pilot-v1" as const, purpose: "test", recipient: "test",
+      retentionDeadline: "2027-02-09T06:00:00.000Z", supportContact: "test", withdrawalContact: "test" };
+    const research = new LocalResearch(() => plan);
+    await research.grantConsent("study-123456");
+    const active = await research.status();
+    plan.protocolVersion = "changed";
+    const changed = await research.status();
+    const changedExport = await research.exportResearch().then(() => true, () => false);
+    plan.protocolVersion = "test";
+    (window as unknown as { testResearch: typeof research }).testResearch = research;
+    return { active, changed, changedExport };
+  });
+  expect(result).toEqual({ active: "active", changed: "changed", changedExport: false });
+  await page.clock.setFixedTime(new Date("2027-02-09T06:00:00.000Z"));
+  const expired = await page.evaluate(async () => {
+    const r = (window as unknown as { testResearch: { status: () => Promise<string>;
+      exportResearch: () => Promise<unknown>; deleteResearch: () => Promise<void> } }).testResearch;
+    const status = await r.status();
+    const exported = await r.exportResearch().then(() => true, () => false);
+    await r.deleteResearch();
+    return { status, exported, deleted: await r.status() };
+  });
+  expect(expired).toEqual({ status: "expired", exported: false, deleted: "revoked" });
 });

@@ -28,6 +28,7 @@ jobs:
       - run: corepack prepare pnpm@12.9.1 --activate
       - run: pnpm install --frozen-lockfile
       - run: pnpm lint
+      - run: pnpm exec eslint scripts/serve-validation.mjs scripts/validation-plan.mjs vite.validation.config.mts tools/pilot-metrics/reconcile.mjs tests/validation-plan.test.mjs tests/pilot-metrics/reconcile.test.mjs
       - run: pnpm exec eslint scripts/rev01-vectors.mjs tests/rev01-vectors.test.ts
       - run: pnpm exec eslint scripts/lang-fix-02-spans.mjs tests/lang-fix-02-spans.test.ts
       - run: pnpm exec eslint scripts/editorial-candidate-133.mjs tests/editorial-candidate-133.test.mjs
@@ -82,6 +83,7 @@ jobs:
       - run: corepack prepare pnpm@12.9.1 --activate
       - run: pnpm install --frozen-lockfile
       - run: pnpm unit
+      - run: node --test tests/validation-plan.test.mjs tests/pilot-metrics/reconcile.test.mjs
       - run: node --test tests/editorial-candidate-133.test.mjs
       - run: node --test tests/native-ax-evidence.test.mjs
       - run: node --test tests/lang-fix-03-build.test.mjs

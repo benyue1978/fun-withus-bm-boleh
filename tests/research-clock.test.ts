@@ -22,3 +22,18 @@ it("updates the interaction high-water across equivalent UTC formats", () => {
   new LocalResearch()["interact"](state as never, "2026-12-17T10:00:00.500Z");
   expect(state.lastInteraction).toBe("2026-12-17T10:00:00.500Z");
 });
+
+import { collectionEnd } from "../src/adapters/local-research";
+
+it("ends at local midnight after day 14 or separately consented day 30", () => {
+  const at = "2027-02-08T17:00:00.000Z"; // February 9 in Kuala Lumpur
+  const deadline = "2027-12-01T00:00:00.000Z";
+  expect(collectionEnd(at, "Asia/Kuala_Lumpur", false, deadline)).toBe("2027-02-22T16:00:00.000Z");
+  expect(collectionEnd(at, "Asia/Kuala_Lumpur", true, deadline)).toBe("2027-03-10T16:00:00.000Z");
+  expect(collectionEnd(at, "Asia/Kuala_Lumpur", true, "2027-02-10T00:00:00Z")).toBe("2027-02-10T00:00:00.000Z");
+});
+
+it("uses calendar days through daylight-saving changes", () => {
+  expect(collectionEnd("2027-03-01T17:00:00.000Z", "America/New_York", false, "2028-01-01T00:00:00Z"))
+    .toBe("2027-03-15T04:00:00.000Z");
+});
