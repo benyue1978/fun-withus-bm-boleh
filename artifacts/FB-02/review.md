@@ -22,3 +22,9 @@ No blocking integration findings. The proposal is regenerated from the pinned ca
 - `pnpm exec playwright test tests/browser/reading-glosses.spec.ts` passed at 320px and 1280px, covering keyboard selection, save and offline revisit.
 
 Sampling is not a qualified Malay editorial review or legal clearance. Browser coverage exercises selected paths, and the l31–60 semantic decisions require another independent reviewer. No public launch is authorized.
+
+## Candidate pin ordering recheck
+
+Reviewed f3e6f5584c472e613042c2aa436e71b819525bb2. The local candidate manifest hash is checked before overlay evidence is read. The stale-pin fixture deliberately lacks overlay files and now receives the pin mismatch. Unsafe path and hosted-environment guards remain intact. No blocking findings.
+
+`node --test tests/local-assembled-pack.test.mjs tests/reading-glosses.test.mjs` passed 5 tests. Targeted ESLint passed.
