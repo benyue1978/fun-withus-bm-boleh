@@ -1,6 +1,8 @@
 import type { ApprovedStudyPlan } from "../components/ResearchControls";
-// Set only after the study owner approves the protocol and retention plan.
-export const approvedStudyPlan: ApprovedStudyPlan | null = null;
+// Only the separate local validation build supplies this define.
+declare const __LOCAL_VALIDATION_STUDY_PLAN__: ApprovedStudyPlan | null;
+export const approvedStudyPlan: ApprovedStudyPlan | null =
+  typeof __LOCAL_VALIDATION_STUDY_PLAN__ === "undefined" ? null : __LOCAL_VALIDATION_STUDY_PLAN__;
 
 let anchorUnavailable = false;
 /** A conservative device-local flag. Storage failure makes timing unavailable. */
