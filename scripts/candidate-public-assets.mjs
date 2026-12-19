@@ -20,7 +20,7 @@ const fail = () => { throw new Error('Invalid candidate public asset binding'); 
 
 // Reviewed display text is explicitly supplied in the pinned credits artifact.
 // Internal identifiers and licenseOrConsent are never copied into learner data.
-function publicCredits(data, pack, checksum) {
+export function publicCredits(data, pack, checksum) {
   const keys = (v, names) => v && typeof v === 'object' && !Array.isArray(v)
     && Object.keys(v).length === names.length && names.every(k => Object.hasOwn(v, k));
   const text = v => typeof v === 'string' && v.trim() === v && v.length > 0 && v.length <= 1000
