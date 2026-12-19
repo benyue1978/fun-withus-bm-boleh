@@ -52,3 +52,25 @@ test('client projection replaces the restricted approval reference with its dige
   assert.equal(projected.candidateManifestSha256, plan.candidateManifestSha256);
   assert.equal(clientStudyPlan(null), null);
 });
+
+test('pilot-v2 uses the same strict fields and safe client projection', () => {
+  const plan = { ...fixture(), consentVersion: 'pilot-v2' };
+  const validated = validatePlan(plan, sha);
+  const projected = clientStudyPlan(validated);
+  assert.equal(projected.consentVersion, 'pilot-v2');
+  assert.match(projected.approvalReference, /^[a-f0-9]{64}$/);
+  assert.equal(JSON.stringify(projected).includes(plan.approvalReference), false);
+  assert.throws(() => validatePlan({ ...plan, consentVersion: 'pilot-v3' }, sha));
+  assert.throws(() => validatePlan({ ...plan, participantName: 'synthetic' }, sha));
+  assert.throws(() => validatePlan({ ...plan, candidateManifestSha256: 'b'.repeat(64) }, sha));
+  assert.throws(() => validatePlan({ ...plan, retentionDeadline: '2000-01-01T00:00:00Z' }, sha));
+  assert.equal(clientStudyPlan(null), null);
+});
+
+test('rejects normalized invalid UTC dates and times', () => {
+  for (const retentionDeadline of ['2099-02-30T00:00:00Z', '2099-13-01T00:00:00Z',
+    '2099-01-01T24:00:00Z', '2099-01-01T00:00:00.0010Z'])
+    assert.throws(() => validatePlan({ ...fixture(), retentionDeadline }, sha));
+  assert.equal(validatePlan({ ...fixture(), retentionDeadline: '2099-02-28T00:00:00Z' }, sha).retentionDeadline,
+    '2099-02-28T00:00:00Z');
+});

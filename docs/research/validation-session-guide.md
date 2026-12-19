@@ -26,4 +26,4 @@ Invite the participant to use their normal keyboard, zoom or screen reader. Ask 
 
 ## Follow-up
 
-At enrollment, offer the separate optional day-30 extension. The current app cannot add it later. On days 2–7, observe an independent return without sending unapproved reminders. For delayed transfer, use a different scenario for a previously correct, unhinted target after at least three local calendar days. Apply the frozen scoring rubric, recording only the outcome and opportunity status. A participant may decline or withdraw without losing access. End by explaining support and deletion of shared copies.
+At enrollment, offer the separate optional extension using the approved version-specific wording. The app cannot add it later. On days 2–7, observe an independent return without sending unapproved reminders. For delayed transfer, use a different scenario for a previously correct, unhinted target after at least three local calendar days. Apply the frozen scoring rubric, recording only the outcome and opportunity status. A participant may decline or withdraw without losing access. End by explaining support and deletion of shared copies.

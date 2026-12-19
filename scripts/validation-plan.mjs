@@ -20,10 +20,14 @@ export function validatePlan(plan, candidateSha, now = Date.now()) {
   }
   if (!/^[a-f0-9]{64}$/.test(candidateSha ?? '') || plan.candidateManifestSha256 !== candidateSha)
     throw new Error('Study plan candidate manifest mismatch');
-  if (plan.consentVersion !== 'pilot-v1') throw new Error('Unsupported consent version');
-  if (!/^\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d(?:\.\d{3})?Z$/.test(plan.retentionDeadline)
-    || !Number.isFinite(Date.parse(plan.retentionDeadline)) || Date.parse(plan.retentionDeadline) <= now)
+  if (!['pilot-v1', 'pilot-v2'].includes(plan.consentVersion)) throw new Error('Unsupported consent version');
+  const deadline = plan.retentionDeadline;
+  const parsed = Date.parse(deadline);
+  if (!/^\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d(?:\.\d{3})?Z$/.test(deadline)
+    || !Number.isFinite(parsed) || new Date(parsed).toISOString() !==
+      (deadline.includes('.') ? deadline : deadline.replace('Z', '.000Z')) || parsed <= now)
     throw new Error('Study plan retention deadline must be a future UTC instant');
+
   return Object.freeze({ ...plan });
 }
 

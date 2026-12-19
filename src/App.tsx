@@ -111,6 +111,14 @@ function OfflineRecoveryStatus({ message }: { message?: string }) {
 
 export function LearnerJourney({ journeySource, offlineStatus }: { journeySource?: JourneySource; offlineStatus?: string } = {}) {
   const [researchControls, setResearchControls] = useState(false);
+  const researchButton = useRef<HTMLButtonElement>(null);
+  const restoreResearchFocus = useRef(false);
+  useEffect(() => {
+    if (!researchControls && restoreResearchFocus.current) {
+      researchButton.current?.focus();
+      restoreResearchFocus.current = false;
+    }
+  }, [researchControls]);
   useEffect(() => {
     markLearningOpened();
     if (!approvedStudyPlan) return;
@@ -227,7 +235,7 @@ export function LearnerJourney({ journeySource, offlineStatus }: { journeySource
 
   useEffect(() => {
     if (!(journeySource && !journey) && !restoringSpark && requested !== screen) navigate(screen, true);
-    if (previousScreen.current !== null && previousScreen.current !== screen)
+    if (previousScreen.current !== null && previousScreen.current !== screen && !headingContainer.current?.querySelector(".research-controls"))
       headingContainer.current?.querySelector<HTMLElement>("h1")?.focus();
     previousScreen.current = screen;
   }, [requested, screen, navigate, restoringSpark, journeySource, journey]);
@@ -276,8 +284,8 @@ export function LearnerJourney({ journeySource, offlineStatus }: { journeySource
     <main className="learner-main" ref={headingContainer}>
       <OfflineRecoveryStatus message={offlineStatus} />
       {approvedStudyPlan && screen === "progress" && (researchControls
-        ? <ResearchControls plan={approvedStudyPlan} onContinue={() => setResearchControls(false)} />
-        : <button onClick={() => setResearchControls(true)}>Manage optional research</button>)}
+        ? <ResearchControls plan={approvedStudyPlan} onContinue={() => { restoreResearchFocus.current = true; setResearchControls(false); }} />
+        : <button ref={researchButton} onClick={() => setResearchControls(true)}>Manage optional research</button>)}
       {restoringSpark && <p role="status">Checking for a pending Spark change…</p>}
       {!restoringSpark && screen === "today" && (journeyFailed && !journey ? <section><h1>Route unavailable</h1>
         <p role="alert">The route could not be loaded. Your local progress is preserved.</p>
