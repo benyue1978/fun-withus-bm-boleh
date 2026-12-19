@@ -7,7 +7,7 @@ export interface JourneyProjection {
   schemaVersion?: string;
   contentVersionRef: { id: string; checksum: string };
   editionTimezone: string;
-  editions: { id: string; releaseLocalDate: string; puzzleInstanceId: string; sparkId: string }[];
+  editions: { id: string; releaseLocalDate: string; puzzleInstanceId: string; sparkId: string; arcId?: string | null }[];
   sparks?: { id: string; title: string }[];
   puzzles: { id: string; editionId: string; steps: { id: string; sequence: number; targetId: string }[] }[];
 }
@@ -27,6 +27,7 @@ export interface JourneyStop {
   puzzleId: string;
   sparkId: string;
   storyTitle?: string;
+  arcId?: string | null;
   status: "upcoming" | "not-started" | "in-progress" | "complete" | "revised" | "unavailable";
   completedSteps: number;
   totalSteps: number;
@@ -63,7 +64,7 @@ export function deriveDailyJourney(projection: JourneyProjection, progress: Jour
     const puzzle = matches.length === 1 ? matches[0] : null;
     const steps = puzzle?.steps ?? [];
     const base = { id: edition.id, ordinal: index + 1, releaseLocalDate: edition.releaseLocalDate,
-      puzzleId: edition.puzzleInstanceId, sparkId: edition.sparkId,
+      puzzleId: edition.puzzleInstanceId, sparkId: edition.sparkId, arcId: edition.arcId,
       storyTitle: projection.sparks?.find(spark => spark.id === edition.sparkId)?.title, totalSteps: steps.length, earlierVersions: 0 };
     if (progression === "calendar" && edition.releaseLocalDate > localDate)
       return { ...base, status: "upcoming", completedSteps: 0 };

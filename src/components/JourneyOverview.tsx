@@ -7,24 +7,44 @@ const labels: Record<JourneyStop["status"], string> = {
   complete: "Complete", revised: "Earlier version available in history", unavailable: "Content unavailable",
 };
 
-export function JourneyArchive({ journey, onSelect, onReadStory, onToday }: {
+export function JourneyArchive({ journey, onSelect, onReadStory, onToday, topicTitles = {} }: {
   journey: DailyJourney; onSelect: (id: string) => void; onReadStory: (id: string) => void; onToday: () => void;
+  topicTitles?: Record<string, string>;
 }) {
+  const groups = new Map<string, { title: string; stops: JourneyStop[] }>();
+  for (const stop of journey.stops.filter(s => s.status !== "upcoming")) {
+    const arc = stop.arcId && Object.hasOwn(topicTitles, stop.arcId) ? stop.arcId : "";
+    const group = groups.get(arc) ?? { title: arc ? topicTitles[arc] : "Other lessons", stops: [] };
+    group.stops.push(stop);
+    groups.set(arc, group);
+  }
+  const firstGroup = groups.keys().next().value;
   return <section className="journey-archive">
     <p className="eyebrow">Learning history</p>
     <h1 tabIndex={-1}>Archive</h1>
     <p>Choose any lesson to start or revisit. Your progress stays with its content version.</p>
-    <ol className="archive-list">
-      {journey.stops.filter(s => s.status !== "upcoming").map(stop => <li key={stop.id}>
-        <div><strong>{day(stop.ordinal)}</strong>
-          <span className="archive-status">{labels[stop.status]} · {stop.completedSteps} / {stop.totalSteps} steps</span>
-          {stop.earlierVersions > 0 && <span className="archive-status">{stop.earlierVersions} earlier version(s) retained</span>}</div>
-        <button disabled={stop.status === "unavailable"} onClick={() => stop.status === "complete" ? onReadStory(stop.id) : onSelect(stop.id)}>
-          {stop.status === "complete" ? "Read story" : stop.status === "in-progress" ? "Resume" : stop.status === "revised" ? "View new version" : "Open"} {day(stop.ordinal)}
-        </button>
-      </li>)}
-    </ol>
-    {!journey.stops.some(s => s.status !== "upcoming") && <p role="status">No editions have opened yet.</p>}
+    <div className="archive-groups">
+      {[...groups.entries()].map(([key, group]) => {
+        const hasCurrent = group.stops.some(stop => stop.id === journey.current?.id);
+        const currentGroupExists = [...groups.values()].some(g => g.stops.some(stop => stop.id === journey.current?.id));
+        const completed = group.stops.filter(stop => stop.status === "complete").length;
+        return <details className="archive-group" key={key} open={hasCurrent || (!currentGroupExists && key === firstGroup) || undefined}>
+          <summary><strong>{group.title}</strong><span>{completed} / {group.stops.length} complete{hasCurrent ? " · Current lesson" : ""}</span></summary>
+          <ol className="archive-list">
+            {group.stops.map(stop => <li key={stop.id} value={stop.ordinal}>
+              <div><strong>{day(stop.ordinal)}</strong>
+                <span className="archive-status">{labels[stop.status]} · {stop.completedSteps} / {stop.totalSteps} steps</span>
+                {stop.id === journey.current?.id && <span className="archive-status">Current lesson</span>}
+                {stop.earlierVersions > 0 && <span className="archive-status">{stop.earlierVersions} earlier version(s) retained</span>}</div>
+              <button disabled={stop.status === "unavailable"} onClick={() => stop.status === "complete" ? onReadStory(stop.id) : onSelect(stop.id)}>
+                {stop.status === "complete" ? "Read story" : stop.status === "in-progress" ? "Resume" : stop.status === "revised" ? "View new version" : "Open"} {day(stop.ordinal)}
+              </button>
+            </li>)}
+          </ol>
+        </details>;
+      })}
+    </div>
+    {!groups.size && <p role="status">No editions have opened yet.</p>}
     <button onClick={onToday}>Back to today</button>
   </section>;
 }

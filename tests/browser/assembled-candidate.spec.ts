@@ -88,8 +88,8 @@ test("60-lesson candidate supports first use, four templates, later lessons, off
   expect(manifest.packFormat).toBe("learner-projection");
   await inspect(page);
   await page.getByRole("button", { name: "Archive", exact: true }).click();
-  await expect(page.getByRole("button", { name: /^Open Lesson / })).toHaveCount(60);
-  await expect(page.getByRole("button", { name: "Open Lesson 60" })).toBeEnabled();
+  await expect(page.getByRole("button", { name: /^Open Lesson /, includeHidden: true })).toHaveCount(60);
+  await expect(page.getByRole("button", { name: "Open Lesson 60", includeHidden: true })).toBeEnabled();
   await page.getByRole("button", { name: "Today", exact: true }).click();
   await page.getByRole("button", { name: "Start lesson" }).click();
   await page.getByRole("button", { name: "Show hint" }).click();

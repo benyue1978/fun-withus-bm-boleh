@@ -1,3 +1,4 @@
+import { openArchiveLesson } from "./archive-helpers";
 import { mkdir, readFile } from "node:fs/promises";
 import process from "node:process";
 import { expect, test } from "@playwright/test";
@@ -47,7 +48,7 @@ test("optional warm-up supports keyboard skip and offline resume at 320px", asyn
 test("later synthesis previews its bound prerequisite and offers a route back", async ({ page }) => {
   await page.goto("/learn");
   await page.getByRole("button", { name: "Archive", exact: true }).click();
-  await page.getByRole("button", { name: "Open Lesson 60" }).click();
+  await openArchiveLesson(page, "Open Lesson 60");
   const summary = page.getByText("Optional warm-up", { exact: true });
   await expect(summary).toBeVisible();
   await summary.click();
@@ -65,7 +66,7 @@ for (const width of [320, 390, 768, 1440]) {
     await page.emulateMedia({ reducedMotion: "reduce" });
     await page.goto("/learn");
     await page.getByRole("button", { name: "Archive", exact: true }).click();
-    await page.getByRole("button", { name: "Open Lesson 02" }).click();
+    await openArchiveLesson(page, "Open Lesson 02");
     const summary = page.getByText("Optional warm-up", { exact: true });
     await summary.focus();
     await page.keyboard.press("Enter");

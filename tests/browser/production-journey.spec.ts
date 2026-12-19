@@ -1,3 +1,4 @@
+import { openArchiveLesson } from "./archive-helpers";
 import { expect, test, type Page } from "@playwright/test";
 import { mkdir } from "node:fs/promises";
 import { readFile } from "node:fs/promises";
@@ -93,7 +94,7 @@ test("gated production journey plays, reads, saves and recovers offline", async 
   await page.getByRole("button", { name: "Finish edition" }).click();
   await page.getByRole("button", { name: "Archive" }).click();
   await expect(page.getByRole("heading", { name: "Archive" })).toBeVisible();
-  await page.getByRole("button", { name: /Read story Lesson 01/ }).click();
+  await openArchiveLesson(page, /Read story Lesson 01/);
   await expect(page.getByRole("button", { name: "Undo save" })).toBeVisible();
   await context.setOffline(true);
   await page.reload();
@@ -154,7 +155,7 @@ for (const [day, heading, feedback] of [
     await page.clock.setFixedTime(new Date("2027-02-04T02:00:00Z"));
     await page.goto("/");
     await page.getByRole("button", { name: "Archive" }).click();
-    await page.getByRole("button", { name: `Open Lesson ${day}` }).click();
+    await openArchiveLesson(page, `Open Lesson ${day}`);
     await expect(page.getByRole("heading", { name: heading })).toBeVisible();
     if (day === "02") {
       const first = page.getByRole("radio").first();
