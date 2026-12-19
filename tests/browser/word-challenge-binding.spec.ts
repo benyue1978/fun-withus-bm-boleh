@@ -2,7 +2,7 @@ import { readFileSync } from "node:fs";
 import { expect, test } from "@playwright/test";
 import { matchesWordChallenge, type WordChallengeDescriptor } from "../../src/learner/word-challenge-binding";
 
-const read = (name: string) => JSON.parse(readFileSync("artifacts/LANG-FIX-02-BUILD/candidate/" + name, "utf8"));
+const read = (name: string) => JSON.parse(readFileSync("artifacts/LANG-FIX-03-BUILD/candidate/" + name, "utf8"));
 const bundle = { projection: read("reviewed-projection.json"), manifest: read("evaluator.json") };
 const descriptors = read("word-challenges.json") as WordChallengeDescriptor[];
 

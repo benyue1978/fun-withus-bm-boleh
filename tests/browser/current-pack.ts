@@ -6,7 +6,7 @@ export type Response = { kind: string; optionId?: string; meaningId?: string; or
 type Item = { id: string; text: string };
 export type Step = { interaction: { items?: Item[]; leftItems?: Item[] };
   answerVariants: { decision: string; response: Response }[] };
-export const pack = JSON.parse(readFileSync("artifacts/LANG-FIX-02-BUILD/candidate/pack.json", "utf8")) as {
+export const pack = JSON.parse(readFileSync("artifacts/LANG-FIX-03-BUILD/candidate/pack.json", "utf8")) as {
   packId: string; packVersion: string;
   puzzleInstances: { editionId: string; steps: Step[] }[];
   editions: { id: string; sparkId: string; reviewPromptIds: string[] }[];

@@ -23,7 +23,7 @@ type Pack = {
 };
 
 // Editorial data stays in the Node test process. No answer key is sent to the page.
-const pack = JSON.parse(await readFile("artifacts/LANG-FIX-02-BUILD/candidate/pack.json", "utf8")) as Pack;
+const pack = JSON.parse(await readFile("artifacts/LANG-FIX-03-BUILD/candidate/pack.json", "utf8")) as Pack;
 const forbidden = /agent-review-pending|agent-reviewed|release-eligible|not-reviewed|["'](?:draft|released)["']|reviewerQualification|editorialReviewIds|answerVariants|responseRoutes|actorId|reviewReport|\/root\//i;
 
 async function inspect(page: Page) {

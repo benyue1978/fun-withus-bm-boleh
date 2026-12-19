@@ -42,7 +42,7 @@ export async function runReviewVectors() {
     const calendar = await server.ssrLoadModule('/src/domain/calendar.ts');
     const attempts = await server.ssrLoadModule('/src/domain/runtime-puzzle-attempt.ts');
     const journey = await server.ssrLoadModule('/src/domain/daily-journey.ts');
-    const projection = JSON.parse(readFileSync(path.join(root, 'artifacts/LANG-FIX-02-BUILD/candidate/projection.json')));
+    const projection = JSON.parse(readFileSync(path.join(root, 'artifacts/LANG-FIX-03-BUILD/candidate/projection.json')));
     const rows = [];
     const record = (id, input, expected, actual) => rows.push({ id, input, expected, actual,
       pass: JSON.stringify(expected) === JSON.stringify(actual) });
@@ -150,7 +150,7 @@ export async function runReviewVectors() {
         [result.current?.ordinal, result.catchUp?.ordinal ?? null, result.packComplete]);
     }
     // A missing or mismatched snapshot cannot be resumed by the attempt engine.
-    const manifest = JSON.parse(readFileSync(path.join(root, 'artifacts/LANG-FIX-02-BUILD/candidate/evaluator.json')));
+    const manifest = JSON.parse(readFileSync(path.join(root, 'artifacts/LANG-FIX-03-BUILD/candidate/evaluator.json')));
     const puzzle = projection.puzzles[0];
     const context = attempts.openAttemptContext(manifest, projection, puzzle.id, puzzle.steps[0].id);
     assert.ok(context);
