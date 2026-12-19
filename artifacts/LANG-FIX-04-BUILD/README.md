@@ -7,3 +7,7 @@ The [manifest](candidate/manifest.json) pins every generated file. Reproduce it 
 The [changed-subject handoff](../EDIT-CLARITY-04/handoff.json) and [first-lesson scaffolding handoff](../EDIT-SCAFFOLD-04/handoff.json) require fresh decisions. Review the [original nine packets](../EDIT-CANDIDATE-133/README.md) alongside the successor and verify unchanged identities and references before carrying any decision forward. No previous decision automatically approves this candidate.
 
 Use the [Chinese owner checklist](../../docs/research/validation-owner-checklist-zh.md) for real-person validation. No public launch or hosted deployment is authorized.
+
+## Responsive evidence
+
+[Capture manifest](captures/manifest.json) binds the two corrected prompts at 320, 390, 768 and 1440 CSS pixels. The browser test verifies visible prompts, no horizontal overflow and accepted answers.
