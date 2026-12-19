@@ -292,6 +292,11 @@ async function checkPublicProgress(registry, projection, manifest) {
     delete globalThis.__LANG_FIX_COMPATIBILITY__;
     await server.close();
   }
+  const unconfigured = await createServer({ configFile: false, server: { middlewareMode: true }, appType: 'custom' });
+  try {
+    const disabled = await unconfigured.ssrLoadModule('/src/domain/lang-fix-compatibility.ts');
+    assert.equal(disabled.isLangFixTarget(projection.contentVersionRef), false);
+  } finally { await unconfigured.close(); }
 }
 
 function readProjection() {

@@ -9,3 +9,9 @@ Original attempts, story opens, review events and checkpoints remain intact. The
 Verification covered `pnpm lint`, `pnpm typecheck`, `pnpm unit`, `pnpm build`, targeted progress and practice tests, and a Chromium IndexedDB import, resume, save, review answer and practice-error export test repeated three times. The browser test uses synthetic progress, the actual historical and corrected content, and a separate local Vite server.
 
 The compatibility policy applies only to the exact internal target checksum above. A separately authorized public pack with different bytes needs a separately reviewed and tested registry entry. No qualified Malay review, public rights clearance or launch approval is established by these tests. Browser coverage exercises the persistence boundary and helpers, with route status covered by unit tests.
+
+## LF-R8 public candidate
+
+LF-R8 remains open pending independent recheck. After the public authorization gate validates the finalized pack, the build derives a registry from the pinned historical PACK-04 source and the exact LANG-FIX-01 transformation. It compares all content except separately reviewed editorial and rights metadata, checks every content-version checksum, and compares all evaluator routes and review prompts. The public build injects only that candidate's hash and ID bindings. Unrecognized candidates and unconfigured runtimes have no compatibility mapping. The test configuration explicitly injects the internal mapping.
+
+Synthetic public authorization tests cover a fresh candidate, a changed and rehashed puzzle, a forged version checksum, a relabeled version and an unconfigured runtime. A Chromium test builds the authorized synthetic public candidate, imports an old file, resumes a partial lesson, checks a completed eight-step lesson and answers an old due review. No real authorization or public launch is established.
