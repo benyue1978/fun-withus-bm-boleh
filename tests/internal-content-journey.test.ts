@@ -2,7 +2,7 @@ import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { deriveDailyJourney } from '../src/domain/daily-journey.ts';
 
-const projection = JSON.parse(readFileSync('artifacts/LANG-FIX-02-BUILD/candidate/reviewed-projection.json', 'utf8'));
+const projection = JSON.parse(readFileSync('artifacts/LANG-FIX-03-BUILD/candidate/reviewed-projection.json', 'utf8'));
 const progress = { profileId: 'synthetic-profile', attempts: [], sessions: [], opens: [], dueCount: 0 };
 const journey = (now, observed = now) => deriveDailyJourney(projection, progress, now, observed);
 

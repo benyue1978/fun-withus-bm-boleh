@@ -129,7 +129,7 @@ if (args.has('--guard')) {
       'Runtime asset mismatch: ' + expected.name);
     }
     const current = await prepareProductionPack(root, 'local-assembled');
-    assert(current.metadata.contentChecksum === 'f767fd3bf53efecafa6a0383fad669aaa20d694ee3582c38ba209b14ca0cd1d8',
+    assert(current.metadata.contentChecksum === '3409c02b0b4167078a55443784543716c66b6ecde30482e45adfa600b27c82e8',
       'Corrected runtime checksum mismatch');
     for (const key of keys) {
       process.env[key] = '1';

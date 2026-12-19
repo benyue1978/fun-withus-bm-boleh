@@ -1,0 +1,43 @@
+{
+  "issue": 395,
+  "sourceManifestSha256": "29a00c0c077877a40bebe39895e6a6d1a41aaeb1a84fe586c88b3c3e5f8c002c",
+  "sourceContentChecksum": "f767fd3bf53efecafa6a0383fad669aaa20d694ee3582c38ba209b14ca0cd1d8",
+  "changes": [
+    {
+      "finding": "V380-05",
+      "puzzleId": "l32-puzzle",
+      "stepId": "l32-step-6",
+      "itemId": "l32-step-6-context-1",
+      "before": "Ask whether a basket has a price reduction.",
+      "after": "Identify a price reduction.",
+      "reason": "The paired expression is a noun phrase."
+    },
+    {
+      "finding": "V380-01",
+      "puzzleId": "l32-puzzle",
+      "stepId": "l32-step-7",
+      "itemId": "l32-step-7-context-2",
+      "before": "Ask whether the price of a vase is fixed.",
+      "after": "Identify a fixed price.",
+      "reason": "The paired expression identifies a fixed price."
+    },
+    {
+      "finding": "V380-03",
+      "puzzleId": "l46-puzzle",
+      "stepId": "l46-step-6",
+      "itemId": "l46-step-6-context-1",
+      "before": "Suggest another venue.",
+      "after": "Identify another option.",
+      "reason": "The paired expression denotes another option."
+    },
+    {
+      "finding": "V380-02",
+      "puzzleId": "l46-puzzle",
+      "stepId": "l46-step-7",
+      "itemId": "l46-step-7-context-2",
+      "before": "Confirm the festival plan.",
+      "after": "State that it has been confirmed.",
+      "reason": "The paired expression states a confirmed status."
+    }
+  ]
+}

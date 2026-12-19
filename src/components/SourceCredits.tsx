@@ -1,6 +1,6 @@
 import { useState } from "react";
 import publicCredits from "../assets/credits/public-credits.json";
-import currentCredits from "../../artifacts/LANG-FIX-02-BUILD/candidate/credits.json";
+import currentCredits from "../../artifacts/LANG-FIX-03-BUILD/candidate/credits.json";
 import "./SourceCredits.css";
 
 export type CreditsBinding = { packId: string; packVersion: string; contentChecksum: string };

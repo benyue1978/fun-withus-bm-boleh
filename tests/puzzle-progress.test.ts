@@ -6,8 +6,8 @@ import { puzzleSessionId, validatePuzzleSession } from "../src/domain/puzzle-pro
 import { validateProgressFile, planProgressImport, type PortableProgressFile } from "../src/domain/progress-transfer";
 
 const json = (path: string) => JSON.parse(readFileSync(path, "utf8"));
-const manifest = json("artifacts/LANG-FIX-02-BUILD/candidate/evaluator.json");
-const projection = json("artifacts/LANG-FIX-02-BUILD/candidate/reviewed-projection.json");
+const manifest = json("artifacts/LANG-FIX-03-BUILD/candidate/evaluator.json");
+const projection = json("artifacts/LANG-FIX-03-BUILD/candidate/reviewed-projection.json");
 const ctx = openAttemptContext(manifest, projection, "l01-puzzle", "l01-step-1")!;
 const time = "2026-12-15T10:00:00.000Z";
 const profileId = "local-profile";

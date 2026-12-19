@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
   "purpose": "local-internal-evaluation",
-  "manifest": "artifacts/LANG-FIX-02-BUILD/candidate/manifest.json",
-  "sha256": "29a00c0c077877a40bebe39895e6a6d1a41aaeb1a84fe586c88b3c3e5f8c002c"
+  "manifest": "artifacts/LANG-FIX-03-BUILD/candidate/manifest.json",
+  "sha256": "c76e5a78417ec52eb380ae856cc29908ce070e7ff74d53bdb1eb87b856b9406e"
 }

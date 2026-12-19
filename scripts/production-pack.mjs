@@ -53,32 +53,32 @@ function bundle(pack, projectionData, manifest, wordChallenges) {
 
 // The accepted build is a local-only artifact. Verify the manifest and every
 // referenced file before exposing any projection or sidecar to the bundler.
-export function prepareLangFix02Local(root, config) {
+export function prepareLangFix03Local(root, config) {
   if (process.env.VERCEL || process.env.VERCEL_ENV || process.env.VERCEL_TARGET_ENV)
     throw new Error('Internal candidate is not authorized for Vercel');
-  if (config?.manifest !== 'artifacts/LANG-FIX-02-BUILD/candidate/manifest.json'
-    || config.sha256 !== '29a00c0c077877a40bebe39895e6a6d1a41aaeb1a84fe586c88b3c3e5f8c002c')
-    throw new Error('LANG-FIX-02 manifest pin mismatch');
+  if (config?.manifest !== 'artifacts/LANG-FIX-03-BUILD/candidate/manifest.json'
+    || config.sha256 !== 'c76e5a78417ec52eb380ae856cc29908ce070e7ff74d53bdb1eb87b856b9406e')
+    throw new Error('LANG-FIX-03 manifest pin mismatch');
   const bytes = readWithin(root, config.manifest);
-  if (hash(bytes) !== config.sha256) throw new Error('LANG-FIX-02 manifest pin mismatch');
+  if (hash(bytes) !== config.sha256) throw new Error('LANG-FIX-03 manifest pin mismatch');
   const manifest = JSON.parse(bytes);
   const files = {};
   const allowed = ['pack.json', 'reviewed-projection.json', 'evaluator.json', 'word-challenges.json',
     'morphology-practice.json', 'dialogue-practice.json', 'credits.json', 'projection.json',
     'gloss-plan.json', 'gloss-decisions.json', 'audit.json'];
-  if (manifest.packVersion !== '1.3.2' || manifest.contentChecksum !==
-    'f767fd3bf53efecafa6a0383fad669aaa20d694ee3582c38ba209b14ca0cd1d8'
-    || manifest.files.length !== allowed.length) throw new Error('Invalid LANG-FIX-02 manifest');
+  if (manifest.packVersion !== '1.3.3' || manifest.contentChecksum !==
+    '3409c02b0b4167078a55443784543716c66b6ecde30482e45adfa600b27c82e8'
+    || manifest.files.length !== allowed.length) throw new Error('Invalid LANG-FIX-03 manifest');
   for (const file of manifest.files) {
-    if (!allowed.includes(file.name) || Object.hasOwn(files, file.name)) throw new Error('Invalid LANG-FIX-02 file');
-    const data = readWithin(root, 'artifacts/LANG-FIX-02-BUILD/candidate/' + file.name);
-    if (hash(data) !== file.sha256) throw new Error('LANG-FIX-02 artifact pin mismatch: ' + file.name);
+    if (!allowed.includes(file.name) || Object.hasOwn(files, file.name)) throw new Error('Invalid LANG-FIX-03 file');
+    const data = readWithin(root, 'artifacts/LANG-FIX-03-BUILD/candidate/' + file.name);
+    if (hash(data) !== file.sha256) throw new Error('LANG-FIX-03 artifact pin mismatch: ' + file.name);
     files[file.name] = JSON.parse(data);
   }
   const projection = files['reviewed-projection.json'], evaluator = files['evaluator.json'];
   assertCleanProjection(projection);
   if (projection.contentVersionRef.checksum !== manifest.contentChecksum
-    || evaluator.contentRef.checksum !== manifest.contentChecksum) throw new Error('Invalid LANG-FIX-02 binding');
+    || evaluator.contentRef.checksum !== manifest.contentChecksum) throw new Error('Invalid LANG-FIX-03 binding');
   const result = bundle(files['pack.json'], projection, evaluator, files['word-challenges.json']);
   return { ...result, localPractice: { morphology: files['morphology-practice.json'],
     dialogue: files['dialogue-practice.json'] } };
@@ -95,5 +95,5 @@ export async function prepareProductionPack(root, mode = 'local-assembled') {
   const config = JSON.parse(readWithin(root, 'content/local-assembled-candidate.json'));
   if (config.formatVersion !== 1 || config.purpose !== 'local-internal-evaluation')
     throw new Error('Unsupported local candidate configuration');
-  return prepareLangFix02Local(root, config);
+  return prepareLangFix03Local(root, config);
 }

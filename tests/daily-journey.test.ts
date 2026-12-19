@@ -3,7 +3,7 @@ import { describe, expect, it } from "vitest";
 import { deriveDailyJourney, type JourneyProgress, type JourneyProjection } from "../src/domain/daily-journey";
 import type { PuzzleSession } from "../src/domain/puzzle-progress";
 
-const projection = JSON.parse(readFileSync("artifacts/LANG-FIX-02-BUILD/candidate/reviewed-projection.json", "utf8")) as JourneyProjection;
+const projection = JSON.parse(readFileSync("artifacts/LANG-FIX-03-BUILD/candidate/reviewed-projection.json", "utf8")) as JourneyProjection;
 const empty = (): JourneyProgress => ({ profileId: "local-profile", attempts: [], sessions: [], opens: [], dueCount: 0 });
 const at = (instant: string, progress = empty(), observed = instant) => deriveDailyJourney(projection, progress, instant, observed);
 const version = projection.contentVersionRef;
