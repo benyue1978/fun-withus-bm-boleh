@@ -18,7 +18,10 @@ for (const width of [320, 1280]) {
       await page.getByRole("button", { name: "Check answer" }).click();
       await page.getByRole("button", { name: "Continue", exact: true }).click();
     }
-    await page.getByRole("button", { name: "Selamat malam", exact: true }).first().focus();
+    await expect(page.getByRole("region", { name: "Spark reading" }).getByRole("heading", { level: 1 })).toBeFocused();
+    const highlight = page.getByRole("button", { name: "Selamat malam", exact: true }).first();
+    await expect(highlight).toBeEnabled();
+    await highlight.focus();
     await page.keyboard.press("Enter");
     await expect(page.getByText("evening greeting", { exact: true })).toBeVisible();
     await page.getByRole("button", { name: "Save to Pocket" }).click();
