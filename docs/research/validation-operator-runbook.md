@@ -58,6 +58,12 @@ Open `http://127.0.0.1:4173/study` before the first learning visit. The app pres
 
 Check service-worker readiness before testing offline. Disconnect the device, reload the same origin, resume the lesson, reconnect and check status. Test progress export/import only with a synthetic or explicitly consented test profile. Import an unsupported file and verify rejection without writes. Do not send research exports by email or to an agent. Transfer a participant's voluntarily exported research file only through the approved restricted channel.
 
+## Prepare transfer bindings
+
+From the repository root, run `node scripts/study-opportunities.mjs`. The output is an internal proposal for the pinned 1.3.3 candidate. It contains 448 `opportunityBindings` in the shape accepted by the reconciliation adapter, plus separate audit metadata. The audit maps each target to its baseline prompt and lesson steps and records the alternate prompt, scoring revision and runtime file hashes. The generator verifies the candidate and checks that alternate contexts differ from the lesson and baseline.
+
+The study owner and qualified editor must review the proposed contexts, accepted variants, self-check procedure and scoring rules before freezing the actual protocol. To bind a named rubric revision, run `node scripts/study-opportunities.mjs --protocol-revision rubric-v2` with the approved non-sensitive revision ID. The default is explicitly a proposal. The generated revision binds the runtime files, protocol ID and prompt models; it does not certify scoring validity or approval. If the candidate, scoring code or protocol changes, regenerate and review the bindings. Keep the approved mapping and decision in restricted storage. Pass only the approved `opportunityBindings` array to the adapter and separately verify each participant's stage-one evidence and consent. Never put participant data in this tool or its output.
+
 ## Observation and follow-up
 
 - At first open, time the unassisted start from the observed opening. Record start within 60 seconds, first-lesson completion, and independent success on start, answer, read, save and review. Record help, timeout or withdrawal as not independent; unobserved is missing. Ask what the learner thought the task meant without supplying the answer.
