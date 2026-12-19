@@ -65,3 +65,11 @@ LF-R8, S2, closed for the synthetic authorized public candidate. The public gate
 The synthetic build's 14 JS/JSON/HTML files contained no rightsRecords, licenseOrConsent, reviewerQualification or historical pack path markers. This marker scan is limited and is not a general privacy proof. The registry carries pack/puzzle identities, hashes and step IDs for compatibility.
 
 The initial b551b7c revision failed six targeted Vitest tests because the separate Vitest configuration omitted the compatibility define. The author supplied an uncommitted configuration correction during review. With that correction, targeted Vitest passed 39/39. Its committed revision requires recheck. Node public tests passed 9/9, and the synthetic public browser test passed 1/1. No real authorization or deployment was performed.
+
+## Independent recheck of feb88ae459945319d15e3bc3d2349beb185edb97
+
+The first-lesson scaffold regression is resolved. RuntimeSituationPuzzle reuses the original scaffold only when matchesLangFixRef verifies the complete target pack, puzzle, template and step reference. The fallback uses the historical scaffold checksum. Direct counterexamples with changed pack checksum, puzzle checksum, template version and step ID all returned false.
+
+The public authorization gate still pins scaffold editorial and rights evidence to the exact scaffold source bytes, with qualification and public-distribution scope checks. The public-release negative tests reject changed scaffold bytes and missing rights evidence. A fresh synthetic authorized public Vite build was opened in Chromium and both first-lesson hints were visible. This does not establish real editorial or rights clearance.
+
+Verification: Playwright beginner-scaffolds, lang-fix-public and assembled-candidate passed 10/10, including four viewport widths. Node public-release and lang-fix tests passed 7/7. Vitest beginner-scaffolds and lang-fix-progress passed 8/8. No deployment was performed.
