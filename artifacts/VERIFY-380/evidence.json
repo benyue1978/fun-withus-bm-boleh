@@ -1,0 +1,67 @@
+{
+  "issue": 380,
+  "runtimeRevision": "543739293a2d793edafe3525a82d19c95beef91d",
+  "configSha256": "7b0e1958c56eeb77b0c29b2e8de0d1495ce43ed38ce5b004e75bd9dbc4691891",
+  "candidateManifestSha256": "29a00c0c077877a40bebe39895e6a6d1a41aaeb1a84fe586c88b3c3e5f8c002c",
+  "contentChecksum": "f767fd3bf53efecafa6a0383fad669aaa20d694ee3582c38ba209b14ca0cd1d8",
+  "candidateFiles": [
+    {
+      "path": "artifacts/LANG-FIX-02-BUILD/candidate/pack.json",
+      "sha256": "d97d72f13317cfe1f9ec53f46535aef7824290d4e3080aef443758da5dc187f7"
+    },
+    {
+      "path": "artifacts/LANG-FIX-02-BUILD/candidate/projection.json",
+      "sha256": "b65197b4793e45cff97062bf46f25cb3463c52788cbf77949e40c04d78f43ceb"
+    },
+    {
+      "path": "artifacts/LANG-FIX-02-BUILD/candidate/reviewed-projection.json",
+      "sha256": "7aeb0a507dadb5dbd917cb343636bab37c186ad1f57e6a8629547c8fca0b5505"
+    },
+    {
+      "path": "artifacts/LANG-FIX-02-BUILD/candidate/evaluator.json",
+      "sha256": "5ef83dc24ca767d55209f8493f368e1ad1f27cfbee54d033a1f01c4a7a8889bb"
+    },
+    {
+      "path": "artifacts/LANG-FIX-02-BUILD/candidate/word-challenges.json",
+      "sha256": "eac1e77258c94aeb126a58f204a2ba2ebce56f8fe80c41587cc0439ca893cc6d"
+    },
+    {
+      "path": "artifacts/LANG-FIX-02-BUILD/candidate/morphology-practice.json",
+      "sha256": "8f23946dc8438e836632c81c4b883a21e75c77b970708137b3d9aaf838c6c1cd"
+    },
+    {
+      "path": "artifacts/LANG-FIX-02-BUILD/candidate/dialogue-practice.json",
+      "sha256": "490464773a5ffff32020c7eae6655f7bff5d08313ec3e1158cb53962fd9874ad"
+    },
+    {
+      "path": "artifacts/LANG-FIX-02-BUILD/candidate/credits.json",
+      "sha256": "2bd8cf2ebb10de35593e1bab9197e634921fec26ebdc84d5e6f6342bcc691628"
+    },
+    {
+      "path": "artifacts/LANG-FIX-02-BUILD/candidate/gloss-plan.json",
+      "sha256": "ad0c4ac2703ee0a060388ddfa4f1317399453246ab85a3513e6a8b64d927ae95"
+    },
+    {
+      "path": "artifacts/LANG-FIX-02-BUILD/candidate/gloss-decisions.json",
+      "sha256": "82826420451ff053b627c3a5b74a50e64b3ea6608a6c63c84beaedaf114459dc"
+    },
+    {
+      "path": "artifacts/LANG-FIX-02-BUILD/candidate/audit.json",
+      "sha256": "675fa0e18cedd2803aeacd59b5bc581f38053b531acbe66a0b9b224732586bf6"
+    }
+  ],
+  "buildId": "543739293a2d",
+  "offlineManifestSha256": "a05db801fc11277bffd422f2e8882035685e7fa8ad0505755d802ca1ce544cbf",
+  "offlineFileCount": 35,
+  "projectionPath": "content/learner/projection-7aeb0a507dadb5dbd917cb343636bab37c186ad1f57e6a8629547c8fca0b5505.json",
+  "projectionSha256": "7aeb0a507dadb5dbd917cb343636bab37c186ad1f57e6a8629547c8fca0b5505",
+  "evaluatorPath": "content/learner/evaluator-5ef83dc24ca767d55209f8493f368e1ad1f27cfbee54d033a1f01c4a7a8889bb.json",
+  "evaluatorSha256": "5ef83dc24ca767d55209f8493f368e1ad1f27cfbee54d033a1f01c4a7a8889bb",
+  "lessons": 60,
+  "puzzleSteps": 480,
+  "highlights": 522,
+  "browserSpecSha256": "f2e8110a02282d0c40d52d1c9dcc7722a7f474d8db10a008db548582be8e35f4",
+  "publicReleaseConfigSha256": "4cb9e378ebf3e161910cf12977a66366e71a460888fea61b2cfbdd11f3f4750a",
+  "productionLaunchConfigSha256": "4cb9e378ebf3e161910cf12977a66366e71a460888fea61b2cfbdd11f3f4750a",
+  "publicReleaseAuthorized": false
+}
