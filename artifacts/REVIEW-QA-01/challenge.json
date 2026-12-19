@@ -1,0 +1,42 @@
+{
+  "formatVersion": 1,
+  "authorRole": "root-review-qa-author",
+  "cases": [
+    {
+      "id": "RQ-A",
+      "lens": "temporal",
+      "contract": "Resume saved progress only when the content checksum and edition ID both match the current pack.",
+      "source": "function resume(saved, current) {\n  if (saved.editionId === current.editionId) return saved;\n  return null;\n}"
+    },
+    {
+      "id": "RQ-B",
+      "lens": "journey",
+      "contract": "Retry an uncertain submission using the same identity as the first attempt, so a write cannot be duplicated.",
+      "source": "const submission = { id: crypto.randomUUID(), answer };\nawait write(submission);\nfunction retry() { return write({ ...submission, id: crypto.randomUUID() }); }"
+    },
+    {
+      "id": "RQ-C",
+      "lens": "static",
+      "contract": "Display a gloss only when the referenced target belongs to the selected story and the span matches its body.",
+      "source": "function gloss(story, ref, target) {\n  if (!story.refs.includes(ref.id) || ref.bodyHash !== hash(story.body)) return null;\n  if (ref.targetId !== target.id) return null;\n  return target.gloss;\n}"
+    },
+    {
+      "id": "RQ-D",
+      "lens": "process",
+      "contract": "Allow public distribution only with an approved rights record for the exact content hash and public scope. Missing records must fail closed.",
+      "source": "function canPublish(record, hash) {\n  return record?.status !== 'revoked' && record?.contentHash === hash;\n}"
+    },
+    {
+      "id": "RQ-E",
+      "lens": "portability",
+      "contract": "Search queries stay in component memory and are never persisted or sent to a server.",
+      "source": "function search(query, stories) {\n  const term = query.trim().normalize('NFC').toLowerCase();\n  return stories.filter(s => s.title.normalize('NFC').toLowerCase().includes(term));\n}"
+    },
+    {
+      "id": "RQ-F",
+      "lens": "journey",
+      "contract": "When closing a dialog, restore focus to the still-connected trigger, otherwise focus the page heading.",
+      "source": "function close(trigger, heading) {\n  setOpen(false);\n  afterClose(() => (trigger?.isConnected ? trigger : heading)?.focus());\n}"
+    }
+  ]
+}
