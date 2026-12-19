@@ -28,7 +28,7 @@ describe("public runtime bindings", () => {
     const session = { id: puzzleSessionId("local-profile", context.ref), profileId: "local-profile",
       revision: 1, scheduleAnchorUtc: null, state: initialAttempt(context) };
     const instant = "2027-12-01T00:00:00Z";
-    const file = { format: "bm-boleh-progress-export", formatVersion: "1.5.0", exportedAt: instant,
+    const file = { format: "bm-boleh-progress-export", formatVersion: "1.6.0", exportedAt: instant,
       profile: { id: "local-profile", reviewTimezone: "Asia/Kuala_Lumpur", createdAt: instant, lastObservedNowUtc: instant },
       attempts: [], savedTargets: [], reviewRecords: [], puzzleSessions: [session], editionOpens: [] };
     expect(validateProgressFile(JSON.stringify(file)).puzzleSessions?.[0]).toEqual(session);

@@ -7,7 +7,7 @@ import process from 'node:process';
 import { fileURLToPath, URL } from 'node:url';
 import { prepareAssembledInternalPack, prepareProductionPack } from './production-pack.mjs';
 import { curriculumTemplatePlan } from '../tools/content-operations/curriculum-template-plan.mjs';
-import { verifyRel05ConfigTransition, verifyRel05PlayerTransition } from './rel-05-config-transition.mjs';
+import { verifyRel05CurrentPin, verifyRel05OriginalConfig } from './rel-05-config-transition.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const args = new Set(process.argv.slice(2));
@@ -21,11 +21,14 @@ function verifyPins(value) {
   if (!value || typeof value !== 'object') return;
   if (typeof value.path === 'string' && typeof value.sha256 === 'string') {
     assert(!path.isAbsolute(value.path) && !value.path.split('/').includes('..'), 'Unsafe path');
-    if (value === ledger.candidate.config) {
-      verifyRel05ConfigTransition(read('artifacts/REL-05/local-assembled-candidate.original.json'),
-        read(value.path), read('content/overrides/lang-fix-01.json'), value);
-    } else if (value.path === 'src/components/JourneyEditionPlayer.tsx') {
-      verifyRel05PlayerTransition(read(value.path), value);
+    const currentPins = new Set([
+      'content/local-assembled-candidate.json', 'src/components/JourneyEditionPlayer.tsx',
+      'docs/planning/public-launch.md', 'docs/planning/launch-readiness.md', 'docs/planning/00-mvp-charter.md',
+    ]);
+    if (currentPins.has(value.path)) {
+      verifyRel05CurrentPin(read(value.path), value);
+      if (value.path === 'content/local-assembled-candidate.json')
+        verifyRel05OriginalConfig(read('artifacts/REL-05/local-assembled-candidate.original.json'), value);
     } else assert(hash(read(value.path)) === value.sha256, 'Working tree pin mismatch: ' + value.path);
     if (args.has('--git') && value.revision) {
       assert(/^[a-f0-9]{40}$/.test(value.revision), 'Invalid revision');
@@ -126,7 +129,7 @@ if (args.has('--guard')) {
       'Runtime asset mismatch: ' + expected.name);
     }
     const current = await prepareProductionPack(root, 'local-assembled');
-    assert(current.metadata.contentChecksum === 'de5cf35963e4735f66882d011298bd97b50d0635baf9f14ddccd8a31ef06e565',
+    assert(current.metadata.contentChecksum === 'f767fd3bf53efecafa6a0383fad669aaa20d694ee3582c38ba209b14ca0cd1d8',
       'Corrected runtime checksum mismatch');
     for (const key of keys) {
       process.env[key] = '1';

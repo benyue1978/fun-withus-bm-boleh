@@ -1,6 +1,6 @@
 /** Original English scaffolding for the pinned first lesson. Public use requires
  * separate editorial and rights decisions bound to this file. */
-export const beginnerPackChecksum = "2ee1db3dbc13fec38894d739bc4d6cf3756f66917e375e727bfebc5069ded34c";
+export const beginnerPackChecksum = "f767fd3bf53efecafa6a0383fad669aaa20d694ee3582c38ba209b14ca0cd1d8";
 
 type Scaffold = { clue: string; example: string; words: number };
 const scaffolds: Record<string, Scaffold> = {

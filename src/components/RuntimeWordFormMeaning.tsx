@@ -3,7 +3,7 @@ import { WordFormPractice } from "./WordFormPractice";
 import { useContext, useEffect, useId, useRef, useState } from "react";
 import { initialAttempt, resumeAttempt, transitionAttempt, type AttemptContext, type AttemptEffect, type AttemptState } from "../domain/runtime-puzzle-attempt";
 import type { Attempt } from "../domain/progress";
-import { typedResponseIdentity } from "../domain/response-evaluator";
+import { typedResponseIdentity } from "../domain/response-evaluator-v13";
 import type { SituationPuzzleProps } from "./RuntimeSituationPuzzle";
 import "./SituationPuzzle.css";
 

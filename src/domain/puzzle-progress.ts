@@ -1,6 +1,6 @@
 import { canonicalProgressValue } from "./progress";
 import { ATTEMPT_MODEL_VERSION, type AttemptRef, type AttemptState } from "./runtime-puzzle-attempt";
-import { typedResponseIdentity } from "./response-evaluator";
+import { typedResponseIdentity } from "./response-evaluator-v13";
 
 /** Keep the original choice ID for v1 situation attempts and canonical IDs for other templates. */
 export function attemptVariantId(response: unknown): string | null {
@@ -37,7 +37,7 @@ function ref(x: unknown): boolean {
   if (!object(x) || !keys(x, ["pack", "puzzle", "template", "stepId"]) || !id(x.stepId)) return false;
   const { pack, puzzle, template } = x;
   return object(pack) && keys(pack, ["schemaVersion", "packId", "packVersion", "contentVersionId", "checksum"])
-    && (pack.schemaVersion === "1.2.0" || pack.schemaVersion === "1.3.0") && id(pack.packId) && id(pack.packVersion) && id(pack.contentVersionId) && hash(pack.checksum)
+    && pack.schemaVersion === "1.3.0" && id(pack.packId) && id(pack.packVersion) && id(pack.contentVersionId) && hash(pack.checksum)
     && object(puzzle) && keys(puzzle, ["id", "contentVersionId", "checksum"]) && id(puzzle.id)
     && id(puzzle.contentVersionId) && hash(puzzle.checksum)
     && object(template) && keys(template, ["id", "version"]) && id(template.id) && template.version === 1;

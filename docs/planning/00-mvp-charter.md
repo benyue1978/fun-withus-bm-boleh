@@ -17,7 +17,7 @@ BM Boleh helps English-reading adult learners notice, understand, and use Malays
 | Learner | Adult beginner-to-intermediate learner; English is the first interface language, Malay is the learning language. | W1 discovery; revise the brief if the sample contradicts it. |
 | Surface | Responsive installable web/PWA; phone-first, complete desktop experience. | Concepts at 390×844, 768×1024, 1440×900; narrow fallback at 320×720. |
 | Calendar | The current 60-lesson candidate uses personal progression. Its dated content metadata remains versioned; learners may continue at their own pace. `Asia/Kuala_Lumpur` is the provisional release timezone; event times are stored as UTC instants plus the original local date/timezone. | Test date-boundary and timezone-change cases before pilot. |
-| Persistence | Guest-first and local-first; no account or cloud sync in this MVP. Static PWA with Vercel as the intended host, subject to separate launch authorization; no application backend or database. | Refresh, offline, export/import, and migration acceptance evidence. |
+| Persistence | Guest-first and local-first; no account or cloud sync in this MVP. Static PWA with Vercel as the intended host, subject to separate launch authorization; no application backend or database. | Refresh, offline recovery, and current-format export/import acceptance evidence. |
 | Language quality | Agents draft and cross-review against cited sources. A qualified Malay editor is required before public beta. | Per-item review record; agent review is not represented as native-speaker approval. |
 | Validation | Learner participants are external research users, not team members or staffing assumptions. | Research gates below; if participants cannot be recruited, mark external validation pending. |
 
@@ -109,11 +109,11 @@ Work is assigned to agent capabilities: product/scope, UX research, visual/UI de
 
 Each milestone uses `draft → independent review → fixes → same-reviewer recheck → milestone acceptance`. Reviews cover:
 
-1. **Static content and relationships:** IDs, cardinality, referential integrity, source/rights provenance, history and version migration.
+1. **Static content and relationships:** IDs, cardinality, referential integrity, source/rights provenance, stable references and version validation.
 2. **Time:** release calendar, timezone/date boundaries, review due intervals, missed-day behavior and content-version changes.
 3. **Journey:** first visit, daily session, wrong/hinted path, save, delayed return, catch-up, archive, offline and recovery.
 4. **Production process and handoff:** small tasks, dependencies, outputs, acceptance evidence, agent handoffs and review independence.
-5. **Portability and access:** JSON export, storage/adaptor replacement, migration, responsive layouts, keyboard/screen-reader behavior and localization boundaries.
+5. **Portability and access:** JSON export, storage/adaptor replacement, current-format validation, responsive layouts, keyboard/screen-reader behavior and localization boundaries.
 
 ## Planning method
 

@@ -81,11 +81,10 @@ self.addEventListener("install", event => {
 
 self.addEventListener("activate", event => {
   event.waitUntil((async () => {
-    // Keep the previous complete bundle for open tabs using its hashed assets.
+    // Only the active build owns cached assets. Failed installs leave the
+    // active worker and its complete cache in place.
     const names = (await caches.keys()).filter(name => name.startsWith(CACHE_PREFIX));
-    const previous = names.filter(name => name !== CACHE_NAME).at(-1);
-    await Promise.all(names.filter(name => name !== CACHE_NAME && name !== previous)
-      .map(name => caches.delete(name)));
+    await Promise.all(names.filter(name => name !== CACHE_NAME).map(name => caches.delete(name)));
     await self.clients.claim();
     await notify("OFFLINE_CACHE_CHANGED");
   })());
@@ -131,25 +130,7 @@ self.addEventListener("fetch", event => {
     }
     const target = request.mode === "navigate" ? shellUrl : url.href;
     const file = manifest.files.find(item => assetUrl(item.path) === target);
-    if (!file) {
-      // Older open tabs may still need a content hashed asset from the previous bundle.
-      if (url.pathname.includes("/assets/") || url.pathname.includes("/content/")) {
-        const names = (await caches.keys()).filter(name => name.startsWith(CACHE_PREFIX) && name !== CACHE_NAME).reverse();
-        for (const name of names) {
-          const oldCache = await caches.open(name);
-          try {
-            const oldManifestResponse = await oldCache.match(manifestUrl);
-            if (!oldManifestResponse) continue;
-            const oldDigest = await digest(await oldManifestResponse.clone().arrayBuffer());
-            if (!name.endsWith("-" + oldDigest.slice(0, 16))) continue;
-            const oldManifest = await oldManifestResponse.json();
-            const oldFile = oldManifest.files.find(item => assetUrl(item.path) === target);
-            if (oldFile) return await verified(await oldCache.match(target), oldFile.sha256);
-          } catch { /* An incomplete older bundle cannot serve this asset. */ }
-        }
-      }
-      return fetch(request);
-    }
+    if (!file) return fetch(request);
     try {
       return await verified(await cache.match(target), file.sha256);
     } catch {

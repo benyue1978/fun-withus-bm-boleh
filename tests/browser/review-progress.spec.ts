@@ -37,7 +37,7 @@ test("review transitions recover, remain due after clock rollback, and transfer 
   }, { records: reviewFixture(), profile: reviewProfile });
   expect(result).toMatchObject({ pending: "journaled-pending", before: 0, recovered: 1, retry: "persisted",
     defer: "persisted", answered: "persisted", repeated: "persisted", highWater: "2026-01-10T00:00:00.000Z",
-    rollback: "2026-01-10T00:00:00.000Z", version: "1.1.0", records: 3 });
+    rollback: "2026-01-10T00:00:00.000Z", version: "1.6.0", records: 3 });
   expect(result.imported).toEqual(["addition", "addition", "addition", "addition"]);
   expect(result.again).toEqual(["duplicate", "duplicate", "duplicate", "duplicate"]);
   expect(result.heads).toMatchObject([{ lastEventId: "review-event-3", schedule: { stage: 2 } }]);
@@ -80,8 +80,8 @@ test("a stale review transition is rejected before journaling and pending review
     let stale = "";
     try { await h.repo.recordReview(make(1)); } catch (e) { stale = (e as Error).name; }
     await h.repo.stageAction(make(0));
-    const file = { format: "bm-boleh-progress-export", formatVersion: "1.1.0", exportedAt: profile.createdAt,
-      profile: { ...profile, lastObservedNowUtc: records[2].event.effectiveNowUtc }, attempts: [], savedTargets: [], reviewRecords: records };
+    const file = { format: "bm-boleh-progress-export", formatVersion: "1.6.0", exportedAt: profile.createdAt,
+      profile: { ...profile, lastObservedNowUtc: records[2].event.effectiveNowUtc }, attempts: [], savedTargets: [], reviewRecords: records, puzzleSessions: [], editionOpens: [] };
     const preview = await h.repo.previewImport(file);
     const report = await h.repo.applyImport(preview);
     const pending = await h.repo.recoverPendingActions();
@@ -134,8 +134,8 @@ test("pending schedule identities block conflicting stages and imports across ta
     await h.repo.stageAction(action(first, "first-action"));
     let conflict = "";
     try { await h.repo.stageAction(action(other, "other-action")); } catch (e) { conflict = (e as Error).name; }
-    const file = { format: "bm-boleh-progress-export", formatVersion: "1.1.0", exportedAt: profile.createdAt,
-      profile, attempts: [], savedTargets: [], reviewRecords: [other] };
+    const file = { format: "bm-boleh-progress-export", formatVersion: "1.6.0", exportedAt: profile.createdAt,
+      profile, attempts: [], savedTargets: [], reviewRecords: [other], puzzleSessions: [], editionOpens: [] };
     const preview = await h.repo.previewImport(file);
     const report = await h.repo.applyImport(preview);
     const recovered = await h.repo.recoverPendingActions();

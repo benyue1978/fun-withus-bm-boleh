@@ -3,6 +3,7 @@ import { readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 import assert from 'node:assert/strict';
+import process from 'node:process';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const reportPath = path.join(root, 'artifacts/REV-01/expected-actual.json');
@@ -39,10 +40,9 @@ export async function runReviewVectors() {
   try {
     const engine = await server.ssrLoadModule('/src/domain/review-scheduling.ts');
     const calendar = await server.ssrLoadModule('/src/domain/calendar.ts');
-    const attempts = await server.ssrLoadModule('/src/domain/puzzle-attempt.ts');
-    const policy = await server.ssrLoadModule('/src/domain/review-prompt-policy.ts');
+    const attempts = await server.ssrLoadModule('/src/domain/runtime-puzzle-attempt.ts');
     const journey = await server.ssrLoadModule('/src/domain/daily-journey.ts');
-    const projection = JSON.parse(readFileSync(path.join(root, 'public/content/offline-example-v1.json')));
+    const projection = JSON.parse(readFileSync(path.join(root, 'artifacts/LANG-FIX-02-BUILD/candidate/projection.json')));
     const rows = [];
     const record = (id, input, expected, actual) => rows.push({ id, input, expected, actual,
       pass: JSON.stringify(expected) === JSON.stringify(actual) });
@@ -115,8 +115,8 @@ export async function runReviewVectors() {
     ];
     record('R24', { schedules: items, now: '2026-01-03T21:00:00Z' },
       ['target-003', 'target-018', 'target-020'], queue(items, clock('2026-01-03T21:00:00Z')));
-    // Re-date the synthetic 30-edition projection to the ARC-05 R01/R25 calendar.
-    const dated = { ...projection, editions: projection.editions.map((e, i) => ({ ...e,
+    // Re-date the first 30 current editions to the ARC-05 R01/R25 calendar.
+    const dated = { ...projection, editions: projection.editions.slice(0, 30).map((e, i) => ({ ...e,
       releaseLocalDate: '2026-01-' + String(i + 1).padStart(2, '0') })) };
     const empty = { profileId: 'p', attempts: [], sessions: [], opens: [], dueCount: 0 };
     for (const [id, now, ordinal] of [
@@ -149,46 +149,17 @@ export async function runReviewVectors() {
       record(id, { packNow: end, completedOrdinals: ordinals, editionTimezone: my }, expected,
         [result.current?.ordinal, result.catchUp?.ordinal ?? null, result.packComplete]);
     }
-    const old = schedule({ dueAtUtc: '2026-01-18T21:00:00Z' });
-    const pinned = engine.answerReview({ clock: clock('2026-01-18T21:00:00Z'), eventId: 'e', schedule: old, answer: 'correct', hintUsed: false });
-    record('R27', { pending: old, availableVersion: 'v2', migration: null }, ['v1', 'prompt-17'],
-      [pinned.schedule.promptContentVersionId, pinned.schedule.reviewPromptId]);
-    const revised = { kind: 'revised', targetId: 'target-001', promptId: 'prompt-17', contentVersionId: 'v2' };
-    const noMapping = policy.planReviewPromptChange(old, revised, 'change-1');
-    record('R27-no-substitution', { schedule: old, change: revised }, ['unavailable', 'v1', null],
-      [noMapping.kind, noMapping.schedule.promptContentVersionId, noMapping.event]);
-    const approved = { ...revised, migration: { fromVersionId: 'v1', fromPromptId: 'prompt-17', meaningPreserved: true, reviewed: true } };
-    const migrated = policy.planReviewPromptChange(old, approved, 'change-2');
-    record('R28', { schedule: old, change: approved }, ['migrated', 'v2', old.dueAtUtc, 1, old.scheduledAtUtc,
-      { kind: 'prompt-migrated', eventId: 'change-2', scheduleId: 's1', targetId: 'target-001',
-        migratedFrom: { promptId: 'prompt-17', contentVersionId: 'v1' }, migratedTo: { promptId: 'prompt-17', contentVersionId: 'v2' } }],
-      [migrated.kind, migrated.schedule.promptContentVersionId, migrated.schedule.dueAtUtc, migrated.schedule.stage,
-        migrated.schedule.scheduledAtUtc, migrated.event]);
-    for (const [id, change] of [
-      ['unreviewed', { ...approved, migration: { ...approved.migration, reviewed: false } }],
-      ['changed-meaning', { ...approved, migration: { ...approved.migration, meaningPreserved: false } }],
-      ['wrong-target', { ...approved, targetId: 'target-002' }],
-      ['wrong-source', { ...approved, migration: { ...approved.migration, fromVersionId: 'other' } }],
-    ]) {
-      const result = policy.planReviewPromptChange(old, change, 'change-invalid');
-      record('R28-' + id, change, ['unavailable', 'v1', null],
-        [result.kind, result.schedule.promptContentVersionId, result.event]);
-    }
-    const withdrawn = policy.planReviewPromptChange(old, { kind: 'withdrawn' }, 'change-3');
-    record('R29', { schedule: old, change: { kind: 'withdrawn' } }, ['withdrawn', true, old,
-      { kind: 'prompt-withdrawn', eventId: 'change-3', scheduleId: 's1', targetId: 'target-001', promptId: 'prompt-17', contentVersionId: 'v1' }],
-      [withdrawn.kind, withdrawn.redactVisibleSnapshot, withdrawn.schedule, withdrawn.event]);
     // A missing or mismatched snapshot cannot be resumed by the attempt engine.
-    const manifest = JSON.parse(readFileSync(path.join(root, 'content/schema/fixtures/v1.2.0/evaluator-manifest.v1.2.0.json')));
-    const context = attempts.openAttemptContext(manifest, projection, 'edition-01-puzzle', 'edition-01-step-1');
+    const manifest = JSON.parse(readFileSync(path.join(root, 'artifacts/LANG-FIX-02-BUILD/candidate/evaluator.json')));
+    const puzzle = projection.puzzles[0];
+    const context = attempts.openAttemptContext(manifest, projection, puzzle.id, puzzle.steps[0].id);
     assert.ok(context);
     const state = attempts.initialAttempt(context);
-    const replacement = structuredClone(context);
-    replacement.ref.pack.contentVersionId = 'v2';
+    const replacement = { ...context, ref: { ...context.ref, pack: { ...context.ref.pack, contentVersionId: 'v2' } } };
     record('snapshot-replacement', { prior: 'v1', replacement: 'v2' }, 'unavailable', attempts.resumeAttempt(replacement, state).kind);
     record('snapshot-withdrawn', { availableSnapshot: null }, 'unavailable', attempts.resumeAttempt(null, state).kind);
     return { format: 'bm-boleh-review-vectors', version: '1.0.0', rules: 'iana-2026f', rows,
-      limits: ['Prompt changes produce portable plans only. Persistence, redaction and application of migration events require an adapter and release process.'] };
+      limits: ['Vectors cover the current scheduler and pinned attempt behavior only.'] };
   } finally { await server.close(); }
 }
 

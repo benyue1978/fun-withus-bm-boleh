@@ -41,10 +41,10 @@ test('bounded ordering changes preserve source, routes and rights with a new bin
 
 test('local candidate and source credit bindings match the corrected projection', async () => {
   const bundle = await prepareProductionPack(process.cwd(), 'local-assembled');
-  const credit = read('src/assets/credits/lang-fix-binding.json');
+  const credit = read('artifacts/LANG-FIX-02-BUILD/candidate/credits.json');
   assert.equal(bundle.metadata.packVersion, credit.packVersion);
   assert.equal(bundle.metadata.contentChecksum, credit.contentChecksum);
-  assert.equal(bundle.metadata.packId, credit.sourcePackId);
+  assert.equal(bundle.metadata.packId, credit.packId);
 });
 
 test('standalone v1.3 audit accepts the corrected projection and evaluator', async () => {
@@ -82,8 +82,7 @@ test('public gate requires fresh candidate-bound synthetic authorization for the
   const dir = mkdtempSync(path.join(tmpdir(), 'lang-public-'));
   try {
     execFileSync('git', ['clone', '--quiet', '--shared', process.cwd(), dir]);
-    for (const file of ['vite.config.ts', 'scripts/lang-fix-01.mjs', 'scripts/lang-fix-compatibility.mjs', 'scripts/public-release.mjs', 'scripts/rights-provenance.mjs',
-      'src/domain/lang-fix-compatibility.ts'])
+    for (const file of ['vite.config.ts', 'scripts/lang-fix-01.mjs', 'scripts/public-release.mjs', 'scripts/rights-provenance.mjs'])
       copyFileSync(path.join(process.cwd(), file), path.join(dir, file));
     symlinkSync(path.join(process.cwd(), 'node_modules'), path.join(dir, 'node_modules'), 'dir');
     writeSyntheticPublicAuthorization(dir);
@@ -119,26 +118,7 @@ test('public gate requires fresh candidate-bound synthetic authorization for the
     assert.equal(fresh.metadata.packVersion, '1.3.1');
     assert.notEqual(fresh.metadata.contentChecksum, old.metadata.contentChecksum);
     const projected = JSON.parse(fresh.assets[0].bytes);
-    const compatibility = fresh.langFixCompatibility;
-    assert.equal(compatibility.source.checksum, projection.contentVersionRef.checksum);
-    assert.equal(compatibility.target.checksum, fresh.metadata.contentChecksum);
-    assert.notEqual(compatibility.target.checksum, 'de5cf35963e4735f66882d011298bd97b50d0635baf9f14ddccd8a31ef06e565');
-    assert.equal(Object.keys(compatibility.puzzles).length, 60);
-    const { deriveLangFixCompatibility } = await import('../scripts/lang-fix-compatibility.mjs');
-    const changed = structuredClone(reviewed);
-    changed.puzzleInstances[0].steps[0].prompt += ' Unreviewed change.';
-    for (const v of changed.contentVersions) {
-      const groups = { arc: changed.arcs, edition: changed.editions, target: changed.targets,
-        puzzle: changed.puzzleInstances, spark: changed.sparks, reviewPrompt: changed.reviewPrompts };
-      v.checksum = v.entityType === 'pack' ? packContentChecksum(changed)
-        : canonicalChecksum(groups[v.entityType].find(e => e.id === v.entityId));
-    }
-    assert.equal(deriveLangFixCompatibility(dir, changed), null);
-    assert.equal(deriveLangFixCompatibility(dir, { ...reviewed, packVersion: '1.3.2' }), null);
-    const forgedVersion = structuredClone(reviewed);
-    forgedVersion.contentVersions.find(v => v.entityType === 'puzzle').checksum = '0'.repeat(64);
-    assert.equal(deriveLangFixCompatibility(dir, forgedVersion), null);
-    await checkPublicProgress(compatibility, projected, JSON.parse(fresh.assets[1].bytes));
+    assert.equal(fresh.langFixCompatibility, undefined);
     assert.equal(projected.puzzles.find(p => p.id === 'l38-puzzle').steps[6].interaction.items
       .find(i => i.id === 'l38-step-7-part-3').text, 'syif ini?');
     const creditsPath = path.join(dir, 'src/assets/credits/public-credits.json');
@@ -221,84 +201,3 @@ test('public gate requires fresh candidate-bound synthetic authorization for the
     assert.equal(build.status, 0, build.stderr + build.stdout);
   } finally { rmSync(dir, { recursive: true, force: true }); }
 });
-
-async function checkPublicProgress(registry, projection, manifest) {
-  const { createServer } = await import('vite');
-  const server = await createServer({ configFile: false, server: { middlewareMode: true }, appType: 'custom' });
-  globalThis.__LANG_FIX_COMPATIBILITY__ = registry;
-  try {
-    const compat = await server.ssrLoadModule('/src/domain/lang-fix-compatibility.ts');
-    const attempt = await server.ssrLoadModule('/src/domain/runtime-puzzle-attempt.ts');
-    const progress = await server.ssrLoadModule('/src/domain/puzzle-progress.ts');
-    const journey = await server.ssrLoadModule('/src/domain/daily-journey.ts');
-    const transfer = await server.ssrLoadModule('/src/domain/progress-transfer.ts');
-    const edition = await server.ssrLoadModule('/src/domain/edition-progress.ts');
-    const scheduling = await server.ssrLoadModule('/src/domain/review-scheduling.ts');
-    const reviews = await server.ssrLoadModule('/src/domain/review-progress.ts');
-    const { TIME_ZONE_RULES_VERSION } = await server.ssrLoadModule('/src/domain/calendar.ts');
-    const oldManifest = read('artifacts/PACK-04/candidate/evaluationManifest.json');
-    const puzzle = projection.puzzles.find(p => p.id === 'l38-puzzle');
-    const routes = oldManifest.puzzles.find(p => p.id === puzzle.id);
-    const profileId = 'local-profile', time = '2026-01-03T02:17:00.000Z';
-    const attempts = [], sessions = [];
-    for (const [index, step] of puzzle.steps.entries()) {
-      const context = attempt.openAttemptContext(oldManifest, readProjection(), puzzle.id, step.id);
-      assert.ok(context);
-      const response = routes.steps[index].responseRoutes.find(r => r.outcome === 'accepted').response;
-      const edited = attempt.transitionAttempt(context, attempt.initialAttempt(context), { kind: 'edit', draft: response }).state;
-      const state = attempt.transitionAttempt(context, edited, { kind: 'submit', id: 'old-attempt-' + index, submittedAtUtc: time }).state;
-      assert.equal(state.phase, 'accepted');
-      attempts.push({ id: 'old-attempt-' + index, profileId, stepId: step.id, contentVersionId: context.ref.pack.contentVersionId,
-        answerVariantId: progress.attemptVariantId(response), outcome: 'correct', answeredAt: time,
-        snapshot: { prompt: 'Synthetic', options: [], feedback: 'Synthetic' } });
-      sessions.push({ id: progress.puzzleSessionId(profileId, state.ref), profileId, revision: index + 1, scheduleAnchorUtc: time, state });
-    }
-    const oldSession = sessions.at(-1);
-    const current = attempt.openAttemptContext(manifest, projection, puzzle.id, puzzle.steps[0].id);
-    const ids = puzzle.steps.map(s => s.id);
-    const resumed = compat.langFixResumeState(sessions[6], current.ref, ids);
-    assert.equal(resumed.ref.stepId, ids[7]);
-    assert.equal(attempt.resumeAttempt(attempt.openAttemptContext(manifest, projection, puzzle.id, ids[7]), resumed).kind, 'resumed');
-    assert.equal(compat.langFixResumeState({ ...oldSession, state: { ...oldSession.state,
-      ref: { ...oldSession.state.ref, pack: { ...oldSession.state.ref.pack, checksum: '0'.repeat(64) } } } }, current.ref, ids), null);
-    const ed = projection.editions.find(e => e.puzzleInstanceId === puzzle.id);
-    const open = { profileId, editionId: ed.id, sparkId: ed.sparkId, contentVersionId: registry.source.contentVersionId,
-      packChecksum: registry.source.checksum, openedAtUtc: time };
-    open.id = edition.editionOpenId(profileId, open.contentVersionId, open.packChecksum, ed.id, ed.sparkId);
-    const status = list => journey.deriveDailyJourney(projection, { profileId, attempts: list,
-      sessions: [oldSession], opens: [open], dueCount: 1 }, time, time, 'personal').stops.find(s => s.id === ed.id);
-    assert.equal(status(attempts).status, 'complete');
-    assert.equal(status(attempts).completedSteps, 8);
-    assert.equal(status(attempts.slice(0, 7)).completedSteps, 7);
-    const step = puzzle.steps[0];
-    const prompt = projection.reviewPrompts.find(p => p.targetId === step.targetId && p.introducedByEditionId === ed.id);
-    assert.ok(prompt);
-    const clock = { version: '1.0.0', algorithm: 'review-v1', nowUtc: time, lastObservedNowUtc: time,
-      profileTimezone: 'Asia/Kuala_Lumpur', timezoneRulesVersion: TIME_ZONE_RULES_VERSION };
-    const transition = scheduling.firstReviewSchedule({ clock, eventId: 'old-review', scheduleId: 'old-schedule',
-      profileId, targetId: step.targetId, reviewPromptId: prompt.id, promptContentVersionId: registry.source.contentVersionId,
-      editionOrdinal: 1 });
-    const file = { format: 'bm-boleh-progress-export', formatVersion: '1.6.0', exportedAt: time,
-      profile: { id: profileId, reviewTimezone: clock.profileTimezone, createdAt: time, lastObservedNowUtc: time },
-      attempts, savedTargets: [], puzzleSessions: [oldSession], editionOpens: [open],
-      reviewRecords: [reviews.reviewRecord(clock, transition, null)] };
-    const imported = transfer.validateProgressFile(JSON.stringify(file));
-    assert.ok(transfer.planProgressImport(imported, undefined, [], [], []).every(e => e.disposition === 'addition'));
-    assert.equal(compat.canUseLangFixReview(transition.schedule, projection, imported.puzzleSessions), true);
-    assert.equal(compat.canUseLangFixReview(transition.schedule, { ...projection,
-      contentVersionRef: { ...projection.contentVersionRef, checksum: '0'.repeat(64) } }, imported.puzzleSessions), false);
-    assert.equal(compat.canUseLangFixReview(transition.schedule, projection, []), false);
-  } finally {
-    delete globalThis.__LANG_FIX_COMPATIBILITY__;
-    await server.close();
-  }
-  const unconfigured = await createServer({ configFile: false, server: { middlewareMode: true }, appType: 'custom' });
-  try {
-    const disabled = await unconfigured.ssrLoadModule('/src/domain/lang-fix-compatibility.ts');
-    assert.equal(disabled.isLangFixTarget(projection.contentVersionRef), false);
-  } finally { await unconfigured.close(); }
-}
-
-function readProjection() {
-  return projection;
-}

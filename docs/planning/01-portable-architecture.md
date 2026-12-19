@@ -30,7 +30,7 @@ The product has five seams: **content pack**, **domain rules**, **presentation**
 | Puzzle runner | Template rendering contract, input normalization, answer evaluation, hint state, completion | Browser APIs, authoring policy, analytics identity |
 | Review scheduler | Due-date calculation, algorithm version, deferral and outcome rules | Timezone guessing inside views or a required daily streak |
 | Journey/presentation | Today, Archive, Puzzle, Feedback, Spark, Save, Review, recovery and accessibility state | Canonical content duplication or direct IndexedDB calls |
-| Progress repository | Attempts, completion, saves, review events, export/import, migrations | Editorial source data or game copy |
+| Progress repository | Attempts, completion, saves, review events, current-format export/import | Editorial source data or game copy |
 | Content QA/release tooling | Schema validation, IDs/references, rights/review gate, pack manifest | Changing published history silently |
 | Event port | Allowlisted product event shape | Raw answers, notes, learner identity, language-learning content |
 
@@ -58,9 +58,9 @@ Content operations use repository artifacts, not a runtime CMS: generation and r
 | Source record / evidence link | `SourceRecord(id, title, creatorAttribution, publisher?, canonicalUrl?, publishedAt?, accessDate, attributionText, usageMode, rightsRecordIds)`; `EvidenceLink(id, subjectType, subjectId, sourceId, claim, locator)` | Each link identifies exactly one subject type (`target`, `linguisticRecord`, `spark`, `step`, or `reviewPrompt`) and its matching stable subject ID, one source ID, and the specific claim/locator. Any subject with a factual/source-backed claim has one or more links; a source may support many links. Every source record names creator/attribution, citation details and usage mode; reused excerpts/media also link to an explicit rights decision. |
 | Rights record | `id`, `subjectType`, `subjectId`, `licenseOrConsent`, `attribution`, `permittedUses`, `expiresAt?`, `revokedAt?`, `status` | The typed subject is exactly one `sourceRecord` or `contentAsset`; `subjectId` must resolve to that type. Rights are separate from factual citations and editorial decisions. Unknown, pending, expired or revoked rights block public use of that source material or asset. |
 | Editorial review | `id`, `subjectType`, `subjectId`, `locale`, `reviewerQualification`, `decision`, `date`, `notes` | Review evidence is versioned and distinct from agent review or source citation. Required human/editorial approval is a separate release gate. |
-| Content version | `id`, `packId`, `entityId`, `entityVersion`, `checksum` | Immutable release reference used by attempts, prompts and migration records; an ID alone is not historical content. |
-| Review schedule (current projection) | `id`, `profileId`, `reviewPromptId`, `targetId`, `contentVersionId`, `promptSnapshot`, `stage`, `intervalDays`, `dueAt`, `deferUntil?`, `scheduledAt`, `lastEventId` | At most one active schedule per profile/target; derived from append-only review events. `scheduledAt` is the immutable UTC instant of its initial schedule-created event, retained across answer, defer and same-schedule prompt migration. `promptSnapshot` or immutable-version lookup keeps the due prompt portable after a pack-cache update. |
-| Review event | `id`, `scheduleId`, `eventType`, `occurredAt`, `outcome?`, `answeredAt?`, `timezone`, `localDate`, `timezoneRulesVersion`, `reviewAlgorithmId`, `intervalDays?`, `dueAt?`, `migratedFrom?`, `reason?` | Schedule, answer, defer, migration and withdrawal are immutable events. `occurredAt` is the UTC event instant; due calculations can be replayed from their stored input and output, including the timezone-rules version used to resolve a wall time. |
+| Content version | `id`, `packId`, `entityId`, `entityVersion`, `checksum` | Immutable release reference used by attempts and prompts; an ID alone is not historical content. |
+| Review schedule (current projection) | `id`, `profileId`, `reviewPromptId`, `targetId`, `contentVersionId`, `promptSnapshot`, `stage`, `intervalDays`, `dueAt`, `deferUntil?`, `scheduledAt`, `lastEventId` | At most one active schedule per profile/target; derived from append-only review events. `scheduledAt` is the immutable UTC instant of its initial schedule-created event, retained across answer and defer. `promptSnapshot` or immutable-version lookup keeps the due prompt portable after a pack-cache update. |
+| Review event | `id`, `scheduleId`, `eventType`, `occurredAt`, `outcome?`, `answeredAt?`, `timezone`, `localDate`, `timezoneRulesVersion`, `reviewAlgorithmId`, `intervalDays?`, `dueAt?` | Schedule, answer and defer are immutable events. `occurredAt` is the UTC event instant; due calculations can be replayed from their stored input and output, including the timezone-rules version used to resolve a wall time. |
 | Profile | `id`, `reviewTimezone`, `lastObservedNowUtc`, `createdAt`, `exportVersion` | MVP has one local guest profile; timezone and monotonic clock state travel with its progress export/import. |
 | Saved target | `id`, `profileId`, `targetId`, `contextRef`, `createdAt`, `contentVersionId` | References a stable target; never duplicates visible copy as a second language record. |
 | Attempt | `id`, `profileId`, `stepId`, `contentVersionId`, `answerVariantId`, `outcome`, `answeredAt`, `snapshot`, `redactedAt?` | Snapshot preserves the historical prompt, options and feedback when rights permit. Redaction retains IDs/checksum/provenance and a reason but removes withdrawn text. |
@@ -99,13 +99,13 @@ Release, editorial-review, rights-decision, and agent-review workflow statuses b
 
 ## 4. Stable history and versioning
 
-- Content versions are immutable after release. Fixes create a new `packVersion` or entity revision and a migration note.
+- Content versions are immutable. Fixes create a new `packVersion` or entity revision.
 - Each attempt stores stable IDs, exact content/template versions, chosen variant, and a minimal immutable snapshot of prompt/options/feedback. Export includes that snapshot unless a rights/privacy withdrawal requires redaction. A version ID without a retrievable immutable version or snapshot is insufficient for historical replay.
-- The current content pack may replace its cache atomically; it need not retain every old pack binary. Progress export carries required snapshots and version checksums. A pending review is pinned to the exact still-approved prompt version that created it. After it is answered, the next schedule may use the latest eligible prompt version for that target.
-- If a critical content correction or rights revocation invalidates a pending prompt, migration must be explicit: either point the schedule to a reviewed, rights-cleared replacement prompt for the same target, preserving `dueAt`, stage and a `migratedFrom` event, or withdraw it and record a reason. Withdrawn text is redacted from history/export; IDs, hashes and the reason remain. Never silently show obsolete or unlicensed copy.
+- The current content pack may replace its cache atomically. Progress retains version references and available snapshots. A pending review is usable only when its content version matches the available pack.
+- If a correction or rights withdrawal invalidates a pending prompt, do not display or substitute its text. Preserve the local record and report the content as unavailable.
 - Removing an item changes its status to `retired`; it does not erase the target ID needed by history or exports.
 - Import validates export format, checks IDs and schema, previews conflicts, and only then applies. Merge is by record ID and latest event timestamp with a conflict report; it never silently overwrites later progress.
-- Schema migration functions are pure transformations with `fromVersion`, `toVersion`, deterministic output, and a retained source export until success is confirmed.
+- Only the current progress format is accepted. Reject unsupported formats without changing local progress.
 
 ## 5. Time and review contract
 
@@ -133,7 +133,7 @@ The following are deterministic `review-v1` expected-output vectors (Kuala Lumpu
 | Day 30 released, incomplete | Day 30 releases at 2027-03-02 00:00 `Asia/Kuala_Lumpur`; the learner has not completed its five steps or opened its Spark | Today continues to show Day 30 as the current edition and an oldest-incomplete route; do not show pack-complete. |
 | Day 30 complete, older edition incomplete | All five Day 30 puzzle steps are completed and its Spark is opened on 2027-03-02; Day 14 is still incomplete | Keep the oldest-incomplete Day 14 catch-up route; do not show pack-complete. Previously due schedules remain. |
 | Pack complete | All five puzzle steps and Sparks are completed for Editions 01–30; previously due schedules remain | Today switches to pack-complete, no Day 31, and the unchanged due queue/archive/saved routes remain available. |
-| Prompt correction/withdrawal | Pending schedule points to version V1; a critical correction or rights withdrawal invalidates V1 | Either explicitly migrate to an eligible reviewed same-target V2 preserving `dueAt` and stage and recording `migratedFrom`, or withdraw with reason and redact text from history/export. |
+| Prompt correction/withdrawal | A pending schedule points to unavailable content | Report the item unavailable without displaying withdrawn text or rebinding the schedule. |
 
 If a timezone has an ambiguous local 05:00, resolve to the earlier instant; if 05:00 is skipped, choose the first valid instant after that wall time. Persist the timezone database/rule version used in a scheduler test report so the expected conversion remains reproducible.
 
@@ -173,7 +173,7 @@ The UI receives explicit persistence outcomes. First write the action to the Ind
 
 ### IndexedDB MVP adapter
 
-Use separate stores for `profile`, `attemptEvents`, `savedTargets`, `reviewEvents`, `pendingActions`, and `migrationMetadata`. A consented research run may additionally use `researchConsent` and `researchEvents`; these are separate from the learner's progress and `PortableProgressFile`, can be cleared locally, and `researchEvents` is populated only after an acknowledged `researchConsent` record exists. Content pack cache is separate from progress. Keep an in-memory fallback only for the current session, with an explicit warning that progress is not durable. No domain module imports IndexedDB directly.
+Use separate stores for `profile`, `attemptEvents`, `savedTargets`, `reviewEvents`, and `pendingActions`. A consented research run may additionally use `researchConsent` and `researchEvents`; these are separate from the learner's progress and `PortableProgressFile`, can be cleared locally, and `researchEvents` is populated only after an acknowledged `researchConsent` record exists. Content pack cache is separate from progress. Keep an in-memory fallback only for the current session, with an explicit warning that progress is not durable. No domain module imports IndexedDB directly.
 
 ### Offline behavior
 
@@ -195,11 +195,11 @@ flowchart LR
   LS -. never rewrites .-> P
 ```
 
-| Boundary | Producer / source of truth | Consumer | Storage | Export/import | Future migration |
+| Boundary | Producer / source of truth | Consumer | Storage | Export/import | Current handling |
 |---|---|---|---|---|---|
-| Authoring graph → learner pack | Repository-owned source records and accepted internal release manifest; the deterministic allowlist projection produces the learner pack | Content validator, static build, then `ContentRepository` | Versioned JSON asset and browser cache keyed by pack/version; deployed as a static file | No learner-side content editing/import. Rebuild a new immutable pack version from accepted repository sources | Pure content-schema migration creates a new pack version; historical attempts keep their content version/snapshot and IDs |
+| Authoring graph → learner pack | Repository-owned source records and accepted internal release manifest; the deterministic allowlist projection produces the learner pack | Content validator, static build, then `ContentRepository` | Versioned JSON asset and browser cache keyed by pack/version; deployed as a static file | No learner-side content editing/import. Rebuild a new immutable pack version from accepted repository sources | Reject unsupported content versions; never rebind historical records |
 | Pack → domain/UI | `ContentRepository` resolves stable IDs from the selected pack version | Puzzle runner, scheduler and presentation through domain ports | Pack cache is replaceable; domain/UI holds references and transient view state | Not exported as learner progress | Another client/renderer implements the same repository and domain contracts; browser APIs stay in the client adapter |
-| Domain → learner progress | Progress events produced by local domain actions; learner progress is its own source of truth, separate from content | `ProgressRepository` and accessible UI state | MVP: device-local IndexedDB adapter; session-only memory fallback is reported as non-durable | Explicit `bm-boleh-progress-export` JSON export; import validates, previews conflicts, then applies; no automatic upload/sync | Versioned deterministic migration from `formatVersion` to a new version; preserve source export until successful apply |
+| Domain → learner progress | Progress events produced by local domain actions; learner progress is its own source of truth, separate from content | `ProgressRepository` and accessible UI state | MVP: device-local IndexedDB adapter; session-only memory fallback is reported as non-durable | Explicit `bm-boleh-progress-export` JSON export; import validates, previews conflicts, then applies; no automatic upload/sync | Reject unsupported `formatVersion` values before applying any changes |
 | Repository port → device/provider | Port interfaces are defined by the application domain; adapters own concrete APIs | Content/progress domain services | Browser cache and IndexedDB are adapter choices only | Export format does not expose IndexedDB keys or provider-specific types | Replace with another browser store, file, SQLite or future sync adapter without changing IDs or export meaning; backend/cloud sync is outside this MVP |
 | Optional research events | Allowlisted local event port after explicit research consent | Local research-event store and explicit research export | Separate local store, not learner progress | Distinct consented research export | New sink requires privacy and scope review; do not add raw answers, notes, learner identity, learning text or workflow metadata |
 
@@ -207,7 +207,7 @@ No browser, IndexedDB, Cache API, service-worker, Figma, hosting-provider, or fu
 
 | Portability dimension | Contract now | Future replacement path |
 |---|---|---|
-| Content | Canonical JSON, schema, stable IDs, provenance | CMS or API exports the same pack format; add schema migration. |
+| Content | Canonical JSON, schema, stable IDs, provenance | A future CMS or API must produce the supported pack format. |
 | Game logic | Pure evaluation/scheduling functions and template IDs | Another browser/native client runs the same contract or conformance vectors. |
 | UI | Semantic states and design tokens; no Figma plugin runtime dependency | Rebuild components in another framework while preserving state/accessibility behavior. |
 | Storage | Repository interface plus versioned JSON | Add SQLite/cloud adapter; keep export format independent of vendor database. |

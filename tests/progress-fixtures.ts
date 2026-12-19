@@ -16,7 +16,7 @@ export function saveAction(id = "save-1"): Extract<LocalAction, { kind: "save-ta
     id, profileId: "profile-1", occurredAt: "2027-02-08T06:00:00Z", kind: "save-target",
     savedTarget: {
       id: `target-record-${id}`, profileId: "profile-1", targetId: "target-1",
-      contextRef: "spark-1", contentVersionId: "version-1", createdAt: "2027-02-08T06:00:00Z",
+      contextRef: "spark-1", contentVersionId: "version-1", packChecksum: "a".repeat(64), createdAt: "2027-02-08T06:00:00Z",
     },
   };
 }

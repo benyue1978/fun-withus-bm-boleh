@@ -123,10 +123,7 @@ export function generateCredits() {
     if (hash(bytes) !== expected) throw Error('Stale source pin: ' + path);
     return JSON.parse(bytes);
   };
-  const config = JSON.parse(readFileSync('content/local-assembled-candidate.json'));
-  if (config.sha256 !== pins.manifest || config.manifest !== 'artifacts/PACK-04/candidate-manifest.json')
-    throw Error('Candidate configuration changed');
-  readPinned(config.manifest, pins.manifest);
+  readPinned('artifacts/PACK-04/candidate-manifest.json', pins.manifest);
   const pack = readPinned('artifacts/PACK-04/candidate/pack.json', pins.pack);
   const exceptions = readPinned('artifacts/RIGHTS-01/exceptions.json', pins.exceptions);
   const links = readPinned('artifacts/ATTR-01/source-link-overrides.json', pins.links);

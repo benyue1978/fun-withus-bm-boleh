@@ -159,7 +159,7 @@ export function LearnerProgressTransfer({ onPendingChange, onExit }: {
     {exportNotice && <p role="status" aria-live="polite">{exportNotice}</p>}
     <hr />
     <h2>Import progress</h2>
-    <p>Supported file versions are 1.0 through 1.4. Version 1.4 can pin saved phrases to a content checksum. Older files remain valid, but saves without a checksum are treated as unpinned and will be shown as unavailable rather than matched to a different pack.</p>
+    <p>Only progress files in version 1.6 are supported. Saved phrases and puzzle sessions are tied to their content checksums.</p>
     <label htmlFor="progress-file">Choose a progress JSON file</label>
     <input ref={fileInput} id="progress-file" type="file" accept=".json,application/json" disabled={busy}
       onChange={event => void selectedFile(event.currentTarget.files?.[0])} />
@@ -174,7 +174,6 @@ export function LearnerProgressTransfer({ onPendingChange, onExit }: {
         <dt>Review events</dt><dd>{(preview.file.reviewRecords ?? []).length}</dd>
         <dt>Puzzle sessions</dt><dd>{(preview.file.puzzleSessions ?? []).length}</dd>
         <dt>Story openings</dt><dd>{(preview.file.editionOpens ?? []).length}</dd>
-        <dt>Legacy saves without content checksum</dt><dd>{preview.file.savedTargets.filter(s => !s.packChecksum).length}</dd>
       </dl>
       {summary.conflict > 0 && <p role="alert">Conflicts must be resolved on this device before import. This file will not overwrite local progress.</p>}
       {summary.conflict === 0 && <label className="transfer-confirm">

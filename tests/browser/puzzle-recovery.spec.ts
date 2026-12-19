@@ -1,3 +1,4 @@
+import { selectResponse, stepsFor } from "./current-pack";
 import { expect, test, type Page } from "@playwright/test";
 
 const base = process.env.PUZZLE_TEST_BASE_URL ?? "http://127.0.0.1:4174";
@@ -23,14 +24,14 @@ async function restoreTransactions(page: Page) {
 
 async function openPuzzle(page: Page, fromToday = false) {
   await page.clock.setFixedTime(boundary);
-  await page.goto(base + (fromToday ? "/learn" : "/learn/puzzle"));
-  if (fromToday) await page.getByRole("button", { name: "Start lesson" }).click();
+  await page.goto(base + "/learn");
+  await page.getByRole("button", { name: "Start lesson" }).click();
   await expect(page.getByRole("radio").first()).toBeVisible();
 }
 
 async function chooseFirst(page: Page) {
-  await page.getByRole("radio").first().click();
-  await expect(page.getByRole("radio").first()).toBeChecked();
+  await selectResponse(page, stepsFor(1)[0]);
+  await expect(page.locator('input[value="' + stepsFor(1)[0].answerVariants.find(a => a.decision === "accept")!.response.optionId + '"]')).toBeChecked();
   await expect(page.getByRole("button", { name: "Check answer" })).toBeEnabled();
 }
 
@@ -49,9 +50,9 @@ test("a stale submission offers a reload after another tab commits", async ({ pa
   await openPuzzle(page);
   await openPuzzle(second);
   await chooseFirst(page);
-  await second.getByRole("radio").first().click();
+  await selectResponse(second, stepsFor(1)[0]);
   await second.getByRole("button", { name: "Reload saved progress" }).click();
-  await expect(second.getByRole("radio").first()).toBeChecked();
+  await expect(second.locator('input[value="' + stepsFor(1)[0].answerVariants.find(a => a.decision === "accept")!.response.optionId + '"]')).toBeChecked();
 
   await page.getByRole("button", { name: "Check answer" }).click();
   await expect(page.getByRole("heading", { name: "That fits the situation" })).toBeVisible();
@@ -66,19 +67,19 @@ test("a stale submission offers a reload after another tab commits", async ({ pa
 test("quota failure keeps the puzzle open and retries the same checkpoint", async ({ page }) => {
   await openPuzzle(page, true);
   await failTransactions(page);
-  await page.getByRole("radio").first().click();
+  await selectResponse(page, stepsFor(1)[0]);
   const retry = page.getByRole("button", { name: "Retry saving progress" });
   await expect(retry).toBeVisible();
   await expect(page.getByRole("button", { name: "Today" })).toBeDisabled();
   await page.getByRole("link", { name: "BM Boleh" }).dispatchEvent("click");
-  await expect(page).toHaveURL(/\/learn\/puzzle$/);
+  await expect(page).toHaveURL(/\/learn\/puzzle(?:\?|$)/);
   await page.goBack();
-  await expect(page).toHaveURL(/\/learn\/puzzle$/);
+  await expect(page).toHaveURL(/\/learn\/puzzle(?:\?|$)/);
   await expect(retry).toBeVisible();
 
   await restoreTransactions(page);
   await retry.click();
-  await expect(page.getByRole("radio").first()).toBeChecked();
+  await expect(page.locator('input[value="' + stepsFor(1)[0].answerVariants.find(a => a.decision === "accept")!.response.optionId + '"]')).toBeChecked();
   await page.getByRole("button", { name: "Check answer" }).click();
   await expect(page.getByRole("heading", { name: "That fits the situation" })).toBeVisible();
   expect(await attemptCount(page)).toBe(1);
@@ -107,8 +108,7 @@ test("hinted wrong answer resumes and a correct retry records each submission on
   await expect(page.getByText("Hint 1 of 2", { exact: true })).toBeVisible();
   await page.getByRole("button", { name: "Reveal a little more" }).click();
   await expect(page.getByText("Hint 2 of 2", { exact: true })).toBeVisible();
-  await page.getByRole("radio").nth(1).click();
-  await expect(page.getByRole("radio").nth(1)).toBeChecked();
+  await selectResponse(page, stepsFor(1)[0], "reject");
   await expect(page.getByRole("button", { name: "Check answer" })).toBeEnabled();
   await page.getByRole("button", { name: "Check answer" }).click();
   await expect(page.getByRole("heading", { name: "Try again" })).toBeVisible();
@@ -126,9 +126,9 @@ test("Continue persists step two before it is shown, including an immediate relo
   await chooseFirst(page);
   await page.getByRole("button", { name: "Check answer" }).click();
   await page.getByRole("button", { name: "Continue" }).click();
-  await expect(page.getByText("Step 2 of 5")).toBeVisible();
+  await expect(page.getByText("Step 2 of 8")).toBeVisible();
   await page.reload();
-  await expect(page.getByText("Step 2 of 5")).toBeVisible();
+  await expect(page.getByText("Step 2 of 8")).toBeVisible();
   expect(await attemptCount(page)).toBe(1);
 });
 
@@ -145,9 +145,9 @@ test("a failed Continue save can be retried without losing the accepted step", a
   await expect(page.getByRole("button", { name: "Today" })).toBeDisabled();
   await restoreTransactions(page);
   await page.getByRole("button", { name: "Retry saving progress" }).click();
-  await expect(page.getByText("Step 2 of 5")).toBeVisible();
+  await expect(page.getByText("Step 2 of 8")).toBeVisible();
   await page.reload();
-  await expect(page.getByText("Step 2 of 5")).toBeVisible();
+  await expect(page.getByText("Step 2 of 8")).toBeVisible();
   expect(await attemptCount(page)).toBe(1);
 });
 
@@ -159,7 +159,7 @@ test("an already loaded route opens the puzzle offline and restores its checkpoi
   await context.setOffline(true);
   try {
     await page.getByRole("button", { name: "Resume lesson" }).click();
-    await expect(page.getByRole("radio").first()).toBeChecked();
+    await expect(page.locator('input[value="' + stepsFor(1)[0].answerVariants.find(a => a.decision === "accept")!.response.optionId + '"]')).toBeChecked();
     await page.getByRole("button", { name: "Check answer" }).click();
     await expect(page.getByRole("heading", { name: "That fits the situation" })).toBeVisible();
     expect(await attemptCount(page)).toBe(1);
@@ -174,7 +174,8 @@ for (const scenario of [
 ]) {
   test(`a ${scenario.name} crash recovers the original review day`, async ({ page }) => {
     await page.clock.setFixedTime(new Date(scenario.observed ?? "2027-02-01T15:59:00.000Z"));
-    await page.goto(base + "/learn/puzzle");
+    await page.goto(base + "/learn");
+    await page.getByRole("button", { name: "Start lesson" }).click();
     await chooseFirst(page);
     if (scenario.observed) {
       await page.clock.setFixedTime(new Date("2027-02-01T15:59:00.000Z"));

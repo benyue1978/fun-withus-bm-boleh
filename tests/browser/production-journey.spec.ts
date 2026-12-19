@@ -2,13 +2,14 @@ import { openArchiveLesson } from "./archive-helpers";
 import { expect, test, type Page } from "@playwright/test";
 import { mkdir } from "node:fs/promises";
 import { readFile } from "node:fs/promises";
+import { selectResponse, stepsFor } from "./current-pack";
 
 test.use({ baseURL: "http://127.0.0.1:4187" });
 
 test("personal lesson progress transfers and resumes offline", async ({ page, browser }) => {
   await page.goto("/");
   await page.getByRole("button", { name: "Start lesson" }).click();
-  await page.getByRole("radio").first().check();
+  await selectResponse(page, stepsFor(1)[0]);
   await page.getByRole("button", { name: "Check answer" }).click();
   await page.getByRole("button", { name: "Continue", exact: true }).click();
   await page.getByRole("button", { name: "Return to route" }).click();
@@ -29,9 +30,9 @@ test("personal lesson progress transfers and resumes offline", async ({ page, br
     await expect(other.getByRole("status").filter({ hasText: "Import complete" })).toBeVisible();
     await other.getByRole("button", { name: "Back to today" }).click();
     await other.getByRole("button", { name: "Resume lesson" }).click();
-    await expect(other.getByText("Step 2 of 5")).toBeVisible();
+    await expect(other.getByText("Step 2 of 8")).toBeVisible();
     await other.reload();
-    await expect(other.getByText("Step 2 of 5")).toBeVisible();
+    await expect(other.getByText("Step 2 of 8")).toBeVisible();
   } finally { await restored.close(); }
 
   const legacyContext = await browser.newContext({ serviceWorkers: "block" });
@@ -43,17 +44,8 @@ test("personal lesson progress transfers and resumes offline", async ({ page, br
     await legacyPage.goto("http://127.0.0.1:4187/learn/progress");
     await legacyPage.getByLabel("Choose a progress JSON file").setInputFiles({ name: "legacy.json", mimeType: "application/json",
       buffer: Buffer.from(JSON.stringify(legacy)) });
-    await legacyPage.getByLabel("I reviewed this preview and want to add the listed progress.").check();
-    await legacyPage.getByRole("button", { name: "Apply import" }).click();
-    await expect(legacyPage.getByRole("status").filter({ hasText: "Import complete" })).toBeVisible();
-    const projection = "**/content/learner/projection-*.json";
-    await legacyPage.route(projection, route => route.abort());
-    await legacyPage.getByRole("button", { name: "Back to today" }).click();
-    await expect(legacyPage.getByRole("heading", { name: "Route unavailable" })).toBeVisible();
-    await legacyPage.unroute(projection);
-    await legacyPage.getByRole("button", { name: "Try again" }).click();
-    await expect(legacyPage.getByRole("button", { name: "Start current version" })).toBeVisible();
-    await expect(legacyPage.getByText("Earlier progress is preserved. Start this version to continue.")).toBeVisible();
+    await expect(legacyPage.getByRole("alert").filter({ hasText: "not a supported progress export" })).toBeVisible();
+    await expect(legacyPage.getByRole("button", { name: "Apply import" })).toHaveCount(0);
   } finally { await legacyContext.close(); }
 });
 
@@ -75,15 +67,15 @@ test("gated production journey plays, reads, saves and recovers offline", async 
   expect(manifest.packPath).toMatch(/^content\/learner\/projection-[a-f0-9]{64}\.json$/);
   expect(manifest.files.some((file: { path: string }) => file.path.includes("smoke-pack"))).toBe(false);
   await page.getByRole("button", { name: "Start lesson" }).click();
-  for (let step = 0; step < 5; step++) {
+  for (let step = 0; step < 8; step++) {
     await expect(page.getByRole("button", { name: "Check answer" })).toBeVisible();
     if (step === 0) {
       await page.getByRole("button", { name: "Show hint" }).click();
-      await page.getByRole("radio").nth(1).check();
+      await selectResponse(page, stepsFor(1)[step], "reject");
       await page.getByRole("button", { name: "Check answer" }).click();
       await page.getByRole("button", { name: "Retry", exact: true }).click();
     }
-    await page.getByRole("radio").first().check();
+    await selectResponse(page, stepsFor(1)[step]);
     await page.getByRole("button", { name: "Check answer" }).click();
     await page.getByRole("button", { name: "Continue", exact: true }).click();
   }
@@ -106,6 +98,7 @@ test("gated production journey plays, reads, saves and recovers offline", async 
   await capture(page, "review-390");
   await page.getByLabel("Your reply").fill("Synthetic response model.");
   await page.getByRole("button", { name: "Check answer" }).click();
+  await page.getByRole("button", { name: "It fits" }).click();
   await expect(page.getByRole("heading", { name: "Review feedback" })).toBeVisible();
 });
 
@@ -147,7 +140,7 @@ for (const width of [320, 390, 768, 1440]) {
 }
 
 for (const [day, heading, feedback] of [
-  ["02", "Word form and meaning", "That meaning fits"],
+  ["02", "Situation and register", "That fits the situation"],
   ["03", "Arrange the sentence", "That fits the sentence"],
   ["04", "Match context and expression", "That fits the contexts"],
 ] as const) {
@@ -157,21 +150,10 @@ for (const [day, heading, feedback] of [
     await page.getByRole("button", { name: "Archive" }).click();
     await openArchiveLesson(page, `Open Lesson ${day}`);
     await expect(page.getByRole("heading", { name: heading })).toBeVisible();
-    if (day === "02") {
-      const first = page.getByRole("radio").first();
-      await first.focus();
-      await page.keyboard.press("Space");
-      await expect(first).toBeChecked();
-      await expect(first).toBeFocused();
-    }
-    if (day === "04") {
-      const selects = page.getByRole("combobox");
-      await selects.nth(0).selectOption(`edition-${day}-step-1-expression-1`);
-      await selects.nth(1).selectOption(`edition-${day}-step-1-expression-2`);
-    }
+    await selectResponse(page, stepsFor(Number(day))[0]);
     await page.getByRole("button", { name: "Check answer" }).click();
     await expect(page.getByRole("heading", { name: feedback })).toBeVisible();
     await page.getByRole("button", { name: "Continue", exact: true }).click();
-    await expect(page.getByText("Step 2 of 5")).toBeVisible();
+    await expect(page.getByText("Step 2 of 8")).toBeVisible();
   });
 }

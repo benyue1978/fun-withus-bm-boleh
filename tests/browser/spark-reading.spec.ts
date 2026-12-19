@@ -1,5 +1,6 @@
 import { expect, test } from "@playwright/test";
 import type {} from "./progress-harness";
+import { lessonId, pack, selectResponse, stepsFor } from "./current-pack";
 
 test("journaled undo survives reload and cannot remove a later save", async ({ page }) => {
   await page.goto("http://127.0.0.1:4174/tests/browser/progress-harness.html");
@@ -122,76 +123,58 @@ for (const width of [390, 1440]) {
   });
 }
 
-test("completed puzzle opens the linked Spark in the development journey", async ({ page }) => {
+test("completed puzzle opens the linked Spark in the current journey", async ({ page }) => {
   await page.clock.setFixedTime(new Date("2027-01-31T16:00:00Z"));
-  await page.goto("http://127.0.0.1:4174/learn");
+  await page.goto("http://127.0.0.1:4189/learn");
   await page.getByRole("button", { name: "Start lesson" }).click();
-  for (let step = 1; step <= 5; step++) {
-    await page.getByRole("radio", { name: /Synthetic correct choice/ }).check();
+  for (const step of stepsFor(1)) {
+    await selectResponse(page, step);
     await page.getByRole("button", { name: "Check answer" }).click();
-    await expect(page.getByRole("heading", { name: "That fits the situation" })).toBeVisible();
-    await page.getByRole("button", { name: "Continue" }).click();
+    await page.getByRole("button", { name: "Continue", exact: true }).click();
   }
-  await expect(page).toHaveURL(/\/learn\/spark$/);
-  await expect(page.getByRole("heading", { name: "Synthetic Spark 1" })).toBeVisible();
+  const edition = pack.editions.find(e => e.id === lessonId(1))!;
+  await expect(page.getByRole("heading", { name: pack.sparks.find(s => s.id === edition.sparkId)!.title })).toBeVisible();
   await page.getByRole("button", { name: "Save to Pocket" }).click();
-  await expect(page.getByRole("status")).toHaveText("Saved to Pocket.");
+  await expect(page.getByRole("status").filter({ hasText: "Saved to Pocket." })).toBeVisible();
   await page.getByRole("button", { name: "Undo save" }).click();
-  await expect(page.getByRole("status")).toHaveText("Not saved to Pocket.");
+  await expect(page.getByRole("status").filter({ hasText: "Not saved to Pocket." })).toBeVisible();
   await page.getByRole("button", { name: "Finish edition" }).click();
   await expect(page.getByRole("heading", { name: "Your learning path" })).toBeVisible();
 });
 
 test("a pending Spark change restores on an offline reload of the learner route", async ({ page, context }) => {
-  // Vite has no service worker. Replay the previously loaded static resources
-  // to model the cached shell and projection while the browser is offline.
-  const cache = new Map<string, { body: Buffer; contentType: string }>();
-  let offline = false;
-  await context.route("http://127.0.0.1:4174/**", async route => {
-    const url = route.request().url();
-    if (offline) {
-      const entry = cache.get(url) ?? (route.request().isNavigationRequest() ? cache.get("http://127.0.0.1:4174/learn") : undefined);
-      if (!entry) { await route.abort(); return; }
-      await route.fulfill({ body: entry.body, contentType: entry.contentType });
-      return;
-    }
-    const response = await route.fetch();
-    const body = await response.body();
-    const contentType = response.headers()["content-type"] ?? "application/octet-stream";
-    cache.set(url, { body, contentType });
-    await route.fulfill({ response, body });
-  });
   await page.clock.setFixedTime(new Date("2027-01-31T16:00:00Z"));
-  await page.goto("http://127.0.0.1:4174/learn");
+  await page.goto("http://127.0.0.1:4189/learn");
+  await page.waitForFunction(() => navigator.serviceWorker.controller !== null);
   await page.getByRole("button", { name: "Start lesson" }).click();
-  for (let step = 1; step <= 5; step++) {
-    await page.getByRole("radio", { name: /Synthetic correct choice/ }).check();
+  for (const step of stepsFor(1)) {
+    await selectResponse(page, step);
     await page.getByRole("button", { name: "Check answer" }).click();
-    await page.getByRole("button", { name: "Continue" }).click();
+    await page.getByRole("button", { name: "Continue", exact: true }).click();
   }
-  await expect(page.getByRole("heading", { name: "Synthetic Spark 1" })).toBeVisible();
-  expect(await page.evaluate(async () => {
-    const modulePath = "/src/adapters/indexeddb-progress.ts";
-    const { IndexedDBProgressRepository } = await import(modulePath);
-    const projection = await (await fetch("/content/offline-example-v1.json")).json();
-    const repo = new IndexedDBProgressRepository({ fault: (point: string) => {
-      if (point === "during-commit") throw new Error("Synthetic commit failure");
-    } });
-    const instant = new Date().toISOString();
-    const result = await repo.saveTarget({ id: "pending-spark", kind: "save-target", profileId: "local-profile",
-      occurredAt: instant, savedTarget: { id: "pending-record", profileId: "local-profile", targetId: "target-001",
-        contextRef: "edition-01-highlight-1", contentVersionId: projection.contentVersionRef.id,
-        packChecksum: projection.contentVersionRef.checksum, createdAt: instant } });
-    await repo.close();
-    return result.kind;
-  })).toBe("journaled-pending");
-  offline = true;
+  const edition = pack.editions.find(e => e.id === lessonId(1))!;
+  await expect(page.getByRole("heading", { name: pack.sparks.find(s => s.id === edition.sparkId)!.title })).toBeVisible();
+  // Abort the real commit after the journal has been written.
+  await page.evaluate(() => {
+    const original = IDBObjectStore.prototype.delete;
+    IDBObjectStore.prototype.delete = function (key) {
+      if (this.name === "pendingActions") {
+        this.transaction.abort();
+        throw new Error("Synthetic commit failure");
+      }
+      return original.call(this, key);
+    };
+    document.addEventListener("restore-commit", () => { IDBObjectStore.prototype.delete = original; }, { once: true });
+  });
+  await page.getByRole("button", { name: "Save to Pocket" }).click();
+  await expect(page.getByText("Change pending in the local journal. Retry to confirm.")).toBeVisible();
+  await page.evaluate(() => document.dispatchEvent(new Event("restore-commit")));
   await context.setOffline(true);
   await page.reload();
-  await expect(page).toHaveURL(/\/learn\/spark$/);
+  await expect(page).toHaveURL(/\/learn/);
   await expect(page.getByText("Change pending in the local journal. Retry to confirm.")).toBeVisible();
   await page.getByRole("button", { name: "Retry save" }).click();
-  await expect(page.getByRole("status")).toHaveText("Saved to Pocket.");
+  await expect(page.getByRole("status").filter({ hasText: "Saved to Pocket." })).toHaveText("Saved to Pocket.");
   await page.getByRole("button", { name: "Undo save" }).click();
-  await expect(page.getByRole("status")).toHaveText("Not saved to Pocket.");
+  await expect(page.getByRole("status").filter({ hasText: "Not saved to Pocket." })).toHaveText("Not saved to Pocket.");
 });

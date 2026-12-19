@@ -2,7 +2,6 @@ import { localDateTimeAt, TIME_ZONE_RULES_VERSION } from "./calendar";
 import type { EditionOpen } from "./edition-progress";
 import type { Attempt } from "./progress";
 import type { PuzzleSession } from "./puzzle-progress";
-import { langFixSourceSession } from "./lang-fix-compatibility";
 
 export interface JourneyProjection {
   schemaVersion?: string;
@@ -70,7 +69,7 @@ export function deriveDailyJourney(projection: JourneyProjection, progress: Jour
       storyTitle: projection.sparks?.find(spark => spark.id === edition.sparkId)?.title, totalSteps: steps.length, earlierVersions: 0 };
     if (progression === "calendar" && edition.releaseLocalDate > localDate)
       return { ...base, status: "upcoming", completedSteps: 0 };
-    if (!puzzle || !(projection.schemaVersion === "1.3.0" ? steps.length >= 7 && steps.length <= 9 : (projection.schemaVersion === undefined || projection.schemaVersion === "1.2.0") && steps.length === 5) || new Set(steps.map(s => s.id)).size !== steps.length)
+    if (!puzzle || (projection.schemaVersion !== "1.3.0" || steps.length < 7 || steps.length > 9) || new Set(steps.map(s => s.id)).size !== steps.length)
       return { ...base, status: "unavailable", completedSteps: 0 };
     const related = progress.sessions.filter(s => s.profileId === progress.profileId && s.state.ref.puzzle.id === puzzle.id);
     const bound = related.some(s => s.state.ref.pack.contentVersionId === version.id
@@ -83,23 +82,14 @@ export function deriveDailyJourney(projection: JourneyProjection, progress: Jour
       && s.state.ref.pack.checksum !== version.checksum);
     const correct = new Set(progress.attempts.filter(a => bound && !ambiguous && a.profileId === progress.profileId
       && a.contentVersionId === version.id && a.outcome === "correct").map(a => a.stepId));
-    const compatible = langFixSourceSession(progress.sessions, progress.profileId, puzzle.id, version);
-    if (compatible && !ambiguous) {
-      for (const attempt of progress.attempts) {
-        if (attempt.profileId === progress.profileId && attempt.contentVersionId === compatible.state.ref.pack.contentVersionId
-          && attempt.outcome === "correct" && steps.some(s => s.id === attempt.stepId)) correct.add(attempt.stepId);
-      }
-    }
     const unboundHistory = !bound && progress.attempts.some(a => a.profileId === progress.profileId
       && a.contentVersionId === version.id && steps.some(s => s.id === a.stepId));
     const completedSteps = steps.filter(s => correct.has(s.id)).length;
     const opened = progress.opens.some(o => o.profileId === progress.profileId && o.editionId === edition.id
-      && o.sparkId === edition.sparkId && ((o.contentVersionId === version.id && o.packChecksum === version.checksum)
-        || (compatible && o.contentVersionId === compatible.state.ref.pack.contentVersionId
-          && o.packChecksum === compatible.state.ref.pack.checksum)));
+      && o.sparkId === edition.sparkId && (o.contentVersionId === version.id && o.packChecksum === version.checksum));
     const status = ambiguous ? "unavailable" : completedSteps === steps.length && opened ? "complete"
-      : !bound && !compatible && (related.length || unboundHistory) ? "revised"
-      : completedSteps || bound || compatible || opened ? "in-progress" : "not-started";
+      : !bound && (related.length || unboundHistory) ? "revised"
+      : completedSteps || bound || opened ? "in-progress" : "not-started";
     return { ...base, status, completedSteps, earlierVersions };
   });
   const released = stops.filter(s => s.status !== "upcoming");

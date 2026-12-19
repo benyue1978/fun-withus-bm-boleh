@@ -75,12 +75,12 @@ if (!process.argv.includes('--config-only')) {
   const dir = mkdtempSync(path.join(tmpdir(), 'bm-host-04-'));
   try {
     execFileSync(process.execPath, ['node_modules/vite/bin/vite.js', 'build'], {
-      env: { ...process.env, BM_BUILD_DIR: dir, BM_PACK_MODE: 'configured', BUILD_ID: 'host04proof', VERCEL_ENV: '' },
+      env: { ...process.env, BM_BUILD_DIR: dir, BM_PACK_MODE: 'local-assembled', BUILD_ID: 'host04proof', VERCEL_ENV: '' },
       stdio: 'pipe', maxBuffer: 8 * 1024 * 1024,
     });
     const manifest = json(path.join(dir, 'offline-manifest.json'));
     assert.equal(manifest.packFormat, 'learner-projection');
-    assert.equal(manifest.packId, 'bm-boleh-malay-30');
+    assert.equal(manifest.packId, 'bm-boleh-public-candidate-v1');
     for (const file of manifest.files) {
       assert.equal(sha(read(path.join(dir, file.path))), file.sha256, file.path);
       if (/^assets\/.*\.(js|css)$/.test(file.path) || /^content\/learner\//.test(file.path))

@@ -58,13 +58,14 @@ export function validateRun(record, stage = 'final') {
   requireCondition(issue.url === record.sourceIssue.url && nonempty(record.sourceIssue.backlogId) &&
     issue.body?.split(/\s+/).includes(record.sourceIssue.backlogId), 'SOURCE-ISSUE-MISMATCH');
   requireCondition(Array.isArray(record.dependencies) && record.dependencies.length === contract.dependencies.length, 'DEPENDENCY-MISSING');
+  if (stage !== 'intake')
+    requireCondition(Array.isArray(record.events) && record.events.length === 4, 'DISPATCH-EVIDENCE-MISSING');
   for (const dep of contract.dependencies) {
     const pin = record.dependencies.find((d) => d.id === dep.id && d.path === dep.path);
     requireCondition(pin && pin.sha256 === dep.sha256 && pin.revision === dep.revision, 'DEPENDENCY-REVISION');
     verifyPin(pin);
   }
   if (stage === 'intake') return { status: 'intake-validated' };
-  requireCondition(Array.isArray(record.events) && record.events.length === 4, 'DISPATCH-EVIDENCE-MISSING');
   const events = record.events.map((p) => JSON.parse(readArtifact(verifyPin(p).path)));
   const stages = ['author', 'review', 'fix', 'recheck'];
   for (const [i, event] of events.entries()) {

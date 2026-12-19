@@ -1,7 +1,4 @@
-import schema from "./progress-export.v1.schema.json";
 import schema16 from "./progress-export.v1.6.schema.json";
-import schema15 from "./progress-export.v1.5.schema.json";
-import schema14 from "./progress-export.v1.4.schema.json";
 import { canonicalProgressValue } from "./progress";
 import type { Attempt, LocalAction, SavedTarget } from "./progress";
 import { attemptVariantId, validatePuzzleSession, type PuzzleSession } from "./puzzle-progress";
@@ -16,7 +13,7 @@ export interface ProgressProfile {
 }
 export interface PortableProgressFile {
   format: "bm-boleh-progress-export";
-  formatVersion: "1.0.0" | "1.1.0" | "1.2.0" | "1.3.0" | "1.4.0" | "1.5.0" | "1.6.0";
+  formatVersion: "1.6.0";
   exportedAt: string;
   profile: ProgressProfile;
   attempts: Attempt[];
@@ -88,7 +85,7 @@ function check(rule: Rule, value: unknown, path: string, issues: string[]): void
   }
 }
 
-/** Structural subset used by the published v1.4 schema. Semantic identity and
+/** Structural subset used by the published current schema. Semantic identity and
  * transition checks still run after structural validation. */
 interface PortableSchemaRule {
   type?: string; const?: unknown; enum?: unknown[]; pattern?: string; format?: string;
@@ -96,17 +93,17 @@ interface PortableSchemaRule {
   properties?: Record<string, PortableSchemaRule>; required?: string[]; additionalProperties?: boolean;
   items?: PortableSchemaRule; oneOf?: PortableSchemaRule[]; anyOf?: PortableSchemaRule[]; $ref?: string;
 }
-const schema14Rule = schema14 as unknown as PortableSchemaRule & { $defs: Record<string, PortableSchemaRule> };
-function checkSchema14(rule: PortableSchemaRule, value: unknown, path: string, issues: string[], root = schema14Rule): void {
+const currentSchema = schema16 as unknown as PortableSchemaRule & { $defs: Record<string, PortableSchemaRule> };
+function checkPortableSchema(rule: PortableSchemaRule, value: unknown, path: string, issues: string[], root = currentSchema): void {
   if (rule.$ref) {
     const prefix = "#/$defs/";
     const ref = rule.$ref.startsWith(prefix) ? root.$defs[rule.$ref.slice(prefix.length)] : undefined;
     if (!ref) throw new Error("Unsupported progress schema reference");
-    checkSchema14(ref, value, path, issues, root);
+    checkPortableSchema(ref, value, path, issues, root);
   }
   for (const [choices, exact] of [[rule.oneOf, true], [rule.anyOf, false]] as const) {
     if (!choices) continue;
-    const matches = choices.filter(choice => { const errors: string[] = []; checkSchema14(choice, value, path, errors, root); return !errors.length; }).length;
+    const matches = choices.filter(choice => { const errors: string[] = []; checkPortableSchema(choice, value, path, errors, root); return !errors.length; }).length;
     if (exact ? matches !== 1 : matches === 0) issues.push(path);
   }
   if (Object.hasOwn(rule, "const") && value !== rule.const) issues.push(path);
@@ -124,14 +121,14 @@ function checkSchema14(rule: PortableSchemaRule, value: unknown, path: string, i
   } else if (rule.type === "array") {
     if (!Array.isArray(value)) { issues.push(path); return; }
     if (rule.maxItems !== undefined && value.length > rule.maxItems) issues.push(path);
-    if (rule.items) value.forEach((item, index) => checkSchema14(rule.items!, item, `${path}/${index}`, issues, root));
+    if (rule.items) value.forEach((item, index) => checkPortableSchema(rule.items!, item, `${path}/${index}`, issues, root));
   } else if (rule.type === "object") {
     if (!value || typeof value !== "object" || Array.isArray(value)) { issues.push(path); return; }
     const object = value as Record<string, unknown>;
     for (const key of rule.required ?? []) if (!Object.hasOwn(object, key)) issues.push(`${path}/${key}`);
     for (const [key, child] of Object.entries(object)) {
       const property = rule.properties && Object.hasOwn(rule.properties, key) ? rule.properties[key] : undefined;
-      if (property) checkSchema14(property, child, `${path}/${key}`, issues, root);
+      if (property) checkPortableSchema(property, child, `${path}/${key}`, issues, root);
       else if (rule.additionalProperties === false) issues.push(`${path}/${key}`);
     }
   } else throw new Error("Unsupported progress schema type");
@@ -140,9 +137,16 @@ function checkSchema14(rule: PortableSchemaRule, value: unknown, path: string, i
 /** Apply the portable allowlist before any attempt is written to local storage. */
 export function validatePortableAttempt(value: unknown): Attempt {
   const issues: string[] = [];
-  check((schema as Rule).properties!.attempts.items!, value, "/attempt", issues);
+  checkPortableSchema(currentSchema.properties!.attempts.items!, value, "/attempt", issues, currentSchema);
   if (issues.length) throw new ProgressFileError(issues);
   return JSON.parse(canonicalProgressValue(value)) as Attempt;
+}
+/** Apply the current portable allowlist before journaling a saved phrase. */
+export function validatePortableSavedTarget(value: unknown): SavedTarget {
+  const issues: string[] = [];
+  checkPortableSchema(currentSchema.properties!.savedTargets.items!, value, "/savedTarget", issues, currentSchema);
+  if (issues.length) throw new ProgressFileError(issues);
+  return JSON.parse(canonicalProgressValue(value)) as SavedTarget;
 }
 export function validateProgressFile(input: unknown): PortableProgressFile {
   let value = input;
@@ -150,28 +154,14 @@ export function validateProgressFile(input: unknown): PortableProgressFile {
     try { value = JSON.parse(value) as unknown; } catch { throw new ProgressFileError(["/ JSON"]); }
   }
   const issues: string[] = [];
-  const candidate = value as Partial<PortableProgressFile> | null;
-  if (candidate?.formatVersion === "1.6.0") checkSchema14(schema16 as unknown as typeof schema14Rule, value, "", issues, schema16 as unknown as typeof schema14Rule);
-  if (candidate?.formatVersion === "1.5.0") checkSchema14(schema15 as unknown as typeof schema14Rule, value, "", issues, schema15 as unknown as typeof schema14Rule);
-  if (candidate?.formatVersion === "1.4.0") checkSchema14(schema14Rule, value, "", issues);
-  if (candidate && (candidate.formatVersion === "1.1.0" || candidate.formatVersion === "1.2.0" || candidate.formatVersion === "1.3.0" || candidate.formatVersion === "1.4.0" || candidate.formatVersion === "1.5.0" || candidate.formatVersion === "1.6.0")) {
-    const { reviewRecords, puzzleSessions, editionOpens, ...base } = candidate;
-    if (candidate.formatVersion === "1.2.0" || candidate.formatVersion === "1.3.0" || candidate.formatVersion === "1.4.0" || candidate.formatVersion === "1.5.0" || candidate.formatVersion === "1.6.0") {
-      if (!Array.isArray(puzzleSessions)) issues.push("/puzzleSessions");
-      else try { puzzleSessions.forEach(validatePuzzleSession); } catch { issues.push("/puzzleSessions"); }
-    } else if (puzzleSessions !== undefined) issues.push("/puzzleSessions");
-    if (candidate.formatVersion === "1.3.0" || candidate.formatVersion === "1.4.0" || candidate.formatVersion === "1.5.0" || candidate.formatVersion === "1.6.0") {
-      if (!Array.isArray(editionOpens)) issues.push("/editionOpens");
-      else try { editionOpens.forEach(validateEditionOpen); } catch { issues.push("/editionOpens"); }
-    } else if (editionOpens !== undefined) issues.push("/editionOpens");
-    if (!Array.isArray(reviewRecords)) issues.push("/reviewRecords");
-    else {
-      if (candidate.formatVersion !== "1.6.0" && reviewRecords.some(r => r.event?.kind === "practice-error")) issues.push("/reviewRecords/version");
-      try { replayReviewRecords(reviewRecords, candidate.profile?.id ?? ""); }
-      catch { issues.push("/reviewRecords"); }
-    }
-    if (candidate.formatVersion !== "1.4.0" && candidate.formatVersion !== "1.5.0" && candidate.formatVersion !== "1.6.0") check(schema as Rule, { ...base, formatVersion: "1.0.0" }, "", issues);
-  } else check(schema as Rule, value, "", issues);
+  if (!value || typeof value !== "object" || (value as { formatVersion?: unknown }).formatVersion !== "1.6.0")
+    throw new ProgressFileError(["/formatVersion"]);
+  checkPortableSchema(currentSchema, value, "", issues, currentSchema);
+  if (issues.length) throw new ProgressFileError(issues);
+  const candidate = value as PortableProgressFile;
+  try { candidate.puzzleSessions!.forEach(validatePuzzleSession); } catch { issues.push("/puzzleSessions"); }
+  try { candidate.editionOpens!.forEach(validateEditionOpen); } catch { issues.push("/editionOpens"); }
+  try { replayReviewRecords(candidate.reviewRecords!, candidate.profile.id); } catch { issues.push("/reviewRecords"); }
   if (issues.length) throw new ProgressFileError(issues);
   const file = value as PortableProgressFile;
   try { new Intl.DateTimeFormat("en", { timeZone: file.profile.reviewTimezone }); }
@@ -203,7 +193,7 @@ export function validateProgressFile(input: unknown): PortableProgressFile {
   if (file.editionOpens && (new Set(file.editionOpens.map(x => x.id)).size !== file.editionOpens.length
     || file.editionOpens.some(x => x.profileId !== file.profile.id))) issues.push("/editionOpens/identity");
   for (const session of file.puzzleSessions ?? []) {
-    if (file.formatVersion !== "1.5.0" && file.formatVersion !== "1.6.0" && session.state.ref.pack.schemaVersion !== "1.2.0") issues.push("/puzzleSessions/version");
+    if (session.state.ref.pack.schemaVersion !== "1.3.0") issues.push("/puzzleSessions/version");
     if (session.scheduleAnchorUtc && Date.parse(session.scheduleAnchorUtc) > Date.parse(file.profile.lastObservedNowUtc))
       issues.push("/profile/lastObservedNowUtc");
     const last = session.state.lastSubmission;

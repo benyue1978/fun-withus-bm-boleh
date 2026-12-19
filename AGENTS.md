@@ -12,7 +12,7 @@ This file defines how coding agents work in this repository. Product scope and r
 ## Branches, commits, and pull requests
 
 - Use a task branch named `codex/<issue-id>-<short-slug>`; do not push task work directly to the protected default branch.
-- Every implementation change goes through a pull request linked to its Issue (`Closes #N` or `Refs #N`). The PR states scope, outputs, verification commands/results, screenshots or recordings for UI changes, migration/content implications, and reviewer/finding disposition.
+- Every implementation change goes through a pull request linked to its Issue (`Closes #N` or `Refs #N`). The PR states scope, outputs, verification commands/results, screenshots or recordings for UI changes, content and persistence implications, and reviewer/finding disposition.
 - Do not merge while any required check is pending, failing, skipped, or stale; while a blocking S1/S2 finding is open; or before independent review and required fixes are recorded. The protected `main` branch requires a pull request and the always-running `ci` aggregate. Vercel Preview is not created or required. `ci` aggregates `lint`, `typecheck`, `unit`, `content-audit`, `build`, and `browser-smoke`, and fails if any is failed or skipped. Exact branch settings and verification evidence are recorded in [`artifacts/REPO-03/`](artifacts/REPO-03/README.md). GitHub auto-merge may merge an eligible PR when all requirements pass.
 - Do not bypass branch protection, force-push shared branches, or mark an unverified command as passing. Record any unavailable check and why it cannot run.
 - Use the repository's documented formatter, lint, typecheck, unit, content/schema, accessibility, end-to-end, and production-build commands as they are established. Do not invent passing output. The scaffold issue must add stable command names and make the required GitHub Actions check names explicit.
@@ -33,6 +33,13 @@ This file defines how coding agents work in this repository. Product scope and r
 - The deterministic `content-audit` command checks structure and recorded evidence only. Never claim it proves the reviewer actually performed the review, semantic truth, Malay fluency/accuracy, or legal rights.
 - Keep `draft`, `agent-review-pending`, `agent-reviewed`, `release-eligible`, and `released` in repository/CI release artifacts. They must not enter learner pack projections or the client bundle, browser storage, learner copy, DOM, or accessibility tree. This pure frontend MVP has no content backend. `release-eligible` is only an internal candidate status; merge does not authorize a product release. Qualified Malay-editor review, rights clearance, and real learner validation remain separate public-beta gates.
 - Do not begin `CNT-*` content authoring until `CONTENT-OPS-03` is accepted. Each batch records source/provenance and rights status; unknown or revoked rights block inclusion in an internal candidate pack.
+
+## Version handling
+
+The MVP supports the configured content and current progress export format.
+Reject unsupported versions before changing local progress. Keep same-version
+export/import, conflict preview, offline recovery and local persistence working.
+Do not add cross-version progress or schedule migration.
 
 ## Security and data handling
 
