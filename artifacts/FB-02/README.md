@@ -1,0 +1,16 @@
+# FB-02 reading gloss coverage
+
+Issue [#338](https://github.com/benyue1978/fun-withus-bm-boleh/issues/338) covers the local assembled internal candidate. `coverage.json` records all 60 Sparks, original mark counts, added spans, exact surface and English target gloss, source/evidence/rights references, and unmatched lesson targets. It binds to the candidate pack checksum and each story body checksum. Existing curriculum targets from the story's own puzzle are matched verbatim at word boundaries, with longer phrases preferred. Nonoverlapping occurrences are added in target priority order. Repeated occurrences can be explored separately. The proposal contains 476 spans and 123 unmatched lesson-target entries across the 60 stories. Agent contextual review accepted 461 spans, rejected 10 and marked 5 uncertain. Only accepted spans are projected. Unmatched targets and optional vocabulary remain for editorial work.
+
+The manifest uses existing proposed target glosses. Matching forms cannot establish that a particular sense fits every occurrence. Each added span explicitly requires language and context review. Reviewers must check the sentence, sense, register and source locator, and confirm rights and attribution for the specific intended use. A changed body, target gloss, evidence, rights, or candidate revision requires regenerating and independently reviewing the manifest. Eligible source records are internal gate inputs and do not establish legal clearance. Unknown or revoked rights block projection. No qualified Malay approval or public release is claimed.
+
+The build verifies the manifest against the validated candidate and checks each decision against the exact body and span hash before adding accepted learner highlight references. Missing, stale or duplicate decisions block projection. The two review files record agent judgments, source revision and context. Their rationales are review evidence with limited assurance, not qualified language approval. Existing Pocket and reading interactions consume those references; review metadata remains in the repository. Public builds require additional qualified editorial and public-rights decisions bound to the coverage and both review files, plus the existing release and launch gates. The projection asset has its own byte hash and offline cache key. Existing highlight IDs remain unchanged.
+
+## Verification
+
+- `node scripts/build-reading-gloss-manifest.mjs` regenerates the manifest from the pinned PACK-04 candidate.
+- `node --test tests/reading-glosses.test.mjs tests/assembled-internal-pack.test.mjs` checks coverage, overlap, evidence, stale manifests and revoked rights.
+- `pnpm exec vitest run tests/spark-reading.test.tsx tests/learner-pocket.test.ts` checks existing reading and Pocket behavior.
+- `pnpm exec playwright test tests/browser/reading-glosses.spec.ts` exercises a newly accepted gloss, keyboard selection, save and offline Pocket revisit on the built candidate at 320 and 1280px.
+
+Independent review remains required for static integrity, temporal/version behavior, the learner journey, process and portability, and language/source evidence. Browser fixture coverage does not prove all 60 stories' semantic accuracy or complete real-device accessibility.
