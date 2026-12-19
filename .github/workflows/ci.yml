@@ -29,6 +29,8 @@ jobs:
       - run: pnpm install --frozen-lockfile
       - run: pnpm lint
       - run: pnpm exec eslint scripts/build-rights-handoff.mjs tests/rights-handoff-01.test.mjs
+      - run: pnpm exec eslint scripts/editorial-scaffold-handoff.mjs tests/editorial-scaffold-handoff.test.mjs
+      - run: pnpm exec eslint scripts/study-opportunities.mjs tests/study-opportunities.test.mjs
       - run: pnpm exec eslint scripts/serve-validation.mjs scripts/validation-plan.mjs vite.validation.config.mts tools/pilot-metrics/reconcile.mjs tools/pilot-metrics/calendar.mjs tools/pilot-metrics/metrics-v2.mjs tests/validation-plan.test.mjs tests/pilot-metrics/reconcile.test.mjs
       - run: pnpm exec eslint scripts/rev01-vectors.mjs tests/rev01-vectors.test.ts
       - run: pnpm exec eslint scripts/lang-fix-02-spans.mjs tests/lang-fix-02-spans.test.ts
@@ -86,6 +88,8 @@ jobs:
       - run: pnpm install --frozen-lockfile
       - run: pnpm unit
       - run: node --test tests/rights-handoff-01.test.mjs
+      - run: node --test tests/editorial-scaffold-handoff.test.mjs
+      - run: node --test tests/study-opportunities.test.mjs
       - run: node --test tests/validation-plan.test.mjs tests/pilot-metrics/reconcile.test.mjs
       - run: node --test tests/editorial-candidate-133.test.mjs
       - run: node --test tests/native-ax-evidence.test.mjs
@@ -120,6 +124,7 @@ jobs:
       - run: pnpm install --frozen-lockfile
       - run: pnpm content-audit
       - run: node scripts/editorial-candidate-133.mjs --check
+      - run: node scripts/editorial-scaffold-handoff.mjs --check
       - run: node scripts/build-lang-fix-03.mjs --check
       - run: node scripts/build-lang-fix-02.mjs --check
       - run: node scripts/review-lang-fix-02-gloss.mjs --check
