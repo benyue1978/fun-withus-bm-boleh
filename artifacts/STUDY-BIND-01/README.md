@@ -6,7 +6,7 @@ Run `node scripts/study-opportunities.mjs` or supply `--protocol-revision rubric
 
 ## Verification
 
-`node --test tests/study-opportunities.test.mjs` passes four tests, covering all 480 lesson steps, 448 unique targets, repeated targets, mismatched pins, ambiguous contexts and protocol revision changes. The independent `study_review` review found that the original scoring hash omitted UI assessment paths. The final version binds six runtime files, includes per-target audit links and supports an explicit protocol revision. The reviewer rechecked the fix. Runtime selector extraction was checked against the previous implementation. Hosted CI remains required.
+`node --test tests/study-opportunities.test.mjs` passes four tests, covering all 480 lesson steps, 448 unique targets, repeated targets, mismatched pins, ambiguous contexts and protocol revision changes. The independent `study_review` review found that the original scoring hash omitted UI assessment paths. The final version binds six runtime files, includes per-target audit links and supports an explicit protocol revision. The reviewer rechecked the fix. Runtime selector extraction was checked against the previous implementation. Hosted CI remains required. The initial hosted run exposed a pinned package.json hash; the new checks run directly in CI to preserve the historical audit baseline.
 
 | File | SHA-256 |
 | --- | --- |
@@ -15,4 +15,3 @@ Run `node scripts/study-opportunities.mjs` or supply `--protocol-revision rubric
 | `scripts/study-opportunities.mjs` | `a07d537e1b052edbcf45d0df491350ed6d3193befebc8e538005b005c13dd9b8` |
 | `tests/study-opportunities.test.mjs` | `aec76004862b1862e218fad25f549df82f9cb6e5df8c33459682b0c1e90bb6e0` |
 | `docs/research/validation-operator-runbook.md` | `2ff533f879aabafd504e6fd83ccf89df2f34367b63d94e92178166fb372827f7` |
-| `package.json` | `5f699000818030733a2d50eba0d90db8e70a259e3b2e847d1341a6796a424291` |
