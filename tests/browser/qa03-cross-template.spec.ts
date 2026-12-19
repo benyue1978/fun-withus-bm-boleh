@@ -1,3 +1,4 @@
+import { openArchiveLesson } from "./archive-helpers";
 import { createHash } from "node:crypto";
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { expect, test, type Page } from "@playwright/test";
@@ -102,7 +103,7 @@ test("four templates: catch-up, hints, rejection, archive resume, acceptance and
         await page.getByRole("button", { name: "Archive" }).click();
         await expect(page.getByRole("heading", { name: "Archive" })).toBeVisible();
         await inspect(id + "-archive");
-        await page.getByRole("button", { name: "Resume Lesson " + String(day).padStart(2, "0") }).click();
+        await openArchiveLesson(page, "Resume Lesson " + String(day).padStart(2, "0"));
         await expect(page.getByText("Hint 2 of 2", { exact: true })).toBeVisible();
         await context.setOffline(true);
       }
@@ -119,7 +120,7 @@ test("four templates: catch-up, hints, rejection, archive resume, acceptance and
     await inspect(id + "-finished");
   }
   await page.getByRole("button", { name: "Archive" }).click();
-  await page.getByRole("button", { name: "Read story Lesson 01" }).click();
+  await openArchiveLesson(page, "Read story Lesson 01");
   const finishStory = page.getByRole("button", { name: "Finish edition" });
   await expect(finishStory).toBeEnabled();
   await expect(page.getByRole("status").filter({ hasText: "Not saved to Pocket." })).toBeVisible();
@@ -144,5 +145,5 @@ test("personal lessons remain available across calendar changes", async ({ page 
   await page.reload();
   await expect(page.getByRole("heading", { name: "Lesson 01" })).toBeVisible();
   await page.getByRole("button", { name: "Archive" }).click();
-  await expect(page.getByRole("listitem")).toHaveCount(30);
+  await expect(page.getByRole("listitem", { includeHidden: true })).toHaveCount(30);
 });

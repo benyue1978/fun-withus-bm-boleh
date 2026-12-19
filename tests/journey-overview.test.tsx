@@ -99,3 +99,57 @@ it("explains revised and unavailable stops and disables unavailable actions", ()
   rerender(<JourneyTodayDetails journey={{ ...journey, current: unavailable }} {...props} />);
   expect(screen.getByRole("button", { name: "Content unavailable" })).toBeDisabled();
 });
+
+it("groups lessons by curriculum arc, opens the current group and preserves actions", () => {
+  const base = { id: "edition-01", ordinal: 1, releaseLocalDate: "2026-12-01", puzzleId: "p1",
+    sparkId: "s1", arcId: "arc-a", status: "complete" as const, completedSteps: 8, totalSteps: 8, earlierVersions: 0 };
+  const current = { ...base, id: "edition-02", ordinal: 2, arcId: "arc-b", status: "in-progress" as const, completedSteps: 3 };
+  const untouched = { ...base, id: "edition-03", ordinal: 3, arcId: "arc-b", status: "not-started" as const, completedSteps: 0 };
+  const journey: DailyJourney = { localDate: "2026-12-17", deviceLocalDate: "2026-12-17", clockMovedBackward: false,
+    timeZone: "Asia/Kuala_Lumpur", effectiveNowUtc: "2026-12-17T00:00:00Z",
+    stops: [base, current, untouched], current, catchUp: null, packComplete: false, dueCount: 0 };
+  const onSelect = vi.fn(), onReadStory = vi.fn(), onToday = vi.fn();
+  const { container } = render(<JourneyArchive journey={journey} topicTitles={{ "arc-a": "Greetings", "arc-b": "Markets" }}
+    onSelect={onSelect} onReadStory={onReadStory} onToday={onToday} />);
+  const groups = container.querySelectorAll("details");
+  expect(groups).toHaveLength(2);
+  expect(groups[0]).not.toHaveAttribute("open");
+  expect(groups[1]).toHaveAttribute("open");
+  expect(groups[0].querySelector("summary")).toHaveTextContent("1 / 1 complete");
+  expect(groups[1].querySelector("summary")).toHaveTextContent("0 / 2 complete · Current lesson");
+  expect(container.querySelectorAll("li")).toHaveLength(3);
+  fireEvent.click(screen.getByText("Greetings"));
+  fireEvent.click(screen.getByRole("button", { name: "Read story Lesson 01" }));
+  fireEvent.click(screen.getByRole("button", { name: "Resume Lesson 02" }));
+  fireEvent.click(screen.getByRole("button", { name: "Open Lesson 03" }));
+  fireEvent.click(screen.getByRole("button", { name: "Back to today" }));
+  expect(onReadStory).toHaveBeenCalledWith(base.id);
+  expect(onSelect).toHaveBeenCalledWith(current.id);
+  expect(onSelect).toHaveBeenCalledWith(untouched.id);
+  expect(onToday).toHaveBeenCalledOnce();
+});
+
+it("keeps lessons accessible when theme metadata is missing", () => {
+  const stop = { id: "edition-01", ordinal: 1, releaseLocalDate: "2026-12-01", puzzleId: "p1",
+    sparkId: "s1", status: "unavailable" as const, completedSteps: 0, totalSteps: 0, earlierVersions: 1 };
+  const journey: DailyJourney = { localDate: "2026-12-17", deviceLocalDate: "2026-12-17", clockMovedBackward: false,
+    timeZone: "Asia/Kuala_Lumpur", effectiveNowUtc: "2026-12-17T00:00:00Z",
+    stops: [stop], current: stop, catchUp: null, packComplete: false, dueCount: 0 };
+  render(<JourneyArchive journey={journey} onSelect={() => {}} onReadStory={() => {}} onToday={() => {}} />);
+  expect(screen.getByText("Other lessons")).toBeVisible();
+  expect(screen.getByRole("button", { name: "Open Lesson 01" })).toBeDisabled();
+  expect(screen.getByText("1 earlier version(s) retained")).toBeVisible();
+});
+
+it("labels explicitly identified synthesis editions separately from missing themes", () => {
+  const stop = { id: "edition-01", ordinal: 1, releaseLocalDate: "2026-12-01", puzzleId: "p1",
+    sparkId: "s1", arcId: null, editionType: "synthesis", status: "complete" as const,
+    completedSteps: 8, totalSteps: 8, earlierVersions: 0 };
+  const other = { ...stop, id: "edition-02", ordinal: 2, editionType: "daily" };
+  const journey: DailyJourney = { localDate: "2026-12-17", deviceLocalDate: "2026-12-17", clockMovedBackward: false,
+    timeZone: "Asia/Kuala_Lumpur", effectiveNowUtc: "2026-12-17T00:00:00Z",
+    stops: [stop, other], current: null, catchUp: null, packComplete: true, dueCount: 0 };
+  const { container } = render(<JourneyArchive journey={journey} onSelect={() => {}} onReadStory={() => {}} onToday={() => {}} />);
+  expect([...container.querySelectorAll("summary strong")].map(e => e.textContent)).toEqual(["Synthesis", "Other lessons"]);
+  expect(container.querySelectorAll("li")).toHaveLength(2);
+});

@@ -5,6 +5,7 @@ import path from 'node:path';
 import { createPublicSchemaFixture } from '../scripts/build-public-schema-fixture.mjs';
 import { canonicalChecksum, packContentChecksum } from '../scripts/canonical-content.mjs';
 import { buildFingerprint } from '../scripts/public-release.mjs';
+import { planReadingGlosses, readingGlossEvidenceHash } from '../scripts/reading-glosses.mjs';
 import { projectLearnerPack } from '../scripts/public-contract-v1.3.mjs';
 import { REQUIRED_LENSES } from '../tools/content-release/public-v1.3-gate.mjs';
 const hash = bytes => createHash('sha256').update(bytes).digest('hex');
@@ -109,6 +110,16 @@ export function writeSyntheticPublicAuthorization(tmp, { observed = true } = {})
     }));
     const morphologySha256 = put('content/morphology-practice.v1.json', morphology);
     const scaffoldSha256 = hash(readFileSync(path.join(tmp, 'src/learner/beginner-scaffolds.ts')));
+    const glossManifest = planReadingGlosses(pack, projection, projection.contentVersionRef.checksum);
+    const glossPaths = ['artifacts/FB-02/coverage.json', 'artifacts/FB-02/review-decisions-01.json', 'artifacts/FB-02/review-decisions-02.json'];
+    const syntheticDecisions = glossManifest.stories.flatMap(story => story.spans.map(span => ({
+      id: span.id, bodyChecksum: story.bodyChecksum, spanSha256: hash(JSON.stringify(span)),
+      decision: 'accept', rationale: 'Synthetic test only', reviewerRole: 'synthetic', sourceRevision: 'a'.repeat(40),
+    })));
+    put(glossPaths[0], glossManifest);
+    put(glossPaths[1], syntheticDecisions);
+    put(glossPaths[2], []);
+    const glossSha256 = readingGlossEvidenceHash(glossPaths.map(file => readFileSync(path.join(tmp, file))));
     const dialogue = JSON.parse(readFileSync(path.join(tmp, 'content/dialogue-practice.v1.json')));
     dialogue.packChecksum = projection.contentVersionRef.checksum;
     const dialogueSha256 = put('content/dialogue-practice.v1.json', dialogue);
@@ -117,10 +128,10 @@ export function writeSyntheticPublicAuthorization(tmp, { observed = true } = {})
     const subjectSha256 = hash(JSON.stringify([contentPath, contentSha256, reportPath, reportSha256,
       bindingsPath, bindingsSha256, subject.buildSha256]));
     const evidence = {};
-    for (const kind of ['editorial', 'rights', 'pilot', 'privacy', 'qa', 'rollback', 'morphology-editorial', 'morphology-rights', 'dialogue-editorial', 'dialogue-rights', 'scaffold-editorial', 'scaffold-rights']) {
+    for (const kind of ['editorial', 'rights', 'pilot', 'privacy', 'qa', 'rollback', 'morphology-editorial', 'morphology-rights', 'dialogue-editorial', 'dialogue-rights', 'scaffold-editorial', 'scaffold-rights', 'reading-gloss-editorial', 'reading-gloss-rights']) {
       const file = 'synthetic/' + kind + '.json';
       evidence[kind] = { path: file, sha256: put(file, { formatVersion: 1, kind, subjectSha256,
-        decision: 'approved', authority: 'synthetic', contentSha256: kind.startsWith('scaffold-') ? scaffoldSha256 : kind.startsWith('dialogue-') ? dialogueSha256 : morphologySha256, qualification: 'qualified-malay-editor',
+        decision: 'approved', authority: 'synthetic', contentSha256: kind.startsWith('reading-gloss-') ? glossSha256 : kind.startsWith('scaffold-') ? scaffoldSha256 : kind.startsWith('dialogue-') ? dialogueSha256 : morphologySha256, qualification: 'qualified-malay-editor',
         scope: 'public-distribution', rollbackTarget: 'synthetic' }) };
     }
     const authorization = { formatVersion: 1, decision: 'approved', authority: 'synthetic',
