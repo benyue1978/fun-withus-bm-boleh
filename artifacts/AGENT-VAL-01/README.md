@@ -1,10 +1,10 @@
 # AGENT-VAL-01 — browser simulations
 
-Source [#346](https://github.com/benyue1978/fun-withus-bm-boleh/issues/346). Internal simulation evidence only. The independent evidence review and any blocking-finding recheck remain pending.
+Source [#346](https://github.com/benyue1978/fun-withus-bm-boleh/issues/346). Internal simulation evidence only. See the [independent evidence review](independent-review.md) for findings and recheck status.
 
 ## Candidate and method
 
-The host supplied candidate `44d33fbbad8b9acf01c67f5f2585efa5556f70e6`. Integrated main at evidence preparation is `6c9f4874c9c0e98a3001d00cf7d311d910c13525`; the only tree difference is the `FB-01` through `FB-04` artifact directories. Simulations used the local production build at `http://127.0.0.1:5176/learn`, Chromium and separate clean Playwright contexts. The recorded roles were keyboard journey, returning learner and informal language sampling. Original records did not include durable agent run IDs or browser version. Role labels describe the recorded simulations and do not independently establish agent identity.
+The host supplied candidate `44d33fbbad8b9acf01c67f5f2585efa5556f70e6`. Integrated main at evidence preparation is `6c9f4874c9c0e98a3001d00cf7d311d910c13525`; both commits have identical trees (`45130a0624de421b025dd0605118452e59f465df`). Simulations used the local production build at `http://127.0.0.1:5176/learn`, Chromium and separate clean Playwright contexts. The recorded roles were keyboard journey, returning learner and informal language sampling. Original records did not include durable agent run IDs or browser version. Role labels describe the recorded simulations and do not independently establish agent identity.
 
 ## Observations
 
