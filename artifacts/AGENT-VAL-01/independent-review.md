@@ -27,3 +27,9 @@ No blocking defect identified in the sampled reruns. Portable handoff is usable 
 ## Independent recheck
 
 VAL-REV-01, S3, closed after recheck by `val_independent_review`. Fix `7ea861b9a4b9e42efbf772b17f6c7848c84d8ba7` corrects the README to state that candidate `44d33fb` and integrated main `6c9f487` have identical trees. Re-ran `git show -s --format='%H %T' 44d33fb 6c9f487` and `git diff --name-only 44d33fb 6c9f487`. Both tree hashes were `45130a0624de421b025dd0605118452e59f465df` and the diff was empty. The fix changes only the README. The documentation finding is resolved. Browser observations were not rerun for this documentation-only correction.
+
+## Formatting recheck
+
+Reviewed `9cd0eb1a97b18a4b4fb85b973b23b4e2090fa254` against its parent. Only keyboard.cjs and returning.cjs changed. Compared TypeScript JavaScript parser AST shapes including identifier/literal text and variable declaration scope flags, ignoring parenthesized expression wrappers. Both matched. This structural comparison and the following reruns support formatting equivalence for these scripts.
+
+Using the same NODE_PATH and existing preview as above, reran both scripts. Both exited 0. Keyboard reached the offline story reload with H1 focus. Returning reported 12 attempts, 1 saved phrase, 16 review events, 1 puzzle session and 1 story opening, then 0 additions, 32 duplicates and 0 conflicts. Logs are /tmp/ind-val-key-formatted.log and /tmp/ind-val-return-formatted.log. The same simulation and preview provenance limitations apply. No new finding from this recheck.
