@@ -14,7 +14,7 @@ Source revision `b0ea085b1ccc1ffb70a4d0417aab3483feb7a9af` (origin/main at intak
 | `pnpm typecheck` | Exit 0 |
 | `pnpm unit` | Exit 0; Vitest 52 files / 196 tests, Node tests 48 passed |
 | `pnpm content-audit` | Exit 0; 3/3 structural schema versions, 3 synthetic candidates blocked, 90 Spark word-count findings, 25 ARC-03 cases. Does not establish release eligibility. |
-| `pnpm build` | Exit 0; default mode produces the smoke shell, with a large-chunk warning. |
+| `pnpm build` | Exit 0; default mode selects the local assembled internal candidate, with a large-chunk warning. The browser smoke suite separately uses explicit unconfigured and synthetic modes. |
 | `pnpm browser-smoke` | Exit 0; 214 passed, Chromium, four workers. |
 | `BM_PACK_MODE=public-v1 BM_BUILD_DIR=node_modules/.cache/candidate-qa-public pnpm build` | Exit 1, “Public release disabled”. No public authorization configured. |
 | `node --test tests/public-release-build.test.mjs` | Exit 0; 2 passed. Builds a temporary clone with synthetic authorization, verifies manifest hashes and service-worker binding, and tests rejection of stale subjects and unauthorized deployment. No actual authorization was created. |
