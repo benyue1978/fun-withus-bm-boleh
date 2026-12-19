@@ -1,0 +1,9 @@
+# #388 process and portability review
+
+Reviewed `ca6b58ee8feae076636277017cdace72f5a5e39e` (including original `8f0459b167436ae917eda27f1fe2a1a15beea936`). **Accept scoped process artifact.** The final revision changes only two rationales and the corresponding generated JSON. The revised wording follows the story without asserting an unobserved comparison or train-specific detail.
+
+The generator recreates LANG-FIX-01, uses the guarded 02A transition and span rebind, and binds the plan and proposed pack checksums. The source/proposal canonical pins reject unexpected edits. The 19 scoped occurrences each require a unique contextual excerpt covering the surface and record the body/span hashes, target, gloss and evidence/source/rights IDs. The remaining plan occurrences must match historical FB-02 body/span hashes exactly. The combined decision validation checks full plan coverage. The generated artifact remains a provisional agent reading, with the original historical decisions kept separately.
+
+The check compares the complete serialized record to the regenerated expected record. Tests exercise missing decisions, stale hashes, changed context, altered decision, rights IDs and plan checksum. Source and rights links are inherited; no rights records, public authorization, qualified-editor approval or learner validation are created. Keep this scoped artifact bound to the 02A-only proposed plan; integration of other proposals must check the resulting plan identity and route any changed occurrences for fresh review.
+
+CI explicitly runs the generator's `--check`, the Node tests and ESLint for both files. Locally `node scripts/review-lang-fix-02-gloss.mjs --check`, `node --test tests/lang-fix-02-gloss.test.mjs` (2/2), focused ESLint and `git diff --check` passed. Full hosted CI remains required.
