@@ -42,11 +42,11 @@
     },
     {
       "path": "scripts/export-lang-fix-01.mjs",
-      "sha256": "7b5a3e0434d6f23ef3185deafe221836feb57be12673c8894fb6663bb4d98bff"
+      "sha256": "24363bed551f515f390dbb8639444d0a3b38925c63f281dfa60fced6e499a1cd"
     },
     {
       "path": "scripts/rights-provenance.mjs",
-      "sha256": "369ffeb8caa7a41a361af9e734204c45f4eee3aaefb404d229af03a4e64a041e"
+      "sha256": "4c7911e2ae20cdc0ac3b2b1ebfefd07a428b54179a22302b386846d7298ce7b8"
     },
     {
       "path": "scripts/public-release.mjs",

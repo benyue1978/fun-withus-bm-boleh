@@ -62,14 +62,18 @@ export function writeSyntheticPublicAuthorization(tmp, { observed = true, langFi
       : canonicalChecksum(entities[v.entityType].find(e => e.id === v.entityId));
     const contentPath = 'synthetic/content.json';
     const contentSha256 = put(contentPath, pack);
-    const history = prepareRightsHistory(beforeRights, pack, rightsReview, file => readFileSync(path.join(tmp, file)));
+    const history = prepareRightsHistory(beforeRights, pack, rightsReview, file => readFileSync(path.join(tmp, file)), langFixed ? 'LANG-FIX-01' : 'rights-revision');
     history.contentSha256 = contentSha256;
     const provenance = { path: 'synthetic/rights-history.json', sha256: put('synthetic/rights-history.json', history) };
     const creditsSha256 = put('src/assets/credits/public-credits.json', {
       packId: pack.packId, packVersion: pack.packVersion, contentChecksum: packContentChecksum(pack),
-      entries: pack.sources.map(s => ({ title: s.title, creator: s.creatorAttribution,
-        publisher: s.publisher ?? 'Synthetic publisher', license: 'Synthetic test only',
-        attribution: 'Synthetic test only', sourceUrl: null, licenseUrl: null, sourceIds: [s.id] })), formatChanges: [],
+      entries: pack.sources.flatMap(s => s.rightsRecordIds.map(id => {
+        const r = pack.rightsRecords.find(right => right.id === id);
+        return { title: s.title, creator: s.creatorAttribution, publisher: s.publisher ?? s.creatorAttribution,
+          license: r.licenseOrConsent, attribution: r.attribution, sourceUrl: s.canonicalUrl,
+          licenseUrl: /^https:\/\//.test(r.licenseOrConsent) ? r.licenseOrConsent : null,
+          sourceIds: [s.id], rightsRecordId: r.id, scopeNotice: s.usageMode, permittedUses: r.permittedUses };
+      })), formatChanges: [],
     });
     const schema = 'content/schema/content.schema.v1.3.0.json';
     const author = 'skills/bm-boleh-content-author/SKILL.md';

@@ -51,7 +51,7 @@ export function finalizeLangFixDraft(root, reviewedPack, rightsReview) {
     if (!full.startsWith(base + path.sep)) throw new Error('Unsafe evidence path');
     return readFileSync(full);
   };
-  const rightsHistory = prepareRightsHistory(draft.pack, reviewedPack, rightsReview, resolveEvidence);
+  const rightsHistory = prepareRightsHistory(draft.pack, reviewedPack, rightsReview, resolveEvidence, 'LANG-FIX-01');
   const versionIdentity = versions => versions.map(({ checksum: _checksum, ...identity }) => identity);
   if (canonicalChecksum(versionIdentity(reviewedPack.contentVersions)) !== canonicalChecksum(versionIdentity(draft.pack.contentVersions)))
     throw new Error('LANG-FIX-01 version identity differs from draft');

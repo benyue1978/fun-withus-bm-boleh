@@ -122,11 +122,55 @@ test('public gate requires fresh candidate-bound synthetic authorization for the
       .find(i => i.id === 'l38-step-7-part-3').text, 'syif ini?');
     const creditsPath = path.join(dir, 'src/assets/credits/public-credits.json');
     const originalCredits = readFileSync(creditsPath);
+    const { validatePublicCredits, validatePublicRightsHistory } = await import('../scripts/rights-provenance.mjs');
+    const { packContentChecksum } = await import('../scripts/canonical-content.mjs');
+    const credits = JSON.parse(originalCredits);
+    validatePublicCredits(credits, reviewed);
+    assert.equal(credits.entries.length, 195);
+    const multiPack = structuredClone(reviewed);
+    const firstSource = multiPack.sources[0];
+    const extra = { ...multiPack.rightsRecords.find(r => r.id === firstSource.rightsRecordIds[0]),
+      id: 'synthetic-extra-right', licenseOrConsent: 'Synthetic second grant', attribution: 'Synthetic second attribution' };
+    multiPack.rightsRecords.push(extra);
+    firstSource.rightsRecordIds.push(extra.id);
+    const multiCredits = structuredClone(credits);
+    multiCredits.contentChecksum = packContentChecksum(multiPack);
+    assert.throws(() => validatePublicCredits(multiCredits, multiPack), /Public credits invalid/);
+    multiCredits.entries.push({ ...multiCredits.entries[0], rightsRecordId: extra.id,
+      license: extra.licenseOrConsent, licenseUrl: null, attribution: extra.attribution });
+    assert.doesNotThrow(() => validatePublicCredits(multiCredits, multiPack));
+    for (const field of ['publisher', 'license', 'attribution', 'sourceUrl', 'licenseUrl', 'scopeNotice']) {
+      const falseCredits = structuredClone(credits);
+      for (const entry of falseCredits.entries) entry[field] = 'https://example.org/incorrect';
+      assert.throws(() => validatePublicCredits(falseCredits, reviewed), /Public credits invalid/);
+    }
     writeFileSync(creditsPath, '{}');
     await assert.rejects(preparePublicPack(dir), /subject|public credits/);
     writeFileSync(creditsPath, originalCredits);
     const historyPath = path.join(dir, 'synthetic/rights-history.json');
     const originalHistory = readFileSync(historyPath);
+    const forged = JSON.parse(originalHistory);
+    forged.baseline.pack.rightsRecords[0].attribution = 'Fabricated historical attribution';
+    forged.sourceChecksum = packContentChecksum(forged.baseline.pack);
+    forged.review.sourceChecksum = forged.sourceChecksum;
+    const oldRight = forged.baseline.pack.rightsRecords[0];
+    forged.records.find(r => r.kind === 'rightsRecord' && r.id === oldRight.id).before = oldRight;
+    forged.review.records.find(r => r.kind === 'rightsRecord' && r.id === oldRight.id).beforeSha256 = canonicalChecksum(oldRight);
+    const contentBytes = readFileSync(path.join(dir, 'synthetic/content.json'));
+    const { createHash } = await import('node:crypto');
+    const external = JSON.parse(originalHistory);
+    const baselineBytes = Buffer.from(JSON.stringify(external.baseline.pack));
+    external.baseline = { path: 'synthetic/baseline.json',
+      sha256: createHash('sha256').update(baselineBytes).digest('hex') };
+    const resolve = file => file === 'synthetic/baseline.json' ? baselineBytes : readFileSync(path.join(dir, file));
+    assert.doesNotThrow(() => validatePublicRightsHistory(external, contentBytes, resolve));
+    assert.throws(() => validatePublicRightsHistory(external, contentBytes, () => Buffer.from('{}')), /rights provenance/);
+    assert.throws(() => validatePublicRightsHistory(forged, contentBytes, file => readFileSync(path.join(dir, file))), /rights provenance/);
+    const arbitrary = JSON.parse(originalHistory);
+    arbitrary.workflow = 'rights-revision';
+    arbitrary.sourceChecksum = 'a'.repeat(64);
+    arbitrary.review.sourceChecksum = arbitrary.sourceChecksum;
+    assert.throws(() => validatePublicRightsHistory(arbitrary, contentBytes, file => readFileSync(path.join(dir, file))), /rights provenance/);
     writeFileSync(historyPath, '{}');
     await assert.rejects(preparePublicPack(dir), /stale artifact/);
     writeFileSync(historyPath, originalHistory);

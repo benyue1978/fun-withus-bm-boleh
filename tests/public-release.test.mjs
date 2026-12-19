@@ -23,7 +23,9 @@ function fixture() {
     'artifacts/FB-02/review-decisions-02.json'];
   glossFiles.forEach(file => put(file, { synthetic: true }));
   const glossSha256 = readingGlossEvidenceHash(glossFiles.map(file => files.get(file)));
-  const before = { packId: 'synthetic', packVersion: '1.0.0', sources: [], rightsRecords: [
+  const before = { packId: 'synthetic', packVersion: '1.0.0', sources: [{ id: 'source', title: 'synthetic only', creatorAttribution: 'synthetic',
+    publisher: 'synthetic', canonicalUrl: 'https://example.org/source', usageMode: 'synthetic use',
+    rightsRecordIds: ['right'] }], rightsRecords: [
     { id: 'right', subjectType: 'sourceRecord', subjectId: 'source', licenseOrConsent: 'synthetic',
       attribution: 'synthetic', status: 'eligible', permittedUses: ['learner-projection'] },
   ] };
@@ -33,6 +35,9 @@ function fixture() {
     reviewer: { id: 'synthetic', role: 'rights-reviewer', qualification: 'qualified-rights-reviewer' },
     records: [{ kind: 'rightsRecord', id: 'right', beforeSha256: canonicalChecksum(before.rightsRecords[0]),
       afterSha256: canonicalChecksum(pack.rightsRecords[0]), decision: 'approved',
+      evidenceReference: 'grant', evidenceSha256: hash('synthetic only') },
+    { kind: 'sourceRecord', id: 'source', beforeSha256: canonicalChecksum(before.sources[0]),
+      afterSha256: canonicalChecksum(pack.sources[0]), decision: 'approved',
       evidenceReference: 'grant', evidenceSha256: hash('synthetic only') }] };
   const contentSha256 = put('content', pack);
   files.set('grant', Buffer.from('synthetic only'));
@@ -40,7 +45,9 @@ function fixture() {
   const provenance = { path: 'history', sha256: put('history', history) };
   const creditsSha256 = put('src/assets/credits/public-credits.json', {
     packId: pack.packId, packVersion: pack.packVersion, contentChecksum: packContentChecksum(pack),
-    entries: [{ title: 'synthetic only', creator: 'synthetic', publisher: 'synthetic', license: 'synthetic', attribution: 'synthetic', sourceIds: [] }], formatChanges: [],
+    entries: [{ title: 'synthetic only', creator: 'synthetic', publisher: 'synthetic', license: 'synthetic',
+      attribution: 'synthetic', sourceUrl: 'https://example.org/source', licenseUrl: null, sourceIds: ['source'],
+      rightsRecordId: 'right', scopeNotice: 'synthetic use', permittedUses: pack.rightsRecords[0].permittedUses }], formatChanges: [],
   });
   const subject = {
     contentPath: 'content', contentSha256,

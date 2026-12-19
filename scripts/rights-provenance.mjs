@@ -56,38 +56,44 @@ function validateReview(review, sourceChecksum, before, after, resolveEvidence) 
   return history;
 }
 
-export function prepareRightsHistory(before, after, review, resolveEvidence) {
-  const sourceChecksum = packContentChecksum(before);
-  const records = validateReview(review, sourceChecksum, before, after, resolveEvidence);
-  return { formatVersion: 1, intendedUse: 'public-distribution', sourceChecksum, review, records };
+const LANG_FIX_BASELINE = 'de5cf35963e4735f66882d011298bd97b50d0635baf9f14ddccd8a31ef06e565';
+
+function verifyBaselineIdentity(workflow, checksum, pack) {
+  const isLangFix = pack.packId === 'bm-boleh-public-candidate-v1' && pack.packVersion === '1.3.1';
+  if ((isLangFix || workflow === 'LANG-FIX-01') &&
+    (workflow !== 'LANG-FIX-01' || checksum !== LANG_FIX_BASELINE)) fail();
+  if (!nonempty(workflow)) fail();
 }
 
-// Bind the history to the exact serialized candidate bytes and check the
-// current records again at the public gate.
+export function prepareRightsHistory(before, after, review, resolveEvidence, workflow = 'rights-revision') {
+  const sourceChecksum = packContentChecksum(before);
+  verifyBaselineIdentity(workflow, sourceChecksum, after);
+  const records = validateReview(review, sourceChecksum, before, after, resolveEvidence);
+  return { formatVersion: 1, intendedUse: 'public-distribution', workflow, sourceChecksum,
+    baseline: { pack: structuredClone(before) }, review, records };
+}
+
+// A baseline may be embedded or resolved from a separately pinned artifact.
+// Its content checksum is recomputed before any historical record is trusted.
 export function validatePublicRightsHistory(history, contentBytes, resolveEvidence) {
   if (!history || history.formatVersion !== 1 || history.intendedUse !== 'public-distribution'
     || history.contentSha256 !== hash(contentBytes) || !digest(history.sourceChecksum)
     || !Array.isArray(history.records)) fail();
   const pack = JSON.parse(contentBytes);
-  const seen = new Set();
-  for (const item of history.records) {
-    const key = item.kind + ':' + item.id;
-    const actual = item.kind === 'rightsRecord' ? pack.rightsRecords.find(r => r.id === item.id)
-      : item.kind === 'sourceRecord' ? pack.sources.find(r => r.id === item.id) : null;
-    if (!actual || seen.has(key) || !equal(actual, item.after) || item.before?.id !== item.id) fail();
-    seen.add(key);
+  if (history.baseline?.pack && (history.baseline.path || history.baseline.sha256)) fail();
+  let baseline = history.baseline?.pack;
+  if (!baseline && nonempty(history.baseline?.path) && digest(history.baseline?.sha256)) {
+    let bytes;
+    try { bytes = resolveEvidence(history.baseline.path); } catch { fail(); }
+    if (!bytes || hash(bytes) !== history.baseline.sha256) fail();
+    try { baseline = JSON.parse(bytes); } catch { fail(); }
   }
-  const old = { rightsRecords: pack.rightsRecords.map(r => history.records.find(h => h.kind === 'rightsRecord' && h.id === r.id)?.before),
-    sources: pack.sources.map(s => history.records.find(h => h.kind === 'sourceRecord' && h.id === s.id)?.before ?? s) };
-  if (old.rightsRecords.some(r => !r) || pack.sources.some(s => !seen.has('sourceRecord:' + s.id))) fail();
-  // sourceChecksum identifies the complete historical pack at authoring time.
-  if (history.review?.sourceChecksum !== history.sourceChecksum) fail();
-  const rebuilt = validateReview(history.review, history.sourceChecksum, old, pack, resolveEvidence);
+  if (!baseline || !Array.isArray(baseline.sources) || !Array.isArray(baseline.rightsRecords)
+    || packContentChecksum(baseline) !== history.sourceChecksum) fail();
+  verifyBaselineIdentity(history.workflow, history.sourceChecksum, pack);
+  const rebuilt = validateReview(history.review, history.sourceChecksum, baseline, pack, resolveEvidence);
   if (!equal(rebuilt, history.records)) fail();
 }
-
-// Resolve only repository-local, redacted evidence files. The release owner
-// remains responsible for independently verifying the grant and reviewer.
 
 export function validatePublicCredits(credits, pack) {
   if (!credits || credits.packId !== pack.packId || credits.packVersion !== pack.packVersion
@@ -101,20 +107,30 @@ export function validatePublicCredits(credits, pack) {
       return url.protocol === 'https:' && !url.username && !url.password;
     } catch { return false; }
   };
+  const fields = ['title','creator','publisher','license','attribution','sourceUrl','licenseUrl',
+    'sourceIds','rightsRecordId','scopeNotice','permittedUses'];
   for (const entry of credits.entries) {
-    if (!['title','creator','publisher','license','attribution'].every(k => nonempty(entry[k]))
-      || !safeUrl(entry.sourceUrl) || !safeUrl(entry.licenseUrl) || !Array.isArray(entry.sourceIds))
+    if (!entry || Object.keys(entry).some(k => !fields.includes(k)) || !Array.isArray(entry.sourceIds)
+      || entry.sourceIds.length !== 1 || !Array.isArray(entry.permittedUses)
+      || !safeUrl(entry.sourceUrl) || !safeUrl(entry.licenseUrl))
       throw new Error('Public credits invalid');
-    if (entry.corroboration && (!nonempty(entry.corroboration.title) || !nonempty(entry.corroboration.license)
-      || !safeUrl(entry.corroboration.url) || !safeUrl(entry.corroboration.licenseUrl)))
+    const source = pack.sources.find(s => s.id === entry.sourceIds[0]);
+    const right = pack.rightsRecords.find(r => r.id === entry.rightsRecordId);
+    const licenseUrl = right && /^https:\/\//.test(right.licenseOrConsent) ? right.licenseOrConsent : null;
+    if (!source || !right || seen.has(right.id) || right.subjectType !== 'sourceRecord'
+      || right.subjectId !== source.id || !source.rightsRecordIds.includes(right.id)
+      || entry.title !== source.title || entry.creator !== source.creatorAttribution
+      || entry.publisher !== (source.publisher ?? source.creatorAttribution)
+      || entry.sourceUrl !== source.canonicalUrl || entry.license !== right.licenseOrConsent
+      || entry.licenseUrl !== licenseUrl || entry.attribution !== right.attribution
+      || entry.scopeNotice !== source.usageMode || !equal(entry.permittedUses, right.permittedUses))
       throw new Error('Public credits invalid');
-    for (const id of entry.sourceIds) {
-      const source = pack.sources.find(s => s.id === id);
-      if (!source || seen.has(id) || source.title !== entry.title || source.creatorAttribution !== entry.creator)
-        throw new Error('Public credits invalid');
-      seen.add(id);
-    }
+    seen.add(right.id);
   }
-  if (pack.sources.some(s => !seen.has(s.id)) || credits.formatChanges.some(c =>
-    !Number.isSafeInteger(c.lesson) || !nonempty(c.from) || !nonempty(c.to))) throw new Error('Public credits invalid');
+  // One entry per rights record preserves distinct grants for the same source.
+  // Asset credits require a separate representation before such packs can ship.
+  if (pack.rightsRecords.some(r => r.subjectType !== 'sourceRecord' || !seen.has(r.id))
+    || pack.sources.some(s => !s.rightsRecordIds.length || s.rightsRecordIds.some(id => !seen.has(id)))
+    || credits.formatChanges.some(c => !Number.isSafeInteger(c.lesson) || !nonempty(c.from) || !nonempty(c.to)))
+    throw new Error('Public credits invalid');
 }
