@@ -13,3 +13,9 @@ The local-only candidate derives version `1.3.1` from the pinned source. The cor
 Run `node --test tests/lang-fix-01.test.mjs` and `pnpm exec playwright test tests/browser/lang-fix-01.spec.ts tests/browser/source-credits.spec.ts`. The unit suite also invokes the targeted contract checks. Run the standard lint, typecheck, unit, content audit and build checks.
 
 This is a provisional copy correction. The source records and rights scope are unchanged. Qualified Malay editorial review, rights clearance and learner validation remain separate public-release gates under #230. An independent reviewer must check the exact revision and record findings before acceptance. The automated checks cannot establish naturalness or legal rights.
+
+## Public candidate handoff
+
+The public-v1 release path still reads its separately authorized candidate. This change does not alter an authorized public artifact or its approval. To propose the correction for public release, a release operator must run `applyLangFix` from `scripts/lang-fix-01.mjs` against the pinned PACK-04 pack, projection and word challenges with the checked-in plan, then generate a new public candidate manifest and bind the returned pack, projection, evaluator and challenge hashes. The conversion rejects a different source checksum and preserves source/rights records and answer routes. The resulting version and content checksum are recorded above and tested by `tests/lang-fix-01.test.mjs`.
+
+The new candidate needs a qualified editorial review, rights recheck for the intended use, independent review of the changed text, and a newly authorized release report and launch bindings under the public gate. Existing approval hashes cannot authorize this revision. No public signing or deployment was performed.
