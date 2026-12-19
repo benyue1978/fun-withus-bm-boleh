@@ -20,3 +20,7 @@ Only scope.md, review.md and evidence.json changed from base. SHA-256 of pack.js
 * l32-step-1 pairs one hundred and one thousand ringgit with seratus and seribu. The S and one-word hints fit the first target seratus but could refer to either option without target context. The story uses seratus for a budget and seribu in a hypothetical quantity, so the numbers fit while the exact price-confirmation context is not reproduced. Consider clarifying which pair the hints address.
 
 No clear meaning reversal found in these controls. The hints' target specificity deserves broader review. These judgments remain provisional, especially register, naturalness and regional usage. No qualified editorial approval, learner validation or rights clearance is implied. Findings remain open until the author addresses them and a distinct reviewer checks the changes.
+
+## Disposition recheck
+
+Reviewed `c9861f9d6d0f6ce2afda70796732e31b8e4e431e`. The S3 deferral accurately maps LANG-02/03 to open #353, whose deliverable covers ordering hints, question punctuation and rendered checks. Open #230 covers qualified editorial and rights decisions, so LANG-01/04 are appropriately referred for consideration. These referrals do not establish completed fixes or editorial approval. No S1/S2 was established in this sample.
