@@ -6,5 +6,9 @@
   "langFix": {
     "path": "content/overrides/lang-fix-01.json",
     "sha256": "a9cade40fdc1e89641a09ae6c38b731fa2c5048b86ae9da3dcaaf94ed8678017"
+  },
+  "langFix02": {
+    "manifest": "artifacts/LANG-FIX-02-BUILD/candidate/manifest.json",
+    "sha256": "29a00c0c077877a40bebe39895e6a6d1a41aaeb1a84fe586c88b3c3e5f8c002c"
   }
 }

@@ -1,6 +1,7 @@
 import { useState } from "react";
 import originalCredits from "../assets/credits/source-credits.json";
 import publicCredits from "../assets/credits/public-credits.json";
+import languageBinding02 from "../assets/credits/lang-fix-02-binding.json";
 import languageBinding from "../assets/credits/lang-fix-binding.json";
 import "./SourceCredits.css";
 
@@ -17,7 +18,10 @@ export function SourceCredits({ binding, onExit }: { binding?: CreditsBinding; o
   const corrected = credits.packId === languageBinding.sourcePackId && credits.packVersion === languageBinding.sourceVersion
     && credits.contentChecksum === languageBinding.sourceChecksum && binding?.packId === languageBinding.sourcePackId
     && binding.packVersion === languageBinding.packVersion && binding.contentChecksum === languageBinding.contentChecksum;
-  const matches = original || corrected;
+  const corrected02 = credits.packId === languageBinding.sourcePackId && credits.packVersion === languageBinding.sourceVersion
+    && credits.contentChecksum === languageBinding.sourceChecksum && binding?.packId === languageBinding02.packId
+    && binding.packVersion === languageBinding02.packVersion && binding.contentChecksum === languageBinding02.contentChecksum;
+  const matches = original || corrected || corrected02;
   if (!matches) return <section className="source-credits">
     <h1 tabIndex={-1}>Source credits</h1>
     <p role="status">Credits are unavailable for this content version.</p>

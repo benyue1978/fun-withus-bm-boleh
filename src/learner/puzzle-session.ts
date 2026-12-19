@@ -40,6 +40,10 @@ export class PuzzleSessionStore {
       if (result.kind !== "persisted") throw new Error("A puzzle change is awaiting confirmation. Try again.");
     }
     const sessions = await this.repo.readPuzzleSessions(puzzleProfileId);
+    if (sessions.some(s => s.state.ref.puzzle.id === ref.puzzle.id
+      && s.state.ref.pack.contentVersionId === ref.pack.contentVersionId
+      && s.state.ref.pack.checksum !== ref.pack.checksum))
+      throw new Error("Puzzle content version changed. Saved progress is unavailable.");
     const currentProfile = await this.repo.readProfile(puzzleProfileId);
     if (!currentProfile) throw new Error("Local profile is unavailable.");
     this.observedUtc = currentProfile.lastObservedNowUtc;

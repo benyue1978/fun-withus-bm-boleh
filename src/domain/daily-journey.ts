@@ -2,7 +2,7 @@ import { localDateTimeAt, TIME_ZONE_RULES_VERSION } from "./calendar";
 import type { EditionOpen } from "./edition-progress";
 import type { Attempt } from "./progress";
 import type { PuzzleSession } from "./puzzle-progress";
-import { langFixSourceSession } from "./lang-fix-compatibility";
+import { langFixCreditAttempt, langFixSourceSessions } from "./lang-fix-compatibility";
 
 export interface JourneyProjection {
   schemaVersion?: string;
@@ -83,10 +83,11 @@ export function deriveDailyJourney(projection: JourneyProjection, progress: Jour
       && s.state.ref.pack.checksum !== version.checksum);
     const correct = new Set(progress.attempts.filter(a => bound && !ambiguous && a.profileId === progress.profileId
       && a.contentVersionId === version.id && a.outcome === "correct").map(a => a.stepId));
-    const compatible = langFixSourceSession(progress.sessions, progress.profileId, puzzle.id, version);
+    const compatibleSources = langFixSourceSessions(progress.sessions, progress.profileId, puzzle.id, version);
+    const compatible = compatibleSources[0];
     if (compatible && !ambiguous) {
       for (const attempt of progress.attempts) {
-        if (attempt.profileId === progress.profileId && attempt.contentVersionId === compatible.state.ref.pack.contentVersionId
+        if (attempt.profileId === progress.profileId && compatibleSources.some(s => s.state.ref.pack.contentVersionId === attempt.contentVersionId && langFixCreditAttempt(attempt, s, version))
           && attempt.outcome === "correct" && steps.some(s => s.id === attempt.stepId)) correct.add(attempt.stepId);
       }
     }
@@ -95,8 +96,8 @@ export function deriveDailyJourney(projection: JourneyProjection, progress: Jour
     const completedSteps = steps.filter(s => correct.has(s.id)).length;
     const opened = progress.opens.some(o => o.profileId === progress.profileId && o.editionId === edition.id
       && o.sparkId === edition.sparkId && ((o.contentVersionId === version.id && o.packChecksum === version.checksum)
-        || (compatible && o.contentVersionId === compatible.state.ref.pack.contentVersionId
-          && o.packChecksum === compatible.state.ref.pack.checksum)));
+        || compatibleSources.some(s => o.contentVersionId === s.state.ref.pack.contentVersionId
+          && o.packChecksum === s.state.ref.pack.checksum)));
     const status = ambiguous ? "unavailable" : completedSteps === steps.length && opened ? "complete"
       : !bound && !compatible && (related.length || unboundHistory) ? "revised"
       : completedSteps || bound || compatible || opened ? "in-progress" : "not-started";

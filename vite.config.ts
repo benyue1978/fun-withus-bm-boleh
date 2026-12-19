@@ -29,14 +29,18 @@ const buildDir = process.env.BM_BUILD_DIR ?? "dist";
 const candidate = process.env.BM_PACK_MODE === "public-v1"
   ? await preparePublicPack(process.cwd())
   : await prepareProductionPack(process.cwd(), process.env.BM_PACK_MODE ?? "local-assembled");
-const langFixCompatibility = process.env.BM_PACK_MODE === "public-v1"
+const langFixCompatibility = candidate?.metadata.packVersion === "1.3.2" ? null : process.env.BM_PACK_MODE === "public-v1"
   ? candidate && "langFixCompatibility" in candidate ? candidate.langFixCompatibility : null
   : JSON.parse(readFileSync("src/domain/lang-fix-compatibility.json", "utf8"));
+const langFix02Compatibility = process.env.BM_PACK_MODE === "public-v1" || candidate?.metadata.packVersion !== "1.3.2"
+  ? null : JSON.parse(readFileSync("src/domain/lang-fix-02-compatibility.json", "utf8"));
+const localPractice = candidate && "localPractice" in candidate
+  ? candidate.localPractice as { morphology: unknown; dialogue: unknown } : null;
 const morphology = candidate?.metadata.wordChallenges?.length
-  ? projectMorphologyPractice(bindLangFixPractice(JSON.parse(readFileSync("content/morphology-practice.v1.json", "utf8")), process.env.BM_PACK_MODE === "public-v1" ? null : candidate.metadata), candidate.metadata.wordChallenges)
+  ? projectMorphologyPractice(localPractice?.morphology ?? bindLangFixPractice(JSON.parse(readFileSync("content/morphology-practice.v1.json", "utf8")), process.env.BM_PACK_MODE === "public-v1" ? null : candidate.metadata), candidate.metadata.wordChallenges)
   : null;
 const dialogue = candidate?.metadata.contentChecksum
-  ? selectDialoguePractice(bindLangFixPractice(JSON.parse(readFileSync("content/dialogue-practice.v1.json", "utf8")), process.env.BM_PACK_MODE === "public-v1" ? null : candidate.metadata), candidate.metadata.contentChecksum, process.env.BM_PACK_MODE === "public-v1")
+  ? selectDialoguePractice(localPractice?.dialogue ?? bindLangFixPractice(JSON.parse(readFileSync("content/dialogue-practice.v1.json", "utf8")), process.env.BM_PACK_MODE === "public-v1" ? null : candidate.metadata), candidate.metadata.contentChecksum, process.env.BM_PACK_MODE === "public-v1")
   : null;
 const buildId = process.env.BM_PACK_MODE === "public-v1" && candidate
   ? publicBuildId(process.cwd(), candidate.metadata) : currentBuildId();
@@ -120,6 +124,7 @@ export default defineConfig({
   optimizeDeps: { include: ["moment-timezone"] },
   define: {
     "__LANG_FIX_COMPATIBILITY__": JSON.stringify(langFixCompatibility),
+    "__LANG_FIX_02_COMPATIBILITY__": JSON.stringify(langFix02Compatibility),
     "import.meta.env.VITE_JOURNEY_BUNDLE": JSON.stringify(candidate?.metadata ?? null),
     "__DIALOGUE_DATA__": JSON.stringify(dialogue),
     "__MORPHOLOGY_ENABLED__": JSON.stringify(Boolean(morphology)),

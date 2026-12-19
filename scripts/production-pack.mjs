@@ -61,6 +61,39 @@ function bundle(pack, projectionData, manifest, wordChallenges) {
   return { metadata, assets: [projection, evaluator] };
 }
 
+// The accepted build is a local-only artifact. Verify the manifest and every
+// referenced file before exposing any projection or sidecar to the bundler.
+export function prepareLangFix02Local(root, config) {
+  if (process.env.VERCEL || process.env.VERCEL_ENV || process.env.VERCEL_TARGET_ENV)
+    throw new Error('Internal candidate is not authorized for Vercel');
+  if (config?.manifest !== 'artifacts/LANG-FIX-02-BUILD/candidate/manifest.json'
+    || config.sha256 !== '29a00c0c077877a40bebe39895e6a6d1a41aaeb1a84fe586c88b3c3e5f8c002c')
+    throw new Error('LANG-FIX-02 manifest pin mismatch');
+  const bytes = readWithin(root, config.manifest);
+  if (hash(bytes) !== config.sha256) throw new Error('LANG-FIX-02 manifest pin mismatch');
+  const manifest = JSON.parse(bytes);
+  const files = {};
+  const allowed = ['pack.json', 'reviewed-projection.json', 'evaluator.json', 'word-challenges.json',
+    'morphology-practice.json', 'dialogue-practice.json', 'credits.json', 'projection.json',
+    'gloss-plan.json', 'gloss-decisions.json', 'audit.json'];
+  if (manifest.packVersion !== '1.3.2' || manifest.contentChecksum !==
+    'f767fd3bf53efecafa6a0383fad669aaa20d694ee3582c38ba209b14ca0cd1d8'
+    || manifest.files.length !== allowed.length) throw new Error('Invalid LANG-FIX-02 manifest');
+  for (const file of manifest.files) {
+    if (!allowed.includes(file.name) || Object.hasOwn(files, file.name)) throw new Error('Invalid LANG-FIX-02 file');
+    const data = readWithin(root, 'artifacts/LANG-FIX-02-BUILD/candidate/' + file.name);
+    if (hash(data) !== file.sha256) throw new Error('LANG-FIX-02 artifact pin mismatch: ' + file.name);
+    files[file.name] = JSON.parse(data);
+  }
+  const projection = files['reviewed-projection.json'], evaluator = files['evaluator.json'];
+  assertCleanProjection(projection);
+  if (projection.contentVersionRef.checksum !== manifest.contentChecksum
+    || evaluator.contentRef.checksum !== manifest.contentChecksum) throw new Error('Invalid LANG-FIX-02 binding');
+  const result = bundle(files['pack.json'], projection, evaluator, files['word-challenges.json']);
+  return { ...result, localPractice: { morphology: files['morphology-practice.json'],
+    dialogue: files['dialogue-practice.json'] } };
+}
+
 /** Build only from a successful gate. The synthetic mode is an explicit test
  * fixture and is never selected by the default build configuration. */
 export async function prepareProductionPack(root, mode = 'configured') {
@@ -82,6 +115,7 @@ export async function prepareProductionPack(root, mode = 'configured') {
     // Reject an invalid candidate before attempting to load overlay evidence.
     if (!/^[a-f0-9]{64}$/.test(config.sha256 ?? '') || hash(manifest) !== config.sha256)
       throw new Error('Internal candidate manifest pin mismatch');
+    if (mode === 'local-assembled' && config.langFix02) return prepareLangFix02Local(root, config.langFix02);
     return prepareAssembledInternalPack(manifest, config.sha256,
       relative => readWithin(root, relative), mode === 'local-assembled'
         ? JSON.parse(readWithin(root, 'artifacts/FB-02/coverage.json')) : null,

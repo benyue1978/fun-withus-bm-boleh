@@ -41,10 +41,10 @@ test('bounded ordering changes preserve source, routes and rights with a new bin
 
 test('local candidate and source credit bindings match the corrected projection', async () => {
   const bundle = await prepareProductionPack(process.cwd(), 'local-assembled');
-  const credit = read('src/assets/credits/lang-fix-binding.json');
+  const credit = read('src/assets/credits/lang-fix-02-binding.json');
   assert.equal(bundle.metadata.packVersion, credit.packVersion);
   assert.equal(bundle.metadata.contentChecksum, credit.contentChecksum);
-  assert.equal(bundle.metadata.packId, credit.sourcePackId);
+  assert.equal(bundle.metadata.packId, credit.packId);
 });
 
 test('standalone v1.3 audit accepts the corrected projection and evaluator', async () => {
