@@ -29,6 +29,9 @@ const buildDir = process.env.BM_BUILD_DIR ?? "dist";
 const candidate = process.env.BM_PACK_MODE === "public-v1"
   ? await preparePublicPack(process.cwd())
   : await prepareProductionPack(process.cwd(), process.env.BM_PACK_MODE ?? "local-assembled");
+const langFixCompatibility = process.env.BM_PACK_MODE === "public-v1"
+  ? candidate && "langFixCompatibility" in candidate ? candidate.langFixCompatibility : null
+  : JSON.parse(readFileSync("src/domain/lang-fix-compatibility.json", "utf8"));
 const morphology = candidate?.metadata.wordChallenges?.length
   ? projectMorphologyPractice(bindLangFixPractice(JSON.parse(readFileSync("content/morphology-practice.v1.json", "utf8")), process.env.BM_PACK_MODE === "public-v1" ? null : candidate.metadata), candidate.metadata.wordChallenges)
   : null;
@@ -116,6 +119,7 @@ export default defineConfig({
   // Prebundle the calendar dependency before browser conformance imports it.
   optimizeDeps: { include: ["moment-timezone"] },
   define: {
+    "__LANG_FIX_COMPATIBILITY__": JSON.stringify(langFixCompatibility),
     "import.meta.env.VITE_JOURNEY_BUNDLE": JSON.stringify(candidate?.metadata ?? null),
     "__DIALOGUE_DATA__": JSON.stringify(dialogue),
     "__MORPHOLOGY_ENABLED__": JSON.stringify(Boolean(morphology)),

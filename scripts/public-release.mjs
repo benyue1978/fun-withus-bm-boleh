@@ -10,6 +10,7 @@ import { applyReadingGlosses, readingGlossEvidenceHash } from './reading-glosses
 import { projectDialoguePractice } from './dialogue-practice.mjs';
 import { validateMorphologyPractice } from './validate-morphology-practice.mjs';
 import { validatePublicRightsHistory, validatePublicCredits } from './rights-provenance.mjs';
+import { deriveLangFixCompatibility } from './lang-fix-compatibility.mjs';
 import process from 'node:process';
 
 const hash = bytes => createHash('sha256').update(bytes).digest('hex');
@@ -18,7 +19,7 @@ const kinds = ['editorial', 'rights', 'pilot', 'privacy', 'qa', 'rollback', 'mor
 
 // Hash working bytes, including uncommitted changes, of tracked build inputs.
 export function buildFingerprint(root) {
-  const files = execFileSync('git', ['ls-files', '--cached', '--others', '--exclude-standard', '-z', '--', 'content/packs/smoke-pack.v1.json', 'content/runtime-word-challenges.json', 'content/morphology-practice.v1.json', 'content/dialogue-practice.v1.json', 'content/rights-lineages.json', 'src', 'public', 'scripts', 'tools', 'content/schema', 'content/reviews', 'artifacts/FB-02/coverage.json', 'artifacts/FB-02/review-decisions-01.json', 'artifacts/FB-02/review-decisions-02.json', 'vite.config.ts', 'package.json', 'pnpm-lock.yaml', 'tsconfig*.json', 'index.html', 'vercel.json'], { cwd: root }).toString().split('\0').filter(Boolean).sort();
+  const files = execFileSync('git', ['ls-files', '--cached', '--others', '--exclude-standard', '-z', '--', 'content/packs/smoke-pack.v1.json', 'content/runtime-word-challenges.json', 'content/morphology-practice.v1.json', 'content/dialogue-practice.v1.json', 'content/rights-lineages.json', 'src', 'public', 'scripts', 'tools', 'content/schema', 'content/reviews', 'artifacts/PACK-04/candidate/pack.json', 'artifacts/FB-02/coverage.json', 'artifacts/FB-02/review-decisions-01.json', 'artifacts/FB-02/review-decisions-02.json', 'vite.config.ts', 'package.json', 'pnpm-lock.yaml', 'tsconfig*.json', 'index.html', 'vercel.json'], { cwd: root }).toString().split('\0').filter(Boolean).sort();
   if (!files.includes('vite.config.ts') || !files.includes('pnpm-lock.yaml')) throw new Error('Build inputs unavailable');
   return hash(JSON.stringify(files.map(file => [file, hash(readFileSync(path.join(root, file)))])));
 }
@@ -178,7 +179,8 @@ export async function preparePublicPack(root) {
   const enrichedProjection = applyReadingGlosses(pack, projection, projection.contentVersionRef.checksum, glossManifest, decisions);
   const projectionAsset = asset('projection', enrichedProjection);
   const evaluator = asset('evaluator', buildEvaluationManifest(pack));
-  return { metadata: { storyTopics: Object.fromEntries((pack.arcs ?? []).filter(a => typeof a.title === 'string').map(a => [a.id, a.title])),
+  return { langFixCompatibility: deriveLangFixCompatibility(base, pack),
+    metadata: { storyTopics: Object.fromEntries((pack.arcs ?? []).filter(a => typeof a.title === 'string').map(a => [a.id, a.title])),
     wordChallenges, formatVersion: 1, packId: pack.packId, packVersion: pack.packVersion,
     contentVersionId: projection.contentVersionRef.id, contentChecksum: projection.contentVersionRef.checksum,
     projection: { path: projectionAsset.path, sha256: projectionAsset.sha256 },
