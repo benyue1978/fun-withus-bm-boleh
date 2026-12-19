@@ -1,0 +1,314 @@
+{
+  "formatVersion": 1,
+  "sourceCommit": "13be8b5cef9746e448b656c66e0a754375e96246",
+  "sourceChecksum": "de5cf35963e4735f66882d011298bd97b50d0635baf9f14ddccd8a31ef06e565",
+  "changes": [
+    {
+      "entityType": "reviewPrompt",
+      "id": "l45-transfer-2",
+      "path": [
+        "answerModel"
+      ],
+      "before": "Ada hujan di luar sejak pagi.",
+      "after": "Saya bawa sarung beg kerana hujan sejak pagi.",
+      "findings": [
+        "QA06-A01"
+      ],
+      "reason": "State the bag cover and causal reason; retain the rain context."
+    },
+    {
+      "entityType": "reviewPrompt",
+      "id": "l46-transfer-3",
+      "path": [
+        "answerModel"
+      ],
+      "before": "Kita boleh berkumpul di dalam dewan.",
+      "after": "Kita pindahkan acara itu ke dalam dewan.",
+      "findings": [
+        "QA06-A02"
+      ],
+      "reason": "Move the event itself and retain the indoor venue expression."
+    },
+    {
+      "entityType": "reviewPrompt",
+      "id": "l48-transfer-1",
+      "path": [
+        "answerModel"
+      ],
+      "before": "Di mana saya boleh laporkan barang-barang hilang?",
+      "after": "Saya mahu bertanya tentang barang-barang hilang.",
+      "findings": [
+        "QA06-A04"
+      ],
+      "reason": "Ask about lost property rather than where to report it; retain the target expression."
+    },
+    {
+      "entityType": "reviewPrompt",
+      "id": "l50-transfer-8",
+      "path": [
+        "answerModel"
+      ],
+      "before": "Boleh semak tempahan atas nama Lina?",
+      "after": "Saya ingin mengesahkan tempahan atas nama Lina.",
+      "findings": [
+        "QA06-A06"
+      ],
+      "reason": "Express confirmation intent while preserving the booking and name."
+    },
+    {
+      "entityType": "reviewPrompt",
+      "id": "l55-transfer-1",
+      "path": [
+        "answerModel"
+      ],
+      "before": "Siapa sebenarnya yang berjumpa dengan awak?",
+      "after": "Siapa sebenarnya yang berjumpa dengan pengembara itu?",
+      "findings": [
+        "QA06-A10"
+      ],
+      "reason": "Preserve the traveller as third-person referent."
+    },
+    {
+      "entityType": "step",
+      "id": "l50-step-1",
+      "path": [
+        "prompt"
+      ],
+      "before": "Tell the receptionist how much luggage you have.",
+      "after": "Choose the Malay word for luggage.",
+      "findings": [
+        "QA06-A05"
+      ],
+      "reason": "Align the recognition task to existing options, target, hints and feedback; no unsupported utterance or quantity required."
+    },
+    {
+      "entityType": "step",
+      "id": "l50-step-2",
+      "path": [
+        "prompt"
+      ],
+      "before": "Describe a trip by train.",
+      "after": "Choose the Malay word for trip.",
+      "findings": [
+        "QA06-A05"
+      ],
+      "reason": "Align the recognition task to existing options, target, hints and feedback; no unsupported utterance or quantity required."
+    },
+    {
+      "entityType": "step",
+      "id": "l50-step-3",
+      "path": [
+        "prompt"
+      ],
+      "before": "Say you will stay at the hotel.",
+      "after": "Choose the Malay word for stay overnight.",
+      "findings": [
+        "QA06-A05"
+      ],
+      "reason": "Align the recognition task to existing options, target, hints and feedback; no unsupported utterance or quantity required."
+    },
+    {
+      "entityType": "step",
+      "id": "l50-step-4",
+      "path": [
+        "prompt"
+      ],
+      "before": "Ask about your booking.",
+      "after": "Choose the Malay word for booking.",
+      "findings": [
+        "QA06-A05"
+      ],
+      "reason": "Align the recognition task to existing options, target, hints and feedback; no unsupported utterance or quantity required."
+    },
+    {
+      "entityType": "step",
+      "id": "l50-step-5",
+      "path": [
+        "prompt"
+      ],
+      "before": "Introduce yourself as a guest.",
+      "after": "Choose the Malay word for guest.",
+      "findings": [
+        "QA06-A05"
+      ],
+      "reason": "Align the recognition task to existing options, target, hints and feedback; no unsupported utterance or quantity required."
+    },
+    {
+      "entityType": "step",
+      "id": "l50-step-6",
+      "path": [
+        "prompt"
+      ],
+      "before": "Ask for your room key.",
+      "after": "Choose the Malay expression for room key.",
+      "findings": [
+        "QA06-A05"
+      ],
+      "reason": "Align the recognition task to existing options, target, hints and feedback; no unsupported utterance or quantity required."
+    },
+    {
+      "entityType": "step",
+      "id": "l50-step-7",
+      "path": [
+        "prompt"
+      ],
+      "before": "Ask when you can check in.",
+      "after": "Choose the Malay expression for check in.",
+      "findings": [
+        "QA06-A05"
+      ],
+      "reason": "Align the recognition task to existing options, target, hints and feedback; no unsupported utterance or quantity required."
+    },
+    {
+      "entityType": "step",
+      "id": "l50-step-8",
+      "path": [
+        "prompt"
+      ],
+      "before": "Ask when to check out.",
+      "after": "Choose the Malay expression for check out.",
+      "findings": [
+        "QA06-A05"
+      ],
+      "reason": "Align the recognition task to existing options, target, hints and feedback; no unsupported utterance or quantity required."
+    },
+    {
+      "entityType": "step",
+      "id": "l46-step-6",
+      "path": [
+        "interaction",
+        "leftItems",
+        1,
+        "text"
+      ],
+      "before": "Ask someone to notify guests.",
+      "after": "Identify the word used to notify guests.",
+      "findings": [
+        "QA06-B01"
+      ],
+      "reason": "Clarify lexical recognition while retaining maklumkan, matching and hints."
+    },
+    {
+      "entityType": "step",
+      "id": "l46-step-7",
+      "path": [
+        "interaction",
+        "leftItems",
+        0,
+        "text"
+      ],
+      "before": "Ask someone to notify guests.",
+      "after": "Identify the word used to notify guests.",
+      "findings": [
+        "QA06-B01"
+      ],
+      "reason": "Clarify lexical recognition while retaining maklumkan, matching and hints."
+    },
+    {
+      "entityType": "step",
+      "id": "l47-step-5",
+      "path": [
+        "prompt"
+      ],
+      "before": "Ask for an appointment at reception. Choose the meaning of minta janji temu.",
+      "after": "Identify the phrase used to request an appointment at reception. Choose the meaning of minta janji temu.",
+      "findings": [
+        "QA06-B02"
+      ],
+      "reason": "Make phrase recognition explicit; retain the conversational form and existing answer and hints."
+    },
+    {
+      "entityType": "step",
+      "id": "l55-step-7",
+      "path": [
+        "prompt"
+      ],
+      "before": "Check whether the visit really happened as described. Compare betul and betul-betul in betul-betul begitu. Choose the meaning in context.",
+      "after": "Compare betul and betul-betul in betul-betul begitu. Choose the meaning of the phrase.",
+      "findings": [
+        "QA06-A09"
+      ],
+      "reason": "Clarify that the task recognizes the phrase rather than asking about an unspecified visit."
+    },
+    {
+      "entityType": "step",
+      "id": "l55-step-7",
+      "path": [
+        "interaction",
+        "meanings",
+        1,
+        "text"
+      ],
+      "before": "is that really right",
+      "after": "exactly like that",
+      "findings": [
+        "QA06-A09"
+      ],
+      "reason": "Express the emphatic phrase meaning without inventing a visit."
+    },
+    {
+      "entityType": "step",
+      "id": "l55-step-7",
+      "path": [
+        "interaction",
+        "meanings",
+        0,
+        "text"
+      ],
+      "before": "is that right (without emphasis)",
+      "after": "not exactly like that",
+      "findings": [
+        "QA06-A09"
+      ],
+      "reason": "Provide a contrasting nonmatching meaning; preserve option identity."
+    },
+    {
+      "entityType": "step",
+      "id": "l55-step-7",
+      "path": [
+        "answerVariants",
+        0,
+        "rationale"
+      ],
+      "before": "The proposed response expresses is that really right; independent language review pending.",
+      "after": "The proposed response expresses exactly like that; independent language review pending.",
+      "findings": [
+        "QA06-A09"
+      ],
+      "reason": "Align accepted rationale to the corrected meaning."
+    },
+    {
+      "entityType": "target",
+      "id": "l55-t07",
+      "path": [
+        "glosses",
+        0,
+        "text"
+      ],
+      "before": "is that really right",
+      "after": "exactly like that",
+      "findings": [
+        "QA06-A09"
+      ],
+      "reason": "Align the target gloss with the phrase; evidence and linguistic records require recheck when applying the proposal."
+    }
+  ],
+  "deferred": [
+    {
+      "id": "QA06-A03",
+      "reason": "S4 wording refinement deferred to language review. The noun phrase rehat minum air remains intelligible; changing it affects the target, linked models and story."
+    },
+    {
+      "id": "QA06-A07",
+      "reason": "S4 repetition is understandable and does not change the task meaning; defer stylistic polish."
+    },
+    {
+      "id": "QA06-A11",
+      "reason": "S4 dialogue punctuation is cosmetic; defer to a story editing pass with checksum and highlight/gloss rebinding."
+    },
+    {
+      "id": "QA06-A12",
+      "reason": "S4 lexical matching is acceptable when interpreted as recognition; defer prompt polish."
+    }
+  ]
+}
