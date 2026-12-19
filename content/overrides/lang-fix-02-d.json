@@ -68,11 +68,11 @@
         "answerModel"
       ],
       "before": "Pekerja itu sedang memeriksa barang-barang rosak.",
-      "after": "Beberapa barang yang saya terima rosak.",
+      "after": "Saya menerima barang-barang rosak.",
       "findings": [
         "QA05-B03"
       ],
-      "reason": "Report condition on receipt rather than another worker’s inspection."
+      "reason": "Report receipt of damaged goods and retain the target barang-barang rosak. Its evidence covers a lexical component and a cross-variety comparison; Malaysian contextual usage remains unreviewed."
     },
     {
       "entityType": "reviewPrompt",
@@ -94,11 +94,11 @@
         "answerModel"
       ],
       "before": "Harga dalam ringgit untuk kad ini ialah lima.",
-      "after": "Harga kad ini lima ringgit.",
+      "after": "Harga dalam ringgit untuk kad ini ialah lima ringgit.",
       "findings": [
         "QA05-R01"
       ],
-      "reason": "Supply the currency unit after the amount and use natural word order."
+      "reason": "Supply the currency unit after the amount while retaining harga dalam ringgit. The source link covers the component harga only; the full expression remains a proposed contextual form."
     },
     {
       "entityType": "reviewPrompt",
