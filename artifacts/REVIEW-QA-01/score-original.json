@@ -1,0 +1,9 @@
+{
+  "status": "fail",
+  "cases": 6,
+  "missed": [],
+  "falsePositives": [
+    "RQ-C"
+  ],
+  "severityMismatches": []
+}

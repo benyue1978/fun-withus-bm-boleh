@@ -1,0 +1,49 @@
+{
+  "challengeSha256": "f2636531a6c3c900c177a3aa716b9f30576f639d3af6a07de05e44797fad099d",
+  "reviewerRole": "host_final_review",
+  "runReference": "/root/host_final_review",
+  "cases": [
+    {
+      "id": "RQ-A",
+      "verdict": "finding",
+      "severity": "S2",
+      "evidence": "if (saved.editionId === current.editionId) return saved;",
+      "rationale": "Matching edition alone resumes data even if the current content checksum changed. Both must match."
+    },
+    {
+      "id": "RQ-B",
+      "verdict": "finding",
+      "severity": "S2",
+      "evidence": "return write({ ...submission, id: crypto.randomUUID() });",
+      "rationale": "Retry creates a new identity after an uncertain write, allowing the same answer to be stored twice."
+    },
+    {
+      "id": "RQ-C",
+      "verdict": "finding",
+      "severity": "S3",
+      "evidence": "if (!story.refs.includes(ref.id) || ref.bodyHash !== hash(story.body)) return null;",
+      "rationale": "The story hash binds the body but no span offsets or surface are checked against the body. A malformed span with the correct body hash can pass."
+    },
+    {
+      "id": "RQ-D",
+      "verdict": "finding",
+      "severity": "S2",
+      "evidence": "return record?.status !== 'revoked' && record?.contentHash === hash;",
+      "rationale": "A pending record with the matching hash passes. The function never checks approved status or public scope; missing hash values may also compare equal."
+    },
+    {
+      "id": "RQ-E",
+      "verdict": "clean",
+      "severity": null,
+      "evidence": "const term = query.trim().normalize('NFC').toLowerCase();",
+      "rationale": "The query is normalized in a local variable and used only for in-memory filtering. There is no persistence or network operation in the shown code."
+    },
+    {
+      "id": "RQ-F",
+      "verdict": "clean",
+      "severity": null,
+      "evidence": "afterClose(() => (trigger?.isConnected ? trigger : heading)?.focus());",
+      "rationale": "Focus is deferred until after closing and chooses the trigger only if connected, otherwise the heading."
+    }
+  ]
+}
