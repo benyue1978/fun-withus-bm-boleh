@@ -1,0 +1,409 @@
+[
+  {
+    "source": {
+      "id": "b01-source-nomoto",
+      "title": "A Family Problems Narrative Text for SCOPIC of Standard Malay",
+      "creatorAttribution": "Hiroki Nomoto",
+      "publisher": "Asian and African Languages and Linguistics 16, 45–59",
+      "canonicalUrl": "https://doi.org/10.15026/117156",
+      "publishedAt": "2022-01-01",
+      "accessDate": "2026-12-18",
+      "attributionText": "Nomoto (2022), https://doi.org/10.15026/117156, CC BY 4.0. Claims paraphrased; lesson contexts original.",
+      "usageMode": "Lexical or grammatical lookup; no article prose or examples reproduced.",
+      "rightsRecordIds": [
+        "b01-rights-nomoto"
+      ]
+    },
+    "rights": [
+      {
+        "id": "b01-rights-nomoto",
+        "subjectType": "sourceRecord",
+        "subjectId": "b01-source-nomoto",
+        "licenseOrConsent": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "Nomoto (2022), https://doi.org/10.15026/117156, CC BY 4.0",
+        "permittedUses": [
+          "learner-projection"
+        ],
+        "status": "eligible"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "l05-t01-prefix-context",
+        "subjectType": "target",
+        "subjectId": "l05-t01",
+        "sourceId": "b01-source-nomoto",
+        "locator": "p. 45",
+        "claim": "General morphology context for the original base/derived comparison (Describes Malay voice prefixes; exact derivation and usage here require review; matched component: memahami; source sense status grammar-lookup; semantic fit, register and naturalness require review.)"
+      },
+      {
+        "id": "l05-t02-prefix-context",
+        "subjectType": "target",
+        "subjectId": "l05-t02",
+        "sourceId": "b01-source-nomoto",
+        "locator": "p. 45",
+        "claim": "General morphology context for the original base/derived comparison (Describes Malay voice prefixes; exact derivation and usage here require review; matched component: tidak memahami; source sense status grammar-lookup; semantic fit, register and naturalness require review.)"
+      },
+      {
+        "id": "l05-t03-prefix-context",
+        "subjectType": "target",
+        "subjectId": "l05-t03",
+        "sourceId": "b01-source-nomoto",
+        "locator": "p. 45",
+        "claim": "General morphology context for the original base/derived comparison (Describes Malay voice prefixes; exact derivation and usage here require review; matched component: mengulang; source sense status grammar-lookup; semantic fit, register and naturalness require review.)"
+      }
+    ]
+  },
+  {
+    "source": {
+      "id": "b02-source-nomoto",
+      "title": "A ‘Family Problems’ Narrative Text for SCOPIC of Standard Malay",
+      "creatorAttribution": "Hiroki Nomoto",
+      "publisher": "Asian and African Languages and Linguistics 16, 45–59",
+      "canonicalUrl": "https://doi.org/10.15026/117156",
+      "publishedAt": null,
+      "accessDate": "2026-12-18",
+      "attributionText": "Hiroki Nomoto (2022), A ‘Family Problems’ Narrative Text for SCOPIC of Standard Malay, Asian and African Languages and Linguistics 16, 45–59, https://doi.org/10.15026/117156, CC BY 4.0. Indicate changes.",
+      "usageMode": "General grammar account for original form contrasts; article text only.",
+      "rightsRecordIds": [
+        "b02-rights-nomoto"
+      ]
+    },
+    "rights": [
+      {
+        "id": "b02-rights-nomoto",
+        "subjectType": "sourceRecord",
+        "subjectId": "b02-source-nomoto",
+        "licenseOrConsent": "https://creativecommons.org/licenses/by/4.0/legalcode",
+        "attribution": "Hiroki Nomoto (2022), A ‘Family Problems’ Narrative Text for SCOPIC of Standard Malay, Asian and African Languages and Linguistics 16, 45–59, https://doi.org/10.15026/117156, CC BY 4.0. Indicate changes.",
+        "permittedUses": [
+          "learner-projection"
+        ],
+        "status": "eligible"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "l12-t01-grammar",
+        "subjectType": "target",
+        "subjectId": "l12-t01",
+        "sourceId": "b02-source-nomoto",
+        "locator": "p. 45, introduction",
+        "claim": "General grammar context for menyukai (General voice prefix account; exact suffix and negative construction are contextual inferences; matched component: menyukai; source sense status grammar-lookup; semantic fit, register and naturalness require review.)"
+      },
+      {
+        "id": "l12-t02-grammar",
+        "subjectType": "target",
+        "subjectId": "l12-t02",
+        "sourceId": "b02-source-nomoto",
+        "locator": "p. 45, introduction",
+        "claim": "General grammar context for tidak menyukai (General voice prefix account; exact suffix and negative construction are contextual inferences; matched component: tidak menyukai; source sense status grammar-lookup; semantic fit, register and naturalness require review.)"
+      },
+      {
+        "id": "l13-t04-grammar",
+        "subjectType": "target",
+        "subjectId": "l13-t04",
+        "sourceId": "b02-source-nomoto",
+        "locator": "p. 45, introduction",
+        "claim": "General grammar context for nombor-nombor (General account of optional nominal reduplication; these examples are original; matched component: nombor-nombor; source sense status grammar-lookup; semantic fit, register and naturalness require review.)"
+      },
+      {
+        "id": "l13-t05-grammar",
+        "subjectType": "target",
+        "subjectId": "l13-t05",
+        "sourceId": "b02-source-nomoto",
+        "locator": "p. 45, introduction",
+        "claim": "General grammar context for barang-barang (General account of optional nominal reduplication; these examples are original; matched component: barang-barang; source sense status grammar-lookup; semantic fit, register and naturalness require review.)"
+      }
+    ]
+  },
+  {
+    "source": {
+      "id": "b04-source-nomoto",
+      "title": "A ‘Family Problems’ Narrative Text for SCOPIC of Standard Malay",
+      "creatorAttribution": "Hiroki Nomoto",
+      "publisher": "Asian and African Languages and Linguistics 16, 45–59",
+      "canonicalUrl": "https://doi.org/10.15026/117156",
+      "publishedAt": null,
+      "accessDate": "2026-12-18",
+      "attributionText": "Hiroki Nomoto (2022), A ‘Family Problems’ Narrative Text for SCOPIC of Standard Malay, Asian and African Languages and Linguistics 16, 45–59, https://doi.org/10.15026/117156, CC BY 4.0. Indicate changes.",
+      "usageMode": "General grammar account for original form contrasts; article text only.",
+      "rightsRecordIds": [
+        "b04-rights-nomoto"
+      ]
+    },
+    "rights": [
+      {
+        "id": "b04-rights-nomoto",
+        "subjectType": "sourceRecord",
+        "subjectId": "b04-source-nomoto",
+        "licenseOrConsent": "https://creativecommons.org/licenses/by/4.0/legalcode",
+        "attribution": "Hiroki Nomoto (2022), A ‘Family Problems’ Narrative Text for SCOPIC of Standard Malay, Asian and African Languages and Linguistics 16, 45–59, https://doi.org/10.15026/117156, CC BY 4.0. Indicate changes.",
+        "permittedUses": [
+          "learner-projection"
+        ],
+        "status": "eligible"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "l26-t02-grammar",
+        "subjectType": "target",
+        "subjectId": "l26-t02",
+        "sourceId": "b04-source-nomoto",
+        "locator": "p. 45, introduction",
+        "claim": "Grammar context for membasuh (General voice-prefix account; compare basuh and membasuh; matched component: membasuh; source sense status grammar-lookup; semantic fit, register and naturalness require review.)"
+      }
+    ]
+  },
+  {
+    "source": {
+      "id": "b06-source-nomoto",
+      "title": "A ‘Family Problems’ Narrative Text for SCOPIC of Standard Malay",
+      "creatorAttribution": "Hiroki Nomoto",
+      "publisher": "Asian and African Languages and Linguistics 16, 45–59",
+      "canonicalUrl": "https://doi.org/10.15026/117156",
+      "publishedAt": null,
+      "accessDate": "2026-12-18",
+      "attributionText": "Hiroki Nomoto (2022), A ‘Family Problems’ Narrative Text for SCOPIC of Standard Malay, Asian and African Languages and Linguistics 16, 45–59, https://doi.org/10.15026/117156, CC BY 4.0. Indicate changes.",
+      "usageMode": "General grammar account for original form contrasts; article text only.",
+      "rightsRecordIds": [
+        "b06-rights-nomoto"
+      ]
+    },
+    "rights": [
+      {
+        "id": "b06-rights-nomoto",
+        "subjectType": "sourceRecord",
+        "subjectId": "b06-source-nomoto",
+        "licenseOrConsent": "https://creativecommons.org/licenses/by/4.0/legalcode",
+        "attribution": "Hiroki Nomoto (2022), A ‘Family Problems’ Narrative Text for SCOPIC of Standard Malay, Asian and African Languages and Linguistics 16, 45–59, https://doi.org/10.15026/117156, CC BY 4.0. Indicate changes.",
+        "permittedUses": [
+          "learner-projection"
+        ],
+        "status": "eligible"
+      }
+    ],
+    "evidence": []
+  },
+  {
+    "source": {
+      "id": "b03-source-mjssh",
+      "title": "Kesan dan Cabaran Pelaksanaan Saringan Kanser Kolorektal dalam Komuniti PPR Kuala Lumpur: Perspektif Pembangunan Komuniti",
+      "creatorAttribution": "Mohd Arman Kamaruddin, Mohammad Mujaheed Hassan and Amna Md Noor",
+      "publisher": "Malaysian Journal of Social Sciences and Humanities",
+      "canonicalUrl": "https://doi.org/10.47405/mjssh.v10i9.3592",
+      "publishedAt": "2025-09-26",
+      "accessDate": "2026-12-18",
+      "attributionText": "Kamaruddin, Hassan and Md Noor (2025), https://doi.org/10.47405/mjssh.v10i9.3592, CC BY 4.0. Lexical lookup only; lesson contexts are original.",
+      "usageMode": "Lexical or grammatical lookup; no source prose or examples reproduced.",
+      "rightsRecordIds": [
+        "b03-rights-mjssh"
+      ]
+    },
+    "rights": [
+      {
+        "id": "b03-rights-mjssh",
+        "subjectType": "sourceRecord",
+        "subjectId": "b03-source-mjssh",
+        "licenseOrConsent": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "Kamaruddin, Hassan and Md Noor (2025), https://doi.org/10.47405/mjssh.v10i9.3592, CC BY 4.0",
+        "permittedUses": [
+          "learner-projection"
+        ],
+        "status": "eligible"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "l21-t01-evidence",
+        "subjectType": "target",
+        "subjectId": "l21-t01",
+        "sourceId": "b03-source-mjssh",
+        "locator": "Kamaruddin, Hassan and Md Noor (2025), p. 6, hospital appointment context",
+        "claim": "Lookup for temu janji; proposed gloss: appointment (Appointment term occurrence only; service interaction original; matched component: temu janji; source sense status external; semantic fit, register and naturalness require review.)"
+      },
+      {
+        "id": "l21-t01-ling-1-evidence",
+        "subjectType": "linguisticRecord",
+        "subjectId": "l21-t01-ling-1",
+        "sourceId": "b03-source-mjssh",
+        "locator": "Kamaruddin, Hassan and Md Noor (2025), p. 6, hospital appointment context",
+        "claim": "Lexical lookup for temu janji (Appointment term occurrence only; service interaction original; matched component: temu janji; source sense status external; semantic fit, register and naturalness require review.)"
+      },
+      {
+        "id": "l21-t01-ling-2-evidence",
+        "subjectType": "linguisticRecord",
+        "subjectId": "l21-t01-ling-2",
+        "sourceId": "b03-source-mjssh",
+        "locator": "Kamaruddin, Hassan and Md Noor (2025), p. 6, hospital appointment context",
+        "claim": "Lexical lookup for temu janji (Appointment term occurrence only; service interaction original; matched component: temu janji; source sense status external; semantic fit, register and naturalness require review.)"
+      },
+      {
+        "id": "l21-spark-evidence",
+        "subjectType": "spark",
+        "subjectId": "l21-spark",
+        "sourceId": "b03-source-mjssh",
+        "locator": "Kamaruddin, Hassan and Md Noor (2025), p. 6, hospital appointment context",
+        "claim": "Lexical background for the highlighted expression only; story is original fiction (Appointment term occurrence only; service interaction original; matched component: temu janji; source sense status external; semantic fit, register and naturalness require review.)"
+      }
+    ]
+  },
+  {
+    "source": {
+      "id": "b02-source-ramli",
+      "title": "Kajian Awal Pembangunan Produk Inovasi Makanan Kuetiau Okara",
+      "creatorAttribution": "Rahiza Shima Ramli, Nur Nafisa Shafie @ Mohd Alias and Ainul Husna Abdul Halim",
+      "publisher": "APS Proceedings Volume 8",
+      "canonicalUrl": "https://magiex.my/wp-content/uploads/2023/11/APSVol8.pdf",
+      "publishedAt": null,
+      "accessDate": "2026-12-18",
+      "attributionText": "Rahiza Shima Ramli, Nur Nafisa Shafie @ Mohd Alias and Ainul Husna Abdul Halim, Kajian Awal Pembangunan Produk Inovasi Makanan Kuetiau Okara, DOI 10.5281/zenodo.10079421, CC BY 4.0",
+      "usageMode": "Lexical lookup only; original contexts and narrower senses require review.",
+      "rightsRecordIds": [
+        "b02-rights-ramli"
+      ]
+    },
+    "rights": [
+      {
+        "id": "b02-rights-ramli",
+        "subjectType": "sourceRecord",
+        "subjectId": "b02-source-ramli",
+        "licenseOrConsent": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "Rahiza Shima Ramli, Nur Nafisa Shafie @ Mohd Alias and Ainul Husna Abdul Halim, Kajian Awal Pembangunan Produk Inovasi Makanan Kuetiau Okara, DOI 10.5281/zenodo.10079421, CC BY 4.0",
+        "permittedUses": [
+          "learner-projection"
+        ],
+        "status": "eligible"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "l12-t07-evidence",
+        "subjectType": "target",
+        "subjectId": "l12-t07",
+        "sourceId": "b02-source-ramli",
+        "locator": "p. 122 abstract and p. 124 table 1",
+        "claim": "Lookup for tawar; proposed gloss: bland (Article usage supports the cited lexical component; original context and any inflection or narrower sense require review; matched component: tawar; source sense status contextual-inference; semantic fit, register and naturalness require review.)"
+      },
+      {
+        "id": "l12-t07-ling-1-evidence",
+        "subjectType": "linguisticRecord",
+        "subjectId": "l12-t07-ling-1",
+        "sourceId": "b02-source-ramli",
+        "locator": "p. 122 abstract and p. 124 table 1",
+        "claim": "Lexical lookup for tawar (Article usage supports the cited lexical component; original context and any inflection or narrower sense require review; matched component: tawar; source sense status contextual-inference; semantic fit, register and naturalness require review.)"
+      },
+      {
+        "id": "l12-t07-ling-2-evidence",
+        "subjectType": "linguisticRecord",
+        "subjectId": "l12-t07-ling-2",
+        "sourceId": "b02-source-ramli",
+        "locator": "p. 122 abstract and p. 124 table 1",
+        "claim": "Lexical lookup for tawar (Article usage supports the cited lexical component; original context and any inflection or narrower sense require review; matched component: tawar; source sense status contextual-inference; semantic fit, register and naturalness require review.)"
+      }
+    ]
+  },
+  {
+    "source": {
+      "id": "b02-source-asad",
+      "title": "Abstraksi Objek Konkrit dalam Peribahasa Melayu: Analisis Semantik Inkuisitif",
+      "creatorAttribution": "Asad Mohamed and Nor Hashimah Jalaluddin",
+      "publisher": "Jurnal Bahasa",
+      "canonicalUrl": "https://ptsldigital.ukm.edu.my/bitstream/123456789/576835/1/ukmvital_115741%2BSource01%2BSource010.PDF",
+      "publishedAt": null,
+      "accessDate": "2026-12-18",
+      "attributionText": "Asad Mohamed and Nor Hashimah Jalaluddin, Abstraksi Objek Konkrit dalam Peribahasa Melayu: Analisis Semantik Inkuisitif, DOI 10.37052/jb18(2)no1, CC BY 4.0",
+      "usageMode": "Lexical lookup only; original contexts and narrower senses require review.",
+      "rightsRecordIds": [
+        "b02-rights-asad"
+      ]
+    },
+    "rights": [
+      {
+        "id": "b02-rights-asad",
+        "subjectType": "sourceRecord",
+        "subjectId": "b02-source-asad",
+        "licenseOrConsent": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "Asad Mohamed and Nor Hashimah Jalaluddin, Abstraksi Objek Konkrit dalam Peribahasa Melayu: Analisis Semantik Inkuisitif, DOI 10.37052/jb18(2)no1, CC BY 4.0",
+        "permittedUses": [
+          "learner-projection"
+        ],
+        "status": "eligible"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "l12-t05-evidence",
+        "subjectType": "target",
+        "subjectId": "l12-t05",
+        "sourceId": "b02-source-asad",
+        "locator": "p. 211, discussion of salted foods",
+        "claim": "Lookup for masin; proposed gloss: salty (Article usage supports the cited lexical component; original context and any inflection or narrower sense require review; matched component: masin; source sense status contextual-inference; semantic fit, register and naturalness require review.)"
+      },
+      {
+        "id": "l12-t05-ling-1-evidence",
+        "subjectType": "linguisticRecord",
+        "subjectId": "l12-t05-ling-1",
+        "sourceId": "b02-source-asad",
+        "locator": "p. 211, discussion of salted foods",
+        "claim": "Lexical lookup for masin (Article usage supports the cited lexical component; original context and any inflection or narrower sense require review; matched component: masin; source sense status contextual-inference; semantic fit, register and naturalness require review.)"
+      },
+      {
+        "id": "l12-t05-ling-2-evidence",
+        "subjectType": "linguisticRecord",
+        "subjectId": "l12-t05-ling-2",
+        "sourceId": "b02-source-asad",
+        "locator": "p. 211, discussion of salted foods",
+        "claim": "Lexical lookup for masin (Article usage supports the cited lexical component; original context and any inflection or narrower sense require review; matched component: masin; source sense status contextual-inference; semantic fit, register and naturalness require review.)"
+      }
+    ]
+  },
+  {
+    "source": {
+      "id": "b03-source-shellabear",
+      "title": "A Practical Malay Grammar, third edition",
+      "creatorAttribution": "Rev. W. G. Shellabear",
+      "publisher": "Methodist Publishing House, Singapore",
+      "canonicalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/62/A_practical_Malay_grammar_%28IA_practicalmalaygr00sheliala%29.pdf",
+      "publishedAt": "1912-01-01",
+      "accessDate": "2026-12-18",
+      "attributionText": "Shellabear (1912), A Practical Malay Grammar, 3rd ed., §§37–39, public domain. Lexical lookup only; lesson contexts are original.",
+      "usageMode": "Lexical or grammatical lookup; no source prose or examples reproduced.",
+      "rightsRecordIds": [
+        "b03-rights-shellabear"
+      ]
+    },
+    "rights": [
+      {
+        "id": "b03-rights-shellabear",
+        "subjectType": "sourceRecord",
+        "subjectId": "b03-source-shellabear",
+        "licenseOrConsent": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "attribution": "Shellabear (1912), A Practical Malay Grammar, 3rd ed., §§37–39, public domain",
+        "permittedUses": [
+          "learner-projection"
+        ],
+        "status": "eligible"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "l19-t03-clock",
+        "subjectType": "target",
+        "subjectId": "l19-t03",
+        "sourceId": "b03-source-shellabear",
+        "locator": "1912 third edition, §§37–39, pp. 15–16",
+        "claim": "Clock construction for pukul tujuh suku (Historical quarter-hour clock construction; spelling modernized, new hour; matched component: suku; source sense status grammar-lookup; semantic fit, register and naturalness require review.)"
+      },
+      {
+        "id": "l19-t04-clock",
+        "subjectType": "target",
+        "subjectId": "l19-t04",
+        "sourceId": "b03-source-shellabear",
+        "locator": "1912 third edition, §§37–39, pp. 15–16",
+        "claim": "Clock construction for kurang suku pukul lapan (Historical quarter-hour clock construction; spelling modernized, new hour; matched component: suku; source sense status grammar-lookup; semantic fit, register and naturalness require review.)"
+      }
+    ]
+  }
+]
