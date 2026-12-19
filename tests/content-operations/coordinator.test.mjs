@@ -22,7 +22,7 @@ test('missing capabilities and stale dependencies block intake', () => {
   const bad = JSON.parse(JSON.stringify(record));
   bad.dependencies[0].sha256 = '0'.repeat(64);
   assert.throws(() => validateRun(bad, 'intake'), /DEPENDENCY-REVISION/);
-  assert.throws(() => validateRun({ ...record, events: [] }), /STALE-ARTIFACT/);
+  assert.throws(() => validateRun({ ...record, events: [] }), /DISPATCH-EVIDENCE-MISSING/);
 });
 test('author cannot review or recheck their own work', () => {
   const author = { actorId: 'author', dispatchId: 'a' };
