@@ -30,10 +30,10 @@ const readings = {
   'l60-spark-gloss-105': ['Dia tiba lewat', 'accept', 'Lewat describes the friend arriving late after changing vehicles at the previous station.'],
   'l60-spark-gloss-199': ['kami bertemu lebih awal pada hari berikutnya', 'accept', 'Lebih awal describes the proposed earlier meeting on the following day.'],
   'l60-spark-gloss-280': ['Dulu kami selalu merancang perjalanan', 'accept', 'Dulu marks the former habitual planning method.'],
-  'l60-spark-gloss-448': ['Akibatnya, dia menunggu di tingkat yang berbeza', 'accept', 'The wrong room number causes the person to wait on a different floor.'],
+  'l60-spark-gloss-448': ['Akibatnya, dia menunggu di tingkat yang berbeza', 'accept', 'Misreading the room number causes the person to wait on a different floor.'],
   'l60-spark-gloss-563': ['Dengan kata lain, kita perlu menyemak nombor', 'accept', 'The second sentence restates the need to ensure the card’s room number is correct.'],
   'l60-spark-gloss-726': ['Saya kurang bersetuju dengan masa itu', 'accept', 'The speaker politely disagrees with the proposed time and gives a reason.'],
-  'l60-spark-gloss-888': ['mengambil bagasi dahulu', 'accept', 'Bagasi is the luggage collected before the group meets.'],
+  'l60-spark-gloss-888': ['mengambil bagasi dahulu', 'accept', 'The group chooses a time that allows everyone to collect their luggage first.'],
   'l60-spark-gloss-1134': ['sukar untuk menentukan tempat berkumpul', 'accept', 'Sukar describes the difficulty of choosing a meeting place with similar station names.'],
 };
 
