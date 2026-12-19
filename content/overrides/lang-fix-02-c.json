@@ -79,7 +79,7 @@
       "findings": [
         "QA04-B07"
       ],
-      "reason": "State the current time rather than a bus arrival. Retain the attested target kurang suku pukul lapan (l19-t04, clock evidence). The example assumes the local time is 7:45; verify the spoken idiom and context during qualified language review."
+      "reason": "Use the existing target phrase (l19-t04; historical clock construction and lexical component evidence). Verify modern usage in editorial review."
     }
   ],
   "deferred": [
