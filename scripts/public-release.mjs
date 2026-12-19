@@ -4,7 +4,8 @@ import { execFileSync } from 'node:child_process';
 import { readFileSync, realpathSync } from 'node:fs';
 import path from 'node:path';
 import { evaluateRelease as evaluateObservedRelease } from '../tools/content-release/public-v2-gate.mjs';
-import { buildEvaluationManifest } from './public-contract-v1.3.mjs';
+import { buildEvaluationManifest, projectLearnerPack } from './public-contract-v1.3.mjs';
+import { loadCandidatePublicAssets } from './candidate-public-assets.mjs';
 import { bindWordChallenges } from './word-challenge-descriptors.mjs';
 import { applyReadingGlosses, readingGlossEvidenceHash } from './reading-glosses.mjs';
 import { projectDialoguePractice } from './dialogue-practice.mjs';
@@ -32,7 +33,7 @@ export function publicBuildId(root, metadata) {
 // The record is an explicit release decision. Identity and truth require independent verification.
 export function validatePublicAuthorization({ authorization, resolveArtifact, buildSha256 }) {
   const fail = code => { throw new Error('Public release blocked: ' + code); };
-  if (!authorization || authorization.formatVersion !== 1 || authorization.decision !== 'approved' ||
+  if (!authorization || ![1, 2].includes(authorization.formatVersion) || authorization.decision !== 'approved' ||
       !nonempty(authorization.authority) || !nonempty(authorization.releaseId)) fail('authorization');
   const subject = authorization.subject;
   const validHash = value => typeof value === 'string' && /^[a-f0-9]{64}$/.test(value);
@@ -49,35 +50,56 @@ export function validatePublicAuthorization({ authorization, resolveArtifact, bu
   const content = readPin(subject.contentPath, subject.contentSha256);
   const report = readPin(subject.reportPath, subject.reportSha256);
   const bindings = readPin(subject.bindingsPath, subject.bindingsSha256);
-  const subjectSha256 = hash(JSON.stringify([subject.contentPath, subject.contentSha256,
-    subject.reportPath, subject.reportSha256, subject.bindingsPath, subject.bindingsSha256, subject.buildSha256]));
+  const subjectFields = [subject.contentPath, subject.contentSha256, subject.reportPath, subject.reportSha256,
+    subject.bindingsPath, subject.bindingsSha256, subject.buildSha256];
+  const candidateBound = authorization.formatVersion === 2;
+  if (candidateBound) {
+    if (!nonempty(subject.assetManifestPath) || !validHash(subject.assetManifestSha256)) fail('asset manifest');
+    readPin(subject.assetManifestPath, subject.assetManifestSha256);
+    subjectFields.push(subject.assetManifestPath, subject.assetManifestSha256);
+  }
+  const subjectSha256 = hash(JSON.stringify(subjectFields));
   const provenancePin = authorization.provenance;
   if (!provenancePin || !nonempty(provenancePin.path) || !validHash(provenancePin.sha256)) fail('rights provenance');
   const provenanceBytes = readPin(provenancePin.path, provenancePin.sha256);
   try { validatePublicRightsHistory(JSON.parse(provenanceBytes), content, file => resolveArtifact(file).bytes); }
   catch { fail('rights provenance'); }
-  const credits = resolveArtifact('src/assets/credits/public-credits.json');
-  if (!credits) fail('missing public credits');
-  let creditData, pack;
-  try { creditData = JSON.parse(credits.bytes); pack = JSON.parse(content); } catch { fail('public credits'); }
-  try { validatePublicCredits(creditData, pack); } catch { fail('public credits'); }
-  const creditsSha256 = hash(credits.bytes);
-  const morphology = resolveArtifact('content/morphology-practice.v1.json');
-  if (!morphology) fail('missing morphology');
-  const morphologySha256 = hash(morphology.bytes);
-  const dialogue = resolveArtifact('content/dialogue-practice.v1.json');
-  if (!dialogue) fail('missing dialogue');
-  const dialogueSha256 = hash(dialogue.bytes);
+  let creditData, pack, creditsSha256, morphologySha256, dialogueSha256, glossSha256;
+  try { pack = JSON.parse(content); } catch { fail('public credits'); }
+  if (candidateBound) {
+    let assets;
+    try {
+      assets = loadCandidatePublicAssets({ manifestPath: subject.assetManifestPath,
+        manifestSha256: subject.assetManifestSha256, contentBytes: content, pack,
+        projection: projectLearnerPack(pack), resolveArtifact });
+    } catch { fail('candidate assets'); }
+    ({ creditsSha256, morphologySha256, dialogueSha256, glossSha256 } = assets.evidenceHashes);
+    creditData = assets.credits;
+  } else {
+    const credits = resolveArtifact('src/assets/credits/public-credits.json');
+    if (!credits) fail('missing public credits');
+    try { creditData = JSON.parse(credits.bytes); } catch { fail('public credits'); }
+    creditsSha256 = hash(credits.bytes);
+    const morphology = resolveArtifact('content/morphology-practice.v1.json');
+    if (!morphology) fail('missing morphology');
+    morphologySha256 = hash(morphology.bytes);
+    const dialogue = resolveArtifact('content/dialogue-practice.v1.json');
+    if (!dialogue) fail('missing dialogue');
+    dialogueSha256 = hash(dialogue.bytes);
+    const glossFiles = ['artifacts/FB-02/coverage.json', 'artifacts/FB-02/review-decisions-01.json',
+      'artifacts/FB-02/review-decisions-02.json'].map(file => {
+      const artifact = resolveArtifact(file);
+      if (!artifact) fail('missing reading gloss evidence');
+      return artifact.bytes;
+    });
+    glossSha256 = readingGlossEvidenceHash(glossFiles);
+  }
+  if (!candidateBound) {
+    try { validatePublicCredits(creditData, pack); } catch { fail('public credits'); }
+  }
   const scaffold = resolveArtifact('src/learner/beginner-scaffolds.ts');
   if (!scaffold) fail('missing scaffold');
   const scaffoldSha256 = hash(scaffold.bytes);
-  const glossFiles = ['artifacts/FB-02/coverage.json', 'artifacts/FB-02/review-decisions-01.json',
-    'artifacts/FB-02/review-decisions-02.json'].map(file => {
-    const artifact = resolveArtifact(file);
-    if (!artifact) fail('missing reading gloss evidence');
-    return artifact.bytes;
-  });
-  const glossSha256 = readingGlossEvidenceHash(glossFiles);
   for (const kind of kinds) {
     const pin = authorization.evidence?.[kind];
     if (!pin || !nonempty(pin.path) || !validHash(pin.sha256)) fail('missing ' + kind);
@@ -169,13 +191,28 @@ export async function preparePublicPack(root) {
     const sha256 = hash(bytes);
     return { path: 'content/learner/' + kind + '-' + sha256 + '.json', sha256, bytes };
   };
-  const wordChallenges = bindWordChallenges(JSON.parse(resolveArtifact('content/runtime-word-challenges.json').bytes), projection);
-  validateMorphologyPractice(JSON.parse(resolveArtifact('content/morphology-practice.v1.json').bytes), wordChallenges);
-  projectDialoguePractice(JSON.parse(resolveArtifact('content/dialogue-practice.v1.json').bytes), projection.contentVersionRef.checksum);
-  const glossManifest = JSON.parse(resolveArtifact('artifacts/FB-02/coverage.json').bytes);
-  const decisions = ['01', '02'].flatMap(part => JSON.parse(resolveArtifact(
-    'artifacts/FB-02/review-decisions-' + part + '.json').bytes));
-  const enrichedProjection = applyReadingGlosses(pack, projection, projection.contentVersionRef.checksum, glossManifest, decisions);
+  let wordChallenges, enrichedProjection, morphology, dialogue, credits;
+  if (auth.formatVersion === 2) {
+    const selected = loadCandidatePublicAssets({ manifestPath: auth.subject.assetManifestPath,
+      manifestSha256: auth.subject.assetManifestSha256, contentBytes: resolveArtifact(auth.subject.contentPath).bytes,
+      pack, projection, resolveArtifact });
+    ({ wordChallenges, projection: enrichedProjection, morphology, dialogue, credits } = selected);
+  } else {
+    wordChallenges = bindWordChallenges(JSON.parse(resolveArtifact('content/runtime-word-challenges.json').bytes), projection);
+    morphology = JSON.parse(resolveArtifact('content/morphology-practice.v1.json').bytes);
+    validateMorphologyPractice(morphology, wordChallenges);
+    dialogue = JSON.parse(resolveArtifact('content/dialogue-practice.v1.json').bytes);
+    projectDialoguePractice(dialogue, projection.contentVersionRef.checksum);
+    const glossManifest = JSON.parse(resolveArtifact('artifacts/FB-02/coverage.json').bytes);
+    const decisions = ['01', '02'].flatMap(part => JSON.parse(resolveArtifact(
+      'artifacts/FB-02/review-decisions-' + part + '.json').bytes));
+    enrichedProjection = applyReadingGlosses(pack, projection, projection.contentVersionRef.checksum, glossManifest, decisions);
+    const legacyCredits = JSON.parse(resolveArtifact('src/assets/credits/public-credits.json').bytes);
+    credits = { packId: legacyCredits.packId, packVersion: legacyCredits.packVersion,
+      contentChecksum: legacyCredits.contentChecksum, formatChanges: legacyCredits.formatChanges,
+      entries: legacyCredits.entries.map(({ title, creator, publisher, license, attribution, sourceUrl, licenseUrl, scopeNotice }) =>
+        ({ title, creator, publisher, license, attribution, sourceUrl, licenseUrl, scopeNotice })) };
+  }
   const projectionAsset = asset('projection', enrichedProjection);
   const evaluator = asset('evaluator', buildEvaluationManifest(pack));
   return {
@@ -183,5 +220,6 @@ export async function preparePublicPack(root) {
     wordChallenges, formatVersion: 1, packId: pack.packId, packVersion: pack.packVersion,
     contentVersionId: projection.contentVersionRef.id, contentChecksum: projection.contentVersionRef.checksum,
     projection: { path: projectionAsset.path, sha256: projectionAsset.sha256 },
-    evaluator: { path: evaluator.path, sha256: evaluator.sha256 } }, assets: [projectionAsset, evaluator] };
+    evaluator: { path: evaluator.path, sha256: evaluator.sha256 } }, assets: [projectionAsset, evaluator],
+    localPractice: { morphology, dialogue }, sourceCredits: credits };
 }

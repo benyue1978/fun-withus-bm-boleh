@@ -119,6 +119,7 @@ export default defineConfig({
   define: {
     "import.meta.env.VITE_JOURNEY_BUNDLE": JSON.stringify(candidate?.metadata ?? null),
     "__DIALOGUE_DATA__": JSON.stringify(dialogue),
+    "__SOURCE_CREDITS__": JSON.stringify(candidate && "sourceCredits" in candidate ? candidate.sourceCredits : null),
     "__MORPHOLOGY_ENABLED__": JSON.stringify(Boolean(morphology)),
     "__MORPHOLOGY_DATA__": JSON.stringify(morphology),
     "import.meta.env.VITE_BUILD_ID": JSON.stringify(buildId),
