@@ -19,7 +19,7 @@ const pins = Object.freeze({
   },
   'docs/planning/launch-readiness.md': {
     historical: 'abe82e39500e20d89e415a47cf50f11b65cb23b8773ecc01e38b54a25f7e751d',
-    current: '10d3e203e851ec0e0043b1ee44834585b928866c089d704b3123f877bac6eab5',
+    current: '809407f843ed62ddd6b999e21132a5a096087b746310e6a1ff6d2e722001ca2c',
   },
   'docs/planning/00-mvp-charter.md': {
     historical: '457ac29a38a286cfda8851c121180a31a20f1bb833dbb654dc58b7cd68955b98',

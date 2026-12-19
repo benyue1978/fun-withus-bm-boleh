@@ -12,7 +12,9 @@ const runtimeRevision = '05018515e0baa02ed34f9348a42a95ffa6543a90';
 // The verified runtime inputs must still match the reviewed base revision.
 execFileSync('git', ['diff', '--exit-code', runtimeRevision, '--', '.',
   ':(exclude)artifacts/QA-CANDIDATE-133/**', ':(exclude)tests/browser/qa-candidate-133-keyboard.spec.ts',
-  ':(exclude)docs/planning/launch-readiness.md']);
+  ':(exclude)docs/planning/launch-readiness.md', ':(exclude)scripts/rel-05-config-transition.mjs']);
+assert.equal(hash(read('scripts/rel-05-config-transition.mjs')),
+  'ff0295fcfd06c29ef2a2a84b2b338a27d40adaff6918dc0681050876d163a7cf', 'REL-05 transition changed');
 const untracked = execFileSync('git', ['ls-files', '--others', '--exclude-standard', '-z'], { encoding: 'utf8' })
   .split('\0').filter(Boolean);
 assert.deepEqual(untracked.filter(path => !path.startsWith('artifacts/QA-CANDIDATE-133/')
