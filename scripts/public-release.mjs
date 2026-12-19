@@ -18,7 +18,7 @@ const kinds = ['editorial', 'rights', 'pilot', 'privacy', 'qa', 'rollback', 'mor
 
 // Hash working bytes, including uncommitted changes, of tracked build inputs.
 export function buildFingerprint(root) {
-  const files = execFileSync('git', ['ls-files', '--cached', '--others', '--exclude-standard', '-z', '--', 'content/packs/smoke-pack.v1.json', 'content/runtime-word-challenges.json', 'content/morphology-practice.v1.json', 'content/dialogue-practice.v1.json', 'src', 'public', 'scripts', 'tools', 'content/schema', 'content/reviews', 'artifacts/FB-02/coverage.json', 'artifacts/FB-02/review-decisions-01.json', 'artifacts/FB-02/review-decisions-02.json', 'vite.config.ts', 'package.json', 'pnpm-lock.yaml', 'tsconfig*.json', 'index.html', 'vercel.json'], { cwd: root }).toString().split('\0').filter(Boolean).sort();
+  const files = execFileSync('git', ['ls-files', '--cached', '--others', '--exclude-standard', '-z', '--', 'content/packs/smoke-pack.v1.json', 'content/runtime-word-challenges.json', 'content/morphology-practice.v1.json', 'content/dialogue-practice.v1.json', 'content/rights-lineages.json', 'src', 'public', 'scripts', 'tools', 'content/schema', 'content/reviews', 'artifacts/FB-02/coverage.json', 'artifacts/FB-02/review-decisions-01.json', 'artifacts/FB-02/review-decisions-02.json', 'vite.config.ts', 'package.json', 'pnpm-lock.yaml', 'tsconfig*.json', 'index.html', 'vercel.json'], { cwd: root }).toString().split('\0').filter(Boolean).sort();
   if (!files.includes('vite.config.ts') || !files.includes('pnpm-lock.yaml')) throw new Error('Build inputs unavailable');
   return hash(JSON.stringify(files.map(file => [file, hash(readFileSync(path.join(root, file)))])));
 }

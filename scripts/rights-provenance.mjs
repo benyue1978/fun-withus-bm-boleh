@@ -56,18 +56,34 @@ function validateReview(review, sourceChecksum, before, after, resolveEvidence) 
   return history;
 }
 
-const LANG_FIX_BASELINE = 'de5cf35963e4735f66882d011298bd97b50d0635baf9f14ddccd8a31ef06e565';
-
-function verifyBaselineIdentity(workflow, checksum, pack) {
-  const isLangFix = pack.packId === 'bm-boleh-public-candidate-v1' && pack.packVersion === '1.3.1';
-  if ((isLangFix || workflow === 'LANG-FIX-01') &&
-    (workflow !== 'LANG-FIX-01' || checksum !== LANG_FIX_BASELINE)) fail();
-  if (!nonempty(workflow)) fail();
+// The registry is a reviewed build input, selected by the application. Candidate
+// metadata cannot supply a registry or authorize an unregistered lineage.
+function verifyBaselineIdentity(workflow, checksum, pack, resolveEvidence) {
+  let registry;
+  try { registry = JSON.parse(resolveEvidence('content/rights-lineages.json')); } catch { fail(); }
+  if (registry?.formatVersion !== 1 || !Array.isArray(registry.lineages)) fail();
+  const matches = registry.lineages.filter(entry => entry.workflow === workflow);
+  if (matches.length !== 1) fail();
+  const entry = matches[0], artifact = entry.baselineArtifact;
+  if (!nonempty(entry.workflow) || entry.packId !== pack.packId || entry.candidateVersion !== pack.packVersion || entry.sourceChecksum !== checksum
+    || !/^[a-f0-9]{40}$/.test(entry.sourceRevision ?? '') || !nonempty(artifact?.path)
+    || !digest(artifact.sha256) || !digest(artifact.contentChecksum)) fail();
+  let bytes, source;
+  try {
+    bytes = resolveEvidence(artifact.path);
+    if (!bytes || hash(bytes) !== artifact.sha256) fail();
+    source = JSON.parse(bytes);
+  } catch { fail(); }
+  if (source.packId !== entry.packId || packContentChecksum(source) !== artifact.contentChecksum) fail();
+  if (entry.sourceChecksum !== artifact.contentChecksum &&
+    !(entry.workflow === 'LANG-FIX-01' && entry.derivation === 'LANG-FIX-01-from-PACK-04')) fail();
+  // A derived baseline is allowed only when its exact checksum and original
+  // artifact were recorded together in the reviewed registry.
 }
 
 export function prepareRightsHistory(before, after, review, resolveEvidence, workflow = 'rights-revision') {
   const sourceChecksum = packContentChecksum(before);
-  verifyBaselineIdentity(workflow, sourceChecksum, after);
+  verifyBaselineIdentity(workflow, sourceChecksum, after, resolveEvidence);
   const records = validateReview(review, sourceChecksum, before, after, resolveEvidence);
   return { formatVersion: 1, intendedUse: 'public-distribution', workflow, sourceChecksum,
     baseline: { pack: structuredClone(before) }, review, records };
@@ -90,7 +106,17 @@ export function validatePublicRightsHistory(history, contentBytes, resolveEviden
   }
   if (!baseline || !Array.isArray(baseline.sources) || !Array.isArray(baseline.rightsRecords)
     || packContentChecksum(baseline) !== history.sourceChecksum) fail();
-  verifyBaselineIdentity(history.workflow, history.sourceChecksum, pack);
+  verifyBaselineIdentity(history.workflow, history.sourceChecksum, pack, resolveEvidence);
+  const contentOnly = value => {
+    if (Array.isArray(value)) return value.map(contentOnly);
+    if (!value || typeof value !== 'object') return value;
+    return Object.fromEntries(Object.entries(value)
+      .filter(([key]) => !['editorialReviewIds','editorialReviews','contentVersions','sources','rightsRecords'].includes(key))
+      .map(([key, child]) => [key, contentOnly(child)]));
+  };
+  if (!equal(contentOnly(baseline), contentOnly(pack))) fail();
+  const versionIdentity = versions => versions?.map(({ checksum: _checksum, ...identity }) => identity);
+  if (!equal(versionIdentity(baseline.contentVersions ?? []), versionIdentity(pack.contentVersions ?? []))) fail();
   const rebuilt = validateReview(history.review, history.sourceChecksum, baseline, pack, resolveEvidence);
   if (!equal(rebuilt, history.records)) fail();
 }

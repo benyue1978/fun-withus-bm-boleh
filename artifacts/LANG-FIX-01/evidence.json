@@ -46,15 +46,19 @@
     },
     {
       "path": "scripts/rights-provenance.mjs",
-      "sha256": "4c7911e2ae20cdc0ac3b2b1ebfefd07a428b54179a22302b386846d7298ce7b8"
+      "sha256": "7701ac19e458a20213fead438ff8840ec8d748023c903382a6ede1b3c6289ef2"
     },
     {
       "path": "scripts/public-release.mjs",
-      "sha256": "4e3daa1a546957f7e56345a7801b130430f98781278735e57ccf2a80b0a8913c"
+      "sha256": "00dbc20342152449ca6295649ec9c148128829fe47c9be017523c7b715b924b4"
     },
     {
       "path": "tools/content-release/public-v2-gate.mjs",
       "sha256": "0c0c6073b83760fa4f4ffc9e24408900c9bd74746db1e1f856565bd600ee4245"
+    },
+    {
+      "path": "content/rights-lineages.json",
+      "sha256": "b23bd20529370b32c40e88a0f1d3c03a89fd7c798badcb184e375d5ab11acfbe"
     }
   ],
   "review": "Independent review required",

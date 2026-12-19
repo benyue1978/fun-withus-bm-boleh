@@ -18,12 +18,28 @@ export function writeSyntheticPublicAuthorization(tmp, { observed = true, langFi
       writeFileSync(path.join(tmp, name), bytes);
       return hash(bytes);
     };
+    const registryPath = 'content/rights-lineages.json';
+    writeFileSync(path.join(tmp, registryPath), readFileSync(path.join(process.cwd(), registryPath)));
     const draft = langFixed ? langFixDraft(process.cwd()) : null;
     const { pack } = draft ?? createPublicSchemaFixture();
     for (const r of pack.rightsRecords.filter(() => !langFixed)) {
       r.status = 'eligible'; r.permittedUses = ['learner-projection']; r.licenseOrConsent = 'synthetic only';
     }
+    // Synthetic word-template forms must be explicitly present on their targets.
+    for (const puzzle of pack.puzzleInstances.filter(p => !langFixed && ['edition-02', 'edition-06'].includes(p.editionId))) {
+      for (const step of puzzle.steps) {
+        const target = pack.targets.find(t => t.id === step.targetId);
+        target.forms = [...new Set([...target.forms, step.interaction.forms[0].text])];
+      }
+    }
     const beforeRights = structuredClone(pack);
+    if (!langFixed) {
+      const baselinePath = 'synthetic/baseline.json';
+      const baselineSha256 = put(baselinePath, beforeRights);
+      put(registryPath, { formatVersion: 1, lineages: [{ workflow: 'synthetic-rights-revision',
+        packId: beforeRights.packId, candidateVersion: beforeRights.packVersion, sourceRevision: 'a'.repeat(40), sourceChecksum: packContentChecksum(beforeRights),
+        baselineArtifact: { path: baselinePath, sha256: baselineSha256, contentChecksum: packContentChecksum(beforeRights) } }] });
+    }
     for (const r of pack.rightsRecords) r.permittedUses = [...new Set([...r.permittedUses, 'public-distribution'])];
     const evidencePath = 'tests/fixtures/synthetic-rights-grant.json';
     const evidenceBytes = readFileSync(path.join(process.cwd(), evidencePath));
@@ -40,13 +56,6 @@ export function writeSyntheticPublicAuthorization(tmp, { observed = true, langFi
         ...reviewRecords('sourceRecord', beforeRights.sources, pack.sources),
       ] };
     put('synthetic/rights-review.json', rightsReview);
-    // Synthetic word-template forms must be explicitly present on their targets.
-    for (const puzzle of pack.puzzleInstances.filter(p => !langFixed && ['edition-02', 'edition-06'].includes(p.editionId))) {
-      for (const step of puzzle.steps) {
-        const target = pack.targets.find(t => t.id === step.targetId);
-        target.forms = [...new Set([...target.forms, step.interaction.forms[0].text])];
-      }
-    }
     const groups = [['target', pack.targets], ['linguisticRecord', pack.linguisticRecords],
       ['spark', pack.sparks], ['reviewPrompt', pack.reviewPrompts],
       ['step', pack.puzzleInstances.flatMap(p => p.steps)],
@@ -62,7 +71,7 @@ export function writeSyntheticPublicAuthorization(tmp, { observed = true, langFi
       : canonicalChecksum(entities[v.entityType].find(e => e.id === v.entityId));
     const contentPath = 'synthetic/content.json';
     const contentSha256 = put(contentPath, pack);
-    const history = prepareRightsHistory(beforeRights, pack, rightsReview, file => readFileSync(path.join(tmp, file)), langFixed ? 'LANG-FIX-01' : 'rights-revision');
+    const history = prepareRightsHistory(beforeRights, pack, rightsReview, file => readFileSync(path.join(tmp, file)), langFixed ? 'LANG-FIX-01' : 'synthetic-rights-revision');
     history.contentSha256 = contentSha256;
     const provenance = { path: 'synthetic/rights-history.json', sha256: put('synthetic/rights-history.json', history) };
     const creditsSha256 = put('src/assets/credits/public-credits.json', {

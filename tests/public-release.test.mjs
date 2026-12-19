@@ -41,7 +41,11 @@ function fixture() {
       evidenceReference: 'grant', evidenceSha256: hash('synthetic only') }] };
   const contentSha256 = put('content', pack);
   files.set('grant', Buffer.from('synthetic only'));
-  const history = { ...prepareRightsHistory(before, pack, review, file => files.get(file)), contentSha256 };
+  const baselineSha256 = put('baseline', before);
+  put('content/rights-lineages.json', { formatVersion: 1, lineages: [{ workflow: 'synthetic-rights-revision',
+    packId: before.packId, candidateVersion: before.packVersion, sourceRevision: 'a'.repeat(40), sourceChecksum: packContentChecksum(before),
+    baselineArtifact: { path: 'baseline', sha256: baselineSha256, contentChecksum: packContentChecksum(before) } }] });
+  const history = { ...prepareRightsHistory(before, pack, review, file => files.get(file), 'synthetic-rights-revision'), contentSha256 };
   const provenance = { path: 'history', sha256: put('history', history) };
   const creditsSha256 = put('src/assets/credits/public-credits.json', {
     packId: pack.packId, packVersion: pack.packVersion, contentChecksum: packContentChecksum(pack),

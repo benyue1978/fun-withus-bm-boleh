@@ -82,7 +82,7 @@ test('public gate requires fresh candidate-bound synthetic authorization for the
   const dir = mkdtempSync(path.join(tmpdir(), 'lang-public-'));
   try {
     execFileSync('git', ['clone', '--quiet', '--shared', process.cwd(), dir]);
-    for (const file of ['vite.config.ts', 'scripts/lang-fix-01.mjs'])
+    for (const file of ['vite.config.ts', 'scripts/lang-fix-01.mjs', 'scripts/public-release.mjs', 'scripts/rights-provenance.mjs'])
       copyFileSync(path.join(process.cwd(), file), path.join(dir, file));
     symlinkSync(path.join(process.cwd(), 'node_modules'), path.join(dir, 'node_modules'), 'dir');
     writeSyntheticPublicAuthorization(dir);
@@ -158,6 +158,27 @@ test('public gate requires fresh candidate-bound synthetic authorization for the
     forged.review.records.find(r => r.kind === 'rightsRecord' && r.id === oldRight.id).beforeSha256 = canonicalChecksum(oldRight);
     const contentBytes = readFileSync(path.join(dir, 'synthetic/content.json'));
     const { createHash } = await import('node:crypto');
+    const renamed = JSON.parse(originalHistory);
+    const renamedPack = JSON.parse(contentBytes);
+    renamedPack.packVersion = '1.3.2';
+    renamed.baseline.pack.packVersion = '1.3.2';
+    renamed.workflow = 'rights-revision';
+    renamed.sourceChecksum = packContentChecksum(renamed.baseline.pack);
+    renamed.review.sourceChecksum = renamed.sourceChecksum;
+    const renamedBytes = Buffer.from(JSON.stringify(renamedPack));
+    renamed.contentSha256 = createHash('sha256').update(renamedBytes).digest('hex');
+    assert.throws(() => validatePublicRightsHistory(renamed, renamedBytes, file => readFileSync(path.join(dir, file))), /rights provenance/);
+    renamed.workflow = 'LANG-FIX-01';
+    assert.throws(() => validatePublicRightsHistory(renamed, renamedBytes, file => readFileSync(path.join(dir, file))), /rights provenance/);
+    const versionOnly = JSON.parse(originalHistory);
+    versionOnly.contentSha256 = createHash('sha256').update(renamedBytes).digest('hex');
+    assert.throws(() => validatePublicRightsHistory(versionOnly, renamedBytes, file => readFileSync(path.join(dir, file))), /rights provenance/);
+    const changedContent = JSON.parse(contentBytes);
+    changedContent.puzzleInstances[0].steps[0].prompt = 'Unreviewed replacement';
+    const changedBytes = Buffer.from(JSON.stringify(changedContent));
+    const contentForgery = JSON.parse(originalHistory);
+    contentForgery.contentSha256 = createHash('sha256').update(changedBytes).digest('hex');
+    assert.throws(() => validatePublicRightsHistory(contentForgery, changedBytes, file => readFileSync(path.join(dir, file))), /rights provenance/);
     const external = JSON.parse(originalHistory);
     const baselineBytes = Buffer.from(JSON.stringify(external.baseline.pack));
     external.baseline = { path: 'synthetic/baseline.json',
