@@ -19,3 +19,7 @@ The candidate, RIGHTS-02 observations and inventory SHA-256 values match README.
 RIGHTS-REV-01, S3, open. README overcounts source records by one. Correct nine to eight. RIGHTS-REV-02, S3, open. The Asad passage and MJSSH page locator require direct or page-specific confirmation. Preserve the access limitations and avoid implying lexical proof from general source context.
 
 The [CC BY 4.0 legal code](https://creativecommons.org/licenses/by/4.0/legalcode) supports attribution and change notices when sharing licensed material. The proposed [TALPCo](https://github.com/matbahasa/TALPCo) alternative remains a lead until a pinned sense, grant and attribution are checked. Original examples still need independent authorship and qualified review. No candidate status changes or public approval are established. #230 remains the qualified decision gate.
+
+## Independent correction recheck
+
+Reviewed fix `974fc15ec2d9f459a5a4b30c80e9a66a81b82d04`. RIGHTS-REV-01 is resolved by the README count of eight, independently confirmed against usage.json. RIGHTS-REV-02 is resolved as a documentation correction only. The README explicitly marks the MJSSH page 6 locator and Asad page 211 locator and article-specific grant unverified. Direct access and passage verification remain outstanding. No legal clearance or candidate evidence changes are implied.
