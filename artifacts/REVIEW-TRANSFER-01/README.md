@@ -10,7 +10,7 @@ The first retrieval uses the lesson context when available. Correct unhinted ans
 
 - `pnpm typecheck`, `pnpm lint`, `pnpm unit`, `pnpm content-audit`, `pnpm build` passed locally.
 - Candidate coverage checks all 480 steps for a distinct same-target alternate differing from the lesson context.
-- Playwright: 229 tests passed with a temporary port override for the default test server, plus the new offline transfer test passed separately. The first run reused a pre-existing validation server on port 4173 and failed; the isolated run used port 4193 and passed. Hosted CI remains required.
+- Playwright: 229 tests passed with a temporary port override for the default test server, plus the new offline transfer test passed separately. The first run reused a pre-existing validation server on port 4173 and failed; the isolated run used port 4193 and passed. The first hosted unit check timed out in the coverage test. The test now constructs a schedule fixture directly and resolves the next prompt once per step; all 480 steps remain covered. The focused test passed in 0.58 seconds. Hosted CI remains required.
 - Independent design review by `adjudicator`; code review by `arc00_final_reviewer`. The reviewer flagged a mismatch with the initial issue wording about errors retaining context. The issue acceptance was clarified to reset later-stage failures to baseline, and the reviewer confirmed the resulting behavior. A stage-one reset invariant and regression assertion were independently rechecked. The new browser test was independently reviewed for its time boundaries and offline path. `adjudicator` reviewed this evidence record against the files and reran 33 focused tests. No open blocking findings were reported.
 
 This verifies software behavior and textual context differences. It does not establish Malay quality, rights clearance or learner outcomes.
@@ -27,5 +27,5 @@ This verifies software behavior and textual context differences. It does not est
 | `tests/review-progress.test.ts` | `9a06524ac19c1fa2fb7b015166885564db059a8601aa8d40f4202c59874787fd` |
 | `tests/review-scheduling.test.ts` | `7d1c281341eabc48843d2d3e93e04b486811b5de8a70589d803f90d1bfdf2d44` |
 | `tests/review-session.test.ts` | `4c0fd2528a325a1c17c5ebc447d9b0fada521588050699ed2c3bc8b962009f34` |
-| `tests/review-transfer.test.ts` | `2929c58ea71508f59b3e894559169b95ce1639534e2c33baad94565231b6d3b5` |
+| `tests/review-transfer.test.ts` | `ac56a61c2e7ee45f8656b75e448e7b8445add1717156395f4a209db44a1c32d4` |
 | `tests/browser/review-transfer.spec.ts` | `96c035031e6f0332328cc3fa3b96ba480cf9a57326ebad1de868e4f36e9c4a4b` |
