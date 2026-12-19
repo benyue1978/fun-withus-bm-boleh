@@ -29,6 +29,7 @@ jobs:
       - run: pnpm install --frozen-lockfile
       - run: pnpm lint
       - run: pnpm exec eslint scripts/lang-fix-02-spans.mjs tests/lang-fix-02-spans.test.ts
+      - run: pnpm exec eslint scripts/build-lang-fix-02.mjs tests/lang-fix-02-build.test.mjs
       - run: pnpm exec eslint scripts/review-lang-fix-02-gloss.mjs tests/lang-fix-02-gloss.test.mjs
       - run: pnpm exec eslint scripts/lang-fix-02-transition.mjs tests/lang-fix-02-transition.test.ts
       - run: pnpm exec eslint scripts/review-qa-02-sample.mjs
@@ -77,6 +78,7 @@ jobs:
       - run: corepack prepare pnpm@12.9.1 --activate
       - run: pnpm install --frozen-lockfile
       - run: pnpm unit
+      - run: node --test tests/lang-fix-02-build.test.mjs
       - run: node --test tests/review-quality.test.mjs
       - run: node --test tests/pilot-prep-02.test.mjs tests/pilot-metrics/metrics.test.mjs
       - run: node --test tests/dialogue-practice.test.mjs tests/editorial-rights-handoff.test.mjs
@@ -104,6 +106,7 @@ jobs:
       - run: corepack prepare pnpm@12.9.1 --activate
       - run: pnpm install --frozen-lockfile
       - run: pnpm content-audit
+      - run: node scripts/build-lang-fix-02.mjs --check
       - run: node scripts/review-lang-fix-02-gloss.mjs --check
       - run: node --test tests/lang-fix-02-gloss.test.mjs
       - run: node scripts/review-qa-02-sample.mjs --check
