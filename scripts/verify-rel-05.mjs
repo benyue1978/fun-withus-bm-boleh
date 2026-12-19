@@ -7,6 +7,7 @@ import process from 'node:process';
 import { fileURLToPath, URL } from 'node:url';
 import { prepareAssembledInternalPack, prepareProductionPack } from './production-pack.mjs';
 import { curriculumTemplatePlan } from '../tools/content-operations/curriculum-template-plan.mjs';
+import { verifyRel05ConfigTransition, verifyRel05PlayerTransition } from './rel-05-config-transition.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const args = new Set(process.argv.slice(2));
@@ -20,7 +21,12 @@ function verifyPins(value) {
   if (!value || typeof value !== 'object') return;
   if (typeof value.path === 'string' && typeof value.sha256 === 'string') {
     assert(!path.isAbsolute(value.path) && !value.path.split('/').includes('..'), 'Unsafe path');
-    assert(hash(read(value.path)) === value.sha256, 'Working tree pin mismatch: ' + value.path);
+    if (value === ledger.candidate.config) {
+      verifyRel05ConfigTransition(read('artifacts/REL-05/local-assembled-candidate.original.json'),
+        read(value.path), read('content/overrides/lang-fix-01.json'), value);
+    } else if (value.path === 'src/components/JourneyEditionPlayer.tsx') {
+      verifyRel05PlayerTransition(read(value.path), value);
+    } else assert(hash(read(value.path)) === value.sha256, 'Working tree pin mismatch: ' + value.path);
     if (args.has('--git') && value.revision) {
       assert(/^[a-f0-9]{40}$/.test(value.revision), 'Invalid revision');
       const bytes = execFileSync('git', ['show', value.revision + ':' + value.path], { cwd: root, maxBuffer: 32 * 1024 * 1024 });
@@ -111,7 +117,7 @@ if (args.has('--guard')) {
     for (const key of keys) delete process.env[key];
     // REL-05 pins the pre-FB-02 projection. Verify that historical baseline
     // without the later reading overlay, which has its own tests and pins.
-    const config = json('content/local-assembled-candidate.json');
+    const config = json('artifacts/REL-05/local-assembled-candidate.original.json');
     const result = prepareAssembledInternalPack(read(config.manifest), config.sha256, read);
     assert(result.metadata.contentChecksum === ledger.candidate.canonicalChecksum, 'Runtime checksum mismatch');
     for (const expected of ledger.candidate.runtimeAssets) {
@@ -119,6 +125,9 @@ if (args.has('--guard')) {
         hash(asset.bytes) === expected.sha256 && asset.path.includes('/' + expected.name + '-')),
       'Runtime asset mismatch: ' + expected.name);
     }
+    const current = await prepareProductionPack(root, 'local-assembled');
+    assert(current.metadata.contentChecksum === 'de5cf35963e4735f66882d011298bd97b50d0635baf9f14ddccd8a31ef06e565',
+      'Corrected runtime checksum mismatch');
     for (const key of keys) {
       process.env[key] = '1';
       let rejected = false;

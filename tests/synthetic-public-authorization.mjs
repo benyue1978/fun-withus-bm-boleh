@@ -4,6 +4,7 @@ import { Buffer } from 'node:buffer';
 import { createHash } from 'node:crypto';
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import path from 'node:path';
+import process from 'node:process';
 import { createPublicSchemaFixture } from '../scripts/build-public-schema-fixture.mjs';
 import { canonicalChecksum, packContentChecksum } from '../scripts/canonical-content.mjs';
 import { buildFingerprint } from '../scripts/public-release.mjs';
@@ -32,7 +33,7 @@ export function writeSyntheticPublicAuthorization(tmp, { observed = true, langFi
         target.forms = [...new Set([...target.forms, step.interaction.forms[0].text])];
       }
     }
-    const beforeRights = structuredClone(pack);
+    const beforeRights = globalThis.structuredClone(pack);
     if (!langFixed) {
       const baselinePath = 'synthetic/baseline.json';
       const baselineSha256 = put(baselinePath, beforeRights);
@@ -145,7 +146,7 @@ export function writeSyntheticPublicAuthorization(tmp, { observed = true, langFi
           form: step.interaction.forms[0].text, internalNote: 'never ship' })) };
     });
     put('content/runtime-word-challenges.json', descriptors);
-    const morphology = langFixed ? structuredClone(draft.morphology) : JSON.parse(readFileSync(path.join(tmp, 'content/morphology-practice.v1.json')));
+    const morphology = langFixed ? globalThis.structuredClone(draft.morphology) : JSON.parse(readFileSync(path.join(tmp, 'content/morphology-practice.v1.json')));
     morphology.packChecksum = projection.contentVersionRef.checksum;
     if (!langFixed) morphology.lessons = descriptors.map(descriptor => ({
       ...morphology.lessons.find(lesson => lesson.kind === descriptor.kind),
@@ -163,7 +164,7 @@ export function writeSyntheticPublicAuthorization(tmp, { observed = true, langFi
     put(glossPaths[1], syntheticDecisions);
     put(glossPaths[2], []);
     const glossSha256 = readingGlossEvidenceHash(glossPaths.map(file => readFileSync(path.join(tmp, file))));
-    const dialogue = langFixed ? structuredClone(draft.dialogue) : JSON.parse(readFileSync(path.join(tmp, 'content/dialogue-practice.v1.json')));
+    const dialogue = langFixed ? globalThis.structuredClone(draft.dialogue) : JSON.parse(readFileSync(path.join(tmp, 'content/dialogue-practice.v1.json')));
     dialogue.packChecksum = projection.contentVersionRef.checksum;
     const dialogueSha256 = put('content/dialogue-practice.v1.json', dialogue);
     const subject = { contentPath, contentSha256, reportPath, reportSha256, bindingsPath, bindingsSha256,
