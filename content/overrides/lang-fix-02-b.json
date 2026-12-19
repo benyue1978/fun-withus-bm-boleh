@@ -1,0 +1,131 @@
+{
+  "formatVersion": 1,
+  "sourceCommit": "13be8b5cef9746e448b656c66e0a754375e96246",
+  "sourceChecksum": "de5cf35963e4735f66882d011298bd97b50d0635baf9f14ddccd8a31ef06e565",
+  "changes": [
+    {
+      "entityType": "reviewPrompt",
+      "id": "l07-transfer-10",
+      "path": [
+        "answerModel"
+      ],
+      "before": "Ada lima batang pen di dalam kotak.",
+      "after": "Ada lima batang pensel di dalam kotak.",
+      "findings": [
+        "QA03-A01"
+      ],
+      "reason": "Count pencils rather than pens; retain lima."
+    },
+    {
+      "entityType": "reviewPrompt",
+      "id": "l09-transfer-4",
+      "path": [
+        "answerModel"
+      ],
+      "before": "Tetamu itu mahu teh.",
+      "after": "Mahu teh?",
+      "findings": [
+        "QA03-A02"
+      ],
+      "reason": "Offer tea to the guest rather than report the guest’s wishes; retain teh."
+    },
+    {
+      "entityType": "reviewPrompt",
+      "id": "l05-transfer-5",
+      "path": [
+        "answerModel"
+      ],
+      "before": "Bolehkah cikgu mengulang nombor bilik itu?",
+      "after": "Bolehkah tuan mengulang nombor bilik itu?",
+      "findings": [
+        "QA03-A03"
+      ],
+      "reason": "Address the guide without assuming they are a teacher; retain mengulang."
+    },
+    {
+      "entityType": "reviewPrompt",
+      "id": "l13-transfer-2",
+      "path": [
+        "answerModel"
+      ],
+      "before": "Pesanan yang mana untuk awak?",
+      "after": "Pesanan yang mana yang dimaksudkan?",
+      "findings": [
+        "QA03-A04"
+      ],
+      "reason": "Ask which order is meant; retain yang mana."
+    },
+    {
+      "entityType": "reviewPrompt",
+      "id": "l15-transfer-11",
+      "path": [
+        "answerModel"
+      ],
+      "before": "Kedai alat tulis itu di sebelah bank.",
+      "after": "Kedai yang menjual sampul surat itu di sebelah bank.",
+      "findings": [
+        "QA03-A05"
+      ],
+      "reason": "Identify the shop selling envelopes; retain kedai."
+    },
+    {
+      "entityType": "reviewPrompt",
+      "id": "l04-transfer-9",
+      "path": [
+        "transferContext"
+      ],
+      "before": "Decline a question about needing a receipt.",
+      "after": "Say you do not need a receipt.",
+      "findings": [
+        "QA03-A08"
+      ],
+      "reason": "Clarify the refusal context; the existing answer correctly expresses tidak."
+    },
+    {
+      "entityType": "step",
+      "id": "l04-step-4",
+      "path": [
+        "interaction",
+        "leftItems",
+        1,
+        "text"
+      ],
+      "before": "Decline a question about needing a receipt.",
+      "after": "Say you do not need a receipt.",
+      "findings": [
+        "QA03-A08"
+      ],
+      "reason": "Clarify refusal context; retain tidak and existing answer pairs."
+    },
+    {
+      "entityType": "step",
+      "id": "l04-step-5",
+      "path": [
+        "interaction",
+        "leftItems",
+        0,
+        "text"
+      ],
+      "before": "Decline a question about needing a receipt.",
+      "after": "Say you do not need a receipt.",
+      "findings": [
+        "QA03-A08"
+      ],
+      "reason": "Clarify refusal context; retain tidak and existing answer pairs."
+    }
+  ],
+  "deferred": [
+    {
+      "id": "QA03-A06",
+      "reason": "S4 after independent recheck. Separuh roti is understandable; explicit loaf classification is optional. Content author to revisit in next language review."
+    },
+    {
+      "id": "QA03-A07",
+      "reason": "S4 after independent recheck. Lebih nasi/sayur is understandable; lebih banyak is a fluency refinement. Content author to revisit in next language review."
+    },
+    {
+      "id": "QA03-A09",
+      "reason": "Independent recheck rejected a defect: the counterpart is recoverable from introductions in the story. Content author may revisit optional clarification in next language review."
+    }
+  ]
+}
