@@ -7,7 +7,7 @@ const hash = bytes => createHash('sha256').update(bytes).digest('hex');
 const pins = Object.freeze({
   'content/local-assembled-candidate.json': {
     historical: '2590e3d1ba65cb454bc43729a11cafcb822e74b1f1939368938cae9a2d40cbcc',
-    current: 'd28ae0f2f3698c8bd7e5c8f890bf22d44d7dfd4ed8b388283bd8a4b2cff977d0',
+    current: 'b6d9ee58d5c4379cd1432af39cd3e03ace616a0829cd18102f8da5fbdb5f8a5a',
   },
   'src/components/JourneyEditionPlayer.tsx': {
     historical: 'f041ee429c8f9cd4d169680d61016ce672dee9b387b465d740f3c4b3b0b9bec4',

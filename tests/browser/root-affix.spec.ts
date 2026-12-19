@@ -5,7 +5,7 @@ import { matchesWordChallenge, type WordChallengeDescriptor } from "../../src/le
 import { readFileSync } from "node:fs";
 
 test.use({ baseURL: "http://127.0.0.1:4188" });
-const read = (name: string) => JSON.parse(readFileSync("artifacts/LANG-FIX-03-BUILD/candidate/" + name, "utf8"));
+const read = (name: string) => JSON.parse(readFileSync("artifacts/LANG-FIX-04-BUILD/candidate/" + name, "utf8"));
 test("root-affix lesson persists hints, rejection and retry across reload and offline", async ({ page, context }) => {
   await page.goto("/");
   await page.waitForFunction(() => navigator.serviceWorker.controller !== null);

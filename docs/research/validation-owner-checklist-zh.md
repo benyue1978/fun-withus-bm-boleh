@@ -1,6 +1,6 @@
 # 真人验证负责人清单
 
-当前本地候选可供受监督的体验检查。尚未批准研究、招募、语言审核、权利清理或公开发布。先阅读[操作手册](validation-operator-runbook.md)和[学习者访谈脚本](validation-session-guide.md)。
+当前本地候选为 [1.3.4](../../artifacts/LANG-FIX-04-BUILD/README.md)，可供受监督的体验检查。尚未批准研究、招募、语言审核、权利清理或公开发布。先阅读[操作手册](validation-operator-runbook.md)和[学习者访谈脚本](validation-session-guide.md)。
 
 ## 现在可以做
 
@@ -20,13 +20,15 @@ node scripts/serve-validation.mjs --port 4180
 在仓库根目录运行以下预检。命令仅验证工具和候选绑定，均不授予权限或批准发布。
 
 ```sh
-node scripts/editorial-scaffold-handoff.mjs --check
-node --test tests/editorial-scaffold-handoff.test.mjs tests/rights-handoff-01.test.mjs tests/study-opportunities.test.mjs
+node scripts/build-lang-fix-04.mjs --check
+node scripts/editorial-clarity-handoff.mjs --check
+node scripts/editorial-scaffold-04.mjs --check
+node --test tests/editorial-clarity-handoff.test.mjs tests/editorial-scaffold-04.test.mjs tests/rights-handoff-01.test.mjs tests/study-opportunities.test.mjs
 node scripts/study-opportunities.mjs --protocol-revision rubric-v2
 ```
 
-- 编辑使用[九组语言包](../../artifacts/EDIT-CANDIDATE-133/README.md)和[八项入门提示补充包](../../artifacts/EDIT-SCAFFOLD-01/README.md)，逐项审核语言、文化、语域、例句和引用。分别记录决定、理由、资格依据和内容哈希；修改后由另一位合格审核者复核。
-- 权利负责人按[公开权利交接](../content/rights-handoff-01.md)检查 195 条来源及 195 条权利记录，确认拟公开地区、用途、归属及展示文字。当前内部使用记录不能自动扩展为公开许可。没有实际批准和证据时，保留阻断状态。
+- 编辑使用[九组语言包](../../artifacts/EDIT-CANDIDATE-133/README.md)、[两项改题补充包](../../artifacts/EDIT-CLARITY-04/handoff.json)和[八项入门提示补充包](../../artifacts/EDIT-SCAFFOLD-04/handoff.json)，逐项审核语言、文化、语域、例句和引用。先对照 1.3.4 清单核对未变内容及引用，再分别记录决定、理由、资格依据和内容哈希；修改后由另一位合格审核者复核。
+- 权利负责人按[公开权利交接](../content/rights-handoff-01.md)检查 195 条来源及 195 条权利记录，确认拟公开地区、用途、归属及展示文字。交接基于 1.3.3；须与 1.3.4 清单核对来源、权利记录和改题，补充当前版本决定。内部使用记录不能自动扩展为公开许可。没有实际批准和证据时，保留阻断状态。
 - 研究负责人按[操作手册](validation-operator-runbook.md)核对 448 个目标的基线和迁移题，请合格编辑审核可接受变体、场景、自评流程及评分规则，再冻结版本。命令中的 `rubric-v2` 仅为示例，使用获批的非敏感规则版本号。输出包含待审核映射及审计信息；审核后只向指标工具传入获准的 `opportunityBindings`。不要把参与者数据放入仓库或工具输入。
 
 ## 正式研究前
@@ -43,3 +45,15 @@ node scripts/study-opportunities.mjs --protocol-revision rubric-v2
 - 权利负责人逐项确认公开使用范围、来源归属和第三方授权。未知或撤销的权利阻止发布。
 - 质量负责人复测真实设备与辅助技术问题，关闭阻断级问题。研究负责人检查核心任务、激活、回访和延迟迁移的实际分子分母，记录偏差与缺失。
 - 发布负责人单独决定上线及回滚。合并代码不会自动授权公开发布。
+
+## 当前需要你协调的真人工作
+
+| 人员 | 具体执行 | 通过依据 |
+|---|---|---|
+| 2 位合格马来语审核者 | 核查 60 课的词义、自然度、语域、文化和引用，特别复核两处改题与首课提示；一人修改后由另一人复核 | 按项记录版本、决定与理由；所有阻断问题关闭。资格和签署材料保存在受限位置 |
+| 权利负责人 | 核对 195 条来源和权利记录、原创材料及改题的公开使用范围、归属与第三方许可 | 明确公开地区、用途与证据；未知或撤销项目阻断 |
+| 体验与无障碍审核者 | 在真实手机、桌面及读屏/键盘/缩放环境完成首课、读故事、点词、收藏、复习、断网恢复 | 记录设备与技术版本、任务结果、严重度及独立复测；先用合成资料测坏文件 |
+| 研究与隐私负责人 | 批准研究目的、同意、存储、留存、撤回渠道与评分；冻结候选、任务及映射后招募至少 30 位目标学习者 | 14 天主要观察，另行征求延长同意以观察至第 30 天；分别报告完整覆盖、退出及缺失。激活锚定窗口需先批准 pilot-v2 |
+| 发布负责人 | 核验编辑、权利、隐私、真实学习结果、托管与回滚证据 | 单独作出上线决定；当前未获授权 |
+
+首次体验可直接打开本地入口，按[访谈脚本](validation-session-guide.md)执行。正式研究须先完成授权，随后使用仓库外受限计划启动 `/study`。每位参与者保持相同浏览器配置和端口，避免清除进度。不要将个人资料、原始答案、研究导出或参与者衍生数据提交到公开仓库或发送给模型。详见[操作手册](validation-operator-runbook.md)。

@@ -1,0 +1,42 @@
+{
+  "sourceRevision": "eacace4c98aaa60f3047de6e1b487530021ac592",
+  "candidateManifestSha256": "639401f51f1dbf4374bac5e6bdab0ce07948acfea3e9fef17396720c420d8781",
+  "browser": "Playwright Chromium, desktop emulation",
+  "platform": "macOS",
+  "height": 900,
+  "command": "LANG_FIX_04_CAPTURE=1 pnpm exec playwright test tests/browser/prompt-clarity-04.spec.ts --workers=4",
+  "files": [
+    {
+      "path": "l1-step-4-1440.png",
+      "sha256": "0162f6f2131346eec6c990b9cdaf62079906d75c493d69ca55f7f982558220fa"
+    },
+    {
+      "path": "l1-step-4-320.png",
+      "sha256": "19cecce42396a881cf5fad78838bc138ab77c1c7ac171bf3d1087e6c26fd8b84"
+    },
+    {
+      "path": "l1-step-4-390.png",
+      "sha256": "4bc14a126a005e6915e3eb35728be8145e143085f9c37f3bbe2f3e7e224a8249"
+    },
+    {
+      "path": "l1-step-4-768.png",
+      "sha256": "f73d035b27f50942b9c610b370d7985509883532c3bf05a9ce8a988827e9f48c"
+    },
+    {
+      "path": "l43-step-2-1440.png",
+      "sha256": "2082fa80547149ea7975204cf6eea1e9c53f0b2314c10b4a45c7ee9d1f1b5815"
+    },
+    {
+      "path": "l43-step-2-320.png",
+      "sha256": "8d333eee9a0e7188ed8b76305d232057ea374c5dc86d97bc0a2cd4f3b5ba348c"
+    },
+    {
+      "path": "l43-step-2-390.png",
+      "sha256": "ea6b990e488c4d0decb720a654f2c14b6b7cc798a5f5525e44b0883f4abe9f03"
+    },
+    {
+      "path": "l43-step-2-768.png",
+      "sha256": "79ad2c0c41610ed8af9d2ca1bcf7e381d93ba36058ae9af179d011f61ea0e336"
+    }
+  ]
+}

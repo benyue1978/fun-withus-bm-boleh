@@ -4,7 +4,7 @@ import { matchesWordChallenge, type WordChallengeDescriptor } from "../../src/le
 import { openArchiveLesson } from "./archive-helpers";
 import { selectResponse, stepsFor } from "./current-pack";
 
-const read = (name: string) => JSON.parse(readFileSync("artifacts/LANG-FIX-03-BUILD/candidate/" + name, "utf8"));
+const read = (name: string) => JSON.parse(readFileSync("artifacts/LANG-FIX-04-BUILD/candidate/" + name, "utf8"));
 const bundle = { projection: read("reviewed-projection.json"), manifest: read("evaluator.json") };
 const descriptors = read("word-challenges.json") as WordChallengeDescriptor[];
 test.use({ baseURL: "http://127.0.0.1:4189" });

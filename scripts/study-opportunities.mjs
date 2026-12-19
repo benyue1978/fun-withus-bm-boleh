@@ -3,14 +3,14 @@ import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 import process from 'node:process';
-import { prepareLangFix03Local } from './production-pack.mjs';
+import { prepareLangFix04Local } from './production-pack.mjs';
 import { primaryReviewPrompt, nextReviewPrompt } from '../src/domain/review-context.ts';
 
 const hash = value => createHash('sha256').update(value).digest('hex');
 const key = value => value.trim().replace(/\s+/g, ' ').toLowerCase();
 const require = (condition, message) => { if (!condition) throw new Error(message); };
-const manifestSha256 = 'c76e5a78417ec52eb380ae856cc29908ce070e7ff74d53bdb1eb87b856b9406e';
-const projectionSha256 = '0760a166b5a673682d85451565636453b1fd95cd6449dbe8197b1f6ac49ef4e0';
+const manifestSha256 = '639401f51f1dbf4374bac5e6bdab0ce07948acfea3e9fef17396720c420d8781';
+const projectionSha256 = '20f34c886882afb48a4c966f095698c989bd07e105bb75310ae6483036e259ed';
 
 /** Pure binding of an already verified projection. No approval is implied. */
 function studyBindings(projection, scoringProtocol) {
@@ -70,7 +70,7 @@ export function generateStudyOpportunities(root, protocolRevision = 'proposed-se
   const config = JSON.parse(readFileSync(path.join(root, 'content/local-assembled-candidate.json'), 'utf8'));
   require(config.formatVersion === 1 && config.purpose === 'local-internal-evaluation'
     && config.sha256 === manifestSha256, 'Candidate configuration pin mismatch');
-  const bundle = prepareLangFix03Local(root, config);
+  const bundle = prepareLangFix04Local(root, config);
   const asset = bundle.assets.find(a => a.path === bundle.metadata.projection.path);
   require(asset && hash(asset.bytes) === projectionSha256 && bundle.metadata.projection.sha256 === projectionSha256,
     'Projection pin mismatch');

@@ -1,6 +1,6 @@
 # BM Boleh · Real-person validation runbook
 
-This is the operator entry point for [#229](https://github.com/benyue1978/fun-withus-bm-boleh/issues/229), [#230](https://github.com/benyue1978/fun-withus-bm-boleh/issues/230) and [#231](https://github.com/benyue1978/fun-withus-bm-boleh/issues/231). The local candidate is [1.3.3](../../artifacts/LANG-FIX-03-BUILD/candidate/manifest.json). No participant has been recruited, no study approved, and no public launch is authorized by this kit.
+This is the operator entry point for [#229](https://github.com/benyue1978/fun-withus-bm-boleh/issues/229), [#230](https://github.com/benyue1978/fun-withus-bm-boleh/issues/230) and [#231](https://github.com/benyue1978/fun-withus-bm-boleh/issues/231). The local candidate is [1.3.4](../../artifacts/LANG-FIX-04-BUILD/candidate/manifest.json). Review the [successor prompt handoff](../../artifacts/EDIT-CLARITY-04/handoff.json) and [successor scaffold handoff](../../artifacts/EDIT-SCAFFOLD-04/handoff.json) alongside the historical editorial packets. No participant has been recruited, no study approved, and no public launch is authorized by this kit.
 
 ## What people must validate
 
@@ -9,7 +9,7 @@ This is the operator entry point for [#229](https://github.com/benyue1978/fun-wi
 | Qualified Malaysian Malay editor | Review the nine [language packets](../../artifacts/EDIT-CANDIDATE-133/README.md), including all 60 lessons, examples, variants, register, cultural context, stories and 522 gloss occurrences. Check source claims against the actual cited passages. | Record a decision, rationale, qualification reference, item/content/reference hashes and date for each language and cultural item. Route fixes to a different qualified recheck. Keep credentials restricted. |
 | Rights owner | Check every source and original item for the intended public territory and use, including source-specific attribution, adaptations and third-party material. Examine empty or inherited references explicitly. | Record per-item rights scope, evidence and decision. Internal-use eligibility and agent review do not grant public rights. Unresolved items block release. |
 | Target learners | Try the first lesson, story, save and review without coaching; use the app over time and attempt delayed transfer. Include keyboard, low-vision and screen-reader users where available. | Record only consented, minimized observations and coverage in approved restricted storage. Measure independently completed tasks, activation, return and delayed transfer. |
-| Accessibility reviewer | On real devices with the participant's own assistive technology, check navigation, names, focus, announcements, zoom, offline recovery and export/import. | Record device/AT versions, task outcomes, severity, fix and retest in the approved channel. [Native AX evidence](../../artifacts/QA-NATIVE-AX-01/README.md) covers only a selected path. |
+| Accessibility reviewer | On real devices with the participant's own assistive technology, check navigation, names, focus, announcements, zoom, offline recovery and export/import. | Record device/AT versions, task outcomes, severity, fix and retest in the approved channel. [Native AX evidence](../../artifacts/QA-NATIVE-AX-04/README.md) covers only a selected path. |
 
 ## Before inviting anyone
 
@@ -35,7 +35,7 @@ After the owner has approved the study and privacy plan, prepare the approved pl
 ```json
 {
   "approvalReference": "[restricted approval reference]",
-  "candidateManifestSha256": "c76e5a78417ec52eb380ae856cc29908ce070e7ff74d53bdb1eb87b856b9406e",
+  "candidateManifestSha256": "639401f51f1dbf4374bac5e6bdab0ce07948acfea3e9fef17396720c420d8781",
   "protocolVersion": "[approved protocol revision]",
   "consentVersion": "pilot-v1",
   "purpose": "[approved participant-facing purpose]",
@@ -60,7 +60,7 @@ Check service-worker readiness before testing offline. Disconnect the device, re
 
 ## Prepare transfer bindings
 
-From the repository root, run `node scripts/study-opportunities.mjs`. The output is an internal proposal for the pinned 1.3.3 candidate. It contains 448 `opportunityBindings` in the shape accepted by the reconciliation adapter, plus separate audit metadata. The audit maps each target to its baseline prompt and lesson steps and records the alternate prompt, scoring revision and runtime file hashes. The generator verifies the candidate and checks that alternate contexts differ from the lesson and baseline.
+From the repository root, run `node scripts/study-opportunities.mjs`. The output is an internal proposal for the pinned 1.3.4 candidate. It contains 448 `opportunityBindings` in the shape accepted by the reconciliation adapter, plus separate audit metadata. The audit maps each target to its baseline prompt and lesson steps and records the alternate prompt, scoring revision and runtime file hashes. The generator verifies the candidate and checks that alternate contexts differ from the lesson and baseline.
 
 The study owner and qualified editor must review the proposed contexts, accepted variants, self-check procedure and scoring rules before freezing the actual protocol. To bind a named rubric revision, run `node scripts/study-opportunities.mjs --protocol-revision rubric-v2` with the approved non-sensitive revision ID. The default is explicitly a proposal. The generated revision binds the runtime files, protocol ID and prompt models; it does not certify scoring validity or approval. If the candidate, scoring code or protocol changes, regenerate and review the bindings. Keep the approved mapping and decision in restricted storage. Pass only the approved `opportunityBindings` array to the adapter and separately verify each participant's stage-one evidence and consent. Never put participant data in this tool or its output.
 

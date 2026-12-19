@@ -6,8 +6,8 @@ import type { LocalAction } from "../../src/domain/progress";
 import type {} from "./progress-harness";
 
 const read = (path: string) => JSON.parse(readFileSync(path, "utf8"));
-const ctx = openAttemptContext(read("artifacts/LANG-FIX-03-BUILD/candidate/evaluator.json"),
-  read("artifacts/LANG-FIX-03-BUILD/candidate/reviewed-projection.json"), "l01-puzzle", "l01-step-1")!;
+const ctx = openAttemptContext(read("artifacts/LANG-FIX-04-BUILD/candidate/evaluator.json"),
+  read("artifacts/LANG-FIX-04-BUILD/candidate/reviewed-projection.json"), "l01-puzzle", "l01-step-1")!;
 const time = "2026-12-15T10:00:00.000Z";
 const profile = { id: "local-profile", reviewTimezone: "Asia/Kuala_Lumpur", createdAt: time, lastObservedNowUtc: time };
 const url = "http://127.0.0.1:4174/tests/browser/progress-harness.html";

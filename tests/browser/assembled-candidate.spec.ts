@@ -22,7 +22,7 @@ type Pack = {
   reviewPrompts: { transferContext: string; answerModel: string }[];
 };
 // Answer keys remain in the test process.
-const pack = JSON.parse(await readFile("artifacts/LANG-FIX-03-BUILD/candidate/pack.json", "utf8")) as Pack;
+const pack = JSON.parse(await readFile("artifacts/LANG-FIX-04-BUILD/candidate/pack.json", "utf8")) as Pack;
 const forbidden = /agent-review-pending|agent-reviewed|release-eligible|not-reviewed|["'](?:draft|released)["']|reviewerQualification|editorialReviewIds|answerVariants|responseRoutes|actorId|reviewReport|\/root\//i;
 async function inspect(page: Page) {
   const body = page.locator("body");
@@ -85,7 +85,7 @@ test("60-lesson candidate supports first use, four templates, later lessons, off
   await page.waitForFunction(() => navigator.serviceWorker.controller !== null);
   const manifest = await page.evaluate(async () => (await fetch("/offline-manifest.json")).json());
   expect(manifest.packId).toBe(pack.packId);
-  expect(manifest.packVersion).toBe("1.3.3");
+  expect(manifest.packVersion).toBe("1.3.4");
   expect(manifest.packFormat).toBe("learner-projection");
   await inspect(page);
   await page.getByRole("button", { name: "Archive", exact: true }).click();

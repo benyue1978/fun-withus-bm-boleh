@@ -1,0 +1,477 @@
+{
+  "formatVersion": 1,
+  "status": "pending-qualified-review",
+  "baselineCandidateManifestSha256": "c76e5a78417ec52eb380ae856cc29908ce070e7ff74d53bdb1eb87b856b9406e",
+  "baselineHandoffManifestSha256": "d8aaee0093eb2f5e4aab6c46b7f0d499365ba3ae6b224619dba33de94dc5cb46",
+  "candidateManifestSha256": "639401f51f1dbf4374bac5e6bdab0ce07948acfea3e9fef17396720c420d8781",
+  "contentChecksum": "c698520b69344b3d563dab89aae09e8dedd401f78ab15467990b278785c0bc88",
+  "unchangedPolicy": "Historical decisions remain bound to 1.3.3. Verify unchanged subject and reference identity before carrying any decision forward. Review all changed subjects and rights independently.",
+  "inputs": [
+    {
+      "path": "artifacts/LANG-FIX-03-BUILD/candidate/manifest.json",
+      "sha256": "c76e5a78417ec52eb380ae856cc29908ce070e7ff74d53bdb1eb87b856b9406e"
+    },
+    {
+      "path": "artifacts/LANG-FIX-04-BUILD/candidate/manifest.json",
+      "sha256": "639401f51f1dbf4374bac5e6bdab0ce07948acfea3e9fef17396720c420d8781"
+    },
+    {
+      "path": "artifacts/EDIT-CANDIDATE-133/manifest.json",
+      "sha256": "d8aaee0093eb2f5e4aab6c46b7f0d499365ba3ae6b224619dba33de94dc5cb46"
+    },
+    {
+      "path": "artifacts/LANG-FIX-03-BUILD/candidate/pack.json",
+      "sha256": "27fa3c83c82ed5320296fa51d63345282dcaf5117e51fe8e5bdd2138e2f90753"
+    },
+    {
+      "path": "artifacts/LANG-FIX-04-BUILD/candidate/pack.json",
+      "sha256": "d6cf340bb150484e34dca22a5e614acd55f4fb6264b02494665c6392b4ff27e7"
+    },
+    {
+      "path": "artifacts/EDIT-CANDIDATE-133/LANG-01.json",
+      "sha256": "63fabab9012b302c281f2fca509821048fe6248e91f1f334e36fc513b39fa619"
+    },
+    {
+      "path": "artifacts/EDIT-CANDIDATE-133/LANG-02.json",
+      "sha256": "757e0e094e53f7b81897884296f4dd04887e414d3a94ad89cbc890aee6307457"
+    },
+    {
+      "path": "artifacts/EDIT-CANDIDATE-133/LANG-03.json",
+      "sha256": "92b7a577403d05c9919a931fa5bb97f95ae7595592f48b8d49160282c9edd292"
+    },
+    {
+      "path": "artifacts/EDIT-CANDIDATE-133/LANG-04.json",
+      "sha256": "1988fda7c586869dc1adc2eabe7b74fabab7f0c27da1e3bc11842a8a7c3d4436"
+    },
+    {
+      "path": "artifacts/EDIT-CANDIDATE-133/LANG-05.json",
+      "sha256": "411cb0aa78585e30b5c13d8044469e29d78cb90fb1b790b081f8c7d1ec7e86a3"
+    },
+    {
+      "path": "artifacts/EDIT-CANDIDATE-133/LANG-06.json",
+      "sha256": "d4e8e97eadba0a106fc0b3a3e1ae80ccda96b06ef85680e5ed2e7da486e6fd65"
+    },
+    {
+      "path": "artifacts/EDIT-CANDIDATE-133/LANG-07.json",
+      "sha256": "2050c5d493d843f0ac0586534d2b256af24d0a04d8568916252521a4123f21a7"
+    },
+    {
+      "path": "artifacts/EDIT-CANDIDATE-133/LANG-08.json",
+      "sha256": "d9935290b04a58c36ca97ab1eaf857156a9d653e6c3a01a5590f9a70cfb649dd"
+    },
+    {
+      "path": "artifacts/EDIT-CANDIDATE-133/LANG-09.json",
+      "sha256": "ec8b693c9f985c2785330580a625f0aed19ff57a4ea847913e779ea3c7d9c1e0"
+    }
+  ],
+  "subjects": [
+    {
+      "key": "l01/step/l01-step-4",
+      "type": "step",
+      "id": "l01-step-4",
+      "editionId": "l01",
+      "context": {
+        "editionId": "l01",
+        "puzzleId": "l01-puzzle",
+        "target": {
+          "id": "l01-t04",
+          "kind": "phrase",
+          "forms": [
+            "selamat malam"
+          ],
+          "glosses": [
+            {
+              "locale": "en",
+              "text": "evening greeting"
+            }
+          ],
+          "register": [
+            "unreviewed"
+          ],
+          "region": [
+            "unspecified"
+          ],
+          "introducedByStepId": "l01-step-4",
+          "evidenceLinkIds": [
+            "l01-t04-evidence"
+          ]
+        },
+        "targetSha256": "b61458c1d469b2b9e38b787bfab1edc6dfc1d1a92668cea77aeedd300f231075"
+      },
+      "baselineContentSha256": "58bb5c597aed72da3efd3b4009357ab519d58f4a25c4fa2bf8bce64ad727b4fb",
+      "content": {
+        "id": "l01-step-4",
+        "sequence": 4,
+        "targetId": "l01-t04",
+        "prompt": "Which phrase means “good evening”?",
+        "interaction": {
+          "kind": "situation-register-choice",
+          "options": [
+            {
+              "id": "l01-step-4-option-b",
+              "label": "selamat datang",
+              "register": "neutral"
+            },
+            {
+              "id": "l01-step-4-option-a",
+              "label": "selamat malam",
+              "register": "neutral"
+            }
+          ]
+        },
+        "answerVariants": [
+          {
+            "id": "l01-step-4-answer-1",
+            "response": {
+              "kind": "situation-register-choice",
+              "optionId": "l01-step-4-option-a"
+            },
+            "decision": "accept",
+            "rationale": "The proposed response expresses evening greeting; independent language review pending.",
+            "feedbackRefId": "l01-step-4-feedback-accept"
+          },
+          {
+            "id": "l01-step-4-answer-2",
+            "response": {
+              "kind": "situation-register-choice",
+              "optionId": "l01-step-4-option-b"
+            },
+            "decision": "reject",
+            "rationale": "The alternative does not match the intended meaning or order.",
+            "feedbackRefId": "l01-step-4-feedback-reject"
+          }
+        ],
+        "hints": [
+          {
+            "id": "l01-step-4-hint-1",
+            "level": 1,
+            "locale": "ms-MY",
+            "text": "Perhatikan huruf pertama: S."
+          },
+          {
+            "id": "l01-step-4-hint-2",
+            "level": 2,
+            "locale": "ms-MY",
+            "text": "Bentuk yang dicari mempunyai 2 perkataan."
+          }
+        ],
+        "feedbackMessages": [
+          {
+            "id": "l01-step-4-feedback-accept",
+            "locale": "ms-MY",
+            "text": "Pilihan ini sepadan dengan maksud yang diminta."
+          },
+          {
+            "id": "l01-step-4-feedback-reject",
+            "locale": "ms-MY",
+            "text": "Cuba semak maksud dan susunan pilihan sekali lagi."
+          }
+        ]
+      },
+      "contentSha256": "7ffeb0535c3acaf6b6ea70b358b5f4c3ef3168c8ad3697ebe3c8d83b35a73b79",
+      "references": {
+        "evidence": [
+          {
+            "id": "l01-t04-evidence",
+            "subjectType": "target",
+            "subjectId": "l01-t04",
+            "sourceId": "b01-source-talpco",
+            "locator": "TALPCo Malay sentence 3766",
+            "claim": "Lookup for selamat malam; proposed gloss: evening greeting (Exact form with plausible aligned sense; review required; matched component: selamat malam; source sense status candidate; semantic fit, register and naturalness require review.)"
+          },
+          {
+            "id": "l01-t04-ling-1-evidence",
+            "subjectType": "linguisticRecord",
+            "subjectId": "l01-t04-ling-1",
+            "sourceId": "b01-source-talpco",
+            "locator": "TALPCo Malay sentence 3766",
+            "claim": "Lexical lookup for selamat malam (Exact form with plausible aligned sense; review required; matched component: selamat malam; source sense status candidate; semantic fit, register and naturalness require review.)"
+          },
+          {
+            "id": "l01-t04-ling-2-evidence",
+            "subjectType": "linguisticRecord",
+            "subjectId": "l01-t04-ling-2",
+            "sourceId": "b01-source-talpco",
+            "locator": "TALPCo Malay sentence 3766",
+            "claim": "Lexical lookup for selamat malam (Exact form with plausible aligned sense; review required; matched component: selamat malam; source sense status candidate; semantic fit, register and naturalness require review.)"
+          }
+        ],
+        "provenance": [
+          {
+            "evidenceId": "l01-t04-evidence",
+            "subjectId": "l01-t04",
+            "relation": "inherited",
+            "via": [
+              "step-target/l01-t04"
+            ]
+          },
+          {
+            "evidenceId": "l01-t04-ling-1-evidence",
+            "subjectId": "l01-t04-ling-1",
+            "relation": "inherited",
+            "via": [
+              "step-target/l01-t04"
+            ]
+          },
+          {
+            "evidenceId": "l01-t04-ling-2-evidence",
+            "subjectId": "l01-t04-ling-2",
+            "relation": "inherited",
+            "via": [
+              "step-target/l01-t04"
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "b01-source-talpco",
+            "title": "TUFS Asian Language Parallel Corpus",
+            "creatorAttribution": "Hiroki Nomoto, Kenji Okano, David Moeljadi and Hideo Sawada",
+            "publisher": "TUFS / TALPCo",
+            "canonicalUrl": "https://github.com/matbahasa/TALPCo/blob/eb4746249830e2c0a8b192a464a74616da3e0453/zsm/data_zsm.txt",
+            "publishedAt": null,
+            "accessDate": "2026-12-17",
+            "attributionText": "Nomoto, Okano, Moeljadi and Sawada (2018), TUFS Asian Language Parallel Corpus, https://github.com/matbahasa/TALPCo, CC BY 4.0. Indicate changes.",
+            "usageMode": "Lexical lookup and component comparison; original draft examples and stories.",
+            "rightsRecordIds": [
+              "b01-rights-talpco"
+            ]
+          }
+        ],
+        "rights": [
+          {
+            "id": "b01-rights-talpco",
+            "subjectType": "sourceRecord",
+            "subjectId": "b01-source-talpco",
+            "licenseOrConsent": "https://creativecommons.org/licenses/by/4.0/legalcode",
+            "attribution": "Nomoto, Okano, Moeljadi and Sawada (2018), TUFS Asian Language Parallel Corpus, https://github.com/matbahasa/TALPCo, CC BY 4.0. Indicate changes.",
+            "permittedUses": [
+              "learner-projection"
+            ],
+            "status": "eligible"
+          }
+        ]
+      },
+      "referencesSha256": "358d8648f9c8ba593f119b66e5136b2d2686256b99b4f730b34605d8c247b16c",
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "key": "l43/step/l43-step-2",
+      "type": "step",
+      "id": "l43-step-2",
+      "editionId": "l43",
+      "context": {
+        "editionId": "l43",
+        "puzzleId": "l43-puzzle",
+        "target": {
+          "id": "l43-t02",
+          "kind": "word",
+          "forms": [
+            "acara"
+          ],
+          "glosses": [
+            {
+              "locale": "en",
+              "text": "event"
+            }
+          ],
+          "register": [
+            "unreviewed"
+          ],
+          "region": [
+            "unspecified"
+          ],
+          "introducedByStepId": "l43-step-2",
+          "evidenceLinkIds": [
+            "l43-t02-evidence"
+          ]
+        },
+        "targetSha256": "36f1b8c8231fb84d357e14f7c016c78b4406d2d661325eaf95cdb44dc38e31b3"
+      },
+      "baselineContentSha256": "d474211dc82efd8156e831b0d1affd46e8244e841a8918ba7ea7ddcf6800afa0",
+      "content": {
+        "id": "l43-step-2",
+        "sequence": 2,
+        "targetId": "l43-t02",
+        "prompt": "Which word means “event” in general?",
+        "interaction": {
+          "kind": "situation-register-choice",
+          "options": [
+            {
+              "id": "l43-step-2-option-a",
+              "label": "acara",
+              "register": "neutral"
+            },
+            {
+              "id": "l43-step-2-option-b",
+              "label": "pesta",
+              "register": "neutral"
+            }
+          ]
+        },
+        "answerVariants": [
+          {
+            "id": "l43-step-2-answer-1",
+            "response": {
+              "kind": "situation-register-choice",
+              "optionId": "l43-step-2-option-a"
+            },
+            "decision": "accept",
+            "rationale": "The proposed response expresses event; independent language review pending.",
+            "feedbackRefId": "l43-step-2-feedback-accept"
+          },
+          {
+            "id": "l43-step-2-answer-2",
+            "response": {
+              "kind": "situation-register-choice",
+              "optionId": "l43-step-2-option-b"
+            },
+            "decision": "reject",
+            "rationale": "The alternative does not match the intended meaning or order.",
+            "feedbackRefId": "l43-step-2-feedback-reject"
+          }
+        ],
+        "hints": [
+          {
+            "id": "l43-step-2-hint-1",
+            "level": 1,
+            "locale": "ms-MY",
+            "text": "Perhatikan huruf pertama: A."
+          },
+          {
+            "id": "l43-step-2-hint-2",
+            "level": 2,
+            "locale": "ms-MY",
+            "text": "Bentuk yang dicari mempunyai 1 perkataan."
+          }
+        ],
+        "feedbackMessages": [
+          {
+            "id": "l43-step-2-feedback-accept",
+            "locale": "ms-MY",
+            "text": "Pilihan ini sepadan dengan maksud yang diminta."
+          },
+          {
+            "id": "l43-step-2-feedback-reject",
+            "locale": "ms-MY",
+            "text": "Cuba semak maksud dan susunan pilihan sekali lagi."
+          }
+        ]
+      },
+      "contentSha256": "f51d307fa8145b21cb83061930f6f864fbd212ab615c47abfdd14d5cd1243d0d",
+      "references": {
+        "evidence": [
+          {
+            "id": "l43-t02-evidence",
+            "subjectType": "target",
+            "subjectId": "l43-t02",
+            "sourceId": "b07-source-wikidata-acara",
+            "locator": "L409055 revision 2351918600, L409055-S1",
+            "claim": "Lookup for acara; proposed gloss: event (Malay lexeme sense: event; derivation and phrase context require review; matched component: acara; source sense status lemma-only; semantic fit, register and naturalness require review.)"
+          },
+          {
+            "id": "l43-t02-ling-1-evidence",
+            "subjectType": "linguisticRecord",
+            "subjectId": "l43-t02-ling-1",
+            "sourceId": "b07-source-wikidata-acara",
+            "locator": "L409055 revision 2351918600, L409055-S1",
+            "claim": "Lexical lookup for acara (Malay lexeme sense: event; derivation and phrase context require review; matched component: acara; source sense status lemma-only; semantic fit, register and naturalness require review.)"
+          },
+          {
+            "id": "l43-t02-ling-2-evidence",
+            "subjectType": "linguisticRecord",
+            "subjectId": "l43-t02-ling-2",
+            "sourceId": "b07-source-wikidata-acara",
+            "locator": "L409055 revision 2351918600, L409055-S1",
+            "claim": "Lexical lookup for acara (Malay lexeme sense: event; derivation and phrase context require review; matched component: acara; source sense status lemma-only; semantic fit, register and naturalness require review.)"
+          }
+        ],
+        "provenance": [
+          {
+            "evidenceId": "l43-t02-evidence",
+            "subjectId": "l43-t02",
+            "relation": "inherited",
+            "via": [
+              "step-target/l43-t02"
+            ]
+          },
+          {
+            "evidenceId": "l43-t02-ling-1-evidence",
+            "subjectId": "l43-t02-ling-1",
+            "relation": "inherited",
+            "via": [
+              "step-target/l43-t02"
+            ]
+          },
+          {
+            "evidenceId": "l43-t02-ling-2-evidence",
+            "subjectId": "l43-t02-ling-2",
+            "relation": "inherited",
+            "via": [
+              "step-target/l43-t02"
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "b07-source-wikidata-acara",
+            "title": "L409055",
+            "creatorAttribution": "Wikidata contributors",
+            "publisher": "Wikimedia Foundation",
+            "canonicalUrl": "https://www.wikidata.org/wiki/Special:EntityData/L409055.json?revision=2351918600",
+            "publishedAt": null,
+            "accessDate": "2026-12-18",
+            "attributionText": "Wikidata contributors, L409055, CC0",
+            "usageMode": "Bounded lexical and grammar lookup; original contexts require review.",
+            "rightsRecordIds": [
+              "b07-rights-wikidata-acara"
+            ]
+          }
+        ],
+        "rights": [
+          {
+            "id": "b07-rights-wikidata-acara",
+            "subjectType": "sourceRecord",
+            "subjectId": "b07-source-wikidata-acara",
+            "licenseOrConsent": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution": "Wikidata contributors, L409055, CC0",
+            "permittedUses": [
+              "learner-projection"
+            ],
+            "status": "eligible"
+          }
+        ]
+      },
+      "referencesSha256": "5b1fab40fbe93cfc58de3b924dc52a67aa193e5e6bfc2488d58dcc0e7e4800e8",
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    }
+  ]
+}
