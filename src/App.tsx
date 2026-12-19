@@ -305,7 +305,7 @@ export function LearnerJourney({ journeySource, offlineStatus }: { journeySource
             onArchive={() => navigate("archive")} onPractice={() => navigate("practice")} />
         : loadBundle ? <p role="status">Loading learning path…</p>
         : <Today available={available} onStart={() => { setHasFeedback(false); navigate("puzzle", false, null); }} onReview={() => navigate("review")} />)}
-      {screen === "archive" && (journey ? <JourneyArchive journey={journey} onSelect={selectEdition} onReadStory={readStory} onToday={goToday} />
+      {screen === "archive" && (journey ? <JourneyArchive journey={journey} topicTitles={source?.storyTopics} onSelect={selectEdition} onReadStory={readStory} onToday={goToday} />
         : journeyFailed || !import.meta.env.DEV ? <section><h1>Archive unavailable</h1>
           <p role="alert">Connect an accepted content pack to view the archive.</p><button onClick={goToday}>Back to today</button></section>
         : <p role="status">Loading archive…</p>)}
