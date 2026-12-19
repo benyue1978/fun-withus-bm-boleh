@@ -1,0 +1,202 @@
+{
+  "formatVersion": 1,
+  "sourceCommit": "13be8b5cef9746e448b656c66e0a754375e96246",
+  "sourceChecksum": "de5cf35963e4735f66882d011298bd97b50d0635baf9f14ddccd8a31ef06e565",
+  "changes": [
+    {
+      "entityType": "step",
+      "id": "l31-step-3",
+      "path": [
+        "interaction",
+        "items",
+        2,
+        "text"
+      ],
+      "before": "Saya mahu mencari",
+      "after": "Boleh tolong saya mencari",
+      "findings": [
+        "QA05-B01"
+      ],
+      "reason": "Request assistance with the search while retaining the taught word mencari. Keep ordering IDs and target hint unchanged."
+    },
+    {
+      "entityType": "step",
+      "id": "l31-step-3",
+      "path": [
+        "interaction",
+        "items",
+        1,
+        "text"
+      ],
+      "before": "kecil.",
+      "after": "kecil?",
+      "findings": [
+        "QA05-B01"
+      ],
+      "reason": "Request assistance with the search while retaining the taught word mencari. Keep ordering IDs and target hint unchanged."
+    },
+    {
+      "entityType": "reviewPrompt",
+      "id": "l31-transfer-5",
+      "path": [
+        "answerModel"
+      ],
+      "before": "Saya mahu mencari baju yang lebih kecil.",
+      "after": "Boleh tolong saya mencari baju yang lebih kecil?",
+      "findings": [
+        "QA05-B01"
+      ],
+      "reason": "Address the seller for help while retaining mencari."
+    },
+    {
+      "entityType": "reviewPrompt",
+      "id": "l31-transfer-6",
+      "path": [
+        "answerModel"
+      ],
+      "before": "Saya sedang mencari alat ganti itu.",
+      "after": "Boleh tolong saya mencari alat ganti itu?",
+      "findings": [
+        "QA05-B05"
+      ],
+      "reason": "Request the worker’s help instead of describing the speaker’s search; retain mencari."
+    },
+    {
+      "entityType": "reviewPrompt",
+      "id": "l34-transfer-4",
+      "path": [
+        "answerModel"
+      ],
+      "before": "Pekerja itu sedang memeriksa barang-barang rosak.",
+      "after": "Saya menerima barang-barang rosak.",
+      "findings": [
+        "QA05-B03"
+      ],
+      "reason": "Report receipt of damaged goods and retain the target barang-barang rosak. Its evidence covers a lexical component and a cross-variety comparison; Malaysian contextual usage remains unreviewed."
+    },
+    {
+      "entityType": "reviewPrompt",
+      "id": "l37-transfer-5",
+      "path": [
+        "answerModel"
+      ],
+      "before": "Peperiksaan itu pada hari Isnin.",
+      "after": "Bilakah peperiksaan itu berlangsung?",
+      "findings": [
+        "QA05-B04"
+      ],
+      "reason": "Ask when the examination takes place, retaining peperiksaan."
+    },
+    {
+      "entityType": "reviewPrompt",
+      "id": "l32-transfer-5",
+      "path": [
+        "answerModel"
+      ],
+      "before": "Harga dalam ringgit untuk kad ini ialah lima.",
+      "after": "Harga dalam ringgit untuk kad ini ialah lima ringgit.",
+      "findings": [
+        "QA05-R01"
+      ],
+      "reason": "Supply the currency unit after the amount while retaining harga dalam ringgit. The source link covers the component harga only; the full expression remains a proposed contextual form."
+    },
+    {
+      "entityType": "reviewPrompt",
+      "id": "l39-transfer-2",
+      "path": [
+        "answerModel"
+      ],
+      "before": "Apakah rancangan belajar awak?",
+      "after": "Apakah rancangan belajar awak hujung minggu ini?",
+      "findings": [
+        "QA05-R02"
+      ],
+      "reason": "Restore the weekend time reference while retaining rancangan."
+    },
+    {
+      "entityType": "step",
+      "id": "l32-step-6",
+      "path": [
+        "interaction",
+        "rightItems",
+        0,
+        "text"
+      ],
+      "before": "tawaran harga",
+      "after": "Tawaran harga ini sah hingga bila?",
+      "findings": [
+        "QA05-B02"
+      ],
+      "reason": "Ask about offer validity while retaining the target tawaran harga. Keep matching IDs and pairs; the target hint describes the first two words, not the whole question."
+    },
+    {
+      "entityType": "step",
+      "id": "l32-step-7",
+      "path": [
+        "interaction",
+        "rightItems",
+        0,
+        "text"
+      ],
+      "before": "tawaran harga",
+      "after": "Tawaran harga ini sah hingga bila?",
+      "findings": [
+        "QA05-B02"
+      ],
+      "reason": "Ask about offer validity while retaining the target tawaran harga. Keep matching IDs and pairs; the target hint describes the first two words, not the whole question."
+    },
+    {
+      "entityType": "step",
+      "id": "l32-step-7",
+      "path": [
+        "hints",
+        1,
+        "text"
+      ],
+      "before": "Bentuk yang dicari mempunyai 2 perkataan.",
+      "after": "Ungkapan sasaran ialah dua perkataan pertama dalam ayat pilihan.",
+      "findings": [
+        "QA05-B02"
+      ],
+      "reason": "Clarify that the two-word target begins the full question. The first-letter hint remains T."
+    },
+    {
+      "entityType": "step",
+      "id": "l32-step-7",
+      "path": [
+        "answerVariants",
+        0,
+        "rationale"
+      ],
+      "before": "The proposed response expresses price offer; independent language review pending.",
+      "after": "The proposed response asks how long the offer is valid; independent language review pending.",
+      "findings": [
+        "QA05-B02"
+      ],
+      "reason": "Align the accepted rationale with the duration question. Existing pairing and feedback remain valid."
+    },
+    {
+      "entityType": "reviewPrompt",
+      "id": "l39-transfer-7",
+      "path": [
+        "answerModel"
+      ],
+      "before": "Saya akan menelefon nanti.",
+      "after": "Saya akan menelefon nanti, selepas mesyuarat.",
+      "findings": [
+        "QA05-B08"
+      ],
+      "reason": "Give a specific later time after the meeting while retaining the target nanti."
+    }
+  ],
+  "deferred": [
+    {
+      "id": "QA05-B06",
+      "reason": "Independent review rejected the finding. Fifty sen is correctly identified in the matching task; optional prompt polish only."
+    },
+    {
+      "id": "QA05-B07",
+      "reason": "Independent review rejected the finding. The adjacent clothing section explains the detour; no correction required."
+    }
+  ]
+}
