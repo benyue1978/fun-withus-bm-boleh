@@ -24,7 +24,7 @@ test('rejects unsafe and incomplete requests', async () => {
 
 test('current local candidate exposes only pinned learner assets', async () => {
   const bundle = await prepareProductionPack(process.cwd(), 'local-assembled');
-  assert.equal(bundle.metadata.packVersion, '1.3.3');
+  assert.equal(bundle.metadata.packVersion, '1.3.4');
   assert.equal(bundle.assets.length, 2);
   for (const asset of bundle.assets) {
     assert.equal(hash(asset.bytes), asset.sha256);

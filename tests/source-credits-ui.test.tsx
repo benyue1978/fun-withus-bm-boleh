@@ -11,8 +11,8 @@ describe("source credits binding", () => {
   });
 
   it("shows recorded source and license links for the matching candidate", () => {
-    render(<SourceCredits binding={{ packId: "bm-boleh-public-candidate-v1", packVersion: "1.3.3",
-      contentChecksum: "3409c02b0b4167078a55443784543716c66b6ecde30482e45adfa600b27c82e8" }} onExit={vi.fn()} />);
+    render(<SourceCredits binding={{ packId: "bm-boleh-public-candidate-v1", packVersion: "1.3.4",
+      contentChecksum: "c698520b69344b3d563dab89aae09e8dedd401f78ab15467990b278785c0bc88" }} onExit={vi.fn()} />);
     expect(screen.getByRole("searchbox", { name: "Search sources" })).toBeVisible();
     fireEvent.change(screen.getByRole("searchbox", { name: "Search sources" }), { target: { value: "TALPCo" } });
     expect(screen.getAllByRole("link", { name: /Source for/ })[0]).toHaveAttribute("rel", "noopener noreferrer");

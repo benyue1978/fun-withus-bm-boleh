@@ -6,8 +6,8 @@ import type { PortableProgressFile } from "../src/domain/progress-transfer";
 const read = (path: string) => JSON.parse(readFileSync(path, "utf8"));
 export const fixtureTime = "2027-02-08T06:01:00.000Z";
 export function currentPuzzleFixture() {
-  const projection = read("artifacts/LANG-FIX-03-BUILD/candidate/reviewed-projection.json");
-  const manifest = read("artifacts/LANG-FIX-03-BUILD/candidate/evaluator.json");
+  const projection = read("artifacts/LANG-FIX-04-BUILD/candidate/reviewed-projection.json");
+  const manifest = read("artifacts/LANG-FIX-04-BUILD/candidate/evaluator.json");
   const ctx = openAttemptContext(manifest, projection, "l01-puzzle", "l01-step-1");
   if (!ctx) throw new Error("Fixture context unavailable");
   const initial = initialAttempt(ctx);

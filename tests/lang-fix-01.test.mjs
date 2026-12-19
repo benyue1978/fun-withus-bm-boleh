@@ -41,7 +41,7 @@ test('bounded ordering changes preserve source, routes and rights with a new bin
 
 test('local candidate and source credit bindings match the corrected projection', async () => {
   const bundle = await prepareProductionPack(process.cwd(), 'local-assembled');
-  const credit = read('artifacts/LANG-FIX-03-BUILD/candidate/credits.json');
+  const credit = read('artifacts/LANG-FIX-04-BUILD/candidate/credits.json');
   assert.equal(bundle.metadata.packVersion, credit.packVersion);
   assert.equal(bundle.metadata.contentChecksum, credit.contentChecksum);
   assert.equal(bundle.metadata.packId, credit.packId);

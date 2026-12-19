@@ -1,0 +1,57 @@
+{
+  "formatVersion": 1,
+  "issue": 422,
+  "status": "internal-review-required",
+  "packId": "bm-boleh-public-candidate-v1",
+  "packVersion": "1.3.4",
+  "contentChecksum": "c698520b69344b3d563dab89aae09e8dedd401f78ab15467990b278785c0bc88",
+  "sourceManifestSha256": "c76e5a78417ec52eb380ae856cc29908ce070e7ff74d53bdb1eb87b856b9406e",
+  "sourceChecksum": "3409c02b0b4167078a55443784543716c66b6ecde30482e45adfa600b27c82e8",
+  "proposalSha256": "8123eff7944d8a1691a9f5ab43f02b786b22ebd293eef73ca233a40e996c7109",
+  "files": [
+    {
+      "name": "pack.json",
+      "sha256": "d6cf340bb150484e34dca22a5e614acd55f4fb6264b02494665c6392b4ff27e7"
+    },
+    {
+      "name": "projection.json",
+      "sha256": "fd3fd8840004a7b4bfb9854101d65dce41d0950aa82191eda9f3e32c61137805"
+    },
+    {
+      "name": "reviewed-projection.json",
+      "sha256": "20f34c886882afb48a4c966f095698c989bd07e105bb75310ae6483036e259ed"
+    },
+    {
+      "name": "evaluator.json",
+      "sha256": "da513509e8b4091a2a8b4c95eb75898f6ce951f6d57667a108e8daeeee0579d0"
+    },
+    {
+      "name": "word-challenges.json",
+      "sha256": "46f1b05d6d607dadf413d1010cdef153a2aacc103547b6f7c29b1b348f8c8a2a"
+    },
+    {
+      "name": "morphology-practice.json",
+      "sha256": "69da231bd30f866a56721d09b99ba51ba393663ec5f75b51def8e3bdfd15deb3"
+    },
+    {
+      "name": "dialogue-practice.json",
+      "sha256": "d99a0de5f9588efa93ab68469c7ac88e5985100535cd4db008eeec98a35ec345"
+    },
+    {
+      "name": "credits.json",
+      "sha256": "cf690fd51e76659e22d28710aaabd46a617d780f2f4947b1ac0ff3d26741c04f"
+    },
+    {
+      "name": "gloss-plan.json",
+      "sha256": "2bba702ca7acebb61c03bc6fcce59fb0849c5253d4cb7eb8ff7509f0e39d9803"
+    },
+    {
+      "name": "gloss-decisions.json",
+      "sha256": "82826420451ff053b627c3a5b74a50e64b3ea6608a6c63c84beaedaf114459dc"
+    },
+    {
+      "name": "audit.json",
+      "sha256": "675fa0e18cedd2803aeacd59b5bc581f38053b531acbe66a0b9b224732586bf6"
+    }
+  ]
+}

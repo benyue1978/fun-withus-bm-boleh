@@ -84,6 +84,37 @@ export function prepareLangFix03Local(root, config) {
     dialogue: files['dialogue-practice.json'] }, sourceCredits: files['credits.json'] };
 }
 
+export function prepareLangFix04Local(root, config) {
+  if (process.env.VERCEL || process.env.VERCEL_ENV || process.env.VERCEL_TARGET_ENV)
+    throw new Error('Internal candidate is not authorized for Vercel');
+  if (config?.manifest !== 'artifacts/LANG-FIX-04-BUILD/candidate/manifest.json'
+    || config.sha256 !== '639401f51f1dbf4374bac5e6bdab0ce07948acfea3e9fef17396720c420d8781')
+    throw new Error('LANG-FIX-04 manifest pin mismatch');
+  const bytes = readWithin(root, config.manifest);
+  if (hash(bytes) !== config.sha256) throw new Error('LANG-FIX-04 manifest pin mismatch');
+  const manifest = JSON.parse(bytes);
+  const files = {};
+  const allowed = ['pack.json', 'reviewed-projection.json', 'evaluator.json', 'word-challenges.json',
+    'morphology-practice.json', 'dialogue-practice.json', 'credits.json', 'projection.json',
+    'gloss-plan.json', 'gloss-decisions.json', 'audit.json'];
+  if (manifest.packVersion !== '1.3.4' || manifest.contentChecksum !==
+    'c698520b69344b3d563dab89aae09e8dedd401f78ab15467990b278785c0bc88'
+    || manifest.files.length !== allowed.length) throw new Error('Invalid LANG-FIX-04 manifest');
+  for (const file of manifest.files) {
+    if (!allowed.includes(file.name) || Object.hasOwn(files, file.name)) throw new Error('Invalid LANG-FIX-04 file');
+    const data = readWithin(root, 'artifacts/LANG-FIX-04-BUILD/candidate/' + file.name);
+    if (hash(data) !== file.sha256) throw new Error('LANG-FIX-04 artifact pin mismatch: ' + file.name);
+    files[file.name] = JSON.parse(data);
+  }
+  const projection = files['reviewed-projection.json'], evaluator = files['evaluator.json'];
+  assertCleanProjection(projection);
+  if (projection.contentVersionRef.checksum !== manifest.contentChecksum
+    || evaluator.contentRef.checksum !== manifest.contentChecksum) throw new Error('Invalid LANG-FIX-04 binding');
+  const result = bundle(files['pack.json'], projection, evaluator, files['word-challenges.json']);
+  return { ...result, localPractice: { morphology: files['morphology-practice.json'],
+    dialogue: files['dialogue-practice.json'] }, sourceCredits: files['credits.json'] };
+}
+
 // Runtime selects one pinned local candidate. The unconfigured shell is used by
 // smoke tests and public builds use the separate public-release gate.
 export async function prepareProductionPack(root, mode = 'local-assembled') {
@@ -95,5 +126,5 @@ export async function prepareProductionPack(root, mode = 'local-assembled') {
   const config = JSON.parse(readWithin(root, 'content/local-assembled-candidate.json'));
   if (config.formatVersion !== 1 || config.purpose !== 'local-internal-evaluation')
     throw new Error('Unsupported local candidate configuration');
-  return prepareLangFix03Local(root, config);
+  return prepareLangFix04Local(root, config);
 }

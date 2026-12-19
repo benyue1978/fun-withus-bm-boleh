@@ -3,7 +3,7 @@ import { expect, test } from "@playwright/test";
 import { selectResponse, stepsFor } from "./current-pack";
 
 test.use({ baseURL: "http://127.0.0.1:4189" });
-const projection = JSON.parse(readFileSync("artifacts/LANG-FIX-03-BUILD/candidate/projection.json", "utf8"));
+const projection = JSON.parse(readFileSync("artifacts/LANG-FIX-04-BUILD/candidate/projection.json", "utf8"));
 
 test("delayed review offers a different context and resets after a failed transfer", async ({ page, context }) => {
   const step = projection.puzzles[0].steps[0];

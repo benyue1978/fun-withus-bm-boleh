@@ -20,7 +20,7 @@ describe("Internal candidate build", () => {
         files: { path: string; sha256: string }[];
       };
       expect(manifest.packFormat).toBe("learner-projection");
-      expect(manifest.packVersion).toBe("1.3.3");
+      expect(manifest.packVersion).toBe("1.3.4");
       expect(manifest.files.some(file => file.path === manifest.packPath)).toBe(true);
       for (const file of manifest.files) expect(sha256(readFileSync(join(directory, file.path)))).toBe(file.sha256);
     } finally {
