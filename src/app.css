@@ -511,3 +511,19 @@ body { margin: 0; }
 .archive-group summary:focus-visible { outline: 3px solid var(--route); outline-offset: 2px; }
 .story-match-snippet { margin: .35rem 0 0; overflow-wrap: anywhere; }
 .story-match-snippet mark { background: #ffe59a; color: #173b42; font-weight: 700; }
+
+/* A restored shell stays mounted while its cached build is checked. */
+[data-learner-shell][inert] { opacity: .6; }
+.learner-offline-status button {
+  display: block;
+  min-height: 44px;
+  margin-top: .5rem;
+  padding: .5rem .85rem;
+  border: 1px solid #246c79;
+  border-radius: .5rem;
+  background: #fffdf3;
+  color: #112f37;
+  font: inherit;
+  cursor: pointer;
+}
+.learner-offline-status button:focus-visible { outline: 3px solid #246c79; outline-offset: 3px; }
