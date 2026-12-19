@@ -23,3 +23,7 @@ Both exited 0. Keyboard output showed eight steps, successful retries at 3, 4 an
 VAL-REV-01, S3, open, documentation accuracy. README says the only tree difference between candidate 44d33fb and main 6c9f487 is FB-01 through FB-04 artifacts. Both commits have tree SHA `45130a0624de421b025dd0605118452e59f465df`; `git diff --name-only 44d33fb 6c9f487` returned no paths. Author should correct the statement to identical trees. Independent recheck remains pending on the correction commit.
 
 No blocking defect identified in the sampled reruns. Portable handoff is usable with the documented dependency installation and preview prerequisite. The original temporary files are ephemeral and the scripts target a fixed port. The original language assessment remains informal. No claim of exhaustive error-path or fresh-device transfer coverage is made.
+
+## Independent recheck
+
+VAL-REV-01, S3, closed after recheck by `val_independent_review`. Fix `7ea861b9a4b9e42efbf772b17f6c7848c84d8ba7` corrects the README to state that candidate `44d33fb` and integrated main `6c9f487` have identical trees. Re-ran `git show -s --format='%H %T' 44d33fb 6c9f487` and `git diff --name-only 44d33fb 6c9f487`. Both tree hashes were `45130a0624de421b025dd0605118452e59f465df` and the diff was empty. The fix changes only the README. The documentation finding is resolved. Browser observations were not rerun for this documentation-only correction.
