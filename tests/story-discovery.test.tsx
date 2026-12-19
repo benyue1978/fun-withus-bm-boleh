@@ -66,3 +66,15 @@ it("searches normalized story text and linked labels while preserving topic and 
   projection.highlightRefs[0].sparkId = "other";
   expect(storyTopics(projection, journey)).toEqual([]);
 });
+
+it("renders original Unicode and safe highlights for multiple terms and labels", () => {
+  const story = { ...stories[0], searchText: "Cafe\u0301 <script>alert</script> café walk slowly", searchParts: ["Cafe\u0301 <script>alert</script> café", "walk slowly"] };
+  render(<StoryDiscovery stories={[story]} onRead={vi.fn()} onPocket={vi.fn()} offline failed={false} onRetry={vi.fn()} />);
+  const search = screen.getByRole("searchbox");
+  fireEvent.change(search, { target: { value: "CAFÉ walk" } });
+  expect([...document.querySelectorAll("mark")].map(m => m.textContent)).toEqual(["Cafe\u0301", "café", "walk"]);
+  expect(document.querySelector("script")).toBeNull();
+  fireEvent.change(search, { target: { value: "absent" } });
+  expect(screen.getByText("No stories match your search.")).toBeTruthy();
+  expect(document.querySelectorAll("mark")).toHaveLength(0);
+});
