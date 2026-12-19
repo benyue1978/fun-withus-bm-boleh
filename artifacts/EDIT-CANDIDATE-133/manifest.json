@@ -1,0 +1,75 @@
+{
+  "formatVersion": 1,
+  "issue": 230,
+  "status": "pending-qualified-review",
+  "candidateManifestSha256": "c76e5a78417ec52eb380ae856cc29908ce070e7ff74d53bdb1eb87b856b9406e",
+  "contentChecksum": "3409c02b0b4167078a55443784543716c66b6ecde30482e45adfa600b27c82e8",
+  "packVersion": "1.3.3",
+  "schemaVersion": "1.3.0",
+  "subjectCount": 6463,
+  "lessonCount": 60,
+  "inputs": [
+    {
+      "path": "artifacts/LANG-FIX-03-BUILD/candidate/pack.json",
+      "sha256": "27fa3c83c82ed5320296fa51d63345282dcaf5117e51fe8e5bdd2138e2f90753"
+    },
+    {
+      "path": "artifacts/LANG-FIX-03-BUILD/candidate/morphology-practice.json",
+      "sha256": "0285e7d194825ec866a4ce0c34fbfa8012684e949850a19924375c41ed260b95"
+    },
+    {
+      "path": "artifacts/LANG-FIX-03-BUILD/candidate/dialogue-practice.json",
+      "sha256": "1b156458f43d0a5403347638626dd9dfabf8c720526d4952d2729c92f8b63ad5"
+    },
+    {
+      "path": "artifacts/LANG-FIX-03-BUILD/candidate/reviewed-projection.json",
+      "sha256": "0760a166b5a673682d85451565636453b1fd95cd6449dbe8197b1f6ac49ef4e0"
+    },
+    {
+      "path": "artifacts/LANG-FIX-03-BUILD/candidate/gloss-plan.json",
+      "sha256": "1f03ac5bd5417217f2d1db2a6dde4789e196eb256b2193ea0ecf73d824cec0a5"
+    },
+    {
+      "path": "artifacts/LANG-FIX-03-BUILD/candidate/gloss-decisions.json",
+      "sha256": "82826420451ff053b627c3a5b74a50e64b3ea6608a6c63c84beaedaf114459dc"
+    }
+  ],
+  "files": [
+    {
+      "name": "LANG-01.json",
+      "sha256": "63fabab9012b302c281f2fca509821048fe6248e91f1f334e36fc513b39fa619"
+    },
+    {
+      "name": "LANG-02.json",
+      "sha256": "757e0e094e53f7b81897884296f4dd04887e414d3a94ad89cbc890aee6307457"
+    },
+    {
+      "name": "LANG-03.json",
+      "sha256": "92b7a577403d05c9919a931fa5bb97f95ae7595592f48b8d49160282c9edd292"
+    },
+    {
+      "name": "LANG-04.json",
+      "sha256": "1988fda7c586869dc1adc2eabe7b74fabab7f0c27da1e3bc11842a8a7c3d4436"
+    },
+    {
+      "name": "LANG-05.json",
+      "sha256": "411cb0aa78585e30b5c13d8044469e29d78cb90fb1b790b081f8c7d1ec7e86a3"
+    },
+    {
+      "name": "LANG-06.json",
+      "sha256": "d4e8e97eadba0a106fc0b3a3e1ae80ccda96b06ef85680e5ed2e7da486e6fd65"
+    },
+    {
+      "name": "LANG-07.json",
+      "sha256": "2050c5d493d843f0ac0586534d2b256af24d0a04d8568916252521a4123f21a7"
+    },
+    {
+      "name": "LANG-08.json",
+      "sha256": "d9935290b04a58c36ca97ab1eaf857156a9d653e6c3a01a5590f9a70cfb649dd"
+    },
+    {
+      "name": "LANG-09.json",
+      "sha256": "ec8b693c9f985c2785330580a625f0aed19ff57a4ea847913e779ea3c7d9c1e0"
+    }
+  ]
+}
