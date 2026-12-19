@@ -57,3 +57,11 @@ LF-R8, S2, open for public release. The compatibility target is the internal che
 The six 320/1280 captures from 2333ec8 were inspected. Hints, question punctuation and source credits are readable and correspond to the documented local candidate. The capture script navigates the actual preview and uses the checked-in answer routes. The images provide visual evidence only.
 
 Verification: targeted progress and daily journey Vitest 16/16; review scheduling, review session, transfer, due review and progress Vitest 42/42; Chromium progress, language and credits 3/3. No screen-reader speech or real public authorization was tested.
+
+## Independent recheck of b551b7c0ba6ca1f4ecd94a367a6e24ca1cacec65
+
+LF-R8, S2, closed for the synthetic authorized public candidate. The public gate validates authorization before deriving the registry. Derivation compares exact bounded content and answer routes and checks version hashes. Targeted counterexamples reject changed content, version and checksum. The fresh synthetic public Chromium build imports old progress, resumes, displays a completed route and answers a due review. Its regression was committed separately as aa7bdeb.
+
+The synthetic build's 14 JS/JSON/HTML files contained no rightsRecords, licenseOrConsent, reviewerQualification or historical pack path markers. This marker scan is limited and is not a general privacy proof. The registry carries pack/puzzle identities, hashes and step IDs for compatibility.
+
+The initial b551b7c revision failed six targeted Vitest tests because the separate Vitest configuration omitted the compatibility define. The author supplied an uncommitted configuration correction during review. With that correction, targeted Vitest passed 39/39. Its committed revision requires recheck. Node public tests passed 9/9, and the synthetic public browser test passed 1/1. No real authorization or deployment was performed.
