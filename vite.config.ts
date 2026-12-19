@@ -1,3 +1,4 @@
+import { bindLangFixPractice } from "./scripts/lang-fix-01.mjs";
 import { selectDialoguePractice } from "./scripts/dialogue-practice.mjs";
 import { execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
@@ -29,10 +30,10 @@ const candidate = process.env.BM_PACK_MODE === "public-v1"
   ? await preparePublicPack(process.cwd())
   : await prepareProductionPack(process.cwd(), process.env.BM_PACK_MODE ?? "local-assembled");
 const morphology = candidate?.metadata.wordChallenges?.length
-  ? projectMorphologyPractice(JSON.parse(readFileSync("content/morphology-practice.v1.json", "utf8")), candidate.metadata.wordChallenges)
+  ? projectMorphologyPractice(bindLangFixPractice(JSON.parse(readFileSync("content/morphology-practice.v1.json", "utf8")), candidate.metadata), candidate.metadata.wordChallenges)
   : null;
 const dialogue = candidate?.metadata.contentChecksum
-  ? selectDialoguePractice(JSON.parse(readFileSync("content/dialogue-practice.v1.json", "utf8")), candidate.metadata.contentChecksum, process.env.BM_PACK_MODE === "public-v1")
+  ? selectDialoguePractice(bindLangFixPractice(JSON.parse(readFileSync("content/dialogue-practice.v1.json", "utf8")), candidate.metadata), candidate.metadata.contentChecksum, process.env.BM_PACK_MODE === "public-v1")
   : null;
 const buildId = process.env.BM_PACK_MODE === "public-v1" && candidate
   ? publicBuildId(process.cwd(), candidate.metadata) : currentBuildId();

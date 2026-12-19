@@ -1,0 +1,46 @@
+{
+  "issue": "https://github.com/benyue1978/fun-withus-bm-boleh/issues/353",
+  "backlogId": "LANG-FIX-01",
+  "sourceRevision": "b33162b16dd668153064e07a633bc6eae4a04240",
+  "authorRole": "/root/ci_independent",
+  "runId": null,
+  "sourceChecksum": "2ee1db3dbc13fec38894d739bc4d6cf3756f66917e375e727bfebc5069ded34c",
+  "outputChecksum": "de5cf35963e4735f66882d011298bd97b50d0635baf9f14ddccd8a31ef06e565",
+  "outputVersion": "1.3.1",
+  "files": [
+    {
+      "path": "artifacts/PACK-04/candidate-manifest.json",
+      "sha256": "dd59ba3d23dccacf970c1ea29c8485e7d44d5ec6327a4620302b0de970339aff"
+    },
+    {
+      "path": "artifacts/PACK-04/candidate/pack.json",
+      "sha256": "2198ea5ded29040efb809015e73b541fea950df1a621964fec32f3cd08cb0a4e"
+    },
+    {
+      "path": "artifacts/PACK-04/candidate/learnerProjection.json",
+      "sha256": "63efe132f57762407a10cb7237276fae4365376522519f71476c3909131ed9ae"
+    },
+    {
+      "path": "content/schema/content.schema.v1.3.0.json",
+      "sha256": "22d2383598c68d1fca552fa86e1b74c1c4f03a17822194e26d66c6675fc86d89"
+    },
+    {
+      "path": "skills/bm-boleh-content-author/SKILL.md",
+      "sha256": "76146556c651727b04780774620691bed79c7261b4e08c056346216e8fde522f"
+    },
+    {
+      "path": "content/overrides/lang-fix-01.json",
+      "sha256": "a9cade40fdc1e89641a09ae6c38b731fa2c5048b86ae9da3dcaaf94ed8678017"
+    },
+    {
+      "path": "scripts/lang-fix-01.mjs",
+      "sha256": "4dd100eb800ccaa4cd65829fa2212447a588bd39df0aeaf92d1b0bb41c658a1c"
+    },
+    {
+      "path": "src/assets/credits/lang-fix-binding.json",
+      "sha256": "6f6e1d439f535d4212ca5b7020902cb64eb66af0e260e2053cbcab01b082300c"
+    }
+  ],
+  "review": "Independent review required",
+  "rights": "Existing source and rights records unchanged; no new permission or public approval claimed."
+}

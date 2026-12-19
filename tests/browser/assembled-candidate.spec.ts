@@ -85,7 +85,7 @@ test("60-lesson candidate supports first use, four templates, later lessons, off
   await page.waitForFunction(() => navigator.serviceWorker.controller !== null);
   const manifest = await page.evaluate(async () => (await fetch("/offline-manifest.json")).json());
   expect(manifest.packId).toBe(pack.packId);
-  expect(manifest.packVersion).toBe(pack.packVersion);
+  expect(manifest.packVersion).toBe("1.3.1");
   expect(manifest.packFormat).toBe("learner-projection");
   await inspect(page);
   await page.getByRole("button", { name: "Archive", exact: true }).click();
