@@ -1,0 +1,1937 @@
+{
+  "formatVersion": 1,
+  "issue": 415,
+  "status": "pending-qualified-review",
+  "candidateManifestSha256": "c76e5a78417ec52eb380ae856cc29908ce070e7ff74d53bdb1eb87b856b9406e",
+  "contentChecksum": "3409c02b0b4167078a55443784543716c66b6ecde30482e45adfa600b27c82e8",
+  "inputs": [
+    {
+      "path": "src/learner/beginner-scaffolds.ts",
+      "sha256": "6e7b993ab619f5c41ae04cbe14649ff74dcdb94640e304265cf4cd113e131bcb"
+    },
+    {
+      "path": "artifacts/EDIT-CANDIDATE-133/manifest.json",
+      "sha256": "d8aaee0093eb2f5e4aab6c46b7f0d499365ba3ae6b224619dba33de94dc5cb46"
+    },
+    {
+      "path": "artifacts/EDIT-CANDIDATE-133/LANG-01.json",
+      "sha256": "63fabab9012b302c281f2fca509821048fe6248e91f1f334e36fc513b39fa619"
+    },
+    {
+      "path": "artifacts/LANG-FIX-03-BUILD/candidate/manifest.json",
+      "sha256": "c76e5a78417ec52eb380ae856cc29908ce070e7ff74d53bdb1eb87b856b9406e"
+    },
+    {
+      "path": "artifacts/LANG-FIX-03-BUILD/candidate/pack.json",
+      "sha256": "27fa3c83c82ed5320296fa51d63345282dcaf5117e51fe8e5bdd2138e2f90753"
+    }
+  ],
+  "lessonId": "l01",
+  "subjects": [
+    {
+      "key": "l01/beginner-scaffold/l01-step-1",
+      "type": "beginner-scaffold",
+      "id": "l01-step-1",
+      "content": {
+        "scaffold": {
+          "clue": "Think of a greeting when a friend joins a call.",
+          "example": "Helo means hello when you start speaking.",
+          "words": 1
+        },
+        "editionId": "l01",
+        "puzzleId": "l01-puzzle",
+        "step": {
+          "id": "l01-step-1",
+          "sequence": 1,
+          "targetId": "l01-t01",
+          "prompt": "Greet a friend who joins your video call.",
+          "interaction": {
+            "kind": "situation-register-choice",
+            "options": [
+              {
+                "id": "l01-step-1-option-b",
+                "label": "jumpa lagi",
+                "register": "neutral"
+              },
+              {
+                "id": "l01-step-1-option-a",
+                "label": "helo",
+                "register": "neutral"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "l01-step-1-answer-1",
+              "response": {
+                "kind": "situation-register-choice",
+                "optionId": "l01-step-1-option-a"
+              },
+              "decision": "accept",
+              "rationale": "The proposed response expresses hello; independent language review pending.",
+              "feedbackRefId": "l01-step-1-feedback-accept"
+            },
+            {
+              "id": "l01-step-1-answer-2",
+              "response": {
+                "kind": "situation-register-choice",
+                "optionId": "l01-step-1-option-b"
+              },
+              "decision": "reject",
+              "rationale": "The alternative does not match the intended meaning or order.",
+              "feedbackRefId": "l01-step-1-feedback-reject"
+            }
+          ],
+          "hints": [
+            {
+              "id": "l01-step-1-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Perhatikan huruf pertama: H."
+            },
+            {
+              "id": "l01-step-1-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Bentuk yang dicari mempunyai 1 perkataan."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "l01-step-1-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Pilihan ini sepadan dengan maksud yang diminta."
+            },
+            {
+              "id": "l01-step-1-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Cuba semak maksud dan susunan pilihan sekali lagi."
+            }
+          ]
+        },
+        "target": {
+          "target": {
+            "id": "l01-t01",
+            "kind": "word",
+            "forms": [
+              "helo"
+            ],
+            "glosses": [
+              {
+                "locale": "en",
+                "text": "hello"
+              }
+            ],
+            "register": [
+              "unreviewed"
+            ],
+            "region": [
+              "unspecified"
+            ],
+            "introducedByStepId": "l01-step-1",
+            "evidenceLinkIds": [
+              "l01-t01-evidence"
+            ]
+          },
+          "linguistic": [
+            {
+              "id": "l01-t01-ling-1",
+              "targetId": "l01-t01",
+              "kind": "example",
+              "locale": "ms-MY",
+              "text": "helo",
+              "context": "Headword in the original lesson.",
+              "evidenceLinkIds": [
+                "l01-t01-ling-1-evidence"
+              ]
+            },
+            {
+              "id": "l01-t01-ling-2",
+              "targetId": "l01-t01",
+              "kind": "usage-note",
+              "locale": "en",
+              "text": "Proposed meaning: hello. Check register in the two transfer settings.",
+              "context": "Original draft; usage requires independent review.",
+              "evidenceLinkIds": [
+                "l01-t01-ling-2-evidence"
+              ]
+            }
+          ],
+          "lessonUses": [
+            "l01",
+            "l57"
+          ],
+          "introducedIn": "l01"
+        },
+        "stepSubjectKey": "l01/step/l01-step-1",
+        "targetSubjectKey": "l01/target/l01-t01"
+      },
+      "contentSha256": "bc526b9de478ba9c74023d0e167eb153e0eb5d0a2a38ca761e9f08c45193aacd",
+      "references": {
+        "evidence": [
+          {
+            "id": "l01-t01-evidence",
+            "subjectType": "target",
+            "subjectId": "l01-t01",
+            "sourceId": "b01-source-talpco",
+            "locator": "TALPCo Malay sentence 2548",
+            "claim": "Lookup for helo; proposed gloss: hello (Exact form with plausible aligned sense; review required; matched component: helo; source sense status candidate; semantic fit, register and naturalness require review.)"
+          },
+          {
+            "id": "l01-t01-ling-1-evidence",
+            "subjectType": "linguisticRecord",
+            "subjectId": "l01-t01-ling-1",
+            "sourceId": "b01-source-talpco",
+            "locator": "TALPCo Malay sentence 2548",
+            "claim": "Lexical lookup for helo (Exact form with plausible aligned sense; review required; matched component: helo; source sense status candidate; semantic fit, register and naturalness require review.)"
+          },
+          {
+            "id": "l01-t01-ling-2-evidence",
+            "subjectType": "linguisticRecord",
+            "subjectId": "l01-t01-ling-2",
+            "sourceId": "b01-source-talpco",
+            "locator": "TALPCo Malay sentence 2548",
+            "claim": "Lexical lookup for helo (Exact form with plausible aligned sense; review required; matched component: helo; source sense status candidate; semantic fit, register and naturalness require review.)"
+          }
+        ],
+        "provenance": [
+          {
+            "evidenceId": "l01-t01-evidence",
+            "subjectId": "l01-t01",
+            "relation": "inherited",
+            "via": [
+              "step-target/l01-t01"
+            ]
+          },
+          {
+            "evidenceId": "l01-t01-ling-1-evidence",
+            "subjectId": "l01-t01-ling-1",
+            "relation": "inherited",
+            "via": [
+              "step-target/l01-t01"
+            ]
+          },
+          {
+            "evidenceId": "l01-t01-ling-2-evidence",
+            "subjectId": "l01-t01-ling-2",
+            "relation": "inherited",
+            "via": [
+              "step-target/l01-t01"
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "b01-source-talpco",
+            "title": "TUFS Asian Language Parallel Corpus",
+            "creatorAttribution": "Hiroki Nomoto, Kenji Okano, David Moeljadi and Hideo Sawada",
+            "publisher": "TUFS / TALPCo",
+            "canonicalUrl": "https://github.com/matbahasa/TALPCo/blob/eb4746249830e2c0a8b192a464a74616da3e0453/zsm/data_zsm.txt",
+            "publishedAt": null,
+            "accessDate": "2026-12-17",
+            "attributionText": "Nomoto, Okano, Moeljadi and Sawada (2018), TUFS Asian Language Parallel Corpus, https://github.com/matbahasa/TALPCo, CC BY 4.0. Indicate changes.",
+            "usageMode": "Lexical lookup and component comparison; original draft examples and stories.",
+            "rightsRecordIds": [
+              "b01-rights-talpco"
+            ]
+          }
+        ],
+        "rights": [
+          {
+            "id": "b01-rights-talpco",
+            "subjectType": "sourceRecord",
+            "subjectId": "b01-source-talpco",
+            "licenseOrConsent": "https://creativecommons.org/licenses/by/4.0/legalcode",
+            "attribution": "Nomoto, Okano, Moeljadi and Sawada (2018), TUFS Asian Language Parallel Corpus, https://github.com/matbahasa/TALPCo, CC BY 4.0. Indicate changes.",
+            "permittedUses": [
+              "learner-projection"
+            ],
+            "status": "eligible"
+          }
+        ]
+      },
+      "referencesSha256": "32ecaa01d32a7ee49627655499cce2666743a1c5c36fd7e0a1ff58d6ad406f8b",
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "key": "l01/beginner-scaffold/l01-step-2",
+      "type": "beginner-scaffold",
+      "id": "l01-step-2",
+      "content": {
+        "scaffold": {
+          "clue": "Choose a farewell for when you leave.",
+          "example": "Jumpa lagi means see you again.",
+          "words": 2
+        },
+        "editionId": "l01",
+        "puzzleId": "l01-puzzle",
+        "step": {
+          "id": "l01-step-2",
+          "sequence": 2,
+          "targetId": "l01-t02",
+          "prompt": "Say goodbye as you leave a neighbour’s home.",
+          "interaction": {
+            "kind": "situation-register-choice",
+            "options": [
+              {
+                "id": "l01-step-2-option-a",
+                "label": "jumpa lagi",
+                "register": "neutral"
+              },
+              {
+                "id": "l01-step-2-option-b",
+                "label": "selamat pagi",
+                "register": "neutral"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "l01-step-2-answer-1",
+              "response": {
+                "kind": "situation-register-choice",
+                "optionId": "l01-step-2-option-a"
+              },
+              "decision": "accept",
+              "rationale": "The proposed response expresses see you again; independent language review pending.",
+              "feedbackRefId": "l01-step-2-feedback-accept"
+            },
+            {
+              "id": "l01-step-2-answer-2",
+              "response": {
+                "kind": "situation-register-choice",
+                "optionId": "l01-step-2-option-b"
+              },
+              "decision": "reject",
+              "rationale": "The alternative does not match the intended meaning or order.",
+              "feedbackRefId": "l01-step-2-feedback-reject"
+            }
+          ],
+          "hints": [
+            {
+              "id": "l01-step-2-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Perhatikan huruf pertama: J."
+            },
+            {
+              "id": "l01-step-2-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Bentuk yang dicari mempunyai 2 perkataan."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "l01-step-2-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Pilihan ini sepadan dengan maksud yang diminta."
+            },
+            {
+              "id": "l01-step-2-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Cuba semak maksud dan susunan pilihan sekali lagi."
+            }
+          ]
+        },
+        "target": {
+          "target": {
+            "id": "l01-t02",
+            "kind": "phrase",
+            "forms": [
+              "jumpa lagi"
+            ],
+            "glosses": [
+              {
+                "locale": "en",
+                "text": "see you again"
+              }
+            ],
+            "register": [
+              "unreviewed"
+            ],
+            "region": [
+              "unspecified"
+            ],
+            "introducedByStepId": "l01-step-2",
+            "evidenceLinkIds": [
+              "l01-t02-evidence"
+            ]
+          },
+          "linguistic": [
+            {
+              "id": "l01-t02-ling-1",
+              "targetId": "l01-t02",
+              "kind": "example",
+              "locale": "ms-MY",
+              "text": "jumpa lagi",
+              "context": "Headword in the original lesson.",
+              "evidenceLinkIds": [
+                "l01-t02-ling-1-evidence"
+              ]
+            },
+            {
+              "id": "l01-t02-ling-2",
+              "targetId": "l01-t02",
+              "kind": "usage-note",
+              "locale": "en",
+              "text": "Proposed meaning: see you again. Check register in the two transfer settings.",
+              "context": "Original draft; usage requires independent review.",
+              "evidenceLinkIds": [
+                "l01-t02-ling-2-evidence"
+              ]
+            }
+          ],
+          "lessonUses": [
+            "l01"
+          ],
+          "introducedIn": "l01"
+        },
+        "stepSubjectKey": "l01/step/l01-step-2",
+        "targetSubjectKey": "l01/target/l01-t02"
+      },
+      "contentSha256": "d818b974de3196e082d826a72894d8fed119b6d71ee1e179607c626280fae94c",
+      "references": {
+        "evidence": [
+          {
+            "id": "l01-t02-evidence",
+            "subjectType": "target",
+            "subjectId": "l01-t02",
+            "sourceId": "b01-source-talpco",
+            "locator": "TALPCo Malay sentence 2562",
+            "claim": "Lookup for jumpa lagi; proposed gloss: see you again (Aligned corpus attests the matched form; matched component: jumpa lagi; source sense status candidate; semantic fit, register and naturalness require review.)"
+          },
+          {
+            "id": "l01-t02-ling-1-evidence",
+            "subjectType": "linguisticRecord",
+            "subjectId": "l01-t02-ling-1",
+            "sourceId": "b01-source-talpco",
+            "locator": "TALPCo Malay sentence 2562",
+            "claim": "Lexical lookup for jumpa lagi (Aligned corpus attests the matched form; matched component: jumpa lagi; source sense status candidate; semantic fit, register and naturalness require review.)"
+          },
+          {
+            "id": "l01-t02-ling-2-evidence",
+            "subjectType": "linguisticRecord",
+            "subjectId": "l01-t02-ling-2",
+            "sourceId": "b01-source-talpco",
+            "locator": "TALPCo Malay sentence 2562",
+            "claim": "Lexical lookup for jumpa lagi (Aligned corpus attests the matched form; matched component: jumpa lagi; source sense status candidate; semantic fit, register and naturalness require review.)"
+          }
+        ],
+        "provenance": [
+          {
+            "evidenceId": "l01-t02-evidence",
+            "subjectId": "l01-t02",
+            "relation": "inherited",
+            "via": [
+              "step-target/l01-t02"
+            ]
+          },
+          {
+            "evidenceId": "l01-t02-ling-1-evidence",
+            "subjectId": "l01-t02-ling-1",
+            "relation": "inherited",
+            "via": [
+              "step-target/l01-t02"
+            ]
+          },
+          {
+            "evidenceId": "l01-t02-ling-2-evidence",
+            "subjectId": "l01-t02-ling-2",
+            "relation": "inherited",
+            "via": [
+              "step-target/l01-t02"
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "b01-source-talpco",
+            "title": "TUFS Asian Language Parallel Corpus",
+            "creatorAttribution": "Hiroki Nomoto, Kenji Okano, David Moeljadi and Hideo Sawada",
+            "publisher": "TUFS / TALPCo",
+            "canonicalUrl": "https://github.com/matbahasa/TALPCo/blob/eb4746249830e2c0a8b192a464a74616da3e0453/zsm/data_zsm.txt",
+            "publishedAt": null,
+            "accessDate": "2026-12-17",
+            "attributionText": "Nomoto, Okano, Moeljadi and Sawada (2018), TUFS Asian Language Parallel Corpus, https://github.com/matbahasa/TALPCo, CC BY 4.0. Indicate changes.",
+            "usageMode": "Lexical lookup and component comparison; original draft examples and stories.",
+            "rightsRecordIds": [
+              "b01-rights-talpco"
+            ]
+          }
+        ],
+        "rights": [
+          {
+            "id": "b01-rights-talpco",
+            "subjectType": "sourceRecord",
+            "subjectId": "b01-source-talpco",
+            "licenseOrConsent": "https://creativecommons.org/licenses/by/4.0/legalcode",
+            "attribution": "Nomoto, Okano, Moeljadi and Sawada (2018), TUFS Asian Language Parallel Corpus, https://github.com/matbahasa/TALPCo, CC BY 4.0. Indicate changes.",
+            "permittedUses": [
+              "learner-projection"
+            ],
+            "status": "eligible"
+          }
+        ]
+      },
+      "referencesSha256": "3d78732555a8fa3d885ac074638ce59896776a28ea49684cf4fc9e036fc897d3",
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "key": "l01/beginner-scaffold/l01-step-3",
+      "type": "beginner-scaffold",
+      "id": "l01-step-3",
+      "content": {
+        "scaffold": {
+          "clue": "The receptionist is greeting you in the morning.",
+          "example": "Selamat pagi means good morning.",
+          "words": 2
+        },
+        "editionId": "l01",
+        "puzzleId": "l01-puzzle",
+        "step": {
+          "id": "l01-step-3",
+          "sequence": 3,
+          "targetId": "l01-t03",
+          "prompt": "Greet the receptionist at nine in the morning.",
+          "interaction": {
+            "kind": "situation-register-choice",
+            "options": [
+              {
+                "id": "l01-step-3-option-b",
+                "label": "selamat malam",
+                "register": "neutral"
+              },
+              {
+                "id": "l01-step-3-option-a",
+                "label": "selamat pagi",
+                "register": "neutral"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "l01-step-3-answer-1",
+              "response": {
+                "kind": "situation-register-choice",
+                "optionId": "l01-step-3-option-a"
+              },
+              "decision": "accept",
+              "rationale": "The proposed response expresses morning greeting; independent language review pending.",
+              "feedbackRefId": "l01-step-3-feedback-accept"
+            },
+            {
+              "id": "l01-step-3-answer-2",
+              "response": {
+                "kind": "situation-register-choice",
+                "optionId": "l01-step-3-option-b"
+              },
+              "decision": "reject",
+              "rationale": "The alternative does not match the intended meaning or order.",
+              "feedbackRefId": "l01-step-3-feedback-reject"
+            }
+          ],
+          "hints": [
+            {
+              "id": "l01-step-3-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Perhatikan huruf pertama: S."
+            },
+            {
+              "id": "l01-step-3-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Bentuk yang dicari mempunyai 2 perkataan."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "l01-step-3-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Pilihan ini sepadan dengan maksud yang diminta."
+            },
+            {
+              "id": "l01-step-3-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Cuba semak maksud dan susunan pilihan sekali lagi."
+            }
+          ]
+        },
+        "target": {
+          "target": {
+            "id": "l01-t03",
+            "kind": "phrase",
+            "forms": [
+              "selamat pagi"
+            ],
+            "glosses": [
+              {
+                "locale": "en",
+                "text": "morning greeting"
+              }
+            ],
+            "register": [
+              "unreviewed"
+            ],
+            "region": [
+              "unspecified"
+            ],
+            "introducedByStepId": "l01-step-3",
+            "evidenceLinkIds": [
+              "l01-t03-evidence"
+            ]
+          },
+          "linguistic": [
+            {
+              "id": "l01-t03-ling-1",
+              "targetId": "l01-t03",
+              "kind": "example",
+              "locale": "ms-MY",
+              "text": "selamat pagi",
+              "context": "Headword in the original lesson.",
+              "evidenceLinkIds": [
+                "l01-t03-ling-1-evidence"
+              ]
+            },
+            {
+              "id": "l01-t03-ling-2",
+              "targetId": "l01-t03",
+              "kind": "usage-note",
+              "locale": "en",
+              "text": "Proposed meaning: morning greeting. Check register in the two transfer settings.",
+              "context": "Original draft; usage requires independent review.",
+              "evidenceLinkIds": [
+                "l01-t03-ling-2-evidence"
+              ]
+            }
+          ],
+          "lessonUses": [
+            "l01"
+          ],
+          "introducedIn": "l01"
+        },
+        "stepSubjectKey": "l01/step/l01-step-3",
+        "targetSubjectKey": "l01/target/l01-t03"
+      },
+      "contentSha256": "5f72f5521a2b0dd81c3314d7ba384a2b99b8a7444376601d3c92ff03d50c4c1e",
+      "references": {
+        "evidence": [
+          {
+            "id": "l01-t03-evidence",
+            "subjectType": "target",
+            "subjectId": "l01-t03",
+            "sourceId": "b01-source-talpco",
+            "locator": "TALPCo Malay sentence 1694",
+            "claim": "Lookup for selamat pagi; proposed gloss: morning greeting (Exact form with plausible aligned sense; review required; matched component: selamat pagi; source sense status candidate; semantic fit, register and naturalness require review.)"
+          },
+          {
+            "id": "l01-t03-ling-1-evidence",
+            "subjectType": "linguisticRecord",
+            "subjectId": "l01-t03-ling-1",
+            "sourceId": "b01-source-talpco",
+            "locator": "TALPCo Malay sentence 1694",
+            "claim": "Lexical lookup for selamat pagi (Exact form with plausible aligned sense; review required; matched component: selamat pagi; source sense status candidate; semantic fit, register and naturalness require review.)"
+          },
+          {
+            "id": "l01-t03-ling-2-evidence",
+            "subjectType": "linguisticRecord",
+            "subjectId": "l01-t03-ling-2",
+            "sourceId": "b01-source-talpco",
+            "locator": "TALPCo Malay sentence 1694",
+            "claim": "Lexical lookup for selamat pagi (Exact form with plausible aligned sense; review required; matched component: selamat pagi; source sense status candidate; semantic fit, register and naturalness require review.)"
+          }
+        ],
+        "provenance": [
+          {
+            "evidenceId": "l01-t03-evidence",
+            "subjectId": "l01-t03",
+            "relation": "inherited",
+            "via": [
+              "step-target/l01-t03"
+            ]
+          },
+          {
+            "evidenceId": "l01-t03-ling-1-evidence",
+            "subjectId": "l01-t03-ling-1",
+            "relation": "inherited",
+            "via": [
+              "step-target/l01-t03"
+            ]
+          },
+          {
+            "evidenceId": "l01-t03-ling-2-evidence",
+            "subjectId": "l01-t03-ling-2",
+            "relation": "inherited",
+            "via": [
+              "step-target/l01-t03"
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "b01-source-talpco",
+            "title": "TUFS Asian Language Parallel Corpus",
+            "creatorAttribution": "Hiroki Nomoto, Kenji Okano, David Moeljadi and Hideo Sawada",
+            "publisher": "TUFS / TALPCo",
+            "canonicalUrl": "https://github.com/matbahasa/TALPCo/blob/eb4746249830e2c0a8b192a464a74616da3e0453/zsm/data_zsm.txt",
+            "publishedAt": null,
+            "accessDate": "2026-12-17",
+            "attributionText": "Nomoto, Okano, Moeljadi and Sawada (2018), TUFS Asian Language Parallel Corpus, https://github.com/matbahasa/TALPCo, CC BY 4.0. Indicate changes.",
+            "usageMode": "Lexical lookup and component comparison; original draft examples and stories.",
+            "rightsRecordIds": [
+              "b01-rights-talpco"
+            ]
+          }
+        ],
+        "rights": [
+          {
+            "id": "b01-rights-talpco",
+            "subjectType": "sourceRecord",
+            "subjectId": "b01-source-talpco",
+            "licenseOrConsent": "https://creativecommons.org/licenses/by/4.0/legalcode",
+            "attribution": "Nomoto, Okano, Moeljadi and Sawada (2018), TUFS Asian Language Parallel Corpus, https://github.com/matbahasa/TALPCo, CC BY 4.0. Indicate changes.",
+            "permittedUses": [
+              "learner-projection"
+            ],
+            "status": "eligible"
+          }
+        ]
+      },
+      "referencesSha256": "24985eca8f47d1c8e988483451ecf99f0c3dedea359b830fcfc10efbfa7fbe1b",
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "key": "l01/beginner-scaffold/l01-step-4",
+      "type": "beginner-scaffold",
+      "id": "l01-step-4",
+      "content": {
+        "scaffold": {
+          "clue": "Choose an evening greeting, not a welcome.",
+          "example": "Selamat malam means good evening or good night.",
+          "words": 2
+        },
+        "editionId": "l01",
+        "puzzleId": "l01-puzzle",
+        "step": {
+          "id": "l01-step-4",
+          "sequence": 4,
+          "targetId": "l01-t04",
+          "prompt": "Greet a visitor arriving at eight in the evening.",
+          "interaction": {
+            "kind": "situation-register-choice",
+            "options": [
+              {
+                "id": "l01-step-4-option-b",
+                "label": "selamat datang",
+                "register": "neutral"
+              },
+              {
+                "id": "l01-step-4-option-a",
+                "label": "selamat malam",
+                "register": "neutral"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "l01-step-4-answer-1",
+              "response": {
+                "kind": "situation-register-choice",
+                "optionId": "l01-step-4-option-a"
+              },
+              "decision": "accept",
+              "rationale": "The proposed response expresses evening greeting; independent language review pending.",
+              "feedbackRefId": "l01-step-4-feedback-accept"
+            },
+            {
+              "id": "l01-step-4-answer-2",
+              "response": {
+                "kind": "situation-register-choice",
+                "optionId": "l01-step-4-option-b"
+              },
+              "decision": "reject",
+              "rationale": "The alternative does not match the intended meaning or order.",
+              "feedbackRefId": "l01-step-4-feedback-reject"
+            }
+          ],
+          "hints": [
+            {
+              "id": "l01-step-4-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Perhatikan huruf pertama: S."
+            },
+            {
+              "id": "l01-step-4-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Bentuk yang dicari mempunyai 2 perkataan."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "l01-step-4-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Pilihan ini sepadan dengan maksud yang diminta."
+            },
+            {
+              "id": "l01-step-4-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Cuba semak maksud dan susunan pilihan sekali lagi."
+            }
+          ]
+        },
+        "target": {
+          "target": {
+            "id": "l01-t04",
+            "kind": "phrase",
+            "forms": [
+              "selamat malam"
+            ],
+            "glosses": [
+              {
+                "locale": "en",
+                "text": "evening greeting"
+              }
+            ],
+            "register": [
+              "unreviewed"
+            ],
+            "region": [
+              "unspecified"
+            ],
+            "introducedByStepId": "l01-step-4",
+            "evidenceLinkIds": [
+              "l01-t04-evidence"
+            ]
+          },
+          "linguistic": [
+            {
+              "id": "l01-t04-ling-1",
+              "targetId": "l01-t04",
+              "kind": "example",
+              "locale": "ms-MY",
+              "text": "selamat malam",
+              "context": "Headword in the original lesson.",
+              "evidenceLinkIds": [
+                "l01-t04-ling-1-evidence"
+              ]
+            },
+            {
+              "id": "l01-t04-ling-2",
+              "targetId": "l01-t04",
+              "kind": "usage-note",
+              "locale": "en",
+              "text": "Proposed meaning: evening greeting. Check register in the two transfer settings.",
+              "context": "Original draft; usage requires independent review.",
+              "evidenceLinkIds": [
+                "l01-t04-ling-2-evidence"
+              ]
+            }
+          ],
+          "lessonUses": [
+            "l01"
+          ],
+          "introducedIn": "l01"
+        },
+        "stepSubjectKey": "l01/step/l01-step-4",
+        "targetSubjectKey": "l01/target/l01-t04"
+      },
+      "contentSha256": "3398787c76d5df2f84bbbe1eb1aa2c28b4a398d64bfa5f2009a2966bcb44a8f8",
+      "references": {
+        "evidence": [
+          {
+            "id": "l01-t04-evidence",
+            "subjectType": "target",
+            "subjectId": "l01-t04",
+            "sourceId": "b01-source-talpco",
+            "locator": "TALPCo Malay sentence 3766",
+            "claim": "Lookup for selamat malam; proposed gloss: evening greeting (Exact form with plausible aligned sense; review required; matched component: selamat malam; source sense status candidate; semantic fit, register and naturalness require review.)"
+          },
+          {
+            "id": "l01-t04-ling-1-evidence",
+            "subjectType": "linguisticRecord",
+            "subjectId": "l01-t04-ling-1",
+            "sourceId": "b01-source-talpco",
+            "locator": "TALPCo Malay sentence 3766",
+            "claim": "Lexical lookup for selamat malam (Exact form with plausible aligned sense; review required; matched component: selamat malam; source sense status candidate; semantic fit, register and naturalness require review.)"
+          },
+          {
+            "id": "l01-t04-ling-2-evidence",
+            "subjectType": "linguisticRecord",
+            "subjectId": "l01-t04-ling-2",
+            "sourceId": "b01-source-talpco",
+            "locator": "TALPCo Malay sentence 3766",
+            "claim": "Lexical lookup for selamat malam (Exact form with plausible aligned sense; review required; matched component: selamat malam; source sense status candidate; semantic fit, register and naturalness require review.)"
+          }
+        ],
+        "provenance": [
+          {
+            "evidenceId": "l01-t04-evidence",
+            "subjectId": "l01-t04",
+            "relation": "inherited",
+            "via": [
+              "step-target/l01-t04"
+            ]
+          },
+          {
+            "evidenceId": "l01-t04-ling-1-evidence",
+            "subjectId": "l01-t04-ling-1",
+            "relation": "inherited",
+            "via": [
+              "step-target/l01-t04"
+            ]
+          },
+          {
+            "evidenceId": "l01-t04-ling-2-evidence",
+            "subjectId": "l01-t04-ling-2",
+            "relation": "inherited",
+            "via": [
+              "step-target/l01-t04"
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "b01-source-talpco",
+            "title": "TUFS Asian Language Parallel Corpus",
+            "creatorAttribution": "Hiroki Nomoto, Kenji Okano, David Moeljadi and Hideo Sawada",
+            "publisher": "TUFS / TALPCo",
+            "canonicalUrl": "https://github.com/matbahasa/TALPCo/blob/eb4746249830e2c0a8b192a464a74616da3e0453/zsm/data_zsm.txt",
+            "publishedAt": null,
+            "accessDate": "2026-12-17",
+            "attributionText": "Nomoto, Okano, Moeljadi and Sawada (2018), TUFS Asian Language Parallel Corpus, https://github.com/matbahasa/TALPCo, CC BY 4.0. Indicate changes.",
+            "usageMode": "Lexical lookup and component comparison; original draft examples and stories.",
+            "rightsRecordIds": [
+              "b01-rights-talpco"
+            ]
+          }
+        ],
+        "rights": [
+          {
+            "id": "b01-rights-talpco",
+            "subjectType": "sourceRecord",
+            "subjectId": "b01-source-talpco",
+            "licenseOrConsent": "https://creativecommons.org/licenses/by/4.0/legalcode",
+            "attribution": "Nomoto, Okano, Moeljadi and Sawada (2018), TUFS Asian Language Parallel Corpus, https://github.com/matbahasa/TALPCo, CC BY 4.0. Indicate changes.",
+            "permittedUses": [
+              "learner-projection"
+            ],
+            "status": "eligible"
+          }
+        ]
+      },
+      "referencesSha256": "358d8648f9c8ba593f119b66e5136b2d2686256b99b4f730b34605d8c247b16c",
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "key": "l01/beginner-scaffold/l01-step-5",
+      "type": "beginner-scaffold",
+      "id": "l01-step-5",
+      "content": {
+        "scaffold": {
+          "clue": "Welcome someone arriving at the door.",
+          "example": "Selamat datang means welcome.",
+          "words": 2
+        },
+        "editionId": "l01",
+        "puzzleId": "l01-puzzle",
+        "step": {
+          "id": "l01-step-5",
+          "sequence": 5,
+          "targetId": "l01-t05",
+          "prompt": "Welcome a new member at the reading club door.",
+          "interaction": {
+            "kind": "situation-register-choice",
+            "options": [
+              {
+                "id": "l01-step-5-option-a",
+                "label": "selamat datang",
+                "register": "neutral"
+              },
+              {
+                "id": "l01-step-5-option-b",
+                "label": "terima kasih",
+                "register": "neutral"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "l01-step-5-answer-1",
+              "response": {
+                "kind": "situation-register-choice",
+                "optionId": "l01-step-5-option-a"
+              },
+              "decision": "accept",
+              "rationale": "The proposed response expresses welcome; independent language review pending.",
+              "feedbackRefId": "l01-step-5-feedback-accept"
+            },
+            {
+              "id": "l01-step-5-answer-2",
+              "response": {
+                "kind": "situation-register-choice",
+                "optionId": "l01-step-5-option-b"
+              },
+              "decision": "reject",
+              "rationale": "The alternative does not match the intended meaning or order.",
+              "feedbackRefId": "l01-step-5-feedback-reject"
+            }
+          ],
+          "hints": [
+            {
+              "id": "l01-step-5-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Perhatikan huruf pertama: S."
+            },
+            {
+              "id": "l01-step-5-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Bentuk yang dicari mempunyai 2 perkataan."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "l01-step-5-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Pilihan ini sepadan dengan maksud yang diminta."
+            },
+            {
+              "id": "l01-step-5-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Cuba semak maksud dan susunan pilihan sekali lagi."
+            }
+          ]
+        },
+        "target": {
+          "target": {
+            "id": "l01-t05",
+            "kind": "phrase",
+            "forms": [
+              "selamat datang"
+            ],
+            "glosses": [
+              {
+                "locale": "en",
+                "text": "welcome"
+              }
+            ],
+            "register": [
+              "unreviewed"
+            ],
+            "region": [
+              "unspecified"
+            ],
+            "introducedByStepId": "l01-step-5",
+            "evidenceLinkIds": [
+              "l01-t05-evidence"
+            ]
+          },
+          "linguistic": [
+            {
+              "id": "l01-t05-ling-1",
+              "targetId": "l01-t05",
+              "kind": "example",
+              "locale": "ms-MY",
+              "text": "selamat datang",
+              "context": "Headword in the original lesson.",
+              "evidenceLinkIds": [
+                "l01-t05-ling-1-evidence"
+              ]
+            },
+            {
+              "id": "l01-t05-ling-2",
+              "targetId": "l01-t05",
+              "kind": "usage-note",
+              "locale": "en",
+              "text": "Proposed meaning: welcome. Check register in the two transfer settings.",
+              "context": "Original draft; usage requires independent review.",
+              "evidenceLinkIds": [
+                "l01-t05-ling-2-evidence"
+              ]
+            }
+          ],
+          "lessonUses": [
+            "l01"
+          ],
+          "introducedIn": "l01"
+        },
+        "stepSubjectKey": "l01/step/l01-step-5",
+        "targetSubjectKey": "l01/target/l01-t05"
+      },
+      "contentSha256": "ab160b06460d8b4b2a8f09c81945a12632841d30e0338ca06ef33f85f8ba485b",
+      "references": {
+        "evidence": [
+          {
+            "id": "l01-t05-evidence",
+            "subjectType": "target",
+            "subjectId": "l01-t05",
+            "sourceId": "b01-source-usim",
+            "locator": "Abu Hasan et al. (2022), article title",
+            "claim": "Lookup for selamat datang; proposed gloss: welcome (Title uses the greeting in a tourism communication setting; the authored club contexts require review; matched component: selamat datang; source sense status external; semantic fit, register and naturalness require review.)"
+          },
+          {
+            "id": "l01-t05-ling-1-evidence",
+            "subjectType": "linguisticRecord",
+            "subjectId": "l01-t05-ling-1",
+            "sourceId": "b01-source-usim",
+            "locator": "Abu Hasan et al. (2022), article title",
+            "claim": "Lexical lookup for selamat datang (Title uses the greeting in a tourism communication setting; the authored club contexts require review; matched component: selamat datang; source sense status external; semantic fit, register and naturalness require review.)"
+          },
+          {
+            "id": "l01-t05-ling-2-evidence",
+            "subjectType": "linguisticRecord",
+            "subjectId": "l01-t05-ling-2",
+            "sourceId": "b01-source-usim",
+            "locator": "Abu Hasan et al. (2022), article title",
+            "claim": "Lexical lookup for selamat datang (Title uses the greeting in a tourism communication setting; the authored club contexts require review; matched component: selamat datang; source sense status external; semantic fit, register and naturalness require review.)"
+          }
+        ],
+        "provenance": [
+          {
+            "evidenceId": "l01-t05-evidence",
+            "subjectId": "l01-t05",
+            "relation": "inherited",
+            "via": [
+              "step-target/l01-t05"
+            ]
+          },
+          {
+            "evidenceId": "l01-t05-ling-1-evidence",
+            "subjectId": "l01-t05-ling-1",
+            "relation": "inherited",
+            "via": [
+              "step-target/l01-t05"
+            ]
+          },
+          {
+            "evidenceId": "l01-t05-ling-2-evidence",
+            "subjectId": "l01-t05-ling-2",
+            "relation": "inherited",
+            "via": [
+              "step-target/l01-t05"
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "b01-source-usim",
+            "title": "Hello, Selamat Datang! A Preliminary Proposed Model of Tourism Interpersonal Communication from an Islamic Perspective Amongst Frontliners",
+            "creatorAttribution": "Nurul Nadirah Abu Hasan, Muhammad Raqib Mohd Sofian, Afiqah Mior Kamarulbaid and Izwan Harith Md. Ithnan",
+            "publisher": "Al-i’lam Journal of Contemporary Islamic Communication and Media",
+            "canonicalUrl": "https://doi.org/10.33102/jcicom.vol2no1.45",
+            "publishedAt": "2022-07-24",
+            "accessDate": "2026-12-18",
+            "attributionText": "Abu Hasan et al. (2022), https://doi.org/10.33102/jcicom.vol2no1.45, CC BY 4.0. Claims paraphrased; lesson contexts original.",
+            "usageMode": "Lexical or grammatical lookup; no article prose or examples reproduced.",
+            "rightsRecordIds": [
+              "b01-rights-usim"
+            ]
+          }
+        ],
+        "rights": [
+          {
+            "id": "b01-rights-usim",
+            "subjectType": "sourceRecord",
+            "subjectId": "b01-source-usim",
+            "licenseOrConsent": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Abu Hasan et al. (2022), https://doi.org/10.33102/jcicom.vol2no1.45, CC BY 4.0",
+            "permittedUses": [
+              "learner-projection"
+            ],
+            "status": "eligible"
+          }
+        ]
+      },
+      "referencesSha256": "4b5e781bfc953abc43a98b796a34259c919dd84946d9e6bcd6e6d07ff1a96323",
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "key": "l01/beginner-scaffold/l01-step-6",
+      "type": "beginner-scaffold",
+      "id": "l01-step-6",
+      "content": {
+        "scaffold": {
+          "clue": "Show gratitude for the returned keys.",
+          "example": "Terima kasih means thank you.",
+          "words": 2
+        },
+        "editionId": "l01",
+        "puzzleId": "l01-puzzle",
+        "step": {
+          "id": "l01-step-6",
+          "sequence": 6,
+          "targetId": "l01-t06",
+          "prompt": "Thank a neighbour for returning your keys.",
+          "interaction": {
+            "kind": "situation-register-choice",
+            "options": [
+              {
+                "id": "l01-step-6-option-a",
+                "label": "terima kasih",
+                "register": "neutral"
+              },
+              {
+                "id": "l01-step-6-option-b",
+                "label": "maaf",
+                "register": "neutral"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "l01-step-6-answer-1",
+              "response": {
+                "kind": "situation-register-choice",
+                "optionId": "l01-step-6-option-a"
+              },
+              "decision": "accept",
+              "rationale": "The proposed response expresses thank you; independent language review pending.",
+              "feedbackRefId": "l01-step-6-feedback-accept"
+            },
+            {
+              "id": "l01-step-6-answer-2",
+              "response": {
+                "kind": "situation-register-choice",
+                "optionId": "l01-step-6-option-b"
+              },
+              "decision": "reject",
+              "rationale": "The alternative does not match the intended meaning or order.",
+              "feedbackRefId": "l01-step-6-feedback-reject"
+            }
+          ],
+          "hints": [
+            {
+              "id": "l01-step-6-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Perhatikan huruf pertama: T."
+            },
+            {
+              "id": "l01-step-6-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Bentuk yang dicari mempunyai 2 perkataan."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "l01-step-6-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Pilihan ini sepadan dengan maksud yang diminta."
+            },
+            {
+              "id": "l01-step-6-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Cuba semak maksud dan susunan pilihan sekali lagi."
+            }
+          ]
+        },
+        "target": {
+          "target": {
+            "id": "l01-t06",
+            "kind": "phrase",
+            "forms": [
+              "terima kasih"
+            ],
+            "glosses": [
+              {
+                "locale": "en",
+                "text": "thank you"
+              }
+            ],
+            "register": [
+              "unreviewed"
+            ],
+            "region": [
+              "unspecified"
+            ],
+            "introducedByStepId": "l01-step-6",
+            "evidenceLinkIds": [
+              "l01-t06-evidence"
+            ]
+          },
+          "linguistic": [
+            {
+              "id": "l01-t06-ling-1",
+              "targetId": "l01-t06",
+              "kind": "example",
+              "locale": "ms-MY",
+              "text": "terima kasih",
+              "context": "Headword in the original lesson.",
+              "evidenceLinkIds": [
+                "l01-t06-ling-1-evidence"
+              ]
+            },
+            {
+              "id": "l01-t06-ling-2",
+              "targetId": "l01-t06",
+              "kind": "usage-note",
+              "locale": "en",
+              "text": "Proposed meaning: thank you. Check register in the two transfer settings.",
+              "context": "Original draft; usage requires independent review.",
+              "evidenceLinkIds": [
+                "l01-t06-ling-2-evidence"
+              ]
+            }
+          ],
+          "lessonUses": [
+            "l01"
+          ],
+          "introducedIn": "l01"
+        },
+        "stepSubjectKey": "l01/step/l01-step-6",
+        "targetSubjectKey": "l01/target/l01-t06"
+      },
+      "contentSha256": "dc2aeebfbf8f2dbbc612011ff0344e9d8e6ec2a454e5cedd72fcc0c1ac19ceff",
+      "references": {
+        "evidence": [
+          {
+            "id": "l01-t06-evidence",
+            "subjectType": "target",
+            "subjectId": "l01-t06",
+            "sourceId": "b01-source-talpco",
+            "locator": "TALPCo Malay sentence 2391",
+            "claim": "Lookup for terima kasih; proposed gloss: thank you (Exact form with plausible aligned sense; review required; matched component: terima kasih; source sense status candidate; semantic fit, register and naturalness require review.)"
+          },
+          {
+            "id": "l01-t06-ling-1-evidence",
+            "subjectType": "linguisticRecord",
+            "subjectId": "l01-t06-ling-1",
+            "sourceId": "b01-source-talpco",
+            "locator": "TALPCo Malay sentence 2391",
+            "claim": "Lexical lookup for terima kasih (Exact form with plausible aligned sense; review required; matched component: terima kasih; source sense status candidate; semantic fit, register and naturalness require review.)"
+          },
+          {
+            "id": "l01-t06-ling-2-evidence",
+            "subjectType": "linguisticRecord",
+            "subjectId": "l01-t06-ling-2",
+            "sourceId": "b01-source-talpco",
+            "locator": "TALPCo Malay sentence 2391",
+            "claim": "Lexical lookup for terima kasih (Exact form with plausible aligned sense; review required; matched component: terima kasih; source sense status candidate; semantic fit, register and naturalness require review.)"
+          }
+        ],
+        "provenance": [
+          {
+            "evidenceId": "l01-t06-evidence",
+            "subjectId": "l01-t06",
+            "relation": "inherited",
+            "via": [
+              "step-target/l01-t06"
+            ]
+          },
+          {
+            "evidenceId": "l01-t06-ling-1-evidence",
+            "subjectId": "l01-t06-ling-1",
+            "relation": "inherited",
+            "via": [
+              "step-target/l01-t06"
+            ]
+          },
+          {
+            "evidenceId": "l01-t06-ling-2-evidence",
+            "subjectId": "l01-t06-ling-2",
+            "relation": "inherited",
+            "via": [
+              "step-target/l01-t06"
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "b01-source-talpco",
+            "title": "TUFS Asian Language Parallel Corpus",
+            "creatorAttribution": "Hiroki Nomoto, Kenji Okano, David Moeljadi and Hideo Sawada",
+            "publisher": "TUFS / TALPCo",
+            "canonicalUrl": "https://github.com/matbahasa/TALPCo/blob/eb4746249830e2c0a8b192a464a74616da3e0453/zsm/data_zsm.txt",
+            "publishedAt": null,
+            "accessDate": "2026-12-17",
+            "attributionText": "Nomoto, Okano, Moeljadi and Sawada (2018), TUFS Asian Language Parallel Corpus, https://github.com/matbahasa/TALPCo, CC BY 4.0. Indicate changes.",
+            "usageMode": "Lexical lookup and component comparison; original draft examples and stories.",
+            "rightsRecordIds": [
+              "b01-rights-talpco"
+            ]
+          }
+        ],
+        "rights": [
+          {
+            "id": "b01-rights-talpco",
+            "subjectType": "sourceRecord",
+            "subjectId": "b01-source-talpco",
+            "licenseOrConsent": "https://creativecommons.org/licenses/by/4.0/legalcode",
+            "attribution": "Nomoto, Okano, Moeljadi and Sawada (2018), TUFS Asian Language Parallel Corpus, https://github.com/matbahasa/TALPCo, CC BY 4.0. Indicate changes.",
+            "permittedUses": [
+              "learner-projection"
+            ],
+            "status": "eligible"
+          }
+        ]
+      },
+      "referencesSha256": "504d5c0a1b9f673db787f0ee16f745931b706d5b5e827acc81f6cb441830bc63",
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "key": "l01/beginner-scaffold/l01-step-7",
+      "type": "beginner-scaffold",
+      "id": "l01-step-7",
+      "content": {
+        "scaffold": {
+          "clue": "You accidentally brushed someone’s bag. Think of an apology.",
+          "example": "Maaf means sorry.",
+          "words": 1
+        },
+        "editionId": "l01",
+        "puzzleId": "l01-puzzle",
+        "step": {
+          "id": "l01-step-7",
+          "sequence": 7,
+          "targetId": "l01-t07",
+          "prompt": "Apologise to a passenger after brushing their bag.",
+          "interaction": {
+            "kind": "situation-register-choice",
+            "options": [
+              {
+                "id": "l01-step-7-option-b",
+                "label": "tumpang tanya",
+                "register": "neutral"
+              },
+              {
+                "id": "l01-step-7-option-a",
+                "label": "maaf",
+                "register": "neutral"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "l01-step-7-answer-1",
+              "response": {
+                "kind": "situation-register-choice",
+                "optionId": "l01-step-7-option-a"
+              },
+              "decision": "accept",
+              "rationale": "The proposed response expresses sorry; independent language review pending.",
+              "feedbackRefId": "l01-step-7-feedback-accept"
+            },
+            {
+              "id": "l01-step-7-answer-2",
+              "response": {
+                "kind": "situation-register-choice",
+                "optionId": "l01-step-7-option-b"
+              },
+              "decision": "reject",
+              "rationale": "The alternative does not match the intended meaning or order.",
+              "feedbackRefId": "l01-step-7-feedback-reject"
+            }
+          ],
+          "hints": [
+            {
+              "id": "l01-step-7-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Perhatikan huruf pertama: M."
+            },
+            {
+              "id": "l01-step-7-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Bentuk yang dicari mempunyai 1 perkataan."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "l01-step-7-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Pilihan ini sepadan dengan maksud yang diminta."
+            },
+            {
+              "id": "l01-step-7-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Cuba semak maksud dan susunan pilihan sekali lagi."
+            }
+          ]
+        },
+        "target": {
+          "target": {
+            "id": "l01-t07",
+            "kind": "word",
+            "forms": [
+              "maaf"
+            ],
+            "glosses": [
+              {
+                "locale": "en",
+                "text": "sorry"
+              }
+            ],
+            "register": [
+              "unreviewed"
+            ],
+            "region": [
+              "unspecified"
+            ],
+            "introducedByStepId": "l01-step-7",
+            "evidenceLinkIds": [
+              "l01-t07-evidence"
+            ]
+          },
+          "linguistic": [
+            {
+              "id": "l01-t07-ling-1",
+              "targetId": "l01-t07",
+              "kind": "example",
+              "locale": "ms-MY",
+              "text": "maaf",
+              "context": "Headword in the original lesson.",
+              "evidenceLinkIds": [
+                "l01-t07-ling-1-evidence"
+              ]
+            },
+            {
+              "id": "l01-t07-ling-2",
+              "targetId": "l01-t07",
+              "kind": "usage-note",
+              "locale": "en",
+              "text": "Proposed meaning: sorry. Check register in the two transfer settings.",
+              "context": "Original draft; usage requires independent review.",
+              "evidenceLinkIds": [
+                "l01-t07-ling-2-evidence"
+              ]
+            }
+          ],
+          "lessonUses": [
+            "l01"
+          ],
+          "introducedIn": "l01"
+        },
+        "stepSubjectKey": "l01/step/l01-step-7",
+        "targetSubjectKey": "l01/target/l01-t07"
+      },
+      "contentSha256": "e985f3baa220321d1a524dd6fdcb40b661622eea36a829880471995d3e34a36f",
+      "references": {
+        "evidence": [
+          {
+            "id": "l01-t07-evidence",
+            "subjectType": "target",
+            "subjectId": "l01-t07",
+            "sourceId": "b01-source-talpco",
+            "locator": "TALPCo Malay sentence 3718",
+            "claim": "Lookup for maaf; proposed gloss: sorry (Aligned corpus attests the matched form; matched component: maaf; source sense status candidate; semantic fit, register and naturalness require review.)"
+          },
+          {
+            "id": "l01-t07-ling-1-evidence",
+            "subjectType": "linguisticRecord",
+            "subjectId": "l01-t07-ling-1",
+            "sourceId": "b01-source-talpco",
+            "locator": "TALPCo Malay sentence 3718",
+            "claim": "Lexical lookup for maaf (Aligned corpus attests the matched form; matched component: maaf; source sense status candidate; semantic fit, register and naturalness require review.)"
+          },
+          {
+            "id": "l01-t07-ling-2-evidence",
+            "subjectType": "linguisticRecord",
+            "subjectId": "l01-t07-ling-2",
+            "sourceId": "b01-source-talpco",
+            "locator": "TALPCo Malay sentence 3718",
+            "claim": "Lexical lookup for maaf (Aligned corpus attests the matched form; matched component: maaf; source sense status candidate; semantic fit, register and naturalness require review.)"
+          }
+        ],
+        "provenance": [
+          {
+            "evidenceId": "l01-t07-evidence",
+            "subjectId": "l01-t07",
+            "relation": "inherited",
+            "via": [
+              "step-target/l01-t07"
+            ]
+          },
+          {
+            "evidenceId": "l01-t07-ling-1-evidence",
+            "subjectId": "l01-t07-ling-1",
+            "relation": "inherited",
+            "via": [
+              "step-target/l01-t07"
+            ]
+          },
+          {
+            "evidenceId": "l01-t07-ling-2-evidence",
+            "subjectId": "l01-t07-ling-2",
+            "relation": "inherited",
+            "via": [
+              "step-target/l01-t07"
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "b01-source-talpco",
+            "title": "TUFS Asian Language Parallel Corpus",
+            "creatorAttribution": "Hiroki Nomoto, Kenji Okano, David Moeljadi and Hideo Sawada",
+            "publisher": "TUFS / TALPCo",
+            "canonicalUrl": "https://github.com/matbahasa/TALPCo/blob/eb4746249830e2c0a8b192a464a74616da3e0453/zsm/data_zsm.txt",
+            "publishedAt": null,
+            "accessDate": "2026-12-17",
+            "attributionText": "Nomoto, Okano, Moeljadi and Sawada (2018), TUFS Asian Language Parallel Corpus, https://github.com/matbahasa/TALPCo, CC BY 4.0. Indicate changes.",
+            "usageMode": "Lexical lookup and component comparison; original draft examples and stories.",
+            "rightsRecordIds": [
+              "b01-rights-talpco"
+            ]
+          }
+        ],
+        "rights": [
+          {
+            "id": "b01-rights-talpco",
+            "subjectType": "sourceRecord",
+            "subjectId": "b01-source-talpco",
+            "licenseOrConsent": "https://creativecommons.org/licenses/by/4.0/legalcode",
+            "attribution": "Nomoto, Okano, Moeljadi and Sawada (2018), TUFS Asian Language Parallel Corpus, https://github.com/matbahasa/TALPCo, CC BY 4.0. Indicate changes.",
+            "permittedUses": [
+              "learner-projection"
+            ],
+            "status": "eligible"
+          }
+        ]
+      },
+      "referencesSha256": "559f2a38c0a97d41a5449f95062a8aebdf50f0d85bd36e6d3ae32dccb90a54ce",
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "key": "l01/beginner-scaffold/l01-step-8",
+      "type": "beginner-scaffold",
+      "id": "l01-step-8",
+      "content": {
+        "scaffold": {
+          "clue": "Get the passenger’s attention before asking a question.",
+          "example": "Tumpang tanya introduces a question politely.",
+          "words": 2
+        },
+        "editionId": "l01",
+        "puzzleId": "l01-puzzle",
+        "step": {
+          "id": "l01-step-8",
+          "sequence": 8,
+          "targetId": "l01-t08",
+          "prompt": "Get a passenger’s attention to ask a question.",
+          "interaction": {
+            "kind": "situation-register-choice",
+            "options": [
+              {
+                "id": "l01-step-8-option-a",
+                "label": "tumpang tanya",
+                "register": "neutral"
+              },
+              {
+                "id": "l01-step-8-option-b",
+                "label": "helo",
+                "register": "neutral"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "l01-step-8-answer-1",
+              "response": {
+                "kind": "situation-register-choice",
+                "optionId": "l01-step-8-option-a"
+              },
+              "decision": "accept",
+              "rationale": "The proposed response expresses excuse me, may I ask; independent language review pending.",
+              "feedbackRefId": "l01-step-8-feedback-accept"
+            },
+            {
+              "id": "l01-step-8-answer-2",
+              "response": {
+                "kind": "situation-register-choice",
+                "optionId": "l01-step-8-option-b"
+              },
+              "decision": "reject",
+              "rationale": "The alternative does not match the intended meaning or order.",
+              "feedbackRefId": "l01-step-8-feedback-reject"
+            }
+          ],
+          "hints": [
+            {
+              "id": "l01-step-8-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Perhatikan huruf pertama: T."
+            },
+            {
+              "id": "l01-step-8-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Bentuk yang dicari mempunyai 2 perkataan."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "l01-step-8-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Pilihan ini sepadan dengan maksud yang diminta."
+            },
+            {
+              "id": "l01-step-8-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Cuba semak maksud dan susunan pilihan sekali lagi."
+            }
+          ]
+        },
+        "target": {
+          "target": {
+            "id": "l01-t08",
+            "kind": "phrase",
+            "forms": [
+              "tumpang tanya"
+            ],
+            "glosses": [
+              {
+                "locale": "en",
+                "text": "excuse me, may I ask"
+              }
+            ],
+            "register": [
+              "unreviewed"
+            ],
+            "region": [
+              "unspecified"
+            ],
+            "introducedByStepId": "l01-step-8",
+            "evidenceLinkIds": [
+              "l01-t08-evidence"
+            ]
+          },
+          "linguistic": [
+            {
+              "id": "l01-t08-ling-1",
+              "targetId": "l01-t08",
+              "kind": "example",
+              "locale": "ms-MY",
+              "text": "tumpang tanya",
+              "context": "Headword in the original lesson.",
+              "evidenceLinkIds": [
+                "l01-t08-ling-1-evidence"
+              ]
+            },
+            {
+              "id": "l01-t08-ling-2",
+              "targetId": "l01-t08",
+              "kind": "usage-note",
+              "locale": "en",
+              "text": "Proposed meaning: excuse me, may I ask. Check register in the two transfer settings.",
+              "context": "Original draft; usage requires independent review.",
+              "evidenceLinkIds": [
+                "l01-t08-ling-2-evidence"
+              ]
+            }
+          ],
+          "lessonUses": [
+            "l01"
+          ],
+          "introducedIn": "l01"
+        },
+        "stepSubjectKey": "l01/step/l01-step-8",
+        "targetSubjectKey": "l01/target/l01-t08"
+      },
+      "contentSha256": "18c701936ec5759d793bcf07a7d1a08d61d7369c9c27580ed74ef1b3b363186f",
+      "references": {
+        "evidence": [
+          {
+            "id": "l01-t08-evidence",
+            "subjectType": "target",
+            "subjectId": "l01-t08",
+            "sourceId": "b01-source-talpco",
+            "locator": "TALPCo Malay sentence 1305",
+            "claim": "Lookup for tumpang tanya; proposed gloss: excuse me, may I ask (Aligned corpus attests the matched form; matched component: tumpang tanya; source sense status candidate; semantic fit, register and naturalness require review.)"
+          },
+          {
+            "id": "l01-t08-ling-1-evidence",
+            "subjectType": "linguisticRecord",
+            "subjectId": "l01-t08-ling-1",
+            "sourceId": "b01-source-talpco",
+            "locator": "TALPCo Malay sentence 1305",
+            "claim": "Lexical lookup for tumpang tanya (Aligned corpus attests the matched form; matched component: tumpang tanya; source sense status candidate; semantic fit, register and naturalness require review.)"
+          },
+          {
+            "id": "l01-t08-ling-2-evidence",
+            "subjectType": "linguisticRecord",
+            "subjectId": "l01-t08-ling-2",
+            "sourceId": "b01-source-talpco",
+            "locator": "TALPCo Malay sentence 1305",
+            "claim": "Lexical lookup for tumpang tanya (Aligned corpus attests the matched form; matched component: tumpang tanya; source sense status candidate; semantic fit, register and naturalness require review.)"
+          }
+        ],
+        "provenance": [
+          {
+            "evidenceId": "l01-t08-evidence",
+            "subjectId": "l01-t08",
+            "relation": "inherited",
+            "via": [
+              "step-target/l01-t08"
+            ]
+          },
+          {
+            "evidenceId": "l01-t08-ling-1-evidence",
+            "subjectId": "l01-t08-ling-1",
+            "relation": "inherited",
+            "via": [
+              "step-target/l01-t08"
+            ]
+          },
+          {
+            "evidenceId": "l01-t08-ling-2-evidence",
+            "subjectId": "l01-t08-ling-2",
+            "relation": "inherited",
+            "via": [
+              "step-target/l01-t08"
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "b01-source-talpco",
+            "title": "TUFS Asian Language Parallel Corpus",
+            "creatorAttribution": "Hiroki Nomoto, Kenji Okano, David Moeljadi and Hideo Sawada",
+            "publisher": "TUFS / TALPCo",
+            "canonicalUrl": "https://github.com/matbahasa/TALPCo/blob/eb4746249830e2c0a8b192a464a74616da3e0453/zsm/data_zsm.txt",
+            "publishedAt": null,
+            "accessDate": "2026-12-17",
+            "attributionText": "Nomoto, Okano, Moeljadi and Sawada (2018), TUFS Asian Language Parallel Corpus, https://github.com/matbahasa/TALPCo, CC BY 4.0. Indicate changes.",
+            "usageMode": "Lexical lookup and component comparison; original draft examples and stories.",
+            "rightsRecordIds": [
+              "b01-rights-talpco"
+            ]
+          }
+        ],
+        "rights": [
+          {
+            "id": "b01-rights-talpco",
+            "subjectType": "sourceRecord",
+            "subjectId": "b01-source-talpco",
+            "licenseOrConsent": "https://creativecommons.org/licenses/by/4.0/legalcode",
+            "attribution": "Nomoto, Okano, Moeljadi and Sawada (2018), TUFS Asian Language Parallel Corpus, https://github.com/matbahasa/TALPCo, CC BY 4.0. Indicate changes.",
+            "permittedUses": [
+              "learner-projection"
+            ],
+            "status": "eligible"
+          }
+        ]
+      },
+      "referencesSha256": "5fd32aacbc4f3f07ef531e735bc3ffd968e9a19a0d6691364615e4524612a301",
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    }
+  ]
+}
