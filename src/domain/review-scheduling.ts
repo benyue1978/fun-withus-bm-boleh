@@ -256,3 +256,13 @@ export function listDueReviews(schedules: readonly ReviewScheduleV1[], input: Re
       || (a.schedule.targetId < b.schedule.targetId ? -1 : a.schedule.targetId > b.schedule.targetId ? 1 : 0))
     .map(({ schedule }) => schedule);
 }
+
+
+/** Return the due queue and the next instant at which its count can change. */
+export function reviewDueSnapshot(schedules: readonly ReviewScheduleV1[], clock: ReviewClockV1, profileId: string) {
+  const due = listDueReviews(schedules, clock, profileId);
+  const now = Date.parse(effectiveReviewClock(clock).effectiveNowUtc);
+  const future = schedules.map(schedule => Date.parse(schedule.deferUntilUtc ?? schedule.dueAtUtc))
+    .filter(at => at > now);
+  return { due, nextDueAtUtc: future.length ? new Date(Math.min(...future)).toISOString() : null };
+}

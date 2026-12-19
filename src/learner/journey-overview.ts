@@ -1,6 +1,6 @@
 import { IndexedDBProgressRepository } from "../adapters/indexeddb-progress";
 import { deriveDailyJourney, type DailyJourney, type JourneyProjection } from "../domain/daily-journey";
-import { listDueReviews } from "../domain/review-scheduling";
+import { reviewDueSnapshot } from "../domain/review-scheduling";
 import { puzzleProfileId } from "./puzzle-session";
 import { reviewSessionStore } from "./review-session";
 
@@ -15,7 +15,7 @@ export interface JourneySource {
 }
 
 /** Read a verified projection and one local progress snapshot for route presentation. */
-export async function loadJourneyOverview(loadBundle: JourneyBundleLoader): Promise<{ journey: DailyJourney; projection: JourneyProjection }> {
+export async function loadJourneyOverview(loadBundle: JourneyBundleLoader): Promise<{ journey: DailyJourney; projection: JourneyProjection; nextDueAtUtc: string | null }> {
   const { projection } = await loadBundle();
   const repo = new IndexedDBProgressRepository();
   try {
@@ -23,9 +23,9 @@ export async function loadJourneyOverview(loadBundle: JourneyBundleLoader): Prom
     const [attempts, sessions, opens] = await Promise.all([
       repo.readAttempts(puzzleProfileId), repo.readPuzzleSessions(puzzleProfileId), repo.readEditionOpens(puzzleProfileId),
     ]);
-    const dueCount = listDueReviews(heads.map(h => h.schedule), clock, puzzleProfileId).length;
+    const { due, nextDueAtUtc } = reviewDueSnapshot(heads.map(h => h.schedule), clock, puzzleProfileId);
     const pack = projection as JourneyProjection;
-    return { projection: pack, journey: deriveDailyJourney(pack,
-      { profileId: puzzleProfileId, attempts, sessions, opens, dueCount }, clock.nowUtc, clock.lastObservedNowUtc, "personal") };
+    return { projection: pack, nextDueAtUtc, journey: deriveDailyJourney(pack,
+      { profileId: puzzleProfileId, attempts, sessions, opens, dueCount: due.length }, clock.nowUtc, clock.lastObservedNowUtc, "personal") };
   } finally { await repo.close(); }
 }
