@@ -60,7 +60,7 @@
   "lessons": 60,
   "puzzleSteps": 480,
   "highlights": 522,
-  "browserSpecSha256": "36bc78d519cd209346a2bae279eb2da21545290065eb4b2a7f68a6f55c046f43",
+  "browserSpecSha256": "3dca29cfbc600569f0e04f41df2f06d16ad0d498b3ced520950715d924f8aa21",
   "publicReleaseConfigSha256": "4cb9e378ebf3e161910cf12977a66366e71a460888fea61b2cfbdd11f3f4750a",
   "productionLaunchConfigSha256": "4cb9e378ebf3e161910cf12977a66366e71a460888fea61b2cfbdd11f3f4750a",
   "publicReleaseAuthorized": false

@@ -45,7 +45,9 @@ test("corrected stories expose contextual glosses and reopen offline", async ({ 
     await expect(story).toBeVisible();
     for (const [surface, gloss] of glosses) {
       const highlight = story.locator("article > p").getByRole("button", { name: surface, exact: true }).first();
+      await expect(highlight).toHaveAttribute("aria-disabled", "false");
       await highlight.focus();
+      await expect(highlight).toBeFocused();
       await page.keyboard.press("Enter");
       await expect(highlight).toHaveAttribute("aria-expanded", "true");
       await expect(story.locator("#spark-gloss p").last()).toHaveText(gloss);
@@ -55,7 +57,9 @@ test("corrected stories expose contextual glosses and reopen offline", async ({ 
       // The current contextual re-review accepted the previously uncertain span.
       const disagreement = story.locator("article > p").getByRole("button", { name: "Saya kurang bersetuju", exact: true });
       await expect(disagreement).toHaveCount(1);
+      await expect(disagreement).toHaveAttribute("aria-disabled", "false");
       await disagreement.focus();
+      await expect(disagreement).toBeFocused();
       await page.keyboard.press("Enter");
       await expect(story.locator("#spark-gloss p").last()).toHaveText("I disagree politely");
       await page.setViewportSize({ width: 768, height: 900 });
@@ -64,7 +68,9 @@ test("corrected stories expose contextual glosses and reopen offline", async ({ 
       await page.reload();
       await expect(story).toBeVisible();
       const highlight = story.locator("article > p").getByRole("button", { name: "lebih awal", exact: true });
+      await expect(highlight).toHaveAttribute("aria-disabled", "false");
       await highlight.focus();
+      await expect(highlight).toBeFocused();
       await page.keyboard.press("Enter");
       await expect(story.locator("#spark-gloss p").last()).toHaveText("earlier");
       await page.getByRole("button", { name: "Save to Pocket" }).click();
@@ -76,7 +82,9 @@ test("corrected stories expose contextual glosses and reopen offline", async ({ 
       const revisited = story.locator("article > p").getByRole("button", { name: "lebih awal", exact: true });
       await expect(revisited).toHaveCount(1);
       if (await revisited.getAttribute("aria-expanded") !== "true") {
+        await expect(revisited).toHaveAttribute("aria-disabled", "false");
         await revisited.focus();
+        await expect(revisited).toBeFocused();
         await page.keyboard.press("Enter");
       }
       await expect(revisited).toHaveAttribute("aria-expanded", "true");
