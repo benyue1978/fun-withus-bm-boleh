@@ -140,3 +140,16 @@ it("keeps lessons accessible when theme metadata is missing", () => {
   expect(screen.getByRole("button", { name: "Open Lesson 01" })).toBeDisabled();
   expect(screen.getByText("1 earlier version(s) retained")).toBeVisible();
 });
+
+it("labels explicitly identified synthesis editions separately from missing themes", () => {
+  const stop = { id: "edition-01", ordinal: 1, releaseLocalDate: "2026-12-01", puzzleId: "p1",
+    sparkId: "s1", arcId: null, editionType: "synthesis", status: "complete" as const,
+    completedSteps: 8, totalSteps: 8, earlierVersions: 0 };
+  const other = { ...stop, id: "edition-02", ordinal: 2, editionType: "daily" };
+  const journey: DailyJourney = { localDate: "2026-12-17", deviceLocalDate: "2026-12-17", clockMovedBackward: false,
+    timeZone: "Asia/Kuala_Lumpur", effectiveNowUtc: "2026-12-17T00:00:00Z",
+    stops: [stop, other], current: null, catchUp: null, packComplete: true, dueCount: 0 };
+  const { container } = render(<JourneyArchive journey={journey} onSelect={() => {}} onReadStory={() => {}} onToday={() => {}} />);
+  expect([...container.querySelectorAll("summary strong")].map(e => e.textContent)).toEqual(["Synthesis", "Other lessons"]);
+  expect(container.querySelectorAll("li")).toHaveLength(2);
+});

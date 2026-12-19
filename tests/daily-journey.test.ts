@@ -100,3 +100,11 @@ describe("daily journey", () => {
     expect(() => at("not-a-clock")).toThrow();
   });
 });
+
+it("preserves edition type and arc metadata for archive grouping", () => {
+  const typed: JourneyProjection = { ...projection, editions: projection.editions.map((edition, index) =>
+    index === 0 ? { ...edition, arcId: null, editionType: "synthesis" } : edition) };
+  const instant = "2026-12-17T00:00:00Z";
+  const journey = deriveDailyJourney(typed, empty(), instant, instant, "personal");
+  expect(journey.stops[0]).toMatchObject({ arcId: null, editionType: "synthesis" });
+});

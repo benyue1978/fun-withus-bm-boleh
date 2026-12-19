@@ -14,9 +14,11 @@ export function JourneyArchive({ journey, onSelect, onReadStory, onToday, topicT
   const groups = new Map<string, { title: string; stops: JourneyStop[] }>();
   for (const stop of journey.stops.filter(s => s.status !== "upcoming")) {
     const arc = stop.arcId && Object.hasOwn(topicTitles, stop.arcId) ? stop.arcId : "";
-    const group = groups.get(arc) ?? { title: arc ? topicTitles[arc] : "Other lessons", stops: [] };
+    const synthesis = !stop.arcId && stop.editionType === "synthesis";
+    const key = synthesis ? "synthesis" : arc ? "arc:" + arc : "other";
+    const group = groups.get(key) ?? { title: synthesis ? "Synthesis" : arc ? topicTitles[arc] : "Other lessons", stops: [] };
     group.stops.push(stop);
-    groups.set(arc, group);
+    groups.set(key, group);
   }
   const firstGroup = groups.keys().next().value;
   return <section className="journey-archive">
