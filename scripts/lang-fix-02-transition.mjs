@@ -1,11 +1,14 @@
-import { packContentChecksum } from './canonical-content.mjs';
+import { canonicalChecksum, containsIllFormedUnicode, packContentChecksum } from './canonical-content.mjs';
 
 // Proposal-only transformation. This deliberately does not update projections,
 // version records, story offsets, gloss bindings, rights or authorization.
 export const SOURCE_COMMIT = '13be8b5cef9746e448b656c66e0a754375e96246';
 export const SOURCE_CHECKSUM = 'de5cf35963e4735f66882d011298bd97b50d0635baf9f14ddccd8a31ef06e565';
+// Unlike packContentChecksum, this also binds contentVersions and their metadata.
+const SOURCE_CANONICAL_CHECKSUM = '32f535b4eaa46c37ea671c62a2b00979fe0e0e6bd8df50624f8e9b312c5bd490';
 
-const nonempty = value => typeof value === 'string' && value.trim().length > 0;
+const nonempty = value => typeof value === 'string' && value.trim().length > 0
+  && !value.includes('\0') && !containsIllFormedUnicode(value);
 const index = value => Number.isSafeInteger(value) && value >= 0;
 const forbidden = new Set(['__proto__', 'prototype', 'constructor']);
 const stepArrays = new Set(['hints', 'feedbackMessages']);
@@ -64,7 +67,8 @@ function locate(record, path) {
 export function applyLangFix02Proposal(source, manifest) {
   if (!exactKeys(manifest, ['formatVersion', 'sourceCommit', 'sourceChecksum', 'changes', 'deferred'])
     || manifest.formatVersion !== 1 || manifest.sourceCommit !== SOURCE_COMMIT
-    || manifest.sourceChecksum !== SOURCE_CHECKSUM || packContentChecksum(source) !== SOURCE_CHECKSUM)
+    || manifest.sourceChecksum !== SOURCE_CHECKSUM || packContentChecksum(source) !== SOURCE_CHECKSUM
+    || canonicalChecksum(source) !== SOURCE_CANONICAL_CHECKSUM)
     throw new Error('Stale or invalid proposal source');
   if (!Array.isArray(manifest.changes) || !manifest.changes.length || !Array.isArray(manifest.deferred))
     throw new Error('Invalid proposal lists');

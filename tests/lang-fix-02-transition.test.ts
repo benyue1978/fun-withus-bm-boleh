@@ -78,6 +78,23 @@ describe('isolated LANG-FIX-02 transition', () => {
     expect(() => applyLangFix02Proposal(source, manifest([{ ...c, before: 'wrong' }]))).toThrow(/preimage/);
   });
 
+  it('binds version metadata excluded by the content checksum', () => {
+    const c = change('step', choice, ['prompt']);
+    const altered = structuredClone(source);
+    altered.contentVersions[0].checksum = '0'.repeat(64);
+    expect(() => applyLangFix02Proposal(altered, manifest([c]))).toThrow(/source/);
+  });
+
+  it('rejects NUL and lone surrogates while accepting paired Unicode', () => {
+    const c = change('step', choice, ['prompt']);
+    for (const after of ['a\u0000b', '\ud800', '\udfff', 'a\ud800b']) {
+      expect(() => applyLangFix02Proposal(source, manifest([{ ...c, after }]))).toThrow(/text change/);
+    }
+    const after = 'Synthetic Malay café \ud83d\ude00';
+    const result = applyLangFix02Proposal(source, manifest([{ ...c, after }]));
+    expect(result.puzzleInstances[0].steps.find((s: Entity) => s.id === c.id).prompt).toBe(after);
+  });
+
   it('rejects duplicate, unsafe, unsupported and missing paths', () => {
     const c = change('step', choice, ['prompt']);
     expect(() => applyLangFix02Proposal(source, manifest([c, c]))).toThrow(/Duplicate/);
