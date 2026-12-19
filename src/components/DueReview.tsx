@@ -31,6 +31,7 @@ export interface DueReviewProps {
   exitBlocked?: boolean;
   /** Offer a learner self-check for replies that differ from the model. */
   selfCheck?: boolean;
+  compatibleScheduleIds?: readonly string[];
 }
 
 function localLabel(instant: string, clock: ReviewClockV1) {
@@ -60,7 +61,7 @@ function Offered({ schedule, onOffered }: { schedule: ReviewScheduleV1; onOffere
   return null;
 }
 
-function ReviewSession({ schedules, clock, profileId, projection, onAnswer, onDefer, onOffered, onExit, exitBlocked, selfCheck }: DueReviewProps) {
+function ReviewSession({ schedules, clock, profileId, projection, onAnswer, onDefer, onOffered, onExit, exitBlocked, selfCheck, compatibleScheduleIds }: DueReviewProps) {
   const [completed, setCompleted] = useState<string[]>([]);
   const [receipt, setReceipt] = useState<Receipt | null>(null);
   const [draft, setDraft] = useState({ scheduleId: "", text: "" });
@@ -80,9 +81,11 @@ function ReviewSession({ schedules, clock, profileId, projection, onAnswer, onDe
   }
   // Keep old schedules intact. An unavailable older version must not block
   // other reviews whose exact content is present in the current pack.
+  const versionAvailable = (item: ReviewScheduleV1) => item.promptContentVersionId === projection.contentVersionRef.id
+    || !!compatibleScheduleIds?.includes(item.scheduleId);
   const available = (item: ReviewScheduleV1) => {
     const matches = projection.reviewPrompts.filter(p => p.id === item.reviewPromptId && p.targetId === item.targetId);
-    return item.promptContentVersionId === projection.contentVersionRef.id && matches.length === 1
+    return versionAvailable(item) && matches.length === 1
       && projection.editions.filter(e => e.id === matches[0].introducedByEditionId).length === 1
       && (!selfCheck || !!matches[0].answerModel);
   };
@@ -91,7 +94,7 @@ function ReviewSession({ schedules, clock, profileId, projection, onAnswer, onDe
   const item = due[0];
   const matches = item && projection.reviewPrompts.filter(prompt =>
     prompt.id === item.reviewPromptId && prompt.targetId === item.targetId);
-  const prompt = matches && matches.length === 1 && item.promptContentVersionId === projection.contentVersionRef.id
+  const prompt = matches && matches.length === 1 && versionAvailable(item)
     ? matches[0] : undefined;
   const response = draft.scheduleId === item?.scheduleId ? draft.text : "";
   const introductions = prompt ? projection.editions.flatMap((edition, index) =>

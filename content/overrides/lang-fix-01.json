@@ -1,0 +1,1045 @@
+{
+  "formatVersion": 1,
+  "issue": 353,
+  "purpose": "local-internal-evaluation",
+  "sourceChecksum": "2ee1db3dbc13fec38894d739bc4d6cf3756f66917e375e727bfebc5069ded34c",
+  "version": "1.3.1",
+  "changes": [
+    {
+      "puzzleId": "l03-puzzle",
+      "stepId": "l03-step-1",
+      "sourceSha256": "9af9b40e7c684ec9421ca7eb48ac6569a22ff8f7f1142ac72e87d0d9896aa42d",
+      "fields": {
+        "prompt": "Arrange the parts into a sentence using the target expression for “he or she”.",
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: D.",
+          "Ungkapan sasaran mempunyai 1 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l03-puzzle",
+      "stepId": "l03-step-2",
+      "sourceSha256": "4b2b9ea674b4deb48a7ee52554f8f73ac511427383a0028f6f9995578721461f",
+      "fields": {
+        "prompt": "Arrange the parts into a sentence using the target expression for “friend”.",
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: K.",
+          "Ungkapan sasaran mempunyai 1 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l03-puzzle",
+      "stepId": "l03-step-3",
+      "sourceSha256": "7fb57f0a00d2b1c65b4d6f75faa735e0ccd6d761cee36d5ba22905ef232a6342",
+      "fields": {
+        "prompt": "Arrange the parts into a sentence using the target expression for “teacher”.",
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: G.",
+          "Ungkapan sasaran mempunyai 1 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l03-puzzle",
+      "stepId": "l03-step-4",
+      "sourceSha256": "c58de51362b169916ca90a8a907faa7b67b76794b2217bd5b02072aeadec3767",
+      "fields": {
+        "prompt": "Arrange the parts into a sentence using the target expression for “student”.",
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: P.",
+          "Ungkapan sasaran mempunyai 1 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l03-puzzle",
+      "stepId": "l03-step-5",
+      "sourceSha256": "7ffbd93b3b566b49f02ff348e131ecc1f6615f83aa7f601519b63912f6422c3d",
+      "fields": {
+        "prompt": "Arrange the parts into a sentence using the target expression for “person”.",
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: O.",
+          "Ungkapan sasaran mempunyai 1 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l03-puzzle",
+      "stepId": "l03-step-6",
+      "sourceSha256": "700a70624efc50b27456f0507ab90c764b1ae2e47bb4f7ec38c97f03abb25b99",
+      "fields": {
+        "prompt": "Arrange the parts into a sentence using the target expression for “many people”.",
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: R.",
+          "Ungkapan sasaran mempunyai 2 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l03-puzzle",
+      "stepId": "l03-step-7",
+      "sourceSha256": "c70ee643d880b84e27adf2c6e6f6a1ec4d6a66c1d9953a0145aca314a2ac87f4",
+      "fields": {
+        "prompt": "Arrange the parts into a sentence using the target expression for “this person”.",
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: O.",
+          "Ungkapan sasaran mempunyai 2 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l03-puzzle",
+      "stepId": "l03-step-8",
+      "sourceSha256": "7c07aa938887617aa7ef05df23ad142946ce33a3c405c51d3282f851532104a0",
+      "fields": {
+        "prompt": "Arrange the parts into a sentence using the target expression for “that person”.",
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: O.",
+          "Ungkapan sasaran mempunyai 2 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l10-puzzle",
+      "stepId": "l10-step-1",
+      "sourceSha256": "6b77fec8dcce0433b1f771857848fbab1bc06bc995366d78202782e7398314d0",
+      "fields": {
+        "prompt": "Arrange the parts into a sentence using the target expression for “I would like”.",
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: S.",
+          "Ungkapan sasaran mempunyai 2 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l10-puzzle",
+      "stepId": "l10-step-2",
+      "sourceSha256": "d4afe0f88c50542377b81026bd213e1cf01442c4d3024a6b1dfe3e26e9d78aad",
+      "fields": {
+        "prompt": "Arrange the parts into a sentence using the target expression for “I order”.",
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: S.",
+          "Ungkapan sasaran mempunyai 2 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l10-puzzle",
+      "stepId": "l10-step-3",
+      "sourceSha256": "6c40195d14abcd3a4b080201231147fbc3aa12bd0b08fc08cc8f39ee27866211",
+      "fields": {
+        "prompt": "Arrange the parts into a sentence using the target expression for “one serving”.",
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: S.",
+          "Ungkapan sasaran mempunyai 2 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l10-puzzle",
+      "stepId": "l10-step-4",
+      "sourceSha256": "7edbbcde999ae4bdd57631b7cbce8b33344e10dd370a2c517675016234e92ab9",
+      "fields": {
+        "prompt": "Arrange the parts into a sentence using the target expression for “more”.",
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: L.",
+          "Ungkapan sasaran mempunyai 1 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l10-puzzle",
+      "stepId": "l10-step-5",
+      "sourceSha256": "2a31a4c36cefb00360803e2da997f3dea1f06ace8aaa517eabbb0401601860c9",
+      "fields": {
+        "prompt": "Arrange the parts into a sentence using the target expression for “less”.",
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: K.",
+          "Ungkapan sasaran mempunyai 1 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l10-puzzle",
+      "stepId": "l10-step-6",
+      "sourceSha256": "c2068f8315971221dbc8582f0809daf8c4736fef2af1ecbb30e6614ee0bcfb11",
+      "fields": {
+        "prompt": "Arrange the parts into a sentence using the target expression for “with”.",
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: D.",
+          "Ungkapan sasaran mempunyai 1 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l10-puzzle",
+      "stepId": "l10-step-7",
+      "sourceSha256": "58071f9cfd0b22c0472dfa74f95ca68cf1383eb7a9d5ed0765a57cc09fa7360c",
+      "fields": {
+        "prompt": "Arrange the parts into a sentence using the target expression for “without”.",
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: T.",
+          "Ungkapan sasaran mempunyai 1 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l10-puzzle",
+      "stepId": "l10-step-8",
+      "sourceSha256": "2c9acffcb0cc81872115b23655b087117da858635bd2d91c892e046a4c83a2d8",
+      "fields": {
+        "prompt": "Arrange the parts into a sentence using the target expression for “take away”.",
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: B.",
+          "Ungkapan sasaran mempunyai 2 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l14-puzzle",
+      "stepId": "l14-step-1",
+      "sourceSha256": "c2111e305b22f594ec3fc7a6c3b546299c1a8c171abd9c8f5f47e9e91de50bb3",
+      "fields": {
+        "prompt": "Arrange the parts into a sentence using the target expression for “price”.",
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: H.",
+          "Ungkapan sasaran mempunyai 1 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l14-puzzle",
+      "stepId": "l14-step-2",
+      "sourceSha256": "f3eef9a1cca7e67dd23268564175fb751ba7554af21dd8cc33f86dde57b0b4bf",
+      "fields": {
+        "prompt": "Arrange the parts into a sentence using the target expression for “bill”.",
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: B.",
+          "Ungkapan sasaran mempunyai 1 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l14-puzzle",
+      "stepId": "l14-step-3",
+      "sourceSha256": "06afa3178ac2c988f336f98057c41747e81bdfaa61edcc926fa088bc80288a1d",
+      "fields": {
+        "prompt": "Arrange the parts into a sentence using the target expression for “pay”.",
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: B.",
+          "Ungkapan sasaran mempunyai 1 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l14-puzzle",
+      "stepId": "l14-step-4",
+      "sourceSha256": "40810c08e4e27f8304770b3a843d5763d81505e3b0c89fa72a9b386fbaef9cb8",
+      "fields": {
+        "prompt": "Arrange the parts into a sentence using the target expression for “cash”.",
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: T.",
+          "Ungkapan sasaran mempunyai 1 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l14-puzzle",
+      "stepId": "l14-step-5",
+      "sourceSha256": "cf97300b902f76308e42045e518d7148709c7998ddcad4a2a2dfe8f14b0e90ef",
+      "fields": {
+        "prompt": "Arrange the parts into a sentence using the target expression for “credit card”.",
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: K.",
+          "Ungkapan sasaran mempunyai 2 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l14-puzzle",
+      "stepId": "l14-step-6",
+      "sourceSha256": "85fbd1d84945565232a06e88ab9d5f1bdfc3966273960af249b1ed301b4a80bf",
+      "fields": {
+        "prompt": "Arrange the parts into a sentence using the target expression for “receipt”.",
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: R.",
+          "Ungkapan sasaran mempunyai 1 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l14-puzzle",
+      "stepId": "l14-step-7",
+      "sourceSha256": "e045dc776b848b392988ff375a3a8b313712d98c197207e73d54f01542914b6b",
+      "fields": {
+        "prompt": "Arrange the parts into a sentence using the target expression for “change (money returned)”.",
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: B.",
+          "Ungkapan sasaran mempunyai 1 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l14-puzzle",
+      "stepId": "l14-step-8",
+      "sourceSha256": "4d8e042133fd5501c00fdfc1dee4637851234d623c4abbad90f288f6f4bc0e7f",
+      "fields": {
+        "prompt": "Arrange the parts into a sentence using the target expression for “total”.",
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: J.",
+          "Ungkapan sasaran mempunyai 1 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l17-puzzle",
+      "stepId": "l17-step-1",
+      "sourceSha256": "a6b5b85cc0d77becbf4d7135f7165cd789084371a7bc73b19a47c4987205ce8d",
+      "fields": {
+        "prompt": "Arrange the parts into a sentence using the target expression for “bus”.",
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: B.",
+          "Ungkapan sasaran mempunyai 1 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l17-puzzle",
+      "stepId": "l17-step-2",
+      "sourceSha256": "7bdfcf60d2480a243cfda689687e4bad347f34616500349d6297d84e9858afef",
+      "fields": {
+        "prompt": "Arrange the parts into a sentence using the target expression for “train”.",
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: K.",
+          "Ungkapan sasaran mempunyai 2 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l17-puzzle",
+      "stepId": "l17-step-3",
+      "sourceSha256": "4a19af2ac7b41806ce71df7a2e40320a705b3ac6bf42e40f866254edcbc923b0",
+      "fields": {
+        "prompt": "Arrange the parts into a sentence using the target expression for “car”.",
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: K.",
+          "Ungkapan sasaran mempunyai 1 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l17-puzzle",
+      "stepId": "l17-step-4",
+      "sourceSha256": "0ad002083acc65d58f9142eb341f1beea0f14efbbfb537073e50960a352c4f60",
+      "fields": {
+        "prompt": "Arrange the parts into a sentence using the target expression for “taxi”.",
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: T.",
+          "Ungkapan sasaran mempunyai 1 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l17-puzzle",
+      "stepId": "l17-step-5",
+      "sourceSha256": "0dae07d7afd28e158ecabdf178d78e8fc23da20449fd831961475b29a5dba5b7",
+      "fields": {
+        "prompt": "Arrange the parts into a sentence using the target expression for “walk on foot”.",
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: B.",
+          "Ungkapan sasaran mempunyai 2 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l17-puzzle",
+      "stepId": "l17-step-6",
+      "sourceSha256": "6afb6addba0a49ec7e4b302894d4c38c6a33884f0efa7253ab157482c57b0869",
+      "fields": {
+        "prompt": "Arrange the parts into a sentence using the target expression for “ride or get on”.",
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: N.",
+          "Ungkapan sasaran mempunyai 1 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l17-puzzle",
+      "stepId": "l17-step-7",
+      "sourceSha256": "d7c5a2ccc285250115bbee9e11c89e41e411e8f8e5d8b7eea766c0a021f50174",
+      "fields": {
+        "prompt": "Arrange the parts into a sentence using the target expression for “ticket”.",
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: T.",
+          "Ungkapan sasaran mempunyai 1 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l17-puzzle",
+      "stepId": "l17-step-8",
+      "sourceSha256": "eaa9042235243651a4ac2350c9b2731ff33a4de7b28f095ffbbef2b949b6ea13",
+      "fields": {
+        "prompt": "Arrange the parts into a sentence using the target expression for “platform (at a station)”.",
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: P.",
+          "Ungkapan sasaran mempunyai 1 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l24-puzzle",
+      "stepId": "l24-step-1",
+      "sourceSha256": "6355f0cd21f38ed06d7591778c87c371061cb0e76d0f0afca7e2e97a19c3bcbc",
+      "fields": {
+        "prompt": "Arrange the parts into a sentence using the target expression for “tall”.",
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: T.",
+          "Ungkapan sasaran mempunyai 1 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l24-puzzle",
+      "stepId": "l24-step-2",
+      "sourceSha256": "ca1195e5fd1e25edfa178c2429fe34289518b4c0dd6da829bf5780ab3e7359b5",
+      "fields": {
+        "prompt": "Arrange the parts into a sentence using the target expression for “short in height”.",
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: P.",
+          "Ungkapan sasaran mempunyai 1 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l24-puzzle",
+      "stepId": "l24-step-3",
+      "sourceSha256": "4d0640cc2aff439b11af5c2b0d9ff52286cfb8fdb179cab752a6edcefa742950",
+      "fields": {
+        "prompt": "Arrange the parts into a sentence using the target expression for “young”.",
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: M.",
+          "Ungkapan sasaran mempunyai 1 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l24-puzzle",
+      "stepId": "l24-step-4",
+      "sourceSha256": "4c19c6578b5ba6dc132cdc0d618a6af3c26b496054f3f864b9fead3e8c677422",
+      "fields": {
+        "prompt": "Arrange the parts into a sentence using the target expression for “older”.",
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: L.",
+          "Ungkapan sasaran mempunyai 2 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l24-puzzle",
+      "stepId": "l24-step-5",
+      "sourceSha256": "012bf02673861c961084a23c7bd9a4668d6c6bef46bce3a29791f373a5c4aa28",
+      "fields": {
+        "prompt": "Arrange the parts into a sentence using the target expression for “friendly”.",
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: R.",
+          "Ungkapan sasaran mempunyai 1 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l24-puzzle",
+      "stepId": "l24-step-6",
+      "sourceSha256": "b80df969b597203f704c7983d0dcbf41f2d4740915ac06879f5af66e4011a1c5",
+      "fields": {
+        "prompt": "Arrange the parts into a sentence using the target expression for “quiet person”.",
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: P.",
+          "Ungkapan sasaran mempunyai 1 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l24-puzzle",
+      "stepId": "l24-step-7",
+      "sourceSha256": "76b764f2b537d4f96cc886fe2fb12ca83aab2f92d9514d4230f91ecd138b04f4",
+      "fields": {
+        "prompt": "Arrange the parts into a sentence using the target expression for “hair”.",
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: R.",
+          "Ungkapan sasaran mempunyai 1 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l24-puzzle",
+      "stepId": "l24-step-8",
+      "sourceSha256": "347b68b97e54b40efe2d0ceda9e95de4508e6e3c49ebf30bffe145802f334e75",
+      "fields": {
+        "prompt": "Arrange the parts into a sentence using the target expression for “wear”.",
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: M.",
+          "Ungkapan sasaran mempunyai 1 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l28-puzzle",
+      "stepId": "l28-step-1",
+      "sourceSha256": "bae20cccfff10f31eb8330fe3ed04ad8fdb2558e1406ec244a8b39dbc8a39cd7",
+      "fields": {
+        "prompt": "Arrange the parts into a sentence using the target expression for “always”.",
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: S.",
+          "Ungkapan sasaran mempunyai 1 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l28-puzzle",
+      "stepId": "l28-step-2",
+      "sourceSha256": "b29a30e1b8efa38bdc8bdfd4fcf6cc2698725643f5c8240abf004b806edc1816",
+      "fields": {
+        "prompt": "Arrange the parts into a sentence using the target expression for “often”.",
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: S.",
+          "Ungkapan sasaran mempunyai 1 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l28-puzzle",
+      "stepId": "l28-step-3",
+      "sourceSha256": "b788ebea90c0d874774a6d54ef7f7aa3287b3e29dce12a6d51c9e11b50f95302",
+      "fields": {
+        "prompt": "Arrange the parts into a sentence using the target expression for “sometimes”.",
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: K.",
+          "Ungkapan sasaran mempunyai 1 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l28-puzzle",
+      "stepId": "l28-step-4",
+      "sourceSha256": "3a827f685a4c192168517e636eb1e06845fe7e48652c726cf434b154226b887d",
+      "fields": {
+        "prompt": "Arrange the parts into a sentence using the target expression for “rarely”.",
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: J.",
+          "Ungkapan sasaran mempunyai 1 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l28-puzzle",
+      "stepId": "l28-step-5",
+      "sourceSha256": "3b6a658e0e325bb4adf9b8fbe96545e33fbe49fbc9cd343b78a471e346eb0081",
+      "fields": {
+        "prompt": "Arrange the parts into a sentence using the target expression for “never”.",
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: T.",
+          "Ungkapan sasaran mempunyai 2 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l28-puzzle",
+      "stepId": "l28-step-6",
+      "sourceSha256": "4f19b0bc98d143aac29556101623765569e953496e0c880ad366178a09afb976",
+      "fields": {
+        "prompt": "Arrange the parts into a sentence using the target expression for “every day”.",
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: S.",
+          "Ungkapan sasaran mempunyai 2 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l28-puzzle",
+      "stepId": "l28-step-7",
+      "sourceSha256": "ca56855df863e83a6641458f06e23af38addd0a007ff27ec7acd9bf2f0927d4b",
+      "fields": {
+        "prompt": "Arrange the parts into a sentence using the target expression for “every week”.",
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: S.",
+          "Ungkapan sasaran mempunyai 2 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l28-puzzle",
+      "stepId": "l28-step-8",
+      "sourceSha256": "187fa7fd6772d5be4a43ced12c1ad192afcef135dee319465fd8b1f00ed0acb7",
+      "fields": {
+        "prompt": "Arrange the parts into a sentence using the target expression for “usually”.",
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: B.",
+          "Ungkapan sasaran mempunyai 1 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l31-puzzle",
+      "stepId": "l31-step-1",
+      "sourceSha256": "678ea72bc64ab955c8b43546a355baf9d8780d6846ce8fd6ac114061e1a3cc0a",
+      "fields": {
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: T.",
+          "Ungkapan sasaran mempunyai 1 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l31-puzzle",
+      "stepId": "l31-step-2",
+      "sourceSha256": "c7aec6e64705056c073a4b7b34060a2ce69ad3b606976c38cd35105107ddefae",
+      "fields": {
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: B.",
+          "Ungkapan sasaran mempunyai 1 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l31-puzzle",
+      "stepId": "l31-step-3",
+      "sourceSha256": "4be03cd6a84fbbf53b5bbd3d67b7723e7e8ac17cb1060a76b48ef3b440faf99c",
+      "fields": {
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: M.",
+          "Ungkapan sasaran mempunyai 1 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l31-puzzle",
+      "stepId": "l31-step-4",
+      "sourceSha256": "28cc988820a05854877b21e68c07e46d8c3875e54e949bf0a18fa01f44ba5d0b",
+      "fields": {
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: S.",
+          "Ungkapan sasaran mempunyai 2 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l31-puzzle",
+      "stepId": "l31-step-5",
+      "sourceSha256": "3c83951add387087a0f88c84ec0c1836cde56e4b3650ba3c4838a07fc0d1851a",
+      "fields": {
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: B.",
+          "Ungkapan sasaran mempunyai 2 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l31-puzzle",
+      "stepId": "l31-step-6",
+      "sourceSha256": "a513f5eb3e75a01a55172bec02f1edf9225b10121d1f4924928d86f235da3039",
+      "fields": {
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: S.",
+          "Ungkapan sasaran mempunyai 2 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l31-puzzle",
+      "stepId": "l31-step-7",
+      "sourceSha256": "1e77d899906c20e8ce713173a26d975bf15e0aeb22caa2bd65a8e8b2b7c95aac",
+      "fields": {
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: C.",
+          "Ungkapan sasaran mempunyai 1 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l31-puzzle",
+      "stepId": "l31-step-8",
+      "sourceSha256": "21b99c420ae284cfae2d0615df04e2620b9442811f4d1e23f2d0c07c79bfcfe1",
+      "fields": {
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: T.",
+          "Ungkapan sasaran mempunyai 1 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l38-puzzle",
+      "stepId": "l38-step-1",
+      "sourceSha256": "a32b2fa7bb3413ed61a5bd6c0d4957ac0d1d7d1afe9686487bdc3a0de9d65e3f",
+      "fields": {
+        "prompt": "Arrange the parts into a sentence using the target expression for “shift work”.",
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: K.",
+          "Ungkapan sasaran mempunyai 2 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l38-puzzle",
+      "stepId": "l38-step-2",
+      "sourceSha256": "100c50828afab7145222236572946a5072447980fab3f0d83d82bbb61b4761ae",
+      "fields": {
+        "prompt": "Arrange the parts into a sentence using the target expression for “break”.",
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: R.",
+          "Ungkapan sasaran mempunyai 1 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l38-puzzle",
+      "stepId": "l38-step-3",
+      "sourceSha256": "747b088fdf32f2113de6989798beeaa6edeab0ccf6a18595daa67811ed3d738d",
+      "fields": {
+        "prompt": "Arrange the parts into a sentence using the target expression for “session”.",
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: S.",
+          "Ungkapan sasaran mempunyai 1 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l38-puzzle",
+      "stepId": "l38-step-4",
+      "sourceSha256": "b995483b8917809b48e4313c51273f1ae508144dfaed79b4a311ef8bccf2b9b7",
+      "fields": {
+        "prompt": "Arrange the parts into a sentence using the target expression for “morning shift work”.",
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: K.",
+          "Ungkapan sasaran mempunyai 3 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l38-puzzle",
+      "stepId": "l38-step-5",
+      "sourceSha256": "3a1cfdf646de81b11d45f90fa094d1a7ccffd6d05dece5009069af0f0d76718a",
+      "fields": {
+        "prompt": "Arrange the parts into a sentence using the target expression for “afternoon shift work”.",
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: K.",
+          "Ungkapan sasaran mempunyai 3 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l38-puzzle",
+      "stepId": "l38-step-6",
+      "sourceSha256": "dc0de268cf35e97ed06063bf5cefd4f305815db05c284c2d0e5f5dd7e63432a4",
+      "fields": {
+        "prompt": "Arrange the parts into a sentence using the target expression for “once a week”.",
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: S.",
+          "Ungkapan sasaran mempunyai 2 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l38-puzzle",
+      "stepId": "l38-step-7",
+      "sourceSha256": "7f4386e796d3ed6f19ac3ba64fd14e6a6b0f0c5c4666c64a300d266ddfc5aa5e",
+      "fields": {
+        "prompt": "Arrange the parts into a sentence using the target expression for “duration”.",
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: T.",
+          "Ungkapan sasaran mempunyai 1 perkataan."
+        ],
+        "item": {
+          "id": "l38-step-7-part-3",
+          "text": "syif ini?"
+        }
+      }
+    },
+    {
+      "puzzleId": "l38-puzzle",
+      "stepId": "l38-step-8",
+      "sourceSha256": "9e0beb6d53fa5b7d66c2e599c3335c6a659b766c947e19de3302ade17e6ba60c",
+      "fields": {
+        "prompt": "Arrange the parts into a sentence using the target expression for “at the same time”.",
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: P.",
+          "Ungkapan sasaran mempunyai 4 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l42-puzzle",
+      "stepId": "l42-step-1",
+      "sourceSha256": "266905f86d041f4408f475f2719cc6b7f41d969c8b3fa5924a9ab2cd84eae1d9",
+      "fields": {
+        "prompt": "Arrange the parts into a sentence using the target expression for “already”.",
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: S.",
+          "Ungkapan sasaran mempunyai 1 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l42-puzzle",
+      "stepId": "l42-step-2",
+      "sourceSha256": "2ffeb2ba21082d713ec84f8176fe76a453125c1ab192fdd4587fb3867f36a183",
+      "fields": {
+        "prompt": "Arrange the parts into a sentence using the target expression for “not yet”.",
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: B.",
+          "Ungkapan sasaran mempunyai 1 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l42-puzzle",
+      "stepId": "l42-step-3",
+      "sourceSha256": "e73afc265181c24603279fa445ee98384a7ff5109deca3bb4a563b2b36fd28c1",
+      "fields": {
+        "prompt": "Arrange the parts into a sentence using the target expression for “finished”.",
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: S.",
+          "Ungkapan sasaran mempunyai 1 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l42-puzzle",
+      "stepId": "l42-step-4",
+      "sourceSha256": "9ee5db526e75cdee55776509dc13b28fb76e041fda15e9374ff9879182d34f84",
+      "fields": {
+        "prompt": "Arrange the parts into a sentence using the target expression for “started”.",
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: M.",
+          "Ungkapan sasaran mempunyai 1 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l42-puzzle",
+      "stepId": "l42-step-5",
+      "sourceSha256": "014ae82ffcfe6673e12b2650389204dac6319111b941f56420d2588d341b8637",
+      "fields": {
+        "prompt": "Arrange the parts into a sentence using the target expression for “still”.",
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: M.",
+          "Ungkapan sasaran mempunyai 1 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l42-puzzle",
+      "stepId": "l42-step-6",
+      "sourceSha256": "3aaaa94a930f4101d52ea3fc025662eaaca478ccbf0bfbc23c2d44aa890cba1f",
+      "fields": {
+        "prompt": "Arrange the parts into a sentence using the target expression for “nearly”.",
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: H.",
+          "Ungkapan sasaran mempunyai 1 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l42-puzzle",
+      "stepId": "l42-step-7",
+      "sourceSha256": "1b0392be6db52911be71d566351dfacee47f53684046b384c2b220badc80038c",
+      "fields": {
+        "prompt": "Arrange the parts into a sentence using the target expression for “learning outcome”.",
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: H.",
+          "Ungkapan sasaran mempunyai 2 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l42-puzzle",
+      "stepId": "l42-step-8",
+      "sourceSha256": "07882cac1a42c5a6519a4e1ab695996a95c118922c61be149f0ab80b4b0e47b6",
+      "fields": {
+        "prompt": "Arrange the parts into a sentence using the target expression for “report”.",
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: L.",
+          "Ungkapan sasaran mempunyai 1 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l45-puzzle",
+      "stepId": "l45-step-1",
+      "sourceSha256": "078388d40e41b8d5309ed8a12a5e4b43b91671d0f0d5bdb0835fb559441593ef",
+      "fields": {
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: H.",
+          "Ungkapan sasaran mempunyai 1 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l45-puzzle",
+      "stepId": "l45-step-2",
+      "sourceSha256": "b30c68e08e129a87600459fd54c9848109a65ee00646e7943ef93ea439deca66",
+      "fields": {
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: C.",
+          "Ungkapan sasaran mempunyai 1 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l45-puzzle",
+      "stepId": "l45-step-3",
+      "sourceSha256": "6394ffb056ba4f11f64ce9ac6be24ba3113fcf9340528a7f408a8127387280a3",
+      "fields": {
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: M.",
+          "Ungkapan sasaran mempunyai 1 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l45-puzzle",
+      "stepId": "l45-step-4",
+      "sourceSha256": "8aadbeab1560e95a6597d387ecffc06ab7b394c2f50c5be317e404c7f58f6757",
+      "fields": {
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: B.",
+          "Ungkapan sasaran mempunyai 1 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l45-puzzle",
+      "stepId": "l45-step-5",
+      "sourceSha256": "30f490d37c92ad0f9ae6a1121e893717cd5aad685594c0e1622e6cff843c0266",
+      "fields": {
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: C.",
+          "Ungkapan sasaran mempunyai 2 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l45-puzzle",
+      "stepId": "l45-step-6",
+      "sourceSha256": "93ad123dccc13512bfb9db89d61ed80d80dd54d63a00e334b1676c35fb319f53",
+      "fields": {
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: C.",
+          "Ungkapan sasaran mempunyai 2 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l45-puzzle",
+      "stepId": "l45-step-7",
+      "sourceSha256": "486ccdac9efacce6262e743a1e334c925b65b4c19bbd22c31db319e09bd97275",
+      "fields": {
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: R.",
+          "Ungkapan sasaran mempunyai 2 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l45-puzzle",
+      "stepId": "l45-step-8",
+      "sourceSha256": "7db0c5236a79f5701e2ec189ea25c264036e79b24c6765a8b6a89a8c63a16508",
+      "fields": {
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: P.",
+          "Ungkapan sasaran mempunyai 1 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l52-puzzle",
+      "stepId": "l52-step-1",
+      "sourceSha256": "96f75d03f15ea1d273158d2a251bf0b955dce74c7508e46f5c882bb8697f2eb8",
+      "fields": {
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: M.",
+          "Ungkapan sasaran mempunyai 2 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l52-puzzle",
+      "stepId": "l52-step-2",
+      "sourceSha256": "d544cde6c2ea4c44120623bc42037c1925e857b49d58b6fccce52e2dc7b2ccb9",
+      "fields": {
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: M.",
+          "Ungkapan sasaran mempunyai 2 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l52-puzzle",
+      "stepId": "l52-step-3",
+      "sourceSha256": "612b9216541f2b990fd8a2fe26ad3af788e40ed4a0736fcb1f649625bb44371e",
+      "fields": {
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: L.",
+          "Ungkapan sasaran mempunyai 2 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l52-puzzle",
+      "stepId": "l52-step-4",
+      "sourceSha256": "e331c92d4cc3f1e4bc6672d66cb63c071706456cdbd91f2e099f290245ea4cbc",
+      "fields": {
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: B.",
+          "Ungkapan sasaran mempunyai 1 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l52-puzzle",
+      "stepId": "l52-step-5",
+      "sourceSha256": "5284777d58e4fdffcb8e82b593963611ea36b01b0fc0d82df6828860bbdb6c59",
+      "fields": {
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: M.",
+          "Ungkapan sasaran mempunyai 1 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l52-puzzle",
+      "stepId": "l52-step-6",
+      "sourceSha256": "d86f9e1ed489e000f24f7a7b54b8bc882bd5dee3231143c6ee38b01ce6c352e4",
+      "fields": {
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: B.",
+          "Ungkapan sasaran mempunyai 1 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l52-puzzle",
+      "stepId": "l52-step-7",
+      "sourceSha256": "1065b2fd09bfabbb77ee524b4d89da8eb48d8953e0874c401672073c2b242767",
+      "fields": {
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: M.",
+          "Ungkapan sasaran mempunyai 1 perkataan."
+        ]
+      }
+    },
+    {
+      "puzzleId": "l52-puzzle",
+      "stepId": "l52-step-8",
+      "sourceSha256": "fa2fdbeec260c6f7764aba8cdf075e9d08d54f79732b49d0c6d451cee1f7a619",
+      "fields": {
+        "hints": [
+          "Perhatikan huruf pertama ungkapan sasaran: K.",
+          "Ungkapan sasaran mempunyai 1 perkataan."
+        ]
+      }
+    }
+  ]
+}

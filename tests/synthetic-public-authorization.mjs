@@ -1,7 +1,10 @@
+import { prepareRightsHistory } from '../scripts/rights-provenance.mjs';
+import { langFixDraft } from '../scripts/export-lang-fix-01.mjs';
 import { Buffer } from 'node:buffer';
 import { createHash } from 'node:crypto';
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import path from 'node:path';
+import process from 'node:process';
 import { createPublicSchemaFixture } from '../scripts/build-public-schema-fixture.mjs';
 import { canonicalChecksum, packContentChecksum } from '../scripts/canonical-content.mjs';
 import { buildFingerprint } from '../scripts/public-release.mjs';
@@ -9,24 +12,51 @@ import { planReadingGlosses, readingGlossEvidenceHash } from '../scripts/reading
 import { projectLearnerPack } from '../scripts/public-contract-v1.3.mjs';
 import { REQUIRED_LENSES } from '../tools/content-release/public-v1.3-gate.mjs';
 const hash = bytes => createHash('sha256').update(bytes).digest('hex');
-export function writeSyntheticPublicAuthorization(tmp, { observed = true } = {}) {
+export function writeSyntheticPublicAuthorization(tmp, { observed = true, langFixed = false } = {}) {
     const put = (name, value) => {
       const bytes = Buffer.from(JSON.stringify(value) + '\n');
       mkdirSync(path.dirname(path.join(tmp, name)), { recursive: true });
       writeFileSync(path.join(tmp, name), bytes);
       return hash(bytes);
     };
-    const { pack } = createPublicSchemaFixture();
-    for (const r of pack.rightsRecords) {
+    const registryPath = 'content/rights-lineages.json';
+    writeFileSync(path.join(tmp, registryPath), readFileSync(path.join(process.cwd(), registryPath)));
+    const draft = langFixed ? langFixDraft(process.cwd()) : null;
+    const { pack } = draft ?? createPublicSchemaFixture();
+    for (const r of pack.rightsRecords.filter(() => !langFixed)) {
       r.status = 'eligible'; r.permittedUses = ['learner-projection']; r.licenseOrConsent = 'synthetic only';
     }
     // Synthetic word-template forms must be explicitly present on their targets.
-    for (const puzzle of pack.puzzleInstances.filter(p => ['edition-02', 'edition-06'].includes(p.editionId))) {
+    for (const puzzle of pack.puzzleInstances.filter(p => !langFixed && ['edition-02', 'edition-06'].includes(p.editionId))) {
       for (const step of puzzle.steps) {
         const target = pack.targets.find(t => t.id === step.targetId);
         target.forms = [...new Set([...target.forms, step.interaction.forms[0].text])];
       }
     }
+    const beforeRights = globalThis.structuredClone(pack);
+    if (!langFixed) {
+      const baselinePath = 'synthetic/baseline.json';
+      const baselineSha256 = put(baselinePath, beforeRights);
+      put(registryPath, { formatVersion: 1, lineages: [{ workflow: 'synthetic-rights-revision',
+        packId: beforeRights.packId, candidateVersion: beforeRights.packVersion, sourceRevision: 'a'.repeat(40), sourceChecksum: packContentChecksum(beforeRights),
+        baselineArtifact: { path: baselinePath, sha256: baselineSha256, contentChecksum: packContentChecksum(beforeRights) } }] });
+    }
+    for (const r of pack.rightsRecords) r.permittedUses = [...new Set([...r.permittedUses, 'public-distribution'])];
+    const evidencePath = 'tests/fixtures/synthetic-rights-grant.json';
+    const evidenceBytes = readFileSync(path.join(process.cwd(), evidencePath));
+    mkdirSync(path.dirname(path.join(tmp, evidencePath)), { recursive: true });
+    writeFileSync(path.join(tmp, evidencePath), evidenceBytes);
+    const reviewRecords = (kind, originals, updated) => originals.map(r => ({
+      kind, id: r.id, beforeSha256: canonicalChecksum(r), afterSha256: canonicalChecksum(updated.find(n => n.id === r.id)),
+      decision: 'approved', evidenceReference: evidencePath, evidenceSha256: hash(evidenceBytes),
+    }));
+    const rightsReview = { formatVersion: 1, sourceChecksum: packContentChecksum(beforeRights),
+      intendedUse: 'public-distribution', reviewer: { id: 'synthetic-rights-reviewer', role: 'rights-reviewer',
+        qualification: 'qualified-rights-reviewer' }, records: [
+        ...reviewRecords('rightsRecord', beforeRights.rightsRecords, pack.rightsRecords),
+        ...reviewRecords('sourceRecord', beforeRights.sources, pack.sources),
+      ] };
+    put('synthetic/rights-review.json', rightsReview);
     const groups = [['target', pack.targets], ['linguisticRecord', pack.linguisticRecords],
       ['spark', pack.sparks], ['reviewPrompt', pack.reviewPrompts],
       ['step', pack.puzzleInstances.flatMap(p => p.steps)],
@@ -42,6 +72,19 @@ export function writeSyntheticPublicAuthorization(tmp, { observed = true } = {})
       : canonicalChecksum(entities[v.entityType].find(e => e.id === v.entityId));
     const contentPath = 'synthetic/content.json';
     const contentSha256 = put(contentPath, pack);
+    const history = prepareRightsHistory(beforeRights, pack, rightsReview, file => readFileSync(path.join(tmp, file)), langFixed ? 'LANG-FIX-01' : 'synthetic-rights-revision');
+    history.contentSha256 = contentSha256;
+    const provenance = { path: 'synthetic/rights-history.json', sha256: put('synthetic/rights-history.json', history) };
+    const creditsSha256 = put('src/assets/credits/public-credits.json', {
+      packId: pack.packId, packVersion: pack.packVersion, contentChecksum: packContentChecksum(pack),
+      entries: pack.sources.flatMap(s => s.rightsRecordIds.map(id => {
+        const r = pack.rightsRecords.find(right => right.id === id);
+        return { title: s.title, creator: s.creatorAttribution, publisher: s.publisher ?? s.creatorAttribution,
+          license: r.licenseOrConsent, attribution: r.attribution, sourceUrl: s.canonicalUrl,
+          licenseUrl: /^https:\/\//.test(r.licenseOrConsent) ? r.licenseOrConsent : null,
+          sourceIds: [s.id], rightsRecordId: r.id, scopeNotice: s.usageMode, permittedUses: r.permittedUses };
+      })), formatChanges: [],
+    });
     const schema = 'content/schema/content.schema.v1.3.0.json';
     const author = 'skills/bm-boleh-content-author/SKILL.md';
     const reviewer = 'skills/bm-boleh-content-review/SKILL.md';
@@ -50,7 +93,7 @@ export function writeSyntheticPublicAuthorization(tmp, { observed = true } = {})
     const pin = p => ({ path: p, sha256: hash(readFileSync(path.join(tmp, p))), revision });
     const sourceIssue = 'https://github.com/example/synthetic/issues/1';
     const report = { reportVersion: '1.0.0', sourceIssue, reviewIssue: sourceIssue, scope: 'Synthetic only',
-      content: { path: contentPath, sha256: contentSha256, schemaVersion: '1.3.0', contentVersion: 'pack-version-1' },
+      content: { path: contentPath, sha256: contentSha256, schemaVersion: '1.3.0', contentVersion: pack.contentVersions.find(v => v.entityType === 'pack').id },
       author: { actorId: 'synthetic-author', roleId: 'author', runId: 'synthetic' },
       reviewer: { actorId: 'synthetic-reviewer', roleId: 'reviewer', runId: 'synthetic' },
       schema: pin(schema), authorSkill: { path: author, sha256: pin(author).sha256, version: '1.0.0' },
@@ -92,7 +135,8 @@ export function writeSyntheticPublicAuthorization(tmp, { observed = true } = {})
     const reportSha256 = put(reportPath, report);
     const bindingsSha256 = put(bindingsPath, { sourceIssue, revisions, ...(observed ? { observedHandoff } : {}) });
     const projection = projectLearnerPack(pack);
-    const descriptors = ['edition-02', 'edition-06'].map((id, index) => {
+    const descriptors = langFixed ? draft.wordChallenges.map(d => ({ ...d, pack: { ...d.pack,
+      checksum: projection.contentVersionRef.checksum } })) : ['edition-02', 'edition-06'].map((id, index) => {
       const puzzle = projection.puzzles.find(p => p.editionId === id);
       return { kind: index ? 'reduplication' : 'root-affix', pack: {
         schemaVersion: projection.schemaVersion, packId: projection.packId,
@@ -102,9 +146,9 @@ export function writeSyntheticPublicAuthorization(tmp, { observed = true } = {})
           form: step.interaction.forms[0].text, internalNote: 'never ship' })) };
     });
     put('content/runtime-word-challenges.json', descriptors);
-    const morphology = JSON.parse(readFileSync(path.join(tmp, 'content/morphology-practice.v1.json')));
+    const morphology = langFixed ? globalThis.structuredClone(draft.morphology) : JSON.parse(readFileSync(path.join(tmp, 'content/morphology-practice.v1.json')));
     morphology.packChecksum = projection.contentVersionRef.checksum;
-    morphology.lessons = descriptors.map(descriptor => ({
+    if (!langFixed) morphology.lessons = descriptors.map(descriptor => ({
       ...morphology.lessons.find(lesson => lesson.kind === descriptor.kind),
       editionId: descriptor.editionId,
     }));
@@ -120,7 +164,7 @@ export function writeSyntheticPublicAuthorization(tmp, { observed = true } = {})
     put(glossPaths[1], syntheticDecisions);
     put(glossPaths[2], []);
     const glossSha256 = readingGlossEvidenceHash(glossPaths.map(file => readFileSync(path.join(tmp, file))));
-    const dialogue = JSON.parse(readFileSync(path.join(tmp, 'content/dialogue-practice.v1.json')));
+    const dialogue = langFixed ? globalThis.structuredClone(draft.dialogue) : JSON.parse(readFileSync(path.join(tmp, 'content/dialogue-practice.v1.json')));
     dialogue.packChecksum = projection.contentVersionRef.checksum;
     const dialogueSha256 = put('content/dialogue-practice.v1.json', dialogue);
     const subject = { contentPath, contentSha256, reportPath, reportSha256, bindingsPath, bindingsSha256,
@@ -132,10 +176,10 @@ export function writeSyntheticPublicAuthorization(tmp, { observed = true } = {})
       const file = 'synthetic/' + kind + '.json';
       evidence[kind] = { path: file, sha256: put(file, { formatVersion: 1, kind, subjectSha256,
         decision: 'approved', authority: 'synthetic', contentSha256: kind.startsWith('reading-gloss-') ? glossSha256 : kind.startsWith('scaffold-') ? scaffoldSha256 : kind.startsWith('dialogue-') ? dialogueSha256 : morphologySha256, qualification: 'qualified-malay-editor',
-        scope: 'public-distribution', rollbackTarget: 'synthetic' }) };
+        scope: 'public-distribution', provenanceSha256: provenance.sha256, creditsSha256, rollbackTarget: 'synthetic' }) };
     }
     const authorization = { formatVersion: 1, decision: 'approved', authority: 'synthetic',
-      releaseId: 'synthetic', subject, evidence };
+      releaseId: 'synthetic', subject, evidence, provenance };
     put('synthetic/authorization.json', authorization);
     put('content/public-release.json', { formatVersion: 1, authorization: 'synthetic/authorization.json' });
 }

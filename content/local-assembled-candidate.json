@@ -2,5 +2,9 @@
   "formatVersion": 1,
   "purpose": "local-internal-evaluation",
   "manifest": "artifacts/PACK-04/candidate-manifest.json",
-  "sha256": "dd59ba3d23dccacf970c1ea29c8485e7d44d5ec6327a4620302b0de970339aff"
+  "sha256": "dd59ba3d23dccacf970c1ea29c8485e7d44d5ec6327a4620302b0de970339aff",
+  "langFix": {
+    "path": "content/overrides/lang-fix-01.json",
+    "sha256": "a9cade40fdc1e89641a09ae6c38b731fa2c5048b86ae9da3dcaaf94ed8678017"
+  }
 }

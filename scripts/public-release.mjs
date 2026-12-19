@@ -9,6 +9,8 @@ import { bindWordChallenges } from './word-challenge-descriptors.mjs';
 import { applyReadingGlosses, readingGlossEvidenceHash } from './reading-glosses.mjs';
 import { projectDialoguePractice } from './dialogue-practice.mjs';
 import { validateMorphologyPractice } from './validate-morphology-practice.mjs';
+import { validatePublicRightsHistory, validatePublicCredits } from './rights-provenance.mjs';
+import { deriveLangFixCompatibility } from './lang-fix-compatibility.mjs';
 import process from 'node:process';
 
 const hash = bytes => createHash('sha256').update(bytes).digest('hex');
@@ -17,7 +19,7 @@ const kinds = ['editorial', 'rights', 'pilot', 'privacy', 'qa', 'rollback', 'mor
 
 // Hash working bytes, including uncommitted changes, of tracked build inputs.
 export function buildFingerprint(root) {
-  const files = execFileSync('git', ['ls-files', '--cached', '--others', '--exclude-standard', '-z', '--', 'content/packs/smoke-pack.v1.json', 'content/runtime-word-challenges.json', 'content/morphology-practice.v1.json', 'content/dialogue-practice.v1.json', 'src', 'public', 'scripts', 'tools', 'content/schema', 'content/reviews', 'artifacts/FB-02/coverage.json', 'artifacts/FB-02/review-decisions-01.json', 'artifacts/FB-02/review-decisions-02.json', 'vite.config.ts', 'package.json', 'pnpm-lock.yaml', 'tsconfig*.json', 'index.html', 'vercel.json'], { cwd: root }).toString().split('\0').filter(Boolean).sort();
+  const files = execFileSync('git', ['ls-files', '--cached', '--others', '--exclude-standard', '-z', '--', 'content/packs/smoke-pack.v1.json', 'content/runtime-word-challenges.json', 'content/morphology-practice.v1.json', 'content/dialogue-practice.v1.json', 'content/rights-lineages.json', 'src', 'public', 'scripts', 'tools', 'content/schema', 'content/reviews', 'artifacts/PACK-04/candidate/pack.json', 'artifacts/FB-02/coverage.json', 'artifacts/FB-02/review-decisions-01.json', 'artifacts/FB-02/review-decisions-02.json', 'vite.config.ts', 'package.json', 'pnpm-lock.yaml', 'tsconfig*.json', 'index.html', 'vercel.json'], { cwd: root }).toString().split('\0').filter(Boolean).sort();
   if (!files.includes('vite.config.ts') || !files.includes('pnpm-lock.yaml')) throw new Error('Build inputs unavailable');
   return hash(JSON.stringify(files.map(file => [file, hash(readFileSync(path.join(root, file)))])));
 }
@@ -50,6 +52,17 @@ export function validatePublicAuthorization({ authorization, resolveArtifact, bu
   const bindings = readPin(subject.bindingsPath, subject.bindingsSha256);
   const subjectSha256 = hash(JSON.stringify([subject.contentPath, subject.contentSha256,
     subject.reportPath, subject.reportSha256, subject.bindingsPath, subject.bindingsSha256, subject.buildSha256]));
+  const provenancePin = authorization.provenance;
+  if (!provenancePin || !nonempty(provenancePin.path) || !validHash(provenancePin.sha256)) fail('rights provenance');
+  const provenanceBytes = readPin(provenancePin.path, provenancePin.sha256);
+  try { validatePublicRightsHistory(JSON.parse(provenanceBytes), content, file => resolveArtifact(file).bytes); }
+  catch { fail('rights provenance'); }
+  const credits = resolveArtifact('src/assets/credits/public-credits.json');
+  if (!credits) fail('missing public credits');
+  let creditData, pack;
+  try { creditData = JSON.parse(credits.bytes); pack = JSON.parse(content); } catch { fail('public credits'); }
+  try { validatePublicCredits(creditData, pack); } catch { fail('public credits'); }
+  const creditsSha256 = hash(credits.bytes);
   const morphology = resolveArtifact('content/morphology-practice.v1.json');
   if (!morphology) fail('missing morphology');
   const morphologySha256 = hash(morphology.bytes);
@@ -75,7 +88,8 @@ export function validatePublicAuthorization({ authorization, resolveArtifact, bu
     if (record.formatVersion !== 1 || record.kind !== kind || record.subjectSha256 !== subjectSha256 ||
         record.decision !== 'approved' || !nonempty(record.authority) ||
         (kind === 'editorial' && record.qualification !== 'qualified-malay-editor') ||
-        (kind === 'rights' && record.scope !== 'public-distribution') ||
+        (kind === 'rights' && (record.scope !== 'public-distribution' ||
+          record.provenanceSha256 !== provenancePin.sha256 || record.creditsSha256 !== creditsSha256)) ||
         (kind === 'rollback' && !nonempty(record.rollbackTarget)) ||
         (kind.startsWith('reading-gloss-') && record.contentSha256 !== glossSha256) ||
         (kind === 'reading-gloss-editorial' && record.qualification !== 'qualified-malay-editor') ||
@@ -94,7 +108,7 @@ export function validatePublicAuthorization({ authorization, resolveArtifact, bu
 }
 
 export function evaluatePublicAuthorization(request) {
-  const { resolveArtifact } = request;
+  const { resolveArtifact, authorization } = request;
   const { content, report, bindings, subject } = validatePublicAuthorization(request);
   const fail = code => { throw new Error('Public release blocked: ' + code); };
   let parsedReport, parsedBindings;
@@ -102,6 +116,9 @@ export function evaluatePublicAuthorization(request) {
   if (parsedReport.content?.path !== subject.contentPath || parsedReport.content?.sha256 !== subject.contentSha256 ||
       parsedReport.content?.schemaVersion !== '1.3.0') fail('content binding');
   if (parsedReport.reportVersion !== '2.0.0') fail('observed report required');
+  const rightsHistory = JSON.parse(resolveArtifact(authorization.provenance.path).bytes);
+  if (!nonempty(parsedReport.author?.actorId) || rightsHistory.review.reviewer.id === parsedReport.author.actorId)
+    fail('independent rights review');
   const result = evaluateObservedRelease({ report: parsedReport, sourceIssue: parsedBindings.sourceIssue,
     observedHandoff: parsedBindings.observedHandoff,
     resolveArtifact: file => ({ ...resolveArtifact(file), revision: parsedBindings.revisions?.[file] }) });
@@ -162,7 +179,8 @@ export async function preparePublicPack(root) {
   const enrichedProjection = applyReadingGlosses(pack, projection, projection.contentVersionRef.checksum, glossManifest, decisions);
   const projectionAsset = asset('projection', enrichedProjection);
   const evaluator = asset('evaluator', buildEvaluationManifest(pack));
-  return { metadata: { storyTopics: Object.fromEntries((pack.arcs ?? []).filter(a => typeof a.title === 'string').map(a => [a.id, a.title])),
+  return { langFixCompatibility: deriveLangFixCompatibility(base, pack),
+    metadata: { storyTopics: Object.fromEntries((pack.arcs ?? []).filter(a => typeof a.title === 'string').map(a => [a.id, a.title])),
     wordChallenges, formatVersion: 1, packId: pack.packId, packVersion: pack.packVersion,
     contentVersionId: projection.contentVersionRef.id, contentChecksum: projection.contentVersionRef.checksum,
     projection: { path: projectionAsset.path, sha256: projectionAsset.sha256 },

@@ -154,7 +154,7 @@ export function evaluateRelease({ report, resolveArtifact, sourceIssue, observed
     if (!Array.isArray(pack.rightsRecords) || !pack.rightsRecords.length) fail('RIGHTS-UNKNOWN');
     else for (const rights of pack.rightsRecords) {
       if (rights.status === 'revoked' || rights.revokedAt) fail('RIGHTS-REVOKED');
-      else if (rights.status !== 'eligible' || !rights.permittedUses?.includes('learner-projection') || rights.expiresAt) fail('RIGHTS-UNKNOWN');
+      else if (rights.status !== 'eligible' || !rights.permittedUses?.includes('learner-projection') || !rights.permittedUses.includes('public-distribution') || rights.expiresAt) fail('RIGHTS-UNKNOWN');
     }
     projection = projectLearnerPack(pack);
     const evaluationManifest = buildEvaluationManifest(pack);

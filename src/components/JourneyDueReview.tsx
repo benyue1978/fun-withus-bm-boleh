@@ -6,11 +6,14 @@ import { localReviewProfile, reviewSessionStore } from "../learner/review-sessio
 import { IndexedDBProgressRepository } from "../adapters/indexeddb-progress";
 import type { JourneyBundleLoader } from "../learner/journey-overview";
 import type { ReviewClockV1, ReviewScheduleV1 } from "../domain/review-scheduling";
+import { canUseLangFixReview } from "../domain/lang-fix-compatibility";
 
-type Projection = Omit<ReviewProjection, "reviewPrompts"> & {
+type Projection = Omit<ReviewProjection, "reviewPrompts" | "editions" | "contentVersionRef"> & {
+  contentVersionRef: { id: string; checksum: string };
+  editions: readonly { id: string; puzzleInstanceId: string }[];
   reviewPrompts: readonly (ReviewProjection["reviewPrompts"][number] & { answerModel: string })[];
 };
-type Session = { projection: Projection; clock: ReviewClockV1; schedules: ReviewScheduleV1[] };
+type Session = { projection: Projection; clock: ReviewClockV1; schedules: ReviewScheduleV1[]; compatibleScheduleIds: string[] };
 
 /** Connect the learner review queue to the same validated journey source. */
 export function JourneyDueReview({ loadBundle, onExit, onPendingChange }: {
@@ -37,15 +40,17 @@ export function JourneyDueReview({ loadBundle, onExit, onPendingChange }: {
       const { clock, heads } = await reviewSessionStore.load();
       const repository = new IndexedDBProgressRepository();
       let conflict: boolean;
+      let compatibleScheduleIds: string[];
       try {
         const sessions = await repository.readPuzzleSessions(localReviewProfile);
+        compatibleScheduleIds = heads.filter(h => canUseLangFixReview(h.schedule, p, sessions)).map(h => h.schedule.scheduleId);
         const version = (projection as { contentVersionRef: { id: string; checksum?: string } }).contentVersionRef;
         conflict = sessions.some(s => s.state.ref.pack.contentVersionId === version.id
           && s.state.ref.pack.checksum !== version.checksum);
       } finally { await repository.close(); }
       if (mounted.current && current === generation.current) {
         setVersionConflict(conflict);
-        setSession({ projection: p, clock, schedules: heads.map(h => h.schedule) }); setFailed(false);
+        setSession({ projection: p, clock, schedules: heads.map(h => h.schedule), compatibleScheduleIds }); setFailed(false);
       }
     } catch { if (mounted.current && current === generation.current) setFailed(true); }
   }, [loadBundle]);
@@ -87,11 +92,13 @@ export function JourneyDueReview({ loadBundle, onExit, onPendingChange }: {
     <button disabled={pending} onClick={onExit}>Back to today</button></section>;
   if (!session) return <p role="status">Loading review…</p>;
   return <div ref={container}><DueReview profileId={localReviewProfile} projection={session.projection} clock={session.clock}
+    compatibleScheduleIds={session.compatibleScheduleIds}
     onOffered={schedule => researchFact({ type: "delayed-transfer", reviewPromptId: schedule.reviewPromptId, stage: schedule.stage, action: "offered" })}
     schedules={session.schedules} selfCheck exitBlocked={pending} onExit={() => { if (!pending) onExit(); }}
     onAnswer={({ schedule, response, assessment }) => perform(async () => {
       const prompts = session.projection.reviewPrompts.filter(p => p.id === schedule.reviewPromptId && p.targetId === schedule.targetId);
-      if (prompts.length !== 1 || schedule.promptContentVersionId !== session.projection.contentVersionRef.id)
+      if (prompts.length !== 1 || (schedule.promptContentVersionId !== session.projection.contentVersionRef.id
+        && !session.compatibleScheduleIds.includes(schedule.scheduleId)))
         throw new Error("Review content unavailable");
       const result = await reviewSessionStore.answer(schedule, response, prompts[0].answerModel, assessment);
       const acceptable = assessment ? assessment === "correct" : matchesReviewModel(response, prompts[0].answerModel);

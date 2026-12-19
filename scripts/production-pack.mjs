@@ -1,3 +1,4 @@
+import { applyLangFix } from './lang-fix-01.mjs';
 import { applyReadingGlosses } from './reading-glosses.mjs';
 import { assemblePublicCandidate } from '../tools/content-operations/assemble-public-candidate.mjs';
 import { bindWordChallenges } from './word-challenge-descriptors.mjs';
@@ -24,7 +25,7 @@ function readWithin(root, relative) {
 
 // Internal evaluation uses the same validated projection and evaluator as the
 // release path, but is explicitly prohibited on hosted Vercel builds.
-export function prepareAssembledInternalPack(manifestBytes, expectedSha256, read, glossManifest = null, glossDecisions = null) {
+export function prepareAssembledInternalPack(manifestBytes, expectedSha256, read, glossManifest = null, glossDecisions = null, langFix = null) {
   if (!/^[a-f0-9]{64}$/.test(expectedSha256 ?? '') || hash(manifestBytes) !== expectedSha256)
     throw new Error('Internal candidate manifest pin mismatch');
   const { entries } = JSON.parse(manifestBytes);
@@ -34,6 +35,11 @@ export function prepareAssembledInternalPack(manifestBytes, expectedSha256, read
   const projection = glossManifest ? applyReadingGlosses(candidate.pack, candidate.learnerProjection, candidate.checksum, glossManifest, glossDecisions)
     : candidate.learnerProjection;
   assertCleanProjection(projection);
+  if (langFix) {
+    const corrected = applyLangFix(candidate.pack, projection, candidate.wordChallenges, langFix);
+    assertCleanProjection(corrected.projection);
+    return bundle(corrected.pack, corrected.projection, corrected.evaluationManifest, corrected.wordChallenges);
+  }
   return bundle(candidate.pack, projection, candidate.evaluationManifest, candidate.wordChallenges);
 }
 
@@ -80,7 +86,12 @@ export async function prepareProductionPack(root, mode = 'configured') {
       relative => readWithin(root, relative), mode === 'local-assembled'
         ? JSON.parse(readWithin(root, 'artifacts/FB-02/coverage.json')) : null,
       mode === 'local-assembled' ? ['01', '02'].flatMap(part =>
-        JSON.parse(readWithin(root, 'artifacts/FB-02/review-decisions-' + part + '.json'))) : null);
+        JSON.parse(readWithin(root, 'artifacts/FB-02/review-decisions-' + part + '.json'))) : null,
+      mode === 'local-assembled' && config.langFix ? (() => {
+        const bytes = readWithin(root, config.langFix.path);
+        if (hash(bytes) !== config.langFix.sha256) throw new Error('LANG-FIX-01 pin mismatch');
+        return JSON.parse(bytes);
+      })() : null);
   }
   let request;
   if (mode === 'synthetic-test') {
