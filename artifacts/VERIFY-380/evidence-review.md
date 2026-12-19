@@ -33,3 +33,18 @@ the verifier and evidence hashes above. The committed browser spec SHA-256 is
 `36bc78d519cd209346a2bae279eb2da21545290065eb4b2a7f68a6f55c046f43`,
 matching the evidence. The read-only verifier passed against the rebuilt
 candidate at this revision.
+
+## Final pointer-test recheck
+
+At `b7c35b9a3bfa0e48b6944a942b70b4b2ba2a8ecf`, the committed hashes are
+
+- verifier `fdacdeb9a65349b67d5d362cdfe37e788dc94e8ec9f628ce624d81a3bd0a308d`
+- evidence `90e3ea3cd09c3cf64c959affc7a9e9349bd3c4c1314dffef7a619eb20448fe0d`
+- browser spec `f2e8110a02282d0c40d52d1c9dcc7722a7f474d8db10a008db548582be8e35f4`
+
+The story test replaces focus/Enter during asynchronous focus restoration with
+a pointer click after the control is enabled. It still checks the expanded
+state and exact contextual gloss. Keyboard coverage must be established by
+the separate keyboard tests. `BUILD_ID=543739293a2d pnpm build` and
+`node artifacts/VERIFY-380/verify.mjs` passed on the rebuilt candidate.
+The verifier does not execute the browser suite.

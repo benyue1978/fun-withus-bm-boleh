@@ -24,3 +24,29 @@ At `372dc63fa3806143a74c249dead9edbf1d7a16f9`, the committed
 `36bc78d519cd209346a2bae279eb2da21545290065eb4b2a7f68a6f55c046f43`.
 This matches the independent browser-test recheck and the test in the
 final full browser run, which passed 210 tests. V380-J01 remains resolved.
+
+## Readiness recheck
+
+Hosted job 155753652821 failed the new gloss test because the initial
+highlight was still `aria-disabled` when the keyboard activation was sent.
+The subsequent local focus-based run also failed on an asynchronous focus
+relocation. The revised test waits for the enabled state and uses a direct
+click when the gloss is not already expanded. Keyboard and responsive
+coverage remains in the separate journey tests.
+
+The revised test SHA256 is
+`f2e8110a02282d0c40d52d1c9dcc7722a7f474d8db10a008db548582be8e35f4`.
+The final local full run in `/tmp/boleh380-browser-final3.log` passed
+210/210 tests. The earlier result above refers to the preceding test revision.
+The pointer-based gloss test retains the exact story and gloss assertions,
+offline reload and Pocket revisit.
+
+## Final committed readiness recheck
+
+At `b7c35b9a3bfa0e48b6944a942b70b4b2ba2a8ecf`, the committed browser
+spec SHA256 is `f2e8110a02282d0c40d52d1c9dcc7722a7f474d8db10a008db548582be8e35f4`.
+It matches `browserSpecSha256` in the committed evidence file, whose SHA256
+is `90e3ea3cd09c3cf64c959affc7a9e9349bd3c4c1314dffef7a619eb20448fe0d`.
+The final local browser run passed 210/210 tests. The revised interaction
+uses pointer activation for gloss assertions and retains separate keyboard
+coverage in the journey tests.
