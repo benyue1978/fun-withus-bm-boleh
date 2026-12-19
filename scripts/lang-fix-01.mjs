@@ -1,5 +1,5 @@
 import { canonicalChecksum, packContentChecksum } from './canonical-content.mjs';
-import { buildEvaluationManifest } from './public-contract-v1.3.mjs';
+import { buildEvaluationManifest, projectLearnerPack } from './public-contract-v1.3.mjs';
 import { bindWordChallenges } from './word-challenge-descriptors.mjs';
 
 const baseChecksum = '2ee1db3dbc13fec38894d739bc4d6cf3756f66917e375e727bfebc5069ded34c';
@@ -71,6 +71,12 @@ export function applyLangFix(source, projection, challenges, manifest) {
       version.checksum = canonicalChecksum(pack.puzzleInstances.find(p => p.id === version.entityId));
     }
   }
+  for (const puzzle of result.puzzles) {
+    if (!touched.has(puzzle.id)) continue;
+    const version = pack.contentVersions.find(v => v.entityType === 'puzzle' && v.entityId === puzzle.id);
+    if (!version) throw new Error('LANG-FIX-01 missing puzzle version');
+    puzzle.contentVersionRef = { id: version.id, checksum: version.checksum };
+  }
   const checksum = packContentChecksum(pack);
   const version = pack.contentVersions.find(v => v.entityType === 'pack' && v.entityId === pack.packId);
   if (!version) throw new Error('LANG-FIX-01 missing pack version');
@@ -79,6 +85,9 @@ export function applyLangFix(source, projection, challenges, manifest) {
   version.checksum = checksum;
   result.packVersion = correctedVersion;
   result.contentVersionRef = { id: version.id, checksum };
+  const canonical = projectLearnerPack(pack);
+  if (canonicalChecksum(result.puzzles) !== canonicalChecksum(canonical.puzzles))
+    throw new Error('LANG-FIX-01 projection mismatch');
   const wordChallenges = bindWordChallenges(challenges.map(d => ({ ...d, pack: {
     ...d.pack, packVersion: correctedVersion, checksum,
   } })), result);

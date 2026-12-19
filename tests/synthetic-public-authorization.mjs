@@ -1,3 +1,4 @@
+import { langFixDraft } from '../scripts/export-lang-fix-01.mjs';
 import { Buffer } from 'node:buffer';
 import { createHash } from 'node:crypto';
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
@@ -9,19 +10,20 @@ import { planReadingGlosses, readingGlossEvidenceHash } from '../scripts/reading
 import { projectLearnerPack } from '../scripts/public-contract-v1.3.mjs';
 import { REQUIRED_LENSES } from '../tools/content-release/public-v1.3-gate.mjs';
 const hash = bytes => createHash('sha256').update(bytes).digest('hex');
-export function writeSyntheticPublicAuthorization(tmp, { observed = true } = {}) {
+export function writeSyntheticPublicAuthorization(tmp, { observed = true, langFixed = false } = {}) {
     const put = (name, value) => {
       const bytes = Buffer.from(JSON.stringify(value) + '\n');
       mkdirSync(path.dirname(path.join(tmp, name)), { recursive: true });
       writeFileSync(path.join(tmp, name), bytes);
       return hash(bytes);
     };
-    const { pack } = createPublicSchemaFixture();
-    for (const r of pack.rightsRecords) {
+    const draft = langFixed ? langFixDraft(process.cwd()) : null;
+    const { pack } = draft ?? createPublicSchemaFixture();
+    for (const r of pack.rightsRecords.filter(() => !langFixed)) {
       r.status = 'eligible'; r.permittedUses = ['learner-projection']; r.licenseOrConsent = 'synthetic only';
     }
     // Synthetic word-template forms must be explicitly present on their targets.
-    for (const puzzle of pack.puzzleInstances.filter(p => ['edition-02', 'edition-06'].includes(p.editionId))) {
+    for (const puzzle of pack.puzzleInstances.filter(p => !langFixed && ['edition-02', 'edition-06'].includes(p.editionId))) {
       for (const step of puzzle.steps) {
         const target = pack.targets.find(t => t.id === step.targetId);
         target.forms = [...new Set([...target.forms, step.interaction.forms[0].text])];
@@ -50,7 +52,7 @@ export function writeSyntheticPublicAuthorization(tmp, { observed = true } = {})
     const pin = p => ({ path: p, sha256: hash(readFileSync(path.join(tmp, p))), revision });
     const sourceIssue = 'https://github.com/example/synthetic/issues/1';
     const report = { reportVersion: '1.0.0', sourceIssue, reviewIssue: sourceIssue, scope: 'Synthetic only',
-      content: { path: contentPath, sha256: contentSha256, schemaVersion: '1.3.0', contentVersion: 'pack-version-1' },
+      content: { path: contentPath, sha256: contentSha256, schemaVersion: '1.3.0', contentVersion: pack.contentVersions.find(v => v.entityType === 'pack').id },
       author: { actorId: 'synthetic-author', roleId: 'author', runId: 'synthetic' },
       reviewer: { actorId: 'synthetic-reviewer', roleId: 'reviewer', runId: 'synthetic' },
       schema: pin(schema), authorSkill: { path: author, sha256: pin(author).sha256, version: '1.0.0' },
@@ -92,7 +94,8 @@ export function writeSyntheticPublicAuthorization(tmp, { observed = true } = {})
     const reportSha256 = put(reportPath, report);
     const bindingsSha256 = put(bindingsPath, { sourceIssue, revisions, ...(observed ? { observedHandoff } : {}) });
     const projection = projectLearnerPack(pack);
-    const descriptors = ['edition-02', 'edition-06'].map((id, index) => {
+    const descriptors = langFixed ? draft.wordChallenges.map(d => ({ ...d, pack: { ...d.pack,
+      checksum: projection.contentVersionRef.checksum } })) : ['edition-02', 'edition-06'].map((id, index) => {
       const puzzle = projection.puzzles.find(p => p.editionId === id);
       return { kind: index ? 'reduplication' : 'root-affix', pack: {
         schemaVersion: projection.schemaVersion, packId: projection.packId,
@@ -102,9 +105,9 @@ export function writeSyntheticPublicAuthorization(tmp, { observed = true } = {})
           form: step.interaction.forms[0].text, internalNote: 'never ship' })) };
     });
     put('content/runtime-word-challenges.json', descriptors);
-    const morphology = JSON.parse(readFileSync(path.join(tmp, 'content/morphology-practice.v1.json')));
+    const morphology = langFixed ? structuredClone(draft.morphology) : JSON.parse(readFileSync(path.join(tmp, 'content/morphology-practice.v1.json')));
     morphology.packChecksum = projection.contentVersionRef.checksum;
-    morphology.lessons = descriptors.map(descriptor => ({
+    if (!langFixed) morphology.lessons = descriptors.map(descriptor => ({
       ...morphology.lessons.find(lesson => lesson.kind === descriptor.kind),
       editionId: descriptor.editionId,
     }));
@@ -120,7 +123,7 @@ export function writeSyntheticPublicAuthorization(tmp, { observed = true } = {})
     put(glossPaths[1], syntheticDecisions);
     put(glossPaths[2], []);
     const glossSha256 = readingGlossEvidenceHash(glossPaths.map(file => readFileSync(path.join(tmp, file))));
-    const dialogue = JSON.parse(readFileSync(path.join(tmp, 'content/dialogue-practice.v1.json')));
+    const dialogue = langFixed ? structuredClone(draft.dialogue) : JSON.parse(readFileSync(path.join(tmp, 'content/dialogue-practice.v1.json')));
     dialogue.packChecksum = projection.contentVersionRef.checksum;
     const dialogueSha256 = put('content/dialogue-practice.v1.json', dialogue);
     const subject = { contentPath, contentSha256, reportPath, reportSha256, bindingsPath, bindingsSha256,

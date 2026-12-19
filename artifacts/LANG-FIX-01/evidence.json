@@ -34,11 +34,15 @@
     },
     {
       "path": "scripts/lang-fix-01.mjs",
-      "sha256": "4dd100eb800ccaa4cd65829fa2212447a588bd39df0aeaf92d1b0bb41c658a1c"
+      "sha256": "badf74765791cfe2457ec1c5d0bce26e852fb936976e94f3ac524f0ff7465b9c"
     },
     {
       "path": "src/assets/credits/lang-fix-binding.json",
       "sha256": "6f6e1d439f535d4212ca5b7020902cb64eb66af0e260e2053cbcab01b082300c"
+    },
+    {
+      "path": "scripts/export-lang-fix-01.mjs",
+      "sha256": "7340d2b15465058434d351cce3378a6c06386e0f0ae52fa420b16933b81bdbc6"
     }
   ],
   "review": "Independent review required",

@@ -30,10 +30,10 @@ const candidate = process.env.BM_PACK_MODE === "public-v1"
   ? await preparePublicPack(process.cwd())
   : await prepareProductionPack(process.cwd(), process.env.BM_PACK_MODE ?? "local-assembled");
 const morphology = candidate?.metadata.wordChallenges?.length
-  ? projectMorphologyPractice(bindLangFixPractice(JSON.parse(readFileSync("content/morphology-practice.v1.json", "utf8")), candidate.metadata), candidate.metadata.wordChallenges)
+  ? projectMorphologyPractice(bindLangFixPractice(JSON.parse(readFileSync("content/morphology-practice.v1.json", "utf8")), process.env.BM_PACK_MODE === "public-v1" ? null : candidate.metadata), candidate.metadata.wordChallenges)
   : null;
 const dialogue = candidate?.metadata.contentChecksum
-  ? selectDialoguePractice(bindLangFixPractice(JSON.parse(readFileSync("content/dialogue-practice.v1.json", "utf8")), candidate.metadata), candidate.metadata.contentChecksum, process.env.BM_PACK_MODE === "public-v1")
+  ? selectDialoguePractice(bindLangFixPractice(JSON.parse(readFileSync("content/dialogue-practice.v1.json", "utf8")), process.env.BM_PACK_MODE === "public-v1" ? null : candidate.metadata), candidate.metadata.contentChecksum, process.env.BM_PACK_MODE === "public-v1")
   : null;
 const buildId = process.env.BM_PACK_MODE === "public-v1" && candidate
   ? publicBuildId(process.cwd(), candidate.metadata) : currentBuildId();
