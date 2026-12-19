@@ -31,7 +31,7 @@ function checkpoint(source: typeof old, puzzleId: string, stepId: string, submit
 }
 function target(puzzleId: string, stepId: string) { return openAttemptContext(evaluator, next, puzzleId, stepId)!.ref; }
 function steps(puzzleId: string): string[] { return next.puzzles.find((p: { id: string }) => p.id === puzzleId).steps.map((s: { id: string }) => s.id); }
-function attempt(session: PuzzleSession, _id: string): Attempt {
+function attempt(session: PuzzleSession): Attempt {
   return { id: session.state.lastSubmission!.id, profileId, stepId: session.state.ref.stepId, contentVersionId: session.state.ref.pack.contentVersionId,
     answerVariantId: attemptVariantId(session.state.lastSubmission!.response)!, outcome: "correct", answeredAt: time,
     snapshot: { prompt: "Synthetic", options: [], feedback: "Synthetic" } };
@@ -55,7 +55,7 @@ describe("LANG-FIX-02 local compatibility", () => {
   it("credits pinned mixed history and retains original due schedule through portable import", () => {
     const a = checkpoint(old, "l01-puzzle", "l01-step-1");
     const b = checkpoint(middle, "l01-puzzle", "l01-step-2");
-    const attempts = [attempt(a, "attempt-a"), attempt(b, "attempt-b")];
+    const attempts = [attempt(a), attempt(b)];
     const edition = next.editions.find((e: { puzzleInstanceId: string }) => e.puzzleInstanceId === "l01-puzzle");
     const progress = { profileId, attempts, sessions: [a, b], dueCount: 1, opens: [] };
     expect(deriveDailyJourney(next, progress, time, time, "personal").stops[0]).toMatchObject({ completedSteps: 2, status: "in-progress" });
@@ -90,7 +90,7 @@ describe("LANG-FIX-02 local compatibility", () => {
       ]) {
         const saved = checkpoint(source, puzzle, step);
         const original = structuredClone(saved);
-        expect(langFixCreditAttempt(attempt(saved, "unused"), saved, next.contentVersionRef)).toBe(false);
+        expect(langFixCreditAttempt(attempt(saved), saved, next.contentVersionRef)).toBe(false);
         const resumed = langFixResumeState(saved, target(puzzle, steps(puzzle)[0]), steps(puzzle));
         expect(resumed?.phase).toBe("step-ready");
         expect(resumed?.draft).toBeNull();
@@ -124,7 +124,7 @@ describe("LANG-FIX-02 local compatibility", () => {
     stale.state.ref.pack.checksum = "0".repeat(64);
     expect(langFixSourceSessions([source, stale], profileId, "l01-puzzle", next.contentVersionRef)).toEqual([]);
     expect(langFixResumeState(source, { ...ref, pack: { ...ref.pack, checksum: "0".repeat(64) } }, steps("l01-puzzle"))).toBeNull();
-    expect(langFixCreditAttempt({ ...attempt(source, "attempt"), answerVariantId: "forged" }, source, next.contentVersionRef)).toBe(false);
+    expect(langFixCreditAttempt({ ...attempt(source), answerVariantId: "forged" }, source, next.contentVersionRef)).toBe(false);
     expect(langFixResumeState(source, ref, [...steps("l01-puzzle")].reverse())).toBeNull();
   });
 });

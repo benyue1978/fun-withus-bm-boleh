@@ -1,6 +1,7 @@
 import { createHash } from 'node:crypto';
 import { readFileSync, writeFileSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
+import process from 'node:process';
 import { langFixDraft } from './export-lang-fix-01.mjs';
 import { typedResponseIdentity } from '../src/domain/response-evaluator.ts';
 import { canonicalChecksum } from './canonical-content.mjs';
