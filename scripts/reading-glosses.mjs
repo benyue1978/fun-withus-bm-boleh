@@ -66,14 +66,41 @@ export function planReadingGlosses(pack, projection, checksum) {
     purpose: 'internal-candidate-only', stories };
 }
 
+// Decisions are evidence, never learner data. The source revision identifies the
+// reviewed proposal. Only explicitly accepted occurrences are projected.
+export function validateReadingDecisions(manifest, decisions) {
+  const spans = new Map(manifest.stories.flatMap(story => story.spans.map(span =>
+    [span.id, { bodyChecksum: story.bodyChecksum, spanSha256: hash(JSON.stringify(span)) }])));
+  const result = new Map();
+  if (!Array.isArray(decisions) || decisions.length !== spans.size) throw new Error('Incomplete reading decisions');
+  for (const decision of decisions) {
+    if (!decision || !spans.has(decision.id) || result.has(decision.id)
+      || decision.bodyChecksum !== spans.get(decision.id).bodyChecksum
+      || decision.spanSha256 !== spans.get(decision.id).spanSha256
+      || !['accept', 'reject', 'uncertain'].includes(decision.decision)
+      || typeof decision.rationale !== 'string' || !decision.rationale.trim()
+      || typeof decision.reviewerRole !== 'string' || !decision.reviewerRole.trim()
+      || !/^[a-f0-9]{40}$/.test(decision.sourceRevision ?? ''))
+      throw new Error('Invalid reading decision');
+    result.set(decision.id, decision.decision);
+  }
+  return result;
+}
+
+export function readingGlossEvidenceHash(bytes) {
+  return hash(JSON.stringify(bytes.map(value => hash(value))));
+}
+
 // The manifest is checked against the validated candidate before projection.
-export function applyReadingGlosses(pack, projection, checksum, manifest) {
+export function applyReadingGlosses(pack, projection, checksum, manifest, decisions) {
   const planned = planReadingGlosses(pack, projection, checksum);
   if (JSON.stringify(planned) !== JSON.stringify(manifest)) throw new Error('Stale reading gloss manifest');
-  const result = structuredClone(projection);
+  const accepted = validateReadingDecisions(planned, decisions);
+  const result = globalThis.structuredClone(projection);
   for (const story of planned.stories) {
     const spark = result.sparks.find(s => s.id === story.sparkId);
     for (const span of story.spans) {
+      if (accepted.get(span.id) !== 'accept') continue;
       spark.highlightRefIds.push(span.id);
       result.highlightRefs.push({ id: span.id, sparkId: spark.id, targetId: span.targetId,
         locale: 'ms-MY', startOffset: span.startOffset, endOffset: span.endOffset, bodyChecksum: story.bodyChecksum });

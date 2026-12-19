@@ -3,6 +3,7 @@ import { Buffer } from 'node:buffer';
 import process from 'node:process';
 import { createHash } from 'node:crypto';
 import test from 'node:test';
+import { readingGlossEvidenceHash } from '../scripts/reading-glosses.mjs';
 import { validatePublicAuthorization, preparePublicPack, evaluatePublicAuthorization } from '../scripts/public-release.mjs';
 
 const hash = value => createHash('sha256').update(value).digest('hex');
@@ -16,6 +17,10 @@ function fixture() {
   const morphologySha256 = put('content/morphology-practice.v1.json', { synthetic: true });
   const dialogueSha256 = put('content/dialogue-practice.v1.json', { synthetic: true });
   const scaffoldSha256 = put('src/learner/beginner-scaffolds.ts', { synthetic: true });
+  const glossFiles = ['artifacts/FB-02/coverage.json', 'artifacts/FB-02/review-decisions-01.json',
+    'artifacts/FB-02/review-decisions-02.json'];
+  glossFiles.forEach(file => put(file, { synthetic: true }));
+  const glossSha256 = readingGlossEvidenceHash(glossFiles.map(file => files.get(file)));
   const subject = {
     contentPath: 'content', contentSha256: put('content', { synthetic: true }),
     reportPath: 'report', reportSha256: put('report', {}),
@@ -25,9 +30,9 @@ function fixture() {
   const subjectSha256 = hash(JSON.stringify([subject.contentPath, subject.contentSha256,
     subject.reportPath, subject.reportSha256, subject.bindingsPath, subject.bindingsSha256, subject.buildSha256]));
   const evidence = {};
-  for (const kind of ['editorial', 'rights', 'pilot', 'privacy', 'qa', 'rollback', 'morphology-editorial', 'morphology-rights', 'dialogue-editorial', 'dialogue-rights', 'scaffold-editorial', 'scaffold-rights']) {
+  for (const kind of ['editorial', 'rights', 'pilot', 'privacy', 'qa', 'rollback', 'morphology-editorial', 'morphology-rights', 'dialogue-editorial', 'dialogue-rights', 'scaffold-editorial', 'scaffold-rights', 'reading-gloss-editorial', 'reading-gloss-rights']) {
     const record = { formatVersion: 1, kind, subjectSha256, decision: 'approved', authority: 'synthetic-test',
-      contentSha256: kind.startsWith('scaffold-') ? scaffoldSha256 : kind.startsWith('dialogue-') ? dialogueSha256 : morphologySha256, qualification: 'qualified-malay-editor', scope: 'public-distribution', rollbackTarget: 'synthetic-previous' };
+      contentSha256: kind.startsWith('reading-gloss-') ? glossSha256 : kind.startsWith('scaffold-') ? scaffoldSha256 : kind.startsWith('dialogue-') ? dialogueSha256 : morphologySha256, qualification: 'qualified-malay-editor', scope: 'public-distribution', rollbackTarget: 'synthetic-previous' };
     evidence[kind] = { path: kind, sha256: put(kind, record) };
   }
   return { authorization: { formatVersion: 1, decision: 'approved', authority: 'synthetic-test',
@@ -52,6 +57,8 @@ test('unapproved, stale and incomplete evidence fail closed', () => {
     f => { delete f.authorization.evidence['morphology-rights']; },
     f => { delete f.authorization.evidence['dialogue-rights']; },
     f => { delete f.authorization.evidence['scaffold-rights']; },
+    f => { delete f.authorization.evidence['reading-gloss-rights']; },
+    f => { f.files.set('artifacts/FB-02/review-decisions-01.json', Buffer.from('changed')); },
     f => { f.files.set('src/learner/beginner-scaffolds.ts', Buffer.from('changed')); },
     f => { f.files.set('content/dialogue-practice.v1.json', Buffer.from('changed')); },
     f => { f.files.delete('privacy'); },

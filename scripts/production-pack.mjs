@@ -24,14 +24,14 @@ function readWithin(root, relative) {
 
 // Internal evaluation uses the same validated projection and evaluator as the
 // release path, but is explicitly prohibited on hosted Vercel builds.
-export function prepareAssembledInternalPack(manifestBytes, expectedSha256, read, glossManifest = null) {
+export function prepareAssembledInternalPack(manifestBytes, expectedSha256, read, glossManifest = null, glossDecisions = null) {
   if (!/^[a-f0-9]{64}$/.test(expectedSha256 ?? '') || hash(manifestBytes) !== expectedSha256)
     throw new Error('Internal candidate manifest pin mismatch');
   const { entries } = JSON.parse(manifestBytes);
   const candidate = assemblePublicCandidate(entries, read);
   if (candidate.status !== 'internal-candidate-only') throw new Error('Invalid internal candidate');
   assertCleanProjection(candidate.learnerProjection);
-  const projection = glossManifest ? applyReadingGlosses(candidate.pack, candidate.learnerProjection, candidate.checksum, glossManifest)
+  const projection = glossManifest ? applyReadingGlosses(candidate.pack, candidate.learnerProjection, candidate.checksum, glossManifest, glossDecisions)
     : candidate.learnerProjection;
   assertCleanProjection(projection);
   return bundle(candidate.pack, projection, candidate.evaluationManifest, candidate.wordChallenges);
@@ -75,7 +75,9 @@ export async function prepareProductionPack(root, mode = 'configured') {
     const manifest = readWithin(root, config.manifest);
     return prepareAssembledInternalPack(manifest, config.sha256,
       relative => readWithin(root, relative), mode === 'local-assembled'
-        ? JSON.parse(readWithin(root, 'artifacts/FB-02/coverage.json')) : null);
+        ? JSON.parse(readWithin(root, 'artifacts/FB-02/coverage.json')) : null,
+      mode === 'local-assembled' ? ['01', '02'].flatMap(part =>
+        JSON.parse(readWithin(root, 'artifacts/FB-02/review-decisions-' + part + '.json'))) : null);
   }
   let request;
   if (mode === 'synthetic-test') {

@@ -5,7 +5,8 @@
     "decision": "accept",
     "rationale": "In “Aina datang ke kaunter kedai alat rumah untuk mencari lampu meja”, “mencari” functions as “look for” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "85c6fe76b57622b2fcac53c2a7727d147ba1766b67a90990d95486319727f4e0"
   },
   {
     "id": "l31-spark-gloss-493",
@@ -13,7 +14,8 @@
     "decision": "accept",
     "rationale": "In “Selepas melihat kedua-duanya, Aina mahu mencari lampu yang mempunyai tapak lebih kecil”, “mencari” functions as “look for” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "ffef475a16339346ac81c362189ef9d7cffd0b4f0f611e941be03e6c0f30cb99"
   },
   {
     "id": "l31-spark-gloss-708",
@@ -21,7 +23,8 @@
     "decision": "accept",
     "rationale": "In “Aina bertanya sama ada ada bilik persalinan untuk pelanggan yang membeli pakaian di bahagian sebelah”, “bilik persalinan” functions as “fitting room” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "0492bd3e268b270fccc4e9cd48c85c529f4b6920c24af692425dc38dcad8ab52"
   },
   {
     "id": "l31-spark-gloss-880",
@@ -29,7 +32,8 @@
     "decision": "accept",
     "rationale": "In “Aina meminta pekerja mencari satu lagi contoh dengan suis yang mudah dicapai”, “mencari” functions as “look for” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "6094638378b311de44174a0131afba1878e776cb668d50ecf0507f7ec259df80"
   },
   {
     "id": "l31-spark-gloss-888",
@@ -37,7 +41,8 @@
     "decision": "accept",
     "rationale": "In “Aina meminta pekerja mencari satu lagi contoh dengan suis yang mudah dicapai”, “satu lagi” functions as “one more” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "d89058ff6b5e28c54814accefa0b8f8c752b8b8ebb9411c76bbb4714ff67f0d3"
   },
   {
     "id": "l31-spark-gloss-1035",
@@ -45,7 +50,8 @@
     "decision": "accept",
     "rationale": "In “Apabila maklumat itu sudah cukup, dia mengucapkan terima kasih”, “cukup” functions as “enough” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "ec0f71cef8ef488242f2bdd93e5bbe95d893669a92e40d529d578ccd22fb0ac9"
   },
   {
     "id": "l31-spark-gloss-1297",
@@ -53,7 +59,8 @@
     "decision": "accept",
     "rationale": "In “Aina kemudian berjalan ke bahagian pakaian untuk melihat bilik persalinan sebelum kembali ke kaunter alat rumah”, “bilik persalinan” functions as “fitting room” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "ee293f3a4dc635d55ef4629a0e29d5e93c64d90fe0e3731ce80cbd6e173056a1"
   },
   {
     "id": "l32-spark-gloss-150",
@@ -61,7 +68,8 @@
     "decision": "accept",
     "rationale": "In “Penjual menerangkan harga jualan bagi setiap kad dan menunjukkan tanda harga pada rak”, “harga jualan” functions as “selling price” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "ac483150c2f517fe0328fe73e56967066c907e87959de869542a6411f71fa81b"
   },
   {
     "id": "l32-spark-gloss-355",
@@ -69,7 +77,8 @@
     "decision": "accept",
     "rationale": "In “Penjual menjelaskan bahawa satu set mengandungi beberapa kad dan mempunyai harga tetap”, “harga tetap” functions as “fixed price” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "f61a34212e2630ac1e7a13ef1e4bfe079a8656d3691d416c7776a52df44f50a8"
   },
   {
     "id": "l32-spark-gloss-644",
@@ -77,7 +86,8 @@
     "decision": "accept",
     "rationale": "In “Di sebelah gerai, sebuah poster menawarkan potongan harga untuk buku kecil”, “potongan harga” functions as “price reduction” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "138bc8cea8b3fb0f5fa8817fda92fb848c3a7090f2b4294d13f31bee01aa974c"
   },
   {
     "id": "l32-spark-gloss-715",
@@ -85,7 +95,8 @@
     "decision": "accept",
     "rationale": "In “Rina bertanya apa yang termasuk dalam tawaran harga itu dan sampai bila tawaran tersebut sah”, “tawaran harga” functions as “price offer” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "524bfe67105b1ca1943c95a5362f9336f80a046e70b707d2348b1ca10eded3c0"
   },
   {
     "id": "l32-spark-gloss-935",
@@ -93,7 +104,8 @@
     "decision": "accept",
     "rationale": "In “Mereka tidak perlu membeli seribu keping kad kerana hanya beberapa orang akan menerima kiriman”, “seribu” functions as “one thousand” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "e0b9a8ef6899f17996a5190399a5f1bb7edbab94837b66de762706e67a49d493"
   },
   {
     "id": "l33-spark-gloss-197",
@@ -101,7 +113,8 @@
     "decision": "accept",
     "rationale": "In “Hakim menyukai coraknya tetapi harga yang disebut terlalu mahal untuk kumpulan mereka”, “terlalu mahal” functions as “too expensive” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "ee9eb0831a502a57134df4696d7b9d68530da5a1ffc1e9e8980d8a08f3121a2c"
   },
   {
     "id": "l33-spark-gloss-461",
@@ -109,7 +122,8 @@
     "decision": "accept",
     "rationale": "In “Hakim mendengar penerangan itu sebelum mencadangkan harga lebih rendah”, “harga lebih rendah” functions as “lower price” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "8505f93faa5c0e44f9931567d5f3669e56c2a091ce34eccbe1469632a2571074"
   },
   {
     "id": "l33-spark-gloss-831",
@@ -117,7 +131,8 @@
     "decision": "accept",
     "rationale": "In “Hakim kembali ke kaunter dan bertanya sama ada mereka boleh berunding tentang harga tempahan itu”, “berunding tentang harga” functions as “negotiate about price” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "ff69b4f991af251fc1dc0c5e872af63fb35b061625f9a2ace27a9418b4d3f386"
   },
   {
     "id": "l33-spark-gloss-888",
@@ -125,7 +140,8 @@
     "decision": "accept",
     "rationale": "In “Penjual menyatakan harga akhir termasuk pembalut”, “harga akhir” functions as “final price” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "f3bbefa28c445be2eb5e1c8909b23de008fe4c913878fb6284a1ce22eb480a3e"
   },
   {
     "id": "l33-spark-gloss-980",
@@ -133,7 +149,8 @@
     "decision": "accept",
     "rationale": "In “Ketiga-tiga rakan menyemak jumlah wang yang ada dan akhirnya sepakat tentang harga”, “sepakat tentang harga” functions as “in agreement about the price” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "2c51fcfcd8690a7291ca1cd186e36fa3fd03535ab2f7ae484876bb697d224460"
   },
   {
     "id": "l34-spark-gloss-355",
@@ -141,7 +158,8 @@
     "decision": "accept",
     "rationale": "In “Dia juga menyebut bahawa bungkusan mengandungi barang yang salah kerana warna lampu berbeza daripada warna dalam tempahan”, “barang yang salah” functions as “the wrong item” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "5258fad84d8a13a5003007dde0252b44a1561b61c67195f61709ac9aadb66d67"
   },
   {
     "id": "l34-spark-gloss-544",
@@ -149,7 +167,8 @@
     "decision": "accept",
     "rationale": "In “Mira bertanya sama ada dia boleh tukar barang itu dengan lampu yang berfungsi”, “tukar barang” functions as “exchange an item” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "3243b81b917f4512437c4d27a0e8b8e3069fed589dfc5635e508f108d03f3232"
   },
   {
     "id": "l34-spark-gloss-633",
@@ -157,7 +176,8 @@
     "decision": "accept",
     "rationale": "In “Pekerja menerangkan pilihan pertukaran dan bayaran balik mengikut keadaan barang”, “bayaran balik” functions as “refund” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "a11142a324eea06a5cd643a7a6032201e4293881e899034de1697a1cadb39650"
   },
   {
     "id": "l34-spark-gloss-869",
@@ -165,7 +185,8 @@
     "decision": "accept",
     "rationale": "In “Mira meminta pekerja menyemak kotak supaya tiada cawan pecah atau barang rosak lain tertinggal daripada penghantaran”, “cawan pecah” functions as “broken cup” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "1239dc096bc834d0cf3b2338bdd2355ee6e07c5a91d494397b4d0dbfb0960f5b"
   },
   {
     "id": "l34-spark-gloss-970",
@@ -173,7 +194,8 @@
     "decision": "accept",
     "rationale": "In “Mereka membincangkan cara untuk pulangkan barang lama jika masalah muncul lagi”, “pulangkan barang” functions as “return an item” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "dbdf4efe812739c3b141ecf8ed7fd9df6e979b84dc35cb2db7d409cd973d87d1"
   },
   {
     "id": "l34-spark-gloss-1056",
@@ -181,7 +203,8 @@
     "decision": "accept",
     "rationale": "In “Mira memilih pertukaran dan menyimpan salinan resit baharu bersama resit asal”, “salinan resit” functions as “copy of the receipt” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "0ec150863f81d6ce2738a5b95a1d319b79c51c3b75bb3929eb1aa092bfe6a5db"
   },
   {
     "id": "l35-spark-gloss-218",
@@ -189,7 +212,8 @@
     "decision": "accept",
     "rationale": "In “Pekerja menyemak rak dan mengatakan bahawa warna hijau tiada stok hari itu”, “tiada stok” functions as “out of stock” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "b2cc221c505d50c8066f9d05bbcd2e67f224877381dc30248631bd04f5dc35ee"
   },
   {
     "id": "l35-spark-gloss-370",
@@ -197,7 +221,8 @@
     "decision": "accept",
     "rationale": "In “Dia bertanya sama ada dia boleh tempah buku hijau melalui telefon”, “tempah buku” functions as “order or reserve a book” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "af982bce9776391d5f693744c1ef31104d81515c1f2fe5927d26dae0474ca4de"
   },
   {
     "id": "l35-spark-gloss-534",
@@ -205,7 +230,8 @@
     "decision": "accept",
     "rationale": "In “Lina bertanya tentang cara bayaran serta pilihan penghantaran barang”, “cara bayaran” functions as “payment method” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "e9e838f2c81783bf82be0626e80032c3e88a54e1be5426f7424c935858eccc96"
   },
   {
     "id": "l35-spark-gloss-561",
@@ -213,7 +239,8 @@
     "decision": "accept",
     "rationale": "In “Lina bertanya tentang cara bayaran serta pilihan penghantaran barang”, “penghantaran barang” functions as “goods delivery” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "02b9c7fd90af28df528894a311877492aae9314d68c39396c7bd5e7ab3ca3122"
   },
   {
     "id": "l35-spark-gloss-964",
@@ -221,7 +248,8 @@
     "decision": "accept",
     "rationale": "In “Lina memeriksa halaman dan meminta resit sebelum membuat pembelian”, “membuat pembelian” functions as “make a purchase” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "433acda58ed3492802f8f02cab5b142fe44626590e24db261dbfce4387a4a604"
   },
   {
     "id": "l35-spark-gloss-1063",
@@ -229,7 +257,8 @@
     "decision": "accept",
     "rationale": "In “Selepas membuat pembelian, dia menghantar mesej kepada kelab tentang buku yang sudah dibeli”, “membuat pembelian” functions as “make a purchase” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "b5f3635d55c332cbba1253c559c5d4283168602a264885c558ba8b338ac30d68"
   },
   {
     "id": "l36-spark-gloss-57",
@@ -237,7 +266,8 @@
     "decision": "accept",
     "rationale": "In “Pada hari pertama di pejabat baharu, Nabila tiba sebelum mesyuarat pagi”, “mesyuarat” functions as “meeting” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "31888628b275805636205832b261fc8fc5e728d84bdd4d6f34c1f1eaa3ac7dae"
   },
   {
     "id": "l36-spark-gloss-262",
@@ -245,7 +275,8 @@
     "decision": "accept",
     "rationale": "In “Di meja hadapan, seorang petugas menunjukkan tempat menyimpan fail dan menerangkan cara menempah bilik mesyuarat”, “mesyuarat” functions as “meeting” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "bdcc9f174cc84eafa480f03eccc940208f68f92827810882cd00e904b082dee6"
   },
   {
     "id": "l36-spark-gloss-395",
@@ -253,7 +284,8 @@
     "decision": "accept",
     "rationale": "In “Selepas memperkenalkan diri, dia menerima tugasan pertama untuk menyemak senarai jemputan”, “tugasan” functions as “task” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "04a05b445485e523dc8a977cc3d884e85f524eb82dadcf5bc92257ab018a2f6b"
   },
   {
     "id": "l36-spark-gloss-587",
@@ -261,7 +293,8 @@
     "decision": "accept",
     "rationale": "In “Dia menghantar e-mel ringkas kepada penyelaras dan menandakan perkara itu dalam senarai”, “e-mel” functions as “email” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "0927ffe9b344cdd0c56f941cd2ff26b1517a09430ab496145ec558c88abe19a0"
   },
   {
     "id": "l36-spark-gloss-668",
@@ -269,7 +302,8 @@
     "decision": "accept",
     "rationale": "In “Ketika mesyuarat bermula, penyelaras menjelaskan tarikh akhir dan membahagikan tugas kepada beberapa orang”, “mesyuarat” functions as “meeting” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "e1f04a77789b62c1773a6b217cb5fc5106b54f2034c2cc6cfeb6cb9eb825017d"
   },
   {
     "id": "l36-spark-gloss-710",
@@ -277,7 +311,8 @@
     "decision": "accept",
     "rationale": "In “Ketika mesyuarat bermula, penyelaras menjelaskan tarikh akhir dan membahagikan tugas kepada beberapa orang”, “tarikh akhir” functions as “deadline” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "dacf9e366c2e8f98024b33dbc1c408909f7dc8422368ec17ffeb0b1e7edada13"
   },
   {
     "id": "l36-spark-gloss-798",
@@ -285,7 +320,8 @@
     "decision": "accept",
     "rationale": "In “Nabila menawarkan diri untuk membantu menyusun fail selepas mesyuarat”, “membantu” functions as “help” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "f64b53fdc860cd6759d571ef49c661f0c3929bc63f3b8d0096d73ca18de6a637"
   },
   {
     "id": "l36-spark-gloss-829",
@@ -293,7 +329,8 @@
     "decision": "accept",
     "rationale": "In “Nabila menawarkan diri untuk membantu menyusun fail selepas mesyuarat”, “mesyuarat” functions as “meeting” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "099b613090f8de27d310c933de42d1ba657f6b4bd32ca67ba5374fa43d96c00c"
   },
   {
     "id": "l36-spark-gloss-878",
@@ -301,7 +338,8 @@
     "decision": "accept",
     "rationale": "In “Pada tengah hari dia menyemak jawapan e-mel yang diterima”, “e-mel” functions as “email” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "33d14ae10bf7eb3a92716f4dee7acfb89e60d142948b1da13293591ee21ed433"
   },
   {
     "id": "l36-spark-gloss-1075",
@@ -309,7 +347,8 @@
     "decision": "accept",
     "rationale": "In “Sebelum pulang, dia mencatat perkara yang sudah selesai dan perkara yang masih menunggu jawapan”, “selesai” functions as “finished” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "21e6076ca4ad6011f527e9eed170bfe63bba981abb31062c64204031df707dd5"
   },
   {
     "id": "l37-spark-gloss-112",
@@ -317,7 +356,8 @@
     "decision": "accept",
     "rationale": "In “Dia dan dua orang rakan mahu mengulang kaji pelajaran sebelum peperiksaan minggu depan”, “peperiksaan” functions as “exam” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "2e8d772f04a67c78f7d698288edaee6c9fde331e4d0baf4d37f606b0d02a6848"
   },
   {
     "id": "l37-spark-gloss-204",
@@ -325,7 +365,8 @@
     "decision": "accept",
     "rationale": "In “Mereka memilih meja yang jauh sedikit daripada pintu supaya boleh membaca dengan tenang”, “membaca” functions as “read” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "066f1e7f0775924ea97fc8ace4414adde2ef4ce7094affae776652366c2fdeb0"
   },
   {
     "id": "l37-spark-gloss-241",
@@ -333,7 +374,8 @@
     "decision": "accept",
     "rationale": "In “Farid membuka kerja rumah yang belum siap dan menulis dua soalan pada kertas”, “kerja rumah” functions as “homework” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "fd29cbbf2ab01cc1d29e0203535613f242e823c01b3e1ebf6d68ae114fd94c2d"
   },
   {
     "id": "l37-spark-gloss-273",
@@ -341,7 +383,8 @@
     "decision": "accept",
     "rationale": "In “Farid membuka kerja rumah yang belum siap dan menulis dua soalan pada kertas”, “menulis” functions as “write” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "5446554ac64a09e943f6775ffebccab437bef06bfe74546c7b46b6d400d53aed"
   },
   {
     "id": "l37-spark-gloss-285",
@@ -349,7 +392,8 @@
     "decision": "accept",
     "rationale": "In “Farid membuka kerja rumah yang belum siap dan menulis dua soalan pada kertas”, “soalan” functions as “question” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "6485a1a8f5158c5867f1b94b67b868b4da9af9f580ba517dabe4b20f951abbbe"
   },
   {
     "id": "l37-spark-gloss-338",
@@ -357,7 +401,8 @@
     "decision": "accept",
     "rationale": "In “Seorang rakannya sudah mempunyai jawapan bagi soalan pertama, tetapi mereka tidak pasti cara menerangkannya”, “jawapan” functions as “answer” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "6afb1f6c5fcc502acb2e2eb83664d864b70fc72b10947cf64b74fe92383e167c"
   },
   {
     "id": "l37-spark-gloss-351",
@@ -365,7 +410,8 @@
     "decision": "accept",
     "rationale": "In “Seorang rakannya sudah mempunyai jawapan bagi soalan pertama, tetapi mereka tidak pasti cara menerangkannya”, “soalan” functions as “question” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "1020bac731184ac921cfc0dccebee334375e7df230d3fbe8d61e3e4074695c6e"
   },
   {
     "id": "l37-spark-gloss-421",
@@ -373,7 +419,8 @@
     "decision": "accept",
     "rationale": "In “Mereka membaca petikan dalam buku teks sekali lagi dan mencari ayat yang membantu menjelaskan maksudnya”, “membaca” functions as “read” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "9f15859e6148166e1888e76f3ba563c6518633ce676ffcafce76f62c1ed576ff"
   },
   {
     "id": "l37-spark-gloss-525",
@@ -381,7 +428,8 @@
     "decision": "accept",
     "rationale": "In “Untuk soalan kedua, mereka membandingkan nota masing-masing”, “soalan” functions as “question” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "6bc8ef5ae981602f2ab111304297d5e3ac5dc1d77244578f25bd5565ed2ba065"
   },
   {
     "id": "l37-spark-gloss-724",
@@ -389,7 +437,8 @@
     "decision": "accept",
     "rationale": "In “Dia menambah langkah itu dan meminta rakannya menyemak semula jawapan”, “jawapan” functions as “answer” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "4435c1df2d35ee28b1e9ebf4be9b6b37e25f07babced0863be8260d7f9631550"
   },
   {
     "id": "l37-spark-gloss-787",
@@ -397,7 +446,8 @@
     "decision": "accept",
     "rationale": "In “Selepas berehat sebentar, mereka berlatih menerangkan jawapan dengan kata-kata sendiri”, “jawapan” functions as “answer” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "41b608de10c3e29d6c6dc282d309d0cf7a9679c9929d939eb2b6038f31d6438b"
   },
   {
     "id": "l37-spark-gloss-948",
@@ -405,7 +455,8 @@
     "decision": "accept",
     "rationale": "In “Sebelum meninggalkan perpustakaan, setiap orang menulis satu perkara yang sudah difahami dan satu perkara yang masih perlu dipelajari”, “menulis” functions as “write” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "a1556f811098bd6ce8c63e667bff3a6f49efd6d01e116a7e6e935976408b8314"
   },
   {
     "id": "l37-spark-gloss-1154",
@@ -413,7 +464,8 @@
     "decision": "accept",
     "rationale": "In “Di rumah, Farid cuba menjawab soalan kedua tanpa melihat nota”, “soalan” functions as “question” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "409f26aecbfeefb2b913902f6a20297e023fb1ed5f05c449b4ecb1c556eabb66"
   },
   {
     "id": "l37-spark-gloss-1220",
@@ -421,7 +473,8 @@
     "decision": "accept",
     "rationale": "In “Dia dapat menerangkan sebahagian jawapan tetapi terlupa satu istilah”, “jawapan” functions as “answer” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "f94c3e0308d62664fe867639d9b51eaed423bc53d17469b9ff907decf0fced1b"
   },
   {
     "id": "l38-spark-gloss-235",
@@ -429,7 +482,8 @@
     "decision": "accept",
     "rationale": "In “Ravi menyemak tempoh setiap syif dan mencatat masa rehat di antara kedua-duanya”, “tempoh” functions as “duration” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "1761b5a16fa1933597899f5537b5f55b40069dd212719ac4c049ba83ba23d06b"
   },
   {
     "id": "l38-spark-gloss-379",
@@ -437,7 +491,8 @@
     "decision": "accept",
     "rationale": "In “Apabila dia membandingkan jadual dengan kalendar belajar, dia mendapati satu sesi perbincangan kelas bertindih dengan syif petang”, “sesi” functions as “session” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "1a876dd0f4d3552d75720289bba002afba5aaf22d619b7a210b6fbd7ada48405"
   },
   {
     "id": "l39-spark-gloss-57",
@@ -445,7 +500,8 @@
     "decision": "accept",
     "rationale": "In “Maya dan rakan sepasukannya sedang merancang kerja untuk bulan depan”, “bulan depan” functions as “next month” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "42364665b67e0f0c9b61e75833b346c7179e857fe6fe3c6c73fd6abcdbc9fafe"
   },
   {
     "id": "l39-spark-gloss-363",
@@ -453,7 +509,8 @@
     "decision": "accept",
     "rationale": "In “Kemudian mereka berbincang tentang bahan yang perlu ditulis serta siapa yang akan menyemak draf”, “akan” functions as “will” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "e07579af5c2ee42634902c7ec52e5f50e33e769f22c28230b31e63f12cc64d6d"
   },
   {
     "id": "l39-spark-gloss-496",
@@ -461,7 +518,8 @@
     "decision": "accept",
     "rationale": "In “Seorang rakan berniat menyediakan contoh latihan, tetapi dia hanya boleh mula selepas peperiksaan”, “berniat” functions as “intend” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "b36b89a7ef88ef5e4d9938c4f6913bbdeca1734e11dca9e7a5215a5ae5b7e486"
   },
   {
     "id": "l39-spark-gloss-702",
@@ -469,7 +527,8 @@
     "decision": "accept",
     "rationale": "In “Jika bilik belum disahkan, mereka akan menyediakan pilihan tempat yang lain”, “akan” functions as “will” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "7c505d6e763a9c7a2f41353d9edf6dc3854b663cf258ade37493e87659945589"
   },
   {
     "id": "l39-spark-gloss-750",
@@ -477,7 +536,8 @@
     "decision": "accept",
     "rationale": "In “Maya berharap semua orang dapat memberi maklum balas dengan segera apabila menerima jadual”, “berharap” functions as “hope” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "1427b495980d14f615d3ae1fe30ab0dba78277c5cdfecb51be0dde9312648720"
   },
   {
     "id": "l39-spark-gloss-805",
@@ -485,7 +545,8 @@
     "decision": "accept",
     "rationale": "In “Maya berharap semua orang dapat memberi maklum balas dengan segera apabila menerima jadual”, “segera” functions as “soon or promptly” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "904ff7116cb1cc6d057ea13bff862b72e6b483ef4d1d602972476186e3fbaf52"
   },
   {
     "id": "l40-spark-gloss-240",
@@ -493,7 +554,8 @@
     "decision": "accept",
     "rationale": "In “Hana mahu menyemak konteks setiap contoh supaya penerangan mereka lebih jelas”, “supaya” functions as “so that” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "752805a42830cb70437f4c1d3478cdc37c6b93a3329e60ce8fe9c3ebbbc9e0d4"
   },
   {
     "id": "l40-spark-gloss-381",
@@ -501,7 +563,8 @@
     "decision": "accept",
     "rationale": "In “Hana menjelaskan bahawa langkah itu mungkin menyebabkan mereka perlu membetulkan banyak ayat kemudian”, “mungkin” functions as “possible or perhaps” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "f1157c949666776b7234002f2c6683c67c8199d259565882d235e925621a210a"
   },
   {
     "id": "l40-spark-gloss-408",
@@ -509,7 +572,8 @@
     "decision": "accept",
     "rationale": "In “Hana menjelaskan bahawa langkah itu mungkin menyebabkan mereka perlu membetulkan banyak ayat kemudian”, “perlu” functions as “need” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "e7b1b22b945e1c98c8a735bca018e7bdb4360d81ce8a82d6e5d8d2762b376ac5"
   },
   {
     "id": "l40-spark-gloss-683",
@@ -517,7 +581,8 @@
     "decision": "accept",
     "rationale": "In “Guru mengingatkan bahawa setiap kesimpulan perlu disertakan sebab yang boleh diterangkan kepada pembaca”, “perlu” functions as “need” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "d21e894e823728bec1233c03df08afe90fa2c2c6ca1486e22c76507b26028726"
   },
   {
     "id": "l40-spark-gloss-700",
@@ -525,7 +590,8 @@
     "decision": "accept",
     "rationale": "In “Guru mengingatkan bahawa setiap kesimpulan perlu disertakan sebab yang boleh diterangkan kepada pembaca”, “sebab” functions as “reason” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "019df9f949659623244e64777ff6fe68d72fb9a105502bee015d05de992cde48"
   },
   {
     "id": "l40-spark-gloss-780",
@@ -533,7 +599,8 @@
     "decision": "accept",
     "rationale": "In “Kumpulan itu mencatat perkara yang penting dan membezakan maklumat yang sudah pasti daripada andaian mereka sendiri”, “penting” functions as “important” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "d72c6b637a7d298096e525b548d6622be459bd722144dff70e68a550564433af"
   },
   {
     "id": "l40-spark-gloss-876",
@@ -541,7 +608,8 @@
     "decision": "accept",
     "rationale": "In “Bahagian yang sukar ditulis sebagai soalan untuk dibincangkan semula”, “sukar” functions as “difficult” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "f4adfd882519707aa155976413e3a851eb40c2232fd6988c5cd6541f6a7e3132"
   },
   {
     "id": "l40-spark-gloss-1077",
@@ -549,7 +617,8 @@
     "decision": "accept",
     "rationale": "In “Hana menulis ringkasan keputusan dalam buku nota dan menghantarnya kepada kumpulan supaya setiap orang tahu apa yang perlu disiapkan sebelum pertemuan seterusnya”, “supaya” functions as “so that” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "685330714ad0f35f5c4e451b2ed761d5dea64de254264dc0185054e2a049b44e"
   },
   {
     "id": "l40-spark-gloss-1111",
@@ -557,7 +626,8 @@
     "decision": "accept",
     "rationale": "In “Hana menulis ringkasan keputusan dalam buku nota dan menghantarnya kepada kumpulan supaya setiap orang tahu apa yang perlu disiapkan sebelum pertemuan seterusnya”, “perlu” functions as “need” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "9ba0674f765b576ba44bc60c5ee6352c944ce4d0e4ac26d28080b08fde5e1816"
   },
   {
     "id": "l41-spark-gloss-911",
@@ -565,7 +635,8 @@
     "decision": "accept",
     "rationale": "In “Selepas semua peserta mendaftar, Azlan mengucapkan terima kasih atas sokongan pasukan”, “sokongan” functions as “support” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "120c228d69de5efaa6ef51129c33c1d9a778c328a590f5bd97ad002be56aa76c"
   },
   {
     "id": "l42-spark-gloss-18",
@@ -573,7 +644,8 @@
     "decision": "accept",
     "rationale": "In “Aisha menyediakan laporan ringkas sebelum menyerahkan kerja kepada pasukan petang”, “laporan” functions as “report” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "9027243a0f80828cf201e0391d8de602835d753de7206f97e8751fe5f86e39c9"
   },
   {
     "id": "l42-spark-gloss-135",
@@ -581,7 +653,8 @@
     "decision": "accept",
     "rationale": "In “Dia membuka jadual dan memeriksa perkara yang sudah siap sejak pagi”, “siap” functions as “finished” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "fcdb77bded2fd060dbbd04be1c60d46c7dc7054de91805990de2b2f115b360da"
   },
   {
     "id": "l42-spark-gloss-193",
@@ -589,7 +662,8 @@
     "decision": "accept",
     "rationale": "In “Dua senarai telah disemak dan satu e-mel sudah dihantar kepada penyelaras”, “sudah” functions as “already” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "37a610323f5cf549940d24faee95f414321f9a5d085725b3a8defa9b752aa28e"
   },
   {
     "id": "l42-spark-gloss-266",
@@ -597,7 +671,8 @@
     "decision": "accept",
     "rationale": "In “Namun jawapan tentang penggunaan bilik masih belum diterima”, “masih” functions as “still” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "b37c5d4e7a28709a0782e3e8baa9da3870f56e535481448c096def680a401801"
   },
   {
     "id": "l42-spark-gloss-272",
@@ -605,7 +680,8 @@
     "decision": "accept",
     "rationale": "In “Namun jawapan tentang penggunaan bilik masih belum diterima”, “belum” functions as “not yet” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "60dd3ef61982f60509f0710671a3254df362d966d24c5fc5971c2a654add3712"
   },
   {
     "id": "l42-spark-gloss-325",
@@ -613,7 +689,8 @@
     "decision": "accept",
     "rationale": "In “Aisha menandakan perkara itu sebagai belum selesai supaya pasukan seterusnya tahu apa yang perlu disusuli”, “belum” functions as “not yet” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "12597b22789acf598327c5ee743279bf267e810faf7865558af21a2da0a268be"
   },
   {
     "id": "l42-spark-gloss-539",
@@ -621,7 +698,8 @@
     "decision": "accept",
     "rationale": "In “Seorang rakan bertanya sama ada kerja mencetak bahan sudah bermula”, “sudah” functions as “already” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "ea21f9f4a0fc41531e2395017179961cab36dc6eaeb009d182332c21190d3093"
   },
   {
     "id": "l42-spark-gloss-584",
@@ -629,7 +707,8 @@
     "decision": "accept",
     "rationale": "In “Aisha menjelaskan bahawa draf hampir siap, tetapi nama dua peserta masih perlu disahkan”, “hampir” functions as “nearly” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "9114819429a46b132a1be9cf26a5cd3844d1faf480791c9f2380fd50f3885281"
   },
   {
     "id": "l42-spark-gloss-591",
@@ -637,7 +716,8 @@
     "decision": "accept",
     "rationale": "In “Aisha menjelaskan bahawa draf hampir siap, tetapi nama dua peserta masih perlu disahkan”, “siap” functions as “finished” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "f1c462eed1353f988dd8cd409021531df60f15741363849d181339c7f8597cbe"
   },
   {
     "id": "l42-spark-gloss-621",
@@ -645,7 +725,8 @@
     "decision": "accept",
     "rationale": "In “Aisha menjelaskan bahawa draf hampir siap, tetapi nama dua peserta masih perlu disahkan”, “masih” functions as “still” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "abc8d47d24a7e73298cedf0c176218151031d44f9e8bca4969617936eea832fe"
   },
   {
     "id": "l42-spark-gloss-805",
@@ -653,7 +734,8 @@
     "decision": "accept",
     "rationale": "In “Sementara itu, Aisha menyusun nota mengikut urutan kerja dan membuang salinan jadual yang sudah lapuk daripada folder kerja bersama”, “sudah” functions as “already” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "a52334cc662d9f345df4fc69a9a78cc598717937e589d8cf3a500be1e9c9e18e"
   },
   {
     "id": "l42-spark-gloss-886",
@@ -661,7 +743,8 @@
     "decision": "accept",
     "rationale": "In “Pada akhir waktu bertugas dia membaca laporan sekali lagi bersama rakannya”, “laporan” functions as “report” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "c8ee695f8acda829b7162c505233bf44f48cc652fbc2f048fe796984f84b2af0"
   },
   {
     "id": "l42-spark-gloss-960",
@@ -669,7 +752,8 @@
     "decision": "accept",
     "rationale": "In “Mereka memastikan setiap tugas yang belum selesai mempunyai orang yang akan menghubungi penyelaras”, “belum” functions as “not yet” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "6a812677924d88c6544d9a02b45ba15d380c4d56099c8e657b0781d6b4924d4a"
   },
   {
     "id": "l42-spark-gloss-1051",
@@ -677,7 +761,8 @@
     "decision": "accept",
     "rationale": "In “Aisha kemudian menyerahkan laporan dan menyimpan salinan catatan untuk perbincangan pasukan minggu depan”, “laporan” functions as “report” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "57aadf069e4a2ab33b086a6656ee397de0741625ab9973f3617c540792d4466e"
   },
   {
     "id": "l42-spark-gloss-1187",
@@ -685,7 +770,8 @@
     "decision": "accept",
     "rationale": "In “Pasukan petang meminta penjelasan tentang satu nama yang belum disahkan”, “belum” functions as “not yet” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "2d3a6480b57f80068111444c1adbb7d316733d2b2625bfe5d10b15bc4dbb70d0"
   },
   {
     "id": "l42-spark-gloss-1334",
@@ -693,7 +779,8 @@
     "decision": "accept",
     "rationale": "In “Mereka bersetuju untuk menghubungi penyelaras sekali lagi jika jawapan masih belum tiba sebelum waktu mencetak”, “masih” functions as “still” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "b3e7663a0cc45fd277b3266cd59b5fdd8edaee456f462beddd0bb2a614d8b5a9"
   },
   {
     "id": "l42-spark-gloss-1340",
@@ -701,7 +788,8 @@
     "decision": "accept",
     "rationale": "In “Mereka bersetuju untuk menghubungi penyelaras sekali lagi jika jawapan masih belum tiba sebelum waktu mencetak”, “belum” functions as “not yet” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "7571ef15e3b9430d501fda9e3c5c04af8c68b16375db4ca51a867f59ba9bef59"
   },
   {
     "id": "l43-spark-gloss-107",
@@ -709,7 +797,8 @@
     "decision": "accept",
     "rationale": "In “Penganjur membawa senarai tugas dan meminta setiap orang memilih kerja yang sesuai”, “Penganjur” functions as “organizer” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "0a48d6f50cec596f036fedb5371c452ea3a4c01b02c4d9bb91890b26cd5bdf31"
   },
   {
     "id": "l43-spark-gloss-195",
@@ -717,7 +806,8 @@
     "decision": "accept",
     "rationale": "In “Ada sukarelawan yang menyusun kerusi, manakala yang lain menampal tanda arah di pintu masuk”, “sukarelawan” functions as “volunteer” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "8dcd052014edca0e7fc50fa6a30491767b96e25600eb9b1cb18ca56bd8324bf6"
   },
   {
     "id": "l43-spark-gloss-464",
@@ -725,7 +815,8 @@
     "decision": "accept",
     "rationale": "In “Seorang petugas menunjukkan meja pendaftaran dan menerangkan tempat acara akan berlangsung”, “tempat acara” functions as “event venue” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "4665592e23e734266b219fc03acbf7a67849d2145f1d9a51123aca937ab2b467"
   },
   {
     "id": "l43-spark-gloss-944",
@@ -733,7 +824,8 @@
     "decision": "accept",
     "rationale": "In “Selepas acara tamat, semua sukarelawan memeriksa dewan bersama”, “acara” functions as “event” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "6d821b5b2bc53190800f9427e24f1b9b496823ffcf1ecd15329a4e067c3463f5"
   },
   {
     "id": "l43-spark-gloss-963",
@@ -741,7 +833,8 @@
     "decision": "accept",
     "rationale": "In “Selepas acara tamat, semua sukarelawan memeriksa dewan bersama”, “sukarelawan” functions as “volunteer” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "9f6083e55ade9758d64512c0068455127d7dc613c9b17b6a5a45b3418cccd4ab"
   },
   {
     "id": "l43-spark-gloss-1290",
@@ -749,7 +842,8 @@
     "decision": "accept",
     "rationale": "In “Sebelum keluar, dia menulis nama pada senarai sukarelawan dan bertanya sama ada buku yang dipinjam boleh dipulangkan pada hari biasa”, “sukarelawan” functions as “volunteer” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "d2a88bc39600b5d8c81e5980b963e27567c40bd831ae46d39de238797d7fbd1e"
   },
   {
     "id": "l44-spark-gloss-161",
@@ -757,7 +851,8 @@
     "decision": "accept",
     "rationale": "In “Dia mahu datang, tetapi belum pasti sama ada adiknya boleh menjaga kedai pada waktu tersebut”, “datang” functions as “come” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "7ccc49dee4b070ddb24d7fbba96b1ae50be65cdb71061675d471f6e703d23d9b"
   },
   {
     "id": "l44-spark-gloss-349",
@@ -765,7 +860,8 @@
     "decision": "accept",
     "rationale": "In “Ketua kelab membalas bahawa tetamu boleh datang apabila mempunyai masa lapang”, “datang” functions as “come” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "9981fe8becf64a8c83abcc6921e47fecb0f1a87b761ccc9b49b156534beed30a"
   },
   {
     "id": "l44-spark-gloss-489",
@@ -773,7 +869,8 @@
     "decision": "accept",
     "rationale": "In “Dia menerima jemputan tersebut dan bertanya sama ada perlu membawa makanan”, “menerima jemputan” functions as “accept an invitation” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "6fbe3caaabe9fbf557db5f78e474976a9e6efac05f172be33490c75cbd45ff65"
   },
   {
     "id": "l44-spark-gloss-746",
@@ -781,7 +878,8 @@
     "decision": "accept",
     "rationale": "In “Kawannya terpaksa menolak jemputan kerana perlu menemani keluarganya”, “menolak jemputan” functions as “decline an invitation” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "e8c8e906f80f00007c5b2e1ed34d433a3da65590bf29ae8a4d5de937f4904ed3"
   },
   {
     "id": "l45-spark-gloss-212",
@@ -789,7 +887,8 @@
     "decision": "accept",
     "rationale": "In “Ketika Farah keluar dari rumah, langit kelihatan mendung”, “mendung” functions as “cloudy” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "200dcb0db34e1d1cb4b9544ffabbdae3fd95008a9e89b7a943b79ae71ba719b2"
   },
   {
     "id": "l45-spark-gloss-234",
@@ -797,7 +896,8 @@
     "decision": "accept",
     "rationale": "In “Dia menyemak ramalan cuaca pada telefon dan membawa payung di dalam beg”, “ramalan cuaca” functions as “weather forecast” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "b18e989701a7acf920fdb00797a5001f4a55340a242361831628ee4f843a3e6a"
   },
   {
     "id": "l45-spark-gloss-273",
@@ -805,7 +905,8 @@
     "decision": "accept",
     "rationale": "In “Dia menyemak ramalan cuaca pada telefon dan membawa payung di dalam beg”, “payung” functions as “umbrella” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "2bc60d744a1c25d741d38fc47da5523c843bd8b76ffa7365eef74ff7905131f0"
   },
   {
     "id": "l45-spark-gloss-732",
@@ -813,7 +914,8 @@
     "decision": "accept",
     "rationale": "In “Sementara itu, angin bertiup kuat dan beberapa titis hujan mula turun”, “hujan” functions as “rain” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "792e805d9bc5a853138afd5d40653448bfb666f4e73db964bd0810662880a3e4"
   },
   {
     "id": "l45-spark-gloss-1033",
@@ -821,7 +923,8 @@
     "decision": "accept",
     "rationale": "In “Mereka mendengar cerita bersama sehingga hujan berhenti”, “hujan” functions as “rain” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "e44b70eac7a6b5d206c1819c38492d0ace295ac314fb8ec4fcacdd88b8edeac2"
   },
   {
     "id": "l45-spark-gloss-1341",
@@ -829,7 +932,8 @@
     "decision": "accept",
     "rationale": "In “Farah mahu memastikan buku kekal kering pada hari hujan yang lain”, “hujan” functions as “rain” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "75180571c73ac7006bfd7c28a08fc891f589a0e4e736ec34b1b1f3dfcf5b56b7"
   },
   {
     "id": "l46-spark-gloss-449",
@@ -837,7 +941,8 @@
     "decision": "accept",
     "rationale": "In “Mereka berbincang dengan petugas sekolah tentang pilihan lain”, “pilihan lain” functions as “alternative” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "1cd476be9f3feb53c013beb4a5bcbd534da349ae1f694538f4e34a2b53f8f448"
   },
   {
     "id": "l46-spark-gloss-667",
@@ -845,7 +950,8 @@
     "decision": "accept",
     "rationale": "In “Selepas tempat baharu disahkan, dia menerangkan bahawa acara akan diadakan di dalam dewan kerana cuaca”, “tempat baharu” functions as “new venue” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "706c3778d90068d24db63ba33749b794e43b16afb608b6a47992224f4a248039"
   },
   {
     "id": "l46-spark-gloss-749",
@@ -853,7 +959,8 @@
     "decision": "accept",
     "rationale": "In “Selepas tempat baharu disahkan, dia menerangkan bahawa acara akan diadakan di dalam dewan kerana cuaca”, “kerana cuaca” functions as “due to weather” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "49ed5f3737f36f5b088be4ff749bc738978976ec041299409c927fcee452affc"
   },
   {
     "id": "l46-spark-gloss-1125",
@@ -861,7 +968,8 @@
     "decision": "accept",
     "rationale": "In “Pada petang tersebut, pasukan menyusun meja di dewan dan meletakkan tanda arah di luar”, “di luar” functions as “outdoors” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "0995304ffb25c79e2a96536cc69c5b6f5a5a8d15746b7751d266dc3ef8f92d2f"
   },
   {
     "id": "l47-spark-gloss-155",
@@ -869,7 +977,8 @@
     "decision": "accept",
     "rationale": "In “Selepas beberapa lama dia berasa letih dan meminta izin untuk berehat sebentar”, “berehat” functions as “rest” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "8fe8c7c5aae8e9bf4f1891b71c4e764956259030c1087be5a355b1d483515715"
   },
   {
     "id": "l47-spark-gloss-200",
@@ -877,7 +986,8 @@
     "decision": "accept",
     "rationale": "In “Ketua kumpulan menunjukkan ruang senyap di sebelah pejabat”, “ruang senyap” functions as “quiet space” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "60a0598fe3b0c6bf2c492c185fe8e2ba3c9f27c01c9312b1abc76ed2e3fe98d1"
   },
   {
     "id": "l47-spark-gloss-267",
@@ -885,7 +995,8 @@
     "decision": "accept",
     "rationale": "In “Nabil duduk di situ dan mengambil rehat minum air sebelum kembali kepada kumpulannya”, “rehat minum air” functions as “water break” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "6895880e840137a24d4c07d73560f4aa8135c4d811fd4630e530fc0b74a3abcd"
   },
   {
     "id": "l47-spark-gloss-380",
@@ -893,7 +1004,8 @@
     "decision": "accept",
     "rationale": "In “Seorang tetamu yang baru tiba memberitahu petugas bahawa dia kurang sihat dan mahu duduk”, “kurang sihat” functions as “unwell” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "31af403712a5929c4b9aaf9db9c346ac5ca68bc30e477741da54ee74cc986d8e"
   },
   {
     "id": "l47-spark-gloss-496",
@@ -901,7 +1013,8 @@
     "decision": "accept",
     "rationale": "In “Petugas menunjukkan tempat yang sesuai untuk menunggu dan bertanya sama ada tetamu itu memerlukan bantuan”, “memerlukan bantuan” functions as “require help” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "adf1e0193312f24951dda25f81b4ab7a286ac087b9fcfbe2d445635e4ee14c43"
   },
   {
     "id": "l47-spark-gloss-708",
@@ -909,7 +1022,8 @@
     "decision": "accept",
     "rationale": "In “Kemudian seorang pengunjung bertanya tentang pintu masuk yang mudah diakses”, “pintu masuk yang mudah diakses” functions as “accessible entrance” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "e5653de8ee72beca18c5281e5553270e88433ecd5851791b5856f4c617dd8508"
   },
   {
     "id": "l48-spark-gloss-114",
@@ -917,7 +1031,8 @@
     "decision": "accept",
     "rationale": "In “Petugas meminta penerangan tentang warna dan bentuk beg itu”, “penerangan” functions as “description” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "cfd65bc0d956b4600faf5b4038dc41e872f51e17089f4ba811040d0693380bc3"
   },
   {
     "id": "l48-spark-gloss-268",
@@ -925,7 +1040,8 @@
     "decision": "accept",
     "rationale": "In “Dia juga memberikan butiran lokasi tempat dia duduk ketika pertemuan berlangsung”, “lokasi” functions as “location” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "4a1a6d6fd5878d0f7ed985fd79361778248711c984099da9b8f1dab84a102558"
   },
   {
     "id": "l48-spark-gloss-1231",
@@ -933,7 +1049,8 @@
     "decision": "accept",
     "rationale": "In “Dia menyimpan nombor itu bersama nota tentang lokasi pejabat supaya mudah menghubungi petugas jika ada barang yang tertinggal pada masa lain”, “lokasi” functions as “location” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "357a808c15f7af25b451aa18ab68bbf0d7e942761de57bba4ee44c8197028c55"
   },
   {
     "id": "l49-spark-gloss-31",
@@ -941,7 +1058,8 @@
     "decision": "accept",
     "rationale": "In “Ketua kelab membaca menghantar peringatan kepada ahli tentang acara sukarelawan pada pagi Sabtu”, “peringatan” functions as “reminder” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "b55de94dd9fecc9357d27717f80665d4dd30c1171d7a8968e4aae58b342a7b49"
   },
   {
     "id": "l49-spark-gloss-109",
@@ -949,7 +1067,8 @@
     "decision": "accept",
     "rationale": "In “Dia meminta peserta mendaftar sebelum hari Khamis supaya pasukan boleh menyediakan kerusi yang cukup”, “peserta” functions as “participant” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "a2d3e14d2900d65e03e4637538f0c08ff7f383a868c3df8c635338974c96da1f"
   },
   {
     "id": "l49-spark-gloss-285",
@@ -957,7 +1076,8 @@
     "decision": "accept",
     "rationale": "In “Dalam mesej balasan, ketua menerangkan bahawa tempat berkumpul ialah di hadapan dewan sekolah”, “tempat berkumpul” functions as “meeting point” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "bf642ca82bbd3f2407da12d578d4c4e189e8fb937b2e4a06fcfd6c35dacd8cec"
   },
   {
     "id": "l49-spark-gloss-334",
@@ -965,7 +1085,8 @@
     "decision": "accept",
     "rationale": "In “Masa mula ditetapkan pada pukul sembilan pagi dan aktiviti akan tamat sebelum tengah hari”, “Masa mula” functions as “start time” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "0a3ef2a5598b76a53f5a34d8d5dd7eaab6aaeb71a23441d6662ef071d640b85f"
   },
   {
     "id": "l49-spark-gloss-432",
@@ -973,7 +1094,8 @@
     "decision": "accept",
     "rationale": "In “Setiap peserta diminta membawa botol air sendiri”, “peserta” functions as “participant” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "a9d31675e74d3b6562716d7948a80aaba792d5a1267378a3dbf2486e536396a9"
   },
   {
     "id": "l49-spark-gloss-654",
@@ -981,7 +1103,8 @@
     "decision": "accept",
     "rationale": "In “Petugas membahagikan peserta kepada beberapa kumpulan kecil”, “peserta” functions as “participant” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "29e9233b1b3666424529a641c08bd9687e5e851b527fdcb5efbeca3ccd271cbc"
   },
   {
     "id": "l49-spark-gloss-678",
@@ -989,7 +1112,8 @@
     "decision": "accept",
     "rationale": "In “Petugas membahagikan peserta kepada beberapa kumpulan kecil”, “kumpulan” functions as “group” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "f8cffba3df03a7753c7f4e0761f04879e24179e6b18157a8315f5233b4202f0e"
   },
   {
     "id": "l49-spark-gloss-694",
@@ -997,7 +1121,8 @@
     "decision": "accept",
     "rationale": "In “Kumpulan Lina membantu menyusun buku untuk dibaca bersama kanak-kanak”, “Kumpulan” functions as “group” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "b2596cc66067ba9cfa186d222dfef701ece96c4a7bc63bece157de95854040bc"
   },
   {
     "id": "l49-spark-gloss-765",
@@ -1005,7 +1130,8 @@
     "decision": "accept",
     "rationale": "In “Kumpulan lain menyediakan tanda arah dan memeriksa laluan masuk”, “Kumpulan” functions as “group” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "93b39ab79f6d43397852baa800e7c9f30f318f4343b9722224a7775ffd84f25a"
   },
   {
     "id": "l49-spark-gloss-844",
@@ -1013,7 +1139,8 @@
     "decision": "accept",
     "rationale": "In “Selepas semua peserta hadir, ketua mengulang rancangan supaya setiap kumpulan tahu tugas masing-masing”, “peserta” functions as “participant” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "799aa4d6fa28dee0fabad9a7d58e164ec543f9d921894be572ea5a9428ca2618"
   },
   {
     "id": "l49-spark-gloss-899",
@@ -1021,7 +1148,8 @@
     "decision": "accept",
     "rationale": "In “Selepas semua peserta hadir, ketua mengulang rancangan supaya setiap kumpulan tahu tugas masing-masing”, “kumpulan” functions as “group” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "4fab2ab04192b4757375ebf4cda42fad278b50ae5e8ff6a892996910e6db0426"
   },
   {
     "id": "l49-spark-gloss-1142",
@@ -1029,7 +1157,8 @@
     "decision": "accept",
     "rationale": "In “Ketua mengucapkan terima kasih kepada semua peserta dan meminta mereka menyemak mesej jika mahu menyertai pertemuan seterusnya”, “peserta” functions as “participant” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "49bd031c91fbe5d746c38d5b2aac21ca998a7df0d912f7aa83f0ce0a498a6950"
   },
   {
     "id": "l50-spark-gloss-134",
@@ -1037,7 +1166,8 @@
     "decision": "accept",
     "rationale": "In “Dia baru tiba bersama adiknya selepas perjalanan dengan kereta api dari utara”, “perjalanan” functions as “trip” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "383d36a34ce7dcfc5656935eb1c13f67364c13980719f5b96f051e9e13b7ea7d"
   },
   {
     "id": "l50-spark-gloss-226",
@@ -1045,7 +1175,8 @@
     "decision": "accept",
     "rationale": "In “Petugas meminta nama yang digunakan semasa membuat tempahan”, “tempahan” functions as “booking” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "fa253b2002beb2cd4895719f9059d39d04ae355c0b80eb6cc01c8d7ff19bedf5"
   },
   {
     "id": "l50-spark-gloss-316",
@@ -1053,7 +1184,8 @@
     "decision": "accept",
     "rationale": "In “Lina menunjukkan mesej pengesahan di telefon dan menerangkan bahawa mereka akan menginap selama tiga malam”, “menginap” functions as “stay overnight” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "66cb6a157667af17c8ff501a0088fe63d28e29048dde470c8b60e2fc9c8a8876"
   },
   {
     "id": "l50-spark-gloss-544",
@@ -1061,7 +1193,8 @@
     "decision": "accept",
     "rationale": "In “Katanya, tetamu boleh turun selepas pukul tujuh pagi”, “tetamu” functions as “guest” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "4f3c04f0df6f74c57f3ddef39ab8f845bc3052816889fbd5545c44ed6cb0c117"
   },
   {
     "id": "l50-spark-gloss-626",
@@ -1069,7 +1202,8 @@
     "decision": "accept",
     "rationale": "In “Lina kemudian bertanya tentang waktu daftar masuk kerana mereka masih awal”, “daftar masuk” functions as “check in” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "07401bc7d74db2d608468aa59a7dc34b497e33774898a66c60b6e1dd9dd82b2c"
   },
   {
     "id": "l50-spark-gloss-977",
@@ -1077,7 +1211,8 @@
     "decision": "accept",
     "rationale": "In “Apabila petugas memanggil namanya, dia kembali ke kaunter untuk menerima kunci bilik”, “kunci bilik” functions as “room key” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "b086794480429da7a811a3680a9c075031546d3312270c8ae08b7ea555999999"
   },
   {
     "id": "l50-spark-gloss-1028",
@@ -1085,7 +1220,8 @@
     "decision": "accept",
     "rationale": "In “Sebelum naik, dia bertanya bila perlu daftar keluar pada hari terakhir”, “daftar keluar” functions as “check out” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "e0e10077e59038680b23357fe4f1170aa3a30d73dfbbff83565974a83ae1af4b"
   },
   {
     "id": "l51-spark-gloss-100",
@@ -1093,7 +1229,8 @@
     "decision": "accept",
     "rationale": "In “Dia menghampiri kaunter bantuan dan menunjukkan tiket kepada petugas”, “kaunter bantuan” functions as “help desk” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "c88d94136b3ff98cc2fc32d0b6b9b7b1a353f083883d6dc79cfc52b0d0690412"
   },
   {
     "id": "l51-spark-gloss-302",
@@ -1101,7 +1238,8 @@
     "decision": "accept",
     "rationale": "In “Amir bertanya sama ada dia boleh mendapatkan tiket pengganti untuk perjalanan pada waktu malam”, “pengganti” functions as “replacement” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "48f081ff94a288d92aff2b8424778d834c7a8d79c06f917891322872defb0fe1"
   },
   {
     "id": "l51-spark-gloss-521",
@@ -1109,7 +1247,8 @@
     "decision": "accept",
     "rationale": "In “Petugas meminta nombor rujukan laporan supaya dia boleh bertanya semula kemudian”, “nombor rujukan” functions as “reference number” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "407cf8078db152b40845ddd8126178dea0d6e9e20e09ba782956315b21884490"
   },
   {
     "id": "l51-spark-gloss-982",
@@ -1117,7 +1256,8 @@
     "decision": "accept",
     "rationale": "In “Amir menghantar mesej kepada keluarganya untuk menerangkan sebab dia akan tiba lewat”, “lewat” functions as “late” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "790d1aa273f533e6da20c1c4dee958da99d983f96852da276c8d85c6ab9a5aaf"
   },
   {
     "id": "l52-spark-gloss-92",
@@ -1125,7 +1265,8 @@
     "decision": "accept",
     "rationale": "In “Minggu lepas dia melawat sebuah muzium bersama sepupunya”, “Minggu lepas” functions as “last week” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "d518abbf05b8cf96f5f13d0fa999eaac819a3c8762757727e9cfd781fe1e24e6"
   },
   {
     "id": "l52-spark-gloss-109",
@@ -1133,7 +1274,8 @@
     "decision": "accept",
     "rationale": "In “Minggu lepas dia melawat sebuah muzium bersama sepupunya”, “melawat” functions as “visited” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "3d090581e01d5274524d7a1dc5df2e6e926c7550852852a07f64946242953060"
   },
   {
     "id": "l52-spark-gloss-225",
@@ -1141,7 +1283,8 @@
     "decision": "accept",
     "rationale": "In “Dalam catatan itu dia mula bercerita tentang cara mereka bertemu di stesen lebih awal daripada waktu yang dijanjikan”, “lebih awal” functions as “earlier” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "e0ffc2f971a602aa4303f9d1f2b0eb69a44fa748f3a963088b94f5e393662202"
   },
   {
     "id": "l52-spark-gloss-387",
@@ -1149,7 +1292,8 @@
     "decision": "accept",
     "rationale": "In “Sepanjang perjalanan Farah melihat gerai kecil yang menjual buah dan beberapa kedai yang baru dibuka”, “melihat” functions as “saw” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "8881220df4d94765c97ef3f53465e5e31a8e362535afd3fafb7a71d4b71497ca"
   },
   {
     "id": "l52-spark-gloss-777",
@@ -1157,7 +1301,8 @@
     "decision": "accept",
     "rationale": "In “Selepas makan tengah hari, mereka kembali ke stesen”, “kembali” functions as “returned” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "7889fc52685b62b231cf87850bf8930c7e4210e63189e032a84eb31cb42ea5f6"
   },
   {
     "id": "l52-spark-gloss-828",
@@ -1165,7 +1310,8 @@
     "decision": "accept",
     "rationale": "In “Di rumah, ibu bertanya apa yang berlaku semasa lawatan itu dan siapa yang bersama Farah”, “berlaku” functions as “happened” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "be4d6da324845219f875718ed8d8044058616ab7467fd9147a571093367e3a26"
   },
   {
     "id": "l53-spark-gloss-87",
@@ -1173,7 +1319,8 @@
     "decision": "uncertain",
     "rationale": "In “Semasa berbual dengan kakaknya, Nisa menerangkan bagaimana perjalanan kerjanya berubah sejak beberapa bulan yang lalu”, the temporal or pragmatic nuance may need a more contextual English rendering than “since”; request language review.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "49c38426de10eedc337472cd6b6d30ef02241f035459f3496aa94d6ea9525f71"
   },
   {
     "id": "l53-spark-gloss-119",
@@ -1181,7 +1328,8 @@
     "decision": "accept",
     "rationale": "In “Dulu dia selalu menaiki bas ke bandar kerana tempat pertemuan pasukan terletak berhampiran stesen”, “Dulu” functions as “formerly” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "6efc7537eb96117767f1957977af8db2f4c78506d8f3f10b1fb08c8c866aa1a7"
   },
   {
     "id": "l53-spark-gloss-265",
@@ -1189,7 +1337,8 @@
     "decision": "accept",
     "rationale": "In “Kini pejabat berpindah ke kawasan lain dan dia sedang mencuba beberapa laluan”, “sedang” functions as “currently” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "64f17705a328a16fec3931199724dd17921edcd29525ec23de8e3db856b50605"
   },
   {
     "id": "l53-spark-gloss-430",
@@ -1197,7 +1346,8 @@
     "decision": "uncertain",
     "rationale": "In “Pagi tadi dia baru sahaja tiba di stesen apabila menerima mesej bahawa pertemuan akan bermula lewat sedikit”, the temporal or pragmatic nuance may need a more contextual English rendering than “just now”; request language review.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "5d964cc03c582396d13907c5aa6379fcd42bdfde4bda220ae84124e1892b4061"
   },
   {
     "id": "l53-spark-gloss-668",
@@ -1205,7 +1355,8 @@
     "decision": "accept",
     "rationale": "In “Nisa menunggu selama dua puluh minit sebelum bas datang”, “selama” functions as “for a duration” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "daf6a3f05dacbf1af43d1f95eb9b3c69febfbe8324d80d9e109ebfe7b45d2e24"
   },
   {
     "id": "l53-spark-gloss-749",
@@ -1213,7 +1364,8 @@
     "decision": "accept",
     "rationale": "In “Dia bercadang untuk tinggal di bandar sehingga hari Ahad supaya boleh melawat seorang kawan selepas bengkel selesai”, “sehingga” functions as “until” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "b117d7f48c2dfd1a5a5adcaccb401971533d12cb25de9df325def28169193f0d"
   },
   {
     "id": "l53-spark-gloss-846",
@@ -1221,7 +1373,8 @@
     "decision": "accept",
     "rationale": "In “Kakaknya bertanya sejak bila jadual baharu itu digunakan”, “sejak” functions as “since” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "abd61783cb5989f821f7a1b051792dc4a5c96383c71bb48807bee42cc70dad52"
   },
   {
     "id": "l54-spark-gloss-12",
@@ -1229,7 +1382,8 @@
     "decision": "accept",
     "rationale": "In “Hujan turun ketika kumpulan itu sedang menunggu bas untuk menghadiri acara di perpustakaan”, “ketika” functions as “while” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "972a34ab7f17fc87b9ae6a41cbe6fcb5dac4098d65d0c2c493b04d53b4c22c89"
   },
   {
     "id": "l54-spark-gloss-263",
@@ -1237,7 +1391,8 @@
     "decision": "accept",
     "rationale": "In “Sementara itu, dua orang lagi menyemak laluan alternatif pada peta”, “Sementara itu” functions as “meanwhile” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "c315250cbbafc2497141e67f8fc52dce01b5c6c5e4e91e784b9f901e718e402a"
   },
   {
     "id": "l54-spark-gloss-413",
@@ -1245,7 +1400,8 @@
     "decision": "accept",
     "rationale": "In “Namun begitu, mereka perlu berjalan sedikit jauh untuk sampai ke hentian yang sesuai”, “Namun begitu” functions as “however” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "0ec58e27ef053bf1b6ae44de0663234208bc44b7645da85952d4194bf8627b10"
   },
   {
     "id": "l54-spark-gloss-499",
@@ -1253,7 +1409,8 @@
     "decision": "accept",
     "rationale": "In “Selepas itu, mereka berbincang tentang pilihan yang paling mudah bagi semua orang”, “Selepas itu” functions as “afterwards” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "bd2e3f1b99c3436611b282944a648ef365a70fbb1f2e7ec524dc20d4078e83a5"
   },
   {
     "id": "l54-spark-gloss-679",
@@ -1261,7 +1418,8 @@
     "decision": "accept",
     "rationale": "In “Ketika mereka berjalan, penganjur menghantar mesej bahawa sesi pertama akan bermula dengan perbincangan ringkas”, “Ketika” functions as “while” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "712a2f1960568afdb8a894d196ca871058c3736ea6b8148d3fd2a7416d1b1afc"
   },
   {
     "id": "l54-spark-gloss-835",
@@ -1269,7 +1427,8 @@
     "decision": "accept",
     "rationale": "In “Petugas di perpustakaan membuka pintu sisi serta-merta apabila melihat kumpulan itu tiba”, “serta-merta” functions as “immediately” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "192b599c50ec55fefc2ead1cf4b5cc034d07977906fef662e76a728bccf2b600"
   },
   {
     "id": "l54-spark-gloss-882",
@@ -1277,7 +1436,8 @@
     "decision": "accept",
     "rationale": "In “Akibatnya, mereka dapat membawa kotak terus ke bilik mesyuarat tanpa melalui ruang yang sesak”, “Akibatnya” functions as “as a result” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "b12299e7de451c66c7cc97d610d826e17d3563ed516641ae42d4b85b79532839"
   },
   {
     "id": "l55-spark-gloss-423",
@@ -1285,7 +1445,8 @@
     "decision": "accept",
     "rationale": "In “Apabila Sara menyebut waktu ketibaan, ahli lain bertanya bila sebenarnya mereka sampai”, “bila sebenarnya” functions as “when exactly” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "5cb4d39880598a11cb0f5c93868f2fe35254c8a8128ca3e56ed011d2ae593d68"
   },
   {
     "id": "l55-spark-gloss-558",
@@ -1293,7 +1454,8 @@
     "decision": "accept",
     "rationale": "In “Hakim ingin tahu di mana sebenarnya mereka bertemu dengan pemandu”, “di mana sebenarnya” functions as “where exactly” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "a9a3d0d1cacbd42be55da1b5d077dd733c3d063632d156545f8a044cbf633731"
   },
   {
     "id": "l55-spark-gloss-664",
@@ -1301,7 +1463,8 @@
     "decision": "accept",
     "rationale": "In “Sara menunjukkan lokasi pada peta, kemudian menerangkan apa yang berlaku seterusnya”, “apa yang berlaku seterusnya” functions as “what happened next” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "d163fbf2f7e59727786ad4aa333f0924d75e6e0454b0997c37eeccf95b7acaea"
   },
   {
     "id": "l55-spark-gloss-873",
@@ -1309,7 +1472,8 @@
     "decision": "accept",
     "rationale": "In “Dengan kata lain, mereka perlu menyeberangi jambatan selepas turun dari bas”, “Dengan kata lain” functions as “in other words” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "e47e34efe8fd6b611d3ed3112640fcc28e4535be8ef625890a7dad7af163f3ba"
   },
   {
     "id": "l56-spark-gloss-178",
@@ -1317,7 +1481,8 @@
     "decision": "accept",
     "rationale": "In “Berdasarkan pengalaman saya, katanya, perjalanan lebih lancar jika kita bertolak awal”, “Berdasarkan pengalaman saya” functions as “in my experience” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "b0c1729a67cc206a9399a0a9f66948dbe5f96ea90f5973ed70d3f374cadc4874"
   },
   {
     "id": "l56-spark-gloss-287",
@@ -1325,7 +1490,8 @@
     "decision": "accept",
     "rationale": "In “Kemudian dia bertanya bagaimana pula dengan awak kepada seorang jiran yang tinggal jauh dari hentian”, “bagaimana pula dengan awak” functions as “what about you” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "01915b6e46911cb91a5701e010e30cad0f85b463a4c20e25cc816e8acae5d830"
   },
   {
     "id": "l56-spark-gloss-886",
@@ -1333,7 +1499,8 @@
     "decision": "accept",
     "rationale": "In “Boleh jelaskan bagaimana peserta akan pulang selepas pertemuan, tanyanya”, “Boleh jelaskan” functions as “could you explain” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "c06cda4e893b1fbe168db6daf9ee6ac03d8c2b08e9dbfb5ce8490af5d7cd913c"
   },
   {
     "id": "l57-spark-gloss-228",
@@ -1341,7 +1508,8 @@
     "decision": "accept",
     "rationale": "In “Di atas meja ada peta kecil, beberapa pen dan senarai ruang yang boleh digunakan”, “boleh” functions as “can or may” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "b6a021ffa9d60c12ab5bc5cfa69b0c44fe5f8b284be77197d9c93d2b75716b66"
   },
   {
     "id": "l57-spark-gloss-337",
@@ -1349,7 +1517,8 @@
     "decision": "accept",
     "rationale": "In “Seorang pengunjung bertanya sama ada dia boleh membawa rakannya pada minggu depan”, “boleh” functions as “can or may” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "48ec83afbe51bd6d1d9e6bfdf65e85e85f1f93de456f289672de7d05ebadd893"
   },
   {
     "id": "l57-spark-gloss-365",
@@ -1357,7 +1526,8 @@
     "decision": "accept",
     "rationale": "In “Seorang pengunjung bertanya sama ada dia boleh membawa rakannya pada minggu depan”, “minggu depan” functions as “next week” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "c29ef7b192da950458a68e84ecfa39069818aa6a941fe9a436ed1402cf02b727"
   },
   {
     "id": "l57-spark-gloss-426",
@@ -1365,7 +1535,8 @@
     "decision": "accept",
     "rationale": "In “Nadia menerangkan bahawa pendaftaran dibuat di kedai kecil sebelah dewan untuk sesi petang itu”, “kedai” functions as “shop” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "cf7d3e6a448997eb24f9fc1b698f5cec86b81f3b67db03131226ca2099b96750"
   },
   {
     "id": "l57-spark-gloss-488",
@@ -1373,7 +1544,8 @@
     "decision": "accept",
     "rationale": "In “Dia bercakap perlahan-lahan sambil menunjukkan pintu masuk pada peta”, “perlahan-lahan” functions as “slowly” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "ef64fc1d1db10f7bb9b04e9e4b60213049ca577cde48088a09526ed3bbd9be91"
   },
   {
     "id": "l57-spark-gloss-522",
@@ -1381,7 +1553,8 @@
     "decision": "accept",
     "rationale": "In “Dia bercakap perlahan-lahan sambil menunjukkan pintu masuk pada peta”, “pintu masuk” functions as “entrance” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "944cf8591b25b9573a37d26ca3edf50b02f058b581820c1baaa5cd6a6d0e67cf"
   },
   {
     "id": "l57-spark-gloss-674",
@@ -1389,7 +1562,8 @@
     "decision": "accept",
     "rationale": "In “Nadia menunjukkan rak di tepi dinding dan meminta mereka menyimpan beg-beg di situ supaya laluan tidak sempit”, “beg-beg” functions as “bags” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "0a5bfe15e0795984e8fa154f2d0a33322e4e5429076627deb94dfa6166da2495"
   },
   {
     "id": "l57-spark-gloss-1173",
@@ -1397,7 +1571,8 @@
     "decision": "accept",
     "rationale": "In “Di ruang itu terdapat papan maklumat dengan jadual aktiviti minggu depan”, “minggu depan” functions as “next week” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "795794d0a5e12e009a6c13ac944e56ec44556edac04a0f219b27fdcf8631179c"
   },
   {
     "id": "l58-spark-gloss-161",
@@ -1405,7 +1580,8 @@
     "decision": "accept",
     "rationale": "In “Rina berkata, saya pesan nasi untuk dua orang, lalu bertanya siapa yang mahu makanan lain”, “saya pesan” functions as “I order” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "904a52d8fd26e527db25340be3b366b10a1c8ece39e85d4b4a8b96acdba0505e"
   },
   {
     "id": "l58-spark-gloss-252",
@@ -1413,7 +1589,8 @@
     "decision": "accept",
     "rationale": "In “Seorang rakan lebih suka membawa buah dari rumah”, “lebih suka” functions as “prefer” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "c6667dc4722c78279aaabf0b12270d9aee9b2486ca75bd11d9b79b17293f5cc6"
   },
   {
     "id": "l58-spark-gloss-377",
@@ -1421,7 +1598,8 @@
     "decision": "accept",
     "rationale": "In “Penjual menerangkan harga setiap bekas dan bertanya sama ada mereka mahu membayar secara tunai”, “tunai” functions as “cash” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "2a02d4ad78a22e81171296c2e04c53bf17a44717ba0ddef1ee0aaac6e40e1c27"
   },
   {
     "id": "l58-spark-gloss-420",
@@ -1429,7 +1607,8 @@
     "decision": "accept",
     "rationale": "In “Mereka membahagikan bayaran sebelum berjalan kaki ke tempat pertemuan”, “berjalan kaki” functions as “walk on foot” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "805d51c8686551a5f9248ffd8990511cad039ff8685e372460250ef4f01c97da"
   },
   {
     "id": "l58-spark-gloss-656",
@@ -1437,7 +1616,8 @@
     "decision": "accept",
     "rationale": "In “Seorang rakan yang bekerja sehingga tengah malam meminta mereka menghubunginya selepas dia berehat”, “tengah malam” functions as “midnight” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "fa1e63bae1159045ca96f1f3568bf280c3b60376d9c261f3706f786f00831ee1"
   },
   {
     "id": "l58-spark-gloss-736",
@@ -1445,7 +1625,8 @@
     "decision": "accept",
     "rationale": "In “Rina tidak mahu membatalkan temu janji tanpa memberitahu semua orang”, “membatalkan temu janji” functions as “cancel an appointment” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "f93d989bef55727be9731e9eac38bfea5c430bfc5db0f24be81d5d76a7fb4358"
   },
   {
     "id": "l58-spark-gloss-828",
@@ -1453,7 +1634,8 @@
     "decision": "accept",
     "rationale": "In “Dia menulis ringkasan keputusan untuk laporan ringkas kepada ketua kumpulan”, “laporan” functions as “report” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "c58d1f10f34edb7e0a3e91a88f163494dc456b301eb753a88e2d40d202cfee3a"
   },
   {
     "id": "l58-spark-gloss-1122",
@@ -1461,7 +1643,8 @@
     "decision": "accept",
     "rationale": "In “Mereka memilih tempat berteduh yang mudah dicapai dengan berjalan kaki”, “berjalan kaki” functions as “walk on foot” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "dafac70ce8578300fe5cb2836a07fe4e124e532b0091a3d0314b99d6fd899ae0"
   },
   {
     "id": "l59-spark-gloss-127",
@@ -1469,7 +1652,8 @@
     "decision": "accept",
     "rationale": "In “Farid datang untuk meminta pembaikan dan mencari resit pembelian dalam begnya”, “mencari” functions as “look for” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "f0e6e041b65bfde73d7186d1d0f1f5d5afef82419d10d8b86657a806e2785957"
   },
   {
     "id": "l59-spark-gloss-258",
@@ -1477,7 +1661,8 @@
     "decision": "accept",
     "rationale": "In “Pekerja di kaunter meminta Farid memilih kertas yang lebih kecil dan membaca tarikh pada bahagian atas”, “lebih kecil” functions as “smaller” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "72115be6f4939a38d8ec2d8c1987e4fa3b0bd599779215ccd4c92d49a4e97459"
   },
   {
     "id": "l59-spark-gloss-356",
@@ -1485,7 +1670,8 @@
     "decision": "accept",
     "rationale": "In “Harga pada resit itu tertera dalam ringgit dan lima puluh sen”, “lima puluh sen” functions as “fifty sen” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "fd7115ebf7688ce94550e02d650a363a5cfc22889b0636d0279bd98da0086dcb"
   },
   {
     "id": "l59-spark-gloss-472",
@@ -1493,7 +1679,8 @@
     "decision": "accept",
     "rationale": "In “Pekerja menerangkan kos jahitan tambahan sebelum Farid bersetuju dengan harga tersebut”, “bersetuju dengan harga” functions as “agree with the price” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "8bb3cca6d85fcc912c8a8b25ae3eacbb444c50554c883a2a3c75e28defdb0e34"
   },
   {
     "id": "l59-spark-gloss-566",
@@ -1501,7 +1688,8 @@
     "decision": "accept",
     "rationale": "In “Farid juga bertanya sama ada mesin jahit lama di sudut kedai masih berfungsi”, “masih berfungsi” functions as “still works” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "de4b512da6f368c9d10fdc9c134f9d4cec48f53fe051f049ae485aeda20a09f4"
   },
   {
     "id": "l59-spark-gloss-706",
@@ -1509,7 +1697,8 @@
     "decision": "accept",
     "rationale": "In “Di kaunter bayaran, Farid meminta penjelasan tentang cara bayaran yang diterima”, “cara bayaran” functions as “payment method” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "9907a8c0d48edc3b224860d6190505af38745df58f3c0c63c3eb1d5021260189"
   },
   {
     "id": "l59-spark-gloss-829",
@@ -1517,7 +1706,8 @@
     "decision": "accept",
     "rationale": "In “Pekerja menulis laporan ringkas tentang bahagian yang perlu dijahit semula dan tarikh pengambilan”, “laporan” functions as “report” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "8f3fddbe2f94a2a60ee2c1d3c2e4bfc7b790997a9c7d94a1dd75ed20a11a6f25"
   },
   {
     "id": "l60-spark-gloss-105",
@@ -1525,7 +1715,8 @@
     "decision": "accept",
     "rationale": "In “Dia tiba lewat kerana perlu menukar kereta di stesen sebelumnya”, “lewat” functions as “late” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "ea5f36f4ceb47cca1aa04c77fc5d76ff2e18db857b1c3a44a255fce77d9d88e6"
   },
   {
     "id": "l60-spark-gloss-199",
@@ -1533,7 +1724,8 @@
     "decision": "accept",
     "rationale": "In “Saya mencadangkan supaya kami bertemu lebih awal pada hari berikutnya untuk melihat tempat yang belum sempat dilawati”, “lebih awal” functions as “earlier” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "69a572d23b99790adaa5708a5f80b333733d6d1b6fc18383ad1e9f0325599895"
   },
   {
     "id": "l60-spark-gloss-280",
@@ -1541,7 +1733,8 @@
     "decision": "accept",
     "rationale": "In “Dulu kami selalu merancang perjalanan melalui panggilan telefon, tetapi kali ini kami menggunakan catatan bersama”, “Dulu” functions as “formerly” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "6fc99474a3c270b22b0666647b6baff36266e11f825afb1731ba7ea86cfaeee6"
   },
   {
     "id": "l60-spark-gloss-448",
@@ -1549,7 +1742,8 @@
     "decision": "accept",
     "rationale": "In “Akibatnya, dia menunggu di tingkat yang berbeza”, “Akibatnya” functions as “as a result” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "d8c7e40e4fbf26006ceade3ae391c22321c2fb7cbe1093101debab59c2c0e762"
   },
   {
     "id": "l60-spark-gloss-511",
@@ -1557,7 +1751,8 @@
     "decision": "accept",
     "rationale": "In “Saya berkata, dengan kata lain, kita perlu menyemak nombor pada kad sebelum naik ke bilik”, “dengan kata lain” functions as “in other words” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "8d94d129b2b946b029d28aefa9706ce400c838a100f4c01abf31039f8e40bc98"
   },
   {
     "id": "l60-spark-gloss-673",
@@ -1565,7 +1760,8 @@
     "decision": "uncertain",
     "rationale": "In “Saya kurang bersetuju dengan masa itu kerana kaunter hanya dibuka kemudian”, the temporal or pragmatic nuance may need a more contextual English rendering than “I disagree politely”; request language review.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "f7b1193610038d43048d06b87bd1f5d44e048750fc83e50e9a1545bce0464e48"
   },
   {
     "id": "l60-spark-gloss-835",
@@ -1573,7 +1769,8 @@
     "decision": "accept",
     "rationale": "In “Kami berbincang dengan tenang dan memilih masa yang membolehkan semua orang mengambil bagasi dahulu”, “bagasi” functions as “luggage” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "8702efe0cb50479cbbda4ad2a9a1155e52a8a3f9f28c0ca2353478b35186ea14"
   },
   {
     "id": "l60-spark-gloss-1081",
@@ -1581,6 +1778,7 @@
     "decision": "accept",
     "rationale": "In “Pada mulanya, sukar untuk menentukan tempat berkumpul kerana dua stesen mempunyai nama yang hampir sama”, “sukar” functions as “difficult” in this context.",
     "reviewerRole": "context-review-02",
-    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817",
+    "spanSha256": "98b1d3b267570b081da286b2fcdcf7a43703be55ef812d370f7a00f898a2875f"
   }
 ]

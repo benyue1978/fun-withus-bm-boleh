@@ -33,6 +33,7 @@ jobs:
       - run: pnpm exec eslint scripts/verify-rel-05.mjs
       - run: pnpm exec eslint tools/content-operations/prepare-bounded-evidence.mjs tools/content-operations/prepare-adaptation-review.mjs tests/pack-04-evidence.test.mjs tests/pack-04-adaptations.test.mjs tests/pack-04-real-candidate.test.mjs
       - run: pnpm exec eslint scripts/production-pack.mjs tests/assembled-internal-pack.test.mjs tests/fixtures/public-candidate-assembly.mjs tests/public-candidate-assembly.test.mjs
+      - run: pnpm exec eslint scripts/reading-glosses.mjs tests/reading-glosses.test.mjs
       - run: pnpm exec eslint tests/local-assembled-pack.test.mjs
       - run: pnpm exec eslint tools/content-operations/assemble-public-candidate.mjs tools/content-operations/assemble-public-candidate-cli.mjs tools/content-operations/curriculum-template-plan.mjs tools/content-operations/normalize-curriculum-templates.mjs tests/public-candidate-assembly.test.mjs
       - run: pnpm exec eslint scripts/*content-02*.mjs tests/content-02*.test.mjs
@@ -73,7 +74,7 @@ jobs:
       - run: pnpm unit
       - run: node --test tests/pilot-prep-02.test.mjs tests/pilot-metrics/metrics.test.mjs
       - run: node --test tests/dialogue-practice.test.mjs tests/editorial-rights-handoff.test.mjs
-      - run: node --test tests/assembled-internal-pack.test.mjs
+      - run: node --test tests/assembled-internal-pack.test.mjs tests/reading-glosses.test.mjs
       - run: node --test tests/local-assembled-pack.test.mjs
       - run: node --test tests/content-02*.test.mjs
       - run: node --test tests/pwa-identity.test.mjs

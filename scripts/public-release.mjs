@@ -6,17 +6,18 @@ import path from 'node:path';
 import { evaluateRelease as evaluateObservedRelease } from '../tools/content-release/public-v2-gate.mjs';
 import { buildEvaluationManifest } from './public-contract-v1.3.mjs';
 import { bindWordChallenges } from './word-challenge-descriptors.mjs';
+import { applyReadingGlosses, readingGlossEvidenceHash } from './reading-glosses.mjs';
 import { projectDialoguePractice } from './dialogue-practice.mjs';
 import { validateMorphologyPractice } from './validate-morphology-practice.mjs';
 import process from 'node:process';
 
 const hash = bytes => createHash('sha256').update(bytes).digest('hex');
 const nonempty = value => typeof value === 'string' && value.trim().length > 0;
-const kinds = ['editorial', 'rights', 'pilot', 'privacy', 'qa', 'rollback', 'morphology-editorial', 'morphology-rights', 'dialogue-editorial', 'dialogue-rights', 'scaffold-editorial', 'scaffold-rights'];
+const kinds = ['editorial', 'rights', 'pilot', 'privacy', 'qa', 'rollback', 'morphology-editorial', 'morphology-rights', 'dialogue-editorial', 'dialogue-rights', 'scaffold-editorial', 'scaffold-rights', 'reading-gloss-editorial', 'reading-gloss-rights'];
 
 // Hash working bytes, including uncommitted changes, of tracked build inputs.
 export function buildFingerprint(root) {
-  const files = execFileSync('git', ['ls-files', '--cached', '--others', '--exclude-standard', '-z', '--', 'content/packs/smoke-pack.v1.json', 'content/runtime-word-challenges.json', 'content/morphology-practice.v1.json', 'content/dialogue-practice.v1.json', 'src', 'public', 'scripts', 'tools', 'content/schema', 'content/reviews', 'vite.config.ts', 'package.json', 'pnpm-lock.yaml', 'tsconfig*.json', 'index.html', 'vercel.json'], { cwd: root }).toString().split('\0').filter(Boolean).sort();
+  const files = execFileSync('git', ['ls-files', '--cached', '--others', '--exclude-standard', '-z', '--', 'content/packs/smoke-pack.v1.json', 'content/runtime-word-challenges.json', 'content/morphology-practice.v1.json', 'content/dialogue-practice.v1.json', 'src', 'public', 'scripts', 'tools', 'content/schema', 'content/reviews', 'artifacts/FB-02/coverage.json', 'artifacts/FB-02/review-decisions-01.json', 'artifacts/FB-02/review-decisions-02.json', 'vite.config.ts', 'package.json', 'pnpm-lock.yaml', 'tsconfig*.json', 'index.html', 'vercel.json'], { cwd: root }).toString().split('\0').filter(Boolean).sort();
   if (!files.includes('vite.config.ts') || !files.includes('pnpm-lock.yaml')) throw new Error('Build inputs unavailable');
   return hash(JSON.stringify(files.map(file => [file, hash(readFileSync(path.join(root, file)))])));
 }
@@ -58,6 +59,13 @@ export function validatePublicAuthorization({ authorization, resolveArtifact, bu
   const scaffold = resolveArtifact('src/learner/beginner-scaffolds.ts');
   if (!scaffold) fail('missing scaffold');
   const scaffoldSha256 = hash(scaffold.bytes);
+  const glossFiles = ['artifacts/FB-02/coverage.json', 'artifacts/FB-02/review-decisions-01.json',
+    'artifacts/FB-02/review-decisions-02.json'].map(file => {
+    const artifact = resolveArtifact(file);
+    if (!artifact) fail('missing reading gloss evidence');
+    return artifact.bytes;
+  });
+  const glossSha256 = readingGlossEvidenceHash(glossFiles);
   for (const kind of kinds) {
     const pin = authorization.evidence?.[kind];
     if (!pin || !nonempty(pin.path) || !validHash(pin.sha256)) fail('missing ' + kind);
@@ -69,6 +77,9 @@ export function validatePublicAuthorization({ authorization, resolveArtifact, bu
         (kind === 'editorial' && record.qualification !== 'qualified-malay-editor') ||
         (kind === 'rights' && record.scope !== 'public-distribution') ||
         (kind === 'rollback' && !nonempty(record.rollbackTarget)) ||
+        (kind.startsWith('reading-gloss-') && record.contentSha256 !== glossSha256) ||
+        (kind === 'reading-gloss-editorial' && record.qualification !== 'qualified-malay-editor') ||
+        (kind === 'reading-gloss-rights' && record.scope !== 'public-distribution') ||
         (kind.startsWith('scaffold-') && record.contentSha256 !== scaffoldSha256) ||
         (kind === 'scaffold-editorial' && record.qualification !== 'qualified-malay-editor') ||
         (kind === 'scaffold-rights' && record.scope !== 'public-distribution') ||
@@ -145,7 +156,11 @@ export async function preparePublicPack(root) {
   const wordChallenges = bindWordChallenges(JSON.parse(resolveArtifact('content/runtime-word-challenges.json').bytes), projection);
   validateMorphologyPractice(JSON.parse(resolveArtifact('content/morphology-practice.v1.json').bytes), wordChallenges);
   projectDialoguePractice(JSON.parse(resolveArtifact('content/dialogue-practice.v1.json').bytes), projection.contentVersionRef.checksum);
-  const projectionAsset = asset('projection', projection);
+  const glossManifest = JSON.parse(resolveArtifact('artifacts/FB-02/coverage.json').bytes);
+  const decisions = ['01', '02'].flatMap(part => JSON.parse(resolveArtifact(
+    'artifacts/FB-02/review-decisions-' + part + '.json').bytes));
+  const enrichedProjection = applyReadingGlosses(pack, projection, projection.contentVersionRef.checksum, glossManifest, decisions);
+  const projectionAsset = asset('projection', enrichedProjection);
   const evaluator = asset('evaluator', buildEvaluationManifest(pack));
   return { metadata: { storyTopics: Object.fromEntries((pack.arcs ?? []).filter(a => typeof a.title === 'string').map(a => [a.id, a.title])),
     wordChallenges, formatVersion: 1, packId: pack.packId, packVersion: pack.packVersion,
