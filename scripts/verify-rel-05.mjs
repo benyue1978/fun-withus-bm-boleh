@@ -5,7 +5,7 @@ import { readFileSync, readdirSync } from 'node:fs';
 import path from 'node:path';
 import process from 'node:process';
 import { fileURLToPath, URL } from 'node:url';
-import { prepareProductionPack } from './production-pack.mjs';
+import { prepareAssembledInternalPack, prepareProductionPack } from './production-pack.mjs';
 import { curriculumTemplatePlan } from '../tools/content-operations/curriculum-template-plan.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
@@ -109,7 +109,10 @@ if (args.has('--guard')) {
   const saved = Object.fromEntries(keys.map(key => [key, process.env[key]]));
   try {
     for (const key of keys) delete process.env[key];
-    const result = await prepareProductionPack(root, 'local-assembled');
+    // REL-05 pins the pre-FB-02 projection. Verify that historical baseline
+    // without the later reading overlay, which has its own tests and pins.
+    const config = json('content/local-assembled-candidate.json');
+    const result = prepareAssembledInternalPack(read(config.manifest), config.sha256, read);
     assert(result.metadata.contentChecksum === ledger.candidate.canonicalChecksum, 'Runtime checksum mismatch');
     for (const expected of ledger.candidate.runtimeAssets) {
       assert(result.assets.some(asset => asset.sha256 === expected.sha256 &&
