@@ -1,6 +1,4 @@
 import { useState } from "react";
-import publicCredits from "../assets/credits/public-credits.json";
-import currentCredits from "../../artifacts/LANG-FIX-03-BUILD/candidate/credits.json";
 import "./SourceCredits.css";
 
 export type CreditsBinding = { packId: string; packVersion: string; contentChecksum: string };
@@ -8,10 +6,9 @@ export type CreditsBinding = { packId: string; packVersion: string; contentCheck
 export function SourceCredits({ binding, onExit }: { binding?: CreditsBinding; onExit: () => void }) {
   const [query, setQuery] = useState("");
   const [limit, setLimit] = useState(20);
-  const matchesBinding = (credits: { packId: string; packVersion: string; contentChecksum: string }) =>
-    credits.packId === binding?.packId && credits.packVersion === binding.packVersion
-      && credits.contentChecksum === binding.contentChecksum;
-  const credits = matchesBinding(publicCredits) ? publicCredits : matchesBinding(currentCredits) ? currentCredits : null;
+  const credits = __SOURCE_CREDITS__ && __SOURCE_CREDITS__.packId === binding?.packId
+    && __SOURCE_CREDITS__.packVersion === binding.packVersion
+    && __SOURCE_CREDITS__.contentChecksum === binding.contentChecksum ? __SOURCE_CREDITS__ : null;
   const matches = credits !== null;
   if (!matches) return <section className="source-credits">
     <h1 tabIndex={-1}>Source credits</h1>

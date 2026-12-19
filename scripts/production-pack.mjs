@@ -81,7 +81,7 @@ export function prepareLangFix03Local(root, config) {
     || evaluator.contentRef.checksum !== manifest.contentChecksum) throw new Error('Invalid LANG-FIX-03 binding');
   const result = bundle(files['pack.json'], projection, evaluator, files['word-challenges.json']);
   return { ...result, localPractice: { morphology: files['morphology-practice.json'],
-    dialogue: files['dialogue-practice.json'] } };
+    dialogue: files['dialogue-practice.json'] }, sourceCredits: files['credits.json'] };
 }
 
 // Runtime selects one pinned local candidate. The unconfigured shell is used by
