@@ -10,6 +10,12 @@ const hash = text => createHash('sha256').update(text, 'utf8').digest('hex');
 const validText = text => typeof text === 'string' && text.length > 0 && !text.includes('\0')
   && !containsIllFormedUnicode(text) && text === text.normalize('NFC');
 const fail = () => { throw new Error('Invalid or stale story highlight binding'); };
+// Match the reading-gloss token boundary, including combining marks and hyphens.
+const word = /[\p{L}\p{M}\p{N}-]/u;
+
+function assertWordBoundaries(body, start, end) {
+  if ((start > 0 && word.test(body[start - 1])) || (end < body.length && word.test(body[end]))) fail();
+}
 
 function uniquePosition(haystack, needle) {
   const matches = [];
@@ -49,7 +55,9 @@ export function rebindStoryHighlights(original, updated, references, targets) {
       && form.toLocaleLowerCase('ms') === surface.join('').toLocaleLowerCase('ms'))) fail();
     // Matching is exact, including case and diacritics. Offsets count scalars.
     if (uniquePosition(oldBody, surface) !== ref.startOffset) fail();
+    assertWordBoundaries(oldBody, ref.startOffset, ref.endOffset);
     const startOffset = uniquePosition(newBody, surface);
+    assertWordBoundaries(newBody, startOffset, startOffset + surface.length);
     result.push({ ...globalThis.structuredClone(ref), startOffset,
       endOffset: startOffset + surface.length, bodyChecksum: hash(updated.body) });
   }

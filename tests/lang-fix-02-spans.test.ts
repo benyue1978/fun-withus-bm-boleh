@@ -72,6 +72,23 @@ describe('guarded LANG-FIX-02 story spans', () => {
     expect(result[0]).not.toBe(f.refs[0]);
   });
 
+  it('requires complete words on both sides of the edit', () => {
+    const make = (body: string, updatedBody: string, surface: string, startOffset: number) => {
+      const spark = { id: 's', body, highlightRefIds: ['h'] };
+      const refs = [{ id: 'h', sparkId: 's', targetId: 't', startOffset,
+        endOffset: startOffset + [...surface].length, bodyChecksum: digest(body) }];
+      return () => rebindStoryHighlights(spark, { ...spark, body: updatedBody }, refs,
+        [{ id: 't', forms: [surface] }]);
+    };
+    expect(make('Café, dibuka.', '(Café)!', 'Café', 0)()[0]).toMatchObject({ startOffset: 1, endOffset: 5 });
+    expect(make('Buku-buku itu.', '(Buku-buku)', 'Buku-buku', 0)()[0]).toMatchObject({ startOffset: 1, endOffset: 10 });
+    expect(make('Café itu.', 'Caféteria itu.', 'Café', 0)).toThrow();
+    expect(make('Café itu.', 'pra-Café itu.', 'Café', 0)).toThrow();
+    expect(make('Caféteria itu.', 'Café itu.', 'Café', 0)).toThrow();
+    expect(make('éCafé itu.', 'Café itu.', 'Café', 1)).toThrow();
+    expect(make('Café itu.', 'Café2 itu.', 'Café', 0)).toThrow();
+  });
+
   it('rejects stale, missing, duplicate, overlapping, ambiguous and non-NFC spans', () => {
     const f = fixture();
     const run = (refs = f.refs, updated = f.updated, targets = f.targets) =>
