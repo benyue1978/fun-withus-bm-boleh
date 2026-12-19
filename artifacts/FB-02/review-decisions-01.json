@@ -1,0 +1,2226 @@
+[
+  {
+    "id": "l01-spark-gloss-221",
+    "bodyChecksum": "51ec80c49c529dc217556f4c0bb4efdad9474bb7e5b23972475afbd8874e9e10",
+    "decision": "accept",
+    "rationale": "In “su lalu berjalan ke pagar. “Selamat malam. Saya Lina,” katanya. Perem”, Selamat malam conveys “evening greeting” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l01-spark-gloss-489",
+    "bodyChecksum": "51ec80c49c529dc217556f4c0bb4efdad9474bb7e5b23972475afbd8874e9e10",
+    "decision": "accept",
+    "rationale": "In “k panas. Mariam mengucapkan terima kasih dan menerima segelas air. K”, terima kasih conveys “thank you” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l02-spark-gloss-40",
+    "bodyChecksum": "5b54160cc5001fa96a6651efe9acf00a043718e3dddac271582e496ffcaf613b",
+    "decision": "accept",
+    "rationale": "In “uniti, Amir menyediakan kad nama untuk peserta kelas membaca”, nama conveys “name” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l02-spark-gloss-103",
+    "bodyChecksum": "5b54160cc5001fa96a6651efe9acf00a043718e3dddac271582e496ffcaf613b",
+    "decision": "accept",
+    "rationale": "In “etiap orang diminta menulis nama pada kad sendiri. Seorang p”, nama conveys “name” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l02-spark-gloss-281",
+    "bodyChecksum": "5b54160cc5001fa96a6651efe9acf00a043718e3dddac271582e496ffcaf613b",
+    "decision": "accept",
+    "rationale": "In “an memperkenalkan dirinya. “Nama saya Amir. Awak boleh guna ”, Nama conveys “name” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l02-spark-gloss-297",
+    "bodyChecksum": "5b54160cc5001fa96a6651efe9acf00a043718e3dddac271582e496ffcaf613b",
+    "decision": "accept",
+    "rationale": "In “n dirinya. “Nama saya Amir. Awak boleh guna pen ini dahulu.””, Awak conveys “you” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l02-spark-gloss-350",
+    "bodyChecksum": "5b54160cc5001fa96a6651efe9acf00a043718e3dddac271582e496ffcaf613b",
+    "decision": "accept",
+    "rationale": "In “ahulu.” Peserta itu menulis nama Siti pada kadnya. Dia datan”, nama conveys “name” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l02-spark-gloss-384",
+    "bodyChecksum": "5b54160cc5001fa96a6651efe9acf00a043718e3dddac271582e496ffcaf613b",
+    "decision": "accept",
+    "rationale": "In “iti pada kadnya. Dia datang dari sebuah bandar yang belum pe”, dari conveys “from” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l02-spark-gloss-460",
+    "bodyChecksum": "5b54160cc5001fa96a6651efe9acf00a043718e3dddac271582e496ffcaf613b",
+    "decision": "accept",
+    "rationale": "In “Amir. Apabila Amir bertanya dari mana dia datang, Siti menye”, dari conveys “from” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l02-spark-gloss-496",
+    "bodyChecksum": "5b54160cc5001fa96a6651efe9acf00a043718e3dddac271582e496ffcaf613b",
+    "decision": "accept",
+    "rationale": "In “a dia datang, Siti menyebut nama bandar itu dan negaranya. S”, nama conveys “name” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l02-spark-gloss-656",
+    "bodyChecksum": "5b54160cc5001fa96a6651efe9acf00a043718e3dddac271582e496ffcaf613b",
+    "decision": "accept",
+    "rationale": "In “kelas bermula. Siti membaca nama pada kad baharu itu dan ber”, nama conveys “name” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l02-spark-gloss-916",
+    "bodyChecksum": "5b54160cc5001fa96a6651efe9acf00a043718e3dddac271582e496ffcaf613b",
+    "decision": "accept",
+    "rationale": "In “at duduk. Amir memanggilnya dari meja pendaftaran dan menyer”, dari conveys “from” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l02-spark-gloss-1090",
+    "bodyChecksum": "5b54160cc5001fa96a6651efe9acf00a043718e3dddac271582e496ffcaf613b",
+    "decision": "accept",
+    "rationale": "In “at, setiap peserta menyebut nama sendiri sekali lagi. Kali i”, nama conveys “name” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l02-spark-gloss-1147",
+    "bodyChecksum": "5b54160cc5001fa96a6651efe9acf00a043718e3dddac271582e496ffcaf613b",
+    "decision": "accept",
+    "rationale": "In “i ini Amir dapat mengingati nama orang yang duduk di sebelah”, nama conveys “name” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l03-spark-gloss-160",
+    "bodyChecksum": "622574b14a633ad6a88dc4d8c047c7a390272de153c368334b4cd23509774b98",
+    "decision": "accept",
+    "rationale": "In “lam gambar pertama, seorang guru berdiri di hadapan meja den”, guru conveys “teacher” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l03-spark-gloss-201",
+    "bodyChecksum": "622574b14a633ad6a88dc4d8c047c7a390272de153c368334b4cd23509774b98",
+    "decision": "reject",
+    "rationale": "In tiga orang pelajar, orang is a human classifier, not the noun person.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l03-spark-gloss-207",
+    "bodyChecksum": "622574b14a633ad6a88dc4d8c047c7a390272de153c368334b4cd23509774b98",
+    "decision": "accept",
+    "rationale": "In “apan meja dengan tiga orang pelajar. Farah menunjuk kepada lela”, pelajar conveys “student” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l03-spark-gloss-276",
+    "bodyChecksum": "622574b14a633ad6a88dc4d8c047c7a390272de153c368334b4cd23509774b98",
+    "decision": "accept",
+    "rationale": "In “g memegang berus. Dia ialah kawan Farah yang membantu menyedi”, kawan conveys “friend” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l03-spark-gloss-354",
+    "bodyChecksum": "622574b14a633ad6a88dc4d8c047c7a390272de153c368334b4cd23509774b98",
+    "decision": "accept",
+    "rationale": "In “lakangnya kelihatan seorang pelajar sedang memilih warna. Rakan”, pelajar conveys “student” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l03-spark-gloss-411",
+    "bodyChecksum": "622574b14a633ad6a88dc4d8c047c7a390272de153c368334b4cd23509774b98",
+    "decision": "accept",
+    "rationale": "In “ Rakan Farah bertanya siapa orang yang berdiri dekat pintu. F”, orang conveys “person” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l03-spark-gloss-494",
+    "bodyChecksum": "622574b14a633ad6a88dc4d8c047c7a390272de153c368334b4cd23509774b98",
+    "decision": "accept",
+    "rationale": "In “ senarai ahli dan mendapati orang itu ialah guru yang mengajar ke”, orang itu conveys “that person” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l03-spark-gloss-510",
+    "bodyChecksum": "622574b14a633ad6a88dc4d8c047c7a390272de153c368334b4cd23509774b98",
+    "decision": "accept",
+    "rationale": "In “n mendapati orang itu ialah guru yang mengajar kelas petang.”, guru conveys “teacher” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l03-spark-gloss-607",
+    "bodyChecksum": "622574b14a633ad6a88dc4d8c047c7a390272de153c368334b4cd23509774b98",
+    "decision": "accept",
+    "rationale": "In “pamerkan kerana wajah semua orang lebih jelas. Dalam gambar i”, orang conveys “person” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l03-spark-gloss-644",
+    "bodyChecksum": "622574b14a633ad6a88dc4d8c047c7a390272de153c368334b4cd23509774b98",
+    "decision": "reject",
+    "rationale": "Orang ramai refers to a crowd or many people, rather than a singular person.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l03-spark-gloss-741",
+    "bodyChecksum": "622574b14a633ad6a88dc4d8c047c7a390272de153c368334b4cd23509774b98",
+    "decision": "accept",
+    "rationale": "In “eminta Farah mengenal pasti orang di sebelah kanan. Farah men”, orang conveys “person” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l03-spark-gloss-787",
+    "bodyChecksum": "622574b14a633ad6a88dc4d8c047c7a390272de153c368334b4cd23509774b98",
+    "decision": "accept",
+    "rationale": "In “anan. Farah menunjuk kepada orang itu dan menerangkan tugasnya pa”, orang itu conveys “that person” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l03-spark-gloss-947",
+    "bodyChecksum": "622574b14a633ad6a88dc4d8c047c7a390272de153c368334b4cd23509774b98",
+    "decision": "accept",
+    "rationale": "In “arah menyemak ejaan bersama guru supaya tiada nama tertukar.”, guru conveys “teacher” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l03-spark-gloss-1012",
+    "bodyChecksum": "622574b14a633ad6a88dc4d8c047c7a390272de153c368334b4cd23509774b98",
+    "decision": "accept",
+    "rationale": "In “ila seorang pelawat datang, dia menunjuk kepada gambar yang”, dia conveys “he or she” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l03-spark-gloss-1078",
+    "bodyChecksum": "622574b14a633ad6a88dc4d8c047c7a390272de153c368334b4cd23509774b98",
+    "decision": "accept",
+    "rationale": "In “ dekat dan bertanya tentang orang ini. Farah memperkenalkan pelaj”, orang ini conveys “this person” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l03-spark-gloss-1110",
+    "bodyChecksum": "622574b14a633ad6a88dc4d8c047c7a390272de153c368334b4cd23509774b98",
+    "decision": "accept",
+    "rationale": "In “g ini. Farah memperkenalkan pelajar itu melalui namanya. Pelawa”, pelajar conveys “student” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l03-spark-gloss-1218",
+    "bodyChecksum": "622574b14a633ad6a88dc4d8c047c7a390272de153c368334b4cd23509774b98",
+    "decision": "accept",
+    "rationale": "In “apan untuk bertanya tentang orang itu pula.”, orang itu conveys “that person” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l04-spark-gloss-232",
+    "bodyChecksum": "c82b501ba89966e008d60fc8227321840a656ac6b1117b19e96d53b0abf6904b",
+    "decision": "reject",
+    "rationale": "Tidak menemuinya negates finding it; no is a misleading standalone gloss.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l04-spark-gloss-557",
+    "bodyChecksum": "c82b501ba89966e008d60fc8227321840a656ac6b1117b19e96d53b0abf6904b",
+    "decision": "accept",
+    "rationale": "In “ia boleh meminjam pen itu. “Sudah tentu,” jawab Nisa apabila ditany”, Sudah tentu conveys “of course” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l04-spark-gloss-611",
+    "bodyChecksum": "c82b501ba89966e008d60fc8227321840a656ac6b1117b19e96d53b0abf6904b",
+    "decision": "accept",
+    "rationale": "In “pabila ditanya sama ada pen boleh dipinjam. Nisa menjelaskan ”, boleh conveys “can or may” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l04-spark-gloss-795",
+    "bodyChecksum": "c82b501ba89966e008d60fc8227321840a656ac6b1117b19e96d53b0abf6904b",
+    "decision": "accept",
+    "rationale": "In “tentang bilik bacaan. “Saya minta maaf kerana mengganggu,” katanya”, minta maaf conveys “sorry” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l05-spark-gloss-359",
+    "bodyChecksum": "041424f3162cb257ba5266c101eea4fda4e36eaefe72924357ac927e570b505b",
+    "decision": "accept",
+    "rationale": "In “gan dan meminta pemandu itu mengulang nombor bilik. Pemandu mengu”, mengulang conveys “repeat” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l05-spark-gloss-391",
+    "bodyChecksum": "041424f3162cb257ba5266c101eea4fda4e36eaefe72924357ac927e570b505b",
+    "decision": "accept",
+    "rationale": "In “ulang nombor bilik. Pemandu mengulang nombor tersebut dengan perl”, mengulang conveys “repeat” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l05-spark-gloss-424",
+    "bodyChecksum": "041424f3162cb257ba5266c101eea4fda4e36eaefe72924357ac927e570b505b",
+    "decision": "accept",
+    "rationale": "In “lang nombor tersebut dengan perlahan-lahan sambil menunjukkannya pada ”, perlahan-lahan conveys “slowly” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l05-spark-gloss-570",
+    "bodyChecksum": "041424f3162cb257ba5266c101eea4fda4e36eaefe72924357ac927e570b505b",
+    "decision": "accept",
+    "rationale": "In “i belakang bertanya tentang maksud satu perkataan pada pelan. ”, maksud conveys “meaning” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l05-spark-gloss-952",
+    "bodyChecksum": "041424f3162cb257ba5266c101eea4fda4e36eaefe72924357ac927e570b505b",
+    "decision": "accept",
+    "rationale": "In “n menyemak nombornya sekali lagi. Seorang rakan menyebut nom”, lagi conveys “again” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l05-spark-gloss-1035",
+    "bodyChecksum": "041424f3162cb257ba5266c101eea4fda4e36eaefe72924357ac927e570b505b",
+    "decision": "accept",
+    "rationale": "In “ngesahkan bahawa nombor itu betul. Mereka kembali ke bilik me”, betul conveys “correct” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l05-spark-gloss-1265",
+    "bodyChecksum": "041424f3162cb257ba5266c101eea4fda4e36eaefe72924357ac927e570b505b",
+    "decision": "accept",
+    "rationale": "In “bor bilik pada pelan sekali lagi. Rakan itu menyalin laluan ”, lagi conveys “again” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l06-spark-gloss-175",
+    "bodyChecksum": "8f5105efefc115de17f54a6dbdad28f6125c14b809d26bf03151893bf6be449b",
+    "decision": "accept",
+    "rationale": "In “i kertas. Dia memegang buku itu dan bertanya sama ada buku ”, itu conveys “that” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l06-spark-gloss-374",
+    "bodyChecksum": "8f5105efefc115de17f54a6dbdad28f6125c14b809d26bf03151893bf6be449b",
+    "decision": "accept",
+    "rationale": "In “nya. Izzat menunjuk ke arah itu dan bertanya tentang barang”, itu conveys “that” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l06-spark-gloss-512",
+    "bodyChecksum": "8f5105efefc115de17f54a6dbdad28f6125c14b809d26bf03151893bf6be449b",
+    "decision": "accept",
+    "rationale": "In “uru meminta mereka menyusun buku-buku, pen-pen dan beg-beg di tep”, buku-buku conveys “books” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l06-spark-gloss-523",
+    "bodyChecksum": "8f5105efefc115de17f54a6dbdad28f6125c14b809d26bf03151893bf6be449b",
+    "decision": "accept",
+    "rationale": "In “ mereka menyusun buku-buku, pen-pen dan beg-beg di tepi meja. K”, pen-pen conveys “pens” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l06-spark-gloss-535",
+    "bodyChecksum": "8f5105efefc115de17f54a6dbdad28f6125c14b809d26bf03151893bf6be449b",
+    "decision": "accept",
+    "rationale": "In “usun buku-buku, pen-pen dan beg-beg di tepi meja. Kerusi-kerusi”, beg-beg conveys “bags” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l06-spark-gloss-557",
+    "bodyChecksum": "8f5105efefc115de17f54a6dbdad28f6125c14b809d26bf03151893bf6be449b",
+    "decision": "accept",
+    "rationale": "In “n dan beg-beg di tepi meja. Kerusi-kerusi dan meja-meja di belakang b”, Kerusi-kerusi conveys “chairs” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l06-spark-gloss-575",
+    "bodyChecksum": "8f5105efefc115de17f54a6dbdad28f6125c14b809d26bf03151893bf6be449b",
+    "decision": "accept",
+    "rationale": "In “epi meja. Kerusi-kerusi dan meja-meja di belakang bilik juga perl”, meja-meja conveys “tables” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l06-spark-gloss-787",
+    "bodyChecksum": "8f5105efefc115de17f54a6dbdad28f6125c14b809d26bf03151893bf6be449b",
+    "decision": "accept",
+    "rationale": "In “eletakkan buku di atas meja itu dan menyimpan beg di bawah ”, itu conveys “that” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l06-spark-gloss-826",
+    "bodyChecksum": "8f5105efefc115de17f54a6dbdad28f6125c14b809d26bf03151893bf6be449b",
+    "decision": "accept",
+    "rationale": "In “yimpan beg di bawah kerusi. Benda-benda kecil perlu diperiksa sebel”, Benda-benda conveys “things” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l06-spark-gloss-1027",
+    "bodyChecksum": "8f5105efefc115de17f54a6dbdad28f6125c14b809d26bf03151893bf6be449b",
+    "decision": "accept",
+    "rationale": "In “a. Rakannya mengambil benda itu lalu menyerahkannya kepada ”, itu conveys “that” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l06-spark-gloss-1147",
+    "bodyChecksum": "8f5105efefc115de17f54a6dbdad28f6125c14b809d26bf03151893bf6be449b",
+    "decision": "accept",
+    "rationale": "In “zzat mencatat tempat barang itu disimpan supaya mudah menca”, itu conveys “that” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l06-spark-gloss-1428",
+    "bodyChecksum": "8f5105efefc115de17f54a6dbdad28f6125c14b809d26bf03151893bf6be449b",
+    "decision": "accept",
+    "rationale": "In “emasukkannya ke dalam bekas itu supaya murid lain mudah men”, itu conveys “that” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l07-spark-gloss-192",
+    "bodyChecksum": "eea43ba20d94f19e8b8084426c8141c03683f3f3b6a739094d535c7dfe398f2f",
+    "decision": "accept",
+    "rationale": "In “ masuk. Amir datang bersama dua orang adiknya dan meminta t”, dua conveys “two” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l07-spark-gloss-222",
+    "bodyChecksum": "eea43ba20d94f19e8b8084426c8141c03683f3f3b6a739094d535c7dfe398f2f",
+    "decision": "accept",
+    "rationale": "In “a orang adiknya dan meminta tiga tiket. Devi mengira tiket i”, tiga conveys “three” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l07-spark-gloss-334",
+    "bodyChecksum": "eea43ba20d94f19e8b8084426c8141c03683f3f3b6a739094d535c7dfe398f2f",
+    "decision": "accept",
+    "rationale": "In “seterusnya terdiri daripada lima orang pelajar. Mereka mahu ”, lima conveys “five” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l07-spark-gloss-435",
+    "bodyChecksum": "eea43ba20d94f19e8b8084426c8141c03683f3f3b6a739094d535c7dfe398f2f",
+    "decision": "accept",
+    "rationale": "In “n kerusi yang masih kosong. Empat kerusi berada dekat tingkap”, Empat conveys “four” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l07-spark-gloss-525",
+    "bodyChecksum": "eea43ba20d94f19e8b8084426c8141c03683f3f3b6a739094d535c7dfe398f2f",
+    "decision": "accept",
+    "rationale": "In “eja besar. Pengajar membawa dua kerusi tambahan dari bilik ”, dua conveys “two” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l07-spark-gloss-584",
+    "bodyChecksum": "eea43ba20d94f19e8b8084426c8141c03683f3f3b6a739094d535c7dfe398f2f",
+    "decision": "accept",
+    "rationale": "In “sebelah. Di belakang dewan, enam orang sedang menunggu gilir”, enam conveys “six” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l07-spark-gloss-713",
+    "bodyChecksum": "eea43ba20d94f19e8b8084426c8141c03683f3f3b6a739094d535c7dfe398f2f",
+    "decision": "accept",
+    "rationale": "In “en. Pada meja kraf terdapat tujuh bunga kertas yang telah sia”, tujuh conveys “seven” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l07-spark-gloss-779",
+    "bodyChecksum": "eea43ba20d94f19e8b8084426c8141c03683f3f3b6a739094d535c7dfe398f2f",
+    "decision": "accept",
+    "rationale": "In “orang peserta mahu menambah satu lagi supaya jumlahnya lapan”, satu conveys “one” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l07-spark-gloss-806",
+    "bodyChecksum": "eea43ba20d94f19e8b8084426c8141c03683f3f3b6a739094d535c7dfe398f2f",
+    "decision": "accept",
+    "rationale": "In “ satu lagi supaya jumlahnya lapan. Dia meminta sekeping kad d”, lapan conveys “eight” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l07-spark-gloss-1031",
+    "bodyChecksum": "eea43ba20d94f19e8b8084426c8141c03683f3f3b6a739094d535c7dfe398f2f",
+    "decision": "accept",
+    "rationale": "In “bantu menyusun kerusi dalam dua baris. Mereka menyemak meja”, dua conveys “two” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l07-spark-gloss-1260",
+    "bodyChecksum": "eea43ba20d94f19e8b8084426c8141c03683f3f3b6a739094d535c7dfe398f2f",
+    "decision": "accept",
+    "rationale": "In “n. Seorang pengajar meminta empat tiket untuk sesi seterusnya”, empat conveys “four” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l08-spark-gloss-68",
+    "bodyChecksum": "aa1fee474fa2ceb9afca12cdd77a5d353103afbee182e89dcef11cce3873908a",
+    "decision": "accept",
+    "rationale": "In “anan di pasar. Dia menyusun buah di dalam bakul dan meletakk”, buah conveys “fruit” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l08-spark-gloss-103",
+    "bodyChecksum": "aa1fee474fa2ceb9afca12cdd77a5d353103afbee182e89dcef11cce3873908a",
+    "decision": "accept",
+    "rationale": "In “ dalam bakul dan meletakkan sayur di atas meja yang panjang. ”, sayur conveys “vegetables” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l08-spark-gloss-206",
+    "bodyChecksum": "aa1fee474fa2ceb9afca12cdd77a5d353103afbee182e89dcef11cce3873908a",
+    "decision": "accept",
+    "rationale": "In “i rumah. Mereka menyediakan ikan dan ayam untuk makan tengah”, ikan conveys “fish” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l08-spark-gloss-215",
+    "bodyChecksum": "aa1fee474fa2ceb9afca12cdd77a5d353103afbee182e89dcef11cce3873908a",
+    "decision": "accept",
+    "rationale": "In “Mereka menyediakan ikan dan ayam untuk makan tengah hari. Se”, ayam conveys “chicken” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l08-spark-gloss-355",
+    "bodyChecksum": "aa1fee474fa2ceb9afca12cdd77a5d353103afbee182e89dcef11cce3873908a",
+    "decision": "accept",
+    "rationale": "In “ah siap. Salmah menunjukkan nasi dan telur di dalam bekas ke”, nasi conveys “cooked rice” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l08-spark-gloss-364",
+    "bodyChecksum": "aa1fee474fa2ceb9afca12cdd77a5d353103afbee182e89dcef11cce3873908a",
+    "decision": "accept",
+    "rationale": "In “Salmah menunjukkan nasi dan telur di dalam bekas kecil. Pelan”, telur conveys “egg” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l08-spark-gloss-414",
+    "bodyChecksum": "aa1fee474fa2ceb9afca12cdd77a5d353103afbee182e89dcef11cce3873908a",
+    "decision": "accept",
+    "rationale": "In “ecil. Pelanggan itu memilih nasi dengan ikan. Sementara menu”, nasi conveys “cooked rice” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l08-spark-gloss-426",
+    "bodyChecksum": "aa1fee474fa2ceb9afca12cdd77a5d353103afbee182e89dcef11cce3873908a",
+    "decision": "accept",
+    "rationale": "In “gan itu memilih nasi dengan ikan. Sementara menunggu, dia me”, ikan conveys “fish” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l08-spark-gloss-464",
+    "bodyChecksum": "aa1fee474fa2ceb9afca12cdd77a5d353103afbee182e89dcef11cce3873908a",
+    "decision": "accept",
+    "rationale": "In “ntara menunggu, dia melihat roti yang baru dihantar oleh jir”, roti conveys “bread” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l08-spark-gloss-541",
+    "bodyChecksum": "aa1fee474fa2ceb9afca12cdd77a5d353103afbee182e89dcef11cce3873908a",
+    "decision": "accept",
+    "rationale": "In “ meminta adiknya meletakkan roti di tempat yang teduh. Tidak”, roti conveys “bread” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l08-spark-gloss-632",
+    "bodyChecksum": "aa1fee474fa2ceb9afca12cdd77a5d353103afbee182e89dcef11cce3873908a",
+    "decision": "accept",
+    "rationale": "In “ pasar datang untuk membeli daging. Dia juga mengambil sayur u”, daging conveys “meat” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l08-spark-gloss-659",
+    "bodyChecksum": "aa1fee474fa2ceb9afca12cdd77a5d353103afbee182e89dcef11cce3873908a",
+    "decision": "accept",
+    "rationale": "In “ daging. Dia juga mengambil sayur untuk dimasak di rumah. Sal”, sayur conveys “vegetables” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l08-spark-gloss-834",
+    "bodyChecksum": "aa1fee474fa2ceb9afca12cdd77a5d353103afbee182e89dcef11cce3873908a",
+    "decision": "accept",
+    "rationale": "In “, adiknya mengalihkan bakul buah supaya tiada sesiapa tersad”, buah conveys “fruit” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l08-spark-gloss-888",
+    "bodyChecksum": "aa1fee474fa2ceb9afca12cdd77a5d353103afbee182e89dcef11cce3873908a",
+    "decision": "accept",
+    "rationale": "In “tersadung. Mereka menyimpan telur yang belum dijual di tempat”, telur conveys “egg” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l08-spark-gloss-1219",
+    "bodyChecksum": "aa1fee474fa2ceb9afca12cdd77a5d353103afbee182e89dcef11cce3873908a",
+    "decision": "accept",
+    "rationale": "In “uk menyediakan lebih banyak nasi. Seorang pembeli bertanya s”, nasi conveys “cooked rice” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l08-spark-gloss-1259",
+    "bodyChecksum": "aa1fee474fa2ceb9afca12cdd77a5d353103afbee182e89dcef11cce3873908a",
+    "decision": "accept",
+    "rationale": "In “g pembeli bertanya sama ada ikan masih ada untuk dibawa pula”, ikan conveys “fish” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l09-spark-gloss-90",
+    "bodyChecksum": "7b4c86fdb7a6ac248eff51f1044fc90f4c94186039df3b3cf5722153741986a8",
+    "decision": "accept",
+    "rationale": "In “ di pejabat. Dia meletakkan cawan dan gelas di atas dulang be”, cawan conveys “cup” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l09-spark-gloss-100",
+    "bodyChecksum": "7b4c86fdb7a6ac248eff51f1044fc90f4c94186039df3b3cf5722153741986a8",
+    "decision": "accept",
+    "rationale": "In “t. Dia meletakkan cawan dan gelas di atas dulang berhampiran ”, gelas conveys “glass” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l09-spark-gloss-175",
+    "bodyChecksum": "7b4c86fdb7a6ac248eff51f1044fc90f4c94186039df3b3cf5722153741986a8",
+    "decision": "accept",
+    "rationale": "In “r, dia memanaskan air untuk teh dan kopi. Sebotol susu disi”, teh conveys “tea” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l09-spark-gloss-183",
+    "bodyChecksum": "7b4c86fdb7a6ac248eff51f1044fc90f4c94186039df3b3cf5722153741986a8",
+    "decision": "accept",
+    "rationale": "In “emanaskan air untuk teh dan kopi. Sebotol susu disimpan di d”, kopi conveys “coffee” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l09-spark-gloss-197",
+    "bodyChecksum": "7b4c86fdb7a6ac248eff51f1044fc90f4c94186039df3b3cf5722153741986a8",
+    "decision": "accept",
+    "rationale": "In “untuk teh dan kopi. Sebotol susu disimpan di dalam peti seju”, susu conveys “milk” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l09-spark-gloss-225",
+    "bodyChecksum": "7b4c86fdb7a6ac248eff51f1044fc90f4c94186039df3b3cf5722153741986a8",
+    "decision": "reject",
+    "rationale": "Peti sejuk is a refrigerator; cold does not describe the whole expression.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l09-spark-gloss-343",
+    "bodyChecksum": "7b4c86fdb7a6ac248eff51f1044fc90f4c94186039df3b3cf5722153741986a8",
+    "decision": "accept",
+    "rationale": "In “gininya. Tetamu itu meminta air sejuk. Farid menuangkan air”, air conveys “water” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l09-spark-gloss-347",
+    "bodyChecksum": "7b4c86fdb7a6ac248eff51f1044fc90f4c94186039df3b3cf5722153741986a8",
+    "decision": "accept",
+    "rationale": "In “nya. Tetamu itu meminta air sejuk. Farid menuangkan air ke da”, sejuk conveys “cold” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l09-spark-gloss-371",
+    "bodyChecksum": "7b4c86fdb7a6ac248eff51f1044fc90f4c94186039df3b3cf5722153741986a8",
+    "decision": "accept",
+    "rationale": "In “air sejuk. Farid menuangkan air ke dalam gelas yang bersih ”, air conveys “water” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l09-spark-gloss-384",
+    "bodyChecksum": "7b4c86fdb7a6ac248eff51f1044fc90f4c94186039df3b3cf5722153741986a8",
+    "decision": "accept",
+    "rationale": "In “rid menuangkan air ke dalam gelas yang bersih dan membawanya ”, gelas conveys “glass” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l09-spark-gloss-447",
+    "bodyChecksum": "7b4c86fdb7a6ac248eff51f1044fc90f4c94186039df3b3cf5722153741986a8",
+    "decision": "accept",
+    "rationale": "In “ meja. Seorang lagi memilih teh panas tanpa susu. Farid men”, teh conveys “tea” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l09-spark-gloss-451",
+    "bodyChecksum": "7b4c86fdb7a6ac248eff51f1044fc90f4c94186039df3b3cf5722153741986a8",
+    "decision": "accept",
+    "rationale": "In “a. Seorang lagi memilih teh panas tanpa susu. Farid menyediak”, panas conveys “hot” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l09-spark-gloss-463",
+    "bodyChecksum": "7b4c86fdb7a6ac248eff51f1044fc90f4c94186039df3b3cf5722153741986a8",
+    "decision": "accept",
+    "rationale": "In “agi memilih teh panas tanpa susu. Farid menyediakan minuman ”, susu conveys “milk” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l09-spark-gloss-505",
+    "bodyChecksum": "7b4c86fdb7a6ac248eff51f1044fc90f4c94186039df3b3cf5722153741986a8",
+    "decision": "accept",
+    "rationale": "In “nyediakan minuman itu dalam cawan dan meletakkannya jauh dari”, cawan conveys “cup” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l09-spark-gloss-608",
+    "bodyChecksum": "7b4c86fdb7a6ac248eff51f1044fc90f4c94186039df3b3cf5722153741986a8",
+    "decision": "accept",
+    "rationale": "In “mula, seorang rakan meminta kopi. Farid kembali ke dapur unt”, kopi conveys “coffee” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l09-spark-gloss-655",
+    "bodyChecksum": "7b4c86fdb7a6ac248eff51f1044fc90f4c94186039df3b3cf5722153741986a8",
+    "decision": "accept",
+    "rationale": "In “ ke dapur untuk menyediakan kopi sebelum duduk bersama kumpu”, kopi conveys “coffee” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l09-spark-gloss-736",
+    "bodyChecksum": "7b4c86fdb7a6ac248eff51f1044fc90f4c94186039df3b3cf5722153741986a8",
+    "decision": "accept",
+    "rationale": "In “ semua orang bahawa minuman panas perlu diletakkan dengan ber”, panas conveys “hot” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l09-spark-gloss-857",
+    "bodyChecksum": "7b4c86fdb7a6ac248eff51f1044fc90f4c94186039df3b3cf5722153741986a8",
+    "decision": "accept",
+    "rationale": "In “mereka dan membantu membawa cawan kosong ke dapur. Farid meny”, cawan conveys “cup” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l09-spark-gloss-896",
+    "bodyChecksum": "7b4c86fdb7a6ac248eff51f1044fc90f4c94186039df3b3cf5722153741986a8",
+    "decision": "accept",
+    "rationale": "In “g ke dapur. Farid menyimpan susu yang masih sejuk dan member”, susu conveys “milk” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l09-spark-gloss-912",
+    "bodyChecksum": "7b4c86fdb7a6ac248eff51f1044fc90f4c94186039df3b3cf5722153741986a8",
+    "decision": "accept",
+    "rationale": "In “d menyimpan susu yang masih sejuk dan membersihkan dulang. Di”, sejuk conveys “cold” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l09-spark-gloss-963",
+    "bodyChecksum": "7b4c86fdb7a6ac248eff51f1044fc90f4c94186039df3b3cf5722153741986a8",
+    "decision": "accept",
+    "rationale": "In “dulang. Dia menyemak jumlah gelas yang tinggal sebelum pertem”, gelas conveys “glass” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l09-spark-gloss-1059",
+    "bodyChecksum": "7b4c86fdb7a6ac248eff51f1044fc90f4c94186039df3b3cf5722153741986a8",
+    "decision": "accept",
+    "rationale": "In “arkan bantuan untuk mencuci cawan. Mereka meletakkan semua be”, cawan conveys “cup” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l09-spark-gloss-1203",
+    "bodyChecksum": "7b4c86fdb7a6ac248eff51f1044fc90f4c94186039df3b3cf5722153741986a8",
+    "decision": "accept",
+    "rationale": "In “etang. Farid mengira semula cawan yang telah dibasuh. Dia men”, cawan conveys “cup” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l09-spark-gloss-1250",
+    "bodyChecksum": "7b4c86fdb7a6ac248eff51f1044fc90f4c94186039df3b3cf5722153741986a8",
+    "decision": "accept",
+    "rationale": "In “basuh. Dia menulis bilangan cawan pada sekeping kertas dan me”, cawan conveys “cup” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l10-spark-gloss-176",
+    "bodyChecksum": "a853c5faf727edda832898fe986f9e02833b73a3661c84d60baa24985531ac3b",
+    "decision": "accept",
+    "rationale": "In “dah dibawa. Lina ingin nasi dengan ikan. Abangnya memilih roti”, dengan conveys “with” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l10-spark-gloss-211",
+    "bodyChecksum": "a853c5faf727edda832898fe986f9e02833b73a3661c84d60baa24985531ac3b",
+    "decision": "accept",
+    "rationale": "In “ikan. Abangnya memilih roti dengan telur. Mereka mengambil nom”, dengan conveys “with” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l10-spark-gloss-394",
+    "bodyChecksum": "a853c5faf727edda832898fe986f9e02833b73a3661c84d60baa24985531ac3b",
+    "decision": "accept",
+    "rationale": "In “mudian abangnya memesan teh tanpa susu. Pekerja di kaunter be”, tanpa conveys “without” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l10-spark-gloss-813",
+    "bodyChecksum": "a853c5faf727edda832898fe986f9e02833b73a3661c84d60baa24985531ac3b",
+    "decision": "uncertain",
+    "rationale": "Apa yang masih kurang means what is still lacking; less is an awkward gloss here.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l10-spark-gloss-1283",
+    "bodyChecksum": "a853c5faf727edda832898fe986f9e02833b73a3661c84d60baa24985531ac3b",
+    "decision": "accept",
+    "rationale": "In “lihkan begnya supaya laluan lebih luas. Abangnya memeriksa be”, lebih conveys “more” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l11-spark-gloss-314",
+    "bodyChecksum": "294e853fe28d813711cca062c2e095ecb139ba7e56c8b3b610ed413efa17d100",
+    "decision": "accept",
+    "rationale": "In “ebelah, mereka meminta satu kilogram ikan. Penjual menimbang ika”, kilogram conveys “kilogram” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l11-spark-gloss-483",
+    "bodyChecksum": "294e853fe28d813711cca062c2e095ecb139ba7e56c8b3b610ed413efa17d100",
+    "decision": "accept",
+    "rationale": "In “k makan petang. Ibu memilih separuh daripada sebiji buah yang b”, separuh conveys “half” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l11-spark-gloss-587",
+    "bodyChecksum": "294e853fe28d813711cca062c2e095ecb139ba7e56c8b3b610ed413efa17d100",
+    "decision": "accept",
+    "rationale": "In “itu sepenuhnya. Mei membeli sepuluh keping roti untuk tetamu ya”, sepuluh conveys “ten” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l11-spark-gloss-595",
+    "bodyChecksum": "294e853fe28d813711cca062c2e095ecb139ba7e56c8b3b610ed413efa17d100",
+    "decision": "accept",
+    "rationale": "In “nuhnya. Mei membeli sepuluh keping roti untuk tetamu yang akan”, keping conveys “classifier for flat pieces” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l11-spark-gloss-735",
+    "bodyChecksum": "294e853fe28d813711cca062c2e095ecb139ba7e56c8b3b610ed413efa17d100",
+    "decision": "accept",
+    "rationale": "In “ama. Ibu menerangkan bahawa dua puluh keping mungkin diperlukan j”, dua puluh conveys “twenty” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l11-spark-gloss-745",
+    "bodyChecksum": "294e853fe28d813711cca062c2e095ecb139ba7e56c8b3b610ed413efa17d100",
+    "decision": "accept",
+    "rationale": "In “enerangkan bahawa dua puluh keping mungkin diperlukan jika leb”, keping conveys “classifier for flat pieces” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l11-spark-gloss-851",
+    "bodyChecksum": "294e853fe28d813711cca062c2e095ecb139ba7e56c8b3b610ed413efa17d100",
+    "decision": "accept",
+    "rationale": "In “ ke gerai sayur dan mengira batang serai yang dipilih. Mei jug”, batang conveys “classifier for long items” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l11-spark-gloss-904",
+    "bodyChecksum": "294e853fe28d813711cca062c2e095ecb139ba7e56c8b3b610ed413efa17d100",
+    "decision": "accept",
+    "rationale": "In “. Mei juga memilih beberapa helai daun untuk hiasan. Sebelum ”, helai conveys “classifier for sheets or leaves” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l12-spark-gloss-241",
+    "bodyChecksum": "544bf56aca1b4934d5e11c86401a56af3c3bee4847572f33f502f95f0e0e7d42",
+    "decision": "accept",
+    "rationale": "In “k suka makanan yang terlalu pedas. Dia bertanya kepada pekerj”, pedas conveys “spicy” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l12-spark-gloss-294",
+    "bodyChecksum": "544bf56aca1b4934d5e11c86401a56af3c3bee4847572f33f502f95f0e0e7d42",
+    "decision": "accept",
+    "rationale": "In “a pekerja sama ada kuah itu pedas. Pekerja menerangkan bahawa”, pedas conveys “spicy” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l12-spark-gloss-373",
+    "bodyChecksum": "544bf56aca1b4934d5e11c86401a56af3c3bee4847572f33f502f95f0e0e7d42",
+    "decision": "accept",
+    "rationale": "In “kkan berasingan. Rakan Hana lebih suka sup sayur daripada nasi. Se”, lebih suka conveys “prefer” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l12-spark-gloss-440",
+    "bodyChecksum": "544bf56aca1b4934d5e11c86401a56af3c3bee4847572f33f502f95f0e0e7d42",
+    "decision": "accept",
+    "rationale": "In “rang lagi memilih kuih yang manis untuk dikongsi selepas maka”, manis conveys “sweet” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l12-spark-gloss-489",
+    "bodyChecksum": "544bf56aca1b4934d5e11c86401a56af3c3bee4847572f33f502f95f0e0e7d42",
+    "decision": "accept",
+    "rationale": "In “selepas makan. Sup itu agak masin, manakala mi yang baru samp”, masin conveys “salty” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l12-spark-gloss-532",
+    "bodyChecksum": "544bf56aca1b4934d5e11c86401a56af3c3bee4847572f33f502f95f0e0e7d42",
+    "decision": "accept",
+    "rationale": "In “ mi yang baru sampai terasa tawar. Mereka membawa dulang ke m”, tawar conveys “bland” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l12-spark-gloss-702",
+    "bodyChecksum": "544bf56aca1b4934d5e11c86401a56af3c3bee4847572f33f502f95f0e0e7d42",
+    "decision": "uncertain",
+    "rationale": "Menyukai sup expresses liking soup, but like a particular thing is awkward as a learner gloss.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l12-spark-gloss-1313",
+    "bodyChecksum": "544bf56aca1b4934d5e11c86401a56af3c3bee4847572f33f502f95f0e0e7d42",
+    "decision": "accept",
+    "rationale": "In “ng mempunyai makanan kurang pedas. Hana bersetuju dan menamba”, pedas conveys “spicy” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l13-spark-gloss-531",
+    "bodyChecksum": "0ff3c33e1199a47afb85464b07b1ff6c0b689ab544d4858cb13aa1e83d37f4ad",
+    "decision": "accept",
+    "rationale": "In “ik pelanggan itu. Pelanggan mengesahkan nombor itu dan meminta untu”, mengesahkan conveys “confirm” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l13-spark-gloss-572",
+    "bodyChecksum": "0ff3c33e1199a47afb85464b07b1ff6c0b689ab544d4858cb13aa1e83d37f4ad",
+    "decision": "accept",
+    "rationale": "In “ombor itu dan meminta untuk menukar minumannya. Amir menunjukka”, menukar conveys “change or exchange” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l13-spark-gloss-750",
+    "bodyChecksum": "0ff3c33e1199a47afb85464b07b1ff6c0b689ab544d4858cb13aa1e83d37f4ad",
+    "decision": "accept",
+    "rationale": "In “ersebut. Pelanggan bertanya berapa barang yang masih belum sam”, berapa conveys “how much or how many” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l13-spark-gloss-1052",
+    "bodyChecksum": "0ff3c33e1199a47afb85464b07b1ff6c0b689ab544d4858cb13aa1e83d37f4ad",
+    "decision": "accept",
+    "rationale": "In “-sama. Slip baharu itu akan menggantikan slip lama. Amir meletakkan ”, menggantikan conveys “replace” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l14-spark-gloss-95",
+    "bodyChecksum": "942fb0349805f642d3b2962263fa851dced8c6dc4b11f46d0b82239f5dcce651",
+    "decision": "accept",
+    "rationale": "In “ah restoran. Mereka membawa bil ke kaunter selepas semua or”, bil conveys “bill” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l14-spark-gloss-280",
+    "bodyChecksum": "942fb0349805f642d3b2962263fa851dced8c6dc4b11f46d0b82239f5dcce651",
+    "decision": "accept",
+    "rationale": "In “mak catatan dan membetulkan bil itu. Ravi melihat bahawa ha”, bil conveys “bill” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l14-spark-gloss-309",
+    "bodyChecksum": "942fb0349805f642d3b2962263fa851dced8c6dc4b11f46d0b82239f5dcce651",
+    "decision": "accept",
+    "rationale": "In “il itu. Ravi melihat bahawa harga nasi lebih murah daripada h”, harga conveys “price” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l14-spark-gloss-341",
+    "bodyChecksum": "942fb0349805f642d3b2962263fa851dced8c6dc4b11f46d0b82239f5dcce651",
+    "decision": "accept",
+    "rationale": "In “a nasi lebih murah daripada harga hidangan ikan. Dia menyimpa”, harga conveys “price” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l14-spark-gloss-434",
+    "bodyChecksum": "942fb0349805f642d3b2962263fa851dced8c6dc4b11f46d0b82239f5dcce651",
+    "decision": "accept",
+    "rationale": "In “ kakaknya bertanya sama ada kad kredit boleh digunakan. Pekerja me”, kad kredit conveys “credit card” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l14-spark-gloss-548",
+    "bodyChecksum": "942fb0349805f642d3b2962263fa851dced8c6dc4b11f46d0b82239f5dcce651",
+    "decision": "accept",
+    "rationale": "In “a memilih untuk menggunakan kad kredit dan menunggu sehingga bayar”, kad kredit conveys “credit card” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l14-spark-gloss-619",
+    "bodyChecksum": "942fb0349805f642d3b2962263fa851dced8c6dc4b11f46d0b82239f5dcce651",
+    "decision": "accept",
+    "rationale": "In “sahkan. Pekerja menyerahkan resit yang menunjukkan jumlah akh”, resit conveys “receipt” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l14-spark-gloss-642",
+    "bodyChecksum": "942fb0349805f642d3b2962263fa851dced8c6dc4b11f46d0b82239f5dcce651",
+    "decision": "accept",
+    "rationale": "In “hkan resit yang menunjukkan jumlah akhir. Ravi meminta kakakny”, jumlah conveys “total” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l14-spark-gloss-688",
+    "bodyChecksum": "942fb0349805f642d3b2962263fa851dced8c6dc4b11f46d0b82239f5dcce651",
+    "decision": "accept",
+    "rationale": "In “ meminta kakaknya menyimpan resit supaya mereka boleh menyema”, resit conveys “receipt” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l14-spark-gloss-830",
+    "bodyChecksum": "942fb0349805f642d3b2962263fa851dced8c6dc4b11f46d0b82239f5dcce651",
+    "decision": "accept",
+    "rationale": "In “uah. Di sana, Ravi bertanya harga buah sebelum memilih bebera”, harga conveys “price” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l14-spark-gloss-892",
+    "bodyChecksum": "942fb0349805f642d3b2962263fa851dced8c6dc4b11f46d0b82239f5dcce651",
+    "decision": "accept",
+    "rationale": "In “a biji. Penjual memberitahu harga dan Ravi mengeluarkan wang ”, harga conveys “price” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l14-spark-gloss-925",
+    "bodyChecksum": "942fb0349805f642d3b2962263fa851dced8c6dc4b11f46d0b82239f5dcce651",
+    "decision": "accept",
+    "rationale": "In “ dan Ravi mengeluarkan wang tunai daripada dompetnya. Dia men”, tunai conveys “cash” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l14-spark-gloss-997",
+    "bodyChecksum": "942fb0349805f642d3b2962263fa851dced8c6dc4b11f46d0b82239f5dcce651",
+    "decision": "accept",
+    "rationale": "In “ersama penjual dan menerima baki. Kakaknya membantu memasukk”, baki conveys “change (money returned)” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l14-spark-gloss-1106",
+    "bodyChecksum": "942fb0349805f642d3b2962263fa851dced8c6dc4b11f46d0b82239f5dcce651",
+    "decision": "accept",
+    "rationale": "In “emak bahawa kad, dompet dan resit sudah disimpan dengan selam”, resit conveys “receipt” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l14-spark-gloss-1322",
+    "bodyChecksum": "942fb0349805f642d3b2962263fa851dced8c6dc4b11f46d0b82239f5dcce651",
+    "decision": "accept",
+    "rationale": "In “atatannya dan membandingkan harga buah dengan harga di pasar ”, harga conveys “price” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l14-spark-gloss-1340",
+    "bodyChecksum": "942fb0349805f642d3b2962263fa851dced8c6dc4b11f46d0b82239f5dcce651",
+    "decision": "accept",
+    "rationale": "In “andingkan harga buah dengan harga di pasar minggu lalu. Dia m”, harga conveys “price” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l15-spark-gloss-157",
+    "bodyChecksum": "39265e9d9a599f441d3f953515f308455e27a4675a6452e73f8699f890e48feb",
+    "decision": "accept",
+    "rationale": "In “ gambar hospital, pasar dan stesen kereta api, tetapi dia tida”, stesen conveys “station” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l15-spark-gloss-520",
+    "bodyChecksum": "39265e9d9a599f441d3f953515f308455e27a4675a6452e73f8699f890e48feb",
+    "decision": "accept",
+    "rationale": "In “a sekali lagi. Bangunan itu dekat dengan pejabat pos, jadi di”, dekat conveys “near” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l15-spark-gloss-627",
+    "bodyChecksum": "39265e9d9a599f441d3f953515f308455e27a4675a6452e73f8699f890e48feb",
+    "decision": "accept",
+    "rationale": "In “ang lelaki bertanya tentang kedai alat tulis. Petugas itu men”, kedai conveys “shop” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l15-spark-gloss-669",
+    "bodyChecksum": "39265e9d9a599f441d3f953515f308455e27a4675a6452e73f8699f890e48feb",
+    "decision": "accept",
+    "rationale": "In “is. Petugas itu menunjukkan kedai di sebelah stesen. Nadia me”, kedai conveys “shop” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l15-spark-gloss-686",
+    "bodyChecksum": "39265e9d9a599f441d3f953515f308455e27a4675a6452e73f8699f890e48feb",
+    "decision": "accept",
+    "rationale": "In “enunjukkan kedai di sebelah stesen. Nadia menyimpan telefon da”, stesen conveys “station” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l16-spark-gloss-82",
+    "bodyChecksum": "c13757e16e106274981816b42ca0a8dd95993de02af0dd91f34644f8f21ab426",
+    "decision": "accept",
+    "rationale": "In “baharu. Mereka berkumpul di pintu masuk sebelum Ravi menerangkan su”, pintu masuk conveys “entrance” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l16-spark-gloss-189",
+    "bodyChecksum": "c13757e16e106274981816b42ca0a8dd95993de02af0dd91f34644f8f21ab426",
+    "decision": "accept",
+    "rationale": "In “ameran, manakala di sebelah kanan ada bilik tempat pelajar me”, kanan conveys “right” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l16-spark-gloss-385",
+    "bodyChecksum": "c13757e16e106274981816b42ca0a8dd95993de02af0dd91f34644f8f21ab426",
+    "decision": "accept",
+    "rationale": "In “ridor. Di situ mereka perlu belok ke kiri. Ada selekoh kecil ”, belok conveys “turn” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l16-spark-gloss-394",
+    "bodyChecksum": "c13757e16e106274981816b42ca0a8dd95993de02af0dd91f34644f8f21ab426",
+    "decision": "accept",
+    "rationale": "In “ situ mereka perlu belok ke kiri. Ada selekoh kecil sebelum ”, kiri conveys “left” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l16-spark-gloss-404",
+    "bodyChecksum": "c13757e16e106274981816b42ca0a8dd95993de02af0dd91f34644f8f21ab426",
+    "decision": "accept",
+    "rationale": "In “ka perlu belok ke kiri. Ada selekoh kecil sebelum tangga, jadi ”, selekoh conveys “bend or corner” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l16-spark-gloss-654",
+    "bodyChecksum": "c13757e16e106274981816b42ca0a8dd95993de02af0dd91f34644f8f21ab426",
+    "decision": "accept",
+    "rationale": "In “pi. Ravi menerangkan bahawa pintu keluar berada di belakang ruang pa”, pintu keluar conveys “exit” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l16-spark-gloss-732",
+    "bodyChecksum": "c13757e16e106274981816b42ca0a8dd95993de02af0dd91f34644f8f21ab426",
+    "decision": "accept",
+    "rationale": "In “a ada orang mahu kembali ke pintu masuk, mereka boleh ikut koridor ”, pintu masuk conveys “entrance” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l16-spark-gloss-1026",
+    "bodyChecksum": "c13757e16e106274981816b42ca0a8dd95993de02af0dd91f34644f8f21ab426",
+    "decision": "accept",
+    "rationale": "In “ta. Pelawat itu menunjuk ke kiri dahulu, kemudian menerangka”, kiri conveys “left” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l16-spark-gloss-1080",
+    "bodyChecksum": "c13757e16e106274981816b42ca0a8dd95993de02af0dd91f34644f8f21ab426",
+    "decision": "accept",
+    "rationale": "In “rangkan bahawa mereka perlu belok di hujung koridor. Ravi men”, belok conveys “turn” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l16-spark-gloss-1165",
+    "bodyChecksum": "c13757e16e106274981816b42ca0a8dd95993de02af0dd91f34644f8f21ab426",
+    "decision": "accept",
+    "rationale": "In “sama kumpulan itu menuju ke pintu keluar. Di luar bangunan, mereka m”, pintu keluar conveys “exit” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l17-spark-gloss-169",
+    "bodyChecksum": "5770c6ebed5839f159df35d5eb3d94ea6040a02b46ade9985eaecdaa3f8979dd",
+    "decision": "accept",
+    "rationale": "In “jalanan. Mira boleh menaiki kereta api dari stesen, tetapi mereka ”, kereta api conveys “train” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l17-spark-gloss-273",
+    "bodyChecksum": "5770c6ebed5839f159df35d5eb3d94ea6040a02b46ade9985eaecdaa3f8979dd",
+    "decision": "accept",
+    "rationale": "In “ke sana. Hakim mencadangkan bas yang berhenti di hadapan pa”, bas conveys “bus” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l17-spark-gloss-381",
+    "bodyChecksum": "5770c6ebed5839f159df35d5eb3d94ea6040a02b46ade9985eaecdaa3f8979dd",
+    "decision": "accept",
+    "rationale": "In “pada petugas tentang nombor bas. Bas yang betul belum tiba.”, bas conveys “bus” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l17-spark-gloss-386",
+    "bodyChecksum": "5770c6ebed5839f159df35d5eb3d94ea6040a02b46ade9985eaecdaa3f8979dd",
+    "decision": "accept",
+    "rationale": "In “petugas tentang nombor bas. Bas yang betul belum tiba. Seor”, Bas conveys “bus” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l17-spark-gloss-606",
+    "bodyChecksum": "5770c6ebed5839f159df35d5eb3d94ea6040a02b46ade9985eaecdaa3f8979dd",
+    "decision": "accept",
+    "rationale": "In “Tidak lama kemudian, sebuah teksi berhenti berhampiran mereka”, teksi conveys “taxi” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l17-spark-gloss-655",
+    "bodyChecksum": "5770c6ebed5839f159df35d5eb3d94ea6040a02b46ade9985eaecdaa3f8979dd",
+    "decision": "accept",
+    "rationale": "In “piran mereka. Hakim berkata teksi mungkin sesuai jika mereka ”, teksi conveys “taxi” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l17-spark-gloss-767",
+    "bodyChecksum": "5770c6ebed5839f159df35d5eb3d94ea6040a02b46ade9985eaecdaa3f8979dd",
+    "decision": "accept",
+    "rationale": "In “punyai banyak masa. Apabila bas sampai, mereka menaiki bas ”, bas conveys “bus” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l17-spark-gloss-794",
+    "bodyChecksum": "5770c6ebed5839f159df35d5eb3d94ea6040a02b46ade9985eaecdaa3f8979dd",
+    "decision": "accept",
+    "rationale": "In “ bas sampai, mereka menaiki bas dan duduk berhampiran tingk”, bas conveys “bus” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l17-spark-gloss-844",
+    "bodyChecksum": "5770c6ebed5839f159df35d5eb3d94ea6040a02b46ade9985eaecdaa3f8979dd",
+    "decision": "accept",
+    "rationale": "In “ran tingkap. Mira menyimpan tiket di dalam beg supaya mudah d”, tiket conveys “ticket” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l17-spark-gloss-991",
+    "bodyChecksum": "5770c6ebed5839f159df35d5eb3d94ea6040a02b46ade9985eaecdaa3f8979dd",
+    "decision": "accept",
+    "rationale": "In “g ramai yang sedang membeli tiket kereta api. Hakim berkata d”, tiket conveys “ticket” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l17-spark-gloss-997",
+    "bodyChecksum": "5770c6ebed5839f159df35d5eb3d94ea6040a02b46ade9985eaecdaa3f8979dd",
+    "decision": "accept",
+    "rationale": "In “i yang sedang membeli tiket kereta api. Hakim berkata dia suka ber”, kereta api conveys “train” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l17-spark-gloss-1032",
+    "bodyChecksum": "5770c6ebed5839f159df35d5eb3d94ea6040a02b46ade9985eaecdaa3f8979dd",
+    "decision": "accept",
+    "rationale": "In “api. Hakim berkata dia suka berjalan kaki di pekan kerana dapat melih”, berjalan kaki conveys “walk on foot” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l18-spark-gloss-241",
+    "bodyChecksum": "adfb8f6f73c9ab42cb1143f51417a154ce08eec0c2748a6805e4e8694728a8b8",
+    "decision": "accept",
+    "rationale": "In “tanya mereka boleh turun di perhentian seterusnya, kemudian menukar bas untuk”, perhentian seterusnya conveys “next stop” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l18-spark-gloss-273",
+    "bodyChecksum": "adfb8f6f73c9ab42cb1143f51417a154ce08eec0c2748a6805e4e8694728a8b8",
+    "decision": "accept",
+    "rationale": "In “entian seterusnya, kemudian menukar bas untuk menuju ke muzium. Far”, menukar bas conveys “change buses” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l18-spark-gloss-489",
+    "bodyChecksum": "adfb8f6f73c9ab42cb1143f51417a154ce08eec0c2748a6805e4e8694728a8b8",
+    "decision": "accept",
+    "rationale": "In “tanya sama ada mereka sudah tiba. Farah melihat papan tanda ”, tiba conveys “arrive” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l18-spark-gloss-664",
+    "bodyChecksum": "adfb8f6f73c9ab42cb1143f51417a154ce08eec0c2748a6805e4e8694728a8b8",
+    "decision": "accept",
+    "rationale": "In “Seorang petugas menunjukkan arah yang betul. Mereka sempat m”, arah conveys “direction” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l18-spark-gloss-719",
+    "bodyChecksum": "adfb8f6f73c9ab42cb1143f51417a154ce08eec0c2748a6805e4e8694728a8b8",
+    "decision": "accept",
+    "rationale": "In “pat membeli air sebelum bas tiba. Perjalanan seterusnya mela”, tiba conveys “arrive” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l18-spark-gloss-941",
+    "bodyChecksum": "adfb8f6f73c9ab42cb1143f51417a154ce08eec0c2748a6805e4e8694728a8b8",
+    "decision": "accept",
+    "rationale": "In “pupu Farah menyimpan kertas laluan itu di dalam beg. Katanya, ”, laluan conveys “route” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l18-spark-gloss-1016",
+    "bodyChecksum": "adfb8f6f73c9ab42cb1143f51417a154ce08eec0c2748a6805e4e8694728a8b8",
+    "decision": "accept",
+    "rationale": "In “emaknya sekali lagi sebelum pulang ke rumah. Farah menunjukkan”, pulang conveys “return home” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l18-spark-gloss-1051",
+    "bodyChecksum": "adfb8f6f73c9ab42cb1143f51417a154ce08eec0c2748a6805e4e8694728a8b8",
+    "decision": "accept",
+    "rationale": "In “ke rumah. Farah menunjukkan arah ke hentian untuk perjalanan”, arah conveys “direction” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l18-spark-gloss-1084",
+    "bodyChecksum": "adfb8f6f73c9ab42cb1143f51417a154ce08eec0c2748a6805e4e8694728a8b8",
+    "decision": "reject",
+    "rationale": "Perjalanan pulang describes the return journey; return home is a verbal gloss.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l19-spark-gloss-217",
+    "bodyChecksum": "0a82b07f9dfdc21b5087ecbf25c7931b66d511c654662ad30c191e5415536365",
+    "decision": "accept",
+    "rationale": "In “engah pagi. Amir tiba lebih awal dan menggunakan masa itu un”, awal conveys “early” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l19-spark-gloss-559",
+    "bodyChecksum": "0a82b07f9dfdc21b5087ecbf25c7931b66d511c654662ad30c191e5415536365",
+    "decision": "accept",
+    "rationale": "In “. Mereka perlu tiba sebelum tengah hari kerana sesi pertama bermula”, tengah hari conveys “noon” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l19-spark-gloss-739",
+    "bodyChecksum": "0a82b07f9dfdc21b5087ecbf25c7931b66d511c654662ad30c191e5415536365",
+    "decision": "accept",
+    "rationale": "In “terakhir semalam tamat pada tengah malam. Mujurlah rombongan mereka ”, tengah malam conveys “midnight” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l20-spark-gloss-196",
+    "bodyChecksum": "9028edde851b86947a3f9558476a26373670eb009a3f41e2f65da4c5821986df",
+    "decision": "accept",
+    "rationale": "In “li menyemak jadual sendiri. Semalam mereka belum sempat memilih”, Semalam conveys “yesterday” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l20-spark-gloss-280",
+    "bodyChecksum": "9028edde851b86947a3f9558476a26373670eb009a3f41e2f65da4c5821986df",
+    "decision": "accept",
+    "rationale": "In “pa orang perlu pulang awal. Esok perpustakaan ditutup untuk ”, Esok conveys “tomorrow” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l20-spark-gloss-368",
+    "bodyChecksum": "9028edde851b86947a3f9558476a26373670eb009a3f41e2f65da4c5821986df",
+    "decision": "accept",
+    "rationale": "In “ereka mempertimbangkan hari Isnin pada minggu depan. Seorang ”, Isnin conveys “Monday” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l20-spark-gloss-379",
+    "bodyChecksum": "9028edde851b86947a3f9558476a26373670eb009a3f41e2f65da4c5821986df",
+    "decision": "accept",
+    "rationale": "In “rtimbangkan hari Isnin pada minggu depan. Seorang ahli berkata dia a”, minggu depan conveys “next week” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l20-spark-gloss-475",
+    "bodyChecksum": "9028edde851b86947a3f9558476a26373670eb009a3f41e2f65da4c5821986df",
+    "decision": "accept",
+    "rationale": "In “itu. Ahli lain mencadangkan hujung minggu kerana lebih ramai orang bo”, hujung minggu conveys “weekend” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l20-spark-gloss-654",
+    "bodyChecksum": "9028edde851b86947a3f9558476a26373670eb009a3f41e2f65da4c5821986df",
+    "decision": "accept",
+    "rationale": "In “lik sekurang-kurangnya satu minggu lebih awal. Mereka melihat ”, minggu conveys “week” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l20-spark-gloss-712",
+    "bodyChecksum": "9028edde851b86947a3f9558476a26373670eb009a3f41e2f65da4c5821986df",
+    "decision": "accept",
+    "rationale": "In “hat catatan pertemuan dalam minggu-minggu terakhir dan mendapati baha”, minggu-minggu conveys “weeks” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l20-spark-gloss-761",
+    "bodyChecksum": "9028edde851b86947a3f9558476a26373670eb009a3f41e2f65da4c5821986df",
+    "decision": "accept",
+    "rationale": "In “r dan mendapati bahawa sesi hujung minggu biasanya berlangsung lebih ”, hujung minggu conveys “weekend” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l21-spark-gloss-217",
+    "bodyChecksum": "fc6b4139354b6b7c977b806b96fed4f8e320baa313e411b5ecbd9be4bfdf3bd2",
+    "decision": "accept",
+    "rationale": "In “ hari Selasa, tetapi Salmah sibuk pada waktu itu kerana ada k”, sibuk conveys “busy” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l21-spark-gloss-295",
+    "bodyChecksum": "fc6b4139354b6b7c977b806b96fed4f8e320baa313e411b5ecbd9be4bfdf3bd2",
+    "decision": "accept",
+    "rationale": "In “a sama ada dia boleh datang sebelum makan tengah hari pada hari”, sebelum conveys “before” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l21-spark-gloss-393",
+    "bodyChecksum": "fc6b4139354b6b7c977b806b96fed4f8e320baa313e411b5ecbd9be4bfdf3bd2",
+    "decision": "accept",
+    "rationale": "In “ dan menawarkan satu tempat selepas waktu rehat. Salmah mencata”, selepas conveys “after” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l21-spark-gloss-559",
+    "bodyChecksum": "fc6b4139354b6b7c977b806b96fed4f8e320baa313e411b5ecbd9be4bfdf3bd2",
+    "decision": "accept",
+    "rationale": "In “lmah menelefon semula untuk menukar masa temu janji itu. Dia meneran”, menukar masa conveys “change the time” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l21-spark-gloss-572",
+    "bodyChecksum": "fc6b4139354b6b7c977b806b96fed4f8e320baa313e411b5ecbd9be4bfdf3bd2",
+    "decision": "accept",
+    "rationale": "In “n semula untuk menukar masa temu janji itu. Dia menerangkan bahawa”, temu janji conveys “appointment” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l21-spark-gloss-673",
+    "bodyChecksum": "fc6b4139354b6b7c977b806b96fed4f8e320baa313e411b5ecbd9be4bfdf3bd2",
+    "decision": "accept",
+    "rationale": "In “yang telah dipilih. Petugas membatalkan temu janji yang lama dan menawarkan ha”, membatalkan temu janji conveys “cancel an appointment” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l21-spark-gloss-781",
+    "bodyChecksum": "fc6b4139354b6b7c977b806b96fed4f8e320baa313e411b5ecbd9be4bfdf3bd2",
+    "decision": "accept",
+    "rationale": "In “ul berapa dia perlu datang. Selepas mendengar jawapan, dia meng”, Selepas conveys “after” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l21-spark-gloss-812",
+    "bodyChecksum": "fc6b4139354b6b7c977b806b96fed4f8e320baa313e411b5ecbd9be4bfdf3bd2",
+    "decision": "accept",
+    "rationale": "In “epas mendengar jawapan, dia mengesahkan masa itu supaya kedua-duanya mem”, mengesahkan masa conveys “confirm the time” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l21-spark-gloss-1061",
+    "bodyChecksum": "fc6b4139354b6b7c977b806b96fed4f8e320baa313e411b5ecbd9be4bfdf3bd2",
+    "decision": "accept",
+    "rationale": "In “sa baharu pada hari Khamis. Sebelum menyimpan telefon, dia meng”, Sebelum conveys “before” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l22-spark-gloss-71",
+    "bodyChecksum": "635645df9bc0373c620828e58be5cdd0dfad6939baec6b452aaec84dc2383831",
+    "decision": "accept",
+    "rationale": "In “ melihat sebuah rumah sewa. Rumah itu terletak di hujung jala”, Rumah conveys “house” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l22-spark-gloss-148",
+    "bodyChecksum": "635645df9bc0373c620828e58be5cdd0dfad6939baec6b452aaec84dc2383831",
+    "decision": "accept",
+    "rationale": "In “ari luar, mereka nampak dua tingkap besar dan pintu berwarna bi”, tingkap conveys “window” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l22-spark-gloss-166",
+    "bodyChecksum": "635645df9bc0373c620828e58be5cdd0dfad6939baec6b452aaec84dc2383831",
+    "decision": "accept",
+    "rationale": "In “ampak dua tingkap besar dan pintu berwarna biru. Tuan rumah m”, pintu conveys “door” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l22-spark-gloss-192",
+    "bodyChecksum": "635645df9bc0373c620828e58be5cdd0dfad6939baec6b452aaec84dc2383831",
+    "decision": "reject",
+    "rationale": "Tuan rumah means host or owner, not house.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l22-spark-gloss-206",
+    "bodyChecksum": "635645df9bc0373c620828e58be5cdd0dfad6939baec6b452aaec84dc2383831",
+    "decision": "accept",
+    "rationale": "In “na biru. Tuan rumah membuka pintu lalu mengajak mereka masuk.”, pintu conveys “door” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l22-spark-gloss-286",
+    "bodyChecksum": "635645df9bc0373c620828e58be5cdd0dfad6939baec6b452aaec84dc2383831",
+    "decision": "accept",
+    "rationale": "In “da ruang kecil untuk duduk. Dapur pula ada di belakang rumah.”, Dapur conveys “kitchen” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l22-spark-gloss-313",
+    "bodyChecksum": "635645df9bc0373c620828e58be5cdd0dfad6939baec6b452aaec84dc2383831",
+    "decision": "accept",
+    "rationale": "In “ Dapur pula ada di belakang rumah. Farah bertanya sama ada bi”, rumah conveys “house” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l22-spark-gloss-344",
+    "bodyChecksum": "635645df9bc0373c620828e58be5cdd0dfad6939baec6b452aaec84dc2383831",
+    "decision": "accept",
+    "rationale": "In “ah. Farah bertanya sama ada bilik tidur itu mendapat cahaya pada wa”, bilik tidur conveys “bedroom” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l22-spark-gloss-398",
+    "bodyChecksum": "635645df9bc0373c620828e58be5cdd0dfad6939baec6b452aaec84dc2383831",
+    "decision": "reject",
+    "rationale": "Tuan rumah means host or owner, not house.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l22-spark-gloss-412",
+    "bodyChecksum": "635645df9bc0373c620828e58be5cdd0dfad6939baec6b452aaec84dc2383831",
+    "decision": "accept",
+    "rationale": "In “tu pagi. Tuan rumah membuka tingkap untuk menunjukkan arah mata”, tingkap conveys “window” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l22-spark-gloss-493",
+    "bodyChecksum": "635645df9bc0373c620828e58be5cdd0dfad6939baec6b452aaec84dc2383831",
+    "decision": "accept",
+    "rationale": "In “ke tingkat atas dan melihat bilik mandi di sebelah bilik tidur. Lan”, bilik mandi conveys “bathroom” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l22-spark-gloss-516",
+    "bodyChecksum": "635645df9bc0373c620828e58be5cdd0dfad6939baec6b452aaec84dc2383831",
+    "decision": "accept",
+    "rationale": "In “ihat bilik mandi di sebelah bilik tidur. Lantai di situ masih basah”, bilik tidur conveys “bedroom” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l22-spark-gloss-529",
+    "bodyChecksum": "635645df9bc0373c620828e58be5cdd0dfad6939baec6b452aaec84dc2383831",
+    "decision": "accept",
+    "rationale": "In “ndi di sebelah bilik tidur. Lantai di situ masih basah selepas”, Lantai conveys “floor” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l22-spark-gloss-760",
+    "bodyChecksum": "635645df9bc0373c620828e58be5cdd0dfad6939baec6b452aaec84dc2383831",
+    "decision": "accept",
+    "rationale": "In “m keluar, mereka kembali ke dapur untuk memeriksa tempat meny”, dapur conveys “kitchen” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l22-spark-gloss-830",
+    "bodyChecksum": "635645df9bc0373c620828e58be5cdd0dfad6939baec6b452aaec84dc2383831",
+    "decision": "accept",
+    "rationale": "In “ang. Farah mengambil gambar pintu masuk supaya mereka mudah m”, pintu conveys “door” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l22-spark-gloss-872",
+    "bodyChecksum": "635645df9bc0373c620828e58be5cdd0dfad6939baec6b452aaec84dc2383831",
+    "decision": "accept",
+    "rationale": "In “paya mereka mudah mengenali rumah itu jika datang lagi. Di lu”, rumah conveys “house” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l22-spark-gloss-936",
+    "bodyChecksum": "635645df9bc0373c620828e58be5cdd0dfad6939baec6b452aaec84dc2383831",
+    "decision": "accept",
+    "rationale": "In “ sepupunya berkata dia suka tingkap yang besar. Mereka tidak pe”, tingkap conveys “window” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l22-spark-gloss-1046",
+    "bodyChecksum": "635645df9bc0373c620828e58be5cdd0dfad6939baec6b452aaec84dc2383831",
+    "decision": "reject",
+    "rationale": "Tuan rumah means host or owner, not house.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l22-spark-gloss-1129",
+    "bodyChecksum": "635645df9bc0373c620828e58be5cdd0dfad6939baec6b452aaec84dc2383831",
+    "decision": "reject",
+    "rationale": "Tuan rumah means host or owner, not house.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l22-spark-gloss-1250",
+    "bodyChecksum": "635645df9bc0373c620828e58be5cdd0dfad6939baec6b452aaec84dc2383831",
+    "decision": "accept",
+    "rationale": "In “ supaya mudah membandingkan rumah ini dengan rumah lain yang ”, rumah conveys “house” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l22-spark-gloss-1267",
+    "bodyChecksum": "635645df9bc0373c620828e58be5cdd0dfad6939baec6b452aaec84dc2383831",
+    "decision": "accept",
+    "rationale": "In “bandingkan rumah ini dengan rumah lain yang telah dilihatnya.”, rumah conveys “house” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l23-spark-gloss-131",
+    "bodyChecksum": "a48f7ad46d604f1a7151f9e505e34b09320a68353ab8e0f109f4d0358209ed9b",
+    "decision": "accept",
+    "rationale": "In “k menyediakan tempat duduk. Bapa Amir membawa beberapa kerus”, Bapa conveys “father” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l23-spark-gloss-176",
+    "bodyChecksum": "a48f7ad46d604f1a7151f9e505e34b09320a68353ab8e0f109f4d0358209ed9b",
+    "decision": "accept",
+    "rationale": "In “ beberapa kerusi dari luar. Adik lelaki Amir pula mencari gambar la”, Adik lelaki conveys “younger brother” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l23-spark-gloss-272",
+    "bodyChecksum": "a48f7ad46d604f1a7151f9e505e34b09320a68353ab8e0f109f4d0358209ed9b",
+    "decision": "accept",
+    "rationale": "In “nunjukkan gambar itu kepada datuk sebelum semua orang pulang.”, datuk conveys “grandfather” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l23-spark-gloss-329",
+    "bodyChecksum": "a48f7ad46d604f1a7151f9e505e34b09320a68353ab8e0f109f4d0358209ed9b",
+    "decision": "accept",
+    "rationale": "In “ang. Dalam gambar tersebut, ibu bapa mereka masih muda. Kakak Am”, ibu bapa conveys “parents” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l23-spark-gloss-357",
+    "bodyChecksum": "a48f7ad46d604f1a7151f9e505e34b09320a68353ab8e0f109f4d0358209ed9b",
+    "decision": "accept",
+    "rationale": "In “ibu bapa mereka masih muda. Kakak Amir berdiri di sebelah seo”, Kakak conveys “older sister” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l23-spark-gloss-428",
+    "bodyChecksum": "a48f7ad46d604f1a7151f9e505e34b09320a68353ab8e0f109f4d0358209ed9b",
+    "decision": "accept",
+    "rationale": "In “u yang kini sudah mempunyai anak. Amir tidak ingat nama semu”, anak conveys “child” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l23-spark-gloss-506",
+    "bodyChecksum": "a48f7ad46d604f1a7151f9e505e34b09320a68353ab8e0f109f4d0358209ed9b",
+    "decision": "accept",
+    "rationale": "In “ar itu. Dia bertanya kepada datuk, dan datuk menerangkan hubu”, datuk conveys “grandfather” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l23-spark-gloss-517",
+    "bodyChecksum": "a48f7ad46d604f1a7151f9e505e34b09320a68353ab8e0f109f4d0358209ed9b",
+    "decision": "accept",
+    "rationale": "In “ bertanya kepada datuk, dan datuk menerangkan hubungan mereka”, datuk conveys “grandfather” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l23-spark-gloss-644",
+    "bodyChecksum": "a48f7ad46d604f1a7151f9e505e34b09320a68353ab8e0f109f4d0358209ed9b",
+    "decision": "accept",
+    "rationale": "In “emperkenalkan mereka kepada ibu dan bapa sambil membawa mer”, ibu conveys “mother” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l23-spark-gloss-652",
+    "bodyChecksum": "a48f7ad46d604f1a7151f9e505e34b09320a68353ab8e0f109f4d0358209ed9b",
+    "decision": "accept",
+    "rationale": "In “alkan mereka kepada ibu dan bapa sambil membawa mereka ke me”, bapa conveys “father” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l23-spark-gloss-703",
+    "bodyChecksum": "a48f7ad46d604f1a7151f9e505e34b09320a68353ab8e0f109f4d0358209ed9b",
+    "decision": "accept",
+    "rationale": "In “eka ke meja. Selepas makan, anak tetamu itu meminta izin unt”, anak conveys “child” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l23-spark-gloss-796",
+    "bodyChecksum": "a48f7ad46d604f1a7151f9e505e34b09320a68353ab8e0f109f4d0358209ed9b",
+    "decision": "accept",
+    "rationale": "In “ersama dan mendengar cerita datuk tentang perjalanan keluarga”, datuk conveys “grandfather” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l23-spark-gloss-1149",
+    "bodyChecksum": "a48f7ad46d604f1a7151f9e505e34b09320a68353ab8e0f109f4d0358209ed9b",
+    "decision": "accept",
+    "rationale": "In “ma sebelum gambar dikongsi. Datuk meminta mereka mencetak beb”, Datuk conveys “grandfather” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l24-spark-gloss-319",
+    "bodyChecksum": "167faaf31520fa12db509a0ea6e2d2132d982cf47531ffc33448125d635695e0",
+    "decision": "accept",
+    "rationale": "In “ng. Seorang lagi yang lebih pendek duduk di tepi sambil memega”, pendek conveys “short in height” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l24-spark-gloss-440",
+    "bodyChecksum": "167faaf31520fa12db509a0ea6e2d2132d982cf47531ffc33448125d635695e0",
+    "decision": "accept",
+    "rationale": "In “hu memperkenalkan ahli yang lebih berusia. Mereka bersetuju untuk men”, lebih berusia conveys “older” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l24-spark-gloss-635",
+    "bodyChecksum": "167faaf31520fa12db509a0ea6e2d2132d982cf47531ffc33448125d635695e0",
+    "decision": "accept",
+    "rationale": "In “an suara perlahan. Dia agak pendiam, tetapi dia tersenyum apabi”, pendiam conveys “quiet person” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l24-spark-gloss-738",
+    "bodyChecksum": "167faaf31520fa12db509a0ea6e2d2132d982cf47531ffc33448125d635695e0",
+    "decision": "accept",
+    "rationale": "In “marannya. Seorang ahli yang ramah menawarkan tempat duduk di ”, ramah conveys “friendly” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l24-spark-gloss-797",
+    "bodyChecksum": "167faaf31520fa12db509a0ea6e2d2132d982cf47531ffc33448125d635695e0",
+    "decision": "accept",
+    "rationale": "In “i sebelahnya. Lina menyebut rambut pendek dan cermin mata seor”, rambut conveys “hair” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l24-spark-gloss-804",
+    "bodyChecksum": "167faaf31520fa12db509a0ea6e2d2132d982cf47531ffc33448125d635695e0",
+    "decision": "reject",
+    "rationale": "Rambut pendek describes short hair, not shortness in height.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l24-spark-gloss-944",
+    "bodyChecksum": "167faaf31520fa12db509a0ea6e2d2132d982cf47531ffc33448125d635695e0",
+    "decision": "accept",
+    "rationale": "In “enunjukkan gambar ahli yang memakai topi semasa acara luar. Pad”, memakai conveys “wear” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l25-spark-gloss-154",
+    "bodyChecksum": "1f08b2dd1495eeafb29e16b6bed2e904f7680fc3230737c773710b8422390ce5",
+    "decision": "accept",
+    "rationale": "In “iada siapa pasti cawan mana milik siapa. Mei mengangkat satu cawan ”, milik siapa conveys “whose” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l25-spark-gloss-597",
+    "bodyChecksum": "1f08b2dd1495eeafb29e16b6bed2e904f7680fc3230737c773710b8422390ce5",
+    "decision": "accept",
+    "rationale": "In “kan menjawab bahawa beg itu milik mereka dan mereka akan mengambilny”, milik mereka conveys “theirs” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l25-spark-gloss-756",
+    "bodyChecksum": "1f08b2dd1495eeafb29e16b6bed2e904f7680fc3230737c773710b8422390ce5",
+    "decision": "accept",
+    "rationale": "In “mudah mencarinya. Dapur itu mempunyai dua tingkap, tetapi satu da”, mempunyai conveys “have” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l26-spark-gloss-11",
+    "bodyChecksum": "4cf2bcb7218fcb1b18cfe4aec45756c342045edcd0ba5affeeb67d579939b3aa",
+    "decision": "accept",
+    "rationale": "In “Haziq mula bekerja dari rumah pada minggu ini.”, bekerja conveys “work” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l26-spark-gloss-65",
+    "bodyChecksum": "4cf2bcb7218fcb1b18cfe4aec45756c342045edcd0ba5affeeb67d579939b3aa",
+    "decision": "accept",
+    "rationale": "In “nggu ini. Dia mahu mencatat rutin pagi supaya waktu belajar tidak ”, rutin pagi conveys “morning routine” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l26-spark-gloss-89",
+    "bodyChecksum": "4cf2bcb7218fcb1b18cfe4aec45756c342045edcd0ba5affeeb67d579939b3aa",
+    "decision": "accept",
+    "rationale": "In “tat rutin pagi supaya waktu belajar tidak bertembung dengan wak”, belajar conveys “study” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l26-spark-gloss-194",
+    "bodyChecksum": "4cf2bcb7218fcb1b18cfe4aec45756c342045edcd0ba5affeeb67d579939b3aa",
+    "decision": "accept",
+    "rationale": "In “l enam, membuka tingkap dan membasuh muka. Selepas itu dia makan”, membasuh conveys “wash” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l26-spark-gloss-225",
+    "bodyChecksum": "4cf2bcb7218fcb1b18cfe4aec45756c342045edcd0ba5affeeb67d579939b3aa",
+    "decision": "accept",
+    "rationale": "In “basuh muka. Selepas itu dia makan bersama keluarganya. Dia be”, makan conveys “eat” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l26-spark-gloss-256",
+    "bodyChecksum": "4cf2bcb7218fcb1b18cfe4aec45756c342045edcd0ba5affeeb67d579939b3aa",
+    "decision": "accept",
+    "rationale": "In “an bersama keluarganya. Dia berpakaian dan menyediakan meja sebelu”, berpakaian conveys “get dressed” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l26-spark-gloss-594",
+    "bodyChecksum": "4cf2bcb7218fcb1b18cfe4aec45756c342045edcd0ba5affeeb67d579939b3aa",
+    "decision": "accept",
+    "rationale": "In “tengah hari dia berehat dan makan. Petang pula dikhaskan untu”, makan conveys “eat” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l26-spark-gloss-646",
+    "bodyChecksum": "4cf2bcb7218fcb1b18cfe4aec45756c342045edcd0ba5affeeb67d579939b3aa",
+    "decision": "accept",
+    "rationale": "In “skan untuk membaca nota dan belajar perkara baharu. Haziq menda”, belajar conveys “study” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l26-spark-gloss-880",
+    "bodyChecksum": "4cf2bcb7218fcb1b18cfe4aec45756c342045edcd0ba5affeeb67d579939b3aa",
+    "decision": "accept",
+    "rationale": "In “keluarga dan bersedia untuk tidur. Di hujung minggu dia memba”, tidur conveys “sleep” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l26-spark-gloss-1225",
+    "bodyChecksum": "4cf2bcb7218fcb1b18cfe4aec45756c342045edcd0ba5affeeb67d579939b3aa",
+    "decision": "accept",
+    "rationale": "In “ pendek membantunya kembali bekerja dengan tenang. Dia memutusk”, bekerja conveys “work” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l27-spark-gloss-222",
+    "bodyChecksum": "21d423851dbf3b7215764b099417da01025d84e176e866d10244825b0e009afc",
+    "decision": "accept",
+    "rationale": "In “pakaian yang perlu dibasuh. Kemudian adiknya mengemas meja di ru”, Kemudian conveys “then” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l27-spark-gloss-340",
+    "bodyChecksum": "21d423851dbf3b7215764b099417da01025d84e176e866d10244825b0e009afc",
+    "decision": "accept",
+    "rationale": "In “erana ada yang masih basah. Sebelum makan tengah hari, mereka mahu memastikan rua”, Sebelum makan tengah hari conveys “before lunch” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l27-spark-gloss-421",
+    "bodyChecksum": "21d423851dbf3b7215764b099417da01025d84e176e866d10244825b0e009afc",
+    "decision": "accept",
+    "rationale": "In “ng makan sudah bersih. Nora memulakan kerja menyapu di bahagian b”, memulakan conveys “begin something” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l27-spark-gloss-546",
+    "bodyChecksum": "21d423851dbf3b7215764b099417da01025d84e176e866d10244825b0e009afc",
+    "decision": "accept",
+    "rationale": "In “rak. Apabila kerja di dapur berakhir, mereka berhenti untuk maka”, berakhir conveys “end” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l27-spark-gloss-795",
+    "bodyChecksum": "21d423851dbf3b7215764b099417da01025d84e176e866d10244825b0e009afc",
+    "decision": "accept",
+    "rationale": "In “k kerja yang belum selesai. Akhirnya, mereka memeriksa pintu dan”, Akhirnya conveys “finally” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l27-spark-gloss-990",
+    "bodyChecksum": "21d423851dbf3b7215764b099417da01025d84e176e866d10244825b0e009afc",
+    "decision": "accept",
+    "rationale": "In “ supaya minggu depan mereka memulakan kerja lebih awal agar ada m”, memulakan conveys “begin something” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l28-spark-gloss-158",
+    "bodyChecksum": "8cc1c923a973b4d9b998a401b2970f89a24d155c589537f673b082e15b3f313b",
+    "decision": "accept",
+    "rationale": "In “ap belajar di rumah, tetapi kadang-kadang dia memilih perpustakaan ap”, kadang-kadang conveys “sometimes” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l28-spark-gloss-236",
+    "bodyChecksum": "8cc1c923a973b4d9b998a401b2970f89a24d155c589537f673b082e15b3f313b",
+    "decision": "accept",
+    "rationale": "In “ah sibuk. Rakannya, Daniel, jarang belajar lewat malam kerana ”, jarang conveys “rarely” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l28-spark-gloss-297",
+    "bodyChecksum": "8cc1c923a973b4d9b998a401b2970f89a24d155c589537f673b082e15b3f313b",
+    "decision": "accept",
+    "rationale": "In “ dia perlu bangun awal. Dia biasanya menyemak nota pada waktu pa”, biasanya conveys “usually” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l28-spark-gloss-369",
+    "bodyChecksum": "8cc1c923a973b4d9b998a401b2970f89a24d155c589537f673b082e15b3f313b",
+    "decision": "accept",
+    "rationale": "In “ang lagi ahli berjalan kaki setiap hari dan bertemu datuknya setiap”, setiap hari conveys “every day” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l28-spark-gloss-402",
+    "bodyChecksum": "8cc1c923a973b4d9b998a401b2970f89a24d155c589537f673b082e15b3f313b",
+    "decision": "accept",
+    "rationale": "In “p hari dan bertemu datuknya setiap minggu. Mereka membandingkan catat”, setiap minggu conveys “every week” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l28-spark-gloss-636",
+    "bodyChecksum": "8cc1c923a973b4d9b998a401b2970f89a24d155c589537f673b082e15b3f313b",
+    "decision": "accept",
+    "rationale": "In “ ditulis selepas kelas. Dia tidak pernah menyimpan semua nota dalam ”, tidak pernah conveys “never” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l29-spark-gloss-340",
+    "bodyChecksum": "725c90802f08efe8544e657db8c63b854d6fc9e29f4aacd2732c58d244bfa713",
+    "decision": "accept",
+    "rationale": "In “akaknya mengingatkan bahawa warna pilihan perlu sesuai dengan seluar ”, warna pilihan conveys “preferred colour” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l29-spark-gloss-700",
+    "bodyChecksum": "725c90802f08efe8544e657db8c63b854d6fc9e29f4aacd2732c58d244bfa713",
+    "decision": "accept",
+    "rationale": "In “i kasut. Nadia mahu melihat sepasang kasut yang diletakkan dekat tingk”, sepasang kasut conveys “a pair of shoes” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l29-spark-gloss-760",
+    "bodyChecksum": "725c90802f08efe8544e657db8c63b854d6fc9e29f4aacd2732c58d244bfa713",
+    "decision": "accept",
+    "rationale": "In “ekat tingkap. Kasut pertama terlalu besar, manakala kasut kedua teras”, terlalu besar conveys “too big” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l29-spark-gloss-968",
+    "bodyChecksum": "725c90802f08efe8544e657db8c63b854d6fc9e29f4aacd2732c58d244bfa713",
+    "decision": "accept",
+    "rationale": "In “ dia boleh bertanya tentang saiz yang sesuai di kedai lain. ”, saiz conveys “size” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l30-spark-gloss-330",
+    "bodyChecksum": "30b1adf32ef0b149f75cb7f006d3a153979233cca6c03c382e151b9c701e5f91",
+    "decision": "accept",
+    "rationale": "In “ul hijau. Bakul kuning pula lebih kecil daripada bakul coklat. Penj”, lebih kecil conveys “smaller” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l30-spark-gloss-558",
+    "bodyChecksum": "30b1adf32ef0b149f75cb7f006d3a153979233cca6c03c382e151b9c701e5f91",
+    "decision": "accept",
+    "rationale": "In “buat keputusan. Bakul merah lebih murah daripada bakul hijau kerana”, lebih murah conveys “cheaper” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l30-spark-gloss-640",
+    "bodyChecksum": "30b1adf32ef0b149f75cb7f006d3a153979233cca6c03c382e151b9c701e5f91",
+    "decision": "accept",
+    "rationale": "In “bih ringkas. Dua bakul lain sama harganya walaupun bentuknya berbeza.”, sama harganya conveys “the same price” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l30-spark-gloss-720",
+    "bodyChecksum": "30b1adf32ef0b149f75cb7f006d3a153979233cca6c03c382e151b9c701e5f91",
+    "decision": "accept",
+    "rationale": "In “kan mahu memilih bakul yang paling murah supaya ada wang untuk buah.”, paling murah conveys “the cheapest” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l30-spark-gloss-889",
+    "bodyChecksum": "30b1adf32ef0b149f75cb7f006d3a153979233cca6c03c382e151b9c701e5f91",
+    "decision": "accept",
+    "rationale": "In “iah tambahan. Dua buku nota berbeza bentuk dan ketebalan. Buku yang ni”, berbeza bentuk conveys “different in shape” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  },
+  {
+    "id": "l30-spark-gloss-935",
+    "bodyChecksum": "30b1adf32ef0b149f75cb7f006d3a153979233cca6c03c382e151b9c701e5f91",
+    "decision": "accept",
+    "rationale": "In “ ketebalan. Buku yang nipis lebih murah, tetapi buku yang tebal mem”, lebih murah conveys “cheaper” in this occurrence.",
+    "reviewerRole": "agent-language-context-review-l01-l30",
+    "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+  }
+]
