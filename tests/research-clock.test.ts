@@ -37,3 +37,13 @@ it("uses calendar days through daylight-saving changes", () => {
   expect(collectionEnd("2027-03-01T17:00:00.000Z", "America/New_York", false, "2028-01-01T00:00:00Z"))
     .toBe("2027-03-15T04:00:00.000Z");
 });
+
+import { activationCollectionEnd } from "../src/adapters/local-research";
+it("ends v2 after the entire activation day plus 30 in the consent timezone", () => {
+  expect(activationCollectionEnd("2027-03-01T17:00:00.000Z", "Asia/Kuala_Lumpur", "2028-01-01T00:00:00Z"))
+    .toBe("2027-04-01T16:00:00.000Z");
+  expect(activationCollectionEnd("2027-03-01T17:00:00.000Z", "America/New_York", "2027-03-20T00:00:00Z"))
+    .toBe("2027-03-20T00:00:00.000Z");
+  expect(activationCollectionEnd("2027-03-01T17:00:00.000Z", "America/New_York", "2028-01-01T00:00:00Z"))
+    .toBe("2027-04-01T04:00:00.000Z");
+});

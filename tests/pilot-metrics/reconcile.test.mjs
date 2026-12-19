@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { reconcileResearch, researchExportDigest } from '../../tools/pilot-metrics/reconcile.mjs';
-import { summarizePilot } from '../../tools/pilot-metrics/metrics.mjs';
+import { summarizePilot } from '../../tools/pilot-metrics/metrics-v2.mjs';
 
 const at = (day, hour = '06') => '2027-02-' + day + 'T' + hour + ':00:00Z';
 const zone = 'Asia/Kuala_Lumpur';
@@ -145,4 +145,123 @@ test('only stage two contributes to delayed transfer accuracy', () => {
   const summary = summarizePilot([run(file, ledger).row]);
   assert.equal(summary.transfer.answered, 0);
   assert.equal(summary.transfer.unobserved, 2);
+});
+
+function v2Fixture() {
+  const { file, ledger } = fixture();
+  file.consentVersion = 'pilot-v2';
+  file.extendedConsent = { consentedAt: file.consentedAt, policy: 'activation-plus-30-v1' };
+  file.events = file.events.slice(0, 4);
+  file.exportedAt = '2027-03-11T00:00:00Z';
+  ledger.extendedConsent = { at: file.consentedAt, through: '2027-03-10T16:00:00Z' };
+  ledger.coverage.through = '2027-03-10T16:00:00Z';
+  return { file, ledger, exp: { ...expected(), consentVersion: 'pilot-v2' } };
+}
+test('v2 covers the entire activation-anchored day 30, including its exclusive end', () => {
+  const { file, ledger, exp } = v2Fixture();
+  file.events.push({ eventId: 'e9', sessionId: 's2', type: 'session-start',
+    startKind: 'subsequent', occurredAt: '2027-03-10T00:00:00Z',
+    timezone: zone, localDate: '2027-03-10' });
+  const summary = summarizePilot([run(file, ledger, exp).row]);
+  assert.equal(summary.d30.denominator, 1);
+  assert.equal(summary.d30.numerator, 1);
+  ledger.coverage.through = '2027-03-10T15:59:59Z';
+  assert.equal(summarizePilot([run(file, ledger, exp).row]).d30.denominator, 0);
+  ledger.extendedConsent.through = '2027-03-09T16:00:00Z';
+  assert.throws(() => run(file, ledger, exp), /INVALID/);
+});
+test('v2 next-day activation shifts the cutoff and caps it at retention', () => {
+  const { file, ledger, exp } = v2Fixture();
+  file.events = file.events.slice(0, 2);
+  file.events.push({ eventId: 'e9', sessionId: 's2', type: 'session-start',
+    startKind: 'subsequent', occurredAt: '2027-02-09T05:00:00Z',
+    timezone: zone, localDate: '2027-02-09' });
+  for (const [i, type] of ['edition-complete', 'spark-open'].entries()) file.events.push({
+    eventId: 'e' + (10 + i), sessionId: 's2', type, editionId: 'lesson-a',
+    occurredAt: '2027-02-09T05:00:00Z', timezone: zone, localDate: '2027-02-09',
+  });
+  ledger.extendedConsent.through = '2027-03-11T16:00:00Z';
+  file.exportedAt = '2027-03-12T00:00:00Z';
+  ledger.coverage.through = '2027-03-11T16:00:00Z';
+  assert.equal(summarizePilot([run(file, ledger, exp).row]).d30.denominator, 1);
+  exp.retentionDeadline = '2027-03-11T12:00:00Z';
+  file.exportedAt = '2027-03-11T10:00:00Z';
+  ledger.extendedConsent.through = exp.retentionDeadline;
+  ledger.coverage.through = file.exportedAt;
+  assert.equal(summarizePilot([run(file, ledger, exp).row]).d30.denominator, 0);
+});
+test('v2 without eligible activation stays at primary cutoff', () => {
+  const { file, ledger, exp } = v2Fixture();
+  file.events = file.events.slice(0, 2);
+  ledger.extendedConsent.through = primaryEnd;
+  ledger.coverage.through = primaryEnd;
+  file.exportedAt = '2027-02-22T00:00:00Z';
+  assert.equal(summarizePilot([run(file, ledger, exp).row]).activation.numerator, 0);
+  file.events.push({ eventId: 'e9', sessionId: 's2', type: 'session-start',
+    startKind: 'subsequent', occurredAt: primaryEnd, timezone: zone, localDate: '2027-02-22' });
+  assert.throws(() => run(file, ledger, exp), /INVALID/);
+});
+test('v2 rejects forged policy and unavailable first-open proof for extended cutoff', () => {
+  const { file, ledger, exp } = v2Fixture();
+  file.extendedConsent.policy = 'other';
+  assert.throws(() => run(file, ledger, exp), /INVALID/);
+  file.extendedConsent.policy = 'activation-plus-30-v1';
+  ledger.coverage = null;
+  assert.throws(() => run(file, ledger, exp), /INVALID/);
+});
+test('v2 uses activation local calendar date across DST', () => {
+  const { file, ledger, exp } = v2Fixture();
+  const tz = 'America/New_York';
+  file.consentedAt = '2027-03-01T12:00:00Z';
+  file.extendedConsent.consentedAt = file.consentedAt;
+  file.exportedAt = '2027-04-03T00:00:00Z';
+  file.events = file.events.slice(0, 2).map(e => ({ ...e, occurredAt: file.consentedAt,
+    timezone: tz, localDate: '2027-03-01' }));
+  file.events.push({ eventId: 'e9', sessionId: 's2', type: 'session-start', startKind: 'subsequent',
+    occurredAt: '2027-03-02T06:00:00Z', timezone: tz, localDate: '2027-03-02' });
+  for (const [i, type] of ['edition-complete', 'spark-open'].entries()) file.events.push({
+    eventId: 'e' + (10 + i), sessionId: 's2', type, editionId: 'lesson-a',
+    occurredAt: '2027-03-02T06:00:00Z', timezone: tz, localDate: '2027-03-02',
+  });
+  ledger.consentTimezone = tz;
+  ledger.primaryConsent = { at: file.consentedAt, through: '2027-03-15T04:00:00Z' };
+  ledger.extendedConsent = { at: file.consentedAt, through: '2027-04-02T04:00:00Z' };
+  ledger.coverage = { firstOpen: file.consentedAt, through: '2027-04-02T04:00:00Z', firstOpenConfirmed: true };
+  ledger.stage1Evidence = [];
+  assert.equal(summarizePilot([run(file, ledger, exp).row]).d30.denominator, 1);
+  ledger.extendedConsent.through = '2027-04-02T05:00:00Z';
+  assert.throws(() => run(file, ledger, exp), /INVALID/);
+});
+test('pinned Havana rules govern consent boundaries and full day-30 metrics', () => {
+  const { file, ledger, exp } = v2Fixture();
+  const tz = 'America/Havana', consent = '2026-10-15T04:00:00Z';
+  file.consentedAt = consent; file.extendedConsent.consentedAt = consent;
+  file.exportedAt = '2026-11-16T00:00:00Z';
+  file.events = file.events.map(e => ({ ...e, occurredAt: consent, timezone: tz, localDate: '2026-10-15' }));
+  file.events.push({ eventId: 'e9', sessionId: 's2', type: 'session-start', startKind: 'subsequent',
+    occurredAt: '2026-11-15T03:00:00Z', timezone: tz, localDate: '2026-11-14' });
+  ledger.consentTimezone = tz;
+  ledger.primaryConsent = { at: consent, through: '2026-10-29T04:00:00Z' };
+  ledger.extendedConsent = { at: consent, through: '2026-11-15T04:00:00Z' };
+  ledger.coverage = { firstOpen: consent, through: '2026-11-15T04:00:00Z', firstOpenConfirmed: true };
+  ledger.stage1Evidence = [];
+  const summary = summarizePilot([run(file, ledger, exp).row]);
+  assert.equal(summary.d30.denominator, 1);
+  assert.equal(summary.d30.numerator, 1);
+  ledger.coverage.through = '2026-11-15T03:59:59Z';
+  assert.equal(summarizePilot([run(file, ledger, exp).row]).d30.denominator, 0);
+});
+test('same-millisecond transitions must occur in runtime order', () => {
+  const { file, ledger, exp } = v2Fixture();
+  [file.events[2], file.events[3]] = [file.events[3], file.events[2]];
+  assert.throws(() => run(file, ledger, exp), /INVALID/);
+  ledger.extendedConsent.through = primaryEnd;
+  ledger.coverage.through = primaryEnd;
+  assert.equal(summarizePilot([run(file, ledger, exp).row]).activation.numerator, 0);
+});
+test('extension cannot rely on activation outside verified coverage', () => {
+  const { file, ledger, exp } = v2Fixture();
+  file.events[2].occurredAt = file.events[3].occurredAt = '2027-02-08T07:00:00Z';
+  ledger.coverage.through = '2027-02-08T06:30:00Z';
+  assert.throws(() => run(file, ledger, exp), /INVALID/);
 });

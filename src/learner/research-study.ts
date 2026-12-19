@@ -22,6 +22,7 @@ export function markLearningOpened() {
   }
 }
 export function studyPlanCurrent() {
-  return !!approvedStudyPlan && Number.isFinite(Date.parse(approvedStudyPlan.retentionDeadline))
+  return !!approvedStudyPlan && ["pilot-v1", "pilot-v2"].includes(approvedStudyPlan.consentVersion)
+    && Number.isFinite(Date.parse(approvedStudyPlan.retentionDeadline))
     && Date.parse(approvedStudyPlan.retentionDeadline) > Date.now();
 }

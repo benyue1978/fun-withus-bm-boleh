@@ -1,6 +1,7 @@
 import { Buffer } from 'node:buffer';
 import { createHash } from 'node:crypto';
-import { summarizePilot } from './metrics.mjs';
+import { summarizePilot } from './metrics-v2.mjs';
+import { pilotLocalDate, pilotDayEnd } from './calendar.mjs';
 
 const fail = () => { throw new TypeError('INVALID-RESEARCH-RECONCILIATION'); };
 const shape = (v, required, optional = []) => {
@@ -17,12 +18,20 @@ const instant = v => {
   return n;
 };
 function day(v, zone) {
-  const n = instant(v);
-  try {
-    const p = new Intl.DateTimeFormat('en-CA', { timeZone: zone, year: 'numeric', month: '2-digit', day: '2-digit' }).formatToParts(n);
-    if (typeof zone !== 'string' || !zone) fail();
-    return ['year', 'month', 'day'].map(k => p.find(x => x.type === k).value).join('-');
-  } catch { return fail(); }
+  try { return pilotLocalDate(instant(v), zone); } catch { return fail(); }
+}
+// Runtime transitions are ordered even when multiple facts share a millisecond.
+function firstSequence(events) {
+  const startIndex = events.findIndex(e => e.type === 'edition-start');
+  if (startIndex < 0) return {};
+  const start = events[startIndex];
+  const completeIndex = events.findIndex((e, i) => i > startIndex &&
+    e.type === 'edition-complete' && e.editionId === start.editionId);
+  if (completeIndex < 0) return { start };
+  const complete = events[completeIndex];
+  const story = events.find((e, i) => i > completeIndex &&
+    e.type === 'spark-open' && e.editionId === start.editionId);
+  return { start, complete, story };
 }
 export const researchExportDigest = file => createHash('sha256').update(JSON.stringify(file)).digest('hex');
 
@@ -34,7 +43,7 @@ export function reconcileResearch(file, ledger, expected) {
   shape(expected, ['candidateSha256', 'consentVersion', 'retentionDeadline', 'opportunityBindings']);
   const retention = instant(expected.retentionDeadline);
   if (!Array.isArray(expected.opportunityBindings)) fail();
-  if (!hash(expected.candidateSha256) || !id(expected.consentVersion)) fail();
+  if (!hash(expected.candidateSha256) || !['pilot-v1', 'pilot-v2'].includes(expected.consentVersion)) fail();
   shape(file, ['format', 'formatVersion', 'studyPseudonym', 'consentVersion', 'consentedAt', 'exportedAt', 'events'], ['extendedConsent']);
   if (file.format !== 'bm-boleh-research-events' || file.formatVersion !== '1.0.0'
     || typeof file.studyPseudonym !== 'string' || !/^study-[a-z0-9-]{1,48}$/.test(file.studyPseudonym)
@@ -47,20 +56,9 @@ export function reconcileResearch(file, ledger, expected) {
   // Runtime treats the consent date as day 1 and stops at local midnight
   // after day 14/30, capped by the approved retention deadline.
   const zone = ledger.consentTimezone;
-  const consentDay = day(file.consentedAt, zone);
-  const collectionEnd = days => {
-    const target = new Date(Date.parse(consentDay + 'T00:00:00Z') + days * 86400000).toISOString().slice(0, 10);
-    // Find the first instant of the target local date, including DST changes
-    // at midnight. Reject skipped dates instead of silently choosing a date.
-    const center = Date.parse(target + 'T00:00:00Z');
-    let lo = center - 48 * 3600000, hi = center + 48 * 3600000;
-    while (lo < hi) {
-      const mid = Math.floor((lo + hi) / 2);
-      if (day(new Date(mid).toISOString(), zone) < target) lo = mid + 1;
-      else hi = mid;
-    }
-    if (day(new Date(lo).toISOString(), zone) !== target) fail();
-    return Math.min(lo, retention);
+  const collectionEnd = (anchor, days) => {
+    try { return Math.min(pilotDayEnd(instant(anchor), zone, days), retention); }
+    catch { return fail(); }
   };
   if (consent >= retention || exported >= retention) fail();
   function interval(v) {
@@ -70,16 +68,24 @@ export function reconcileResearch(file, ledger, expected) {
     return [a, b];
   }
   const [, primaryThrough] = interval(ledger.primaryConsent);
-  if (primaryThrough !== collectionEnd(14)) fail();
+  if (primaryThrough !== collectionEnd(file.consentedAt, 14)) fail();
   let extension = null;
   if (Object.hasOwn(file, 'extendedConsent')) {
-    shape(file.extendedConsent, ['consentedAt', 'throughDay']);
-    if (file.extendedConsent.throughDay !== 30 || instant(file.extendedConsent.consentedAt) !== consent
-      || ledger.extendedConsent === null) fail();
+    if (expected.consentVersion === 'pilot-v1') {
+      shape(file.extendedConsent, ['consentedAt', 'throughDay']);
+      if (file.extendedConsent.throughDay !== 30) fail();
+    } else {
+      shape(file.extendedConsent, ['consentedAt', 'policy']);
+      if (file.extendedConsent.policy !== 'activation-plus-30-v1') fail();
+    }
+    if (instant(file.extendedConsent.consentedAt) !== consent || ledger.extendedConsent === null) fail();
     extension = interval(ledger.extendedConsent);
-    if (extension[1] !== collectionEnd(30)) fail();
+    if (expected.consentVersion === 'pilot-v1' && extension[1] !== collectionEnd(file.consentedAt, 30)) fail();
   } else if (ledger.extendedConsent !== null) fail();
-  const authorizedThrough = extension?.[1] ?? primaryThrough;
+  // V2's end depends on a verified first-open anchor and the actual
+  // first-edition completion and story sequence. Validate it after parsing.
+  const provisionalThrough = expected.consentVersion === 'pilot-v2' && extension
+    ? collectionEnd(new Date(consent + 86400000).toISOString(), 31) : extension?.[1] ?? primaryThrough;
   const base = ['eventId', 'sessionId', 'type', 'occurredAt', 'timezone', 'localDate'];
   const extras = {
     'session-start': ['startKind'], activation: [], 'edition-start': ['editionId'],
@@ -95,7 +101,7 @@ export function reconcileResearch(file, ledger, expected) {
     if (!id(e.eventId) || !id(e.sessionId) || eventIds.has(e.eventId)) fail();
     eventIds.add(e.eventId);
     const at = instant(e.occurredAt);
-    if (at < previous || at > exported || at >= authorizedThrough || e.timezone !== zone || day(e.occurredAt, e.timezone) !== e.localDate) fail();
+    if (at < previous || at > exported || at >= provisionalThrough || e.timezone !== zone || day(e.occurredAt, e.timezone) !== e.localDate) fail();
     previous = at;
     if (e.type === 'session-start') {
       if (sessionIds.has(e.sessionId) || e.startKind !== (sessions.length ? 'subsequent' : 'initial')) fail();
@@ -113,6 +119,24 @@ export function reconcileResearch(file, ledger, expected) {
     if (e.type === 'delayed-transfer' && (!id(e.reviewPromptId) || !Number.isSafeInteger(e.stage) || e.stage < 1
       || !['offered', 'answered', 'deferred', 'skipped'].includes(e.action)
       || (e.action === 'answered' && !['acceptable', 'incorrect'].includes(e.outcome)))) fail();
+  }
+  let authorizedThrough = extension?.[1] ?? primaryThrough;
+  if (expected.consentVersion === 'pilot-v2' && extension) {
+    let activation = null;
+    // The initial session alone cannot establish first open. Require the
+    // independent coverage attestation, matching the consent-time anchor.
+    if (ledger.coverage !== null) {
+      shape(ledger.coverage, ['firstOpen', 'through', 'firstOpenConfirmed']);
+      if (ledger.coverage.firstOpenConfirmed !== true || instant(ledger.coverage.firstOpen) !== consent
+        || !sessions.length || instant(sessions[0].at) !== consent) fail();
+      const { story } = firstSequence(file.events);
+      if (story && instant(story.occurredAt) - consent <= 86400000) {
+        if (instant(ledger.coverage.through) < instant(story.occurredAt)) fail();
+        activation = story.occurredAt;
+      }
+    }
+    authorizedThrough = activation ? collectionEnd(activation, 31) : primaryThrough;
+    if (extension[1] !== authorizedThrough || file.events.some(e => instant(e.occurredAt) >= authorizedThrough)) fail();
   }
   const observation = ledger.firstLessonObservation;
   if (observation !== null) {
@@ -154,9 +178,7 @@ export function reconcileResearch(file, ledger, expected) {
       || !sessions.length || instant(sessions[0].at) !== first) fail();
     firstOpen = ledger.coverage.firstOpen; coverageThrough = ledger.coverage.through;
     const covered = file.events.filter(e => instant(e.occurredAt) <= through);
-    const start = covered.find(e => e.type === 'edition-start');
-    const complete = start && covered.find(e => e.type === 'edition-complete' && e.editionId === start.editionId && instant(e.occurredAt) >= instant(start.occurredAt));
-    const story = complete && covered.find(e => e.type === 'spark-open' && e.editionId === start.editionId && instant(e.occurredAt) >= instant(complete.occurredAt));
+    const { complete, story } = firstSequence(covered);
     firstEditionComplete = complete?.occurredAt ?? null;
     firstStoryOpen = story?.occurredAt ?? null;
     if (story && instant(story.occurredAt) - first <= 86400000) {
