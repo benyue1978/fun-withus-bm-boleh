@@ -94,7 +94,9 @@ export function validatePublicAuthorization({ authorization, resolveArtifact, bu
     });
     glossSha256 = readingGlossEvidenceHash(glossFiles);
   }
-  try { validatePublicCredits(creditData, pack); } catch { fail('public credits'); }
+  if (!candidateBound) {
+    try { validatePublicCredits(creditData, pack); } catch { fail('public credits'); }
+  }
   const scaffold = resolveArtifact('src/learner/beginner-scaffolds.ts');
   if (!scaffold) fail('missing scaffold');
   const scaffoldSha256 = hash(scaffold.bytes);
@@ -205,7 +207,11 @@ export async function preparePublicPack(root) {
     const decisions = ['01', '02'].flatMap(part => JSON.parse(resolveArtifact(
       'artifacts/FB-02/review-decisions-' + part + '.json').bytes));
     enrichedProjection = applyReadingGlosses(pack, projection, projection.contentVersionRef.checksum, glossManifest, decisions);
-    credits = JSON.parse(resolveArtifact('src/assets/credits/public-credits.json').bytes);
+    const legacyCredits = JSON.parse(resolveArtifact('src/assets/credits/public-credits.json').bytes);
+    credits = { packId: legacyCredits.packId, packVersion: legacyCredits.packVersion,
+      contentChecksum: legacyCredits.contentChecksum, formatChanges: legacyCredits.formatChanges,
+      entries: legacyCredits.entries.map(({ title, creator, publisher, license, attribution, sourceUrl, licenseUrl, scopeNotice }) =>
+        ({ title, creator, publisher, license, attribution, sourceUrl, licenseUrl, scopeNotice })) };
   }
   const projectionAsset = asset('projection', enrichedProjection);
   const evaluator = asset('evaluator', buildEvaluationManifest(pack));

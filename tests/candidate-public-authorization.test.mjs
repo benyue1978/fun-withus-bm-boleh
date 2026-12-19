@@ -37,7 +37,17 @@ test('synthetic v2 authorization binds the complete candidate sidecars and rejec
     const values = {
       'pack.json': pack, 'projection.json': projection,
       'reviewed-projection.json': applyReadingGlosses(pack, projection, projection.contentVersionRef.checksum, plan, decisions),
-      'evaluator.json': buildEvaluationManifest(pack), 'audit.json': {}, 'credits.json': {},
+      'evaluator.json': buildEvaluationManifest(pack), 'audit.json': {},
+      'credits.json': { formatVersion: 2, packId: pack.packId, packVersion: pack.packVersion,
+        contentChecksum: projection.contentVersionRef.checksum,
+        displayReview: { status: 'reviewed', reference: 'synthetic-test-only' },
+        entries: pack.sources.flatMap(source => source.rightsRecordIds.map(id => {
+          const right = pack.rightsRecords.find(r => r.id === id);
+          return { sourceId: source.id, rightsRecordId: id, display: {
+            title: source.title, creator: source.creatorAttribution, publisher: source.publisher ?? source.creatorAttribution,
+            license: 'Synthetic public license', licenseUrl: null, attribution: right.attribution,
+            sourceUrl: source.canonicalUrl, scopeNotice: source.usageMode } };
+        })), formatChanges: [{ lesson: 1, from: 'choice', to: 'reading' }] },
       'word-challenges.json': json('content/runtime-word-challenges.json'),
       'morphology-practice.json': json('content/morphology-practice.v1.json'),
       'dialogue-practice.json': json('content/dialogue-practice.v1.json'),
@@ -72,6 +82,9 @@ test('synthetic v2 authorization binds the complete candidate sidecars and rejec
     assert.deepEqual(evaluatePublicAuthorization(request).projection, projection);
     const bundle = await preparePublicPack(root);
     assert.deepEqual(bundle.sourceCredits, assets.credits);
+    assert.equal(bundle.sourceCredits.formatChanges.length, 1);
+    assert.ok(bundle.sourceCredits.entries.every(entry => !('rightsRecordId' in entry) && !('permittedUses' in entry)));
+    assert.equal(assets.evidenceHashes.creditsSha256, files.find(f => f.name === 'credits.json').sha256);
     assert.deepEqual(bundle.localPractice.morphology, assets.morphology);
     assert.deepEqual(JSON.parse(bundle.assets[0].bytes), assets.projection);
     writeFileSync(path.join(root, dir + 'dialogue-practice.json'), '{}');

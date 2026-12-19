@@ -11,6 +11,7 @@ const morphology = projectMorphologyPractice(
 export default defineConfig({
   plugins: [react()],
   define: {
+    "__SOURCE_CREDITS__": JSON.stringify(JSON.parse(readFileSync("artifacts/LANG-FIX-03-BUILD/candidate/credits.json", "utf8"))),
     "__MORPHOLOGY_ENABLED__": "true",
     "__MORPHOLOGY_DATA__": JSON.stringify(morphology),
   },

@@ -3,13 +3,13 @@ import { Buffer } from 'node:buffer';
 import { createHash } from 'node:crypto';
 import { isDeepStrictEqual } from 'node:util';
 import path from 'node:path';
+import { URL } from 'node:url';
 import { packContentChecksum } from './canonical-content.mjs';
 import { buildEvaluationManifest, projectLearnerPack } from './public-contract-v1.3.mjs';
 import { bindWordChallenges } from './word-challenge-descriptors.mjs';
 import { validateMorphologyPractice } from './validate-morphology-practice.mjs';
 import { projectDialoguePractice } from './dialogue-practice.mjs';
 import { applyReadingGlosses, readingGlossEvidenceHash } from './reading-glosses.mjs';
-import { validatePublicCredits } from './rights-provenance.mjs';
 
 const files = ['pack.json', 'projection.json', 'reviewed-projection.json', 'evaluator.json',
   'word-challenges.json', 'morphology-practice.json', 'dialogue-practice.json', 'credits.json',
@@ -18,26 +18,58 @@ const digest = bytes => createHash('sha256').update(bytes).digest('hex');
 const hash = value => typeof value === 'string' && /^[a-f0-9]{64}$/.test(value);
 const fail = () => { throw new Error('Invalid candidate public asset binding'); };
 
-// Credits are a projection of the recorded source and rights fields. In
-// particular, this preserves permittedUses and does not promote internal use
-// to public distribution. The release gate must independently approve them.
-function projectCredits(pack) {
+// Reviewed display text is explicitly supplied in the pinned credits artifact.
+// Internal identifiers and licenseOrConsent are never copied into learner data.
+function publicCredits(data, pack, checksum) {
+  const keys = (v, names) => v && typeof v === 'object' && !Array.isArray(v)
+    && Object.keys(v).length === names.length && names.every(k => Object.hasOwn(v, k));
+  const text = v => typeof v === 'string' && v.trim() === v && v.length > 0 && v.length <= 1000
+    && !Array.from(v).some(c => c.charCodeAt(0) < 32 || c.charCodeAt(0) === 127);
+  const url = v => {
+    try {
+      const u = new URL(v);
+      return typeof v === 'string' && u.protocol === 'https:' && !u.username && !u.password && !u.port;
+    } catch { return false; }
+  };
+  if (!keys(data, ['formatVersion','packId','packVersion','contentChecksum','displayReview','entries','formatChanges'])
+    || data.formatVersion !== 2 || data.packId !== pack.packId || data.packVersion !== pack.packVersion
+    || data.contentChecksum !== checksum || !keys(data.displayReview, ['status','reference'])
+    || data.displayReview.status !== 'reviewed' || !text(data.displayReview.reference)
+    || !Array.isArray(data.entries) || !data.entries.length || !Array.isArray(data.formatChanges)) fail();
+  const sources = new Map(pack.sources.map(s => [s.id, s]));
   const rights = new Map(pack.rightsRecords.map(r => [r.id, r]));
-  if (rights.size !== pack.rightsRecords.length) fail();
-  const entries = pack.sources.flatMap(source => source.rightsRecordIds.map(id => {
-    const right = rights.get(id);
-    if (!right || right.subjectType !== 'sourceRecord' || right.subjectId !== source.id) fail();
-    return { title: source.title, creator: source.creatorAttribution,
-      publisher: source.publisher ?? source.creatorAttribution, license: right.licenseOrConsent,
-      attribution: right.attribution, sourceUrl: source.canonicalUrl,
-      licenseUrl: /^https:\/\//.test(right.licenseOrConsent) ? right.licenseOrConsent : null,
-      sourceIds: [source.id], rightsRecordId: right.id, scopeNotice: source.usageMode,
-      permittedUses: right.permittedUses };
-  }));
-  const credits = { formatVersion: 1, packId: pack.packId, packVersion: pack.packVersion,
-    contentChecksum: packContentChecksum(pack), entries, formatChanges: [] };
-  validatePublicCredits(credits, pack);
-  return credits;
+  if (sources.size !== pack.sources.length || rights.size !== pack.rightsRecords.length) fail();
+  const seen = new Set();
+  const entries = data.entries.map(entry => {
+    if (!keys(entry, ['sourceId','rightsRecordId','display'])) fail();
+    const source = sources.get(entry.sourceId), right = rights.get(entry.rightsRecordId);
+    const d = entry.display;
+    if (!source || !right || seen.has(right.id) || right.subjectType !== 'sourceRecord'
+      || right.subjectId !== source.id || !source.rightsRecordIds?.includes(right.id)
+      || right.status !== 'eligible' || right.revokedAt || right.expiresAt
+      || !right.permittedUses?.includes('learner-projection') || !right.permittedUses.includes('public-distribution')
+      || !keys(d, ['title','creator','publisher','license','attribution','sourceUrl','licenseUrl','scopeNotice'])
+      || ![d.title,d.creator,d.publisher,d.license,d.attribution,d.scopeNotice].every(text)
+      || (d.sourceUrl !== null && !url(d.sourceUrl)) || (d.licenseUrl !== null && !url(d.licenseUrl))
+      || d.title !== source.title || d.creator !== source.creatorAttribution
+      || d.publisher !== (source.publisher ?? source.creatorAttribution) || d.sourceUrl !== source.canonicalUrl
+      || d.attribution !== right.attribution) fail();
+    seen.add(right.id);
+    return { title: d.title, creator: d.creator, publisher: d.publisher, license: d.license,
+      attribution: d.attribution, sourceUrl: d.sourceUrl, licenseUrl: d.licenseUrl, scopeNotice: d.scopeNotice };
+  });
+  if (seen.size !== rights.size || pack.sources.some(s => !s.rightsRecordIds?.length
+    || s.rightsRecordIds.some(id => !seen.has(id)))) fail();
+  const lessons = new Set();
+  const formatChanges = data.formatChanges.map(change => {
+    if (!keys(change, ['lesson','from','to']) || !Number.isSafeInteger(change.lesson) || change.lesson < 1
+      || change.lesson > pack.editions.length || lessons.has(change.lesson)
+      || !text(change.from) || !text(change.to) || change.from === change.to) fail();
+    lessons.add(change.lesson);
+    return { lesson: change.lesson, from: change.from, to: change.to };
+  });
+  return { formatVersion: 2, packId: pack.packId, packVersion: pack.packVersion,
+    contentChecksum: checksum, entries, formatChanges };
 }
 
 export function loadCandidatePublicAssets({ manifestPath, manifestSha256, contentBytes, pack, projection, resolveArtifact }) {
@@ -77,10 +109,10 @@ export function loadCandidatePublicAssets({ manifestPath, manifestSha256, conten
   projectDialoguePractice(dialogue, checksum);
   const enriched = applyReadingGlosses(pack, projection, checksum, data.get('gloss-plan.json'), data.get('gloss-decisions.json'));
   if (!isDeepStrictEqual(enriched, data.get('reviewed-projection.json'))) fail();
-  const credits = projectCredits(pack);
+  const credits = publicCredits(data.get('credits.json'), pack, checksum);
   const assetSha256 = Object.fromEntries([...bytes].map(([name, value]) => [name, digest(value)]));
   const glossEvidenceSha256 = readingGlossEvidenceHash([bytes.get('gloss-plan.json'), bytes.get('gloss-decisions.json')]);
-  const creditsSha256 = digest(JSON.stringify(credits) + '\n');
+  const creditsSha256 = assetSha256['credits.json'];
   return { wordChallenges, morphology, dialogue, credits, projection: enriched, assetSha256,
     evidenceHashes: { creditsSha256, morphologySha256: assetSha256['morphology-practice.json'],
       dialogueSha256: assetSha256['dialogue-practice.json'], glossSha256: glossEvidenceSha256 } };
