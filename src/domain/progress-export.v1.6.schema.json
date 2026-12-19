@@ -352,6 +352,10 @@
                     "type": "string",
                     "minLength": 1
                   },
+                  "nextReviewPromptId": {
+                    "type": "string",
+                    "minLength": 1
+                  },
                   "promptContentVersionId": {
                     "type": "string",
                     "minLength": 1

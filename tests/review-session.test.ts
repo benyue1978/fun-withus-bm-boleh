@@ -11,8 +11,8 @@ import { puzzleSessionId, type PuzzleSession } from "../src/domain/puzzle-progre
 const projection: ReviewSourceProjection = {
   contentVersionRef: { id: "version-1" },
   editions: [{ id: "edition-1", puzzleInstanceId: "puzzle-1" }],
-  puzzles: [{ id: "puzzle-1", steps: [{ id: "step-1", targetId: "target-1" }] }],
-  reviewPrompts: [{ id: "prompt-1", targetId: "target-1", introducedByEditionId: "edition-1", answerModel: "Selamat pagi" }],
+  puzzles: [{ id: "puzzle-1", steps: [{ id: "step-1", targetId: "target-1", prompt: "Greet someone." }] }],
+  reviewPrompts: [{ id: "prompt-1", targetId: "target-1", introducedByEditionId: "edition-1", answerModel: "Selamat pagi", transferContext: "Greet someone." }],
 };
 
 function fixture() {
@@ -51,6 +51,36 @@ function fixture() {
 }
 
 describe("persisted review session", () => {
+  it("rotates after success and restores the baseline after a failed transfer", async () => {
+    const f = fixture();
+    const twoContexts = { ...projection, reviewPrompts: [...projection.reviewPrompts,
+      { ...projection.reviewPrompts[0], id: "prompt-2", transferContext: "Greet a visitor.", answerModel: "Selamat petang" }] };
+    await f.store.schedulePrimary(twoContexts, "puzzle-1", "step-1");
+    let schedule = (await f.store.load()).heads[0].schedule;
+    f.setTime(schedule.dueAtUtc);
+    await f.store.answer(schedule, "Selamat pagi", "Selamat pagi", undefined, twoContexts);
+    expect(f.writes.at(-1)!.event).toMatchObject({ reviewPromptId: "prompt-1", nextReviewPromptId: "prompt-2" });
+    schedule = (await f.store.load()).heads[0].schedule;
+    expect(schedule).toMatchObject({ stage: 2, reviewPromptId: "prompt-2" });
+    f.setTime(schedule.dueAtUtc);
+    await f.store.answer(schedule, "wrong", "Selamat petang", "wrong", twoContexts);
+    expect(f.writes.at(-1)!.event).toMatchObject({ reviewPromptId: "prompt-2", nextReviewPromptId: "prompt-1" });
+    schedule = (await f.store.load()).heads[0].schedule;
+    expect(schedule).toMatchObject({ stage: 1, reviewPromptId: "prompt-1" });
+    f.setTime(schedule.dueAtUtc);
+    await f.store.answer(schedule, "Selamat pagi", "Selamat pagi", undefined, twoContexts);
+    expect((await f.store.load()).heads[0].schedule).toMatchObject({ stage: 2, reviewPromptId: "prompt-2" });
+  });
+
+  it("does not advance a review with no distinct verified context", async () => {
+    const f = fixture();
+    await f.store.schedulePrimary(projection, "puzzle-1", "step-1");
+    const schedule = (await f.store.load()).heads[0].schedule;
+    f.setTime(schedule.dueAtUtc);
+    await expect(f.store.answer(schedule, "Selamat pagi", "Selamat pagi", undefined, projection)).rejects.toThrow("different review context");
+    expect(f.writes).toHaveLength(1);
+  });
+
   it("uses a conservative normalized model comparison", () => {
     expect(matchesReviewModel("  SELAMAT   pagi. ", "Selamat pagi")).toBe(true);
     expect(matchesReviewModel("Selamat petang", "Selamat pagi")).toBe(false);

@@ -2,7 +2,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { researchFact } from "../learner/research-instrumentation";
 import { matchesReviewModel } from "../domain/review-response";
 import { DueReview, type ReviewProjection } from "./DueReview";
-import { localReviewProfile, reviewSessionStore } from "../learner/review-session";
+import { localReviewProfile, reviewSessionStore, type ReviewSourceProjection } from "../learner/review-session";
 import { IndexedDBProgressRepository } from "../adapters/indexeddb-progress";
 import type { JourneyBundleLoader } from "../learner/journey-overview";
 import type { ReviewClockV1, ReviewScheduleV1 } from "../domain/review-scheduling";
@@ -10,6 +10,7 @@ import type { ReviewClockV1, ReviewScheduleV1 } from "../domain/review-schedulin
 type Projection = Omit<ReviewProjection, "reviewPrompts" | "editions" | "contentVersionRef"> & {
   contentVersionRef: { id: string; checksum: string };
   editions: readonly { id: string; puzzleInstanceId: string }[];
+  puzzles: ReviewSourceProjection["puzzles"];
   reviewPrompts: readonly (ReviewProjection["reviewPrompts"][number] & { answerModel: string })[];
 };
 type Session = { projection: Projection; clock: ReviewClockV1; schedules: ReviewScheduleV1[] };
@@ -31,7 +32,7 @@ export function JourneyDueReview({ loadBundle, onExit, onPendingChange }: {
     try {
       const { projection } = await loadBundle();
       const p = projection as Projection;
-      if (!p || typeof p.contentVersionRef?.id !== "string" || !Array.isArray(p.editions)
+      if (!p || typeof p.contentVersionRef?.id !== "string" || !Array.isArray(p.editions) || !Array.isArray(p.puzzles)
         || !Array.isArray(p.reviewPrompts) || !p.reviewPrompts.every(r => r && typeof r.id === "string"
           && typeof r.targetId === "string" && typeof r.introducedByEditionId === "string"
           && typeof r.transferContext === "string" && typeof r.answerModel === "string" && r.answerModel.trim()))
@@ -95,7 +96,7 @@ export function JourneyDueReview({ loadBundle, onExit, onPendingChange }: {
       const prompts = session.projection.reviewPrompts.filter(p => p.id === schedule.reviewPromptId && p.targetId === schedule.targetId);
       if (prompts.length !== 1 || schedule.promptContentVersionId !== session.projection.contentVersionRef.id)
         throw new Error("Review content unavailable");
-      const result = await reviewSessionStore.answer(schedule, response, prompts[0].answerModel, assessment);
+      const result = await reviewSessionStore.answer(schedule, response, prompts[0].answerModel, assessment, session.projection);
       const acceptable = assessment ? assessment === "correct" : matchesReviewModel(response, prompts[0].answerModel);
       researchFact({ type: "delayed-transfer", reviewPromptId: schedule.reviewPromptId, stage: schedule.stage,
         action: "answered", outcome: acceptable ? "acceptable" : "incorrect" });
