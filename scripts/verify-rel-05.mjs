@@ -23,6 +23,7 @@ function verifyPins(value) {
     assert(!path.isAbsolute(value.path) && !value.path.split('/').includes('..'), 'Unsafe path');
     const currentPins = new Set([
       'content/local-assembled-candidate.json', 'src/components/JourneyEditionPlayer.tsx',
+      'src/components/LessonWarmup.tsx',
       'docs/planning/public-launch.md', 'docs/planning/launch-readiness.md', 'docs/planning/00-mvp-charter.md',
     ]);
     if (currentPins.has(value.path)) {

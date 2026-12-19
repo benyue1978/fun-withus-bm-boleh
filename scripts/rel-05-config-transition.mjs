@@ -11,7 +11,11 @@ const pins = Object.freeze({
   },
   'src/components/JourneyEditionPlayer.tsx': {
     historical: 'f041ee429c8f9cd4d169680d61016ce672dee9b387b465d740f3c4b3b0b9bec4',
-    current: '8dc4f53406cced64743ada40bb53eacc2e82141524048fcd7bb71e6cfc681569',
+    current: 'aa2c2644aab9baefce411ba80f5b525ead8673eb287756d0e53f16932a58e39e',
+  },
+  'src/components/LessonWarmup.tsx': {
+    historical: '101a93d462c1280bfabea74bbc67e4d33940b4dacade1e36b36064d30b7911ed',
+    current: 'cf6896e120be1ea70a2f18c94064b3b08545a0fc7c5c6bfefe95ed170c4d37c6',
   },
   'docs/planning/public-launch.md': {
     historical: 'ea5784157cc1cb63d00a16cc18441702b534fcf650914f879ce7376461857144',
