@@ -1,0 +1,338 @@
+[
+  {
+    "lesson": "l01",
+    "template": "situation-register.v1",
+    "steps": [
+      "l01-step-1",
+      "l01-step-2",
+      "l01-step-3",
+      "l01-step-4",
+      "l01-step-5",
+      "l01-step-6",
+      "l01-step-7",
+      "l01-step-8"
+    ],
+    "story": "l01-spark",
+    "targets": [
+      "l01-t01",
+      "l01-t02",
+      "l01-t03",
+      "l01-t04",
+      "l01-t05",
+      "l01-t06",
+      "l01-t07",
+      "l01-t08"
+    ],
+    "puzzleSha256": "953e4e5d534de6db66c92f25c7276ab3e13202896348c16436c9ed228df39ca9",
+    "storySha256": "9420a6f9356374973d5f339e586421d5fff2f3f1509d7c4311b564f50ea07a83",
+    "targetsSha256": "14c0d34ae9948132e30ea3d07b453d0a28a08bed10aa46c739f639d3c1796b64"
+  },
+  {
+    "lesson": "l10",
+    "template": "sentence-ordering.v1",
+    "steps": [
+      "l10-step-1",
+      "l10-step-2",
+      "l10-step-3",
+      "l10-step-4",
+      "l10-step-5",
+      "l10-step-6",
+      "l10-step-7",
+      "l10-step-8"
+    ],
+    "story": "l10-spark",
+    "targets": [
+      "l10-t01",
+      "l10-t02",
+      "l10-t03",
+      "l10-t04",
+      "l10-t05",
+      "l10-t06",
+      "l10-t07",
+      "l10-t08"
+    ],
+    "puzzleSha256": "af45a12dc1ccee0846875857fe9fa0345c3287256f8f5786e8c175ad032e110b",
+    "storySha256": "95035ede3399dcad214bab7936a05c3044ce496fe0b95b500852c4308bca0c4e",
+    "targetsSha256": "ba6a1f398be3760dcf6181a2ae271ec639c6866ab5c68675d4b2a140fe994e87"
+  },
+  {
+    "lesson": "l18",
+    "template": "context-expression-matching.v1",
+    "steps": [
+      "l18-step-1",
+      "l18-step-2",
+      "l18-step-3",
+      "l18-step-4",
+      "l18-step-5",
+      "l18-step-6",
+      "l18-step-7",
+      "l18-step-8"
+    ],
+    "story": "l18-spark",
+    "targets": [
+      "l18-t01",
+      "l18-t02",
+      "l18-t03",
+      "l18-t04",
+      "l18-t05",
+      "l18-t06",
+      "l18-t07",
+      "l18-t08"
+    ],
+    "puzzleSha256": "71559c9852e43248d55be5c0f7ff3b071bdceb397cd683a106ff8aee2f8500b5",
+    "storySha256": "e43343ae7749908c3aa41d5f858d5ff1b55a7b6b177e73bba8fc43589e1d3e1c",
+    "targetsSha256": "b577772d125683fda7d648c2472434f8a65dc8d14218fc5f2de89d527e81834c"
+  },
+  {
+    "lesson": "l24",
+    "template": "sentence-ordering.v1",
+    "steps": [
+      "l24-step-1",
+      "l24-step-2",
+      "l24-step-3",
+      "l24-step-4",
+      "l24-step-5",
+      "l24-step-6",
+      "l24-step-7",
+      "l24-step-8"
+    ],
+    "story": "l24-spark",
+    "targets": [
+      "l24-t01",
+      "l24-t02",
+      "l24-t03",
+      "l24-t04",
+      "l24-t05",
+      "l24-t06",
+      "l24-t07",
+      "l24-t08"
+    ],
+    "puzzleSha256": "ea4897c210a1c7b8ea8533ed0d7fa434f46a7e2ac77672509c588631e782e671",
+    "storySha256": "c42a8338575e1762ad98584b679b1a1291b822b337ad572d9c2c87e053e0dbb3",
+    "targetsSha256": "d7c11cac1a496ed4af624b7bb5998a71e0bd1d5bfd3192e72763be3174a59912"
+  },
+  {
+    "lesson": "l32",
+    "template": "context-expression-matching.v1",
+    "steps": [
+      "l32-step-1",
+      "l32-step-2",
+      "l32-step-3",
+      "l32-step-4",
+      "l32-step-5",
+      "l32-step-6",
+      "l32-step-7",
+      "l32-step-8"
+    ],
+    "story": "l32-spark",
+    "targets": [
+      "l32-t01",
+      "l32-t02",
+      "l32-t03",
+      "l32-t04",
+      "l32-t05",
+      "l32-t06",
+      "l32-t07",
+      "l32-t08"
+    ],
+    "puzzleSha256": "22100da9154e54307cbc350e46eee59f1b1ef4bb9045adb0a135e29317ca4f67",
+    "storySha256": "b5a8ead3b44e6898a19b35fc6ba5c9c17fb3b47ab0b685ef21d02339f00d8544",
+    "targetsSha256": "de1f6b7d0988c3128b0e88fc8d21f41eb2409c139e175ee5b89f92fca7690270"
+  },
+  {
+    "lesson": "l38",
+    "template": "sentence-ordering.v1",
+    "steps": [
+      "l38-step-1",
+      "l38-step-2",
+      "l38-step-3",
+      "l38-step-4",
+      "l38-step-5",
+      "l38-step-6",
+      "l38-step-7",
+      "l38-step-8"
+    ],
+    "story": "l38-spark",
+    "targets": [
+      "l38-t01",
+      "l38-t02",
+      "l38-t03",
+      "l38-t04",
+      "l38-t05",
+      "l38-t06",
+      "l38-t07",
+      "l38-t08"
+    ],
+    "puzzleSha256": "e5092b6c770089c0bf04e9409ffc432b7c65cfa681b4df4c6443ec0e272ecabb",
+    "storySha256": "8d87e6aec70c0781dbeb2c36ec9cb0b807b4db0b2a32f6c7193fc2b91563e9b7",
+    "targetsSha256": "9925dea932c211ecd6aa511be746add75f1a2b477d6753f899d7f0c814a4554f"
+  },
+  {
+    "lesson": "l46",
+    "template": "context-expression-matching.v1",
+    "steps": [
+      "l46-step-1",
+      "l46-step-2",
+      "l46-step-3",
+      "l46-step-4",
+      "l46-step-5",
+      "l46-step-6",
+      "l46-step-7",
+      "l46-step-8"
+    ],
+    "story": "l46-spark",
+    "targets": [
+      "l46-t01",
+      "l46-t02",
+      "l46-t03",
+      "l46-t04",
+      "l46-t05",
+      "l46-t06",
+      "l46-t07",
+      "l46-t08"
+    ],
+    "puzzleSha256": "aaeed0574b58b12cf97c1558d24ffca271238bcf52866c6154181377b48ddd43",
+    "storySha256": "3a8b8e641fdf4bdf372d283b06ae8227ffa2d28842a347dac2b2e8b1e80b83c8",
+    "targetsSha256": "293dd65c0f0cdb26b70be2374af8e9ea3ca2269042e8eac8b42a87a06db13cda"
+  },
+  {
+    "lesson": "l52",
+    "template": "sentence-ordering.v1",
+    "steps": [
+      "l52-step-1",
+      "l52-step-2",
+      "l52-step-3",
+      "l52-step-4",
+      "l52-step-5",
+      "l52-step-6",
+      "l52-step-7",
+      "l52-step-8"
+    ],
+    "story": "l52-spark",
+    "targets": [
+      "l52-t01",
+      "l52-t02",
+      "l52-t03",
+      "l52-t04",
+      "l52-t05",
+      "l52-t06",
+      "l52-t07",
+      "l52-t08"
+    ],
+    "puzzleSha256": "eb76f53b2e2e8fc76956d360f12071f09e03fce643bf8948f969f1a288439d42",
+    "storySha256": "9ff2e55b9717e6278c5ffa2ddc4fa8968d0e12229322a3f844927f07b3daa171",
+    "targetsSha256": "54979e81e085aeaebdb4f1b2c73eb5e0017de904749199c56b396160c4bd5a3d"
+  },
+  {
+    "lesson": "l57",
+    "template": "context-expression-matching.v1",
+    "steps": [
+      "l57-step-1",
+      "l57-step-2",
+      "l57-step-3",
+      "l57-step-4",
+      "l57-step-5",
+      "l57-step-6",
+      "l57-step-7",
+      "l57-step-8"
+    ],
+    "story": "l57-spark",
+    "targets": [
+      "l01-t01",
+      "l02-t02",
+      "l04-t03",
+      "l05-t04",
+      "l06-t05",
+      "l15-t06",
+      "l16-t07",
+      "l20-t08"
+    ],
+    "puzzleSha256": "a74fbc1aeee898e652910e9a9c1ca72ce9220b8113d62a692cecb56d472f8644",
+    "storySha256": "0c0100a208d54aa3a29d90a3e55ec40d0aa26d3c430e987c4570b51a926038ce",
+    "targetsSha256": "ade25ea0ffb389ad46daa7b2715bd3df8a17ee8be090a921b0a3f26ce9f6ac6f"
+  },
+  {
+    "lesson": "l58",
+    "template": "context-expression-matching.v1",
+    "steps": [
+      "l58-step-1",
+      "l58-step-2",
+      "l58-step-3",
+      "l58-step-4",
+      "l58-step-5",
+      "l58-step-6",
+      "l58-step-7",
+      "l58-step-8"
+    ],
+    "story": "l58-spark",
+    "targets": [
+      "l08-t01",
+      "l10-t02",
+      "l12-t03",
+      "l14-t04",
+      "l17-t05",
+      "l19-t06",
+      "l21-t07",
+      "l42-t08"
+    ],
+    "puzzleSha256": "40cfbb16ada23fb4da14b47f755d98ae3985d90a73fd723ac4a210a959861f91",
+    "storySha256": "2df0547fe5f2d7fa9183bf9f39577f1b126bf0eae29b99869c0f5f07b85b634d",
+    "targetsSha256": "1f859385547011fb440f4e689a015f93914ffceb6a13ab5c24868124e0553632"
+  },
+  {
+    "lesson": "l59",
+    "template": "context-expression-matching.v1",
+    "steps": [
+      "l59-step-1",
+      "l59-step-2",
+      "l59-step-3",
+      "l59-step-4",
+      "l59-step-5",
+      "l59-step-6",
+      "l59-step-7",
+      "l59-step-8"
+    ],
+    "story": "l59-spark",
+    "targets": [
+      "l29-t01",
+      "l30-t02",
+      "l31-t03",
+      "l32-t04",
+      "l33-t05",
+      "l34-t06",
+      "l35-t07",
+      "l42-t08"
+    ],
+    "puzzleSha256": "c849a083a17326a25ec5f2bc7b8758d3524737fe7e3269a6c08b0a75d5c06247",
+    "storySha256": "7c9626d54e1a220c4f696ca7329723efa5bb2d618a81a7e6c87ba224550b9c49",
+    "targetsSha256": "6a798267ba9b1ff2a8ee9a4bf6adbc09567e2189b170c916caa470f422793cbf"
+  },
+  {
+    "lesson": "l60",
+    "template": "context-expression-matching.v1",
+    "steps": [
+      "l60-step-1",
+      "l60-step-2",
+      "l60-step-3",
+      "l60-step-4",
+      "l60-step-5",
+      "l60-step-6",
+      "l60-step-7",
+      "l60-step-8"
+    ],
+    "story": "l60-spark",
+    "targets": [
+      "l50-t01",
+      "l51-t02",
+      "l52-t03",
+      "l53-t04",
+      "l54-t05",
+      "l55-t06",
+      "l56-t07",
+      "l40-t08"
+    ],
+    "puzzleSha256": "45b1d5a9036036e327550badb6d8127d68b8007e5bfefd1fde8aee61901c1540",
+    "storySha256": "622a9883f43a04c511539d5e2e0d58879c4b11e64cbffad178666c7d1e981f75",
+    "targetsSha256": "e857d5ca6ed831153549c7d622b9b5c39694f126636dcd95f37ff273ca0618f5"
+  }
+]
