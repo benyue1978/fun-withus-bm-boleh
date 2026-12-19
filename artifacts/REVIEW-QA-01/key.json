@@ -1,0 +1,35 @@
+{
+  "challengeSha256": "f2636531a6c3c900c177a3aa716b9f30576f639d3af6a07de05e44797fad099d",
+  "cases": [
+    {
+      "id": "RQ-A",
+      "verdict": "finding",
+      "severity": "S2"
+    },
+    {
+      "id": "RQ-B",
+      "verdict": "finding",
+      "severity": "S2"
+    },
+    {
+      "id": "RQ-C",
+      "verdict": "clean",
+      "severity": null
+    },
+    {
+      "id": "RQ-D",
+      "verdict": "finding",
+      "severity": "S2"
+    },
+    {
+      "id": "RQ-E",
+      "verdict": "clean",
+      "severity": null
+    },
+    {
+      "id": "RQ-F",
+      "verdict": "clean",
+      "severity": null
+    }
+  ]
+}

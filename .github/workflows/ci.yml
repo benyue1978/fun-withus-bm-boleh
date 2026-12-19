@@ -30,6 +30,7 @@ jobs:
       - run: pnpm lint
       - run: pnpm exec eslint scripts/editorial-rights-handoff.mjs tests/editorial-rights-handoff.test.mjs
       - run: pnpm exec eslint tools/source-rights/inventory.mjs scripts/verify-rights-02.mjs tests/rights-02.test.mjs
+      - run: pnpm exec eslint scripts/review-quality.mjs tests/review-quality.test.mjs
       - run: pnpm exec eslint scripts/verify-rel-05.mjs
       - run: pnpm exec eslint tools/content-operations/prepare-bounded-evidence.mjs tools/content-operations/prepare-adaptation-review.mjs tests/pack-04-evidence.test.mjs tests/pack-04-adaptations.test.mjs tests/pack-04-real-candidate.test.mjs
       - run: pnpm exec eslint scripts/production-pack.mjs tests/assembled-internal-pack.test.mjs tests/fixtures/public-candidate-assembly.mjs tests/public-candidate-assembly.test.mjs
@@ -72,6 +73,7 @@ jobs:
       - run: corepack prepare pnpm@12.9.1 --activate
       - run: pnpm install --frozen-lockfile
       - run: pnpm unit
+      - run: node --test tests/review-quality.test.mjs
       - run: node --test tests/pilot-prep-02.test.mjs tests/pilot-metrics/metrics.test.mjs
       - run: node --test tests/dialogue-practice.test.mjs tests/editorial-rights-handoff.test.mjs
       - run: node --test tests/assembled-internal-pack.test.mjs tests/reading-glosses.test.mjs
