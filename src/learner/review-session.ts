@@ -4,7 +4,6 @@ import { reviewRecord, type ReviewHead, type ReviewRecord } from "../domain/revi
 import { ActionConflict, canonicalProgressValue, type LocalAction } from "../domain/progress";
 import type { PuzzleSession } from "../domain/puzzle-progress";
 import { matchesReviewModel } from "../domain/review-response";
-import { canUseLangFixReview, langFixHistoricalChecksum } from "../domain/lang-fix-compatibility";
 export { matchesReviewModel } from "../domain/review-response";
 
 type ReviewAction = Extract<LocalAction, { kind: "record-review" }>;
@@ -151,10 +150,10 @@ export class ReviewSessionStore {
       throw new Error("Practice content version changed");
     const pending = this.pending.get(targetId)?.review;
     if (pending) {
-      const checksum = canUseLangFixReview(pending.schedule, projection, sessions) ? langFixHistoricalChecksum : version.checksum;
+      const checksum = version.checksum;
       if (pending.event.kind !== "practice-error" || pending.event.contentChecksum !== checksum
         || pending.event.practicePromptId !== practicePromptId
-        || (pending.schedule.promptContentVersionId !== version.id && checksum !== langFixHistoricalChecksum))
+        || pending.schedule.promptContentVersionId !== version.id)
         throw new Error("A different review change is awaiting confirmation");
       await this.retryPending(targetId, "practice-error");
       return;
@@ -162,14 +161,14 @@ export class ReviewSessionStore {
     const { clock, heads } = await this.load();
     const matches = heads.filter(h => h.targetId === targetId);
     const head = matches[0];
-    const historical = !!head && canUseLangFixReview(head.schedule, projection, sessions);
-    if (!historical && !sameVersion.some(s => s.state.ref.puzzle.id === edition.puzzleInstanceId))
+
+    if (!sameVersion.some(s => s.state.ref.puzzle.id === edition.puzzleInstanceId))
       throw new Error("Practice content version changed");
-    if (matches.length !== 1 || (!historical && head.schedule.promptContentVersionId !== version.id)
+    if (matches.length !== 1 || head.schedule.promptContentVersionId !== version.id
       || projection.reviewPrompts.filter(p => p.id === head.schedule.reviewPromptId && p.targetId === targetId).length !== 1)
       throw new Error("Practice review is unavailable for this version");
     const transition = requeuePracticeError({ clock, eventId: this.createId(), schedule: head.schedule,
-      contentChecksum: historical ? langFixHistoricalChecksum : version.checksum, practicePromptId });
+      contentChecksum: version.checksum, practicePromptId });
     this.pendingSchedules.set(targetId, canonicalProgressValue(head.schedule));
     await this.commit(reviewRecord(clock, transition, head.lastEventId));
   }

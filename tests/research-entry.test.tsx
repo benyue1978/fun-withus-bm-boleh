@@ -29,10 +29,10 @@ it("records direct entry after a valid bundle loads and never for a failed load"
   await waitFor(() => expect(failed.getByText("Content unavailable")).toBeInTheDocument());
   expect(instrumentation.researchFact).not.toHaveBeenCalled();
   failed.unmount();
-  const bundle = { manifest: {}, projection: {
+  const bundle = { manifest: {}, projection: { schemaVersion: "1.3.0",
     editions: [{ id: "edition-01", puzzleInstanceId: "puzzle-1" }],
     puzzles: [{ id: "puzzle-1", editionId: "edition-01", templateRef: { id: "situation-register.v1" },
-      steps: Array.from({ length: 5 }, (_, i) => ({ id: "step-" + i })) }],
+      steps: Array.from({ length: 8 }, (_, i) => ({ id: "step-" + i })) }],
   } };
   const direct = render(<JourneyEditionPlayer {...props} loadBundle={async () => bundle} />);
   await waitFor(() => expect(instrumentation.researchFact).toHaveBeenCalledExactlyOnceWith({

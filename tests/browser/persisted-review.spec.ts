@@ -79,7 +79,7 @@ test("accepted primary target reaches persisted review through defer, reload, ro
 
   const records = await page.evaluate(async () => {
     const db = await new Promise<IDBDatabase>((resolve, reject) => {
-      const open = indexedDB.open("bm-boleh-progress");
+      const open = indexedDB.open("bm-boleh-progress-current");
       open.onsuccess = () => resolve(open.result);
       open.onerror = () => reject(open.error);
     });

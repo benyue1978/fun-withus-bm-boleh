@@ -1,7 +1,6 @@
 import { useState } from "react";
-import originalCredits from "../assets/credits/source-credits.json";
 import publicCredits from "../assets/credits/public-credits.json";
-import languageBinding from "../assets/credits/lang-fix-binding.json";
+import currentCredits from "../../artifacts/LANG-FIX-02-BUILD/candidate/credits.json";
 import "./SourceCredits.css";
 
 export type CreditsBinding = { packId: string; packVersion: string; contentChecksum: string };
@@ -9,15 +8,11 @@ export type CreditsBinding = { packId: string; packVersion: string; contentCheck
 export function SourceCredits({ binding, onExit }: { binding?: CreditsBinding; onExit: () => void }) {
   const [query, setQuery] = useState("");
   const [limit, setLimit] = useState(20);
-  const credits = publicCredits.packId === binding?.packId && publicCredits.packVersion === binding.packVersion
-    && publicCredits.contentChecksum === binding.contentChecksum
-    ? publicCredits as unknown as typeof originalCredits : originalCredits;
-  const original = credits.packId === binding?.packId && credits.packVersion === binding.packVersion
-    && credits.contentChecksum === binding.contentChecksum;
-  const corrected = credits.packId === languageBinding.sourcePackId && credits.packVersion === languageBinding.sourceVersion
-    && credits.contentChecksum === languageBinding.sourceChecksum && binding?.packId === languageBinding.sourcePackId
-    && binding.packVersion === languageBinding.packVersion && binding.contentChecksum === languageBinding.contentChecksum;
-  const matches = original || corrected;
+  const matchesBinding = (credits: { packId: string; packVersion: string; contentChecksum: string }) =>
+    credits.packId === binding?.packId && credits.packVersion === binding.packVersion
+      && credits.contentChecksum === binding.contentChecksum;
+  const credits = matchesBinding(publicCredits) ? publicCredits : matchesBinding(currentCredits) ? currentCredits : null;
+  const matches = credits !== null;
   if (!matches) return <section className="source-credits">
     <h1 tabIndex={-1}>Source credits</h1>
     <p role="status">Credits are unavailable for this content version.</p>

@@ -1,6 +1,6 @@
 import { defineConfig, devices } from "@playwright/test";
 
-const build = "BM_PACK_MODE=synthetic-test BM_BUILD_DIR=node_modules/.cache/bm-pack01-dist";
+const build = "BM_BUILD_DIR=node_modules/.cache/bm-pack01-dist";
 export default defineConfig({
   testDir: "./tests/browser",
   testMatch: "production-journey.spec.ts",

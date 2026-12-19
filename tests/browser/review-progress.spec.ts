@@ -80,8 +80,8 @@ test("a stale review transition is rejected before journaling and pending review
     let stale = "";
     try { await h.repo.recordReview(make(1)); } catch (e) { stale = (e as Error).name; }
     await h.repo.stageAction(make(0));
-    const file = { format: "bm-boleh-progress-export", formatVersion: "1.1.0", exportedAt: profile.createdAt,
-      profile: { ...profile, lastObservedNowUtc: records[2].event.effectiveNowUtc }, attempts: [], savedTargets: [], reviewRecords: records };
+    const file = { format: "bm-boleh-progress-export", formatVersion: "1.6.0", exportedAt: profile.createdAt,
+      profile: { ...profile, lastObservedNowUtc: records[2].event.effectiveNowUtc }, attempts: [], savedTargets: [], reviewRecords: records, puzzleSessions: [], editionOpens: [] };
     const preview = await h.repo.previewImport(file);
     const report = await h.repo.applyImport(preview);
     const pending = await h.repo.recoverPendingActions();
@@ -134,8 +134,8 @@ test("pending schedule identities block conflicting stages and imports across ta
     await h.repo.stageAction(action(first, "first-action"));
     let conflict = "";
     try { await h.repo.stageAction(action(other, "other-action")); } catch (e) { conflict = (e as Error).name; }
-    const file = { format: "bm-boleh-progress-export", formatVersion: "1.1.0", exportedAt: profile.createdAt,
-      profile, attempts: [], savedTargets: [], reviewRecords: [other] };
+    const file = { format: "bm-boleh-progress-export", formatVersion: "1.6.0", exportedAt: profile.createdAt,
+      profile, attempts: [], savedTargets: [], reviewRecords: [other], puzzleSessions: [], editionOpens: [] };
     const preview = await h.repo.previewImport(file);
     const report = await h.repo.applyImport(preview);
     const recovered = await h.repo.recoverPendingActions();

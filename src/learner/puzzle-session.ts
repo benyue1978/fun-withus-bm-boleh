@@ -2,7 +2,6 @@ import { IndexedDBProgressRepository } from "../adapters/indexeddb-progress";
 import { ActionConflict, canonicalProgressValue, type Attempt, type LocalAction } from "../domain/progress";
 import { puzzleSessionId, validatePuzzleSession, type PuzzleSession } from "../domain/puzzle-progress";
 import type { AttemptRef, AttemptState } from "../domain/runtime-puzzle-attempt";
-import { langFixResumeState, langFixSourceSession } from "../domain/lang-fix-compatibility";
 
 export const puzzleProfileId = "local-profile";
 type PuzzleWrite = Extract<LocalAction, { kind: "save-puzzle-session" }>;
@@ -19,7 +18,7 @@ export class PuzzleSessionStore {
     private readonly now = () => new Date().toISOString(),
     private readonly createId = () => "puzzle-write-" + crypto.randomUUID()) {}
 
-  async load(ref: AttemptRef, steps: readonly string[] = []): Promise<{ session: PuzzleSession | null; previousVersion: boolean }> {
+  async load(ref: AttemptRef): Promise<{ session: PuzzleSession | null; previousVersion: boolean }> {
     let profile = await this.repo.readProfile(puzzleProfileId);
     if (!profile) {
       const now = this.now();
@@ -46,13 +45,6 @@ export class PuzzleSessionStore {
     this.sessions.clear();
     for (const session of sessions) this.sessions.set(session.id, session);
     const session = this.sessions.get(puzzleSessionId(puzzleProfileId, ref)) ?? null;
-    if (!session && steps.length) {
-      const source = langFixSourceSession(sessions, puzzleProfileId, ref.puzzle.id,
-        { id: ref.pack.contentVersionId, checksum: ref.pack.checksum });
-      const state = source && langFixResumeState(source, ref, steps);
-      if (state) return { session: { id: puzzleSessionId(puzzleProfileId, state.ref), profileId: puzzleProfileId,
-        revision: 0, scheduleAnchorUtc: null, state }, previousVersion: false };
-    }
     return { session, previousVersion: !session && sessions.some(s => s.state.ref.puzzle.id === ref.puzzle.id) };
   }
 

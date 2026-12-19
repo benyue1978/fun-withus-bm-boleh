@@ -1,5 +1,7 @@
 # Content versions and typed interactions
 
+> **Historical ARC-02 specification.** The version examples and conformance vectors below document earlier design work. Current runtime support is limited to the configured pack and current progress format. Unsupported versions are rejected. No migration or cross-version progress reuse is provided.
+>
 > **ARC-02 candidate.** This contract is a portable data design, not learner UI, runtime migration code, or a release approval. The fixtures are synthetic and do not establish Malay accuracy, editorial review, rights clearance, accessibility conformance, or learner validation.
 
 ## Version routing and compatibility
@@ -10,7 +12,7 @@
 |---|---|---|
 | ARC-01 v1.0.0 pack → ARC-02 validator | Supported | Route to the frozen v1.0.0 schema and projection. Keep original bytes and behavior; the validator does not migrate the pack. |
 | v1.1.0 pack → v1.0.0-only consumer | Unsupported | Reject as unsupported. Never drop typed interaction data to make an older format appear valid. |
-| v1.0.0 pack → v1.1.0-capable consumer | Supported | Select v1.0.0 explicitly and retain the v1.0.0 contract. The caller can request a separate, authored migration. |
+| v1.0.0 pack → v1.1.0-capable consumer | Supported | Select v1.0.0 explicitly and retain the v1.0.0 contract. This describes the historical validator contract only. |
 | v1.1.0 pack → v1.1.0 consumer | Supported | Validate the v1.1.0 contract and project its explicit learner allowlist. |
 | v1.1.0 → v1.0.0 downgrade | Unsupported | There is no downgrade function. Preserve the source pack and report the unsupported target. |
 
@@ -63,7 +65,9 @@ The attempt writer copies the pack and puzzle references from the learner projec
 
 `HighlightRef` identifies an exact span in the stored Spark body: the body is NFC-normalized Unicode, offsets are zero-based Unicode scalar-value indices with an exclusive end, and `bodyChecksum` is SHA-256 over the exact NFC text encoded as UTF-8. Any body change requires recomputing the checksum and offsets. Never relocate a highlight by searching for old visible text; it can select the wrong occurrence or language after an edit. The v1.1.0 positive fixture reuses the validator's exact Spark span checks; bad spans/checksums fail with `GRAPH-HIGHLIGHT-001`.
 
-## Retirement, rights withdrawal, and migration events
+## Historical retirement, rights withdrawal, and migration examples
+
+The following examples record earlier design proposals. They do not describe current runtime behavior or a supported migration path.
 
 1. A correction produces a new immutable entity/pack version; existing attempts retain their original version references.
 2. A template correction produces a new template version. The old `{id, version}` remains addressable for historical attempts and cached packs.
@@ -108,6 +112,6 @@ Do not auto-migrate v1.0 free-text records into word-form/meaning pairs, infer o
 
 ## Portable conformance evidence
 
-`pnpm schema:fixtures:arc02` deterministically regenerates the v1.1.0 schemas and fixtures from the accepted v1.0.0 synthetic positive fixture. `pnpm schema:validate` routes and validates both versions plus the separate evaluator manifest. `content/schema/fixtures/v1.1.0/valid-complete-pack.json` contains 30 editions, 150 steps, 30 puzzle ContentVersions, and all four interaction contracts assigned 8/8/7/7. Focused negative fixtures cover unsupported and non-string schema versions, unsafe template versions, duplicate IDs and JSON member names, unresolved answer IDs, opposite decisions for the same typed response, template-kind and template-version mismatches, order cardinality, duplicate matching use, response-kind mismatch, malformed or rounded numeric source tokens in inline, derived, and external artifacts, ill-formed Unicode, highlight cardinality/checksum failures, missing/mismatched/explicitly selected evaluator manifests, evaluator workflow leakage, and learner projection workflow leakage. The positive pack also demonstrates that a different sentence ordering remains a distinct response. Every fixture records its expected stable validation error IDs.
+The v1.1.0 schemas and synthetic fixtures are retained as historical evidence. `pnpm schema:validate` routes and validates both versions plus the separate evaluator manifest. `content/schema/fixtures/v1.1.0/valid-complete-pack.json` contains 30 editions, 150 steps, 30 puzzle ContentVersions, and all four interaction contracts assigned 8/8/7/7. Focused negative fixtures cover unsupported and non-string schema versions, unsafe template versions, duplicate IDs and JSON member names, unresolved answer IDs, opposite decisions for the same typed response, template-kind and template-version mismatches, order cardinality, duplicate matching use, response-kind mismatch, malformed or rounded numeric source tokens in inline, derived, and external artifacts, ill-formed Unicode, highlight cardinality/checksum failures, missing/mismatched/explicitly selected evaluator manifests, evaluator workflow leakage, and learner projection workflow leakage. The positive pack also demonstrates that a different sentence ordering remains a distinct response. Every fixture records its expected stable validation error IDs.
 
 The deterministic report validates structure, typed references, projection equality/isolation, highlight integrity, and v1.1.0 snapshot checksums only. It does not verify agent behavior, Malay fluency/truth, rights in the real world, qualified editorial approval, product release, or learner outcomes. `release-eligible` remains an internal candidate state and is never part of learner content.

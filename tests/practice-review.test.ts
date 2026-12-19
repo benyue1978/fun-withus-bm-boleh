@@ -2,13 +2,12 @@
 import { describe, expect, it } from "vitest";
 import Ajv2020 from "ajv/dist/2020";
 import schema from "../src/domain/progress-export.v1.6.schema.json";
-import oldSchema from "../src/domain/progress-export.v1.5.schema.json";
 import { firstReviewSchedule, requeuePracticeError } from "../src/domain/review-scheduling";
 import { replayReviewRecords, reviewRecord, validateReviewRecord } from "../src/domain/review-progress";
 import { reviewClock, reviewFixture, reviewProfile } from "./review-progress-fixtures";
 import { validateProgressFile } from "../src/domain/progress-transfer";
 import { ReviewSessionStore, localReviewProfile } from "../src/learner/review-session";
-import { compatibilityCases } from "./fixtures/fix02-compatibility";
+import { currentProgressFixture } from "./current-progress-fixture";
 import type { ReviewHead, ReviewRecord } from "../src/domain/review-progress";
 
 describe("practice error review", () => {
@@ -28,7 +27,7 @@ describe("practice error review", () => {
     expect(() => validateReviewRecord({ ...record, event: { ...record.event, extra: "private" } } as never, head)).toThrow();
   });
   it("round trips a practice error with its exact pinned checkpoint", () => {
-    const file = structuredClone(compatibilityCases().at(-1)!.file);
+    const file = currentProgressFixture();
     const session = file.puzzleSessions![0], version = session.state.ref.pack;
     const clock = reviewClock("2027-02-08T06:06:00Z");
     const first = firstReviewSchedule({ clock, eventId: "practice-first", scheduleId: "practice-schedule",
@@ -95,7 +94,6 @@ describe("practice error review", () => {
       profile: { ...reviewProfile, lastObservedNowUtc: clock.nowUtc }, attempts: [], savedTargets: [],
       reviewRecords: [...records, record], puzzleSessions: [], editionOpens: [] };
     expect(new Ajv2020({ validateFormats: false }).compile(schema)(file)).toBe(true);
-    expect(new Ajv2020({ validateFormats: false }).compile(oldSchema)({ ...file, formatVersion: "1.5.0" })).toBe(false);
     // A portable error must have a matching pinned puzzle checkpoint.
     expect(() => validateProgressFile(file)).toThrow();
     expect(() => validateProgressFile({ ...file, formatVersion: "1.5.0" })).toThrow();

@@ -1,6 +1,6 @@
 import { useId, useRef, useState } from "react";
 import { initialAttempt, resumeAttempt, transitionAttempt, type AttemptContext, type AttemptEffect, type AttemptState } from "../domain/runtime-puzzle-attempt";
-import { typedResponseIdentity } from "../domain/response-evaluator";
+import { typedResponseIdentity } from "../domain/response-evaluator-v13";
 import "./SentenceOrderingPuzzle.css";
 
 type RecordEffect = Extract<AttemptEffect, { kind: "record-attempt" }> & { answerVariantId: string };

@@ -11,7 +11,6 @@ const morphology = projectMorphologyPractice(
 export default defineConfig({
   plugins: [react()],
   define: {
-    "__LANG_FIX_COMPATIBILITY__": JSON.stringify(JSON.parse(readFileSync("src/domain/lang-fix-compatibility.json", "utf8"))),
     "__MORPHOLOGY_ENABLED__": "true",
     "__MORPHOLOGY_DATA__": JSON.stringify(morphology),
   },

@@ -143,6 +143,7 @@ test("successful update activates a complete bundle and retains confirmed progre
       return (await new IndexedDBProgressRepository().recordAttempt(action)).kind;
     }, { adapterUrl, action: attemptAction() });
     expect(before).toBe("persisted");
+    const oldCaches = await page.evaluate(() => caches.keys());
     state.failure = "valid";
     const result = await page.evaluate(async () => {
       const registration = await navigator.serviceWorker.getRegistration();
@@ -163,7 +164,9 @@ test("successful update activates a complete bundle and retains confirmed progre
     });
     expect(result).toBe("activated");
     const cachesAfter = await page.evaluate(() => caches.keys());
-    expect(cachesAfter.filter(name => name.startsWith("bm-boleh-shell-"))).toHaveLength(2);
+    expect(cachesAfter.filter(name => name.startsWith("bm-boleh-shell-"))).toHaveLength(1);
+    for (const name of oldCaches.filter(name => name.startsWith("bm-boleh-shell-")))
+      expect(cachesAfter).not.toContain(name);
     await context.setOffline(true);
     await page.reload();
     await expect(page.getByRole("heading", { name: "BM Boleh PWA scaffold" })).toBeVisible();

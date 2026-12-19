@@ -133,11 +133,11 @@ Before projecting a pack for learners, an internal deterministic gate selects co
 | Boundary | Canonical representation candidate | Replaceable component / invariant |
 |---|---|---|
 | Authoring → graph | Portable UTF-8 JSON or a source format compiled to it | Authoring tool can change; stable IDs, field meaning and provenance do not. |
-| Graph → static learner pack | Versioned pack plus explicit allowlist projection | Internal review/build manifest may change; learner content IDs and schema migration remain portable. |
+| Graph → static learner pack | Versioned pack plus explicit allowlist projection | Internal review/build manifest may change; learner content IDs and schema validation remain portable. |
 | Client → content | Content repository port resolves IDs from an accepted pack version | React/Vite, browser cache and static host are replaceable; no Figma/browser API enters domain records. |
 | Client → progress | `ProgressRepository` stores attempts/saves/reviews separately | IndexedDB is an adapter; exported JSON and domain IDs survive a future storage implementation. |
 | Source/asset → rights | Stable typed subject ID and checksum/usage terms | File host or source location may change; license/consent and attribution history remain auditable. |
-| Version → history | Immutable `ContentVersion` plus referenced entity ID | A later schema version must migrate references explicitly; never mutate historical attempts or silently retarget a due review. |
+| Version → history | Immutable `ContentVersion` plus referenced entity ID | References must match the supported content version. Never mutate stored attempts or silently retarget a due review. |
 
 No source URL is used as an entity ID; URLs can redirect or change. No database-specific primary key, Vercel/Railway API, Figma object ID, or React type crosses the content contract.
 

@@ -31,7 +31,6 @@ export interface DueReviewProps {
   exitBlocked?: boolean;
   /** Offer a learner self-check for replies that differ from the model. */
   selfCheck?: boolean;
-  compatibleScheduleIds?: readonly string[];
 }
 
 function localLabel(instant: string, clock: ReviewClockV1) {
@@ -61,7 +60,7 @@ function Offered({ schedule, onOffered }: { schedule: ReviewScheduleV1; onOffere
   return null;
 }
 
-function ReviewSession({ schedules, clock, profileId, projection, onAnswer, onDefer, onOffered, onExit, exitBlocked, selfCheck, compatibleScheduleIds }: DueReviewProps) {
+function ReviewSession({ schedules, clock, profileId, projection, onAnswer, onDefer, onOffered, onExit, exitBlocked, selfCheck }: DueReviewProps) {
   const [completed, setCompleted] = useState<string[]>([]);
   const [receipt, setReceipt] = useState<Receipt | null>(null);
   const [draft, setDraft] = useState({ scheduleId: "", text: "" });
@@ -81,8 +80,7 @@ function ReviewSession({ schedules, clock, profileId, projection, onAnswer, onDe
   }
   // Keep old schedules intact. An unavailable older version must not block
   // other reviews whose exact content is present in the current pack.
-  const versionAvailable = (item: ReviewScheduleV1) => item.promptContentVersionId === projection.contentVersionRef.id
-    || !!compatibleScheduleIds?.includes(item.scheduleId);
+  const versionAvailable = (item: ReviewScheduleV1) => item.promptContentVersionId === projection.contentVersionRef.id;
   const available = (item: ReviewScheduleV1) => {
     const matches = projection.reviewPrompts.filter(p => p.id === item.reviewPromptId && p.targetId === item.targetId);
     return versionAvailable(item) && matches.length === 1

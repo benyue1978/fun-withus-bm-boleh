@@ -38,11 +38,9 @@ describe("Pocket pinned context", () => {
     const stale = { ...saved, contentVersionId: "version-0" };
     const missing = { ...saved, contextRef: "missing" };
     const differentChecksum = { ...saved, packChecksum: "b".repeat(64) };
-    const legacy = { ...saved }; delete legacy.packChecksum;
     expect(await resolvePocketEntry(stale, projection)).toEqual({ saved: stale });
     expect(await resolvePocketEntry(missing, projection)).toEqual({ saved: missing });
     expect(await resolvePocketEntry(differentChecksum, projection)).toEqual({ saved: differentChecksum });
-    expect(await resolvePocketEntry(legacy, projection)).toEqual({ saved: legacy });
     const badHash = { ...projection, highlightRefs: [{ ...projection.highlightRefs[0], bodyChecksum: "wrong" }] };
     expect(await resolvePocketEntry(saved, badHash)).toEqual({ saved });
     const badGraph = { ...projection, puzzles: [{ ...projection.puzzles[0], editionId: "other" }] };

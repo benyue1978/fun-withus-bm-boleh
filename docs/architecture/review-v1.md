@@ -1,5 +1,7 @@
 # Review v1 calendar and queue contract
 
+> **Historical specification note:** R27–R29 describe earlier version-change proposals. Current runtime does not migrate schedules or substitute prompts across content versions. Unavailable content is reported without showing its text.
+>
 > **Status:** Provisional product and engine contract for the internal MVP. The intervals are hypotheses, not a cognitive-science or learning-efficacy claim. Exact example outputs below are conformance vectors; they are not production-runtime or learner-study evidence.
 
 ## Purpose and accepted inputs
@@ -84,6 +86,8 @@ Every row is an independent test with a fresh injected clock and explicit `lastO
 
 ### Stable ordering, Day 30, and changed content
 
+R27–R29 are historical design vectors retained for traceability. They do not establish current runtime support for migration.
+
 | ID | Inputs | Expected result |
 |---|---|---|
 | R24 — equal deadlines | Three active targets have the same `dueAt=2026-01-04T21:00:00Z`: `(editionOrdinal=4, target-020)`, `(editionOrdinal=2, target-018)`, `(editionOrdinal=2, target-003)` | Sort by `(dueAt UTC, editionOrdinal, targetId ASCII/code-point order)`: `target-003`, `target-018`, `target-020`. The ID comparison is locale-independent. At most one active schedule exists per profile/target, so no duplicate target tie exists. |
@@ -108,7 +112,7 @@ TZDB is updated as governments change civil-time rules; the exact browser/OS tim
 ## Scope and open gates
 
 - This record defines product/engine time behavior, not a UI, persistent schema version, or implemented scheduler.
-- The event fields align with the portable architecture; `ARC-04` owns the progress/event adapter, while `ARC-02` owns prompt-version migration structure. Both must pin this exact algorithm/vector revision before implementing their dependent behavior.
+- The event fields align with the portable architecture; `ARC-04` owns the progress/event adapter, while `ARC-02` documented earlier prompt-version proposals. Current runtime rejects unavailable content versions and does not migrate schedules.
 - The 05:00/20:00 schedule and ordering rule are provisional until learner feedback; no effectiveness claim is made.
 - A browser-local implementation that cannot identify or pin its timezone-rules version is a portability risk that must be closed before the runtime time vectors are accepted. Do not claim cross-platform deterministic scheduling without evidence.
 - Rights/editorial status remains internal. Neither a scheduled item nor a passing temporal vector is content approval or public-release authorization.

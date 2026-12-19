@@ -4,7 +4,7 @@ import { TIME_ZONE_RULES_VERSION } from "../domain/calendar";
 import { effectiveReviewClock, type ReviewClockV1 } from "../domain/review-scheduling";
 import { replayReviewRecords, validateReviewRecord, type ReviewHead, type ReviewRecord } from "../domain/review-progress";
 import { ActionConflict, canonicalProgressValue, prepareAction } from "../domain/progress";
-import { planProgressImport, validatePortableAttempt, validateProgressFile } from "../domain/progress-transfer";
+import { planProgressImport, validatePortableAttempt, validatePortableSavedTarget, validateProgressFile } from "../domain/progress-transfer";
 import type { ImportPreview, ImportReport, PortableProgressFile, ProgressExport, ProgressProfile, ProgressTransferRepository, TransferEntry } from "../domain/progress-transfer";
 import type {
   Attempt, LocalAction, ProgressRepository, SavedTarget, WriteOutcome,
@@ -45,7 +45,7 @@ export class IndexedDBProgressRepository implements ProgressRepository, Progress
   private open(): Promise<IDBDatabase> {
     if (!this.connection) {
       const opening = new Promise<IDBDatabase>((resolve, reject) => {
-        const req = indexedDB.open(this.options.databaseName ?? "bm-boleh-progress", 5);
+        const req = indexedDB.open(this.options.databaseName ?? "bm-boleh-progress-current", 1);
         let blocked = false;
         req.onupgradeneeded = () => {
           for (const store of stores) {
@@ -159,6 +159,7 @@ export class IndexedDBProgressRepository implements ProgressRepository, Progress
   private async stagePrepared(entry: Entry): Promise<WriteOutcome> {
     const action = entry.action;
     if (action.kind === "record-attempt") validatePortableAttempt(action.attempt);
+    if (action.kind === "save-target" || action.kind === "unsave-target") validatePortableSavedTarget(action.savedTarget);
     if (action.kind === "save-puzzle-session" && action.attempt) validatePortableAttempt(action.attempt);
     if (action.kind === "record-edition-open") validateEditionOpen(action.editionOpen);
     const record = action.kind === "record-attempt" ? action.attempt : action.kind === "record-review" ? action.review
@@ -271,7 +272,7 @@ export class IndexedDBProgressRepository implements ProgressRepository, Progress
           else await request(attempts.add(action.attempt));
         } else if (action.kind === "save-target" || action.kind === "unsave-target") {
           const saved = tx.objectStore("savedTargets");
-          const item = action.savedTarget;
+          const item = validatePortableSavedTarget(action.savedTarget);
           const prior = await request<SavedTarget | undefined>(saved.get(item.id));
           if (prior) {
             same(item.id, canonicalProgressValue(item), canonicalProgressValue(prior));
@@ -528,8 +529,8 @@ export class IndexedDBProgressRepository implements ProgressRepository, Progress
   /** Initialize metadata for a new guest profile without replacing an existing one. */
   async initializeProfile(profile: ProgressProfile): Promise<void> {
     const checked = validateProgressFile({
-      format: "bm-boleh-progress-export", formatVersion: "1.0.0", exportedAt: profile.createdAt,
-      profile, attempts: [], savedTargets: [],
+      format: "bm-boleh-progress-export", formatVersion: "1.6.0", exportedAt: profile.createdAt,
+      profile, attempts: [], savedTargets: [], reviewRecords: [], puzzleSessions: [], editionOpens: [],
     }).profile;
     await this.transaction(["profiles"], "readwrite", async tx => {
       const store = tx.objectStore("profiles");
@@ -551,18 +552,14 @@ export class IndexedDBProgressRepository implements ProgressRepository, Progress
       const ownOpens = opens.filter(x => x.profileId === profileId).sort((a, b) => a.id < b.id ? -1 : a.id > b.id ? 1 : 0);
       const ownSessions = sessions.filter(x => x.profileId === profileId).sort((a, b) => a.id < b.id ? -1 : a.id > b.id ? 1 : 0);
       const ownSaved = saved.filter(x => x.profileId === profileId).sort((a, b) => a.id < b.id ? -1 : a.id > b.id ? 1 : 0);
-      const publicSessions = ownSessions.some(x => x.state.ref.pack.schemaVersion === "1.3.0");
-      const pinnedSaves = ownSaved.some(x => x.packChecksum !== undefined);
       const pending = await request<Entry[]>(tx.objectStore("pendingActions").getAll());
       const journaled = pending.filter(x => x.action.profileId === profileId);
       const memoryOnly = [...this.memory.values()].filter(x => x.action.profileId === profileId && !journaled.some(p => p.id === x.id));
       const file = validateProgressFile({
-        format: "bm-boleh-progress-export", formatVersion: reviews.some(x => x.profileId === profileId && x.event.kind === "practice-error") ? "1.6.0" : publicSessions ? "1.5.0" : pinnedSaves ? "1.4.0" : ownOpens.length ? "1.3.0" : ownSessions.length ? "1.2.0" : reviews.some(x => x.profileId === profileId) ? "1.1.0" : "1.0.0", exportedAt, profile,
-        ...(ownOpens.length || pinnedSaves || publicSessions || reviews.some(x => x.profileId === profileId && x.event.kind === "practice-error") ? { editionOpens: ownOpens } : {}),
-        ...(ownSessions.length || ownOpens.length || pinnedSaves || publicSessions || reviews.some(x => x.profileId === profileId && x.event.kind === "practice-error") ? { puzzleSessions: ownSessions } : {}),
-        ...(ownSessions.length || ownOpens.length || pinnedSaves || publicSessions || reviews.some(x => x.profileId === profileId) ? {
-          reviewRecords: reviews.filter(x => x.profileId === profileId).sort((a, b) => a.id < b.id ? -1 : a.id > b.id ? 1 : 0),
-        } : {}),
+        format: "bm-boleh-progress-export", formatVersion: "1.6.0", exportedAt, profile,
+        editionOpens: ownOpens,
+        puzzleSessions: ownSessions,
+        reviewRecords: reviews.filter(x => x.profileId === profileId).sort((a, b) => a.id < b.id ? -1 : a.id > b.id ? 1 : 0),
         attempts: attempts.filter(x => x.profileId === profileId).sort((a, b) => a.id < b.id ? -1 : a.id > b.id ? 1 : 0),
         savedTargets: ownSaved,
       });

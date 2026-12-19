@@ -50,7 +50,7 @@ test("checkpoint and attempt commit atomically after interruption and survive ex
   expect(result.before).toEqual({ attempts: 0, revision: 1, pending: 1 });
   expect(result.recovered).toEqual(["write-2"]);
   expect(result.retry).toBe("persisted");
-  expect(result.exported.formatVersion).toBe("1.2.0");
+  expect(result.exported.formatVersion).toBe("1.6.0");
   expect(result.exported.attempts).toHaveLength(1);
   expect(result.exported.puzzleSessions?.[0].state.phase).toBe("rejected");
   expect(result.imported).toEqual(result.exported);

@@ -65,7 +65,7 @@ Workflow labels (`draft`, `agent-review-pending`, `agent-reviewed`, `release-eli
 
 ## Deferred server architecture
 
-A future API/database may be considered only when validated needs justify accounts, cross-device sync, collaborative authoring, or server-owned analytics. Before adding it, approve a decision record that defines identity and authorization, client/server source of truth, offline outbox and idempotency, conflict resolution, deletion/export, privacy/retention, API and schema versions, migrations, backups, and rollback. Adding a backend is a scope change, not a hosting-only change.
+A future API/database may be considered only when validated needs justify accounts, cross-device sync, collaborative authoring, or server-owned analytics. Before adding it, approve a decision record that defines identity and authorization, client/server source of truth, offline outbox and idempotency, conflict resolution, deletion/export, privacy/retention, API and schema versions, backups, and rollback. Adding a backend is a scope change, not a hosting-only change.
 
 ## Research-event export contract
 
@@ -80,3 +80,12 @@ Research logging is off in normal product use. For an external study, show the s
 - [Agent workflow](AGENTS.md)
 - [Design system](DESIGN.md)
 - [Quality and release gates](docs/planning/04-quality-release-and-risks.md)
+
+
+## Current version handling
+
+The local runtime uses the configured content pack and the current portable
+progress format. Unsupported versions are rejected or shown as unavailable.
+Progress is never rebound to another pack or prompt. Local export/import,
+conflict preview and verified offline caching remain supported. Public launch
+and qualified editorial, rights and learner gates remain separate decisions.

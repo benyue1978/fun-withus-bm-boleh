@@ -3,7 +3,7 @@ import { describe, expect, it } from "vitest";
 import { deriveDailyJourney, type JourneyProgress, type JourneyProjection } from "../src/domain/daily-journey";
 import type { PuzzleSession } from "../src/domain/puzzle-progress";
 
-const projection = JSON.parse(readFileSync("public/content/offline-example-v1.json", "utf8")) as JourneyProjection;
+const projection = JSON.parse(readFileSync("artifacts/LANG-FIX-02-BUILD/candidate/reviewed-projection.json", "utf8")) as JourneyProjection;
 const empty = (): JourneyProgress => ({ profileId: "local-profile", attempts: [], sessions: [], opens: [], dueCount: 0 });
 const at = (instant: string, progress = empty(), observed = instant) => deriveDailyJourney(projection, progress, instant, observed);
 const version = projection.contentVersionRef;
@@ -39,7 +39,7 @@ describe("daily journey", () => {
     expect(journey.current?.ordinal).toBe(3);
     expect(journey.stops[3].status).toBe("complete");
     expect(journey.clockMovedBackward).toBe(true);
-    const complete = deriveDailyJourney(projection, completedProgress(Array.from({ length: 30 }, (_, i) => i + 1)),
+    const complete = deriveDailyJourney(projection, completedProgress(Array.from({ length: 60 }, (_, i) => i + 1)),
       "2026-12-17T00:00:00Z", "2026-12-17T00:00:00Z", "personal");
     expect(complete.packComplete).toBe(true);
     expect(complete.current).toBeNull();
@@ -51,13 +51,13 @@ describe("daily journey", () => {
     const journey = deriveDailyJourney(projection, progress, instant, instant, "personal");
     expect(journey.current?.status).toBe("revised");
     expect(journey.current?.completedSteps).toBe(0);
-    expect(progress.attempts).toHaveLength(5);
+    expect(progress.attempts).toHaveLength(8);
   });
-  it("offers the story after five verified steps even when an older export lacks the open", () => {
+  it("offers the story after eight verified steps even when an older export lacks the open", () => {
     const progress = completedProgress([1], []);
     const instant = "2026-12-17T00:00:00Z";
     const journey = deriveDailyJourney(projection, progress, instant, instant, "personal");
-    expect(journey.current?.completedSteps).toBe(5);
+    expect(journey.current?.completedSteps).toBe(8);
     expect(journey.current?.status).toBe("in-progress");
   });
   it("uses inclusive pack-zone midnight, independent of the device zone", () => {
@@ -73,20 +73,20 @@ describe("daily journey", () => {
     expect(journey.catchUp?.ordinal).toBe(2);
     expect(journey.dueCount).toBe(3);
   });
-  it("requires five distinct correct steps and the matching version's story open", () => {
+  it("requires distinct correct steps and the matching version's story open", () => {
     const progress = completedProgress([1], []);
     expect(at("2027-02-01T00:00:00Z", progress).current?.status).toBe("in-progress");
-    const duplicate = { ...progress, attempts: [...progress.attempts.slice(0, 4), progress.attempts[0]] };
-    expect(at("2027-02-01T00:00:00Z", duplicate).current?.completedSteps).toBe(4);
+    const duplicate = { ...progress, attempts: [...progress.attempts.slice(0, 7), progress.attempts[0]] };
+    expect(at("2027-02-01T00:00:00Z", duplicate).current?.completedSteps).toBe(7);
     const other = completedProgress([1]); other.opens[0].packChecksum = "0".repeat(64);
     expect(at("2027-02-01T00:00:00Z", other).current?.status).toBe("in-progress");
   });
-  it("keeps Day 30 current until every edition is complete", () => {
-    const all = Array.from({ length: 30 }, (_, i) => i + 1);
+  it("keeps Day 60 current until every edition is complete", () => {
+    const all = Array.from({ length: 60 }, (_, i) => i + 1);
     const partial = completedProgress(all.filter(i => i !== 7));
-    const end = at("2027-04-01T00:00:00Z", partial);
-    expect(end.current?.ordinal).toBe(30); expect(end.catchUp?.ordinal).toBe(7); expect(end.packComplete).toBe(false);
-    const done = at("2027-04-01T00:00:00Z", completedProgress(all));
+    const end = at("2027-04-02T00:00:00Z", partial);
+    expect(end.current?.ordinal).toBe(60); expect(end.catchUp?.ordinal).toBe(7); expect(end.packComplete).toBe(false);
+    const done = at("2027-04-02T00:00:00Z", completedProgress(all));
     expect(done.packComplete).toBe(true); expect(done.catchUp).toBeNull();
   });
   it("preserves old-version progress and rejects missing content", () => {

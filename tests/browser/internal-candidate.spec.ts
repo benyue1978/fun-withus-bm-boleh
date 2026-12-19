@@ -23,7 +23,7 @@ type Pack = {
 };
 
 // Editorial data stays in the Node test process. No answer key is sent to the page.
-const pack = JSON.parse(await readFile("content/packs/bm-boleh-internal-v1.json", "utf8")) as Pack;
+const pack = JSON.parse(await readFile("artifacts/LANG-FIX-02-BUILD/candidate/pack.json", "utf8")) as Pack;
 const forbidden = /agent-review-pending|agent-reviewed|release-eligible|not-reviewed|["'](?:draft|released)["']|reviewerQualification|editorialReviewIds|answerVariants|responseRoutes|actorId|reviewReport|\/root\//i;
 
 async function inspect(page: Page) {
@@ -81,7 +81,7 @@ async function selectResponse(page: Page, step: Step, response: Response) {
 }
 
 test("real candidate: four templates complete, resume, recover offline and review", async ({ page, context }) => {
-  test.setTimeout(240_000);
+  test.setTimeout(90_000);
   await page.clock.setFixedTime(new Date("2026-12-07T16:00:00Z"));
   await page.goto("/");
   await expect(page.getByRole("heading", { name: "Lesson 01" })).toBeVisible();
@@ -94,19 +94,19 @@ test("real candidate: four templates complete, resume, recover offline and revie
   await inspect(page);
 
   for (const [day, feedback] of [
-    [1, "That fits the situation"], [2, "That meaning fits"],
-    [3, "That fits the sentence"], [7, "That fits the contexts"],
+    [1, "That fits the situation"], [2, "That fits the situation"],
+    [3, "That fits the sentence"], [7, "That fits the sentence"],
   ] as const) {
     const dayLabel = `Lesson ${String(day).padStart(2, "0")}`;
-    const editionId = `edition-${String(day).padStart(2, "0")}`;
+    const editionId = `l${String(day).padStart(2, "0")}`;
     const puzzle = pack.puzzleInstances.find(p => p.editionId === editionId)!;
     const edition = pack.editions.find(e => e.id === editionId)!;
     const spark = pack.sparks.find(s => s.id === edition.sparkId)!;
-    expect(puzzle.steps).toHaveLength(5);
+    expect(puzzle.steps).toHaveLength(8);
     await page.getByRole("button", { name: "Archive" }).click();
     await openArchiveLesson(page, `Open ${dayLabel}`);
     for (const [index, step] of puzzle.steps.entries()) {
-      await expect(page.getByText(`Step ${index + 1} of 5`)).toBeVisible();
+      await expect(page.getByText(`Step ${index + 1} of 8`)).toBeVisible();
       const accepted = step.answerVariants.find(v => v.decision === "accept")!;
       const rejected = step.answerVariants.find(v => v.decision === "reject")!;
       if (index === 0) {
@@ -219,7 +219,7 @@ for (const width of [320, 390, 768, 1440]) {
     const open = page.getByRole("button", { name: "Start lesson" });
     await open.focus();
     await page.keyboard.press("Enter");
-    await expect(page.getByText("Step 1 of 5")).toBeVisible();
+    await expect(page.getByText("Step 1 of 8")).toBeVisible();
     const radio = page.getByRole("radio").first();
     await radio.focus();
     await page.keyboard.press("Space");
@@ -243,14 +243,14 @@ for (const [path, startWidth] of [["/", 320], ["/learn", 390]] as const) {
     await expect(page.getByRole("status").filter({ hasText: "Offline content is ready." })).toBeVisible();
     await page.waitForFunction(() => navigator.serviceWorker.controller !== null);
 
-    const first = pack.puzzleInstances.find(puzzle => puzzle.editionId === "edition-01")!.steps[0];
+    const first = pack.puzzleInstances.find(puzzle => puzzle.editionId === "l01")!.steps[0];
     const accepted = first.answerVariants.find(answer => answer.decision === "accept")!;
     await page.getByRole("button", { name: "Start lesson" }).click();
     await selectResponse(page, first, accepted.response);
     await page.getByRole("button", { name: "Check answer" }).click();
     await expect(page.getByRole("button", { name: "Continue", exact: true })).toBeVisible();
     await page.getByRole("button", { name: "Today" }).click();
-    await expect(page.getByText("1 / 5 steps")).toBeVisible();
+    await expect(page.getByText("1 / 8 steps")).toBeVisible();
 
     const assetPath = await page.evaluate(async () => {
       const manifest = await (await fetch("/offline-manifest.json")).json();
@@ -291,11 +291,11 @@ for (const [path, startWidth] of [["/", 320], ["/learn", 390]] as const) {
     await archive.click();
     await expect(page.getByRole("heading", { name: "Archive" })).toBeVisible();
     await page.getByRole("button", { name: "Back to today" }).click();
-    await expect(page.getByText("1 / 5 steps")).toBeVisible();
+    await expect(page.getByText("1 / 8 steps")).toBeVisible();
     await page.getByRole("button", { name: "Resume lesson" }).click();
-    await expect(page.getByText("Step 1 of 5")).toBeVisible();
+    await expect(page.getByText("Step 1 of 8")).toBeVisible();
     await page.getByRole("button", { name: "Today" }).click();
-    await expect(page.getByText("1 / 5 steps")).toBeVisible();
+    await expect(page.getByText("1 / 8 steps")).toBeVisible();
 
     await context.setOffline(false);
     const repaired = await page.evaluate(async url => {
@@ -305,7 +305,7 @@ for (const [path, startWidth] of [["/", 320], ["/learn", 390]] as const) {
     expect(repaired.status).toBe(200);
     expect(repaired.bytes).toBeGreaterThan(0);
     await expect(page.getByRole("status").filter({ hasText: "Offline content is ready." })).toBeVisible();
-    await expect(page.getByText("1 / 5 steps")).toBeVisible();
+    await expect(page.getByText("1 / 8 steps")).toBeVisible();
     // Exercise the real learner listener for the existing stale-update event.
     await page.evaluate(() => navigator.serviceWorker.dispatchEvent(new MessageEvent("message", {
       data: { type: "OFFLINE_CACHE_UPDATE_FAILED" },

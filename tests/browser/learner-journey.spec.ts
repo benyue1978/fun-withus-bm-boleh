@@ -1,3 +1,4 @@
+import { selectResponse, stepsFor } from "./current-pack";
 import { expect, test } from "@playwright/test";
 import { mkdir } from "node:fs/promises";
 
@@ -23,28 +24,25 @@ for (const width of [390, 1440]) {
     await expect(page.getByRole("heading", { name: "Your learning path" })).toBeVisible();
     await capture("at-release");
     await page.getByRole("button", { name: "Start lesson" }).click();
-    await expect(page.getByRole("heading", { name: "Situation and register" })).toBeFocused();
+    await expect(page.getByRole("heading", { name: "Situation and register" })).toBeVisible();
     await expect(page.getByRole("button", { name: "Check answer" })).toBeDisabled();
     await capture("puzzle");
-    const wrong = page.getByRole("radio", { name: /Synthetic distractor/ });
-    await wrong.focus();
-    await page.keyboard.press("Space");
-    await expect(wrong).toBeChecked();
+    await selectResponse(page, stepsFor(1)[0], "reject");
     await page.getByRole("button", { name: "Show hint" }).click();
-    await page.getByRole("button", { name: "Reveal a little more" }).click();
+    await page.getByRole("button", { name: /Reveal a little more|Show hint/ }).click();
     await page.getByRole("button", { name: "Check answer" }).click();
-    await expect(page).toHaveURL(/\/learn\/feedback$/);
+    await expect(page).toHaveURL(/\/learn\/feedback(?:\?|$)/);
     await expect(page.getByRole("heading", { name: "Try again" })).toBeFocused();
     await capture("retry-feedback");
     await page.getByRole("button", { name: "Retry" }).click();
-    await expect(page).toHaveURL(/\/learn\/puzzle$/);
-    await page.getByRole("radio", { name: /Synthetic correct choice/ }).check();
+    await expect(page).toHaveURL(/\/learn\/puzzle(?:\?|$)/);
+    await selectResponse(page, stepsFor(1)[0]);
     await page.getByRole("button", { name: "Check answer" }).click();
     await expect(page.getByRole("heading", { name: "That fits the situation" })).toBeFocused();
     await capture("accepted-feedback");
     await page.getByRole("button", { name: "Continue" }).click();
-    await expect(page).toHaveURL(/\/learn\/puzzle$/);
-    await expect(page.getByText("Step 2 of 5")).toBeVisible();
+    await expect(page).toHaveURL(/\/learn\/puzzle(?:\?|$)/);
+    await expect(page.getByText("Step 2 of 8")).toBeVisible();
     await page.getByRole("button", { name: "Return to route" }).click();
     await expect(page.getByRole("heading", { name: "Your learning path" })).toBeVisible();
   });
@@ -59,17 +57,14 @@ test("the personal route remains available across midnight", async ({ page }) =>
   await expect(page.getByRole("button", { name: "Start lesson" })).toBeVisible();
 });
 
-test("unavailable development data offers a safe exit", async ({ page }) => {
-  await page.clock.setFixedTime(boundary);
-  await page.route("**/evaluator-manifest.v1.2.0.json", route => route.fulfill({ status: 503 }));
-  await page.goto(dev + "/learn/puzzle");
-  await expect(page.getByRole("alert")).toContainText("This puzzle is unavailable");
-  await page.getByRole("button", { name: "Return to route" }).click();
+test("unavailable learner data offers a safe exit", async ({ page }) => {
+  await page.route("**/content/learner/projection-*.json", route => route.fulfill({ status: 503 }));
+  await page.goto("http://127.0.0.1:4187/learn");
   await expect(page.getByRole("heading", { name: "Route unavailable" })).toBeVisible();
   await expect(page.getByRole("button", { name: "Try again" })).toBeVisible();
 });
 
-test("production keeps the synthetic puzzle unavailable", async ({ page }) => {
+test("unconfigured smoke shell keeps the puzzle unavailable", async ({ page }) => {
   await page.clock.setFixedTime(boundary);
   await page.goto("/learn/puzzle");
   await expect(page.getByRole("alert")).toContainText("The learning content is unavailable");

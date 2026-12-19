@@ -13,7 +13,7 @@ Quality is evidenced across five separate dimensions: **static content and relat
 | Time behavior | Deterministic clock vectors, timezone/date boundary, review intervals, due/overdue/defer, content revision history | Game/quality |
 | Journey | First use, correct/wrong/hinted answer, Spark/save, delayed return, catch-up, archive, offline/recovery | UX + client QA |
 | Production handoff | Task input/output, dependency, acceptance evidence, role, review independence and disposition trail | Product + independent QA |
-| Portability | Content pack validation, progress round-trip, migration/conflict report, no Figma/vendor runtime or sign-off dependency | Architecture/release |
+| Portability | Content pack validation, current-format progress round-trip and conflict report, no Figma/vendor runtime or sign-off dependency | Architecture/release |
 | Accessibility | Keyboard, screen reader/status, motion, zoom and target-size evidence across core journey; [WCAG 2.2 AA](https://www.w3.org/TR/WCAG22/) contrast matrix for [SC 1.4.3](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html) (normal text 4.5:1, large text 3:1) and [SC 1.4.11](https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html) (meaningful controls/state/graphics 3:1 against adjacent colors), unrounded ratios by rendered CSS color pair and applicable exception | Accessibility QA |
 | Privacy | Event allowlist, consent and retention rules, no raw answers/notes/direct identifiers | Privacy/release |
 
@@ -65,7 +65,7 @@ Before an edition enters a release pack, verify:
 | First session | Open Today, understand new/due work, complete one edition, open Spark and save target. |
 | Answer states | Select/revise, hint, submit, correct/wrong feedback, accepted variant and retry path. |
 | Delayed return | Due item appears according to stored `review-v1` and exposes full Review queue. |
-| Review schedule boundaries | Verify local-date arithmetic, stage reset/advance, 05:00 due slot, 20:00 defer, deterministic tie ordering for equal effective deadlines, device-clock high-water behavior, DST/timezone change, and revised/withdrawn prompt migration. |
+| Review schedule boundaries | Verify local-date arithmetic, stage reset/advance, 05:00 due slot, 20:00 defer, deterministic tie ordering for equal effective deadlines, device-clock high-water behavior, DST/timezone change, and unavailable revised/withdrawn prompts. |
 | Edition release boundary | At one millisecond before pack-local 00:00, Today has no future puzzle; at exactly 00:00 it resolves the issued edition even when the profile review timezone is on the prior date. |
 | Missed days | Current edition remains startable; Archive and oldest incomplete catch-up work without replaying all gaps. |
 | Offline | Cached edition can be opened/played; confirmed local save survives reload; an acknowledged `pendingActions` journal restores pending work after reload and retries idempotently; an unacknowledged memory-only action clearly warns that reload may lose it. |
@@ -73,7 +73,7 @@ Before an edition enters a release pack, verify:
 | Version update | New pack does not change historical answer copy/version or erase saved target references. |
 | Pack completion | Until all five puzzle steps and Sparks are complete for Editions 01–30, Today keeps Day 30 current and the oldest-incomplete catch-up route available, even if Day 30 itself is finished; only then does it show pack completion and archive/library routes. Due reviews continue, with no fabricated Day 31. |
 | Clock and timezone change | Existing `dueAt` and `deferUntil` remain absolute instants; a backwards wall-clock change cannot hide an item already observed as due; a forward jump is disclosed as device-time based. |
-| Revised or withdrawn content | Pending review remains pinned to a still-approved version; critical correction or rights withdrawal requires an explicit same-target migration or a redacted withdrawal event. |
+| Revised or withdrawn content | A pending review is available only for the exact current content version. Mark unavailable content without showing withdrawn text or changing the stored schedule. |
 
 ### Responsive and accessibility evidence
 
@@ -116,9 +116,9 @@ All internal gates plus qualified Malay editor approval for shipped learning tex
 ### Rollback and recovery
 
 - Preserve last accepted content pack and build identifier; deploy a new version instead of mutating a released pack in place.
-- For a content defect, retire affected puzzle/edition for new starts, preserve attempts and user saves, publish corrected version with a migration note, and make review items recoverable.
+- For a content defect, stop serving affected content, preserve local progress records, and issue a corrected candidate for new starts. Unavailable records must never be silently rebound.
 - For data-loss or privacy incidents, disable affected feature/release, preserve minimal diagnostics without collecting learning text, publish a user-facing recovery path, and record disposition before resuming.
-- Export user progress before any destructive migration; migration is additive and versioned. Verify round-trip against a known fixture before calling recovered data complete.
+- Verify current-format export/import against a known synthetic fixture. Reject unsupported formats and retain the original file for the user.
 
 ## 7. Risk register
 

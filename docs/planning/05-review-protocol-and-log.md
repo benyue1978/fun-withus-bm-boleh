@@ -1,5 +1,7 @@
 # Review Protocol and Review Log
 
+> Historical review log. Findings and dispositions below record the specification at the time of review. Earlier migration proposals are not current runtime commitments.
+
 ## 1. Why review is built into the plan
 
 The product's risk is distributed across static content, changes over time, human journeys, production handoffs, and portability. A page-by-page visual pass misses broken references and due-date drift; schema validation misses confusing journeys; a successful flow misses rights or answer quality. Every material intermediate and final artifact therefore gets an independent review appropriate to its risks.
@@ -55,7 +57,7 @@ The evidence-aware learner brief is recorded at [`artifacts/DISC-01/README.md`](
 | **B. Dynamic time** | Edition date/resolution, local timezone vs UTC, date boundary/DST where applicable, +1/+3/+7 review schedule, overdue/defer, missed-day catch-up, revised content, clock/timezone shift | State/date matrix or deterministic clock vector with input and expected result |
 | **C. Journey** | First use, in-session path, hint/wrong/correct states, Spark/save, later return, archive, offline, interruption and recovery | Task ID, entry/exit criteria, viewport/accessibility mode, observed obstruction or evidence |
 | **D. Process and handoff** | Small task boundaries, dependencies, role suitability, input/output, acceptance proof, review independence, external gates, content/editor/support process | Backlog IDs, handoff artifact path, status/decision and verification owner role |
-| **E. Portability and accessibility** | JSON portability, stable IDs, adapter boundaries, version migration, export/import, replaceability outside Figma/browser vendor, strings/time/assets, responsive and assistive behavior | Contract/schema, migration fixture or token table, viewports, keyboard/screen-reader evidence |
+| **E. Portability and accessibility** | JSON portability, stable IDs, adapter boundaries, version validation, current-format export/import, replaceability outside Figma/browser vendor, strings/time/assets, responsive and assistive behavior | Contract/schema, portability fixture or token table, viewports, keyboard/screen-reader evidence |
 
 Lenses A–D are mandatory for design, content, calendar, game-flow, release and roadmap artifacts. E is mandatory for UI, architecture, data, storage and release artifacts. Reviewers should also call out a material issue outside their assigned primary lens rather than assuming another reviewer will catch it.
 

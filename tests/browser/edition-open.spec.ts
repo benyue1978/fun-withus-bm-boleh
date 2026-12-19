@@ -1,3 +1,4 @@
+import { pack, selectResponse, stepsFor } from "./current-pack";
 import { expect, test } from "@playwright/test";
 import { editionOpenId } from "../../src/domain/edition-progress";
 import type {} from "./progress-harness";
@@ -36,7 +37,7 @@ test("edition open survives interrupted commit, export and idempotent import", a
   expect(result.journaled).toBe(1);
   expect(result.pending).toEqual([action.id]);
   expect(result.retry).toBe("persisted");
-  expect(result.exported.formatVersion).toBe("1.3.0");
+  expect(result.exported.formatVersion).toBe("1.6.0");
   expect(result.exported.editionOpens).toEqual([opened]);
   expect(result.imported).toEqual(result.exported);
   expect(result.repeated.every(x => x === "duplicate")).toBe(true);
@@ -59,13 +60,14 @@ test("invalid opens never enter the journal or portable export", async ({ page }
 
 test("opening the verified linked Spark records one edition open", async ({ page }) => {
   await page.clock.setFixedTime(new Date("2027-01-31T16:00:00.000Z"));
-  await page.goto(url + "/learn/puzzle");
-  for (let step = 1; step <= 5; step++) {
-    await page.getByRole("radio", { name: /Synthetic correct choice/ }).check();
+  await page.goto(url + "/learn");
+  await page.getByRole("button", { name: "Start lesson" }).click();
+  for (let step = 1; step <= 8; step++) {
+    await selectResponse(page, stepsFor(1)[step - 1]);
     await page.getByRole("button", { name: "Check answer" }).click();
     await page.getByRole("button", { name: "Continue" }).click();
   }
-  await expect(page.getByRole("heading", { name: "Synthetic Spark 1" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: pack.sparks.find(s => s.id === pack.editions[0].sparkId)!.title })).toBeVisible();
   await expect(page.getByRole("button", { name: "Finish edition" })).toBeEnabled();
   const opens = await page.evaluate(async () => {
     const modulePath = "/src/adapters/indexeddb-progress.ts";
@@ -75,7 +77,7 @@ test("opening the verified linked Spark records one edition open", async ({ page
     finally { await repo.close(); }
   });
   expect(opens).toHaveLength(1);
-  expect(opens[0].editionId).toBe("edition-01");
+  expect(opens[0].editionId).toBe("l01");
   expect(opens[0].packChecksum).toMatch(/^[a-f0-9]{64}$/);
   await page.getByRole("button", { name: "Finish edition" }).click();
 });

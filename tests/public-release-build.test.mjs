@@ -16,7 +16,7 @@ test('synthetic public candidate builds with verified offline assets', async () 
   try {
     execFileSync('git', ['clone', '--quiet', '--shared', process.cwd(), tmp]);
     copyFileSync(path.join(process.cwd(), 'vite.config.ts'), path.join(tmp, 'vite.config.ts'));
-    for (const file of ['scripts/public-release.mjs', 'scripts/lang-fix-compatibility.mjs', 'scripts/rights-provenance.mjs', 'scripts/reading-glosses.mjs', 'scripts/word-challenge-descriptors.mjs', 'src/learner/beginner-scaffolds.ts'])
+    for (const file of ['scripts/public-release.mjs', 'scripts/rights-provenance.mjs', 'scripts/reading-glosses.mjs', 'scripts/word-challenge-descriptors.mjs', 'src/learner/beginner-scaffolds.ts'])
       copyFileSync(path.join(process.cwd(), file), path.join(tmp, file));
     symlinkSync(path.join(process.cwd(), 'node_modules'), path.join(tmp, 'node_modules'), 'dir');
     // Clone the current committed implementation. No real approval is created.

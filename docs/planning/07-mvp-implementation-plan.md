@@ -49,7 +49,7 @@ Editorial workflow labels such as `draft`, `agent-review-pending`, `agent-review
 ### Portable contracts and audit command
 
 - Accept `DES-02` as the shared exact Day 08 fixture and `ARC-00` as the versioned JSON/portability map before `ARC-01` schema v1.
-- Keep contracts in their existing issues: `ARC-01` defines canonical content relationships; `ARC-02` defines ID/history/migration; `ARC-03` defines the four template contracts; `ARC-04` defines progress/event ports; `ARC-05` defines scheduler/time behavior; `ARC-06` defines accessibility states. Each has its own bounded output and reviewer in the backlog.
+- Keep contracts in their existing issues: `ARC-01` defines canonical content relationships; `ARC-02` defines IDs and version validation; `ARC-03` defines the four template contracts; `ARC-04` defines progress/event ports; `ARC-05` defines scheduler/time behavior; `ARC-06` defines accessibility states. Each has its own bounded output and reviewer in the backlog.
 - `QA-01` is the deterministic pack-audit tool. It is not the final whole-MVP review. Its report binds the input pack hash and schema revision and emits stable errors for malformed structure, references, provenance, rights states, Unicode spans and counts.
 
 ### First vertical slice

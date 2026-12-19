@@ -18,7 +18,7 @@ const profileId = "local-profile";
 /** Resolve only the saved version and exact linked highlight. Never substitute current content. */
 export async function resolvePocketEntry(saved: SavedTarget, p: Projection): Promise<Entry> {
   const unavailable = { saved };
-  if (saved.contentVersionId !== p.contentVersionRef?.id || !saved.packChecksum
+  if (saved.contentVersionId !== p.contentVersionRef?.id
     || saved.packChecksum !== p.contentVersionRef?.checksum) return unavailable;
   const targets = p.targets.filter(t => t.id === saved.targetId);
   const refs = p.highlightRefs.filter(r => r.id === saved.contextRef && r.targetId === saved.targetId);

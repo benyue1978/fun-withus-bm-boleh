@@ -10,7 +10,6 @@ import { applyReadingGlosses, readingGlossEvidenceHash } from './reading-glosses
 import { projectDialoguePractice } from './dialogue-practice.mjs';
 import { validateMorphologyPractice } from './validate-morphology-practice.mjs';
 import { validatePublicRightsHistory, validatePublicCredits } from './rights-provenance.mjs';
-import { deriveLangFixCompatibility } from './lang-fix-compatibility.mjs';
 import process from 'node:process';
 
 const hash = bytes => createHash('sha256').update(bytes).digest('hex');
@@ -179,7 +178,7 @@ export async function preparePublicPack(root) {
   const enrichedProjection = applyReadingGlosses(pack, projection, projection.contentVersionRef.checksum, glossManifest, decisions);
   const projectionAsset = asset('projection', enrichedProjection);
   const evaluator = asset('evaluator', buildEvaluationManifest(pack));
-  return { langFixCompatibility: deriveLangFixCompatibility(base, pack),
+  return {
     metadata: { storyTopics: Object.fromEntries((pack.arcs ?? []).filter(a => typeof a.title === 'string').map(a => [a.id, a.title])),
     wordChallenges, formatVersion: 1, packId: pack.packId, packVersion: pack.packVersion,
     contentVersionId: projection.contentVersionRef.id, contentChecksum: projection.contentVersionRef.checksum,

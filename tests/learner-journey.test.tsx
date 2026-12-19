@@ -36,7 +36,7 @@ describe("first stop release boundary", () => {
     vi.useFakeTimers();
     vi.setSystemTime(new Date("2027-01-31T15:59:59Z"));
     window.history.replaceState({}, "", "/learn");
-    render(<LearnerJourney />);
+    render(<LearnerJourney journeySource={{ loadBundle: async () => { throw new Error("Unavailable"); } }} />);
     vi.useRealTimers();
     expect(await screen.findByRole("heading", { name: "Lesson 01" })).toBeVisible();
     expect(screen.queryByRole("radio")).not.toBeInTheDocument();
@@ -47,12 +47,12 @@ describe("first stop release boundary", () => {
     vi.useFakeTimers();
     vi.setSystemTime(new Date(firstStop.releaseAtUtc));
     window.history.replaceState({}, "", "/learn");
-    render(<LearnerJourney />);
+    render(<LearnerJourney journeySource={{ loadBundle: async () => { throw new Error("Unavailable"); } }} />);
     vi.useRealTimers();
     fireEvent.click(await screen.findByRole("button", { name: "Start lesson" }));
     expect(window.location.pathname).toBe("/learn/puzzle");
-    // The development fixture fetch is unavailable in this unit environment.
-    expect(await screen.findByRole("alert")).toHaveTextContent("This puzzle is unavailable");
+    // A failed bundle leaves the learner able to return to the route.
+    expect(await screen.findByRole("alert")).toHaveTextContent("This stop cannot be opened with the available content");
     fireEvent.click(screen.getByRole("button", { name: "Return to route" }));
     expect(window.location.pathname).toBe("/learn");
   });

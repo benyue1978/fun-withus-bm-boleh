@@ -1,6 +1,5 @@
 import type { Attempt } from "../domain/progress";
 import { resolveBeginnerScaffold } from "../learner/beginner-scaffolds";
-import { langFixHistoricalChecksum, matchesLangFixRef } from "../domain/lang-fix-compatibility";
 import { useEffect, useId, useRef, useState } from "react";
 import {
   initialAttempt, resumeAttempt, transitionAttempt,
@@ -130,9 +129,7 @@ function SituationPuzzleSession(props: SituationPuzzleProps) {
     </section>
   );
   const feedback = view.feedback.find(m => m.id === state.feedbackRefId);
-  const scaffold = resolveBeginnerScaffold(context.ref.pack.checksum, context.ref.puzzle.id, context.ref.stepId)
-    ?? (matchesLangFixRef(context.ref, "target")
-      ? resolveBeginnerScaffold(langFixHistoricalChecksum, context.ref.puzzle.id, context.ref.stepId) : null);
+  const scaffold = resolveBeginnerScaffold(context.ref.pack.checksum, context.ref.puzzle.id, context.ref.stepId);
   const presentation = situationPresentation(state);
   const showingFeedback = presentation.feedback;
   const selected = optimisticOption ?? (record(state.draft) && state.draft.kind === "situation-register-choice" ? state.draft.optionId : null);

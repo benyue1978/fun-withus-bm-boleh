@@ -43,10 +43,10 @@ export function JourneyEditionPlayer({ editionId, loadBundle, onFeedback, onResu
           !prior.has((s as { id: string; targetId?: string }).targetId))) throw new Error("Unbound synthesis targets");
       }
       const puzzle = p.puzzles.find(x => x.id === edition?.puzzleInstanceId && x.editionId === editionId);
-      if (!puzzle || !(p.schemaVersion === "1.3.0" ? puzzle.steps.length >= 7 && puzzle.steps.length <= 9 : (p.schemaVersion === undefined || p.schemaVersion === "1.2.0") && puzzle.steps.length === 5)) throw new Error("Unavailable puzzle");
+      if (!puzzle || (p.schemaVersion !== "1.3.0" || puzzle.steps.length < 7 || puzzle.steps.length > 9)) throw new Error("Unavailable puzzle");
       const context = openAttemptContext(pair.manifest, pair.projection, puzzle.id, puzzle.steps[0].id);
       if (!context) throw new Error("Unbound puzzle");
-      const progress = await store.load(context.ref, puzzle.steps.map(s => s.id));
+      const progress = await store.load(context.ref);
       const index = progress.session ? puzzle.steps.findIndex(s => s.id === progress.session?.state.ref.stepId) : 0;
       if (index < 0 || (progress.session && resumeAttempt(openAttemptContext(pair.manifest, pair.projection,
         puzzle.id, puzzle.steps[index].id), progress.session.state).kind !== "resumed")) throw new Error("Invalid saved puzzle");

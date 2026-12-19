@@ -164,7 +164,8 @@
           "targetId",
           "contextRef",
           "contentVersionId",
-          "createdAt"
+          "createdAt",
+          "packChecksum"
         ],
         "additionalProperties": false
       }

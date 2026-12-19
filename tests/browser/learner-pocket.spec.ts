@@ -13,7 +13,7 @@ const forbidden = /agent-review-pending|agent-reviewed|release-eligible|not-revi
 async function insertSaved(page: Page, records: object[]) {
   await page.evaluate(async rows => {
     const db = await new Promise<IDBDatabase>((resolve, reject) => {
-      const r = indexedDB.open("bm-boleh-progress", 5);
+      const r = indexedDB.open("bm-boleh-progress-current", 1);
       r.onsuccess = () => resolve(r.result); r.onerror = () => reject(r.error);
     });
     await new Promise<void>((resolve, reject) => {
@@ -86,13 +86,13 @@ test("real candidate: save, Pocket, revisit, offline reload and undo", async ({ 
   await inspect(page);
 });
 
-test("historical saved record stays unavailable and can be removed", async ({ page }) => {
+test("stale saved records stay unavailable and can be removed", async ({ page }) => {
   await page.clock.setFixedTime(new Date("2026-12-01T01:00:00Z"));
   await page.goto("/");
   await expect(page.getByRole("button", { name: "Start lesson" })).toBeVisible();
   await insertSaved(page, [
-    { id: "legacy-save", profileId: "local-profile", targetId: "lex-bm-pagi-001", contextRef: "spark-01-highlight-1",
-      contentVersionId: "pack-version-1", createdAt: "2026-11-01T00:00:00.000Z" },
+    { id: "stale-save", profileId: "local-profile", targetId: "lex-bm-pagi-001", contextRef: "spark-01-highlight-1",
+      contentVersionId: "pack-version-1", packChecksum: "c".repeat(64), createdAt: "2026-11-01T00:00:00.000Z" },
     { id: "changed-save", profileId: "local-profile", targetId: "lex-bm-terima-kasih-001", contextRef: "spark-01-highlight-2",
       contentVersionId: "pack-version-1", packChecksum: "b".repeat(64), createdAt: "2026-11-01T00:00:00.000Z" },
   ]);
@@ -147,7 +147,7 @@ test("storage failure offers an accessible retry", async ({ page }) => {
   await expect(page.getByRole("status").filter({ hasText: "Your Pocket is empty" })).toBeVisible();
 });
 
-test("pinned saves round trip through the native v1.4 export and clean import", async ({ page }) => {
+test("pinned saves round trip through the native v1.6 export and clean import", async ({ page }) => {
   await page.goto("http://127.0.0.1:4174/tests/browser/progress-harness.html");
   const result = await page.evaluate(async () => {
     const h = window.progressHarness;
@@ -157,8 +157,8 @@ test("pinned saves round trip through the native v1.4 export and clean import", 
     await h.repo.initializeProfile(profile);
     const pinned = h.saveAction("pinned");
     pinned.savedTarget.packChecksum = "a".repeat(64);
-    const legacy = h.saveAction("legacy"); legacy.savedTarget.targetId = "target-2";
-    await h.repo.saveTarget(pinned); await h.repo.saveTarget(legacy);
+    const second = h.saveAction("second"); second.savedTarget.targetId = "target-2"; second.savedTarget.packChecksum = "b".repeat(64);
+    await h.repo.saveTarget(pinned); await h.repo.saveTarget(second);
     const exported = (await h.repo.exportProgress(profile.id, profile.createdAt)).file;
     await h.open("pocket-export-clean");
     await h.repo.applyImport(await h.repo.previewImport(exported));
@@ -166,7 +166,7 @@ test("pinned saves round trip through the native v1.4 export and clean import", 
     const repeated = await h.repo.applyImport(await h.repo.previewImport(exported));
     return { exported, imported, dispositions: repeated.entries.map(x => x.disposition) };
   });
-  expect(result.exported.formatVersion).toBe("1.4.0");
+  expect(result.exported.formatVersion).toBe("1.6.0");
   expect(result.exported.savedTargets).toHaveLength(2);
   expect(result.exported.savedTargets.some(s => s.packChecksum === "a".repeat(64))).toBe(true);
   expect(result.imported).toEqual(result.exported);

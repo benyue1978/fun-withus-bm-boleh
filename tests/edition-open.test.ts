@@ -9,7 +9,7 @@ const time = "2027-02-01T00:00:00.000Z";
 const ref = { editionId: "edition-01", sparkId: "spark-01", contentVersionId: "version-1", packChecksum: "a".repeat(64) };
 const open = { ...ref, id: editionOpenId("local-profile", ref.contentVersionId, ref.packChecksum, ref.editionId, ref.sparkId),
   profileId: "local-profile", openedAtUtc: time };
-const base = { format: "bm-boleh-progress-export", formatVersion: "1.3.0", exportedAt: time,
+const base = { format: "bm-boleh-progress-export", formatVersion: "1.6.0", exportedAt: time,
   profile: { id: "local-profile", reviewTimezone: "Asia/Kuala_Lumpur", createdAt: time, lastObservedNowUtc: time },
   attempts: [], savedTargets: [], reviewRecords: [], puzzleSessions: [], editionOpens: [open] };
 
@@ -30,20 +30,15 @@ describe("verified edition opens", () => {
     expect(identity("version-1", "b".repeat(64))).not.toBe(open.id);
   });
 
-  it("validates v1.3 schema and retains v1.0–1.2 readers", () => {
-    const schema = JSON.parse(readFileSync("src/domain/progress-export.v1.3.schema.json", "utf8"));
+  it("validates the current schema and rejects older versions", () => {
+    const schema = JSON.parse(readFileSync("src/domain/progress-export.v1.6.schema.json", "utf8"));
     const validate = new Ajv2020({ strict: false, validateFormats: false }).compile(schema);
     expect(validate(base), JSON.stringify(validate.errors)).toBe(true);
     expect(validateProgressFile(base)).toEqual(base);
     expect(() => validateProgressFile({ ...base, editionOpens: [open, open] })).toThrow();
     expect(() => validateProgressFile({ ...base, editionOpens: [{ ...open, profileId: "other" }] })).toThrow();
-    const { editionOpens: _opens, ...v12 } = base;
-    expect(validateProgressFile({ ...v12, formatVersion: "1.2.0" }).formatVersion).toBe("1.2.0");
-    const { puzzleSessions: _sessions, ...v11 } = v12;
-    expect(validateProgressFile({ ...v11, formatVersion: "1.1.0" }).formatVersion).toBe("1.1.0");
-    const { reviewRecords: _reviews, ...v10 } = v11;
-    expect(validateProgressFile({ ...v10, formatVersion: "1.0.0" }).formatVersion).toBe("1.0.0");
-    expect(() => validateProgressFile({ ...base, formatVersion: "1.2.0" })).toThrow();
+    for (const version of ["1.0.0", "1.1.0", "1.2.0", "1.3.0", "1.4.0", "1.5.0"])
+      expect(() => validateProgressFile({ ...base, formatVersion: version })).toThrow();
   });
 
   it("retries the same first-open action and avoids duplicate writes", async () => {

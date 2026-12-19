@@ -6,15 +6,8 @@ import { editionOpenId } from "../../src/domain/edition-progress";
 import { puzzleSessionId } from "../../src/domain/puzzle-progress";
 
 test.use({ baseURL: "http://127.0.0.1:4188" });
-const read = (p: string) => JSON.parse(readFileSync(p, "utf8")) as PortableProgressFile;
-const legacy = read("artifacts/FIX-02/fixtures/historical-pack-v1.1-progress-v1.0.json");
-const reviewV11 = read("artifacts/FIX-02/fixtures/historical-pack-v1.1-progress-v1.1.json");
-const sessionsV12 = read("artifacts/FIX-02/fixtures/current-pack-v1.2-progress-v1.2.json");
-const opensV13 = read("artifacts/FIX-02/fixtures/current-pack-v1.2-progress-v1.3.json");
-const v14 = structuredClone(opensV13);
-v14.formatVersion = "1.4.0";
-for (const saved of v14.savedTargets) saved.packChecksum ??= "a".repeat(64);
-const versions = [legacy, reviewV11, sessionsV12, opensV13, v14];
+import { currentProgressFixture } from "../current-progress-fixture";
+const current = currentProgressFixture();
 
 function forLocalProfile(file: PortableProgressFile) {
   const result = structuredClone(file);
@@ -53,18 +46,17 @@ async function capture(page: import("@playwright/test").Page, width: number, sta
   await page.screenshot({ path: `artifacts/PORT-01/captures/${state}-${width}.png`, fullPage: true, animations: "disabled" });
 }
 
-test("imports versions 1.0 through 1.4 and applies a clean-profile file only after confirmation", async ({ page }) => {
+test("rejects unsupported versions and applies current file only after confirmation", async ({ page }) => {
   await page.clock.setFixedTime(new Date("2026-12-01T01:00:00Z"));
   await openProgress(page);
-  for (const file of versions) {
-    await choose(page, file, `v${file.formatVersion}.json`);
-    await expect(page.getByRole("status").filter({ hasText: `Preview for version ${file.formatVersion}` })).toBeVisible();
-    await page.getByRole("button", { name: "Cancel import" }).click();
-    await expect(page.getByRole("status").filter({ hasText: "Import cancelled" })).toBeVisible();
+  for (const version of ["1.0.0", "1.1.0", "1.2.0", "1.3.0", "1.4.0", "1.5.0"]) {
+    await choose(page, { ...current, formatVersion: version } as PortableProgressFile, `v${version}.json`);
+    await expect(page.getByRole("alert").filter({ hasText: "not a supported progress export" })).toBeVisible();
+    await expect(page.getByText(/Preview for version/)).toHaveCount(0);
   }
-  const clean = forLocalProfile(v14);
-  await choose(page, clean, "current-v1.4.json");
-  await expect(page.getByText("Legacy saves without content checksum")).toBeVisible();
+  const clean = forLocalProfile(current);
+  await choose(page, clean, "current-v1.6.json");
+  await expect(page.getByText("Saved phrases", { exact: true })).toBeVisible();
   const apply = page.getByRole("button", { name: "Apply import" });
   await expect(apply).toBeDisabled();
   await page.getByLabel("I reviewed this preview and want to add the listed progress.").check();
@@ -72,7 +64,7 @@ test("imports versions 1.0 through 1.4 and applies a clean-profile file only aft
   await expect(page.getByRole("status").filter({ hasText: "Import complete" })).toBeVisible();
   const contents = await page.evaluate(async () => {
     const db = await new Promise<IDBDatabase>((resolve, reject) => {
-      const request = indexedDB.open("bm-boleh-progress", 5);
+      const request = indexedDB.open("bm-boleh-progress-current", 1);
       request.onsuccess = () => resolve(request.result); request.onerror = () => reject(request.error);
     });
     return await new Promise((resolve, reject) => {
@@ -87,7 +79,7 @@ test("imports versions 1.0 through 1.4 and applies a clean-profile file only aft
   });
   expect(contents.profiles).toHaveLength(1);
   expect(contents.attemptEvents).toHaveLength(clean.attempts.length);
-  await choose(page, clean, "duplicate-v1.4.json");
+  await choose(page, clean, "duplicate-v1.6.json");
   await expect(page.getByRole("status").filter({ hasText: /0 additions, .* duplicates, 0 conflicts/ })).toBeVisible();
   await page.getByLabel("I reviewed this preview and want to add the listed progress.").check();
   await page.getByRole("button", { name: "Apply import" }).click();
@@ -97,7 +89,7 @@ test("imports versions 1.0 through 1.4 and applies a clean-profile file only aft
 test("conflicts and invalid files do not overwrite, and cancel has no side effects", async ({ page }) => {
   await page.clock.setFixedTime(new Date("2026-12-01T01:00:00Z"));
   await openProgress(page);
-  const clean = forLocalProfile(legacy);
+  const clean = forLocalProfile(current);
   await choose(page, clean, "base.json");
   await page.getByLabel("I reviewed this preview and want to add the listed progress.").check();
   await page.getByRole("button", { name: "Apply import" }).click();
@@ -110,7 +102,7 @@ test("conflicts and invalid files do not overwrite, and cancel has no side effec
   await page.getByRole("button", { name: "Cancel import" }).click();
   const before = await page.evaluate(async () => {
     const db = await new Promise<IDBDatabase>((resolve, reject) => {
-      const request = indexedDB.open("bm-boleh-progress", 5);
+      const request = indexedDB.open("bm-boleh-progress-current", 1);
       request.onsuccess = () => resolve(request.result); request.onerror = () => reject(request.error);
     });
     return await new Promise((resolve, reject) => {
@@ -130,7 +122,7 @@ test("explicit download includes only confirmed data and explains pending exclus
   await expect(page.getByRole("button", { name: "Start lesson" })).toBeVisible();
   await page.evaluate(async () => {
     const db = await new Promise<IDBDatabase>((resolve, reject) => {
-      const request = indexedDB.open("bm-boleh-progress", 5);
+      const request = indexedDB.open("bm-boleh-progress-current", 1);
       request.onsuccess = () => resolve(request.result); request.onerror = () => reject(request.error);
     });
     await new Promise<void>((resolve, reject) => {
@@ -175,8 +167,8 @@ test("progress file preview and cancel remain available offline after verified i
   await page.waitForFunction(() => navigator.serviceWorker.controller !== null);
   await openProgress(page);
   await context.setOffline(true);
-  await choose(page, forLocalProfile(legacy), "offline.json");
-  await expect(page.getByRole("status").filter({ hasText: "Preview for version 1.0.0" })).toBeVisible();
+  await choose(page, forLocalProfile(current), "offline.json");
+  await expect(page.getByRole("status").filter({ hasText: "Preview for version 1.6.0" })).toBeVisible();
   await page.getByRole("button", { name: "Cancel import" }).click();
   await expect(page.getByRole("status").filter({ hasText: "Import cancelled" })).toBeVisible();
   await context.setOffline(false);

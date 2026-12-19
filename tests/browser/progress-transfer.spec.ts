@@ -1,10 +1,9 @@
-import { readFileSync } from "node:fs";
 import { expect, test } from "@playwright/test";
 import type {} from "./progress-harness";
-import type { PortableProgressFile } from "../../src/domain/progress-transfer";
+import { currentBasicProgressFixture } from "../current-progress-fixture";
 
 const url = "http://127.0.0.1:4174/tests/browser/progress-harness.html";
-const fixture = JSON.parse(readFileSync("artifacts/EXP-01/synthetic-progress.v1.json", "utf8")) as PortableProgressFile;
+const fixture = currentBasicProgressFixture();
 
 test("portable import round trips and repeats without duplicate effects", async ({ page }) => {
   await page.goto(url);
@@ -71,29 +70,33 @@ test("a stale preview is rejected atomically", async ({ page }) => {
   expect(result.exported).toEqual(fixture);
 });
 
-test("version 1 database upgrades without losing existing attempts", async ({ page }) => {
+test("current storage initializes independently and leaves older databases untouched", async ({ page }) => {
   await page.goto(url);
   await page.waitForFunction(() => !!window.progressHarness);
   const result = await page.evaluate(async file => {
     await new Promise<void>((resolve, reject) => {
-      const req = indexedDB.open("transfer-upgrade", 1);
-      req.onupgradeneeded = () => {
-        const db = req.result;
-        db.createObjectStore("pendingActions", { keyPath: "id" }).createIndex("recordKey", "recordKey", { unique: true });
-        db.createObjectStore("receipts", { keyPath: "id" });
-        db.createObjectStore("attemptEvents", { keyPath: "id" }).add(file.attempts[0]);
-        db.createObjectStore("savedTargets", { keyPath: "id" }).createIndex("profileTarget", ["profileId", "targetId"], { unique: true });
-      };
+      const req = indexedDB.open("transfer-old", 1);
+      req.onupgradeneeded = () => req.result.createObjectStore("attemptEvents", { keyPath: "id" }).add(file.attempts[0]);
       req.onerror = () => reject(req.error);
       req.onsuccess = () => { req.result.close(); resolve(); };
     });
     const h = window.progressHarness;
-    await h.open("transfer-upgrade");
+    await h.open("transfer-current");
     await h.repo.initializeProfile(file.profile);
-    const { file: exported } = await h.repo.exportProgress(file.profile.id, file.exportedAt);
-    return { attempts: exported.attempts, saved: exported.savedTargets };
+    const exported = await h.repo.exportProgress(file.profile.id, file.exportedAt);
+    const old = await new Promise<unknown[]>((resolve, reject) => {
+      const req = indexedDB.open("transfer-old", 1);
+      req.onerror = () => reject(req.error);
+      req.onsuccess = () => {
+        const db = req.result;
+        const read = db.transaction("attemptEvents").objectStore("attemptEvents").getAll();
+        read.onsuccess = () => { db.close(); resolve(read.result); };
+        read.onerror = () => reject(read.error);
+      };
+    });
+    return { current: exported.file.attempts, old };
   }, fixture);
-  expect(result).toEqual({ attempts: fixture.attempts, saved: [] });
+  expect(result).toEqual({ current: [], old: fixture.attempts });
 });
 
 test("pending local records block conflicting imports until recovered", async ({ page }) => {

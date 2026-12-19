@@ -1,7 +1,7 @@
 // @vitest-environment node
 import { describe, expect, it } from "vitest";
 import Ajv2020 from "ajv/dist/2020";
-import schema from "../src/domain/progress-export.v1.1.schema.json";
+import schema from "../src/domain/progress-export.v1.6.schema.json";
 import { replayReviewRecords, reviewRecord, validateReviewRecord } from "../src/domain/review-progress";
 import { firstReviewSchedule } from "../src/domain/review-scheduling";
 import { ProgressFileError, validateProgressFile } from "../src/domain/progress-transfer";
@@ -13,8 +13,8 @@ describe("portable review history", () => {
     const heads = replayReviewRecords([...records].reverse(), reviewProfile.id);
     expect(heads).toHaveLength(1);
     expect(heads[0]).toMatchObject({ lastEventId: "review-event-3", schedule: { stage: 2, deferUntilUtc: null } });
-    const file = { format: "bm-boleh-progress-export", formatVersion: "1.1.0", exportedAt: "2026-01-05T00:00:00Z",
-      profile: { ...reviewProfile, lastObservedNowUtc: records[2].event.effectiveNowUtc }, attempts: [], savedTargets: [], reviewRecords: records };
+    const file = { format: "bm-boleh-progress-export", formatVersion: "1.6.0", exportedAt: "2026-01-05T00:00:00Z",
+      profile: { ...reviewProfile, lastObservedNowUtc: records[2].event.effectiveNowUtc }, attempts: [], savedTargets: [], reviewRecords: records, puzzleSessions: [], editionOpens: [] };
     expect(new Ajv2020({ validateFormats: false }).compile(schema)(file)).toBe(true);
     expect(validateProgressFile(file)).toEqual(file);
   });
@@ -32,17 +32,17 @@ describe("portable review history", () => {
       [{ ...records[0], clock: { ...records[0].clock, extra: true } }],
     ]) expect(() => replayReviewRecords(invalid, reviewProfile.id)).toThrow();
     expect(() => replayReviewRecords(records, "other-profile")).toThrow();
-    expect(() => validateProgressFile({ format: "bm-boleh-progress-export", formatVersion: "1.1.0",
+    expect(() => validateProgressFile({ format: "bm-boleh-progress-export", formatVersion: "1.6.0",
       exportedAt: "2026-01-05T00:00:00Z", profile: reviewProfile, attempts: [], savedTargets: [],
-      reviewRecords: [tampered] })).toThrow(ProgressFileError);
+      reviewRecords: [tampered], puzzleSessions: [], editionOpens: [] })).toThrow(ProgressFileError);
   });
   it("rejects a valid history from a different profile timezone", () => {
     const clock = { ...reviewClock("2026-01-03T02:17:00Z"), profileTimezone: "America/New_York" };
     const transition = firstReviewSchedule({ clock, eventId: "ny-event", scheduleId: "ny-schedule",
       profileId: reviewProfile.id, targetId: "target-ny", reviewPromptId: "prompt-ny",
       promptContentVersionId: "version-ny", editionOrdinal: 1 });
-    const file = { format: "bm-boleh-progress-export", formatVersion: "1.1.0", exportedAt: clock.nowUtc,
-      profile: reviewProfile, attempts: [], savedTargets: [], reviewRecords: [reviewRecord(clock, transition, null)] };
+    const file = { format: "bm-boleh-progress-export", formatVersion: "1.6.0", exportedAt: clock.nowUtc,
+      profile: reviewProfile, attempts: [], savedTargets: [], reviewRecords: [reviewRecord(clock, transition, null)], puzzleSessions: [], editionOpens: [] };
     expect(() => validateProgressFile(file)).toThrow(ProgressFileError);
   });
 
