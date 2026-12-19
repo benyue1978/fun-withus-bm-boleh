@@ -41,7 +41,7 @@ function PracticeSession({ practice, initial }: {
       <button type="button" className="lesson-use__toggle" aria-expanded={open} aria-controls="lesson-use-body"
         onClick={() => { if (open) clear(); setOpen(!open); }}>Optional writing practice</button>
       {open && <div id="lesson-use-body" className="lesson-use__body">
-        <p>Try a reply in Malay, compare it with a model and assess your own answer. Your text stays in this session and is cleared when you close practice.</p>
+        <p>Write a reply in the language you’re learning, compare it with a model and assess your own answer. Your text stays in this session and is cleared when you close practice.</p>
         <label>Choose a lesson prompt
           <select value={promptId} onChange={event => { setPromptId(event.target.value); clear(); }}>
             {practice.prompts.map((p, i) => <option key={p.id} value={p.id}>Prompt {i + 1}</option>)}
@@ -50,12 +50,12 @@ function PracticeSession({ practice, initial }: {
         <p id="lesson-use-context">{prompt.context}</p>
         {phase === "write" ? <form autoComplete="off" onSubmit={event => { event.preventDefault(); if (reply.trim()) setPhase("compare"); }}>
           <label>Your reply
-            <textarea ref={element => { phaseFocus.current = element; }} lang="ms" spellCheck={false} autoComplete="off" aria-describedby="lesson-use-context" value={reply} onChange={event => setReply(event.target.value)} />
+            <textarea ref={element => { phaseFocus.current = element; }} lang={practice.locale} spellCheck={false} autoComplete="off" aria-describedby="lesson-use-context" value={reply} onChange={event => setReply(event.target.value)} />
           </label>
           <button type="submit" disabled={!reply.trim()}>Compare with model</button>
         </form> : <>
-          <h2 ref={element => { phaseFocus.current = element; }} tabIndex={-1}>Compare replies</h2><p>Your reply</p><p lang="ms">{reply}</p>
-          <p>Model reply</p><p lang="ms">{prompt.model}</p>
+          <h2 ref={element => { phaseFocus.current = element; }} tabIndex={-1}>Compare replies</h2><p>Your reply</p><p lang={practice.locale}>{reply}</p>
+          <p>Model reply</p><p lang={practice.locale}>{prompt.model}</p>
           {phase === "compare" ? <>
             <p>Does your reply fit the situation?</p>
             <button type="button" onClick={() => setPhase("fits")}>It fits</button>

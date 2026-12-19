@@ -19,9 +19,9 @@ const data = {
 afterEach(() => vi.unstubAllGlobals());
 test("dialogue binds the edition and checksum and supports retry and completion", () => {
   vi.stubGlobal("__DIALOGUE_DATA__", data);
-  const { rerender } = render(<DialoguePractice editionId="l01" checksum="old" />);
+  const { rerender } = render(<DialoguePractice locale="ms-MY" editionId="l01" checksum="old" />);
   expect(screen.queryByText("Practice a conversation")).toBeNull();
-  rerender(<DialoguePractice editionId="l01" checksum="checksum" />);
+  rerender(<DialoguePractice locale="ms-MY" editionId="l01" checksum="checksum" />);
   fireEvent.click(screen.getByText("Practice a conversation"));
   fireEvent.click(screen.getByLabelText("Selamat malam"));
   fireEvent.click(screen.getByText("Check response"));

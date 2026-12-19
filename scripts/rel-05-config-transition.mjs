@@ -17,6 +17,10 @@ const pins = Object.freeze({
     historical: '101a93d462c1280bfabea74bbc67e4d33940b4dacade1e36b36064d30b7911ed',
     current: 'cf6896e120be1ea70a2f18c94064b3b08545a0fc7c5c6bfefe95ed170c4d37c6',
   },
+  'src/components/LessonProductivePractice.tsx': {
+    historical: '2d5406a63cfe4bf627bb355b75ce0d9cc60b3716f9d734f2bcb905f00033a843',
+    current: '1927c4f3b965c694fbe6ddb421f0b78e9c1cf39d4fc2b3a5d2696803e0d9de4f',
+  },
   'docs/planning/public-launch.md': {
     historical: 'ea5784157cc1cb63d00a16cc18441702b534fcf650914f879ce7376461857144',
     current: '546294ff07f380459763fca9e47d90621b1daad8eb822a74035c76248e07c2e7',

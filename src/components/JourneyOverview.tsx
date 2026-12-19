@@ -60,9 +60,9 @@ export function JourneyTodayDetails({ journey, onSelect, onReadStory, onReview, 
   const start = Math.max(0, Math.min((current?.ordinal ?? 1) - 2, journey.stops.length - 3));
   const nearby = journey.stops.slice(start, start + 3);
   return <div className="learning-entry">
-    <p className="entry-kicker">Malay learning game</p>
+    <p className="entry-kicker">Language learning game</p>
     <h1 tabIndex={-1}>{journey.packComplete ? "Route complete" : current ? "Your learning path" : "No lessons available"}</h1>
-    <p className="entry-intro">Practice Malay in context, read a story and revisit words at your own pace.</p>
+    <p className="entry-intro">Practice the language in context, read a story and revisit words at your own pace.</p>
     {journey.clockMovedBackward && <p role="status">Device date {journey.deviceLocalDate}. The route keeps the last observed date.</p>}
     {!current && !journey.packComplete && <section className="route-note">
       <h2>No lessons available</h2><p>No lessons are available in this content pack.</p>
@@ -73,7 +73,7 @@ export function JourneyTodayDetails({ journey, onSelect, onReadStory, onReview, 
     {current && <section className="entry-hero" aria-label="Current lesson">
       <div className="entry-hero-copy">
         <p className="entry-label">Current lesson</p><h2>{day(current.ordinal)}</h2>
-        {current.storyTitle && <p className="entry-story">Story · <span lang="ms">{current.storyTitle}</span></p>}
+        {current.storyTitle && <p className="entry-story">Story · <span lang={current.storyLocale}>{current.storyTitle}</span></p>}
         <p className="entry-status">{labels[current.status]} · {current.completedSteps} / {current.totalSteps} steps</p>
         {current.status === "revised" && <p role="status">Earlier progress is preserved. Start this version to continue.</p>}
         <button className="primary-action" disabled={current.status === "unavailable"} onClick={() => current.completedSteps === current.totalSteps

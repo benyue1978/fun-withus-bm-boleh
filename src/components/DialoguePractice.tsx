@@ -3,7 +3,7 @@ import type { DialogueLesson } from "../domain/dialogue-practice";
 import { PracticeSources } from "./PracticeSources";
 import "./DialoguePractice.css";
 
-export function DialoguePractice({ editionId, checksum }: { editionId: string; checksum: string }) {
+export function DialoguePractice({ editionId, checksum, locale }: { editionId: string; checksum: string; locale: string }) {
   const data = typeof __DIALOGUE_DATA__ !== "undefined" ? __DIALOGUE_DATA__ : null;
   const lesson = data?.packChecksum === checksum ? data.lessons.find(l => l.editionId === editionId) : undefined;
   if (!lesson || !data) return null;
@@ -11,12 +11,12 @@ export function DialoguePractice({ editionId, checksum }: { editionId: string; c
     <summary>Practice a conversation</summary>
     <p>Extra practice using this lesson’s phrases. It doesn’t affect your score.</p>
     <p>{lesson.theme}</p>
-    <DialogueSession key={editionId} lesson={lesson} />
+    <DialogueSession key={editionId} lesson={lesson} locale={locale} />
     <PracticeSources references={data.references} />
   </details>;
 }
 
-function DialogueSession({ lesson }: { lesson: DialogueLesson }) {
+function DialogueSession({ lesson, locale }: { lesson: DialogueLesson; locale: string }) {
   const [nodeId, setNodeId] = useState<string | null>("start");
   const [selected, setSelected] = useState<number | null>(null);
   const [checked, setChecked] = useState(false);
@@ -47,7 +47,7 @@ function DialogueSession({ lesson }: { lesson: DialogueLesson }) {
       {node.choices.map((option, index) => <label className="situation-puzzle__choice" key={option.text}>
         <input type="radio" name="dialogue-response" checked={selected === index}
           onChange={() => { setSelected(index); setChecked(false); }} />
-        <span lang="ms">{option.text}</span>
+        <span lang={locale}>{option.text}</span>
       </label>)}
     </fieldset>
     {checked && choice?.accepted

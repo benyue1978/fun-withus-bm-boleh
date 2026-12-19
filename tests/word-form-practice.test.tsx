@@ -23,13 +23,13 @@ describe("supplemental morphology practice", () => {
     expect(() => validateMorphologyPractice(missingContext, descriptors)).toThrow();
   });
   it("does not open a mismatched edition, kind or pack", () => {
-    const { container, rerender } = render(<MorphologyPractice kind="root-affix" editionId="l05" checksum="wrong" />);
+    const { container, rerender } = render(<MorphologyPractice locale="ms-MY" kind="root-affix" editionId="l05" checksum="wrong" />);
     expect(container).toBeEmptyDOMElement();
-    rerender(<MorphologyPractice kind="reduplication" editionId="l05" checksum={data.packChecksum} />);
+    rerender(<MorphologyPractice locale="ms-MY" kind="reduplication" editionId="l05" checksum={data.packChecksum} />);
     expect(container).toBeEmptyDOMElement();
   });
   it("checks the root and affix separately and advances after correction", () => {
-    render(<MorphologyPractice kind="root-affix" editionId="l05" checksum={data.packChecksum} />);
+    render(<MorphologyPractice locale="ms-MY" kind="root-affix" editionId="l05" checksum={data.packChecksum} />);
     fireEvent.click(screen.getByText("Extra practice with word roots and affixes"));
     fireEvent.click(screen.getByLabelText("ulang"));
     fireEvent.click(screen.getByLabelText("meN-…-i"));
@@ -42,7 +42,7 @@ describe("supplemental morphology practice", () => {
     expect(screen.getByText("mengulang")).toBeInTheDocument();
   });
   it("checks the repeated base and contextual meaning", () => {
-    render(<MorphologyPractice kind="reduplication" editionId="l06" checksum={data.packChecksum} />);
+    render(<MorphologyPractice locale="ms-MY" kind="reduplication" editionId="l06" checksum={data.packChecksum} />);
     fireEvent.click(screen.getByText("Extra practice with repeated words"));
     expect(screen.getByText("Buku-buku itu disusun di atas rak.")).toBeInTheDocument();
     fireEvent.click(screen.getByLabelText("buku"));

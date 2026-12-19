@@ -1,4 +1,5 @@
 import { cleanup, fireEvent, render, screen, waitFor } from "@testing-library/react";
+import { readFileSync } from "node:fs";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { TopicPractice } from "../src/components/TopicPractice";
 import { samePracticeLesson, topicPracticeLessons } from "../src/domain/topic-practice";
@@ -8,8 +9,8 @@ const projection = () => ({
   contentVersionRef: { id: "v1", checksum: "hash-1" },
   editions: [{ id: "e1", arcId: "food", puzzleInstanceId: "p1", sparkId: "s1" },
     { id: "e2", arcId: "food", puzzleInstanceId: "p2", sparkId: "s2" }],
-  puzzles: [{ id: "p1", editionId: "e1", steps: [{ id: "s", sequence: 1, targetId: "t1" }] },
-    { id: "p2", editionId: "e2", steps: [{ id: "s2", sequence: 1, targetId: "t2" }] }],
+  puzzles: [{ id: "p1", editionId: "e1", learningLocale: "ms", authoringLocale: "en", steps: [{ id: "s", sequence: 1, targetId: "t1" }] },
+    { id: "p2", editionId: "e2", learningLocale: "ms", authoringLocale: "en", steps: [{ id: "s2", sequence: 1, targetId: "t2" }] }],
   sparks: [{ id: "s1", editionId: "e1", title: "At the stall" }, { id: "s2", editionId: "e2", title: "At the cafe" }],
   reviewPrompts: [
     { id: "r2", targetId: "t1", introducedByEditionId: "e1", transferContext: "Order tea", answerModel: "Teh, sila." },
@@ -22,6 +23,19 @@ const journey = { localDate: "1970-01-01", stops: [{ id: "e1", status: "complete
 const titles = { food: "Food and markets" };
 afterEach(cleanup);
 describe("topic practice", () => {
+  it("labels fallback story topics with their authored title language", () => {
+    const p = JSON.parse(readFileSync("artifacts/LANG-FIX-04-BUILD/candidate/projection.json", "utf8"));
+    const edition = p.editions[0];
+    const completed = { localDate: "1970-01-01", stops: [{ id: edition.id, status: "complete" }] } as unknown as DailyJourney;
+    const lesson = topicPracticeLessons(p, completed)[0];
+    expect(lesson.topicLocale).toBe("ms-MY");
+    expect(topicPracticeLessons(p, completed, { [edition.arcId]: "English topic" })[0].topicLocale).toBe("en");
+    render(<TopicPractice projection={p} journey={completed} loadBundle={async () => ({ projection: p, manifest: {} })}
+      onReview={vi.fn()} onExit={vi.fn()} />);
+    expect(screen.getByRole("option", { name: lesson.topic })).toHaveAttribute("lang", "ms-MY");
+    fireEvent.click(screen.getByRole("button", { name: /^Start challenge:/ }));
+    expect(screen.getByText(lesson.topic)).toHaveAttribute("lang", "ms-MY");
+  });
   it("uses a distinct second context only for completed, unambiguous lessons", () => {
     const p = projection(), lessons = topicPracticeLessons(p, journey, titles);
     expect(lessons).toHaveLength(1);

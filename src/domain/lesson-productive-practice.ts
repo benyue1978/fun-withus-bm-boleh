@@ -9,6 +9,7 @@ export interface LessonProductivePractice {
   editionId: string;
   versionId: string;
   checksum: string;
+  locale: string;
   prompts: LessonPracticePrompt[];
 }
 
@@ -35,7 +36,9 @@ export function lessonProductivePractice(value: unknown, editionId: string,
     || (edition.editionType !== "daily" && edition.editionType !== "synthesis")) return null;
   const puzzle = one(value.puzzles, p => p.id === edition.puzzleInstanceId && p.editionId === editionId);
   const spark = one(value.sparks, s => s.id === edition.sparkId && s.editionId === editionId);
-  if (!puzzle || !spark || !Array.isArray(puzzle.steps) || !puzzle.steps.length) return null;
+  if (!puzzle || !spark || !text(puzzle.learningLocale)
+    || !/^[a-z]{2,3}(?:-[A-Za-z0-9]{2,8})*$/.test(puzzle.learningLocale)
+    || !Array.isArray(puzzle.steps) || !puzzle.steps.length) return null;
   const prompts: LessonPracticePrompt[] = [];
   const seenTargets = new Set<string>();
   const seenPrompts = new Set<string>();
@@ -63,5 +66,5 @@ export function lessonProductivePractice(value: unknown, editionId: string,
     seenPrompts.add(selected.id);
     prompts.push({ id: selected.id, targetId, context: selected.transferContext, model: selected.answerModel });
   }
-  return { editionId, versionId: expected.versionId, checksum: expected.checksum, prompts };
+  return { editionId, versionId: expected.versionId, checksum: expected.checksum, locale: puzzle.learningLocale, prompts };
 }

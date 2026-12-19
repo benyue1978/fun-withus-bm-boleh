@@ -17,7 +17,7 @@ for (const item of [
     await outer.focus(); await page.keyboard.press("Enter");
     const summary = page.getByText("Build the word");
     await summary.focus(); await page.keyboard.press("Enter");
-    const input = page.getByLabel("Malay word");
+    const input = page.getByLabel("Your word");
     await input.fill("incorrect"); await page.getByRole("button", { name: "Check word" }).click();
     await expect(page.getByRole("status").filter({ hasText: item.kind === "root and affix" ? "Compare the prefix and suffix" : "Compare both repeated parts" })).toBeVisible();
     await page.getByRole("button", { name: "Try again" }).click();

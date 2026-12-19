@@ -3,6 +3,7 @@ import type { LocalAction, ProgressRepository, SavedTarget, WriteOutcome } from 
 import { EditionOpenPending, type EditionOpen } from "../domain/edition-progress";
 import "./SparkReading.css";
 import { LessonProductivePractice } from "./LessonProductivePractice";
+import { storyTitleLocale } from "../domain/content-locale";
 
 type SaveAction = Extract<LocalAction, { kind: "save-target" | "unsave-target" }>;
 type SavePort = Pick<ProgressRepository, "saveTarget" | "unsaveTarget" | "retryAction" | "readSavedTargets" | "recoverPendingActions">;
@@ -25,7 +26,7 @@ export interface SparkReadingProps {
 
 const record = (v: unknown): v is Record<string, unknown> => typeof v === "object" && v !== null && !Array.isArray(v);
 const text = (v: unknown): v is string => typeof v === "string" && v.trim().length > 0;
-type SparkView = { title: string; body: string[]; start: number; end: number; gloss: string; versionId: string; packChecksum: string; sparkId: string; highlightId: string; locale: string };
+type SparkView = { title: string; titleLocale?: string; bodyLocale?: string; body: string[]; start: number; end: number; gloss: string; glossLocale?: string; versionId: string; packChecksum: string; sparkId: string; highlightId: string; locale: string };
 
 async function sparkView(projection: unknown, editionId: string, targetId: string, highlightId?: string): Promise<SparkView | null> {
   if (!record(projection) || !record(projection.contentVersionRef) || !text(projection.contentVersionRef.id)
@@ -58,7 +59,10 @@ async function sparkView(projection: unknown, editionId: string, targetId: strin
   const digest = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(spark.body));
   const checksum = Array.from(new Uint8Array(digest), n => n.toString(16).padStart(2, "0")).join("");
   if (checksum !== ref.bodyChecksum) return null;
-  return { title: spark.title, body, start, end, gloss: gloss.text, versionId: projection.contentVersionRef.id,
+  const puzzle = puzzles[0];
+  const learningLocale = text(puzzle.learningLocale) ? puzzle.learningLocale : undefined;
+  return { title: spark.title, titleLocale: storyTitleLocale(projection.contentVersionRef.checksum, editionId),
+    bodyLocale: learningLocale, body, start, end, gloss: gloss.text, glossLocale: text(gloss.locale) ? gloss.locale : undefined, versionId: projection.contentVersionRef.id,
     packChecksum: projection.contentVersionRef.checksum,
     sparkId: spark.id, highlightId: ref.id, locale: ref.locale };
 }
@@ -261,9 +265,9 @@ function SparkSession({ projection, editionId, targetId, profileId, repository, 
     <p role="alert">The linked story could not be verified.</p><button onClick={onExit}>Back to today</button></section>;
   return <section className="spark-reading" aria-label="Spark reading">
     <p className="spark-reading__eyebrow">Spark · Reading</p>
-    <h1 ref={heading} tabIndex={-1}>{view.title}</h1>
+    <h1 ref={heading} tabIndex={-1} lang={view.titleLocale}>{view.title}</h1>
     <article className="spark-reading__story">
-      <p>{marks.map((mark, index) => <span key={mark.view.highlightId}>
+      <p lang={view.bodyLocale}>{marks.map((mark, index) => <span key={mark.view.highlightId}>
         {view.body.slice(index === 0 ? 0 : marks[index - 1].view.end, mark.view.start).join("")}
         <button ref={mark.view.highlightId === view.highlightId ? activeHighlight : undefined} type="button" className="spark-reading__highlight" lang={mark.view.locale}
           aria-expanded={mark.view.highlightId === view.highlightId && gloss} aria-controls="spark-gloss"
@@ -273,11 +277,11 @@ function SparkSession({ projection, editionId, targetId, profileId, repository, 
       </span>)}{view.body.slice(marks[marks.length - 1].view.end).join("")}</p>
       <details className="spark-reading__words" onToggle={event => setWordListOpen(event.currentTarget.open)}>
         <summary>Highlighted word list</summary>
-        <div hidden={!wordListOpen}>{marks.map(mark => <button key={mark.view.highlightId} type="button" aria-disabled={locked || busy || !!pending}
+        <div hidden={!wordListOpen}>{marks.map(mark => <button key={mark.view.highlightId} type="button" lang={mark.view.locale} aria-disabled={locked || busy || !!pending}
           aria-expanded={mark.view.highlightId === view.highlightId && gloss} aria-controls="spark-gloss"
           onClick={() => { if (!locked && !busy && !pending) selectMark(mark); }}>{mark.view.body.slice(mark.view.start, mark.view.end).join("")}</button>)}</div>
       </details>
-      <div id="spark-gloss" hidden={!gloss}><p><strong>In this story</strong></p><p>{view.gloss}</p></div>
+      <div id="spark-gloss" hidden={!gloss}><p><strong>In this story</strong></p><p lang={view.glossLocale}>{view.gloss}</p></div>
     </article>
     <div className="spark-reading__actions">
       {openStatus === "failed" && <div><p role="alert">Story progress could not be confirmed. Retry to keep this opening. {openWarning}</p>

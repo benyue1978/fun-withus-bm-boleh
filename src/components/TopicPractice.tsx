@@ -31,7 +31,7 @@ export function TopicPractice({ projection, journey, titles, loadBundle, onExit,
   const mounted = useRef(true);
   useEffect(() => { mounted.current = true; return () => { mounted.current = false; }; }, []);
   useEffect(() => { heading.current?.focus(); }, [active, index, phase]);
-  const topics = [...new Map(lessons.map(l => [l.topicId, l.topic])).entries()];
+  const topics = [...new Map(lessons.map(l => [l.topicId, { title: l.topic, locale: l.topicLocale }])).entries()];
   const selectedTopic = topics.some(([id]) => id === topic) ? topic : topics[0]?.[0] ?? "";
   const prompt = active?.prompts[index];
   const reset = () => { setActive(null); setIndex(0); setReply(""); setPhase("answer"); setResult(""); setError(""); };
@@ -105,10 +105,10 @@ export function TopicPractice({ projection, journey, titles, loadBundle, onExit,
         <p>Try a new situation from a completed lesson. Errors schedule a review for the next local day.</p></div>
       {topics.length ? <>
         <label>Topic<select value={selectedTopic} onChange={e => setTopic(e.target.value)}>
-          {topics.map(([id, title]) => <option key={id} value={id}>{title}</option>)}
+          {topics.map(([id, topic]) => <option key={id} value={id} lang={topic.locale}>{topic.title}</option>)}
         </select></label>
         <ul className="archive-list">{lessons.filter(l => l.topicId === selectedTopic).map(l => <li key={l.editionId}>
-          <strong lang="ms">{l.title}</strong><button className="practice-secondary" aria-label={"Start challenge: " + l.title} onClick={() => start(l)}>Start challenge</button>
+          <strong lang={l.titleLocale}>{l.title}</strong><button className="practice-secondary" aria-label={"Start challenge: " + l.title} onClick={() => start(l)}>Start challenge</button>
         </li>)}</ul>
       </> : <p role="status">Complete a lesson to unlock topic challenges.</p>}
       {error && <p role="alert">{error}</p>}
@@ -119,22 +119,22 @@ export function TopicPractice({ projection, journey, titles, loadBundle, onExit,
       <button onClick={reset}>Choose another challenge</button>
     </> : prompt && <>
       <h1 ref={heading} tabIndex={-1}>{phase === "compare" ? "Compare your reply" : phase === "feedback" ? "Practice feedback" : "A new situation"}</h1>
-      <p>{active.topic} · {index + 1} / {active.prompts.length}</p>
+      <p><span lang={active.topicLocale}>{active.topic}</span> · {index + 1} / {active.prompts.length}</p>
       <div className="practice-progress" aria-hidden="true">{active.prompts.map((p, i) =>
         <span key={p.id} className={i <= index ? "is-filled" : ""} />)}</div>
-      <div className="practice-card"><p className="practice-context">{prompt.context}</p>
+      <div className="practice-card"><p className="practice-context" lang={active.authoringLocale}>{prompt.context}</p>
       {phase === "answer" && <form onSubmit={e => { e.preventDefault(); void check(); }}>
-        <label>Your reply<textarea lang="ms" value={reply} onChange={e => setReply(e.target.value)} disabled={busy} /></label>
+        <label>Your reply<textarea lang={active.learningLocale} value={reply} onChange={e => setReply(e.target.value)} disabled={busy} /></label>
         <button className="primary-action" disabled={busy || !reply.trim()}>Check answer</button>
       </form>}
       {phase === "compare" && <>
-        <p>Your reply</p><p lang="ms">{reply}</p><p>Model reply</p><p lang="ms">{prompt.model}</p>
+        <p>Your reply</p><p lang={active.learningLocale}>{reply}</p><p>Model reply</p><p lang={active.learningLocale}>{prompt.model}</p>
         <p>Does your reply fit the situation?</p>
         <button disabled={busy || pending} onClick={() => void assess(true)}>It fits</button> <button disabled={busy} onClick={() => void assess(false)}>{pending ? "Retry review change" : "Needs practice"}</button>
         <button disabled={busy || pending} onClick={() => setPhase("answer")}>Edit reply</button>
       </>}
       {phase === "feedback" && <>
-        <p role="status">{result}</p><p lang="ms">{prompt.model}</p>
+        <p role="status">{result}</p><p lang={active.learningLocale}>{prompt.model}</p>
         <button className="primary-action" onClick={next}>Continue</button>
       </>}
       </div>

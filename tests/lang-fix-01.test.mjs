@@ -82,7 +82,7 @@ test('public gate requires fresh candidate-bound synthetic authorization for the
   const dir = mkdtempSync(path.join(tmpdir(), 'lang-public-'));
   try {
     execFileSync('git', ['clone', '--quiet', '--shared', process.cwd(), dir]);
-    for (const file of ['vite.config.ts', 'scripts/lang-fix-01.mjs', 'scripts/public-release.mjs', 'scripts/rights-provenance.mjs'])
+    for (const file of ['vite.config.ts', 'scripts/validate-lesson-support.ts', 'scripts/lang-fix-01.mjs', 'scripts/public-release.mjs', 'scripts/rights-provenance.mjs'])
       copyFileSync(path.join(process.cwd(), file), path.join(dir, file));
     symlinkSync(path.join(process.cwd(), 'node_modules'), path.join(dir, 'node_modules'), 'dir');
     writeSyntheticPublicAuthorization(dir);

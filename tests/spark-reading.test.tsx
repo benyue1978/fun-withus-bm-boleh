@@ -1,4 +1,5 @@
 import { webcrypto } from "node:crypto";
+import { readFileSync } from "node:fs";
 import { cleanup, fireEvent, render, screen, waitFor } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { SparkReading, type SparkReadingProps } from "../src/components/SparkReading";
@@ -25,6 +26,30 @@ function setup() {
   return props;
 }
 describe("Spark reading", () => {
+  it.each([
+    { editionId: "l01", titleLocale: "ms-MY" },
+    { editionId: "l57", titleLocale: "en-MY" },
+  ])("labels actual $editionId story and gloss languages", async ({ editionId, titleLocale }) => {
+    const projection = JSON.parse(readFileSync("artifacts/LANG-FIX-04-BUILD/candidate/projection.json", "utf8")) as {
+      sparks: { id: string; editionId: string; title: string; highlightRefIds: string[] }[];
+      highlightRefs: { id: string; targetId: string }[];
+      targets: { id: string; glosses: { text: string; locale: string }[] }[];
+    };
+    const spark = projection.sparks.find(s => s.editionId === editionId)!;
+    const highlight = projection.highlightRefs.find(h => h.id === spark.highlightRefIds[0])!;
+    const gloss = projection.targets.find(t => t.id === highlight.targetId)!.glosses[0];
+    render(<SparkReading {...setup()} projection={projection} editionId={editionId} targetId={highlight.targetId} />);
+    expect(await screen.findByRole("heading", { name: spark.title })).toHaveAttribute("lang", titleLocale);
+    const word = await waitFor(() => {
+      const button = document.querySelector<HTMLButtonElement>(".spark-reading__highlight");
+      expect(button).toBeTruthy();
+      return button!;
+    });
+    expect(word.closest("p")).toHaveAttribute("lang", "ms-MY");
+    fireEvent.click(word);
+    expect(screen.getByText(gloss.text, { exact: true })).toHaveAttribute("lang", gloss.locale);
+  });
+
   it("does not present a legacy or differently pinned save as this story", async () => {
     const props = setup();
     vi.mocked(props.repository.readSavedTargets).mockResolvedValue([{

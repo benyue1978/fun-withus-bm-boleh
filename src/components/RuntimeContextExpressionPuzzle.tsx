@@ -1,3 +1,4 @@
+import { LessonHint } from "./LessonHint";
 import { LessonBackButton } from "./LessonBackButton";
 import { RuntimeFeedback } from "./RuntimeFeedback";
 import { PuzzleScene } from "./PuzzleScene";
@@ -170,7 +171,7 @@ function Session(props: Props) {
         <legend>Choose one expression for each context</legend>
         {view.left.map((left, index) => <label key={left.id}>
           <span className="context-puzzle__item"><b aria-hidden="true">{String(index + 1).padStart(2, "0")}</b>
-            <span lang={view.locale}>{left.text}</span></span>
+            <span lang={view.authoringLocale}>{left.text}</span></span>
           <select ref={element => {
             if (element) { controls.current.set(left.id, element); if (index === 0) first.current = element; }
             else controls.current.delete(left.id);
@@ -183,13 +184,13 @@ function Session(props: Props) {
         </label>)}
       </fieldset>
       <div aria-live="polite" className="context-puzzle__panel">{view.hints.slice(0, state.hintLevel).map((h, i) =>
-        <p key={h.id}><strong>Hint {i + 1} of 2</strong> · <span lang={h.locale}>{h.text}</span></p>)}</div>
+        <p key={h.id}><strong>Hint {i + 1} of 2</strong> · <LessonHint message={h} binding={context.ref.pack} /></p>)}</div>
       <div className="context-puzzle__actions"><button type="button" className="context-puzzle__primary" disabled={!complete || busy || failed} onClick={submit}>Check answer</button>
         {presentation.canRevealHint && <button type="button" disabled={busy || failed} onClick={hint}>{state.hintLevel ? "Reveal a little more" : "Show hint"}</button>}</div>
     </>}
     {presentation.feedback && <div className="context-puzzle__panel">
       <h1 ref={feedbackHeading} tabIndex={-1}>{presentation.outcome === "accepted" ? "That fits the contexts" : presentation.outcome === "rejected" ? "Try again" : "Check your answer"}</h1>
-      {feedback && state.phase !== "unmatched" ? <RuntimeFeedback message={feedback} accepted={presentation.outcome === "accepted"} guidance="Check each context and reconsider which expression fits it." /> : <p>We couldn’t check this answer. Try again.</p>}
+      {feedback && state.phase !== "unmatched" ? <RuntimeFeedback binding={context.ref.pack} message={feedback} accepted={presentation.outcome === "accepted"} guidance="Check each context and reconsider which expression fits it." /> : <p>We couldn’t check this answer. Try again.</p>}
       {state.hintLevel > 0 && <p>Hint used.</p>}
       <button type="button" className="context-puzzle__primary" disabled={busy || failed} onClick={presentation.outcome === "accepted" ? next : retry}>
         {presentation.outcome === "accepted" ? "Continue" : "Retry"}</button>

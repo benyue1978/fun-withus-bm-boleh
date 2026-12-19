@@ -1,3 +1,4 @@
+import { LessonHint } from "./LessonHint";
 import { LessonBackButton } from "./LessonBackButton";
 import { RuntimeFeedback } from "./RuntimeFeedback";
 import { PuzzleScene } from "./PuzzleScene";
@@ -158,18 +159,18 @@ function WordFormSession(props: WordFormMeaningProps) {
     <PuzzleScene context={context} prompt={view.prompt} className="situation-puzzle__scene" />
     <h2 id={id + "-question"} lang={view.authoringLocale}>{view.question}</h2>
     <p id={id + "-form"}>Word form · <strong lang={view.locale}>{view.form.text}</strong></p>
-    {!feedback && view.step === 1 && challenge && <WordFormPractice kind={challenge.kind} editionId={challenge.editionId} checksum={context.ref.pack.checksum} />}
+    {!feedback && view.step === 1 && challenge && <WordFormPractice kind={challenge.kind} editionId={challenge.editionId} checksum={context.ref.pack.checksum} locale={view.locale} />}
     {!feedback && <>
       <fieldset className="situation-puzzle__choices" aria-labelledby={id + "-question"} aria-describedby={id + "-form"}
         aria-busy={busy} disabled={!!retryAction}>
         {view.meanings.map((m, index) => <label className="situation-puzzle__choice" key={m.id}>
           <input ref={index === 0 ? first : undefined} type="radio" name={id} value={m.id} checked={selected === m.id}
             onClick={event => { if (lock.current) event.preventDefault(); }} onChange={() => edit(m.id)} />
-          <span lang={view.locale}>{String.fromCharCode(65 + index)}. {m.text}</span>
+          <span lang={view.authoringLocale}>{String.fromCharCode(65 + index)}. {m.text}</span>
         </label>)}
       </fieldset>
       <div className="situation-puzzle__hints" aria-live="polite" aria-relevant="additions">{view.hints.slice(0, state.hintLevel).map((m, i) =>
-        <div key={m.id}><strong>Hint {i + 1} of 2</strong><p lang={m.locale}>{m.text}</p></div>)}</div>
+        <div key={m.id}><strong>Hint {i + 1} of 2</strong><p><LessonHint message={m} binding={context.ref.pack} /></p></div>)}</div>
       <div className="situation-puzzle__actions">
         <button className="situation-puzzle__primary" disabled={!selected || busy || !!retryAction} onClick={submit}>Check answer</button>
         {state.hintLevel < 2 && <button disabled={busy || !!retryAction} onClick={hint}>{state.hintLevel ? "Reveal a little more" : "Show hint"}</button>}
@@ -177,7 +178,7 @@ function WordFormSession(props: WordFormMeaningProps) {
     </>}
     {feedback && <div className="situation-puzzle__feedback">
       <h1 ref={feedbackHeading} tabIndex={-1}>{accepted ? "That meaning fits" : state.phase === "rejected" ? "Try again" : "Check your answer"}</h1>
-      {message ? <RuntimeFeedback message={message} accepted={accepted} guidance="Think about the word in the situation and compare the meanings." example={{ form: view.form.text, locale: view.locale, meaning: view.gloss, meaningLocale: "en" }} /> : <p>We couldn’t check this answer. Try again or return to the route.</p>}
+      {message ? <RuntimeFeedback binding={context.ref.pack} message={message} accepted={accepted} guidance="Think about the word in the situation and compare the meanings." example={{ form: view.form.text, locale: view.locale, meaning: view.gloss, meaningLocale: "en" }} /> : <p>We couldn’t check this answer. Try again or return to the route.</p>}
       <button disabled={busy || !!retryAction} onClick={accepted ? proceed : retry}>{accepted ? "Continue" : "Retry"}</button>
     </div>}
     <p role="status" aria-live="polite">{busy ? "Saving progress." : notice}</p>
