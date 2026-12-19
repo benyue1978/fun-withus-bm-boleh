@@ -143,6 +143,7 @@ export function LearnerJourney({ journeySource, offlineStatus }: { journeySource
   const [journey, setJourney] = useState<DailyJourney | null>(null);
   const [journeyFailed, setJourneyFailed] = useState(false);
   const [journeyRetry, setJourneyRetry] = useState(0);
+  const [nextDueAtUtc, setNextDueAtUtc] = useState<string | null>(null);
   const [hasFeedback, setHasFeedback] = useState(false);
   const [sparkUnlocked, setSparkUnlocked] = useState(false);
   const [restoringSpark, setRestoringSpark] = useState(() => screenAtPath() === "spark" && (!!journeySource || firstStopAvailable(Date.now())));
@@ -177,7 +178,8 @@ export function LearnerJourney({ journeySource, offlineStatus }: { journeySource
     let cancelled = false;
     const refresh = () => {
       void loadJourneyOverview(loadBundle).then(result => {
-        if (!cancelled) { setJourney(result.journey); setDiscoveryProjection(result.projection); setJourneyFailed(false); }
+        if (!cancelled) { setJourney(result.journey); setDiscoveryProjection(result.projection);
+          setNextDueAtUtc(result.nextDueAtUtc ?? null); setJourneyFailed(false); }
       }).catch(() => { if (!cancelled) setJourneyFailed(true); });
     };
     refresh();
@@ -218,11 +220,26 @@ export function LearnerJourney({ journeySource, offlineStatus }: { journeySource
   }, []);
 
   useEffect(() => {
+    if (!nextDueAtUtc) return;
+    const deadline = Date.parse(nextDueAtUtc);
+    if (!Number.isFinite(deadline)) return;
+    let timer: number;
+    const arm = () => {
+      timer = window.setTimeout(() => {
+        if (Date.now() < deadline) arm(); // Long delays or a clock adjustment.
+        else setNow(Date.now());
+      }, Math.min(Math.max(1, deadline - Date.now()), 2_147_483_647));
+    };
+    arm();
+    return () => window.clearTimeout(timer);
+  }, [nextDueAtUtc]);
+
+  useEffect(() => {
     const refresh = () => setNow(Date.now());
     const next = journey?.stops.find(s => s.status === "upcoming");
-    const release = next && journey ? resolveWallTime(next.releaseLocalDate, "00:00", journey.timeZone,
-      TIME_ZONE_RULES_VERSION).instantUtc : firstStopReleaseAtUtc;
-    const untilRelease = Date.parse(release) - Date.now();
+    const release = journey ? next ? resolveWallTime(next.releaseLocalDate, "00:00", journey.timeZone,
+      TIME_ZONE_RULES_VERSION).instantUtc : null : firstStopReleaseAtUtc;
+    const untilRelease = release ? Date.parse(release) - Date.now() : 0;
     const timer = untilRelease > 0 ? window.setTimeout(refresh, Math.min(untilRelease, 2_147_483_647)) : undefined;
     window.addEventListener("focus", refresh);
     document.addEventListener("visibilitychange", refresh);
