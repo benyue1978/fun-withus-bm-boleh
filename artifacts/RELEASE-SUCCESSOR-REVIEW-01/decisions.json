@@ -1,0 +1,92 @@
+{
+  "issue": 437,
+  "reviewerRole": "independent-successor-review-agent",
+  "hashEncoding": "SHA-256 of UTF-8 JSON.stringify(span or choice)",
+  "inputs": [
+    {
+      "path": "artifacts/RELEASE-SUCCESSOR-01/candidate/manifest.json",
+      "sha256": "9dafec86a5669003f0793e2c3033532f13a760a3fdfdcbc24f9f24263c7cae89"
+    },
+    {
+      "path": "artifacts/RELEASE-SUCCESSOR-01/candidate/pack.json",
+      "sha256": "7ea285c545cef43fe03872cc0d1cf77718de9b446516f3554f848538c50a6e2e"
+    },
+    {
+      "path": "artifacts/RELEASE-SUCCESSOR-01/candidate/projection.json",
+      "sha256": "8698ccf058698a0ca8fbc43031420c1cb581c10a53bfd6c98242931c3535dec3"
+    },
+    {
+      "path": "artifacts/RELEASE-SUCCESSOR-01/candidate/evaluator.json",
+      "sha256": "755e4fb46b7887b0b50769b2f62aaed58963b3a6b58d0226e6a12be0c326a5ca"
+    },
+    {
+      "path": "artifacts/RELEASE-SUCCESSOR-01/candidate/gloss-plan.json",
+      "sha256": "b403e3051a57f4ef61e2c71ac00763b2b137176bb9d0a661badc87505a7f5ed3"
+    },
+    {
+      "path": "artifacts/RELEASE-SUCCESSOR-01/candidate/gloss-decisions.json",
+      "sha256": "fa0ea5808de47ea29c0b427026b5468370dd79b32172f10e9d8ef5fcfe3d15cb"
+    },
+    {
+      "path": "artifacts/RELEASE-SUCCESSOR-01/candidate/dialogue-practice.json",
+      "sha256": "40f25ea2cd4c4358800fe80a6dafd2346e6ecd86619bec5eddd137e0f93ef9f4"
+    },
+    {
+      "path": "artifacts/RELEASE-SUCCESSOR-01/candidate/word-challenges.json",
+      "sha256": "3efb08ace11197253dc24e0b66865b8d50dfe0f543eece7df86e4997a671ebc8"
+    },
+    {
+      "path": "artifacts/RELEASE-SUCCESSOR-01/candidate/morphology-practice.json",
+      "sha256": "f7f3e57c6830daa2a917c2ca1afba3ae090f8fbebb47d61147507f35dae584e6"
+    },
+    {
+      "path": "artifacts/RELEASE-SUCCESSOR-01/candidate/reviewed-projection.json",
+      "sha256": "5e61b301bb4074311f8339d4c3cd3c4f1f5b742382030162acb8293c10d18d4c"
+    },
+    {
+      "path": "artifacts/RELEASE-SUCCESSOR-01/candidate/credits.json",
+      "sha256": "edda4bfaabb6b81634edb998f5ac4290569d4df98211748764f544935d62115c"
+    },
+    {
+      "path": "artifacts/RELEASE-SUCCESSOR-01/candidate/audit.json",
+      "sha256": "b719c34821ce7633aaa399d5d857bac33ddbde903ad3a716d1eac837fb05c6ce"
+    },
+    {
+      "path": "content/learner-copy/lesson-support.release-successor-01.v1.json",
+      "sha256": "5b695410e9166339335ec9812110cf5bd9570de61b2464ef4a3fe9df17dc9d5b"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "l24-spark-gloss-319",
+      "spanSha256": "b0c0cccb798cfb0e55e20c5b237438fc95757cf5a0f699fdb8ef630dc5ef975e",
+      "bodyChecksum": "167faaf31520fa12db509a0ea6e2d2132d982cf47531ffc33448125d635695e0",
+      "decision": "accept",
+      "rationale": "Yang lebih pendek contrasts a seated shorter member with the tall standing member. Short preserves the adjectival sense.",
+      "reviewerRole": "independent-successor-review-agent"
+    },
+    {
+      "id": "l24-spark-gloss-804",
+      "spanSha256": "7c8ec9885e72dcb29890ed7c3cb7c84978e34f89047742d66d5ed10db3edb9b1",
+      "bodyChecksum": "167faaf31520fa12db509a0ea6e2d2132d982cf47531ffc33448125d635695e0",
+      "decision": "accept",
+      "rationale": "Rambut pendek describes short hair. Short fits the noun phrase without implying quietness.",
+      "reviewerRole": "independent-successor-review-agent"
+    },
+    {
+      "id": "l53-spark-gloss-430",
+      "spanSha256": "4d7e689a48b485fcde9a54fcab55ea9218d24ffa36cbb847e35422a2ec6381a6",
+      "bodyChecksum": "d401b63a4be4e30dc2789a88d1bb0df7b5deaf7c5ced510a84e820d735028aa2",
+      "decision": "accept",
+      "rationale": "Pagi tadi dia baru sahaja tiba ... apabila introduces arrival immediately before receiving the message. Had just fits this past narrative.",
+      "reviewerRole": "independent-successor-review-agent"
+    },
+    {
+      "id": "l50/start/choices/0",
+      "choiceSha256": "ca2d63b3ac968fbaaf467f9e801d1a6a078f747152d3e2de9fd3b448f0bcb42d",
+      "decision": "accept",
+      "rationale": "Saya mahu menonton filem di pawagam answers the weekend invitation and supports the route asking when to meet. The alternative supports the where route. The hotel puzzle concerns luggage and arrival; the dialogue theme is leisure and invitations, so this choice does not claim hotel-specific alignment.",
+      "reviewerRole": "independent-successor-review-agent"
+    }
+  ]
+}

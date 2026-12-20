@@ -1,0 +1,1276 @@
+{
+  "formatVersion": 1,
+  "issue": 437,
+  "status": "pending-qualified-review",
+  "contentChecksum": "027673f6c70889580a54bb554864fc1a50b96aa2b2b36ba06ad00b9ed4a803ce",
+  "inputs": [
+    {
+      "path": "artifacts/AGENT-EDIT-01/candidate/manifest.json",
+      "sha256": "f1d0e0b06f865614c587fe151c18f6936dba9604b1dc796d9569d5d5bf732334"
+    },
+    {
+      "path": "artifacts/AGENT-EDIT-01/candidate/pack.json",
+      "sha256": "f46dc73f420faf8a8b41062fea3b793cd0b100862fc5266c262f606352698bf5"
+    },
+    {
+      "path": "content/learner-copy/lesson-support.agent-edit-01.v1.json",
+      "sha256": "3a1dc27d42c6d8a0d89c4eec90d1b5735e7ce25cfaac076bc60d75de835c41e3"
+    },
+    {
+      "path": "artifacts/EDIT-SCAFFOLD-04/handoff.json",
+      "sha256": "72a2ef6905fdb933bfe43fa7b67b3efb42ac5d890e1beebe8068a1d72c862828"
+    }
+  ],
+  "lessonId": "l01",
+  "subjects": [
+    {
+      "key": "l01/beginner-scaffold/l01-step-1",
+      "id": "l01-step-1",
+      "content": {
+        "scaffold": {
+          "clue": "Think of a greeting when a friend joins a call.",
+          "form": "Helo",
+          "formLocale": "ms-MY",
+          "meaning": "hello when you start speaking",
+          "meaningLocale": "en",
+          "words": 1
+        },
+        "editionId": "l01",
+        "puzzleId": "l01-puzzle",
+        "step": {
+          "id": "l01-step-1",
+          "sequence": 1,
+          "targetId": "l01-t01",
+          "prompt": "Greet a friend who joins your video call.",
+          "interaction": {
+            "kind": "situation-register-choice",
+            "options": [
+              {
+                "id": "l01-step-1-option-b",
+                "label": "jumpa lagi",
+                "register": "neutral"
+              },
+              {
+                "id": "l01-step-1-option-a",
+                "label": "helo",
+                "register": "neutral"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "l01-step-1-answer-1",
+              "response": {
+                "kind": "situation-register-choice",
+                "optionId": "l01-step-1-option-a"
+              },
+              "decision": "accept",
+              "rationale": "The proposed response expresses hello; independent language review pending.",
+              "feedbackRefId": "l01-step-1-feedback-accept"
+            },
+            {
+              "id": "l01-step-1-answer-2",
+              "response": {
+                "kind": "situation-register-choice",
+                "optionId": "l01-step-1-option-b"
+              },
+              "decision": "reject",
+              "rationale": "The alternative does not match the intended meaning or order.",
+              "feedbackRefId": "l01-step-1-feedback-reject"
+            }
+          ],
+          "hints": [
+            {
+              "id": "l01-step-1-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Perhatikan huruf pertama: H."
+            },
+            {
+              "id": "l01-step-1-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Bentuk yang dicari mempunyai 1 perkataan."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "l01-step-1-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Pilihan ini sepadan dengan maksud yang diminta."
+            },
+            {
+              "id": "l01-step-1-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Cuba semak maksud dan susunan pilihan sekali lagi."
+            }
+          ]
+        },
+        "target": {
+          "target": {
+            "id": "l01-t01",
+            "kind": "word",
+            "forms": [
+              "helo"
+            ],
+            "glosses": [
+              {
+                "locale": "en",
+                "text": "hello"
+              }
+            ],
+            "register": [
+              "unreviewed"
+            ],
+            "region": [
+              "unspecified"
+            ],
+            "introducedByStepId": "l01-step-1",
+            "evidenceLinkIds": [
+              "l01-t01-evidence"
+            ]
+          },
+          "linguistic": [
+            {
+              "id": "l01-t01-ling-1",
+              "targetId": "l01-t01",
+              "kind": "example",
+              "locale": "ms-MY",
+              "text": "helo",
+              "context": "Headword in the original lesson.",
+              "evidenceLinkIds": [
+                "l01-t01-ling-1-evidence"
+              ]
+            },
+            {
+              "id": "l01-t01-ling-2",
+              "targetId": "l01-t01",
+              "kind": "usage-note",
+              "locale": "en",
+              "text": "Proposed meaning: hello. Check register in the two transfer settings.",
+              "context": "Original draft; usage requires independent review.",
+              "evidenceLinkIds": [
+                "l01-t01-ling-2-evidence"
+              ]
+            }
+          ],
+          "lessonUses": [
+            "l01",
+            "l57"
+          ],
+          "introducedIn": "l01"
+        },
+        "stepSubjectKey": "l01/step/l01-step-1",
+        "targetSubjectKey": "l01/target/l01-t01"
+      },
+      "contentSha256": "28af1cde5d127c2daa37a6fb1cc09da05dc9f626904517dd83857a021f47fe76",
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "key": "l01/beginner-scaffold/l01-step-2",
+      "id": "l01-step-2",
+      "content": {
+        "scaffold": {
+          "clue": "Choose a farewell for when you leave.",
+          "form": "Jumpa lagi",
+          "formLocale": "ms-MY",
+          "meaning": "see you again",
+          "meaningLocale": "en",
+          "words": 2
+        },
+        "editionId": "l01",
+        "puzzleId": "l01-puzzle",
+        "step": {
+          "id": "l01-step-2",
+          "sequence": 2,
+          "targetId": "l01-t02",
+          "prompt": "Say goodbye as you leave a neighbour’s home.",
+          "interaction": {
+            "kind": "situation-register-choice",
+            "options": [
+              {
+                "id": "l01-step-2-option-a",
+                "label": "jumpa lagi",
+                "register": "neutral"
+              },
+              {
+                "id": "l01-step-2-option-b",
+                "label": "selamat pagi",
+                "register": "neutral"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "l01-step-2-answer-1",
+              "response": {
+                "kind": "situation-register-choice",
+                "optionId": "l01-step-2-option-a"
+              },
+              "decision": "accept",
+              "rationale": "The proposed response expresses see you again; independent language review pending.",
+              "feedbackRefId": "l01-step-2-feedback-accept"
+            },
+            {
+              "id": "l01-step-2-answer-2",
+              "response": {
+                "kind": "situation-register-choice",
+                "optionId": "l01-step-2-option-b"
+              },
+              "decision": "reject",
+              "rationale": "The alternative does not match the intended meaning or order.",
+              "feedbackRefId": "l01-step-2-feedback-reject"
+            }
+          ],
+          "hints": [
+            {
+              "id": "l01-step-2-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Perhatikan huruf pertama: J."
+            },
+            {
+              "id": "l01-step-2-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Bentuk yang dicari mempunyai 2 perkataan."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "l01-step-2-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Pilihan ini sepadan dengan maksud yang diminta."
+            },
+            {
+              "id": "l01-step-2-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Cuba semak maksud dan susunan pilihan sekali lagi."
+            }
+          ]
+        },
+        "target": {
+          "target": {
+            "id": "l01-t02",
+            "kind": "phrase",
+            "forms": [
+              "jumpa lagi"
+            ],
+            "glosses": [
+              {
+                "locale": "en",
+                "text": "see you again"
+              }
+            ],
+            "register": [
+              "unreviewed"
+            ],
+            "region": [
+              "unspecified"
+            ],
+            "introducedByStepId": "l01-step-2",
+            "evidenceLinkIds": [
+              "l01-t02-evidence"
+            ]
+          },
+          "linguistic": [
+            {
+              "id": "l01-t02-ling-1",
+              "targetId": "l01-t02",
+              "kind": "example",
+              "locale": "ms-MY",
+              "text": "jumpa lagi",
+              "context": "Headword in the original lesson.",
+              "evidenceLinkIds": [
+                "l01-t02-ling-1-evidence"
+              ]
+            },
+            {
+              "id": "l01-t02-ling-2",
+              "targetId": "l01-t02",
+              "kind": "usage-note",
+              "locale": "en",
+              "text": "Proposed meaning: see you again. Check register in the two transfer settings.",
+              "context": "Original draft; usage requires independent review.",
+              "evidenceLinkIds": [
+                "l01-t02-ling-2-evidence"
+              ]
+            }
+          ],
+          "lessonUses": [
+            "l01"
+          ],
+          "introducedIn": "l01"
+        },
+        "stepSubjectKey": "l01/step/l01-step-2",
+        "targetSubjectKey": "l01/target/l01-t02"
+      },
+      "contentSha256": "fddecba40d8a7282220628a43849312e2c04b0731783cab579091bf1d365b1df",
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "key": "l01/beginner-scaffold/l01-step-3",
+      "id": "l01-step-3",
+      "content": {
+        "scaffold": {
+          "clue": "The receptionist is greeting you in the morning.",
+          "form": "Selamat pagi",
+          "formLocale": "ms-MY",
+          "meaning": "good morning",
+          "meaningLocale": "en",
+          "words": 2
+        },
+        "editionId": "l01",
+        "puzzleId": "l01-puzzle",
+        "step": {
+          "id": "l01-step-3",
+          "sequence": 3,
+          "targetId": "l01-t03",
+          "prompt": "Greet the receptionist at nine in the morning.",
+          "interaction": {
+            "kind": "situation-register-choice",
+            "options": [
+              {
+                "id": "l01-step-3-option-b",
+                "label": "selamat malam",
+                "register": "neutral"
+              },
+              {
+                "id": "l01-step-3-option-a",
+                "label": "selamat pagi",
+                "register": "neutral"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "l01-step-3-answer-1",
+              "response": {
+                "kind": "situation-register-choice",
+                "optionId": "l01-step-3-option-a"
+              },
+              "decision": "accept",
+              "rationale": "The proposed response expresses morning greeting; independent language review pending.",
+              "feedbackRefId": "l01-step-3-feedback-accept"
+            },
+            {
+              "id": "l01-step-3-answer-2",
+              "response": {
+                "kind": "situation-register-choice",
+                "optionId": "l01-step-3-option-b"
+              },
+              "decision": "reject",
+              "rationale": "The alternative does not match the intended meaning or order.",
+              "feedbackRefId": "l01-step-3-feedback-reject"
+            }
+          ],
+          "hints": [
+            {
+              "id": "l01-step-3-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Perhatikan huruf pertama: S."
+            },
+            {
+              "id": "l01-step-3-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Bentuk yang dicari mempunyai 2 perkataan."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "l01-step-3-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Pilihan ini sepadan dengan maksud yang diminta."
+            },
+            {
+              "id": "l01-step-3-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Cuba semak maksud dan susunan pilihan sekali lagi."
+            }
+          ]
+        },
+        "target": {
+          "target": {
+            "id": "l01-t03",
+            "kind": "phrase",
+            "forms": [
+              "selamat pagi"
+            ],
+            "glosses": [
+              {
+                "locale": "en",
+                "text": "morning greeting"
+              }
+            ],
+            "register": [
+              "unreviewed"
+            ],
+            "region": [
+              "unspecified"
+            ],
+            "introducedByStepId": "l01-step-3",
+            "evidenceLinkIds": [
+              "l01-t03-evidence"
+            ]
+          },
+          "linguistic": [
+            {
+              "id": "l01-t03-ling-1",
+              "targetId": "l01-t03",
+              "kind": "example",
+              "locale": "ms-MY",
+              "text": "selamat pagi",
+              "context": "Headword in the original lesson.",
+              "evidenceLinkIds": [
+                "l01-t03-ling-1-evidence"
+              ]
+            },
+            {
+              "id": "l01-t03-ling-2",
+              "targetId": "l01-t03",
+              "kind": "usage-note",
+              "locale": "en",
+              "text": "Proposed meaning: morning greeting. Check register in the two transfer settings.",
+              "context": "Original draft; usage requires independent review.",
+              "evidenceLinkIds": [
+                "l01-t03-ling-2-evidence"
+              ]
+            }
+          ],
+          "lessonUses": [
+            "l01"
+          ],
+          "introducedIn": "l01"
+        },
+        "stepSubjectKey": "l01/step/l01-step-3",
+        "targetSubjectKey": "l01/target/l01-t03"
+      },
+      "contentSha256": "31a8aece61ef4b7fe168c76a2e6a25debc144d9b52b87f530a19b6aceeedefa0",
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "key": "l01/beginner-scaffold/l01-step-4",
+      "id": "l01-step-4",
+      "content": {
+        "scaffold": {
+          "clue": "Choose an evening greeting, not a welcome.",
+          "form": "Selamat malam",
+          "formLocale": "ms-MY",
+          "meaning": "good evening or good night",
+          "meaningLocale": "en",
+          "words": 2
+        },
+        "editionId": "l01",
+        "puzzleId": "l01-puzzle",
+        "step": {
+          "id": "l01-step-4",
+          "sequence": 4,
+          "targetId": "l01-t04",
+          "prompt": "Which phrase means “good evening”?",
+          "interaction": {
+            "kind": "situation-register-choice",
+            "options": [
+              {
+                "id": "l01-step-4-option-b",
+                "label": "selamat datang",
+                "register": "neutral"
+              },
+              {
+                "id": "l01-step-4-option-a",
+                "label": "selamat malam",
+                "register": "neutral"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "l01-step-4-answer-1",
+              "response": {
+                "kind": "situation-register-choice",
+                "optionId": "l01-step-4-option-a"
+              },
+              "decision": "accept",
+              "rationale": "The proposed response expresses evening greeting; independent language review pending.",
+              "feedbackRefId": "l01-step-4-feedback-accept"
+            },
+            {
+              "id": "l01-step-4-answer-2",
+              "response": {
+                "kind": "situation-register-choice",
+                "optionId": "l01-step-4-option-b"
+              },
+              "decision": "reject",
+              "rationale": "The alternative does not match the intended meaning or order.",
+              "feedbackRefId": "l01-step-4-feedback-reject"
+            }
+          ],
+          "hints": [
+            {
+              "id": "l01-step-4-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Perhatikan huruf pertama: S."
+            },
+            {
+              "id": "l01-step-4-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Bentuk yang dicari mempunyai 2 perkataan."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "l01-step-4-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Pilihan ini sepadan dengan maksud yang diminta."
+            },
+            {
+              "id": "l01-step-4-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Cuba semak maksud dan susunan pilihan sekali lagi."
+            }
+          ]
+        },
+        "target": {
+          "target": {
+            "id": "l01-t04",
+            "kind": "phrase",
+            "forms": [
+              "selamat malam"
+            ],
+            "glosses": [
+              {
+                "locale": "en",
+                "text": "evening greeting"
+              }
+            ],
+            "register": [
+              "unreviewed"
+            ],
+            "region": [
+              "unspecified"
+            ],
+            "introducedByStepId": "l01-step-4",
+            "evidenceLinkIds": [
+              "l01-t04-evidence"
+            ]
+          },
+          "linguistic": [
+            {
+              "id": "l01-t04-ling-1",
+              "targetId": "l01-t04",
+              "kind": "example",
+              "locale": "ms-MY",
+              "text": "selamat malam",
+              "context": "Headword in the original lesson.",
+              "evidenceLinkIds": [
+                "l01-t04-ling-1-evidence"
+              ]
+            },
+            {
+              "id": "l01-t04-ling-2",
+              "targetId": "l01-t04",
+              "kind": "usage-note",
+              "locale": "en",
+              "text": "Proposed meaning: evening greeting. Check register in the two transfer settings.",
+              "context": "Original draft; usage requires independent review.",
+              "evidenceLinkIds": [
+                "l01-t04-ling-2-evidence"
+              ]
+            }
+          ],
+          "lessonUses": [
+            "l01"
+          ],
+          "introducedIn": "l01"
+        },
+        "stepSubjectKey": "l01/step/l01-step-4",
+        "targetSubjectKey": "l01/target/l01-t04"
+      },
+      "contentSha256": "b77074348bb1188ced3568661acda99c184c4ed5cd04f93ec5e983141da623ee",
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "key": "l01/beginner-scaffold/l01-step-5",
+      "id": "l01-step-5",
+      "content": {
+        "scaffold": {
+          "clue": "Welcome someone arriving at the door.",
+          "form": "Selamat datang",
+          "formLocale": "ms-MY",
+          "meaning": "welcome",
+          "meaningLocale": "en",
+          "words": 2
+        },
+        "editionId": "l01",
+        "puzzleId": "l01-puzzle",
+        "step": {
+          "id": "l01-step-5",
+          "sequence": 5,
+          "targetId": "l01-t05",
+          "prompt": "Welcome a new member at the reading club door.",
+          "interaction": {
+            "kind": "situation-register-choice",
+            "options": [
+              {
+                "id": "l01-step-5-option-a",
+                "label": "selamat datang",
+                "register": "neutral"
+              },
+              {
+                "id": "l01-step-5-option-b",
+                "label": "terima kasih",
+                "register": "neutral"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "l01-step-5-answer-1",
+              "response": {
+                "kind": "situation-register-choice",
+                "optionId": "l01-step-5-option-a"
+              },
+              "decision": "accept",
+              "rationale": "The proposed response expresses welcome; independent language review pending.",
+              "feedbackRefId": "l01-step-5-feedback-accept"
+            },
+            {
+              "id": "l01-step-5-answer-2",
+              "response": {
+                "kind": "situation-register-choice",
+                "optionId": "l01-step-5-option-b"
+              },
+              "decision": "reject",
+              "rationale": "The alternative does not match the intended meaning or order.",
+              "feedbackRefId": "l01-step-5-feedback-reject"
+            }
+          ],
+          "hints": [
+            {
+              "id": "l01-step-5-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Perhatikan huruf pertama: S."
+            },
+            {
+              "id": "l01-step-5-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Bentuk yang dicari mempunyai 2 perkataan."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "l01-step-5-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Pilihan ini sepadan dengan maksud yang diminta."
+            },
+            {
+              "id": "l01-step-5-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Cuba semak maksud dan susunan pilihan sekali lagi."
+            }
+          ]
+        },
+        "target": {
+          "target": {
+            "id": "l01-t05",
+            "kind": "phrase",
+            "forms": [
+              "selamat datang"
+            ],
+            "glosses": [
+              {
+                "locale": "en",
+                "text": "welcome"
+              }
+            ],
+            "register": [
+              "unreviewed"
+            ],
+            "region": [
+              "unspecified"
+            ],
+            "introducedByStepId": "l01-step-5",
+            "evidenceLinkIds": [
+              "l01-t05-evidence"
+            ]
+          },
+          "linguistic": [
+            {
+              "id": "l01-t05-ling-1",
+              "targetId": "l01-t05",
+              "kind": "example",
+              "locale": "ms-MY",
+              "text": "selamat datang",
+              "context": "Headword in the original lesson.",
+              "evidenceLinkIds": [
+                "l01-t05-ling-1-evidence"
+              ]
+            },
+            {
+              "id": "l01-t05-ling-2",
+              "targetId": "l01-t05",
+              "kind": "usage-note",
+              "locale": "en",
+              "text": "Proposed meaning: welcome. Check register in the two transfer settings.",
+              "context": "Original draft; usage requires independent review.",
+              "evidenceLinkIds": [
+                "l01-t05-ling-2-evidence"
+              ]
+            }
+          ],
+          "lessonUses": [
+            "l01"
+          ],
+          "introducedIn": "l01"
+        },
+        "stepSubjectKey": "l01/step/l01-step-5",
+        "targetSubjectKey": "l01/target/l01-t05"
+      },
+      "contentSha256": "63ef6c119041a78b4aff397293abee8a7740fa7a4b5fb7a56d5ae744df1e769c",
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "key": "l01/beginner-scaffold/l01-step-6",
+      "id": "l01-step-6",
+      "content": {
+        "scaffold": {
+          "clue": "Show gratitude for the returned keys.",
+          "form": "Terima kasih",
+          "formLocale": "ms-MY",
+          "meaning": "thank you",
+          "meaningLocale": "en",
+          "words": 2
+        },
+        "editionId": "l01",
+        "puzzleId": "l01-puzzle",
+        "step": {
+          "id": "l01-step-6",
+          "sequence": 6,
+          "targetId": "l01-t06",
+          "prompt": "Thank a neighbour for returning your keys.",
+          "interaction": {
+            "kind": "situation-register-choice",
+            "options": [
+              {
+                "id": "l01-step-6-option-a",
+                "label": "terima kasih",
+                "register": "neutral"
+              },
+              {
+                "id": "l01-step-6-option-b",
+                "label": "maaf",
+                "register": "neutral"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "l01-step-6-answer-1",
+              "response": {
+                "kind": "situation-register-choice",
+                "optionId": "l01-step-6-option-a"
+              },
+              "decision": "accept",
+              "rationale": "The proposed response expresses thank you; independent language review pending.",
+              "feedbackRefId": "l01-step-6-feedback-accept"
+            },
+            {
+              "id": "l01-step-6-answer-2",
+              "response": {
+                "kind": "situation-register-choice",
+                "optionId": "l01-step-6-option-b"
+              },
+              "decision": "reject",
+              "rationale": "The alternative does not match the intended meaning or order.",
+              "feedbackRefId": "l01-step-6-feedback-reject"
+            }
+          ],
+          "hints": [
+            {
+              "id": "l01-step-6-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Perhatikan huruf pertama: T."
+            },
+            {
+              "id": "l01-step-6-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Bentuk yang dicari mempunyai 2 perkataan."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "l01-step-6-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Pilihan ini sepadan dengan maksud yang diminta."
+            },
+            {
+              "id": "l01-step-6-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Cuba semak maksud dan susunan pilihan sekali lagi."
+            }
+          ]
+        },
+        "target": {
+          "target": {
+            "id": "l01-t06",
+            "kind": "phrase",
+            "forms": [
+              "terima kasih"
+            ],
+            "glosses": [
+              {
+                "locale": "en",
+                "text": "thank you"
+              }
+            ],
+            "register": [
+              "unreviewed"
+            ],
+            "region": [
+              "unspecified"
+            ],
+            "introducedByStepId": "l01-step-6",
+            "evidenceLinkIds": [
+              "l01-t06-evidence"
+            ]
+          },
+          "linguistic": [
+            {
+              "id": "l01-t06-ling-1",
+              "targetId": "l01-t06",
+              "kind": "example",
+              "locale": "ms-MY",
+              "text": "terima kasih",
+              "context": "Headword in the original lesson.",
+              "evidenceLinkIds": [
+                "l01-t06-ling-1-evidence"
+              ]
+            },
+            {
+              "id": "l01-t06-ling-2",
+              "targetId": "l01-t06",
+              "kind": "usage-note",
+              "locale": "en",
+              "text": "Proposed meaning: thank you. Check register in the two transfer settings.",
+              "context": "Original draft; usage requires independent review.",
+              "evidenceLinkIds": [
+                "l01-t06-ling-2-evidence"
+              ]
+            }
+          ],
+          "lessonUses": [
+            "l01"
+          ],
+          "introducedIn": "l01"
+        },
+        "stepSubjectKey": "l01/step/l01-step-6",
+        "targetSubjectKey": "l01/target/l01-t06"
+      },
+      "contentSha256": "285c440b6e4c943360b0e082a621203dc45b5e5ee839c55636ced0fe6c1790b0",
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "key": "l01/beginner-scaffold/l01-step-7",
+      "id": "l01-step-7",
+      "content": {
+        "scaffold": {
+          "clue": "You accidentally brushed someone’s bag. Think of an apology.",
+          "form": "Maaf",
+          "formLocale": "ms-MY",
+          "meaning": "sorry",
+          "meaningLocale": "en",
+          "words": 1
+        },
+        "editionId": "l01",
+        "puzzleId": "l01-puzzle",
+        "step": {
+          "id": "l01-step-7",
+          "sequence": 7,
+          "targetId": "l01-t07",
+          "prompt": "Apologise to a passenger after brushing their bag.",
+          "interaction": {
+            "kind": "situation-register-choice",
+            "options": [
+              {
+                "id": "l01-step-7-option-b",
+                "label": "tumpang tanya",
+                "register": "neutral"
+              },
+              {
+                "id": "l01-step-7-option-a",
+                "label": "maaf",
+                "register": "neutral"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "l01-step-7-answer-1",
+              "response": {
+                "kind": "situation-register-choice",
+                "optionId": "l01-step-7-option-a"
+              },
+              "decision": "accept",
+              "rationale": "The proposed response expresses sorry; independent language review pending.",
+              "feedbackRefId": "l01-step-7-feedback-accept"
+            },
+            {
+              "id": "l01-step-7-answer-2",
+              "response": {
+                "kind": "situation-register-choice",
+                "optionId": "l01-step-7-option-b"
+              },
+              "decision": "reject",
+              "rationale": "The alternative does not match the intended meaning or order.",
+              "feedbackRefId": "l01-step-7-feedback-reject"
+            }
+          ],
+          "hints": [
+            {
+              "id": "l01-step-7-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Perhatikan huruf pertama: M."
+            },
+            {
+              "id": "l01-step-7-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Bentuk yang dicari mempunyai 1 perkataan."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "l01-step-7-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Pilihan ini sepadan dengan maksud yang diminta."
+            },
+            {
+              "id": "l01-step-7-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Cuba semak maksud dan susunan pilihan sekali lagi."
+            }
+          ]
+        },
+        "target": {
+          "target": {
+            "id": "l01-t07",
+            "kind": "word",
+            "forms": [
+              "maaf"
+            ],
+            "glosses": [
+              {
+                "locale": "en",
+                "text": "sorry"
+              }
+            ],
+            "register": [
+              "unreviewed"
+            ],
+            "region": [
+              "unspecified"
+            ],
+            "introducedByStepId": "l01-step-7",
+            "evidenceLinkIds": [
+              "l01-t07-evidence"
+            ]
+          },
+          "linguistic": [
+            {
+              "id": "l01-t07-ling-1",
+              "targetId": "l01-t07",
+              "kind": "example",
+              "locale": "ms-MY",
+              "text": "maaf",
+              "context": "Headword in the original lesson.",
+              "evidenceLinkIds": [
+                "l01-t07-ling-1-evidence"
+              ]
+            },
+            {
+              "id": "l01-t07-ling-2",
+              "targetId": "l01-t07",
+              "kind": "usage-note",
+              "locale": "en",
+              "text": "Proposed meaning: sorry. Check register in the two transfer settings.",
+              "context": "Original draft; usage requires independent review.",
+              "evidenceLinkIds": [
+                "l01-t07-ling-2-evidence"
+              ]
+            }
+          ],
+          "lessonUses": [
+            "l01"
+          ],
+          "introducedIn": "l01"
+        },
+        "stepSubjectKey": "l01/step/l01-step-7",
+        "targetSubjectKey": "l01/target/l01-t07"
+      },
+      "contentSha256": "1e683230f9634e334fd770cbc5fa2311eb4c3f1049406370f65b8ad601ce05f5",
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    },
+    {
+      "key": "l01/beginner-scaffold/l01-step-8",
+      "id": "l01-step-8",
+      "content": {
+        "scaffold": {
+          "clue": "Get the passenger’s attention before asking a question.",
+          "form": "Tumpang tanya",
+          "formLocale": "ms-MY",
+          "meaning": "introduces a question politely",
+          "meaningLocale": "en",
+          "words": 2
+        },
+        "editionId": "l01",
+        "puzzleId": "l01-puzzle",
+        "step": {
+          "id": "l01-step-8",
+          "sequence": 8,
+          "targetId": "l01-t08",
+          "prompt": "Get a passenger’s attention to ask a question.",
+          "interaction": {
+            "kind": "situation-register-choice",
+            "options": [
+              {
+                "id": "l01-step-8-option-a",
+                "label": "tumpang tanya",
+                "register": "neutral"
+              },
+              {
+                "id": "l01-step-8-option-b",
+                "label": "helo",
+                "register": "neutral"
+              }
+            ]
+          },
+          "answerVariants": [
+            {
+              "id": "l01-step-8-answer-1",
+              "response": {
+                "kind": "situation-register-choice",
+                "optionId": "l01-step-8-option-a"
+              },
+              "decision": "accept",
+              "rationale": "The proposed response expresses excuse me, may I ask; independent language review pending.",
+              "feedbackRefId": "l01-step-8-feedback-accept"
+            },
+            {
+              "id": "l01-step-8-answer-2",
+              "response": {
+                "kind": "situation-register-choice",
+                "optionId": "l01-step-8-option-b"
+              },
+              "decision": "reject",
+              "rationale": "The alternative does not match the intended meaning or order.",
+              "feedbackRefId": "l01-step-8-feedback-reject"
+            }
+          ],
+          "hints": [
+            {
+              "id": "l01-step-8-hint-1",
+              "level": 1,
+              "locale": "ms-MY",
+              "text": "Perhatikan huruf pertama: T."
+            },
+            {
+              "id": "l01-step-8-hint-2",
+              "level": 2,
+              "locale": "ms-MY",
+              "text": "Bentuk yang dicari mempunyai 2 perkataan."
+            }
+          ],
+          "feedbackMessages": [
+            {
+              "id": "l01-step-8-feedback-accept",
+              "locale": "ms-MY",
+              "text": "Pilihan ini sepadan dengan maksud yang diminta."
+            },
+            {
+              "id": "l01-step-8-feedback-reject",
+              "locale": "ms-MY",
+              "text": "Cuba semak maksud dan susunan pilihan sekali lagi."
+            }
+          ]
+        },
+        "target": {
+          "target": {
+            "id": "l01-t08",
+            "kind": "phrase",
+            "forms": [
+              "tumpang tanya"
+            ],
+            "glosses": [
+              {
+                "locale": "en",
+                "text": "excuse me, may I ask"
+              }
+            ],
+            "register": [
+              "unreviewed"
+            ],
+            "region": [
+              "unspecified"
+            ],
+            "introducedByStepId": "l01-step-8",
+            "evidenceLinkIds": [
+              "l01-t08-evidence"
+            ]
+          },
+          "linguistic": [
+            {
+              "id": "l01-t08-ling-1",
+              "targetId": "l01-t08",
+              "kind": "example",
+              "locale": "ms-MY",
+              "text": "tumpang tanya",
+              "context": "Headword in the original lesson.",
+              "evidenceLinkIds": [
+                "l01-t08-ling-1-evidence"
+              ]
+            },
+            {
+              "id": "l01-t08-ling-2",
+              "targetId": "l01-t08",
+              "kind": "usage-note",
+              "locale": "en",
+              "text": "Proposed meaning: excuse me, may I ask. Check register in the two transfer settings.",
+              "context": "Original draft; usage requires independent review.",
+              "evidenceLinkIds": [
+                "l01-t08-ling-2-evidence"
+              ]
+            }
+          ],
+          "lessonUses": [
+            "l01"
+          ],
+          "introducedIn": "l01"
+        },
+        "stepSubjectKey": "l01/step/l01-step-8",
+        "targetSubjectKey": "l01/target/l01-t08"
+      },
+      "contentSha256": "33c9fb4ab0158822225457374b79a1f90e087a3b1a8732f4a84c498633aa782a",
+      "decisions": {
+        "language": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "culture": {
+          "decision": "pending",
+          "notes": ""
+        },
+        "rights": {
+          "decision": "pending",
+          "scope": "",
+          "notes": ""
+        }
+      }
+    }
+  ]
+}

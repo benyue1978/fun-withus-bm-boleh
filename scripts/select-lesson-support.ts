@@ -3,6 +3,7 @@ import { validateLessonSupport } from "./validate-lesson-support.ts";
 export const lessonSupportPaths = [
   "content/learner-copy/lesson-support.v1.json",
   "content/learner-copy/lesson-support.agent-edit-01.v1.json",
+  "content/learner-copy/lesson-support.release-successor-01.v1.json",
 ] as const;
 
 type Binding = { packId: string; packVersion: string; contentChecksum: string };

@@ -1,0 +1,103 @@
+{
+  "formatVersion": 1,
+  "id": "RELEASE-PACKET-01",
+  "status": "blocked",
+  "candidate": {
+    "packId": "bm-boleh-public-candidate-v1",
+    "packVersion": "1.3.6",
+    "contentChecksum": "5e7ff8f67fbef347bfef87cbb0d327a0484599d06613d10b24195bd210be2cdb"
+  },
+  "buildFingerprint": "f430e121c3c73250c47dd232a21372ba174f80e7253b221997ce67ca85d5c46f",
+  "inputs": [
+    {
+      "path": "artifacts/RELEASE-REVIEWED-01/candidate/manifest.json",
+      "sha256": "7f574b35601e7f63dcd9bc8ab1f72e046eebce875c3aa21f22611bb8c5b1a7e2"
+    },
+    {
+      "path": "artifacts/RELEASE-REVIEWED-01/candidate/pack.json",
+      "sha256": "7ea285c545cef43fe03872cc0d1cf77718de9b446516f3554f848538c50a6e2e"
+    },
+    {
+      "path": "artifacts/RELEASE-REVIEWED-01/candidate/reviewed-projection.json",
+      "sha256": "94b82cb6cf8b18b3052fba3201a8c4d6de8f879a9168213cc85f343bb6026116"
+    },
+    {
+      "path": "artifacts/RELEASE-SUCCESSOR-REVIEW-01/decisions.json",
+      "sha256": "dac7a2c999dcf4c5cfaaceefb6bd588eaf3bf4f19d9d48eb9d14c82539b9c885"
+    },
+    {
+      "path": "artifacts/AGENT-EDIT-01/editorial-summary.json",
+      "sha256": "08b0440c01153a66596cf0efbd07d4257e3c1977acf48ab552e691317bd2d3ae"
+    },
+    {
+      "path": "content/learner-copy/lesson-support.release-successor-01.v1.json",
+      "sha256": "5b695410e9166339335ec9812110cf5bd9570de61b2464ef4a3fe9df17dc9d5b"
+    },
+    {
+      "path": "artifacts/RELEASE-CANDIDATE-01/README.md",
+      "sha256": "a231f563399c7401b8b5e23f1155be7024f87868856b1dd376ed2f9e199e8ae3"
+    },
+    {
+      "path": "artifacts/RELEASE-RIGHTS-01/inventory.json",
+      "sha256": "1f9dda0cac05f4664bab0de4977b5392d63f1ccd21a00e891e63f65654a23bf7"
+    },
+    {
+      "path": "artifacts/RELEASE-RIGHTS-01/review.md",
+      "sha256": "67a09f50f5511aeb391599be7d53e34f2727a53e1470d1f8235f43f98056b806"
+    },
+    {
+      "path": "artifacts/RELEASE-RIGHTS-DECISIONS-01/bindings.json",
+      "sha256": "4a89d3857d904e6b22812f566f2bb095a1bb6c6be592c928a334f868ef674274"
+    },
+    {
+      "path": "artifacts/RELEASE-RIGHTS-DECISIONS-01/sources.json",
+      "sha256": "de5f56e653c74f2d43f585c980dbfc13768277c1e1a346ba58be796dd1837d5d"
+    },
+    {
+      "path": "artifacts/RELEASE-LICENSE-PROBE-01/results.json",
+      "sha256": "cb7ab1f5c49becd383c1e38c638bdac363bdcf6f3139fc292792f36680b37639"
+    },
+    {
+      "path": "artifacts/RELEASE-EXPRESSION-CHECK-01/results.json",
+      "sha256": "870deeae26cfa5a5076c20539d96f6c208ad7b2554e82671d19c452f1c56a3ab"
+    },
+    {
+      "path": "artifacts/RELEASE-SIDECAR-REVIEW-01/README.md",
+      "sha256": "6f8216356f6268dc43ebb3b02740eb0797dac8a49f63c196c732a7aee787d705"
+    },
+    {
+      "path": "content/public-release.json",
+      "sha256": "4cb9e378ebf3e161910cf12977a66366e71a460888fea61b2cfbdd11f3f4750a"
+    },
+    {
+      "path": "content/production-launch.json",
+      "sha256": "4cb9e378ebf3e161910cf12977a66366e71a460888fea61b2cfbdd11f3f4750a"
+    },
+    {
+      "path": "vercel.json",
+      "sha256": "d92eef1b0be5e89c1ca4f0f8e548c0c302fa030f98a9ecf058a51294dd58964f"
+    },
+    {
+      "path": "playwright.release-successor-01.config.ts",
+      "sha256": "276154ae4906323433e13e5e2d89d3a8ef7f08d2c04715f58c29b1c43c0509fe"
+    },
+    {
+      "path": "tests/browser/assembled-candidate.spec.ts",
+      "sha256": "80283eb6972f031e910703234f25abaadaf20d64a1e9156298ef878af21fa037"
+    },
+    {
+      "path": "tests/release-successor-runtime.test.mjs",
+      "sha256": "391ecb86111fc7257276528893b9653cc8b72b9419669530dfd740ce4085b10c"
+    },
+    {
+      "path": "tests/release-reviewed-01.test.mjs",
+      "sha256": "ee4478c891daa90f1eb782e14b1eb1808d9ffbea4037ac3926a441244994dfae"
+    }
+  ],
+  "blockers": [
+    "Public-distribution rights and final credits require source-specific evidence and approval.",
+    "Public editorial evidence must be bound to the final rights-adjusted subject and all required sidecars.",
+    "Public build and production authorization are disabled; hosted verification remains unperformed."
+  ],
+  "deploymentAuthorized": false
+}
