@@ -1,0 +1,19 @@
+{
+  "source": "https://raw.githubusercontent.com/matbahasa/TALPCo/eb4746249830e2c0a8b192a464a74616da3e0453/zsm/data_zsm.txt",
+  "sha256": "1a9a73a6d5c4f50b3e8487685d4853f9ba896bc11cff2c67331b16731f8b63b2",
+  "method": "Lowercase word-token contiguous full sentence containment; minimum five words both sides; linguisticRecords.text, sparks.body, reviewPrompts.answerModel only. Does not detect paraphrases or partial matches.",
+  "matches": [
+    {
+      "record": "l12-transfer-6",
+      "field": "answerModel",
+      "corpusSentence": "2821",
+      "relation": "source-contained"
+    },
+    {
+      "record": "l26-transfer-1",
+      "field": "answerModel",
+      "corpusSentence": "3435",
+      "relation": "learner-contained"
+    }
+  ]
+}

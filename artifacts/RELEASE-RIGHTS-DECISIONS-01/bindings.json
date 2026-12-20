@@ -1,0 +1,27 @@
+{
+  "inputs": {
+    "artifacts/RELEASE-RIGHTS-EVIDENCE-01/source-register.json": "d6995750d8fe8456a9cb7bbee465124ef84ad73c531358067f2e305425b643d6",
+    "artifacts/RELEASE-SUCCESSOR-01/candidate/pack.json": "7ea285c545cef43fe03872cc0d1cf77718de9b446516f3554f848538c50a6e2e",
+    "artifacts/RELEASE-LICENSE-PROBE-01/results.json": "cb7ab1f5c49becd383c1e38c638bdac363bdcf6f3139fc292792f36680b37639",
+    "artifacts/RELEASE-EXPRESSION-CHECK-01/results.json": "870deeae26cfa5a5076c20539d96f6c208ad7b2554e82671d19c452f1c56a3ab",
+    "artifacts/RELEASE-SUCCESSOR-01/candidate/manifest.json": "9dafec86a5669003f0793e2c3033532f13a760a3fdfdcbc24f9f24263c7cae89",
+    "artifacts/RELEASE-RIGHTS-01/inventory.json": "1f9dda0cac05f4664bab0de4977b5392d63f1ccd21a00e891e63f65654a23bf7",
+    "artifacts/RELEASE-RIGHTS-EVIDENCE-01/talpco-overlap.json": "7b5b79952a59c6f3bcd904978e9bad38b98794552c268483adc009b8e2dbd419",
+    "artifacts/RELEASE-RIGHTS-EVIDENCE-01/README.md": "e9ed72542b2cc9271e18ef648661654e64919285b08ea2bb3d7ed4c526454d00",
+    "artifacts/RELEASE-LICENSE-PROBE-01/README.md": "b957ba4a0389466bdc3ca47b504cd71c08dd2a35057ca7a2b0fd81c8dbfc85fd",
+    "artifacts/RELEASE-EXPRESSION-CHECK-01/README.md": "6e4d348ebdde0a80eeac6358a1b55ad9b5b719e79f00bbd841c98b8051998ab2"
+  },
+  "sourceCount": 195,
+  "urlCount": 166,
+  "registerSha256": "de5f56e653c74f2d43f585c980dbfc13768277c1e1a346ba58be796dd1837d5d",
+  "decisions": {
+    "licensed-text-conditional": 2,
+    "license-notice-supported-passage-unverified": 10,
+    "unresolved-source-grant": 19,
+    "grant-or-passage-unresolved": 3,
+    "reference-only-claimed-conditional-CC-BY": 1,
+    "structured-CC0-revision-unverified": 123,
+    "reference-only-claimed-conditional-CC-BY-SA": 7,
+    "territorial-status-unresolved": 1
+  }
+}

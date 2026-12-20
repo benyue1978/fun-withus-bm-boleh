@@ -1,0 +1,1391 @@
+[
+  {
+    "id": "l31-spark-gloss-46",
+    "surface": "mencari",
+    "gloss": "look for",
+    "context": " ke kaunter kedai alat rumah untuk mencari lampu meja. Dia menunjukkan gambar meja bela",
+    "decision": "accept"
+  },
+  {
+    "id": "l31-spark-gloss-493",
+    "surface": "mencari",
+    "gloss": "look for",
+    "context": "as melihat kedua-duanya, Aina mahu mencari lampu yang mempunyai tapak lebih kecil. Dia ",
+    "decision": "accept"
+  },
+  {
+    "id": "l31-spark-gloss-708",
+    "surface": "bilik persalinan",
+    "gloss": "fitting room",
+    "context": "rakkan. Aina bertanya sama ada ada bilik persalinan untuk pelanggan yang membeli pakaian di baha",
+    "decision": "accept"
+  },
+  {
+    "id": "l31-spark-gloss-880",
+    "surface": "mencari",
+    "gloss": "look for",
+    "context": "entang lampu. Aina meminta pekerja mencari satu lagi contoh dengan suis yang mudah dica",
+    "decision": "accept"
+  },
+  {
+    "id": "l31-spark-gloss-888",
+    "surface": "satu lagi",
+    "gloss": "one more",
+    "context": "ampu. Aina meminta pekerja mencari satu lagi contoh dengan suis yang mudah dicapai. Dia m",
+    "decision": "accept"
+  },
+  {
+    "id": "l31-spark-gloss-1035",
+    "surface": "cukup",
+    "gloss": "enough",
+    "context": " model. Apabila maklumat itu sudah cukup, dia mengucapkan terima kasih. Dia belum mem",
+    "decision": "accept"
+  },
+  {
+    "id": "l31-spark-gloss-1297",
+    "surface": "bilik persalinan",
+    "gloss": "fitting room",
+    "context": " ke bahagian pakaian untuk melihat bilik persalinan sebelum kembali ke kaunter alat rumah.",
+    "decision": "accept"
+  },
+  {
+    "id": "l32-spark-gloss-150",
+    "surface": "harga jualan",
+    "gloss": "selling price",
+    "context": "ntuk keluarga. Penjual menerangkan harga jualan bagi setiap kad dan menunjukkan tanda harga ",
+    "decision": "accept"
+  },
+  {
+    "id": "l32-spark-gloss-355",
+    "surface": "harga tetap",
+    "gloss": "fixed price",
+    "context": "andungi beberapa kad dan mempunyai harga tetap. Rina menyebut seratus ringgit sebagai had b",
+    "decision": "accept"
+  },
+  {
+    "id": "l32-spark-gloss-644",
+    "surface": "potongan harga",
+    "gloss": "price reduction",
+    "context": "ah gerai, sebuah poster menawarkan potongan harga untuk buku kecil. Rina bertanya apa yang ter",
+    "decision": "accept"
+  },
+  {
+    "id": "l32-spark-gloss-715",
+    "surface": "tawaran harga",
+    "gloss": "price offer",
+    "context": "a bertanya apa yang termasuk dalam tawaran harga itu dan sampai bila tawaran tersebut sah. Pe",
+    "decision": "accept"
+  },
+  {
+    "id": "l32-spark-gloss-935",
+    "surface": "seribu",
+    "gloss": "one thousand",
+    "context": "da kad. Mereka tidak perlu membeli seribu keping kad kerana hanya beberapa orang akan ",
+    "decision": "accept"
+  },
+  {
+    "id": "l33-spark-gloss-197",
+    "surface": "terlalu mahal",
+    "gloss": "too expensive",
+    "context": "coraknya tetapi harga yang disebut terlalu mahal untuk kumpulan mereka. Dia bertanya dengan s",
+    "decision": "accept"
+  },
+  {
+    "id": "l33-spark-gloss-461",
+    "surface": "harga lebih rendah",
+    "gloss": "lower price",
+    "context": "enerangan itu sebelum mencadangkan harga lebih rendah. Dia mahu harga yang berpatutan untuk kedua-",
+    "decision": "accept"
+  },
+  {
+    "id": "l33-spark-gloss-831",
+    "surface": "berunding tentang harga",
+    "gloss": "negotiate about price",
+    "context": "dan bertanya sama ada mereka boleh berunding tentang harga tempahan itu. Penjual menyatakan harga akhir",
+    "decision": "accept"
+  },
+  {
+    "id": "l33-spark-gloss-888",
+    "surface": "harga akhir",
+    "gloss": "final price",
+    "context": "a tempahan itu. Penjual menyatakan harga akhir termasuk pembalut. Ketiga-tiga rakan menyema",
+    "decision": "accept"
+  },
+  {
+    "id": "l33-spark-gloss-980",
+    "surface": "sepakat tentang harga",
+    "gloss": "in agreement about the price",
+    "context": " jumlah wang yang ada dan akhirnya sepakat tentang harga. Hakim mengulang jumlah itu supaya tiada sal",
+    "decision": "accept"
+  },
+  {
+    "id": "l34-spark-gloss-355",
+    "surface": "barang yang salah",
+    "gloss": "the wrong item",
+    "context": "yebut bahawa bungkusan mengandungi barang yang salah kerana warna lampu berbeza daripada warna da",
+    "decision": "accept"
+  },
+  {
+    "id": "l34-spark-gloss-544",
+    "surface": "tukar barang",
+    "gloss": "exchange an item",
+    "context": ". Mira bertanya sama ada dia boleh tukar barang itu dengan lampu yang berfungsi. Pekerja men",
+    "decision": "accept"
+  },
+  {
+    "id": "l34-spark-gloss-633",
+    "surface": "bayaran balik",
+    "gloss": "refund",
+    "context": "menerangkan pilihan pertukaran dan bayaran balik mengikut keadaan barang. Mira mahu melihat l",
+    "decision": "accept"
+  },
+  {
+    "id": "l34-spark-gloss-869",
+    "surface": "cawan pecah",
+    "gloss": "broken cup",
+    "context": "ekerja menyemak kotak supaya tiada cawan pecah atau barang rosak lain tertinggal daripada p",
+    "decision": "accept"
+  },
+  {
+    "id": "l34-spark-gloss-970",
+    "surface": "pulangkan barang",
+    "gloss": "return an item",
+    "context": "n. Mereka membincangkan cara untuk pulangkan barang lama jika masalah muncul lagi. Mira memilih ",
+    "decision": "accept"
+  },
+  {
+    "id": "l34-spark-gloss-1056",
+    "surface": "salinan resit",
+    "gloss": "copy of the receipt",
+    "context": "a memilih pertukaran dan menyimpan salinan resit baharu bersama resit asal. Sebelum pulang, d",
+    "decision": "accept"
+  },
+  {
+    "id": "l35-spark-gloss-218",
+    "surface": "tiada stok",
+    "gloss": "out of stock",
+    "context": " dan mengatakan bahawa warna hijau tiada stok hari itu. Buku biru masih tersedia, tetapi L",
+    "decision": "accept"
+  },
+  {
+    "id": "l35-spark-gloss-370",
+    "surface": "tempah buku",
+    "gloss": "order or reserve a book",
+    "context": "n. Dia bertanya sama ada dia boleh tempah buku hijau melalui telefon. Pekerja menerangkan h",
+    "decision": "accept"
+  },
+  {
+    "id": "l35-spark-gloss-534",
+    "surface": "cara bayaran",
+    "gloss": "payment method",
+    "context": " diperlukan. Lina bertanya tentang cara bayaran serta pilihan penghantaran barang. Pekerja m",
+    "decision": "accept"
+  },
+  {
+    "id": "l35-spark-gloss-561",
+    "surface": "penghantaran barang",
+    "gloss": "goods delivery",
+    "context": "tentang cara bayaran serta pilihan penghantaran barang. Pekerja menjelaskan bahawa mereka boleh men",
+    "decision": "accept"
+  },
+  {
+    "id": "l35-spark-gloss-964",
+    "surface": "membuat pembelian",
+    "gloss": "make a purchase",
+    "context": " halaman dan meminta resit sebelum membuat pembelian. Dia memilih beberapa buku yang tersedia dan",
+    "decision": "accept"
+  },
+  {
+    "id": "l35-spark-gloss-1063",
+    "surface": "membuat pembelian",
+    "gloss": "make a purchase",
+    "context": "engesahkan jumlah bayaran. Selepas membuat pembelian, dia menghantar mesej kepada kelab tentang b",
+    "decision": "accept"
+  },
+  {
+    "id": "l36-spark-gloss-57",
+    "surface": "mesyuarat",
+    "gloss": "meeting",
+    "context": "ejabat baharu, Nabila tiba sebelum mesyuarat pagi. Dia membawa buku nota dan senarai soal",
+    "decision": "accept"
+  },
+  {
+    "id": "l36-spark-gloss-262",
+    "surface": "mesyuarat",
+    "gloss": "meeting",
+    "context": "an menerangkan cara menempah bilik mesyuarat. Nabila mencatat nama orang yang boleh dihub",
+    "decision": "accept"
+  },
+  {
+    "id": "l36-spark-gloss-395",
+    "surface": "tugasan",
+    "gloss": "task",
+    "context": " memperkenalkan diri, dia menerima tugasan pertama untuk menyemak senarai jemputan. Ada",
+    "decision": "accept"
+  },
+  {
+    "id": "l36-spark-gloss-587",
+    "surface": "e-mel",
+    "gloss": "email",
+    "context": "orang yang berbeza. Dia menghantar e-mel ringkas kepada penyelaras dan menandakan per",
+    "decision": "accept"
+  },
+  {
+    "id": "l36-spark-gloss-668",
+    "surface": "mesyuarat",
+    "gloss": "meeting",
+    "context": " perkara itu dalam senarai. Ketika mesyuarat bermula, penyelaras menjelaskan tarikh akhir",
+    "decision": "accept"
+  },
+  {
+    "id": "l36-spark-gloss-710",
+    "surface": "tarikh akhir",
+    "gloss": "deadline",
+    "context": "at bermula, penyelaras menjelaskan tarikh akhir dan membahagikan tugas kepada beberapa orang",
+    "decision": "accept"
+  },
+  {
+    "id": "l36-spark-gloss-798",
+    "surface": "membantu",
+    "gloss": "help",
+    "context": "rang. Nabila menawarkan diri untuk membantu menyusun fail selepas mesyuarat. Pada tengah",
+    "decision": "accept"
+  },
+  {
+    "id": "l36-spark-gloss-829",
+    "surface": "mesyuarat",
+    "gloss": "meeting",
+    "context": "tuk membantu menyusun fail selepas mesyuarat. Pada tengah hari dia menyemak jawapan e-mel",
+    "decision": "accept"
+  },
+  {
+    "id": "l36-spark-gloss-878",
+    "surface": "e-mel",
+    "gloss": "email",
+    "context": "a tengah hari dia menyemak jawapan e-mel yang diterima. Dua nama tadi memang milik or",
+    "decision": "accept"
+  },
+  {
+    "id": "l36-spark-gloss-1075",
+    "surface": "selesai",
+    "gloss": "finished",
+    "context": "g, dia mencatat perkara yang sudah selesai dan perkara yang masih menunggu jawapan. Eso",
+    "decision": "accept"
+  },
+  {
+    "id": "l37-spark-gloss-112",
+    "surface": "peperiksaan",
+    "gloss": "exam",
+    "context": "u mengulang kaji pelajaran sebelum peperiksaan minggu depan. Mereka memilih meja yang jauh ",
+    "decision": "accept"
+  },
+  {
+    "id": "l37-spark-gloss-204",
+    "surface": "membaca",
+    "gloss": "read",
+    "context": "edikit daripada pintu supaya boleh membaca dengan tenang. Farid membuka kerja rumah yan",
+    "decision": "accept"
+  },
+  {
+    "id": "l37-spark-gloss-241",
+    "surface": "kerja rumah",
+    "gloss": "homework",
+    "context": "mbaca dengan tenang. Farid membuka kerja rumah yang belum siap dan menulis dua soalan pada ",
+    "decision": "accept"
+  },
+  {
+    "id": "l37-spark-gloss-273",
+    "surface": "menulis",
+    "gloss": "write",
+    "context": "ka kerja rumah yang belum siap dan menulis dua soalan pada kertas. Seorang rakannya sud",
+    "decision": "accept"
+  },
+  {
+    "id": "l37-spark-gloss-285",
+    "surface": "soalan",
+    "gloss": "question",
+    "context": "ah yang belum siap dan menulis dua soalan pada kertas. Seorang rakannya sudah mempunya",
+    "decision": "accept"
+  },
+  {
+    "id": "l37-spark-gloss-338",
+    "surface": "jawapan",
+    "gloss": "answer",
+    "context": ". Seorang rakannya sudah mempunyai jawapan bagi soalan pertama, tetapi mereka tidak pas",
+    "decision": "accept"
+  },
+  {
+    "id": "l37-spark-gloss-351",
+    "surface": "soalan",
+    "gloss": "question",
+    "context": "annya sudah mempunyai jawapan bagi soalan pertama, tetapi mereka tidak pasti cara mene",
+    "decision": "accept"
+  },
+  {
+    "id": "l37-spark-gloss-421",
+    "surface": "membaca",
+    "gloss": "read",
+    "context": " pasti cara menerangkannya. Mereka membaca petikan dalam buku teks sekali lagi dan menc",
+    "decision": "accept"
+  },
+  {
+    "id": "l37-spark-gloss-525",
+    "surface": "soalan",
+    "gloss": "question",
+    "context": "bantu menjelaskan maksudnya. Untuk soalan kedua, mereka membandingkan nota masing-masi",
+    "decision": "accept"
+  },
+  {
+    "id": "l37-spark-gloss-724",
+    "surface": "jawapan",
+    "gloss": "answer",
+    "context": "n meminta rakannya menyemak semula jawapan. Selepas berehat sebentar, mereka berlatih m",
+    "decision": "accept"
+  },
+  {
+    "id": "l37-spark-gloss-787",
+    "surface": "jawapan",
+    "gloss": "answer",
+    "context": "entar, mereka berlatih menerangkan jawapan dengan kata-kata sendiri. Mereka juga mencat",
+    "decision": "accept"
+  },
+  {
+    "id": "l37-spark-gloss-948",
+    "surface": "menulis",
+    "gloss": "write",
+    "context": "ggalkan perpustakaan, setiap orang menulis satu perkara yang sudah difahami dan satu pe",
+    "decision": "accept"
+  },
+  {
+    "id": "l37-spark-gloss-1154",
+    "surface": "soalan",
+    "gloss": "question",
+    "context": "mah. Di rumah, Farid cuba menjawab soalan kedua tanpa melihat nota. Dia dapat menerang",
+    "decision": "accept"
+  },
+  {
+    "id": "l37-spark-gloss-1220",
+    "surface": "jawapan",
+    "gloss": "answer",
+    "context": ". Dia dapat menerangkan sebahagian jawapan tetapi terlupa satu istilah. Dia menandakan ",
+    "decision": "accept"
+  },
+  {
+    "id": "l38-spark-gloss-235",
+    "surface": "tempoh",
+    "gloss": "duration",
+    "context": "njaga meja pinjaman. Ravi menyemak tempoh setiap syif dan mencatat masa rehat di antar",
+    "decision": "accept"
+  },
+  {
+    "id": "l38-spark-gloss-379",
+    "surface": "sesi",
+    "gloss": "session",
+    "context": "lendar belajar, dia mendapati satu sesi perbincangan kelas bertindih dengan syif pet",
+    "decision": "accept"
+  },
+  {
+    "id": "l39-spark-gloss-57",
+    "surface": "bulan depan",
+    "gloss": "next month",
+    "context": "annya sedang merancang kerja untuk bulan depan. Mereka perlu menyediakan bahan bagi satu be",
+    "decision": "accept"
+  },
+  {
+    "id": "l39-spark-gloss-363",
+    "surface": "akan",
+    "gloss": "will",
+    "context": "ang perlu ditulis serta siapa yang akan menyemak draf. Maya bercadang membaca dua ba",
+    "decision": "accept"
+  },
+  {
+    "id": "l39-spark-gloss-496",
+    "surface": "berniat",
+    "gloss": "intend",
+    "context": "dia menjawab soalan. Seorang rakan berniat menyediakan contoh latihan, tetapi dia hanya",
+    "decision": "accept"
+  },
+  {
+    "id": "l39-spark-gloss-702",
+    "surface": "akan",
+    "gloss": "will",
+    "context": " Jika bilik belum disahkan, mereka akan menyediakan pilihan tempat yang lain. Maya b",
+    "decision": "accept"
+  },
+  {
+    "id": "l39-spark-gloss-750",
+    "surface": "berharap",
+    "gloss": "hope",
+    "context": "kan pilihan tempat yang lain. Maya berharap semua orang dapat memberi maklum balas denga",
+    "decision": "accept"
+  },
+  {
+    "id": "l39-spark-gloss-805",
+    "surface": "segera",
+    "gloss": "soon or promptly",
+    "context": " dapat memberi maklum balas dengan segera apabila menerima jadual. Dia menulis keputus",
+    "decision": "accept"
+  },
+  {
+    "id": "l40-spark-gloss-240",
+    "surface": "supaya",
+    "gloss": "so that",
+    "context": "ahu menyemak konteks setiap contoh supaya penerangan mereka lebih jelas. Seorang rakan",
+    "decision": "accept"
+  },
+  {
+    "id": "l40-spark-gloss-381",
+    "surface": "mungkin",
+    "gloss": "possible or perhaps",
+    "context": "ana menjelaskan bahawa langkah itu mungkin menyebabkan mereka perlu membetulkan banyak ",
+    "decision": "accept"
+  },
+  {
+    "id": "l40-spark-gloss-408",
+    "surface": "perlu",
+    "gloss": "need",
+    "context": "kah itu mungkin menyebabkan mereka perlu membetulkan banyak ayat kemudian. Oleh itu, ",
+    "decision": "accept"
+  },
+  {
+    "id": "l40-spark-gloss-683",
+    "surface": "perlu",
+    "gloss": "need",
+    "context": "gingatkan bahawa setiap kesimpulan perlu disertakan sebab yang boleh diterangkan kepa",
+    "decision": "accept"
+  },
+  {
+    "id": "l40-spark-gloss-700",
+    "surface": "sebab",
+    "gloss": "reason",
+    "context": "setiap kesimpulan perlu disertakan sebab yang boleh diterangkan kepada pembaca. Kumpu",
+    "decision": "accept"
+  },
+  {
+    "id": "l40-spark-gloss-780",
+    "surface": "penting",
+    "gloss": "important",
+    "context": "Kumpulan itu mencatat perkara yang penting dan membezakan maklumat yang sudah pasti dar",
+    "decision": "accept"
+  },
+  {
+    "id": "l40-spark-gloss-876",
+    "surface": "sukar",
+    "gloss": "difficult",
+    "context": "aian mereka sendiri. Bahagian yang sukar ditulis sebagai soalan untuk dibincangkan se",
+    "decision": "accept"
+  },
+  {
+    "id": "l40-spark-gloss-1077",
+    "surface": "supaya",
+    "gloss": "so that",
+    "context": " dan menghantarnya kepada kumpulan supaya setiap orang tahu apa yang perlu disiapkan s",
+    "decision": "accept"
+  },
+  {
+    "id": "l40-spark-gloss-1111",
+    "surface": "perlu",
+    "gloss": "need",
+    "context": " supaya setiap orang tahu apa yang perlu disiapkan sebelum pertemuan seterusnya. Sele",
+    "decision": "accept"
+  },
+  {
+    "id": "l41-spark-gloss-911",
+    "surface": "sokongan",
+    "gloss": "support",
+    "context": "zlan mengucapkan terima kasih atas sokongan pasukan. Dia menyimpan catatan tentang tugas",
+    "decision": "accept"
+  },
+  {
+    "id": "l42-spark-gloss-18",
+    "surface": "laporan",
+    "gloss": "report",
+    "context": "Aisha menyediakan laporan ringkas sebelum menyerahkan kerja kepada pas",
+    "decision": "accept"
+  },
+  {
+    "id": "l42-spark-gloss-135",
+    "surface": "siap",
+    "gloss": "finished",
+    "context": "l dan memeriksa perkara yang sudah siap sejak pagi. Dua senarai telah disemak dan sa",
+    "decision": "accept"
+  },
+  {
+    "id": "l42-spark-gloss-193",
+    "surface": "sudah",
+    "gloss": "already",
+    "context": "narai telah disemak dan satu e-mel sudah dihantar kepada penyelaras. Namun jawapan te",
+    "decision": "accept"
+  },
+  {
+    "id": "l42-spark-gloss-266",
+    "surface": "masih",
+    "gloss": "still",
+    "context": "n jawapan tentang penggunaan bilik masih belum diterima. Aisha menandakan perkara itu",
+    "decision": "accept"
+  },
+  {
+    "id": "l42-spark-gloss-272",
+    "surface": "belum",
+    "gloss": "not yet",
+    "context": "pan tentang penggunaan bilik masih belum diterima. Aisha menandakan perkara itu sebag",
+    "decision": "accept"
+  },
+  {
+    "id": "l42-spark-gloss-325",
+    "surface": "belum",
+    "gloss": "not yet",
+    "context": "sha menandakan perkara itu sebagai belum selesai supaya pasukan seterusnya tahu apa y",
+    "decision": "accept"
+  },
+  {
+    "id": "l42-spark-gloss-539",
+    "surface": "sudah",
+    "gloss": "already",
+    "context": "anya sama ada kerja mencetak bahan sudah bermula. Aisha menjelaskan bahawa draf hampi",
+    "decision": "accept"
+  },
+  {
+    "id": "l42-spark-gloss-584",
+    "surface": "hampir",
+    "gloss": "nearly",
+    "context": "ula. Aisha menjelaskan bahawa draf hampir siap, tetapi nama dua peserta masih perlu di",
+    "decision": "accept"
+  },
+  {
+    "id": "l42-spark-gloss-591",
+    "surface": "siap",
+    "gloss": "finished",
+    "context": "sha menjelaskan bahawa draf hampir siap, tetapi nama dua peserta masih perlu disahka",
+    "decision": "accept"
+  },
+  {
+    "id": "l42-spark-gloss-621",
+    "surface": "masih",
+    "gloss": "still",
+    "context": "mpir siap, tetapi nama dua peserta masih perlu disahkan. Mereka bersetuju untuk menun",
+    "decision": "accept"
+  },
+  {
+    "id": "l42-spark-gloss-805",
+    "surface": "sudah",
+    "gloss": "already",
+    "context": "a dan membuang salinan jadual yang sudah lapuk daripada folder kerja bersama. Pada ak",
+    "decision": "accept"
+  },
+  {
+    "id": "l42-spark-gloss-886",
+    "surface": "laporan",
+    "gloss": "report",
+    "context": "a akhir waktu bertugas dia membaca laporan sekali lagi bersama rakannya. Mereka memasti",
+    "decision": "accept"
+  },
+  {
+    "id": "l42-spark-gloss-960",
+    "surface": "belum",
+    "gloss": "not yet",
+    "context": "ereka memastikan setiap tugas yang belum selesai mempunyai orang yang akan menghubung",
+    "decision": "accept"
+  },
+  {
+    "id": "l42-spark-gloss-1051",
+    "surface": "laporan",
+    "gloss": "report",
+    "context": "elaras. Aisha kemudian menyerahkan laporan dan menyimpan salinan catatan untuk perbinca",
+    "decision": "accept"
+  },
+  {
+    "id": "l42-spark-gloss-1187",
+    "surface": "belum",
+    "gloss": "not yet",
+    "context": " penjelasan tentang satu nama yang belum disahkan. Aisha menunjukkan catatan terakhir",
+    "decision": "accept"
+  },
+  {
+    "id": "l42-spark-gloss-1334",
+    "surface": "masih",
+    "gloss": "still",
+    "context": "enyelaras sekali lagi jika jawapan masih belum tiba sebelum waktu mencetak.",
+    "decision": "accept"
+  },
+  {
+    "id": "l42-spark-gloss-1340",
+    "surface": "belum",
+    "gloss": "not yet",
+    "context": "ras sekali lagi jika jawapan masih belum tiba sebelum waktu mencetak.",
+    "decision": "accept"
+  },
+  {
+    "id": "l43-spark-gloss-107",
+    "surface": "Penganjur",
+    "gloss": "organizer",
+    "context": "menyediakan acara membaca bersama. Penganjur membawa senarai tugas dan meminta setiap ora",
+    "decision": "accept"
+  },
+  {
+    "id": "l43-spark-gloss-195",
+    "surface": "sukarelawan",
+    "gloss": "volunteer",
+    "context": "ang memilih kerja yang sesuai. Ada sukarelawan yang menyusun kerusi, manakala yang lain men",
+    "decision": "accept"
+  },
+  {
+    "id": "l43-spark-gloss-464",
+    "surface": "tempat acara",
+    "gloss": "event venue",
+    "context": "n meja pendaftaran dan menerangkan tempat acara akan berlangsung. Amir menawarkan diri menja",
+    "decision": "accept"
+  },
+  {
+    "id": "l43-spark-gloss-944",
+    "surface": "acara",
+    "gloss": "event",
+    "context": "tuk dibincangkan kemudian. Selepas acara tamat, semua sukarelawan memeriksa dewan ber",
+    "decision": "accept"
+  },
+  {
+    "id": "l43-spark-gloss-963",
+    "surface": "sukarelawan",
+    "gloss": "volunteer",
+    "context": "mudian. Selepas acara tamat, semua sukarelawan memeriksa dewan bersama. Mereka mengumpulkan",
+    "decision": "accept"
+  },
+  {
+    "id": "l43-spark-gloss-1290",
+    "surface": "sukarelawan",
+    "gloss": "volunteer",
+    "context": "uar, dia menulis nama pada senarai sukarelawan dan bertanya sama ada buku yang dipinjam bol",
+    "decision": "accept"
+  },
+  {
+    "id": "l44-spark-gloss-161",
+    "surface": "datang",
+    "gloss": "come",
+    "context": "elepas pulang dari kerja. Dia mahu datang, tetapi belum pasti sama ada adiknya boleh m",
+    "decision": "accept"
+  },
+  {
+    "id": "l44-spark-gloss-349",
+    "surface": "datang",
+    "gloss": "come",
+    "context": "kelab membalas bahawa tetamu boleh datang apabila mempunyai masa lapang. Lina kemudian",
+    "decision": "accept"
+  },
+  {
+    "id": "l44-spark-gloss-489",
+    "surface": "menerima jemputan",
+    "gloss": "accept an invitation",
+    "context": " boleh keluar pada petang itu. Dia menerima jemputan tersebut dan bertanya sama ada perlu membawa",
+    "decision": "accept"
+  },
+  {
+    "id": "l44-spark-gloss-746",
+    "surface": "menolak jemputan",
+    "gloss": "decline an invitation",
+    "context": "t seorang kawan. Kawannya terpaksa menolak jemputan kerana perlu menemani keluarganya. Dia mengu",
+    "decision": "accept"
+  },
+  {
+    "id": "l45-spark-gloss-212",
+    "surface": "mendung",
+    "gloss": "cloudy",
+    "context": "eluar dari rumah, langit kelihatan mendung. Dia menyemak ramalan cuaca pada telefon dan",
+    "decision": "accept"
+  },
+  {
+    "id": "l45-spark-gloss-234",
+    "surface": "ramalan cuaca",
+    "gloss": "weather forecast",
+    "context": "it kelihatan mendung. Dia menyemak ramalan cuaca pada telefon dan membawa payung di dalam beg",
+    "decision": "accept"
+  },
+  {
+    "id": "l45-spark-gloss-273",
+    "surface": "payung",
+    "gloss": "umbrella",
+    "context": "lan cuaca pada telefon dan membawa payung di dalam beg. Di stesen, rakannya memberitah",
+    "decision": "accept"
+  },
+  {
+    "id": "l45-spark-gloss-732",
+    "surface": "hujan",
+    "gloss": "rain",
+    "context": "in bertiup kuat dan beberapa titis hujan mula turun. Mereka berjalan ke dewan sambil ",
+    "decision": "accept"
+  },
+  {
+    "id": "l45-spark-gloss-1033",
+    "surface": "hujan",
+    "gloss": "rain",
+    "context": " mendengar cerita bersama sehingga hujan berhenti. Selepas mengemas buku, Farah menye",
+    "decision": "accept"
+  },
+  {
+    "id": "l45-spark-gloss-1341",
+    "surface": "hujan",
+    "gloss": "rain",
+    "context": "stikan buku kekal kering pada hari hujan yang lain.",
+    "decision": "accept"
+  },
+  {
+    "id": "l46-spark-gloss-449",
+    "surface": "pilihan lain",
+    "gloss": "alternative",
+    "context": "ang dengan petugas sekolah tentang pilihan lain. Dewan sekolah mempunyai ruang yang cukup un",
+    "decision": "accept"
+  },
+  {
+    "id": "l46-spark-gloss-667",
+    "surface": "tempat baharu",
+    "gloss": "new venue",
+    "context": "ntar mesej kepada peserta. Selepas tempat baharu disahkan, dia menerangkan bahawa acara akan ",
+    "decision": "accept"
+  },
+  {
+    "id": "l46-spark-gloss-749",
+    "surface": "kerana cuaca",
+    "gloss": "due to weather",
+    "context": "acara akan diadakan di dalam dewan kerana cuaca. Dia menyertakan arah ke pintu masuk yang bo",
+    "decision": "accept"
+  },
+  {
+    "id": "l46-spark-gloss-1125",
+    "surface": "di luar",
+    "gloss": "outdoors",
+    "context": "di dewan dan meletakkan tanda arah di luar. Mereka memeriksa senarai peserta sekali lag",
+    "decision": "accept"
+  },
+  {
+    "id": "l47-spark-gloss-155",
+    "surface": "berehat",
+    "gloss": "rest",
+    "context": "erasa letih dan meminta izin untuk berehat sebentar. Ketua kumpulan menunjukkan ruang s",
+    "decision": "accept"
+  },
+  {
+    "id": "l47-spark-gloss-200",
+    "surface": "ruang senyap",
+    "gloss": "quiet space",
+    "context": "bentar. Ketua kumpulan menunjukkan ruang senyap di sebelah pejabat. Nabil duduk di situ dan ",
+    "decision": "accept"
+  },
+  {
+    "id": "l47-spark-gloss-267",
+    "surface": "rehat minum air",
+    "gloss": "water break",
+    "context": " Nabil duduk di situ dan mengambil rehat minum air sebelum kembali kepada kumpulannya. Seorang ",
+    "decision": "accept"
+  },
+  {
+    "id": "l47-spark-gloss-380",
+    "surface": "kurang sihat",
+    "gloss": "unwell",
+    "context": "iba memberitahu petugas bahawa dia kurang sihat dan mahu duduk. Petugas menunjukkan tempat y",
+    "decision": "accept"
+  },
+  {
+    "id": "l47-spark-gloss-496",
+    "surface": "memerlukan bantuan",
+    "gloss": "require help",
+    "context": "u dan bertanya sama ada tetamu itu memerlukan bantuan. Tetamu meminta petugas menghubungi ahli kel",
+    "decision": "accept"
+  },
+  {
+    "id": "l47-spark-gloss-708",
+    "surface": "pintu masuk yang mudah diakses",
+    "gloss": "accessible entrance",
+    "context": "eorang pengunjung bertanya tentang pintu masuk yang mudah diakses. Nabil menunjukkan pintu di sebelah kiri dew",
+    "decision": "accept"
+  },
+  {
+    "id": "l48-spark-gloss-114",
+    "surface": "penerangan",
+    "gloss": "description",
+    "context": "s pertemuan kelab. Petugas meminta penerangan tentang warna dan bentuk beg itu. Mei Ling m",
+    "decision": "accept"
+  },
+  {
+    "id": "l48-spark-gloss-268",
+    "surface": "lokasi",
+    "gloss": "location",
+    "context": "hitam. Dia juga memberikan butiran lokasi tempat dia duduk ketika pertemuan berlangsun",
+    "decision": "accept"
+  },
+  {
+    "id": "l48-spark-gloss-1231",
+    "surface": "lokasi",
+    "gloss": "location",
+    "context": "an nombor itu bersama nota tentang lokasi pejabat supaya mudah menghubungi petugas jik",
+    "decision": "accept"
+  },
+  {
+    "id": "l49-spark-gloss-31",
+    "surface": "peringatan",
+    "gloss": "reminder",
+    "context": "Ketua kelab membaca menghantar peringatan kepada ahli tentang acara sukarelawan pada p",
+    "decision": "accept"
+  },
+  {
+    "id": "l49-spark-gloss-109",
+    "surface": "peserta",
+    "gloss": "participant",
+    "context": "lawan pada pagi Sabtu. Dia meminta peserta mendaftar sebelum hari Khamis supaya pasukan",
+    "decision": "accept"
+  },
+  {
+    "id": "l49-spark-gloss-285",
+    "surface": "tempat berkumpul",
+    "gloss": "meeting point",
+    "context": " balasan, ketua menerangkan bahawa tempat berkumpul ialah di hadapan dewan sekolah. Masa mula di",
+    "decision": "accept"
+  },
+  {
+    "id": "l49-spark-gloss-334",
+    "surface": "Masa mula",
+    "gloss": "start time",
+    "context": "ul ialah di hadapan dewan sekolah. Masa mula ditetapkan pada pukul sembilan pagi dan akti",
+    "decision": "accept"
+  },
+  {
+    "id": "l49-spark-gloss-432",
+    "surface": "peserta",
+    "gloss": "participant",
+    "context": " tamat sebelum tengah hari. Setiap peserta diminta membawa botol air sendiri. Lina meny",
+    "decision": "accept"
+  },
+  {
+    "id": "l49-spark-gloss-654",
+    "surface": "peserta",
+    "gloss": "participant",
+    "context": " pendaftaran. Petugas membahagikan peserta kepada beberapa kumpulan kecil. Kumpulan Lin",
+    "decision": "accept"
+  },
+  {
+    "id": "l49-spark-gloss-678",
+    "surface": "kumpulan",
+    "gloss": "group",
+    "context": "mbahagikan peserta kepada beberapa kumpulan kecil. Kumpulan Lina membantu menyusun buku ",
+    "decision": "accept"
+  },
+  {
+    "id": "l49-spark-gloss-694",
+    "surface": "Kumpulan",
+    "gloss": "group",
+    "context": "ta kepada beberapa kumpulan kecil. Kumpulan Lina membantu menyusun buku untuk dibaca ber",
+    "decision": "accept"
+  },
+  {
+    "id": "l49-spark-gloss-765",
+    "surface": "Kumpulan",
+    "gloss": "group",
+    "context": " untuk dibaca bersama kanak-kanak. Kumpulan lain menyediakan tanda arah dan memeriksa la",
+    "decision": "accept"
+  },
+  {
+    "id": "l49-spark-gloss-844",
+    "surface": "peserta",
+    "gloss": "participant",
+    "context": "eriksa laluan masuk. Selepas semua peserta hadir, ketua mengulang rancangan supaya seti",
+    "decision": "accept"
+  },
+  {
+    "id": "l49-spark-gloss-899",
+    "surface": "kumpulan",
+    "gloss": "group",
+    "context": " mengulang rancangan supaya setiap kumpulan tahu tugas masing-masing. Ketika waktu rehat",
+    "decision": "accept"
+  },
+  {
+    "id": "l49-spark-gloss-1142",
+    "surface": "peserta",
+    "gloss": "participant",
+    "context": "gucapkan terima kasih kepada semua peserta dan meminta mereka menyemak mesej jika mahu ",
+    "decision": "accept"
+  },
+  {
+    "id": "l50-spark-gloss-134",
+    "surface": "perjalanan",
+    "gloss": "trip",
+    "context": " baru tiba bersama adiknya selepas perjalanan dengan kereta api dari utara. Petugas memint",
+    "decision": "accept"
+  },
+  {
+    "id": "l50-spark-gloss-226",
+    "surface": "tempahan",
+    "gloss": "booking",
+    "context": "nama yang digunakan semasa membuat tempahan. Lina menunjukkan mesej pengesahan di telefo",
+    "decision": "accept"
+  },
+  {
+    "id": "l50-spark-gloss-316",
+    "surface": "menginap",
+    "gloss": "stay overnight",
+    "context": "dan menerangkan bahawa mereka akan menginap selama tiga malam. Petugas menyemak maklumat",
+    "decision": "accept"
+  },
+  {
+    "id": "l50-spark-gloss-544",
+    "surface": "tetamu",
+    "gloss": "guest",
+    "context": "at bawah pada peta hotel. Katanya, tetamu boleh turun selepas pukul tujuh pagi. Lina k",
+    "decision": "accept"
+  },
+  {
+    "id": "l50-spark-gloss-626",
+    "surface": "daftar masuk",
+    "gloss": "check in",
+    "context": "na kemudian bertanya tentang waktu daftar masuk kerana mereka masih awal. Petugas menjelaska",
+    "decision": "accept"
+  },
+  {
+    "id": "l50-spark-gloss-977",
+    "surface": "kunci bilik",
+    "gloss": "room key",
+    "context": " kembali ke kaunter untuk menerima kunci bilik. Sebelum naik, dia bertanya bila perlu dafta",
+    "decision": "accept"
+  },
+  {
+    "id": "l50-spark-gloss-1028",
+    "surface": "daftar keluar",
+    "gloss": "check out",
+    "context": "elum naik, dia bertanya bila perlu daftar keluar pada hari terakhir. Adiknya mencatat waktu i",
+    "decision": "accept"
+  },
+  {
+    "id": "l51-spark-gloss-100",
+    "surface": "kaunter bantuan",
+    "gloss": "help desk",
+    "context": "da papan berlepas. Dia menghampiri kaunter bantuan dan menunjukkan tiket kepada petugas. Petuga",
+    "decision": "accept"
+  },
+  {
+    "id": "l51-spark-gloss-302",
+    "surface": "pengganti",
+    "gloss": "replacement",
+    "context": "ma ada dia boleh mendapatkan tiket pengganti untuk perjalanan pada waktu malam. Ketika pe",
+    "decision": "accept"
+  },
+  {
+    "id": "l51-spark-gloss-521",
+    "surface": "nombor rujukan",
+    "gloss": "reference number",
+    "context": "dia meletakkannya. Petugas meminta nombor rujukan laporan supaya dia boleh bertanya semula kem",
+    "decision": "accept"
+  },
+  {
+    "id": "l51-spark-gloss-982",
+    "surface": "lewat",
+    "gloss": "late",
+    "context": "uk menerangkan sebab dia akan tiba lewat. Dia turut menyimpan nombor kaunter itu seki",
+    "decision": "accept"
+  },
+  {
+    "id": "l52-spark-gloss-92",
+    "surface": "Minggu lepas",
+    "gloss": "last week",
+    "context": "itulisnya ketika berada di Melaka. Minggu lepas dia melawat sebuah muzium bersama sepupunya.",
+    "decision": "accept"
+  },
+  {
+    "id": "l52-spark-gloss-109",
+    "surface": "melawat",
+    "gloss": "visited",
+    "context": "berada di Melaka. Minggu lepas dia melawat sebuah muzium bersama sepupunya. Dalam catat",
+    "decision": "accept"
+  },
+  {
+    "id": "l52-spark-gloss-225",
+    "surface": "lebih awal",
+    "gloss": "earlier",
+    "context": "tang cara mereka bertemu di stesen lebih awal daripada waktu yang dijanjikan. Sepupunya me",
+    "decision": "accept"
+  },
+  {
+    "id": "l52-spark-gloss-387",
+    "surface": "melihat",
+    "gloss": "saw",
+    "context": " redup. Sepanjang perjalanan Farah melihat gerai kecil yang menjual buah dan beberapa k",
+    "decision": "accept"
+  },
+  {
+    "id": "l52-spark-gloss-777",
+    "surface": "kembali",
+    "gloss": "returned",
+    "context": " Selepas makan tengah hari, mereka kembali ke stesen. Di rumah, ibu bertanya apa yang b",
+    "decision": "accept"
+  },
+  {
+    "id": "l52-spark-gloss-828",
+    "surface": "berlaku",
+    "gloss": "happened",
+    "context": "n. Di rumah, ibu bertanya apa yang berlaku semasa lawatan itu dan siapa yang bersama Fa",
+    "decision": "accept"
+  },
+  {
+    "id": "l53-spark-gloss-87",
+    "surface": "sejak",
+    "gloss": "since",
+    "context": "aimana perjalanan kerjanya berubah sejak beberapa bulan yang lalu. Dulu dia selalu me",
+    "decision": "accept"
+  },
+  {
+    "id": "l53-spark-gloss-119",
+    "surface": "Dulu",
+    "gloss": "formerly",
+    "context": "ah sejak beberapa bulan yang lalu. Dulu dia selalu menaiki bas ke bandar kerana temp",
+    "decision": "accept"
+  },
+  {
+    "id": "l53-spark-gloss-265",
+    "surface": "sedang",
+    "gloss": "currently",
+    "context": " berpindah ke kawasan lain dan dia sedang mencuba beberapa laluan. Dia pernah ke kawas",
+    "decision": "accept"
+  },
+  {
+    "id": "l53-spark-gloss-430",
+    "surface": "baru sahaja",
+    "gloss": "just now",
+    "context": "jalan di sekitarnya. Pagi tadi dia baru sahaja tiba di stesen apabila menerima mesej bahawa",
+    "decision": "revise",
+    "finding": "G02-01",
+    "reason": "Pagi tadi places arrival in the past. Just now can imply the present.",
+    "suggestion": "just / had just"
+  },
+  {
+    "id": "l53-spark-gloss-668",
+    "surface": "selama",
+    "gloss": "for a duration",
+    "context": "setiap setengah jam. Nisa menunggu selama dua puluh minit sebelum bas datang. Dia berc",
+    "decision": "accept"
+  },
+  {
+    "id": "l53-spark-gloss-749",
+    "surface": "sehingga",
+    "gloss": "until",
+    "context": " bercadang untuk tinggal di bandar sehingga hari Ahad supaya boleh melawat seorang kawan",
+    "decision": "accept"
+  },
+  {
+    "id": "l53-spark-gloss-846",
+    "surface": "sejak",
+    "gloss": "since",
+    "context": "bengkel selesai. Kakaknya bertanya sejak bila jadual baharu itu digunakan. Nisa membu",
+    "decision": "accept"
+  },
+  {
+    "id": "l54-spark-gloss-12",
+    "surface": "ketika",
+    "gloss": "while",
+    "context": "Hujan turun ketika kumpulan itu sedang menunggu bas untuk mengh",
+    "decision": "accept"
+  },
+  {
+    "id": "l54-spark-gloss-263",
+    "surface": "Sementara itu",
+    "gloss": "meanwhile",
+    "context": "tuk memberitahu tentang kelewatan. Sementara itu, dua orang lagi menyemak laluan alternatif p",
+    "decision": "accept"
+  },
+  {
+    "id": "l54-spark-gloss-413",
+    "surface": "Namun begitu",
+    "gloss": "however",
+    "context": "i lebih dekat dengan perpustakaan. Namun begitu, mereka perlu berjalan sedikit jauh untuk sa",
+    "decision": "accept"
+  },
+  {
+    "id": "l54-spark-gloss-499",
+    "surface": "Selepas itu",
+    "gloss": "afterwards",
+    "context": "tuk sampai ke hentian yang sesuai. Selepas itu, mereka berbincang tentang pilihan yang pali",
+    "decision": "accept"
+  },
+  {
+    "id": "l54-spark-gloss-679",
+    "surface": "Ketika",
+    "gloss": "while",
+    "context": "bantunya sebelum bergerak bersama. Ketika mereka berjalan, penganjur menghantar mesej ",
+    "decision": "accept"
+  },
+  {
+    "id": "l54-spark-gloss-835",
+    "surface": "serta-merta",
+    "gloss": "immediately",
+    "context": "di perpustakaan membuka pintu sisi serta-merta apabila melihat kumpulan itu tiba. Akibatnya",
+    "decision": "accept"
+  },
+  {
+    "id": "l54-spark-gloss-882",
+    "surface": "Akibatnya",
+    "gloss": "as a result",
+    "context": "apabila melihat kumpulan itu tiba. Akibatnya, mereka dapat membawa kotak terus ke bilik m",
+    "decision": "accept"
+  },
+  {
+    "id": "l55-spark-gloss-423",
+    "surface": "bila sebenarnya",
+    "gloss": "when exactly",
+    "context": "waktu ketibaan, ahli lain bertanya bila sebenarnya mereka sampai. Dia membuka catatan di telefo",
+    "decision": "accept"
+  },
+  {
+    "id": "l55-spark-gloss-558",
+    "surface": "di mana sebenarnya",
+    "gloss": "where exactly",
+    "context": "elum tengah hari. Hakim ingin tahu di mana sebenarnya mereka bertemu dengan pemandu. Sara menunjuk",
+    "decision": "accept"
+  },
+  {
+    "id": "l55-spark-gloss-664",
+    "surface": "apa yang berlaku seterusnya",
+    "gloss": "what happened next",
+    "context": "si pada peta, kemudian menerangkan apa yang berlaku seterusnya. Seorang ahli menyangka mereka pergi ke tama",
+    "decision": "accept"
+  },
+  {
+    "id": "l55-spark-gloss-873",
+    "surface": "Dengan kata lain",
+    "gloss": "in other words",
+    "context": "jungi terletak di seberang sungai. Dengan kata lain, mereka perlu menyeberangi jambatan selepas ",
+    "decision": "accept"
+  },
+  {
+    "id": "l56-spark-gloss-192",
+    "surface": "Berdasarkan pengalaman saya",
+    "gloss": "in my experience",
+    "context": "i kawasan perumahan. Mei berkata, “Berdasarkan pengalaman saya, perjalanan lebih lancar jika kita bertolak ",
+    "decision": "accept"
+  },
+  {
+    "id": "l56-spark-gloss-347",
+    "surface": "Bagaimana pula dengan awak",
+    "gloss": "what about you",
+    "context": "n yang tinggal jauh dari hentian, “Bagaimana pula dengan awak?” Jiran itu menerangkan bahawa dia biasanya ",
+    "decision": "accept"
+  },
+  {
+    "id": "l56-spark-gloss-896",
+    "surface": "Boleh jelaskan",
+    "gloss": "could you explain",
+    "context": "san tentang pilihan pengangkutan. “Boleh jelaskan bagaimana peserta akan pulang selepas pertem",
+    "decision": "accept"
+  },
+  {
+    "id": "l57-spark-gloss-230",
+    "surface": "boleh",
+    "gloss": "can or may",
+    "context": "eberapa pen dan senarai ruang yang boleh digunakan. Nadia meminta mereka menulis nama",
+    "decision": "accept"
+  },
+  {
+    "id": "l57-spark-gloss-339",
+    "surface": "boleh",
+    "gloss": "can or may",
+    "context": "g pengunjung bertanya sama ada dia boleh membawa rakannya pada minggu depan. Nadia me",
+    "decision": "accept"
+  },
+  {
+    "id": "l57-spark-gloss-367",
+    "surface": "minggu depan",
+    "gloss": "next week",
+    "context": "da dia boleh membawa rakannya pada minggu depan. Nadia menerangkan bahawa pendaftaran dibuat",
+    "decision": "accept"
+  },
+  {
+    "id": "l57-spark-gloss-428",
+    "surface": "kedai",
+    "gloss": "shop",
+    "context": "ngkan bahawa pendaftaran dibuat di kedai kecil sebelah dewan untuk sesi petang itu. D",
+    "decision": "accept"
+  },
+  {
+    "id": "l57-spark-gloss-490",
+    "surface": "perlahan-lahan",
+    "gloss": "slowly",
+    "context": "ntuk sesi petang itu. Dia bercakap perlahan-lahan sambil menunjukkan pintu masuk pada peta. Pe",
+    "decision": "accept"
+  },
+  {
+    "id": "l57-spark-gloss-524",
+    "surface": "pintu masuk",
+    "gloss": "entrance",
+    "context": " perlahan-lahan sambil menunjukkan pintu masuk pada peta. Pengunjung yang seorang lagi mahu",
+    "decision": "accept"
+  },
+  {
+    "id": "l57-spark-gloss-676",
+    "surface": "beg-beg",
+    "gloss": "bags",
+    "context": "nding dan meminta mereka menyimpan beg-beg di situ supaya laluan tidak sempit. Seorang ",
+    "decision": "accept"
+  },
+  {
+    "id": "l57-spark-gloss-1175",
+    "surface": "minggu depan",
+    "gloss": "next week",
+    "context": "an maklumat dengan jadual aktiviti minggu depan. Nadia meminta pengunjung memeriksa jadual t",
+    "decision": "accept"
+  },
+  {
+    "id": "l58-spark-gloss-161",
+    "surface": "saya pesan",
+    "gloss": "I order",
+    "context": "tuk memilih bekalan. Rina berkata, saya pesan nasi untuk dua orang, lalu bertanya siapa ya",
+    "decision": "accept"
+  },
+  {
+    "id": "l58-spark-gloss-252",
+    "surface": "lebih suka",
+    "gloss": "prefer",
+    "context": "g mahu makanan lain. Seorang rakan lebih suka membawa buah dari rumah. Penjual menerangkan",
+    "decision": "accept"
+  },
+  {
+    "id": "l58-spark-gloss-377",
+    "surface": "tunai",
+    "gloss": "cash",
+    "context": "ma ada mereka mahu membayar secara tunai. Mereka membahagikan bayaran sebelum berjala",
+    "decision": "accept"
+  },
+  {
+    "id": "l58-spark-gloss-420",
+    "surface": "berjalan kaki",
+    "gloss": "walk on foot",
+    "context": "ereka membahagikan bayaran sebelum berjalan kaki ke tempat pertemuan. Di situ, seorang rakan ",
+    "decision": "accept"
+  },
+  {
+    "id": "l58-spark-gloss-656",
+    "surface": "tengah malam",
+    "gloss": "midnight",
+    "context": "eorang rakan yang bekerja sehingga tengah malam meminta mereka menghubunginya selepas dia be",
+    "decision": "accept"
+  },
+  {
+    "id": "l58-spark-gloss-736",
+    "surface": "membatalkan temu janji",
+    "gloss": "cancel an appointment",
+    "context": "lepas dia berehat. Rina tidak mahu membatalkan temu janji tanpa memberitahu semua orang. Dia menulis r",
+    "decision": "accept"
+  },
+  {
+    "id": "l58-spark-gloss-828",
+    "surface": "laporan",
+    "gloss": "report",
+    "context": " menulis ringkasan keputusan untuk laporan ringkas kepada ketua kumpulan. Mereka berset",
+    "decision": "accept"
+  },
+  {
+    "id": "l58-spark-gloss-1122",
+    "surface": "berjalan kaki",
+    "gloss": "walk on foot",
+    "context": "berteduh yang mudah dicapai dengan berjalan kaki. Rina meminta setiap orang membawa bekas air",
+    "decision": "accept"
+  },
+  {
+    "id": "l59-spark-gloss-127",
+    "surface": "mencari",
+    "gloss": "look for",
+    "context": "datang untuk meminta pembaikan dan mencari resit pembelian dalam begnya. Dia menemui du",
+    "decision": "accept"
+  },
+  {
+    "id": "l59-spark-gloss-258",
+    "surface": "lebih kecil",
+    "gloss": "smaller",
+    "context": " meminta Farid memilih kertas yang lebih kecil dan membaca tarikh pada bahagian atas. Harga",
+    "decision": "accept"
+  },
+  {
+    "id": "l59-spark-gloss-368",
+    "surface": "lima puluh sen",
+    "gloss": "fifty sen",
+    "context": "tera sebagai dua belas ringgit dan lima puluh sen. Mereka menyemak nombor rujukan bersama-sama",
+    "decision": "accept"
+  },
+  {
+    "id": "l59-spark-gloss-484",
+    "surface": "bersetuju dengan harga",
+    "gloss": "agree with the price",
+    "context": "kos jahitan tambahan sebelum Farid bersetuju dengan harga tersebut. Farid juga bertanya sama ada mesin",
+    "decision": "accept"
+  },
+  {
+    "id": "l59-spark-gloss-578",
+    "surface": "masih berfungsi",
+    "gloss": "still works",
+    "context": "da mesin jahit lama di sudut kedai masih berfungsi. Pekerja menjawab bahawa mesin itu digunakan",
+    "decision": "accept"
+  },
+  {
+    "id": "l59-spark-gloss-718",
+    "surface": "cara bayaran",
+    "gloss": "payment method",
+    "context": ", Farid meminta penjelasan tentang cara bayaran yang diterima. Selepas membuat bayaran, dia ",
+    "decision": "accept"
+  },
+  {
+    "id": "l59-spark-gloss-841",
+    "surface": "laporan",
+    "gloss": "report",
+    "context": "catatan pembaikan. Pekerja menulis laporan ringkas tentang bahagian yang perlu dijahit ",
+    "decision": "accept"
+  },
+  {
+    "id": "l60-spark-gloss-105",
+    "surface": "lewat",
+    "gloss": "late",
+    "context": "j daripada seorang rakan. Dia tiba lewat kerana perlu menukar kereta di stesen sebelu",
+    "decision": "accept"
+  },
+  {
+    "id": "l60-spark-gloss-199",
+    "surface": "lebih awal",
+    "gloss": "earlier",
+    "context": "a mencadangkan supaya kami bertemu lebih awal pada hari berikutnya untuk melihat tempat ya",
+    "decision": "accept"
+  },
+  {
+    "id": "l60-spark-gloss-280",
+    "surface": "Dulu",
+    "gloss": "formerly",
+    "context": "tempat yang belum sempat dilawati. Dulu kami selalu merancang perjalanan melalui pan",
+    "decision": "accept"
+  },
+  {
+    "id": "l60-spark-gloss-448",
+    "surface": "Akibatnya",
+    "gloss": "as a result",
+    "context": "lan tersalah membaca nombor bilik. Akibatnya, dia menunggu di tingkat yang berbeza. Saya ",
+    "decision": "accept"
+  },
+  {
+    "id": "l60-spark-gloss-563",
+    "surface": "Dengan kata lain",
+    "gloss": "in other words",
+    "context": "tikan nombor bilik pada kad betul. Dengan kata lain, kita perlu menyemak nombor pada kad sebelum",
+    "decision": "accept"
+  },
+  {
+    "id": "l60-spark-gloss-726",
+    "surface": "Saya kurang bersetuju",
+    "gloss": "I disagree politely",
+    "context": "ul di ruang masuk selepas sarapan. Saya kurang bersetuju dengan masa itu kerana kaunter hanya dibuka ",
+    "decision": "accept"
+  },
+  {
+    "id": "l60-spark-gloss-888",
+    "surface": "bagasi",
+    "gloss": "luggage",
+    "context": " membolehkan semua orang mengambil bagasi dahulu. Sebelum pulang, kami menceritakan se",
+    "decision": "accept"
+  },
+  {
+    "id": "l60-spark-gloss-1134",
+    "surface": "sukar",
+    "gloss": "difficult",
+    "context": "erbualan seterusnya. Pada mulanya, sukar untuk menentukan tempat berkumpul kerana dua",
+    "decision": "accept"
+  }
+]

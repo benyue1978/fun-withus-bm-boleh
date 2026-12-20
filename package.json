@@ -12,14 +12,14 @@
     "dev": "vite",
     "build": "tsc -b --pretty false && vite build",
     "preview": "vite preview --host 127.0.0.1",
-    "lint": "eslint src && eslint scripts/evaluation-manifest.mjs scripts/arc03-conformance.mjs tests/content-schema/v1.2-contract.test.mjs scripts/build-arc03-fixtures.mjs tests/content-schema/arc03-contract.test.mjs tools/content-audit/audit.mjs tools/content-audit/cli.mjs tests/content-audit-qa01.test.mjs tests/domain/response-evaluator.test.mjs",
+    "lint": "eslint src && eslint scripts/evaluation-manifest.mjs scripts/arc03-conformance.mjs tests/content-schema/v1.2-contract.test.mjs scripts/build-arc03-fixtures.mjs tests/content-schema/arc03-contract.test.mjs tools/content-audit/audit.mjs tools/content-audit/cli.mjs tests/content-audit-qa01.test.mjs tests/domain/response-evaluator.test.mjs && eslint scripts/production-pack.mjs scripts/build-release-*.mjs scripts/verify-release-packet-01.mjs tests/agent-edit-01-candidate.test.mjs tests/release-*.test.mjs",
     "typecheck": "tsc -b --pretty false",
-    "unit": "vitest run && node --test tests/content-schema/validator.test.mjs tests/content-schema/v1.2-contract.test.mjs tests/content-schema/arc03-contract.test.mjs tests/content-audit-qa01.test.mjs tests/domain/response-evaluator.test.mjs",
+    "unit": "vitest run && node --test tests/content-schema/validator.test.mjs tests/content-schema/v1.2-contract.test.mjs tests/content-schema/arc03-contract.test.mjs tests/content-audit-qa01.test.mjs tests/domain/response-evaluator.test.mjs tests/agent-edit-01-candidate.test.mjs tests/release-dialogue-fix-01.test.mjs tests/release-gloss-fix-01.test.mjs tests/release-scaffold-fix-01.test.mjs tests/release-successor-01.test.mjs tests/release-successor-runtime.test.mjs tests/release-reviewed-01.test.mjs",
     "content-audit": "node tools/content-audit/cli.mjs",
     "schema:validate": "node scripts/schema-validate.mjs",
     "template:fixtures:arc03": "node scripts/build-arc03-fixtures.mjs",
     "template:conformance:arc03": "node scripts/arc03-conformance.mjs",
-    "browser-smoke": "playwright test"
+    "browser-smoke": "playwright test && BM_TEST_RELEASE_SUCCESSOR_01=1 playwright test -c playwright.release-successor-01.config.ts"
   },
   "dependencies": {
     "moment-timezone": "0.6.6",

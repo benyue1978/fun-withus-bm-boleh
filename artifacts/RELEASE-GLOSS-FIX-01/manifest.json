@@ -1,0 +1,20 @@
+{
+  "formatVersion": 1,
+  "issue": 437,
+  "status": "internal-proposed-correction",
+  "independentRecheck": "pending",
+  "inputs": {
+    "artifacts/AGENT-EDIT-01/candidate/manifest.json": "f1d0e0b06f865614c587fe151c18f6936dba9604b1dc796d9569d5d5bf732334",
+    "artifacts/AGENT-EDIT-01/candidate/pack.json": "f46dc73f420faf8a8b41062fea3b793cd0b100862fc5266c262f606352698bf5",
+    "artifacts/AGENT-EDIT-01/candidate/projection.json": "416ef48e56ac15b55e086af0ccba52df90c2ca3335c95cd67f1556ecce54197e",
+    "artifacts/AGENT-EDIT-01/candidate/gloss-plan.json": "7c9049c128055c473a628c35f5d363b01f237399764748564c85624332b493a7",
+    "artifacts/AGENT-EDIT-01/candidate/gloss-decisions.json": "b1f605d5c41fcc7c17bdc97d7804661b4c8630a2a1a54abd8a06c6ab8889c453",
+    "artifacts/RELEASE-GLOSS-REVIEW-01/l01-l30.json": "9a0f1f7b1568c5e9bdf4bf76e16018f8e8e96e0b9521dd142929dc10ab0f5820",
+    "artifacts/RELEASE-GLOSS-REVIEW-02/decisions.json": "bebef097fe9ac7b9fe0ee868ebd5f10732612006e48af5e40195e6bd40228d95"
+  },
+  "outputs": {
+    "artifacts/RELEASE-GLOSS-FIX-01/gloss-plan.json": "08d0f6108a0e8ff0d6560de5feaecee8eb913180adc79e98bb02921ecf31ab83",
+    "artifacts/RELEASE-GLOSS-FIX-01/gloss-decisions.json": "f82fe259dee2f8c78360b75ea580f6d1df4143cbde7b1198b80263694e8c961f",
+    "artifacts/RELEASE-GLOSS-FIX-01/reviewed-projection.json": "099f9cb38fafed9725320605bceda35f5a8a31584227912b7a67640333b4de2b"
+  }
+}

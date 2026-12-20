@@ -1,0 +1,86 @@
+{
+  "formatVersion": 1,
+  "issue": 437,
+  "status": "internal-review-required",
+  "packVersion": "1.3.6",
+  "contentChecksum": "5e7ff8f67fbef347bfef87cbb0d327a0484599d06613d10b24195bd210be2cdb",
+  "inputs": [
+    {
+      "path": "artifacts/AGENT-EDIT-01/candidate/manifest.json",
+      "sha256": "f1d0e0b06f865614c587fe151c18f6936dba9604b1dc796d9569d5d5bf732334"
+    },
+    {
+      "path": "artifacts/RELEASE-GLOSS-FIX-01/reviewed-projection.json",
+      "sha256": "099f9cb38fafed9725320605bceda35f5a8a31584227912b7a67640333b4de2b"
+    },
+    {
+      "path": "artifacts/RELEASE-DIALOGUE-FIX-01/dialogue-practice.json",
+      "sha256": "bd4c839341ae58ec6e30a8c99202ac6478c481a3ddf43c619e8493fb1b3ba66d"
+    },
+    {
+      "path": "content/learner-copy/lesson-support.agent-edit-01.v1.json",
+      "sha256": "3a1dc27d42c6d8a0d89c4eec90d1b5735e7ce25cfaac076bc60d75de835c41e3"
+    }
+  ],
+  "pendingIndependentReview": {
+    "glossIds": [
+      "l24-spark-gloss-319",
+      "l24-spark-gloss-804",
+      "l53-spark-gloss-430"
+    ],
+    "dialogue": [
+      "l50/start/choices/0"
+    ]
+  },
+  "decisionBinding": "Unchanged complete span and full story body verified mechanically. Prior decisions retain original reviewer identity.",
+  "files": [
+    {
+      "name": "pack.json",
+      "sha256": "7ea285c545cef43fe03872cc0d1cf77718de9b446516f3554f848538c50a6e2e"
+    },
+    {
+      "name": "projection.json",
+      "sha256": "8698ccf058698a0ca8fbc43031420c1cb581c10a53bfd6c98242931c3535dec3"
+    },
+    {
+      "name": "evaluator.json",
+      "sha256": "755e4fb46b7887b0b50769b2f62aaed58963b3a6b58d0226e6a12be0c326a5ca"
+    },
+    {
+      "name": "word-challenges.json",
+      "sha256": "3efb08ace11197253dc24e0b66865b8d50dfe0f543eece7df86e4997a671ebc8"
+    },
+    {
+      "name": "morphology-practice.json",
+      "sha256": "f7f3e57c6830daa2a917c2ca1afba3ae090f8fbebb47d61147507f35dae584e6"
+    },
+    {
+      "name": "dialogue-practice.json",
+      "sha256": "40f25ea2cd4c4358800fe80a6dafd2346e6ecd86619bec5eddd137e0f93ef9f4"
+    },
+    {
+      "name": "credits.json",
+      "sha256": "edda4bfaabb6b81634edb998f5ac4290569d4df98211748764f544935d62115c"
+    },
+    {
+      "name": "gloss-plan.json",
+      "sha256": "b403e3051a57f4ef61e2c71ac00763b2b137176bb9d0a661badc87505a7f5ed3"
+    },
+    {
+      "name": "gloss-decisions.json",
+      "sha256": "fa0ea5808de47ea29c0b427026b5468370dd79b32172f10e9d8ef5fcfe3d15cb"
+    },
+    {
+      "name": "reviewed-projection.json",
+      "sha256": "5e61b301bb4074311f8339d4c3cd3c4f1f5b742382030162acb8293c10d18d4c"
+    },
+    {
+      "name": "audit.json",
+      "sha256": "b719c34821ce7633aaa399d5d857bac33ddbde903ad3a716d1eac837fb05c6ce"
+    }
+  ],
+  "support": {
+    "path": "content/learner-copy/lesson-support.release-successor-01.v1.json",
+    "sha256": "5b695410e9166339335ec9812110cf5bd9570de61b2464ef4a3fe9df17dc9d5b"
+  }
+}

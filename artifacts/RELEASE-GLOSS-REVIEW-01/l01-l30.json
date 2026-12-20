@@ -1,0 +1,2542 @@
+{
+  "scope": "L01–L30 gloss meaning and local context only",
+  "actor": "gloss_review",
+  "runId": "unavailable",
+  "skillSha256": "b052f67d711a3b8e0e19b047fa8060cecba4b25f65b47cf372372578ef6c3563",
+  "files": {
+    "gloss-plan": "7c9049c128055c473a628c35f5d363b01f237399764748564c85624332b493a7",
+    "gloss-decisions": "b1f605d5c41fcc7c17bdc97d7804661b4c8630a2a1a54abd8a06c6ab8889c453",
+    "pack": "f46dc73f420faf8a8b41062fea3b793cd0b100862fc5266c262f606352698bf5",
+    "projection": "416ef48e56ac15b55e086af0ccba52df90c2ca3335c95cd67f1556ecce54197e",
+    "manifest": "f1d0e0b06f865614c587fe151c18f6936dba9604b1dc796d9569d5d5bf732334"
+  },
+  "count": 278,
+  "records": [
+    {
+      "id": "l01-spark-gloss-221",
+      "surface": "Selamat malam",
+      "gloss": "evening greeting",
+      "context": "etakkan penyiram di tepi pasu lalu berjalan ke pagar. “Selamat malam. Saya Lina,” katanya. Perempuan itu tersenyum dan memp",
+      "exactSpan": true,
+      "bodyHash": "51ec80c49c529dc217556f4c0bb4efdad9474bb7e5b23972475afbd8874e9e10",
+      "decision": "accept"
+    },
+    {
+      "id": "l01-spark-gloss-489",
+      "surface": "terima kasih",
+      "gloss": "thank you",
+      "context": "air kosong kerana cuaca agak panas. Mariam mengucapkan terima kasih dan menerima segelas air. Ketika mereka berbual, adik ",
+      "exactSpan": true,
+      "bodyHash": "51ec80c49c529dc217556f4c0bb4efdad9474bb7e5b23972475afbd8874e9e10",
+      "decision": "accept"
+    },
+    {
+      "id": "l02-spark-gloss-40",
+      "surface": "nama",
+      "gloss": "name",
+      "context": "Di pusat komuniti, Amir menyediakan kad nama untuk peserta kelas membaca. Setiap orang diminta menu",
+      "exactSpan": true,
+      "bodyHash": "5b54160cc5001fa96a6651efe9acf00a043718e3dddac271582e496ffcaf613b",
+      "decision": "accept"
+    },
+    {
+      "id": "l02-spark-gloss-103",
+      "surface": "nama",
+      "gloss": "name",
+      "context": "uk peserta kelas membaca. Setiap orang diminta menulis nama pada kad sendiri. Seorang peserta yang baru tiba berhe",
+      "exactSpan": true,
+      "bodyHash": "5b54160cc5001fa96a6651efe9acf00a043718e3dddac271582e496ffcaf613b",
+      "decision": "accept"
+    },
+    {
+      "id": "l02-spark-gloss-281",
+      "surface": "Nama",
+      "gloss": "name",
+      "context": "mir menghulurkan pen lain dan memperkenalkan dirinya. “Nama saya Amir. Awak boleh guna pen ini dahulu.” Peserta it",
+      "exactSpan": true,
+      "bodyHash": "5b54160cc5001fa96a6651efe9acf00a043718e3dddac271582e496ffcaf613b",
+      "decision": "accept"
+    },
+    {
+      "id": "l02-spark-gloss-297",
+      "surface": "Awak",
+      "gloss": "you",
+      "context": " pen lain dan memperkenalkan dirinya. “Nama saya Amir. Awak boleh guna pen ini dahulu.” Peserta itu menulis nama S",
+      "exactSpan": true,
+      "bodyHash": "5b54160cc5001fa96a6651efe9acf00a043718e3dddac271582e496ffcaf613b",
+      "decision": "accept"
+    },
+    {
+      "id": "l02-spark-gloss-350",
+      "surface": "nama",
+      "gloss": "name",
+      "context": ". Awak boleh guna pen ini dahulu.” Peserta itu menulis nama Siti pada kadnya. Dia datang dari sebuah bandar yang b",
+      "exactSpan": true,
+      "bodyHash": "5b54160cc5001fa96a6651efe9acf00a043718e3dddac271582e496ffcaf613b",
+      "decision": "accept"
+    },
+    {
+      "id": "l02-spark-gloss-384",
+      "surface": "dari",
+      "gloss": "from",
+      "context": " Peserta itu menulis nama Siti pada kadnya. Dia datang dari sebuah bandar yang belum pernah dikunjungi Amir. Apabi",
+      "exactSpan": true,
+      "bodyHash": "5b54160cc5001fa96a6651efe9acf00a043718e3dddac271582e496ffcaf613b",
+      "decision": "accept"
+    },
+    {
+      "id": "l02-spark-gloss-460",
+      "surface": "dari",
+      "gloss": "from",
+      "context": "ng belum pernah dikunjungi Amir. Apabila Amir bertanya dari mana dia datang, Siti menyebut nama bandar itu dan neg",
+      "exactSpan": true,
+      "bodyHash": "5b54160cc5001fa96a6651efe9acf00a043718e3dddac271582e496ffcaf613b",
+      "decision": "accept"
+    },
+    {
+      "id": "l02-spark-gloss-496",
+      "surface": "nama",
+      "gloss": "name",
+      "context": "bila Amir bertanya dari mana dia datang, Siti menyebut nama bandar itu dan negaranya. Seorang lagi peserta duduk d",
+      "exactSpan": true,
+      "bodyHash": "5b54160cc5001fa96a6651efe9acf00a043718e3dddac271582e496ffcaf613b",
+      "decision": "accept"
+    },
+    {
+      "id": "l02-spark-gloss-656",
+      "surface": "nama",
+      "gloss": "name",
+      "context": "emperkenalkan diri sebelum kelas bermula. Siti membaca nama pada kad baharu itu dan berkata bahawa dia gembira ber",
+      "exactSpan": true,
+      "bodyHash": "5b54160cc5001fa96a6651efe9acf00a043718e3dddac271582e496ffcaf613b",
+      "decision": "accept"
+    },
+    {
+      "id": "l02-spark-gloss-916",
+      "surface": "dari",
+      "gloss": "from",
+      "context": "lupa membawa kadnya ke tempat duduk. Amir memanggilnya dari meja pendaftaran dan menyerahkan kad itu. Mereka memil",
+      "exactSpan": true,
+      "bodyHash": "5b54160cc5001fa96a6651efe9acf00a043718e3dddac271582e496ffcaf613b",
+      "decision": "accept"
+    },
+    {
+      "id": "l02-spark-gloss-1090",
+      "surface": "nama",
+      "gloss": "name",
+      "context": "ada papan. Sebelum sesi tamat, setiap peserta menyebut nama sendiri sekali lagi. Kali ini Amir dapat mengingati na",
+      "exactSpan": true,
+      "bodyHash": "5b54160cc5001fa96a6651efe9acf00a043718e3dddac271582e496ffcaf613b",
+      "decision": "accept"
+    },
+    {
+      "id": "l02-spark-gloss-1147",
+      "surface": "nama",
+      "gloss": "name",
+      "context": "ma sendiri sekali lagi. Kali ini Amir dapat mengingati nama orang yang duduk di sebelah Siti. Selepas kelas, Siti ",
+      "exactSpan": true,
+      "bodyHash": "5b54160cc5001fa96a6651efe9acf00a043718e3dddac271582e496ffcaf613b",
+      "decision": "accept"
+    },
+    {
+      "id": "l03-spark-gloss-160",
+      "surface": "guru",
+      "gloss": "teacher",
+      "context": " dari kelas minggu lalu. Dalam gambar pertama, seorang guru berdiri di hadapan meja dengan tiga orang pelajar. Far",
+      "exactSpan": true,
+      "bodyHash": "622574b14a633ad6a88dc4d8c047c7a390272de153c368334b4cd23509774b98",
+      "decision": "accept"
+    },
+    {
+      "id": "l03-spark-gloss-201",
+      "surface": "orang",
+      "gloss": "person",
+      "context": "tama, seorang guru berdiri di hadapan meja dengan tiga orang pelajar. Farah menunjuk kepada lelaki yang memegang be",
+      "exactSpan": true,
+      "bodyHash": "622574b14a633ad6a88dc4d8c047c7a390272de153c368334b4cd23509774b98",
+      "decision": "accept"
+    },
+    {
+      "id": "l03-spark-gloss-207",
+      "surface": "pelajar",
+      "gloss": "student",
+      "context": "seorang guru berdiri di hadapan meja dengan tiga orang pelajar. Farah menunjuk kepada lelaki yang memegang berus. Dia",
+      "exactSpan": true,
+      "bodyHash": "622574b14a633ad6a88dc4d8c047c7a390272de153c368334b4cd23509774b98",
+      "decision": "accept"
+    },
+    {
+      "id": "l03-spark-gloss-276",
+      "surface": "kawan",
+      "gloss": "friend",
+      "context": " menunjuk kepada lelaki yang memegang berus. Dia ialah kawan Farah yang membantu menyediakan bahan. Di belakangnya ",
+      "exactSpan": true,
+      "bodyHash": "622574b14a633ad6a88dc4d8c047c7a390272de153c368334b4cd23509774b98",
+      "decision": "accept"
+    },
+    {
+      "id": "l03-spark-gloss-354",
+      "surface": "pelajar",
+      "gloss": "student",
+      "context": "tu menyediakan bahan. Di belakangnya kelihatan seorang pelajar sedang memilih warna. Rakan Farah bertanya siapa orang",
+      "exactSpan": true,
+      "bodyHash": "622574b14a633ad6a88dc4d8c047c7a390272de153c368334b4cd23509774b98",
+      "decision": "accept"
+    },
+    {
+      "id": "l03-spark-gloss-411",
+      "surface": "orang",
+      "gloss": "person",
+      "context": "lajar sedang memilih warna. Rakan Farah bertanya siapa orang yang berdiri dekat pintu. Farah mencari nama pada sena",
+      "exactSpan": true,
+      "bodyHash": "622574b14a633ad6a88dc4d8c047c7a390272de153c368334b4cd23509774b98",
+      "decision": "accept"
+    },
+    {
+      "id": "l03-spark-gloss-494",
+      "surface": "orang itu",
+      "gloss": "that person",
+      "context": "tu. Farah mencari nama pada senarai ahli dan mendapati orang itu ialah guru yang mengajar kelas petang. Mereka memilih ",
+      "exactSpan": true,
+      "bodyHash": "622574b14a633ad6a88dc4d8c047c7a390272de153c368334b4cd23509774b98",
+      "decision": "accept"
+    },
+    {
+      "id": "l03-spark-gloss-510",
+      "surface": "guru",
+      "gloss": "teacher",
+      "context": "i nama pada senarai ahli dan mendapati orang itu ialah guru yang mengajar kelas petang. Mereka memilih gambar kedu",
+      "exactSpan": true,
+      "bodyHash": "622574b14a633ad6a88dc4d8c047c7a390272de153c368334b4cd23509774b98",
+      "decision": "accept"
+    },
+    {
+      "id": "l03-spark-gloss-607",
+      "surface": "orang",
+      "gloss": "person",
+      "context": "milih gambar kedua untuk dipamerkan kerana wajah semua orang lebih jelas. Dalam gambar itu, orang ramai sedang meli",
+      "exactSpan": true,
+      "bodyHash": "622574b14a633ad6a88dc4d8c047c7a390272de153c368334b4cd23509774b98",
+      "decision": "accept",
+      "finding": {
+        "severity": "S3",
+        "reason": "Semua orang means everyone/all the people. “Person” is dictionary singular; prefer “people” here.",
+        "disposition": "optional"
+      }
+    },
+    {
+      "id": "l03-spark-gloss-644",
+      "surface": "orang",
+      "gloss": "person",
+      "context": "erana wajah semua orang lebih jelas. Dalam gambar itu, orang ramai sedang melihat hasil lukisan di atas meja. Seora",
+      "exactSpan": true,
+      "bodyHash": "622574b14a633ad6a88dc4d8c047c7a390272de153c368334b4cd23509774b98",
+      "decision": "accept",
+      "finding": {
+        "severity": "S3",
+        "reason": "Orang ramai means the crowd/the public. Prefer “people” or “crowd” in this occurrence.",
+        "disposition": "optional"
+      }
+    },
+    {
+      "id": "l03-spark-gloss-741",
+      "surface": "orang",
+      "gloss": "person",
+      "context": "i atas meja. Seorang ahli meminta Farah mengenal pasti orang di sebelah kanan. Farah menunjuk kepada orang itu dan ",
+      "exactSpan": true,
+      "bodyHash": "622574b14a633ad6a88dc4d8c047c7a390272de153c368334b4cd23509774b98",
+      "decision": "accept"
+    },
+    {
+      "id": "l03-spark-gloss-787",
+      "surface": "orang itu",
+      "gloss": "that person",
+      "context": "al pasti orang di sebelah kanan. Farah menunjuk kepada orang itu dan menerangkan tugasnya pada hari tersebut. Mereka me",
+      "exactSpan": true,
+      "bodyHash": "622574b14a633ad6a88dc4d8c047c7a390272de153c368334b4cd23509774b98",
+      "decision": "accept"
+    },
+    {
+      "id": "l03-spark-gloss-947",
+      "surface": "guru",
+      "gloss": "teacher",
+      "context": "katkan gambar pada papan. Farah menyemak ejaan bersama guru supaya tiada nama tertukar. Apabila seorang pelawat da",
+      "exactSpan": true,
+      "bodyHash": "622574b14a633ad6a88dc4d8c047c7a390272de153c368334b4cd23509774b98",
+      "decision": "accept"
+    },
+    {
+      "id": "l03-spark-gloss-1012",
+      "surface": "dia",
+      "gloss": "he or she",
+      "context": "a tiada nama tertukar. Apabila seorang pelawat datang, dia menunjuk kepada gambar yang paling dekat dan bertanya ",
+      "exactSpan": true,
+      "bodyHash": "622574b14a633ad6a88dc4d8c047c7a390272de153c368334b4cd23509774b98",
+      "decision": "accept"
+    },
+    {
+      "id": "l03-spark-gloss-1078",
+      "surface": "orang ini",
+      "gloss": "this person",
+      "context": "k kepada gambar yang paling dekat dan bertanya tentang orang ini. Farah memperkenalkan pelajar itu melalui namanya. Pel",
+      "exactSpan": true,
+      "bodyHash": "622574b14a633ad6a88dc4d8c047c7a390272de153c368334b4cd23509774b98",
+      "decision": "accept"
+    },
+    {
+      "id": "l03-spark-gloss-1110",
+      "surface": "pelajar",
+      "gloss": "student",
+      "context": "t dan bertanya tentang orang ini. Farah memperkenalkan pelajar itu melalui namanya. Pelawat itu kemudian menunjuk ke ",
+      "exactSpan": true,
+      "bodyHash": "622574b14a633ad6a88dc4d8c047c7a390272de153c368334b4cd23509774b98",
+      "decision": "accept"
+    },
+    {
+      "id": "l03-spark-gloss-1218",
+      "surface": "orang itu",
+      "gloss": "that person",
+      "context": "unjuk ke gambar di hujung papan untuk bertanya tentang orang itu pula.",
+      "exactSpan": true,
+      "bodyHash": "622574b14a633ad6a88dc4d8c047c7a390272de153c368334b4cd23509774b98",
+      "decision": "accept"
+    },
+    {
+      "id": "l04-spark-gloss-232",
+      "surface": "tidak",
+      "gloss": "no",
+      "context": "sopan. Pengunjung itu mencari kad di dalam beg, tetapi tidak menemuinya. “Tunggu sebentar,” katanya kepada Nisa. Di",
+      "exactSpan": true,
+      "bodyHash": "c82b501ba89966e008d60fc8227321840a656ac6b1117b19e96d53b0abf6904b",
+      "decision": "accept"
+    },
+    {
+      "id": "l04-spark-gloss-557",
+      "surface": "Sudah tentu",
+      "gloss": "of course",
+      "context": "nak itu bertanya sama ada dia boleh meminjam pen itu. “Sudah tentu,” jawab Nisa apabila ditanya sama ada pen boleh dipinj",
+      "exactSpan": true,
+      "bodyHash": "c82b501ba89966e008d60fc8227321840a656ac6b1117b19e96d53b0abf6904b",
+      "decision": "accept"
+    },
+    {
+      "id": "l04-spark-gloss-611",
+      "surface": "boleh",
+      "gloss": "can or may",
+      "context": "“Sudah tentu,” jawab Nisa apabila ditanya sama ada pen boleh dipinjam. Nisa menjelaskan bahawa pen perlu dipulangka",
+      "exactSpan": true,
+      "bodyHash": "c82b501ba89966e008d60fc8227321840a656ac6b1117b19e96d53b0abf6904b",
+      "decision": "accept"
+    },
+    {
+      "id": "l04-spark-gloss-795",
+      "surface": "minta maaf",
+      "gloss": "sorry",
+      "context": "pula datang untuk bertanya tentang bilik bacaan. “Saya minta maaf kerana mengganggu,” katanya sebelum bertanya sama ada ",
+      "exactSpan": true,
+      "bodyHash": "c82b501ba89966e008d60fc8227321840a656ac6b1117b19e96d53b0abf6904b",
+      "decision": "accept"
+    },
+    {
+      "id": "l05-spark-gloss-359",
+      "surface": "mengulang",
+      "gloss": "repeat",
+      "context": "at atas. Dia mengangkat tangan dan meminta pemandu itu mengulang nombor bilik. Pemandu mengulang nombor tersebut dengan",
+      "exactSpan": true,
+      "bodyHash": "041424f3162cb257ba5266c101eea4fda4e36eaefe72924357ac927e570b505b",
+      "decision": "accept"
+    },
+    {
+      "id": "l05-spark-gloss-391",
+      "surface": "mengulang",
+      "gloss": "repeat",
+      "context": "an meminta pemandu itu mengulang nombor bilik. Pemandu mengulang nombor tersebut dengan perlahan-lahan sambil menunjukk",
+      "exactSpan": true,
+      "bodyHash": "041424f3162cb257ba5266c101eea4fda4e36eaefe72924357ac927e570b505b",
+      "decision": "accept"
+    },
+    {
+      "id": "l05-spark-gloss-424",
+      "surface": "perlahan-lahan",
+      "gloss": "slowly",
+      "context": "nombor bilik. Pemandu mengulang nombor tersebut dengan perlahan-lahan sambil menunjukkannya pada pelan. Hakim menulis nombor",
+      "exactSpan": true,
+      "bodyHash": "041424f3162cb257ba5266c101eea4fda4e36eaefe72924357ac927e570b505b",
+      "decision": "accept"
+    },
+    {
+      "id": "l05-spark-gloss-570",
+      "surface": "maksud",
+      "gloss": "meaning",
+      "context": "n tangga. Seorang peserta di belakang bertanya tentang maksud satu perkataan pada pelan. Pemandu menerangkan bahawa ",
+      "exactSpan": true,
+      "bodyHash": "041424f3162cb257ba5266c101eea4fda4e36eaefe72924357ac927e570b505b",
+      "decision": "accept"
+    },
+    {
+      "id": "l05-spark-gloss-952",
+      "surface": "lagi",
+      "gloss": "again",
+      "context": "erhenti di hadapan pintu dan menyemak nombornya sekali lagi. Seorang rakan menyebut nombor yang sama. Hakim menges",
+      "exactSpan": true,
+      "bodyHash": "041424f3162cb257ba5266c101eea4fda4e36eaefe72924357ac927e570b505b",
+      "decision": "accept"
+    },
+    {
+      "id": "l05-spark-gloss-1035",
+      "surface": "betul",
+      "gloss": "correct",
+      "context": " nombor yang sama. Hakim mengesahkan bahawa nombor itu betul. Mereka kembali ke bilik mesyuarat dan meletakkan pela",
+      "exactSpan": true,
+      "bodyHash": "041424f3162cb257ba5266c101eea4fda4e36eaefe72924357ac927e570b505b",
+      "decision": "accept"
+    },
+    {
+      "id": "l05-spark-gloss-1265",
+      "surface": "lagi",
+      "gloss": "again",
+      "context": " lewat. Mereka menyemak nombor bilik pada pelan sekali lagi. Rakan itu menyalin laluan ke dalam buku kecilnya send",
+      "exactSpan": true,
+      "bodyHash": "041424f3162cb257ba5266c101eea4fda4e36eaefe72924357ac927e570b505b",
+      "decision": "accept"
+    },
+    {
+      "id": "l06-spark-gloss-175",
+      "surface": "itu",
+      "gloss": "that",
+      "context": "rkan buku, pen serta sehelai kertas. Dia memegang buku itu dan bertanya sama ada buku ini yang perlu dibaca. Guru",
+      "exactSpan": true,
+      "bodyHash": "8f5105efefc115de17f54a6dbdad28f6125c14b809d26bf03151893bf6be449b",
+      "decision": "accept"
+    },
+    {
+      "id": "l06-spark-gloss-374",
+      "surface": "itu",
+      "gloss": "that",
+      "context": " dengan beg lain di sebelahnya. Izzat menunjuk ke arah itu dan bertanya tentang barang yang perlu disimpan. Seora",
+      "exactSpan": true,
+      "bodyHash": "8f5105efefc115de17f54a6dbdad28f6125c14b809d26bf03151893bf6be449b",
+      "decision": "accept"
+    },
+    {
+      "id": "l06-spark-gloss-512",
+      "surface": "buku-buku",
+      "gloss": "books",
+      "context": "ntuk duduk di sebelahnya. Guru meminta mereka menyusun buku-buku, pen-pen dan beg-beg di tepi meja. Kerusi-kerusi dan m",
+      "exactSpan": true,
+      "bodyHash": "8f5105efefc115de17f54a6dbdad28f6125c14b809d26bf03151893bf6be449b",
+      "decision": "accept"
+    },
+    {
+      "id": "l06-spark-gloss-523",
+      "surface": "pen-pen",
+      "gloss": "pens",
+      "context": "di sebelahnya. Guru meminta mereka menyusun buku-buku, pen-pen dan beg-beg di tepi meja. Kerusi-kerusi dan meja-meja ",
+      "exactSpan": true,
+      "bodyHash": "8f5105efefc115de17f54a6dbdad28f6125c14b809d26bf03151893bf6be449b",
+      "decision": "accept"
+    },
+    {
+      "id": "l06-spark-gloss-535",
+      "surface": "beg-beg",
+      "gloss": "bags",
+      "context": "a. Guru meminta mereka menyusun buku-buku, pen-pen dan beg-beg di tepi meja. Kerusi-kerusi dan meja-meja di belakang ",
+      "exactSpan": true,
+      "bodyHash": "8f5105efefc115de17f54a6dbdad28f6125c14b809d26bf03151893bf6be449b",
+      "decision": "accept"
+    },
+    {
+      "id": "l06-spark-gloss-557",
+      "surface": "Kerusi-kerusi",
+      "gloss": "chairs",
+      "context": " menyusun buku-buku, pen-pen dan beg-beg di tepi meja. Kerusi-kerusi dan meja-meja di belakang bilik juga perlu dikemas. Me",
+      "exactSpan": true,
+      "bodyHash": "8f5105efefc115de17f54a6dbdad28f6125c14b809d26bf03151893bf6be449b",
+      "decision": "accept"
+    },
+    {
+      "id": "l06-spark-gloss-575",
+      "surface": "meja-meja",
+      "gloss": "tables",
+      "context": "u, pen-pen dan beg-beg di tepi meja. Kerusi-kerusi dan meja-meja di belakang bilik juga perlu dikemas. Mereka mendapati",
+      "exactSpan": true,
+      "bodyHash": "8f5105efefc115de17f54a6dbdad28f6125c14b809d26bf03151893bf6be449b",
+      "decision": "accept"
+    },
+    {
+      "id": "l06-spark-gloss-787",
+      "surface": "itu",
+      "gloss": "that",
+      "context": "ari dekat tingkap. Mereka meletakkan buku di atas meja itu dan menyimpan beg di bawah kerusi. Benda-benda kecil p",
+      "exactSpan": true,
+      "bodyHash": "8f5105efefc115de17f54a6dbdad28f6125c14b809d26bf03151893bf6be449b",
+      "decision": "accept"
+    },
+    {
+      "id": "l06-spark-gloss-826",
+      "surface": "Benda-benda",
+      "gloss": "things",
+      "context": "ku di atas meja itu dan menyimpan beg di bawah kerusi. Benda-benda kecil perlu diperiksa sebelum disimpan. Ketika mencari",
+      "exactSpan": true,
+      "bodyHash": "8f5105efefc115de17f54a6dbdad28f6125c14b809d26bf03151893bf6be449b",
+      "decision": "accept"
+    },
+    {
+      "id": "l06-spark-gloss-1027",
+      "surface": "itu",
+      "gloss": "that",
+      "context": "pemadam di sebelah kaki meja. Rakannya mengambil benda itu lalu menyerahkannya kepada guru. Guru menerangkan baha",
+      "exactSpan": true,
+      "bodyHash": "8f5105efefc115de17f54a6dbdad28f6125c14b809d26bf03151893bf6be449b",
+      "decision": "accept"
+    },
+    {
+      "id": "l06-spark-gloss-1147",
+      "surface": "itu",
+      "gloss": "that",
+      "context": "dam tersebut milik kelas. Izzat mencatat tempat barang itu disimpan supaya mudah mencarinya kemudian. Apabila kel",
+      "exactSpan": true,
+      "bodyHash": "8f5105efefc115de17f54a6dbdad28f6125c14b809d26bf03151893bf6be449b",
+      "decision": "accept"
+    },
+    {
+      "id": "l06-spark-gloss-1428",
+      "surface": "itu",
+      "gloss": "that",
+      "context": " alat tulis di rak. Izzat memasukkannya ke dalam bekas itu supaya murid lain mudah mencarinya.",
+      "exactSpan": true,
+      "bodyHash": "8f5105efefc115de17f54a6dbdad28f6125c14b809d26bf03151893bf6be449b",
+      "decision": "accept"
+    },
+    {
+      "id": "l07-spark-gloss-192",
+      "surface": "dua",
+      "gloss": "two",
+      "context": "memerlukan satu tiket untuk masuk. Amir datang bersama dua orang adiknya dan meminta tiga tiket. Devi mengira tik",
+      "exactSpan": true,
+      "bodyHash": "eea43ba20d94f19e8b8084426c8141c03683f3f3b6a739094d535c7dfe398f2f",
+      "decision": "accept"
+    },
+    {
+      "id": "l07-spark-gloss-222",
+      "surface": "tiga",
+      "gloss": "three",
+      "context": "suk. Amir datang bersama dua orang adiknya dan meminta tiga tiket. Devi mengira tiket itu dengan perlahan sebelum ",
+      "exactSpan": true,
+      "bodyHash": "eea43ba20d94f19e8b8084426c8141c03683f3f3b6a739094d535c7dfe398f2f",
+      "decision": "accept"
+    },
+    {
+      "id": "l07-spark-gloss-334",
+      "surface": "lima",
+      "gloss": "five",
+      "context": "m menyerahkannya. Kumpulan seterusnya terdiri daripada lima orang pelajar. Mereka mahu duduk bersama, jadi Devi me",
+      "exactSpan": true,
+      "bodyHash": "eea43ba20d94f19e8b8084426c8141c03683f3f3b6a739094d535c7dfe398f2f",
+      "decision": "accept"
+    },
+    {
+      "id": "l07-spark-gloss-435",
+      "surface": "Empat",
+      "gloss": "four",
+      "context": " jadi Devi menyemak bilangan kerusi yang masih kosong. Empat kerusi berada dekat tingkap dan sebuah lagi di sebelah",
+      "exactSpan": true,
+      "bodyHash": "eea43ba20d94f19e8b8084426c8141c03683f3f3b6a739094d535c7dfe398f2f",
+      "decision": "accept"
+    },
+    {
+      "id": "l07-spark-gloss-525",
+      "surface": "dua",
+      "gloss": "two",
+      "context": "an sebuah lagi di sebelah meja besar. Pengajar membawa dua kerusi tambahan dari bilik sebelah. Di belakang dewan,",
+      "exactSpan": true,
+      "bodyHash": "eea43ba20d94f19e8b8084426c8141c03683f3f3b6a739094d535c7dfe398f2f",
+      "decision": "accept"
+    },
+    {
+      "id": "l07-spark-gloss-584",
+      "surface": "enam",
+      "gloss": "six",
+      "context": "kerusi tambahan dari bilik sebelah. Di belakang dewan, enam orang sedang menunggu giliran mengambil bahan. Setiap ",
+      "exactSpan": true,
+      "bodyHash": "eea43ba20d94f19e8b8084426c8141c03683f3f3b6a739094d535c7dfe398f2f",
+      "decision": "accept"
+    },
+    {
+      "id": "l07-spark-gloss-713",
+      "surface": "tujuh",
+      "gloss": "seven",
+      "context": "sekeping kad dan sebatang pen. Pada meja kraf terdapat tujuh bunga kertas yang telah siap. Seorang peserta mahu men",
+      "exactSpan": true,
+      "bodyHash": "eea43ba20d94f19e8b8084426c8141c03683f3f3b6a739094d535c7dfe398f2f",
+      "decision": "accept"
+    },
+    {
+      "id": "l07-spark-gloss-779",
+      "surface": "satu",
+      "gloss": "one",
+      "context": " kertas yang telah siap. Seorang peserta mahu menambah satu lagi supaya jumlahnya lapan. Dia meminta sekeping kad ",
+      "exactSpan": true,
+      "bodyHash": "eea43ba20d94f19e8b8084426c8141c03683f3f3b6a739094d535c7dfe398f2f",
+      "decision": "accept"
+    },
+    {
+      "id": "l07-spark-gloss-806",
+      "surface": "lapan",
+      "gloss": "eight",
+      "context": "orang peserta mahu menambah satu lagi supaya jumlahnya lapan. Dia meminta sekeping kad daripada pengajar. Selepas b",
+      "exactSpan": true,
+      "bodyHash": "eea43ba20d94f19e8b8084426c8141c03683f3f3b6a739094d535c7dfe398f2f",
+      "decision": "accept"
+    },
+    {
+      "id": "l07-spark-gloss-1031",
+      "surface": "dua",
+      "gloss": "two",
+      "context": "h boleh digunakan. Amir membantu menyusun kerusi dalam dua baris. Mereka menyemak meja pendaftaran sekali lagi se",
+      "exactSpan": true,
+      "bodyHash": "eea43ba20d94f19e8b8084426c8141c03683f3f3b6a739094d535c7dfe398f2f",
+      "decision": "accept"
+    },
+    {
+      "id": "l07-spark-gloss-1260",
+      "surface": "empat",
+      "gloss": "four",
+      "context": "h tiket yang telah digunakan. Seorang pengajar meminta empat tiket untuk sesi seterusnya. Devi mengira tiket baharu",
+      "exactSpan": true,
+      "bodyHash": "eea43ba20d94f19e8b8084426c8141c03683f3f3b6a739094d535c7dfe398f2f",
+      "decision": "accept"
+    },
+    {
+      "id": "l08-spark-gloss-68",
+      "surface": "buah",
+      "gloss": "fruit",
+      "context": "i, Salmah membuka gerai makanan di pasar. Dia menyusun buah di dalam bakul dan meletakkan sayur di atas meja yang ",
+      "exactSpan": true,
+      "bodyHash": "aa1fee474fa2ceb9afca12cdd77a5d353103afbee182e89dcef11cce3873908a",
+      "decision": "accept"
+    },
+    {
+      "id": "l08-spark-gloss-103",
+      "surface": "sayur",
+      "gloss": "vegetables",
+      "context": "pasar. Dia menyusun buah di dalam bakul dan meletakkan sayur di atas meja yang panjang. Adiknya membawa nasi dalam ",
+      "exactSpan": true,
+      "bodyHash": "aa1fee474fa2ceb9afca12cdd77a5d353103afbee182e89dcef11cce3873908a",
+      "decision": "accept"
+    },
+    {
+      "id": "l08-spark-gloss-206",
+      "surface": "ikan",
+      "gloss": "fish",
+      "context": " nasi dalam bekas besar dari rumah. Mereka menyediakan ikan dan ayam untuk makan tengah hari. Seorang pelanggan be",
+      "exactSpan": true,
+      "bodyHash": "aa1fee474fa2ceb9afca12cdd77a5d353103afbee182e89dcef11cce3873908a",
+      "decision": "accept"
+    },
+    {
+      "id": "l08-spark-gloss-215",
+      "surface": "ayam",
+      "gloss": "chicken",
+      "context": "am bekas besar dari rumah. Mereka menyediakan ikan dan ayam untuk makan tengah hari. Seorang pelanggan berhenti di",
+      "exactSpan": true,
+      "bodyHash": "aa1fee474fa2ceb9afca12cdd77a5d353103afbee182e89dcef11cce3873908a",
+      "decision": "accept"
+    },
+    {
+      "id": "l08-spark-gloss-355",
+      "surface": "nasi",
+      "gloss": "cooked rice",
+      "context": "ya tentang makanan yang sudah siap. Salmah menunjukkan nasi dan telur di dalam bekas kecil. Pelanggan itu memilih ",
+      "exactSpan": true,
+      "bodyHash": "aa1fee474fa2ceb9afca12cdd77a5d353103afbee182e89dcef11cce3873908a",
+      "decision": "accept"
+    },
+    {
+      "id": "l08-spark-gloss-364",
+      "surface": "telur",
+      "gloss": "egg",
+      "context": "g makanan yang sudah siap. Salmah menunjukkan nasi dan telur di dalam bekas kecil. Pelanggan itu memilih nasi denga",
+      "exactSpan": true,
+      "bodyHash": "aa1fee474fa2ceb9afca12cdd77a5d353103afbee182e89dcef11cce3873908a",
+      "decision": "accept"
+    },
+    {
+      "id": "l08-spark-gloss-414",
+      "surface": "nasi",
+      "gloss": "cooked rice",
+      "context": " dan telur di dalam bekas kecil. Pelanggan itu memilih nasi dengan ikan. Sementara menunggu, dia melihat roti yang",
+      "exactSpan": true,
+      "bodyHash": "aa1fee474fa2ceb9afca12cdd77a5d353103afbee182e89dcef11cce3873908a",
+      "decision": "accept"
+    },
+    {
+      "id": "l08-spark-gloss-426",
+      "surface": "ikan",
+      "gloss": "fish",
+      "context": "i dalam bekas kecil. Pelanggan itu memilih nasi dengan ikan. Sementara menunggu, dia melihat roti yang baru dihant",
+      "exactSpan": true,
+      "bodyHash": "aa1fee474fa2ceb9afca12cdd77a5d353103afbee182e89dcef11cce3873908a",
+      "decision": "accept"
+    },
+    {
+      "id": "l08-spark-gloss-464",
+      "surface": "roti",
+      "gloss": "bread",
+      "context": "ilih nasi dengan ikan. Sementara menunggu, dia melihat roti yang baru dihantar oleh jiran mereka. Salmah meminta a",
+      "exactSpan": true,
+      "bodyHash": "aa1fee474fa2ceb9afca12cdd77a5d353103afbee182e89dcef11cce3873908a",
+      "decision": "accept"
+    },
+    {
+      "id": "l08-spark-gloss-541",
+      "surface": "roti",
+      "gloss": "bread",
+      "context": "r oleh jiran mereka. Salmah meminta adiknya meletakkan roti di tempat yang teduh. Tidak lama kemudian, seorang pek",
+      "exactSpan": true,
+      "bodyHash": "aa1fee474fa2ceb9afca12cdd77a5d353103afbee182e89dcef11cce3873908a",
+      "decision": "accept"
+    },
+    {
+      "id": "l08-spark-gloss-632",
+      "surface": "daging",
+      "gloss": "meat",
+      "context": "a kemudian, seorang pekerja pasar datang untuk membeli daging. Dia juga mengambil sayur untuk dimasak di rumah. Salm",
+      "exactSpan": true,
+      "bodyHash": "aa1fee474fa2ceb9afca12cdd77a5d353103afbee182e89dcef11cce3873908a",
+      "decision": "accept"
+    },
+    {
+      "id": "l08-spark-gloss-659",
+      "surface": "sayur",
+      "gloss": "vegetables",
+      "context": " pasar datang untuk membeli daging. Dia juga mengambil sayur untuk dimasak di rumah. Salmah membungkus makanan pela",
+      "exactSpan": true,
+      "bodyHash": "aa1fee474fa2ceb9afca12cdd77a5d353103afbee182e89dcef11cce3873908a",
+      "decision": "accept"
+    },
+    {
+      "id": "l08-spark-gloss-834",
+      "surface": "buah",
+      "gloss": "fruit",
+      "context": " ramai mula memenuhi laluan, adiknya mengalihkan bakul buah supaya tiada sesiapa tersadung. Mereka menyimpan telur",
+      "exactSpan": true,
+      "bodyHash": "aa1fee474fa2ceb9afca12cdd77a5d353103afbee182e89dcef11cce3873908a",
+      "decision": "accept"
+    },
+    {
+      "id": "l08-spark-gloss-888",
+      "surface": "telur",
+      "gloss": "egg",
+      "context": " buah supaya tiada sesiapa tersadung. Mereka menyimpan telur yang belum dijual di tempat yang sesuai. Menjelang ten",
+      "exactSpan": true,
+      "bodyHash": "aa1fee474fa2ceb9afca12cdd77a5d353103afbee182e89dcef11cce3873908a",
+      "decision": "accept"
+    },
+    {
+      "id": "l08-spark-gloss-1219",
+      "surface": "nasi",
+      "gloss": "cooked rice",
+      "context": "tang itu dan memutuskan untuk menyediakan lebih banyak nasi. Seorang pembeli bertanya sama ada ikan masih ada untu",
+      "exactSpan": true,
+      "bodyHash": "aa1fee474fa2ceb9afca12cdd77a5d353103afbee182e89dcef11cce3873908a",
+      "decision": "accept"
+    },
+    {
+      "id": "l08-spark-gloss-1259",
+      "surface": "ikan",
+      "gloss": "fish",
+      "context": "n lebih banyak nasi. Seorang pembeli bertanya sama ada ikan masih ada untuk dibawa pulang. Salmah menunjukkan beka",
+      "exactSpan": true,
+      "bodyHash": "aa1fee474fa2ceb9afca12cdd77a5d353103afbee182e89dcef11cce3873908a",
+      "decision": "accept"
+    },
+    {
+      "id": "l09-spark-gloss-90",
+      "surface": "cawan",
+      "gloss": "cup",
+      "context": "inuman untuk satu pertemuan di pejabat. Dia meletakkan cawan dan gelas di atas dulang berhampiran pintu. Di dapur, ",
+      "exactSpan": true,
+      "bodyHash": "7b4c86fdb7a6ac248eff51f1044fc90f4c94186039df3b3cf5722153741986a8",
+      "decision": "accept"
+    },
+    {
+      "id": "l09-spark-gloss-100",
+      "surface": "gelas",
+      "gloss": "glass",
+      "context": "uk satu pertemuan di pejabat. Dia meletakkan cawan dan gelas di atas dulang berhampiran pintu. Di dapur, dia memana",
+      "exactSpan": true,
+      "bodyHash": "7b4c86fdb7a6ac248eff51f1044fc90f4c94186039df3b3cf5722153741986a8",
+      "decision": "accept"
+    },
+    {
+      "id": "l09-spark-gloss-175",
+      "surface": "teh",
+      "gloss": "tea",
+      "context": " berhampiran pintu. Di dapur, dia memanaskan air untuk teh dan kopi. Sebotol susu disimpan di dalam peti sejuk se",
+      "exactSpan": true,
+      "bodyHash": "7b4c86fdb7a6ac248eff51f1044fc90f4c94186039df3b3cf5722153741986a8",
+      "decision": "accept"
+    },
+    {
+      "id": "l09-spark-gloss-183",
+      "surface": "kopi",
+      "gloss": "coffee",
+      "context": "iran pintu. Di dapur, dia memanaskan air untuk teh dan kopi. Sebotol susu disimpan di dalam peti sejuk sehingga te",
+      "exactSpan": true,
+      "bodyHash": "7b4c86fdb7a6ac248eff51f1044fc90f4c94186039df3b3cf5722153741986a8",
+      "decision": "accept"
+    },
+    {
+      "id": "l09-spark-gloss-197",
+      "surface": "susu",
+      "gloss": "milk",
+      "context": " dapur, dia memanaskan air untuk teh dan kopi. Sebotol susu disimpan di dalam peti sejuk sehingga tetamu tiba. Apa",
+      "exactSpan": true,
+      "bodyHash": "7b4c86fdb7a6ac248eff51f1044fc90f4c94186039df3b3cf5722153741986a8",
+      "decision": "accept"
+    },
+    {
+      "id": "l09-spark-gloss-225",
+      "surface": "sejuk",
+      "gloss": "cold",
+      "context": "ntuk teh dan kopi. Sebotol susu disimpan di dalam peti sejuk sehingga tetamu tiba. Apabila seorang tetamu masuk, Fa",
+      "exactSpan": true,
+      "bodyHash": "7b4c86fdb7a6ac248eff51f1044fc90f4c94186039df3b3cf5722153741986a8",
+      "decision": "accept"
+    },
+    {
+      "id": "l09-spark-gloss-343",
+      "surface": "air",
+      "gloss": "water",
+      "context": " bertanya minuman yang diingininya. Tetamu itu meminta air sejuk. Farid menuangkan air ke dalam gelas yang bersih",
+      "exactSpan": true,
+      "bodyHash": "7b4c86fdb7a6ac248eff51f1044fc90f4c94186039df3b3cf5722153741986a8",
+      "decision": "accept"
+    },
+    {
+      "id": "l09-spark-gloss-347",
+      "surface": "sejuk",
+      "gloss": "cold",
+      "context": "tanya minuman yang diingininya. Tetamu itu meminta air sejuk. Farid menuangkan air ke dalam gelas yang bersih dan m",
+      "exactSpan": true,
+      "bodyHash": "7b4c86fdb7a6ac248eff51f1044fc90f4c94186039df3b3cf5722153741986a8",
+      "decision": "accept"
+    },
+    {
+      "id": "l09-spark-gloss-371",
+      "surface": "air",
+      "gloss": "water",
+      "context": "ininya. Tetamu itu meminta air sejuk. Farid menuangkan air ke dalam gelas yang bersih dan membawanya ke meja. Seo",
+      "exactSpan": true,
+      "bodyHash": "7b4c86fdb7a6ac248eff51f1044fc90f4c94186039df3b3cf5722153741986a8",
+      "decision": "accept"
+    },
+    {
+      "id": "l09-spark-gloss-384",
+      "surface": "gelas",
+      "gloss": "glass",
+      "context": "u itu meminta air sejuk. Farid menuangkan air ke dalam gelas yang bersih dan membawanya ke meja. Seorang lagi memil",
+      "exactSpan": true,
+      "bodyHash": "7b4c86fdb7a6ac248eff51f1044fc90f4c94186039df3b3cf5722153741986a8",
+      "decision": "accept"
+    },
+    {
+      "id": "l09-spark-gloss-447",
+      "surface": "teh",
+      "gloss": "tea",
+      "context": "ng bersih dan membawanya ke meja. Seorang lagi memilih teh panas tanpa susu. Farid menyediakan minuman itu dalam ",
+      "exactSpan": true,
+      "bodyHash": "7b4c86fdb7a6ac248eff51f1044fc90f4c94186039df3b3cf5722153741986a8",
+      "decision": "accept"
+    },
+    {
+      "id": "l09-spark-gloss-451",
+      "surface": "panas",
+      "gloss": "hot",
+      "context": "ersih dan membawanya ke meja. Seorang lagi memilih teh panas tanpa susu. Farid menyediakan minuman itu dalam cawan ",
+      "exactSpan": true,
+      "bodyHash": "7b4c86fdb7a6ac248eff51f1044fc90f4c94186039df3b3cf5722153741986a8",
+      "decision": "accept"
+    },
+    {
+      "id": "l09-spark-gloss-463",
+      "surface": "susu",
+      "gloss": "milk",
+      "context": "mbawanya ke meja. Seorang lagi memilih teh panas tanpa susu. Farid menyediakan minuman itu dalam cawan dan meletak",
+      "exactSpan": true,
+      "bodyHash": "7b4c86fdb7a6ac248eff51f1044fc90f4c94186039df3b3cf5722153741986a8",
+      "decision": "accept"
+    },
+    {
+      "id": "l09-spark-gloss-505",
+      "surface": "cawan",
+      "gloss": "cup",
+      "context": " panas tanpa susu. Farid menyediakan minuman itu dalam cawan dan meletakkannya jauh daripada timbunan kertas. Ketik",
+      "exactSpan": true,
+      "bodyHash": "7b4c86fdb7a6ac248eff51f1044fc90f4c94186039df3b3cf5722153741986a8",
+      "decision": "accept"
+    },
+    {
+      "id": "l09-spark-gloss-608",
+      "surface": "kopi",
+      "gloss": "coffee",
+      "context": "ertas. Ketika mesyuarat bermula, seorang rakan meminta kopi. Farid kembali ke dapur untuk menyediakan kopi sebelum",
+      "exactSpan": true,
+      "bodyHash": "7b4c86fdb7a6ac248eff51f1044fc90f4c94186039df3b3cf5722153741986a8",
+      "decision": "accept"
+    },
+    {
+      "id": "l09-spark-gloss-655",
+      "surface": "kopi",
+      "gloss": "coffee",
+      "context": "meminta kopi. Farid kembali ke dapur untuk menyediakan kopi sebelum duduk bersama kumpulan. Dia mengingatkan semua",
+      "exactSpan": true,
+      "bodyHash": "7b4c86fdb7a6ac248eff51f1044fc90f4c94186039df3b3cf5722153741986a8",
+      "decision": "accept"
+    },
+    {
+      "id": "l09-spark-gloss-736",
+      "surface": "panas",
+      "gloss": "hot",
+      "context": " kumpulan. Dia mengingatkan semua orang bahawa minuman panas perlu diletakkan dengan berhati-hati. Selepas perbinca",
+      "exactSpan": true,
+      "bodyHash": "7b4c86fdb7a6ac248eff51f1044fc90f4c94186039df3b3cf5722153741986a8",
+      "decision": "accept"
+    },
+    {
+      "id": "l09-spark-gloss-857",
+      "surface": "cawan",
+      "gloss": "cup",
+      "context": "tetamu mengumpulkan kertas mereka dan membantu membawa cawan kosong ke dapur. Farid menyimpan susu yang masih sejuk",
+      "exactSpan": true,
+      "bodyHash": "7b4c86fdb7a6ac248eff51f1044fc90f4c94186039df3b3cf5722153741986a8",
+      "decision": "accept"
+    },
+    {
+      "id": "l09-spark-gloss-896",
+      "surface": "susu",
+      "gloss": "milk",
+      "context": "embantu membawa cawan kosong ke dapur. Farid menyimpan susu yang masih sejuk dan membersihkan dulang. Dia menyemak",
+      "exactSpan": true,
+      "bodyHash": "7b4c86fdb7a6ac248eff51f1044fc90f4c94186039df3b3cf5722153741986a8",
+      "decision": "accept"
+    },
+    {
+      "id": "l09-spark-gloss-912",
+      "surface": "sejuk",
+      "gloss": "cold",
+      "context": "cawan kosong ke dapur. Farid menyimpan susu yang masih sejuk dan membersihkan dulang. Dia menyemak jumlah gelas yan",
+      "exactSpan": true,
+      "bodyHash": "7b4c86fdb7a6ac248eff51f1044fc90f4c94186039df3b3cf5722153741986a8",
+      "decision": "accept"
+    },
+    {
+      "id": "l09-spark-gloss-963",
+      "surface": "gelas",
+      "gloss": "glass",
+      "context": "sih sejuk dan membersihkan dulang. Dia menyemak jumlah gelas yang tinggal sebelum pertemuan berikutnya. Seorang rak",
+      "exactSpan": true,
+      "bodyHash": "7b4c86fdb7a6ac248eff51f1044fc90f4c94186039df3b3cf5722153741986a8",
+      "decision": "accept"
+    },
+    {
+      "id": "l09-spark-gloss-1059",
+      "surface": "cawan",
+      "gloss": "cup",
+      "context": "kutnya. Seorang rakan menawarkan bantuan untuk mencuci cawan. Mereka meletakkan semua bekas yang bersih di rak supa",
+      "exactSpan": true,
+      "bodyHash": "7b4c86fdb7a6ac248eff51f1044fc90f4c94186039df3b3cf5722153741986a8",
+      "decision": "accept"
+    },
+    {
+      "id": "l09-spark-gloss-1203",
+      "surface": "cawan",
+      "gloss": "cup",
+      "context": "mu lain datang pada waktu petang. Farid mengira semula cawan yang telah dibasuh. Dia menulis bilangan cawan pada se",
+      "exactSpan": true,
+      "bodyHash": "7b4c86fdb7a6ac248eff51f1044fc90f4c94186039df3b3cf5722153741986a8",
+      "decision": "accept"
+    },
+    {
+      "id": "l09-spark-gloss-1250",
+      "surface": "cawan",
+      "gloss": "cup",
+      "context": " semula cawan yang telah dibasuh. Dia menulis bilangan cawan pada sekeping kertas dan meninggalkan catatan itu di d",
+      "exactSpan": true,
+      "bodyHash": "7b4c86fdb7a6ac248eff51f1044fc90f4c94186039df3b3cf5722153741986a8",
+      "decision": "accept"
+    },
+    {
+      "id": "l10-spark-gloss-176",
+      "surface": "dengan",
+      "gloss": "with",
+      "context": "ang tentang makanan yang mudah dibawa. Lina ingin nasi dengan ikan. Abangnya memilih roti dengan telur. Mereka menga",
+      "exactSpan": true,
+      "bodyHash": "a853c5faf727edda832898fe986f9e02833b73a3661c84d60baa24985531ac3b",
+      "decision": "accept"
+    },
+    {
+      "id": "l10-spark-gloss-211",
+      "surface": "dengan",
+      "gloss": "with",
+      "context": "wa. Lina ingin nasi dengan ikan. Abangnya memilih roti dengan telur. Mereka mengambil nombor pesanan dan berdiri di ",
+      "exactSpan": true,
+      "bodyHash": "a853c5faf727edda832898fe986f9e02833b73a3661c84d60baa24985531ac3b",
+      "decision": "accept"
+    },
+    {
+      "id": "l10-spark-gloss-394",
+      "surface": "tanpa",
+      "gloss": "without",
+      "context": "tu hidangan nasi dahulu. Kemudian abangnya memesan teh tanpa susu. Pekerja di kaunter bertanya sama ada mereka mahu",
+      "exactSpan": true,
+      "bodyHash": "a853c5faf727edda832898fe986f9e02833b73a3661c84d60baa24985531ac3b",
+      "decision": "accept"
+    },
+    {
+      "id": "l10-spark-gloss-813",
+      "surface": "kurang",
+      "gloss": "less",
+      "context": " Dia kembali ke kaunter dan menerangkan apa yang masih kurang. Pekerja itu mengambil satu cawan teh yang baru disedi",
+      "exactSpan": true,
+      "bodyHash": "a853c5faf727edda832898fe986f9e02833b73a3661c84d60baa24985531ac3b",
+      "decision": "accept"
+    },
+    {
+      "id": "l10-spark-gloss-1283",
+      "surface": "lebih",
+      "gloss": "more",
+      "context": "ri tempat duduk. Lina mengalihkan begnya supaya laluan lebih luas. Abangnya memeriksa bekas sekali lagi untuk memas",
+      "exactSpan": true,
+      "bodyHash": "a853c5faf727edda832898fe986f9e02833b73a3661c84d60baa24985531ac3b",
+      "decision": "accept",
+      "finding": {
+        "severity": "S3",
+        "reason": "Lebih luas expresses wider/more spacious. Lebih alone means more; gloss is valid but context could specify “more”.",
+        "disposition": "optional"
+      }
+    },
+    {
+      "id": "l11-spark-gloss-314",
+      "surface": "kilogram",
+      "gloss": "kilogram",
+      "context": " ke dalam bakul. Di gerai sebelah, mereka meminta satu kilogram ikan. Penjual menimbang ikan dan memberitahu beratnya.",
+      "exactSpan": true,
+      "bodyHash": "294e853fe28d813711cca062c2e095ecb139ba7e56c8b3b610ed413efa17d100",
+      "decision": "accept"
+    },
+    {
+      "id": "l11-spark-gloss-483",
+      "surface": "separuh",
+      "gloss": "half",
+      "context": "erlukan sayur dan roti untuk makan petang. Ibu memilih separuh daripada sebiji buah yang besar kerana mereka tidak me",
+      "exactSpan": true,
+      "bodyHash": "294e853fe28d813711cca062c2e095ecb139ba7e56c8b3b610ed413efa17d100",
+      "decision": "accept"
+    },
+    {
+      "id": "l11-spark-gloss-587",
+      "surface": "sepuluh",
+      "gloss": "ten",
+      "context": "reka tidak memerlukan buah itu sepenuhnya. Mei membeli sepuluh keping roti untuk tetamu yang akan datang. Di rumah, m",
+      "exactSpan": true,
+      "bodyHash": "294e853fe28d813711cca062c2e095ecb139ba7e56c8b3b610ed413efa17d100",
+      "decision": "accept"
+    },
+    {
+      "id": "l11-spark-gloss-595",
+      "surface": "keping",
+      "gloss": "classifier for flat pieces",
+      "context": "ak memerlukan buah itu sepenuhnya. Mei membeli sepuluh keping roti untuk tetamu yang akan datang. Di rumah, mereka a",
+      "exactSpan": true,
+      "bodyHash": "294e853fe28d813711cca062c2e095ecb139ba7e56c8b3b610ed413efa17d100",
+      "decision": "accept"
+    },
+    {
+      "id": "l11-spark-gloss-735",
+      "surface": "dua puluh",
+      "gloss": "twenty",
+      "context": "an roti untuk hidangan pertama. Ibu menerangkan bahawa dua puluh keping mungkin diperlukan jika lebih ramai saudara had",
+      "exactSpan": true,
+      "bodyHash": "294e853fe28d813711cca062c2e095ecb139ba7e56c8b3b610ed413efa17d100",
+      "decision": "accept"
+    },
+    {
+      "id": "l11-spark-gloss-745",
+      "surface": "keping",
+      "gloss": "classifier for flat pieces",
+      "context": "tuk hidangan pertama. Ibu menerangkan bahawa dua puluh keping mungkin diperlukan jika lebih ramai saudara hadir. Mer",
+      "exactSpan": true,
+      "bodyHash": "294e853fe28d813711cca062c2e095ecb139ba7e56c8b3b610ed413efa17d100",
+      "decision": "accept"
+    },
+    {
+      "id": "l11-spark-gloss-851",
+      "surface": "batang",
+      "gloss": "classifier for long items",
+      "context": "hadir. Mereka membawa bakul ke gerai sayur dan mengira batang serai yang dipilih. Mei juga memilih beberapa helai da",
+      "exactSpan": true,
+      "bodyHash": "294e853fe28d813711cca062c2e095ecb139ba7e56c8b3b610ed413efa17d100",
+      "decision": "accept"
+    },
+    {
+      "id": "l11-spark-gloss-904",
+      "surface": "helai",
+      "gloss": "classifier for sheets or leaves",
+      "context": "a batang serai yang dipilih. Mei juga memilih beberapa helai daun untuk hiasan. Sebelum pulang, dia membandingkan b",
+      "exactSpan": true,
+      "bodyHash": "294e853fe28d813711cca062c2e095ecb139ba7e56c8b3b610ed413efa17d100",
+      "decision": "accept"
+    },
+    {
+      "id": "l12-spark-gloss-241",
+      "surface": "pedas",
+      "gloss": "spicy",
+      "context": "a menyukai nasi tetapi tidak suka makanan yang terlalu pedas. Dia bertanya kepada pekerja sama ada kuah itu pedas. ",
+      "exactSpan": true,
+      "bodyHash": "544bf56aca1b4934d5e11c86401a56af3c3bee4847572f33f502f95f0e0e7d42",
+      "decision": "accept"
+    },
+    {
+      "id": "l12-spark-gloss-294",
+      "surface": "pedas",
+      "gloss": "spicy",
+      "context": "u pedas. Dia bertanya kepada pekerja sama ada kuah itu pedas. Pekerja menerangkan bahawa kuah boleh diletakkan bera",
+      "exactSpan": true,
+      "bodyHash": "544bf56aca1b4934d5e11c86401a56af3c3bee4847572f33f502f95f0e0e7d42",
+      "decision": "accept"
+    },
+    {
+      "id": "l12-spark-gloss-373",
+      "surface": "lebih suka",
+      "gloss": "prefer",
+      "context": "an bahawa kuah boleh diletakkan berasingan. Rakan Hana lebih suka sup sayur daripada nasi. Seorang lagi memilih kuih yan",
+      "exactSpan": true,
+      "bodyHash": "544bf56aca1b4934d5e11c86401a56af3c3bee4847572f33f502f95f0e0e7d42",
+      "decision": "accept"
+    },
+    {
+      "id": "l12-spark-gloss-440",
+      "surface": "manis",
+      "gloss": "sweet",
+      "context": "up sayur daripada nasi. Seorang lagi memilih kuih yang manis untuk dikongsi selepas makan. Sup itu agak masin, mana",
+      "exactSpan": true,
+      "bodyHash": "544bf56aca1b4934d5e11c86401a56af3c3bee4847572f33f502f95f0e0e7d42",
+      "decision": "accept"
+    },
+    {
+      "id": "l12-spark-gloss-489",
+      "surface": "masin",
+      "gloss": "salty",
+      "context": " yang manis untuk dikongsi selepas makan. Sup itu agak masin, manakala mi yang baru sampai terasa tawar. Mereka mem",
+      "exactSpan": true,
+      "bodyHash": "544bf56aca1b4934d5e11c86401a56af3c3bee4847572f33f502f95f0e0e7d42",
+      "decision": "accept"
+    },
+    {
+      "id": "l12-spark-gloss-532",
+      "surface": "tawar",
+      "gloss": "bland",
+      "context": "up itu agak masin, manakala mi yang baru sampai terasa tawar. Mereka membawa dulang ke meja kosong dan menerangkan ",
+      "exactSpan": true,
+      "bodyHash": "544bf56aca1b4934d5e11c86401a56af3c3bee4847572f33f502f95f0e0e7d42",
+      "decision": "accept"
+    },
+    {
+      "id": "l12-spark-gloss-702",
+      "surface": "menyukai",
+      "gloss": "like a particular thing",
+      "context": "idangan yang paling disukainya hari itu. Rakannya pula menyukai sup kerana rasanya ringan. Mereka membincangkan makana",
+      "exactSpan": true,
+      "bodyHash": "544bf56aca1b4934d5e11c86401a56af3c3bee4847572f33f502f95f0e0e7d42",
+      "decision": "accept"
+    },
+    {
+      "id": "l12-spark-gloss-1313",
+      "surface": "pedas",
+      "gloss": "spicy",
+      "context": "eka boleh memilih tempat yang mempunyai makanan kurang pedas. Hana bersetuju dan menambah cadangan itu pada catatan",
+      "exactSpan": true,
+      "bodyHash": "544bf56aca1b4934d5e11c86401a56af3c3bee4847572f33f502f95f0e0e7d42",
+      "decision": "accept"
+    },
+    {
+      "id": "l13-spark-gloss-531",
+      "surface": "mengesahkan",
+      "gloss": "confirm",
+      "context": ". Salah satu slip bukan milik pelanggan itu. Pelanggan mengesahkan nombor itu dan meminta untuk menukar minumannya. Amir ",
+      "exactSpan": true,
+      "bodyHash": "0ff3c33e1199a47afb85464b07b1ff6c0b689ab544d4858cb13aa1e83d37f4ad",
+      "decision": "accept"
+    },
+    {
+      "id": "l13-spark-gloss-572",
+      "surface": "menukar",
+      "gloss": "change or exchange",
+      "context": "tu. Pelanggan mengesahkan nombor itu dan meminta untuk menukar minumannya. Amir menunjukkan slip yang betul dan menye",
+      "exactSpan": true,
+      "bodyHash": "0ff3c33e1199a47afb85464b07b1ff6c0b689ab544d4858cb13aa1e83d37f4ad",
+      "decision": "accept"
+    },
+    {
+      "id": "l13-spark-gloss-750",
+      "surface": "berapa",
+      "gloss": "how much or how many",
+      "context": "dangan nasi dalam pesanan tersebut. Pelanggan bertanya berapa barang yang masih belum sampai. Amir melihat nombor pa",
+      "exactSpan": true,
+      "bodyHash": "0ff3c33e1199a47afb85464b07b1ff6c0b689ab544d4858cb13aa1e83d37f4ad",
+      "decision": "accept"
+    },
+    {
+      "id": "l13-spark-gloss-1052",
+      "surface": "menggantikan",
+      "gloss": "replace",
+      "context": "nyemak semua barang bersama-sama. Slip baharu itu akan menggantikan slip lama. Amir meletakkan slip yang selesai di dalam ",
+      "exactSpan": true,
+      "bodyHash": "0ff3c33e1199a47afb85464b07b1ff6c0b689ab544d4858cb13aa1e83d37f4ad",
+      "decision": "accept"
+    },
+    {
+      "id": "l14-spark-gloss-95",
+      "surface": "bil",
+      "gloss": "bill",
+      "context": "ya membayar makanan di sebuah restoran. Mereka membawa bil ke kaunter selepas semua orang selesai makan. Kakaknya",
+      "exactSpan": true,
+      "bodyHash": "942fb0349805f642d3b2962263fa851dced8c6dc4b11f46d0b82239f5dcce651",
+      "decision": "accept"
+    },
+    {
+      "id": "l14-spark-gloss-280",
+      "surface": "bil",
+      "gloss": "bill",
+      "context": "idak dipesan. Pekerja menyemak catatan dan membetulkan bil itu. Ravi melihat bahawa harga nasi lebih murah daripa",
+      "exactSpan": true,
+      "bodyHash": "942fb0349805f642d3b2962263fa851dced8c6dc4b11f46d0b82239f5dcce651",
+      "decision": "accept"
+    },
+    {
+      "id": "l14-spark-gloss-309",
+      "surface": "harga",
+      "gloss": "price",
+      "context": "k catatan dan membetulkan bil itu. Ravi melihat bahawa harga nasi lebih murah daripada harga hidangan ikan. Dia men",
+      "exactSpan": true,
+      "bodyHash": "942fb0349805f642d3b2962263fa851dced8c6dc4b11f46d0b82239f5dcce651",
+      "decision": "accept"
+    },
+    {
+      "id": "l14-spark-gloss-341",
+      "surface": "harga",
+      "gloss": "price",
+      "context": "u. Ravi melihat bahawa harga nasi lebih murah daripada harga hidangan ikan. Dia menyimpan wang di dalam dompet seme",
+      "exactSpan": true,
+      "bodyHash": "942fb0349805f642d3b2962263fa851dced8c6dc4b11f46d0b82239f5dcce651",
+      "decision": "accept"
+    },
+    {
+      "id": "l14-spark-gloss-434",
+      "surface": "kad kredit",
+      "gloss": "credit card",
+      "context": "g di dalam dompet sementara kakaknya bertanya sama ada kad kredit boleh digunakan. Pekerja menerangkan pilihan bayaran y",
+      "exactSpan": true,
+      "bodyHash": "942fb0349805f642d3b2962263fa851dced8c6dc4b11f46d0b82239f5dcce651",
+      "decision": "accept"
+    },
+    {
+      "id": "l14-spark-gloss-548",
+      "surface": "kad kredit",
+      "gloss": "credit card",
+      "context": "aran yang tersedia. Kakaknya memilih untuk menggunakan kad kredit dan menunggu sehingga bayaran disahkan. Pekerja menyer",
+      "exactSpan": true,
+      "bodyHash": "942fb0349805f642d3b2962263fa851dced8c6dc4b11f46d0b82239f5dcce651",
+      "decision": "accept"
+    },
+    {
+      "id": "l14-spark-gloss-619",
+      "surface": "resit",
+      "gloss": "receipt",
+      "context": "enunggu sehingga bayaran disahkan. Pekerja menyerahkan resit yang menunjukkan jumlah akhir. Ravi meminta kakaknya m",
+      "exactSpan": true,
+      "bodyHash": "942fb0349805f642d3b2962263fa851dced8c6dc4b11f46d0b82239f5dcce651",
+      "decision": "accept"
+    },
+    {
+      "id": "l14-spark-gloss-642",
+      "surface": "jumlah",
+      "gloss": "total",
+      "context": "n disahkan. Pekerja menyerahkan resit yang menunjukkan jumlah akhir. Ravi meminta kakaknya menyimpan resit supaya me",
+      "exactSpan": true,
+      "bodyHash": "942fb0349805f642d3b2962263fa851dced8c6dc4b11f46d0b82239f5dcce651",
+      "decision": "accept"
+    },
+    {
+      "id": "l14-spark-gloss-688",
+      "surface": "resit",
+      "gloss": "receipt",
+      "context": "unjukkan jumlah akhir. Ravi meminta kakaknya menyimpan resit supaya mereka boleh menyemaknya kemudian. Mereka berja",
+      "exactSpan": true,
+      "bodyHash": "942fb0349805f642d3b2962263fa851dced8c6dc4b11f46d0b82239f5dcce651",
+      "decision": "accept"
+    },
+    {
+      "id": "l14-spark-gloss-830",
+      "surface": "harga",
+      "gloss": "price",
+      "context": "ah restoran untuk membeli buah. Di sana, Ravi bertanya harga buah sebelum memilih beberapa biji. Penjual memberitah",
+      "exactSpan": true,
+      "bodyHash": "942fb0349805f642d3b2962263fa851dced8c6dc4b11f46d0b82239f5dcce651",
+      "decision": "accept"
+    },
+    {
+      "id": "l14-spark-gloss-892",
+      "surface": "harga",
+      "gloss": "price",
+      "context": "uah sebelum memilih beberapa biji. Penjual memberitahu harga dan Ravi mengeluarkan wang tunai daripada dompetnya. D",
+      "exactSpan": true,
+      "bodyHash": "942fb0349805f642d3b2962263fa851dced8c6dc4b11f46d0b82239f5dcce651",
+      "decision": "accept"
+    },
+    {
+      "id": "l14-spark-gloss-925",
+      "surface": "tunai",
+      "gloss": "cash",
+      "context": ". Penjual memberitahu harga dan Ravi mengeluarkan wang tunai daripada dompetnya. Dia mengira wang bersama penjual d",
+      "exactSpan": true,
+      "bodyHash": "942fb0349805f642d3b2962263fa851dced8c6dc4b11f46d0b82239f5dcce651",
+      "decision": "accept"
+    },
+    {
+      "id": "l14-spark-gloss-997",
+      "surface": "baki",
+      "gloss": "change (money returned)",
+      "context": "mpetnya. Dia mengira wang bersama penjual dan menerima baki. Kakaknya membantu memasukkan buah ke dalam beg. Sebel",
+      "exactSpan": true,
+      "bodyHash": "942fb0349805f642d3b2962263fa851dced8c6dc4b11f46d0b82239f5dcce651",
+      "decision": "accept"
+    },
+    {
+      "id": "l14-spark-gloss-1106",
+      "surface": "resit",
+      "gloss": "receipt",
+      "context": "Sebelum pulang, mereka menyemak bahawa kad, dompet dan resit sudah disimpan dengan selamat. Ravi mencatat perbelanj",
+      "exactSpan": true,
+      "bodyHash": "942fb0349805f642d3b2962263fa851dced8c6dc4b11f46d0b82239f5dcce651",
+      "decision": "accept"
+    },
+    {
+      "id": "l14-spark-gloss-1322",
+      "surface": "harga",
+      "gloss": "price",
+      "context": "umah, Ravi melihat semula catatannya dan membandingkan harga buah dengan harga di pasar minggu lalu. Dia mendapati ",
+      "exactSpan": true,
+      "bodyHash": "942fb0349805f642d3b2962263fa851dced8c6dc4b11f46d0b82239f5dcce651",
+      "decision": "accept"
+    },
+    {
+      "id": "l14-spark-gloss-1340",
+      "surface": "harga",
+      "gloss": "price",
+      "context": " semula catatannya dan membandingkan harga buah dengan harga di pasar minggu lalu. Dia mendapati beberapa buah lebi",
+      "exactSpan": true,
+      "bodyHash": "942fb0349805f642d3b2962263fa851dced8c6dc4b11f46d0b82239f5dcce651",
+      "decision": "accept"
+    },
+    {
+      "id": "l15-spark-gloss-157",
+      "surface": "stesen",
+      "gloss": "station",
+      "context": "ntuk kelab buku. Dia nampak gambar hospital, pasar dan stesen kereta api, tetapi dia tidak tahu di mana letaknya kau",
+      "exactSpan": true,
+      "bodyHash": "39265e9d9a599f441d3f953515f308455e27a4675a6452e73f8699f890e48feb",
+      "decision": "accept"
+    },
+    {
+      "id": "l15-spark-gloss-520",
+      "surface": "dekat",
+      "gloss": "near",
+      "context": "tersebut. Nadia melihat peta sekali lagi. Bangunan itu dekat dengan pejabat pos, jadi dia boleh berjalan kaki. Sebe",
+      "exactSpan": true,
+      "bodyHash": "39265e9d9a599f441d3f953515f308455e27a4675a6452e73f8699f890e48feb",
+      "decision": "accept"
+    },
+    {
+      "id": "l15-spark-gloss-627",
+      "surface": "kedai",
+      "gloss": "shop",
+      "context": "ki. Sebelum dia pergi, seorang lelaki bertanya tentang kedai alat tulis. Petugas itu menunjukkan kedai di sebelah s",
+      "exactSpan": true,
+      "bodyHash": "39265e9d9a599f441d3f953515f308455e27a4675a6452e73f8699f890e48feb",
+      "decision": "accept"
+    },
+    {
+      "id": "l15-spark-gloss-669",
+      "surface": "kedai",
+      "gloss": "shop",
+      "context": "anya tentang kedai alat tulis. Petugas itu menunjukkan kedai di sebelah stesen. Nadia menyimpan telefon dan menguca",
+      "exactSpan": true,
+      "bodyHash": "39265e9d9a599f441d3f953515f308455e27a4675a6452e73f8699f890e48feb",
+      "decision": "accept"
+    },
+    {
+      "id": "l15-spark-gloss-686",
+      "surface": "stesen",
+      "gloss": "station",
+      "context": "i alat tulis. Petugas itu menunjukkan kedai di sebelah stesen. Nadia menyimpan telefon dan mengucapkan terima kasih.",
+      "exactSpan": true,
+      "bodyHash": "39265e9d9a599f441d3f953515f308455e27a4675a6452e73f8699f890e48feb",
+      "decision": "accept"
+    },
+    {
+      "id": "l16-spark-gloss-82",
+      "surface": "pintu masuk",
+      "gloss": "entrance",
+      "context": "elab seni melawat bangunan baharu. Mereka berkumpul di pintu masuk sebelum Ravi menerangkan susunan bilik. Di sebelah kir",
+      "exactSpan": true,
+      "bodyHash": "c13757e16e106274981816b42ca0a8dd95993de02af0dd91f34644f8f21ab426",
+      "decision": "accept"
+    },
+    {
+      "id": "l16-spark-gloss-189",
+      "surface": "kanan",
+      "gloss": "right",
+      "context": "Di sebelah kiri ada ruang pameran, manakala di sebelah kanan ada bilik tempat pelajar menyimpan alat lukisan. Seora",
+      "exactSpan": true,
+      "bodyHash": "c13757e16e106274981816b42ca0a8dd95993de02af0dd91f34644f8f21ab426",
+      "decision": "accept"
+    },
+    {
+      "id": "l16-spark-gloss-385",
+      "surface": "belok",
+      "gloss": "turn",
+      "context": "terus sehingga ke hujung koridor. Di situ mereka perlu belok ke kiri. Ada selekoh kecil sebelum tangga, jadi dia me",
+      "exactSpan": true,
+      "bodyHash": "c13757e16e106274981816b42ca0a8dd95993de02af0dd91f34644f8f21ab426",
+      "decision": "accept"
+    },
+    {
+      "id": "l16-spark-gloss-394",
+      "surface": "kiri",
+      "gloss": "left",
+      "context": "ingga ke hujung koridor. Di situ mereka perlu belok ke kiri. Ada selekoh kecil sebelum tangga, jadi dia mengingatk",
+      "exactSpan": true,
+      "bodyHash": "c13757e16e106274981816b42ca0a8dd95993de02af0dd91f34644f8f21ab426",
+      "decision": "accept"
+    },
+    {
+      "id": "l16-spark-gloss-404",
+      "surface": "selekoh",
+      "gloss": "bend or corner",
+      "context": "ujung koridor. Di situ mereka perlu belok ke kiri. Ada selekoh kecil sebelum tangga, jadi dia mengingatkan mereka sup",
+      "exactSpan": true,
+      "bodyHash": "c13757e16e106274981816b42ca0a8dd95993de02af0dd91f34644f8f21ab426",
+      "decision": "accept"
+    },
+    {
+      "id": "l16-spark-gloss-654",
+      "surface": "pintu keluar",
+      "gloss": "exit",
+      "context": "lih warna untuk bahagian tepi. Ravi menerangkan bahawa pintu keluar berada di belakang ruang pameran. Jika ada orang mahu ",
+      "exactSpan": true,
+      "bodyHash": "c13757e16e106274981816b42ca0a8dd95993de02af0dd91f34644f8f21ab426",
+      "decision": "accept"
+    },
+    {
+      "id": "l16-spark-gloss-732",
+      "surface": "pintu masuk",
+      "gloss": "entrance",
+      "context": "belakang ruang pameran. Jika ada orang mahu kembali ke pintu masuk, mereka boleh ikut koridor yang sama. Seorang pelawat ",
+      "exactSpan": true,
+      "bodyHash": "c13757e16e106274981816b42ca0a8dd95993de02af0dd91f34644f8f21ab426",
+      "decision": "accept"
+    },
+    {
+      "id": "l16-spark-gloss-1026",
+      "surface": "kiri",
+      "gloss": "left",
+      "context": " ke tangga tanpa melihat peta. Pelawat itu menunjuk ke kiri dahulu, kemudian menerangkan bahawa mereka perlu belok",
+      "exactSpan": true,
+      "bodyHash": "c13757e16e106274981816b42ca0a8dd95993de02af0dd91f34644f8f21ab426",
+      "decision": "accept"
+    },
+    {
+      "id": "l16-spark-gloss-1080",
+      "surface": "belok",
+      "gloss": "turn",
+      "context": " kiri dahulu, kemudian menerangkan bahawa mereka perlu belok di hujung koridor. Ravi mengangguk dan berjalan bersam",
+      "exactSpan": true,
+      "bodyHash": "c13757e16e106274981816b42ca0a8dd95993de02af0dd91f34644f8f21ab426",
+      "decision": "accept"
+    },
+    {
+      "id": "l16-spark-gloss-1165",
+      "surface": "pintu keluar",
+      "gloss": "exit",
+      "context": "mengangguk dan berjalan bersama kumpulan itu menuju ke pintu keluar. Di luar bangunan, mereka membandingkan peta lama deng",
+      "exactSpan": true,
+      "bodyHash": "c13757e16e106274981816b42ca0a8dd95993de02af0dd91f34644f8f21ab426",
+      "decision": "accept"
+    },
+    {
+      "id": "l17-spark-gloss-169",
+      "surface": "kereta api",
+      "gloss": "train",
+      "context": "l membandingkan pilihan perjalanan. Mira boleh menaiki kereta api dari stesen, tetapi mereka perlu berjalan agak jauh un",
+      "exactSpan": true,
+      "bodyHash": "5770c6ebed5839f159df35d5eb3d94ea6040a02b46ade9985eaecdaa3f8979dd",
+      "decision": "accept"
+    },
+    {
+      "id": "l17-spark-gloss-273",
+      "surface": "bas",
+      "gloss": "bus",
+      "context": "lan agak jauh untuk sampai ke sana. Hakim mencadangkan bas yang berhenti di hadapan pasar. Mereka menyemak papan ",
+      "exactSpan": true,
+      "bodyHash": "5770c6ebed5839f159df35d5eb3d94ea6040a02b46ade9985eaecdaa3f8979dd",
+      "decision": "accept"
+    },
+    {
+      "id": "l17-spark-gloss-381",
+      "surface": "bas",
+      "gloss": "bus",
+      "context": "apan jadual dan bertanya kepada petugas tentang nombor bas. Bas yang betul belum tiba. Seorang jiran menawarkan t",
+      "exactSpan": true,
+      "bodyHash": "5770c6ebed5839f159df35d5eb3d94ea6040a02b46ade9985eaecdaa3f8979dd",
+      "decision": "accept"
+    },
+    {
+      "id": "l17-spark-gloss-386",
+      "surface": "Bas",
+      "gloss": "bus",
+      "context": "jadual dan bertanya kepada petugas tentang nombor bas. Bas yang betul belum tiba. Seorang jiran menawarkan tempat",
+      "exactSpan": true,
+      "bodyHash": "5770c6ebed5839f159df35d5eb3d94ea6040a02b46ade9985eaecdaa3f8979dd",
+      "decision": "accept"
+    },
+    {
+      "id": "l17-spark-gloss-606",
+      "surface": "teksi",
+      "gloss": "taxi",
+      "context": "an memilih untuk menunggu. Tidak lama kemudian, sebuah teksi berhenti berhampiran mereka. Hakim berkata teksi mungk",
+      "exactSpan": true,
+      "bodyHash": "5770c6ebed5839f159df35d5eb3d94ea6040a02b46ade9985eaecdaa3f8979dd",
+      "decision": "accept"
+    },
+    {
+      "id": "l17-spark-gloss-655",
+      "surface": "teksi",
+      "gloss": "taxi",
+      "context": "ebuah teksi berhenti berhampiran mereka. Hakim berkata teksi mungkin sesuai jika mereka perlu tiba dengan segera. H",
+      "exactSpan": true,
+      "bodyHash": "5770c6ebed5839f159df35d5eb3d94ea6040a02b46ade9985eaecdaa3f8979dd",
+      "decision": "accept"
+    },
+    {
+      "id": "l17-spark-gloss-767",
+      "surface": "bas",
+      "gloss": "bus",
+      "context": ". Hari itu mereka masih mempunyai banyak masa. Apabila bas sampai, mereka menaiki bas dan duduk berhampiran tingk",
+      "exactSpan": true,
+      "bodyHash": "5770c6ebed5839f159df35d5eb3d94ea6040a02b46ade9985eaecdaa3f8979dd",
+      "decision": "accept"
+    },
+    {
+      "id": "l17-spark-gloss-794",
+      "surface": "bas",
+      "gloss": "bus",
+      "context": "punyai banyak masa. Apabila bas sampai, mereka menaiki bas dan duduk berhampiran tingkap. Mira menyimpan tiket di",
+      "exactSpan": true,
+      "bodyHash": "5770c6ebed5839f159df35d5eb3d94ea6040a02b46ade9985eaecdaa3f8979dd",
+      "decision": "accept"
+    },
+    {
+      "id": "l17-spark-gloss-844",
+      "surface": "tiket",
+      "gloss": "ticket",
+      "context": "aiki bas dan duduk berhampiran tingkap. Mira menyimpan tiket di dalam beg supaya mudah ditunjukkan semasa pemeriksa",
+      "exactSpan": true,
+      "bodyHash": "5770c6ebed5839f159df35d5eb3d94ea6040a02b46ade9985eaecdaa3f8979dd",
+      "decision": "accept"
+    },
+    {
+      "id": "l17-spark-gloss-991",
+      "surface": "tiket",
+      "gloss": "ticket",
+      "context": "ak bangunan stesen dan orang ramai yang sedang membeli tiket kereta api. Hakim berkata dia suka berjalan kaki di pe",
+      "exactSpan": true,
+      "bodyHash": "5770c6ebed5839f159df35d5eb3d94ea6040a02b46ade9985eaecdaa3f8979dd",
+      "decision": "accept"
+    },
+    {
+      "id": "l17-spark-gloss-997",
+      "surface": "kereta api",
+      "gloss": "train",
+      "context": "gunan stesen dan orang ramai yang sedang membeli tiket kereta api. Hakim berkata dia suka berjalan kaki di pekan kerana ",
+      "exactSpan": true,
+      "bodyHash": "5770c6ebed5839f159df35d5eb3d94ea6040a02b46ade9985eaecdaa3f8979dd",
+      "decision": "accept"
+    },
+    {
+      "id": "l17-spark-gloss-1032",
+      "surface": "berjalan kaki",
+      "gloss": "walk on foot",
+      "context": "edang membeli tiket kereta api. Hakim berkata dia suka berjalan kaki di pekan kerana dapat melihat kedai kecil di sepanjang",
+      "exactSpan": true,
+      "bodyHash": "5770c6ebed5839f159df35d5eb3d94ea6040a02b46ade9985eaecdaa3f8979dd",
+      "decision": "accept"
+    },
+    {
+      "id": "l18-spark-gloss-241",
+      "surface": "perhentian seterusnya",
+      "gloss": "next stop",
+      "context": "kan tempat bas berhenti. Katanya mereka boleh turun di perhentian seterusnya, kemudian menukar bas untuk menuju ke muzium. Farah me",
+      "exactSpan": true,
+      "bodyHash": "adfb8f6f73c9ab42cb1143f51417a154ce08eec0c2748a6805e4e8694728a8b8",
+      "decision": "accept"
+    },
+    {
+      "id": "l18-spark-gloss-273",
+      "surface": "menukar bas",
+      "gloss": "change buses",
+      "context": " mereka boleh turun di perhentian seterusnya, kemudian menukar bas untuk menuju ke muzium. Farah mencatat arahan itu supa",
+      "exactSpan": true,
+      "bodyHash": "adfb8f6f73c9ab42cb1143f51417a154ce08eec0c2748a6805e4e8694728a8b8",
+      "decision": "accept"
+    },
+    {
+      "id": "l18-spark-gloss-489",
+      "surface": "tiba",
+      "gloss": "arrive",
+      "context": "adapan pasar, sepupunya bertanya sama ada mereka sudah tiba. Farah melihat papan tanda dan menyedari bahawa mereka",
+      "exactSpan": true,
+      "bodyHash": "adfb8f6f73c9ab42cb1143f51417a154ce08eec0c2748a6805e4e8694728a8b8",
+      "decision": "accept"
+    },
+    {
+      "id": "l18-spark-gloss-664",
+      "surface": "arah",
+      "gloss": "direction",
+      "context": "t menunggu bas yang kedua. Seorang petugas menunjukkan arah yang betul. Mereka sempat membeli air sebelum bas tiba",
+      "exactSpan": true,
+      "bodyHash": "adfb8f6f73c9ab42cb1143f51417a154ce08eec0c2748a6805e4e8694728a8b8",
+      "decision": "accept"
+    },
+    {
+      "id": "l18-spark-gloss-719",
+      "surface": "tiba",
+      "gloss": "arrive",
+      "context": "arah yang betul. Mereka sempat membeli air sebelum bas tiba. Perjalanan seterusnya melalui kawasan rumah kedai dan",
+      "exactSpan": true,
+      "bodyHash": "adfb8f6f73c9ab42cb1143f51417a154ce08eec0c2748a6805e4e8694728a8b8",
+      "decision": "accept"
+    },
+    {
+      "id": "l18-spark-gloss-941",
+      "surface": "laluan",
+      "gloss": "route",
+      "context": "berjalan ke pintu masuk. Sepupu Farah menyimpan kertas laluan itu di dalam beg. Katanya, dia mahu menyemaknya sekali",
+      "exactSpan": true,
+      "bodyHash": "adfb8f6f73c9ab42cb1143f51417a154ce08eec0c2748a6805e4e8694728a8b8",
+      "decision": "accept"
+    },
+    {
+      "id": "l18-spark-gloss-1016",
+      "surface": "pulang",
+      "gloss": "return home",
+      "context": "beg. Katanya, dia mahu menyemaknya sekali lagi sebelum pulang ke rumah. Farah menunjukkan arah ke hentian untuk perj",
+      "exactSpan": true,
+      "bodyHash": "adfb8f6f73c9ab42cb1143f51417a154ce08eec0c2748a6805e4e8694728a8b8",
+      "decision": "accept"
+    },
+    {
+      "id": "l18-spark-gloss-1051",
+      "surface": "arah",
+      "gloss": "direction",
+      "context": "sekali lagi sebelum pulang ke rumah. Farah menunjukkan arah ke hentian untuk perjalanan pulang dan mereka masuk ke",
+      "exactSpan": true,
+      "bodyHash": "adfb8f6f73c9ab42cb1143f51417a154ce08eec0c2748a6805e4e8694728a8b8",
+      "decision": "accept"
+    },
+    {
+      "id": "l18-spark-gloss-1084",
+      "surface": "pulang",
+      "gloss": "return home",
+      "context": "ah. Farah menunjukkan arah ke hentian untuk perjalanan pulang dan mereka masuk ke muzium. Dia membalikkan kertas itu",
+      "exactSpan": true,
+      "bodyHash": "adfb8f6f73c9ab42cb1143f51417a154ce08eec0c2748a6805e4e8694728a8b8",
+      "decision": "accept"
+    },
+    {
+      "id": "l19-spark-gloss-217",
+      "surface": "awal",
+      "gloss": "early",
+      "context": "rtolak pada pukul tujuh setengah pagi. Amir tiba lebih awal dan menggunakan masa itu untuk menyemak nota. Seorang ",
+      "exactSpan": true,
+      "bodyHash": "0a82b07f9dfdc21b5087ecbf25c7931b66d511c654662ad30c191e5415536365",
+      "decision": "accept"
+    },
+    {
+      "id": "l19-spark-gloss-559",
+      "surface": "tengah hari",
+      "gloss": "noon",
+      "context": " jam jika jalan tidak sesak. Mereka perlu tiba sebelum tengah hari kerana sesi pertama bermula pada waktu itu. Amir menca",
+      "exactSpan": true,
+      "bodyHash": "0a82b07f9dfdc21b5087ecbf25c7931b66d511c654662ad30c191e5415536365",
+      "decision": "accept"
+    },
+    {
+      "id": "l19-spark-gloss-739",
+      "surface": "tengah malam",
+      "gloss": "midnight",
+      "context": "ringat bahawa perkhidmatan terakhir semalam tamat pada tengah malam. Mujurlah rombongan mereka bergerak pada waktu pagi. A",
+      "exactSpan": true,
+      "bodyHash": "0a82b07f9dfdc21b5087ecbf25c7931b66d511c654662ad30c191e5415536365",
+      "decision": "accept"
+    },
+    {
+      "id": "l20-spark-gloss-196",
+      "surface": "Semalam",
+      "gloss": "yesterday",
+      "context": "endar dan meminta setiap ahli menyemak jadual sendiri. Semalam mereka belum sempat memilih tarikh kerana beberapa ora",
+      "exactSpan": true,
+      "bodyHash": "9028edde851b86947a3f9558476a26373670eb009a3f41e2f65da4c5821986df",
+      "decision": "accept"
+    },
+    {
+      "id": "l20-spark-gloss-280",
+      "surface": "Esok",
+      "gloss": "tomorrow",
+      "context": "emilih tarikh kerana beberapa orang perlu pulang awal. Esok perpustakaan ditutup untuk kerja penyusunan rak. Jadi ",
+      "exactSpan": true,
+      "bodyHash": "9028edde851b86947a3f9558476a26373670eb009a3f41e2f65da4c5821986df",
+      "decision": "accept"
+    },
+    {
+      "id": "l20-spark-gloss-368",
+      "surface": "Isnin",
+      "gloss": "Monday",
+      "context": "erja penyusunan rak. Jadi mereka mempertimbangkan hari Isnin pada minggu depan. Seorang ahli berkata dia ada kelas ",
+      "exactSpan": true,
+      "bodyHash": "9028edde851b86947a3f9558476a26373670eb009a3f41e2f65da4c5821986df",
+      "decision": "accept"
+    },
+    {
+      "id": "l20-spark-gloss-379",
+      "surface": "minggu depan",
+      "gloss": "next week",
+      "context": "unan rak. Jadi mereka mempertimbangkan hari Isnin pada minggu depan. Seorang ahli berkata dia ada kelas tambahan pada hari",
+      "exactSpan": true,
+      "bodyHash": "9028edde851b86947a3f9558476a26373670eb009a3f41e2f65da4c5821986df",
+      "decision": "accept"
+    },
+    {
+      "id": "l20-spark-gloss-475",
+      "surface": "hujung minggu",
+      "gloss": "weekend",
+      "context": "a kelas tambahan pada hari itu. Ahli lain mencadangkan hujung minggu kerana lebih ramai orang boleh datang. Ketua kelab men",
+      "exactSpan": true,
+      "bodyHash": "9028edde851b86947a3f9558476a26373670eb009a3f41e2f65da4c5821986df",
+      "decision": "accept"
+    },
+    {
+      "id": "l20-spark-gloss-654",
+      "surface": "minggu",
+      "gloss": "week",
+      "context": "wa mereka perlu menempah bilik sekurang-kurangnya satu minggu lebih awal. Mereka melihat catatan pertemuan dalam min",
+      "exactSpan": true,
+      "bodyHash": "9028edde851b86947a3f9558476a26373670eb009a3f41e2f65da4c5821986df",
+      "decision": "accept"
+    },
+    {
+      "id": "l20-spark-gloss-712",
+      "surface": "minggu-minggu",
+      "gloss": "weeks",
+      "context": "ggu lebih awal. Mereka melihat catatan pertemuan dalam minggu-minggu terakhir dan mendapati bahawa sesi hujung minggu biasa",
+      "exactSpan": true,
+      "bodyHash": "9028edde851b86947a3f9558476a26373670eb009a3f41e2f65da4c5821986df",
+      "decision": "accept"
+    },
+    {
+      "id": "l20-spark-gloss-761",
+      "surface": "hujung minggu",
+      "gloss": "weekend",
+      "context": "dalam minggu-minggu terakhir dan mendapati bahawa sesi hujung minggu biasanya berlangsung lebih lama. Ada ahli yang suka se",
+      "exactSpan": true,
+      "bodyHash": "9028edde851b86947a3f9558476a26373670eb009a3f41e2f65da4c5821986df",
+      "decision": "accept"
+    },
+    {
+      "id": "l21-spark-gloss-217",
+      "surface": "sibuk",
+      "gloss": "busy",
+      "context": "tugas menawarkan waktu pada hari Selasa, tetapi Salmah sibuk pada waktu itu kerana ada kelas. Dia bertanya sama ada",
+      "exactSpan": true,
+      "bodyHash": "fc6b4139354b6b7c977b806b96fed4f8e320baa313e411b5ecbd9be4bfdf3bd2",
+      "decision": "accept"
+    },
+    {
+      "id": "l21-spark-gloss-295",
+      "surface": "sebelum",
+      "gloss": "before",
+      "context": "rana ada kelas. Dia bertanya sama ada dia boleh datang sebelum makan tengah hari pada hari Rabu. Petugas menyemak buk",
+      "exactSpan": true,
+      "bodyHash": "fc6b4139354b6b7c977b806b96fed4f8e320baa313e411b5ecbd9be4bfdf3bd2",
+      "decision": "accept"
+    },
+    {
+      "id": "l21-spark-gloss-393",
+      "surface": "selepas",
+      "gloss": "after",
+      "context": "etugas menyemak buku jadual dan menawarkan satu tempat selepas waktu rehat. Salmah mencatat masa itu pada kalendar. P",
+      "exactSpan": true,
+      "bodyHash": "fc6b4139354b6b7c977b806b96fed4f8e320baa313e411b5ecbd9be4bfdf3bd2",
+      "decision": "accept"
+    },
+    {
+      "id": "l21-spark-gloss-559",
+      "surface": "menukar masa",
+      "gloss": "change the time",
+      "context": " kelas akan tamat lewat. Salmah menelefon semula untuk menukar masa temu janji itu. Dia menerangkan bahawa dia tidak dapat",
+      "exactSpan": true,
+      "bodyHash": "fc6b4139354b6b7c977b806b96fed4f8e320baa313e411b5ecbd9be4bfdf3bd2",
+      "decision": "accept"
+    },
+    {
+      "id": "l21-spark-gloss-572",
+      "surface": "temu janji",
+      "gloss": "appointment",
+      "context": "amat lewat. Salmah menelefon semula untuk menukar masa temu janji itu. Dia menerangkan bahawa dia tidak dapat datang pad",
+      "exactSpan": true,
+      "bodyHash": "fc6b4139354b6b7c977b806b96fed4f8e320baa313e411b5ecbd9be4bfdf3bd2",
+      "decision": "accept"
+    },
+    {
+      "id": "l21-spark-gloss-673",
+      "surface": "membatalkan temu janji",
+      "gloss": "cancel an appointment",
+      "context": "ak dapat datang pada waktu yang telah dipilih. Petugas membatalkan temu janji yang lama dan menawarkan hari Khamis. Salmah bertanya ",
+      "exactSpan": true,
+      "bodyHash": "fc6b4139354b6b7c977b806b96fed4f8e320baa313e411b5ecbd9be4bfdf3bd2",
+      "decision": "accept"
+    },
+    {
+      "id": "l21-spark-gloss-781",
+      "surface": "Selepas",
+      "gloss": "after",
+      "context": "Khamis. Salmah bertanya pukul berapa dia perlu datang. Selepas mendengar jawapan, dia mengesahkan masa itu supaya ked",
+      "exactSpan": true,
+      "bodyHash": "fc6b4139354b6b7c977b806b96fed4f8e320baa313e411b5ecbd9be4bfdf3bd2",
+      "decision": "accept"
+    },
+    {
+      "id": "l21-spark-gloss-812",
+      "surface": "mengesahkan masa",
+      "gloss": "confirm the time",
+      "context": "erapa dia perlu datang. Selepas mendengar jawapan, dia mengesahkan masa itu supaya kedua-duanya mempunyai catatan yang sama. P",
+      "exactSpan": true,
+      "bodyHash": "fc6b4139354b6b7c977b806b96fed4f8e320baa313e411b5ecbd9be4bfdf3bd2",
+      "decision": "accept"
+    },
+    {
+      "id": "l21-spark-gloss-1061",
+      "surface": "Sebelum",
+      "gloss": "before",
+      "context": "da hari Rabu dan menulis masa baharu pada hari Khamis. Sebelum menyimpan telefon, dia menghantar mesej kepada rakanny",
+      "exactSpan": true,
+      "bodyHash": "fc6b4139354b6b7c977b806b96fed4f8e320baa313e411b5ecbd9be4bfdf3bd2",
+      "decision": "accept"
+    },
+    {
+      "id": "l22-spark-gloss-71",
+      "surface": "Rumah",
+      "gloss": "house",
+      "context": "u, Farah menemani sepupunya melihat sebuah rumah sewa. Rumah itu terletak di hujung jalan yang tenang. Dari luar, m",
+      "exactSpan": true,
+      "bodyHash": "635645df9bc0373c620828e58be5cdd0dfad6939baec6b452aaec84dc2383831",
+      "decision": "accept"
+    },
+    {
+      "id": "l22-spark-gloss-148",
+      "surface": "tingkap",
+      "gloss": "window",
+      "context": "hujung jalan yang tenang. Dari luar, mereka nampak dua tingkap besar dan pintu berwarna biru. Tuan rumah membuka pint",
+      "exactSpan": true,
+      "bodyHash": "635645df9bc0373c620828e58be5cdd0dfad6939baec6b452aaec84dc2383831",
+      "decision": "accept"
+    },
+    {
+      "id": "l22-spark-gloss-166",
+      "surface": "pintu",
+      "gloss": "door",
+      "context": "tenang. Dari luar, mereka nampak dua tingkap besar dan pintu berwarna biru. Tuan rumah membuka pintu lalu mengajak ",
+      "exactSpan": true,
+      "bodyHash": "635645df9bc0373c620828e58be5cdd0dfad6939baec6b452aaec84dc2383831",
+      "decision": "accept"
+    },
+    {
+      "id": "l22-spark-gloss-192",
+      "surface": "rumah",
+      "gloss": "house",
+      "context": "nampak dua tingkap besar dan pintu berwarna biru. Tuan rumah membuka pintu lalu mengajak mereka masuk. Di sebelah k",
+      "exactSpan": true,
+      "bodyHash": "635645df9bc0373c620828e58be5cdd0dfad6939baec6b452aaec84dc2383831",
+      "decision": "accept"
+    },
+    {
+      "id": "l22-spark-gloss-206",
+      "surface": "pintu",
+      "gloss": "door",
+      "context": "gkap besar dan pintu berwarna biru. Tuan rumah membuka pintu lalu mengajak mereka masuk. Di sebelah kanan ada ruang",
+      "exactSpan": true,
+      "bodyHash": "635645df9bc0373c620828e58be5cdd0dfad6939baec6b452aaec84dc2383831",
+      "decision": "accept"
+    },
+    {
+      "id": "l22-spark-gloss-286",
+      "surface": "Dapur",
+      "gloss": "kitchen",
+      "context": "a masuk. Di sebelah kanan ada ruang kecil untuk duduk. Dapur pula ada di belakang rumah. Farah bertanya sama ada bi",
+      "exactSpan": true,
+      "bodyHash": "635645df9bc0373c620828e58be5cdd0dfad6939baec6b452aaec84dc2383831",
+      "decision": "accept"
+    },
+    {
+      "id": "l22-spark-gloss-313",
+      "surface": "rumah",
+      "gloss": "house",
+      "context": "da ruang kecil untuk duduk. Dapur pula ada di belakang rumah. Farah bertanya sama ada bilik tidur itu mendapat caha",
+      "exactSpan": true,
+      "bodyHash": "635645df9bc0373c620828e58be5cdd0dfad6939baec6b452aaec84dc2383831",
+      "decision": "accept"
+    },
+    {
+      "id": "l22-spark-gloss-344",
+      "surface": "bilik tidur",
+      "gloss": "bedroom",
+      "context": "ur pula ada di belakang rumah. Farah bertanya sama ada bilik tidur itu mendapat cahaya pada waktu pagi. Tuan rumah membuk",
+      "exactSpan": true,
+      "bodyHash": "635645df9bc0373c620828e58be5cdd0dfad6939baec6b452aaec84dc2383831",
+      "decision": "accept"
+    },
+    {
+      "id": "l22-spark-gloss-398",
+      "surface": "rumah",
+      "gloss": "house",
+      "context": " bilik tidur itu mendapat cahaya pada waktu pagi. Tuan rumah membuka tingkap untuk menunjukkan arah matahari. Merek",
+      "exactSpan": true,
+      "bodyHash": "635645df9bc0373c620828e58be5cdd0dfad6939baec6b452aaec84dc2383831",
+      "decision": "accept"
+    },
+    {
+      "id": "l22-spark-gloss-412",
+      "surface": "tingkap",
+      "gloss": "window",
+      "context": "tu mendapat cahaya pada waktu pagi. Tuan rumah membuka tingkap untuk menunjukkan arah matahari. Mereka naik ke tingka",
+      "exactSpan": true,
+      "bodyHash": "635645df9bc0373c620828e58be5cdd0dfad6939baec6b452aaec84dc2383831",
+      "decision": "accept"
+    },
+    {
+      "id": "l22-spark-gloss-493",
+      "surface": "bilik mandi",
+      "gloss": "bathroom",
+      "context": "arah matahari. Mereka naik ke tingkat atas dan melihat bilik mandi di sebelah bilik tidur. Lantai di situ masih basah sel",
+      "exactSpan": true,
+      "bodyHash": "635645df9bc0373c620828e58be5cdd0dfad6939baec6b452aaec84dc2383831",
+      "decision": "accept"
+    },
+    {
+      "id": "l22-spark-gloss-516",
+      "surface": "bilik tidur",
+      "gloss": "bedroom",
+      "context": "aik ke tingkat atas dan melihat bilik mandi di sebelah bilik tidur. Lantai di situ masih basah selepas dibersihkan, jadi ",
+      "exactSpan": true,
+      "bodyHash": "635645df9bc0373c620828e58be5cdd0dfad6939baec6b452aaec84dc2383831",
+      "decision": "accept"
+    },
+    {
+      "id": "l22-spark-gloss-529",
+      "surface": "Lantai",
+      "gloss": "floor",
+      "context": "t atas dan melihat bilik mandi di sebelah bilik tidur. Lantai di situ masih basah selepas dibersihkan, jadi mereka b",
+      "exactSpan": true,
+      "bodyHash": "635645df9bc0373c620828e58be5cdd0dfad6939baec6b452aaec84dc2383831",
+      "decision": "accept"
+    },
+    {
+      "id": "l22-spark-gloss-760",
+      "surface": "dapur",
+      "gloss": "kitchen",
+      "context": "t ruang bagi tetamu. Sebelum keluar, mereka kembali ke dapur untuk memeriksa tempat menyimpan barang. Farah mengamb",
+      "exactSpan": true,
+      "bodyHash": "635645df9bc0373c620828e58be5cdd0dfad6939baec6b452aaec84dc2383831",
+      "decision": "accept"
+    },
+    {
+      "id": "l22-spark-gloss-830",
+      "surface": "pintu",
+      "gloss": "door",
+      "context": "eriksa tempat menyimpan barang. Farah mengambil gambar pintu masuk supaya mereka mudah mengenali rumah itu jika dat",
+      "exactSpan": true,
+      "bodyHash": "635645df9bc0373c620828e58be5cdd0dfad6939baec6b452aaec84dc2383831",
+      "decision": "accept"
+    },
+    {
+      "id": "l22-spark-gloss-872",
+      "surface": "rumah",
+      "gloss": "house",
+      "context": "ambil gambar pintu masuk supaya mereka mudah mengenali rumah itu jika datang lagi. Di luar, sepupunya berkata dia s",
+      "exactSpan": true,
+      "bodyHash": "635645df9bc0373c620828e58be5cdd0dfad6939baec6b452aaec84dc2383831",
+      "decision": "accept"
+    },
+    {
+      "id": "l22-spark-gloss-936",
+      "surface": "tingkap",
+      "gloss": "window",
+      "context": " jika datang lagi. Di luar, sepupunya berkata dia suka tingkap yang besar. Mereka tidak perlu membuat keputusan pada ",
+      "exactSpan": true,
+      "bodyHash": "635645df9bc0373c620828e58be5cdd0dfad6939baec6b452aaec84dc2383831",
+      "decision": "accept"
+    },
+    {
+      "id": "l22-spark-gloss-1046",
+      "surface": "rumah",
+      "gloss": "house",
+      "context": "n pada hari itu. Mereka berjanji akan menghubungi tuan rumah selepas membincangkan sewa bersama keluarga. Sementara",
+      "exactSpan": true,
+      "bodyHash": "635645df9bc0373c620828e58be5cdd0dfad6939baec6b452aaec84dc2383831",
+      "decision": "accept"
+    },
+    {
+      "id": "l22-spark-gloss-1129",
+      "surface": "rumah",
+      "gloss": "house",
+      "context": "sewa bersama keluarga. Sementara menunggu jawapan tuan rumah, sepupunya melukis pelan ringkas dalam buku nota. Dia ",
+      "exactSpan": true,
+      "bodyHash": "635645df9bc0373c620828e58be5cdd0dfad6939baec6b452aaec84dc2383831",
+      "decision": "accept"
+    },
+    {
+      "id": "l22-spark-gloss-1250",
+      "surface": "rumah",
+      "gloss": "house",
+      "context": "akan tempat meja dan kerusi supaya mudah membandingkan rumah ini dengan rumah lain yang telah dilihatnya.",
+      "exactSpan": true,
+      "bodyHash": "635645df9bc0373c620828e58be5cdd0dfad6939baec6b452aaec84dc2383831",
+      "decision": "accept"
+    },
+    {
+      "id": "l22-spark-gloss-1267",
+      "surface": "rumah",
+      "gloss": "house",
+      "context": "dan kerusi supaya mudah membandingkan rumah ini dengan rumah lain yang telah dilihatnya.",
+      "exactSpan": true,
+      "bodyHash": "635645df9bc0373c620828e58be5cdd0dfad6939baec6b452aaec84dc2383831",
+      "decision": "accept"
+    },
+    {
+      "id": "l23-spark-gloss-131",
+      "surface": "Bapa",
+      "gloss": "father",
+      "context": " ibu Amir dan kakaknya sibuk menyediakan tempat duduk. Bapa Amir membawa beberapa kerusi dari luar. Adik lelaki Am",
+      "exactSpan": true,
+      "bodyHash": "a48f7ad46d604f1a7151f9e505e34b09320a68353ab8e0f109f4d0358209ed9b",
+      "decision": "accept"
+    },
+    {
+      "id": "l23-spark-gloss-176",
+      "surface": "Adik lelaki",
+      "gloss": "younger brother",
+      "context": "at duduk. Bapa Amir membawa beberapa kerusi dari luar. Adik lelaki Amir pula mencari gambar lama dalam telefon. Dia mahu ",
+      "exactSpan": true,
+      "bodyHash": "a48f7ad46d604f1a7151f9e505e34b09320a68353ab8e0f109f4d0358209ed9b",
+      "decision": "accept"
+    },
+    {
+      "id": "l23-spark-gloss-272",
+      "surface": "datuk",
+      "gloss": "grandfather",
+      "context": " dalam telefon. Dia mahu menunjukkan gambar itu kepada datuk sebelum semua orang pulang. Dalam gambar tersebut, ibu",
+      "exactSpan": true,
+      "bodyHash": "a48f7ad46d604f1a7151f9e505e34b09320a68353ab8e0f109f4d0358209ed9b",
+      "decision": "accept"
+    },
+    {
+      "id": "l23-spark-gloss-329",
+      "surface": "ibu bapa",
+      "gloss": "parents",
+      "context": "tuk sebelum semua orang pulang. Dalam gambar tersebut, ibu bapa mereka masih muda. Kakak Amir berdiri di sebelah seora",
+      "exactSpan": true,
+      "bodyHash": "a48f7ad46d604f1a7151f9e505e34b09320a68353ab8e0f109f4d0358209ed9b",
+      "decision": "accept"
+    },
+    {
+      "id": "l23-spark-gloss-357",
+      "surface": "Kakak",
+      "gloss": "older sister",
+      "context": "ng. Dalam gambar tersebut, ibu bapa mereka masih muda. Kakak Amir berdiri di sebelah seorang sepupu yang kini sudah",
+      "exactSpan": true,
+      "bodyHash": "a48f7ad46d604f1a7151f9e505e34b09320a68353ab8e0f109f4d0358209ed9b",
+      "decision": "accept"
+    },
+    {
+      "id": "l23-spark-gloss-428",
+      "surface": "anak",
+      "gloss": "child",
+      "context": "ri di sebelah seorang sepupu yang kini sudah mempunyai anak. Amir tidak ingat nama semua orang dalam gambar itu. D",
+      "exactSpan": true,
+      "bodyHash": "a48f7ad46d604f1a7151f9e505e34b09320a68353ab8e0f109f4d0358209ed9b",
+      "decision": "accept"
+    },
+    {
+      "id": "l23-spark-gloss-506",
+      "surface": "datuk",
+      "gloss": "grandfather",
+      "context": "nama semua orang dalam gambar itu. Dia bertanya kepada datuk, dan datuk menerangkan hubungan mereka satu demi satu.",
+      "exactSpan": true,
+      "bodyHash": "a48f7ad46d604f1a7151f9e505e34b09320a68353ab8e0f109f4d0358209ed9b",
+      "decision": "accept"
+    },
+    {
+      "id": "l23-spark-gloss-517",
+      "surface": "datuk",
+      "gloss": "grandfather",
+      "context": "orang dalam gambar itu. Dia bertanya kepada datuk, dan datuk menerangkan hubungan mereka satu demi satu. Seorang te",
+      "exactSpan": true,
+      "bodyHash": "a48f7ad46d604f1a7151f9e505e34b09320a68353ab8e0f109f4d0358209ed9b",
+      "decision": "accept"
+    },
+    {
+      "id": "l23-spark-gloss-644",
+      "surface": "ibu",
+      "gloss": "mother",
+      "context": "bersama pasangannya. Amir memperkenalkan mereka kepada ibu dan bapa sambil membawa mereka ke meja. Selepas makan,",
+      "exactSpan": true,
+      "bodyHash": "a48f7ad46d604f1a7151f9e505e34b09320a68353ab8e0f109f4d0358209ed9b",
+      "decision": "accept"
+    },
+    {
+      "id": "l23-spark-gloss-652",
+      "surface": "bapa",
+      "gloss": "father",
+      "context": "pasangannya. Amir memperkenalkan mereka kepada ibu dan bapa sambil membawa mereka ke meja. Selepas makan, anak tet",
+      "exactSpan": true,
+      "bodyHash": "a48f7ad46d604f1a7151f9e505e34b09320a68353ab8e0f109f4d0358209ed9b",
+      "decision": "accept"
+    },
+    {
+      "id": "l23-spark-gloss-703",
+      "surface": "anak",
+      "gloss": "child",
+      "context": "dan bapa sambil membawa mereka ke meja. Selepas makan, anak tetamu itu meminta izin untuk melihat gambar. Mereka d",
+      "exactSpan": true,
+      "bodyHash": "a48f7ad46d604f1a7151f9e505e34b09320a68353ab8e0f109f4d0358209ed9b",
+      "decision": "accept"
+    },
+    {
+      "id": "l23-spark-gloss-796",
+      "surface": "datuk",
+      "gloss": "grandfather",
+      "context": "ihat gambar. Mereka duduk bersama dan mendengar cerita datuk tentang perjalanan keluarga dahulu. Ada gambar yang di",
+      "exactSpan": true,
+      "bodyHash": "a48f7ad46d604f1a7151f9e505e34b09320a68353ab8e0f109f4d0358209ed9b",
+      "decision": "accept"
+    },
+    {
+      "id": "l23-spark-gloss-1149",
+      "surface": "Datuk",
+      "gloss": "grandfather",
+      "context": "u untuk menyemak nama bersama sebelum gambar dikongsi. Datuk meminta mereka mencetak beberapa gambar untuk diletakk",
+      "exactSpan": true,
+      "bodyHash": "a48f7ad46d604f1a7151f9e505e34b09320a68353ab8e0f109f4d0358209ed9b",
+      "decision": "accept"
+    },
+    {
+      "id": "l24-spark-gloss-319",
+      "surface": "pendek",
+      "gloss": "short in height",
+      "context": "ng tinggi berdiri di belakang. Seorang lagi yang lebih pendek duduk di tepi sambil memegang buku. Lina bertanya kepa",
+      "exactSpan": true,
+      "bodyHash": "167faaf31520fa12db509a0ea6e2d2132d982cf47531ffc33448125d635695e0",
+      "decision": "accept"
+    },
+    {
+      "id": "l24-spark-gloss-440",
+      "surface": "lebih berusia",
+      "gloss": "older",
+      "context": "ngerusi bagaimana mereka mahu memperkenalkan ahli yang lebih berusia. Mereka bersetuju untuk menggunakan nama dan bertanya ",
+      "exactSpan": true,
+      "bodyHash": "167faaf31520fa12db509a0ea6e2d2132d982cf47531ffc33448125d635695e0",
+      "decision": "accept"
+    },
+    {
+      "id": "l24-spark-gloss-635",
+      "surface": "pendiam",
+      "gloss": "quiet person",
+      "context": "g ahli baharu bercakap dengan suara perlahan. Dia agak pendiam, tetapi dia tersenyum apabila orang lain bertanya tent",
+      "exactSpan": true,
+      "bodyHash": "167faaf31520fa12db509a0ea6e2d2132d982cf47531ffc33448125d635695e0",
+      "decision": "accept"
+    },
+    {
+      "id": "l24-spark-gloss-738",
+      "surface": "ramah",
+      "gloss": "friendly",
+      "context": " bertanya tentang buku kegemarannya. Seorang ahli yang ramah menawarkan tempat duduk di sebelahnya. Lina menyebut r",
+      "exactSpan": true,
+      "bodyHash": "167faaf31520fa12db509a0ea6e2d2132d982cf47531ffc33448125d635695e0",
+      "decision": "accept"
+    },
+    {
+      "id": "l24-spark-gloss-797",
+      "surface": "rambut",
+      "gloss": "hair",
+      "context": "h menawarkan tempat duduk di sebelahnya. Lina menyebut rambut pendek dan cermin mata seorang ahli ketika membantu te",
+      "exactSpan": true,
+      "bodyHash": "167faaf31520fa12db509a0ea6e2d2132d982cf47531ffc33448125d635695e0",
+      "decision": "accept"
+    },
+    {
+      "id": "l24-spark-gloss-804",
+      "surface": "pendek",
+      "gloss": "short in height",
+      "context": "arkan tempat duduk di sebelahnya. Lina menyebut rambut pendek dan cermin mata seorang ahli ketika membantu tetamu me",
+      "exactSpan": true,
+      "bodyHash": "167faaf31520fa12db509a0ea6e2d2132d982cf47531ffc33448125d635695e0",
+      "decision": "revise",
+      "finding": {
+        "severity": "S2",
+        "reason": "In rambut pendek, pendek means short describing hair length, not height. Replace gloss with “short”.",
+        "disposition": "open"
+      }
+    },
+    {
+      "id": "l24-spark-gloss-944",
+      "surface": "memakai",
+      "gloss": "wear",
+      "context": "mbimbing mereka. Dia juga menunjukkan gambar ahli yang memakai topi semasa acara luar. Pada akhir sesi, setiap orang ",
+      "exactSpan": true,
+      "bodyHash": "167faaf31520fa12db509a0ea6e2d2132d982cf47531ffc33448125d635695e0",
+      "decision": "accept"
+    },
+    {
+      "id": "l25-spark-gloss-154",
+      "surface": "milik siapa",
+      "gloss": "whose",
+      "context": "wan biru di atas meja dan tiada siapa pasti cawan mana milik siapa. Mei mengangkat satu cawan lalu berkata bahawa cawan i",
+      "exactSpan": true,
+      "bodyHash": "1f08b2dd1495eeafb29e16b6bed2e904f7680fc3230737c773710b8422390ce5",
+      "decision": "accept"
+    },
+    {
+      "id": "l25-spark-gloss-597",
+      "surface": "milik mereka",
+      "gloss": "theirs",
+      "context": "k lama kemudian, seorang rakan menjawab bahawa beg itu milik mereka dan mereka akan mengambilnya selepas kelas. Mei mencat",
+      "exactSpan": true,
+      "bodyHash": "1f08b2dd1495eeafb29e16b6bed2e904f7680fc3230737c773710b8422390ce5",
+      "decision": "accept"
+    },
+    {
+      "id": "l25-spark-gloss-756",
+      "surface": "mempunyai",
+      "gloss": "have",
+      "context": "gsi supaya penghuni baharu mudah mencarinya. Dapur itu mempunyai dua tingkap, tetapi satu daripadanya sukar dibuka. Mer",
+      "exactSpan": true,
+      "bodyHash": "1f08b2dd1495eeafb29e16b6bed2e904f7680fc3230737c773710b8422390ce5",
+      "decision": "accept"
+    },
+    {
+      "id": "l26-spark-gloss-11",
+      "surface": "bekerja",
+      "gloss": "work",
+      "context": "Haziq mula bekerja dari rumah pada minggu ini. Dia mahu mencatat rutin pa",
+      "exactSpan": true,
+      "bodyHash": "4cf2bcb7218fcb1b18cfe4aec45756c342045edcd0ba5affeeb67d579939b3aa",
+      "decision": "accept"
+    },
+    {
+      "id": "l26-spark-gloss-65",
+      "surface": "rutin pagi",
+      "gloss": "morning routine",
+      "context": " bekerja dari rumah pada minggu ini. Dia mahu mencatat rutin pagi supaya waktu belajar tidak bertembung dengan waktu ker",
+      "exactSpan": true,
+      "bodyHash": "4cf2bcb7218fcb1b18cfe4aec45756c342045edcd0ba5affeeb67d579939b3aa",
+      "decision": "accept"
+    },
+    {
+      "id": "l26-spark-gloss-89",
+      "surface": "belajar",
+      "gloss": "study",
+      "context": " minggu ini. Dia mahu mencatat rutin pagi supaya waktu belajar tidak bertembung dengan waktu kerja. Setiap hari dia b",
+      "exactSpan": true,
+      "bodyHash": "4cf2bcb7218fcb1b18cfe4aec45756c342045edcd0ba5affeeb67d579939b3aa",
+      "decision": "accept"
+    },
+    {
+      "id": "l26-spark-gloss-194",
+      "surface": "membasuh",
+      "gloss": "wash",
+      "context": "p hari dia bangun pada pukul enam, membuka tingkap dan membasuh muka. Selepas itu dia makan bersama keluarganya. Dia b",
+      "exactSpan": true,
+      "bodyHash": "4cf2bcb7218fcb1b18cfe4aec45756c342045edcd0ba5affeeb67d579939b3aa",
+      "decision": "accept"
+    },
+    {
+      "id": "l26-spark-gloss-225",
+      "surface": "makan",
+      "gloss": "eat",
+      "context": "am, membuka tingkap dan membasuh muka. Selepas itu dia makan bersama keluarganya. Dia berpakaian dan menyediakan me",
+      "exactSpan": true,
+      "bodyHash": "4cf2bcb7218fcb1b18cfe4aec45756c342045edcd0ba5affeeb67d579939b3aa",
+      "decision": "accept"
+    },
+    {
+      "id": "l26-spark-gloss-256",
+      "surface": "berpakaian",
+      "gloss": "get dressed",
+      "context": "h muka. Selepas itu dia makan bersama keluarganya. Dia berpakaian dan menyediakan meja sebelum mesyuarat pertama bermula",
+      "exactSpan": true,
+      "bodyHash": "4cf2bcb7218fcb1b18cfe4aec45756c342045edcd0ba5affeeb67d579939b3aa",
+      "decision": "accept"
+    },
+    {
+      "id": "l26-spark-gloss-594",
+      "surface": "makan",
+      "gloss": "eat",
+      "context": "kerja apabila pulang. Pada tengah hari dia berehat dan makan. Petang pula dikhaskan untuk membaca nota dan belajar ",
+      "exactSpan": true,
+      "bodyHash": "4cf2bcb7218fcb1b18cfe4aec45756c342045edcd0ba5affeeb67d579939b3aa",
+      "decision": "accept"
+    },
+    {
+      "id": "l26-spark-gloss-646",
+      "surface": "belajar",
+      "gloss": "study",
+      "context": "an makan. Petang pula dikhaskan untuk membaca nota dan belajar perkara baharu. Haziq mendapati bahawa dia lebih mudah",
+      "exactSpan": true,
+      "bodyHash": "4cf2bcb7218fcb1b18cfe4aec45756c342045edcd0ba5affeeb67d579939b3aa",
+      "decision": "accept"
+    },
+    {
+      "id": "l26-spark-gloss-880",
+      "surface": "tidur",
+      "gloss": "sleep",
+      "context": "p komputer, berbual dengan keluarga dan bersedia untuk tidur. Di hujung minggu dia membaca semula catatan itu. Dia ",
+      "exactSpan": true,
+      "bodyHash": "4cf2bcb7218fcb1b18cfe4aec45756c342045edcd0ba5affeeb67d579939b3aa",
+      "decision": "accept"
+    },
+    {
+      "id": "l26-spark-gloss-1225",
+      "surface": "bekerja",
+      "gloss": "work",
+      "context": "hat bahawa waktu rehat yang pendek membantunya kembali bekerja dengan tenang. Dia memutuskan untuk mengekalkan waktu ",
+      "exactSpan": true,
+      "bodyHash": "4cf2bcb7218fcb1b18cfe4aec45756c342045edcd0ba5affeeb67d579939b3aa",
+      "decision": "accept"
+    },
+    {
+      "id": "l27-spark-gloss-222",
+      "surface": "Kemudian",
+      "gloss": "then",
+      "context": "a tingkap dan mengumpulkan pakaian yang perlu dibasuh. Kemudian adiknya mengemas meja di ruang depan. Mereka membawa p",
+      "exactSpan": true,
+      "bodyHash": "21d423851dbf3b7215764b099417da01025d84e176e866d10244825b0e009afc",
+      "decision": "accept"
+    },
+    {
+      "id": "l27-spark-gloss-340",
+      "surface": "Sebelum makan tengah hari",
+      "gloss": "before lunch",
+      "context": "inggan ke dapur satu-satu kerana ada yang masih basah. Sebelum makan tengah hari, mereka mahu memastikan ruang makan sudah bersih. Nora",
+      "exactSpan": true,
+      "bodyHash": "21d423851dbf3b7215764b099417da01025d84e176e866d10244825b0e009afc",
+      "decision": "accept"
+    },
+    {
+      "id": "l27-spark-gloss-421",
+      "surface": "memulakan",
+      "gloss": "begin something",
+      "context": " mereka mahu memastikan ruang makan sudah bersih. Nora memulakan kerja menyapu di bahagian belakang. Adiknya pula memba",
+      "exactSpan": true,
+      "bodyHash": "21d423851dbf3b7215764b099417da01025d84e176e866d10244825b0e009afc",
+      "decision": "accept"
+    },
+    {
+      "id": "l27-spark-gloss-546",
+      "surface": "berakhir",
+      "gloss": "end",
+      "context": "nggan dan meletakkannya di rak. Apabila kerja di dapur berakhir, mereka berhenti untuk makan bersama. Selepas makan, m",
+      "exactSpan": true,
+      "bodyHash": "21d423851dbf3b7215764b099417da01025d84e176e866d10244825b0e009afc",
+      "decision": "accept"
+    },
+    {
+      "id": "l27-spark-gloss-795",
+      "surface": "Akhirnya",
+      "gloss": "finally",
+      "context": " membuat senarai kecil untuk kerja yang belum selesai. Akhirnya, mereka memeriksa pintu dan tingkap sebelum berehat. N",
+      "exactSpan": true,
+      "bodyHash": "21d423851dbf3b7215764b099417da01025d84e176e866d10244825b0e009afc",
+      "decision": "accept"
+    },
+    {
+      "id": "l27-spark-gloss-990",
+      "surface": "memulakan",
+      "gloss": "begin something",
+      "context": "ulang. Adiknya mencadangkan supaya minggu depan mereka memulakan kerja lebih awal agar ada masa untuk berjalan di taman",
+      "exactSpan": true,
+      "bodyHash": "21d423851dbf3b7215764b099417da01025d84e176e866d10244825b0e009afc",
+      "decision": "accept"
+    },
+    {
+      "id": "l28-spark-gloss-158",
+      "surface": "kadang-kadang",
+      "gloss": "sometimes",
+      "context": "nota sebelum kelas. Dia kerap belajar di rumah, tetapi kadang-kadang dia memilih perpustakaan apabila rumah sibuk. Rakannya",
+      "exactSpan": true,
+      "bodyHash": "8cc1c923a973b4d9b998a401b2970f89a24d155c589537f673b082e15b3f313b",
+      "decision": "accept"
+    },
+    {
+      "id": "l28-spark-gloss-236",
+      "surface": "jarang",
+      "gloss": "rarely",
+      "context": "ih perpustakaan apabila rumah sibuk. Rakannya, Daniel, jarang belajar lewat malam kerana dia perlu bangun awal. Dia ",
+      "exactSpan": true,
+      "bodyHash": "8cc1c923a973b4d9b998a401b2970f89a24d155c589537f673b082e15b3f313b",
+      "decision": "accept"
+    },
+    {
+      "id": "l28-spark-gloss-297",
+      "surface": "biasanya",
+      "gloss": "usually",
+      "context": " belajar lewat malam kerana dia perlu bangun awal. Dia biasanya menyemak nota pada waktu pagi. Seorang lagi ahli berja",
+      "exactSpan": true,
+      "bodyHash": "8cc1c923a973b4d9b998a401b2970f89a24d155c589537f673b082e15b3f313b",
+      "decision": "accept"
+    },
+    {
+      "id": "l28-spark-gloss-369",
+      "surface": "setiap hari",
+      "gloss": "every day",
+      "context": " nota pada waktu pagi. Seorang lagi ahli berjalan kaki setiap hari dan bertemu datuknya setiap minggu. Mereka membandingk",
+      "exactSpan": true,
+      "bodyHash": "8cc1c923a973b4d9b998a401b2970f89a24d155c589537f673b082e15b3f313b",
+      "decision": "accept"
+    },
+    {
+      "id": "l28-spark-gloss-402",
+      "surface": "setiap minggu",
+      "gloss": "every week",
+      "context": "gi ahli berjalan kaki setiap hari dan bertemu datuknya setiap minggu. Mereka membandingkan catatan tanpa menganggap satu ja",
+      "exactSpan": true,
+      "bodyHash": "8cc1c923a973b4d9b998a401b2970f89a24d155c589537f673b082e15b3f313b",
+      "decision": "accept"
+    },
+    {
+      "id": "l28-spark-gloss-636",
+      "surface": "tidak pernah",
+      "gloss": "never",
+      "context": "unakan senarai ringkas yang ditulis selepas kelas. Dia tidak pernah menyimpan semua nota dalam satu fail kerana sukar menc",
+      "exactSpan": true,
+      "bodyHash": "8cc1c923a973b4d9b998a401b2970f89a24d155c589537f673b082e15b3f313b",
+      "decision": "accept"
+    },
+    {
+      "id": "l29-spark-gloss-340",
+      "surface": "warna pilihan",
+      "gloss": "preferred colour",
+      "context": " mahu melihat warna biru. Kakaknya mengingatkan bahawa warna pilihan perlu sesuai dengan seluar yang sudah ada di rumah. Na",
+      "exactSpan": true,
+      "bodyHash": "725c90802f08efe8544e657db8c63b854d6fc9e29f4aacd2732c58d244bfa713",
+      "decision": "accept"
+    },
+    {
+      "id": "l29-spark-gloss-700",
+      "surface": "sepasang kasut",
+      "gloss": "a pair of shoes",
+      "context": " itu mereka singgah di gerai kasut. Nadia mahu melihat sepasang kasut yang diletakkan dekat tingkap. Kasut pertama terlalu b",
+      "exactSpan": true,
+      "bodyHash": "725c90802f08efe8544e657db8c63b854d6fc9e29f4aacd2732c58d244bfa713",
+      "decision": "accept"
+    },
+    {
+      "id": "l29-spark-gloss-760",
+      "surface": "terlalu besar",
+      "gloss": "too big",
+      "context": "ang kasut yang diletakkan dekat tingkap. Kasut pertama terlalu besar, manakala kasut kedua terasa lebih selesa. Penjual mem",
+      "exactSpan": true,
+      "bodyHash": "725c90802f08efe8544e657db8c63b854d6fc9e29f4aacd2732c58d244bfa713",
+      "decision": "accept"
+    },
+    {
+      "id": "l29-spark-gloss-968",
+      "surface": "saiz",
+      "gloss": "size",
+      "context": "an nombor pada label supaya dia boleh bertanya tentang saiz yang sesuai di kedai lain. Kakaknya mencatat pilihan w",
+      "exactSpan": true,
+      "bodyHash": "725c90802f08efe8544e657db8c63b854d6fc9e29f4aacd2732c58d244bfa713",
+      "decision": "accept"
+    },
+    {
+      "id": "l30-spark-gloss-330",
+      "surface": "lebih kecil",
+      "gloss": "smaller",
+      "context": "ah lebih besar daripada bakul hijau. Bakul kuning pula lebih kecil daripada bakul coklat. Penjual menerangkan bahawa baku",
+      "exactSpan": true,
+      "bodyHash": "30b1adf32ef0b149f75cb7f006d3a153979233cca6c03c382e151b9c701e5f91",
+      "decision": "accept"
+    },
+    {
+      "id": "l30-spark-gloss-558",
+      "surface": "lebih murah",
+      "gloss": "cheaper",
+      "context": " pilihan sebelum mereka membuat keputusan. Bakul merah lebih murah daripada bakul hijau kerana pemegangnya lebih ringkas.",
+      "exactSpan": true,
+      "bodyHash": "30b1adf32ef0b149f75cb7f006d3a153979233cca6c03c382e151b9c701e5f91",
+      "decision": "accept"
+    },
+    {
+      "id": "l30-spark-gloss-640",
+      "surface": "sama harganya",
+      "gloss": "the same price",
+      "context": "hijau kerana pemegangnya lebih ringkas. Dua bakul lain sama harganya walaupun bentuknya berbeza. Seorang rakan mahu memilih",
+      "exactSpan": true,
+      "bodyHash": "30b1adf32ef0b149f75cb7f006d3a153979233cca6c03c382e151b9c701e5f91",
+      "decision": "accept"
+    },
+    {
+      "id": "l30-spark-gloss-720",
+      "surface": "paling murah",
+      "gloss": "the cheapest",
+      "context": "ntuknya berbeza. Seorang rakan mahu memilih bakul yang paling murah supaya ada wang untuk buah. Mereka mencatat harga dan ",
+      "exactSpan": true,
+      "bodyHash": "30b1adf32ef0b149f75cb7f006d3a153979233cca6c03c382e151b9c701e5f91",
+      "decision": "accept"
+    },
+    {
+      "id": "l30-spark-gloss-889",
+      "surface": "berbeza bentuk",
+      "gloss": "different in shape",
+      "context": "edai buku untuk melihat hadiah tambahan. Dua buku nota berbeza bentuk dan ketebalan. Buku yang nipis lebih murah, tetapi buk",
+      "exactSpan": true,
+      "bodyHash": "30b1adf32ef0b149f75cb7f006d3a153979233cca6c03c382e151b9c701e5f91",
+      "decision": "accept"
+    },
+    {
+      "id": "l30-spark-gloss-935",
+      "surface": "lebih murah",
+      "gloss": "cheaper",
+      "context": "uku nota berbeza bentuk dan ketebalan. Buku yang nipis lebih murah, tetapi buku yang tebal mempunyai ruang menulis yang l",
+      "exactSpan": true,
+      "bodyHash": "30b1adf32ef0b149f75cb7f006d3a153979233cca6c03c382e151b9c701e5f91",
+      "decision": "accept"
+    }
+  ],
+  "limitations": [
+    "No qualified human Malay-editor approval or rights determination.",
+    "Review covers glosses and local story context; lesson exercises and external source attestation were not independently reviewed."
+  ]
+}

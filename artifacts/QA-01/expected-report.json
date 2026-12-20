@@ -261,7 +261,7 @@
   "dependencies": [
     {
       "path": "package.json",
-      "sha256": "46e4bda525f422dd98d8666116430b60249573e80d3cfff07ad7fe20c1b20757"
+      "sha256": "34ae3174ab8314e5666fc72feae8730e16349e24fd59842eb4b0019401497a99"
     },
     {
       "path": "pnpm-lock.yaml",

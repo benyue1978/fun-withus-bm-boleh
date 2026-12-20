@@ -3,7 +3,7 @@ import { LessonBackButton } from "./LessonBackButton";
 import type { ReactNode } from "react";
 import { RuntimeFeedback } from "./RuntimeFeedback";
 import { PuzzleScene } from "./PuzzleScene";
-import { useId, useRef, useState } from "react";
+import { useId, useLayoutEffect, useRef, useState } from "react";
 import { initialAttempt, resumeAttempt, transitionAttempt, type AttemptContext, type AttemptEffect, type AttemptState } from "../domain/runtime-puzzle-attempt";
 import { typedResponseIdentity } from "../domain/response-evaluator-v13";
 import "./SentenceOrderingPuzzle.css";
@@ -74,6 +74,13 @@ function OrderingSession({ leadingContent, context, projection, savedAttempt, cr
   const submission = useRef<ReturnType<Props["createSubmission"]> | null>(null);
   const controls = useRef(new Map<string, HTMLButtonElement>());
   const feedbackHeading = useRef<HTMLHeadingElement>(null);
+  const focusFeedbackOnCommit = useRef(false);
+  useLayoutEffect(() => {
+    if (!pending && focusFeedbackOnCommit.current && feedbackHeading.current) {
+      feedbackHeading.current.focus();
+      focusFeedbackOnCommit.current = false;
+    }
+  }, [state, pending]);
   const label = useId();
   if (!context || !view || !state) return <section className="ordering-puzzle"><p role="alert">This puzzle is unavailable.</p>
     <LessonBackButton onClick={() => onExit(null)} /></section>;
@@ -123,7 +130,7 @@ function OrderingSession({ leadingContent, context, projection, savedAttempt, cr
     const effect = recorded && identity ? { ...recorded, answerVariantId: identity } : undefined;
     void persist(result.state, effect, () => {
       submission.current = null;
-      requestAnimationFrame(() => feedbackHeading.current?.focus());
+      focusFeedbackOnCommit.current = true;
     });
   };
   return <section className="ordering-puzzle" aria-label="Sentence ordering puzzle">

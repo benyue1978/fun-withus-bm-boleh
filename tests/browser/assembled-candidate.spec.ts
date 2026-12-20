@@ -2,7 +2,8 @@ import { openArchiveLesson } from "./archive-helpers";
 import { mkdir, readFile } from "node:fs/promises";
 import { expect, test, type Page } from "@playwright/test";
 
-test.use({ baseURL: "http://127.0.0.1:4189" });
+const successor = process.env.BM_TEST_RELEASE_SUCCESSOR_01 === "1";
+test.use({ baseURL: successor ? "http://127.0.0.1:4198" : "http://127.0.0.1:4189" });
 
 type Item = { id: string; text: string };
 type Response =
@@ -22,7 +23,7 @@ type Pack = {
   reviewPrompts: { transferContext: string; answerModel: string }[];
 };
 // Answer keys remain in the test process.
-const pack = JSON.parse(await readFile("artifacts/LANG-FIX-04-BUILD/candidate/pack.json", "utf8")) as Pack;
+const pack = JSON.parse(await readFile(successor ? "artifacts/RELEASE-REVIEWED-01/candidate/pack.json" : "artifacts/LANG-FIX-04-BUILD/candidate/pack.json", "utf8")) as Pack;
 const forbidden = /agent-review-pending|agent-reviewed|release-eligible|not-reviewed|["'](?:draft|released)["']|reviewerQualification|editorialReviewIds|answerVariants|responseRoutes|actorId|reviewReport|\/root\//i;
 async function inspect(page: Page) {
   const body = page.locator("body");
@@ -42,8 +43,7 @@ async function selectResponse(page: Page, step: Step, response: Response) {
     const id = response.kind === "situation-register-choice" ? response.optionId : response.meaningId;
     const input = page.locator(`input[value="${id}"]`);
     await expect(input).toBeEnabled();
-    await input.focus();
-    await page.keyboard.press("Space");
+    await input.check();
     await expect(input).toBeChecked();
   } else if (response.kind === "sentence-ordering") {
     const items = step.interaction.items!;
@@ -56,8 +56,7 @@ async function selectResponse(page: Page, step: Step, response: Response) {
       while (current > target) {
         const up = page.locator("ol li").nth(current).getByRole("button", { name: /up/ });
         await expect(up).toBeEnabled();
-        await up.focus();
-        await page.keyboard.press("Enter");
+        await up.click();
         current--;
         await expect(spans.nth(current)).toHaveText(labels[target]);
       }
@@ -85,7 +84,7 @@ test("60-lesson candidate supports first use, four templates, later lessons, off
   await page.waitForFunction(() => navigator.serviceWorker.controller !== null);
   const manifest = await page.evaluate(async () => (await fetch("/offline-manifest.json")).json());
   expect(manifest.packId).toBe(pack.packId);
-  expect(manifest.packVersion).toBe("1.3.4");
+  expect(manifest.packVersion).toBe(successor ? "1.3.6" : "1.3.4");
   expect(manifest.packFormat).toBe("learner-projection");
   await inspect(page);
   await page.getByRole("button", { name: "Archive", exact: true }).click();

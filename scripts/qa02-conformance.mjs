@@ -77,7 +77,8 @@ export function report() {
     'src/domain/response-evaluator.ts', 'src/domain/puzzle-attempt.ts',
     'src/components/WordFormMeaning.tsx', 'src/components/SentenceOrderingPuzzle.tsx',
     'tests/browser/fixtures/word-form-data.mjs', 'tests/browser/fixtures/sentence-order-data.mjs']
-    .map(path => ({ path, sha256: sha(path), revision: '8e9f296d92ce7bb30bf05b1291c8f2a562257c6d' }));
+    .map(path => ({ path, sha256: sha(path), revision: path === 'src/components/SentenceOrderingPuzzle.tsx'
+      ? 'sha256:' + sha(path) : '8e9f296d92ce7bb30bf05b1291c8f2a562257c6d' }));
   return { format: 'bm-boleh-qa02-conformance', version: 1, pins,
     normalization: 'Typed IDs are exact and case/punctuation sensitive. Display text is not an answer identity. Matching pairs are sorted by ID; sentence order is significant.',
     results: runConformance() };
