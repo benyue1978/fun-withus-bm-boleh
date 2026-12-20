@@ -19,3 +19,5 @@ git diff --check
 ```
 
 Use `node scripts/qa02-conformance.mjs --write` to regenerate the report after reviewing contract changes. The unit suite checks the committed report. Independent game review is required before acceptance. No learner content, runtime routing, build configuration or service-worker changes are included.
+
+The sentence-ordering component pin uses its SHA-256 identity after the asynchronous feedback-focus fix. Other source revision pins retain the original baseline.

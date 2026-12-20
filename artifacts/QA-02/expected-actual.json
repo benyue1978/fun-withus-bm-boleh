@@ -34,8 +34,8 @@
     },
     {
       "path": "src/components/SentenceOrderingPuzzle.tsx",
-      "sha256": "feb73834e7323e594c57fc5d1250d55969846ef161aa78f3a4360e6ea68feed4",
-      "revision": "8e9f296d92ce7bb30bf05b1291c8f2a562257c6d"
+      "sha256": "3c54fd1b54c7814748ac2048000b1cf05c40223caaa83b853e7a56c70a7ce1ff",
+      "revision": "sha256:3c54fd1b54c7814748ac2048000b1cf05c40223caaa83b853e7a56c70a7ce1ff"
     },
     {
       "path": "tests/browser/fixtures/word-form-data.mjs",
