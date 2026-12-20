@@ -95,6 +95,13 @@ test('synthetic authorization envelope binds all evidence and inputs', () => {
   // An envelope alone cannot bypass the content integrity gate.
   assert.throws(() => evaluatePublicAuthorization(fixture()), /content binding/);
 });
+test('pilot evidence is optional for public authorization', () => {
+  const f = fixture();
+  delete f.authorization.evidence.pilot;
+  assert.ok(validatePublicAuthorization(f).content);
+  f.authorization.evidence.pilot = { path: 'unavailable', sha256: 'invalid' };
+  assert.ok(validatePublicAuthorization(f).content);
+});
 test('unapproved, stale and incomplete evidence fail closed', () => {
   for (const mutate of [
     f => { f.authorization = null; },
@@ -102,7 +109,6 @@ test('unapproved, stale and incomplete evidence fail closed', () => {
     f => { f.buildSha256 = 'b'.repeat(64); },
     f => { f.files.delete('content'); },
     f => { f.files.set('report', Buffer.from('changed')); },
-    f => { delete f.authorization.evidence.pilot; },
     f => { f.files.set('content/morphology-practice.v1.json', Buffer.from('changed')); },
     f => { delete f.authorization.evidence['morphology-rights']; },
     f => { delete f.authorization.evidence['dialogue-rights']; },

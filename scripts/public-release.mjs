@@ -18,7 +18,7 @@ import process from 'node:process';
 const hash = bytes => createHash('sha256').update(bytes).digest('hex');
 const nonempty = value => typeof value === 'string' && value.trim().length > 0;
 const editorKinds = new Set(['editorial', 'morphology-editorial', 'dialogue-editorial', 'scaffold-editorial', 'reading-gloss-editorial']);
-const kinds = ['editorial', 'rights', 'pilot', 'privacy', 'qa', 'rollback', 'morphology-editorial', 'morphology-rights', 'dialogue-editorial', 'dialogue-rights', 'scaffold-editorial', 'scaffold-rights', 'reading-gloss-editorial', 'reading-gloss-rights'];
+const kinds = ['editorial', 'rights', 'privacy', 'qa', 'rollback', 'morphology-editorial', 'morphology-rights', 'dialogue-editorial', 'dialogue-rights', 'scaffold-editorial', 'scaffold-rights', 'reading-gloss-editorial', 'reading-gloss-rights'];
 
 // Hash working bytes, including uncommitted changes, of tracked build inputs.
 export function buildFingerprint(root) {
@@ -144,6 +144,7 @@ export function validatePublicAuthorization({ authorization, resolveArtifact, bu
     })(),
     'scaffold-editorial': scaffoldIds.length && new Set(scaffoldIds).size === scaffoldIds.length ? scaffoldIds : null,
   };
+  // Usability and pilot reports are advisory and do not participate in authorization.
   for (const kind of kinds) {
     const pin = authorization.evidence?.[kind];
     if (!pin || !nonempty(pin.path) || !validHash(pin.sha256)) fail('missing ' + kind);
