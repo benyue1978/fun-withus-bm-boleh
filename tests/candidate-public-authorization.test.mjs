@@ -71,6 +71,11 @@ test('synthetic v2 authorization binds the complete candidate sidecars and rejec
     for (const [kind, pin] of Object.entries(auth.evidence)) {
       const record = json(pin.path);
       record.subjectSha256 = subjectSha256;
+      if (record.agentReview) {
+        const review = json(record.agentReview.path);
+        review.subjectSha256 = subjectSha256;
+        record.agentReview.sha256 = put(record.agentReview.path, review);
+      }
       if (kind === 'rights') record.creditsSha256 = assets.evidenceHashes.creditsSha256;
       if (kind.startsWith('reading-gloss-')) record.contentSha256 = assets.evidenceHashes.glossSha256;
       if (kind.startsWith('morphology-')) record.contentSha256 = assets.evidenceHashes.morphologySha256;

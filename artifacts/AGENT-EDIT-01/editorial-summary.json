@@ -1,0 +1,337 @@
+{
+  "formatVersion": 1,
+  "scope": "agent-language-editorial-only",
+  "packVersion": "1.3.5",
+  "contentChecksum": "027673f6c70889580a54bb554864fc1a50b96aa2b2b36ba06ad00b9ed4a803ce",
+  "packSha256": "f46dc73f420faf8a8b41062fea3b793cd0b100862fc5266c262f606352698bf5",
+  "skillSha256": "b052f67d711a3b8e0e19b047fa8060cecba4b25f65b47cf372372578ef6c3563",
+  "priorSkillSha256": "c616430bc40e090faeabc506054b073552e53348b6f114fd09e3cfd38565e8af",
+  "supportSha256": "3a1dc27d42c6d8a0d89c4eec90d1b5735e7ce25cfaac076bc60d75de835c41e3",
+  "evidence": {
+    "lessons-01-20.md": "e73f29a65e5b17aaa421b617d7f09dcb62a350398d7d2b51653f63f2c2e8b31b",
+    "lessons-21-40.md": "1e49605e88011748a32237164be7bfb5d1210e76fb72863294a7d4368e299eaa",
+    "lessons-41-60.md": "c6da1a7f71e409602dfd77b3a7d56b3218a81ef3dc1aab91497e45bc3294fc02",
+    "skill-v1.0.0.md": "c616430bc40e090faeabc506054b073552e53348b6f114fd09e3cfd38565e8af",
+    "correction-recheck.md": "951525d17ef51e26ff8c8b2ea310d2856b086b940e345b8a368a454f6d35e8d2",
+    "final-fix-recheck.md": "b02e1e0afb49f1f33d58986eb614b4d6650bd0362796515eb3be20d2406caa81",
+    "rebuilt-recheck.md": "77b43fc18a2fc257795dd4d7f65cbed3446ebae9e61b2cf42a369e66823ee4e0",
+    "gloss-recheck.json": "864bb6948d84e2307f4370e2de0c290fb312266f16b933d0c0d8a9d638e5de14",
+    "skill-iteration-recheck.md": "4f4f58c401bd4f561b5ccbbdaaad7ec1b1d5c293f9de19f80a925e78e7a11c7f",
+    "gate-recheck.md": "b38d7c094029675c06094770850412e449300aed0b8b56699d67f2e4b659df8a",
+    "support-recheck.md": "0d2c20c5a56d3dc30cfe69a95518a387a38c488541c419b87ce0f2a1894ca06a",
+    "rights-gate-recheck.md": "292514dba6821d5bdb563239d774d99ab456796669e5cdba07baf43355648961"
+  },
+  "decisions": [
+    {
+      "id": "l01",
+      "decision": "accepted",
+      "source": "lessons-01-20.md"
+    },
+    {
+      "id": "l02",
+      "decision": "accepted",
+      "source": "lessons-01-20.md"
+    },
+    {
+      "id": "l03",
+      "decision": "accepted",
+      "source": "lessons-01-20.md"
+    },
+    {
+      "id": "l04",
+      "decision": "accepted",
+      "source": "lessons-01-20.md"
+    },
+    {
+      "id": "l05",
+      "decision": "accepted",
+      "source": "lessons-01-20.md"
+    },
+    {
+      "id": "l06",
+      "decision": "accepted",
+      "source": "lessons-01-20.md"
+    },
+    {
+      "id": "l07",
+      "decision": "accepted",
+      "source": "lessons-01-20.md"
+    },
+    {
+      "id": "l08",
+      "decision": "accepted",
+      "source": "lessons-01-20.md"
+    },
+    {
+      "id": "l09",
+      "decision": "accepted",
+      "source": "lessons-01-20.md"
+    },
+    {
+      "id": "l10",
+      "decision": "accepted",
+      "source": "lessons-01-20.md"
+    },
+    {
+      "id": "l11",
+      "decision": "accepted",
+      "source": "lessons-01-20.md"
+    },
+    {
+      "id": "l12",
+      "decision": "accepted",
+      "source": "lessons-01-20.md"
+    },
+    {
+      "id": "l13",
+      "decision": "accepted",
+      "source": "lessons-01-20.md"
+    },
+    {
+      "id": "l14",
+      "decision": "accepted",
+      "source": "lessons-01-20.md"
+    },
+    {
+      "id": "l15",
+      "decision": "accepted",
+      "source": "lessons-01-20.md"
+    },
+    {
+      "id": "l16",
+      "decision": "accepted",
+      "source": "lessons-01-20.md"
+    },
+    {
+      "id": "l17",
+      "decision": "accepted",
+      "source": "lessons-01-20.md"
+    },
+    {
+      "id": "l18",
+      "decision": "accepted",
+      "source": "lessons-01-20.md"
+    },
+    {
+      "id": "l19",
+      "decision": "accepted",
+      "source": "lessons-01-20.md",
+      "recheck": "correction-recheck.md"
+    },
+    {
+      "id": "l20",
+      "decision": "accepted",
+      "source": "lessons-01-20.md"
+    },
+    {
+      "id": "l21",
+      "decision": "accepted",
+      "source": "lessons-21-40.md"
+    },
+    {
+      "id": "l22",
+      "decision": "accepted",
+      "source": "lessons-21-40.md"
+    },
+    {
+      "id": "l23",
+      "decision": "accepted",
+      "source": "lessons-21-40.md"
+    },
+    {
+      "id": "l24",
+      "decision": "accepted",
+      "source": "lessons-21-40.md"
+    },
+    {
+      "id": "l25",
+      "decision": "accepted",
+      "source": "lessons-21-40.md",
+      "recheck": "rebuilt-recheck.md"
+    },
+    {
+      "id": "l26",
+      "decision": "accepted",
+      "source": "lessons-21-40.md"
+    },
+    {
+      "id": "l27",
+      "decision": "accepted",
+      "source": "lessons-21-40.md"
+    },
+    {
+      "id": "l28",
+      "decision": "accepted",
+      "source": "lessons-21-40.md"
+    },
+    {
+      "id": "l29",
+      "decision": "accepted",
+      "source": "lessons-21-40.md"
+    },
+    {
+      "id": "l30",
+      "decision": "accepted",
+      "source": "lessons-21-40.md"
+    },
+    {
+      "id": "l31",
+      "decision": "accepted",
+      "source": "lessons-21-40.md"
+    },
+    {
+      "id": "l32",
+      "decision": "accepted",
+      "source": "lessons-21-40.md"
+    },
+    {
+      "id": "l33",
+      "decision": "accepted",
+      "source": "lessons-21-40.md"
+    },
+    {
+      "id": "l34",
+      "decision": "accepted",
+      "source": "lessons-21-40.md"
+    },
+    {
+      "id": "l35",
+      "decision": "accepted",
+      "source": "lessons-21-40.md"
+    },
+    {
+      "id": "l36",
+      "decision": "accepted",
+      "source": "lessons-21-40.md"
+    },
+    {
+      "id": "l37",
+      "decision": "accepted",
+      "source": "lessons-21-40.md"
+    },
+    {
+      "id": "l38",
+      "decision": "accepted",
+      "source": "lessons-21-40.md",
+      "recheck": "rebuilt-recheck.md"
+    },
+    {
+      "id": "l39",
+      "decision": "accepted",
+      "source": "lessons-21-40.md"
+    },
+    {
+      "id": "l40",
+      "decision": "accepted",
+      "source": "lessons-21-40.md"
+    },
+    {
+      "id": "l41",
+      "decision": "accepted",
+      "source": "lessons-41-60.md"
+    },
+    {
+      "id": "l42",
+      "decision": "accepted",
+      "source": "lessons-41-60.md"
+    },
+    {
+      "id": "l43",
+      "decision": "accepted",
+      "source": "lessons-41-60.md",
+      "recheck": "final-fix-recheck.md"
+    },
+    {
+      "id": "l44",
+      "decision": "accepted",
+      "source": "lessons-41-60.md"
+    },
+    {
+      "id": "l45",
+      "decision": "accepted",
+      "source": "lessons-41-60.md"
+    },
+    {
+      "id": "l46",
+      "decision": "accepted",
+      "source": "lessons-41-60.md"
+    },
+    {
+      "id": "l47",
+      "decision": "accepted",
+      "source": "lessons-41-60.md"
+    },
+    {
+      "id": "l48",
+      "decision": "accepted",
+      "source": "lessons-41-60.md",
+      "recheck": "rebuilt-recheck.md"
+    },
+    {
+      "id": "l49",
+      "decision": "accepted",
+      "source": "lessons-41-60.md"
+    },
+    {
+      "id": "l50",
+      "decision": "accepted",
+      "source": "lessons-41-60.md"
+    },
+    {
+      "id": "l51",
+      "decision": "accepted",
+      "source": "lessons-41-60.md"
+    },
+    {
+      "id": "l52",
+      "decision": "accepted",
+      "source": "lessons-41-60.md"
+    },
+    {
+      "id": "l53",
+      "decision": "accepted",
+      "source": "lessons-41-60.md"
+    },
+    {
+      "id": "l54",
+      "decision": "accepted",
+      "source": "lessons-41-60.md"
+    },
+    {
+      "id": "l55",
+      "decision": "accepted",
+      "source": "lessons-41-60.md"
+    },
+    {
+      "id": "l56",
+      "decision": "accepted",
+      "source": "lessons-41-60.md"
+    },
+    {
+      "id": "l57",
+      "decision": "accepted",
+      "source": "lessons-41-60.md"
+    },
+    {
+      "id": "l58",
+      "decision": "accepted",
+      "source": "lessons-41-60.md"
+    },
+    {
+      "id": "l59",
+      "decision": "accepted",
+      "source": "lessons-41-60.md",
+      "recheck": "final-fix-recheck.md"
+    },
+    {
+      "id": "l60",
+      "decision": "accepted",
+      "source": "lessons-41-60.md"
+    }
+  ],
+  "limitations": [
+    "Source and rights claims were not independently verified in full.",
+    "Transfer review scope varies by batch; see individual reports.",
+    "This record is not public distribution, learner validation or launch authorization."
+  ]
+}

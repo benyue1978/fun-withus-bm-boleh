@@ -1,0 +1,469 @@
+{
+  "schemaVersion": 1,
+  "contentChecksum": "027673f6c70889580a54bb554864fc1a50b96aa2b2b36ba06ad00b9ed4a803ce",
+  "packId": "bm-boleh-public-candidate-v1",
+  "packVersion": "1.3.5",
+  "hints": {
+    "Perhatikan huruf pertama: H.": {
+      "instruction": "Look at the first letter.",
+      "example": {
+        "text": "H",
+        "locale": "ms-MY"
+      }
+    },
+    "Bentuk yang dicari mempunyai 1 perkataan.": {
+      "instruction": "Look for 1 word."
+    },
+    "Perhatikan huruf pertama: J.": {
+      "instruction": "Look at the first letter.",
+      "example": {
+        "text": "J",
+        "locale": "ms-MY"
+      }
+    },
+    "Bentuk yang dicari mempunyai 2 perkataan.": {
+      "instruction": "Look for 2 words."
+    },
+    "Perhatikan huruf pertama: S.": {
+      "instruction": "Look at the first letter.",
+      "example": {
+        "text": "S",
+        "locale": "ms-MY"
+      }
+    },
+    "Perhatikan huruf pertama: T.": {
+      "instruction": "Look at the first letter.",
+      "example": {
+        "text": "T",
+        "locale": "ms-MY"
+      }
+    },
+    "Perhatikan huruf pertama: M.": {
+      "instruction": "Look at the first letter.",
+      "example": {
+        "text": "M",
+        "locale": "ms-MY"
+      }
+    },
+    "Perhatikan huruf pertama: A.": {
+      "instruction": "Look at the first letter.",
+      "example": {
+        "text": "A",
+        "locale": "ms-MY"
+      }
+    },
+    "Perhatikan huruf pertama: N.": {
+      "instruction": "Look at the first letter.",
+      "example": {
+        "text": "N",
+        "locale": "ms-MY"
+      }
+    },
+    "Perhatikan huruf pertama: D.": {
+      "instruction": "Look at the first letter.",
+      "example": {
+        "text": "D",
+        "locale": "ms-MY"
+      }
+    },
+    "Perhatikan huruf pertama ungkapan sasaran: D.": {
+      "instruction": "Look at the first letter of the target expression.",
+      "example": {
+        "text": "D",
+        "locale": "ms-MY"
+      }
+    },
+    "Ungkapan sasaran mempunyai 1 perkataan.": {
+      "instruction": "Look for an expression with 1 word."
+    },
+    "Perhatikan huruf pertama ungkapan sasaran: K.": {
+      "instruction": "Look at the first letter of the target expression.",
+      "example": {
+        "text": "K",
+        "locale": "ms-MY"
+      }
+    },
+    "Perhatikan huruf pertama ungkapan sasaran: G.": {
+      "instruction": "Look at the first letter of the target expression.",
+      "example": {
+        "text": "G",
+        "locale": "ms-MY"
+      }
+    },
+    "Perhatikan huruf pertama ungkapan sasaran: P.": {
+      "instruction": "Look at the first letter of the target expression.",
+      "example": {
+        "text": "P",
+        "locale": "ms-MY"
+      }
+    },
+    "Perhatikan huruf pertama ungkapan sasaran: O.": {
+      "instruction": "Look at the first letter of the target expression.",
+      "example": {
+        "text": "O",
+        "locale": "ms-MY"
+      }
+    },
+    "Perhatikan huruf pertama ungkapan sasaran: R.": {
+      "instruction": "Look at the first letter of the target expression.",
+      "example": {
+        "text": "R",
+        "locale": "ms-MY"
+      }
+    },
+    "Ungkapan sasaran mempunyai 2 perkataan.": {
+      "instruction": "Look for an expression with 2 words."
+    },
+    "Perhatikan huruf pertama: B.": {
+      "instruction": "Look at the first letter.",
+      "example": {
+        "text": "B",
+        "locale": "ms-MY"
+      }
+    },
+    "Perhatikan huruf pertama: Y.": {
+      "instruction": "Look at the first letter.",
+      "example": {
+        "text": "Y",
+        "locale": "ms-MY"
+      }
+    },
+    "Perhatikan huruf pertama: P.": {
+      "instruction": "Look at the first letter.",
+      "example": {
+        "text": "P",
+        "locale": "ms-MY"
+      }
+    },
+    "Perhatikan huruf pertama: L.": {
+      "instruction": "Look at the first letter.",
+      "example": {
+        "text": "L",
+        "locale": "ms-MY"
+      }
+    },
+    "Perhatikan huruf pertama: I.": {
+      "instruction": "Look at the first letter.",
+      "example": {
+        "text": "I",
+        "locale": "ms-MY"
+      }
+    },
+    "Perhatikan huruf pertama: K.": {
+      "instruction": "Look at the first letter.",
+      "example": {
+        "text": "K",
+        "locale": "ms-MY"
+      }
+    },
+    "Ayat bermula dengan perkataan Saya.": {
+      "instruction": "The sentence starts with this word.",
+      "example": {
+        "text": "Saya",
+        "locale": "ms-MY"
+      }
+    },
+    "Susun ketiga-tiga bahagian untuk membentuk satu ayat.": {
+      "instruction": "Arrange all three parts to make a sentence."
+    },
+    "Ayat bermula dengan perkataan Kami.": {
+      "instruction": "The sentence starts with this word.",
+      "example": {
+        "text": "Kami",
+        "locale": "ms-MY"
+      }
+    },
+    "Ayat bermula dengan perkataan Ada.": {
+      "instruction": "The sentence starts with this word.",
+      "example": {
+        "text": "Ada",
+        "locale": "ms-MY"
+      }
+    },
+    "Ayat bermula dengan perkataan Enam.": {
+      "instruction": "The sentence starts with this word.",
+      "example": {
+        "text": "Enam",
+        "locale": "ms-MY"
+      }
+    },
+    "Perhatikan huruf pertama: R.": {
+      "instruction": "Look at the first letter.",
+      "example": {
+        "text": "R",
+        "locale": "ms-MY"
+      }
+    },
+    "Perhatikan huruf pertama: C.": {
+      "instruction": "Look at the first letter.",
+      "example": {
+        "text": "C",
+        "locale": "ms-MY"
+      }
+    },
+    "Perhatikan huruf pertama: G.": {
+      "instruction": "Look at the first letter.",
+      "example": {
+        "text": "G",
+        "locale": "ms-MY"
+      }
+    },
+    "Perhatikan huruf pertama ungkapan sasaran: S.": {
+      "instruction": "Look at the first letter of the target expression.",
+      "example": {
+        "text": "S",
+        "locale": "ms-MY"
+      }
+    },
+    "Perhatikan huruf pertama ungkapan sasaran: L.": {
+      "instruction": "Look at the first letter of the target expression.",
+      "example": {
+        "text": "L",
+        "locale": "ms-MY"
+      }
+    },
+    "Perhatikan huruf pertama ungkapan sasaran: T.": {
+      "instruction": "Look at the first letter of the target expression.",
+      "example": {
+        "text": "T",
+        "locale": "ms-MY"
+      }
+    },
+    "Perhatikan huruf pertama ungkapan sasaran: B.": {
+      "instruction": "Look at the first letter of the target expression.",
+      "example": {
+        "text": "B",
+        "locale": "ms-MY"
+      }
+    },
+    "Perhatikan huruf pertama ungkapan sasaran: H.": {
+      "instruction": "Look at the first letter of the target expression.",
+      "example": {
+        "text": "H",
+        "locale": "ms-MY"
+      }
+    },
+    "Perhatikan huruf pertama ungkapan sasaran: J.": {
+      "instruction": "Look at the first letter of the target expression.",
+      "example": {
+        "text": "J",
+        "locale": "ms-MY"
+      }
+    },
+    "Perhatikan huruf pertama ungkapan sasaran: N.": {
+      "instruction": "Look at the first letter of the target expression.",
+      "example": {
+        "text": "N",
+        "locale": "ms-MY"
+      }
+    },
+    "Bentuk yang dicari mempunyai 3 perkataan.": {
+      "instruction": "Look for 3 words."
+    },
+    "Bentuk yang dicari mempunyai 4 perkataan.": {
+      "instruction": "Look for 4 words."
+    },
+    "Perhatikan huruf pertama: E.": {
+      "instruction": "Look at the first letter.",
+      "example": {
+        "text": "E",
+        "locale": "ms-MY"
+      }
+    },
+    "Ayat bermula dengan perkataan Bila.": {
+      "instruction": "The sentence starts with this word.",
+      "example": {
+        "text": "Bila",
+        "locale": "ms-MY"
+      }
+    },
+    "Ayat bermula dengan perkataan Boleh.": {
+      "instruction": "The sentence starts with this word.",
+      "example": {
+        "text": "Boleh",
+        "locale": "ms-MY"
+      }
+    },
+    "Ayat bermula dengan perkataan Kita.": {
+      "instruction": "The sentence starts with this word.",
+      "example": {
+        "text": "Kita",
+        "locale": "ms-MY"
+      }
+    },
+    "Perhatikan huruf pertama ungkapan sasaran: M.": {
+      "instruction": "Look at the first letter of the target expression.",
+      "example": {
+        "text": "M",
+        "locale": "ms-MY"
+      }
+    },
+    "Perhatikan huruf pertama: W.": {
+      "instruction": "Look at the first letter.",
+      "example": {
+        "text": "W",
+        "locale": "ms-MY"
+      }
+    },
+    "Perhatikan huruf pertama ungkapan sasaran: C.": {
+      "instruction": "Look at the first letter of the target expression.",
+      "example": {
+        "text": "C",
+        "locale": "ms-MY"
+      }
+    },
+    "Ungkapan sasaran ialah dua perkataan pertama dalam ayat pilihan.": {
+      "instruction": "The target expression is the first two words of the selected sentence."
+    },
+    "Ayat bermula dengan perkataan Gerai.": {
+      "instruction": "The sentence starts with this word.",
+      "example": {
+        "text": "Gerai",
+        "locale": "ms-MY"
+      }
+    },
+    "Ayat bermula dengan perkataan Adakah.": {
+      "instruction": "The sentence starts with this word.",
+      "example": {
+        "text": "Adakah",
+        "locale": "ms-MY"
+      }
+    },
+    "Ayat bermula dengan perkataan Apakah.": {
+      "instruction": "The sentence starts with this word.",
+      "example": {
+        "text": "Apakah",
+        "locale": "ms-MY"
+      }
+    },
+    "Ungkapan sasaran mempunyai 3 perkataan.": {
+      "instruction": "Look for an expression with 3 words."
+    },
+    "Ungkapan sasaran mempunyai 4 perkataan.": {
+      "instruction": "Look for an expression with 4 words."
+    },
+    "Perhatikan huruf pertama: O.": {
+      "instruction": "Look at the first letter.",
+      "example": {
+        "text": "O",
+        "locale": "ms-MY"
+      }
+    },
+    "Bentuk yang dicari mempunyai 5 perkataan.": {
+      "instruction": "Look for 5 words."
+    },
+    "Ayat bermula dengan perkataan Di.": {
+      "instruction": "The sentence starts with this word.",
+      "example": {
+        "text": "Di",
+        "locale": "ms-MY"
+      }
+    },
+    "Ayat bermula dengan perkataan Peserta.": {
+      "instruction": "The sentence starts with this word.",
+      "example": {
+        "text": "Peserta",
+        "locale": "ms-MY"
+      }
+    },
+    "Ayat bermula dengan perkataan Sila.": {
+      "instruction": "The sentence starts with this word.",
+      "example": {
+        "text": "Sila",
+        "locale": "ms-MY"
+      }
+    },
+    "Ayat bermula dengan perkataan Tempat.": {
+      "instruction": "The sentence starts with this word.",
+      "example": {
+        "text": "Tempat",
+        "locale": "ms-MY"
+      }
+    },
+    "Ayat bermula dengan perkataan Kumpulan.": {
+      "instruction": "The sentence starts with this word.",
+      "example": {
+        "text": "Kumpulan",
+        "locale": "ms-MY"
+      }
+    },
+    "Perhatikan maksud setiap situasi.": {
+      "instruction": "Consider the meaning of each situation."
+    },
+    "Padankan satu ungkapan dengan setiap situasi.": {
+      "instruction": "Match one expression to each situation."
+    }
+  },
+  "feedback": {
+    "Pilihan ini sepadan dengan maksud yang diminta.": "accepted",
+    "Cuba semak maksud dan susunan pilihan sekali lagi.": "rejected",
+    "Kedua-dua padanan sesuai dengan situasi.": "accepted",
+    "Semak semula maksud kedua-dua ungkapan.": "rejected"
+  },
+  "scaffolds": {
+    "l01-step-1": {
+      "clue": "Think of a greeting when a friend joins a call.",
+      "form": "Helo",
+      "formLocale": "ms-MY",
+      "meaning": "hello when you start speaking",
+      "meaningLocale": "en",
+      "words": 1
+    },
+    "l01-step-2": {
+      "clue": "Choose a farewell for when you leave.",
+      "form": "Jumpa lagi",
+      "formLocale": "ms-MY",
+      "meaning": "see you again",
+      "meaningLocale": "en",
+      "words": 2
+    },
+    "l01-step-3": {
+      "clue": "The receptionist is greeting you in the morning.",
+      "form": "Selamat pagi",
+      "formLocale": "ms-MY",
+      "meaning": "good morning",
+      "meaningLocale": "en",
+      "words": 2
+    },
+    "l01-step-4": {
+      "clue": "Choose an evening greeting, not a welcome.",
+      "form": "Selamat malam",
+      "formLocale": "ms-MY",
+      "meaning": "good evening or good night",
+      "meaningLocale": "en",
+      "words": 2
+    },
+    "l01-step-5": {
+      "clue": "Welcome someone arriving at the door.",
+      "form": "Selamat datang",
+      "formLocale": "ms-MY",
+      "meaning": "welcome",
+      "meaningLocale": "en",
+      "words": 2
+    },
+    "l01-step-6": {
+      "clue": "Show gratitude for the returned keys.",
+      "form": "Terima kasih",
+      "formLocale": "ms-MY",
+      "meaning": "thank you",
+      "meaningLocale": "en",
+      "words": 2
+    },
+    "l01-step-7": {
+      "clue": "You accidentally brushed someone’s bag. Think of an apology.",
+      "form": "Maaf",
+      "formLocale": "ms-MY",
+      "meaning": "sorry",
+      "meaningLocale": "en",
+      "words": 1
+    },
+    "l01-step-8": {
+      "clue": "Get the passenger’s attention before asking a question.",
+      "form": "Tumpang tanya",
+      "formLocale": "ms-MY",
+      "meaning": "introduces a question politely",
+      "meaningLocale": "en",
+      "words": 2
+    }
+  }
+}

@@ -48,6 +48,20 @@ test('synthetic reviewed handoff retains provenance and projects only display fi
   assert.equal(result.learnerCredits.displayReview, undefined);
 });
 
+test('agent rights review requires the same evidence and public-use grants', () => {
+  const input = fixture();
+  input.review.reviewer.qualification = 'agent-rights-reviewer';
+  input.displayApproval.reviewer = { ...input.review.reviewer };
+  assert.equal(buildRightsHandoff(input).history.review.reviewer.qualification, 'agent-rights-reviewer');
+  const invalid = { ...input.review, reviewer: { ...input.review.reviewer, qualification: 'unverified' } };
+  assert.throws(() => buildRightsHandoff({ ...input, review: invalid }));
+  assert.throws(() => buildRightsHandoff({ ...input, displayApproval: { ...input.displayApproval,
+    reviewer: { ...input.displayApproval.reviewer, qualification: 'unverified' } } }));
+  const pack = JSON.parse(input.contentBytes);
+  pack.rightsRecords[0].permittedUses = ['learner-projection'];
+  assert.throws(() => buildRightsHandoff({ ...input, contentBytes: Buffer.from(JSON.stringify(pack)) }));
+});
+
 test('missing approvals, stale evidence, incomplete display and ungranted rights fail closed', () => {
   const input = fixture();
   assert.throws(() => buildRightsHandoff({ ...input, displayApproval: null }));

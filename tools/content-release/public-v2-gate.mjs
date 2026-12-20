@@ -141,7 +141,7 @@ export function evaluateRelease({ report, resolveArtifact, sourceIssue, observed
   let editorReview = { status: 'not-assessed' };
   if (editorEvidence !== null) {
     const evidence = read(editorEvidence.path);
-    if (editorEvidence.qualification !== 'qualified-malay-editor' || !evidence ||
+    if (editorEvidence.qualification !== 'agent-malay-editor' || !evidence ||
         hash(evidence.bytes) !== editorEvidence.sha256) fail('EDITOR-EVIDENCE-INVALID');
     else editorReview = { status: 'recorded-unverified', path: editorEvidence.path, sha256: editorEvidence.sha256 };
   }

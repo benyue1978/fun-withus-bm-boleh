@@ -1,4 +1,6 @@
 import { Buffer } from 'node:buffer';
+import { packContentChecksum } from './canonical-content.mjs';
+import { selectLessonSupport } from './select-lesson-support.ts';
 import { createHash } from 'node:crypto';
 import { execFileSync } from 'node:child_process';
 import { readFileSync, realpathSync } from 'node:fs';
@@ -15,11 +17,12 @@ import process from 'node:process';
 
 const hash = bytes => createHash('sha256').update(bytes).digest('hex');
 const nonempty = value => typeof value === 'string' && value.trim().length > 0;
+const editorKinds = new Set(['editorial', 'morphology-editorial', 'dialogue-editorial', 'scaffold-editorial', 'reading-gloss-editorial']);
 const kinds = ['editorial', 'rights', 'pilot', 'privacy', 'qa', 'rollback', 'morphology-editorial', 'morphology-rights', 'dialogue-editorial', 'dialogue-rights', 'scaffold-editorial', 'scaffold-rights', 'reading-gloss-editorial', 'reading-gloss-rights'];
 
 // Hash working bytes, including uncommitted changes, of tracked build inputs.
 export function buildFingerprint(root) {
-  const files = execFileSync('git', ['ls-files', '--cached', '--others', '--exclude-standard', '-z', '--', 'content/packs/smoke-pack.v1.json', 'content/runtime-word-challenges.json', 'content/morphology-practice.v1.json', 'content/dialogue-practice.v1.json', 'content/rights-lineages.json', 'src', 'public', 'scripts', 'tools', 'content/schema', 'content/reviews', 'artifacts/PACK-04/candidate/pack.json', 'artifacts/FB-02/coverage.json', 'artifacts/FB-02/review-decisions-01.json', 'artifacts/FB-02/review-decisions-02.json', 'vite.config.ts', 'package.json', 'pnpm-lock.yaml', 'tsconfig*.json', 'index.html', 'vercel.json'], { cwd: root }).toString().split('\0').filter(Boolean).sort();
+  const files = execFileSync('git', ['ls-files', '--cached', '--others', '--exclude-standard', '-z', '--', 'content/packs/smoke-pack.v1.json', 'content/runtime-word-challenges.json', 'content/morphology-practice.v1.json', 'content/dialogue-practice.v1.json', 'content/rights-lineages.json', 'src', 'public', 'scripts', 'tools', 'skills', 'content/learner-copy', 'content/schema', 'content/reviews', 'artifacts/PACK-04/candidate/pack.json', 'artifacts/FB-02/coverage.json', 'artifacts/FB-02/review-decisions-01.json', 'artifacts/FB-02/review-decisions-02.json', 'vite.config.ts', 'package.json', 'pnpm-lock.yaml', 'tsconfig*.json', 'index.html', 'vercel.json'], { cwd: root }).toString().split('\0').filter(Boolean).sort();
   if (!files.includes('vite.config.ts') || !files.includes('pnpm-lock.yaml')) throw new Error('Build inputs unavailable');
   return hash(JSON.stringify(files.map(file => [file, hash(readFileSync(path.join(root, file)))])));
 }
@@ -65,6 +68,7 @@ export function validatePublicAuthorization({ authorization, resolveArtifact, bu
   try { validatePublicRightsHistory(JSON.parse(provenanceBytes), content, file => resolveArtifact(file).bytes); }
   catch { fail('rights provenance'); }
   let creditData, pack, creditsSha256, morphologySha256, dialogueSha256, glossSha256;
+  let morphologyData, dialogueData, glossData;
   try { pack = JSON.parse(content); } catch { fail('public credits'); }
   if (candidateBound) {
     let assets;
@@ -75,6 +79,10 @@ export function validatePublicAuthorization({ authorization, resolveArtifact, bu
     } catch { fail('candidate assets'); }
     ({ creditsSha256, morphologySha256, dialogueSha256, glossSha256 } = assets.evidenceHashes);
     creditData = assets.credits;
+    morphologyData = assets.morphology;
+    dialogueData = assets.dialogue;
+    const glossPath = subject.assetManifestPath.replace(/manifest\.json$/, 'gloss-plan.json');
+    try { glossData = JSON.parse(resolveArtifact(glossPath).bytes); } catch { fail('candidate assets'); }
   } else {
     const credits = resolveArtifact('src/assets/credits/public-credits.json');
     if (!credits) fail('missing public credits');
@@ -83,9 +91,11 @@ export function validatePublicAuthorization({ authorization, resolveArtifact, bu
     const morphology = resolveArtifact('content/morphology-practice.v1.json');
     if (!morphology) fail('missing morphology');
     morphologySha256 = hash(morphology.bytes);
+    try { morphologyData = JSON.parse(morphology.bytes); } catch { fail('missing morphology'); }
     const dialogue = resolveArtifact('content/dialogue-practice.v1.json');
     if (!dialogue) fail('missing dialogue');
     dialogueSha256 = hash(dialogue.bytes);
+    try { dialogueData = JSON.parse(dialogue.bytes); } catch { fail('missing dialogue'); }
     const glossFiles = ['artifacts/FB-02/coverage.json', 'artifacts/FB-02/review-decisions-01.json',
       'artifacts/FB-02/review-decisions-02.json'].map(file => {
       const artifact = resolveArtifact(file);
@@ -93,44 +103,93 @@ export function validatePublicAuthorization({ authorization, resolveArtifact, bu
       return artifact.bytes;
     });
     glossSha256 = readingGlossEvidenceHash(glossFiles);
+    try { glossData = JSON.parse(glossFiles[0]); } catch { fail('missing reading gloss evidence'); }
   }
   if (!candidateBound) {
     try { validatePublicCredits(creditData, pack); } catch { fail('public credits'); }
   }
-  const scaffold = resolveArtifact('src/learner/beginner-scaffolds.ts');
-  if (!scaffold) fail('missing scaffold');
+  let scaffold;
+  try {
+    scaffold = selectLessonSupport({ packId: pack.packId, packVersion: pack.packVersion,
+      contentChecksum: packContentChecksum(pack) }, resolveArtifact);
+  } catch { fail('invalid scaffold'); }
   const scaffoldSha256 = hash(scaffold.bytes);
+  const ids = (items, field) => {
+    if (!Array.isArray(items)) return null;
+    const values = items.map(item => item?.[field]);
+    return values.length && values.every(value => nonempty(value) && value === value.trim())
+      && new Set(values).size === values.length ? values : null;
+  };
+  const support = scaffold.value;
+  if (support.schemaVersion !== 1 || support.packId !== pack.packId || support.packVersion !== pack.packVersion ||
+      support.contentChecksum !== packContentChecksum(pack) || !support.scaffolds ||
+      typeof support.scaffolds !== 'object' || Array.isArray(support.scaffolds)) fail('invalid scaffold');
+  const scaffoldIds = Object.keys(support.scaffolds);
+  if (scaffoldIds.some(id => !nonempty(id) || id !== id.trim()) ||
+      scaffoldIds.some(id => !pack.puzzleInstances?.some(p => p.steps?.some(step => step.id === id)))) fail('invalid scaffold');
+  const firstEdition = pack.editions?.[0];
+  const firstPuzzle = pack.puzzleInstances?.find(p => p.id === firstEdition?.puzzleInstanceId);
+  const firstStepIds = ids(firstPuzzle?.steps, 'id');
+  if (!firstStepIds || scaffoldIds.length !== firstStepIds.length ||
+      scaffoldIds.some(id => !firstStepIds.includes(id))) fail('invalid scaffold');
+  const expectedReviewIds = {
+    editorial: ids(pack.editions, 'id'),
+    'morphology-editorial': ids(morphologyData?.lessons, 'editionId'),
+    'dialogue-editorial': ids(dialogueData?.lessons, 'editionId'),
+    'reading-gloss-editorial': (() => {
+      if (!Array.isArray(glossData?.stories) || !glossData.stories.length ||
+          glossData.stories.some(story => !story || !Array.isArray(story.spans))) return null;
+      const spans = glossData.stories.flatMap(story => story.spans);
+      return spans.length ? ids(spans, 'id') : [];
+    })(),
+    'scaffold-editorial': scaffoldIds.length && new Set(scaffoldIds).size === scaffoldIds.length ? scaffoldIds : null,
+  };
   for (const kind of kinds) {
     const pin = authorization.evidence?.[kind];
     if (!pin || !nonempty(pin.path) || !validHash(pin.sha256)) fail('missing ' + kind);
     const bytes = readPin(pin.path, pin.sha256);
     let record;
     try { record = JSON.parse(bytes); } catch { fail('invalid ' + kind); }
+    if (editorKinds.has(kind)) {
+      const pin = record.agentReview;
+      if (record.qualification !== 'agent-malay-editor' || !pin || !nonempty(pin.path) || !validHash(pin.sha256)) fail('invalid ' + kind);
+      let review, skill;
+      try {
+        review = JSON.parse(readPin(pin.path, pin.sha256));
+        skill = resolveArtifact('skills/bm-boleh-malay-editor/SKILL.md');
+      } catch { fail('invalid ' + kind); }
+      if (!skill || review.formatVersion !== 1 || review.kind !== kind || review.subjectSha256 !== subjectSha256 ||
+          review.skillSha256 !== hash(skill.bytes) || review.decision !== 'accepted' ||
+          !nonempty(review.authorId) || !nonempty(review.reviewerId) || review.authorId.trim() === review.reviewerId.trim() ||
+          !Number.isSafeInteger(review.total) || review.total < (kind === 'reading-gloss-editorial' ? 0 : 1) || review.reviewed !== review.total ||
+          review.blockingFindings !== 0) fail('invalid ' + kind);
+      const expected = expectedReviewIds[kind];
+      if (!expected || !Array.isArray(review.decisions) || review.decisions.length !== expected.length ||
+          review.total !== expected.length || review.decisions.some(item => !item || item.decision !== 'accepted' ||
+            !nonempty(item.id) || item.blockingFindings !== 0) ||
+          new Set(review.decisions.map(item => item.id)).size !== expected.length ||
+          review.decisions.some(item => !expected.includes(item.id))) fail('invalid ' + kind);
+    }
     if (record.formatVersion !== 1 || record.kind !== kind || record.subjectSha256 !== subjectSha256 ||
         record.decision !== 'approved' || !nonempty(record.authority) ||
-        (kind === 'editorial' && record.qualification !== 'qualified-malay-editor') ||
         (kind === 'rights' && (record.scope !== 'public-distribution' ||
           record.provenanceSha256 !== provenancePin.sha256 || record.creditsSha256 !== creditsSha256)) ||
         (kind === 'rollback' && !nonempty(record.rollbackTarget)) ||
         (kind.startsWith('reading-gloss-') && record.contentSha256 !== glossSha256) ||
-        (kind === 'reading-gloss-editorial' && record.qualification !== 'qualified-malay-editor') ||
         (kind === 'reading-gloss-rights' && record.scope !== 'public-distribution') ||
         (kind.startsWith('scaffold-') && record.contentSha256 !== scaffoldSha256) ||
-        (kind === 'scaffold-editorial' && record.qualification !== 'qualified-malay-editor') ||
         (kind === 'scaffold-rights' && record.scope !== 'public-distribution') ||
         (kind.startsWith('dialogue-') && record.contentSha256 !== dialogueSha256) ||
-        (kind === 'dialogue-editorial' && record.qualification !== 'qualified-malay-editor') ||
         (kind === 'dialogue-rights' && record.scope !== 'public-distribution') ||
         (kind.startsWith('morphology-') && record.contentSha256 !== morphologySha256) ||
-        (kind === 'morphology-editorial' && record.qualification !== 'qualified-malay-editor') ||
         (kind === 'morphology-rights' && record.scope !== 'public-distribution')) fail('invalid ' + kind);
   }
-  return { content, report, bindings, subject };
+  return { content, report, bindings, subject, lessonSupport: support };
 }
 
 export function evaluatePublicAuthorization(request) {
   const { resolveArtifact, authorization } = request;
-  const { content, report, bindings, subject } = validatePublicAuthorization(request);
+  const { content, report, bindings, subject, lessonSupport } = validatePublicAuthorization(request);
   const fail = code => { throw new Error('Public release blocked: ' + code); };
   let parsedReport, parsedBindings;
   try { parsedReport = JSON.parse(report); parsedBindings = JSON.parse(bindings); } catch { fail('release records'); }
@@ -144,7 +203,7 @@ export function evaluatePublicAuthorization(request) {
     observedHandoff: parsedBindings.observedHandoff,
     resolveArtifact: file => ({ ...resolveArtifact(file), revision: parsedBindings.revisions?.[file] }) });
   if (result.status !== 'release-eligible' || !result.projection) fail('internal integrity ' + result.codes.join(','));
-  return { projection: result.projection, pack: JSON.parse(content) };
+  return { projection: result.projection, pack: JSON.parse(content), lessonSupport };
 }
 
 // A separate decision is required for any hosted production build. These
@@ -185,7 +244,7 @@ export async function preparePublicPack(root) {
     validateLaunchAuthorization({ launch, publicBytes, authorization: auth, buildSha256,
       projectId: process.env.VERCEL_PROJECT_ID });
   }
-  const { projection, pack } = evaluatePublicAuthorization({ authorization: auth, resolveArtifact, buildSha256 });
+  const { projection, pack, lessonSupport } = evaluatePublicAuthorization({ authorization: auth, resolveArtifact, buildSha256 });
   const asset = (kind, value) => {
     const bytes = Buffer.from(JSON.stringify(value) + '\n');
     const sha256 = hash(bytes);
@@ -221,5 +280,6 @@ export async function preparePublicPack(root) {
     contentVersionId: projection.contentVersionRef.id, contentChecksum: projection.contentVersionRef.checksum,
     projection: { path: projectionAsset.path, sha256: projectionAsset.sha256 },
     evaluator: { path: evaluator.path, sha256: evaluator.sha256 } }, assets: [projectionAsset, evaluator],
-    localPractice: { morphology, dialogue }, sourceCredits: credits };
+    localPractice: { morphology, dialogue }, sourceCredits: credits,
+    lessonSupport };
 }

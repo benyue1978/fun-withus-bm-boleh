@@ -1,7 +1,7 @@
 import { Buffer } from 'node:buffer';
 import { createHash } from 'node:crypto';
 import { canonicalChecksum, packContentChecksum } from './canonical-content.mjs';
-import { prepareRightsHistory, validatePublicRightsHistory } from './rights-provenance.mjs';
+import { isRightsReviewerQualification, prepareRightsHistory, validatePublicRightsHistory } from './rights-provenance.mjs';
 import { publicCredits } from './candidate-public-assets.mjs';
 
 const hash = bytes => createHash('sha256').update(bytes).digest('hex');
@@ -33,7 +33,7 @@ export function buildRightsHandoff({ contentBytes, review, displayEntries, displ
   const displaySubject = { formatVersion: 2, packId: pack.packId, packVersion: pack.packVersion,
     contentChecksum: checksum, entries: displayEntries, formatChanges: legacy.formatChanges };
   if (!displayApproval || displayApproval.formatVersion !== 1 || displayApproval.decision !== 'approved'
-    || displayApproval.reviewer?.role !== 'rights-reviewer' || displayApproval.reviewer?.qualification !== 'qualified-rights-reviewer'
+    || displayApproval.reviewer?.role !== 'rights-reviewer' || !isRightsReviewerQualification(displayApproval.reviewer?.qualification)
     || typeof displayApproval.reviewer?.id !== 'string' || !displayApproval.reviewer.id.trim()
     || displayApproval.subjectSha256 !== canonicalChecksum(displaySubject)
     || typeof displayApproval.evidenceReference !== 'string' || !displayApproval.evidenceReference.trim()

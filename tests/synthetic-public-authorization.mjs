@@ -4,6 +4,7 @@ import { Buffer } from 'node:buffer';
 import { createHash } from 'node:crypto';
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import path from 'node:path';
+import { URL } from 'node:url';
 import process from 'node:process';
 import { createPublicSchemaFixture } from '../scripts/build-public-schema-fixture.mjs';
 import { canonicalChecksum, packContentChecksum } from '../scripts/canonical-content.mjs';
@@ -13,6 +14,9 @@ import { projectLearnerPack } from '../scripts/public-contract-v1.3.mjs';
 import { REQUIRED_LENSES } from '../tools/content-release/public-v1.3-gate.mjs';
 const hash = bytes => createHash('sha256').update(bytes).digest('hex');
 export function writeSyntheticPublicAuthorization(tmp, { observed = true, langFixed = false } = {}) {
+    const skillPath = 'skills/bm-boleh-malay-editor/SKILL.md';
+    mkdirSync(path.dirname(path.join(tmp, skillPath)), { recursive: true });
+    writeFileSync(path.join(tmp, skillPath), readFileSync(new URL('../' + skillPath, import.meta.url)));
     const put = (name, value) => {
       const bytes = Buffer.from(JSON.stringify(value) + '\n');
       mkdirSync(path.dirname(path.join(tmp, name)), { recursive: true });
@@ -52,7 +56,7 @@ export function writeSyntheticPublicAuthorization(tmp, { observed = true, langFi
     }));
     const rightsReview = { formatVersion: 1, sourceChecksum: packContentChecksum(beforeRights),
       intendedUse: 'public-distribution', reviewer: { id: 'synthetic-rights-reviewer', role: 'rights-reviewer',
-        qualification: 'qualified-rights-reviewer' }, records: [
+        qualification: 'agent-rights-reviewer' }, records: [
         ...reviewRecords('rightsRecord', beforeRights.rightsRecords, pack.rightsRecords),
         ...reviewRecords('sourceRecord', beforeRights.sources, pack.sources),
       ] };
@@ -153,7 +157,16 @@ export function writeSyntheticPublicAuthorization(tmp, { observed = true, langFi
       editionId: descriptor.editionId,
     }));
     const morphologySha256 = put('content/morphology-practice.v1.json', morphology);
-    const scaffoldSha256 = hash(readFileSync(path.join(tmp, 'src/learner/beginner-scaffolds.ts')));
+    const supportPath = 'content/learner-copy/lesson-support.v1.json';
+    const support = JSON.parse(readFileSync(path.join(tmp, supportPath)));
+    support.packId = pack.packId;
+    support.packVersion = pack.packVersion;
+    support.contentChecksum = packContentChecksum(pack);
+    const firstPuzzle = pack.puzzleInstances.find(puzzle => puzzle.id === pack.editions[0].puzzleInstanceId);
+    support.scaffolds = Object.fromEntries(firstPuzzle.steps.map(step => [step.id, {
+      clue: 'Synthetic approved scaffold clue.', form: 'helo', formLocale: 'ms-MY', meaning: 'hello', meaningLocale: 'en', words: 1,
+    }]));
+    const scaffoldSha256 = put(supportPath, support);
     const glossManifest = planReadingGlosses(pack, projection, projection.contentVersionRef.checksum);
     const glossPaths = ['artifacts/FB-02/coverage.json', 'artifacts/FB-02/review-decisions-01.json', 'artifacts/FB-02/review-decisions-02.json'];
     const syntheticDecisions = glossManifest.stories.flatMap(story => story.spans.map(span => ({
@@ -174,8 +187,21 @@ export function writeSyntheticPublicAuthorization(tmp, { observed = true, langFi
     const evidence = {};
     for (const kind of ['editorial', 'rights', 'pilot', 'privacy', 'qa', 'rollback', 'morphology-editorial', 'morphology-rights', 'dialogue-editorial', 'dialogue-rights', 'scaffold-editorial', 'scaffold-rights', 'reading-gloss-editorial', 'reading-gloss-rights']) {
       const file = 'synthetic/' + kind + '.json';
+      const ids = kind === 'editorial' ? pack.editions.map(e => e.id)
+        : kind === 'morphology-editorial' ? morphology.lessons.map(e => e.editionId)
+        : kind === 'dialogue-editorial' ? dialogue.lessons.map(e => e.editionId)
+        : kind === 'reading-gloss-editorial' ? glossManifest.stories.flatMap(story => story.spans.map(span => span.id))
+        : kind === 'scaffold-editorial' ? Object.keys(support.scaffolds) : [];
+      const agentReview = kind === 'editorial' || kind.endsWith('-editorial') ? (() => {
+        const reviewPath = 'synthetic/agent-review-' + kind + '.json';
+        const skillSha256 = hash(readFileSync(path.join(tmp, 'skills/bm-boleh-malay-editor/SKILL.md')));
+        return { path: reviewPath, sha256: put(reviewPath, { formatVersion: 1, kind, subjectSha256,
+          skillSha256, decision: 'accepted', authorId: 'synthetic-author', reviewerId: 'synthetic-reviewer',
+          total: ids.length, reviewed: ids.length, blockingFindings: 0,
+          decisions: ids.map(id => ({ id, decision: 'accepted', blockingFindings: 0 })) }) };
+      })() : undefined;
       evidence[kind] = { path: file, sha256: put(file, { formatVersion: 1, kind, subjectSha256,
-        decision: 'approved', authority: 'synthetic', contentSha256: kind.startsWith('reading-gloss-') ? glossSha256 : kind.startsWith('scaffold-') ? scaffoldSha256 : kind.startsWith('dialogue-') ? dialogueSha256 : morphologySha256, qualification: 'qualified-malay-editor',
+        decision: 'approved', authority: 'synthetic', contentSha256: kind.startsWith('reading-gloss-') ? glossSha256 : kind.startsWith('scaffold-') ? scaffoldSha256 : kind.startsWith('dialogue-') ? dialogueSha256 : morphologySha256, qualification: 'agent-malay-editor', agentReview,
         scope: 'public-distribution', provenanceSha256: provenance.sha256, creditsSha256, rollbackTarget: 'synthetic' }) };
     }
     const authorization = { formatVersion: 1, decision: 'approved', authority: 'synthetic',

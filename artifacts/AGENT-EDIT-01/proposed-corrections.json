@@ -1,0 +1,87 @@
+{
+  "status": "proposed-not-applied",
+  "candidateFileSha256": "d6cf340bb150484e34dca22a5e614acd55f4fb6264b02494665c6392b4ff27e7",
+  "edits": [
+    {
+      "finding": "EDIT-01-19",
+      "sourcePath": "artifacts/LANG-FIX-04-BUILD/candidate/pack.json",
+      "entityId": "l19-step-4",
+      "field": "prompt",
+      "before": "Read a clock showing 7:45. Choose the meaning of kurang suku pukul lapan.",
+      "after": "Read a clock showing 7:45. Choose the meaning of pukul lapan kurang suku.",
+      "reason": "Use the conventional clock expression for 7:45."
+    },
+    {
+      "finding": "EDIT-01-19",
+      "sourcePath": "artifacts/LANG-FIX-04-BUILD/candidate/pack.json",
+      "entityId": "l19-step-4-form",
+      "field": "text",
+      "before": "kurang suku pukul lapan",
+      "after": "pukul lapan kurang suku",
+      "reason": "Keep displayed form aligned with prompt."
+    },
+    {
+      "finding": "EDIT-01-19",
+      "sourcePath": "artifacts/LANG-FIX-04-BUILD/candidate/pack.json",
+      "entityId": "l19-t04",
+      "field": "forms",
+      "before": [
+        "kurang suku pukul lapan"
+      ],
+      "after": [
+        "pukul lapan kurang suku"
+      ],
+      "reason": "Keep target form aligned."
+    },
+    {
+      "finding": "EDIT-01-19",
+      "sourcePath": "artifacts/LANG-FIX-04-BUILD/candidate/pack.json",
+      "entityId": "l19-step-4-hint-1",
+      "field": "text",
+      "before": "Perhatikan huruf pertama: K.",
+      "after": "Perhatikan huruf pertama: P.",
+      "reason": "Update initial letter hint."
+    },
+    {
+      "finding": "EDIT-01-19",
+      "sourcePath": "artifacts/LANG-FIX-04-BUILD/candidate/pack.json",
+      "entityId": "l19-transfer-7",
+      "field": "answerModel",
+      "before": "Sekarang kurang suku pukul lapan.",
+      "after": "Sekarang pukul lapan kurang suku.",
+      "reason": "Keep transfer model aligned."
+    },
+    {
+      "finding": "EDIT-01-19",
+      "sourcePath": "artifacts/LANG-FIX-04-BUILD/candidate/pack.json",
+      "entityId": "l19-transfer-8",
+      "field": "answerModel",
+      "before": "Sekarang kurang suku pukul lapan.",
+      "after": "Sekarang pukul lapan kurang suku.",
+      "reason": "Keep transfer model aligned."
+    },
+    {
+      "finding": "ME-43",
+      "sourcePath": "artifacts/LANG-FIX-04-BUILD/candidate/pack.json",
+      "entityId": "l43-step-7",
+      "field": "prompt",
+      "before": "Invite someone to attend the cleanup.",
+      "after": "Choose the Malay word for attend.",
+      "reason": "The accepted option hadir means attend; it does not itself invite someone. Preserve option and evaluator identities."
+    },
+    {
+      "finding": "ME-59",
+      "sourcePath": "artifacts/LANG-FIX-04-BUILD/candidate/pack.json",
+      "entityId": "l59-spark",
+      "field": "body",
+      "before": "Sehelai baju yang dibawa ke kedai itu mempunyai jahitan longgar pada bahagian lengan. Farid datang untuk meminta pembaikan dan mencari resit pembelian dalam begnya. Dia menemui dua resit yang hampir sama. Pekerja di kaunter meminta Farid memilih kertas yang lebih kecil dan membaca tarikh pada bahagian atas. Harga pada resit itu tertera dalam ringgit dan lima puluh sen. Mereka menyemak nombor rujukan bersama-sama. Pekerja menerangkan kos jahitan tambahan sebelum Farid bersetuju dengan harga tersebut. Farid juga bertanya sama ada mesin jahit lama di sudut kedai masih berfungsi. Pekerja menjawab bahawa mesin itu digunakan untuk kerja kecil sahaja. Di kaunter bayaran, Farid meminta penjelasan tentang cara bayaran yang diterima. Selepas membuat bayaran, dia menyimpan resit baharu bersama catatan pembaikan. Pekerja menulis laporan ringkas tentang bahagian yang perlu dijahit semula dan tarikh pengambilan. Farid membaca catatan itu sebelum pulang. Dia akan menghubungi kedai jika nombor rujukan pada mesej pengambilan berbeza daripada nombor pada resit. Dia mengambil gambar catatan itu untuk rujukan sendiri. Sebelum beredar, dia bertanya kepada pekerja sama ada dia boleh datang pada hari yang sama minggu depan. Pekerja menyemak jadual dan meminta Farid menunggu mesej pengesahan dahulu.",
+      "after": "Sehelai baju yang dibawa ke kedai itu mempunyai jahitan longgar pada bahagian lengan. Farid datang untuk meminta pembaikan dan mencari resit pembelian dalam begnya. Dia menemui dua resit yang hampir sama. Pekerja di kaunter meminta Farid memilih kertas yang lebih kecil dan membaca tarikh pada bahagian atas. Harga pada resit itu tertera sebagai dua belas ringgit dan lima puluh sen. Mereka menyemak nombor rujukan bersama-sama. Pekerja menerangkan kos jahitan tambahan sebelum Farid bersetuju dengan harga tersebut. Farid juga bertanya sama ada mesin jahit lama di sudut kedai masih berfungsi. Pekerja menjawab bahawa mesin itu digunakan untuk kerja kecil sahaja. Di kaunter bayaran, Farid meminta penjelasan tentang cara bayaran yang diterima. Selepas membuat bayaran, dia menyimpan resit baharu bersama catatan pembaikan. Pekerja menulis laporan ringkas tentang bahagian yang perlu dijahit semula dan tarikh pengambilan. Farid membaca catatan itu sebelum pulang. Dia akan menghubungi kedai jika nombor rujukan pada mesej pengambilan berbeza daripada nombor pada resit. Dia mengambil gambar catatan itu untuk rujukan sendiri. Sebelum beredar, dia bertanya kepada pekerja sama ada dia boleh datang pada hari yang sama minggu depan. Pekerja menyemak jadual dan meminta Farid menunggu mesej pengesahan dahulu.",
+      "reason": "Specify a ringgit amount rather than leaving it missing."
+    }
+  ],
+  "recheck": [
+    "Rebuild a new candidate; recompute content and story checksums, projection, evaluator and support bindings.",
+    "Verify answer IDs and affected evidence links, hints, target and transfer models independently.",
+    "Recheck l43 option distinction and l59 highlight offsets after the body edit."
+  ]
+}

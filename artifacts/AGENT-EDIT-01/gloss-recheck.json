@@ -1,0 +1,110 @@
+{
+  "scope": "Contextual language assessment only. Source claims are component or lexical attestations; full source and rights verification not performed.",
+  "reviews": [
+    {
+      "id": "l59-spark-gloss-368",
+      "targetId": "l32-t04",
+      "surface": "lima puluh sen",
+      "gloss": "fifty sen",
+      "bodyChecksum": "d086a7b477d2cb456e722c35e5076a5b53612e7610aaa973d53964d222de9868",
+      "spanSha256": "4bfae29e55906551f4a9a9880360832c6f311ffa555f0d0b862cbdcee55e3a3f",
+      "decision": "accept",
+      "reviewerRole": "/root/malay_03",
+      "rationale": "In a receipt price, lima puluh sen is fifty sen; the new ringgit amount does not change this subunit.",
+      "evidenceLinkIds": [
+        "l32-t04-evidence"
+      ],
+      "sourceIds": [
+        "b05-source-talpco"
+      ],
+      "rightsIds": [
+        "b05-rights-talpco"
+      ],
+      "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    },
+    {
+      "id": "l59-spark-gloss-484",
+      "targetId": "l33-t05",
+      "surface": "bersetuju dengan harga",
+      "gloss": "agree with the price",
+      "bodyChecksum": "d086a7b477d2cb456e722c35e5076a5b53612e7610aaa973d53964d222de9868",
+      "spanSha256": "3d4daf02c9b9eea96506e4e3b55552f805d78aec36e7c4675cdb6b42938c18de",
+      "decision": "accept",
+      "reviewerRole": "/root/malay_03",
+      "rationale": "Farid agrees to the quoted price. Bersetuju dengan harga conveys agreement with the price in this context.",
+      "evidenceLinkIds": [
+        "l33-t05-evidence"
+      ],
+      "sourceIds": [
+        "b05-source-talpco"
+      ],
+      "rightsIds": [
+        "b05-rights-talpco"
+      ],
+      "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    },
+    {
+      "id": "l59-spark-gloss-578",
+      "targetId": "l34-t06",
+      "surface": "masih berfungsi",
+      "gloss": "still works",
+      "bodyChecksum": "d086a7b477d2cb456e722c35e5076a5b53612e7610aaa973d53964d222de9868",
+      "spanSha256": "0afb842f54a05465c8ad21f0929ebb63a85968b6f2c579a746b4efedd07a05fb",
+      "decision": "accept",
+      "reviewerRole": "/root/malay_03",
+      "rationale": "The old sewing machine is asked about; masih berfungsi means still functioning or still works.",
+      "evidenceLinkIds": [
+        "l34-t06-evidence"
+      ],
+      "sourceIds": [
+        "b05-source-talpco"
+      ],
+      "rightsIds": [
+        "b05-rights-talpco"
+      ],
+      "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    },
+    {
+      "id": "l59-spark-gloss-718",
+      "targetId": "l35-t07",
+      "surface": "cara bayaran",
+      "gloss": "payment method",
+      "bodyChecksum": "d086a7b477d2cb456e722c35e5076a5b53612e7610aaa973d53964d222de9868",
+      "spanSha256": "bd0147564d0eccbd40591b188c4bd4e5547c892c87c1635654f840f658263a8f",
+      "decision": "accept",
+      "reviewerRole": "/root/malay_03",
+      "rationale": "At the payment counter, cara bayaran refers to payment method.",
+      "evidenceLinkIds": [
+        "l35-t07-evidence"
+      ],
+      "sourceIds": [
+        "b05-source-talpco"
+      ],
+      "rightsIds": [
+        "b05-rights-talpco"
+      ],
+      "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    },
+    {
+      "id": "l59-spark-gloss-841",
+      "targetId": "l42-t08",
+      "surface": "laporan",
+      "gloss": "report",
+      "bodyChecksum": "d086a7b477d2cb456e722c35e5076a5b53612e7610aaa973d53964d222de9868",
+      "spanSha256": "ffe3fd16fcb3ebb88d09eddfd77b3c41212f4d89ad0fcb7857151c04fc50954b",
+      "decision": "accept",
+      "reviewerRole": "/root/malay_03",
+      "rationale": "The worker writes a short laporan about repairs. Report is appropriate here.",
+      "evidenceLinkIds": [
+        "l42-t08-evidence"
+      ],
+      "sourceIds": [
+        "b06-source-wd-l412691"
+      ],
+      "rightsIds": [
+        "b06-rights-wd-l412691"
+      ],
+      "sourceRevision": "88179aea269160718b1e2768a3284980c18c1817"
+    }
+  ]
+}
