@@ -4,6 +4,7 @@ import { Buffer } from 'node:buffer';
 import { createHash } from 'node:crypto';
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import path from 'node:path';
+import { URL } from 'node:url';
 import process from 'node:process';
 import { createPublicSchemaFixture } from '../scripts/build-public-schema-fixture.mjs';
 import { canonicalChecksum, packContentChecksum } from '../scripts/canonical-content.mjs';

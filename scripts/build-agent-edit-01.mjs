@@ -26,7 +26,7 @@ export function buildAgentEdit01() {
   const source = buildLangFix04();
   if (canonicalChecksum(source.pack) !== canonicalChecksum(JSON.parse(readFileSync(join(sourceDir, 'pack.json')))))
     throw new Error('Source reconstruction mismatch');
-  const pack = structuredClone(source.pack);
+  const pack = globalThis.structuredClone(source.pack);
   const puzzle = pack.puzzleInstances.find(p => p.id === 'l43-puzzle');
   const step = puzzle.steps.find(s => s.id === 'l43-step-7');
   if (step.prompt !== 'Invite someone to attend the cleanup.' || step.interaction.options[1].label !== 'hadir')

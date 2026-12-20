@@ -34,7 +34,7 @@ function fixture() {
     { id: 'right', subjectType: 'sourceRecord', subjectId: 'source', licenseOrConsent: 'synthetic',
       attribution: 'synthetic', status: 'eligible', permittedUses: ['learner-projection'] },
   ] };
-  const pack = structuredClone(before);
+  const pack = globalThis.structuredClone(before);
   pack.rightsRecords[0].permittedUses.push('public-distribution');
   const review = { formatVersion: 1, sourceChecksum: packContentChecksum(before), intendedUse: 'public-distribution',
     reviewer: { id: 'synthetic', role: 'rights-reviewer', qualification: 'agent-rights-reviewer' },

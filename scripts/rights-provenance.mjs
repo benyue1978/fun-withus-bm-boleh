@@ -1,5 +1,6 @@
 import { canonicalChecksum, packContentChecksum } from './canonical-content.mjs';
 import { createHash } from 'node:crypto';
+import { URL } from 'node:url';
 
 const hash = bytes => createHash('sha256').update(bytes).digest('hex');
 const nonempty = s => typeof s === 'string' && s.trim().length > 0;
@@ -88,7 +89,7 @@ export function prepareRightsHistory(before, after, review, resolveEvidence, wor
   verifyBaselineIdentity(workflow, sourceChecksum, after, resolveEvidence);
   const records = validateReview(review, sourceChecksum, before, after, resolveEvidence);
   return { formatVersion: 1, intendedUse: 'public-distribution', workflow, sourceChecksum,
-    baseline: { pack: structuredClone(before) }, review, records };
+    baseline: { pack: globalThis.structuredClone(before) }, review, records };
 }
 
 // A baseline may be embedded or resolved from a separately pinned artifact.
@@ -117,7 +118,8 @@ export function validatePublicRightsHistory(history, contentBytes, resolveEviden
       .map(([key, child]) => [key, contentOnly(child)]));
   };
   if (!equal(contentOnly(baseline), contentOnly(pack))) fail();
-  const versionIdentity = versions => versions?.map(({ checksum: _checksum, ...identity }) => identity);
+  const versionIdentity = versions => versions?.map(version => Object.fromEntries(
+    Object.entries(version).filter(([key]) => key !== 'checksum')));
   if (!equal(versionIdentity(baseline.contentVersions ?? []), versionIdentity(pack.contentVersions ?? []))) fail();
   const rebuilt = validateReview(history.review, history.sourceChecksum, baseline, pack, resolveEvidence);
   if (!equal(rebuilt, history.records)) fail();
