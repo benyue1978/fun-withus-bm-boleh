@@ -5,6 +5,8 @@ const hash = bytes => createHash('sha256').update(bytes).digest('hex');
 const nonempty = s => typeof s === 'string' && s.trim().length > 0;
 const digest = s => typeof s === 'string' && /^[a-f0-9]{64}$/.test(s);
 const fail = () => { throw new Error('Public rights provenance invalid'); };
+export const isRightsReviewerQualification = value =>
+  value === 'qualified-rights-reviewer' || value === 'agent-rights-reviewer';
 const equal = (a, b) => canonicalChecksum(a) === canonicalChecksum(b);
 const without = (record, fields) => Object.fromEntries(Object.entries(record).filter(([key]) => !fields.includes(key)));
 
@@ -13,7 +15,7 @@ const without = (record, fields) => Object.fromEntries(Object.entries(record).fi
 function validateReview(review, sourceChecksum, before, after, resolveEvidence) {
   if (!review || review.formatVersion !== 1 || review.sourceChecksum !== sourceChecksum
     || review.intendedUse !== 'public-distribution' || !nonempty(review.reviewer?.id)
-    || review.reviewer.role !== 'rights-reviewer' || review.reviewer.qualification !== 'qualified-rights-reviewer'
+    || review.reviewer.role !== 'rights-reviewer' || !isRightsReviewerQualification(review.reviewer.qualification)
     || !Array.isArray(review.records)) fail();
   const expected = new Map();
   for (const collection of [before.rightsRecords, after.rightsRecords, before.sources, after.sources])

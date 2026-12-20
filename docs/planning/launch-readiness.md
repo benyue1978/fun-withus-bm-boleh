@@ -4,7 +4,7 @@
 
 ## 当前本地候选
 
-当前本地候选为 [LANG-FIX-04 1.3.4](../../artifacts/LANG-FIX-04-BUILD/README.md)。精确内容与文件哈希见[候选清单](../../artifacts/LANG-FIX-04-BUILD/candidate/manifest.json)，[候选工程与评审证据](../../artifacts/LANG-FIX-04-BUILD/review.md)、[原生 AX 检查](../../artifacts/QA-NATIVE-AX-05/README.md)及[主题语言与响应式证据](../../artifacts/UI-05/README.md)分别覆盖其记录的范围。[main CI](https://github.com/benyue1978/fun-withus-bm-boleh/actions/runs/50521583514)与 [QA Issue](https://github.com/benyue1978/fun-withus-bm-boleh/issues/229)提供后续检查入口。当前进度仅支持本版本保存和 1.6.0 格式导入导出。候选尚未获得公开编辑、权利、真实学习者或托管上线批准。
+当前本地候选为 [LANG-FIX-04 1.3.4](../../artifacts/LANG-FIX-04-BUILD/README.md)。精确内容与文件哈希见[候选清单](../../artifacts/LANG-FIX-04-BUILD/candidate/manifest.json)，[候选工程与评审证据](../../artifacts/LANG-FIX-04-BUILD/review.md)、[原生 AX 检查](../../artifacts/QA-NATIVE-AX-05/README.md)及[主题语言与响应式证据](../../artifacts/UI-05/README.md)分别覆盖其记录的范围。[main CI](https://github.com/benyue1978/fun-withus-bm-boleh/actions/runs/50521583514)与 [QA Issue](https://github.com/benyue1978/fun-withus-bm-boleh/issues/229)提供后续检查入口。当前进度仅支持本版本保存和 1.6.0 格式导入导出。候选尚未获得完整编辑、权利、真实学习者或托管上线批准。
 
 ## 历史范围与能力基线
 
@@ -30,14 +30,14 @@
 | 重叠词 | 8 | 识别重叠形式与意义，共用词形词义模板及绑定描述。 |
 | 综合挑战 | 13 | 在不同情境复用目标，使用排序或匹配；其中末四课复用早期目标。 |
 
-分类对应蓝图的学习意图和模板分配。结构与绑定检查支持本地覆盖记录，独立学习价值和语言质量仍需真实学习者及合格编辑验证。现有本地验收不构成公开范围或语言质量批准。
+分类对应蓝图的学习意图和模板分配。结构与绑定检查支持本地覆盖记录，独立学习价值仍需真实学习者验证，语言质量由编辑 Agent 按版本审核。现有本地验收不构成公开范围或语言质量批准。
 
 ## 验证与发布决定
 
 | 门槛 | 当前状态与所需证据 |
 |---|---|
 | 内容结构与内部评审 | [PACK-04](../../artifacts/PACK-04/independent-semantic-review.md) 已审查适配、来源和图谱；[PACK-06](../../artifacts/PACK-06/independent-review.md) 验证本地运行。公开编辑和权利仍待验证。 |
-| 合格马来语编辑 | 未批准。需要绑定候选的逐项语言、语域、文化和综合课决定。[编辑准备材料](../../artifacts/EXT-01/README.md)不构成签署。 |
+| 马来语编辑 Agent | 由独立 Agent 承担最终语言审核。见[审核策略](agent-editorial-policy.md)与[本轮报告](../../artifacts/AGENT-EDIT-01/README.md)。修订项须独立复查后才能接受。 |
 | 公开权利 | 未清。需要覆盖原文、故事、题目、示例和媒体的公开用途许可。候选的来源和权利记录支持其记录的内部用途。 |
 | W1 发现 | 未开展。8–10 名目标学习者，记录需求、习惯、语言环境及调整的假设。 |
 | W2 概念 | 未开展。5–8 名目标学习者比较三个视觉概念中的同一任务，记录理解与偏好。 |

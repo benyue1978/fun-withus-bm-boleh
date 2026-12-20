@@ -7,6 +7,7 @@ import { prepareProductionPack } from "./scripts/production-pack.mjs";
 import { publicBuildId, preparePublicPack } from "./scripts/public-release.mjs";
 import { projectMorphologyPractice } from "./scripts/morphology-practice-bundle.mjs";
 import { validateLessonSupport } from "./scripts/validate-lesson-support";
+import { findLessonSupport } from "./scripts/select-lesson-support";
 import react from "@vitejs/plugin-react";
 import { defineConfig, type Plugin } from "vite";
 
@@ -30,7 +31,14 @@ const candidate = process.env.BM_PACK_MODE === "public-v1"
   ? await preparePublicPack(process.cwd())
   : await prepareProductionPack(process.cwd(), process.env.BM_PACK_MODE ?? "local-assembled");
 // This authored support copy is limited to the local candidate until separately approved.
-const supportCopy = process.env.BM_PACK_MODE !== "public-v1" && candidate ? JSON.parse(readFileSync("content/learner-copy/lesson-support.v1.json", "utf8")) as {
+const supportCopy = candidate ? (process.env.BM_PACK_MODE === "public-v1"
+  ? ("lessonSupport" in candidate ? candidate.lessonSupport : null)
+  : (findLessonSupport(candidate.metadata, path => {
+    try { return { bytes: readFileSync(path) }; } catch (error) {
+      if ((error as NodeJS.ErrnoException).code === "ENOENT") return null;
+      throw error;
+    }
+  })?.value ?? null)) as {
   packId: string; packVersion: string; contentChecksum: string;
 } : null;
 if (supportCopy) validateLessonSupport(supportCopy);

@@ -3,6 +3,8 @@ import { Buffer } from 'node:buffer';
 import process from 'node:process';
 import { createHash } from 'node:crypto';
 import test from 'node:test';
+import { readFileSync } from 'node:fs';
+import { selectLessonSupport, lessonSupportPaths } from '../scripts/select-lesson-support.ts';
 import { canonicalChecksum, packContentChecksum } from '../scripts/canonical-content.mjs';
 import { prepareRightsHistory } from '../scripts/rights-provenance.mjs';
 import { readingGlossEvidenceHash } from '../scripts/reading-glosses.mjs';
@@ -16,14 +18,17 @@ function fixture() {
     files.set(path, bytes);
     return hash(bytes);
   };
-  const morphologySha256 = put('content/morphology-practice.v1.json', { synthetic: true });
-  const dialogueSha256 = put('content/dialogue-practice.v1.json', { synthetic: true });
-  const scaffoldSha256 = put('src/learner/beginner-scaffolds.ts', { synthetic: true });
+  const skillPath = 'skills/bm-boleh-malay-editor/SKILL.md';
+  const skillBytes = readFileSync(skillPath);
+  files.set(skillPath, skillBytes);
+  const morphologySha256 = put('content/morphology-practice.v1.json', { lessons: [{ editionId: 'l01' }] });
+  const dialogueSha256 = put('content/dialogue-practice.v1.json', { lessons: [{ editionId: 'l01' }] });
+
   const glossFiles = ['artifacts/FB-02/coverage.json', 'artifacts/FB-02/review-decisions-01.json',
     'artifacts/FB-02/review-decisions-02.json'];
-  glossFiles.forEach(file => put(file, { synthetic: true }));
+  glossFiles.forEach(file => put(file, { stories: [{ editionId: 'l01', spans: [{ id: 'l01-gloss-1' }] }] }));
   const glossSha256 = readingGlossEvidenceHash(glossFiles.map(file => files.get(file)));
-  const before = { packId: 'synthetic', packVersion: '1.0.0', sources: [{ id: 'source', title: 'synthetic only', creatorAttribution: 'synthetic',
+  const before = { packId: 'synthetic', packVersion: '1.0.0', editions: [{ id: 'l01', puzzleInstanceId: 'l01-puzzle' }], puzzleInstances: [{ id: 'l01-puzzle', steps: [{ id: 'l01-step-1' }] }], sources: [{ id: 'source', title: 'synthetic only', creatorAttribution: 'synthetic',
     publisher: 'synthetic', canonicalUrl: 'https://example.org/source', usageMode: 'synthetic use',
     rightsRecordIds: ['right'] }], rightsRecords: [
     { id: 'right', subjectType: 'sourceRecord', subjectId: 'source', licenseOrConsent: 'synthetic',
@@ -32,13 +37,19 @@ function fixture() {
   const pack = structuredClone(before);
   pack.rightsRecords[0].permittedUses.push('public-distribution');
   const review = { formatVersion: 1, sourceChecksum: packContentChecksum(before), intendedUse: 'public-distribution',
-    reviewer: { id: 'synthetic', role: 'rights-reviewer', qualification: 'qualified-rights-reviewer' },
+    reviewer: { id: 'synthetic', role: 'rights-reviewer', qualification: 'agent-rights-reviewer' },
     records: [{ kind: 'rightsRecord', id: 'right', beforeSha256: canonicalChecksum(before.rightsRecords[0]),
       afterSha256: canonicalChecksum(pack.rightsRecords[0]), decision: 'approved',
       evidenceReference: 'grant', evidenceSha256: hash('synthetic only') },
     { kind: 'sourceRecord', id: 'source', beforeSha256: canonicalChecksum(before.sources[0]),
       afterSha256: canonicalChecksum(pack.sources[0]), decision: 'approved',
       evidenceReference: 'grant', evidenceSha256: hash('synthetic only') }] };
+  const scaffoldSha256 = put('content/learner-copy/lesson-support.v1.json', {
+    schemaVersion: 1, packId: pack.packId, packVersion: pack.packVersion,
+    contentChecksum: packContentChecksum(pack), hints: {}, feedback: {},
+    scaffolds: { 'l01-step-1': { clue: 'Look.', form: 'helo', formLocale: 'ms-MY',
+      meaning: 'hello', meaningLocale: 'en', words: 1 } },
+  });
   const contentSha256 = put('content', pack);
   files.set('grant', Buffer.from('synthetic only'));
   const baselineSha256 = put('baseline', before);
@@ -65,6 +76,13 @@ function fixture() {
   for (const kind of ['editorial', 'rights', 'pilot', 'privacy', 'qa', 'rollback', 'morphology-editorial', 'morphology-rights', 'dialogue-editorial', 'dialogue-rights', 'scaffold-editorial', 'scaffold-rights', 'reading-gloss-editorial', 'reading-gloss-rights']) {
     const record = { formatVersion: 1, kind, subjectSha256, decision: 'approved', authority: 'synthetic-test',
       provenanceSha256: provenance.sha256, creditsSha256, contentSha256: kind.startsWith('reading-gloss-') ? glossSha256 : kind.startsWith('scaffold-') ? scaffoldSha256 : kind.startsWith('dialogue-') ? dialogueSha256 : morphologySha256, qualification: 'qualified-malay-editor', scope: 'public-distribution', rollbackTarget: 'synthetic-previous' };
+    if (kind === 'editorial' || kind.endsWith('-editorial')) {
+      const reviewPath = 'synthetic-review-' + kind;
+      record.qualification = 'agent-malay-editor';
+      record.agentReview = { path: reviewPath, sha256: put(reviewPath, { formatVersion: 1, kind,
+        subjectSha256, skillSha256: hash(skillBytes), decision: 'accepted',
+        authorId: 'synthetic-author', reviewerId: 'synthetic-reviewer', total: 1, reviewed: 1, blockingFindings: 0, decisions: [{ id: kind === 'scaffold-editorial' ? 'l01-step-1' : kind === 'reading-gloss-editorial' ? 'l01-gloss-1' : 'l01', decision: 'accepted', blockingFindings: 0 }] }) };
+    }
     evidence[kind] = { path: kind, sha256: put(kind, record) };
   }
   return { authorization: { formatVersion: 1, decision: 'approved', authority: 'synthetic-test',
@@ -91,7 +109,7 @@ test('unapproved, stale and incomplete evidence fail closed', () => {
     f => { delete f.authorization.evidence['scaffold-rights']; },
     f => { delete f.authorization.evidence['reading-gloss-rights']; },
     f => { f.files.set('artifacts/FB-02/review-decisions-01.json', Buffer.from('changed')); },
-    f => { f.files.set('src/learner/beginner-scaffolds.ts', Buffer.from('changed')); },
+    f => { f.files.set('content/learner-copy/lesson-support.v1.json', Buffer.from('changed')); },
     f => { f.files.set('content/dialogue-practice.v1.json', Buffer.from('changed')); },
     f => { f.files.delete('privacy'); },
     f => { f.authorization.provenance.sha256 = 'b'.repeat(64); },
@@ -119,6 +137,63 @@ test('unapproved, stale and incomplete evidence fail closed', () => {
     mutate(f);
     assert.throws(() => validatePublicAuthorization(f), /Public release blocked/);
   }
+});
+test('editorial reviews require exact subject coverage and independent actors', () => {
+  for (const kind of ['editorial', 'morphology-editorial', 'dialogue-editorial', 'scaffold-editorial', 'reading-gloss-editorial']) {
+    for (const mutate of [
+      review => { review.decisions = []; },
+      review => { review.decisions[0].id = 'unknown'; },
+      review => { review.decisions[0].decision = 'revise'; },
+      review => { review.decisions[0].blockingFindings = 1; },
+      review => { review.skillSha256 = 'b'.repeat(64); },
+      review => { review.reviewerId = '  ' + review.authorId + ' '; },
+      review => { review.decisions.push({ ...review.decisions[0] }); review.total++; review.reviewed++; },
+    ]) {
+      const f = fixture();
+      const envelopePin = f.authorization.evidence[kind];
+      const envelope = JSON.parse(f.files.get(envelopePin.path));
+      const review = JSON.parse(f.files.get(envelope.agentReview.path));
+      mutate(review);
+      envelope.agentReview.sha256 = f.put(envelope.agentReview.path, review);
+      envelopePin.sha256 = f.put(envelopePin.path, envelope);
+      assert.throws(() => validatePublicAuthorization(f), /Public release blocked: invalid/);
+    }
+  }
+});
+test('invalid support schema and incomplete gloss span coverage are rejected', () => {
+  const f = fixture();
+  const path = 'content/learner-copy/lesson-support.v1.json';
+  const support = JSON.parse(f.files.get(path));
+  delete support.scaffolds['l01-step-1'].meaningLocale;
+  f.put(path, support);
+  assert.throws(() => validatePublicAuthorization(f), /invalid scaffold/);
+
+  const g = fixture();
+  const coverage = JSON.parse(g.files.get('artifacts/FB-02/coverage.json'));
+  coverage.stories[0].spans.push({ id: 'l01-gloss-2' });
+  g.put('artifacts/FB-02/coverage.json', coverage);
+  // Rebind the gloss evidence hash so the coverage check is exercised.
+  const pin = g.authorization.evidence['reading-gloss-editorial'];
+  const envelope = JSON.parse(g.files.get(pin.path));
+  envelope.contentSha256 = readingGlossEvidenceHash(['artifacts/FB-02/coverage.json',
+    'artifacts/FB-02/review-decisions-01.json', 'artifacts/FB-02/review-decisions-02.json'].map(path => g.files.get(path)));
+  pin.sha256 = g.put(pin.path, envelope);
+  assert.throws(() => validatePublicAuthorization(g), /invalid reading-gloss-editorial/);
+});
+test('support selection is exact, unique and revision bound', () => {
+  const files = new Map(lessonSupportPaths.map(path => [path, { bytes: readFileSync(path) }]));
+  const old = JSON.parse(files.get(lessonSupportPaths[0]).bytes);
+  const next = JSON.parse(files.get(lessonSupportPaths[1]).bytes);
+  const read = path => files.get(path);
+  for (const [index, data] of [old, next].entries()) {
+    const selected = selectLessonSupport(data, read);
+    assert.equal(selected.path, lessonSupportPaths[index]);
+    assert.deepEqual(selected.bytes, files.get(selected.path).bytes);
+  }
+  assert.throws(() => selectLessonSupport({ ...next, contentChecksum: '0'.repeat(64) }, read), /No unique/);
+  assert.throws(() => selectLessonSupport({ ...next, packVersion: old.packVersion }, read), /No unique/);
+  files.set(lessonSupportPaths[0], files.get(lessonSupportPaths[1]));
+  assert.throws(() => selectLessonSupport(next, read), /No unique/);
 });
 test('checked-in public build is disabled', async () => {
   await assert.rejects(preparePublicPack(process.cwd()), /Public release disabled/);

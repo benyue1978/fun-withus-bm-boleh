@@ -82,7 +82,7 @@ test('public gate requires fresh candidate-bound synthetic authorization for the
   const dir = mkdtempSync(path.join(tmpdir(), 'lang-public-'));
   try {
     execFileSync('git', ['clone', '--quiet', '--shared', process.cwd(), dir]);
-    for (const file of ['vite.config.ts', 'scripts/validate-lesson-support.ts', 'scripts/lang-fix-01.mjs', 'scripts/public-release.mjs', 'scripts/rights-provenance.mjs'])
+    for (const file of ['vite.config.ts', 'scripts/validate-lesson-support.ts', 'scripts/select-lesson-support.ts', 'scripts/lang-fix-01.mjs', 'scripts/public-release.mjs', 'scripts/rights-provenance.mjs'])
       copyFileSync(path.join(process.cwd(), file), path.join(dir, file));
     symlinkSync(path.join(process.cwd(), 'node_modules'), path.join(dir, 'node_modules'), 'dir');
     writeSyntheticPublicAuthorization(dir);
@@ -199,5 +199,10 @@ test('public gate requires fresh candidate-bound synthetic authorization for the
     for (const key of ['VERCEL', 'VERCEL_ENV', 'VERCEL_TARGET_ENV', 'VERCEL_PROJECT_ID']) delete env[key];
     const build = spawnSync(path.join(dir, 'node_modules/.bin/vite'), ['build'], { cwd: dir, env, encoding: 'utf8' });
     assert.equal(build.status, 0, build.stderr + build.stdout);
+    const { readdirSync } = await import('node:fs');
+    const assetsDir = path.join(dir, 'synthetic-dist/assets');
+    const bundle = readdirSync(assetsDir).filter(name => name.endsWith('.js'))
+      .map(name => readFileSync(path.join(assetsDir, name), 'utf8')).join('\n');
+    assert.ok(bundle.includes('Synthetic approved scaffold clue.'), 'approved support must reach the public bundle');
   } finally { rmSync(dir, { recursive: true, force: true }); }
 });
